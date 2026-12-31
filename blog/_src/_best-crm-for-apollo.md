@@ -62,10 +62,10 @@ Here's how the nine compare. Prices are each tool's lowest plan, and paid plans 
 
 ```tools
 Tool | Domain | With Apollo | With Clay | Starting price
+Omniscient | tryomniscient.com | Finds leads itself | Through the API | [$59/seat/month](/pricing/)
 Attio | attio.com | Own app | Both ways | [$0 for 3 seats](https://attio.com/pricing)
 Clarify | clarify.ai | Search and sequences | Not listed | [$0 with 1,000 credits](https://www.clarify.ai/pricing)
 Close | close.com | Through Zapier | Leads and sequences | [$35/user/month](https://www.close.com/pricing)
-Omniscient | tryomniscient.com | Finds leads itself | Through the API | [$59/seat/month](/pricing/)
 HubSpot | hubspot.com | Listed by Apollo | Create and update | [$0 for 2 users](https://www.hubspot.com/products/sales)
 folk | folk.app | Used to find emails | Not listed | [$24/user/month](https://www.folk.app/pricing)
 Pipedrive | pipedrive.com | Through Zapier | Create and update | [See Pipedrive](https://www.pipedrive.com/en/pricing)
@@ -75,115 +75,7 @@ Salesforce | salesforce.com | Listed by Apollo | Import and update | [$25/user/m
 
 "Not listed" means the vendor's integration page didn't mention Clay in December 2026. A connection may still be possible through Zapier or the API.
 
-### 1. Attio
-
-- **Best for:** Teams that want to keep both Apollo and Clay
-- **Pricing:** Free for three seats. Plus is [$40 a month with one seat](https://attio.com/pricing), then $35 for each extra seat, billed yearly
-
-Attio is a flexible CRM that builds contact and company records from your email and calendar. It has its own app for each tool, one for Apollo and one for Clay, so it fits easily into a setup you already like.
-
-The Clay connection works in both directions. You can pull a list of hotels from Attio into Clay, fill in what's missing, and send the answers back to the same records, which avoids creating duplicates.
-
-The Apollo app adds steps to Attio's workflows, which are sets of actions that run automatically. A workflow could look up the size of a hotel group in Apollo, then find the people who work there, and save both to the record for your next call.
-
-Here are Attio's main features:
-
-- **Workflows:** automations that run on monthly credits, on every plan
-- **Automatic enrichment:** company and contact details filled in, on every plan
-- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
-- **Sequences:** automated outreach, from Pro
-- **Automatic records:** contacts and companies get created from your email and calendar
-- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
-- **MCP:** connect Claude or ChatGPT to your workspace, on every plan
-- **Call intelligence:** recording and notes for your calls, from Pro
-- **Custom objects:** from Pro
-
-**Pros**
-
-- **Two-way Clay sync:** Clay can create records or update the ones you already have.
-- **Apollo inside your workflows:** You can look up companies, people and phone numbers as part of an automation, with no export.
-- **Useful free plan:** Three people can try enrichment, workflows and email sync at no cost.
-
-**Cons**
-
-- **Sequences start on Pro:** That's $100 a month with one seat, so on Plus you'd keep sending from Apollo.
-- **Workflows use credits:** A busy month of automations can add to the bill.
-- **Setup takes thought:** You choose how your records and pipeline are structured, and that takes longer than using a ready-made layout.
-
-Attio is the strongest match for people who already enjoy building tables in Clay. Four people pay $145 a month on Plus. If you'd rather have a pipeline that's ready on the first day, Pipedrive or Nutshell will be easier.
-
-### 2. Clarify
-
-- **Best for:** Small teams that want to search Apollo from inside the CRM
-- **Pricing:** Free with 1,000 credits a month, then [$40 a month for the whole workspace](https://www.clarify.ai/pricing), billed yearly
-
-Clarify is a CRM with an AI assistant that takes requests in plain language. You can ask for maintenance managers at hotels in Lisbon, and it can search Apollo, fill in their details and add them to an Apollo sequence.
-
-Those searches use the credits on your own Apollo account. Clarify also says you may need a paid Apollo plan for all of it, so keep your subscription until you've checked.
-
-The price covers the workspace, with no charge per person. What you can run out of is AI credits. A meeting summary uses 30, for example.
-
-Here are Clarify's main features:
-
-- **AI sales agent:** on every plan, including Free
-- **Enrichment:** fills in contact details without using credits
-- **Email campaigns:** one at a time on Free
-- **Unlimited seats:** invite everyone, on every plan
-- **Automatic capture:** from Gmail or Outlook, your calendar, Google Meet, and Zoom
-- **Meeting summaries:** 30 credits each
-- **Deal and meeting intelligence:** keeps your deals up to date from what was said
-- **Workflow automation:** from Growth
-
-**Pros**
-
-- **Apollo without switching tabs:** You can search, enrich and start a sequence from one place.
-- **Unlimited seats:** Everyone can join on every plan, including Free.
-- **Calls recorded on every plan:** The conversation that follows a reply is saved next to the contact.
-
-**Cons**
-
-- **AI stops when credits run out:** On Free, those features pause until the next billing cycle.
-- **Workflow automation is expensive:** It starts on Growth, at $1,000 a month.
-- **No listed Clay connection:** Its integrations page doesn't mention Clay, so a team that depends on Clay tables should look at Attio or Close.
-
-At $40 a month for any number of people, Clarify costs less than most of this list. It suits a small team that mainly uses Apollo. Start on the free plan with one real search, and check how many credits it used before you upgrade.
-
-### 3. Close
-
-- **Best for:** Teams that call the people they find
-- **Pricing:** [Essentials is $35 a user a month](https://www.close.com/pricing) and Growth is $99, billed yearly
-
-Close is a CRM with calling and texting built in. It works well as the second half of a phone-led process, where Clay prepares the list and your reps call it from the CRM.
-
-The Clay integration can check whether a lead exists, create or update it, and enroll that person in a sequence. You could have Clay score 1,000 hotels and send only the best 60 to Close, so the team starts with a short list worth calling.
-
-Apollo connects through Zapier, a service that passes information between apps. Set it to bring a person over when they reply. A "new contact" trigger would copy every name you save.
-
-Here are Close's main features:
-
-- **Built-in calling:** on every plan, with calls billed on top
-- **Workflows:** automated emails, texts, and next steps, from Growth
-- **Power Dialer:** calls through a list for you, from Growth
-- **Unlimited users and leads:** from Essentials
-- **Texting:** send texts from the CRM, also billed on top
-- **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
-- **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
-
-**Pros**
-
-- **Clay can start the follow-up:** It creates and updates leads, and it can also enroll them in a sequence.
-- **Calling on every plan:** You don't need a separate phone system.
-- **Free data migration:** Close moves standard data from HubSpot, Salesforce, Pipedrive and other CRMs for you.
-
-**Cons**
-
-- **Automated follow-ups need Growth:** Workflows cost $64 more per user a month than Essentials.
-- **Usage is billed separately:** Calls and texts come on top of the seat price.
-- **Apollo needs Zapier:** That's one more connection to set up and keep an eye on.
-
-If your buyers answer the phone, Close is the best choice here. Four people pay $140 a month on Essentials or $396 on Growth, before calls. A team that only sends email would be paying for calling tools it doesn't use.
-
-### 4. Omniscient
+### 1. Omniscient
 
 - **Best for:** B2B teams that want to find leads and manage customers in one CRM
 - **Pricing:** [$59 per seat a month, billed yearly](/pricing/), with 500 verified contacts a month per seat. Call notes and deal updates are included
@@ -238,6 +130,114 @@ Omniscient makes sense if you use Apollo mostly for names and emails and would l
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-apollo&start=crm
 ```
+
+### 2. Attio
+
+- **Best for:** Teams that want to keep both Apollo and Clay
+- **Pricing:** Free for three seats. Plus is [$40 a month with one seat](https://attio.com/pricing), then $35 for each extra seat, billed yearly
+
+Attio is a flexible CRM that builds contact and company records from your email and calendar. It has its own app for each tool, one for Apollo and one for Clay, so it fits easily into a setup you already like.
+
+The Clay connection works in both directions. You can pull a list of hotels from Attio into Clay, fill in what's missing, and send the answers back to the same records, which avoids creating duplicates.
+
+The Apollo app adds steps to Attio's workflows, which are sets of actions that run automatically. A workflow could look up the size of a hotel group in Apollo, then find the people who work there, and save both to the record for your next call.
+
+Here are Attio's main features:
+
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **Sequences:** automated outreach, from Pro
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **MCP:** connect Claude or ChatGPT to your workspace, on every plan
+- **Call intelligence:** recording and notes for your calls, from Pro
+- **Custom objects:** from Pro
+
+**Pros**
+
+- **Two-way Clay sync:** Clay can create records or update the ones you already have.
+- **Apollo inside your workflows:** You can look up companies, people and phone numbers as part of an automation, with no export.
+- **Useful free plan:** Three people can try enrichment, workflows and email sync at no cost.
+
+**Cons**
+
+- **Sequences start on Pro:** That's $100 a month with one seat, so on Plus you'd keep sending from Apollo.
+- **Workflows use credits:** A busy month of automations can add to the bill.
+- **Setup takes thought:** You choose how your records and pipeline are structured, and that takes longer than using a ready-made layout.
+
+Attio is the strongest match for people who already enjoy building tables in Clay. Four people pay $145 a month on Plus. If you'd rather have a pipeline that's ready on the first day, Pipedrive or Nutshell will be easier.
+
+### 3. Clarify
+
+- **Best for:** Small teams that want to search Apollo from inside the CRM
+- **Pricing:** Free with 1,000 credits a month, then [$40 a month for the whole workspace](https://www.clarify.ai/pricing), billed yearly
+
+Clarify is a CRM with an AI assistant that takes requests in plain language. You can ask for maintenance managers at hotels in Lisbon, and it can search Apollo, fill in their details and add them to an Apollo sequence.
+
+Those searches use the credits on your own Apollo account. Clarify also says you may need a paid Apollo plan for all of it, so keep your subscription until you've checked.
+
+The price covers the workspace, with no charge per person. What you can run out of is AI credits. A meeting summary uses 30, for example.
+
+Here are Clarify's main features:
+
+- **AI sales agent:** on every plan, including Free
+- **Enrichment:** fills in contact details without using credits
+- **Email campaigns:** one at a time on Free
+- **Unlimited seats:** invite everyone, on every plan
+- **Automatic capture:** from Gmail or Outlook, your calendar, Google Meet, and Zoom
+- **Meeting summaries:** 30 credits each
+- **Deal and meeting intelligence:** keeps your deals up to date from what was said
+- **Workflow automation:** from Growth
+
+**Pros**
+
+- **Apollo without switching tabs:** You can search, enrich and start a sequence from one place.
+- **Unlimited seats:** Everyone can join on every plan, including Free.
+- **Calls recorded on every plan:** The conversation that follows a reply is saved next to the contact.
+
+**Cons**
+
+- **AI stops when credits run out:** On Free, those features pause until the next billing cycle.
+- **Workflow automation is expensive:** It starts on Growth, at $1,000 a month.
+- **No listed Clay connection:** Its integrations page doesn't mention Clay, so a team that depends on Clay tables should look at Attio or Close.
+
+At $40 a month for any number of people, Clarify costs less than most of this list. It suits a small team that mainly uses Apollo. Start on the free plan with one real search, and check how many credits it used before you upgrade.
+
+### 4. Close
+
+- **Best for:** Teams that call the people they find
+- **Pricing:** [Essentials is $35 a user a month](https://www.close.com/pricing) and Growth is $99, billed yearly
+
+Close is a CRM with calling and texting built in. It works well as the second half of a phone-led process, where Clay prepares the list and your reps call it from the CRM.
+
+The Clay integration can check whether a lead exists, create or update it, and enroll that person in a sequence. You could have Clay score 1,000 hotels and send only the best 60 to Close, so the team starts with a short list worth calling.
+
+Apollo connects through Zapier, a service that passes information between apps. Set it to bring a person over when they reply. A "new contact" trigger would copy every name you save.
+
+Here are Close's main features:
+
+- **Built-in calling:** on every plan, with calls billed on top
+- **Workflows:** automated emails, texts, and next steps, from Growth
+- **Power Dialer:** calls through a list for you, from Growth
+- **Unlimited users and leads:** from Essentials
+- **Texting:** send texts from the CRM, also billed on top
+- **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
+- **Free data move:** from HubSpot, Salesforce, Pipedrive, and others
+
+**Pros**
+
+- **Clay can start the follow-up:** It creates and updates leads, and it can also enroll them in a sequence.
+- **Calling on every plan:** You don't need a separate phone system.
+- **Free data migration:** Close moves standard data from HubSpot, Salesforce, Pipedrive and other CRMs for you.
+
+**Cons**
+
+- **Automated follow-ups need Growth:** Workflows cost $64 more per user a month than Essentials.
+- **Usage is billed separately:** Calls and texts come on top of the seat price.
+- **Apollo needs Zapier:** That's one more connection to set up and keep an eye on.
+
+If your buyers answer the phone, Close is the best choice here. Four people pay $140 a month on Essentials or $396 on Growth, before calls. A team that only sends email would be paying for calling tools it doesn't use.
 
 ### 5. HubSpot
 
@@ -412,7 +412,7 @@ Here are Salesforce's main features:
 - **API access costs extra on Pro Suite:** Budget for it if you plan custom connections.
 - **More setup:** It takes more work to configure and maintain than the other tools here.
 
-Salesforce suits companies with many reps and someone responsible for data quality. Four people pay $100 a month on Starter or $400 on Pro Suite. At that size, one of the lighter CRMs above will usually be running sooner.
+Salesforce suits companies with many reps and someone responsible for data quality. Four people pay $100 a month on Starter or $400 on Pro Suite. At that size, one of the lighter CRMs here will usually be running sooner.
 
 ## Do you need Apollo, Clay, and a CRM?
 

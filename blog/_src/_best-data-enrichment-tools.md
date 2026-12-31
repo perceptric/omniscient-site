@@ -44,6 +44,7 @@ What you talked about | [- Never] | Only your own notes, emails and calls have t
 
 ```tools
 Tool | Domain | Fills in | Starts at | Best for
+Omniscient | tryomniscient.com | Contacts, plus facts from your calls | $59/seat/month billed yearly | Your own conversations
 Clay | clay.com | Anything you can describe | $0 | Hard-to-find details
 Apollo | apollo.io | Contacts and companies | $0 | Enriching and emailing
 ZoomInfo | zoominfo.com | Contacts and companies | $3,000 a year | Large databases
@@ -51,240 +52,9 @@ Cognism | cognism.com | Contacts, checked mobiles | By quote | Europe
 Lusha | lusha.com | Contacts | $0 | Small lists
 Attio | attio.com | Companies and people | $0 | Automatic enrichment
 Clarify | clarify.ai | Contacts and companies | $0 | Startups
-Omniscient | tryomniscient.com | Contacts, plus facts from your calls | $59/seat/month billed yearly | Your own conversations
 ```
 
-### 1. Clay
-
-- **Best for:** Details that a single database can't find
-- **Pricing:** Free is [$0](https://www.clay.com/pricing), with up to 200 rows a table. Flex is $50 a month, Launch is from $185 a month and Growth from $495, billed monthly. Enterprise is a custom price
-
-Clay is a table where each column can look something up. If the first database doesn't have a person's email, it asks a second and then a third, and stops when one finds it. It can draw on more than 150 data providers.
-
-It also has an AI research agent, Claygent, that reads the web for answers no database holds, such as which of your prospects opened a second location. You can see how it reached each answer.
-
-Here are Clay's main features:
-
-- **Waterfall enrichment:** asks several providers in turn, on every plan
-- **150+ data providers:** for emails, phone numbers and company details
-- **Claygent:** an AI agent that researches on the web
-- **Your own data accounts:** connect keys you already pay for, on every plan
-- **Unlimited seats:** on every plan
-- **Job change signals:** from Launch
-- **CRM sync:** from Growth, for up to 250,000 records
-
-**Pros**
-
-- **Fills more gaps:** Several sources usually find more people than one.
-- **Answers custom questions:** You can add details that matter only to your business.
-- **No charge per user:** The whole team can work in the same account.
-
-**Cons**
-
-- **Takes time to learn:** Expect to spend a few sessions before your first table works well.
-- **CRM sync is expensive:** Growth starts at $495 a month, billed monthly.
-- **Costs need watching:** Credits and actions are counted separately, and a large table uses both.
-
-Clay is the best choice for hard cases and unusual questions, as long as someone enjoys building in tables. Flex at $50 a month is enough for a first project, and Launch at $185 adds more credits and job change signals. If you only need emails for a hundred people, Lusha is simpler.
-
-### 2. Apollo
-
-- **Best for:** Filling in a list and contacting it from the same tool
-- **Pricing:** Free is [$0](https://www.apollo.io/pricing). Basic is $49 per seat a month and Professional $79, both billed yearly
-
-Apollo is a sales platform with a database of 240 million contacts. You upload a list, Apollo adds what it knows, and it checks other sources when its own database has no answer.
-
-Because outreach is built in, you can email the completed list right away. It can also refresh the records in your CRM, so details stay current.
-
-Here are Apollo's main features:
-
-- **Contact and company database:** over 240 million contacts
-- **Waterfall enrichment:** tries other sources for missing details
-- **Data refresh:** updates records you already have
-- **Shared credits:** for emails and phone numbers, on every plan
-- **Email campaigns:** on every plan, though Free only sends from Gmail
-- **CRM connections:** Salesforce and HubSpot
-
-**Pros**
-
-- **Enrichment and outreach together:** You don't need to move the list to a second tool.
-- **Free to test:** You can check its accuracy on a small list first.
-- **Useful beyond enrichment:** It also has deal pipelines, so you can track the sales that follow.
-
-**Cons**
-
-- **The whole team is on one plan:** You can't upgrade a single person.
-- **Credits expire each billing cycle:** Large one-time projects need planning.
-- **You pay per seat:** That's poor value if you only need to clean a file once.
-
-Choose Apollo if the same people will enrich the list and write to it. Three users on Basic pay $147 a month. For a one-time clean-up, a credit-based tool such as Lusha costs less.
-
-### 3. ZoomInfo
-
-- **Best for:** Large databases that need constant upkeep
-- **Pricing:** Packages start at [$3,000 a year](https://www.zoominfo.com/pricing), and Pro starts at $10,000. Enterprise is by quote
-
-ZoomInfo is a large business database with tools for sales and marketing teams. You pay once for each record you add, and updates to it are free for the next 12 months. If someone changes jobs in that time, you can pull the new details at no extra cost.
-
-It also tracks buying signals, so you can see which companies seem to be researching products like yours.
-
-Here are ZoomInfo's main features:
-
-- **Contact and company data:** emails, direct numbers and mobiles
-- **Free updates for 12 months:** on every record you've paid for
-- **Buying signals:** shows accounts that may be ready to buy
-- **CRM enrichment:** Pro includes enough credits for the basics
-- **Unlimited seats:** listed on every package
-- **Copilot:** ranks accounts, finds the buying group and drafts emails
-- **Chorus:** records and analyzes calls
-
-**Pros**
-
-- **Updates are included:** You won't pay twice when a record changes within the year.
-- **Not priced by seat:** Everyone on the team can have access.
-- **Signals and data together:** You can enrich a list and see which accounts to contact first.
-
-**Cons**
-
-- **A high entry price:** Even the smallest package is $3,000 a year.
-- **CRM enrichment costs more:** You'll want Pro, from $10,000 a year, for that.
-- **Work pauses when credits run out:** Estimate your yearly volume before you commit.
-
-ZoomInfo pays off for companies with tens of thousands of records and several teams using them. Small teams should start with one of the tools that has a free plan.
-
-### 4. Cognism
-
-- **Best for:** European contacts and phone numbers
-- **Pricing:** [By quote](https://www.cognism.com/pricing). One credit reveals one contact
-
-Cognism is a contact database with a focus on Europe and on mobile numbers that have been checked by phone. If your prospects are in Denmark, Poland or Spain, it's a strong place to look for numbers that work.
-
-It can enrich new leads as they arrive from your website, so the record is complete before anyone picks it up. A credit is only used again when a key detail changes, such as a new job.
-
-Here are Cognism's main features:
-
-- **Phone-verified mobiles:** with more of them on Pro
-- **On-demand checks:** ask for a specific number to be verified, on Pro
-- **CRM enrichment:** with either plan, or as a separate product
-- **Automatic lead enrichment:** fills in new inbound leads
-- **Signals:** hiring, funding and job changes
-- **CSV enrichment:** upload a file and get it back completed
-- **5 seats:** included in both plans
-
-**Pros**
-
-- **Verified mobile numbers:** Reps spend less time on wrong numbers.
-- **Fair credit rules:** You don't pay again to look at a contact you've already revealed.
-- **Works in the background:** New leads are completed without someone running a job.
-
-**Cons**
-
-- **No public prices:** You need a conversation with sales to compare costs.
-- **Designed for teams:** Plans include 5 seats, which is more than a single seller needs.
-- **Less useful if you don't call:** Email-only teams won't use its main strength.
-
-Cognism is the one to shortlist if your reps phone buyers in Europe. Ask for a sample of 50 contacts from your own market before you sign. If you sell mostly by email, Apollo or Clay will cost less to try.
-
-### 5. Lusha
-
-- **Best for:** Small lists you want completed quickly
-- **Pricing:** Free is [$0](https://www.lusha.com/pricing/) with 40 credits a month. Billed yearly, Starter is $37.45 a month with 400 credits, Pro is $52.45 with 600 and Premium is $299.95 with 3,400
-
-Lusha is a contact database that's simple to use. You can upload a file, connect Google Sheets or use the browser extension on a profile, and it adds the missing details.
-
-Each email has a confidence score, so you can leave out the uncertain ones and avoid bounces. An email uses 1 credit and a phone number uses 5.
-
-Here are Lusha's main features:
-
-- **File and Google Sheets enrichment:** fills in the empty columns
-- **Confidence score:** on every email, with a date
-- **Browser extension:** works on LinkedIn, Gmail and any website, on every plan
-- **CRM export:** on every plan
-- **Waterfall enrichment:** from Starter
-- **Website visitors:** from Pro
-- **Automatic CRM sync:** from Premium
-
-**Pros**
-
-- **Very little setup:** A small file can be done the same day.
-- **Shows how sure it is:** You can decide which emails are safe to use.
-- **A free allowance each month:** 40 credits cover up to 40 emails.
-
-**Cons**
-
-- **Phone numbers use credits quickly:** 400 credits on Starter buy 80 numbers.
-- **Starter is for one user:** Pro includes 2 seats.
-- **Automatic sync is on Premium:** On smaller plans, you export records yourself.
-
-Lusha suits one or two people with lists of a few hundred contacts. At $37.45 a month, Starter covers up to 400 emails. For thousands of records or unusual details, choose Clay.
-
-### 6. Attio
-
-- **Best for:** Teams that want enrichment to happen automatically
-- **Pricing:** [Free](https://attio.com/pricing) for three users. Billed yearly, Plus is $40 a month with one seat, then $35 a seat, and Pro is $100 with one seat, then $79 a seat
-
-Attio is a CRM that enriches companies and people for you on every plan, including Free. Add a company's web address, and details such as its size and location are filled in.
-
-It also creates records from your email and calendar. That means new contacts appear with their company attached, without a file or a separate tool.
-
-Here are Attio's main features:
-
-- **Automatic enrichment:** company and contact details, on every plan
-- **Automatic records:** created from your email and calendar
-- **Workflows:** automations that run on monthly credits, on every plan
-- **Ask Attio:** ask questions about your CRM, with 200 credits per user a month on Free
-- **MCP:** connect Claude or ChatGPT, on every plan
-- **Custom objects:** from Pro
-- **Call notes and sequences:** from Pro
-
-**Pros**
-
-- **No enrichment step to remember:** Details appear when a record is created.
-- **Free for three people:** Enrichment is part of the free plan.
-- **Always in your CRM:** There's nothing to export or import.
-
-**Cons**
-
-- **Not a phone number source:** Its feature list doesn't mention verified mobile numbers, so reps who call will probably need another tool.
-- **It's a full CRM:** To use the enrichment, you'd move your data into it.
-- **Price grows with the team:** Each new person adds $35 to $79 a month.
-
-Attio is a good answer if you also need a CRM and don't want to run enrichment projects. Four people on Plus pay $145 a month. If you're happy with your current CRM, choose a tool that connects to it.
-
-### 7. Clarify
-
-- **Best for:** Startups without a budget for data
-- **Pricing:** [Free](https://www.clarify.ai/pricing) with 1,000 credits a month. Starter is $40 a month for the workspace and Growth is from $1,000 a month, both billed yearly
-
-Clarify is an AI CRM with waterfall enrichment on every plan. It asks several sources until one has the answer, and enrichment doesn't use up your credits.
-
-The price covers the workspace, so you can add as many people as you like. Credits go toward AI work instead, such as meeting summaries at 30 credits each.
-
-Here are Clarify's main features:
-
-- **Waterfall enrichment:** on every plan, without using credits
-- **Unlimited seats:** on every plan
-- **Automatic capture:** from Gmail or Outlook, your calendar, Google Meet and Zoom
-- **Call recorder:** on every plan
-- **Deal and meeting intelligence:** keeps deals up to date from your calls
-- **LinkedIn integration:** from Starter
-- **Workflow automation:** from Growth
-
-**Pros**
-
-- **Multi-source enrichment for free:** Lusha, by comparison, starts waterfall enrichment on a paid plan.
-- **One price for any team size:** Ten people pay the same as two.
-- **Meetings are covered too:** Notes and contact details are in the same record.
-
-**Cons**
-
-- **AI pauses at zero credits:** Summaries and updates stop until the next cycle unless you pay for more.
-- **A big gap between plans:** Workflow automation means going from $40 to $1,000 a month.
-- **It replaces your CRM:** It isn't a service for cleaning a file.
-
-Clarify is a sensible first CRM for a startup that wants complete records at $0 to $40 a month. Larger teams that rely on automation will find Growth expensive.
-
-### 8. Omniscient
+### 1. Omniscient
 
 - **Best for:** Adding what customers told you in emails and calls
 - **Pricing:** [$59 per seat a month](/pricing/) billed yearly, or $71 billed monthly, with 500 verified contacts a month. Extra contacts are 4 cents each
@@ -337,6 +107,236 @@ Omniscient fits a small B2B team that wants complete records and a CRM that keep
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-data-enrichment-tools&start=crm
 ```
+
+### 2. Clay
+
+- **Best for:** Details that a single database can't find
+- **Pricing:** Free is [$0](https://www.clay.com/pricing), with up to 200 rows a table. Flex is $50 a month, Launch is from $185 a month and Growth from $495, billed monthly. Enterprise is a custom price
+
+Clay is a table where each column can look something up. If the first database doesn't have a person's email, it asks a second and then a third, and stops when one finds it. It can draw on more than 150 data providers.
+
+It also has an AI research agent, Claygent, that reads the web for answers no database holds, such as which of your prospects opened a second location. You can see how it reached each answer.
+
+Here are Clay's main features:
+
+- **Waterfall enrichment:** asks several providers in turn, on every plan
+- **150+ data providers:** for emails, phone numbers and company details
+- **Claygent:** an AI agent that researches on the web
+- **Your own data accounts:** connect keys you already pay for, on every plan
+- **Unlimited seats:** on every plan
+- **Job change signals:** from Launch
+- **CRM sync:** from Growth, for up to 250,000 records
+
+**Pros**
+
+- **Fills more gaps:** Several sources usually find more people than one.
+- **Answers custom questions:** You can add details that matter only to your business.
+- **No charge per user:** The whole team can work in the same account.
+
+**Cons**
+
+- **Takes time to learn:** Expect to spend a few sessions before your first table works well.
+- **CRM sync is expensive:** Growth starts at $495 a month, billed monthly.
+- **Costs need watching:** Credits and actions are counted separately, and a large table uses both.
+
+Clay is the best choice for hard cases and unusual questions, as long as someone enjoys building in tables. Flex at $50 a month is enough for a first project, and Launch at $185 adds more credits and job change signals. If you only need emails for a hundred people, Lusha is simpler.
+
+### 3. Apollo
+
+- **Best for:** Filling in a list and contacting it from the same tool
+- **Pricing:** Free is [$0](https://www.apollo.io/pricing). Basic is $49 per seat a month and Professional $79, both billed yearly
+
+Apollo is a sales platform with a database of 240 million contacts. You upload a list, Apollo adds what it knows, and it checks other sources when its own database has no answer.
+
+Because outreach is built in, you can email the completed list right away. It can also refresh the records in your CRM, so details stay current.
+
+Here are Apollo's main features:
+
+- **Contact and company database:** over 240 million contacts
+- **Waterfall enrichment:** tries other sources for missing details
+- **Data refresh:** updates records you already have
+- **Shared credits:** for emails and phone numbers, on every plan
+- **Email campaigns:** on every plan, though Free only sends from Gmail
+- **CRM connections:** Salesforce and HubSpot
+
+**Pros**
+
+- **Enrichment and outreach together:** You don't need to move the list to a second tool.
+- **Free to test:** You can check its accuracy on a small list first.
+- **Useful beyond enrichment:** It also has deal pipelines, so you can track the sales that follow.
+
+**Cons**
+
+- **The whole team is on one plan:** You can't upgrade a single person.
+- **Credits expire each billing cycle:** Large one-time projects need planning.
+- **You pay per seat:** That's poor value if you only need to clean a file once.
+
+Choose Apollo if the same people will enrich the list and write to it. Three users on Basic pay $147 a month. For a one-time clean-up, a credit-based tool such as Lusha costs less.
+
+### 4. ZoomInfo
+
+- **Best for:** Large databases that need constant upkeep
+- **Pricing:** Packages start at [$3,000 a year](https://www.zoominfo.com/pricing), and Pro starts at $10,000. Enterprise is by quote
+
+ZoomInfo is a large business database with tools for sales and marketing teams. You pay once for each record you add, and updates to it are free for the next 12 months. If someone changes jobs in that time, you can pull the new details at no extra cost.
+
+It also tracks buying signals, so you can see which companies seem to be researching products like yours.
+
+Here are ZoomInfo's main features:
+
+- **Contact and company data:** emails, direct numbers and mobiles
+- **Free updates for 12 months:** on every record you've paid for
+- **Buying signals:** shows accounts that may be ready to buy
+- **CRM enrichment:** Pro includes enough credits for the basics
+- **Unlimited seats:** listed on every package
+- **Copilot:** ranks accounts, finds the buying group and drafts emails
+- **Chorus:** records and analyzes calls
+
+**Pros**
+
+- **Updates are included:** You won't pay twice when a record changes within the year.
+- **Not priced by seat:** Everyone on the team can have access.
+- **Signals and data together:** You can enrich a list and see which accounts to contact first.
+
+**Cons**
+
+- **A high entry price:** Even the smallest package is $3,000 a year.
+- **CRM enrichment costs more:** You'll want Pro, from $10,000 a year, for that.
+- **Work pauses when credits run out:** Estimate your yearly volume before you commit.
+
+ZoomInfo pays off for companies with tens of thousands of records and several teams using them. Small teams should start with one of the tools that has a free plan.
+
+### 5. Cognism
+
+- **Best for:** European contacts and phone numbers
+- **Pricing:** [By quote](https://www.cognism.com/pricing). One credit reveals one contact
+
+Cognism is a contact database with a focus on Europe and on mobile numbers that have been checked by phone. If your prospects are in Denmark, Poland or Spain, it's a strong place to look for numbers that work.
+
+It can enrich new leads as they arrive from your website, so the record is complete before anyone picks it up. A credit is only used again when a key detail changes, such as a new job.
+
+Here are Cognism's main features:
+
+- **Phone-verified mobiles:** with more of them on Pro
+- **On-demand checks:** ask for a specific number to be verified, on Pro
+- **CRM enrichment:** with either plan, or as a separate product
+- **Automatic lead enrichment:** fills in new inbound leads
+- **Signals:** hiring, funding and job changes
+- **CSV enrichment:** upload a file and get it back completed
+- **5 seats:** included in both plans
+
+**Pros**
+
+- **Verified mobile numbers:** Reps spend less time on wrong numbers.
+- **Fair credit rules:** You don't pay again to look at a contact you've already revealed.
+- **Works in the background:** New leads are completed without someone running a job.
+
+**Cons**
+
+- **No public prices:** You need a conversation with sales to compare costs.
+- **Designed for teams:** Plans include 5 seats, which is more than a single seller needs.
+- **Less useful if you don't call:** Email-only teams won't use its main strength.
+
+Cognism is the one to shortlist if your reps phone buyers in Europe. Ask for a sample of 50 contacts from your own market before you sign. If you sell mostly by email, Apollo or Clay will cost less to try.
+
+### 6. Lusha
+
+- **Best for:** Small lists you want completed quickly
+- **Pricing:** Free is [$0](https://www.lusha.com/pricing/) with 40 credits a month. Billed yearly, Starter is $37.45 a month with 400 credits, Pro is $52.45 with 600 and Premium is $299.95 with 3,400
+
+Lusha is a contact database that's simple to use. You can upload a file, connect Google Sheets or use the browser extension on a profile, and it adds the missing details.
+
+Each email has a confidence score, so you can leave out the uncertain ones and avoid bounces. An email uses 1 credit and a phone number uses 5.
+
+Here are Lusha's main features:
+
+- **File and Google Sheets enrichment:** fills in the empty columns
+- **Confidence score:** on every email, with a date
+- **Browser extension:** works on LinkedIn, Gmail and any website, on every plan
+- **CRM export:** on every plan
+- **Waterfall enrichment:** from Starter
+- **Website visitors:** from Pro
+- **Automatic CRM sync:** from Premium
+
+**Pros**
+
+- **Very little setup:** A small file can be done the same day.
+- **Shows how sure it is:** You can decide which emails are safe to use.
+- **A free allowance each month:** 40 credits cover up to 40 emails.
+
+**Cons**
+
+- **Phone numbers use credits quickly:** 400 credits on Starter buy 80 numbers.
+- **Starter is for one user:** Pro includes 2 seats.
+- **Automatic sync is on Premium:** On smaller plans, you export records yourself.
+
+Lusha suits one or two people with lists of a few hundred contacts. At $37.45 a month, Starter covers up to 400 emails. For thousands of records or unusual details, choose Clay.
+
+### 7. Attio
+
+- **Best for:** Teams that want enrichment to happen automatically
+- **Pricing:** [Free](https://attio.com/pricing) for three users. Billed yearly, Plus is $40 a month with one seat, then $35 a seat, and Pro is $100 with one seat, then $79 a seat
+
+Attio is a CRM that enriches companies and people for you on every plan, including Free. Add a company's web address, and details such as its size and location are filled in.
+
+It also creates records from your email and calendar. That means new contacts appear with their company attached, without a file or a separate tool.
+
+Here are Attio's main features:
+
+- **Automatic enrichment:** company and contact details, on every plan
+- **Automatic records:** created from your email and calendar
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Ask Attio:** ask questions about your CRM, with 200 credits per user a month on Free
+- **MCP:** connect Claude or ChatGPT, on every plan
+- **Custom objects:** from Pro
+- **Call notes and sequences:** from Pro
+
+**Pros**
+
+- **No enrichment step to remember:** Details appear when a record is created.
+- **Free for three people:** Enrichment is part of the free plan.
+- **Always in your CRM:** There's nothing to export or import.
+
+**Cons**
+
+- **Not a phone number source:** Its feature list doesn't mention verified mobile numbers, so reps who call will probably need another tool.
+- **It's a full CRM:** To use the enrichment, you'd move your data into it.
+- **Price grows with the team:** Each new person adds $35 to $79 a month.
+
+Attio is a good answer if you also need a CRM and don't want to run enrichment projects. Four people on Plus pay $145 a month. If you're happy with your current CRM, choose a tool that connects to it.
+
+### 8. Clarify
+
+- **Best for:** Startups without a budget for data
+- **Pricing:** [Free](https://www.clarify.ai/pricing) with 1,000 credits a month. Starter is $40 a month for the workspace and Growth is from $1,000 a month, both billed yearly
+
+Clarify is an AI CRM with waterfall enrichment on every plan. It asks several sources until one has the answer, and enrichment doesn't use up your credits.
+
+The price covers the workspace, so you can add as many people as you like. Credits go toward AI work instead, such as meeting summaries at 30 credits each.
+
+Here are Clarify's main features:
+
+- **Waterfall enrichment:** on every plan, without using credits
+- **Unlimited seats:** on every plan
+- **Automatic capture:** from Gmail or Outlook, your calendar, Google Meet and Zoom
+- **Call recorder:** on every plan
+- **Deal and meeting intelligence:** keeps deals up to date from your calls
+- **LinkedIn integration:** from Starter
+- **Workflow automation:** from Growth
+
+**Pros**
+
+- **Multi-source enrichment for free:** Lusha, by comparison, starts waterfall enrichment on a paid plan.
+- **One price for any team size:** Ten people pay the same as two.
+- **Meetings are covered too:** Notes and contact details are in the same record.
+
+**Cons**
+
+- **AI pauses at zero credits:** Summaries and updates stop until the next cycle unless you pay for more.
+- **A big gap between plans:** Workflow automation means going from $40 to $1,000 a month.
+- **It replaces your CRM:** It isn't a service for cleaning a file.
+
+Clarify is a sensible first CRM for a startup that wants complete records at $0 to $40 a month. Larger teams that rely on automation will find Growth expensive.
 
 ## How to test a tool with 50 contacts
 

@@ -54,13 +54,13 @@ These are the best CRMs for freelancers:
 Tool | Domain | Tracks your quotes | Finds new clients | Price for one person
 Bigin | zoho.com | Yes | Not listed | [$0](https://www.bigin.com/pricing.html)
 Capsule | capsulecrm.com | Yes | Not listed | [$0](https://capsulecrm.com/pricing/)
+Omniscient | tryomniscient.com | Yes | Yes | [$708/year](/pricing/)
 HubSpot | hubspot.com | Yes | Not listed | [$0](https://www.hubspot.com/products/sales)
 Attio | attio.com | Yes | Not listed | [$0](https://attio.com/pricing)
 Dex | getdex.com | Not listed | Not listed | [$144/year](https://getdex.com/pricing)
 Less Annoying CRM | lessannoyingcrm.com | Yes | Not listed | [$180/year](https://www.lessannoyingcrm.com/pricing)
 folk | folk.app | Yes | Finds emails | [$288/year](https://www.folk.app/pricing)
 Streak | streak.com | Yes | Not listed | [$588/year](https://www.streak.com/pricing)
-Omniscient | tryomniscient.com | Yes | Yes | [$708/year](/pricing/)
 ```
 
 Paid prices are with yearly billing where it's offered. "Not listed" means the vendor's page didn't mention the feature when it was read in December 2026.
@@ -138,217 +138,7 @@ Here are Capsule's main features:
 
 Choose Capsule if you'd like something plainer than Bigin. The free plan is enough for 40 or 50 clients, and Starter costs $216 a year if you outgrow it. If you want a booking page, Bigin is the better option.
 
-### 3. HubSpot
-
-- **Best for:** Freelancers who get clients from their website
-- **Pricing:** Free for up to two users, then Starter is from $20 a month
-
-HubSpot is a customer platform that combines a CRM with marketing, sales and support tools. For a freelancer, its main use is connecting your website to your client list. Say you're a copywriter and people find you through your blog. When someone fills in your contact form, HubSpot creates a record with what they asked.
-
-You can reply with a saved template and get a notification when they open the email, which helps you judge when to follow up.
-
-It's a large product made for whole companies, so you'll only need a small part of it.
-
-Here are HubSpot's main features on the free plan:
-
-- **Forms and chatbot builder:** collect leads from your website
-- **Contact management:** up to 1,000 contacts with their full history
-- **Email tracking:** find out when someone opens your email
-- **Email templates:** reuse your best emails
-- **Breeze:** an AI assistant that researches companies and sums up records
-- **Over 2,000 app connections:** through the HubSpot marketplace
-
-**Pros**
-
-- **Useful tools for free:** Forms, templates and email tracking don't cost anything.
-- **Room to grow:** Free holds 1,000 contacts, which is plenty for one person.
-- **Many connections:** Over 2,000 apps link to it, so it will probably work with your other tools.
-
-**Cons**
-
-- **Automatic follow-ups are out of reach:** They need Professional, at $90 to $100 a month depending on how you pay, plus $1,500 for onboarding.
-- **Complex for one person:** The menus cover marketing, sales and support, and you may only need contacts and forms.
-
-HubSpot is an excellent free choice if your website brings in enquiries. Stay on Free for as long as it covers your needs, because Starter costs from $240 a year and the next plan is far more. If you find work through people you know, Dex will be more useful.
-
-### 4. Attio
-
-- **Best for:** Freelancers who like to build their own system
-- **Pricing:** Free for up to 3 seats
-
-Attio is a CRM you can customize, and it works like a flexible, connected spreadsheet. You link your email and calendar, and it creates records for the people and companies you've been talking to. Your recent clients are there on the first day, without any typing.
-
-You can ask it questions about your contacts, or connect it to Claude or ChatGPT. Developers in particular may enjoy how much they can adjust.
-
-That flexibility has a cost in time. It's a good idea to begin with the default setup and only change what you need.
-
-Here are Attio's main features on the free plan:
-
-- **Automatic records:** contacts and companies get created from your inbox
-- **Email and calendar sync:** your team sees subject lines but not the full emails
-- **Ask Attio:** 200 AI credits per user a month
-- **Three seats and 50,000 records:** a lot of room for free
-- **Automatic enrichment:** company details get filled in for you
-- **Workflows:** with 250 workspace credits a month
-- **MCP:** connect Claude or ChatGPT to your CRM
-- **On Pro:** sequences, call intelligence, and custom objects
-
-**Pros**
-
-- **No manual entry to start:** Contacts and companies come from your inbox.
-- **Large free limit:** You can store 50,000 records.
-- **Space for partners:** Two more people can join if you team up on a project.
-
-**Cons**
-
-- **Setup can take a while:** There are many options, and you may not need them all.
-- **Sequences need Pro:** Automatic follow-ups cost $100 a month, billed yearly.
-- **Limited email sharing on Free:** Partners only see the subject lines of your emails.
-
-Attio is the best free option if you want your contacts recorded automatically and like shaping your own tools. If you'd prefer a simple list with reminders, choose Bigin or Capsule.
-
-### 5. Dex
-
-- **Best for:** Freelancers whose work comes by word of mouth
-- **Pricing:** $12 a month billed yearly, or $20 for Professional
-
-Dex is a personal CRM. It helps you keep up with people, and its pricing page doesn't mention deals or a pipeline.
-
-You decide how often you'd like to be in touch with someone, and Dex reminds you when it's been too long or when it's their birthday. If you're an illustrator and an art director hired you twice last year, a short message every few months can keep you on their list.
-
-It builds your contacts from LinkedIn, Gmail, your calendar and WhatsApp, so you don't start with an empty page.
-
-Here are Dex's main features:
-
-- **Keep-in-touch reminders:** so you don't lose touch with people
-- **Contact sync:** builds your list from LinkedIn, Gmail, your calendar, and WhatsApp
-- **Birthday alerts:** an easy reason to say hi
-- **Mail merge:** on Professional
-- **Outlook:** listed on Professional
-- **Apps everywhere:** mobile, web, desktop, and a browser extension
-
-**Pros**
-
-- **Reminders you control:** You set how often you want to contact each person.
-- **Contacts from several sources:** WhatsApp is included, which helps if clients message you there.
-- **Works on every device:** You can use it on your phone, on your computer and in your browser.
-
-**Cons**
-
-- **No pipeline mentioned:** You'd track quotes in another tool.
-- **Outlook is listed on Professional:** That plan costs $240 a year.
-- **Card needed for the trial:** You have 7 days to decide.
-
-Dex is well worth $144 a year if most of your work comes from people who know you. If you send many quotes to new clients, choose a tool with a pipeline, such as Bigin.
-
-### 6. Less Annoying CRM
-
-- **Best for:** Freelancers who want simple software with good support
-- **Pricing:** $15 a month plus tax
-
-Less Annoying CRM is a simple CRM for small businesses, with contacts, a calendar, tasks and pipelines. It has one plan, one price and every feature included, so there's nothing to compare.
-
-Each morning, it emails you a list of the people you need to get back to. You'll see it along with your other email, even if you don't open the CRM that day.
-
-Phone support is free, including during the trial. That's valuable when you don't have a colleague to ask.
-
-Here are Less Annoying CRM's main features:
-
-- **Daily email:** a list every morning of who you need to get back to
-- **Contact history:** notes, follow-ups, meetings, and emails on one page
-- **Email sync:** connect your Google or Outlook inbox and emails get logged for you
-- **Calendar sync:** works with Google and Outlook, and saves meetings to the right contact
-- **Tasks and reminders:** each follow-up is linked to a contact
-- **Pipelines:** track each lead from start to close
-- **Mobile app:** for iPhone and Android
-- **Free phone and email support:** for everyone, even during the trial
-
-**Pros**
-
-- **Everything in one price:** No feature is kept for a higher plan.
-- **Free phone support:** You can talk to a person when something isn't clear.
-- **Email logging included:** Google and Outlook messages are saved for you.
-- **Long trial:** You get 30 days without entering a card.
-
-**Cons**
-
-- **No free plan:** Four other tools here cost nothing for one person.
-- **Doesn't find clients:** It manages the people you already have.
-- **No accounting link listed:** Its listed integrations are Mailchimp and Zapier.
-
-If the other tools seem complicated, this is the one to choose. It costs $180 a year before tax and includes email sync, which several free plans leave out. If you can manage without that, Bigin saves you the money.
-
-### 7. folk
-
-- **Best for:** Freelancers who pitch to many people
-- **Pricing:** Standard is $24 a month billed yearly, Premium is $48
-
-folk is a CRM organized around groups of contacts. A journalist or photographer might keep editors in one group, agencies in another and direct clients in a third.
-
-Its extension saves someone from LinkedIn, Gmail or any website in one click. You can then write to a whole group at once, with each message adjusted to the person receiving it.
-
-It also syncs email, calendar and WhatsApp. Standard lets you connect one account, so you'd have to choose between your email and WhatsApp.
-
-Here are folk's main features:
-
-- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Unlimited contacts:** on every plan
-- **Pipeline views:** a board of your contacts, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
-- **Call recording:** from the mobile app, with a transcript and summary, on every plan
-- **MCP:** search and update folk from Claude or ChatGPT, on every plan
-- **Email sequences:** automated follow-ups, from Premium
-
-**Pros**
-
-- **Clear groups:** You can keep different kinds of contacts apart and write to each in the right way.
-- **Unlimited contacts:** That applies to every plan, including the first.
-- **Call notes:** The mobile app can record and summarize your calls.
-
-**Cons**
-
-- **Automatic follow-ups cost more:** They need Premium, at $576 a year.
-- **Short history on Standard:** You see the last 30 interactions with each contact.
-- **No free plan:** After the 14-day trial, you'll need to pay.
-
-folk is a good fit if you send pitches every week, and Standard costs $288 a year. If you work with a handful of regular clients, a free tool will cover what you need.
-
-### 8. Streak
-
-- **Best for:** Freelancers who do all their work in Gmail
-- **Pricing:** Pro is $49 a month billed yearly
-
-Streak is a CRM that works as part of Gmail. Your quotes appear as a board next to your inbox, so there's no separate app to open.
-
-The free version includes the email tools only. You can see when someone opens your email and send up to 50 mail merge messages a day. Pipelines start on Pro.
-
-For one person, that's expensive. Pro has the second-highest yearly price in the table, and several free tools here include a pipeline.
-
-Here are Streak's main features:
-
-- **Pipelines inside Gmail:** your deals sit right next to your inbox, on every paid plan
-- **Email and link tracking:** see who opened and clicked, even on the free plan
-- **Snippets:** reusable bits of text for emails you write a lot
-- **Unlimited contacts, pipelines, and records:** on every paid plan
-- **Mail merge:** 50 sends a day on the free plan, and more when you pay
-- **MCP:** find deals and update records from Claude, ChatGPT, or Gemini
-- **Automations and integrations:** Zapier, Slack, and Calendly, from Pro+
-
-**Pros**
-
-- **No extra app:** You manage quotes in the inbox you already use.
-- **Helpful free email tools:** Open tracking is useful even if you never upgrade.
-- **No limits on paid plans:** Contacts, pipelines and records are unlimited.
-
-**Cons**
-
-- **High price for one person:** Pro costs $588 a year.
-- **No free pipelines:** The free plan won't track your quotes.
-- **Gmail only:** It isn't an option if you use Outlook.
-
-The free email tools are worth trying if you use Gmail. Pay for Pro only if keeping your quotes inside your inbox is important to you. Otherwise, Bigin or Attio gives you a pipeline at no cost.
-
-### 9. Omniscient
+### 3. Omniscient
 
 - **Best for:** Freelancers who want to choose their next clients
 - **Pricing:** $59 a month billed yearly, or $71 month to month, with every feature
@@ -399,6 +189,216 @@ Omniscient makes sense if you do larger projects and want to approach clients yo
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-freelancers&start=crm
 ```
+
+### 4. HubSpot
+
+- **Best for:** Freelancers who get clients from their website
+- **Pricing:** Free for up to two users, then Starter is from $20 a month
+
+HubSpot is a customer platform that combines a CRM with marketing, sales and support tools. For a freelancer, its main use is connecting your website to your client list. Say you're a copywriter and people find you through your blog. When someone fills in your contact form, HubSpot creates a record with what they asked.
+
+You can reply with a saved template and get a notification when they open the email, which helps you judge when to follow up.
+
+It's a large product made for whole companies, so you'll only need a small part of it.
+
+Here are HubSpot's main features on the free plan:
+
+- **Forms and chatbot builder:** collect leads from your website
+- **Contact management:** up to 1,000 contacts with their full history
+- **Email tracking:** find out when someone opens your email
+- **Email templates:** reuse your best emails
+- **Breeze:** an AI assistant that researches companies and sums up records
+- **Over 2,000 app connections:** through the HubSpot marketplace
+
+**Pros**
+
+- **Useful tools for free:** Forms, templates and email tracking don't cost anything.
+- **Room to grow:** Free holds 1,000 contacts, which is plenty for one person.
+- **Many connections:** Over 2,000 apps link to it, so it will probably work with your other tools.
+
+**Cons**
+
+- **Automatic follow-ups are out of reach:** They need Professional, at $90 to $100 a month depending on how you pay, plus $1,500 for onboarding.
+- **Complex for one person:** The menus cover marketing, sales and support, and you may only need contacts and forms.
+
+HubSpot is an excellent free choice if your website brings in enquiries. Stay on Free for as long as it covers your needs, because Starter costs from $240 a year and the next plan is far more. If you find work through people you know, Dex will be more useful.
+
+### 5. Attio
+
+- **Best for:** Freelancers who like to build their own system
+- **Pricing:** Free for up to 3 seats
+
+Attio is a CRM you can customize, and it works like a flexible, connected spreadsheet. You link your email and calendar, and it creates records for the people and companies you've been talking to. Your recent clients are there on the first day, without any typing.
+
+You can ask it questions about your contacts, or connect it to Claude or ChatGPT. Developers in particular may enjoy how much they can adjust.
+
+That flexibility has a cost in time. It's a good idea to begin with the default setup and only change what you need.
+
+Here are Attio's main features on the free plan:
+
+- **Automatic records:** contacts and companies get created from your inbox
+- **Email and calendar sync:** your team sees subject lines but not the full emails
+- **Ask Attio:** 200 AI credits per user a month
+- **Three seats and 50,000 records:** a lot of room for free
+- **Automatic enrichment:** company details get filled in for you
+- **Workflows:** with 250 workspace credits a month
+- **MCP:** connect Claude or ChatGPT to your CRM
+- **On Pro:** sequences, call intelligence, and custom objects
+
+**Pros**
+
+- **No manual entry to start:** Contacts and companies come from your inbox.
+- **Large free limit:** You can store 50,000 records.
+- **Space for partners:** Two more people can join if you team up on a project.
+
+**Cons**
+
+- **Setup can take a while:** There are many options, and you may not need them all.
+- **Sequences need Pro:** Automatic follow-ups cost $100 a month, billed yearly.
+- **Limited email sharing on Free:** Partners only see the subject lines of your emails.
+
+Attio is the best free option if you want your contacts recorded automatically and like shaping your own tools. If you'd prefer a simple list with reminders, choose Bigin or Capsule.
+
+### 6. Dex
+
+- **Best for:** Freelancers whose work comes by word of mouth
+- **Pricing:** $12 a month billed yearly, or $20 for Professional
+
+Dex is a personal CRM. It helps you keep up with people, and its pricing page doesn't mention deals or a pipeline.
+
+You decide how often you'd like to be in touch with someone, and Dex reminds you when it's been too long or when it's their birthday. If you're an illustrator and an art director hired you twice last year, a short message every few months can keep you on their list.
+
+It builds your contacts from LinkedIn, Gmail, your calendar and WhatsApp, so you don't start with an empty page.
+
+Here are Dex's main features:
+
+- **Keep-in-touch reminders:** so you don't lose touch with people
+- **Contact sync:** builds your list from LinkedIn, Gmail, your calendar, and WhatsApp
+- **Birthday alerts:** an easy reason to say hi
+- **Mail merge:** on Professional
+- **Outlook:** listed on Professional
+- **Apps everywhere:** mobile, web, desktop, and a browser extension
+
+**Pros**
+
+- **Reminders you control:** You set how often you want to contact each person.
+- **Contacts from several sources:** WhatsApp is included, which helps if clients message you there.
+- **Works on every device:** You can use it on your phone, on your computer and in your browser.
+
+**Cons**
+
+- **No pipeline mentioned:** You'd track quotes in another tool.
+- **Outlook is listed on Professional:** That plan costs $240 a year.
+- **Card needed for the trial:** You have 7 days to decide.
+
+Dex is well worth $144 a year if most of your work comes from people who know you. If you send many quotes to new clients, choose a tool with a pipeline, such as Bigin.
+
+### 7. Less Annoying CRM
+
+- **Best for:** Freelancers who want simple software with good support
+- **Pricing:** $15 a month plus tax
+
+Less Annoying CRM is a simple CRM for small businesses, with contacts, a calendar, tasks and pipelines. It has one plan, one price and every feature included, so there's nothing to compare.
+
+Each morning, it emails you a list of the people you need to get back to. You'll see it along with your other email, even if you don't open the CRM that day.
+
+Phone support is free, including during the trial. That's valuable when you don't have a colleague to ask.
+
+Here are Less Annoying CRM's main features:
+
+- **Daily email:** a list every morning of who you need to get back to
+- **Contact history:** notes, follow-ups, meetings, and emails on one page
+- **Email sync:** connect your Google or Outlook inbox and emails get logged for you
+- **Calendar sync:** works with Google and Outlook, and saves meetings to the right contact
+- **Tasks and reminders:** each follow-up is linked to a contact
+- **Pipelines:** track each lead from start to close
+- **Mobile app:** for iPhone and Android
+- **Free phone and email support:** for everyone, even during the trial
+
+**Pros**
+
+- **Everything in one price:** No feature is kept for a higher plan.
+- **Free phone support:** You can talk to a person when something isn't clear.
+- **Email logging included:** Google and Outlook messages are saved for you.
+- **Long trial:** You get 30 days without entering a card.
+
+**Cons**
+
+- **No free plan:** Four other tools here cost nothing for one person.
+- **Doesn't find clients:** It manages the people you already have.
+- **No accounting link listed:** Its listed integrations are Mailchimp and Zapier.
+
+If the other tools seem complicated, this is the one to choose. It costs $180 a year before tax and includes email sync, which several free plans leave out. If you can manage without that, Bigin saves you the money.
+
+### 8. folk
+
+- **Best for:** Freelancers who pitch to many people
+- **Pricing:** Standard is $24 a month billed yearly, Premium is $48
+
+folk is a CRM organized around groups of contacts. A journalist or photographer might keep editors in one group, agencies in another and direct clients in a third.
+
+Its extension saves someone from LinkedIn, Gmail or any website in one click. You can then write to a whole group at once, with each message adjusted to the person receiving it.
+
+It also syncs email, calendar and WhatsApp. Standard lets you connect one account, so you'd have to choose between your email and WhatsApp.
+
+Here are folk's main features:
+
+- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
+- **Unlimited contacts:** on every plan
+- **Pipeline views:** a board of your contacts, on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
+- **Call recording:** from the mobile app, with a transcript and summary, on every plan
+- **MCP:** search and update folk from Claude or ChatGPT, on every plan
+- **Email sequences:** automated follow-ups, from Premium
+
+**Pros**
+
+- **Clear groups:** You can keep different kinds of contacts apart and write to each in the right way.
+- **Unlimited contacts:** That applies to every plan, including the first.
+- **Call notes:** The mobile app can record and summarize your calls.
+
+**Cons**
+
+- **Automatic follow-ups cost more:** They need Premium, at $576 a year.
+- **Short history on Standard:** You see the last 30 interactions with each contact.
+- **No free plan:** After the 14-day trial, you'll need to pay.
+
+folk is a good fit if you send pitches every week, and Standard costs $288 a year. If you work with a handful of regular clients, a free tool will cover what you need.
+
+### 9. Streak
+
+- **Best for:** Freelancers who do all their work in Gmail
+- **Pricing:** Pro is $49 a month billed yearly
+
+Streak is a CRM that works as part of Gmail. Your quotes appear as a board next to your inbox, so there's no separate app to open.
+
+The free version includes the email tools only. You can see when someone opens your email and send up to 50 mail merge messages a day. Pipelines start on Pro.
+
+For one person, that's expensive. Pro has the second-highest yearly price in the table, and several free tools here include a pipeline.
+
+Here are Streak's main features:
+
+- **Pipelines inside Gmail:** your deals sit right next to your inbox, on every paid plan
+- **Email and link tracking:** see who opened and clicked, even on the free plan
+- **Snippets:** reusable bits of text for emails you write a lot
+- **Unlimited contacts, pipelines, and records:** on every paid plan
+- **Mail merge:** 50 sends a day on the free plan, and more when you pay
+- **MCP:** find deals and update records from Claude, ChatGPT, or Gemini
+- **Automations and integrations:** Zapier, Slack, and Calendly, from Pro+
+
+**Pros**
+
+- **No extra app:** You manage quotes in the inbox you already use.
+- **Helpful free email tools:** Open tracking is useful even if you never upgrade.
+- **No limits on paid plans:** Contacts, pipelines and records are unlimited.
+
+**Cons**
+
+- **High price for one person:** Pro costs $588 a year.
+- **No free pipelines:** The free plan won't track your quotes.
+- **Gmail only:** It isn't an option if you use Outlook.
+
+The free email tools are worth trying if you use Gmail. Pay for Pro only if keeping your quotes inside your inbox is important to you. Otherwise, Bigin or Attio gives you a pipeline at no cost.
 
 ## How much does a CRM cost a freelancer per year?
 

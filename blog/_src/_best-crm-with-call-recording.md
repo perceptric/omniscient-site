@@ -62,12 +62,12 @@ This table compares what each CRM records and what five people would pay, using 
 Tool | Domain | What it records | Five people a month | Best for
 Close | close.com | Phone calls | $225 plus minutes | Phone teams
 Clarify | clarify.ai | Meetings and phone calls | $0 | Starting for free
+Omniscient | tryomniscient.com | Nothing, it reads your transcripts | [$295](/pricing/) | Using what was said
 Attio | attio.com | Meetings | $416 | Startups with a sales method
 folk | folk.app | Calls from its mobile app | $120 | Calls on the go
 Nutshell with Aircall | nutshell.com | Phone calls | $215 | An office phone system
 Twenty | twenty.com | Meetings | $95 | Open source software
 Zoho CRM | zoho.com | Through your phone provider | [$115](https://www.zoho.com/crm/zohocrm-pricing.html) | Phones you already have
-Omniscient | tryomniscient.com | Nothing, it reads your transcripts | [$295](/pricing/) | Using what was said
 ```
 
 Here are the prices side by side:
@@ -156,192 +156,12 @@ Here are Clarify's main features:
 
 Clarify is the easiest way to find out whether recording helps your team, because it costs nothing to try. If you need more summaries, Starter is $40 a month for the whole workspace. If calling is your main activity, Close is clearer about which calling tools come with each plan.
 
-### 3. Attio
-
-- **Best for:** Startups that follow a sales method
-- **Pricing:** Pro is $100 a month with one seat, then $79 for each extra seat, billed yearly
-
-Attio is a CRM with flexible records that you can set up around your own business. Its Pro plan includes call intelligence, which records your meetings, transcribes them and links them to the right company and people. It supports more than 100 languages, which helps if you sell in several countries.
-
-Its templates are the strongest part. If your team uses SPICED, a list of things to learn about a buyer such as their situation, pain and deadline, Attio picks those details out of the conversation and fills them in. A manager can check the deadline on a deal without asking the rep. There are templates for product demos and customer onboarding as well.
-
-Here are Attio's main features:
-
-- **Call intelligence:** recording and notes for your calls, from Pro
-- **Automatic records:** contacts and companies get created from your email and calendar
-- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
-- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
-- **Automatic enrichment:** company and contact details filled in, on every plan
-- **Workflows:** automations that run on monthly credits, on every plan
-- **Custom objects:** from Pro
-
-**Pros**
-
-- **Templates filled in for you:** Every call captures the same information, which makes deals easier to compare.
-- **Many languages:** Transcripts work in more than 100.
-- **Clips you can share:** You can send a colleague the part of a call that matters.
-- **Linked to the right records:** Recordings are saved with the company and the people who joined.
-
-**Cons**
-
-- **Recording needs Pro:** Free and Plus don't include it.
-- **A high price for recordings alone:** Five people pay $416 a month.
-- **Focused on meetings:** Its call recording page doesn't cover phone calls, so ask Attio if you make many of them.
-
-Attio is a very good CRM for a startup that wants everyone to follow the same sales method. If you only need the recordings, Clarify and Twenty cost far less.
-
-### 4. folk
-
-- **Best for:** People who make calls away from their desk
-- **Pricing:** Standard is $24 per user a month, billed yearly
-
-folk is a contact-focused CRM with call recording in its mobile app. You make the call from the app, and the recording, transcript and summary are saved on that person's record. It's included on every plan.
-
-This works well for short calls between meetings, when it's hard to take notes. You can also record a voice note in the app, and folk saves it as text.
-
-Here are folk's main features:
-
-- **Call recording:** from the mobile app, with a transcript and summary, on every plan
-- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
-- **Pipeline views:** a board of your contacts, on every plan
-- **Unlimited contacts:** on every plan
-- **Deals and custom objects:** from Premium
-- **Dashboards:** from Premium
-
-**Pros**
-
-- **Recording on every plan:** You also get the transcript and summary without an add-on.
-- **Useful for field sales:** Calls made on the road are saved without typing.
-- **Voice notes become text:** You can add your thoughts right after a visit.
-- **Contact history in one place:** Calls are saved next to your synced messages with that person.
-
-**Cons**
-
-- **Only calls made in the app:** Calls from your phone's own dialer or a desk phone aren't recorded.
-- **Deals need Premium:** Deals and dashboards start at $48 a user, billed yearly.
-- **One synced account each on Standard:** A person has to choose between syncing email and syncing WhatsApp.
-- **Short history on Standard:** You only see the last 30 interactions with each person.
-
-folk is a good fit for founders and account managers who are often out of the office. Five people pay $120 a month on Standard. A team that dials from a list all day will be better off with Close.
-
-### 5. Nutshell with Aircall
-
-- **Best for:** Offices that want a full phone system and a simple CRM
-- **Pricing:** Nutshell from $13 per user a month, billed yearly, and Aircall from $30 per user a month
-
-Nutshell is a CRM for small and mid-sized sales teams, and Aircall is a cloud phone system that connects to it. Aircall provides the phone numbers, menus, call routing, recordings and transcripts. Nutshell holds your customers and leads.
-
-When a call ends, it appears in Nutshell within seconds with a short summary. Nutshell can also summarize calls made with its own click-to-call.
-
-The summaries come from a monthly allowance that the whole team shares. Foundation includes 10 AI outcomes a month and Pro includes 40, so a team of five that's often on the phone could use them up within the first week. Aircall's own transcripts aren't affected.
-
-Here are Nutshell's main features:
-
-- **Unlimited contacts and storage:** on every plan
-- **Email sync:** on every plan
-- **Activity reports and sales quotas:** from Growth
-- **Sales automation:** from Pro
-- **Meeting scheduler:** from Pro
-- **Free help:** live support, onboarding, and moving your data over
-
-And here's what Aircall adds:
-
-- **Recordings and transcripts:** on every plan
-- **Unlimited calls:** within the US and Canada
-- **Phone menus and routing:** send each caller to the right person
-- **Shared inbox:** the team sees calls and texts together
-- **AI call summaries:** from Professional, at $50
-- **Listening in:** a manager can whisper advice or join a call, from Professional
-
-**Pros**
-
-- **A complete phone system:** Menus and routing make it suitable for incoming calls as well as sales calls.
-- **Calls are logged automatically:** They reach Nutshell within seconds of hanging up.
-- **Calls are included:** US and Canada calls don't add to the bill.
-- **Free setup help:** Nutshell moves your data and offers live support at no cost.
-
-**Cons**
-
-- **Two subscriptions:** Together they cost five people $215 a month.
-- **Three-user minimum:** Aircall isn't available to teams of one or two.
-- **Few AI summaries on low plans:** The $215 total doesn't cover a summary of every call. For that, you'd need a higher Nutshell plan or Aircall Professional.
-
-This pair suits offices where customers call you as often as you call them. Expect recordings and transcripts for every call at this price, and AI summaries for only a few. If you only make outgoing calls and don't need phone menus, Close is simpler and puts everything on one bill.
-
-### 6. Twenty
-
-- **Best for:** Teams that prefer open source software
-- **Pricing:** Organization is $19 per user a month, billed yearly
-
-Twenty is an open source CRM. You can run the Pro version on your own server for free, or use the managed cloud version.
-
-The Organization plan includes 10 free hours of call recording per person each month, shared across the workspace. A team of five gets 50 hours, so someone with many meetings can use hours that a colleague doesn't need.
-
-The $9 Pro plan has the recorder as well, but no free hours.
-
-Here are Twenty's main features:
-
-- **Call recording:** 10 free hours per user a month, from Organization
-- **Open source:** host it yourself for free, or use the cloud version
-- **Email and calendar sync:** with Google and Microsoft, from Pro
-- **AI agents:** score leads and draft follow-ups, from Pro
-- **Custom objects, fields, and views:** as many as you want, on every plan
-- **Workflows:** automate steps without code, on shared credits
-
-**Pros**
-
-- **Generous recording time:** Five people share 50 hours a month.
-- **Low price:** The whole team pays $95 a month, billed yearly.
-- **Highly customizable:** You can add your own record types and change how the CRM works.
-
-**Cons**
-
-- **No free hours on Pro:** You'll need Organization, at about twice the price per user.
-- **Extra hours aren't priced:** The pricing page doesn't say what they cost, so ask if you expect to go over.
-- **Self-hosting needs a developer:** Someone has to handle updates and backups.
-
-Twenty offers a lot of recording time for the price, and it's a good match for technical teams. If you want transcripts tied to a sales method, Attio does more. If you need phone calls recorded, look at Close.
-
-### 7. Zoho CRM
-
-- **Best for:** Teams that want to keep their phone provider
-- **Pricing:** Free for three users. Transcripts start on Professional, at [$23 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), billed yearly
-
-Zoho CRM is a full sales CRM from Zoho, a company that also makes many other business apps. It works with many phone providers. You connect the one you have, call with a click, and the call is logged on the customer's record. The recording itself depends on your provider, so ask them what's included.
-
-From Professional, Zoho's AI assistant, Zia, can transcribe your calls. Its feature list also includes call summaries and a tool that detects emotion in a call. Treat that last one as a hint, since tone of voice is easy to misread.
-
-Here are Zoho CRM's main features:
-
-- **AI agents, call transcripts, and writing help:** from Professional
-- **Built-in calling:** from Standard
-- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
-- **Workflow automation:** on every plan, including Free
-- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
-- **Sales forecasting:** from Standard
-- **Blueprint:** guides every deal through the same steps, from Professional
-
-**Pros**
-
-- **Keep your numbers and provider:** You don't need to replace a phone system that works.
-- **Transcripts inside the CRM:** They're saved with the customer's other history.
-- **A full CRM for the price:** Forecasting, workflows and cadences are included on paid plans.
-
-**Cons**
-
-- **Recording depends on your provider:** Check that it's part of your phone plan before you choose Zoho for this.
-- **Transcripts need Professional:** Free and Standard don't have them.
-- **Setup takes time:** You'll need to connect the phone system and learn a large product.
-
-Zoho CRM makes sense if you already have phones you like and want calls saved in a CRM. Five people pay $115 a month on Professional, plus your phone provider. If you're choosing a phone system from scratch, Close is easier to set up.
-
-### 8. Omniscient
+### 3. Omniscient
 
 - **Best for:** Teams that already record calls and want to use what's in them
 - **Pricing:** $59 per seat a month, billed yearly, with call notes and every other feature
 
-[Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. It reads call transcripts, but it doesn't record calls. There's also no bot for your meetings and no phone line. If you need a recorder, choose one of the seven tools above.
+[Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. It reads call transcripts, but it doesn't record calls. There's also no bot for your meetings and no phone line. If you need a recorder, choose one of the other seven tools.
 
 It's useful when you already have recordings that nobody has time to review. Omniscient reads the transcripts that Zoom, Google Meet and Teams create. It also works with notetakers such as Fireflies, Fathom, Otter and tl;dv, and you can upload a recording yourself. It then writes down what was decided, who signs and what each person promised:
 
@@ -393,6 +213,186 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ```
 
 Omniscient is worth its price if it will also be your CRM and the way you find new customers. If all you need is recordings with summaries, Clarify is free and will do the job well.
+
+### 4. Attio
+
+- **Best for:** Startups that follow a sales method
+- **Pricing:** Pro is $100 a month with one seat, then $79 for each extra seat, billed yearly
+
+Attio is a CRM with flexible records that you can set up around your own business. Its Pro plan includes call intelligence, which records your meetings, transcribes them and links them to the right company and people. It supports more than 100 languages, which helps if you sell in several countries.
+
+Its templates are the strongest part. If your team uses SPICED, a list of things to learn about a buyer such as their situation, pain and deadline, Attio picks those details out of the conversation and fills them in. A manager can check the deadline on a deal without asking the rep. There are templates for product demos and customer onboarding as well.
+
+Here are Attio's main features:
+
+- **Call intelligence:** recording and notes for your calls, from Pro
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Custom objects:** from Pro
+
+**Pros**
+
+- **Templates filled in for you:** Every call captures the same information, which makes deals easier to compare.
+- **Many languages:** Transcripts work in more than 100.
+- **Clips you can share:** You can send a colleague the part of a call that matters.
+- **Linked to the right records:** Recordings are saved with the company and the people who joined.
+
+**Cons**
+
+- **Recording needs Pro:** Free and Plus don't include it.
+- **A high price for recordings alone:** Five people pay $416 a month.
+- **Focused on meetings:** Its call recording page doesn't cover phone calls, so ask Attio if you make many of them.
+
+Attio is a very good CRM for a startup that wants everyone to follow the same sales method. If you only need the recordings, Clarify and Twenty cost far less.
+
+### 5. folk
+
+- **Best for:** People who make calls away from their desk
+- **Pricing:** Standard is $24 per user a month, billed yearly
+
+folk is a contact-focused CRM with call recording in its mobile app. You make the call from the app, and the recording, transcript and summary are saved on that person's record. It's included on every plan.
+
+This works well for short calls between meetings, when it's hard to take notes. You can also record a voice note in the app, and folk saves it as text.
+
+Here are folk's main features:
+
+- **Call recording:** from the mobile app, with a transcript and summary, on every plan
+- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
+- **Pipeline views:** a board of your contacts, on every plan
+- **Unlimited contacts:** on every plan
+- **Deals and custom objects:** from Premium
+- **Dashboards:** from Premium
+
+**Pros**
+
+- **Recording on every plan:** You also get the transcript and summary without an add-on.
+- **Useful for field sales:** Calls made on the road are saved without typing.
+- **Voice notes become text:** You can add your thoughts right after a visit.
+- **Contact history in one place:** Calls are saved next to your synced messages with that person.
+
+**Cons**
+
+- **Only calls made in the app:** Calls from your phone's own dialer or a desk phone aren't recorded.
+- **Deals need Premium:** Deals and dashboards start at $48 a user, billed yearly.
+- **One synced account each on Standard:** A person has to choose between syncing email and syncing WhatsApp.
+- **Short history on Standard:** You only see the last 30 interactions with each person.
+
+folk is a good fit for founders and account managers who are often out of the office. Five people pay $120 a month on Standard. A team that dials from a list all day will be better off with Close.
+
+### 6. Nutshell with Aircall
+
+- **Best for:** Offices that want a full phone system and a simple CRM
+- **Pricing:** Nutshell from $13 per user a month, billed yearly, and Aircall from $30 per user a month
+
+Nutshell is a CRM for small and mid-sized sales teams, and Aircall is a cloud phone system that connects to it. Aircall provides the phone numbers, menus, call routing, recordings and transcripts. Nutshell holds your customers and leads.
+
+When a call ends, it appears in Nutshell within seconds with a short summary. Nutshell can also summarize calls made with its own click-to-call.
+
+The summaries come from a monthly allowance that the whole team shares. Foundation includes 10 AI outcomes a month and Pro includes 40, so a team of five that's often on the phone could use them up within the first week. Aircall's own transcripts aren't affected.
+
+Here are Nutshell's main features:
+
+- **Unlimited contacts and storage:** on every plan
+- **Email sync:** on every plan
+- **Activity reports and sales quotas:** from Growth
+- **Sales automation:** from Pro
+- **Meeting scheduler:** from Pro
+- **Free help:** live support, onboarding, and moving your data over
+
+And here's what Aircall adds:
+
+- **Recordings and transcripts:** on every plan
+- **Unlimited calls:** within the US and Canada
+- **Phone menus and routing:** send each caller to the right person
+- **Shared inbox:** the team sees calls and texts together
+- **AI call summaries:** from Professional, at $50
+- **Listening in:** a manager can whisper advice or join a call, from Professional
+
+**Pros**
+
+- **A complete phone system:** Menus and routing make it suitable for incoming calls as well as sales calls.
+- **Calls are logged automatically:** They reach Nutshell within seconds of hanging up.
+- **Calls are included:** US and Canada calls don't add to the bill.
+- **Free setup help:** Nutshell moves your data and offers live support at no cost.
+
+**Cons**
+
+- **Two subscriptions:** Together they cost five people $215 a month.
+- **Three-user minimum:** Aircall isn't available to teams of one or two.
+- **Few AI summaries on low plans:** The $215 total doesn't cover a summary of every call. For that, you'd need a higher Nutshell plan or Aircall Professional.
+
+This pair suits offices where customers call you as often as you call them. Expect recordings and transcripts for every call at this price, and AI summaries for only a few. If you only make outgoing calls and don't need phone menus, Close is simpler and puts everything on one bill.
+
+### 7. Twenty
+
+- **Best for:** Teams that prefer open source software
+- **Pricing:** Organization is $19 per user a month, billed yearly
+
+Twenty is an open source CRM. You can run the Pro version on your own server for free, or use the managed cloud version.
+
+The Organization plan includes 10 free hours of call recording per person each month, shared across the workspace. A team of five gets 50 hours, so someone with many meetings can use hours that a colleague doesn't need.
+
+The $9 Pro plan has the recorder as well, but no free hours.
+
+Here are Twenty's main features:
+
+- **Call recording:** 10 free hours per user a month, from Organization
+- **Open source:** host it yourself for free, or use the cloud version
+- **Email and calendar sync:** with Google and Microsoft, from Pro
+- **AI agents:** score leads and draft follow-ups, from Pro
+- **Custom objects, fields, and views:** as many as you want, on every plan
+- **Workflows:** automate steps without code, on shared credits
+
+**Pros**
+
+- **Generous recording time:** Five people share 50 hours a month.
+- **Low price:** The whole team pays $95 a month, billed yearly.
+- **Highly customizable:** You can add your own record types and change how the CRM works.
+
+**Cons**
+
+- **No free hours on Pro:** You'll need Organization, at about twice the price per user.
+- **Extra hours aren't priced:** The pricing page doesn't say what they cost, so ask if you expect to go over.
+- **Self-hosting needs a developer:** Someone has to handle updates and backups.
+
+Twenty offers a lot of recording time for the price, and it's a good match for technical teams. If you want transcripts tied to a sales method, Attio does more. If you need phone calls recorded, look at Close.
+
+### 8. Zoho CRM
+
+- **Best for:** Teams that want to keep their phone provider
+- **Pricing:** Free for three users. Transcripts start on Professional, at [$23 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), billed yearly
+
+Zoho CRM is a full sales CRM from Zoho, a company that also makes many other business apps. It works with many phone providers. You connect the one you have, call with a click, and the call is logged on the customer's record. The recording itself depends on your provider, so ask them what's included.
+
+From Professional, Zoho's AI assistant, Zia, can transcribe your calls. Its feature list also includes call summaries and a tool that detects emotion in a call. Treat that last one as a hint, since tone of voice is easy to misread.
+
+Here are Zoho CRM's main features:
+
+- **AI agents, call transcripts, and writing help:** from Professional
+- **Built-in calling:** from Standard
+- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
+- **Workflow automation:** on every plan, including Free
+- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
+- **Sales forecasting:** from Standard
+- **Blueprint:** guides every deal through the same steps, from Professional
+
+**Pros**
+
+- **Keep your numbers and provider:** You don't need to replace a phone system that works.
+- **Transcripts inside the CRM:** They're saved with the customer's other history.
+- **A full CRM for the price:** Forecasting, workflows and cadences are included on paid plans.
+
+**Cons**
+
+- **Recording depends on your provider:** Check that it's part of your phone plan before you choose Zoho for this.
+- **Transcripts need Professional:** Free and Standard don't have them.
+- **Setup takes time:** You'll need to connect the phone system and learn a large product.
+
+Zoho CRM makes sense if you already have phones you like and want calls saved in a CRM. Five people pay $115 a month on Professional, plus your phone provider. If you're choosing a phone system from scratch, Close is easier to set up.
 
 ## Is it legal to record sales calls?
 

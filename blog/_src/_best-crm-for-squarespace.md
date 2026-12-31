@@ -60,11 +60,11 @@ Here they are next to each other:
 Tool | Domain | How it gets your form | Two people a month | Best for
 Capsule | capsulecrm.com | Squarespace link, using Zapier | [$36](https://capsulecrm.com/pricing/) | Keeping things easy
 Nutshell | nutshell.com | Squarespace link, on every plan | [$26](https://www.nutshell.com/pricing) | Help with the setup
+Omniscient | tryomniscient.com | Its own form | [$118](/pricing/) | Finding business customers
 HubSpot | hubspot.com | Its own form or Zapier | [$0](https://www.hubspot.com/products/sales) | Starting for free
 Copper | copper.com | Its own form or Zapier | [$46](https://www.copper.com/pricing) | Gmail
 Pipedrive | pipedrive.com | Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Lots of open quotes
 Less Annoying CRM | lessannoyingcrm.com | Zapier | [$30](https://www.lessannoyingcrm.com/pricing) | People new to CRMs
-Omniscient | tryomniscient.com | Its own form | [$118](/pricing/) | Finding business customers
 ```
 
 This chart shows what two people would pay each month, with yearly billing where a tool has it:
@@ -149,157 +149,7 @@ Here are Nutshell's main features:
 
 Choose Nutshell if you'd like the connection to work without having to learn how. Two people pay $26 a month on Foundation, which is the lowest paid price in the chart. If you get large batches of leads from events, budget for Growth instead.
 
-### 3. HubSpot
-
-- **Best for:** Trying a CRM without spending anything
-- **Pricing:** Free for two users, then Starter is from $20 per seat a month
-
-HubSpot is a CRM platform with forms, live chat, booking links and a board for your jobs. It also has wider tools for marketing, sales and customer service. The free plan covers two people, so a partnership can use it without paying.
-
-There are two ways to connect it. You can put a HubSpot form on your page, or keep your Squarespace form and link them with Zapier. Either way, each person gets a record with their emails, calls and notes.
-
-The meeting link is useful for custom work. You add it to your reply, and customers choose a time for you to visit and measure, so you don't need several emails to agree on a day.
-
-Here are HubSpot's main features:
-
-- **Contact management:** every contact with their full history of emails, calls, and notes
-- **Forms and live chat:** leads from your website go straight into the CRM
-- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
-- **Meeting links:** let people book a time on your calendar
-- **Email templates:** save your best emails and share them with your team
-- **Email tracking:** get a notification when someone opens your email
-- **Mobile app:** for iPhone and Android
-- **App marketplace:** connects to over 2,000 apps
-- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
-
-**Pros**
-
-- **Free for a team of two:** The plan includes up to 1,000 contacts, which is plenty for custom work.
-- **No Zapier needed:** HubSpot's own form sends inquiries straight into the CRM.
-- **Customers book their own visits:** The meeting link works on the free plan.
-
-**Cons**
-
-- **A big step up for automation:** Follow-up sequences start on Professional, at $90 to $100 a seat, depending on how you pay, plus $1,500 for onboarding.
-- **A third person means paying:** The free plan stops at two users.
-- **A crowded interface:** It's designed for larger companies, so you'll see many options you won't use.
-
-HubSpot is the easiest way to find out whether a CRM helps you, because two people pay $0. Move on if you find yourself needing automated follow-ups, since other tools include them for far less.
-
-### 4. Copper
-
-- **Best for:** Businesses that do everything in Gmail
-- **Pricing:** Basic is $23 per seat a month, billed yearly
-
-Copper is a CRM that works inside Gmail and Google Calendar. When you open an email from a customer, their details appear next to it: what they asked for, what you quoted, and what your partner discussed with them. You can reply with the full picture and update the record without leaving your inbox.
-
-Copper has its own forms on every plan, so you can add one to your Squarespace page and skip Zapier. If you'd rather keep your current form, Zapier connects the two.
-
-Look closely at the first plan before you buy. Basic has pipelines that show how far each job has got, but you can't mark a job as won or lost there, or see what your open jobs add up to. That starts on Professional, at $59.
-
-Here are Copper's main features:
-
-- **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
-- **Google Contacts and Drive sync:** people and files stay connected, on every plan
-- **Task automation:** creates your to-dos for you, on every plan
-- **Email templates:** on every plan
-- **Mobile apps:** on every plan
-- **Pipelines:** basic ones on every plan, with won and lost tracking from Professional
-- **Reports:** activity and pipeline reports from Professional, and custom ones on Business
-- **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
-- **Email series:** automated follow-ups, on Business
-
-**Pros**
-
-- **No separate app to check:** Customer details are beside the email you're already reading.
-- **Forms on every plan:** You can collect inquiries on the lowest price without another service.
-- **Google files stay with the customer:** Sketches and quotes in Drive are linked to the right person.
-
-**Cons**
-
-- **Google only:** It isn't suitable if your business uses Outlook.
-- **Won and lost jobs need Professional:** That's more than double the price of Basic.
-- **No free plan:** You get a 14-day trial, and then it's a paid seat.
-
-Copper suits businesses that agree most of their work over long email threads in Gmail. Two people pay $46 a month on Basic or $118 on Professional. If you want to see the value of all your open jobs on a small budget, choose one of the others.
-
-### 5. Pipedrive
-
-- **Best for:** Keeping up with a lot of open quotes
-- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing), with a 14-day free trial. We couldn't confirm the current figures for this guide
-
-Pipedrive is a sales CRM organized around a board of deals. Say the studio has 25 windows under discussion: six customers are waiting for a sketch, nine have a price, and four asked to talk again after the holidays. On the board, you can see each group and move a card along as things progress.
-
-You can also have a card turn red when it's been in one stage too long. That's a helpful prompt to send a sketch or check in on a quote before the customer loses interest.
-
-Your Squarespace form connects through Zapier. Pipedrive has web forms of its own, but they come with Premium, so on a lower plan you'd keep the form you have.
-
-Here are Pipedrive's main features:
-
-- **Visual pipelines:** drag and drop your deals, on every plan
-- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
-- **Unlimited contacts:** no cap on any plan
-- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
-- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
-- **Email sync:** from Growth, with one account a user
-- **Automations:** 50 per company on Growth and 150 on Premium
-- **Forecast view:** your expected revenue by stage, from Growth
-- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
-
-**Pros**
-
-- **Shows what needs attention:** Red cards point you to quotes that haven't moved in a while.
-- **No limit on contacts:** You can keep every past customer without paying for space.
-- **Site visits are easy to arrange:** Customers can pick a time from your booking link.
-
-**Cons**
-
-- **Zapier is required for your form:** The only way around it is Pipedrive's own web forms, which come with Premium.
-- **Lite leaves out two basics:** Email sync and automations start on Growth.
-- **No free plan:** You have 14 days to decide.
-
-Pipedrive is a strong choice if you have many quotes open and find it hard to follow up on them all. Compare the Growth price for two seats, since that's the plan with email sync. With only a handful of open jobs, HubSpot's free board will do.
-
-### 6. Less Annoying CRM
-
-- **Best for:** People who don't want to learn complicated software
-- **Pricing:** $15 per user a month, plus tax
-
-Less Annoying CRM is a contact manager for small businesses. There's one plan and a short list of features. Each customer has a page with notes, tasks, emails and meetings. Every morning, it emails you the people you need to get back to, so a partner who rarely opens the CRM can still follow the plan for the day.
-
-If something isn't clear, you can call or email the support team for free, including during the 30-day trial.
-
-Your Squarespace form comes in through Zapier.
-
-Here are Less Annoying CRM's main features:
-
-- **Contact history:** notes, follow-ups, meetings, and emails on one page
-- **Daily email:** a list every morning of who you need to get back to
-- **Tasks and reminders:** each follow-up is linked to a contact
-- **Pipelines:** track each lead from start to close
-- **Email sync:** connect your Google or Outlook inbox and emails get logged for you
-- **Calendar sync:** works with Google and Outlook, and saves meetings to the right contact
-- **Free phone and email support:** for everyone, even during the trial
-- **Team sharing:** share your notes and choose who sees what
-- **File storage:** 25GB for each user
-- **Integrations:** Mailchimp and Zapier
-- **Mobile app:** for iPhone and Android
-
-**Pros**
-
-- **Predictable cost:** Every feature is included, so the price only changes if you add a person.
-- **The daily email does much of the work:** You can follow up on time without logging in first.
-- **Help from a person:** You can call the support team for free, even during the trial.
-
-**Cons**
-
-- **Zapier is needed for your form:** Its site lists Zapier and Mailchimp as its integrations.
-- **Tax is added:** The final bill will be a little higher than $15 a person.
-- **Only one plan:** There's nothing to upgrade to, so use the trial to check that it covers everything you need.
-
-Pick this one if one of you is reluctant to use a CRM, because a simple tool that you both open is worth more than an advanced one that only one of you uses. Two people pay $30 a month plus tax. If automated steps matter to you, Capsule and Nutshell both list them on their higher plans.
-
-### 7. Omniscient
+### 3. Omniscient
 
 - **Best for:** Finding restaurants, hotels, and architects to work with
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
@@ -355,6 +205,156 @@ Omniscient makes sense if you want more business customers and you're ready to c
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-squarespace&start=crm
 ```
+
+### 4. HubSpot
+
+- **Best for:** Trying a CRM without spending anything
+- **Pricing:** Free for two users, then Starter is from $20 per seat a month
+
+HubSpot is a CRM platform with forms, live chat, booking links and a board for your jobs. It also has wider tools for marketing, sales and customer service. The free plan covers two people, so a partnership can use it without paying.
+
+There are two ways to connect it. You can put a HubSpot form on your page, or keep your Squarespace form and link them with Zapier. Either way, each person gets a record with their emails, calls and notes.
+
+The meeting link is useful for custom work. You add it to your reply, and customers choose a time for you to visit and measure, so you don't need several emails to agree on a day.
+
+Here are HubSpot's main features:
+
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Meeting links:** let people book a time on your calendar
+- **Email templates:** save your best emails and share them with your team
+- **Email tracking:** get a notification when someone opens your email
+- **Mobile app:** for iPhone and Android
+- **App marketplace:** connects to over 2,000 apps
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+
+**Pros**
+
+- **Free for a team of two:** The plan includes up to 1,000 contacts, which is plenty for custom work.
+- **No Zapier needed:** HubSpot's own form sends inquiries straight into the CRM.
+- **Customers book their own visits:** The meeting link works on the free plan.
+
+**Cons**
+
+- **A big step up for automation:** Follow-up sequences start on Professional, at $90 to $100 a seat, depending on how you pay, plus $1,500 for onboarding.
+- **A third person means paying:** The free plan stops at two users.
+- **A crowded interface:** It's designed for larger companies, so you'll see many options you won't use.
+
+HubSpot is the easiest way to find out whether a CRM helps you, because two people pay $0. Move on if you find yourself needing automated follow-ups, since other tools include them for far less.
+
+### 5. Copper
+
+- **Best for:** Businesses that do everything in Gmail
+- **Pricing:** Basic is $23 per seat a month, billed yearly
+
+Copper is a CRM that works inside Gmail and Google Calendar. When you open an email from a customer, their details appear next to it: what they asked for, what you quoted, and what your partner discussed with them. You can reply with the full picture and update the record without leaving your inbox.
+
+Copper has its own forms on every plan, so you can add one to your Squarespace page and skip Zapier. If you'd rather keep your current form, Zapier connects the two.
+
+Look closely at the first plan before you buy. Basic has pipelines that show how far each job has got, but you can't mark a job as won or lost there, or see what your open jobs add up to. That starts on Professional, at $59.
+
+Here are Copper's main features:
+
+- **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
+- **Google Contacts and Drive sync:** people and files stay connected, on every plan
+- **Task automation:** creates your to-dos for you, on every plan
+- **Email templates:** on every plan
+- **Mobile apps:** on every plan
+- **Pipelines:** basic ones on every plan, with won and lost tracking from Professional
+- **Reports:** activity and pipeline reports from Professional, and custom ones on Business
+- **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
+- **Email series:** automated follow-ups, on Business
+
+**Pros**
+
+- **No separate app to check:** Customer details are beside the email you're already reading.
+- **Forms on every plan:** You can collect inquiries on the lowest price without another service.
+- **Google files stay with the customer:** Sketches and quotes in Drive are linked to the right person.
+
+**Cons**
+
+- **Google only:** It isn't suitable if your business uses Outlook.
+- **Won and lost jobs need Professional:** That's more than double the price of Basic.
+- **No free plan:** You get a 14-day trial, and then it's a paid seat.
+
+Copper suits businesses that agree most of their work over long email threads in Gmail. Two people pay $46 a month on Basic or $118 on Professional. If you want to see the value of all your open jobs on a small budget, choose one of the others.
+
+### 6. Pipedrive
+
+- **Best for:** Keeping up with a lot of open quotes
+- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing), with a 14-day free trial. We couldn't confirm the current figures for this guide
+
+Pipedrive is a sales CRM organized around a board of deals. Say the studio has 25 windows under discussion: six customers are waiting for a sketch, nine have a price, and four asked to talk again after the holidays. On the board, you can see each group and move a card along as things progress.
+
+You can also have a card turn red when it's been in one stage too long. That's a helpful prompt to send a sketch or check in on a quote before the customer loses interest.
+
+Your Squarespace form connects through Zapier. Pipedrive has web forms of its own, but they come with Premium, so on a lower plan you'd keep the form you have.
+
+Here are Pipedrive's main features:
+
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Unlimited contacts:** no cap on any plan
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Email sync:** from Growth, with one account a user
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Forecast view:** your expected revenue by stage, from Growth
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
+
+**Pros**
+
+- **Shows what needs attention:** Red cards point you to quotes that haven't moved in a while.
+- **No limit on contacts:** You can keep every past customer without paying for space.
+- **Site visits are easy to arrange:** Customers can pick a time from your booking link.
+
+**Cons**
+
+- **Zapier is required for your form:** The only way around it is Pipedrive's own web forms, which come with Premium.
+- **Lite leaves out two basics:** Email sync and automations start on Growth.
+- **No free plan:** You have 14 days to decide.
+
+Pipedrive is a strong choice if you have many quotes open and find it hard to follow up on them all. Compare the Growth price for two seats, since that's the plan with email sync. With only a handful of open jobs, HubSpot's free board will do.
+
+### 7. Less Annoying CRM
+
+- **Best for:** People who don't want to learn complicated software
+- **Pricing:** $15 per user a month, plus tax
+
+Less Annoying CRM is a contact manager for small businesses. There's one plan and a short list of features. Each customer has a page with notes, tasks, emails and meetings. Every morning, it emails you the people you need to get back to, so a partner who rarely opens the CRM can still follow the plan for the day.
+
+If something isn't clear, you can call or email the support team for free, including during the 30-day trial.
+
+Your Squarespace form comes in through Zapier.
+
+Here are Less Annoying CRM's main features:
+
+- **Contact history:** notes, follow-ups, meetings, and emails on one page
+- **Daily email:** a list every morning of who you need to get back to
+- **Tasks and reminders:** each follow-up is linked to a contact
+- **Pipelines:** track each lead from start to close
+- **Email sync:** connect your Google or Outlook inbox and emails get logged for you
+- **Calendar sync:** works with Google and Outlook, and saves meetings to the right contact
+- **Free phone and email support:** for everyone, even during the trial
+- **Team sharing:** share your notes and choose who sees what
+- **File storage:** 25GB for each user
+- **Integrations:** Mailchimp and Zapier
+- **Mobile app:** for iPhone and Android
+
+**Pros**
+
+- **Predictable cost:** Every feature is included, so the price only changes if you add a person.
+- **The daily email does much of the work:** You can follow up on time without logging in first.
+- **Help from a person:** You can call the support team for free, even during the trial.
+
+**Cons**
+
+- **Zapier is needed for your form:** Its site lists Zapier and Mailchimp as its integrations.
+- **Tax is added:** The final bill will be a little higher than $15 a person.
+- **Only one plan:** There's nothing to upgrade to, so use the trial to check that it covers everything you need.
+
+Pick this one if one of you is reluctant to use a CRM, because a simple tool that you both open is worth more than an advanced one that only one of you uses. Two people pay $30 a month plus tax. If automated steps matter to you, Capsule and Nutshell both list them on their higher plans.
 
 ## Make your form a little better first
 

@@ -62,9 +62,9 @@ Here are the best CRMs for healthcare, with each one's position on patient infor
 Tool | Domain | BAA for patient information | Best for | Price for 6 people
 Less Annoying CRM | lessannoyingcrm.com | On every account | Small clinics | [$90/month](https://www.lessannoyingcrm.com/pricing)
 Nutshell | nutshell.com | Not listed | Referrals | [$150/month](https://www.nutshell.com/pricing)
+Omniscient | tryomniscient.com | Not for patient information | Selling to clinics | [$354/month](/pricing/)
 HubSpot | hubspot.com | On Enterprise | Finding new patients | [$120/month](https://www.hubspot.com/products/sales)
 Salesforce Health Cloud | salesforce.com | Ask Salesforce | Hospitals | [$2,100/month](https://www.salesforce.com/healthcare/cloud/pricing/)
-Omniscient | tryomniscient.com | Not for patient information | Selling to clinics | [$354/month](/pricing/)
 Zoho CRM | zoho.com | On request | Handy teams | [$84/month](https://www.zoho.com/crm/zohocrm-pricing.html)
 monday CRM | monday.com | On Enterprise | Projects | [$120/month](https://mondaycrm.ai/pricing)
 HighLevel | gohighlevel.com | $297 a month extra | Texting | [$97/month](https://www.gohighlevel.com/pricing)
@@ -144,79 +144,7 @@ Here are Nutshell's main features:
 
 Nutshell is a very good fit when referrals bring in most of your patients. Six people pay $150 a month on Growth, which removes the lead limit and adds activity reports. If you need to store health details, choose a tool with a published BAA.
 
-### 3. HubSpot
-
-- **Best for:** Clinics that advertise for new patients
-- **Pricing:** Free for two users, then from $20 per seat a month. Enterprise starts at $150
-
-HubSpot is a CRM platform with marketing, sales and customer service tools. For a clinic, its main use is turning website visitors into appointments. Say you run ads for back pain treatment. People reach your site, fill in a form and book a first call from a link, and you can set tasks for the ones who never booked.
-
-Storing health details takes a higher plan. HubSpot's Sensitive Data settings need Enterprise. An admin turns them on, chooses health data, confirms that HIPAA applies to you and accepts the BAA. You then mark the exact fields that will hold protected information.
-
-On lower plans, keep your forms general. A name, a phone number and a preferred time to call are enough to get started.
-
-Here are HubSpot's main features:
-
-- **Forms and live chat:** leads from your website go straight into the CRM
-- **Meeting links:** let people book a time on your calendar
-- **Contact management:** every contact with their full history of emails, calls, and notes
-- **Email templates:** save your best emails and share them with your team
-- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
-- **Reporting dashboard:** one place for your sales, marketing, and support numbers
-- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
-- **Mobile app:** for iPhone and Android
-- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
-
-**Pros**
-
-- **Strong online lead capture:** Forms, chat and booking links all create contacts automatically.
-- **Free for two people:** You can test the forms before you pay.
-- **Can store health data:** Enterprise includes the settings and the agreement to do it.
-
-**Cons**
-
-- **HIPAA support is expensive:** Enterprise is $150 a seat plus $3,500 for onboarding.
-- **Automatic follow-ups cost more:** Sequences start on Professional, at $90 to $100 a seat.
-- **Setup matters:** Each protected field has to be marked by an admin, so mistakes are possible.
-
-HubSpot is a sensible choice if your website brings in most of your new patients. Six people pay $120 a month on Starter, or $900 on Enterprise if you need to store health details. For a small clinic whose main need is the BAA, Less Annoying CRM costs far less.
-
-### 4. Salesforce Health Cloud
-
-- **Best for:** Hospitals and groups with lots of locations
-- **Pricing:** Starts at $350 per user a month, billed yearly
-
-Health Cloud is Salesforce's CRM for healthcare organizations. It brings together a patient's timeline, care team, care plan and referrals, with data models for clinical and insurance details, so it goes much further than a sales CRM. It can also connect to an EHR.
-
-Salesforce describes it as HIPAA-ready. Ask exactly what agreement they'd sign and which products it covers, because many of the extras are sold separately.
-
-Here are Salesforce Health Cloud's main features:
-
-- **Health timeline:** see what's happened with a patient, in order
-- **Care team and household map:** who's looking after them, and who's at home
-- **Care plans:** ones you can adapt and keep up to date
-- **Referral management:** follow a referral from start to finish
-- **Clinical and insurance data models:** a place for the details other CRMs don't have
-- **EHR integration:** with an interface that follows the HL7 standard
-- **Slack Business+:** included from Core
-- **Home Health:** for visits at home, as an add-on from $30 per login a month
-- **Agentforce for Health:** AI agents, sold as an extra on some plans
-
-**Pros**
-
-- **Designed for care teams:** Patients, care plans and referrals are part of the product from the start.
-- **Works for several kinds of organization:** It covers patients, insurance members and providers.
-- **30-day trial:** You can explore it without a card.
-
-**Cons**
-
-- **High cost at every level:** Core is $350 per user, Advanced is $525 and the top edition is $725.
-- **Needs a dedicated team:** Someone has to configure, connect and maintain it.
-- **BAA details aren't on the page:** You'll have to confirm the agreement with Salesforce.
-
-Health Cloud makes sense for hospitals, insurers and large groups with an IT team. Six people would pay $2,100 a month on Core, so a single clinic is better served by Less Annoying CRM or Nutshell.
-
-### 5. Omniscient
+### 3. Omniscient
 
 - **Best for:** Companies that sell to clinics and hospitals
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
@@ -264,11 +192,83 @@ Here are Omniscient's main features:
 - **A higher price than the small-team CRMs here:** Six people pay $354 a month, compared with $150 on Nutshell Growth, and there's no cheaper plan for a simple contact list.
 - **No phone dialer:** Teams that sell by phone will need another tool for calls.
 
-Omniscient suits medical suppliers and software companies that want to reach more clinics. Six people pay $354 a month, with lead finding, outreach and call notes included. If you run a clinic, look at the first three tools on this list instead.
+Omniscient suits medical suppliers and software companies that want to reach more clinics. Six people pay $354 a month, with lead finding, outreach and call notes included. If you run a clinic, look at the tools made for patient care instead.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-healthcare&start=crm
 ```
+
+### 4. HubSpot
+
+- **Best for:** Clinics that advertise for new patients
+- **Pricing:** Free for two users, then from $20 per seat a month. Enterprise starts at $150
+
+HubSpot is a CRM platform with marketing, sales and customer service tools. For a clinic, its main use is turning website visitors into appointments. Say you run ads for back pain treatment. People reach your site, fill in a form and book a first call from a link, and you can set tasks for the ones who never booked.
+
+Storing health details takes a higher plan. HubSpot's Sensitive Data settings need Enterprise. An admin turns them on, chooses health data, confirms that HIPAA applies to you and accepts the BAA. You then mark the exact fields that will hold protected information.
+
+On lower plans, keep your forms general. A name, a phone number and a preferred time to call are enough to get started.
+
+Here are HubSpot's main features:
+
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Meeting links:** let people book a time on your calendar
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Email templates:** save your best emails and share them with your team
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Reporting dashboard:** one place for your sales, marketing, and support numbers
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **Mobile app:** for iPhone and Android
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+
+**Pros**
+
+- **Strong online lead capture:** Forms, chat and booking links all create contacts automatically.
+- **Free for two people:** You can test the forms before you pay.
+- **Can store health data:** Enterprise includes the settings and the agreement to do it.
+
+**Cons**
+
+- **HIPAA support is expensive:** Enterprise is $150 a seat plus $3,500 for onboarding.
+- **Automatic follow-ups cost more:** Sequences start on Professional, at $90 to $100 a seat.
+- **Setup matters:** Each protected field has to be marked by an admin, so mistakes are possible.
+
+HubSpot is a sensible choice if your website brings in most of your new patients. Six people pay $120 a month on Starter, or $900 on Enterprise if you need to store health details. For a small clinic whose main need is the BAA, Less Annoying CRM costs far less.
+
+### 5. Salesforce Health Cloud
+
+- **Best for:** Hospitals and groups with lots of locations
+- **Pricing:** Starts at $350 per user a month, billed yearly
+
+Health Cloud is Salesforce's CRM for healthcare organizations. It brings together a patient's timeline, care team, care plan and referrals, with data models for clinical and insurance details, so it goes much further than a sales CRM. It can also connect to an EHR.
+
+Salesforce describes it as HIPAA-ready. Ask exactly what agreement they'd sign and which products it covers, because many of the extras are sold separately.
+
+Here are Salesforce Health Cloud's main features:
+
+- **Health timeline:** see what's happened with a patient, in order
+- **Care team and household map:** who's looking after them, and who's at home
+- **Care plans:** ones you can adapt and keep up to date
+- **Referral management:** follow a referral from start to finish
+- **Clinical and insurance data models:** a place for the details other CRMs don't have
+- **EHR integration:** with an interface that follows the HL7 standard
+- **Slack Business+:** included from Core
+- **Home Health:** for visits at home, as an add-on from $30 per login a month
+- **Agentforce for Health:** AI agents, sold as an extra on some plans
+
+**Pros**
+
+- **Designed for care teams:** Patients, care plans and referrals are part of the product from the start.
+- **Works for several kinds of organization:** It covers patients, insurance members and providers.
+- **30-day trial:** You can explore it without a card.
+
+**Cons**
+
+- **High cost at every level:** Core is $350 per user, Advanced is $525 and the top edition is $725.
+- **Needs a dedicated team:** Someone has to configure, connect and maintain it.
+- **BAA details aren't on the page:** You'll have to confirm the agreement with Salesforce.
+
+Health Cloud makes sense for hospitals, insurers and large groups with an IT team. Six people would pay $2,100 a month on Core, so a single clinic is better served by Less Annoying CRM or Nutshell.
 
 ### 6. Zoho CRM
 

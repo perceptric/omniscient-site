@@ -41,7 +41,7 @@ How many new requests do you get in a month?
 ## What to look for in a CRM for Wix
 
 - **It works on a phone:** You'll mostly use it between jobs, so the mobile version has to be easy to read and update.
-- **It connects to your Wix form:** The first six all have a Wix connection on Zapier, a service that passes information from one app to another. A rule could say "new form in Wix, new contact in the CRM."
+- **It connects to your Wix form:** Every tool here except Omniscient connects to Wix through Zapier, a service that passes information from one app to another. A rule could say "new form in Wix, new contact in the CRM."
 - **You can learn it in an evening:** Small teams rarely have time for training, and a CRM that's hard to learn stays empty.
 - **It can remind you a year from now:** Pianos need tuning again, and so do boilers, chimneys and gardens. Past customers are often your easiest source of work.
 
@@ -53,11 +53,11 @@ Here's the list, with the price for three people:
 Tool | Domain | How your form gets in | Three people a month | Best for
 Less Annoying CRM | lessannoyingcrm.com | Zapier | [$45](https://www.lessannoyingcrm.com/pricing) | Keeping it easy
 Freshsales | freshsales.io | Zapier | [$27](https://www.freshworks.com/crm/pricing/) | Calling people back
+Omniscient | tryomniscient.com | API | [$59 for one](/pricing/) | Finding schools and hotels
 Zoho CRM | zoho.com | Zapier | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | No budget
 monday CRM | monday.com | Zapier | [$36](https://mondaycrm.ai/pricing) | Requests and jobs together
 HubSpot | hubspot.com | Zapier | [$60](https://www.hubspot.com/products/sales) | Letting people book a visit
 Streak | streak.com | Gmail | [$147](https://www.streak.com/pricing) | Teams that work in Gmail
-Omniscient | tryomniscient.com | API | [$59 for one](/pricing/) | Finding schools and hotels
 ```
 
 ![Monthly price for three people: Zoho CRM $0, Freshsales $27, monday CRM $36, Less Annoying CRM $45, Omniscient for one $59, HubSpot $60, Streak $147](/assets/blog/best-crm-for-wix/three-people.svg)
@@ -139,148 +139,7 @@ Here are Freshsales's main features:
 
 Freshsales is excellent value if you spend a lot of time calling customers. Three people pay $27 a month on Growth, before the cost of calls. If you mostly text and email, Less Annoying CRM will be simpler to use.
 
-### 3. Zoho CRM
-
-- **Best for:** Three people and no budget
-- **Pricing:** Free for up to three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
-
-Zoho CRM is a full sales CRM from Zoho, which makes a wide range of business apps. It has a free plan that fits a team of three. You get contacts, deals, web forms and up to 5,000 records, which is enough for years of customers in most local businesses.
-
-The free plan also includes automations. For example, you can create a follow-up task whenever a new request comes in, which many CRMs only allow on paid plans.
-
-In return, you'll need more time to set it up. Zoho is made for companies of many sizes, so there are far more settings than a small team needs. Turning off what you don't use on the first day makes it much easier to work with.
-
-Your Wix form comes in through Zapier, or you can try one of Zoho's own web forms.
-
-Here are Zoho CRM's main features:
-
-- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
-- **Workflow automation:** on every plan, including Free
-- **Web forms:** on every plan
-- **Built-in calling:** from Standard
-- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
-- **Sales forecasting:** from Standard
-- **Mass email:** 250 a day for the whole company on Standard and 500 on Professional
-
-**Pros**
-
-- **Free for the whole team:** All three of you can have a login.
-- **Automation at no cost:** New requests can create their own follow-up tasks.
-- **Plenty of space to grow:** Paid plans add calling, forecasts and automatic follow-ups when you need them.
-
-**Cons**
-
-- **Setup takes time:** You'll need to simplify it before it's comfortable to use.
-- **Inbox connection is a paid feature:** It starts on Standard, at $14 a user billed yearly.
-- **A limit of three users:** A fourth person means everyone moves to a paid plan.
-
-Zoho CRM is the right choice if you can't add a monthly cost yet and someone has time to set it up. Three people pay $0, or $42 a month on Standard. If your time is more limited than your budget, Less Annoying CRM costs $3 more than that and is much quicker to learn.
-
-### 4. monday CRM
-
-- **Best for:** Seeing new requests and booked jobs on one board
-- **Pricing:** Basic is $12 per seat a month, billed yearly
-
-monday CRM is a CRM built from boards you can arrange yourself. It helps most when the difficulty is coordination, such as two people turning up for the same job while another one is missed.
-
-A request moves from asked to priced to booked, with a name and a date next to it. Everyone can see who has the hotel on Thursday and that nobody has the music school yet.
-
-You design the boards yourself, which takes some thought. Basic allows five columns per board, so choose them carefully. Customer, job, address, date and price would cover most local services.
-
-Here are monday CRM's main features:
-
-- **Unlimited pipelines:** change them yourself, on every plan
-- **Free viewers:** as many read-only users as you want, on every plan
-- **Contacts and deals:** 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro
-- **Two-way email:** with Gmail and Outlook, from Standard
-- **Automations:** 250 a month on Standard and 25,000 on Pro
-- **Email sequences and mass emails:** from Pro
-- **24/7 support:** on every plan
-
-**Pros**
-
-- **One plan for the week:** Requests and booked jobs are on the same board, so everyone knows where to be.
-- **Free access for viewers:** A bookkeeper or part-time helper can look without a paid seat.
-- **A pack size that fits:** The smallest pack is three seats, so a team of three doesn't pay for extras.
-
-**Cons**
-
-- **The next size up is five:** Hiring a fourth person means paying for one empty seat.
-- **Email needs Standard:** Customer emails sync from $17 a seat.
-- **Your Wix form goes through Zapier:** There's no direct link listed.
-
-Choose monday CRM if scheduling and handovers cause most of your problems. Three people pay $36 a month on Basic. For staying in touch with customers year after year, Less Annoying CRM does a better job.
-
-### 5. HubSpot
-
-- **Best for:** Letting people choose a time by themselves
-- **Pricing:** Free for two users, then Starter is from $20 per seat a month
-
-HubSpot is a CRM platform that covers marketing, sales and customer service. It's larger than most tools here, and it has a free plan for two people. For a local business, its most useful feature is the meeting link. You save a reply that thanks the customer and includes the link, and they pick a time that's free on your calendar. That replaces the usual string of messages about which day works.
-
-You also get a page for each customer, email templates, and an app for your phone. Your Wix form connects through Zapier. HubSpot has its own forms and live chat too, though a chat box only helps if someone's free to answer it during the day.
-
-Here are HubSpot's main features:
-
-- **Meeting links:** let people book a time on your calendar
-- **Mobile app:** for iPhone and Android
-- **Contact management:** every contact with their full history of emails, calls, and notes
-- **Email templates:** save your best emails and share them with your team
-- **Forms and live chat:** leads from your website go straight into the CRM
-- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
-- **Email tracking:** get a notification when someone opens your email
-- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
-
-**Pros**
-
-- **Customers book their own visits:** You spend less time agreeing on a day, and it works while you're on a job.
-- **Free for two logins:** That can be enough if the third person never handles requests.
-- **Useful on the move:** The app covers iPhone and Android.
-
-**Cons**
-
-- **A third login costs a lot:** You go from $0 to $60 a month, because everyone moves to Starter.
-- **Automated follow-ups are out of reach for most small teams:** They're on Professional, at $90 to $100 a seat, depending on how you pay, plus $1,500 for onboarding.
-- **More software than you need:** Much of HubSpot is for marketing and sales departments.
-
-HubSpot is worth trying with two logins, since the booking link alone can save you hours of messages. Two people pay $0 and three pay $60 a month. If all three of you need access and price matters, choose Zoho CRM or Freshsales.
-
-### 6. Streak
-
-- **Best for:** People who do everything in Gmail
-- **Pricing:** Pro is $49 per user a month, billed yearly
-
-Streak is a CRM built into Gmail. Wix emails you when somebody fills in a form, so if those emails go to a Gmail address, your requests are already where Streak works.
-
-You add each email to a pipeline and give it a stage, such as priced or booked. You then see all your open requests as a list inside your inbox, with every message still attached to the job.
-
-On Pro, you add new requests to the pipeline by hand. To have Zapier do it from your Wix form, you need Pro+, at $69 a user. The free plan includes handy Gmail tools, such as seeing when your email was opened, but it has no pipelines.
-
-Here are Streak's main features:
-
-- **Pipelines inside Gmail:** your deals sit right next to your inbox, on every paid plan
-- **Unlimited contacts, pipelines, and records:** on every paid plan
-- **Email and link tracking:** see who opened and clicked, even on the free plan
-- **Snippets:** reusable bits of text for emails you write a lot
-- **Contact enrichment:** fills in details about your contacts, on every paid plan
-- **Automations and integrations:** Zapier, Slack, and Calendly, from Pro+
-- **Setup help:** pipeline setup, data import, and team training on every paid plan
-
-**Pros**
-
-- **Very little to learn:** If you know Gmail, you already know most of it.
-- **The whole conversation stays with the job:** You don't have to copy messages into another system.
-- **Setup help on every paid plan:** Streak's team can build your pipeline and import your data.
-
-**Cons**
-
-- **A high price for three people:** Pro comes to $147 a month.
-- **Zapier needs the $69 plan:** Everyone on the team has to be on the same plan, so you'd pay it three times.
-- **Gmail only:** It won't work if anyone uses another email service.
-
-Streak makes the most sense when one person handles every request from Gmail, at $49 a month. For three people, Less Annoying CRM costs less than a third as much and does the reminders for you.
-
-### 7. Omniscient
+### 3. Omniscient
 
 - **Best for:** Getting more schools, hotels, and venues
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
@@ -336,6 +195,147 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ```
 
 Omniscient is a good addition when you want steady work from schools, hotels or offices. One seat costs $59 a month. If home visits already keep your team busy, you don't need it, and Less Annoying CRM will serve you better.
+
+### 4. Zoho CRM
+
+- **Best for:** Three people and no budget
+- **Pricing:** Free for up to three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
+
+Zoho CRM is a full sales CRM from Zoho, which makes a wide range of business apps. It has a free plan that fits a team of three. You get contacts, deals, web forms and up to 5,000 records, which is enough for years of customers in most local businesses.
+
+The free plan also includes automations. For example, you can create a follow-up task whenever a new request comes in, which many CRMs only allow on paid plans.
+
+In return, you'll need more time to set it up. Zoho is made for companies of many sizes, so there are far more settings than a small team needs. Turning off what you don't use on the first day makes it much easier to work with.
+
+Your Wix form comes in through Zapier, or you can try one of Zoho's own web forms.
+
+Here are Zoho CRM's main features:
+
+- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
+- **Workflow automation:** on every plan, including Free
+- **Web forms:** on every plan
+- **Built-in calling:** from Standard
+- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
+- **Sales forecasting:** from Standard
+- **Mass email:** 250 a day for the whole company on Standard and 500 on Professional
+
+**Pros**
+
+- **Free for the whole team:** All three of you can have a login.
+- **Automation at no cost:** New requests can create their own follow-up tasks.
+- **Plenty of space to grow:** Paid plans add calling, forecasts and automatic follow-ups when you need them.
+
+**Cons**
+
+- **Setup takes time:** You'll need to simplify it before it's comfortable to use.
+- **Inbox connection is a paid feature:** It starts on Standard, at $14 a user billed yearly.
+- **A limit of three users:** A fourth person means everyone moves to a paid plan.
+
+Zoho CRM is the right choice if you can't add a monthly cost yet and someone has time to set it up. Three people pay $0, or $42 a month on Standard. If your time is more limited than your budget, Less Annoying CRM costs $3 more than that and is much quicker to learn.
+
+### 5. monday CRM
+
+- **Best for:** Seeing new requests and booked jobs on one board
+- **Pricing:** Basic is $12 per seat a month, billed yearly
+
+monday CRM is a CRM built from boards you can arrange yourself. It helps most when the difficulty is coordination, such as two people turning up for the same job while another one is missed.
+
+A request moves from asked to priced to booked, with a name and a date next to it. Everyone can see who has the hotel on Thursday and that nobody has the music school yet.
+
+You design the boards yourself, which takes some thought. Basic allows five columns per board, so choose them carefully. Customer, job, address, date and price would cover most local services.
+
+Here are monday CRM's main features:
+
+- **Unlimited pipelines:** change them yourself, on every plan
+- **Free viewers:** as many read-only users as you want, on every plan
+- **Contacts and deals:** 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro
+- **Two-way email:** with Gmail and Outlook, from Standard
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **Email sequences and mass emails:** from Pro
+- **24/7 support:** on every plan
+
+**Pros**
+
+- **One plan for the week:** Requests and booked jobs are on the same board, so everyone knows where to be.
+- **Free access for viewers:** A bookkeeper or part-time helper can look without a paid seat.
+- **A pack size that fits:** The smallest pack is three seats, so a team of three doesn't pay for extras.
+
+**Cons**
+
+- **The next size up is five:** Hiring a fourth person means paying for one empty seat.
+- **Email needs Standard:** Customer emails sync from $17 a seat.
+- **Your Wix form goes through Zapier:** There's no direct link listed.
+
+Choose monday CRM if scheduling and handovers cause most of your problems. Three people pay $36 a month on Basic. For staying in touch with customers year after year, Less Annoying CRM does a better job.
+
+### 6. HubSpot
+
+- **Best for:** Letting people choose a time by themselves
+- **Pricing:** Free for two users, then Starter is from $20 per seat a month
+
+HubSpot is a CRM platform that covers marketing, sales and customer service. It's larger than most tools here, and it has a free plan for two people. For a local business, its most useful feature is the meeting link. You save a reply that thanks the customer and includes the link, and they pick a time that's free on your calendar. That replaces the usual string of messages about which day works.
+
+You also get a page for each customer, email templates, and an app for your phone. Your Wix form connects through Zapier. HubSpot has its own forms and live chat too, though a chat box only helps if someone's free to answer it during the day.
+
+Here are HubSpot's main features:
+
+- **Meeting links:** let people book a time on your calendar
+- **Mobile app:** for iPhone and Android
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Email templates:** save your best emails and share them with your team
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Email tracking:** get a notification when someone opens your email
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+
+**Pros**
+
+- **Customers book their own visits:** You spend less time agreeing on a day, and it works while you're on a job.
+- **Free for two logins:** That can be enough if the third person never handles requests.
+- **Useful on the move:** The app covers iPhone and Android.
+
+**Cons**
+
+- **A third login costs a lot:** You go from $0 to $60 a month, because everyone moves to Starter.
+- **Automated follow-ups are out of reach for most small teams:** They're on Professional, at $90 to $100 a seat, depending on how you pay, plus $1,500 for onboarding.
+- **More software than you need:** Much of HubSpot is for marketing and sales departments.
+
+HubSpot is worth trying with two logins, since the booking link alone can save you hours of messages. Two people pay $0 and three pay $60 a month. If all three of you need access and price matters, choose Zoho CRM or Freshsales.
+
+### 7. Streak
+
+- **Best for:** People who do everything in Gmail
+- **Pricing:** Pro is $49 per user a month, billed yearly
+
+Streak is a CRM built into Gmail. Wix emails you when somebody fills in a form, so if those emails go to a Gmail address, your requests are already where Streak works.
+
+You add each email to a pipeline and give it a stage, such as priced or booked. You then see all your open requests as a list inside your inbox, with every message still attached to the job.
+
+On Pro, you add new requests to the pipeline by hand. To have Zapier do it from your Wix form, you need Pro+, at $69 a user. The free plan includes handy Gmail tools, such as seeing when your email was opened, but it has no pipelines.
+
+Here are Streak's main features:
+
+- **Pipelines inside Gmail:** your deals sit right next to your inbox, on every paid plan
+- **Unlimited contacts, pipelines, and records:** on every paid plan
+- **Email and link tracking:** see who opened and clicked, even on the free plan
+- **Snippets:** reusable bits of text for emails you write a lot
+- **Contact enrichment:** fills in details about your contacts, on every paid plan
+- **Automations and integrations:** Zapier, Slack, and Calendly, from Pro+
+- **Setup help:** pipeline setup, data import, and team training on every paid plan
+
+**Pros**
+
+- **Very little to learn:** If you know Gmail, you already know most of it.
+- **The whole conversation stays with the job:** You don't have to copy messages into another system.
+- **Setup help on every paid plan:** Streak's team can build your pipeline and import your data.
+
+**Cons**
+
+- **A high price for three people:** Pro comes to $147 a month.
+- **Zapier needs the $69 plan:** Everyone on the team has to be on the same plan, so you'd pay it three times.
+- **Gmail only:** It won't work if anyone uses another email service.
+
+Streak makes the most sense when one person handles every request from Gmail, at $49 a month. For three people, Less Annoying CRM costs less than a third as much and does the reminders for you.
 
 ## How to turn a Wix form into a booked job
 

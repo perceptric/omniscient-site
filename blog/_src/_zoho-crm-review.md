@@ -165,8 +165,8 @@ If the setup looks like more than your team can take on, these are worth compari
 Tool | Domain | What it is | Price | Best for
 Zoho CRM | zoho.com | A wide CRM in a large family of business apps | [From $14 a user a month, billed yearly](https://www.zoho.com/crm/zohocrm-pricing.html) | Teams with someone to run it
 Pipedrive | pipedrive.com | A pipeline board with a forecast | [See pricing](https://www.pipedrive.com/en/pricing) | Reps who want a simple tool
-Less Annoying CRM | lessannoyingcrm.com | Contacts, tasks and pipelines at one price | [$15 a user a month](https://www.lessannoyingcrm.com/pricing) | Very small teams
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams without an admin
+Less Annoying CRM | lessannoyingcrm.com | Contacts, tasks and pipelines at one price | [$15 a user a month](https://www.lessannoyingcrm.com/pricing) | Very small teams
 ```
 
 ### Pipedrive

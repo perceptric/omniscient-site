@@ -40,239 +40,7 @@ If most of your problem deals are missing a next step, look for reminders. If th
 
 ## The 8 best pipeline management tools
 
-### 1. Pipedrive
-
-- **Best for:** Teams that want a clear, visual board and little else
-- **Pricing:** Four plans, called Lite, Growth, Premium and Ultimate. [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing) for the current rates. There's a 14-day trial with no card
-
-Pipedrive is a sales CRM designed around the pipeline. You see every deal on one board, drag it from stage to stage and plan the next call or task on the card.
-
-You can give each stage its own next steps, which helps a new rep know what's expected at every point. If a deal sits in one stage too long, Pipedrive can turn it red. You choose the number of days, and the feature is off until you switch it on.
-
-Here are Pipedrive's main features:
-
-- **Visual pipelines:** drag and drop deals, on every plan
-- **Rotting deals:** highlights deals that have been in a stage too long
-- **Activities:** calls, meetings and follow-ups tied to each deal
-- **Forecast view:** expected revenue by pipeline stage, from Growth
-- **Email sync:** one account per user, from Growth
-- **Automations:** 50 per company on Growth and 150 on Premium
-- **AI email writing:** from Premium
-
-**Pros**
-
-- **An easy board to read:** New team members can understand the state of every deal quickly.
-- **Stuck deals stand out:** The red highlight shows you where to start each morning.
-- **No contact limit:** You can keep every past customer without moving up a plan.
-
-**Cons**
-
-- **Updates are manual:** Someone has to move each card, so accuracy depends on the team's habits.
-- **Email sync isn't on Lite:** You need Growth to see conversations next to a deal.
-- **No free plan:** After 14 days, you'll need a paid seat for everyone.
-
-Pipedrive is the best choice for a team that wants a focused sales board and will keep it current. Five people pay for five seats on the plan they choose, and you'll want Growth if you need email sync. If you also need marketing tools, compare HubSpot.
-
-### 2. HubSpot
-
-- **Best for:** Starting free and adding marketing later
-- **Pricing:** [Free for two users](https://www.hubspot.com/products/sales), then Starter from $20 per seat a month, Professional $90 to $100 and Enterprise from $150
-
-HubSpot is a CRM platform made up of marketing, sales and customer service products. The free plan includes a deal board, contact records and tasks. Marketing and sales work from the same database, so you can see which campaign a deal came from.
-
-It grows in steps, and the steps matter. Starter is enough for a simple pipeline. Forecasting and automated follow-ups, which HubSpot calls sequences, start on Professional.
-
-Here are HubSpot's main features:
-
-- **Deal pipelines:** a board with tasks for each deal, from the free plan
-- **Contact history:** emails, calls and notes on one page
-- **Email tracking:** a notification when someone opens your email
-- **Meeting links:** let buyers book a time with you
-- **Breeze:** an AI assistant that sums up records and prepares you for calls
-- **AI Notetaker:** records video calls and writes the notes, from Starter
-- **Forecasting:** on Professional
-- **Sequences:** follow-ups that stop when someone replies, on Professional
-
-**Pros**
-
-- **Two people can use it for free:** You can learn how it works before you spend anything.
-- **Sales and marketing connect:** You can trace a deal back to the form or email that started it.
-- **Free view-only seats:** On paid plans, managers can follow the pipeline without a paid seat.
-
-**Cons**
-
-- **Forecasting costs much more:** It takes you from $20 to between $90 and $100 a seat.
-- **A setup fee on Professional:** Onboarding is $1,500, paid once.
-- **More screens than a small team needs:** Expect to spend time hiding the parts you don't use.
-
-HubSpot is a good fit if you expect marketing to share the CRM. Five people pay $100 a month on Starter. That includes AI call notes, though from April 2027 Starter covers five transcribed meetings per seat a month, and more use HubSpot Credits. If forecasting is essential from day one, compare Pipedrive, where a forecast view starts on Growth.
-
-### 3. monday CRM
-
-- **Best for:** Teams with project work after the sale
-- **Pricing:** [From $12 per seat a month](https://mondaycrm.ai/pricing) on Basic, then Standard at $17 and Pro at $28, billed yearly. Seats come in packs of 3, 5, 10, 15 and up
-
-monday CRM is a sales CRM built on monday.com, a platform for managing work. That makes it useful for businesses where winning a deal starts the real job, such as an installation or a website build. Sales and delivery can work on the same platform, so the details agreed with the customer are easy to find.
-
-It also has AI agents. The Pipeline Monitor Agent looks at each rep's pipeline, flags deals that are slowing down and recommends a next step.
-
-Here are monday CRM's main features:
-
-- **Unlimited pipelines:** with columns and stages you set up yourself, on every plan
-- **Free viewers:** as many read-only users as you like, on every plan
-- **Contacts and deals:** 1,000 on Basic and 10,000 on Standard
-- **Two-way email sync:** Gmail and Outlook, from Standard
-- **Automations:** 250 a month on Standard and 25,000 on Pro
-- **Email sequences:** on Pro
-- **Pipeline Monitor Agent:** finds deals that need attention
-
-**Pros**
-
-- **Sales and delivery in one place:** The delivery team can see what was promised without a separate handover.
-- **Very adaptable:** You can shape the columns, views and stages around your process.
-- **Fits a team of five exactly:** One of the seat packs has five seats, so none go unused.
-
-**Cons**
-
-- **Basic has no email sync:** You'll want Standard to keep conversations with the deal.
-- **Automated emails need Pro:** Sequences start at $28 a seat.
-- **Setup can take a while:** With so many options, it helps to have one person decide the layout.
-
-Choose monday CRM if your work continues after the contract is signed. Five people pay $60 a month on Basic, or $85 on Standard with email sync. If your process ends at the sale, Pipedrive is quicker to set up.
-
-### 4. Close
-
-- **Best for:** Teams that move deals forward by phone
-- **Pricing:** Solo is [$9 a month](https://www.close.com/pricing) for one person. Essentials is $35 per user, Growth $99 and Scale $139, all billed yearly. Calls and texts cost extra
-
-Close is a CRM with calling, texting and email built in. It has a pipeline view, but much of the work happens in lists. You can filter for everyone who has a quote and hasn't had a call in five days, then call them one after another.
-
-Every call, text and email is saved on the lead's page, so the next person to speak with them has the full history.
-
-Here are Close's main features:
-
-- **Built-in calling and texting:** on every plan, billed by use
-- **Lead lists:** saved filters that show who to contact next
-- **Workflows:** automated emails, texts and tasks, from Growth
-- **Power Dialer:** calls through a list for you, from Growth
-- **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
-- **Chloe and AI agents:** on every plan
-
-**Pros**
-
-- **Call directly from the list:** Reps don't have to copy numbers into another app.
-- **One timeline per lead:** Calls, texts and emails sit together in order.
-- **Free move from other CRMs:** Close transfers your data from HubSpot, Pipedrive and others.
-
-**Cons**
-
-- **Automation is on Growth:** Workflows raise the price from $35 to $99 a user.
-- **Usage adds to the bill:** Heavy callers should estimate minutes before choosing a plan.
-- **The board gets less attention:** Teams that plan visually may prefer Pipedrive.
-
-Close is the strongest option here for phone sales. Five people pay $175 a month on Essentials, plus call and text charges. If you rarely call, you'd be paying for tools you won't use.
-
-### 5. Salesflare
-
-- **Best for:** Small B2B teams that want less data entry and more reminders
-- **Pricing:** [From $29 per user a month](https://salesflare.com/pricing) on Growth, then Pro at $49 and Enterprise at $99 from five users, all billed yearly
-
-Salesflare is a CRM for small B2B teams that fills in many of its own records. It takes contact details from emails, signatures and social profiles, tracks when people open your emails or visit your website, and reminds you when a conversation has gone silent.
-
-That's helpful for pipeline management because stuck deals are often forgotten ones. If a buyer opens your quote twice in one evening, you can see it and call the next morning.
-
-Here are Salesflare's main features:
-
-- **Visual pipelines:** as many as you need, with no hidden limits
-- **Automated reminders:** show who to follow up with
-- **Email and website tracking:** see who's opening and visiting
-- **Automatic contact details:** on every plan
-- **Sidebar:** works in Gmail, Outlook and LinkedIn, on every plan
-- **Multi-step email workflows:** from Pro
-- **Custom dashboards and permissions:** from Pro
-
-**Pros**
-
-- **Little typing:** Records fill in from the messages you already send.
-- **Useful prompts:** You're told when to follow up, even if you didn't set a reminder.
-- **A long trial:** You get 30 days, with no card needed.
-
-**Cons**
-
-- **Automatic follow-ups cost more:** Workflows with more than one email need Pro.
-- **Custom reports are on Pro too:** Managers who want their own dashboards should plan for $49 a user.
-- **Best for simple sales:** Teams with several departments and approval steps may outgrow it.
-
-Salesflare is a strong pick if your deals stall because people forget to follow up. Five people pay $145 a month on Growth. If you want calls handled in the same tool, look at Close.
-
-### 6. Copper
-
-- **Best for:** Teams that run on Google Workspace
-- **Pricing:** [Basic is $23 per seat a month](https://www.copper.com/pricing), Professional $59 and Business $99, billed yearly
-
-Copper is a CRM for Google Workspace that works inside Gmail and Google Calendar. You can add a lead, check a deal or create a task without leaving your inbox, and it logs emails and meetings as you go.
-
-Its pipelines include AI flags that help you find slipping deals. When you win one, you can turn it into a project with its own tasks.
-
-Check the plan carefully. Basic includes simple pipelines, but Won and Lost statuses, deal totals by stage and win rates start on Professional. If you want to measure how much you win, you'll need that plan.
-
-Here are Copper's main features:
-
-- **Gmail and Calendar extension:** on every plan
-- **Google Contacts and Drive sync:** on every plan
-- **Sales tracking:** Won, Lost and deal totals, from Professional
-- **Workflow automation:** from Professional
-- **Activity and pipeline reports:** from Professional
-- **Projects:** continue the work after a deal closes
-- **Email series:** automated follow-ups, on Business
-
-**Pros**
-
-- **Works where your email is:** Google users have very little new to learn.
-- **Flags slipping deals:** You can spot a problem before the closing date passes.
-- **Continues after the sale:** A won deal becomes a project with the same contact details.
-
-**Cons**
-
-- **Full deal tracking starts at $59:** Basic can't mark a deal as won or lost.
-- **Google only in practice:** Teams on Outlook should choose another tool.
-- **Contact limits:** Professional stops at 15,000 contacts.
-
-Copper is a comfortable choice for a Google Workspace team that wants its CRM in Gmail. Five people pay $295 a month on Professional. If that's too much, Streak also works in Gmail and costs $50 less for five.
-
-### 7. Streak
-
-- **Best for:** People who want the pipeline inside their Gmail inbox
-- **Pricing:** [Free for Gmail tools](https://www.streak.com/pricing) without pipelines. Pro is $49 per user a month, Pro+ $69 and Enterprise $129, billed yearly
-
-Streak is a CRM built into Gmail, so your pipeline sits in the same window as your email. Each deal is a row, and the emails that belong to it are attached. You can sort the rows by stage, owner or last reply.
-
-Because a pipeline is really a flexible table, teams also use Streak for hiring, partnerships and fundraising.
-
-Here are Streak's main features:
-
-- **Pipelines in Gmail:** unlimited, on every paid plan
-- **Email and link tracking:** on every plan, including Free
-- **Mail merge:** 50 emails a day on Free
-- **Automatic columns:** such as last reply and time in stage, on paid plans
-- **AI credits:** 20 per user a month on Pro and 150 on Pro+
-- **Automations and Zapier:** from Pro+
-
-**Pros**
-
-- **No separate app:** The pipeline is one click away from your email.
-- **Shows how long deals wait:** The time-in-stage column makes stuck deals easy to sort.
-- **Useful beyond sales:** The same setup works for any process that runs on email.
-
-**Cons**
-
-- **Pipelines need a paid plan:** The free version is only for email tools.
-- **Automation is on Pro+:** That's $69 a user.
-- **Gmail only:** The whole team has to use Google email.
-
-Streak is ideal for a small team that lives in Gmail. Five people pay $245 a month on Pro. With several hundred open deals, a full-screen CRM such as Pipedrive will be easier to read.
-
-### 8. Omniscient
+### 1. Omniscient
 
 - **Best for:** B2B teams whose pipeline is out of date because nobody has time to update it
 - **Pricing:** [$59 per seat a month](/pricing/) billed yearly, or $71 billed monthly. There's one plan, with the pipeline board, suggested deal updates, the forecast and 500 verified contacts a month
@@ -325,17 +93,249 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 Choose Omniscient if you want the CRM to help find deals and keep them current. Five people pay $295 a month, with suggested updates, call notes and a forecast included. That's less than HubSpot Professional, where the forecast starts, at $450 or more for five. It's worth the price if your team has many calls and emails to keep up with. If you only want a board, monday CRM or HubSpot Starter costs much less. The 14-day trial covers every feature, with 300 verified contacts and no card, so you can try it on live deals.
 
+### 2. Pipedrive
+
+- **Best for:** Teams that want a clear, visual board and little else
+- **Pricing:** Four plans, called Lite, Growth, Premium and Ultimate. [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing) for the current rates. There's a 14-day trial with no card
+
+Pipedrive is a sales CRM designed around the pipeline. You see every deal on one board, drag it from stage to stage and plan the next call or task on the card.
+
+You can give each stage its own next steps, which helps a new rep know what's expected at every point. If a deal sits in one stage too long, Pipedrive can turn it red. You choose the number of days, and the feature is off until you switch it on.
+
+Here are Pipedrive's main features:
+
+- **Visual pipelines:** drag and drop deals, on every plan
+- **Rotting deals:** highlights deals that have been in a stage too long
+- **Activities:** calls, meetings and follow-ups tied to each deal
+- **Forecast view:** expected revenue by pipeline stage, from Growth
+- **Email sync:** one account per user, from Growth
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **AI email writing:** from Premium
+
+**Pros**
+
+- **An easy board to read:** New team members can understand the state of every deal quickly.
+- **Stuck deals stand out:** The red highlight shows you where to start each morning.
+- **No contact limit:** You can keep every past customer without moving up a plan.
+
+**Cons**
+
+- **Updates are manual:** Someone has to move each card, so accuracy depends on the team's habits.
+- **Email sync isn't on Lite:** You need Growth to see conversations next to a deal.
+- **No free plan:** After 14 days, you'll need a paid seat for everyone.
+
+Pipedrive is the best choice for a team that wants a focused sales board and will keep it current. Five people pay for five seats on the plan they choose, and you'll want Growth if you need email sync. If you also need marketing tools, compare HubSpot.
+
+### 3. HubSpot
+
+- **Best for:** Starting free and adding marketing later
+- **Pricing:** [Free for two users](https://www.hubspot.com/products/sales), then Starter from $20 per seat a month, Professional $90 to $100 and Enterprise from $150
+
+HubSpot is a CRM platform made up of marketing, sales and customer service products. The free plan includes a deal board, contact records and tasks. Marketing and sales work from the same database, so you can see which campaign a deal came from.
+
+It grows in steps, and the steps matter. Starter is enough for a simple pipeline. Forecasting and automated follow-ups, which HubSpot calls sequences, start on Professional.
+
+Here are HubSpot's main features:
+
+- **Deal pipelines:** a board with tasks for each deal, from the free plan
+- **Contact history:** emails, calls and notes on one page
+- **Email tracking:** a notification when someone opens your email
+- **Meeting links:** let buyers book a time with you
+- **Breeze:** an AI assistant that sums up records and prepares you for calls
+- **AI Notetaker:** records video calls and writes the notes, from Starter
+- **Forecasting:** on Professional
+- **Sequences:** follow-ups that stop when someone replies, on Professional
+
+**Pros**
+
+- **Two people can use it for free:** You can learn how it works before you spend anything.
+- **Sales and marketing connect:** You can trace a deal back to the form or email that started it.
+- **Free view-only seats:** On paid plans, managers can follow the pipeline without a paid seat.
+
+**Cons**
+
+- **Forecasting costs much more:** It takes you from $20 to between $90 and $100 a seat.
+- **A setup fee on Professional:** Onboarding is $1,500, paid once.
+- **More screens than a small team needs:** Expect to spend time hiding the parts you don't use.
+
+HubSpot is a good fit if you expect marketing to share the CRM. Five people pay $100 a month on Starter. That includes AI call notes, though from April 2027 Starter covers five transcribed meetings per seat a month, and more use HubSpot Credits. If forecasting is essential from day one, compare Pipedrive, where a forecast view starts on Growth.
+
+### 4. monday CRM
+
+- **Best for:** Teams with project work after the sale
+- **Pricing:** [From $12 per seat a month](https://mondaycrm.ai/pricing) on Basic, then Standard at $17 and Pro at $28, billed yearly. Seats come in packs of 3, 5, 10, 15 and up
+
+monday CRM is a sales CRM built on monday.com, a platform for managing work. That makes it useful for businesses where winning a deal starts the real job, such as an installation or a website build. Sales and delivery can work on the same platform, so the details agreed with the customer are easy to find.
+
+It also has AI agents. The Pipeline Monitor Agent looks at each rep's pipeline, flags deals that are slowing down and recommends a next step.
+
+Here are monday CRM's main features:
+
+- **Unlimited pipelines:** with columns and stages you set up yourself, on every plan
+- **Free viewers:** as many read-only users as you like, on every plan
+- **Contacts and deals:** 1,000 on Basic and 10,000 on Standard
+- **Two-way email sync:** Gmail and Outlook, from Standard
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **Email sequences:** on Pro
+- **Pipeline Monitor Agent:** finds deals that need attention
+
+**Pros**
+
+- **Sales and delivery in one place:** The delivery team can see what was promised without a separate handover.
+- **Very adaptable:** You can shape the columns, views and stages around your process.
+- **Fits a team of five exactly:** One of the seat packs has five seats, so none go unused.
+
+**Cons**
+
+- **Basic has no email sync:** You'll want Standard to keep conversations with the deal.
+- **Automated emails need Pro:** Sequences start at $28 a seat.
+- **Setup can take a while:** With so many options, it helps to have one person decide the layout.
+
+Choose monday CRM if your work continues after the contract is signed. Five people pay $60 a month on Basic, or $85 on Standard with email sync. If your process ends at the sale, Pipedrive is quicker to set up.
+
+### 5. Close
+
+- **Best for:** Teams that move deals forward by phone
+- **Pricing:** Solo is [$9 a month](https://www.close.com/pricing) for one person. Essentials is $35 per user, Growth $99 and Scale $139, all billed yearly. Calls and texts cost extra
+
+Close is a CRM with calling, texting and email built in. It has a pipeline view, but much of the work happens in lists. You can filter for everyone who has a quote and hasn't had a call in five days, then call them one after another.
+
+Every call, text and email is saved on the lead's page, so the next person to speak with them has the full history.
+
+Here are Close's main features:
+
+- **Built-in calling and texting:** on every plan, billed by use
+- **Lead lists:** saved filters that show who to contact next
+- **Workflows:** automated emails, texts and tasks, from Growth
+- **Power Dialer:** calls through a list for you, from Growth
+- **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
+- **Chloe and AI agents:** on every plan
+
+**Pros**
+
+- **Call directly from the list:** Reps don't have to copy numbers into another app.
+- **One timeline per lead:** Calls, texts and emails sit together in order.
+- **Free move from other CRMs:** Close transfers your data from HubSpot, Pipedrive and others.
+
+**Cons**
+
+- **Automation is on Growth:** Workflows raise the price from $35 to $99 a user.
+- **Usage adds to the bill:** Heavy callers should estimate minutes before choosing a plan.
+- **The board gets less attention:** Teams that plan visually may prefer Pipedrive.
+
+Close is the strongest option here for phone sales. Five people pay $175 a month on Essentials, plus call and text charges. If you rarely call, you'd be paying for tools you won't use.
+
+### 6. Salesflare
+
+- **Best for:** Small B2B teams that want less data entry and more reminders
+- **Pricing:** [From $29 per user a month](https://salesflare.com/pricing) on Growth, then Pro at $49 and Enterprise at $99 from five users, all billed yearly
+
+Salesflare is a CRM for small B2B teams that fills in many of its own records. It takes contact details from emails, signatures and social profiles, tracks when people open your emails or visit your website, and reminds you when a conversation has gone silent.
+
+That's helpful for pipeline management because stuck deals are often forgotten ones. If a buyer opens your quote twice in one evening, you can see it and call the next morning.
+
+Here are Salesflare's main features:
+
+- **Visual pipelines:** as many as you need, with no hidden limits
+- **Automated reminders:** show who to follow up with
+- **Email and website tracking:** see who's opening and visiting
+- **Automatic contact details:** on every plan
+- **Sidebar:** works in Gmail, Outlook and LinkedIn, on every plan
+- **Multi-step email workflows:** from Pro
+- **Custom dashboards and permissions:** from Pro
+
+**Pros**
+
+- **Little typing:** Records fill in from the messages you already send.
+- **Useful prompts:** You're told when to follow up, even if you didn't set a reminder.
+- **A long trial:** You get 30 days, with no card needed.
+
+**Cons**
+
+- **Automatic follow-ups cost more:** Workflows with more than one email need Pro.
+- **Custom reports are on Pro too:** Managers who want their own dashboards should plan for $49 a user.
+- **Best for simple sales:** Teams with several departments and approval steps may outgrow it.
+
+Salesflare is a strong pick if your deals stall because people forget to follow up. Five people pay $145 a month on Growth. If you want calls handled in the same tool, look at Close.
+
+### 7. Copper
+
+- **Best for:** Teams that run on Google Workspace
+- **Pricing:** [Basic is $23 per seat a month](https://www.copper.com/pricing), Professional $59 and Business $99, billed yearly
+
+Copper is a CRM for Google Workspace that works inside Gmail and Google Calendar. You can add a lead, check a deal or create a task without leaving your inbox, and it logs emails and meetings as you go.
+
+Its pipelines include AI flags that help you find slipping deals. When you win one, you can turn it into a project with its own tasks.
+
+Check the plan carefully. Basic includes simple pipelines, but Won and Lost statuses, deal totals by stage and win rates start on Professional. If you want to measure how much you win, you'll need that plan.
+
+Here are Copper's main features:
+
+- **Gmail and Calendar extension:** on every plan
+- **Google Contacts and Drive sync:** on every plan
+- **Sales tracking:** Won, Lost and deal totals, from Professional
+- **Workflow automation:** from Professional
+- **Activity and pipeline reports:** from Professional
+- **Projects:** continue the work after a deal closes
+- **Email series:** automated follow-ups, on Business
+
+**Pros**
+
+- **Works where your email is:** Google users have very little new to learn.
+- **Flags slipping deals:** You can spot a problem before the closing date passes.
+- **Continues after the sale:** A won deal becomes a project with the same contact details.
+
+**Cons**
+
+- **Full deal tracking starts at $59:** Basic can't mark a deal as won or lost.
+- **Google only in practice:** Teams on Outlook should choose another tool.
+- **Contact limits:** Professional stops at 15,000 contacts.
+
+Copper is a comfortable choice for a Google Workspace team that wants its CRM in Gmail. Five people pay $295 a month on Professional. If that's too much, Streak also works in Gmail and costs $50 less for five.
+
+### 8. Streak
+
+- **Best for:** People who want the pipeline inside their Gmail inbox
+- **Pricing:** [Free for Gmail tools](https://www.streak.com/pricing) without pipelines. Pro is $49 per user a month, Pro+ $69 and Enterprise $129, billed yearly
+
+Streak is a CRM built into Gmail, so your pipeline sits in the same window as your email. Each deal is a row, and the emails that belong to it are attached. You can sort the rows by stage, owner or last reply.
+
+Because a pipeline is really a flexible table, teams also use Streak for hiring, partnerships and fundraising.
+
+Here are Streak's main features:
+
+- **Pipelines in Gmail:** unlimited, on every paid plan
+- **Email and link tracking:** on every plan, including Free
+- **Mail merge:** 50 emails a day on Free
+- **Automatic columns:** such as last reply and time in stage, on paid plans
+- **AI credits:** 20 per user a month on Pro and 150 on Pro+
+- **Automations and Zapier:** from Pro+
+
+**Pros**
+
+- **No separate app:** The pipeline is one click away from your email.
+- **Shows how long deals wait:** The time-in-stage column makes stuck deals easy to sort.
+- **Useful beyond sales:** The same setup works for any process that runs on email.
+
+**Cons**
+
+- **Pipelines need a paid plan:** The free version is only for email tools.
+- **Automation is on Pro+:** That's $69 a user.
+- **Gmail only:** The whole team has to use Google email.
+
+Streak is ideal for a small team that lives in Gmail. Five people pay $245 a month on Pro. With several hundred open deals, a full-screen CRM such as Pipedrive will be easier to read.
+
 ## All 8 compared
 
 ```tools
 Tool | Domain | How deals get updated | Five people a month | Best for
+Omniscient | tryomniscient.com | Suggested from emails and calls | $295 | No time to update
 monday CRM | monday.com | By you, with AI alerts | $60 | Work after the sale
 HubSpot | hubspot.com | By you | $100 | Starting free
 Salesflare | salesflare.com | By you, with reminders | $145 | Less data entry
 Close | close.com | By you | $175 plus calls | Phone sales
 Streak | streak.com | By you, in Gmail | $245 | Gmail inboxes
 Copper | copper.com | By you, with AI flags | $295 | Google Workspace
-Omniscient | tryomniscient.com | Suggested from emails and calls | $295 | No time to update
 Pipedrive | pipedrive.com | By you, with stuck-deal alerts | See Pipedrive's site | A clear board
 ```
 

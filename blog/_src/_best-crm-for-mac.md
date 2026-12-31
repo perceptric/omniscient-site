@@ -56,9 +56,9 @@ Here's how each one runs, with the monthly price for two people:
 Tool | Domain | On your Mac | Two people a month | Best for
 Attio | attio.com | Its own app | [$0](https://attio.com/pricing) | People who love good design
 folk | folk.app | Its own app | [$48](https://www.folk.app/pricing) | Staying in touch
+Omniscient | tryomniscient.com | Browser | [$118](/pricing/) | Finding new clients
 Copper | copper.com | Inside Gmail, in Chrome | [$46](https://www.copper.com/pricing) | Google studios
 HubSpot | hubspot.com | Browser or iPad app | [$0](https://www.hubspot.com/products/sales) | Clients from your website
-Omniscient | tryomniscient.com | Browser | [$118](/pricing/) | Finding new clients
 Pipedrive | pipedrive.com | Browser or iPad app | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Dragging cards around
 Streak | streak.com | Inside Gmail, in Chrome | [$98](https://www.streak.com/pricing) | Never leaving Gmail
 Capsule | capsulecrm.com | Browser or phone app | [$0](https://capsulecrm.com/pricing/) | Keeping it small
@@ -140,75 +140,7 @@ Here are folk's main features:
 
 folk is an excellent choice if your work comes from relationships. If you mainly manage quotes and deadlines, Attio or Pipedrive will give you more structure.
 
-### 3. Copper
-
-- **Best for:** Small businesses that run on Google Workspace
-- **Pricing:** Basic is $23 per seat a month and Professional is $59, billed yearly
-
-Copper is a CRM that sits next to your messages in Gmail. When you open an email from a client, a panel beside it shows their details, your recent conversations and any open tasks. You can add a task or update the deal without leaving your inbox.
-
-The panel is a Chrome extension, so Safari users would need to open Chrome for work. There's also a mobile app you can install on an Apple chip Mac. The App Store lists it as not verified for macOS, so don't rely on it as your main way of working.
-
-Here are Copper's main features:
-
-- **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
-- **Google Contacts and Drive sync:** people and files stay connected, on every plan
-- **Task automation:** creates your to-dos for you, on every plan
-- **Email templates:** on every plan
-- **Mobile apps:** on every plan
-- **Pipelines:** basic ones on every plan, with won and lost tracking from Professional
-- **Workflow automation:** from Professional
-- **Reports:** activity and pipeline reports from Professional, and custom ones on Business
-
-**Pros**
-
-- **Client details beside each email:** You can check the history before you reply.
-- **Connected to Google:** Contacts and Drive sync on every plan.
-- **Some tasks create themselves:** That saves time on routine follow-ups.
-
-**Cons**
-
-- **Chrome is required:** The Gmail panel doesn't work in Safari.
-- **Won and lost tracking costs more:** It starts on Professional.
-- **Google only:** It isn't suitable if you use Outlook or iCloud email.
-
-Copper makes sense if you have Gmail open all day. Two people pay $46 a month on Basic or $118 on Professional. If you prefer the Mail app and a separate CRM window, choose Attio or folk.
-
-### 4. HubSpot
-
-- **Best for:** Getting clients from your website
-- **Pricing:** Free for two users, then Starter is from $20 per seat a month
-
-HubSpot is a platform that combines a CRM with tools for marketing, sales and support. Its free plan includes forms and a booking page for your site. Someone who finds your portfolio late in the evening can leave their details or choose a time for a call, and the contact is there when you start work.
-
-HubSpot doesn't list a Mac app. Its iPad app can be installed on a Mac with an Apple chip and macOS 14 or later. The full website offers more, so adding it to your Dock from Safari is the better option.
-
-Here are HubSpot's main features:
-
-- **Forms and live chat:** leads from your website go straight into the CRM
-- **Meeting links:** let people book a time on your calendar
-- **Contact management:** every contact with their full history of emails, calls, and notes
-- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
-- **Email templates:** save your best emails and share them with your team
-- **Email tracking:** get a notification when someone opens your email
-- **Mobile app:** for iPhone and Android
-- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
-
-**Pros**
-
-- **Lead capture for free:** Forms and booking links are included.
-- **Free for two people:** You can store up to 1,000 contacts.
-- **Works in any browser:** Safari users don't need to switch to Chrome.
-
-**Cons**
-
-- **No dedicated Mac app:** You'll use the website or the iPad app.
-- **A lot of menus:** Many of the features are meant for larger teams.
-- **A big step to Professional:** It costs $90 to $100 a seat plus $1,500 for onboarding.
-
-HubSpot is a very good free option if your website brings in work. If most of your clients come through referrals, folk or Attio will be simpler to use.
-
-### 5. Omniscient
+### 3. Omniscient
 
 - **Best for:** Finding new business clients
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
@@ -262,6 +194,74 @@ Omniscient is worth trying if you need more clients than you have now and they'r
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-mac&start=crm
 ```
+
+### 4. Copper
+
+- **Best for:** Small businesses that run on Google Workspace
+- **Pricing:** Basic is $23 per seat a month and Professional is $59, billed yearly
+
+Copper is a CRM that sits next to your messages in Gmail. When you open an email from a client, a panel beside it shows their details, your recent conversations and any open tasks. You can add a task or update the deal without leaving your inbox.
+
+The panel is a Chrome extension, so Safari users would need to open Chrome for work. There's also a mobile app you can install on an Apple chip Mac. The App Store lists it as not verified for macOS, so don't rely on it as your main way of working.
+
+Here are Copper's main features:
+
+- **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
+- **Google Contacts and Drive sync:** people and files stay connected, on every plan
+- **Task automation:** creates your to-dos for you, on every plan
+- **Email templates:** on every plan
+- **Mobile apps:** on every plan
+- **Pipelines:** basic ones on every plan, with won and lost tracking from Professional
+- **Workflow automation:** from Professional
+- **Reports:** activity and pipeline reports from Professional, and custom ones on Business
+
+**Pros**
+
+- **Client details beside each email:** You can check the history before you reply.
+- **Connected to Google:** Contacts and Drive sync on every plan.
+- **Some tasks create themselves:** That saves time on routine follow-ups.
+
+**Cons**
+
+- **Chrome is required:** The Gmail panel doesn't work in Safari.
+- **Won and lost tracking costs more:** It starts on Professional.
+- **Google only:** It isn't suitable if you use Outlook or iCloud email.
+
+Copper makes sense if you have Gmail open all day. Two people pay $46 a month on Basic or $118 on Professional. If you prefer the Mail app and a separate CRM window, choose Attio or folk.
+
+### 5. HubSpot
+
+- **Best for:** Getting clients from your website
+- **Pricing:** Free for two users, then Starter is from $20 per seat a month
+
+HubSpot is a platform that combines a CRM with tools for marketing, sales and support. Its free plan includes forms and a booking page for your site. Someone who finds your portfolio late in the evening can leave their details or choose a time for a call, and the contact is there when you start work.
+
+HubSpot doesn't list a Mac app. Its iPad app can be installed on a Mac with an Apple chip and macOS 14 or later. The full website offers more, so adding it to your Dock from Safari is the better option.
+
+Here are HubSpot's main features:
+
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Meeting links:** let people book a time on your calendar
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Email templates:** save your best emails and share them with your team
+- **Email tracking:** get a notification when someone opens your email
+- **Mobile app:** for iPhone and Android
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+
+**Pros**
+
+- **Lead capture for free:** Forms and booking links are included.
+- **Free for two people:** You can store up to 1,000 contacts.
+- **Works in any browser:** Safari users don't need to switch to Chrome.
+
+**Cons**
+
+- **No dedicated Mac app:** You'll use the website or the iPad app.
+- **A lot of menus:** Many of the features are meant for larger teams.
+- **A big step to Professional:** It costs $90 to $100 a seat plus $1,500 for onboarding.
+
+HubSpot is a very good free option if your website brings in work. If most of your clients come through referrals, folk or Attio will be simpler to use.
 
 ### 6. Pipedrive
 

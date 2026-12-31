@@ -51,12 +51,12 @@ Here's how the 8 tools compare on inboxes and follow-ups:
 Tool | Domain | Works with | Follows up? | Best for
 Gmail | gmail.com | Gmail | Not listed | [One message to a few hundred people](https://support.google.com/mail/answer/12921167)
 Word and Outlook | microsoft.com | Outlook | Not listed | [Letters, labels and envelopes](https://support.microsoft.com/en-us/word/use-mail-merge-for-bulk-email-letters-labels-and-envelopes)
+Omniscient | tryomniscient.com | Gmail and Outlook | Yes | [Sales emails](/pricing/)
 Streak | streak.com | Gmail | Yes | [Seeing who opened it](https://www.streak.com/pricing)
 Mixmax | mixmax.com | Gmail | Yes | [Polls and picking a date](https://www.mixmax.com/pricing)
 Brevo | brevo.com | Its own servers | With automation, on Standard | [Newsletters](https://www.brevo.com/pricing/)
 folk | folk.app | Gmail and Outlook | On Premium | [People you already know](https://www.folk.app/pricing)
 Nimble | nimble.com | Outlook and Gmail | Yes | [Outlook users](https://www.nimble.com/pricing/)
-Omniscient | tryomniscient.com | Gmail and Outlook | Yes | [Sales emails](/pricing/)
 ```
 
 ### 1. Gmail
@@ -128,186 +128,7 @@ Here are the main features of Word's mail merge:
 
 Use Word for anything you plan to print, especially if you already have Microsoft 365. For email, most of the other tools here take fewer steps and show you more about who responded. Outlook users who send often should look at Nimble.
 
-### 3. Streak
-
-- **Best for:** Gmail users who want to see opens and clicks
-- **Pricing:** Free for 50 emails a day, then Pro is $49 per user a month, billed yearly
-
-Streak is a CRM that works inside Gmail. You can use its email tools for free without the CRM part, and that includes mail merge.
-
-The free plan sends up to 50 merged emails a day and shows who opened them and who clicked. A list of 200 would take four days, which also gives you time to fix any problem you notice in the first batch.
-
-Streak can also send a follow-up to people who didn't reply. Check which plan includes that before you rely on it.
-
-Here are Streak's main features:
-
-- **Mail merge:** 50 sends a day on the free plan, and more when you pay
-- **Email and link tracking:** see who opened and clicked, even on the free plan
-- **Snippets:** reusable bits of text for emails you write a lot
-- **Pipelines inside Gmail:** your deals sit right next to your inbox, on every paid plan
-- **Unlimited contacts, pipelines, and records:** on every paid plan
-- **Contact enrichment:** fills in details about your contacts, on every paid plan
-- **Automations and integrations:** Zapier, Slack, and Calendly, from Pro+
-
-**Pros**
-
-- **Free tracking:** Opens and clicks are included at no cost, which Gmail's own merge doesn't list.
-- **Stays inside Gmail:** You write, send and check results in the same window.
-- **Higher limit when you pay:** Paid plans list up to 1,500 merged emails a day.
-
-**Cons**
-
-- **Gmail only:** Outlook users can't use it.
-- **Large step to paid:** The first paid plan is $49, with nothing between that and free.
-- **Connections need Pro+:** Zapier and Slack start at $69 per user a month, billed yearly.
-
-Streak is the best free option here for a small list. Pro makes sense once you also want to track customers in Gmail, and three users would pay $147 a month, billed yearly. If you only need more sends a day, Gmail's own mail merge costs much less.
-
-### 4. Mixmax
-
-- **Best for:** Emails that ask people to choose or book something
-- **Pricing:** Free for 50 people a month, then from $29 per user a month, billed yearly
-
-Mixmax is a sales engagement tool that adds polls, scheduling and email sequences to Gmail. Suppose the garden center is planning a workshop and wants to know which of three Saturdays suits people. With Mixmax, the poll sits in the email itself, and customers click an answer.
-
-You can add your available times in the same way, so someone can book without writing back. The sequences are series of emails that stop when a person replies.
-
-Pricing follows the number of new people you reach each month. It's $29 for 100 people and $89 for 1,500. That's fair for a small list you contact often, and expensive for one large announcement.
-
-Here are Mixmax's main features:
-
-- **Sequences:** a series of emails that runs until someone replies
-- **Polls, templates, and snippets:** on every paid plan
-- **Tracking:** opens, clicks, and replies on each email, on every paid plan
-- **One-click scheduling:** booking pages and free times inside an email
-- **Reminders:** a nudge if you haven't heard back
-- **AI in your inbox:** help with writing and choosing when to send
-- **AI meeting notes:** briefs, notes, and recaps
-- **CRM sync:** logs your emails for you
-- **Claude and ChatGPT:** run your emails from either one
-
-**Pros**
-
-- **Answers in one click:** Polls and booking times make it easier for people to respond.
-- **Same features on every paid plan:** The price only changes with your volume.
-- **Full trial without a card:** You have 14 days to test it on a real list.
-
-**Cons**
-
-- **Made for Gmail:** It isn't an option for an Outlook team.
-- **Costly for big one-time lists:** Reaching 1,500 people in a month costs $89 per user.
-- **Restricted free plan:** You get 50 people a month with fewer features.
-
-Choose Mixmax if your emails usually end with a question or a meeting request. One person writing to 100 people a month pays $29, billed yearly. For announcements that don't need an answer, Gmail or Brevo is better value.
-
-### 5. Brevo
-
-- **Best for:** Newsletters and long lists
-- **Pricing:** Free, then Starter is from $9 a month
-
-Brevo is an email marketing service. It sends from its own servers, so it can handle far more email than a personal mailbox should. If the garden center had 4,000 people waiting for spring news, this is the kind of tool to use.
-
-You design emails with a drag and drop editor and can still include each person's name. The result looks like a newsletter, which suits news and offers better than a personal note.
-
-Standard adds automation, such as a welcome email when somebody joins your list.
-
-Here are Brevo's main features:
-
-- **Drag and drop editor:** build an email without any code
-- **300 emails a day:** on the free plan
-- **5,000 emails a month:** where Starter begins
-- **Templates and AI writing:** for subject lines and copy, from Starter
-- **Groups:** sort your contacts by where they live, what they clicked, and more
-- **Signup forms:** let people join your list from your website
-- **Automation:** emails that send themselves, from Standard
-- **A/B testing:** try two subject lines and see which wins, from Standard
-- **Text messages:** available for an extra cost
-
-**Pros**
-
-- **Built for volume:** You can reach thousands of people without risking your own mailbox's reputation.
-- **Priced by emails sent:** Starter doesn't charge for each person on your team.
-- **Free plan without a card:** You can design and send a real campaign before you pay.
-
-**Cons**
-
-- **Less personal:** Designed emails read as marketing, so fewer people may reply.
-- **Logo removal costs extra:** On Starter, you pay more to take Brevo's logo off.
-- **Automation needs Standard:** That starts at $18 a month.
-
-Brevo is the best choice here once your list passes about a thousand people. A small business can start on the $9 plan and move up for automation. For a note to 40 regular customers, your normal inbox will feel more personal.
-
-### 6. folk
-
-- **Best for:** Writing to people you know
-- **Pricing:** Standard is $24 per user a month, billed yearly
-
-folk is a small CRM that organizes contacts into groups. The garden center might have one for customers, one for suppliers and one for the local press. To send an email, you pick a group and write once. Each person gets a copy from your own address with their details filled in.
-
-It also keeps your recent history with each contact, so you can check whether you've already told a journalist about the open day before you write again.
-
-Here are folk's main features:
-
-- **Group emails:** write once and send to a whole group, with 2,000 messages a month per person on Standard and 5,000 on Premium
-- **Templates:** save emails with blanks to fill in, on every plan
-- **Email sequences:** automated follow-ups, from Premium
-- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
-- **Unlimited contacts:** on every plan
-- **Pipeline views:** a board of your contacts, on every plan
-- **MCP:** search and update folk from Claude or ChatGPT, on every plan
-
-**Pros**
-
-- **Reusable groups:** You set up a list once and use it for every mailing.
-- **Fewer double sends:** It merges exact duplicates, so people don't receive the same email twice.
-- **Templates in several places:** You can use them in Gmail and LinkedIn as well.
-
-**Cons**
-
-- **Follow-ups need Premium:** Sequences cost $48 per user a month, billed yearly.
-- **Expensive for rare use:** Paying $24 every month is hard to justify for one mailing a year.
-- **One synced account on Standard:** WhatsApp counts as an account, so each person chooses between syncing it and their email.
-
-folk is a good fit if you write to the same groups regularly and want to remember each relationship. Three users on Standard pay $72 a month, billed yearly. For a single mailing, Gmail's built-in tool is simpler.
-
-### 7. Nimble
-
-- **Best for:** Outlook users who want tracking and follow-ups
-- **Pricing:** $29.90 per user a month, billed yearly
-
-Nimble is a CRM that works with both Microsoft 365 and Google Workspace. That's helpful for Outlook users, because many mail merge tools are made for Gmail.
-
-You choose a group of contacts, write an email using any details you've saved about them, and send it. Nimble shows who opened and clicked, and it can follow up with people who don't answer.
-
-It has one plan, so every customer gets the same features. The main limit to plan around is 1,000 emails per user a month, which group messages and automated follow-ups share.
-
-Here are Nimble's main features:
-
-- **Group messages:** up to 1,000 personalized emails per user a month, with open and click tracking
-- **AI Sequences:** automated follow-ups that still sound personal
-- **Google Workspace and Microsoft 365 sync:** your emails, calendars, and contacts in one place
-- **Tags and saved segments:** group your contacts and find them again fast
-- **Prospector:** an extension that brings Nimble into Gmail, Outlook, social sites, and the web
-- **25,000 contacts:** plus deals, tasks, and pipelines
-- **Stay-in-touch reminders:** weekly, monthly, or whatever you choose
-- **Real people for support:** by chat and email, plus daily live Q&A sessions
-
-**Pros**
-
-- **Works well with Outlook:** You get tracking and follow-ups that Word's mail merge doesn't offer.
-- **One simple price:** You get every feature from the first day, with no higher plan to consider.
-- **Live support:** Daily Q&A sessions help if you're new to this kind of tool.
-
-**Cons**
-
-- **1,000 emails a month:** Writing to 250 people every week would use all of it.
-- **No free plan:** You have a 14-day trial, and then you pay.
-- **More than a mail merge:** Deals, tasks and pipelines are a lot to learn if you only want to send email.
-
-Nimble is a strong option for Outlook teams that contact customers every week or two. Three users pay $89.70 a month, billed yearly. If your list is in the thousands, Brevo will cost less and won't run into the monthly cap.
-
-### 8. Omniscient
+### 3. Omniscient
 
 - **Best for:** Sales emails that need a second or third follow-up
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
@@ -362,6 +183,185 @@ Omniscient is worth it if your emails are meant to win new business customers an
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-mail-merge-software&start=crm
 ```
+
+### 4. Streak
+
+- **Best for:** Gmail users who want to see opens and clicks
+- **Pricing:** Free for 50 emails a day, then Pro is $49 per user a month, billed yearly
+
+Streak is a CRM that works inside Gmail. You can use its email tools for free without the CRM part, and that includes mail merge.
+
+The free plan sends up to 50 merged emails a day and shows who opened them and who clicked. A list of 200 would take four days, which also gives you time to fix any problem you notice in the first batch.
+
+Streak can also send a follow-up to people who didn't reply. Check which plan includes that before you rely on it.
+
+Here are Streak's main features:
+
+- **Mail merge:** 50 sends a day on the free plan, and more when you pay
+- **Email and link tracking:** see who opened and clicked, even on the free plan
+- **Snippets:** reusable bits of text for emails you write a lot
+- **Pipelines inside Gmail:** your deals sit right next to your inbox, on every paid plan
+- **Unlimited contacts, pipelines, and records:** on every paid plan
+- **Contact enrichment:** fills in details about your contacts, on every paid plan
+- **Automations and integrations:** Zapier, Slack, and Calendly, from Pro+
+
+**Pros**
+
+- **Free tracking:** Opens and clicks are included at no cost, which Gmail's own merge doesn't list.
+- **Stays inside Gmail:** You write, send and check results in the same window.
+- **Higher limit when you pay:** Paid plans list up to 1,500 merged emails a day.
+
+**Cons**
+
+- **Gmail only:** Outlook users can't use it.
+- **Large step to paid:** The first paid plan is $49, with nothing between that and free.
+- **Connections need Pro+:** Zapier and Slack start at $69 per user a month, billed yearly.
+
+Streak is the best free option here for a small list. Pro makes sense once you also want to track customers in Gmail, and three users would pay $147 a month, billed yearly. If you only need more sends a day, Gmail's own mail merge costs much less.
+
+### 5. Mixmax
+
+- **Best for:** Emails that ask people to choose or book something
+- **Pricing:** Free for 50 people a month, then from $29 per user a month, billed yearly
+
+Mixmax is a sales engagement tool that adds polls, scheduling and email sequences to Gmail. Suppose the garden center is planning a workshop and wants to know which of three Saturdays suits people. With Mixmax, the poll sits in the email itself, and customers click an answer.
+
+You can add your available times in the same way, so someone can book without writing back. The sequences are series of emails that stop when a person replies.
+
+Pricing follows the number of new people you reach each month. It's $29 for 100 people and $89 for 1,500. That's fair for a small list you contact often, and expensive for one large announcement.
+
+Here are Mixmax's main features:
+
+- **Sequences:** a series of emails that runs until someone replies
+- **Polls, templates, and snippets:** on every paid plan
+- **Tracking:** opens, clicks, and replies on each email, on every paid plan
+- **One-click scheduling:** booking pages and free times inside an email
+- **Reminders:** a nudge if you haven't heard back
+- **AI in your inbox:** help with writing and choosing when to send
+- **AI meeting notes:** briefs, notes, and recaps
+- **CRM sync:** logs your emails for you
+- **Claude and ChatGPT:** run your emails from either one
+
+**Pros**
+
+- **Answers in one click:** Polls and booking times make it easier for people to respond.
+- **Same features on every paid plan:** The price only changes with your volume.
+- **Full trial without a card:** You have 14 days to test it on a real list.
+
+**Cons**
+
+- **Made for Gmail:** It isn't an option for an Outlook team.
+- **Costly for big one-time lists:** Reaching 1,500 people in a month costs $89 per user.
+- **Restricted free plan:** You get 50 people a month with fewer features.
+
+Choose Mixmax if your emails usually end with a question or a meeting request. One person writing to 100 people a month pays $29, billed yearly. For announcements that don't need an answer, Gmail or Brevo is better value.
+
+### 6. Brevo
+
+- **Best for:** Newsletters and long lists
+- **Pricing:** Free, then Starter is from $9 a month
+
+Brevo is an email marketing service. It sends from its own servers, so it can handle far more email than a personal mailbox should. If the garden center had 4,000 people waiting for spring news, this is the kind of tool to use.
+
+You design emails with a drag and drop editor and can still include each person's name. The result looks like a newsletter, which suits news and offers better than a personal note.
+
+Standard adds automation, such as a welcome email when somebody joins your list.
+
+Here are Brevo's main features:
+
+- **Drag and drop editor:** build an email without any code
+- **300 emails a day:** on the free plan
+- **5,000 emails a month:** where Starter begins
+- **Templates and AI writing:** for subject lines and copy, from Starter
+- **Groups:** sort your contacts by where they live, what they clicked, and more
+- **Signup forms:** let people join your list from your website
+- **Automation:** emails that send themselves, from Standard
+- **A/B testing:** try two subject lines and see which wins, from Standard
+- **Text messages:** available for an extra cost
+
+**Pros**
+
+- **Built for volume:** You can reach thousands of people without risking your own mailbox's reputation.
+- **Priced by emails sent:** Starter doesn't charge for each person on your team.
+- **Free plan without a card:** You can design and send a real campaign before you pay.
+
+**Cons**
+
+- **Less personal:** Designed emails read as marketing, so fewer people may reply.
+- **Logo removal costs extra:** On Starter, you pay more to take Brevo's logo off.
+- **Automation needs Standard:** That starts at $18 a month.
+
+Brevo is the best choice here once your list passes about a thousand people. A small business can start on the $9 plan and move up for automation. For a note to 40 regular customers, your normal inbox will feel more personal.
+
+### 7. folk
+
+- **Best for:** Writing to people you know
+- **Pricing:** Standard is $24 per user a month, billed yearly
+
+folk is a small CRM that organizes contacts into groups. The garden center might have one for customers, one for suppliers and one for the local press. To send an email, you pick a group and write once. Each person gets a copy from your own address with their details filled in.
+
+It also keeps your recent history with each contact, so you can check whether you've already told a journalist about the open day before you write again.
+
+Here are folk's main features:
+
+- **Group emails:** write once and send to a whole group, with 2,000 messages a month per person on Standard and 5,000 on Premium
+- **Templates:** save emails with blanks to fill in, on every plan
+- **Email sequences:** automated follow-ups, from Premium
+- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
+- **Unlimited contacts:** on every plan
+- **Pipeline views:** a board of your contacts, on every plan
+- **MCP:** search and update folk from Claude or ChatGPT, on every plan
+
+**Pros**
+
+- **Reusable groups:** You set up a list once and use it for every mailing.
+- **Fewer double sends:** It merges exact duplicates, so people don't receive the same email twice.
+- **Templates in several places:** You can use them in Gmail and LinkedIn as well.
+
+**Cons**
+
+- **Follow-ups need Premium:** Sequences cost $48 per user a month, billed yearly.
+- **Expensive for rare use:** Paying $24 every month is hard to justify for one mailing a year.
+- **One synced account on Standard:** WhatsApp counts as an account, so each person chooses between syncing it and their email.
+
+folk is a good fit if you write to the same groups regularly and want to remember each relationship. Three users on Standard pay $72 a month, billed yearly. For a single mailing, Gmail's built-in tool is simpler.
+
+### 8. Nimble
+
+- **Best for:** Outlook users who want tracking and follow-ups
+- **Pricing:** $29.90 per user a month, billed yearly
+
+Nimble is a CRM that works with both Microsoft 365 and Google Workspace. That's helpful for Outlook users, because many mail merge tools are made for Gmail.
+
+You choose a group of contacts, write an email using any details you've saved about them, and send it. Nimble shows who opened and clicked, and it can follow up with people who don't answer.
+
+It has one plan, so every customer gets the same features. The main limit to plan around is 1,000 emails per user a month, which group messages and automated follow-ups share.
+
+Here are Nimble's main features:
+
+- **Group messages:** up to 1,000 personalized emails per user a month, with open and click tracking
+- **AI Sequences:** automated follow-ups that still sound personal
+- **Google Workspace and Microsoft 365 sync:** your emails, calendars, and contacts in one place
+- **Tags and saved segments:** group your contacts and find them again fast
+- **Prospector:** an extension that brings Nimble into Gmail, Outlook, social sites, and the web
+- **25,000 contacts:** plus deals, tasks, and pipelines
+- **Stay-in-touch reminders:** weekly, monthly, or whatever you choose
+- **Real people for support:** by chat and email, plus daily live Q&A sessions
+
+**Pros**
+
+- **Works well with Outlook:** You get tracking and follow-ups that Word's mail merge doesn't offer.
+- **One simple price:** You get every feature from the first day, with no higher plan to consider.
+- **Live support:** Daily Q&A sessions help if you're new to this kind of tool.
+
+**Cons**
+
+- **1,000 emails a month:** Writing to 250 people every week would use all of it.
+- **No free plan:** You have a 14-day trial, and then you pay.
+- **More than a mail merge:** Deals, tasks and pipelines are a lot to learn if you only want to send email.
+
+Nimble is a strong option for Outlook teams that contact customers every week or two. Three users pay $89.70 a month, billed yearly. If your list is in the thousands, Brevo will cost less and won't run into the monthly cap.
 
 ## How many emails can you send in a day?
 

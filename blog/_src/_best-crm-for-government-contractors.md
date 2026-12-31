@@ -67,10 +67,10 @@ Here are the best CRMs for government contractors, including which ones help you
 Tool | Domain | Finds bids | Tracks pursuits | Five people a month | Best for
 Unanet | unanet.com | Connects to market intelligence | Yes, made for it | [Ask Unanet](https://unanet.com/crm-for-government-contracting) | Growth and finance together
 Deltek GovWin IQ | deltek.com | Yes, early | Use it with a CRM | [Under $400 to start, then ask](https://www.deltek.com/products/govwin/) | Early notice
+Omniscient | tryomniscient.com | No, finds partners | Rename the stages | [$295](/pricing/) | Meeting primes
 Salesforce | salesforce.com | Not listed | If you build it | [$500](https://www.salesforce.com/sales/pricing/) | Larger firms
 Microsoft Dynamics 365 | microsoft.com | Not listed | If you build it | [$325](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing) | Microsoft shops
 HubSpot | hubspot.com | Not listed | Rename the stages | [$100](https://www.hubspot.com/products/sales) | First contracts
-Omniscient | tryomniscient.com | No, finds partners | Rename the stages | [$295](/pricing/) | Meeting primes
 monday CRM | monday.com | Not listed | On boards | [$60](https://mondaycrm.ai/pricing) | Proposal month
 ```
 
@@ -153,114 +153,7 @@ Here are GovWin IQ's main features:
 
 GovWin IQ is worth the cost once you know which agencies you want to work with. If you're new to government contracting, start with the free listings on SAM.gov and add it when you're ready to plan further ahead.
 
-### 3. Salesforce
-
-- **Best for:** Larger contractors with strict security needs
-- **Pricing:** Starter is $25 per user a month, Pro Suite is $100, billed yearly. Government Cloud is quoted separately
-
-Salesforce is a customizable CRM platform for sales, service and marketing teams. It can model almost any capture process. Agencies, primes, subs, contract vehicles and task orders can each have their own records, linked the way you need.
-
-Its government version is the main reason to consider it. Government Cloud is a separate environment for the public sector and its contractors. Salesforce's page says Government Cloud Plus has a FedRAMP Class D authorization, formerly called FedRAMP High, and that it can help customers meet CMMC requirements for CUI. CMMC is the Defense Department's cybersecurity standard for contractors.
-
-There's also a Defense version. Contractors can use it when they directly support a Defense Department customer, but the page says they can't buy it for their own internal use.
-
-Here are Salesforce's main features:
-
-- **Quotes and forecasting:** from Pro Suite
-- **Flow Builder:** for automations, with 5 flows on Pro Suite
-- **Gmail and Outlook integration:** on every plan
-- **Automatic sync:** emails, events, and contacts, on Starter
-- **Sales, service, marketing, and commerce:** all in one app on Starter
-- **Mobile app:** from Starter
-- **API access:** a paid extra on Pro Suite
-- **Deal scoring and call insights:** from Core, at $195 a user
-
-**Pros**
-
-- **A route for sensitive data:** Government Cloud is documented for contractors who handle CUI.
-- **Flexible records:** You can represent complex teaming arrangements and contract vehicles.
-- **Scales with your team:** It can support a growth team of 50 as well as five.
-
-**Cons**
-
-- **Needs an administrator:** Plan for that person's time as well as the licenses.
-- **Government pricing isn't shown:** The figures above are for the regular version.
-- **Long setup:** Building a capture process and training people can take months.
-
-Salesforce makes sense if you have more than a hundred people or your contracts call for a government environment. Five people on Pro Suite pay $500 a month before setup. For a small contractor without CUI, HubSpot or monday CRM will be quicker and cheaper.
-
-### 4. Microsoft Dynamics 365
-
-- **Best for:** Companies that already run on Microsoft
-- **Pricing:** Sales Professional is $65 per user a month, Enterprise is $105, both paid yearly
-
-Dynamics 365 Sales is Microsoft's CRM. If your company uses Outlook, Teams and SharePoint, it fits with accounts and security policies your IT team already manages.
-
-Its government versions are documented in detail. Microsoft lists Dynamics 365 Sales, both Enterprise and Professional, in three government environments: GCC, GCC High and DoD. It says the service was granted a FedRAMP High provisional authorization in 2018, and that customer content is stored in the US. Private companies can qualify if they serve a government customer or hold data covered by those rules.
-
-The product takes some learning. A Microsoft partner can set up the stages from the table above, and it's best to keep the first version simple.
-
-Here are Dynamics 365's main features:
-
-- **Accounts and contacts:** with everything from the first lead to the order
-- **Who knows whom:** shows which coworker can introduce you, from Enterprise
-- **Copilot in Outlook:** create and edit records, sum up threads, and draft replies from your inbox, from Enterprise
-- **Copilot chat:** ask for customer updates, meeting prep, and news about your accounts, from Enterprise
-- **Custom apps:** built with Power Apps, from Enterprise, if you have someone technical
-- **Sales accelerator:** tells reps what to do next, with 1,500 records a month on Enterprise
-- **Lead and deal scoring:** 1,500 records a month on Enterprise, and no limit on Premium
-- **Conversation intelligence:** insights from your sales calls, limited on Enterprise
-
-**Pros**
-
-- **Fits Microsoft offices:** Reps can use it beside Outlook and Teams.
-- **Shows existing connections:** On Enterprise, "Who knows whom" can reveal which coworker has met a contracting officer.
-- **Clear government documentation:** You can check eligibility and coverage before you speak to sales.
-
-**Cons**
-
-- **Enterprise for the useful extras:** Copilot and forecasting start there, at $105 a user.
-- **Setup may need a partner:** If your IT team hasn't set up Dynamics before, include that fee in your budget.
-- **Separate government purchase:** Those versions are sold through Microsoft's licensing channels at a price you have to request.
-
-Dynamics 365 is the natural option for a Microsoft company where IT leads the decision. Five people pay $325 a month on Professional or $525 on Enterprise. If you use Google Workspace, you'd lose much of its advantage.
-
-### 5. HubSpot
-
-- **Best for:** Small companies going after their first contracts
-- **Pricing:** Free for two users, then from $20 per seat a month
-
-HubSpot is a general CRM platform with sales, marketing and customer service tools. It has a capable free version. For a newly certified small business with one subcontract and a few agency contacts, that may be enough for the first year.
-
-Rename the deal stages, add a field for the agency, and create a task to contact each small business liaison every three months. That gives you a simple system for staying in touch while you build past performance.
-
-Here are HubSpot's main features:
-
-- **Contact management:** every contact with their full history of emails, calls, and notes
-- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
-- **Meeting links:** let people book a time on your calendar
-- **Email templates:** save your best emails and share them with your team
-- **Email tracking:** get a notification when someone opens your email
-- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
-- **Mobile app:** for iPhone and Android
-- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
-- **Forecasting:** also on Professional
-
-**Pros**
-
-- **Free for two people:** You can put the budget toward certifications and travel first.
-- **Easy to adapt:** You can rename the stages and add your own fields, such as the agency.
-- **Complete email history:** Past messages with a contact are saved on their page.
-
-**Cons**
-
-- **No government features:** You'll add stages, fields and go or no-go steps yourself.
-- **Automation costs more:** Sequences need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
-- **Not the place for CUI:** Keep it to names, dates and general notes unless your security officer says otherwise.
-
-HubSpot is the best starting point for a small contractor. Five people pay $100 a month on Starter. When you have more than about ten bids open at once, or finance needs the same data, compare it with Unanet.
-
-### 6. Omniscient
+### 3. Omniscient
 
 - **Best for:** Meeting primes and teaming partners
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
@@ -315,6 +208,113 @@ Omniscient fits small contractors who win work through partners. Five people pay
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-government-contractors&start=crm
 ```
+
+### 4. Salesforce
+
+- **Best for:** Larger contractors with strict security needs
+- **Pricing:** Starter is $25 per user a month, Pro Suite is $100, billed yearly. Government Cloud is quoted separately
+
+Salesforce is a customizable CRM platform for sales, service and marketing teams. It can model almost any capture process. Agencies, primes, subs, contract vehicles and task orders can each have their own records, linked the way you need.
+
+Its government version is the main reason to consider it. Government Cloud is a separate environment for the public sector and its contractors. Salesforce's page says Government Cloud Plus has a FedRAMP Class D authorization, formerly called FedRAMP High, and that it can help customers meet CMMC requirements for CUI. CMMC is the Defense Department's cybersecurity standard for contractors.
+
+There's also a Defense version. Contractors can use it when they directly support a Defense Department customer, but the page says they can't buy it for their own internal use.
+
+Here are Salesforce's main features:
+
+- **Quotes and forecasting:** from Pro Suite
+- **Flow Builder:** for automations, with 5 flows on Pro Suite
+- **Gmail and Outlook integration:** on every plan
+- **Automatic sync:** emails, events, and contacts, on Starter
+- **Sales, service, marketing, and commerce:** all in one app on Starter
+- **Mobile app:** from Starter
+- **API access:** a paid extra on Pro Suite
+- **Deal scoring and call insights:** from Core, at $195 a user
+
+**Pros**
+
+- **A route for sensitive data:** Government Cloud is documented for contractors who handle CUI.
+- **Flexible records:** You can represent complex teaming arrangements and contract vehicles.
+- **Scales with your team:** It can support a growth team of 50 as well as five.
+
+**Cons**
+
+- **Needs an administrator:** Plan for that person's time as well as the licenses.
+- **Government pricing isn't shown:** The figures above are for the regular version.
+- **Long setup:** Building a capture process and training people can take months.
+
+Salesforce makes sense if you have more than a hundred people or your contracts call for a government environment. Five people on Pro Suite pay $500 a month before setup. For a small contractor without CUI, HubSpot or monday CRM will be quicker and cheaper.
+
+### 5. Microsoft Dynamics 365
+
+- **Best for:** Companies that already run on Microsoft
+- **Pricing:** Sales Professional is $65 per user a month, Enterprise is $105, both paid yearly
+
+Dynamics 365 Sales is Microsoft's CRM. If your company uses Outlook, Teams and SharePoint, it fits with accounts and security policies your IT team already manages.
+
+Its government versions are documented in detail. Microsoft lists Dynamics 365 Sales, both Enterprise and Professional, in three government environments: GCC, GCC High and DoD. It says the service was granted a FedRAMP High provisional authorization in 2018, and that customer content is stored in the US. Private companies can qualify if they serve a government customer or hold data covered by those rules.
+
+The product takes some learning. A Microsoft partner can set up the stages from the table above, and it's best to keep the first version simple.
+
+Here are Dynamics 365's main features:
+
+- **Accounts and contacts:** with everything from the first lead to the order
+- **Who knows whom:** shows which coworker can introduce you, from Enterprise
+- **Copilot in Outlook:** create and edit records, sum up threads, and draft replies from your inbox, from Enterprise
+- **Copilot chat:** ask for customer updates, meeting prep, and news about your accounts, from Enterprise
+- **Custom apps:** built with Power Apps, from Enterprise, if you have someone technical
+- **Sales accelerator:** tells reps what to do next, with 1,500 records a month on Enterprise
+- **Lead and deal scoring:** 1,500 records a month on Enterprise, and no limit on Premium
+- **Conversation intelligence:** insights from your sales calls, limited on Enterprise
+
+**Pros**
+
+- **Fits Microsoft offices:** Reps can use it beside Outlook and Teams.
+- **Shows existing connections:** On Enterprise, "Who knows whom" can reveal which coworker has met a contracting officer.
+- **Clear government documentation:** You can check eligibility and coverage before you speak to sales.
+
+**Cons**
+
+- **Enterprise for the useful extras:** Copilot and forecasting start there, at $105 a user.
+- **Setup may need a partner:** If your IT team hasn't set up Dynamics before, include that fee in your budget.
+- **Separate government purchase:** Those versions are sold through Microsoft's licensing channels at a price you have to request.
+
+Dynamics 365 is the natural option for a Microsoft company where IT leads the decision. Five people pay $325 a month on Professional or $525 on Enterprise. If you use Google Workspace, you'd lose much of its advantage.
+
+### 6. HubSpot
+
+- **Best for:** Small companies going after their first contracts
+- **Pricing:** Free for two users, then from $20 per seat a month
+
+HubSpot is a general CRM platform with sales, marketing and customer service tools. It has a capable free version. For a newly certified small business with one subcontract and a few agency contacts, that may be enough for the first year.
+
+Rename the deal stages, add a field for the agency, and create a task to contact each small business liaison every three months. That gives you a simple system for staying in touch while you build past performance.
+
+Here are HubSpot's main features:
+
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Meeting links:** let people book a time on your calendar
+- **Email templates:** save your best emails and share them with your team
+- **Email tracking:** get a notification when someone opens your email
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **Mobile app:** for iPhone and Android
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forecasting:** also on Professional
+
+**Pros**
+
+- **Free for two people:** You can put the budget toward certifications and travel first.
+- **Easy to adapt:** You can rename the stages and add your own fields, such as the agency.
+- **Complete email history:** Past messages with a contact are saved on their page.
+
+**Cons**
+
+- **No government features:** You'll add stages, fields and go or no-go steps yourself.
+- **Automation costs more:** Sequences need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
+- **Not the place for CUI:** Keep it to names, dates and general notes unless your security officer says otherwise.
+
+HubSpot is the best starting point for a small contractor. Five people pay $100 a month on Starter. When you have more than about ten bids open at once, or finance needs the same data, compare it with Unanet.
 
 ### 7. monday CRM
 

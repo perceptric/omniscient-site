@@ -57,215 +57,17 @@ HubSpot isn't on the chart. Its sequences need Professional, which costs two rep
 ## The 8 best lemlist alternatives
 
 ```tools
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want outreach and the CRM together
 Instantly | instantly.ai | Cold email with unlimited sending accounts | $47 a month | Email only, at volume
 Mailshake | mailshake.com | Email campaigns, with a dialer on the top plan | $29 a month for one user | Email and phone, flat price
 Salesforge | salesforge.ai | Email and LinkedIn in one sequence | $48 a month for one user | Keeping LinkedIn automation for less
 NetHunt | nethunt.com | A CRM inside Gmail with sequences | $60 per user a month for multichannel | Gmail teams that want a CRM too
 Apollo | apollo.io | Contact database, sequences and dialer | $0, or $49 per seat a month billed yearly | Finding the people in the first place
 Close | close.com | Sales CRM with calling and texting | $109 per user a month for workflows | Reps who call first
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want outreach and the CRM together
 HubSpot | hubspot.com | CRM with sales and marketing tools | $90 to $100 per seat a month for sequences | Teams already in HubSpot
 ```
 
-### 1. Instantly
-
-- **Best for:** Teams that only send email, from many mailboxes
-- **Pricing:** Growth is $47 a month, billed monthly. Hypergrowth is $107
-
-[Instantly](https://instantly.ai/) is a cold email platform. You connect as many sending accounts as you like, and it warms them up, which means it builds each address's reputation gradually so your emails are more likely to reach the inbox.
-
-The Growth plan includes 5,000 emails a month, more than ten times what the two reps in the example need. Leads are sold separately: you can upload your own list, or buy credits for its database of 450M+ contacts.
-
-Here are Instantly's main features:
-
-- **Unlimited email accounts and warm-up:** on every outreach plan
-- **Monthly emails:** 5,000 on Growth and 125,000 on Hypergrowth
-- **Uploaded contacts:** 1,000 on Growth and 25,000 on Hypergrowth
-- **Lead database:** 450M+ contacts, with credits from $47 a month
-- **Built-in CRM and shared inbox:** from Hypergrowth
-- **AI Reply Agent:** on the $194 Scale bundle
-
-**Pros**
-
-- **Low price for a team:** The plan is charged by volume, so a second rep doesn't add a seat fee.
-- **Built for deliverability:** Unlimited accounts let you spread your sending across addresses.
-- **Room to scale:** You can move to higher sending limits without changing tools.
-
-**Cons**
-
-- **LinkedIn is unclear:** The site mentions LinkedIn steps, but the plan cards don't, so ask which plan has them.
-- **Leads cost extra:** The database needs its own credits plan on top of Growth.
-- **The CRM starts higher:** On Growth, you'd manage replies and deals in another tool.
-
-Choose Instantly if email does nearly all the work and you already have a CRM. The saving over lemlist's Email plan is only $22 a month, though. If you're happy with lemlist and just want to pay less, the Email plan is the easier change.
-
-### 2. Mailshake
-
-- **Best for:** Teams that follow up emails with phone calls
-- **Pricing:** Starter is $29 a month for one user, Email Outreach is $49 and Sales Engagement is $99, billed monthly
-
-[Mailshake](https://mailshake.com/) is a sales engagement tool that sends automated email sequences. Its top plan adds a phone dialer. The two paid team plans have a flat price with unlimited users, so the cost depends on how many sending addresses you need.
-
-For two reps who email and call, Sales Engagement costs less than half of what lemlist's Multichannel plan does. It comes with ten sending addresses, five phone numbers and free dialer minutes to North American numbers.
-
-Here are Mailshake's main features:
-
-- **Email sequences and A/B testing:** on every plan
-- **AI email writing:** on every plan
-- **Unlimited sending:** from Email Outreach. Starter allows 1,500 emails a month
-- **Unified inbox:** from Email Outreach
-- **Salesforce, Pipedrive and HubSpot connections:** from Email Outreach
-- **Power dialer and phone scripts:** on Sales Engagement
-- **Data finder:** 50 free credits on the first two plans and 2,500 on Sales Engagement
-
-**Pros**
-
-- **One price for the team:** Adding a third or fourth rep doesn't raise the plan price.
-- **Calling is included:** North American dialer minutes come with Sales Engagement.
-- **Help getting started:** Sales Engagement includes a one-to-one onboarding call.
-
-**Cons**
-
-- **No LinkedIn automation yet:** Mailshake lists it as coming soon.
-- **No free trial:** You pay before you can test it.
-- **Few sending addresses on lower plans:** Starter has one and Email Outreach has two.
-
-Mailshake is good value for a team whose second step is a call. If the phone is your main channel, though, Close gives you a full CRM around the calls. And if LinkedIn brings in your replies, look at Salesforge instead.
-
-### 3. Salesforge
-
-- **Best for:** Teams that want email and LinkedIn automated in one sequence
-- **Pricing:** Pro is $48 a month for one user and Growth is $96 with unlimited users, billed monthly
-
-[Salesforge](https://www.salesforge.ai/) is an outreach platform for contacting leads by email and LinkedIn. It's the closest match to lemlist's combination of the two. A sequence can visit someone's profile, send an invite, and carry on by email depending on what happens.
-
-When a person answers on LinkedIn, the email steps pause, so they don't get a follow-up to a question they've already answered. All replies arrive in one inbox.
-
-Here are Salesforge's main features:
-
-- **LinkedIn and email sequences:** with conditions that choose the next step
-- **Automatic pause:** a reply on LinkedIn stops the emails
-- **One inbox:** for email and LinkedIn replies
-- **Unlimited mailboxes:** on Pro and Growth
-- **Monthly emails:** 5,000 on Pro and 50,000 on Growth
-- **LinkedIn senders:** one on Pro and unlimited on Growth
-- **CRM connections:** HubSpot, Salesforce, Attio, folk and Pipedrive
-- **Agent Frank:** an AI agent for outreach, sold separately
-
-**Pros**
-
-- **Flat team price:** Growth covers unlimited users and LinkedIn profiles, where lemlist charges for each user.
-- **Channels work together:** The sequence reacts to what a person does on either one.
-- **Fits your current CRM:** It connects to most of the common ones.
-
-**Cons**
-
-- **Fewer channels than lemlist:** LinkedIn voice notes, texting and calling aren't on the plan cards.
-- **LinkedIn risk:** Automated actions go against LinkedIn's rules, as covered above.
-- **A CRM is separate:** You'll need somewhere else to manage deals.
-
-Salesforge makes the most sense when several people run email and LinkedIn campaigns. At $96 for the whole team, it's less than half of lemlist Multichannel for two reps, and the gap grows as you add people. Teams that need calls should choose Mailshake or Close.
-
-### 4. NetHunt
-
-- **Best for:** Gmail teams that need a CRM as well as sequences
-- **Pricing:** Basic is $30 a user a month, billed monthly. Sequences start on Business, at $60
-
-[NetHunt](https://nethunt.com/) is a CRM that works inside Gmail through a browser extension. Contacts, deals and conversations appear next to your inbox, and sequences run from the same records. That removes a step you'd have with lemlist, which sends its activity to a separate CRM.
-
-On Business, sequences can mix email with messages on what NetHunt calls "Professional Network". That appears to mean LinkedIn, so ask the sales team to confirm it.
-
-Here are NetHunt's main features:
-
-- **CRM in Gmail:** leads, deals, contacts and several pipelines, on every plan
-- **Mobile apps:** on every plan
-- **Mass email and WhatsApp:** from Basic Plus
-- **Multichannel sequences:** from Business
-- **Workflows:** up to 50, with 2,000 automation actions a month, on Business
-- **Web forms and sales reports:** from Business
-- **Calling:** through partner apps such as Aircall, from Business
-
-**Pros**
-
-- **Two tools in one:** The $60 price covers the CRM and the sequences.
-- **Little to learn:** Your team keeps working in Gmail.
-- **Startup discount:** Companies under 3 years old can get 75% off Business in the first year.
-
-**Cons**
-
-- **Gmail only:** Its site describes it for Gmail and Google Workspace, so it isn't a fit for Outlook teams.
-- **Sequences need the third plan:** Basic and Basic Plus don't include them.
-- **No refunds:** Unused time isn't paid back if you cancel, so use the 14-day trial.
-
-NetHunt is worth choosing if you're on Gmail and would be paying for a CRM anyway. Two reps pay $120 a month on Business. If you already have a CRM, or you need a large contact database, a pure outreach tool is a better use of the money.
-
-### 5. Apollo
-
-- **Best for:** Teams that still need to find the people to contact
-- **Pricing:** Free plan, then Basic at $49 and Professional at $79 a seat a month, billed yearly
-
-[Apollo](https://www.apollo.io/) is a sales platform that combines a database of business contacts with email sequences and a dialer. You search for companies and people, use credits to get their email or phone number, and add them to a sequence.
-
-lemlist lists more contacts, at 650M+ against Apollo's 240M. What matters is how well each one covers your market, and Apollo's free plan lets you check. Search for ten clinics you already know, and see how many come up with the right contact before you pay.
-
-Here are Apollo's main features:
-
-- **Contact database:** 240M contacts, with credits shared by the team
-- **Email sequences:** on every plan, though Free only sends from Gmail
-- **Call steps and dialer:** calls can be part of a sequence
-- **AI Assistant:** builds sequence steps and drafts emails
-- **LinkedIn tasks:** a reminder to send a connection request yourself
-- **Call recording:** the included minutes depend on your plan, and Apollo suggests Professional for teams that need it
-- **CRM sync:** with Salesforce and HubSpot
-
-**Pros**
-
-- **Data and outreach together:** You don't have to export a list from one tool to another.
-- **A free plan with no time limit:** You can test the data on your own market first.
-- **Email and calls in one sequence:** Reps have a single list of steps to work through.
-
-**Cons**
-
-- **LinkedIn is manual:** It gives you a task, so someone has to do each step.
-- **Credits expire:** Unused ones are lost at the end of each billing cycle.
-- **One plan for everyone:** If one rep needs Professional, every seat moves up.
-
-Apollo is the one to try first if you don't have a list yet. Two reps on Basic pay $98 a month, billed yearly. If you already have good contacts, much of what you'd be paying for will go unused.
-
-### 6. Close
-
-- **Best for:** Reps who close deals over the phone
-- **Pricing:** Workflows and the Power Dialer start on Growth, at $109 a user a month billed monthly, or $99 billed yearly
-
-[Close](https://www.close.com/) is a CRM designed around calling. Reps make calls, send texts and write emails from the same screen, and each one is saved to the lead's record.
-
-Its workflows play the part of lemlist's sequences. They can send an email or a text, wait, and then add a call to a rep's list. The Power Dialer works through that list by ringing one number after the next.
-
-Here are Close's main features:
-
-- **Built-in calling and texting:** on every plan, with usage billed on top
-- **Workflows:** automated emails, texts and next steps, from Growth
-- **Power Dialer:** from Growth
-- **Predictive Dialer:** on Scale
-- **Chloe and AI Agents:** on every plan
-- **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
-- **Free data move:** from HubSpot, Salesforce, Pipedrive and others
-
-**Pros**
-
-- **A full CRM is included:** Growth costs the same as lemlist Multichannel when billed monthly, and you get deal tracking with it.
-- **Strong for calling:** Reps don't need a separate phone system.
-- **Lower commitment to try:** There's a 14-day trial, and new customers can get their first payment back within 30 days.
-
-**Cons**
-
-- **No LinkedIn steps:** You'd do that part yourself.
-- **Usage charges:** Calls, texts and phone numbers are added to each bill.
-- **Automation isn't on the lower plans:** Essentials has calling but no workflows.
-
-Choose Close if calls bring in your deals. Two reps on Growth pay $218 a month before call charges. A team that rarely phones anyone would be paying for its strongest feature without using it.
-
-### 7. Omniscient
+### 1. Omniscient
 
 - **Best for:** B2B teams that want to find leads, contact them and manage the deals in one place
 - **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly. There's one plan, with one LinkedIn account in each seat
@@ -319,6 +121,204 @@ Omniscient suits a small B2B team that would otherwise buy a lead database, an o
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=lemlist-alternatives&start=crm
 ```
+
+### 2. Instantly
+
+- **Best for:** Teams that only send email, from many mailboxes
+- **Pricing:** Growth is $47 a month, billed monthly. Hypergrowth is $107
+
+[Instantly](https://instantly.ai/) is a cold email platform. You connect as many sending accounts as you like, and it warms them up, which means it builds each address's reputation gradually so your emails are more likely to reach the inbox.
+
+The Growth plan includes 5,000 emails a month, more than ten times what the two reps in the example need. Leads are sold separately: you can upload your own list, or buy credits for its database of 450M+ contacts.
+
+Here are Instantly's main features:
+
+- **Unlimited email accounts and warm-up:** on every outreach plan
+- **Monthly emails:** 5,000 on Growth and 125,000 on Hypergrowth
+- **Uploaded contacts:** 1,000 on Growth and 25,000 on Hypergrowth
+- **Lead database:** 450M+ contacts, with credits from $47 a month
+- **Built-in CRM and shared inbox:** from Hypergrowth
+- **AI Reply Agent:** on the $194 Scale bundle
+
+**Pros**
+
+- **Low price for a team:** The plan is charged by volume, so a second rep doesn't add a seat fee.
+- **Built for deliverability:** Unlimited accounts let you spread your sending across addresses.
+- **Room to scale:** You can move to higher sending limits without changing tools.
+
+**Cons**
+
+- **LinkedIn is unclear:** The site mentions LinkedIn steps, but the plan cards don't, so ask which plan has them.
+- **Leads cost extra:** The database needs its own credits plan on top of Growth.
+- **The CRM starts higher:** On Growth, you'd manage replies and deals in another tool.
+
+Choose Instantly if email does nearly all the work and you already have a CRM. The saving over lemlist's Email plan is only $22 a month, though. If you're happy with lemlist and just want to pay less, the Email plan is the easier change.
+
+### 3. Mailshake
+
+- **Best for:** Teams that follow up emails with phone calls
+- **Pricing:** Starter is $29 a month for one user, Email Outreach is $49 and Sales Engagement is $99, billed monthly
+
+[Mailshake](https://mailshake.com/) is a sales engagement tool that sends automated email sequences. Its top plan adds a phone dialer. The two paid team plans have a flat price with unlimited users, so the cost depends on how many sending addresses you need.
+
+For two reps who email and call, Sales Engagement costs less than half of what lemlist's Multichannel plan does. It comes with ten sending addresses, five phone numbers and free dialer minutes to North American numbers.
+
+Here are Mailshake's main features:
+
+- **Email sequences and A/B testing:** on every plan
+- **AI email writing:** on every plan
+- **Unlimited sending:** from Email Outreach. Starter allows 1,500 emails a month
+- **Unified inbox:** from Email Outreach
+- **Salesforce, Pipedrive and HubSpot connections:** from Email Outreach
+- **Power dialer and phone scripts:** on Sales Engagement
+- **Data finder:** 50 free credits on the first two plans and 2,500 on Sales Engagement
+
+**Pros**
+
+- **One price for the team:** Adding a third or fourth rep doesn't raise the plan price.
+- **Calling is included:** North American dialer minutes come with Sales Engagement.
+- **Help getting started:** Sales Engagement includes a one-to-one onboarding call.
+
+**Cons**
+
+- **No LinkedIn automation yet:** Mailshake lists it as coming soon.
+- **No free trial:** You pay before you can test it.
+- **Few sending addresses on lower plans:** Starter has one and Email Outreach has two.
+
+Mailshake is good value for a team whose second step is a call. If the phone is your main channel, though, Close gives you a full CRM around the calls. And if LinkedIn brings in your replies, look at Salesforge instead.
+
+### 4. Salesforge
+
+- **Best for:** Teams that want email and LinkedIn automated in one sequence
+- **Pricing:** Pro is $48 a month for one user and Growth is $96 with unlimited users, billed monthly
+
+[Salesforge](https://www.salesforge.ai/) is an outreach platform for contacting leads by email and LinkedIn. It's the closest match to lemlist's combination of the two. A sequence can visit someone's profile, send an invite, and carry on by email depending on what happens.
+
+When a person answers on LinkedIn, the email steps pause, so they don't get a follow-up to a question they've already answered. All replies arrive in one inbox.
+
+Here are Salesforge's main features:
+
+- **LinkedIn and email sequences:** with conditions that choose the next step
+- **Automatic pause:** a reply on LinkedIn stops the emails
+- **One inbox:** for email and LinkedIn replies
+- **Unlimited mailboxes:** on Pro and Growth
+- **Monthly emails:** 5,000 on Pro and 50,000 on Growth
+- **LinkedIn senders:** one on Pro and unlimited on Growth
+- **CRM connections:** HubSpot, Salesforce, Attio, folk and Pipedrive
+- **Agent Frank:** an AI agent for outreach, sold separately
+
+**Pros**
+
+- **Flat team price:** Growth covers unlimited users and LinkedIn profiles, where lemlist charges for each user.
+- **Channels work together:** The sequence reacts to what a person does on either one.
+- **Fits your current CRM:** It connects to most of the common ones.
+
+**Cons**
+
+- **Fewer channels than lemlist:** LinkedIn voice notes, texting and calling aren't on the plan cards.
+- **LinkedIn risk:** Automated actions go against LinkedIn's rules, as covered above.
+- **A CRM is separate:** You'll need somewhere else to manage deals.
+
+Salesforge makes the most sense when several people run email and LinkedIn campaigns. At $96 for the whole team, it's less than half of lemlist Multichannel for two reps, and the gap grows as you add people. Teams that need calls should choose Mailshake or Close.
+
+### 5. NetHunt
+
+- **Best for:** Gmail teams that need a CRM as well as sequences
+- **Pricing:** Basic is $30 a user a month, billed monthly. Sequences start on Business, at $60
+
+[NetHunt](https://nethunt.com/) is a CRM that works inside Gmail through a browser extension. Contacts, deals and conversations appear next to your inbox, and sequences run from the same records. That removes a step you'd have with lemlist, which sends its activity to a separate CRM.
+
+On Business, sequences can mix email with messages on what NetHunt calls "Professional Network". That appears to mean LinkedIn, so ask the sales team to confirm it.
+
+Here are NetHunt's main features:
+
+- **CRM in Gmail:** leads, deals, contacts and several pipelines, on every plan
+- **Mobile apps:** on every plan
+- **Mass email and WhatsApp:** from Basic Plus
+- **Multichannel sequences:** from Business
+- **Workflows:** up to 50, with 2,000 automation actions a month, on Business
+- **Web forms and sales reports:** from Business
+- **Calling:** through partner apps such as Aircall, from Business
+
+**Pros**
+
+- **Two tools in one:** The $60 price covers the CRM and the sequences.
+- **Little to learn:** Your team keeps working in Gmail.
+- **Startup discount:** Companies under 3 years old can get 75% off Business in the first year.
+
+**Cons**
+
+- **Gmail only:** Its site describes it for Gmail and Google Workspace, so it isn't a fit for Outlook teams.
+- **Sequences need the third plan:** Basic and Basic Plus don't include them.
+- **No refunds:** Unused time isn't paid back if you cancel, so use the 14-day trial.
+
+NetHunt is worth choosing if you're on Gmail and would be paying for a CRM anyway. Two reps pay $120 a month on Business. If you already have a CRM, or you need a large contact database, a pure outreach tool is a better use of the money.
+
+### 6. Apollo
+
+- **Best for:** Teams that still need to find the people to contact
+- **Pricing:** Free plan, then Basic at $49 and Professional at $79 a seat a month, billed yearly
+
+[Apollo](https://www.apollo.io/) is a sales platform that combines a database of business contacts with email sequences and a dialer. You search for companies and people, use credits to get their email or phone number, and add them to a sequence.
+
+lemlist lists more contacts, at 650M+ against Apollo's 240M. What matters is how well each one covers your market, and Apollo's free plan lets you check. Search for ten clinics you already know, and see how many come up with the right contact before you pay.
+
+Here are Apollo's main features:
+
+- **Contact database:** 240M contacts, with credits shared by the team
+- **Email sequences:** on every plan, though Free only sends from Gmail
+- **Call steps and dialer:** calls can be part of a sequence
+- **AI Assistant:** builds sequence steps and drafts emails
+- **LinkedIn tasks:** a reminder to send a connection request yourself
+- **Call recording:** the included minutes depend on your plan, and Apollo suggests Professional for teams that need it
+- **CRM sync:** with Salesforce and HubSpot
+
+**Pros**
+
+- **Data and outreach together:** You don't have to export a list from one tool to another.
+- **A free plan with no time limit:** You can test the data on your own market first.
+- **Email and calls in one sequence:** Reps have a single list of steps to work through.
+
+**Cons**
+
+- **LinkedIn is manual:** It gives you a task, so someone has to do each step.
+- **Credits expire:** Unused ones are lost at the end of each billing cycle.
+- **One plan for everyone:** If one rep needs Professional, every seat moves up.
+
+Apollo is the one to try first if you don't have a list yet. Two reps on Basic pay $98 a month, billed yearly. If you already have good contacts, much of what you'd be paying for will go unused.
+
+### 7. Close
+
+- **Best for:** Reps who close deals over the phone
+- **Pricing:** Workflows and the Power Dialer start on Growth, at $109 a user a month billed monthly, or $99 billed yearly
+
+[Close](https://www.close.com/) is a CRM designed around calling. Reps make calls, send texts and write emails from the same screen, and each one is saved to the lead's record.
+
+Its workflows play the part of lemlist's sequences. They can send an email or a text, wait, and then add a call to a rep's list. The Power Dialer works through that list by ringing one number after the next.
+
+Here are Close's main features:
+
+- **Built-in calling and texting:** on every plan, with usage billed on top
+- **Workflows:** automated emails, texts and next steps, from Growth
+- **Power Dialer:** from Growth
+- **Predictive Dialer:** on Scale
+- **Chloe and AI Agents:** on every plan
+- **Call Assistant:** transcripts and summaries, for $50 a month plus $0.02 a minute
+- **Free data move:** from HubSpot, Salesforce, Pipedrive and others
+
+**Pros**
+
+- **A full CRM is included:** Growth costs the same as lemlist Multichannel when billed monthly, and you get deal tracking with it.
+- **Strong for calling:** Reps don't need a separate phone system.
+- **Lower commitment to try:** There's a 14-day trial, and new customers can get their first payment back within 30 days.
+
+**Cons**
+
+- **No LinkedIn steps:** You'd do that part yourself.
+- **Usage charges:** Calls, texts and phone numbers are added to each bill.
+- **Automation isn't on the lower plans:** Essentials has calling but no workflows.
+
+Choose Close if calls bring in your deals. Two reps on Growth pay $218 a month before call charges. A team that rarely phones anyone would be paying for its strongest feature without using it.
 
 ### 8. HubSpot
 

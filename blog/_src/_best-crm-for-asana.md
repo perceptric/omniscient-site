@@ -49,8 +49,8 @@ Here are the best CRMs for teams that use Asana:
 Tool | Domain | How it connects | Uses your project template | Starting price
 Pipedrive | pipedrive.com | Own integration | Not listed | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Attio | attio.com | Own integration | Yes | [$0 for 3 seats](https://attio.com/pricing)
-HubSpot | hubspot.com | Asana's own app | Not listed | [$0 for 2 users](https://www.hubspot.com/products/sales)
 Omniscient | tryomniscient.com | API and webhooks | If you build it | [$59/seat/month](/pricing/)
+HubSpot | hubspot.com | Asana's own app | Not listed | [$0 for 2 users](https://www.hubspot.com/products/sales)
 Nutshell | nutshell.com | Zapier | With Zapier | [$13/user/month](https://www.nutshell.com/pricing)
 Copper | copper.com | Zapier | With Zapier | [$59/seat/month](https://www.copper.com/pricing)
 Salesforce | salesforce.com | Asana's own app | Not listed | [$25/user/month](https://www.salesforce.com/sales/pricing/)
@@ -141,45 +141,7 @@ Here are Attio's main features:
 
 Attio is the strongest option if your Asana templates are central to how you work. Three people on Plus pay $110 a month. If every job is different and you rarely use templates, Pipedrive is simpler to run.
 
-### 3. HubSpot
-
-- **Best for:** Teams where marketing uses Asana too
-- **Pricing:** Free for two users, then from $20 per seat a month
-
-HubSpot is a CRM platform that marketing, sales and customer service teams use together. The app that links it to Asana is made by Asana. You set up a rule in your Asana project, and when a deal moves to a new stage in HubSpot, a task is created and assigned to someone.
-
-You can also attach a deal to a task. Your project manager then sees the amount and the owner inside Asana. The same works for email campaigns, so marketing can plan a launch and follow the results in one place.
-
-Here are HubSpot's main features:
-
-- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
-- **Contact management:** every contact with their full history of emails, calls, and notes
-- **App marketplace:** connects to over 2,000 apps
-- **Forms and live chat:** leads from your website go straight into the CRM
-- **Email tracking:** get a notification when someone opens your email
-- **Email templates:** save your best emails and share them with your team
-- **Meeting links:** let people book a time on your calendar
-- **Reporting dashboard:** one place for your sales, marketing, and support numbers
-- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
-- **Mobile app:** for iPhone and Android
-- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
-- **Forecasting:** also on Professional
-
-**Pros**
-
-- **Deal details inside Asana:** The amount and owner are visible without opening HubSpot.
-- **Built by Asana:** The connection comes from the company whose tool you already use.
-- **Helpful for marketing too:** Campaign numbers can show up next to the launch plan.
-
-**Cons**
-
-- **Tasks rather than projects:** Asana's page describes creating tasks and doesn't mention whole projects.
-- **Sequences are expensive:** They need HubSpot Professional, at $90 to $100 a seat depending on how you pay, plus $1,500 for onboarding.
-- **Your Asana plan matters:** The rules run on Asana's side, so confirm that your plan includes the app.
-
-If you already use HubSpot, connect the app, since it needs no new software. Three sales seats on Starter cost $60 a month. If you want a full project for each won deal, Pipedrive or Attio will do more.
-
-### 4. Omniscient
+### 3. Omniscient
 
 - **Best for:** Teams that lose details between sales and delivery
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
@@ -233,6 +195,44 @@ Omniscient is worth considering if your projects start on time but with missing 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-asana&start=crm
 ```
+
+### 4. HubSpot
+
+- **Best for:** Teams where marketing uses Asana too
+- **Pricing:** Free for two users, then from $20 per seat a month
+
+HubSpot is a CRM platform that marketing, sales and customer service teams use together. The app that links it to Asana is made by Asana. You set up a rule in your Asana project, and when a deal moves to a new stage in HubSpot, a task is created and assigned to someone.
+
+You can also attach a deal to a task. Your project manager then sees the amount and the owner inside Asana. The same works for email campaigns, so marketing can plan a launch and follow the results in one place.
+
+Here are HubSpot's main features:
+
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **App marketplace:** connects to over 2,000 apps
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Email tracking:** get a notification when someone opens your email
+- **Email templates:** save your best emails and share them with your team
+- **Meeting links:** let people book a time on your calendar
+- **Reporting dashboard:** one place for your sales, marketing, and support numbers
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **Mobile app:** for iPhone and Android
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forecasting:** also on Professional
+
+**Pros**
+
+- **Deal details inside Asana:** The amount and owner are visible without opening HubSpot.
+- **Built by Asana:** The connection comes from the company whose tool you already use.
+- **Helpful for marketing too:** Campaign numbers can show up next to the launch plan.
+
+**Cons**
+
+- **Tasks rather than projects:** Asana's page describes creating tasks and doesn't mention whole projects.
+- **Sequences are expensive:** They need HubSpot Professional, at $90 to $100 a seat depending on how you pay, plus $1,500 for onboarding.
+- **Your Asana plan matters:** The rules run on Asana's side, so confirm that your plan includes the app.
+
+If you already use HubSpot, connect the app, since it needs no new software. Three sales seats on Starter cost $60 a month. If you want a full project for each won deal, Pipedrive or Attio will do more.
 
 ### 5. Nutshell
 
@@ -307,7 +307,7 @@ Here are Copper's main features:
 - **Basic can't mark a deal as won:** The handover depends on that step, so you need Professional.
 - **Best with Google:** It isn't suited to an office that uses Outlook.
 
-Copper works well if you use Google Workspace and your projects have closer to 5 steps than 50. Three sales seats on Professional cost $177 a month. If your team wants to stay in Asana, the first three tools connect better.
+Copper works well if you use Google Workspace and your projects have closer to 5 steps than 50. Three sales seats on Professional cost $177 a month. If your team wants to stay in Asana, the CRMs with a built-in Asana connection will suit you better.
 
 ### 7. Salesforce
 
@@ -352,7 +352,7 @@ Salesforce makes sense if your company already runs on it. Three seats cost $75 
 - **Best for:** Teams on a budget that may change their project tool
 - **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
 
-Zoho CRM is a sales CRM for managing leads and deals, made by a company with many other business apps. It includes basic automation at a low cost, and it connects to Asana through Zapier, so the setup is more involved than with the tools at the top of this list.
+Zoho CRM is a sales CRM for managing leads and deals, made by a company with many other business apps. It includes basic automation at a low cost, and it connects to Asana through Zapier, so the setup is more involved than with a CRM that has its own Asana connection.
 
 One of those other apps is Zoho Projects, a project tool with Gantt charts and timesheets. If you're open to leaving Asana, you could get both from one vendor.
 

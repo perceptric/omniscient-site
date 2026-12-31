@@ -41,231 +41,7 @@ Email, and they're businesses | [+ Omniscient]
 
 ## The 8 best sales engagement tools for small business
 
-### 1. Mixmax
-
-- **Best for:** Gmail users with a short list of people to follow up with
-- **Pricing:** [Free for 50 people a month](https://www.mixmax.com/pricing), then $29 per user a month for 100 people or $89 for 1,500, billed yearly. There's a 14-day trial
-
-Mixmax is a sales engagement tool that adds email sequences, tracking and scheduling to Gmail. You write an email as usual and choose what happens if there's no answer, such as a follow-up in three days. The series stops when the person replies.
-
-You can also put a poll or your free times inside the email. A customer who doesn't have time to write back can still click "June" or "July", and that's often enough to restart the conversation.
-
-Here are Mixmax's main features:
-
-- **Email sequences:** follow-ups that run until someone replies
-- **Polls and booking times:** inside the email itself
-- **Tracking:** opens, clicks and replies
-- **Templates and snippets:** for messages you send often
-- **AI meeting notes:** and help with writing
-- **CRM sync:** with Salesforce and HubSpot
-
-**Pros**
-
-- **Very little to learn:** Your team keeps working in Gmail.
-- **Easy for customers to answer:** One click on a poll counts as a reply.
-- **All features on every paid plan:** You only pay more when you contact more people.
-
-**Cons**
-
-- **The price rises with your outreach:** 1,500 people a month costs $89 a user.
-- **Gmail only:** Teams on Outlook can't use it.
-- **No contact database:** You need to bring your own list.
-
-Mixmax is ideal for a small team that sends quotes from Gmail. Three people pay $87 a month for 100 recipients each. If you need to find new customers first, look at Apollo.
-
-### 2. Apollo
-
-- **Best for:** Small businesses that need new people to contact
-- **Pricing:** [Free plan](https://www.apollo.io/pricing), then Basic at $49 per seat a month and Professional at $79, billed yearly
-
-Apollo is a sales platform with a large database of business contacts, email outreach and calling. You search by industry, location and job title, choose the people you want and add them to a series of emails.
-
-It's a good match if your problem is having too few prospects. There's a lot on the screen, so set aside a day to learn the filters before you send anything.
-
-Here are Apollo's main features:
-
-- **Contact database:** more than 240 million contacts
-- **Email campaigns:** on every plan, though Free only sends from Gmail
-- **Shared credits:** for emails and phone numbers, on every plan
-- **Deal pipelines:** follow the people who show interest
-- **Call recording:** the included minutes depend on your plan, and Apollo suggests Professional for teams that need it
-- **AI notes for calls:** from Professional
-
-**Pros**
-
-- **Prospects and outreach in one tool:** You can go from a search to a first email in one sitting.
-- **A free plan without a time limit:** It's enough to test your market.
-- **Phone numbers too:** You can combine calls with email.
-
-**Cons**
-
-- **Everyone shares one plan:** You can't upgrade a single seat.
-- **Credits expire:** What you don't use in a billing cycle is lost.
-- **More than some teams need:** If you already have enough leads, much of it will sit unused.
-
-Choose Apollo if finding people is the hard part. Three people pay $147 a month on Basic, which is the second-highest total in this comparison, so make sure you'll use the database.
-
-### 3. lemlist
-
-- **Best for:** One person running email outreach for the whole team
-- **Pricing:** Email is [$55 a month](https://www.lemlist.com/pricing) for the whole team, and Multichannel is $87 per user, both billed yearly. Enterprise is by quote
-
-lemlist is an outreach platform for sending personalized campaigns by email, LinkedIn and other channels. It's made for contacting people who don't know you yet. It also has a database of more than 650 million contacts, and it warms up new email addresses by sending slowly at first, which helps your messages reach the inbox.
-
-The Email plan has one price for any number of users. If one person writes the campaigns and the others only take the calls, that's very good value.
-
-Here are lemlist's main features:
-
-- **Email campaigns:** up to 50,000 emails a month on the Email plan
-- **Unlimited users:** on the Email plan
-- **Contact database:** paid for with credits
-- **Email warm-up:** prepares new addresses
-- **Shared inbox:** all replies together
-- **LinkedIn, calls and texts:** on Multichannel
-
-**Pros**
-
-- **One price for the team:** Adding a person to the Email plan costs nothing.
-- **Good personalization:** Messages can reflect each person or company.
-- **Unused credits roll over:** A slow month doesn't waste them.
-
-**Cons**
-
-- **Other channels are per person:** Three people on Multichannel would pay $261 a month.
-- **More volume than a small team may need:** 50,000 emails a month is a lot if your list is short.
-- **LinkedIn automation has risks:** LinkedIn doesn't allow software that automates activity, so read its rules first.
-
-lemlist makes sense if you want to introduce your business to many new people by email. Three people pay $55 a month in total. For following up with customers you already know, Mixmax is more personal.
-
-### 4. Close
-
-- **Best for:** Small teams that sell by phone
-- **Pricing:** Solo is [$9 a month](https://www.close.com/pricing) for one person. Essentials is $35 per user, Growth $99 and Scale $139, all billed yearly. Calls and texts cost extra
-
-Close is a CRM with calling, texting and email built in. You open a list, call the first person and see the whole history on the same page. When you're done, the next person is ready.
-
-For a business with 30 open quotes, such as a roofing company or a driving school, that turns follow-up into an hour of focused calls.
-
-Here are Close's main features:
-
-- **Calling and texting:** on every plan, billed by use
-- **Lead lists:** save a filter, such as quotes without a call this week
-- **One history per customer:** calls, texts and emails together
-- **Workflows:** automated emails, texts and tasks, from Growth
-- **Power Dialer:** calls through a list, from Growth
-- **Call Assistant:** transcripts and summaries, as a paid extra
-
-**Pros**
-
-- **Fast to call from:** There's no separate phone system to set up.
-- **Everything on one page:** Whoever picks up the phone knows what was said before.
-- **Easy to try:** The 14-day trial needs no card.
-
-**Cons**
-
-- **Automation costs $99 a user:** On Essentials, follow-ups are done by hand.
-- **Usage is billed on top:** Add minutes and texts to your estimate.
-- **Too much for email-only sellers:** You'd pay for calling tools you don't need.
-
-Close is the best option here if most of your sales happen on the phone. Three people pay $105 a month on Essentials, plus calls. If the budget is tighter, Freshsales also has a phone built in.
-
-### 5. Freshsales
-
-- **Best for:** The lowest bill for a CRM with a built-in phone
-- **Pricing:** [Growth is $9 per user a month](https://www.freshworks.com/crm/pricing/), Pro $39 and Enterprise $59, billed yearly
-
-Freshsales is a CRM with phone, chat and email included from its first paid plan. You can call a customer, answer a website chat and track the deal without extra software.
-
-Growth covers the basics, and you'll use reminders to follow up. Automatic sales sequences start on Pro.
-
-Here are Freshsales's main features:
-
-- **Phone, chat and email:** from Growth
-- **Deal board:** from Growth
-- **Email templates and basic workflows:** from Growth
-- **Sales sequences:** automatic follow-ups, from Pro
-- **Contact scoring:** shows who to call first, from Pro
-- **Freddy AI Agent:** a chatbot with 500 sessions included once
-
-**Pros**
-
-- **A very low price:** Three people pay less than one seat on many other tools here.
-- **Several channels included:** Phone and chat don't need an add-on.
-- **Room to grow:** Sequences and scoring are there when you need them.
-
-**Cons**
-
-- **Sequences cost much more:** Pro is $39 a user, over four times the price of Growth.
-- **Calls are billed separately:** Include minutes in your budget.
-- **Little help finding customers:** It's built for leads you already have.
-
-Freshsales is the best starting point on a small budget. Three people pay $27 a month on Growth, or $117 on Pro with automatic follow-ups.
-
-### 6. JustCall
-
-- **Best for:** Businesses whose customers prefer to text
-- **Pricing:** [Team is $29 per user a month](https://justcall.io/pricing/) with at least two users, Pro $49 and Pro Plus $89, billed yearly. Business and SalesPro are by quote
-
-JustCall is a phone and texting service that works alongside your CRM. Your team can call and text from one business number, and each conversation is written up and sent to the customer's record.
-
-The Team plan now includes unlimited calling minutes and 500 text segments per user. A longer message counts as more than one segment.
-
-Here are JustCall's main features:
-
-- **Calls and texts from one number:** with local numbers in more than 70 countries
-- **Unlimited calling minutes:** on Team, Pro and Pro Plus
-- **AI transcripts:** on every plan
-- **100+ CRM and data integrations:** on every plan
-- **Bulk texts and power dialer:** from Pro
-- **AI call scoring and coaching:** on Pro Plus
-
-**Pros**
-
-- **Predictable calling costs:** Minutes are included, so a busy week doesn't raise the bill.
-- **Keeps your current CRM:** You add calling and texting without moving your data.
-- **Records are filled in for you:** Calls are transcribed and logged.
-
-**Cons**
-
-- **At least two users:** A person working alone pays for two seats.
-- **Text limits:** Large campaigns need a bundle or a higher plan.
-- **Business texting may need registration:** Some countries ask for it before you can send, so allow time for the setup.
-
-JustCall is a practical add-on if your CRM works well but doesn't handle texts. Three people pay $87 a month on Team. If you don't have a CRM yet, Close covers calls, texts and records together.
-
-### 7. Nutshell
-
-- **Best for:** One simple tool for sales, website leads and newsletters
-- **Pricing:** [From $13 per user a month](https://www.nutshell.com/pricing) on Foundation, then Growth $25, Pro $42, Business $59 and Enterprise $79, billed yearly
-
-Nutshell is a CRM for small teams that also covers the steps before a sale. Web forms, chat and landing pages come with every plan, so leads from your site go straight into the pipeline.
-
-Automatic follow-ups arrive on Pro. Newsletters are an add-on, from $25 a month for 1,000 contacts.
-
-Here are Nutshell's main features:
-
-- **Unlimited contacts:** on every plan
-- **Web chat, forms and landing pages:** on every plan
-- **Email and calendar sync:** on every plan
-- **Lead assignment rules:** from Growth
-- **Sales automation and meeting scheduler:** from Pro
-- **Texting:** two-way, through a paid add-on
-
-**Pros**
-
-- **Covers a lot in one tool:** You may not need separate software for forms or chat.
-- **Free live support:** Help and data migration are included on every plan.
-- **A low entry price:** You can start at $13 a user.
-
-**Cons**
-
-- **Automation needs Pro:** That's more than three times the Foundation price.
-- **100 open leads on Foundation:** Busy teams will outgrow it quickly.
-- **A small AI allowance:** Foundation includes ten AI results a month and Growth 20.
-
-Nutshell is a good fit for a small business that wants fewer tools and helpful support. Three people pay $126 a month on Pro, the plan with automated follow-ups.
-
-### 8. Omniscient
+### 1. Omniscient
 
 - **Best for:** Small businesses that sell to other businesses
 - **Pricing:** [$59 per seat a month](/pricing/) billed yearly, or $71 billed monthly. There's one plan, with 500 verified contacts a month and one LinkedIn account in each seat
@@ -320,10 +96,235 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 Choose Omniscient if your customers are businesses and you want help reaching new ones. Three people pay $177 a month, with 1,500 verified contacts and three LinkedIn accounts between them. If you already have your contacts and only need follow-ups, Mixmax or Nutshell costs less. The trial includes every feature and 300 verified contacts, with no card.
 
+### 2. Mixmax
+
+- **Best for:** Gmail users with a short list of people to follow up with
+- **Pricing:** [Free for 50 people a month](https://www.mixmax.com/pricing), then $29 per user a month for 100 people or $89 for 1,500, billed yearly. There's a 14-day trial
+
+Mixmax is a sales engagement tool that adds email sequences, tracking and scheduling to Gmail. You write an email as usual and choose what happens if there's no answer, such as a follow-up in three days. The series stops when the person replies.
+
+You can also put a poll or your free times inside the email. A customer who doesn't have time to write back can still click "June" or "July", and that's often enough to restart the conversation.
+
+Here are Mixmax's main features:
+
+- **Email sequences:** follow-ups that run until someone replies
+- **Polls and booking times:** inside the email itself
+- **Tracking:** opens, clicks and replies
+- **Templates and snippets:** for messages you send often
+- **AI meeting notes:** and help with writing
+- **CRM sync:** with Salesforce and HubSpot
+
+**Pros**
+
+- **Very little to learn:** Your team keeps working in Gmail.
+- **Easy for customers to answer:** One click on a poll counts as a reply.
+- **All features on every paid plan:** You only pay more when you contact more people.
+
+**Cons**
+
+- **The price rises with your outreach:** 1,500 people a month costs $89 a user.
+- **Gmail only:** Teams on Outlook can't use it.
+- **No contact database:** You need to bring your own list.
+
+Mixmax is ideal for a small team that sends quotes from Gmail. Three people pay $87 a month for 100 recipients each. If you need to find new customers first, look at Apollo.
+
+### 3. Apollo
+
+- **Best for:** Small businesses that need new people to contact
+- **Pricing:** [Free plan](https://www.apollo.io/pricing), then Basic at $49 per seat a month and Professional at $79, billed yearly
+
+Apollo is a sales platform with a large database of business contacts, email outreach and calling. You search by industry, location and job title, choose the people you want and add them to a series of emails.
+
+It's a good match if your problem is having too few prospects. There's a lot on the screen, so set aside a day to learn the filters before you send anything.
+
+Here are Apollo's main features:
+
+- **Contact database:** more than 240 million contacts
+- **Email campaigns:** on every plan, though Free only sends from Gmail
+- **Shared credits:** for emails and phone numbers, on every plan
+- **Deal pipelines:** follow the people who show interest
+- **Call recording:** the included minutes depend on your plan, and Apollo suggests Professional for teams that need it
+- **AI notes for calls:** from Professional
+
+**Pros**
+
+- **Prospects and outreach in one tool:** You can go from a search to a first email in one sitting.
+- **A free plan without a time limit:** It's enough to test your market.
+- **Phone numbers too:** You can combine calls with email.
+
+**Cons**
+
+- **Everyone shares one plan:** You can't upgrade a single seat.
+- **Credits expire:** What you don't use in a billing cycle is lost.
+- **More than some teams need:** If you already have enough leads, much of it will sit unused.
+
+Choose Apollo if finding people is the hard part. Three people pay $147 a month on Basic, which is the second-highest total in this comparison, so make sure you'll use the database.
+
+### 4. lemlist
+
+- **Best for:** One person running email outreach for the whole team
+- **Pricing:** Email is [$55 a month](https://www.lemlist.com/pricing) for the whole team, and Multichannel is $87 per user, both billed yearly. Enterprise is by quote
+
+lemlist is an outreach platform for sending personalized campaigns by email, LinkedIn and other channels. It's made for contacting people who don't know you yet. It also has a database of more than 650 million contacts, and it warms up new email addresses by sending slowly at first, which helps your messages reach the inbox.
+
+The Email plan has one price for any number of users. If one person writes the campaigns and the others only take the calls, that's very good value.
+
+Here are lemlist's main features:
+
+- **Email campaigns:** up to 50,000 emails a month on the Email plan
+- **Unlimited users:** on the Email plan
+- **Contact database:** paid for with credits
+- **Email warm-up:** prepares new addresses
+- **Shared inbox:** all replies together
+- **LinkedIn, calls and texts:** on Multichannel
+
+**Pros**
+
+- **One price for the team:** Adding a person to the Email plan costs nothing.
+- **Good personalization:** Messages can reflect each person or company.
+- **Unused credits roll over:** A slow month doesn't waste them.
+
+**Cons**
+
+- **Other channels are per person:** Three people on Multichannel would pay $261 a month.
+- **More volume than a small team may need:** 50,000 emails a month is a lot if your list is short.
+- **LinkedIn automation has risks:** LinkedIn doesn't allow software that automates activity, so read its rules first.
+
+lemlist makes sense if you want to introduce your business to many new people by email. Three people pay $55 a month in total. For following up with customers you already know, Mixmax is more personal.
+
+### 5. Close
+
+- **Best for:** Small teams that sell by phone
+- **Pricing:** Solo is [$9 a month](https://www.close.com/pricing) for one person. Essentials is $35 per user, Growth $99 and Scale $139, all billed yearly. Calls and texts cost extra
+
+Close is a CRM with calling, texting and email built in. You open a list, call the first person and see the whole history on the same page. When you're done, the next person is ready.
+
+For a business with 30 open quotes, such as a roofing company or a driving school, that turns follow-up into an hour of focused calls.
+
+Here are Close's main features:
+
+- **Calling and texting:** on every plan, billed by use
+- **Lead lists:** save a filter, such as quotes without a call this week
+- **One history per customer:** calls, texts and emails together
+- **Workflows:** automated emails, texts and tasks, from Growth
+- **Power Dialer:** calls through a list, from Growth
+- **Call Assistant:** transcripts and summaries, as a paid extra
+
+**Pros**
+
+- **Fast to call from:** There's no separate phone system to set up.
+- **Everything on one page:** Whoever picks up the phone knows what was said before.
+- **Easy to try:** The 14-day trial needs no card.
+
+**Cons**
+
+- **Automation costs $99 a user:** On Essentials, follow-ups are done by hand.
+- **Usage is billed on top:** Add minutes and texts to your estimate.
+- **Too much for email-only sellers:** You'd pay for calling tools you don't need.
+
+Close is the best option here if most of your sales happen on the phone. Three people pay $105 a month on Essentials, plus calls. If the budget is tighter, Freshsales also has a phone built in.
+
+### 6. Freshsales
+
+- **Best for:** The lowest bill for a CRM with a built-in phone
+- **Pricing:** [Growth is $9 per user a month](https://www.freshworks.com/crm/pricing/), Pro $39 and Enterprise $59, billed yearly
+
+Freshsales is a CRM with phone, chat and email included from its first paid plan. You can call a customer, answer a website chat and track the deal without extra software.
+
+Growth covers the basics, and you'll use reminders to follow up. Automatic sales sequences start on Pro.
+
+Here are Freshsales's main features:
+
+- **Phone, chat and email:** from Growth
+- **Deal board:** from Growth
+- **Email templates and basic workflows:** from Growth
+- **Sales sequences:** automatic follow-ups, from Pro
+- **Contact scoring:** shows who to call first, from Pro
+- **Freddy AI Agent:** a chatbot with 500 sessions included once
+
+**Pros**
+
+- **A very low price:** Three people pay less than one seat on many other tools here.
+- **Several channels included:** Phone and chat don't need an add-on.
+- **Room to grow:** Sequences and scoring are there when you need them.
+
+**Cons**
+
+- **Sequences cost much more:** Pro is $39 a user, over four times the price of Growth.
+- **Calls are billed separately:** Include minutes in your budget.
+- **Little help finding customers:** It's built for leads you already have.
+
+Freshsales is the best starting point on a small budget. Three people pay $27 a month on Growth, or $117 on Pro with automatic follow-ups.
+
+### 7. JustCall
+
+- **Best for:** Businesses whose customers prefer to text
+- **Pricing:** [Team is $29 per user a month](https://justcall.io/pricing/) with at least two users, Pro $49 and Pro Plus $89, billed yearly. Business and SalesPro are by quote
+
+JustCall is a phone and texting service that works alongside your CRM. Your team can call and text from one business number, and each conversation is written up and sent to the customer's record.
+
+The Team plan now includes unlimited calling minutes and 500 text segments per user. A longer message counts as more than one segment.
+
+Here are JustCall's main features:
+
+- **Calls and texts from one number:** with local numbers in more than 70 countries
+- **Unlimited calling minutes:** on Team, Pro and Pro Plus
+- **AI transcripts:** on every plan
+- **100+ CRM and data integrations:** on every plan
+- **Bulk texts and power dialer:** from Pro
+- **AI call scoring and coaching:** on Pro Plus
+
+**Pros**
+
+- **Predictable calling costs:** Minutes are included, so a busy week doesn't raise the bill.
+- **Keeps your current CRM:** You add calling and texting without moving your data.
+- **Records are filled in for you:** Calls are transcribed and logged.
+
+**Cons**
+
+- **At least two users:** A person working alone pays for two seats.
+- **Text limits:** Large campaigns need a bundle or a higher plan.
+- **Business texting may need registration:** Some countries ask for it before you can send, so allow time for the setup.
+
+JustCall is a practical add-on if your CRM works well but doesn't handle texts. Three people pay $87 a month on Team. If you don't have a CRM yet, Close covers calls, texts and records together.
+
+### 8. Nutshell
+
+- **Best for:** One simple tool for sales, website leads and newsletters
+- **Pricing:** [From $13 per user a month](https://www.nutshell.com/pricing) on Foundation, then Growth $25, Pro $42, Business $59 and Enterprise $79, billed yearly
+
+Nutshell is a CRM for small teams that also covers the steps before a sale. Web forms, chat and landing pages come with every plan, so leads from your site go straight into the pipeline.
+
+Automatic follow-ups arrive on Pro. Newsletters are an add-on, from $25 a month for 1,000 contacts.
+
+Here are Nutshell's main features:
+
+- **Unlimited contacts:** on every plan
+- **Web chat, forms and landing pages:** on every plan
+- **Email and calendar sync:** on every plan
+- **Lead assignment rules:** from Growth
+- **Sales automation and meeting scheduler:** from Pro
+- **Texting:** two-way, through a paid add-on
+
+**Pros**
+
+- **Covers a lot in one tool:** You may not need separate software for forms or chat.
+- **Free live support:** Help and data migration are included on every plan.
+- **A low entry price:** You can start at $13 a user.
+
+**Cons**
+
+- **Automation needs Pro:** That's more than three times the Foundation price.
+- **100 open leads on Foundation:** Busy teams will outgrow it quickly.
+- **A small AI allowance:** Foundation includes ten AI results a month and Growth 20.
+
+Nutshell is a good fit for a small business that wants fewer tools and helpful support. Three people pay $126 a month on Pro, the plan with automated follow-ups.
+
 ## All 8 compared
 
 ```tools
 Tool | Domain | Reaches people by | Three people a month | Best for
+Omniscient | tryomniscient.com | Email, texts, LinkedIn | $177 | Selling to businesses
 Freshsales | freshsales.io | Phone, chat, email | $27 plus calls | The lowest bill
 lemlist | lemlist.com | Email | $55 | One person sending
 Mixmax | mixmax.com | Email | $87 | Gmail users
@@ -331,7 +332,6 @@ JustCall | justcall.io | Texts and calls | $87 | Customers who text
 Close | close.com | Phone, texts, email | $105 plus calls | Phone sales
 Nutshell | nutshell.com | Email, chat | $126 | Several jobs in one tool
 Apollo | apollo.io | Email | $147 | Finding new contacts
-Omniscient | tryomniscient.com | Email, texts, LinkedIn | $177 | Selling to businesses
 ```
 
 ![Three people a month: Freshsales $27, lemlist $55, Mixmax $87, JustCall $87, Close $105, Nutshell $126, Apollo $147, Omniscient $177](/assets/blog/best-sales-engagement-tools-for-small-business/three-people.svg)

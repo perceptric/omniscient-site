@@ -111,177 +111,7 @@ Here are Klaviyo's main features:
 
 Klaviyo is the first choice for an online store. A shop with 500 profiles can start at $20 a month. If you don't sell online, pick Brevo.
 
-### 3. Brevo
-
-- **Best for:** Local businesses and small teams that send newsletters
-- **Pricing:** [Free](https://www.brevo.com/pricing/) with 300 emails a day, then Starter from $9 a month and Standard from $18
-
-Brevo is an email marketing platform with a simple CRM. Its AI, called Aura, writes campaign copy, sorts people into groups and works out a good time to send.
-
-It suits a gym, a museum or a small chain of cafés, where the main job is keeping in touch with people who already know you. The price depends on how many emails you send, so a large contact list costs nothing extra if you only write to it once a month.
-
-**A good first task:** the monthly newsletter. Give Aura last month's version and this month's news, then compare how long it takes.
-
-Here are Brevo's main features:
-
-- **AI content generator:** drafts subject lines and email copy, on every plan
-- **Email editor, templates and forms:** from Starter
-- **Audience segments:** from Starter
-- **Marketing automation and send-time AI:** from Standard
-- **A/B testing:** from Standard
-- **Texts:** sold as separate credits
-- **WhatsApp:** from Professional, at $499 a month
-- **ChatGPT and Claude connections:** manage campaigns from there, from Starter
-
-**Pros**
-
-- **Low cost to run:** Starter is $9 a month, and automation comes at $18.
-- **You pay for sending:** A growing list doesn't raise your bill unless you email more.
-- **A useful free plan:** 300 emails a day is enough for many small lists.
-
-**Cons**
-
-- **Automation needs Standard:** Starter covers campaigns, but not automatic sequences.
-- **Less shopping data than Klaviyo:** Online stores will find it harder to target by purchase.
-- **A steep last step:** The plan after Standard is $499 a month.
-
-Brevo is a low-cost choice for simple email marketing. A small list can start free or at $9 a month, or at $18 with automation. Move to Klaviyo if you open an online shop, or HubSpot if you need several agents working on content.
-
-### 4. ActiveCampaign
-
-- **Best for:** Businesses with a long buying process and detailed follow-up
-- **Pricing:** [Depends on your contacts](https://www.activecampaign.com/pricing). For 1,000 contacts, billed yearly, Starter is $15 a month, Plus is $49 and Pro is $79. Prices change with your list size, so confirm yours on its pricing page
-
-ActiveCampaign is an email marketing and automation platform, with a sales CRM available alongside it. It's known for its automations, which are rules such as "wait nine days, then send this to people who read the last one". They're useful when customers take months to decide, as they do for a new kitchen or a training course.
-
-The AI makes this easier in two ways. You can describe an automation and have it built for you, and it suggests improvements to the ones you run, such as adding a WhatsApp message to a welcome series. You can also manage it from ChatGPT or Claude.
-
-**A good first task:** ask which of your current automations get the least attention, then improve or remove one.
-
-Here are ActiveCampaign's main features:
-
-- **AI automation builder:** turns a description into a working automation, on every plan
-- **AI campaign builder:** on every plan
-- **Suggested actions and segments:** on every plan
-- **950+ ready-made automations:** to start from, on every plan
-- **AI text and images:** from Plus
-- **Texts and WhatsApp:** paid add-ons, from Plus
-- **Predictive sending:** chooses a time for each person, from Pro
-
-**Pros**
-
-- **Strong automation at a low price:** Multi-step email flows come with the first plan.
-- **AI on every plan:** You can test the builders before you upgrade.
-- **Plenty of starting points:** The ready-made automations save you from beginning with a blank page.
-
-**Cons**
-
-- **One user on Starter and Plus:** A second person needs Pro.
-- **Starter limits each automation to 5 actions:** Longer sequences need Plus.
-- **The price follows your list:** Expect to pay more as contacts are added.
-
-ActiveCampaign is a good choice if follow-up is what wins you customers. If you work alone, you can start with Starter at $15 and move to Plus when five actions aren't enough. If you only send a newsletter, Brevo is simpler.
-
-### 5. Salesforce Agentforce
-
-- **Best for:** Larger marketing teams that already use Salesforce
-- **Pricing:** [Free to start](https://www.salesforce.com/agentforce/pricing/) with Salesforce Foundations, then $500 per 100,000 credits or $2 per conversation
-
-Agentforce is Salesforce's platform for AI agents. For marketing, the main one is the Campaign Agent. You give it a goal and limits, and it creates content, decides what to send to each customer and keeps adjusting the campaign while it runs.
-
-It works from the customer data in Salesforce, which is its strength and its main requirement. You'll want someone who knows the system well to set it up and watch it.
-
-**A good first task:** one campaign with a narrow goal and a small audience, planned with your Salesforce admin.
-
-Here are Agentforce's main features for marketing:
-
-- **Campaign Agent:** works toward a goal and improves the campaign as results come in
-- **Two-way conversations:** customers can reply to messages by email, text and on your website
-- **AI SDR agent:** talks to inbound buyers on your site and by email
-- **Personalized content:** put together for each customer
-- **Suggestive and autonomous modes:** for deal updates, choose whether an agent proposes a change or makes it
-
-**Pros**
-
-- **Improves campaigns while they run:** You don't have to wait for the end to act on results.
-- **Uses your Salesforce data:** Agents can draw on the full customer history.
-- **Start without a fee:** Foundations lets you try it before you buy credits.
-
-**Cons**
-
-- **Costs are hard to predict:** Usage pricing depends on how many actions or conversations you have.
-- **Needs specialist setup:** Without an admin, it'll take a long time to get value from it.
-- **Too large for one marketer:** The other tools here give a small team results much sooner.
-
-Agentforce makes sense if Salesforce already runs your business and you have people to manage it. A standard action uses 20 credits, or about $0.10, so ask for an estimate based on your real volume. If you don't use Salesforce, choose HubSpot.
-
-### 6. Notion
-
-- **Best for:** Planning, briefs and keeping marketing knowledge in one place
-- **Pricing:** [Free](https://www.notion.com/pricing), then Plus at $10 per seat a month and Business at $20, billed yearly. The AI is on Business
-
-Notion is a shared workspace for documents, wikis and databases, with AI that can act on what's in it. Marketing teams can use it for the work that happens before a campaign starts: writing briefs, chasing approvals and finding the right version of the logo.
-
-Notion Agent can turn meeting notes into a brief or update a content calendar. Custom Agents run by themselves on a schedule or when something happens, so you could have one post a summary of late tasks every Monday.
-
-**A good first task:** a weekly summary of what's due and who's responsible for it.
-
-Here are Notion's main features:
-
-- **Pages and databases:** content calendars, briefs and brand guidelines, on every plan
-- **Notion Agent:** creates and edits pages from a request, on Business
-- **Custom Agents:** handle repeated tasks on a trigger or schedule, on Business
-- **Meeting notes:** on Business
-- **AI credits:** 1,500 standard and 500 select credits per member a month, on Business
-
-**Pros**
-
-- **Handles the planning work:** It covers the part of marketing that campaign tools leave out.
-- **Agents in plain words:** You describe the job, choose when it runs and share it with your team.
-- **Answers from your own pages:** Briefs can follow the guidelines you've already written.
-
-**Cons**
-
-- **It doesn't send campaigns:** You'll still need an email or ads tool.
-- **AI needs Business:** Free and Plus only include a trial.
-- **It depends on tidy notes:** Old or missing pages lead to weak answers.
-
-Notion is a good addition for teams that lose time to coordination. Three people on Business pay $60 a month, billed yearly. If you only need to write to customers, spend that budget on a campaign tool first.
-
-### 7. Zapier
-
-- **Best for:** Connecting the marketing tools you already use
-- **Pricing:** [Free](https://zapier.com/pricing) with 100 tasks a month, then Professional from $19.99 a month with 750 tasks and Team from $69 with 2,000, billed yearly
-
-Zapier is an automation tool that connects your apps and moves information between them. A new form entry can create a contact, or a five-star review can become a draft social post for you to edit. It works with more than 10,000 apps, so your current tools are probably covered.
-
-Zapier Agents go a step further. You describe a job, give the agent some company knowledge and connect the apps it needs. The agent can then do things like research a lead or summarize a Slack thread.
-
-**A good first task:** turn new reviews into draft posts. If a draft isn't right, nothing has been published.
-
-Here are Zapier's main features:
-
-- **Zaps:** two-step automations on Free, and multi-step ones from Professional
-- **Zapier Agents:** AI helpers that work across your connected apps
-- **Templates:** ready-made agents for lead research, support replies and content
-- **Zapier MCP:** lets Claude or ChatGPT use your apps, on every plan
-- **Shared Zaps:** for up to 25 people, on Team
-
-**Pros**
-
-- **Connects almost anything:** You can keep the tools you like and link them.
-- **Free to test:** 100 tasks a month is enough for one or two small automations.
-- **No code needed:** You choose the apps and steps from menus.
-
-**Cons**
-
-- **You design the process:** Zapier won't tell you what your marketing should do next.
-- **Tasks add up:** Each action counts, so a busy automation can push you to a bigger plan.
-- **It needs checking:** If a connected app changes, a Zap can stop, so review it regularly.
-
-Zapier is the right pick when your tools are fine but don't talk to each other. You can start free and pay $19.99 a month when you need longer automations. It isn't a replacement for an email platform.
-
-### 8. Omniscient
+### 3. Omniscient
 
 - **Best for:** B2B teams that need to find and contact new companies
 - **Pricing:** [$59 per seat a month](/pricing/) billed yearly, or $71 billed monthly. There's one plan, with 500 verified contacts a month in each seat
@@ -338,18 +168,188 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 Choose Omniscient if "marketing" at your company mostly means finding new business customers. One person pays $59 a month, with 500 contacts and a LinkedIn account included. You can try every feature for 14 days with 300 verified contacts and no card. If you have a large audience to write to every week, HubSpot or Brevo is the better fit.
 
+### 4. Brevo
+
+- **Best for:** Local businesses and small teams that send newsletters
+- **Pricing:** [Free](https://www.brevo.com/pricing/) with 300 emails a day, then Starter from $9 a month and Standard from $18
+
+Brevo is an email marketing platform with a simple CRM. Its AI, called Aura, writes campaign copy, sorts people into groups and works out a good time to send.
+
+It suits a gym, a museum or a small chain of cafés, where the main job is keeping in touch with people who already know you. The price depends on how many emails you send, so a large contact list costs nothing extra if you only write to it once a month.
+
+**A good first task:** the monthly newsletter. Give Aura last month's version and this month's news, then compare how long it takes.
+
+Here are Brevo's main features:
+
+- **AI content generator:** drafts subject lines and email copy, on every plan
+- **Email editor, templates and forms:** from Starter
+- **Audience segments:** from Starter
+- **Marketing automation and send-time AI:** from Standard
+- **A/B testing:** from Standard
+- **Texts:** sold as separate credits
+- **WhatsApp:** from Professional, at $499 a month
+- **ChatGPT and Claude connections:** manage campaigns from there, from Starter
+
+**Pros**
+
+- **Low cost to run:** Starter is $9 a month, and automation comes at $18.
+- **You pay for sending:** A growing list doesn't raise your bill unless you email more.
+- **A useful free plan:** 300 emails a day is enough for many small lists.
+
+**Cons**
+
+- **Automation needs Standard:** Starter covers campaigns, but not automatic sequences.
+- **Less shopping data than Klaviyo:** Online stores will find it harder to target by purchase.
+- **A steep last step:** The plan after Standard is $499 a month.
+
+Brevo is a low-cost choice for simple email marketing. A small list can start free or at $9 a month, or at $18 with automation. Move to Klaviyo if you open an online shop, or HubSpot if you need several agents working on content.
+
+### 5. ActiveCampaign
+
+- **Best for:** Businesses with a long buying process and detailed follow-up
+- **Pricing:** [Depends on your contacts](https://www.activecampaign.com/pricing). For 1,000 contacts, billed yearly, Starter is $15 a month, Plus is $49 and Pro is $79. Prices change with your list size, so confirm yours on its pricing page
+
+ActiveCampaign is an email marketing and automation platform, with a sales CRM available alongside it. It's known for its automations, which are rules such as "wait nine days, then send this to people who read the last one". They're useful when customers take months to decide, as they do for a new kitchen or a training course.
+
+The AI makes this easier in two ways. You can describe an automation and have it built for you, and it suggests improvements to the ones you run, such as adding a WhatsApp message to a welcome series. You can also manage it from ChatGPT or Claude.
+
+**A good first task:** ask which of your current automations get the least attention, then improve or remove one.
+
+Here are ActiveCampaign's main features:
+
+- **AI automation builder:** turns a description into a working automation, on every plan
+- **AI campaign builder:** on every plan
+- **Suggested actions and segments:** on every plan
+- **950+ ready-made automations:** to start from, on every plan
+- **AI text and images:** from Plus
+- **Texts and WhatsApp:** paid add-ons, from Plus
+- **Predictive sending:** chooses a time for each person, from Pro
+
+**Pros**
+
+- **Strong automation at a low price:** Multi-step email flows come with the first plan.
+- **AI on every plan:** You can test the builders before you upgrade.
+- **Plenty of starting points:** The ready-made automations save you from beginning with a blank page.
+
+**Cons**
+
+- **One user on Starter and Plus:** A second person needs Pro.
+- **Starter limits each automation to 5 actions:** Longer sequences need Plus.
+- **The price follows your list:** Expect to pay more as contacts are added.
+
+ActiveCampaign is a good choice if follow-up is what wins you customers. If you work alone, you can start with Starter at $15 and move to Plus when five actions aren't enough. If you only send a newsletter, Brevo is simpler.
+
+### 6. Salesforce Agentforce
+
+- **Best for:** Larger marketing teams that already use Salesforce
+- **Pricing:** [Free to start](https://www.salesforce.com/agentforce/pricing/) with Salesforce Foundations, then $500 per 100,000 credits or $2 per conversation
+
+Agentforce is Salesforce's platform for AI agents. For marketing, the main one is the Campaign Agent. You give it a goal and limits, and it creates content, decides what to send to each customer and keeps adjusting the campaign while it runs.
+
+It works from the customer data in Salesforce, which is its strength and its main requirement. You'll want someone who knows the system well to set it up and watch it.
+
+**A good first task:** one campaign with a narrow goal and a small audience, planned with your Salesforce admin.
+
+Here are Agentforce's main features for marketing:
+
+- **Campaign Agent:** works toward a goal and improves the campaign as results come in
+- **Two-way conversations:** customers can reply to messages by email, text and on your website
+- **AI SDR agent:** talks to inbound buyers on your site and by email
+- **Personalized content:** put together for each customer
+- **Suggestive and autonomous modes:** for deal updates, choose whether an agent proposes a change or makes it
+
+**Pros**
+
+- **Improves campaigns while they run:** You don't have to wait for the end to act on results.
+- **Uses your Salesforce data:** Agents can draw on the full customer history.
+- **Start without a fee:** Foundations lets you try it before you buy credits.
+
+**Cons**
+
+- **Costs are hard to predict:** Usage pricing depends on how many actions or conversations you have.
+- **Needs specialist setup:** Without an admin, it'll take a long time to get value from it.
+- **Too large for one marketer:** The other tools here give a small team results much sooner.
+
+Agentforce makes sense if Salesforce already runs your business and you have people to manage it. A standard action uses 20 credits, or about $0.10, so ask for an estimate based on your real volume. If you don't use Salesforce, choose HubSpot.
+
+### 7. Notion
+
+- **Best for:** Planning, briefs and keeping marketing knowledge in one place
+- **Pricing:** [Free](https://www.notion.com/pricing), then Plus at $10 per seat a month and Business at $20, billed yearly. The AI is on Business
+
+Notion is a shared workspace for documents, wikis and databases, with AI that can act on what's in it. Marketing teams can use it for the work that happens before a campaign starts: writing briefs, chasing approvals and finding the right version of the logo.
+
+Notion Agent can turn meeting notes into a brief or update a content calendar. Custom Agents run by themselves on a schedule or when something happens, so you could have one post a summary of late tasks every Monday.
+
+**A good first task:** a weekly summary of what's due and who's responsible for it.
+
+Here are Notion's main features:
+
+- **Pages and databases:** content calendars, briefs and brand guidelines, on every plan
+- **Notion Agent:** creates and edits pages from a request, on Business
+- **Custom Agents:** handle repeated tasks on a trigger or schedule, on Business
+- **Meeting notes:** on Business
+- **AI credits:** 1,500 standard and 500 select credits per member a month, on Business
+
+**Pros**
+
+- **Handles the planning work:** It covers the part of marketing that campaign tools leave out.
+- **Agents in plain words:** You describe the job, choose when it runs and share it with your team.
+- **Answers from your own pages:** Briefs can follow the guidelines you've already written.
+
+**Cons**
+
+- **It doesn't send campaigns:** You'll still need an email or ads tool.
+- **AI needs Business:** Free and Plus only include a trial.
+- **It depends on tidy notes:** Old or missing pages lead to weak answers.
+
+Notion is a good addition for teams that lose time to coordination. Three people on Business pay $60 a month, billed yearly. If you only need to write to customers, spend that budget on a campaign tool first.
+
+### 8. Zapier
+
+- **Best for:** Connecting the marketing tools you already use
+- **Pricing:** [Free](https://zapier.com/pricing) with 100 tasks a month, then Professional from $19.99 a month with 750 tasks and Team from $69 with 2,000, billed yearly
+
+Zapier is an automation tool that connects your apps and moves information between them. A new form entry can create a contact, or a five-star review can become a draft social post for you to edit. It works with more than 10,000 apps, so your current tools are probably covered.
+
+Zapier Agents go a step further. You describe a job, give the agent some company knowledge and connect the apps it needs. The agent can then do things like research a lead or summarize a Slack thread.
+
+**A good first task:** turn new reviews into draft posts. If a draft isn't right, nothing has been published.
+
+Here are Zapier's main features:
+
+- **Zaps:** two-step automations on Free, and multi-step ones from Professional
+- **Zapier Agents:** AI helpers that work across your connected apps
+- **Templates:** ready-made agents for lead research, support replies and content
+- **Zapier MCP:** lets Claude or ChatGPT use your apps, on every plan
+- **Shared Zaps:** for up to 25 people, on Team
+
+**Pros**
+
+- **Connects almost anything:** You can keep the tools you like and link them.
+- **Free to test:** 100 tasks a month is enough for one or two small automations.
+- **No code needed:** You choose the apps and steps from menus.
+
+**Cons**
+
+- **You design the process:** Zapier won't tell you what your marketing should do next.
+- **Tasks add up:** Each action counts, so a busy automation can push you to a bigger plan.
+- **It needs checking:** If a connected app changes, a Zap can stop, so review it regularly.
+
+Zapier is the right pick when your tools are fine but don't talk to each other. You can start free and pay $19.99 a month when you need longer automations. It isn't a replacement for an email platform.
+
 ## The 8 tools side by side
 
 ```tools
 Tool | Domain | Main job | Starts at | Best for
 HubSpot | hubspot.com | Campaigns and content | $0 | Website leads
 Klaviyo | klaviyo.com | Email and texts | $0 | Online shops
+Omniscient | tryomniscient.com | Finding and contacting companies | $59 | B2B teams without a list
 Brevo | brevo.com | Newsletters | $0 | Local businesses
 ActiveCampaign | activecampaign.com | Automated follow-up | $15 for 1,000 contacts | Long buying decisions
 Salesforce Agentforce | salesforce.com | Self-adjusting campaigns | $0 | Larger Salesforce teams
 Notion | notion.com | Planning and briefs | $0 | Team coordination
 Zapier | zapier.com | Connecting tools | $0 | Existing tool stacks
-Omniscient | tryomniscient.com | Finding and contacting companies | $59 | B2B teams without a list
 ```
 
 ## What to give an agent, and what to keep

@@ -56,13 +56,13 @@ This table compares how each CRM handles phone calls, with the lowest price that
 Tool | Domain | Logs phone calls | AI summary of phone calls | Starting price
 Nutshell | nutshell.com | Yes | Yes, with a monthly limit | [$13/user/month](https://www.nutshell.com/pricing)
 Close | close.com | Yes, own phone | As a paid extra | [$35/user/month for teams, plus calls](https://www.close.com/pricing)
+Omniscient | tryomniscient.com | No, online meetings only | Online meetings only | [$59/seat/month](/pricing/)
 Copper | copper.com | Yes | Not listed | [$59/seat/month](https://www.copper.com/pricing)
 Capsule | capsulecrm.com | Yes | Not listed | [$0 for 2 users](https://capsulecrm.com/pricing/)
 Attio | attio.com | A note after the call | Not listed for phones | [$0 for 3 seats](https://attio.com/pricing)
 HubSpot | hubspot.com | Depends on the app | Depends on the app | [$0 for 2 users](https://www.hubspot.com/products/sales)
 Pipedrive | pipedrive.com | Depends on the app | Depends on the app | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Salesforce | salesforce.com | Depends on the app | Depends on the app | [$25/user/month](https://www.salesforce.com/sales/pricing/)
-Omniscient | tryomniscient.com | No, online meetings only | Online meetings only | [$59/seat/month](/pricing/)
 ```
 
 ### 1. Nutshell
@@ -145,245 +145,12 @@ Here are Close's main features:
 
 Choose Close if selling by phone takes up most of your day. Six users pay $210 a month on Essentials or $594 on Growth, before calls. If most of your calls are customers phoning you for help, Nutshell with your current phone system is a better fit.
 
-### 3. Copper
-
-- **Best for:** Google Workspace teams on RingCentral or Ringover
-- **Pricing:** $59 per seat a month for Professional, billed yearly, which is the plan the connection needs
-
-Copper is a CRM that works inside Gmail and Google Calendar. With RingCentral connected, it shows the caller's information when the phone rings, so you can greet people with their history in front of you.
-
-You can click a number to dial and type notes during the call, and they're saved on the contact. Calls and texts are logged automatically, and they count in the activity reports, which helps a manager see how busy each person is.
-
-With Ringover, you get one-click calling, and your contacts and call logs stay in sync.
-
-Here are Copper's main features:
-
-- **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
-- **Reports:** activity and pipeline reports from Professional, and custom ones on Business
-- **Workflow automation:** from Professional
-- **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
-- **Google Contacts and Drive sync:** people and files stay connected, on every plan
-- **Task automation:** creates your to-dos for you, on every plan
-- **Email templates:** on every plan
-- **LinkedIn:** add someone as a contact in one click, on every plan
-- **Mobile apps:** on every plan
-- **Pipelines:** basic ones on every plan, with won and lost tracking from Professional
-- **Bulk email and open tracking:** from Professional
-- **Email series:** automated follow-ups, on Business
-
-**Pros**
-
-- **Caller details on screen:** You can see who's calling as the phone rings.
-- **Notes during the call:** They're saved with the contact, so you don't need to write them up later.
-- **Works in Gmail:** Your team can use it without learning a separate app.
-
-**Cons**
-
-- **Needs Professional or Business:** The $23 Basic plan doesn't include the RingCentral connection.
-- **Aircall isn't listed:** It doesn't appear on Copper's integrations page.
-- **Contact limit:** Professional stops at 15,000 contacts.
-
-Copper is a good choice for a company that already uses Google and RingCentral. Six seats cost $354 a month on Professional. If you use Aircall, choose Nutshell, Capsule or Attio.
-
-### 4. Capsule
-
-- **Best for:** Small companies on Aircall that also manage jobs or projects
-- **Pricing:** Free for two users, then from $18 per user a month, billed yearly
-
-Capsule is a CRM for small businesses that covers contacts, sales pipelines and projects. Its Aircall connection is detailed. You can make and answer calls from Capsule, and it saves calls, texts, recordings and voicemails to the customer's record.
-
-The project boards can help after a call, too. For the coffee machine company, a repair request could become a project with its own steps, such as collecting the machine, ordering a part and returning it.
-
-The connection needs a Zapier plan with multi-step Zaps, meaning automations that perform more than one action. Include that cost when you compare prices, even if you're on Capsule's free plan.
-
-Here are Capsule's main features:
-
-- **Contacts:** 250 on Free, 30,000 on Starter, and 60,000 on Growth
-- **Sales pipelines:** one on Free and five on Growth
-- **Project boards:** manage the work after you win it, with five on Growth
-- **Shared mailbox:** your whole team can answer from an address like sales@, from Starter
-- **Email templates:** from Starter
-- **Accounting:** connects to Xero and QuickBooks
-- **Email sync:** logs your Gmail and Outlook emails, from Growth
-- **Workflow automations:** from Growth
-- **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
-- **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
-- **AI connectors:** use Capsule from ChatGPT or Claude, from Growth
-
-**Pros**
-
-- **Saves more than calls:** Recordings, texts and voicemails are on the customer's record too.
-- **Listed for every plan:** You can connect Aircall even on Free.
-- **Handles the job after the call:** Project boards track repairs and deliveries.
-
-**Cons**
-
-- **Needs a Zapier plan:** That's another subscription and another system to look after.
-- **No RingCentral or Ringover listed:** It's only an option for Aircall users.
-- **Growth holds key features:** Email sync and automations start at $36 a user.
-
-Capsule suits a small company where a phone call is the start of a job. Six people pay $108 a month on Starter or $216 on Growth, plus Zapier. If you only need calls logged and summarized, Nutshell is simpler.
-
-### 5. Attio
-
-- **Best for:** Startups that make calls from their desks
-- **Pricing:** Free for three seats, then Plus is $40 a month with one seat and $35 for each extra seat, billed yearly
-
-Attio is a flexible CRM that builds records from your email and calendar. You can start a call from a person's record. With RingCentral, the phone opens inside Attio. With Aircall, the number opens in Aircall's desktop app and you press dial there.
-
-After an Aircall call, Attio adds a note to the person. That's less detail than Nutshell provides, but you'll have a record that the call took place.
-
-The Aircall connection doesn't work on mobile. If your team makes many calls on the road, those won't be recorded.
-
-Here are Attio's main features:
-
-- **Automatic records:** contacts and companies get created from your email and calendar
-- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
-- **Automatic enrichment:** company and contact details filled in, on every plan
-- **Workflows:** automations that run on monthly credits, on every plan
-- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
-- **MCP:** connect Claude or ChatGPT to your workspace, on every plan
-- **Sequences:** automated outreach, from Pro
-- **Call intelligence:** recording and notes for your calls, from Pro
-- **Custom objects:** from Pro
-- **SSO and audit logs:** an add-on for Pro, and included with Ultra
-
-**Pros**
-
-- **Free for three people:** You can test the phone connection without paying.
-- **Supports Aircall and RingCentral:** Either one can start a call from a contact.
-- **Less typing overall:** People and companies are created from your email.
-
-**Cons**
-
-- **Desktop only for Aircall:** Mobile calls aren't covered.
-- **An extra step to dial:** You press call in Attio, then dial in Aircall.
-- **Built-in call notes need Pro:** That costs $100 a month with one seat.
-
-Attio is a very good CRM with a basic phone connection. Six people pay $215 a month on Plus or $495 on Pro. Choose it for its flexible records, and pick another tool if detailed call logs are your priority.
-
-### 6. HubSpot
-
-- **Best for:** Companies where sales and support speak to the same customers
-- **Pricing:** Free for two users, then from $20 per seat a month
-
-HubSpot is a customer platform that joins a CRM with sales, marketing and support software. It keeps emails, calls and notes on one contact, and it includes support tickets, which are customer requests that stay open until they're resolved.
-
-That shared view is useful for a business that sells and repairs. If a café reports a leaking machine on Monday, the salesperson planning to offer them a second one on Tuesday will see the open problem first.
-
-Zapier connects HubSpot with Aircall and RingCentral. Check your phone system's own HubSpot app before you use it, because it may save more detail.
-
-Here are HubSpot's main features:
-
-- **Contact management:** every contact with their full history of emails, calls, and notes
-- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
-- **Email tracking:** get a notification when someone opens your email
-- **Email templates:** save your best emails and share them with your team
-- **Forms and live chat:** leads from your website go straight into the CRM
-- **Meeting links:** let people book a time on your calendar
-- **Reporting dashboard:** one place for your sales, marketing, and support numbers
-- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
-- **App marketplace:** connects to over 2,000 apps
-- **Mobile app:** for iPhone and Android
-- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
-- **Forecasting:** also on Professional
-
-**Pros**
-
-- **Sales and support in one record:** Both teams can see recent problems and open deals.
-- **Free plan for testing:** You can try your phone connection before paying.
-- **Large marketplace:** Over 2,000 apps connect, so you have several ways to link a phone system.
-
-**Cons**
-
-- **Call details depend on the connection:** What's saved varies by the app you choose.
-- **Costly automation:** Sequences and forecasting need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
-- **Free covers two users:** A team of six answering calls needs a paid plan.
-
-HubSpot is a good choice if the phone is one of several ways customers reach you. Six people pay $120 a month on Starter. If logging calls is your main goal, Nutshell takes less setup.
-
-### 7. Pipedrive
-
-- **Best for:** Salespeople who make many calls and manage a lot of deals
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-
-Pipedrive is a CRM built around a visual pipeline. After each call, you move the deal to its next stage and go on to the next one. For a team making 40 calls a day each, that quick update keeps the board accurate.
-
-You can also have deals turn red when they've been in one stage for too long, which shows you who to call next.
-
-Zapier connects Pipedrive to Aircall and RingCentral, and your phone company may have its own app.
-
-Here are Pipedrive's main features:
-
-- **Visual pipelines:** drag and drop your deals, on every plan
-- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
-- **Automations:** 50 per company on Growth and 150 on Premium
-- **Unlimited contacts:** no cap on any plan
-- **Email sync:** from Growth, with one account a user
-- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
-- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
-- **Email sequences:** 5 per company on Growth and 25 on Premium
-- **Forecast view:** your expected revenue by stage, from Growth
-- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
-- **AI email writing:** from Premium
-- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
-
-**Pros**
-
-- **Quick to update between calls:** You drag the deal to its next stage and carry on with your list.
-- **Highlights inactive deals:** The red marker helps you plan your next calls.
-- **No contact limit:** Long call lists don't push you to a higher plan.
-
-**Cons**
-
-- **No direct phone connection confirmed:** You'll rely on Zapier or your phone company's app.
-- **Email sync starts on Growth:** Automations start there too.
-- **Prices need checking:** They aren't listed in this guide, so look them up for your team size.
-
-Pipedrive is a good fit if tracking deals matters more to you than detailed call notes. Use the 14-day trial to test the phone connection with real calls. If it saves too little, compare it with Nutshell or Close.
-
-### 8. Salesforce
-
-- **Best for:** Larger companies with a dedicated call center
-- **Pricing:** Starter is $25 per user a month. Pro Suite is $100, billed yearly
-
-Salesforce is a customizable CRM platform for sales, service and marketing teams. It can be adapted to several teams with different processes, which makes it a natural option for companies with supervisors, call queues and an administrator.
-
-Zapier connects it to Aircall and RingCentral. For a larger team, ask your phone company to demonstrate its own Salesforce app and show what's saved to the record after a call.
-
-Here are Salesforce's main features:
-
-- **Sales, service, marketing, and commerce:** all in one app on Starter
-- **Gmail and Outlook integration:** on every plan
-- **Automatic sync:** emails, events, and contacts, on Starter
-- **Slack:** included with Starter at no extra cost
-- **Mobile app:** from Starter
-- **Quotes and forecasting:** from Pro Suite
-- **Flow Builder:** for automations, with 5 flows on Pro Suite
-- **API access:** a paid extra on Pro Suite
-- **Deal scoring and call insights:** from Core, at $195 a user
-- **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
-
-**Pros**
-
-- **Sales and service on Starter:** Both teams can work from the $25 plan.
-- **Room to grow:** You can move to a higher plan without changing systems.
-- **A 30-day trial:** That gives you time to test the phone connection properly.
-
-**Cons**
-
-- **Automation costs more:** Flow Builder starts on Pro Suite, at $100.
-- **Call insights are on a high plan:** They start on Core, at $195 a user.
-- **Needs an administrator:** Setup and upkeep are a lot for a small team.
-
-Salesforce is the right choice when your phone team is a full department. Six people pay $150 a month on Starter or $600 on Pro Suite, and a company that size will usually be better served by Nutshell or Capsule.
-
-### 9. Omniscient
+### 3. Omniscient
 
 - **Best for:** Teams whose important calls happen on Zoom, Google Meet or Teams
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
 
-[Omniscient](/) is an agentic CRM for B2B teams that sell through email and online meetings. It doesn't connect to Aircall or RingCentral, and it has no dialer. If customers reach you on a phone number, one of the eight tools above will serve you better.
+[Omniscient](/) is an agentic CRM for B2B teams that sell through email and online meetings. It doesn't connect to Aircall or RingCentral, and it has no dialer. If customers reach you on a phone number, one of the CRMs that connects to your phone system will serve you better.
 
 It's included because many teams have both kinds of call. Short questions come in by phone, while larger purchases are discussed on video. Omniscient is made for the second kind.
 
@@ -438,6 +205,239 @@ Omniscient works well for teams that sell over video and email. Six people pay $
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-aircall&start=crm
 ```
+
+### 4. Copper
+
+- **Best for:** Google Workspace teams on RingCentral or Ringover
+- **Pricing:** $59 per seat a month for Professional, billed yearly, which is the plan the connection needs
+
+Copper is a CRM that works inside Gmail and Google Calendar. With RingCentral connected, it shows the caller's information when the phone rings, so you can greet people with their history in front of you.
+
+You can click a number to dial and type notes during the call, and they're saved on the contact. Calls and texts are logged automatically, and they count in the activity reports, which helps a manager see how busy each person is.
+
+With Ringover, you get one-click calling, and your contacts and call logs stay in sync.
+
+Here are Copper's main features:
+
+- **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
+- **Reports:** activity and pipeline reports from Professional, and custom ones on Business
+- **Workflow automation:** from Professional
+- **Integrations:** Slack, QuickBooks, Mailchimp, and DocuSign, from Professional
+- **Google Contacts and Drive sync:** people and files stay connected, on every plan
+- **Task automation:** creates your to-dos for you, on every plan
+- **Email templates:** on every plan
+- **LinkedIn:** add someone as a contact in one click, on every plan
+- **Mobile apps:** on every plan
+- **Pipelines:** basic ones on every plan, with won and lost tracking from Professional
+- **Bulk email and open tracking:** from Professional
+- **Email series:** automated follow-ups, on Business
+
+**Pros**
+
+- **Caller details on screen:** You can see who's calling as the phone rings.
+- **Notes during the call:** They're saved with the contact, so you don't need to write them up later.
+- **Works in Gmail:** Your team can use it without learning a separate app.
+
+**Cons**
+
+- **Needs Professional or Business:** The $23 Basic plan doesn't include the RingCentral connection.
+- **Aircall isn't listed:** It doesn't appear on Copper's integrations page.
+- **Contact limit:** Professional stops at 15,000 contacts.
+
+Copper is a good choice for a company that already uses Google and RingCentral. Six seats cost $354 a month on Professional. If you use Aircall, choose Nutshell, Capsule or Attio.
+
+### 5. Capsule
+
+- **Best for:** Small companies on Aircall that also manage jobs or projects
+- **Pricing:** Free for two users, then from $18 per user a month, billed yearly
+
+Capsule is a CRM for small businesses that covers contacts, sales pipelines and projects. Its Aircall connection is detailed. You can make and answer calls from Capsule, and it saves calls, texts, recordings and voicemails to the customer's record.
+
+The project boards can help after a call, too. For the coffee machine company, a repair request could become a project with its own steps, such as collecting the machine, ordering a part and returning it.
+
+The connection needs a Zapier plan with multi-step Zaps, meaning automations that perform more than one action. Include that cost when you compare prices, even if you're on Capsule's free plan.
+
+Here are Capsule's main features:
+
+- **Contacts:** 250 on Free, 30,000 on Starter, and 60,000 on Growth
+- **Sales pipelines:** one on Free and five on Growth
+- **Project boards:** manage the work after you win it, with five on Growth
+- **Shared mailbox:** your whole team can answer from an address like sales@, from Starter
+- **Email templates:** from Starter
+- **Accounting:** connects to Xero and QuickBooks
+- **Email sync:** logs your Gmail and Outlook emails, from Growth
+- **Workflow automations:** from Growth
+- **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
+- **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
+- **AI connectors:** use Capsule from ChatGPT or Claude, from Growth
+
+**Pros**
+
+- **Saves more than calls:** Recordings, texts and voicemails are on the customer's record too.
+- **Listed for every plan:** You can connect Aircall even on Free.
+- **Handles the job after the call:** Project boards track repairs and deliveries.
+
+**Cons**
+
+- **Needs a Zapier plan:** That's another subscription and another system to look after.
+- **No RingCentral or Ringover listed:** It's only an option for Aircall users.
+- **Growth holds key features:** Email sync and automations start at $36 a user.
+
+Capsule suits a small company where a phone call is the start of a job. Six people pay $108 a month on Starter or $216 on Growth, plus Zapier. If you only need calls logged and summarized, Nutshell is simpler.
+
+### 6. Attio
+
+- **Best for:** Startups that make calls from their desks
+- **Pricing:** Free for three seats, then Plus is $40 a month with one seat and $35 for each extra seat, billed yearly
+
+Attio is a flexible CRM that builds records from your email and calendar. You can start a call from a person's record. With RingCentral, the phone opens inside Attio. With Aircall, the number opens in Aircall's desktop app and you press dial there.
+
+After an Aircall call, Attio adds a note to the person. That's less detail than Nutshell provides, but you'll have a record that the call took place.
+
+The Aircall connection doesn't work on mobile. If your team makes many calls on the road, those won't be recorded.
+
+Here are Attio's main features:
+
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **MCP:** connect Claude or ChatGPT to your workspace, on every plan
+- **Sequences:** automated outreach, from Pro
+- **Call intelligence:** recording and notes for your calls, from Pro
+- **Custom objects:** from Pro
+- **SSO and audit logs:** an add-on for Pro, and included with Ultra
+
+**Pros**
+
+- **Free for three people:** You can test the phone connection without paying.
+- **Supports Aircall and RingCentral:** Either one can start a call from a contact.
+- **Less typing overall:** People and companies are created from your email.
+
+**Cons**
+
+- **Desktop only for Aircall:** Mobile calls aren't covered.
+- **An extra step to dial:** You press call in Attio, then dial in Aircall.
+- **Built-in call notes need Pro:** That costs $100 a month with one seat.
+
+Attio is a very good CRM with a basic phone connection. Six people pay $215 a month on Plus or $495 on Pro. Choose it for its flexible records, and pick another tool if detailed call logs are your priority.
+
+### 7. HubSpot
+
+- **Best for:** Companies where sales and support speak to the same customers
+- **Pricing:** Free for two users, then from $20 per seat a month
+
+HubSpot is a customer platform that joins a CRM with sales, marketing and support software. It keeps emails, calls and notes on one contact, and it includes support tickets, which are customer requests that stay open until they're resolved.
+
+That shared view is useful for a business that sells and repairs. If a café reports a leaking machine on Monday, the salesperson planning to offer them a second one on Tuesday will see the open problem first.
+
+Zapier connects HubSpot with Aircall and RingCentral. Check your phone system's own HubSpot app before you use it, because it may save more detail.
+
+Here are HubSpot's main features:
+
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Email tracking:** get a notification when someone opens your email
+- **Email templates:** save your best emails and share them with your team
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Meeting links:** let people book a time on your calendar
+- **Reporting dashboard:** one place for your sales, marketing, and support numbers
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **App marketplace:** connects to over 2,000 apps
+- **Mobile app:** for iPhone and Android
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forecasting:** also on Professional
+
+**Pros**
+
+- **Sales and support in one record:** Both teams can see recent problems and open deals.
+- **Free plan for testing:** You can try your phone connection before paying.
+- **Large marketplace:** Over 2,000 apps connect, so you have several ways to link a phone system.
+
+**Cons**
+
+- **Call details depend on the connection:** What's saved varies by the app you choose.
+- **Costly automation:** Sequences and forecasting need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
+- **Free covers two users:** A team of six answering calls needs a paid plan.
+
+HubSpot is a good choice if the phone is one of several ways customers reach you. Six people pay $120 a month on Starter. If logging calls is your main goal, Nutshell takes less setup.
+
+### 8. Pipedrive
+
+- **Best for:** Salespeople who make many calls and manage a lot of deals
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
+
+Pipedrive is a CRM built around a visual pipeline. After each call, you move the deal to its next stage and go on to the next one. For a team making 40 calls a day each, that quick update keeps the board accurate.
+
+You can also have deals turn red when they've been in one stage for too long, which shows you who to call next.
+
+Zapier connects Pipedrive to Aircall and RingCentral, and your phone company may have its own app.
+
+Here are Pipedrive's main features:
+
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Unlimited contacts:** no cap on any plan
+- **Email sync:** from Growth, with one account a user
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Forecast view:** your expected revenue by stage, from Growth
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
+- **AI email writing:** from Premium
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
+
+**Pros**
+
+- **Quick to update between calls:** You drag the deal to its next stage and carry on with your list.
+- **Highlights inactive deals:** The red marker helps you plan your next calls.
+- **No contact limit:** Long call lists don't push you to a higher plan.
+
+**Cons**
+
+- **No direct phone connection confirmed:** You'll rely on Zapier or your phone company's app.
+- **Email sync starts on Growth:** Automations start there too.
+- **Prices need checking:** They aren't listed in this guide, so look them up for your team size.
+
+Pipedrive is a good fit if tracking deals matters more to you than detailed call notes. Use the 14-day trial to test the phone connection with real calls. If it saves too little, compare it with Nutshell or Close.
+
+### 9. Salesforce
+
+- **Best for:** Larger companies with a dedicated call center
+- **Pricing:** Starter is $25 per user a month. Pro Suite is $100, billed yearly
+
+Salesforce is a customizable CRM platform for sales, service and marketing teams. It can be adapted to several teams with different processes, which makes it a natural option for companies with supervisors, call queues and an administrator.
+
+Zapier connects it to Aircall and RingCentral. For a larger team, ask your phone company to demonstrate its own Salesforce app and show what's saved to the record after a call.
+
+Here are Salesforce's main features:
+
+- **Sales, service, marketing, and commerce:** all in one app on Starter
+- **Gmail and Outlook integration:** on every plan
+- **Automatic sync:** emails, events, and contacts, on Starter
+- **Slack:** included with Starter at no extra cost
+- **Mobile app:** from Starter
+- **Quotes and forecasting:** from Pro Suite
+- **Flow Builder:** for automations, with 5 flows on Pro Suite
+- **API access:** a paid extra on Pro Suite
+- **Deal scoring and call insights:** from Core, at $195 a user
+- **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
+
+**Pros**
+
+- **Sales and service on Starter:** Both teams can work from the $25 plan.
+- **Room to grow:** You can move to a higher plan without changing systems.
+- **A 30-day trial:** That gives you time to test the phone connection properly.
+
+**Cons**
+
+- **Automation costs more:** Flow Builder starts on Pro Suite, at $100.
+- **Call insights are on a high plan:** They start on Core, at $195 a user.
+- **Needs an administrator:** Setup and upkeep are a lot for a small team.
+
+Salesforce is the right choice when your phone team is a full department. Six people pay $150 a month on Starter or $600 on Pro Suite, and a company that size will usually be better served by Nutshell or Capsule.
 
 ## How to set up your phone and CRM without missing calls
 

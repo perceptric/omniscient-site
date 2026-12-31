@@ -62,8 +62,8 @@ Here's what ten people would pay on a plan with API access. Prices are for yearl
 Tool | Domain | API starts on | Ten people a month | Best for
 HubSpot | hubspot.com | Free | [$200](https://www.hubspot.com/products/sales) | Trying things out
 Attio | attio.com | Free | [$355](https://attio.com/pricing) | Data with its own shape
-Twenty | twenty.com | Every plan | [$90](https://twenty.com/pricing) | Low-cost custom records
 Omniscient | tryomniscient.com | Its one plan | [$590](/pricing/) | Apps that need full records
+Twenty | twenty.com | Every plan | [$90](https://twenty.com/pricing) | Low-cost custom records
 Zoho CRM | zoho.com | Free, with daily credits | [$140](https://www.zoho.com/crm/zohocrm-pricing.html) | Small budgets
 Close | close.com | Every plan | [$350](https://www.close.com/pricing) | Teams that call a lot
 Salesforce | salesforce.com | Pro Suite, for $25 extra | [$1,250](https://www.salesforce.com/sales/pricing/) | Companies that have it already
@@ -149,48 +149,7 @@ Here are Attio's main features:
 
 Attio is a strong choice when your data structure is central to how you sell. Price it on Pro from the beginning, because that's the plan you'd need for custom records. If standard contacts and deals are enough, HubSpot costs less.
 
-### 3. Twenty
-
-- **Best for:** Teams with someone who can read code
-- **Pricing:** Pro is free if you host it, or $9 per user a month in the cloud, billed yearly
-
-Twenty is an open source CRM, so you can see how it's made and change it. Custom records are included on every plan, which sets it apart from HubSpot and Attio.
-
-In the coffee machine example, you'd add a "Coffee machine" record with a serial number, a last cleaning date and a link to the office. It gets its own API endpoints right away, just like people and companies.
-
-Plan around the request limit. The cloud version accepts 100 requests a minute for the whole workspace. If ten reps open an app that makes 30 requests each, some will have to wait. Saving recent results in your app reduces that.
-
-You can also host the Pro version yourself for free, but you'd then be responsible for updates, backups and downtime.
-
-Here are Twenty's main features:
-
-- **Custom objects, fields, and views:** as many as you want, on every plan
-- **Open source:** host it yourself for free, or use the cloud version
-- **Workflows:** automate steps without code, on shared credits
-- **AI agents:** score leads and draft follow-ups, from Pro
-- **MCP:** use it from Claude, ChatGPT, or Cursor, on every Cloud plan
-- **Unlimited dashboards:** see your pipeline by stage and owner, from Pro
-- **Email and calendar sync:** with Google and Microsoft, from Pro
-- **Call recording:** 10 free hours per user a month, from Organization
-- **Detailed permissions and validation rules:** from Organization
-- **SSO:** on Enterprise in the cloud
-
-**Pros**
-
-- **Lowest price here:** Ten people pay $90 a month in the cloud, billed yearly.
-- **Unlimited custom records:** They're on every plan at no extra cost.
-- **API on every plan:** New record types can be used by your app as soon as you create them.
-- **You can move it:** The self-hosted version gives you another option if your needs change.
-
-**Cons**
-
-- **Low request limit:** 100 a minute is easy to reach with a busy app.
-- **Record permissions cost more:** Control over who sees what starts on Organization, at $19 a user billed yearly, even if you host Twenty yourself.
-- **Needs technical confidence:** You'll get the most from it if someone on the team is comfortable with code.
-
-Twenty is very good value for a team with a developer who'll be around to look after it. If the person building your apps might move on, a CRM that needs less technical care, such as HubSpot, is safer.
-
-### 4. Omniscient
+### 3. Omniscient
 
 - **Best for:** Apps that need a lot of detail about each customer
 - **Pricing:** $59 per seat a month, billed yearly, or $71 billed monthly. There's one plan, with every feature
@@ -247,6 +206,47 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ```
 
 Omniscient is a good fit if your apps depend on complete customer data and your reps also need new leads. If you mainly want a free place to experiment, HubSpot is the better choice.
+
+### 4. Twenty
+
+- **Best for:** Teams with someone who can read code
+- **Pricing:** Pro is free if you host it, or $9 per user a month in the cloud, billed yearly
+
+Twenty is an open source CRM, so you can see how it's made and change it. Custom records are included on every plan, which sets it apart from HubSpot and Attio.
+
+In the coffee machine example, you'd add a "Coffee machine" record with a serial number, a last cleaning date and a link to the office. It gets its own API endpoints right away, just like people and companies.
+
+Plan around the request limit. The cloud version accepts 100 requests a minute for the whole workspace. If ten reps open an app that makes 30 requests each, some will have to wait. Saving recent results in your app reduces that.
+
+You can also host the Pro version yourself for free, but you'd then be responsible for updates, backups and downtime.
+
+Here are Twenty's main features:
+
+- **Custom objects, fields, and views:** as many as you want, on every plan
+- **Open source:** host it yourself for free, or use the cloud version
+- **Workflows:** automate steps without code, on shared credits
+- **AI agents:** score leads and draft follow-ups, from Pro
+- **MCP:** use it from Claude, ChatGPT, or Cursor, on every Cloud plan
+- **Unlimited dashboards:** see your pipeline by stage and owner, from Pro
+- **Email and calendar sync:** with Google and Microsoft, from Pro
+- **Call recording:** 10 free hours per user a month, from Organization
+- **Detailed permissions and validation rules:** from Organization
+- **SSO:** on Enterprise in the cloud
+
+**Pros**
+
+- **Lowest price here:** Ten people pay $90 a month in the cloud, billed yearly.
+- **Unlimited custom records:** They're on every plan at no extra cost.
+- **API on every plan:** New record types can be used by your app as soon as you create them.
+- **You can move it:** The self-hosted version gives you another option if your needs change.
+
+**Cons**
+
+- **Low request limit:** 100 a minute is easy to reach with a busy app.
+- **Record permissions cost more:** Control over who sees what starts on Organization, at $19 a user billed yearly, even if you host Twenty yourself.
+- **Needs technical confidence:** You'll get the most from it if someone on the team is comfortable with code.
+
+Twenty is very good value for a team with a developer who'll be around to look after it. If the person building your apps might move on, a CRM that needs less technical care, such as HubSpot, is safer.
 
 ### 5. Zoho CRM
 

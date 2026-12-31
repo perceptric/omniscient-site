@@ -162,9 +162,9 @@ If one of those cons is a problem for you, these CRMs cover the gap:
 Tool | Domain | What it is | Price | Best for
 Less Annoying CRM | lessannoyingcrm.com | Contacts, tasks and pipelines for small businesses, at one price | [$15 a user a month](https://www.lessannoyingcrm.com/pricing) | Leaving a spreadsheet
 Close | close.com | A sales CRM with calling on every plan | [From $35 a user a month for teams, billed yearly](https://www.close.com/pricing) | Selling by phone
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals | [$59 per seat a month, billed yearly](/pricing/) | Finding customers and selling in meetings
 HubSpot | hubspot.com | Sales and marketing on one database | [From $20 a seat a month](https://www.hubspot.com/pricing/sales) | Newsletters and sales together
 Pipedrive | pipedrive.com | Drag-and-drop pipelines with a forecast view | [See pricing](https://www.pipedrive.com/en/pricing) | A small team with a sales manager
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals | [$59 per seat a month, billed yearly](/pricing/) | Finding customers and selling in meetings
 ```
 
 You can read more in the full reviews of [Close](/blog/close-crm-review/), [HubSpot](/blog/hubspot-crm-review/) and [Pipedrive](/blog/pipedrive-review/).

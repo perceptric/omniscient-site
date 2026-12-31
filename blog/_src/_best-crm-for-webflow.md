@@ -60,8 +60,8 @@ Here are all eight:
 Tool | Domain | How it connects | Five people a month | Best for
 HubSpot | hubspot.com | App in Webflow | [$100](https://www.hubspot.com/products/sales) | Most marketing teams
 Attio | attio.com | Zapier or a form tool | [$180](https://attio.com/pricing) | Software companies
-Pipedrive | pipedrive.com | Its own form or Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | A clear sales board
 Omniscient | tryomniscient.com | Its own form or the API | [$295](/pricing/) | Visitors who don't fill in the form
+Pipedrive | pipedrive.com | Its own form or Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | A clear sales board
 ActiveCampaign | activecampaign.com | App in Webflow | [By contacts](https://www.activecampaign.com/pricing) | Automatic emails
 Copper | copper.com | Its own form or Zapier | [$115](https://www.copper.com/pricing) | Google teams
 monday CRM | monday.com | Its own form or Zapier | [$60](https://mondaycrm.ai/pricing) | Agencies
@@ -149,44 +149,7 @@ Here are Attio's main features:
 
 Attio is a great match for a small software company, especially if someone on the team enjoys setting up tools. Five people pay $180 a month on Plus. If you want a working connection today with less setup, HubSpot is quicker.
 
-### 3. Pipedrive
-
-- **Best for:** Sales teams that like to see everything on a board
-- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing), with a 14-day free trial. We couldn't confirm the current figures for this guide
-
-Pipedrive is a sales CRM where each lead is a card on a board. For the brewery software company, the stages could be demo booked, demo done, trial started and price sent. If a card stays in one stage too long, it can turn red.
-
-There's no app for this pair on either side, and Webflow says so on its site. You have two options. Pipedrive's own web forms and chatbot can be embedded in your page, and they're part of LeadBooster, which is included from Premium and sold as an add-on below it. Or you can keep your native form and connect it with Zapier.
-
-Both Pipedrive and Webflow also work with AI assistants over MCP, a standard way for them to use other apps. You could ask one assistant about your deals and have it update a page on your site.
-
-Here are Pipedrive's main features:
-
-- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
-- **Visual pipelines:** drag and drop your deals, on every plan
-- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
-- **Automations:** 50 per company on Growth and 150 on Premium
-- **Email sync:** from Growth, with one account a user
-- **Forecast view:** your expected revenue by stage, from Growth
-- **Unlimited contacts:** no cap on any plan
-- **Email sequences:** 5 per company on Growth and 25 on Premium
-- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
-
-**Pros**
-
-- **Quick to learn:** New salespeople can follow the board from their first day.
-- **Form and chatbot from one vendor:** With LeadBooster, you can capture leads without a second tool.
-- **No contact limit:** Every lead from your site can stay in the CRM.
-
-**Cons**
-
-- **Web forms cost extra:** You need Premium or the LeadBooster add-on.
-- **No Webflow app:** Your native form needs Zapier.
-- **No free plan:** You'd choose a paid plan after the 14-day trial.
-
-Choose Pipedrive if salespeople will be the main users and you want a clear process. You'd pay for five seats, plus LeadBooster if you're below Premium. If marketing will use the CRM more than sales, HubSpot is a better fit.
-
-### 4. Omniscient
+### 3. Omniscient
 
 - **Best for:** Finding out which companies visited your site and left
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
@@ -242,6 +205,43 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ```
 
 Omniscient makes sense if you spend money on traffic and most visitors leave without contacting you. Five people pay $295 a month. If you just need a place for form replies, HubSpot does that for $100.
+
+### 4. Pipedrive
+
+- **Best for:** Sales teams that like to see everything on a board
+- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing), with a 14-day free trial. We couldn't confirm the current figures for this guide
+
+Pipedrive is a sales CRM where each lead is a card on a board. For the brewery software company, the stages could be demo booked, demo done, trial started and price sent. If a card stays in one stage too long, it can turn red.
+
+There's no app for this pair on either side, and Webflow says so on its site. You have two options. Pipedrive's own web forms and chatbot can be embedded in your page, and they're part of LeadBooster, which is included from Premium and sold as an add-on below it. Or you can keep your native form and connect it with Zapier.
+
+Both Pipedrive and Webflow also work with AI assistants over MCP, a standard way for them to use other apps. You could ask one assistant about your deals and have it update a page on your site.
+
+Here are Pipedrive's main features:
+
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Email sync:** from Growth, with one account a user
+- **Forecast view:** your expected revenue by stage, from Growth
+- **Unlimited contacts:** no cap on any plan
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
+
+**Pros**
+
+- **Quick to learn:** New salespeople can follow the board from their first day.
+- **Form and chatbot from one vendor:** With LeadBooster, you can capture leads without a second tool.
+- **No contact limit:** Every lead from your site can stay in the CRM.
+
+**Cons**
+
+- **Web forms cost extra:** You need Premium or the LeadBooster add-on.
+- **No Webflow app:** Your native form needs Zapier.
+- **No free plan:** You'd choose a paid plan after the 14-day trial.
+
+Choose Pipedrive if salespeople will be the main users and you want a clear process. You'd pay for five seats, plus LeadBooster if you're below Premium. If marketing will use the CRM more than sales, HubSpot is a better fit.
 
 ### 5. ActiveCampaign
 

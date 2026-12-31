@@ -36,233 +36,7 @@ How many people will you contact?
 
 ## The 8 best outreach trackers
 
-### 1. Google Sheets
-
-- **Best for:** Your first 100 contacts
-- **Pricing:** [Free](https://workspace.google.com/products/sheets/) with a Google account
-
-Google Sheets is an online spreadsheet app that several people can edit together. It's also the quickest way to begin. You choose the columns, share the file and sort it by date. There's a layout you can copy further down this page.
-
-It also teaches you what you need. After a few weeks, you'll know which columns you use every day, and that makes it easier to choose paid software later.
-
-Here are Google Sheets's main features for outreach:
-
-- **Shared editing:** several people can work in the file at once
-- **Sharing permissions:** choose who can view, comment or edit
-- **Revision history:** restore an earlier version if something is deleted
-- **Works on any device:** including a phone, and offline
-- **HubSpot and Salesforce connections:** bring in CRM data
-- **Gemini in Sheets:** builds tables and explains formulas, with some features on Workspace plans
-
-**Pros**
-
-- **Free and immediate:** You can start in ten minutes.
-- **Fits any project:** The columns can match podcasts, sponsors or shops.
-- **Simple to share:** Partners don't need a new account or training.
-
-**Cons**
-
-- **Everything is entered by hand:** The sheet doesn't know when you send an email or get a reply.
-- **No built-in follow-up list:** You need to sort by date and check it each day.
-- **Harder to use as it grows:** After a few hundred rows, notes and dates become difficult to follow.
-
-Use Google Sheets for a single project with up to about 100 people. Consider another tool when two people contact the same person, or when updates start to fall behind.
-
-### 2. Notion
-
-- **Best for:** Small teams that keep notes and pitches with each contact
-- **Pricing:** [Free](https://www.notion.com/pricing), then Plus at $10 per seat a month and Business at $20, billed yearly. The AI is on Business
-
-Notion is a workspace app for documents, wikis and databases. A Notion database works like a spreadsheet in which every row opens into a full page. For a podcast, that page could hold your pitch, the host's questions and the photo they asked for.
-
-You can view the same contacts as a table, a board or a calendar. Notion's template gallery has more than 2,000 CRM templates, so you don't have to build one from nothing.
-
-Here are Notion's main features:
-
-- **Databases:** with a page for every contact
-- **Several views:** table, board and calendar
-- **CRM templates:** more than 2,000 in the gallery
-- **Comments and guests:** work on a pitch with others
-- **Forms:** collect replies or applications, with basic ones on Free
-- **Notion Agent:** answers questions and updates pages, on Business
-
-**Pros**
-
-- **Room for detail:** Pitches, files and notes stay with the person they're for.
-- **Flexible views:** A calendar helps with interview dates, and a board shows progress.
-- **Low cost:** Many small projects can run on the free plan.
-
-**Cons**
-
-- **It doesn't record your emails:** You copy in the important replies yourself.
-- **Easy to overbuild:** Begin with a few fields and add more only when you need them.
-- **AI costs more:** It's on Business, at twice the price of Plus.
-
-Notion is a good choice if each contact needs preparation. Three people pay $30 a month on Plus. If you'd rather have emails recorded automatically, look at Streak.
-
-### 3. Streak
-
-- **Best for:** Press and partnership outreach from Gmail
-- **Pricing:** [Free for email tools](https://www.streak.com/pricing) without pipelines. Pro is $49 per user a month, Pro+ $69 and Enterprise $129, billed yearly
-
-Streak is a CRM that lives inside Gmail and can turn your inbox into a tracker. Each contact is a row in a pipeline, and the emails you exchange are attached. Columns such as last reply update by themselves.
-
-That suits outreach where every message is personal, since you write as usual and the tracker follows along.
-
-Here are Streak's main features:
-
-- **Pipelines in Gmail:** with your own stages and columns, from Pro
-- **Automatic columns:** such as last reply and time in stage, on paid plans
-- **Email and link tracking:** on every plan
-- **Mail merge:** 50 sends a day on Free and 1,500 on paid plans
-- **Contact enrichment:** on paid plans
-- **Automations and Zapier:** from Pro+
-
-**Pros**
-
-- **Emails are recorded for you:** You spend far less time updating the tracker.
-- **Clear next steps:** Sort by last reply to see who needs attention.
-- **Works for any type of outreach:** You name the stages yourself.
-
-**Cons**
-
-- **Tracking starts at $49:** The free plan doesn't include pipelines.
-- **Gmail only:** Everyone on the project needs Google email.
-- **Everyone needs a paid seat:** There's no lower price for people who only view.
-
-Streak is worth paying for if outreach is a regular part of your work and it all happens in Gmail. One person pays $49 a month. For an occasional project, a sheet is enough.
-
-### 4. folk
-
-- **Best for:** PR, partnerships and fundraising teams that share contacts
-- **Pricing:** [From $24 per user a month](https://www.folk.app/pricing) on Standard, then Premium at $48 and Enterprise from $80, billed yearly
-
-folk is a CRM organized around people and groups. You might have one group for food journalists and another for last year's sponsors, and the same person can be in both.
-
-You can write to a group with each person's name and details filled in. When you sync your email, your team can see who spoke to someone last, which helps you avoid contacting them twice.
-
-Here are folk's main features:
-
-- **Groups:** organize contacts by project or relationship
-- **folkX extension:** saves people from LinkedIn, Gmail and websites, on every plan
-- **Group messages:** personalized with contact details
-- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
-- **Unlimited contacts:** on every plan
-- **Email sequences:** automatic follow-ups, from Premium
-
-**Pros**
-
-- **Built for relationships:** Groups make more sense than sales stages for press and partners.
-- **Shared history:** Teammates can see past contact before they write.
-- **Quick to build a list:** You can add people while you browse.
-
-**Cons**
-
-- **Automatic follow-ups need Premium:** That's $48 per user.
-- **One synced account on Standard:** Each person chooses between syncing email and WhatsApp.
-- **Limited history on Standard:** You see the last 30 interactions with each contact.
-- **No free plan:** You get 14 days to try it.
-
-Choose folk if several people share the same network. Two people pay $48 a month on Standard. If your list is long and the message is similar for everyone, Woodpecker is a better fit.
-
-### 5. Woodpecker
-
-- **Best for:** Sending to a longer list and tracking replies automatically
-- **Pricing:** [From $29 a month](https://woodpecker.co/pricing/), with unlimited team members and a 14-day trial. The price depends on how many emails you send, so confirm yours on its pricing page
-
-Woodpecker is an email outreach tool, so tracking happens as part of the sending. It records which emails were opened, answered or returned, and sends follow-ups to people who haven't replied.
-
-You can add your whole team and as many mailboxes as you like, which helps if several people share the work.
-
-Here are Woodpecker's main features:
-
-- **Email campaigns:** with follow-ups based on what each person does
-- **Reply sorting:** groups answers by interest
-- **Free email verification:** checks addresses before you send
-- **Deliverability tools:** warm-up, inbox rotation and domain checks
-- **A/B tests:** up to five versions of an email
-- **LinkedIn steps:** on the Multichannel plan
-- **100 Lead Finder credits:** for finding new contacts
-
-**Pros**
-
-- **No manual updates:** Sent emails and replies are recorded as they happen.
-- **One price for the team:** Extra people and mailboxes don't add to the bill.
-- **Protects your sending:** Checks and warm-up help your emails reach the inbox.
-
-**Cons**
-
-- **Made for campaigns:** It's less natural for one-to-one press or partner relationships.
-- **Connections cost extra:** The API and integrations such as HubSpot are a paid add-on.
-- **LinkedIn automation carries risk:** LinkedIn doesn't allow software that automates activity, so read its rules before you use those steps.
-
-Woodpecker is a good match if you're contacting a few hundred people with a similar message. The trial ends after 14 days or 500 emails, whichever comes first. If you only have 40 names on your list, write to them personally and use a sheet.
-
-### 6. monday CRM
-
-- **Best for:** Outreach that's part of a larger project
-- **Pricing:** [From $12 per seat a month](https://mondaycrm.ai/pricing) on Basic, then Standard at $17 and Pro at $28, billed yearly. Seats come in packs of 3, 5, 10, 15 and up
-
-monday CRM is a sales CRM that runs on monday.com, a work management platform. That's helpful when outreach is only one piece of the plan. For a charity run, your list of sponsors can sit next to the tasks for permits, posters and volunteers.
-
-Everyone can see when a sponsor agrees, and the person who prepares the banners can begin without waiting for an update.
-
-Here are monday CRM's main features:
-
-- **Custom boards and pipelines:** unlimited, on every plan
-- **Free viewers:** share progress with anyone, on every plan
-- **Contacts and deals:** 1,000 on Basic and 10,000 on Standard
-- **Two-way email:** with Gmail and Outlook, from Standard
-- **Automations:** such as date reminders, with 250 a month on Standard
-- **Email sequences:** on Pro
-
-**Pros**
-
-- **Outreach and tasks together:** The team works from one plan.
-- **Easy to understand:** Colors and columns show the status of each contact.
-- **Free access for viewers:** Sponsors or board members can follow along.
-
-**Cons**
-
-- **Three seats at least:** The smallest bill is $36 a month.
-- **Email tracking needs Standard:** On Basic, you enter replies by hand.
-- **Automatic follow-ups need Pro:** That's $28 a seat.
-
-monday CRM suits a team with a deadline and several kinds of work. Three people pay $36 a month on Basic, or $51 on Standard with email sync. For outreach on its own, folk is more focused.
-
-### 7. HubSpot
-
-- **Best for:** A free tracker that records your emails
-- **Pricing:** [Free for two users](https://www.hubspot.com/products/sales), then Starter from $20 per seat a month, Professional $90 to $100 and Enterprise from $150
-
-HubSpot is a CRM platform with tools for marketing, sales and customer service. Its free CRM holds up to 1,000 contacts for two users. When you connect your inbox, you can log your emails on each contact and get a notification when someone opens one.
-
-It's designed for sales, so you'll see words like "deal" and "lead" even if you're contacting podcasts. That takes a little getting used to, but the tracking works the same way.
-
-Here are HubSpot's main features for outreach:
-
-- **Contact records:** emails, calls and notes, on the free plan
-- **Pipeline board:** see the stage of each contact
-- **Email tracking:** open notifications
-- **Email templates:** reuse your best pitch
-- **Meeting links:** let people choose a time
-- **Sequences:** automatic follow-ups, on Professional
-
-**Pros**
-
-- **More automatic than a sheet:** Emails can be saved to the contact without copying.
-- **Free for two people:** You can run a full project before you spend anything.
-- **Plenty of room to grow:** Marketing and sales features are there if you need them.
-
-**Cons**
-
-- **Automatic follow-ups are expensive:** They need Professional, at $90 to $100 a seat.
-- **Sales language:** It takes some setup for press or charity work.
-- **1,000 contacts on Free:** Larger lists need a paid plan.
-
-HubSpot is the best next step if a sheet takes too much time and you have no budget. If a third person joins, compare the cost of Starter with folk.
-
-### 8. Omniscient
+### 1. Omniscient
 
 - **Best for:** Outreach to businesses you want as customers
 - **Pricing:** [$59 per seat a month](/pricing/), billed yearly, or $71 billed monthly. There's one plan, with 500 verified contacts a month
@@ -316,18 +90,244 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 Choose Omniscient if the people you contact could become long-term customers. One person pays $59 a month, which covers the contacts, the sending, one LinkedIn account and call notes. For press, events or partnerships, folk and Streak are a more natural fit.
 
+### 2. Google Sheets
+
+- **Best for:** Your first 100 contacts
+- **Pricing:** [Free](https://workspace.google.com/products/sheets/) with a Google account
+
+Google Sheets is an online spreadsheet app that several people can edit together. It's also the quickest way to begin. You choose the columns, share the file and sort it by date. There's a layout you can copy further down this page.
+
+It also teaches you what you need. After a few weeks, you'll know which columns you use every day, and that makes it easier to choose paid software later.
+
+Here are Google Sheets's main features for outreach:
+
+- **Shared editing:** several people can work in the file at once
+- **Sharing permissions:** choose who can view, comment or edit
+- **Revision history:** restore an earlier version if something is deleted
+- **Works on any device:** including a phone, and offline
+- **HubSpot and Salesforce connections:** bring in CRM data
+- **Gemini in Sheets:** builds tables and explains formulas, with some features on Workspace plans
+
+**Pros**
+
+- **Free and immediate:** You can start in ten minutes.
+- **Fits any project:** The columns can match podcasts, sponsors or shops.
+- **Simple to share:** Partners don't need a new account or training.
+
+**Cons**
+
+- **Everything is entered by hand:** The sheet doesn't know when you send an email or get a reply.
+- **No built-in follow-up list:** You need to sort by date and check it each day.
+- **Harder to use as it grows:** After a few hundred rows, notes and dates become difficult to follow.
+
+Use Google Sheets for a single project with up to about 100 people. Consider another tool when two people contact the same person, or when updates start to fall behind.
+
+### 3. Notion
+
+- **Best for:** Small teams that keep notes and pitches with each contact
+- **Pricing:** [Free](https://www.notion.com/pricing), then Plus at $10 per seat a month and Business at $20, billed yearly. The AI is on Business
+
+Notion is a workspace app for documents, wikis and databases. A Notion database works like a spreadsheet in which every row opens into a full page. For a podcast, that page could hold your pitch, the host's questions and the photo they asked for.
+
+You can view the same contacts as a table, a board or a calendar. Notion's template gallery has more than 2,000 CRM templates, so you don't have to build one from nothing.
+
+Here are Notion's main features:
+
+- **Databases:** with a page for every contact
+- **Several views:** table, board and calendar
+- **CRM templates:** more than 2,000 in the gallery
+- **Comments and guests:** work on a pitch with others
+- **Forms:** collect replies or applications, with basic ones on Free
+- **Notion Agent:** answers questions and updates pages, on Business
+
+**Pros**
+
+- **Room for detail:** Pitches, files and notes stay with the person they're for.
+- **Flexible views:** A calendar helps with interview dates, and a board shows progress.
+- **Low cost:** Many small projects can run on the free plan.
+
+**Cons**
+
+- **It doesn't record your emails:** You copy in the important replies yourself.
+- **Easy to overbuild:** Begin with a few fields and add more only when you need them.
+- **AI costs more:** It's on Business, at twice the price of Plus.
+
+Notion is a good choice if each contact needs preparation. Three people pay $30 a month on Plus. If you'd rather have emails recorded automatically, look at Streak.
+
+### 4. Streak
+
+- **Best for:** Press and partnership outreach from Gmail
+- **Pricing:** [Free for email tools](https://www.streak.com/pricing) without pipelines. Pro is $49 per user a month, Pro+ $69 and Enterprise $129, billed yearly
+
+Streak is a CRM that lives inside Gmail and can turn your inbox into a tracker. Each contact is a row in a pipeline, and the emails you exchange are attached. Columns such as last reply update by themselves.
+
+That suits outreach where every message is personal, since you write as usual and the tracker follows along.
+
+Here are Streak's main features:
+
+- **Pipelines in Gmail:** with your own stages and columns, from Pro
+- **Automatic columns:** such as last reply and time in stage, on paid plans
+- **Email and link tracking:** on every plan
+- **Mail merge:** 50 sends a day on Free and 1,500 on paid plans
+- **Contact enrichment:** on paid plans
+- **Automations and Zapier:** from Pro+
+
+**Pros**
+
+- **Emails are recorded for you:** You spend far less time updating the tracker.
+- **Clear next steps:** Sort by last reply to see who needs attention.
+- **Works for any type of outreach:** You name the stages yourself.
+
+**Cons**
+
+- **Tracking starts at $49:** The free plan doesn't include pipelines.
+- **Gmail only:** Everyone on the project needs Google email.
+- **Everyone needs a paid seat:** There's no lower price for people who only view.
+
+Streak is worth paying for if outreach is a regular part of your work and it all happens in Gmail. One person pays $49 a month. For an occasional project, a sheet is enough.
+
+### 5. folk
+
+- **Best for:** PR, partnerships and fundraising teams that share contacts
+- **Pricing:** [From $24 per user a month](https://www.folk.app/pricing) on Standard, then Premium at $48 and Enterprise from $80, billed yearly
+
+folk is a CRM organized around people and groups. You might have one group for food journalists and another for last year's sponsors, and the same person can be in both.
+
+You can write to a group with each person's name and details filled in. When you sync your email, your team can see who spoke to someone last, which helps you avoid contacting them twice.
+
+Here are folk's main features:
+
+- **Groups:** organize contacts by project or relationship
+- **folkX extension:** saves people from LinkedIn, Gmail and websites, on every plan
+- **Group messages:** personalized with contact details
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
+- **Unlimited contacts:** on every plan
+- **Email sequences:** automatic follow-ups, from Premium
+
+**Pros**
+
+- **Built for relationships:** Groups make more sense than sales stages for press and partners.
+- **Shared history:** Teammates can see past contact before they write.
+- **Quick to build a list:** You can add people while you browse.
+
+**Cons**
+
+- **Automatic follow-ups need Premium:** That's $48 per user.
+- **One synced account on Standard:** Each person chooses between syncing email and WhatsApp.
+- **Limited history on Standard:** You see the last 30 interactions with each contact.
+- **No free plan:** You get 14 days to try it.
+
+Choose folk if several people share the same network. Two people pay $48 a month on Standard. If your list is long and the message is similar for everyone, Woodpecker is a better fit.
+
+### 6. Woodpecker
+
+- **Best for:** Sending to a longer list and tracking replies automatically
+- **Pricing:** [From $39 a month](https://woodpecker.co/pricing/), with unlimited team members and a 14-day trial. The price depends on how many emails you send, so confirm yours on its pricing page
+
+Woodpecker is an email outreach tool, so tracking happens as part of the sending. It records which emails were opened, answered or returned, and sends follow-ups to people who haven't replied.
+
+You can add your whole team and as many mailboxes as you like, which helps if several people share the work.
+
+Here are Woodpecker's main features:
+
+- **Email campaigns:** with follow-ups based on what each person does
+- **Reply sorting:** groups answers by interest
+- **Free email verification:** checks addresses before you send
+- **Deliverability tools:** warm-up, inbox rotation and domain checks
+- **A/B tests:** up to five versions of an email
+- **LinkedIn steps:** on the Multichannel plan
+- **100 Lead Finder credits:** for finding new contacts
+
+**Pros**
+
+- **No manual updates:** Sent emails and replies are recorded as they happen.
+- **One price for the team:** Extra people and mailboxes don't add to the bill.
+- **Protects your sending:** Checks and warm-up help your emails reach the inbox.
+
+**Cons**
+
+- **Made for campaigns:** It's less natural for one-to-one press or partner relationships.
+- **Connections cost extra:** The API and integrations such as HubSpot are a paid add-on.
+- **LinkedIn automation carries risk:** LinkedIn doesn't allow software that automates activity, so read its rules before you use those steps.
+
+Woodpecker is a good match if you're contacting a few hundred people with a similar message. The trial ends after 14 days or 500 emails, whichever comes first. If you only have 40 names on your list, write to them personally and use a sheet.
+
+### 7. monday CRM
+
+- **Best for:** Outreach that's part of a larger project
+- **Pricing:** [From $12 per seat a month](https://mondaycrm.ai/pricing) on Basic, then Standard at $17 and Pro at $28, billed yearly. Seats come in packs of 3, 5, 10, 15 and up
+
+monday CRM is a sales CRM that runs on monday.com, a work management platform. That's helpful when outreach is only one piece of the plan. For a charity run, your list of sponsors can sit next to the tasks for permits, posters and volunteers.
+
+Everyone can see when a sponsor agrees, and the person who prepares the banners can begin without waiting for an update.
+
+Here are monday CRM's main features:
+
+- **Custom boards and pipelines:** unlimited, on every plan
+- **Free viewers:** share progress with anyone, on every plan
+- **Contacts and deals:** 1,000 on Basic and 10,000 on Standard
+- **Two-way email:** with Gmail and Outlook, from Standard
+- **Automations:** such as date reminders, with 250 a month on Standard
+- **Email sequences:** on Pro
+
+**Pros**
+
+- **Outreach and tasks together:** The team works from one plan.
+- **Easy to understand:** Colors and columns show the status of each contact.
+- **Free access for viewers:** Sponsors or board members can follow along.
+
+**Cons**
+
+- **Three seats at least:** The smallest bill is $36 a month.
+- **Email tracking needs Standard:** On Basic, you enter replies by hand.
+- **Automatic follow-ups need Pro:** That's $28 a seat.
+
+monday CRM suits a team with a deadline and several kinds of work. Three people pay $36 a month on Basic, or $51 on Standard with email sync. For outreach on its own, folk is more focused.
+
+### 8. HubSpot
+
+- **Best for:** A free tracker that records your emails
+- **Pricing:** [Free for two users](https://www.hubspot.com/products/sales), then Starter from $20 per seat a month, Professional $90 to $100 and Enterprise from $150
+
+HubSpot is a CRM platform with tools for marketing, sales and customer service. Its free CRM holds up to 1,000 contacts for two users. When you connect your inbox, you can log your emails on each contact and get a notification when someone opens one.
+
+It's designed for sales, so you'll see words like "deal" and "lead" even if you're contacting podcasts. That takes a little getting used to, but the tracking works the same way.
+
+Here are HubSpot's main features for outreach:
+
+- **Contact records:** emails, calls and notes, on the free plan
+- **Pipeline board:** see the stage of each contact
+- **Email tracking:** open notifications
+- **Email templates:** reuse your best pitch
+- **Meeting links:** let people choose a time
+- **Sequences:** automatic follow-ups, on Professional
+
+**Pros**
+
+- **More automatic than a sheet:** Emails can be saved to the contact without copying.
+- **Free for two people:** You can run a full project before you spend anything.
+- **Plenty of room to grow:** Marketing and sales features are there if you need them.
+
+**Cons**
+
+- **Automatic follow-ups are expensive:** They need Professional, at $90 to $100 a seat.
+- **Sales language:** It takes some setup for press or charity work.
+- **1,000 contacts on Free:** Larger lists need a paid plan.
+
+HubSpot is the best next step if a sheet takes too much time and you have no budget. If a third person joins, compare the cost of Starter with folk.
+
 ## All 8 compared
 
 ```tools
 Tool | Domain | Who updates it? | Starts at | Best for
+Omniscient | tryomniscient.com | Your inbox | $59 | Winning business customers
 Google Sheets | workspace.google.com | You | $0 | Your first 100 contacts
 Notion | notion.com | You | $0 | Detailed pitches
 Streak | streak.com | Gmail | $49 for tracking | Press and partnerships
 folk | folk.app | Your inbox | $24 | Shared networks
-Woodpecker | woodpecker.co | The tool, as it sends | $29 | Longer lists
+Woodpecker | woodpecker.co | The tool, as it sends | $39 | Longer lists
 monday CRM | monday.com | You | $12, three seats | Projects and events
 HubSpot | hubspot.com | Your inbox | $0 | Two people, no budget
-Omniscient | tryomniscient.com | Your inbox | $59 | Winning business customers
 ```
 
 ## A simple outreach tracker you can copy

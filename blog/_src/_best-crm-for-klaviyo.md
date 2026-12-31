@@ -57,9 +57,9 @@ Here are the options, with the price for three people:
 Tool | Domain | What crosses over | Three people a month | Best for
 Klaviyo by itself | klaviyo.com | Nothing to connect | [From $20, by list size](https://www.klaviyo.com/pricing) | Selling to shoppers only
 HubSpot | hubspot.com | Contacts, both ways | [$60](https://www.hubspot.com/products/sales) | A growing wholesale side
+Omniscient | tryomniscient.com | Nothing directly | [$177](/pricing/) | Finding new stockists
 Pipedrive | pipedrive.com | Trade sign-ups become deals | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Trade shows
 Nutshell | nutshell.com | New CRM contacts join a list | [$39](https://www.nutshell.com/pricing) | A trade newsletter
-Omniscient | tryomniscient.com | Nothing directly | [$177](/pricing/) | Finding new stockists
 Attio | attio.com | New profiles become records | [$0](https://attio.com/pricing) | Many kinds of contacts
 Capsule | capsulecrm.com | New profiles become contacts | [$54](https://capsulecrm.com/pricing/) | A simple setup
 Zoho CRM | zoho.com | Leads, both ways | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | A tight budget
@@ -147,77 +147,7 @@ Here are HubSpot's main features:
 
 HubSpot is the best choice if you expect wholesale to become a major part of your business. Three people pay $60 a month on Starter. With only a handful of stockists, Nutshell or Attio will do the job for less.
 
-### 3. Pipedrive
-
-- **Best for:** Brands that find stockists at trade shows
-- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
-
-Pipedrive is a sales CRM where each opportunity is a card on a board. If you come home from a gift fair with 30 interested shops, each one gets a card that moves from "sent samples" to "first order" to "ordered again". Once you switch the setting on, a card turns red if it stays in one stage too long.
-
-With Klaviyo, Zapier can create a lead or a deal when someone joins a chosen list. Trade sign-ups from your website then appear on the same board as the shops you met in person.
-
-Here are Pipedrive's main features:
-
-- **Visual pipelines:** drag and drop your deals, on every plan
-- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
-- **Unlimited contacts:** no cap on any plan
-- **Email sync:** from Growth, with one account a user
-- **Automations:** 50 per company on Growth and 150 on Premium
-- **Email sequences:** 5 per company on Growth and 25 on Premium
-- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
-
-**Pros**
-
-- **Sign-ups become deals:** A trade inquiry goes straight into your sales process.
-- **Clear stages:** Anyone can see which shops have samples and which are ready to order.
-- **Slow deals stand out:** Once you switch it on, a card turns red when a shop has waited too long for a follow-up.
-- **No contact limit:** Every shop you meet can stay on file.
-
-**Cons**
-
-- **No free plan:** You'll need to subscribe when the trial ends.
-- **Email sync starts on Growth:** The first plan doesn't save your messages automatically.
-- **Zapier in between:** The Klaviyo link is another service to set up and monitor.
-
-Pipedrive is a strong fit if you sell in person and follow up afterwards. Start the trial in the week of a fair, so you're testing it with real contacts. Compare the price of Growth on its site, and consider Attio if you want a free plan.
-
-### 4. Nutshell
-
-- **Best for:** Brands that want every stockist on their trade newsletter
-- **Pricing:** Foundation is $13 per user a month, billed yearly
-
-Nutshell is a sales CRM for small businesses with free live support. Most connections in this list bring people from Klaviyo into the CRM. Nutshell's works in the other direction.
-
-When you add a hotel to Nutshell, it joins your Klaviyo list. When you correct an email address, Klaviyo is updated as well. Your trade newsletter reaches all 40 stockists without anyone maintaining a second list.
-
-The connection runs on Zapier in the background, and Nutshell includes it on every plan.
-
-Here are Nutshell's main features:
-
-- **Email sync:** on every plan
-- **Unlimited contacts and storage:** on every plan
-- **Web chat, forms, and landing pages:** to catch leads from your website, on every plan
-- **Activity reports and sales quotas:** from Growth
-- **Free help:** live support, onboarding, and moving your data over
-- **Sales automation:** from Pro
-- **Email marketing:** an add-on, at $25 a month for 1,000 contacts
-
-**Pros**
-
-- **Trade list stays current:** New contacts and changes go to Klaviyo automatically.
-- **No extra Zapier bill:** The connection is part of your Nutshell plan.
-- **Low price:** Three people pay $39 a month on Foundation.
-- **Free help from a person:** Live support, onboarding and data migration are included.
-
-**Cons**
-
-- **One direction only:** Its Klaviyo page describes contacts going to Klaviyo, so sign-ups there won't create leads.
-- **100 open leads on Foundation:** A busy trade season could reach that limit.
-- **Automation costs more:** It starts on Pro, at $42 a user.
-
-Nutshell is the best value for a small brand that already has its stockists and wants to keep them informed. If you mostly need new trade sign-ups to reach the CRM, choose Pipedrive or Capsule.
-
-### 5. Omniscient
+### 3. Omniscient
 
 - **Best for:** Brands that want to find new wholesale buyers
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
@@ -272,6 +202,76 @@ Choose Omniscient if your main need is more wholesale customers. Three people pa
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-klaviyo&start=crm
 ```
+
+### 4. Pipedrive
+
+- **Best for:** Brands that find stockists at trade shows
+- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
+
+Pipedrive is a sales CRM where each opportunity is a card on a board. If you come home from a gift fair with 30 interested shops, each one gets a card that moves from "sent samples" to "first order" to "ordered again". Once you switch the setting on, a card turns red if it stays in one stage too long.
+
+With Klaviyo, Zapier can create a lead or a deal when someone joins a chosen list. Trade sign-ups from your website then appear on the same board as the shops you met in person.
+
+Here are Pipedrive's main features:
+
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Unlimited contacts:** no cap on any plan
+- **Email sync:** from Growth, with one account a user
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
+
+**Pros**
+
+- **Sign-ups become deals:** A trade inquiry goes straight into your sales process.
+- **Clear stages:** Anyone can see which shops have samples and which are ready to order.
+- **Slow deals stand out:** Once you switch it on, a card turns red when a shop has waited too long for a follow-up.
+- **No contact limit:** Every shop you meet can stay on file.
+
+**Cons**
+
+- **No free plan:** You'll need to subscribe when the trial ends.
+- **Email sync starts on Growth:** The first plan doesn't save your messages automatically.
+- **Zapier in between:** The Klaviyo link is another service to set up and monitor.
+
+Pipedrive is a strong fit if you sell in person and follow up afterwards. Start the trial in the week of a fair, so you're testing it with real contacts. Compare the price of Growth on its site, and consider Attio if you want a free plan.
+
+### 5. Nutshell
+
+- **Best for:** Brands that want every stockist on their trade newsletter
+- **Pricing:** Foundation is $13 per user a month, billed yearly
+
+Nutshell is a sales CRM for small businesses with free live support. Most connections in this list bring people from Klaviyo into the CRM. Nutshell's works in the other direction.
+
+When you add a hotel to Nutshell, it joins your Klaviyo list. When you correct an email address, Klaviyo is updated as well. Your trade newsletter reaches all 40 stockists without anyone maintaining a second list.
+
+The connection runs on Zapier in the background, and Nutshell includes it on every plan.
+
+Here are Nutshell's main features:
+
+- **Email sync:** on every plan
+- **Unlimited contacts and storage:** on every plan
+- **Web chat, forms, and landing pages:** to catch leads from your website, on every plan
+- **Activity reports and sales quotas:** from Growth
+- **Free help:** live support, onboarding, and moving your data over
+- **Sales automation:** from Pro
+- **Email marketing:** an add-on, at $25 a month for 1,000 contacts
+
+**Pros**
+
+- **Trade list stays current:** New contacts and changes go to Klaviyo automatically.
+- **No extra Zapier bill:** The connection is part of your Nutshell plan.
+- **Low price:** Three people pay $39 a month on Foundation.
+- **Free help from a person:** Live support, onboarding and data migration are included.
+
+**Cons**
+
+- **One direction only:** Its Klaviyo page describes contacts going to Klaviyo, so sign-ups there won't create leads.
+- **100 open leads on Foundation:** A busy trade season could reach that limit.
+- **Automation costs more:** It starts on Pro, at $42 a user.
+
+Nutshell is the best value for a small brand that already has its stockists and wants to keep them informed. If you mostly need new trade sign-ups to reach the CRM, choose Pipedrive or Capsule.
 
 ### 6. Attio
 

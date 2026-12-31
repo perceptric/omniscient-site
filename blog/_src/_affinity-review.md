@@ -34,9 +34,9 @@ The main difference from a general CRM is how it gets its data. You connect the 
 ```tools
 Affinity | affinity.co | A CRM for investment firms that scores relationships | [from $2,000 a user a year](https://www.affinity.co/pricing) | Venture capital and private equity
 Attio | attio.com | A flexible CRM filled in from email and calendar | [Free for 3, then from $40 a month with 1 seat, billed yearly](https://attio.com/pricing) | Small funds that like to build
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B sales teams
 folk | folk.app | A contact CRM for networks | [from $24 a user a month, billed yearly](https://www.folk.app/pricing) | People-heavy work on a budget
 Dex | getdex.com | A personal CRM with reminders | [from $12 a month, billed yearly](https://getdex.com/pricing) | One investor
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B sales teams
 ```
 
 ## Who is Affinity for?

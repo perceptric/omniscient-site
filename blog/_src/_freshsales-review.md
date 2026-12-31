@@ -152,8 +152,8 @@ These are the tools most worth comparing with it:
 ```tools
 Freshsales | freshsales.io | A CRM with phone, chat and email inside | [from $9 a user a month, billed yearly](https://www.freshworks.com/crm/pricing/) | Small teams that call
 Zoho CRM | zoho.com | A wide CRM with early forecasts and cadences | [Free for 3, then from $14 a user a month, billed yearly](https://www.zoho.com/crm/zohocrm-pricing.html) | Teams with someone to set it up
-Close | close.com | A CRM made around the phone | [from $9 a month for one user, billed yearly](https://www.close.com/pricing) | Teams that dial from lists
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B sales by email and meetings
+Close | close.com | A CRM made around the phone | [from $9 a month for one user, billed yearly](https://www.close.com/pricing) | Teams that dial from lists
 ```
 
 **Zoho CRM** has forecasting and automatic follow-ups from Standard, its first paid plan, at $14 a user billed yearly. Five people would pay $70 a month, compared with $195 on Freshsales Pro or $295 on Enterprise. It takes more time to set up, so plan for someone to own that work.

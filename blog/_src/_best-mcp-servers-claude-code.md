@@ -61,6 +61,7 @@ Here's the full list, with where each server runs and how you sign in:
 Tool | Domain | Best for | Where it runs | How you sign in
 GitHub | github.com | Issues and pull requests | Cloud | Access token
 Context7 | context7.com | Up-to-date library docs | Cloud | None to start
+Omniscient | tryomniscient.com | What customers need | Cloud | Browser
 Playwright | playwright.dev | Clicking through your app | Your machine | None
 Chrome DevTools | developer.chrome.com | Slow pages | Your machine | None
 Sentry | sentry.io | Production errors | Cloud | Browser
@@ -70,7 +71,6 @@ Firecrawl | firecrawl.dev | Reading websites | Cloud | None to start
 Exa | exa.ai | Searching the web | Cloud | None to start
 Notion | notion.com | Specs and docs | Cloud | Browser
 Slack | slack.com | Old decisions | Cloud | Browser
-Omniscient | tryomniscient.com | What customers need | Cloud | Browser
 ```
 
 The examples in the reviews use one project: an appointment booking app for pet groomers.
@@ -152,327 +152,7 @@ Here are Context7's main features:
 
 Context7 is the best first server if you use libraries that change often, because it helps Claude avoid outdated API calls. If your project uses older, stable libraries that rarely change, you may not need it.
 
-### 3. Playwright
-
-- **Best for:** Checking that a feature works in a real browser
-- **Pricing:** Free to run from npm
-
-Playwright is Microsoft's framework for automating and testing websites in a browser. Its MCP server lets Claude control a browser. You can say, "Open the app, book an appointment for Friday at 10, and check that the confirmation shows up." Claude goes through the steps while you watch in the browser window.
-
-It reads the page through the accessibility tree, the same structure a screen reader uses. That's more dependable than working from screenshots. It can also point you to buttons and fields that are missing labels.
-
-```
-claude mcp add playwright -- npx @playwright/mcp@latest
-```
-
-Here are Playwright's main features:
-
-- **Page snapshots:** a structured view of what's on the page, with no vision model needed
-- **Clicks and typing:** fill in forms, use dropdowns, and upload files
-- **Console and network:** see errors and requests while it works
-- **Headless mode:** run it without a window
-- **Extra tools:** network mocking, storage, tracing, and PDFs, when you switch them on
-
-**Pros**
-
-- **Tests the real interface:** You find out whether a feature works for a user, beyond whether the code compiles.
-- **Reliable clicks:** It identifies elements by structure, so it doesn't have to guess from an image.
-- **Keeps you logged in:** Sessions are remembered, which saves time on apps with accounts.
-- **Shows errors as they happen:** Console messages and network requests are available during the run.
-
-**Cons**
-
-- **Long pages use many tokens:** Each snapshot describes the whole page.
-- **The CLI may suit agents better:** Playwright's own team recommends it with skills for everyday coding work.
-
-Playwright is a strong choice for exploring an app and confirming a change. For checks that should run on every push, ask Claude to write standard Playwright tests, because those don't depend on an AI session.
-
-### 4. Chrome DevTools
-
-- **Best for:** Finding out why a page is slow
-- **Pricing:** Free to run from npm
-
-Chrome DevTools is a set of tools for web developers built into the Chrome browser. This MCP server comes from the DevTools team. With it, Claude can record a performance trace, read it and explain what's slowing the page down. That's especially useful if you don't read traces often. On the booking app, for example, it might point to a 4 MB photo on the home page.
-
-It also shows console errors and network requests, so you can use it for general debugging.
-
-```
-claude mcp add chrome-devtools --scope user -- npx chrome-devtools-mcp@latest
-```
-
-Here are Chrome DevTools' main features:
-
-- **Performance traces:** record one and get suggestions from it
-- **Network requests:** see what's loading and what's failing
-- **Console messages:** with source-mapped stack traces
-- **Screenshots:** see what the page looks like
-- **Automation:** clicks and typing that wait for the result
-- **A CLI:** control the browser from your terminal without MCP
-
-**Pros**
-
-- **Made by the Chrome team:** It uses the same performance tools you'd open yourself.
-- **Speed, errors and network in one place:** You can investigate slow pages, failed requests and error messages with a single server.
-- **Readable stack traces:** Source maps point Claude to your original code.
-
-**Cons**
-
-- **It sees everything in that browser:** Use a separate profile, and don't sign in to personal accounts there.
-- **Sends usage statistics to Google:** Add `--no-usage-statistics` to the end of the command to turn that off.
-
-Choose Chrome DevTools for performance and debugging, and Playwright for walking through your app. You can run both, but it's simpler to start with the one that matches today's problem.
-
-### 5. Sentry
-
-- **Best for:** Fixing errors in a live app
-- **Pricing:** Free for one user, or $29 a month for a team
-
-Sentry is a monitoring service that records errors from your app. Its MCP server lets Claude read them. You could ask, "What's the most common error since yesterday's deploy?" Claude finds the issue, opens the file it came from and suggests a fix.
-
-```
-claude mcp add --transport http sentry https://mcp.sentry.dev/mcp
-```
-
-Then type `/mcp` and sign in. Sentry recommends limiting the connection to one project when you can. To do that, add your organization and project to the end of the address, like `https://mcp.sentry.dev/mcp/my-org/my-project`.
-
-Here are Sentry's main features:
-
-- **Error search:** ask about issues in plain words
-- **Performance analysis:** look into what's slow
-- **Issue triage:** sort and update issues
-- **Limited access:** connect one organization or one project
-- **MCP and CLI access:** included on the free Developer plan
-
-**Pros**
-
-- **From error to fix in one place:** Claude can read the stack trace and your code together.
-- **No token to store:** You sign in through your browser.
-- **Easy to limit:** Connecting one project also hides tools you don't need.
-- **On the free plan:** One developer can use it at no cost.
-
-**Cons**
-
-- **Needs Sentry in your app:** It has nothing to show until your app reports errors there.
-- **Free covers one user:** A team needs the $29 plan.
-
-If your app already uses Sentry, this is one of the most valuable servers you can add. If you haven't launched yet, wait until you have real errors to look at.
-
-### 6. DBHub
-
-- **Best for:** Letting Claude see your real tables
-- **Pricing:** Free to run from npm
-
-DBHub is an MCP server that connects Claude to your databases. Claude can guess your database structure from your code, but the guess may miss a renamed column or an old index. With DBHub, it can check. It can explore tables, columns and indexes, and run queries to confirm its work.
-
-```
-claude mcp add --transport stdio db -- npx -y @bytebase/dbhub@latest \
-  --dsn "postgresql://readonly:pass@localhost:5432/app"
-```
-
-The user in that address matters. Connected this way, DBHub can write to your database, so create a database user that can only read. There's a read-only setting too, but DBHub's docs say it can't replace real permissions.
-
-If you'd like that setting on from the start, use their Claude Code plugin. Run `/plugin marketplace add bytebase/dbhub`, and then `/plugin install dbhub@dbhub`.
-
-Here are DBHub's main features:
-
-- **Ten kinds of databases:** including PostgreSQL, MySQL, SQL Server, SQLite, MongoDB, and Redis
-- **Schema search:** find tables, columns, indexes, and procedures
-- **SQL queries:** with row limits and timeouts you can set
-- **Custom tools:** save a query and let Claude run only that
-- **Several databases at once:** from one config file
-
-**Pros**
-
-- **Works with ten databases:** You can use the same server for SQLite, PostgreSQL, Oracle and others.
-- **Limits you can set:** Row limits and timeouts help prevent a slow or oversized query.
-- **Custom tools:** You can let Claude run only the queries you've saved.
-- **Clear documentation:** It explains what read-only mode can and can't protect.
-
-**Cons**
-
-- **Writes are possible by default:** With the simple setup, safety depends on the database user you create.
-- **Needs a recent Node version:** You'll need 22.5 or newer.
-- **Credentials on your machine:** The connection address includes a password, so keep it out of shared files.
-
-DBHub is very helpful for debugging and for writing accurate queries. Start with a local or test database. If you do need production, use a copy or a user with read access only.
-
-### 7. Stripe
-
-- **Best for:** Building and debugging payments
-- **Pricing:** You use your Stripe account
-
-Stripe is a platform for accepting online payments and managing billing. Its MCP server gives Claude access to your Stripe data and documentation. If a customer was charged twice, Claude can look up their invoices and subscription and explain what happened. While you're building, it can search Stripe's docs and suggest which products fit your integration.
-
-```
-claude mcp add --transport http stripe https://mcp.stripe.com/
-```
-
-Type `/mcp` to sign in. You can choose which accounts and sandboxes to connect and what's allowed in each. During development, connect only a sandbox.
-
-If you use an API key with this server, check it now. From January 11, 2027, Stripe's server won't accept full-access secret keys or normal restricted keys. You'll need to sign in or create one of the new agent keys.
-
-Here are Stripe's main features:
-
-- **Search and read:** look up customers, invoices, subscriptions, and more
-- **Make changes:** create or update things through the API
-- **Docs search:** answers from Stripe's documentation and support articles
-- **Integration planner:** helps you choose the right Stripe products
-- **Permissions per environment:** separate ones for live mode and sandboxes
-
-**Pros**
-
-- **Account data and docs together:** Claude can compare what happened with how Stripe says it should work.
-- **Separate permissions:** Live mode and sandboxes can have different access.
-- **No key needed:** Signing in through the browser avoids storing a secret.
-
-**Cons**
-
-- **You sign in again every 14 days:** Sessions don't last longer than that.
-- **It can change payment data:** If you allow changes in live mode, turn on approvals and read each one.
-
-Add Stripe's server while you're working on billing, and keep it in a sandbox where possible. Avoid tutorials that use the `@stripe/mcp` package, because it's no longer maintained.
-
-### 8. Firecrawl
-
-- **Best for:** Turning websites into text Claude can read
-- **Pricing:** Free with 1,000 credits a month, then from $16 a month billed yearly
-
-Firecrawl is a web scraping service that reads web pages and returns clean text. It's useful when documentation is spread over many pages. If the booking app needed to import data from an older calendar tool, Firecrawl could collect its 60 pages of docs for Claude to work from.
-
-Without a key, you can search, read single pages and parse files:
-
-```
-claude mcp add --transport http firecrawl https://mcp.firecrawl.dev/v2/mcp
-```
-
-To crawl a whole site, you need an account. Use `https://mcp.firecrawl.dev/v2/mcp-oauth` as the address instead, and you can sign in through your browser.
-
-Here are Firecrawl's main features:
-
-- **Scrape:** get one page as clean text
-- **Search:** find pages on the web
-- **Parse:** read PDFs, spreadsheets, and documents
-- **Map:** list the pages on a site, with an account
-- **Crawl:** go through a whole site or section, with an account
-
-**Pros**
-
-- **Quick to try:** One command is enough, with no account.
-- **Handles whole sites:** Map and crawl can collect documentation that has no single download.
-- **Reads files as well:** PDFs, spreadsheets and documents are supported.
-- **A useful free plan:** 1,000 credits cover about 1,000 basic pages a month.
-
-**Cons**
-
-- **Two requests at a time on Free:** Large crawls will be slow.
-- **Some formats use more credits:** Your allowance may not go as far as the page count suggests.
-
-Firecrawl is the best choice here for reading many pages. For a single page, try Claude Code's built-in web fetch first, since it doesn't need another server.
-
-### 9. Exa
-
-- **Best for:** Researching a problem before you build
-- **Pricing:** Free to start, with $10 of credits a month on the Starter plan
-
-Exa is a search engine designed for AI tools. It returns the content of each page along with the search result, so Claude can use it right away. It works well for finding out how other developers solved an error, or for comparing libraries.
-
-```
-claude mcp add --transport http exa https://mcp.exa.ai/mcp
-```
-
-Here are Exa's main features:
-
-- **Web search:** clean results, ready to use
-- **Web fetch:** read the full content of one or more pages
-- **Advanced search:** filter by site or date, when you switch it on
-- **Exa Agent:** research with several steps, once you've signed in
-- **Free to try:** search and fetch work without a key, with a rate limit
-
-**Pros**
-
-- **Search and content in one step:** Claude doesn't need a second request to read each result.
-- **Simple by default:** It starts with only two tools, which keeps it easy to manage.
-- **No payment method for Starter:** You can use the free credits without a card.
-
-**Cons**
-
-- **Overlaps with Firecrawl:** Both can search and read pages.
-- **Rate limit without an account:** You'll need to sign in for regular use.
-
-Choose Exa if you mainly search, and Firecrawl if you mainly read known sites. Since they overlap, start with one.
-
-### 10. Notion
-
-- **Best for:** Teams that write their specs in Notion
-- **Pricing:** Free plan available, and Plus is $10 per seat a month
-
-Notion is a workspace for documents, wikis and databases. Its MCP server lets Claude read a specification directly, so it always works from the current text. If the spec says cancellations are free up to 24 hours before an appointment, Claude can build exactly that. It can then update the page to describe what changed.
-
-```
-claude mcp add --transport http notion https://mcp.notion.com/mcp
-```
-
-Type `/mcp` and sign in to finish the setup.
-
-Here are Notion's main features:
-
-- **Read and write pages:** in Markdown, which suits an agent well
-- **Search by meaning:** find the right page without the exact title
-- **Your own permissions:** it can open what you can open
-- **A Claude Code plugin:** adds skills and slash commands along with the server
-- **Admin controls:** choose which AI apps can connect, on Enterprise
-
-**Pros**
-
-- **Works from the current spec:** There's less risk of building an old requirement.
-- **Documentation gets updated:** Claude can write up its work in the same session.
-- **Finds pages by meaning:** You don't need to know the exact title.
-- **Normal sign-in:** You use your existing account and permissions.
-
-**Cons**
-
-- **It has all of your access:** That includes editing pages you may not want it to change.
-- **It can't spot an outdated spec:** Check the page first, or Claude will follow it as written.
-
-Notion is an easy addition if your specs are already there. Use this hosted version, because Notion no longer maintains the package you run yourself. If your docs are Markdown files in the repository, Claude Code can read them without a server.
-
-### 11. Slack
-
-- **Best for:** Finding out why something was built a certain way
-- **Pricing:** Free plan available, and Pro is $7.25 per user a month billed yearly
-
-Slack is a team messaging app. The reason for an unusual line of code may be in one of your old threads. With Slack's MCP server, Claude can search messages and read the full discussion. If your code waits three seconds before it sends a reminder, for example, you can ask Claude to look for the explanation before you remove it.
-
-Slack comes as a plugin for Claude Code:
-
-```
-claude plugin install slack
-```
-
-You'll then be asked to sign in to your workspace.
-
-Here are Slack's main features:
-
-- **Search:** messages, files, people, and channels
-- **Threads and channels:** read the full conversation
-- **Messages:** send, schedule, or draft them
-- **Canvases:** create and read longer documents
-- **Skills:** included in the plugin, next to the server
-
-**Pros**
-
-- **Finds undocumented decisions:** It can search messages, files and whole threads.
-- **One command to install:** The plugin includes skills as well as the server.
-- **Drafts are possible:** You can review a message before it's posted.
-
-**Cons**
-
-- **Needs admin approval:** Your workspace admin has to allow it first.
-- **It can post as you:** Read anything it writes before you let it send.
-
-Slack is worth adding if your team makes technical decisions in chat. When Claude finds the answer, ask it to add a comment to the code, so the next person doesn't need to search for it.
-
-### 12. Omniscient
+### 3. Omniscient
 
 - **Best for:** Developers at companies that sell to other businesses
 - **Pricing:** $59 per seat a month billed yearly, with MCP included
@@ -522,6 +202,326 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ```
 
 Add it if your sales team uses Omniscient or is choosing a CRM. If they use a different one, check whether it has an MCP server, because HubSpot, Attio, Close and Pipedrive do.
+
+### 4. Playwright
+
+- **Best for:** Checking that a feature works in a real browser
+- **Pricing:** Free to run from npm
+
+Playwright is Microsoft's framework for automating and testing websites in a browser. Its MCP server lets Claude control a browser. You can say, "Open the app, book an appointment for Friday at 10, and check that the confirmation shows up." Claude goes through the steps while you watch in the browser window.
+
+It reads the page through the accessibility tree, the same structure a screen reader uses. That's more dependable than working from screenshots. It can also point you to buttons and fields that are missing labels.
+
+```
+claude mcp add playwright -- npx @playwright/mcp@latest
+```
+
+Here are Playwright's main features:
+
+- **Page snapshots:** a structured view of what's on the page, with no vision model needed
+- **Clicks and typing:** fill in forms, use dropdowns, and upload files
+- **Console and network:** see errors and requests while it works
+- **Headless mode:** run it without a window
+- **Extra tools:** network mocking, storage, tracing, and PDFs, when you switch them on
+
+**Pros**
+
+- **Tests the real interface:** You find out whether a feature works for a user, beyond whether the code compiles.
+- **Reliable clicks:** It identifies elements by structure, so it doesn't have to guess from an image.
+- **Keeps you logged in:** Sessions are remembered, which saves time on apps with accounts.
+- **Shows errors as they happen:** Console messages and network requests are available during the run.
+
+**Cons**
+
+- **Long pages use many tokens:** Each snapshot describes the whole page.
+- **The CLI may suit agents better:** Playwright's own team recommends it with skills for everyday coding work.
+
+Playwright is a strong choice for exploring an app and confirming a change. For checks that should run on every push, ask Claude to write standard Playwright tests, because those don't depend on an AI session.
+
+### 5. Chrome DevTools
+
+- **Best for:** Finding out why a page is slow
+- **Pricing:** Free to run from npm
+
+Chrome DevTools is a set of tools for web developers built into the Chrome browser. This MCP server comes from the DevTools team. With it, Claude can record a performance trace, read it and explain what's slowing the page down. That's especially useful if you don't read traces often. On the booking app, for example, it might point to a 4 MB photo on the home page.
+
+It also shows console errors and network requests, so you can use it for general debugging.
+
+```
+claude mcp add chrome-devtools --scope user -- npx chrome-devtools-mcp@latest
+```
+
+Here are Chrome DevTools' main features:
+
+- **Performance traces:** record one and get suggestions from it
+- **Network requests:** see what's loading and what's failing
+- **Console messages:** with source-mapped stack traces
+- **Screenshots:** see what the page looks like
+- **Automation:** clicks and typing that wait for the result
+- **A CLI:** control the browser from your terminal without MCP
+
+**Pros**
+
+- **Made by the Chrome team:** It uses the same performance tools you'd open yourself.
+- **Speed, errors and network in one place:** You can investigate slow pages, failed requests and error messages with a single server.
+- **Readable stack traces:** Source maps point Claude to your original code.
+
+**Cons**
+
+- **It sees everything in that browser:** Use a separate profile, and don't sign in to personal accounts there.
+- **Sends usage statistics to Google:** Add `--no-usage-statistics` to the end of the command to turn that off.
+
+Choose Chrome DevTools for performance and debugging, and Playwright for walking through your app. You can run both, but it's simpler to start with the one that matches today's problem.
+
+### 6. Sentry
+
+- **Best for:** Fixing errors in a live app
+- **Pricing:** Free for one user, or $29 a month for a team
+
+Sentry is a monitoring service that records errors from your app. Its MCP server lets Claude read them. You could ask, "What's the most common error since yesterday's deploy?" Claude finds the issue, opens the file it came from and suggests a fix.
+
+```
+claude mcp add --transport http sentry https://mcp.sentry.dev/mcp
+```
+
+Then type `/mcp` and sign in. Sentry recommends limiting the connection to one project when you can. To do that, add your organization and project to the end of the address, like `https://mcp.sentry.dev/mcp/my-org/my-project`.
+
+Here are Sentry's main features:
+
+- **Error search:** ask about issues in plain words
+- **Performance analysis:** look into what's slow
+- **Issue triage:** sort and update issues
+- **Limited access:** connect one organization or one project
+- **MCP and CLI access:** included on the free Developer plan
+
+**Pros**
+
+- **From error to fix in one place:** Claude can read the stack trace and your code together.
+- **No token to store:** You sign in through your browser.
+- **Easy to limit:** Connecting one project also hides tools you don't need.
+- **On the free plan:** One developer can use it at no cost.
+
+**Cons**
+
+- **Needs Sentry in your app:** It has nothing to show until your app reports errors there.
+- **Free covers one user:** A team needs the $29 plan.
+
+If your app already uses Sentry, this is one of the most valuable servers you can add. If you haven't launched yet, wait until you have real errors to look at.
+
+### 7. DBHub
+
+- **Best for:** Letting Claude see your real tables
+- **Pricing:** Free to run from npm
+
+DBHub is an MCP server that connects Claude to your databases. Claude can guess your database structure from your code, but the guess may miss a renamed column or an old index. With DBHub, it can check. It can explore tables, columns and indexes, and run queries to confirm its work.
+
+```
+claude mcp add --transport stdio db -- npx -y @bytebase/dbhub@latest \
+  --dsn "postgresql://readonly:pass@localhost:5432/app"
+```
+
+The user in that address matters. Connected this way, DBHub can write to your database, so create a database user that can only read. There's a read-only setting too, but DBHub's docs say it can't replace real permissions.
+
+If you'd like that setting on from the start, use their Claude Code plugin. Run `/plugin marketplace add bytebase/dbhub`, and then `/plugin install dbhub@dbhub`.
+
+Here are DBHub's main features:
+
+- **Ten kinds of databases:** including PostgreSQL, MySQL, SQL Server, SQLite, MongoDB, and Redis
+- **Schema search:** find tables, columns, indexes, and procedures
+- **SQL queries:** with row limits and timeouts you can set
+- **Custom tools:** save a query and let Claude run only that
+- **Several databases at once:** from one config file
+
+**Pros**
+
+- **Works with ten databases:** You can use the same server for SQLite, PostgreSQL, Oracle and others.
+- **Limits you can set:** Row limits and timeouts help prevent a slow or oversized query.
+- **Custom tools:** You can let Claude run only the queries you've saved.
+- **Clear documentation:** It explains what read-only mode can and can't protect.
+
+**Cons**
+
+- **Writes are possible by default:** With the simple setup, safety depends on the database user you create.
+- **Needs a recent Node version:** You'll need 22.5 or newer.
+- **Credentials on your machine:** The connection address includes a password, so keep it out of shared files.
+
+DBHub is very helpful for debugging and for writing accurate queries. Start with a local or test database. If you do need production, use a copy or a user with read access only.
+
+### 8. Stripe
+
+- **Best for:** Building and debugging payments
+- **Pricing:** You use your Stripe account
+
+Stripe is a platform for accepting online payments and managing billing. Its MCP server gives Claude access to your Stripe data and documentation. If a customer was charged twice, Claude can look up their invoices and subscription and explain what happened. While you're building, it can search Stripe's docs and suggest which products fit your integration.
+
+```
+claude mcp add --transport http stripe https://mcp.stripe.com/
+```
+
+Type `/mcp` to sign in. You can choose which accounts and sandboxes to connect and what's allowed in each. During development, connect only a sandbox.
+
+If you use an API key with this server, check it now. From January 11, 2027, Stripe's server won't accept full-access secret keys or normal restricted keys. You'll need to sign in or create one of the new agent keys.
+
+Here are Stripe's main features:
+
+- **Search and read:** look up customers, invoices, subscriptions, and more
+- **Make changes:** create or update things through the API
+- **Docs search:** answers from Stripe's documentation and support articles
+- **Integration planner:** helps you choose the right Stripe products
+- **Permissions per environment:** separate ones for live mode and sandboxes
+
+**Pros**
+
+- **Account data and docs together:** Claude can compare what happened with how Stripe says it should work.
+- **Separate permissions:** Live mode and sandboxes can have different access.
+- **No key needed:** Signing in through the browser avoids storing a secret.
+
+**Cons**
+
+- **You sign in again every 14 days:** Sessions don't last longer than that.
+- **It can change payment data:** If you allow changes in live mode, turn on approvals and read each one.
+
+Add Stripe's server while you're working on billing, and keep it in a sandbox where possible. Avoid tutorials that use the `@stripe/mcp` package, because it's no longer maintained.
+
+### 9. Firecrawl
+
+- **Best for:** Turning websites into text Claude can read
+- **Pricing:** Free with 1,000 credits a month, then from $16 a month billed yearly
+
+Firecrawl is a web scraping service that reads web pages and returns clean text. It's useful when documentation is spread over many pages. If the booking app needed to import data from an older calendar tool, Firecrawl could collect its 60 pages of docs for Claude to work from.
+
+Without a key, you can search, read single pages and parse files:
+
+```
+claude mcp add --transport http firecrawl https://mcp.firecrawl.dev/v2/mcp
+```
+
+To crawl a whole site, you need an account. Use `https://mcp.firecrawl.dev/v2/mcp-oauth` as the address instead, and you can sign in through your browser.
+
+Here are Firecrawl's main features:
+
+- **Scrape:** get one page as clean text
+- **Search:** find pages on the web
+- **Parse:** read PDFs, spreadsheets, and documents
+- **Map:** list the pages on a site, with an account
+- **Crawl:** go through a whole site or section, with an account
+
+**Pros**
+
+- **Quick to try:** One command is enough, with no account.
+- **Handles whole sites:** Map and crawl can collect documentation that has no single download.
+- **Reads files as well:** PDFs, spreadsheets and documents are supported.
+- **A useful free plan:** 1,000 credits cover about 1,000 basic pages a month.
+
+**Cons**
+
+- **Two requests at a time on Free:** Large crawls will be slow.
+- **Some formats use more credits:** Your allowance may not go as far as the page count suggests.
+
+Firecrawl is the best choice here for reading many pages. For a single page, try Claude Code's built-in web fetch first, since it doesn't need another server.
+
+### 10. Exa
+
+- **Best for:** Researching a problem before you build
+- **Pricing:** Free to start, with $10 of credits a month on the Starter plan
+
+Exa is a search engine designed for AI tools. It returns the content of each page along with the search result, so Claude can use it right away. It works well for finding out how other developers solved an error, or for comparing libraries.
+
+```
+claude mcp add --transport http exa https://mcp.exa.ai/mcp
+```
+
+Here are Exa's main features:
+
+- **Web search:** clean results, ready to use
+- **Web fetch:** read the full content of one or more pages
+- **Advanced search:** filter by site or date, when you switch it on
+- **Exa Agent:** research with several steps, once you've signed in
+- **Free to try:** search and fetch work without a key, with a rate limit
+
+**Pros**
+
+- **Search and content in one step:** Claude doesn't need a second request to read each result.
+- **Simple by default:** It starts with only two tools, which keeps it easy to manage.
+- **No payment method for Starter:** You can use the free credits without a card.
+
+**Cons**
+
+- **Overlaps with Firecrawl:** Both can search and read pages.
+- **Rate limit without an account:** You'll need to sign in for regular use.
+
+Choose Exa if you mainly search, and Firecrawl if you mainly read known sites. Since they overlap, start with one.
+
+### 11. Notion
+
+- **Best for:** Teams that write their specs in Notion
+- **Pricing:** Free plan available, and Plus is $10 per seat a month
+
+Notion is a workspace for documents, wikis and databases. Its MCP server lets Claude read a specification directly, so it always works from the current text. If the spec says cancellations are free up to 24 hours before an appointment, Claude can build exactly that. It can then update the page to describe what changed.
+
+```
+claude mcp add --transport http notion https://mcp.notion.com/mcp
+```
+
+Type `/mcp` and sign in to finish the setup.
+
+Here are Notion's main features:
+
+- **Read and write pages:** in Markdown, which suits an agent well
+- **Search by meaning:** find the right page without the exact title
+- **Your own permissions:** it can open what you can open
+- **A Claude Code plugin:** adds skills and slash commands along with the server
+- **Admin controls:** choose which AI apps can connect, on Enterprise
+
+**Pros**
+
+- **Works from the current spec:** There's less risk of building an old requirement.
+- **Documentation gets updated:** Claude can write up its work in the same session.
+- **Finds pages by meaning:** You don't need to know the exact title.
+- **Normal sign-in:** You use your existing account and permissions.
+
+**Cons**
+
+- **It has all of your access:** That includes editing pages you may not want it to change.
+- **It can't spot an outdated spec:** Check the page first, or Claude will follow it as written.
+
+Notion is an easy addition if your specs are already there. Use this hosted version, because Notion no longer maintains the package you run yourself. If your docs are Markdown files in the repository, Claude Code can read them without a server.
+
+### 12. Slack
+
+- **Best for:** Finding out why something was built a certain way
+- **Pricing:** Free plan available, and Pro is $7.25 per user a month billed yearly
+
+Slack is a team messaging app. The reason for an unusual line of code may be in one of your old threads. With Slack's MCP server, Claude can search messages and read the full discussion. If your code waits three seconds before it sends a reminder, for example, you can ask Claude to look for the explanation before you remove it.
+
+Slack comes as a plugin for Claude Code:
+
+```
+claude plugin install slack
+```
+
+You'll then be asked to sign in to your workspace.
+
+Here are Slack's main features:
+
+- **Search:** messages, files, people, and channels
+- **Threads and channels:** read the full conversation
+- **Messages:** send, schedule, or draft them
+- **Canvases:** create and read longer documents
+- **Skills:** included in the plugin, next to the server
+
+**Pros**
+
+- **Finds undocumented decisions:** It can search messages, files and whole threads.
+- **One command to install:** The plugin includes skills as well as the server.
+- **Drafts are possible:** You can review a message before it's posted.
+
+**Cons**
+
+- **Needs admin approval:** Your workspace admin has to allow it first.
+- **It can post as you:** Read anything it writes before you let it send.
+
+Slack is worth adding if your team makes technical decisions in chat. When Claude finds the answer, ask it to add a comment to the code, so the next person doesn't need to search for it.
 
 ## Which MCP server should you add first?
 

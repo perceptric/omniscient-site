@@ -53,9 +53,9 @@ These are the best CRMs for UK businesses:
 Tool | Domain | Why from the UK | Six people a month | Best for
 Capsule | capsulecrm.com | Based in Manchester | [$108](https://capsulecrm.com/pricing/) | Small firms that like it simple
 HubSpot | hubspot.com | EU data center | [$120](https://www.hubspot.com/products/sales) | Website inquiries
+Omniscient | tryomniscient.com | Finds UK companies | [$354](/pricing/) | Finding new customers
 Zoho CRM | zoho.com | Data in London | [$84](https://www.zoho.com/crm/zohocrm-pricing.html) | Keeping data in the UK
 Salesforce | salesforce.com | Priced in pounds | [£120](https://www.salesforce.com/uk/sales/pricing/) | Bigger companies
-Omniscient | tryomniscient.com | Finds UK companies | [$354](/pricing/) | Finding new customers
 Pipedrive | pipedrive.com | Easy to learn | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Teams new to CRMs
 Attio | attio.com | Began in London | [$215](https://attio.com/pricing) | Startups
 monday CRM | monday.com | Sale and job together | [$120](https://mondaycrm.ai/pricing) | Fitting and installs
@@ -139,78 +139,7 @@ Here are HubSpot's main features:
 
 HubSpot is worth choosing if people mostly find you online. Six people pay $120 a month on Starter. If your work comes from referrals and repeat orders, Capsule covers what you need with less to learn.
 
-### 3. Zoho CRM
-
-- **Best for:** Keeping your data in Britain
-- **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
-
-Zoho CRM is a broad sales CRM that covers calling, forecasts, forms and automated follow-ups. For UK buyers, it stands out because it publishes a page listing its data centers, with London as the main one and Manchester as the second.
-
-That's helpful when you bid for public work. If a hospital asks where you keep its information, you can point to that page, where most other tools here would need a written answer from support. Your location depends on the country you choose at sign-up, so check that field carefully.
-
-The range of features also means more to set up. It works best if one person spends a couple of days turning off what you don't need before everyone else joins.
-
-Here are Zoho CRM's main features:
-
-- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
-- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
-- **Built-in calling:** from Standard
-- **Sales forecasting:** from Standard
-- **Workflow automation:** on every plan, including Free
-- **Web forms:** on every plan
-- **Mass email:** 250 a day for the whole company on Standard and 500 on Professional
-- **Blueprint:** guides every deal through the same steps, from Professional
-- **AI agents, call transcripts, and writing help:** from Professional
-
-**Pros**
-
-- **UK data storage in writing:** London and Manchester are named on its site.
-- **Follow-ups and forecasts on the first paid plan:** HubSpot asks for Professional before you get either.
-- **Low price for the range of features:** Calling and automation are included at $14 a user.
-
-**Cons**
-
-- **Free won't cover a team of six:** It stops at three users.
-- **Setup takes effort:** Plan a couple of days to adapt it to your process.
-- **Busy screens:** People who only want customers and quotes may find it harder to use than Capsule.
-
-Pick Zoho CRM if customers regularly ask about data location, or if you want more automation for less. Six people pay $84 a month on Standard. That's the US price, so check what the page shows in the UK, and add VAT.
-
-### 4. Salesforce
-
-- **Best for:** Bigger companies, and businesses that want to pay in pounds
-- **Pricing:** Starter Suite is £20 per user a month, and Pro Suite is £80, billed yearly
-
-Salesforce is a customizable CRM platform used for sales, service and marketing. It's one of the largest CRMs, with room to grow from a small team to a company of hundreds. It's also the only tool here that we found priced in pounds. Starter Suite costs £20 per person whether you pay monthly or yearly, which makes budgeting simple.
-
-Starter covers customers, deals and marketing emails, and it includes Slack. Quotes and forecasts come with Pro Suite, which costs four times as much. You may also want outside help to set up the bigger plans, so allow for that in your budget.
-
-Here are Salesforce's main features:
-
-- **Sales, service, marketing, and commerce:** all in one app on Starter
-- **Automatic sync:** emails, events, and contacts, on Starter
-- **Gmail and Outlook integration:** on every plan
-- **Mobile app:** from Starter
-- **Slack:** included with Starter at no extra cost
-- **Quotes and forecasting:** from Pro Suite
-- **Flow Builder:** for automations, with 5 flows on Pro Suite
-- **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
-
-**Pros**
-
-- **Prices in pounds:** Your monthly cost doesn't depend on the exchange rate.
-- **Flexible billing on Starter:** You can pay monthly at the same price while you decide.
-- **Room to grow:** You won't need to switch systems if you reach 200 people.
-
-**Cons**
-
-- **Quotes need Pro Suite:** For a company that quotes for every job, the real starting price is £80 a user.
-- **Yearly commitment on Pro Suite:** It's billed for the year, so be sure of your number of seats.
-- **More than most small teams need:** Setting it up well takes time or outside help.
-
-Salesforce makes sense if you're growing quickly, or if a large customer expects you to use it. Six people pay £120 a month on Starter Suite, or £480 on Pro Suite. A small firm that needs quotes and reminders will get started faster with Capsule or Pipedrive.
-
-### 5. Omniscient
+### 3. Omniscient
 
 - **Best for:** Finding new business customers
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
@@ -265,6 +194,77 @@ Omniscient is a good choice if you need more companies to quote for. Six seats a
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-uk&start=crm
 ```
+
+### 4. Zoho CRM
+
+- **Best for:** Keeping your data in Britain
+- **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
+
+Zoho CRM is a broad sales CRM that covers calling, forecasts, forms and automated follow-ups. For UK buyers, it stands out because it publishes a page listing its data centers, with London as the main one and Manchester as the second.
+
+That's helpful when you bid for public work. If a hospital asks where you keep its information, you can point to that page, where most other tools here would need a written answer from support. Your location depends on the country you choose at sign-up, so check that field carefully.
+
+The range of features also means more to set up. It works best if one person spends a couple of days turning off what you don't need before everyone else joins.
+
+Here are Zoho CRM's main features:
+
+- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
+- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
+- **Built-in calling:** from Standard
+- **Sales forecasting:** from Standard
+- **Workflow automation:** on every plan, including Free
+- **Web forms:** on every plan
+- **Mass email:** 250 a day for the whole company on Standard and 500 on Professional
+- **Blueprint:** guides every deal through the same steps, from Professional
+- **AI agents, call transcripts, and writing help:** from Professional
+
+**Pros**
+
+- **UK data storage in writing:** London and Manchester are named on its site.
+- **Follow-ups and forecasts on the first paid plan:** HubSpot asks for Professional before you get either.
+- **Low price for the range of features:** Calling and automation are included at $14 a user.
+
+**Cons**
+
+- **Free won't cover a team of six:** It stops at three users.
+- **Setup takes effort:** Plan a couple of days to adapt it to your process.
+- **Busy screens:** People who only want customers and quotes may find it harder to use than Capsule.
+
+Pick Zoho CRM if customers regularly ask about data location, or if you want more automation for less. Six people pay $84 a month on Standard. That's the US price, so check what the page shows in the UK, and add VAT.
+
+### 5. Salesforce
+
+- **Best for:** Bigger companies, and businesses that want to pay in pounds
+- **Pricing:** Starter Suite is £20 per user a month, and Pro Suite is £80, billed yearly
+
+Salesforce is a customizable CRM platform used for sales, service and marketing. It's one of the largest CRMs, with room to grow from a small team to a company of hundreds. It's also the only tool here that we found priced in pounds. Starter Suite costs £20 per person whether you pay monthly or yearly, which makes budgeting simple.
+
+Starter covers customers, deals and marketing emails, and it includes Slack. Quotes and forecasts come with Pro Suite, which costs four times as much. You may also want outside help to set up the bigger plans, so allow for that in your budget.
+
+Here are Salesforce's main features:
+
+- **Sales, service, marketing, and commerce:** all in one app on Starter
+- **Automatic sync:** emails, events, and contacts, on Starter
+- **Gmail and Outlook integration:** on every plan
+- **Mobile app:** from Starter
+- **Slack:** included with Starter at no extra cost
+- **Quotes and forecasting:** from Pro Suite
+- **Flow Builder:** for automations, with 5 flows on Pro Suite
+- **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
+
+**Pros**
+
+- **Prices in pounds:** Your monthly cost doesn't depend on the exchange rate.
+- **Flexible billing on Starter:** You can pay monthly at the same price while you decide.
+- **Room to grow:** You won't need to switch systems if you reach 200 people.
+
+**Cons**
+
+- **Quotes need Pro Suite:** For a company that quotes for every job, the real starting price is £80 a user.
+- **Yearly commitment on Pro Suite:** It's billed for the year, so be sure of your number of seats.
+- **More than most small teams need:** Setting it up well takes time or outside help.
+
+Salesforce makes sense if you're growing quickly, or if a large customer expects you to use it. Six people pay £120 a month on Starter Suite, or £480 on Pro Suite. A small firm that needs quotes and reminders will get started faster with Capsule or Pipedrive.
 
 ### 6. Pipedrive
 

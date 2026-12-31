@@ -56,12 +56,12 @@ This table compares the iPad support, iOS version and price of each one:
 Tool | Domain | iPad app | Needs | Four people a month | Best for
 Pipedrive | pipedrive.com | Yes | iOS 18.6 | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Days full of visits
 HubSpot | hubspot.com | Yes | iOS 17 | [$80](https://www.hubspot.com/products/sales) | An app people already like
+Omniscient | tryomniscient.com | In the browser | A browser | [$236](/pricing/) | Finding people to meet
 Nutshell | nutshell.com | Yes | iOS 16.4 | [$52](https://www.nutshell.com/pricing) | Selling with an iPad
 folk | folk.app | iPhone only | iOS 16.4 | [$96](https://www.folk.app/pricing) | Events and new faces
 Zoho CRM | zoho.com | Yes | iOS 16 | [$56 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Field teams on a budget
 Copper | copper.com | Yes | iOS 15 | [$92](https://www.copper.com/pricing) | Gmail teams
 Attio | attio.com | iPhone only | iOS 26 | [$145](https://attio.com/pricing) | Asking questions out loud
-Omniscient | tryomniscient.com | In the browser | A browser | [$236](/pricing/) | Finding people to meet
 ```
 
 ![Monthly price for four people: Nutshell $52, HubSpot $80, Copper $92, folk $96, Attio $145, Omniscient $236](/assets/blog/best-crm-for-iphone/four-people.svg)
@@ -143,192 +143,12 @@ Here are HubSpot's main features:
 
 HubSpot is a safe choice for a team that wants a proven app and may use its marketing tools later. Four people pay $80 a month on Starter. If quick notes between visits matter most, Pipedrive or folk will suit you better.
 
-### 3. Nutshell
-
-- **Best for:** Sitting next to a customer with an iPad
-- **Pricing:** Foundation is $13 per user a month, billed yearly
-
-Nutshell is a sales CRM for small and mid-sized teams, with its own email marketing tools. The company rebuilt its mobile app in September 2026 and added an iPad version at the end of October. On the larger screen, you can open a designer's record at their table, check which tiles they had last time and update the order together.
-
-When you leave, you can describe the meeting out loud and Nutshell's AI logs it. The app also scans business cards and lets you call, text and email.
-
-The rating is 3.3 stars from 94 people, and several of the reviews on the page were written years before the new app. Your own trial will tell you more than the score does.
-
-Here are Nutshell's main features:
-
-- **Email sync:** on every plan
-- **Unlimited contacts and storage:** on every plan
-- **Calendar sync:** one-way or two-way, with Google and Office 365
-- **Activity reports and sales quotas:** from Growth
-- **Sales automation:** from Pro
-- **Web chat, forms, and landing pages:** to catch leads from your website, on every plan
-- **Meeting scheduler:** from Pro
-- **Free help:** live support, onboarding, and moving your data over
-
-**Pros**
-
-- **New iPad app:** It gives you a proper view of a customer's record during a meeting.
-- **Voice logging:** You can record what happened before you drive off.
-- **Lowest price in the chart:** Four people can use the first plan for $52 a month.
-
-**Cons**
-
-- **Automation starts on Pro:** Call summaries and sales automation cost $42 a user.
-- **Lead limit on Foundation:** It holds 100 open leads.
-- **Short track record:** The rebuilt app is only a few months old, so test your most common tasks before you commit.
-
-Nutshell is the best value here for iPad users. Four people pay $52 a month on Foundation, or $100 on Growth if you need more open leads. Teams that often work without a signal should choose Pipedrive or Zoho CRM, which both list offline use.
-
-### 4. folk
-
-- **Best for:** Events where you meet lots of new people
-- **Pricing:** Standard is $24 per user a month, billed yearly
-
-folk is a CRM for organizing your contacts and staying in touch with them. Its app is very good at capturing new ones. Take a photo of a business card and the AI creates the contact for you. You can then dictate a few details, which folk turns into a tidy note. If you meet 15 designers at a showroom opening, you can save them all the same evening.
-
-You can also call people from the app. If you choose, folk records the call and adds a transcript and summary, on every plan.
-
-The app was released in June 2026 and is only for iPhone. On an iPad, you'd use the website.
-
-Here are folk's main features:
-
-- **Call recording:** from the mobile app, with a transcript and summary, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
-- **Unlimited contacts:** on every plan
-- **Pipeline views:** a board of your contacts, on every plan
-- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **MCP:** search and update folk from Claude or ChatGPT, on every plan
-- **Email sequences:** automated follow-ups, from Premium
-- **Deals and custom objects:** from Premium
-- **Dashboards:** from Premium
-- **API, Zapier, and Make:** from Premium
-
-**Pros**
-
-- **Fast contact capture:** Card scanning and dictation work well together at events.
-- **Call summaries on Standard:** You don't need the higher plan to get them.
-- **Supports older phones:** It runs from iOS 16.4.
-
-**Cons**
-
-- **No iPad app:** You're limited to the browser on a tablet.
-- **Little public feedback:** It has only two App Store ratings so far.
-- **Deals cost more:** Deals and automated emails start on Premium, at $48 a user.
-
-folk is a good fit if your business depends on relationships and introductions. Four people pay $96 a month on Standard and $192 on Premium. If you mainly need to follow orders through stages, compare that Premium price with Pipedrive first.
-
-### 5. Zoho CRM
-
-- **Best for:** Teams on the road with a small budget
-- **Pricing:** Free for three users, then Standard is $14 per user a month billed yearly
-
-Zoho CRM is a full sales CRM from Zoho, which also makes a wide range of other business apps. The price is low, and the mobile app has some of the most complete field features here. Caller ID shows which customer is ringing, so you can answer by name and with their last order in mind.
-
-You can check in when you arrive, find other customers nearby, work without a signal and add voice notes to calls. It's listed for iPad too, and it needs only iOS 16.
-
-Here are Zoho CRM's main features:
-
-- **Built-in calling:** from Standard
-- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
-- **Workflow automation:** on every plan, including Free
-- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
-- **Sales forecasting:** from Standard
-- **Blueprint:** guides every deal through the same steps, from Professional
-- **AI agents, call transcripts, and writing help:** from Professional
-
-**Pros**
-
-- **Designed for visits:** Check-in, nearby customers and offline use are all included.
-- **Good rating:** It has 4.4 stars from about 2,700 ratings.
-- **Affordable:** Standard costs less per user than most tools on this list.
-
-**Cons**
-
-- **Busy interface:** There are many options, so set it up on a computer before the team installs the app.
-- **Free plan stops at three users:** A team of four has to pay.
-- **No card scanner listed:** The App Store page doesn't mention one.
-
-Zoho CRM offers much of what Pipedrive's app does and supports older phones. Four people pay $56 a month on Standard. Choose it if budget matters and someone can spend time on the settings. If you collect a lot of business cards, look at folk or Copper.
-
-### 6. Copper
-
-- **Best for:** Teams that work in Gmail
-- **Pricing:** Basic is $23 per seat a month billed yearly, Professional is $59
-
-Copper is a CRM made for Google Workspace. It connects to Gmail, Google Calendar and Drive, so the people you already email are there when you open the app.
-
-The iPhone app is well thought out. Press and hold its icon to open the business card scanner, speak to log a visit, and swipe to finish your tasks.
-
-Since August 2026, you can also view key areas offline. The release note only mentions viewing, so don't rely on adding notes without a signal. The app has 4.7 stars from 446 ratings and runs from iOS 15, the oldest version supported here.
-
-Here are Copper's main features:
-
-- **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
-- **Mobile apps:** on every plan
-- **Google Contacts and Drive sync:** people and files stay connected, on every plan
-- **Pipelines:** basic ones on every plan, with won and lost tracking from Professional
-- **Task automation:** creates your to-dos for you, on every plan
-- **Email templates:** on every plan
-- **Workflow automation:** from Professional
-- **Bulk email and open tracking:** from Professional
-- **Reports:** activity and pipeline reports from Professional, and custom ones on Business
-
-**Pros**
-
-- **Highly rated app:** Its 4.7 stars match HubSpot's, from fewer people.
-- **Runs on older devices:** Teams with iOS 15 iPhones and iPads can still use it.
-- **Quick capture:** Card scanning and voice logging are both built in.
-
-**Cons**
-
-- **Built for Google:** Outlook teams won't get the main benefit.
-- **Sales tracking needs Professional:** Recording won and lost deals costs $59 a seat.
-- **Contact limit on Basic:** It stops at 2,500.
-
-Copper is an easy choice for a Gmail team that wants a polished app. Four people pay $92 a month on Basic or $236 on Professional, which is the plan to budget for if you track deals. Teams on Microsoft 365 should choose another tool.
-
-### 7. Attio
-
-- **Best for:** Asking questions about a customer by voice
-- **Pricing:** Free for three users, then Plus is $40 a month with one seat and $35 for each one after, billed yearly
-
-Attio is a flexible CRM you can structure around your own business. Its AI, Ask Attio, came to the iPhone app in November 2026. On the way to a meeting, you can ask, "What did we last send Studio Amaro?" and get an answer from your own records.
-
-You can also ask it to update a record or draft a follow-up when you leave.
-
-Two limits matter. The app needs iOS 26, which rules out older phones, and it's only for iPhone.
-
-Here are Attio's main features:
-
-- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
-- **Automatic records:** contacts and companies get created from your email and calendar
-- **Automatic enrichment:** company and contact details filled in, on every plan
-- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
-- **Workflows:** automations that run on monthly credits, on every plan
-- **MCP:** connect Claude or ChatGPT to your workspace, on every plan
-- **Sequences:** automated outreach, from Pro
-- **Call intelligence:** recording and notes for your calls, from Pro
-
-**Pros**
-
-- **Hands-free answers:** Voice questions are practical when you're carrying samples.
-- **Records create themselves:** Contacts and companies come from your email and calendar.
-- **Free for three people:** A small team can test it properly before paying.
-
-**Cons**
-
-- **Strictest iOS requirement here:** Everyone needs iOS 26.
-- **No iPad app:** It's listed for iPhone only.
-- **Modest rating so far:** It has 3.5 stars from 30 ratings.
-
-Attio is a good choice if everyone has a recent iPhone and you'd like to design your own CRM. Four people pay $145 a month on Plus. If you present on an iPad, look at Nutshell or Pipedrive.
-
-### 8. Omniscient
+### 3. Omniscient
 
 - **Best for:** Finding new customers to visit
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
 
-[Omniscient](/) is an agentic CRM for B2B sales, and it has no iPhone or iPad app. You can open it in Safari, but you can't scan a card or work offline. If a mobile app is your priority, one of the seven above will suit you better.
+[Omniscient](/) is an agentic CRM for B2B sales, and it has no iPhone or iPad app. You can open it in Safari, but you can't scan a card or work offline. If a mobile app is your priority, one of the other seven will suit you better.
 
 It helps earlier in the process, when you need more meetings. You tell Otto, its AI agent, that you're looking for "interior design studios in Chicago that work on hotels". It returns a list of people with their work emails, writes to them and follows up if they don't answer.
 
@@ -377,6 +197,186 @@ Omniscient is worth trying if your calendar has room for more meetings. Four peo
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-iphone&start=crm
 ```
+
+### 4. Nutshell
+
+- **Best for:** Sitting next to a customer with an iPad
+- **Pricing:** Foundation is $13 per user a month, billed yearly
+
+Nutshell is a sales CRM for small and mid-sized teams, with its own email marketing tools. The company rebuilt its mobile app in September 2026 and added an iPad version at the end of October. On the larger screen, you can open a designer's record at their table, check which tiles they had last time and update the order together.
+
+When you leave, you can describe the meeting out loud and Nutshell's AI logs it. The app also scans business cards and lets you call, text and email.
+
+The rating is 3.3 stars from 94 people, and several of the reviews on the page were written years before the new app. Your own trial will tell you more than the score does.
+
+Here are Nutshell's main features:
+
+- **Email sync:** on every plan
+- **Unlimited contacts and storage:** on every plan
+- **Calendar sync:** one-way or two-way, with Google and Office 365
+- **Activity reports and sales quotas:** from Growth
+- **Sales automation:** from Pro
+- **Web chat, forms, and landing pages:** to catch leads from your website, on every plan
+- **Meeting scheduler:** from Pro
+- **Free help:** live support, onboarding, and moving your data over
+
+**Pros**
+
+- **New iPad app:** It gives you a proper view of a customer's record during a meeting.
+- **Voice logging:** You can record what happened before you drive off.
+- **Lowest price in the chart:** Four people can use the first plan for $52 a month.
+
+**Cons**
+
+- **Automation starts on Pro:** Call summaries and sales automation cost $42 a user.
+- **Lead limit on Foundation:** It holds 100 open leads.
+- **Short track record:** The rebuilt app is only a few months old, so test your most common tasks before you commit.
+
+Nutshell is the best value here for iPad users. Four people pay $52 a month on Foundation, or $100 on Growth if you need more open leads. Teams that often work without a signal should choose Pipedrive or Zoho CRM, which both list offline use.
+
+### 5. folk
+
+- **Best for:** Events where you meet lots of new people
+- **Pricing:** Standard is $24 per user a month, billed yearly
+
+folk is a CRM for organizing your contacts and staying in touch with them. Its app is very good at capturing new ones. Take a photo of a business card and the AI creates the contact for you. You can then dictate a few details, which folk turns into a tidy note. If you meet 15 designers at a showroom opening, you can save them all the same evening.
+
+You can also call people from the app. If you choose, folk records the call and adds a transcript and summary, on every plan.
+
+The app was released in June 2026 and is only for iPhone. On an iPad, you'd use the website.
+
+Here are folk's main features:
+
+- **Call recording:** from the mobile app, with a transcript and summary, on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
+- **Unlimited contacts:** on every plan
+- **Pipeline views:** a board of your contacts, on every plan
+- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
+- **MCP:** search and update folk from Claude or ChatGPT, on every plan
+- **Email sequences:** automated follow-ups, from Premium
+- **Deals and custom objects:** from Premium
+- **Dashboards:** from Premium
+- **API, Zapier, and Make:** from Premium
+
+**Pros**
+
+- **Fast contact capture:** Card scanning and dictation work well together at events.
+- **Call summaries on Standard:** You don't need the higher plan to get them.
+- **Supports older phones:** It runs from iOS 16.4.
+
+**Cons**
+
+- **No iPad app:** You're limited to the browser on a tablet.
+- **Little public feedback:** It has only two App Store ratings so far.
+- **Deals cost more:** Deals and automated emails start on Premium, at $48 a user.
+
+folk is a good fit if your business depends on relationships and introductions. Four people pay $96 a month on Standard and $192 on Premium. If you mainly need to follow orders through stages, compare that Premium price with Pipedrive first.
+
+### 6. Zoho CRM
+
+- **Best for:** Teams on the road with a small budget
+- **Pricing:** Free for three users, then Standard is $14 per user a month billed yearly
+
+Zoho CRM is a full sales CRM from Zoho, which also makes a wide range of other business apps. The price is low, and the mobile app has some of the most complete field features here. Caller ID shows which customer is ringing, so you can answer by name and with their last order in mind.
+
+You can check in when you arrive, find other customers nearby, work without a signal and add voice notes to calls. It's listed for iPad too, and it needs only iOS 16.
+
+Here are Zoho CRM's main features:
+
+- **Built-in calling:** from Standard
+- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
+- **Workflow automation:** on every plan, including Free
+- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
+- **Sales forecasting:** from Standard
+- **Blueprint:** guides every deal through the same steps, from Professional
+- **AI agents, call transcripts, and writing help:** from Professional
+
+**Pros**
+
+- **Designed for visits:** Check-in, nearby customers and offline use are all included.
+- **Good rating:** It has 4.4 stars from about 2,700 ratings.
+- **Affordable:** Standard costs less per user than most tools on this list.
+
+**Cons**
+
+- **Busy interface:** There are many options, so set it up on a computer before the team installs the app.
+- **Free plan stops at three users:** A team of four has to pay.
+- **No card scanner listed:** The App Store page doesn't mention one.
+
+Zoho CRM offers much of what Pipedrive's app does and supports older phones. Four people pay $56 a month on Standard. Choose it if budget matters and someone can spend time on the settings. If you collect a lot of business cards, look at folk or Copper.
+
+### 7. Copper
+
+- **Best for:** Teams that work in Gmail
+- **Pricing:** Basic is $23 per seat a month billed yearly, Professional is $59
+
+Copper is a CRM made for Google Workspace. It connects to Gmail, Google Calendar and Drive, so the people you already email are there when you open the app.
+
+The iPhone app is well thought out. Press and hold its icon to open the business card scanner, speak to log a visit, and swipe to finish your tasks.
+
+Since August 2026, you can also view key areas offline. The release note only mentions viewing, so don't rely on adding notes without a signal. The app has 4.7 stars from 446 ratings and runs from iOS 15, the oldest version supported here.
+
+Here are Copper's main features:
+
+- **Gmail and Calendar extension:** see and update your CRM without leaving Google, on every plan
+- **Mobile apps:** on every plan
+- **Google Contacts and Drive sync:** people and files stay connected, on every plan
+- **Pipelines:** basic ones on every plan, with won and lost tracking from Professional
+- **Task automation:** creates your to-dos for you, on every plan
+- **Email templates:** on every plan
+- **Workflow automation:** from Professional
+- **Bulk email and open tracking:** from Professional
+- **Reports:** activity and pipeline reports from Professional, and custom ones on Business
+
+**Pros**
+
+- **Highly rated app:** Its 4.7 stars match HubSpot's, from fewer people.
+- **Runs on older devices:** Teams with iOS 15 iPhones and iPads can still use it.
+- **Quick capture:** Card scanning and voice logging are both built in.
+
+**Cons**
+
+- **Built for Google:** Outlook teams won't get the main benefit.
+- **Sales tracking needs Professional:** Recording won and lost deals costs $59 a seat.
+- **Contact limit on Basic:** It stops at 2,500.
+
+Copper is an easy choice for a Gmail team that wants a polished app. Four people pay $92 a month on Basic or $236 on Professional, which is the plan to budget for if you track deals. Teams on Microsoft 365 should choose another tool.
+
+### 8. Attio
+
+- **Best for:** Asking questions about a customer by voice
+- **Pricing:** Free for three users, then Plus is $40 a month with one seat and $35 for each one after, billed yearly
+
+Attio is a flexible CRM you can structure around your own business. Its AI, Ask Attio, came to the iPhone app in November 2026. On the way to a meeting, you can ask, "What did we last send Studio Amaro?" and get an answer from your own records.
+
+You can also ask it to update a record or draft a follow-up when you leave.
+
+Two limits matter. The app needs iOS 26, which rules out older phones, and it's only for iPhone.
+
+Here are Attio's main features:
+
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **Workflows:** automations that run on monthly credits, on every plan
+- **MCP:** connect Claude or ChatGPT to your workspace, on every plan
+- **Sequences:** automated outreach, from Pro
+- **Call intelligence:** recording and notes for your calls, from Pro
+
+**Pros**
+
+- **Hands-free answers:** Voice questions are practical when you're carrying samples.
+- **Records create themselves:** Contacts and companies come from your email and calendar.
+- **Free for three people:** A small team can test it properly before paying.
+
+**Cons**
+
+- **Strictest iOS requirement here:** Everyone needs iOS 26.
+- **No iPad app:** It's listed for iPhone only.
+- **Modest rating so far:** It has 3.5 stars from 30 ratings.
+
+Attio is a good choice if everyone has a recent iPhone and you'd like to design your own CRM. Four people pay $145 a month on Plus. If you present on an iPad, look at Nutshell or Pipedrive.
 
 ## How to set up your iPhone for your CRM
 

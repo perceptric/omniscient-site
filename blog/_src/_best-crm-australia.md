@@ -60,9 +60,9 @@ Here are the best CRMs for small businesses in Australia:
 Tool | Domain | For Australians | Four people a month | Best for
 HubSpot | hubspot.com | Data in Sydney, Xero | [US$80](https://www.hubspot.com/products/sales) | Online inquiries
 Zoho CRM | zoho.com | Sydney and Melbourne | [US$56](https://www.zoho.com/crm/zohocrm-pricing.html) | Small budgets
+Omniscient | tryomniscient.com | Finds companies here | [US$236](/pricing/) | Selling to businesses
 Capsule | capsulecrm.com | Its own Xero link | [US$72](https://capsulecrm.com/pricing/) | Simple teams
 Salesforce | salesforce.com | Priced in A$ | [A$140](https://www.salesforce.com/au/sales/pricing/) | Growing fast
-Omniscient | tryomniscient.com | Finds companies here | [US$236](/pricing/) | Selling to businesses
 Pipedrive | pipedrive.com | Phone app works offline | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Quotes on the road
 monday CRM | monday.com | Sydney data region | [US$60](https://mondaycrm.ai/pricing) | Running the job too
 Attio | attio.com | Free for three seats | [US$145](https://attio.com/pricing) | Startups
@@ -146,81 +146,7 @@ Here are Zoho CRM's main features:
 
 Zoho CRM is a great deal if someone on the team is happy to configure it. Four people pay US$56 a month on Standard. Local taxes such as GST are extra, so check the total at checkout. If Xero is central to how you work, choose Capsule or HubSpot.
 
-### 3. Capsule
-
-- **Best for:** Xero users who like things simple
-- **Pricing:** Free for two users, then from US$18 per user a month, billed yearly
-
-Capsule is a small-business CRM for contacts, sales pipelines, tasks and projects. It's straightforward to use, and its Xero connection is the main reason to consider it here. On a customer's page, you can see their estimates, what they've paid and what's overdue. That's useful before you call someone about extra work.
-
-You can also add a new customer to Xero from Capsule, which saves entering the same details twice.
-
-After a sale, a project board can track the job itself, so quoting and delivery stay together.
-
-Here are Capsule's main features:
-
-- **Accounting:** connects to Xero and QuickBooks
-- **Contacts:** 250 on Free, 30,000 on Starter, and 60,000 on Growth
-- **Sales pipelines:** one on Free and five on Growth
-- **Project boards:** manage the work after you win it, with five on Growth
-- **Email templates:** from Starter
-- **Shared mailbox:** your whole team can answer from an address like sales@, from Starter
-- **Email sync:** logs your Gmail and Outlook emails, from Growth
-- **Workflow automations:** from Growth
-- **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
-- **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
-
-**Pros**
-
-- **Payment details in view:** Anyone who speaks to a customer can see whether an invoice is outstanding.
-- **Built around the basics:** Contacts, sales and tasks are the core, so there's less to set up than in Zoho CRM.
-- **Follows the job:** Project boards are included, so you may not need separate software.
-
-**Cons**
-
-- **Xero needs a paid plan:** The free version doesn't include it.
-- **Email sync costs more:** It starts on Growth, at US$36 a user, along with automations.
-- **No Australian data center listed:** Ask the company if you have data residency requirements.
-
-Capsule is the easiest match for a small business that runs on Xero. Four people pay US$72 a month on Starter or US$144 on Growth. Teams that need detailed automation will get more from Zoho CRM.
-
-### 4. Salesforce
-
-- **Best for:** Companies that plan to grow a lot
-- **Pricing:** Starter Suite is A$35 per user a month, and Pro Suite is A$140, billed yearly
-
-Salesforce is a large CRM platform for sales, service and marketing teams. You can customize it as your company grows. It also publishes Australian prices, which makes budgeting simpler. Starter Suite is A$35 whether you pay monthly or yearly.
-
-Starter covers leads, customers and marketing emails. Quotes and forecasts need Pro Suite, at four times the price, and you'll probably want someone to manage the system by then.
-
-Salesforce has announced local hosting in Australia for some of its products. Ask which ones apply to the plan you're buying.
-
-Here are Salesforce's main features:
-
-- **Sales, service, marketing, and commerce:** all in one app on Starter
-- **Automatic sync:** emails, events, and contacts, on Starter
-- **Gmail and Outlook integration:** on every plan
-- **Slack:** included with Starter at no extra cost
-- **Mobile app:** from Starter
-- **Quotes and forecasting:** from Pro Suite
-- **Flow Builder:** for automations, with 5 flows on Pro Suite
-- **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
-
-**Pros**
-
-- **Priced in Australian dollars:** Your bill won't change with the exchange rate.
-- **Monthly payment on Starter:** You can begin without a yearly commitment.
-- **Plenty of room to grow:** You can add quotes, automation and AI agents without changing systems.
-
-**Cons**
-
-- **Quotes aren't on Starter:** A business that quotes every job will need Pro Suite.
-- **You may need help:** A larger setup can call for an administrator or a consultant.
-- **Xero goes through Zapier:** We didn't find a direct connection.
-
-Salesforce is worth considering if you expect to have around 50 people in a few years. Four people pay A$140 a month on Starter Suite, or A$560 on Pro Suite. A business that plans to stay small will be better off with Capsule or HubSpot.
-
-### 5. Omniscient
+### 3. Omniscient
 
 - **Best for:** Selling to other businesses around Australia
 - **Pricing:** US$59 per seat a month, billed yearly, or US$71 billed monthly. There's one plan, with call notes and Ask Otto included
@@ -275,6 +201,80 @@ Omniscient fits a business that wants more commercial work. Four people pay US$2
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-australia&start=crm
 ```
+
+### 4. Capsule
+
+- **Best for:** Xero users who like things simple
+- **Pricing:** Free for two users, then from US$18 per user a month, billed yearly
+
+Capsule is a small-business CRM for contacts, sales pipelines, tasks and projects. It's straightforward to use, and its Xero connection is the main reason to consider it here. On a customer's page, you can see their estimates, what they've paid and what's overdue. That's useful before you call someone about extra work.
+
+You can also add a new customer to Xero from Capsule, which saves entering the same details twice.
+
+After a sale, a project board can track the job itself, so quoting and delivery stay together.
+
+Here are Capsule's main features:
+
+- **Accounting:** connects to Xero and QuickBooks
+- **Contacts:** 250 on Free, 30,000 on Starter, and 60,000 on Growth
+- **Sales pipelines:** one on Free and five on Growth
+- **Project boards:** manage the work after you win it, with five on Growth
+- **Email templates:** from Starter
+- **Shared mailbox:** your whole team can answer from an address like sales@, from Starter
+- **Email sync:** logs your Gmail and Outlook emails, from Growth
+- **Workflow automations:** from Growth
+- **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
+- **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
+
+**Pros**
+
+- **Payment details in view:** Anyone who speaks to a customer can see whether an invoice is outstanding.
+- **Built around the basics:** Contacts, sales and tasks are the core, so there's less to set up than in Zoho CRM.
+- **Follows the job:** Project boards are included, so you may not need separate software.
+
+**Cons**
+
+- **Xero needs a paid plan:** The free version doesn't include it.
+- **Email sync costs more:** It starts on Growth, at US$36 a user, along with automations.
+- **No Australian data center listed:** Ask the company if you have data residency requirements.
+
+Capsule is the easiest match for a small business that runs on Xero. Four people pay US$72 a month on Starter or US$144 on Growth. Teams that need detailed automation will get more from Zoho CRM.
+
+### 5. Salesforce
+
+- **Best for:** Companies that plan to grow a lot
+- **Pricing:** Starter Suite is A$35 per user a month, and Pro Suite is A$140, billed yearly
+
+Salesforce is a large CRM platform for sales, service and marketing teams. You can customize it as your company grows. It also publishes Australian prices, which makes budgeting simpler. Starter Suite is A$35 whether you pay monthly or yearly.
+
+Starter covers leads, customers and marketing emails. Quotes and forecasts need Pro Suite, at four times the price, and you'll probably want someone to manage the system by then.
+
+Salesforce has announced local hosting in Australia for some of its products. Ask which ones apply to the plan you're buying.
+
+Here are Salesforce's main features:
+
+- **Sales, service, marketing, and commerce:** all in one app on Starter
+- **Automatic sync:** emails, events, and contacts, on Starter
+- **Gmail and Outlook integration:** on every plan
+- **Slack:** included with Starter at no extra cost
+- **Mobile app:** from Starter
+- **Quotes and forecasting:** from Pro Suite
+- **Flow Builder:** for automations, with 5 flows on Pro Suite
+- **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
+
+**Pros**
+
+- **Priced in Australian dollars:** Your bill won't change with the exchange rate.
+- **Monthly payment on Starter:** You can begin without a yearly commitment.
+- **Plenty of room to grow:** You can add quotes, automation and AI agents without changing systems.
+
+**Cons**
+
+- **Quotes aren't on Starter:** A business that quotes every job will need Pro Suite.
+- **You may need help:** A larger setup can call for an administrator or a consultant.
+- **Xero goes through Zapier:** We didn't find a direct connection.
+
+Salesforce is worth considering if you expect to have around 50 people in a few years. Four people pay A$140 a month on Starter Suite, or A$560 on Pro Suite. A business that plans to stay small will be better off with Capsule or HubSpot.
 
 ### 6. Pipedrive
 
@@ -379,7 +379,7 @@ Here are Attio's main features:
 - **Outreach needs Pro:** Sequences and call notes start at US$100 a month with one seat.
 - **No Australian data center listed:** Its pricing page doesn't mention one.
 
-Attio is an excellent choice for a small tech company. Four people pay US$145 a month on Plus. For a trade or local service business, any of the first three on this list will be a better match.
+Attio is an excellent choice for a small tech company. Four people pay US$145 a month on Plus. For a trade or local service business, Zoho CRM or Pipedrive will be a better match.
 
 ## How to get ready for the end of the financial year
 

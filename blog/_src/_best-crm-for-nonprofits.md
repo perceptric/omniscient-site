@@ -46,10 +46,10 @@ Here's a side-by-side look. The last column shows the monthly price for four peo
 Tool | Domain | Best for | Nonprofit offer | Price for 4 people
 Salesforce | salesforce.com | Nonprofits with someone technical | 10 free licenses | [$0, plus setup](https://www.salesforce.com/nonprofit/)
 HubSpot | hubspot.com | Stories and newsletters | 40% off the bigger plans | [$80/month on Starter](https://www.hubspot.com/nonprofits)
+Omniscient | tryomniscient.com | Partners and major donors | Not listed | [$236/month](/pricing/)
 Zoho CRM | zoho.com | Doing everything in one place | $5,000 in credits | [$56/month on Standard](https://www.zoho.com/crm/zohocrm-pricing.html)
 Less Annoying CRM | lessannoyingcrm.com | Teams that change a lot | Not listed | [$60/month](https://www.lessannoyingcrm.com/pricing)
 Capsule | capsulecrm.com | Grants with deadlines | 30% off | [$72/month before the discount](https://capsulecrm.com/pricing/)
-Omniscient | tryomniscient.com | Partners and major donors | Not listed | [$236/month](/pricing/)
 Brevo | brevo.com | Letters to lots of donors | Not listed | [From $9/month](https://www.brevo.com/pricing/)
 folk | folk.app | Press and local allies | Not listed | [$96/month](https://www.folk.app/pricing)
 Attio | attio.com | Building your own setup | Not listed | [$145/month](https://attio.com/pricing)
@@ -130,117 +130,7 @@ Here are HubSpot's main features on the free plan:
 
 HubSpot fits nonprofits that grow through content and email. Four people on Starter pay $80 a month. On Professional, the discount brings a seat down to between $54 and $60, or $216 to $240 for four. If most of your income comes from a few grants, you'd be paying for marketing tools you don't need.
 
-### 3. Zoho CRM
-
-- **Best for:** Small offices that want most of their tools from one company
-- **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40. Nonprofits can apply for $5,000 in credits
-
-Zoho CRM is a sales CRM that nonprofits can use to keep track of supporters and sponsors. Zoho sells a wide range of other business apps too, and the CRM connects to its forms, surveys, accounting and email tools. For a small nonprofit, that can mean one login and one bill.
-
-Approved nonprofits get a one-time credit of $5,000, and Zoho takes half off each purchase until it's used up. On a $500 bill, you'd pay $250 and the other $250 would come from your credits.
-
-You can apply through TechSoup, or directly in a few countries, including the US, Canada and the UK. Zoho says approval takes about 7 to 10 business days. Some of its apps aren't part of the program, so check the list first.
-
-Here are Zoho CRM's main features:
-
-- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
-- **Web forms:** on every plan
-- **Workflow automation:** on every plan, including Free
-- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
-- **Sales forecasting:** from Standard
-- **Mass email:** 250 a day for the whole company on Standard and 500 on Professional
-
-**Pros**
-
-- **Free for three people:** The free plan includes web forms and workflow automation.
-- **Credits last a while:** Half off each bill goes a long way when your costs are small.
-- **Credits cover other Zoho apps:** You can put them toward tools for the rest of the office, such as accounting.
-
-**Cons**
-
-- **A fourth user means paying:** The free plan stops at three.
-- **No inbox connection on Free:** Emails to donors have to be logged by hand.
-- **Many settings to learn:** It takes longer to set up than Capsule or Less Annoying CRM.
-
-Zoho CRM offers very good value to a small team that's willing to spend a few afternoons on setup. Four people pay $56 a month on Standard before any credits. If volunteers will use the CRM only occasionally, a simpler screen will suit them better.
-
-### 4. Less Annoying CRM
-
-- **Best for:** Teams where staff and volunteers change often
-- **Pricing:** [$15 per user a month](https://www.lessannoyingcrm.com/pricing), plus tax
-
-Less Annoying CRM is a simple CRM with contacts, a calendar, tasks and pipelines. It has a single plan. Each person has one page that holds every note, email and meeting, which makes it easy to hand a relationship to a new colleague.
-
-It emails you a list each morning of who to follow up with. That's useful for foundations and volunteers who've asked you to get back to them in a particular month.
-
-It doesn't take donations or produce receipts, so you'd use it alongside a donation tool.
-
-Here are Less Annoying CRM's main features:
-
-- **Contact history:** notes, follow-ups, meetings, and emails on one page
-- **Daily email:** a list every morning of who you need to get back to
-- **Team sharing:** share your notes and choose who sees what
-- **Email sync:** connect your Google or Outlook inbox and emails get logged for you
-- **Calendar sync:** works with Google and Outlook, and saves meetings to the right contact
-- **Tasks and reminders:** each follow-up is linked to a contact
-- **File storage:** 25GB for each user
-- **Integrations:** Mailchimp and Zapier
-- **Mobile app:** for iPhone and Android
-- **Free phone and email support:** for everyone, even during the trial
-
-**Pros**
-
-- **Quick to learn:** There's one plan and no feature tiers, so everyone sees the same thing.
-- **Free phone and email support:** Volunteers can call a person when they're stuck, even during the trial.
-- **A long trial:** You have 30 days to test it, with no card required.
-
-**Cons**
-
-- **No nonprofit discount listed:** Its pricing page doesn't mention one.
-- **Not built for donations:** You'll need another tool for gifts and receipts.
-- **Every login costs the same:** Each volunteer who needs access adds $15 a month.
-
-Less Annoying CRM is the easiest one here to hand over, and it suits an office where nobody wants to be the administrator. Four people pay $60 a month plus tax. If you need newsletters or detailed fundraising reports, look at HubSpot or Salesforce.
-
-### 5. Capsule
-
-- **Best for:** Nonprofits funded mainly by grants
-- **Pricing:** Free for two users, then [from $18 per user a month](https://capsulecrm.com/pricing/), with 30% off for nonprofits
-
-Capsule is a straightforward CRM that also manages projects. That suits grants, where you first apply for the money and then have to deliver the work and report on it.
-
-You can track an application on a pipeline with its amount and deadline. Once it's won, a project board takes over for the tasks that follow, such as buying instruments, planning lessons, and writing the report that's due in November.
-
-Capsule has a page for nonprofits that offers 30% off. Four people on Starter would normally pay $72 a month, so the discount brings it to about $50.
-
-Here are Capsule's main features:
-
-- **Contacts:** 250 on Free, 30,000 on Starter, and 60,000 on Growth
-- **Project boards:** manage the work after you win it, with five on Growth
-- **Sales pipelines:** one on Free and five on Growth
-- **Shared mailbox:** your whole team can answer from an address like sales@, from Starter
-- **Email templates:** from Starter
-- **Accounting:** connects to Xero and QuickBooks
-- **Email sync:** logs your Gmail and Outlook emails, from Growth
-- **Workflow automations:** from Growth
-- **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
-- **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
-
-**Pros**
-
-- **Covers both halves of a grant:** The application and the work after it are kept together.
-- **30% nonprofit discount:** It lowers the cost without requiring one of the bigger plans that HubSpot's offer does.
-- **Accounting connections:** Xero and QuickBooks both link to it.
-
-**Cons**
-
-- **Email sync starts on Growth:** That's $36 per user before the discount, twice the price of Starter.
-- **Small free plan:** It stops at 250 contacts and one pipeline.
-- **Project boards need Growth too:** On Starter, you'd track the application and manage the follow-up work elsewhere.
-
-Capsule is the best match on this list for a small team with many deadlines. Because project boards start on Growth, price that plan as well: four people pay $144 a month before the discount and about $101 after it. Ask how to claim the 30% before you pay.
-
-### 6. Omniscient
+### 3. Omniscient
 
 - **Best for:** Nonprofits that depend on partners and a few major donors
 - **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with meeting briefs and call notes included
@@ -289,6 +179,116 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ```
 
 Omniscient is worth considering for corporate partnerships and major donors, next to the tool that handles your gifts. One seat costs $59 a month, and four cost $236. If most of your income is small donations, another option on this list will serve you better.
+
+### 4. Zoho CRM
+
+- **Best for:** Small offices that want most of their tools from one company
+- **Pricing:** Free for three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40. Nonprofits can apply for $5,000 in credits
+
+Zoho CRM is a sales CRM that nonprofits can use to keep track of supporters and sponsors. Zoho sells a wide range of other business apps too, and the CRM connects to its forms, surveys, accounting and email tools. For a small nonprofit, that can mean one login and one bill.
+
+Approved nonprofits get a one-time credit of $5,000, and Zoho takes half off each purchase until it's used up. On a $500 bill, you'd pay $250 and the other $250 would come from your credits.
+
+You can apply through TechSoup, or directly in a few countries, including the US, Canada and the UK. Zoho says approval takes about 7 to 10 business days. Some of its apps aren't part of the program, so check the list first.
+
+Here are Zoho CRM's main features:
+
+- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
+- **Web forms:** on every plan
+- **Workflow automation:** on every plan, including Free
+- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
+- **Sales forecasting:** from Standard
+- **Mass email:** 250 a day for the whole company on Standard and 500 on Professional
+
+**Pros**
+
+- **Free for three people:** The free plan includes web forms and workflow automation.
+- **Credits last a while:** Half off each bill goes a long way when your costs are small.
+- **Credits cover other Zoho apps:** You can put them toward tools for the rest of the office, such as accounting.
+
+**Cons**
+
+- **A fourth user means paying:** The free plan stops at three.
+- **No inbox connection on Free:** Emails to donors have to be logged by hand.
+- **Many settings to learn:** It takes longer to set up than Capsule or Less Annoying CRM.
+
+Zoho CRM offers very good value to a small team that's willing to spend a few afternoons on setup. Four people pay $56 a month on Standard before any credits. If volunteers will use the CRM only occasionally, a simpler screen will suit them better.
+
+### 5. Less Annoying CRM
+
+- **Best for:** Teams where staff and volunteers change often
+- **Pricing:** [$15 per user a month](https://www.lessannoyingcrm.com/pricing), plus tax
+
+Less Annoying CRM is a simple CRM with contacts, a calendar, tasks and pipelines. It has a single plan. Each person has one page that holds every note, email and meeting, which makes it easy to hand a relationship to a new colleague.
+
+It emails you a list each morning of who to follow up with. That's useful for foundations and volunteers who've asked you to get back to them in a particular month.
+
+It doesn't take donations or produce receipts, so you'd use it alongside a donation tool.
+
+Here are Less Annoying CRM's main features:
+
+- **Contact history:** notes, follow-ups, meetings, and emails on one page
+- **Daily email:** a list every morning of who you need to get back to
+- **Team sharing:** share your notes and choose who sees what
+- **Email sync:** connect your Google or Outlook inbox and emails get logged for you
+- **Calendar sync:** works with Google and Outlook, and saves meetings to the right contact
+- **Tasks and reminders:** each follow-up is linked to a contact
+- **File storage:** 25GB for each user
+- **Integrations:** Mailchimp and Zapier
+- **Mobile app:** for iPhone and Android
+- **Free phone and email support:** for everyone, even during the trial
+
+**Pros**
+
+- **Quick to learn:** There's one plan and no feature tiers, so everyone sees the same thing.
+- **Free phone and email support:** Volunteers can call a person when they're stuck, even during the trial.
+- **A long trial:** You have 30 days to test it, with no card required.
+
+**Cons**
+
+- **No nonprofit discount listed:** Its pricing page doesn't mention one.
+- **Not built for donations:** You'll need another tool for gifts and receipts.
+- **Every login costs the same:** Each volunteer who needs access adds $15 a month.
+
+Less Annoying CRM is the easiest one here to hand over, and it suits an office where nobody wants to be the administrator. Four people pay $60 a month plus tax. If you need newsletters or detailed fundraising reports, look at HubSpot or Salesforce.
+
+### 6. Capsule
+
+- **Best for:** Nonprofits funded mainly by grants
+- **Pricing:** Free for two users, then [from $18 per user a month](https://capsulecrm.com/pricing/), with 30% off for nonprofits
+
+Capsule is a straightforward CRM that also manages projects. That suits grants, where you first apply for the money and then have to deliver the work and report on it.
+
+You can track an application on a pipeline with its amount and deadline. Once it's won, a project board takes over for the tasks that follow, such as buying instruments, planning lessons, and writing the report that's due in November.
+
+Capsule has a page for nonprofits that offers 30% off. Four people on Starter would normally pay $72 a month, so the discount brings it to about $50.
+
+Here are Capsule's main features:
+
+- **Contacts:** 250 on Free, 30,000 on Starter, and 60,000 on Growth
+- **Project boards:** manage the work after you win it, with five on Growth
+- **Sales pipelines:** one on Free and five on Growth
+- **Shared mailbox:** your whole team can answer from an address like sales@, from Starter
+- **Email templates:** from Starter
+- **Accounting:** connects to Xero and QuickBooks
+- **Email sync:** logs your Gmail and Outlook emails, from Growth
+- **Workflow automations:** from Growth
+- **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
+- **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
+
+**Pros**
+
+- **Covers both halves of a grant:** The application and the work after it are kept together.
+- **30% nonprofit discount:** It lowers the cost without requiring one of the bigger plans that HubSpot's offer does.
+- **Accounting connections:** Xero and QuickBooks both link to it.
+
+**Cons**
+
+- **Email sync starts on Growth:** That's $36 per user before the discount, twice the price of Starter.
+- **Small free plan:** It stops at 250 contacts and one pipeline.
+- **Project boards need Growth too:** On Starter, you'd track the application and manage the follow-up work elsewhere.
+
+Capsule is the best match on this list for a small team with many deadlines. Because project boards start on Growth, price that plan as well: four people pay $144 a month before the discount and about $101 after it. Ask how to claim the 30% before you pay.
 
 ### 7. Brevo
 

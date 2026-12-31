@@ -52,13 +52,13 @@ Compare the two Agentforce rows. The same chats cost nearly seven times as much 
 ```tools
 Zendesk | zendesk.com | Support desk with AI agents | $55 per seat a month for Suite Team, billed yearly | Support teams with lots of tickets
 Freshdesk | freshworks.com | Support desk with an AI agent add-on | $19 per seat a month billed yearly | Small support teams
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want sales handled end to end
+Agent Frank | salesforge.ai | An AI sales rep for cold outreach | From $499 a month, billed quarterly | Outbound at volume
+11x | 11x.ai | AI agents for outbound and inbound calls | By quote | Larger sales teams
 HubSpot | hubspot.com | CRM with support, prospecting and data agents | $0.50 per resolved chat, on a paid plan | Companies already in HubSpot
 monday agents | monday.com | Agents that work on your boards | From $9 per seat a month billed yearly | Teams that run on monday
 Microsoft Copilot Studio | microsoft.com | A builder for custom agents | Pay as you go, in credits | Microsoft companies with an IT team
 Zoho Zia Agents | zoho.com | Ready-made and custom agents | Free, you pay for heavy model use | Zoho users and careful budgets
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want sales handled end to end
-Agent Frank | salesforge.ai | An AI sales rep for cold outreach | From $499 a month, billed quarterly | Outbound at volume
-11x | 11x.ai | AI agents for outbound and inbound calls | By quote | Larger sales teams
 ```
 
 ## Agents for answering customers
@@ -127,142 +127,11 @@ Here are Freshdesk's main features:
 
 Freshdesk is the best starting point for a small company, because the free sessions let you measure how many questions the agent really resolves. If it resolves most of them, compare your cost with a vendor that charges per resolution before you scale up.
 
-## Agents inside your CRM
-
-### 3. HubSpot
-
-- **Best for:** Companies whose contacts are already in HubSpot
-- **Pricing:** $0.50 for each resolved chat and $1 for each lead the prospecting agent recommends, on top of a paid HubSpot plan
-
-[HubSpot](https://www.hubspot.com/products/artificial-intelligence/ai-customer-service-agent) is a CRM platform for marketing, sales and customer service teams, with AI agents built in. It's the closest to Agentforce in design, because the agents all work from the same customer records. The customer agent answers questions, the prospecting agent researches leads and drafts a first email, and you can build your own for other jobs.
-
-The [prices are on a public page](https://www.hubspot.com/products/artificial-intelligence/credits). A resolved chat uses 50 credits, and 1,000 credits cost $10, so it's easy to estimate your bill before you begin.
-
-Here are HubSpot's main features:
-
-- **Customer agent:** answers by chat, email, forms, phone, WhatsApp and Facebook Messenger
-- **Your own content:** it learns from your knowledge base, website, files and CRM data
-- **Actions:** updates the CRM and can send order status from tools like Shopify
-- **Prospecting agent:** 100 credits for each lead
-- **Data agent:** 10 credits for each answer
-- **Custom agents:** build your own, also on credits
-
-**Pros**
-
-- **Clear, public prices:** Every agent has a listed credit cost.
-- **You pay for resolved chats only:** Unresolved ones don't add to the messaging bill.
-- **It knows the customer:** The agent sees the same record as your sales and support teams.
-
-**Cons**
-
-- **Credits expire:** Unused ones don't roll over to the next period.
-- **It needs a paid plan:** The agent isn't part of the free CRM.
-- **Phone calls are charged by the minute:** At $0.50 a minute, a long call costs more than a chat.
-
-HubSpot is the natural choice if you already pay for it. For the camper van company, 600 resolved chats cost $300 a month plus the plan, and the [HubSpot review](/blog/hubspot-crm-review/) explains which plan you'd need. Moving to HubSpot only for the agent is harder to justify.
-
-### 4. monday agents
-
-- **Best for:** Teams that already run their work on monday boards
-- **Pricing:** Agents are included from the Basic plan, at $9 a seat a month, billed yearly
-
-[monday agents](https://monday.com/w/agents) are the AI agents in monday.com, a platform where teams plan and track work on shared boards. They work on the boards your team already uses. You describe the agent's role in plain words, connect the documents and tools it needs, then test it and adjust.
-
-They're better suited to internal work than to live customer chats. When a van comes back damaged, for example, an agent could translate the report and assign it to the workshop.
-
-Here are monday agents' main features:
-
-- **Agent builder:** describe the job in plain language
-- **Knowledge:** agents read your boards, documents and PDFs
-- **Leads Agent:** finds and enriches prospects
-- **Sales Agent:** calls and qualifies leads
-- **Ready-made agents:** for ticket assignment, meeting summaries, translation and risk checks
-- **Integrations:** Salesforce, HubSpot and GitHub, plus others through MCP and APIs
-- **Limits and audit logs:** admins set what each agent may do
-
-**Pros**
-
-- **Low entry price:** Agents are on the first paid plan.
-- **Wide range of jobs:** There are ready-made agents for sales, marketing, operations and engineering.
-- **Quick to try:** You can start from a ready-made agent and change it.
-
-**Cons**
-
-- **Usage limits aren't on the agents page:** Ask how AI credits are counted before you rely on an agent.
-- **Depends on your boards:** If your work isn't in monday, the agents have little to act on.
-- **Less suited to live support:** Zendesk, Freshdesk and HubSpot are built around customer conversations.
-
-Choose monday agents if your team already plans its work there and wants to hand over routine steps. For answering customers on your website, one of the first three will serve you better.
-
-## Platforms for building your own agents
-
-### 5. Microsoft Copilot Studio
-
-- **Best for:** Microsoft companies with someone technical to build and maintain agents
-- **Pricing:** Pay as you go through an Azure subscription, or $200 a month for a pack of 25,000 credits
-
-[Copilot Studio](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/copilot-studio) is a low-code tool for building agents. They can use the information your company already has in Microsoft 365, and you can publish them inside your company or on your website, apps and social channels.
-
-Billing is in Copilot Credits. A scripted answer uses 1 credit and a generated answer uses 2. In Microsoft's [own example](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management), a returns agent uses 8 credits per customer. At that rate, 1,000 chats would use 8,000 credits, about a third of one pack.
-
-Here are Copilot Studio's main features:
-
-- **Custom agents and templates:** start from scratch or from a ready-made base
-- **Agent flows and workflows:** automate steps around the conversation
-- **Several agents working together:** each can handle part of a job
-- **Phone agents:** for voice menus
-- **Connectors:** ready-made and custom ones through Power Platform
-- **Analytics:** usage, cost and return on each agent
-
-**Pros**
-
-- **Very flexible:** You decide what the agent knows, what it does and where it appears.
-- **Low cost per chat:** Simple conversations use only a few credits.
-- **Fits Microsoft security:** IT can manage it from the admin center.
-
-**Cons**
-
-- **You have to build it:** Someone needs to write the rules, test the answers and keep them up to date.
-- **Costs vary with the design:** Richer answers use more credits, so estimate before you launch.
-- **Website use needs the standalone product:** The version included with Microsoft 365 Copilot is for internal agents only.
-
-Copilot Studio is a good choice if you have an IT team and a need that ready-made agents don't cover. Without someone to own the project, a support tool with an agent included will be running much sooner.
-
-### 6. Zoho Zia Agents
-
-- **Best for:** Companies that already use Zoho CRM or Zoho Desk
-- **Pricing:** The agents and the builder are free. Zoho's own language models are free up to 30 million tokens a month
-
-[Zia Agents](https://www.zoho.com/agents/pricing.html) is Zoho's platform for creating and running AI agents. You can pick an agent from its store or build one in Agent Studio, and it works with Zoho's own apps.
-
-Tokens are the small pieces of text a language model reads and writes, and they're the main thing Zoho meters. If you'd rather use another company's model, you pay that company's rate.
-
-Here are Zia Agents' main features:
-
-- **Agent store:** over 100 ready-made agents
-- **Agent Studio:** build, test and deploy your own with little code
-- **Ready-made examples:** a refund tracker, an email responder, a meeting scheduler and a sales development rep
-- **Zoho MCP:** connects models such as ChatGPT and Claude to Zoho's data and actions
-- **Choice of model:** Zoho's own, or one from another vendor
-
-**Pros**
-
-- **The lowest price here:** There's no charge for each agent or conversation.
-- **Generous allowance:** 30 million free tokens a month covers a lot of short conversations.
-- **Broad app coverage:** It's made for a family of more than 60 Zoho apps.
-
-**Cons**
-
-- **Works best inside Zoho:** If your data is elsewhere, plan time to connect it.
-- **Setup is up to you:** A custom agent still needs someone to write its instructions and check its work.
-
-If you're on Zoho, there's little reason not to try this first. If you aren't, the free agents don't make up for the work of moving your data, and Freshdesk will be quicker to set up.
-
 ## Agents for sales teams
 
-The last three are for companies that sell to other businesses. They aren't built for support questions, so if that's the job you need done, choose from the first group.
+These three are for companies that sell to other businesses. They aren't built for support questions, so if that's the job you need done, choose Zendesk or Freshdesk.
 
-### 7. Omniscient
+### 3. Omniscient
 
 - **Best for:** B2B teams that want agents to handle sales from the first lead to the closed deal
 - **Pricing:** $59 a seat a month, billed yearly. Each seat has two prospecting agents, plus 500 verified contacts and 1,000 AI credits a month. The trial is 14 days
@@ -310,13 +179,13 @@ Here are Omniscient's main features:
 - **No phone dialer:** Teams that sell by phone will need another tool.
 - **Shorter track record:** It's much newer than Salesforce, HubSpot or Zoho.
 
-Omniscient suits a B2B team that wants Agentforce-style help with sales and doesn't have Salesforce. Five people pay $295 a month. For support questions, choose from the first group.
+Omniscient suits a B2B team that wants Agentforce-style help with sales and doesn't have Salesforce. Five people pay $295 a month. For support questions, choose Zendesk or Freshdesk.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=agentforce-alternatives&start=crm
 ```
 
-### 8. Agent Frank
+### 4. Agent Frank
 
 - **Best for:** Teams that know their buyer and want more cold outreach
 - **Pricing:** From $499 a month, billed quarterly
@@ -347,7 +216,7 @@ Here are Agent Frank's main features:
 
 Salesforge suggests Agent Frank for deals worth $5,000 to $100,000, and the price makes sense at that level. If you're still working out who buys from you, test your message by hand or with a cheaper tool first.
 
-### 9. 11x
+### 5. 11x
 
 - **Best for:** Larger sales teams with plenty of inbound leads
 - **Pricing:** No public price. You book a demo and get a quote
@@ -378,6 +247,137 @@ Here are 11x's main features:
 - **Needs volume:** With only a few leads a day, a rep can call them back.
 
 11x is worth a demo if you lose inbound leads because nobody reaches them in time. For a small team, the lack of a public price or trial makes it hard to test.
+
+## Agents inside your CRM
+
+### 6. HubSpot
+
+- **Best for:** Companies whose contacts are already in HubSpot
+- **Pricing:** $0.50 for each resolved chat and $1 for each lead the prospecting agent recommends, on top of a paid HubSpot plan
+
+[HubSpot](https://www.hubspot.com/products/artificial-intelligence/ai-customer-service-agent) is a CRM platform for marketing, sales and customer service teams, with AI agents built in. It's the closest to Agentforce in design, because the agents all work from the same customer records. The customer agent answers questions, the prospecting agent researches leads and drafts a first email, and you can build your own for other jobs.
+
+The [prices are on a public page](https://www.hubspot.com/products/artificial-intelligence/credits). A resolved chat uses 50 credits, and 1,000 credits cost $10, so it's easy to estimate your bill before you begin.
+
+Here are HubSpot's main features:
+
+- **Customer agent:** answers by chat, email, forms, phone, WhatsApp and Facebook Messenger
+- **Your own content:** it learns from your knowledge base, website, files and CRM data
+- **Actions:** updates the CRM and can send order status from tools like Shopify
+- **Prospecting agent:** 100 credits for each lead
+- **Data agent:** 10 credits for each answer
+- **Custom agents:** build your own, also on credits
+
+**Pros**
+
+- **Clear, public prices:** Every agent has a listed credit cost.
+- **You pay for resolved chats only:** Unresolved ones don't add to the messaging bill.
+- **It knows the customer:** The agent sees the same record as your sales and support teams.
+
+**Cons**
+
+- **Credits expire:** Unused ones don't roll over to the next period.
+- **It needs a paid plan:** The agent isn't part of the free CRM.
+- **Phone calls are charged by the minute:** At $0.50 a minute, a long call costs more than a chat.
+
+HubSpot is the natural choice if you already pay for it. For the camper van company, 600 resolved chats cost $300 a month plus the plan, and the [HubSpot review](/blog/hubspot-crm-review/) explains which plan you'd need. Moving to HubSpot only for the agent is harder to justify.
+
+### 7. monday agents
+
+- **Best for:** Teams that already run their work on monday boards
+- **Pricing:** Agents are included from the Basic plan, at $9 a seat a month, billed yearly
+
+[monday agents](https://monday.com/w/agents) are the AI agents in monday.com, a platform where teams plan and track work on shared boards. They work on the boards your team already uses. You describe the agent's role in plain words, connect the documents and tools it needs, then test it and adjust.
+
+They're better suited to internal work than to live customer chats. When a van comes back damaged, for example, an agent could translate the report and assign it to the workshop.
+
+Here are monday agents' main features:
+
+- **Agent builder:** describe the job in plain language
+- **Knowledge:** agents read your boards, documents and PDFs
+- **Leads Agent:** finds and enriches prospects
+- **Sales Agent:** calls and qualifies leads
+- **Ready-made agents:** for ticket assignment, meeting summaries, translation and risk checks
+- **Integrations:** Salesforce, HubSpot and GitHub, plus others through MCP and APIs
+- **Limits and audit logs:** admins set what each agent may do
+
+**Pros**
+
+- **Low entry price:** Agents are on the first paid plan.
+- **Wide range of jobs:** There are ready-made agents for sales, marketing, operations and engineering.
+- **Quick to try:** You can start from a ready-made agent and change it.
+
+**Cons**
+
+- **Usage limits aren't on the agents page:** Ask how AI credits are counted before you rely on an agent.
+- **Depends on your boards:** If your work isn't in monday, the agents have little to act on.
+- **Less suited to live support:** Zendesk, Freshdesk and HubSpot are built around customer conversations.
+
+Choose monday agents if your team already plans its work there and wants to hand over routine steps. For answering customers on your website, Zendesk, Freshdesk or HubSpot will serve you better.
+
+## Platforms for building your own agents
+
+### 8. Microsoft Copilot Studio
+
+- **Best for:** Microsoft companies with someone technical to build and maintain agents
+- **Pricing:** Pay as you go through an Azure subscription, or $200 a month for a pack of 25,000 credits
+
+[Copilot Studio](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/copilot-studio) is a low-code tool for building agents. They can use the information your company already has in Microsoft 365, and you can publish them inside your company or on your website, apps and social channels.
+
+Billing is in Copilot Credits. A scripted answer uses 1 credit and a generated answer uses 2. In Microsoft's [own example](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management), a returns agent uses 8 credits per customer. At that rate, 1,000 chats would use 8,000 credits, about a third of one pack.
+
+Here are Copilot Studio's main features:
+
+- **Custom agents and templates:** start from scratch or from a ready-made base
+- **Agent flows and workflows:** automate steps around the conversation
+- **Several agents working together:** each can handle part of a job
+- **Phone agents:** for voice menus
+- **Connectors:** ready-made and custom ones through Power Platform
+- **Analytics:** usage, cost and return on each agent
+
+**Pros**
+
+- **Very flexible:** You decide what the agent knows, what it does and where it appears.
+- **Low cost per chat:** Simple conversations use only a few credits.
+- **Fits Microsoft security:** IT can manage it from the admin center.
+
+**Cons**
+
+- **You have to build it:** Someone needs to write the rules, test the answers and keep them up to date.
+- **Costs vary with the design:** Richer answers use more credits, so estimate before you launch.
+- **Website use needs the standalone product:** The version included with Microsoft 365 Copilot is for internal agents only.
+
+Copilot Studio is a good choice if you have an IT team and a need that ready-made agents don't cover. Without someone to own the project, a support tool with an agent included will be running much sooner.
+
+### 9. Zoho Zia Agents
+
+- **Best for:** Companies that already use Zoho CRM or Zoho Desk
+- **Pricing:** The agents and the builder are free. Zoho's own language models are free up to 30 million tokens a month
+
+[Zia Agents](https://www.zoho.com/agents/pricing.html) is Zoho's platform for creating and running AI agents. You can pick an agent from its store or build one in Agent Studio, and it works with Zoho's own apps.
+
+Tokens are the small pieces of text a language model reads and writes, and they're the main thing Zoho meters. If you'd rather use another company's model, you pay that company's rate.
+
+Here are Zia Agents' main features:
+
+- **Agent store:** over 100 ready-made agents
+- **Agent Studio:** build, test and deploy your own with little code
+- **Ready-made examples:** a refund tracker, an email responder, a meeting scheduler and a sales development rep
+- **Zoho MCP:** connects models such as ChatGPT and Claude to Zoho's data and actions
+- **Choice of model:** Zoho's own, or one from another vendor
+
+**Pros**
+
+- **The lowest price here:** There's no charge for each agent or conversation.
+- **Generous allowance:** 30 million free tokens a month covers a lot of short conversations.
+- **Broad app coverage:** It's made for a family of more than 60 Zoho apps.
+
+**Cons**
+
+- **Works best inside Zoho:** If your data is elsewhere, plan time to connect it.
+- **Setup is up to you:** A custom agent still needs someone to write its instructions and check its work.
+
+If you're on Zoho, there's little reason not to try this first. If you aren't, the free agents don't make up for the work of moving your data, and Freshdesk will be quicker to set up.
 
 ## How to prepare before you buy
 

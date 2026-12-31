@@ -54,8 +54,8 @@ The table shows what each tool catches, and what three people would pay:
 Tool | Domain | DMs and comments | Ad forms | Three people a month | Best for
 Kommo | kommo.com | Both | Meta, TikTok, LinkedIn | [$75](https://www.kommo.com/pricing/) | Selling in DMs
 HubSpot | hubspot.com | With its marketing plan | Facebook | [$60](https://www.hubspot.com/products/sales) | Seeing which posts sell
-HighLevel | gohighlevel.com | Both | Facebook, Instagram | [$97](https://www.gohighlevel.com/pricing) | Local businesses
 Omniscient | tryomniscient.com | No | Facebook, Instagram | [$177](/pricing/) | Finding business buyers
+HighLevel | gohighlevel.com | Both | Facebook, Instagram | [$97](https://www.gohighlevel.com/pricing) | Local businesses
 Zoho CRM | zoho.com | Facebook and X | With its free add-on | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Ads on a small budget
 respond.io | respond.io | DMs | Meta and TikTok ads | [$79](https://respond.io/pricing) | Answering as a team
 folk | folk.app | Not listed | Through Zapier | [$72](https://www.folk.app/pricing) | Working with creators
@@ -144,46 +144,7 @@ Here are HubSpot's main features:
 
 HubSpot is a strong choice for a company with a marketing team and a budget to match. Three people pay $60 a month on Starter, before any social tools. A small business that sells through messages should look at Kommo or Zoho first.
 
-### 3. HighLevel
-
-- **Best for:** Local businesses that get texts, calls, and DMs
-- **Pricing:** Starter is $97 a month for the whole team
-
-HighLevel is an all-in-one marketing and CRM platform made for agencies and their clients. Texts, Messenger, Instagram DMs, WhatsApp and website chat all arrive in one stream of conversations. That helps a local business whose customers use several of these in the same week.
-
-If you miss a call, it can text the person to say you'll call back, which gives them a reason to wait for you. You can also schedule social posts, and the price stays the same when you hire someone.
-
-Comments are covered too. A workflow can start when someone comments on your Facebook or Instagram post, then reply under the comment or by DM.
-
-Because it's a broad product built with marketing agencies in mind, expect menus and settings that don't apply to a small business.
-
-Here are HighLevel's main features:
-
-- **One conversation stream:** texts, Messenger, Instagram DMs, WhatsApp, and live chat
-- **Missed call text-back:** sends a message when you can't answer
-- **Social planner:** write and schedule your posts
-- **CRM and pipelines:** keep track of each lead
-- **One price:** you don't pay per person
-- **Lead ads:** connect your Facebook page, and new form entries go into the CRM
-- **Comment automation:** answer Facebook and Instagram comments from a workflow
-- **Free trial:** 14 days
-
-**Pros**
-
-- **All your channels together:** Texts and DMs from the same customer are easier to follow in one stream.
-- **Recovers missed calls:** The automatic text reaches people while they're still looking for help.
-- **Flat price:** Three people pay the same as eight.
-- **Post scheduling included:** You may be able to cancel a separate planner.
-
-**Cons**
-
-- **Setup takes time:** Channels, pipelines and automatic messages all need configuring.
-- **Extra features to work around:** Many of its tools are meant for agencies.
-- **Form fields need matching:** You have to map each Facebook form to the CRM first, or lead details may not arrive correctly.
-
-HighLevel is worth $97 a month for a local business with a busy phone and a growing team. If all your leads come from Instagram, Kommo covers DMs and comments for less.
-
-### 4. Omniscient
+### 3. Omniscient
 
 - **Best for:** Finding business customers who don't follow you yet
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
@@ -238,6 +199,45 @@ Omniscient is a good choice if you want orders from bars, hotels and shops. Thre
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-social-media&start=crm
 ```
+
+### 4. HighLevel
+
+- **Best for:** Local businesses that get texts, calls, and DMs
+- **Pricing:** Starter is $97 a month for the whole team
+
+HighLevel is an all-in-one marketing and CRM platform made for agencies and their clients. Texts, Messenger, Instagram DMs, WhatsApp and website chat all arrive in one stream of conversations. That helps a local business whose customers use several of these in the same week.
+
+If you miss a call, it can text the person to say you'll call back, which gives them a reason to wait for you. You can also schedule social posts, and the price stays the same when you hire someone.
+
+Comments are covered too. A workflow can start when someone comments on your Facebook or Instagram post, then reply under the comment or by DM.
+
+Because it's a broad product built with marketing agencies in mind, expect menus and settings that don't apply to a small business.
+
+Here are HighLevel's main features:
+
+- **One conversation stream:** texts, Messenger, Instagram DMs, WhatsApp, and live chat
+- **Missed call text-back:** sends a message when you can't answer
+- **Social planner:** write and schedule your posts
+- **CRM and pipelines:** keep track of each lead
+- **One price:** you don't pay per person
+- **Lead ads:** connect your Facebook page, and new form entries go into the CRM
+- **Comment automation:** answer Facebook and Instagram comments from a workflow
+- **Free trial:** 14 days
+
+**Pros**
+
+- **All your channels together:** Texts and DMs from the same customer are easier to follow in one stream.
+- **Recovers missed calls:** The automatic text reaches people while they're still looking for help.
+- **Flat price:** Three people pay the same as eight.
+- **Post scheduling included:** You may be able to cancel a separate planner.
+
+**Cons**
+
+- **Setup takes time:** Channels, pipelines and automatic messages all need configuring.
+- **Extra features to work around:** Many of its tools are meant for agencies.
+- **Form fields need matching:** You have to map each Facebook form to the CRM first, or lead details may not arrive correctly.
+
+HighLevel is worth $97 a month for a local business with a busy phone and a growing team. If all your leads come from Instagram, Kommo covers DMs and comments for less.
 
 ### 5. Zoho CRM
 

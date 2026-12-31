@@ -154,8 +154,8 @@ If the seat packs or email limits don't suit you, compare these:
 Tool | Domain | What it is | Price | Best for
 monday CRM | monday.com | Sales boards that turn into project boards | [from $12 a seat a month, billed yearly, 3 seats or more](https://mondaycrm.ai/pricing) | Teams that deliver projects
 Capsule | capsulecrm.com | A simple CRM with project boards | [Free for 2, then from $18 a user a month, billed yearly](https://capsulecrm.com/pricing/) | Sales and projects with less to set up
-Pipedrive | pipedrive.com | A pipeline built only for selling | [See pricing](https://www.pipedrive.com/en/pricing) | Teams that want a board focused on sales
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | Long B2B sales with a lot of email and calls
+Pipedrive | pipedrive.com | A pipeline built only for selling | [See pricing](https://www.pipedrive.com/en/pricing) | Teams that want a board focused on sales
 ```
 
 ### Capsule

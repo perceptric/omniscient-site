@@ -55,12 +55,12 @@ Here are the best startup tools. The prices are for four people, on the first pa
 Tool | Domain | Free plan | Four people, when you pay | Best for
 Google Workspace | workspace.google.com | 14-day trial | [$28 a month](https://workspace.google.com/pricing) | Email and files
 Slack | slack.com | Yes | [$29 a month](https://slack.com/pricing) | Quick chats
+Omniscient | tryomniscient.com | 14-day trial | [$236 a month](/pricing/) | Finding and keeping customers
 Notion | notion.com | Yes | [$40 a month](https://www.notion.com/pricing) | Writing things down
 Claude | claude.ai | Yes | [$68 a month](https://claude.com/pricing) | Writing, research and code
 Lovable | lovable.dev | Yes | [$25 a month](https://lovable.dev/pricing) | Your first version
 Granola | granola.ai | Yes | [$56 a month, or a free year](https://www.granola.ai/pricing) | Customer calls
 Calendly | calendly.com | Yes | [$40 a month](https://calendly.com/pricing) | Booking meetings
-Omniscient | tryomniscient.com | 14-day trial | [$236 a month](/pricing/) | Finding and keeping customers
 Zapier | zapier.com | Yes | [$19.99 a month](https://zapier.com/pricing) | Connecting the others
 ```
 
@@ -134,183 +134,7 @@ Here are Slack's main features:
 
 Start on Free, and move to Pro when the 90-day limit gets in your way. Four people pay $29 a month. If you all sit in the same room most days, you may not need it for a while.
 
-### 3. Notion
-
-- **Best for:** Plans, decisions and notes the whole team can find
-- **Pricing:** Free, then Plus is $10 per seat a month, billed yearly
-
-Notion is a workspace that combines documents with simple databases, so notes, project plans and to-do lists can sit side by side. It's a good home for answers people ask for repeatedly, such as how you handle refunds or what you promised a customer.
-
-Five pages will cover most early needs: what you're building, what you've decided, what's next, how things work and who your customers are. Large templates look tempting, but they take effort to maintain, and a small team may not need everything in them.
-
-Here are Notion's main features:
-
-- **Pages and databases:** notes, plans, and projects in one place, on every plan
-- **File uploads:** up to 5 MB each on Free, and 5 GB from Plus
-- **Guests:** invite up to 10 outside people on Free
-- **Forms and simple web pages:** on every plan
-- **Page history:** 7 days on Free and 30 on Plus
-- **Notion Agent:** AI that writes, edits, and finds answers, on Business
-- **Notetaker:** writes up your meetings, on Business
-- **Search across apps:** including Slack and Google Drive, on Business
-
-**Pros**
-
-- **One place to get up to speed:** A new teammate can read your plans and decisions without asking for each one.
-- **Easy to share outside the team:** Free includes 10 guests, so an advisor or a contractor can see a page.
-- **You can take your work with you:** Notion lets you export the whole workspace.
-
-**Cons**
-
-- **The full AI is on Business:** That's $20 a seat a month, billed yearly, which is double the price of Plus.
-- **Small uploads on Free:** Each file can be up to 5 MB, so longer videos won't fit.
-- **It isn't a CRM:** You can list customers in a database, but their emails and meetings won't be recorded for you.
-
-Notion suits any team that wants its knowledge written down. Stay on Free until you hit the upload or history limit, then expect to pay $40 a month for four people on Plus. If Google Docs already covers your notes, you can wait.
-
-### 4. Claude
-
-- **Best for:** Help with writing, research, spreadsheets and code
-- **Pricing:** Free, then Pro is $17 a month if you pay for a year
-
-Claude is an AI assistant. You can ask it to explain a contract in plain words, rewrite a pricing page, find a mistake in a spreadsheet or help you write code. For a small team without a marketer or an analyst, that covers a lot of everyday work.
-
-It can also review your thinking. Share your plan and ask what's weak about it, and you'll get a useful list of questions to answer.
-
-Like any AI assistant, it can be wrong while sounding certain. Check important answers, and have a lawyer read a contract before you sign it.
-
-Here are Claude's main features:
-
-- **Web search and file creation:** make documents, spreadsheets, and slides, on every plan
-- **Projects:** keep files and chats about one topic together, up to 5 on Free
-- **Connectors:** link your other apps, on every plan
-- **Claude Code:** an AI that works on your code with you, on paid plans
-- **Research:** digs into a topic across many sources, on paid plans
-- **Excel, Word, PowerPoint, and Outlook:** use it inside each one, on paid plans
-- **Team plan:** shared billing and single sign-on, from $20 a seat a month, billed yearly
-
-**Pros**
-
-- **Covers many small jobs:** The same subscription helps with copy, research, spreadsheets and code.
-- **Free plan includes real features:** Web search, file creation and connectors are there before you pay.
-- **Coding help in Pro:** Claude Code is part of the paid plans, which matters if you're building software.
-
-**Cons**
-
-- **Usage limits:** Free has a cap that you're likely to reach on a busy day.
-- **Answers need checking:** Someone has to review anything legal, financial or public.
-- **Priced per person:** Each teammate needs an account, so four Pro seats come to $68 a month.
-
-It's worth paying when you reach the free limit twice in one week. You may only need Pro for one or two people at first. If your team already likes ChatGPT, there's no pressing reason to switch.
-
-### 5. Lovable
-
-- **Best for:** A first version you can show to someone
-- **Pricing:** Free, then Pro is $25 a month for the whole team
-
-Lovable is an AI tool that builds websites and web apps from a written description. You might type "a page where students sign an instrument out with their name", see a working page, and then ask for changes in the same chat.
-
-This is useful before you've written any code, because you can put something in front of customers and learn what they care about. Feedback on a rough version this week can save you months of building the wrong thing.
-
-Building uses credits. A small change, such as a new button color, takes about half a credit, and a simple landing page with pictures takes about 1.7. It pays to plan your request first, since every round of changes uses a little more.
-
-Here are Lovable's main features:
-
-- **Build by chatting:** make websites and web apps without code
-- **Unlimited people:** on every plan
-- **Free credits:** 5 a day for building, up to 30 a month, on Free
-- **100 credits a month:** on Pro, plus the daily ones
-- **Your own domain:** from Pro
-- **No Lovable badge:** from Pro
-- **Your code is yours:** you own everything you make
-- **Security center and design templates:** on Business, at $50 a month
-
-**Pros**
-
-- **One price for the team:** Adding a fourth person doesn't raise the bill.
-- **No coding needed to start:** A founder without a technical background can build a first version.
-- **You own the code:** A developer can continue from what you made.
-
-**Cons**
-
-- **Credits are hard to predict:** Experimenting uses them up faster than making planned changes.
-- **Free is small:** With 30 credits a month, you can test an idea but not do much more.
-- **Your own domain needs Pro:** The free plan also keeps the Lovable badge on your site.
-
-Choose Lovable if nobody on the team codes or you want to test an idea quickly. Show the free version to five people first, and pay the $25 if at least two ask when they can use it. Plan on involving a developer once customers depend on the product.
-
-### 6. Granola
-
-- **Best for:** Remembering what your first customers said
-- **Pricing:** Free, then Business is $14 per user a month
-
-Granola is an AI notetaker that writes up your meetings. It records the audio from your computer or phone, so no bot joins the call, and it works with any meeting app.
-
-Your first 20 customer calls will shape the product, so accurate notes are worth having. After ten or so, you can ask a question across all of them, such as "What did teachers complain about most?"
-
-Always tell people you're using it. A simple "Is it okay if a notetaker writes this up, so we can focus on talking?" is enough.
-
-Here are Granola's main features:
-
-- **AI meeting notes:** on every plan
-- **Any meeting app:** plus apps for iPhone and Android
-- **Chat across meetings:** ask about all your calls at once, on every plan
-- **Shared folders:** so the whole team can read customer calls, on every plan
-- **Meeting history:** 30 days on Basic, and unlimited from Business
-- **Slack:** send notes to a channel, on every plan
-- **Notion, HubSpot, and Zapier:** from Business
-- **Follow-up emails:** drafted after a call, from Business
-
-**Pros**
-
-- **No bot in the meeting:** Guests won't see an extra participant join the call.
-- **Questions across calls:** You can look for patterns in customer feedback, even on the free plan.
-- **A free year for startups:** Companies accepted into its startup offer get 12 months of Business free.
-
-**Cons**
-
-- **Short history on Basic:** You can only look back 30 days, so notes from your earliest customer calls drop out of view.
-- **Consent is up to you:** Because no bot appears, you have to tell people yourself.
-- **Notion and HubSpot need Business:** On Basic, Slack is the only one of these connections you get.
-
-If you're talking to customers every week, apply for the free year before you pay for anything. Without it, Business costs $56 a month for four people. Teams that rarely take calls will be fine on Basic.
-
-### 7. Calendly
-
-- **Best for:** Booking calls without a long email thread
-- **Pricing:** Free, then Standard is $10 per seat a month, billed yearly
-
-Calendly is a scheduling tool that lets people book time on your calendar. You share a booking link that shows when you're free. The other person picks a time, and the meeting is added to both calendars. You can put the link in your email signature or on your website.
-
-It helps most when your customers keep unusual hours. A teacher, for example, may only be free before school or over lunch, and a link lets them choose without going back and forth.
-
-Free includes one type of meeting, which is often enough while a single founder takes the calls.
-
-Here are Calendly's main features:
-
-- **Booking page:** with unlimited one-on-one meetings, on every plan
-- **Meeting types:** one on Free, unlimited from Standard
-- **Calendar connections:** one on Free, up to six from Standard
-- **Automatic reminders:** from Standard
-- **Payments:** take a payment when someone books, through Stripe or PayPal, from Standard
-- **Round-robin:** shares calls between teammates, from Teams
-- **Browser extension:** on every plan
-
-**Pros**
-
-- **Simple for the other person:** They can book without creating an account.
-- **No limit on bookings:** Free allows as many one-on-one meetings as you like.
-- **Payments at booking:** From Standard, you can charge for a session through Stripe or PayPal.
-
-**Cons**
-
-- **Reminders cost extra:** They start on Standard, and they're the main defense against missed calls.
-- **Sharing calls costs more:** Round-robin needs Teams, at $16 a seat a month, billed yearly.
-- **One calendar on Free:** If you also keep a personal calendar, you'll have to block that time yourself.
-
-Free is a good fit until you need a second meeting type or people start missing calls. Four seats on Standard cost $40 a month, though you may only need one or two. If you choose Google Workspace Standard, it includes booking pages, so check those first.
-
-### 8. Omniscient
+### 3. Omniscient
 
 - **Best for:** Finding customers and keeping track of them
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
@@ -365,6 +189,182 @@ Omniscient makes sense once you need more customers or can't remember where ever
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-tools-for-startups&start=crm
 ```
+
+### 4. Notion
+
+- **Best for:** Plans, decisions and notes the whole team can find
+- **Pricing:** Free, then Plus is $10 per seat a month, billed yearly
+
+Notion is a workspace that combines documents with simple databases, so notes, project plans and to-do lists can sit side by side. It's a good home for answers people ask for repeatedly, such as how you handle refunds or what you promised a customer.
+
+Five pages will cover most early needs: what you're building, what you've decided, what's next, how things work and who your customers are. Large templates look tempting, but they take effort to maintain, and a small team may not need everything in them.
+
+Here are Notion's main features:
+
+- **Pages and databases:** notes, plans, and projects in one place, on every plan
+- **File uploads:** up to 5 MB each on Free, and 5 GB from Plus
+- **Guests:** invite up to 10 outside people on Free
+- **Forms and simple web pages:** on every plan
+- **Page history:** 7 days on Free and 30 on Plus
+- **Notion Agent:** AI that writes, edits, and finds answers, on Business
+- **Notetaker:** writes up your meetings, on Business
+- **Search across apps:** including Slack and Google Drive, on Business
+
+**Pros**
+
+- **One place to get up to speed:** A new teammate can read your plans and decisions without asking for each one.
+- **Easy to share outside the team:** Free includes 10 guests, so an advisor or a contractor can see a page.
+- **You can take your work with you:** Notion lets you export the whole workspace.
+
+**Cons**
+
+- **The full AI is on Business:** That's $20 a seat a month, billed yearly, which is double the price of Plus.
+- **Small uploads on Free:** Each file can be up to 5 MB, so longer videos won't fit.
+- **It isn't a CRM:** You can list customers in a database, but their emails and meetings won't be recorded for you.
+
+Notion suits any team that wants its knowledge written down. Stay on Free until you hit the upload or history limit, then expect to pay $40 a month for four people on Plus. If Google Docs already covers your notes, you can wait.
+
+### 5. Claude
+
+- **Best for:** Help with writing, research, spreadsheets and code
+- **Pricing:** Free, then Pro is $17 a month if you pay for a year
+
+Claude is an AI assistant. You can ask it to explain a contract in plain words, rewrite a pricing page, find a mistake in a spreadsheet or help you write code. For a small team without a marketer or an analyst, that covers a lot of everyday work.
+
+It can also review your thinking. Share your plan and ask what's weak about it, and you'll get a useful list of questions to answer.
+
+Like any AI assistant, it can be wrong while sounding certain. Check important answers, and have a lawyer read a contract before you sign it.
+
+Here are Claude's main features:
+
+- **Web search and file creation:** make documents, spreadsheets, and slides, on every plan
+- **Projects:** keep files and chats about one topic together, up to 5 on Free
+- **Connectors:** link your other apps, on every plan
+- **Claude Code:** an AI that works on your code with you, on paid plans
+- **Research:** digs into a topic across many sources, on paid plans
+- **Excel, Word, PowerPoint, and Outlook:** use it inside each one, on paid plans
+- **Team plan:** shared billing and single sign-on, from $20 a seat a month, billed yearly
+
+**Pros**
+
+- **Covers many small jobs:** The same subscription helps with copy, research, spreadsheets and code.
+- **Free plan includes real features:** Web search, file creation and connectors are there before you pay.
+- **Coding help in Pro:** Claude Code is part of the paid plans, which matters if you're building software.
+
+**Cons**
+
+- **Usage limits:** Free has a cap that you're likely to reach on a busy day.
+- **Answers need checking:** Someone has to review anything legal, financial or public.
+- **Priced per person:** Each teammate needs an account, so four Pro seats come to $68 a month.
+
+It's worth paying when you reach the free limit twice in one week. You may only need Pro for one or two people at first. If your team already likes ChatGPT, there's no pressing reason to switch.
+
+### 6. Lovable
+
+- **Best for:** A first version you can show to someone
+- **Pricing:** Free, then Pro is $25 a month for the whole team
+
+Lovable is an AI tool that builds websites and web apps from a written description. You might type "a page where students sign an instrument out with their name", see a working page, and then ask for changes in the same chat.
+
+This is useful before you've written any code, because you can put something in front of customers and learn what they care about. Feedback on a rough version this week can save you months of building the wrong thing.
+
+Building uses credits. A small change, such as a new button color, takes about half a credit, and a simple landing page with pictures takes about 1.7. It pays to plan your request first, since every round of changes uses a little more.
+
+Here are Lovable's main features:
+
+- **Build by chatting:** make websites and web apps without code
+- **Unlimited people:** on every plan
+- **Free credits:** 5 a day for building, up to 30 a month, on Free
+- **100 credits a month:** on Pro, plus the daily ones
+- **Your own domain:** from Pro
+- **No Lovable badge:** from Pro
+- **Your code is yours:** you own everything you make
+- **Security center and design templates:** on Business, at $50 a month
+
+**Pros**
+
+- **One price for the team:** Adding a fourth person doesn't raise the bill.
+- **No coding needed to start:** A founder without a technical background can build a first version.
+- **You own the code:** A developer can continue from what you made.
+
+**Cons**
+
+- **Credits are hard to predict:** Experimenting uses them up faster than making planned changes.
+- **Free is small:** With 30 credits a month, you can test an idea but not do much more.
+- **Your own domain needs Pro:** The free plan also keeps the Lovable badge on your site.
+
+Choose Lovable if nobody on the team codes or you want to test an idea quickly. Show the free version to five people first, and pay the $25 if at least two ask when they can use it. Plan on involving a developer once customers depend on the product.
+
+### 7. Granola
+
+- **Best for:** Remembering what your first customers said
+- **Pricing:** Free, then Business is $14 per user a month
+
+Granola is an AI notetaker that writes up your meetings. It records the audio from your computer or phone, so no bot joins the call, and it works with any meeting app.
+
+Your first 20 customer calls will shape the product, so accurate notes are worth having. After ten or so, you can ask a question across all of them, such as "What did teachers complain about most?"
+
+Always tell people you're using it. A simple "Is it okay if a notetaker writes this up, so we can focus on talking?" is enough.
+
+Here are Granola's main features:
+
+- **AI meeting notes:** on every plan
+- **Any meeting app:** plus apps for iPhone and Android
+- **Chat across meetings:** ask about all your calls at once, on every plan
+- **Shared folders:** so the whole team can read customer calls, on every plan
+- **Meeting history:** 30 days on Basic, and unlimited from Business
+- **Slack:** send notes to a channel, on every plan
+- **Notion, HubSpot, and Zapier:** from Business
+- **Follow-up emails:** drafted after a call, from Business
+
+**Pros**
+
+- **No bot in the meeting:** Guests won't see an extra participant join the call.
+- **Questions across calls:** You can look for patterns in customer feedback, even on the free plan.
+- **A free year for startups:** Companies accepted into its startup offer get 12 months of Business free.
+
+**Cons**
+
+- **Short history on Basic:** You can only look back 30 days, so notes from your earliest customer calls drop out of view.
+- **Consent is up to you:** Because no bot appears, you have to tell people yourself.
+- **Notion and HubSpot need Business:** On Basic, Slack is the only one of these connections you get.
+
+If you're talking to customers every week, apply for the free year before you pay for anything. Without it, Business costs $56 a month for four people. Teams that rarely take calls will be fine on Basic.
+
+### 8. Calendly
+
+- **Best for:** Booking calls without a long email thread
+- **Pricing:** Free, then Standard is $10 per seat a month, billed yearly
+
+Calendly is a scheduling tool that lets people book time on your calendar. You share a booking link that shows when you're free. The other person picks a time, and the meeting is added to both calendars. You can put the link in your email signature or on your website.
+
+It helps most when your customers keep unusual hours. A teacher, for example, may only be free before school or over lunch, and a link lets them choose without going back and forth.
+
+Free includes one type of meeting, which is often enough while a single founder takes the calls.
+
+Here are Calendly's main features:
+
+- **Booking page:** with unlimited one-on-one meetings, on every plan
+- **Meeting types:** one on Free, unlimited from Standard
+- **Calendar connections:** one on Free, up to six from Standard
+- **Automatic reminders:** from Standard
+- **Payments:** take a payment when someone books, through Stripe or PayPal, from Standard
+- **Round-robin:** shares calls between teammates, from Teams
+- **Browser extension:** on every plan
+
+**Pros**
+
+- **Simple for the other person:** They can book without creating an account.
+- **No limit on bookings:** Free allows as many one-on-one meetings as you like.
+- **Payments at booking:** From Standard, you can charge for a session through Stripe or PayPal.
+
+**Cons**
+
+- **Reminders cost extra:** They start on Standard, and they're the main defense against missed calls.
+- **Sharing calls costs more:** Round-robin needs Teams, at $16 a seat a month, billed yearly.
+- **One calendar on Free:** If you also keep a personal calendar, you'll have to block that time yourself.
+
+Free is a good fit until you need a second meeting type or people start missing calls. Four seats on Standard cost $40 a month, though you may only need one or two. If you choose Google Workspace Standard, it includes booking pages, so check those first.
 
 ### 9. Zapier
 

@@ -53,202 +53,17 @@ These are the best CRMs to pair with Salesforge:
 
 ```tools
 Tool | Domain | What a "Positive" label can do | Two people a month | Best for
+Omniscient | tryomniscient.com | Not needed, same tool | [$118](/pricing/) | Smaller, targeted lists
 HubSpot | hubspot.com | Create a deal in a stage | [$0](https://www.hubspot.com/products/sales) | Automatic deals
 Attio | attio.com | Needs an automation | [$0](https://attio.com/pricing) | Lists that change a lot
 Salesforce | salesforce.com | Change the lead status | [$200](https://www.salesforce.com/sales/pricing/) | Teams that use lead statuses
 folk | folk.app | Needs a Zap | [$96](https://www.folk.app/pricing) | People you've met
 Pipedrive | pipedrive.com | Create a deal, by Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Reps who call
-Omniscient | tryomniscient.com | Not needed, same tool | [$118](/pricing/) | Smaller, targeted lists
 Salesflare | salesflare.com | Add a contact, by Zapier | [$58](https://salesflare.com/pricing) | Less data entry
 Streak | streak.com | Add an entry, by Zapier | [$138](https://www.streak.com/pricing) | Gmail
 ```
 
-### 1. HubSpot
-
-- **Best for:** Teams that want replies to become deals without extra tools
-- **Pricing:** Free for two users, then from $20 per seat a month. Professional is $90 to $100
-
-HubSpot is a CRM for sales, marketing and support, and it has the most complete Salesforge connection here. In Salesforge, you select the labels that should create a deal and match each one to a stage in your pipeline. "Positive" could open a deal in "New", for example, while "Meeting booked" goes straight to "Meeting".
-
-The two sync every 15 minutes, so the person who makes the calls sees a new deal soon after the reply is labeled. Emails and replies are saved on the contact as well, which gives them the full conversation before they dial.
-
-Lists can travel the other way. If HubSpot holds a list of people who downloaded a guide, you can import it into Salesforge along with your own fields.
-
-Here are HubSpot's main features:
-
-- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
-- **Contact management:** every contact with their full history of emails, calls, and notes
-- **Meeting links:** let people book a time on your calendar
-- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
-- **Email tracking:** get a notification when someone opens your email
-- **Reporting dashboard:** one place for your sales, marketing, and support numbers
-- **Mobile app:** for iPhone and Android
-- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
-- **Forecasting:** also on Professional
-
-**Pros**
-
-- **Labels create deals:** You pick the label and the stage, so good replies don't wait for someone to copy them.
-- **Full email history on the contact:** Whoever takes over can read the exchange first.
-- **Lists with your own fields:** Details from the CRM can be used to personalize a campaign.
-- **Free for two people:** The whole setup can run without paying for the CRM.
-
-**Cons**
-
-- **Limit of 1,000 contacts on Free:** Send only people who reply, because a full cold list won't fit.
-- **Third person needs a paid plan:** The free plan covers two users.
-- **Forecasts are expensive:** They start on Professional, at $90 to $100 a seat plus $1,500 for onboarding.
-
-HubSpot is the right first choice for most Salesforge users. It costs a team of two nothing to begin, and Starter is $20 a seat when you outgrow the free plan. If your target lists change every week, compare it with Attio.
-
-### 2. Attio
-
-- **Best for:** Teams that build and update their own target lists
-- **Pricing:** Free for three seats. Plus is $40 a month with one seat and $35 for each one after, billed yearly
-
-Attio is a flexible CRM where you design your own lists and records. That's useful if you target something specific, such as "hotels that opened this year", with companies joining and leaving the list each week.
-
-In Salesforge, you choose an Attio list, give it a tag and import everyone along with your own fields. After that, the two can sync every 15 minutes in one direction or both. You can also choose whether deleting someone in one tool deletes them in the other. It's safer to leave that off until you're sure the sync works the way you expect.
-
-Salesforge's page doesn't mention labels that open deals in Attio. You'd build that step with an Attio workflow or a Zap, which is a one-time job.
-
-Here are Attio's main features:
-
-- **Automatic records:** contacts and companies get created from your email and calendar
-- **Workflows:** automations that run on monthly credits, on every plan
-- **Automatic enrichment:** company and contact details filled in, on every plan
-- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
-- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
-- **Sequences:** automated outreach, from Pro
-- **Call intelligence:** recording and notes for your calls, from Pro
-- **Custom objects:** from Pro
-
-**Pros**
-
-- **Lists stay current:** Changes in Attio can reach your campaigns without a new import.
-- **You choose the sync direction:** One-way is available if you want Attio to stay in charge of the data.
-- **Your own fields are included:** Custom details can be used in your emails.
-- **Free for three seats:** A team of two has room for one more person.
-
-**Cons**
-
-- **Deals need extra setup:** A label doesn't create one until you've built the automation.
-- **More design work:** You'll decide on lists, fields and stages before you start.
-- **Overlap on Pro:** Attio's own sequences and call recording start there, so check whether you'd use both.
-
-Attio is the best match for teams with changing lists, and two people can use it for free. If you want deals to appear from labels on the first day, choose HubSpot.
-
-### 3. Salesforce
-
-- **Best for:** Companies that already manage leads in Salesforce
-- **Pricing:** Starter Suite is $25 per user a month. Pro Suite is $100, billed yearly
-
-Salesforce is a CRM that larger teams adapt to their own process. It treats new people as leads, and each lead has a status. With this connection, a label in Salesforge updates that status. You might decide that "Positive" means "Working" and "Not interested" means "Unqualified".
-
-The connection uses a field your team already has, so managers can follow the results of email campaigns in Salesforce with the rest of their leads.
-
-A label won't open an opportunity, the Salesforce word for a deal. A rep does that after speaking with the lead.
-
-Check the plan before you commit. Starter Suite doesn't include API access, which tools often use to connect, and on Pro Suite it's an extra $25 a user. Ask both companies which plan this connection needs.
-
-Here are Salesforce's main features:
-
-- **Gmail and Outlook integration:** on every plan
-- **Quotes and forecasting:** from Pro Suite
-- **Flow Builder:** for automations, with 5 flows on Pro Suite
-- **API access:** a paid extra on Pro Suite
-- **Automatic sync:** emails, events, and contacts, on Starter
-- **Slack:** included with Starter at no extra cost
-- **Deal scoring and call insights:** from Core, at $195 a user
-- **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
-
-**Pros**
-
-- **Automatic lead statuses:** Replies are reflected in the field your team already reports on.
-- **Custom fields carry over:** You can import leads into Salesforge with the details you've collected.
-- **Quotes and forecasting from Pro Suite:** The later stages of the sale are covered in the same system.
-
-**Cons**
-
-- **High cost for two:** Pro Suite is $200 a month, and API access could add $50.
-- **No automatic deals:** A label changes a status, and a rep has to create the opportunity.
-- **Setup takes experience:** Someone needs to know how leads, statuses and permissions work.
-
-Salesforce is a sensible choice if your company already uses it. Two people starting a new process will get a better connection from HubSpot, for free.
-
-### 4. folk
-
-- **Best for:** Writing to people you've already met
-- **Pricing:** From $24 per user a month, or $48 for Premium, billed yearly
-
-folk is a light CRM for managing relationships. While Salesforge is mostly used for cold email, folk is helpful when you want to contact people who already know you.
-
-Say you return from a trade fair with 40 new contacts. You add them to a folk group and note where you met each one. You can then import the group into Salesforge, match the fields and send a sequence by email and LinkedIn. Because you noted where you met, each message can mention it, so the person knows why you're writing.
-
-The connection goes one way. folk's page describes importing a group into Salesforge, so turning replies into deals takes a Zap.
-
-Here are folk's main features:
-
-- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
-- **Pipeline views:** a board of your contacts, on every plan
-- **Deals and custom objects:** from Premium
-- **Unlimited contacts:** on every plan
-- **Call recording:** from the mobile app, with a transcript and summary, on every plan
-- **Email sequences:** automated follow-ups, from Premium
-- **API, Zapier, and Make:** from Premium
-
-**Pros**
-
-- **Email and LinkedIn sequences from a group:** You can reach the same people on two channels.
-- **Personal details in the message:** Your own fields can be used in each email.
-- **Easy contact capture:** The Chrome extension saves people from LinkedIn, Gmail and other websites.
-- **WhatsApp sync:** Conversations there are stored with your emails.
-
-**Cons**
-
-- **Premium is required:** The connection uses an API key, and API access starts on that plan.
-- **Replies don't create deals:** You'd build that step yourself.
-- **Limited history on Standard:** It only shows the last 30 interactions with a contact.
-
-folk is a good choice if you write to people you know in small groups. Two people on Premium pay $96 a month. For large cold campaigns, HubSpot and Attio are a better fit.
-
-### 5. Pipedrive
-
-- **Best for:** Teams where a rep calls everyone who replies
-- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day trial with no card needed
-
-Pipedrive is a visual sales CRM. Deals sit on a board and move from left to right as they get closer to a decision, so a rep can open it in the morning and see who to call.
-
-You can import contacts from Pipedrive into Salesforge directly. In the other direction, a positive reply becomes a deal through Zapier or a webhook. A webhook is an automatic message one app sends another when something happens, and it usually takes a developer to set one up. Zapier is the easier route for most teams.
-
-Here are Pipedrive's main features:
-
-- **Visual pipelines:** drag and drop your deals, on every plan
-- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
-- **Automations:** 50 per company on Growth and 150 on Premium
-- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
-- **Unlimited contacts:** no cap on any plan
-- **Email sync:** from Growth, with one account a user
-- **Email sequences:** 5 per company on Growth and 25 on Premium
-- **Forecast view:** your expected revenue by stage, from Growth
-- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
-
-**Pros**
-
-- **Clear daily view:** The board shows which deals need attention without a report.
-- **Alerts on slow deals:** Cards can turn red when they've waited too long.
-- **Unlimited contacts:** Your prospect list won't force an upgrade.
-
-**Cons**
-
-- **Deals depend on a Zap:** You'll need to build it, test it and check it from time to time.
-- **Email sync starts on Growth:** On the first plan, replies outside Salesforge have to be logged by hand.
-- **No free plan:** HubSpot and Attio both cost a team of two nothing.
-
-Choose Pipedrive if the pipeline view matters more to you than the connection itself. You'll find its prices on its own site, and Growth is the plan to look at for email sync. If you don't want to use Zapier, HubSpot is the easier option.
-
-### 6. Omniscient
+### 1. Omniscient
 
 - **Best for:** B2B teams that send to smaller, carefully chosen lists
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
@@ -306,6 +121,191 @@ Omniscient is worth considering if you plan to send fewer emails to better-match
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-salesforge&start=crm
 ```
+
+### 2. HubSpot
+
+- **Best for:** Teams that want replies to become deals without extra tools
+- **Pricing:** Free for two users, then from $20 per seat a month. Professional is $90 to $100
+
+HubSpot is a CRM for sales, marketing and support, and it has the most complete Salesforge connection here. In Salesforge, you select the labels that should create a deal and match each one to a stage in your pipeline. "Positive" could open a deal in "New", for example, while "Meeting booked" goes straight to "Meeting".
+
+The two sync every 15 minutes, so the person who makes the calls sees a new deal soon after the reply is labeled. Emails and replies are saved on the contact as well, which gives them the full conversation before they dial.
+
+Lists can travel the other way. If HubSpot holds a list of people who downloaded a guide, you can import it into Salesforge along with your own fields.
+
+Here are HubSpot's main features:
+
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Meeting links:** let people book a time on your calendar
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **Email tracking:** get a notification when someone opens your email
+- **Reporting dashboard:** one place for your sales, marketing, and support numbers
+- **Mobile app:** for iPhone and Android
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Forecasting:** also on Professional
+
+**Pros**
+
+- **Labels create deals:** You pick the label and the stage, so good replies don't wait for someone to copy them.
+- **Full email history on the contact:** Whoever takes over can read the exchange first.
+- **Lists with your own fields:** Details from the CRM can be used to personalize a campaign.
+- **Free for two people:** The whole setup can run without paying for the CRM.
+
+**Cons**
+
+- **Limit of 1,000 contacts on Free:** Send only people who reply, because a full cold list won't fit.
+- **Third person needs a paid plan:** The free plan covers two users.
+- **Forecasts are expensive:** They start on Professional, at $90 to $100 a seat plus $1,500 for onboarding.
+
+HubSpot is the right first choice for most Salesforge users. It costs a team of two nothing to begin, and Starter is $20 a seat when you outgrow the free plan. If your target lists change every week, compare it with Attio.
+
+### 3. Attio
+
+- **Best for:** Teams that build and update their own target lists
+- **Pricing:** Free for three seats. Plus is $40 a month with one seat and $35 for each one after, billed yearly
+
+Attio is a flexible CRM where you design your own lists and records. That's useful if you target something specific, such as "hotels that opened this year", with companies joining and leaving the list each week.
+
+In Salesforge, you choose an Attio list, give it a tag and import everyone along with your own fields. After that, the two can sync every 15 minutes in one direction or both. You can also choose whether deleting someone in one tool deletes them in the other. It's safer to leave that off until you're sure the sync works the way you expect.
+
+Salesforge's page doesn't mention labels that open deals in Attio. You'd build that step with an Attio workflow or a Zap, which is a one-time job.
+
+Here are Attio's main features:
+
+- **Automatic records:** contacts and companies get created from your email and calendar
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Automatic enrichment:** company and contact details filled in, on every plan
+- **Email and calendar sync:** on every plan, though Free only shares subject lines with your team
+- **Ask Attio:** ask the AI about anything in your CRM, with 200 credits per user a month on Free
+- **Sequences:** automated outreach, from Pro
+- **Call intelligence:** recording and notes for your calls, from Pro
+- **Custom objects:** from Pro
+
+**Pros**
+
+- **Lists stay current:** Changes in Attio can reach your campaigns without a new import.
+- **You choose the sync direction:** One-way is available if you want Attio to stay in charge of the data.
+- **Your own fields are included:** Custom details can be used in your emails.
+- **Free for three seats:** A team of two has room for one more person.
+
+**Cons**
+
+- **Deals need extra setup:** A label doesn't create one until you've built the automation.
+- **More design work:** You'll decide on lists, fields and stages before you start.
+- **Overlap on Pro:** Attio's own sequences and call recording start there, so check whether you'd use both.
+
+Attio is the best match for teams with changing lists, and two people can use it for free. If you want deals to appear from labels on the first day, choose HubSpot.
+
+### 4. Salesforce
+
+- **Best for:** Companies that already manage leads in Salesforce
+- **Pricing:** Starter Suite is $25 per user a month. Pro Suite is $100, billed yearly
+
+Salesforce is a CRM that larger teams adapt to their own process. It treats new people as leads, and each lead has a status. With this connection, a label in Salesforge updates that status. You might decide that "Positive" means "Working" and "Not interested" means "Unqualified".
+
+The connection uses a field your team already has, so managers can follow the results of email campaigns in Salesforce with the rest of their leads.
+
+A label won't open an opportunity, the Salesforce word for a deal. A rep does that after speaking with the lead.
+
+Check the plan before you commit. Starter Suite doesn't include API access, which tools often use to connect, and on Pro Suite it's an extra $25 a user. Ask both companies which plan this connection needs.
+
+Here are Salesforce's main features:
+
+- **Gmail and Outlook integration:** on every plan
+- **Quotes and forecasting:** from Pro Suite
+- **Flow Builder:** for automations, with 5 flows on Pro Suite
+- **API access:** a paid extra on Pro Suite
+- **Automatic sync:** emails, events, and contacts, on Starter
+- **Slack:** included with Starter at no extra cost
+- **Deal scoring and call insights:** from Core, at $195 a user
+- **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
+
+**Pros**
+
+- **Automatic lead statuses:** Replies are reflected in the field your team already reports on.
+- **Custom fields carry over:** You can import leads into Salesforge with the details you've collected.
+- **Quotes and forecasting from Pro Suite:** The later stages of the sale are covered in the same system.
+
+**Cons**
+
+- **High cost for two:** Pro Suite is $200 a month, and API access could add $50.
+- **No automatic deals:** A label changes a status, and a rep has to create the opportunity.
+- **Setup takes experience:** Someone needs to know how leads, statuses and permissions work.
+
+Salesforce is a sensible choice if your company already uses it. Two people starting a new process will get a better connection from HubSpot, for free.
+
+### 5. folk
+
+- **Best for:** Writing to people you've already met
+- **Pricing:** From $24 per user a month, or $48 for Premium, billed yearly
+
+folk is a light CRM for managing relationships. While Salesforge is mostly used for cold email, folk is helpful when you want to contact people who already know you.
+
+Say you return from a trade fair with 40 new contacts. You add them to a folk group and note where you met each one. You can then import the group into Salesforge, match the fields and send a sequence by email and LinkedIn. Because you noted where you met, each message can mention it, so the person knows why you're writing.
+
+The connection goes one way. folk's page describes importing a group into Salesforge, so turning replies into deals takes a Zap.
+
+Here are folk's main features:
+
+- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
+- **Pipeline views:** a board of your contacts, on every plan
+- **Deals and custom objects:** from Premium
+- **Unlimited contacts:** on every plan
+- **Call recording:** from the mobile app, with a transcript and summary, on every plan
+- **Email sequences:** automated follow-ups, from Premium
+- **API, Zapier, and Make:** from Premium
+
+**Pros**
+
+- **Email and LinkedIn sequences from a group:** You can reach the same people on two channels.
+- **Personal details in the message:** Your own fields can be used in each email.
+- **Easy contact capture:** The Chrome extension saves people from LinkedIn, Gmail and other websites.
+- **WhatsApp sync:** Conversations there are stored with your emails.
+
+**Cons**
+
+- **Premium is required:** The connection uses an API key, and API access starts on that plan.
+- **Replies don't create deals:** You'd build that step yourself.
+- **Limited history on Standard:** It only shows the last 30 interactions with a contact.
+
+folk is a good choice if you write to people you know in small groups. Two people on Premium pay $96 a month. For large cold campaigns, HubSpot and Attio are a better fit.
+
+### 6. Pipedrive
+
+- **Best for:** Teams where a rep calls everyone who replies
+- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day trial with no card needed
+
+Pipedrive is a visual sales CRM. Deals sit on a board and move from left to right as they get closer to a decision, so a rep can open it in the morning and see who to call.
+
+You can import contacts from Pipedrive into Salesforge directly. In the other direction, a positive reply becomes a deal through Zapier or a webhook. A webhook is an automatic message one app sends another when something happens, and it usually takes a developer to set one up. Zapier is the easier route for most teams.
+
+Here are Pipedrive's main features:
+
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Unlimited contacts:** no cap on any plan
+- **Email sync:** from Growth, with one account a user
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Forecast view:** your expected revenue by stage, from Growth
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
+
+**Pros**
+
+- **Clear daily view:** The board shows which deals need attention without a report.
+- **Alerts on slow deals:** Cards can turn red when they've waited too long.
+- **Unlimited contacts:** Your prospect list won't force an upgrade.
+
+**Cons**
+
+- **Deals depend on a Zap:** You'll need to build it, test it and check it from time to time.
+- **Email sync starts on Growth:** On the first plan, replies outside Salesforge have to be logged by hand.
+- **No free plan:** HubSpot and Attio both cost a team of two nothing.
+
+Choose Pipedrive if the pipeline view matters more to you than the connection itself. You'll find its prices on its own site, and Growth is the plan to look at for email sync. If you don't want to use Zapier, HubSpot is the easier option.
 
 ### 7. Salesflare
 

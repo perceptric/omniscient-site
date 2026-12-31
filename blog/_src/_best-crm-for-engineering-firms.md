@@ -63,8 +63,8 @@ Here are the best CRMs for engineers, with the price for four people who sell:
 Tool | Domain | After you win | Best for | Price for 4 people
 Unanet CRM | unanet.com | Links to Unanet's ERP and others | Lots of proposals | [Ask Unanet](https://unanet.com/crm-aec/crm-overview)
 Deltek Vantagepoint | deltek.com | Same system | Running the whole firm | [Ask Deltek](https://www.deltek.com/products/erp/vantagepoint/)
-Insightly | insightly.com | The deal becomes a project | The handover | [$116/month](https://www.insightly.com/pricing/)
 Omniscient | tryomniscient.com | Your project tool | Meeting clients early | [$236/month](/pricing/)
+Insightly | insightly.com | The deal becomes a project | The handover | [$116/month](https://www.insightly.com/pricing/)
 HubSpot | hubspot.com | Your project tool | Work from your website | [$80/month](https://www.hubspot.com/products/sales)
 Copper | copper.com | Copy the deal into a project | Small firms on Google | [$92/month](https://www.copper.com/pricing)
 Pipedrive | pipedrive.com | Your project tool | One clear board | [See Pipedrive](https://www.pipedrive.com/en/pricing)
@@ -144,47 +144,7 @@ Here are Deltek Vantagepoint's main features:
 
 Vantagepoint is a strong option if your project software is due for replacement anyway. If you're happy with how you run projects today, choose a smaller CRM and leave the rest in place.
 
-### 3. Insightly
-
-- **Best for:** Smooth handovers from sales to the project team
-- **Pricing:** Plus is $29 per user a month, billed yearly, and onboarding is $1,500
-
-Insightly is a general CRM with project management built in. When you win a job, you convert the opportunity into a project, and the emails, files and notes can move with it.
-
-That's valuable in engineering, because small details matter. If the client mentioned a narrow access road or a date that can't move, the project engineer can read it in the client's own words.
-
-One detail needs attention during setup. If you add your own fields to opportunities, create the same ones on projects and map them to each other, because their values only copy over once that's done.
-
-Here are Insightly's main features:
-
-- **Opportunities and leads:** with a kanban board and your own stages
-- **Deals into projects:** a won opportunity becomes a project with its details
-- **Project tracking:** milestones and tasks inside the CRM
-- **Relationship linking:** connect people and companies to each other
-- **Mobile app:** with a business card scanner and voice notes
-- **Records:** 100,000 on Plus and 250,000 on Professional
-- **Google and Microsoft 365:** connects to both
-- **QuickBooks, Xero, and PandaDoc:** for invoices and documents
-- **Custom objects:** from Professional
-- **AI Copilot:** from Professional
-- **Quotes and price books:** on Enterprise
-
-**Pros**
-
-- **Deals become projects:** The project team starts with the full history.
-- **Two tools in one:** You may not need separate project software for smaller jobs.
-- **Clear pricing:** You can work out the cost without a sales call.
-- **A free trial:** You have 14 days on Plus or Professional, with no card needed.
-
-**Cons**
-
-- **An onboarding fee:** Guided onboarding is $1,500, and the pricing page lists it as required.
-- **No proposal library:** Resumes and past project sheets need another home.
-- **Lead routing costs more:** It starts on Professional, at $49.
-
-Insightly is the best overall fit for a firm of twelve. Four people pay $116 a month on Plus, plus the one-time onboarding. If you write proposals every week, compare that with a quote from Unanet.
-
-### 4. Omniscient
+### 3. Omniscient
 
 - **Best for:** Meeting clients before there's a tender
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
@@ -240,6 +200,46 @@ Choose Omniscient if you often hear about jobs too late. Four sellers pay $236 a
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-engineering-firms&start=crm
 ```
+
+### 4. Insightly
+
+- **Best for:** Smooth handovers from sales to the project team
+- **Pricing:** Plus is $29 per user a month, billed yearly, and onboarding is $1,500
+
+Insightly is a general CRM with project management built in. When you win a job, you convert the opportunity into a project, and the emails, files and notes can move with it.
+
+That's valuable in engineering, because small details matter. If the client mentioned a narrow access road or a date that can't move, the project engineer can read it in the client's own words.
+
+One detail needs attention during setup. If you add your own fields to opportunities, create the same ones on projects and map them to each other, because their values only copy over once that's done.
+
+Here are Insightly's main features:
+
+- **Opportunities and leads:** with a kanban board and your own stages
+- **Deals into projects:** a won opportunity becomes a project with its details
+- **Project tracking:** milestones and tasks inside the CRM
+- **Relationship linking:** connect people and companies to each other
+- **Mobile app:** with a business card scanner and voice notes
+- **Records:** 100,000 on Plus and 250,000 on Professional
+- **Google and Microsoft 365:** connects to both
+- **QuickBooks, Xero, and PandaDoc:** for invoices and documents
+- **Custom objects:** from Professional
+- **AI Copilot:** from Professional
+- **Quotes and price books:** on Enterprise
+
+**Pros**
+
+- **Deals become projects:** The project team starts with the full history.
+- **Two tools in one:** You may not need separate project software for smaller jobs.
+- **Clear pricing:** You can work out the cost without a sales call.
+- **A free trial:** You have 14 days on Plus or Professional, with no card needed.
+
+**Cons**
+
+- **An onboarding fee:** Guided onboarding is $1,500, and the pricing page lists it as required.
+- **No proposal library:** Resumes and past project sheets need another home.
+- **Lead routing costs more:** It starts on Professional, at $49.
+
+Insightly is the best overall fit for a firm of twelve. Four people pay $116 a month on Plus, plus the one-time onboarding. If you write proposals every week, compare that with a quote from Unanet.
 
 ### 5. HubSpot
 

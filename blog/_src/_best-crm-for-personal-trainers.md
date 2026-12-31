@@ -17,7 +17,7 @@ A CRM (short for customer relationship management) helps with both. It's one pla
 
 This guide compares the 7 best CRMs for personal trainers. For each one, you'll see what it does, its pros and cons, and what you'd pay as a single trainer. The prices assume you work alone and have about 25 clients.
 
-Most of these tools are for training private clients. The last one, Omniscient, is a sales CRM, and it only makes sense if you want to sell training to companies.
+Most of these tools are for training private clients. One of them, Omniscient, is a sales CRM, and it only makes sense if you want to sell training to companies.
 
 ## What does a personal trainer need from a CRM?
 
@@ -48,11 +48,11 @@ Here are the best CRMs for personal trainers:
 Tool | Domain | What it does | One trainer a month | Best for
 ABC Trainerize | trainerize.com | Programs, meals, chat | [$79](https://www.trainerize.com/pricing/) | Coaching between sessions
 Kommo | kommo.com | Instagram and WhatsApp messages | [$25](https://www.kommo.com/pricing/) | Clients from Instagram
+Omniscient | tryomniscient.com | Finds companies | [$59](/pricing/) | Training company teams
 Less Annoying CRM | lessannoyingcrm.com | Notes and reminders | [$15](https://www.lessannoyingcrm.com/pricing) | Remembering people
 HubSpot | hubspot.com | Forms and booking links | [$0](https://www.hubspot.com/products/sales) | Starting free
 Mindbody | mindbodyonline.com | Classes and payments | [From $79](https://www.mindbodyonline.com/business/pricing) | Opening a studio
 HighLevel | gohighlevel.com | Ads, texts, and pages | [$97](https://www.gohighlevel.com/pricing) | Running ads
-Omniscient | tryomniscient.com | Finds companies | [$59](/pricing/) | Training company teams
 ```
 
 ![Monthly price for one trainer: HubSpot $0, Less Annoying CRM $15, Kommo $25, Omniscient $59, Mindbody $79, HighLevel $97, Trainerize up to $135](/assets/blog/best-crm-for-personal-trainers/one-trainer.svg)
@@ -136,153 +136,7 @@ Here are Kommo's main features:
 
 Kommo is a good fit if Instagram brings in most of your new clients and you're struggling to keep up. You'd pay $25 a month on Base, or $45 if you want the booking page. With only a couple of messages a week, replying by hand is enough and you can save the cost.
 
-### 3. Less Annoying CRM
-
-- **Best for:** Remembering people
-- **Pricing:** $15 per user a month, plus tax
-
-Less Annoying CRM is a simple contact manager for small businesses. Each client has one page with your notes, tasks, meetings and emails, which suits the details that matter in training, such as an old knee injury or a wedding date they're working towards.
-
-When you write a note, you can add a reminder to it. Each morning, the CRM emails you a list of who to get back to. For example, you could set a reminder to ask a client how their first run after surgery went.
-
-There's one plan with everything included, so there's very little to set up or compare.
-
-Here are Less Annoying CRM's main features:
-
-- **Daily email:** a list every morning of who you need to get back to
-- **Contact history:** notes, follow-ups, meetings, and emails on one page
-- **Tasks and reminders:** each follow-up is linked to a contact
-- **Calendar sync:** works with Google and Outlook, and saves meetings to the right contact
-- **Email sync:** connect your Google or Outlook inbox and emails get logged for you
-- **Pipelines:** track each lead from start to close
-- **Integrations:** Mailchimp and Zapier
-- **Mobile app:** for iPhone and Android
-- **Free phone and email support:** for everyone, even during the trial
-
-**Pros**
-
-- **One low price:** Every feature is included at $15, so there's no higher plan to move to later.
-- **A daily follow-up list:** The morning email tells you who to contact, even if you don't open the CRM.
-- **Support by phone:** You can call for help during the trial as well as after it.
-- **A long trial:** You get 30 days without entering a card.
-
-**Cons**
-
-- **No fitness or booking tools listed:** Its site doesn't mention Instagram, class bookings or taking payments.
-- **Every login costs the same:** An assistant who only checks your calendar would be another $15 a month.
-- **Notes are manual:** Emails and meetings are logged for you, but anything a client tells you in the gym has to be typed in.
-
-This is the best low-cost way to keep track of people. It works well next to Trainerize, or by itself if you only train clients in person. You'd pay $15 a month plus tax. If you mainly need booking or payments, look at Mindbody.
-
-### 4. HubSpot
-
-- **Best for:** Starting for free
-- **Pricing:** Free for two users, then from $20 per seat a month
-
-HubSpot is a CRM made for sales and marketing teams, but its free plan covers several things a trainer needs. You can put a form on your website, share a link where people pick a time for a trial, and follow each person on a board. It holds up to 1,000 contacts.
-
-Because it's designed for companies, you'll see menus and terms you don't need. A "deal" in HubSpot would be a new client for you. It's a good idea to rename the stages to match your own process, such as asked, trial booked and signed up, and leave the rest alone.
-
-Here are HubSpot's main features:
-
-- **Meeting links:** let people book a time on your calendar
-- **Forms and live chat:** leads from your website go straight into the CRM
-- **Contact management:** every contact with their full history of emails, calls, and notes
-- **Mobile app:** for iPhone and Android
-- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
-- **Email tracking:** get a notification when someone opens your email
-- **Email templates:** save your best emails and share them with your team
-- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
-- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
-
-**Pros**
-
-- **No cost to start:** One trainer can run on the free plan for as long as 1,000 contacts is enough.
-- **Trials book themselves:** A meeting link saves you the back-and-forth of finding a time by text.
-- **Room for a second person:** The free plan covers two users, so you can add an assistant or another trainer.
-
-**Cons**
-
-- **Nothing made for fitness:** There are no workouts, session packs or class timetables.
-- **Automatic follow-ups are expensive:** They need Professional, which is $90 to $100 a seat, depending on how you pay, plus $1,500 for onboarding.
-- **Setup takes patience:** You'll spend some time renaming stages and hiding what you don't use.
-
-HubSpot is the right choice if you want a form, a booking link and a client list without a monthly bill. Expect to pay $0 while you work alone. If you'd rather have something ready to use on the first day, Less Annoying CRM is simpler.
-
-### 5. Mindbody
-
-- **Best for:** Trainers opening a studio
-- **Pricing:** Starts at $79 a month for each location
-
-Mindbody is software for running a fitness or wellness studio. It becomes useful once you have your own space, a class timetable and other trainers working with you.
-
-Clients book classes, buy session packs and pay online or at the front desk. Every member of staff can have a login at no extra cost. Your studio is also listed in the Mindbody app, where people search for classes nearby, so it can bring in new clients as well as manage the ones you have.
-
-Here are Mindbody's main features:
-
-- **Booking and scheduling:** for classes and appointments, on every plan
-- **Payments:** online and at the front desk, on every plan
-- **Mindbody app listing:** on every plan
-- **Unlimited staff logins:** on every plan
-- **Website and booking widgets:** on every plan
-- **Rooms and equipment:** plus letting clients pick their spot, from Accelerate
-- **Promo codes:** from Accelerate
-- **Email and text campaigns:** on Ultimate
-- **Lead dashboard:** follow new people until they join, on Ultimate
-- **AI Concierge:** answers missed calls, included on Ultimate and an add-on for Accelerate
-
-**Pros**
-
-- **Covers the daily running of a studio:** Bookings, payments and your website widgets are on every plan.
-- **No charge per trainer:** You pay by location, so hiring doesn't raise the price.
-- **Can bring in new clients:** The app listing puts your classes in front of people searching nearby.
-- **Help with the move:** Mindbody offers setup training and help moving your data.
-
-**Cons**
-
-- **You need a sales call:** The site shows a starting price, and you talk to the team for your own quote.
-- **Marketing needs the top plan:** Email and text campaigns and the lead dashboard are only on Ultimate.
-- **More than a solo trainer needs:** If you work in someone else's gym, you'd pay for features you can't use.
-
-Choose Mindbody when you open your own studio and need classes, staff and payments in one system. Budget at least $79 a month for each location. Until then, a free booking link from HubSpot will do.
-
-### 6. HighLevel
-
-- **Best for:** Trainers who pay for ads
-- **Pricing:** Starter is $97 a month for the whole business
-
-HighLevel is a marketing platform with a CRM inside. It connects your ad, the page people land on, your calendar and your follow-up messages, so a new lead gets a reply while they're still interested.
-
-Say you advertise a six-week challenge, and someone leaves their number while you're with a client. HighLevel can text them right away, send them to your booking page, and remind them before the trial.
-
-All of this is flexible, and that means more setup. Set aside some time to build your first page and follow-up messages before you pay for an ad.
-
-Here are HighLevel's main features:
-
-- **One stream of conversations:** texts, Messenger, Instagram, WhatsApp, and live chat
-- **Missed call text-back:** someone who calls while you're training gets a text
-- **Calendars and forms:** let people choose a time and leave their details
-- **Pages for your ads:** build a simple page or a whole website
-- **Workflows:** automatic follow-ups by text and email
-- **Phone and email:** built in, with usage billed on top
-- **Social planner:** schedule your posts
-- **Price for the whole business:** it isn't charged per person
-
-**Pros**
-
-- **Quick replies to ad leads:** New inquiries get a text while you're busy in a session.
-- **Replaces several tools:** Pages, booking, follow-ups and social posts are in the same account.
-- **Flat price:** You still pay $97 after you hire someone.
-
-**Cons**
-
-- **Expensive for one person:** At $97 a month, it has the highest starting price in the table.
-- **Takes time to learn:** You'll build the pages and automations yourself.
-- **Usage is billed on top:** Texts and calls cost extra, and WhatsApp is a paid add-on.
-
-HighLevel pays off once ads bring you a steady flow of leads and you can't answer them all quickly. A trainer or a small team pays $97 a month plus usage. If you haven't run ads yet, begin with a cheaper tool and come back when you do.
-
-### 7. Omniscient
+### 3. Omniscient
 
 - **Best for:** Training whole companies
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
@@ -335,11 +189,157 @@ Here are Omniscient's main features:
 - **No Instagram inbox:** Social inquiries would still need Kommo or your phone.
 - **No cheaper plan for light use:** You pay $59 a month even if you only write to a few companies, compared with $15 for Less Annoying CRM.
 
-Omniscient is worth trying if you want corporate clients and don't have contacts at local companies yet. One trainer pays $59 a month with yearly billing, and the 500 verified contacts that come with it each month are plenty for this kind of work. If you only train private clients, the first six tools are better choices.
+Omniscient is worth trying if you want corporate clients and don't have contacts at local companies yet. One trainer pays $59 a month with yearly billing, and the 500 verified contacts that come with it each month are plenty for this kind of work. If you only train private clients, the other tools here are better choices.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-personal-trainers&start=crm
 ```
+
+### 4. Less Annoying CRM
+
+- **Best for:** Remembering people
+- **Pricing:** $15 per user a month, plus tax
+
+Less Annoying CRM is a simple contact manager for small businesses. Each client has one page with your notes, tasks, meetings and emails, which suits the details that matter in training, such as an old knee injury or a wedding date they're working towards.
+
+When you write a note, you can add a reminder to it. Each morning, the CRM emails you a list of who to get back to. For example, you could set a reminder to ask a client how their first run after surgery went.
+
+There's one plan with everything included, so there's very little to set up or compare.
+
+Here are Less Annoying CRM's main features:
+
+- **Daily email:** a list every morning of who you need to get back to
+- **Contact history:** notes, follow-ups, meetings, and emails on one page
+- **Tasks and reminders:** each follow-up is linked to a contact
+- **Calendar sync:** works with Google and Outlook, and saves meetings to the right contact
+- **Email sync:** connect your Google or Outlook inbox and emails get logged for you
+- **Pipelines:** track each lead from start to close
+- **Integrations:** Mailchimp and Zapier
+- **Mobile app:** for iPhone and Android
+- **Free phone and email support:** for everyone, even during the trial
+
+**Pros**
+
+- **One low price:** Every feature is included at $15, so there's no higher plan to move to later.
+- **A daily follow-up list:** The morning email tells you who to contact, even if you don't open the CRM.
+- **Support by phone:** You can call for help during the trial as well as after it.
+- **A long trial:** You get 30 days without entering a card.
+
+**Cons**
+
+- **No fitness or booking tools listed:** Its site doesn't mention Instagram, class bookings or taking payments.
+- **Every login costs the same:** An assistant who only checks your calendar would be another $15 a month.
+- **Notes are manual:** Emails and meetings are logged for you, but anything a client tells you in the gym has to be typed in.
+
+This is the best low-cost way to keep track of people. It works well next to Trainerize, or by itself if you only train clients in person. You'd pay $15 a month plus tax. If you mainly need booking or payments, look at Mindbody.
+
+### 5. HubSpot
+
+- **Best for:** Starting for free
+- **Pricing:** Free for two users, then from $20 per seat a month
+
+HubSpot is a CRM made for sales and marketing teams, but its free plan covers several things a trainer needs. You can put a form on your website, share a link where people pick a time for a trial, and follow each person on a board. It holds up to 1,000 contacts.
+
+Because it's designed for companies, you'll see menus and terms you don't need. A "deal" in HubSpot would be a new client for you. It's a good idea to rename the stages to match your own process, such as asked, trial booked and signed up, and leave the rest alone.
+
+Here are HubSpot's main features:
+
+- **Meeting links:** let people book a time on your calendar
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Mobile app:** for iPhone and Android
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Email tracking:** get a notification when someone opens your email
+- **Email templates:** save your best emails and share them with your team
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+
+**Pros**
+
+- **No cost to start:** One trainer can run on the free plan for as long as 1,000 contacts is enough.
+- **Trials book themselves:** A meeting link saves you the back-and-forth of finding a time by text.
+- **Room for a second person:** The free plan covers two users, so you can add an assistant or another trainer.
+
+**Cons**
+
+- **Nothing made for fitness:** There are no workouts, session packs or class timetables.
+- **Automatic follow-ups are expensive:** They need Professional, which is $90 to $100 a seat, depending on how you pay, plus $1,500 for onboarding.
+- **Setup takes patience:** You'll spend some time renaming stages and hiding what you don't use.
+
+HubSpot is the right choice if you want a form, a booking link and a client list without a monthly bill. Expect to pay $0 while you work alone. If you'd rather have something ready to use on the first day, Less Annoying CRM is simpler.
+
+### 6. Mindbody
+
+- **Best for:** Trainers opening a studio
+- **Pricing:** Starts at $79 a month for each location
+
+Mindbody is software for running a fitness or wellness studio. It becomes useful once you have your own space, a class timetable and other trainers working with you.
+
+Clients book classes, buy session packs and pay online or at the front desk. Every member of staff can have a login at no extra cost. Your studio is also listed in the Mindbody app, where people search for classes nearby, so it can bring in new clients as well as manage the ones you have.
+
+Here are Mindbody's main features:
+
+- **Booking and scheduling:** for classes and appointments, on every plan
+- **Payments:** online and at the front desk, on every plan
+- **Mindbody app listing:** on every plan
+- **Unlimited staff logins:** on every plan
+- **Website and booking widgets:** on every plan
+- **Rooms and equipment:** plus letting clients pick their spot, from Accelerate
+- **Promo codes:** from Accelerate
+- **Email and text campaigns:** on Ultimate
+- **Lead dashboard:** follow new people until they join, on Ultimate
+- **AI Concierge:** answers missed calls, included on Ultimate and an add-on for Accelerate
+
+**Pros**
+
+- **Covers the daily running of a studio:** Bookings, payments and your website widgets are on every plan.
+- **No charge per trainer:** You pay by location, so hiring doesn't raise the price.
+- **Can bring in new clients:** The app listing puts your classes in front of people searching nearby.
+- **Help with the move:** Mindbody offers setup training and help moving your data.
+
+**Cons**
+
+- **You need a sales call:** The site shows a starting price, and you talk to the team for your own quote.
+- **Marketing needs the top plan:** Email and text campaigns and the lead dashboard are only on Ultimate.
+- **More than a solo trainer needs:** If you work in someone else's gym, you'd pay for features you can't use.
+
+Choose Mindbody when you open your own studio and need classes, staff and payments in one system. Budget at least $79 a month for each location. Until then, a free booking link from HubSpot will do.
+
+### 7. HighLevel
+
+- **Best for:** Trainers who pay for ads
+- **Pricing:** Starter is $97 a month for the whole business
+
+HighLevel is a marketing platform with a CRM inside. It connects your ad, the page people land on, your calendar and your follow-up messages, so a new lead gets a reply while they're still interested.
+
+Say you advertise a six-week challenge, and someone leaves their number while you're with a client. HighLevel can text them right away, send them to your booking page, and remind them before the trial.
+
+All of this is flexible, and that means more setup. Set aside some time to build your first page and follow-up messages before you pay for an ad.
+
+Here are HighLevel's main features:
+
+- **One stream of conversations:** texts, Messenger, Instagram, WhatsApp, and live chat
+- **Missed call text-back:** someone who calls while you're training gets a text
+- **Calendars and forms:** let people choose a time and leave their details
+- **Pages for your ads:** build a simple page or a whole website
+- **Workflows:** automatic follow-ups by text and email
+- **Phone and email:** built in, with usage billed on top
+- **Social planner:** schedule your posts
+- **Price for the whole business:** it isn't charged per person
+
+**Pros**
+
+- **Quick replies to ad leads:** New inquiries get a text while you're busy in a session.
+- **Replaces several tools:** Pages, booking, follow-ups and social posts are in the same account.
+- **Flat price:** You still pay $97 after you hire someone.
+
+**Cons**
+
+- **Expensive for one person:** At $97 a month, it has the highest starting price in the table.
+- **Takes time to learn:** You'll build the pages and automations yourself.
+- **Usage is billed on top:** Texts and calls cost extra, and WhatsApp is a paid add-on.
+
+HighLevel pays off once ads bring you a steady flow of leads and you can't answer them all quickly. A trainer or a small team pays $97 a month plus usage. If you haven't run ads yet, begin with a cheaper tool and come back when you do.
 
 ## What to text a client who cancels
 

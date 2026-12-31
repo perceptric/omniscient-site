@@ -33,7 +33,7 @@ def tool_intros(lines):
 def body(text):
     """The post without its frontmatter, code samples, sample emails (quoted lines) and links."""
     text = re.sub(r"\A---\n.*?\n---\n", lambda m: "\n" * m.group().count("\n"), text, flags=re.S)
-    return [("" if l.startswith(">") else re.sub(r"\]\([^)]*\)", "]", l)) for l in text.split("\n")]
+    return [("" if l.startswith(">") else re.sub(r"\]\([^)]*\)|(?i:seamless[.\- ]ai\b)", "]", l)) for l in text.split("\n")]  # Seamless.AI is a company
 
 def check(path):
     text = open(path, encoding="utf-8").read()

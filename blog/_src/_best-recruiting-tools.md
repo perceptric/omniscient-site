@@ -15,7 +15,7 @@ Small teams often lose good candidates to delay. Say you run an animal clinic an
 
 The right recruiting tools shorten each of those steps, so you can reach people while they're still interested. This guide covers 8 of them. For each one, you'll see what it does, its main features, its pros and cons, and what it costs.
 
-It's written for two kinds of reader: a small company that hires about ten people a year, and a small agency that hires for others. The first seven tools suit both. The last, Omniscient, is for agencies that want to win more clients, so you can skip it if you only hire for your own company.
+It's written for two kinds of reader: a small company that hires about ten people a year, and a small agency that hires for others. Seven of the tools suit both. The eighth, Omniscient, is for agencies that want to win more clients, so you can skip it if you only hire for your own company.
 
 ## What to look for in recruiting tools
 
@@ -50,12 +50,12 @@ Here's what each tool helps with and where its price starts:
 Tool | Domain | Helps you | Starts at | Best for
 LinkedIn Recruiter | linkedin.com | Find people | [Ask LinkedIn](https://business.linkedin.com/hire/recruiter) | Teams that hire all the time
 LinkedIn Recruiter Lite | linkedin.com | Find people | [See LinkedIn](https://business.linkedin.com/hire/recruiter-lite) | A few hires a year
+Omniscient | tryomniscient.com | Win clients | [$59 per seat a month](/pricing/) | Recruitment agencies
 Zoho Recruit | zoho.com | Sort applications | [$0](https://www.zoho.com/recruit/pricing.html) | Keeping everyone in one list
 Calendly | calendly.com | Book interviews | [$0](https://calendly.com/pricing) | Faster scheduling
 Notion | notion.com | Interview fairly | [$0](https://www.notion.com/pricing) | Shared questions and notes
 Granola | granola.ai | Take notes | [$0](https://www.granola.ai/pricing) | Notes without a bot in the call
 folk | folk.app | Stay in touch | [$24 per user a month](https://www.folk.app/pricing) | People you'd like to hire later
-Omniscient | tryomniscient.com | Win clients | [$59 per seat a month](/pricing/) | Recruitment agencies
 ```
 
 ### 1. LinkedIn Recruiter
@@ -126,187 +126,7 @@ Here are LinkedIn Recruiter Lite's main features:
 
 Choose Recruiter Lite if you hire in short bursts and do it yourself. Check the billing terms before you buy, so you only pay for the months when you have an open role. Hiring managers with a small LinkedIn network should run the trial first to see who they can reach.
 
-### 3. Zoho Recruit
-
-- **Best for:** Getting every application into one list
-- **Pricing:** Free plan, then Standard is $25 per user a month, billed yearly
-
-Zoho Recruit is an applicant tracking system for both companies and staffing agencies. It solves a common problem at small firms, where applications arrive through a job board, two people's inboxes and paper CVs, and nobody has the full picture.
-
-You write a job once and publish it to more than 75 job boards, some free and some paid, along with social media and your own careers page. Applicants land in one list, and you move each person through stages such as new, called, met and offer. When someone calls to ask about their application, the answer is on their record.
-
-Agencies can add a portal where clients review candidates and leave feedback.
-
-Here are Zoho Recruit's main features:
-
-- **Job posting:** publish to 75+ free and paid job boards, plus social media
-- **Applicant tracking:** see which stage each person is at, from Standard
-- **Resume management:** keep every CV together, from Standard
-- **Active jobs:** 100 on Standard, 250 on Professional, and 750 on Enterprise
-- **AI candidate matching:** suggests people who fit a role, from Professional
-- **Candidate portals:** a login area for applicants, from Professional
-- **AI writing:** job descriptions, emails, and assessments, on Enterprise
-- **Client portal:** clients can review candidates, as a $6 a month add-on
-- **Video interviews:** an add-on at $12 for each job opening
-
-**Pros**
-
-- **One post, many job boards:** Publishing a role everywhere at once saves you from copying the ad into each site.
-- **Works for companies and agencies:** Most tools here only suit one of them.
-- **Low-risk trial:** After 15 days you move to a free plan and keep your data, and paid plans have a 45-day money-back guarantee.
-
-**Cons**
-
-- **AI matching doubles the price:** It takes you from $25 to $50 a user.
-- **Some setup first:** You'll need to choose your stages, templates and job boards before the first post goes out.
-- **Unclear free plan:** The pricing page doesn't list what it includes, so check before you rely on it.
-
-Zoho Recruit is a good first purchase for a small company with applications scattered around. Two users on Standard pay $50 a month, billed yearly. If you only hire once or twice a year, a shared spreadsheet may be enough.
-
-### 4. Calendly
-
-- **Best for:** Getting to the interview while the candidate is still interested
-- **Pricing:** Free, then Standard is $10 per seat a month, billed yearly
-
-Calendly is a scheduling tool. You connect your calendar, send a link, and the candidate picks a time that's open. That replaces several emails with one, and people with jobs can book in the evening when they have time to think about it.
-
-It can also handle more than one interviewer. Standard has meeting types with several hosts for panel interviews, and Teams shares interviews out between colleagues.
-
-A bare link can seem impersonal, so add a line or two above it. For example: "Your note about working night shifts stood out. Pick whatever time suits you, and tell me if none of them work."
-
-Here are Calendly's main features:
-
-- **Booking page:** people pick from the times you're free, on every plan
-- **Unlimited one-on-one meetings:** on every plan
-- **Event types:** one on Free, unlimited from Standard
-- **Calendar connections:** one on Free, and up to six from Standard
-- **Reminders:** sent before each interview to cut down on no-shows, from Standard
-- **Panel interviews:** meeting types with more than one host, from Standard
-- **Round-robin:** shares interviews out between teammates, from Teams
-- **ATS connections:** links with applicant tracking systems and other hiring tools
-- **Browser extension:** share your link while you're in LinkedIn Recruiter or Greenhouse
-
-**Pros**
-
-- **Ready the same day:** Connect a calendar, set your hours, and you can send the link.
-- **Easy for candidates:** They don't need an account to book.
-- **Useful free plan:** One event type is enough if every interview has the same length.
-
-**Cons**
-
-- **Reminders are paid:** The messages that help prevent no-shows start on Standard.
-- **Sharing interviews costs more:** Round-robin needs Teams, at $16 a seat.
-- **Scheduling only:** You'll need another tool for applications and notes.
-
-Calendly makes sense for any team that loses days to finding an interview time. Start on Free, and move to Standard when you want a short call and a longer interview as separate links. Six interviewers on Teams cost $96 a month. If one person books everything and has few interviews, email may be all you need.
-
-### 5. Notion
-
-- **Best for:** Asking every candidate the same questions
-- **Pricing:** Free, then Plus is $10 per seat a month, billed yearly
-
-Notion is a workspace of pages and databases that you arrange yourself. It isn't recruiting software, but it's well suited to one part of hiring, which is keeping interviews consistent.
-
-When two people come out of the same interview with opposite opinions, it's often because they asked about different things. Set up a page for each job with the ad, five questions, and a space for each interviewer's notes. If everyone writes their notes before they talk, you can compare answers to the same questions.
-
-The same workspace can hold a "Your first week" page to share with the person you choose, so they know what to expect.
-
-Here are Notion's main features:
-
-- **Pages and databases:** keep jobs, questions, and candidates together, on every plan
-- **Forms:** a basic one on Free, which you could use for applications
-- **Guests:** up to 10 outside people on Free
-- **Page history:** 7 days on Free, 30 on Plus, and 90 on Business
-- **Private teamspaces:** keep hiring notes away from everyone else, on Business
-- **Notion Agent:** AI that answers questions from your pages, on Business, with a trial on lower plans
-- **Notetaker:** writes up your meetings, on Business
-
-**Pros**
-
-- **Everything about a role on one page:** The ad, the questions and the notes stay together.
-- **Free to start:** A small team can run structured interviews without paying.
-- **Useful after the hire:** The same workspace can hold onboarding pages and company guides.
-
-**Cons**
-
-- **You build it yourself:** There's no ready applicant process, so someone has to design the pages.
-- **Privacy costs more:** Private teamspaces need Business, at $20 per seat a month billed yearly. On smaller plans, check who can open your notes.
-- **No job posting:** It won't publish your ad or collect CVs from job boards.
-
-Notion works well next to an applicant tracker such as Zoho Recruit, with one holding applications and the other your interview notes. Five people on Business pay $100 a month, billed yearly. If your team doesn't already use Notion, a shared document can do the same job for your first few hires.
-
-### 6. Granola
-
-- **Best for:** Keeping your attention on the candidate during an interview
-- **Pricing:** Free, then Business is $14 per user a month
-
-Granola is an AI notetaker that runs on your computer or phone. It listens to your device's audio and writes up the conversation, so nothing joins the call as an extra participant. You can add your own short notes as you go, and it fills in the detail around them.
-
-Templates are useful for hiring. Set one up with your five questions, and each interview comes out in the same order. You can then ask what several candidates said about the same topic.
-
-Tell each candidate before you start, and offer to turn it off. Some places require consent by law, and asking first is good practice everywhere.
-
-Here are Granola's main features:
-
-- **AI meeting notes:** on every plan
-- **No bot:** it uses the sound from your own device, on every plan
-- **Works with any meeting app:** and on iPhone, Android, Apple Watch, and desktop
-- **Note templates:** set one up with your five questions, on every plan
-- **Chat across meetings:** ask what several people said about the same thing, on every plan
-- **Shared folders:** keep one for each job, on every plan
-- **Meeting history:** 30 days on Basic, unlimited from Business
-- **Pre-meeting briefs and follow-up emails:** from Business
-- **Integrations:** Notion, Zapier, and HubSpot, from Business, and Slack on every plan
-
-**Pros**
-
-- **You can listen properly:** With notes handled, you're free to ask better follow-up questions.
-- **On your phone as well:** The iPhone and Android apps mean you aren't tied to a laptop.
-- **Audio isn't kept:** The recording is deleted once it's been transcribed.
-
-**Cons**
-
-- **Short free history:** Free only goes back 30 days, and some hiring rounds last longer.
-- **Consent is up to you:** Since no bot appears in the call, you have to tell people each time.
-- **More personal data to manage:** You'll hold notes on people you didn't hire, so decide when to delete them.
-
-Granola is a good match for managers who find it hard to take notes and hold a conversation together. Try Free for one round of interviews. Three interviewers on Business pay $42 a month, which makes sense once you need the older notes.
-
-### 7. folk
-
-- **Best for:** Staying in touch with people you'd like to hire later
-- **Pricing:** Standard is $24 per user a month, billed yearly
-
-folk is a simple CRM for keeping up with people. In recruiting, its main use is the strong runner-up: someone you'd have hired if you had two openings.
-
-You save the person from LinkedIn with a browser extension and add them to a group, such as "Would hire next". The emails and meetings you've had with them, or your WhatsApp chats, then collect on their record. When the next role opens, you have a list of people to call before you've written the ad.
-
-Here are folk's main features:
-
-- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
-- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
-- **Unlimited contacts:** on every plan
-- **Pipeline views:** a board of your contacts, on every plan
-- **Call recording:** from the mobile app, with a transcript and summary, on every plan
-- **MCP:** search and update folk from Claude or ChatGPT, on every plan
-- **Email sequences:** automated follow-ups, from Premium
-- **Deals and custom objects:** from Premium
-
-**Pros**
-
-- **One-click saving from LinkedIn:** Adding a candidate takes seconds, so the list stays current.
-- **No contact limit:** You can keep every promising applicant without moving up a plan.
-- **WhatsApp can be synced:** That helps if candidates prefer messaging to email.
-
-**Cons**
-
-- **Not an ATS:** You'll still need somewhere to track applications.
-- **Follow-up emails cost double:** Automated sequences need Premium, at $48.
-- **One synced account on Standard:** WhatsApp counts as an account, so each person chooses between it and their email. You also only see the last 30 interactions with a contact.
-
-folk earns its $24 if you work in executive search, or if you hire for the same role again and again. Two recruiters pay $48 a month on Standard, billed yearly. At ten hires a year, a calendar reminder to check in twice a year does a similar job for free.
-
-### 8. Omniscient
+### 3. Omniscient
 
 - **Best for:** Recruitment agencies that want more clients
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
@@ -360,6 +180,186 @@ Omniscient makes sense for an agency that has good candidates and needs more com
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-recruiting-tools&start=crm
 ```
+
+### 4. Zoho Recruit
+
+- **Best for:** Getting every application into one list
+- **Pricing:** Free plan, then Standard is $25 per user a month, billed yearly
+
+Zoho Recruit is an applicant tracking system for both companies and staffing agencies. It solves a common problem at small firms, where applications arrive through a job board, two people's inboxes and paper CVs, and nobody has the full picture.
+
+You write a job once and publish it to more than 75 job boards, some free and some paid, along with social media and your own careers page. Applicants land in one list, and you move each person through stages such as new, called, met and offer. When someone calls to ask about their application, the answer is on their record.
+
+Agencies can add a portal where clients review candidates and leave feedback.
+
+Here are Zoho Recruit's main features:
+
+- **Job posting:** publish to 75+ free and paid job boards, plus social media
+- **Applicant tracking:** see which stage each person is at, from Standard
+- **Resume management:** keep every CV together, from Standard
+- **Active jobs:** 100 on Standard, 250 on Professional, and 750 on Enterprise
+- **AI candidate matching:** suggests people who fit a role, from Professional
+- **Candidate portals:** a login area for applicants, from Professional
+- **AI writing:** job descriptions, emails, and assessments, on Enterprise
+- **Client portal:** clients can review candidates, as a $6 a month add-on
+- **Video interviews:** an add-on at $12 for each job opening
+
+**Pros**
+
+- **One post, many job boards:** Publishing a role everywhere at once saves you from copying the ad into each site.
+- **Works for companies and agencies:** Most tools here only suit one of them.
+- **Low-risk trial:** After 15 days you move to a free plan and keep your data, and paid plans have a 45-day money-back guarantee.
+
+**Cons**
+
+- **AI matching doubles the price:** It takes you from $25 to $50 a user.
+- **Some setup first:** You'll need to choose your stages, templates and job boards before the first post goes out.
+- **Unclear free plan:** The pricing page doesn't list what it includes, so check before you rely on it.
+
+Zoho Recruit is a good first purchase for a small company with applications scattered around. Two users on Standard pay $50 a month, billed yearly. If you only hire once or twice a year, a shared spreadsheet may be enough.
+
+### 5. Calendly
+
+- **Best for:** Getting to the interview while the candidate is still interested
+- **Pricing:** Free, then Standard is $10 per seat a month, billed yearly
+
+Calendly is a scheduling tool. You connect your calendar, send a link, and the candidate picks a time that's open. That replaces several emails with one, and people with jobs can book in the evening when they have time to think about it.
+
+It can also handle more than one interviewer. Standard has meeting types with several hosts for panel interviews, and Teams shares interviews out between colleagues.
+
+A bare link can seem impersonal, so add a line or two above it. For example: "Your note about working night shifts stood out. Pick whatever time suits you, and tell me if none of them work."
+
+Here are Calendly's main features:
+
+- **Booking page:** people pick from the times you're free, on every plan
+- **Unlimited one-on-one meetings:** on every plan
+- **Event types:** one on Free, unlimited from Standard
+- **Calendar connections:** one on Free, and up to six from Standard
+- **Reminders:** sent before each interview to cut down on no-shows, from Standard
+- **Panel interviews:** meeting types with more than one host, from Standard
+- **Round-robin:** shares interviews out between teammates, from Teams
+- **ATS connections:** links with applicant tracking systems and other hiring tools
+- **Browser extension:** share your link while you're in LinkedIn Recruiter or Greenhouse
+
+**Pros**
+
+- **Ready the same day:** Connect a calendar, set your hours, and you can send the link.
+- **Easy for candidates:** They don't need an account to book.
+- **Useful free plan:** One event type is enough if every interview has the same length.
+
+**Cons**
+
+- **Reminders are paid:** The messages that help prevent no-shows start on Standard.
+- **Sharing interviews costs more:** Round-robin needs Teams, at $16 a seat.
+- **Scheduling only:** You'll need another tool for applications and notes.
+
+Calendly makes sense for any team that loses days to finding an interview time. Start on Free, and move to Standard when you want a short call and a longer interview as separate links. Six interviewers on Teams cost $96 a month. If one person books everything and has few interviews, email may be all you need.
+
+### 6. Notion
+
+- **Best for:** Asking every candidate the same questions
+- **Pricing:** Free, then Plus is $10 per seat a month, billed yearly
+
+Notion is a workspace of pages and databases that you arrange yourself. It isn't recruiting software, but it's well suited to one part of hiring, which is keeping interviews consistent.
+
+When two people come out of the same interview with opposite opinions, it's often because they asked about different things. Set up a page for each job with the ad, five questions, and a space for each interviewer's notes. If everyone writes their notes before they talk, you can compare answers to the same questions.
+
+The same workspace can hold a "Your first week" page to share with the person you choose, so they know what to expect.
+
+Here are Notion's main features:
+
+- **Pages and databases:** keep jobs, questions, and candidates together, on every plan
+- **Forms:** a basic one on Free, which you could use for applications
+- **Guests:** up to 10 outside people on Free
+- **Page history:** 7 days on Free, 30 on Plus, and 90 on Business
+- **Private teamspaces:** keep hiring notes away from everyone else, on Business
+- **Notion Agent:** AI that answers questions from your pages, on Business, with a trial on lower plans
+- **Notetaker:** writes up your meetings, on Business
+
+**Pros**
+
+- **Everything about a role on one page:** The ad, the questions and the notes stay together.
+- **Free to start:** A small team can run structured interviews without paying.
+- **Useful after the hire:** The same workspace can hold onboarding pages and company guides.
+
+**Cons**
+
+- **You build it yourself:** There's no ready applicant process, so someone has to design the pages.
+- **Privacy costs more:** Private teamspaces need Business, at $20 per seat a month billed yearly. On smaller plans, check who can open your notes.
+- **No job posting:** It won't publish your ad or collect CVs from job boards.
+
+Notion works well next to an applicant tracker such as Zoho Recruit, with one holding applications and the other your interview notes. Five people on Business pay $100 a month, billed yearly. If your team doesn't already use Notion, a shared document can do the same job for your first few hires.
+
+### 7. Granola
+
+- **Best for:** Keeping your attention on the candidate during an interview
+- **Pricing:** Free, then Business is $14 per user a month
+
+Granola is an AI notetaker that runs on your computer or phone. It listens to your device's audio and writes up the conversation, so nothing joins the call as an extra participant. You can add your own short notes as you go, and it fills in the detail around them.
+
+Templates are useful for hiring. Set one up with your five questions, and each interview comes out in the same order. You can then ask what several candidates said about the same topic.
+
+Tell each candidate before you start, and offer to turn it off. Some places require consent by law, and asking first is good practice everywhere.
+
+Here are Granola's main features:
+
+- **AI meeting notes:** on every plan
+- **No bot:** it uses the sound from your own device, on every plan
+- **Works with any meeting app:** and on iPhone, Android, Apple Watch, and desktop
+- **Note templates:** set one up with your five questions, on every plan
+- **Chat across meetings:** ask what several people said about the same thing, on every plan
+- **Shared folders:** keep one for each job, on every plan
+- **Meeting history:** 30 days on Basic, unlimited from Business
+- **Pre-meeting briefs and follow-up emails:** from Business
+- **Integrations:** Notion, Zapier, and HubSpot, from Business, and Slack on every plan
+
+**Pros**
+
+- **You can listen properly:** With notes handled, you're free to ask better follow-up questions.
+- **On your phone as well:** The iPhone and Android apps mean you aren't tied to a laptop.
+- **Audio isn't kept:** The recording is deleted once it's been transcribed.
+
+**Cons**
+
+- **Short free history:** Free only goes back 30 days, and some hiring rounds last longer.
+- **Consent is up to you:** Since no bot appears in the call, you have to tell people each time.
+- **More personal data to manage:** You'll hold notes on people you didn't hire, so decide when to delete them.
+
+Granola is a good match for managers who find it hard to take notes and hold a conversation together. Try Free for one round of interviews. Three interviewers on Business pay $42 a month, which makes sense once you need the older notes.
+
+### 8. folk
+
+- **Best for:** Staying in touch with people you'd like to hire later
+- **Pricing:** Standard is $24 per user a month, billed yearly
+
+folk is a simple CRM for keeping up with people. In recruiting, its main use is the strong runner-up: someone you'd have hired if you had two openings.
+
+You save the person from LinkedIn with a browser extension and add them to a group, such as "Would hire next". The emails and meetings you've had with them, or your WhatsApp chats, then collect on their record. When the next role opens, you have a list of people to call before you've written the ad.
+
+Here are folk's main features:
+
+- **folkX extension:** save contacts from LinkedIn, Gmail, and any website, on every plan
+- **Email, calendar, and WhatsApp sync:** on every plan, with one synced account per person on Standard and five on Premium
+- **Unlimited contacts:** on every plan
+- **Pipeline views:** a board of your contacts, on every plan
+- **Call recording:** from the mobile app, with a transcript and summary, on every plan
+- **MCP:** search and update folk from Claude or ChatGPT, on every plan
+- **Email sequences:** automated follow-ups, from Premium
+- **Deals and custom objects:** from Premium
+
+**Pros**
+
+- **One-click saving from LinkedIn:** Adding a candidate takes seconds, so the list stays current.
+- **No contact limit:** You can keep every promising applicant without moving up a plan.
+- **WhatsApp can be synced:** That helps if candidates prefer messaging to email.
+
+**Cons**
+
+- **Not an ATS:** You'll still need somewhere to track applications.
+- **Follow-up emails cost double:** Automated sequences need Premium, at $48.
+- **One synced account on Standard:** WhatsApp counts as an account, so each person chooses between it and their email. You also only see the last 30 interactions with a contact.
+
+folk earns its $24 if you work in executive search, or if you hire for the same role again and again. Two recruiters pay $48 a month on Standard, billed yearly. At ten hires a year, a calendar reminder to check in twice a year does a similar job for free.
 
 ## How to hire someone in 12 days
 

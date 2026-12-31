@@ -50,12 +50,12 @@ These are the best AI tools for small businesses:
 Tool | Domain | The job | Starting price | Best for
 Quo | quo.com | Answering calls | [$15/user/month billed yearly](https://www.quo.com/pricing) | Teams that miss calls
 Kommo | kommo.com | Answering chats | [$25/user/month](https://www.kommo.com/pricing/) | WhatsApp and Instagram
+Omniscient | tryomniscient.com | Finding and following up | [$59/seat/month billed yearly](/pricing/) | Selling to other companies
 ChatGPT | chatgpt.com | Writing | [$0](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq) | Your first AI tool
 Claude | claude.ai | Careful writing | [$0](https://claude.com/pricing) | Long documents
 Notion | notion.com | Writing things down | [$0](https://www.notion.com/pricing) | Training new people
 Brevo | brevo.com | Newsletters | [$0](https://www.brevo.com/pricing/) | Local shops
 Klaviyo | klaviyo.com | Newsletters | [$0](https://www.klaviyo.com/pricing) | Online shops
-Omniscient | tryomniscient.com | Finding and following up | [$59/seat/month billed yearly](/pricing/) | Selling to other companies
 HubSpot | hubspot.com | Customers and deals | [$0](https://www.hubspot.com/products/sales) | Teams of two
 Calendly | calendly.com | Booking | [$0](https://calendly.com/pricing) | Appointments
 Otter | otter.ai | Notes in person | [$0](https://otter.ai/pricing) | Talking to customers
@@ -133,169 +133,7 @@ Here are Kommo's main features:
 
 Kommo is a strong choice if your customers prefer to message. Two people on Advanced pay $70 a month, or $420 for the first six months. If your questions come by phone or email, it's not the right tool.
 
-### 3. ChatGPT
-
-- **Best for:** People who are new to AI at work
-- **Pricing:** Free, then $8 a month for Go or $20 for Plus
-
-ChatGPT is a general AI assistant. You describe what you need in normal words, and it writes a draft you can edit. It's useful for job ads, product descriptions, replies to reviews and signs.
-
-Good results depend on the details you give it. It doesn't know your prices, your opening hours or what happened with a customer, so include those in your request.
-
-Here are ChatGPT's main features:
-
-- **Everyday writing:** unlimited normal text messages on Free
-- **Web search:** look up current information, on Free
-- **File uploads:** ask questions about a document, with limits on Free
-- **Data analysis:** upload a spreadsheet and ask about it, with limits on Free
-- **Images:** make pictures, with limits on Free
-- **Higher limits:** on Plus
-
-**Pros**
-
-- **A generous free plan:** Everyday text messages aren't capped, which is enough for most writing.
-- **Nothing to learn:** You type a request the way you'd write to a coworker.
-- **Works for many tasks:** The same tool can draft a post, check a spreadsheet and make an image.
-
-**Cons**
-
-- **It can be wrong:** Answers sound confident either way, so check facts and prices.
-- **Ads on Free:** They appear in some countries.
-- **It starts without context:** You'll need to explain your business each time you want something specific.
-
-Begin here if AI is new to you. One person can go a long way on Free, and $20 a month for Plus makes sense when you keep reaching the limits on files or images.
-
-### 4. Claude
-
-- **Best for:** Longer documents and careful writing
-- **Pricing:** Free, then $17 a month if you pay for a year, or $20 monthly
-
-Claude is an AI assistant that answers questions, writes and works with files you upload. It's well suited to reading long material. You could upload your shop lease and ask what happens if you leave early, then use the answer to prepare questions for a lawyer.
-
-It works with spreadsheets too. Give it last year's sales, and it can help you see which months need extra staff.
-
-Here are Claude's main features:
-
-- **Files:** read documents and spreadsheets, or create new ones, on every plan
-- **Web search:** find current information, on every plan
-- **App connections:** connect the tools you use, on every plan
-- **Memory:** it can remember things about your business, on every plan
-- **Projects:** keep the files and chats on one topic together, up to 5 on Free
-- **Research and Claude Code:** on Pro
-- **Chrome and Microsoft 365:** use Claude inside them, on Pro
-
-**Pros**
-
-- **Helpful with long documents:** Contracts, leases and policies become easier to understand.
-- **A full free plan:** Files, web search, memory and app connections are all included.
-- **It can keep context:** Projects and memory save you from repeating the same background.
-
-**Cons**
-
-- **Usage limits on Free:** Long files use up your allowance faster.
-- **Numbers need checking:** Review its sums before you base a decision on them.
-- **It can't replace a professional:** Have a lawyer or an accountant confirm anything important.
-
-Claude and ChatGPT overlap a lot. Ask both the same question from your own work, then keep the one whose answers you prefer. You rarely need to pay for two.
-
-### 5. Notion
-
-- **Best for:** Writing down how things work in your business
-- **Pricing:** Free, but the AI is on Business at $20 per seat a month, billed yearly
-
-Notion is a workspace for notes, guides, plans and lists. It's a good place to record what only you know, such as how to close the till, which supplier to call and how to handle a return.
-
-On the Business plan, staff can ask Notion's AI a question and get an answer from your own pages. That's most useful once you've written enough for it to draw on.
-
-Here are Notion's main features:
-
-- **Pages and lists:** for instructions, plans, and stock, on every plan
-- **Forms and calendar:** included on Free
-- **Guests:** invite up to 10 outside people on Free
-- **Bigger uploads:** 5 GB per file from Plus, up from 5 MB on Free
-- **Notion Agent:** answers from your pages, on Business
-- **Meeting notes:** also on Business
-
-**Pros**
-
-- **Free to get started:** You can write a full staff guide without paying.
-- **Fewer repeated questions:** New people can look up a process when you're not there.
-- **Flexible:** The same tool holds instructions, stock lists and plans.
-
-**Cons**
-
-- **The AI is expensive for a small team:** Four seats on Business cost $80 a month, billed yearly.
-- **Only a trial below Business:** Free and Plus let you try the AI, then it stops.
-- **Someone has to write it all down:** The answers are only as good as your pages.
-
-Use the free plan to write your guides, starting with the five questions you hear most. Pay for the AI only if your team would use it often. If everyone works side by side, a shared document may be enough.
-
-### 6. Brevo
-
-- **Best for:** Local shops that want to send a newsletter
-- **Pricing:** Free for up to 300 emails a day, then from $9 a month
-
-Brevo is an email marketing platform for sending newsletters and automated messages to your customers. It charges by the number of emails you send. You collect addresses with a sign-up form, design a newsletter, and let its AI write a first draft if you'd like a starting point.
-
-A bike shop could use it to remind people about a spring tune-up. On the Standard plan, which starts at $18 a month, that reminder can go out automatically a year after someone's last repair.
-
-Here are Brevo's main features:
-
-- **Email campaigns:** design and send newsletters, on every plan
-- **AI content generator:** help with writing, on every plan
-- **Sales pipeline:** one is included on Free
-- **Templates and sign-up forms:** from Starter
-- **Automation:** emails that send themselves, from Standard
-- **A/B testing:** compare two versions of an email, from Standard
-- **Text messages:** paid for separately
-
-**Pros**
-
-- **Affordable at low volume:** Paid plans start at $9 a month for 5,000 emails.
-- **A useful free plan:** 300 emails a day is enough for a small list.
-- **AI writing without an upgrade:** You can use the content generator on Free.
-
-**Cons**
-
-- **Automation costs more:** Timed reminders need Standard.
-- **The daily limit slows bigger lists:** With 900 contacts, one newsletter takes three days on Free.
-- **Free is for one user:** You'll share a login or upgrade if two people write emails.
-
-Brevo suits a local business that sends a newsletter once or twice a month. Expect to pay from $9 a month, or from $18 with automation. If you sell online and want emails based on past orders, Klaviyo is the better option.
-
-### 7. Klaviyo
-
-- **Best for:** Online shops
-- **Pricing:** Free for up to 250 people, then from $20 a month
-
-Klaviyo is an email and text marketing platform for online stores. It connects to shop systems such as Shopify and uses each customer's order history, so you can choose who gets a message by what they've bought.
-
-For example, you could write to everyone who bought a child's bike two years ago, since those children may need a larger one now. An AI agent called Composer helps you put the campaign together.
-
-Here are Klaviyo's main features:
-
-- **Segments:** groups based on what people bought or did
-- **Flows:** emails that send themselves, like a reminder about a cart
-- **Composer:** an AI agent that helps you make campaigns
-- **Customer Agent:** AI that answers shoppers, with 10 resolved questions a month on Free
-- **Text messages:** billed per message, with $5 included each month
-- **400+ connections:** including Shopify
-
-**Pros**
-
-- **Precise targeting:** You can base each message on real orders, which keeps it relevant.
-- **Automatic emails for common moments:** Cart reminders and follow-ups run without you.
-- **Free to try:** 250 people and 500 emails a month let you test it with a small list.
-
-**Cons**
-
-- **The price follows your list:** Every group of new contacts can move you up a level.
-- **AI has its own limits:** Heavy use of Composer or Customer Agent costs extra.
-- **Too much for a shop with no website:** Most of its value comes from online order data.
-
-Choose Klaviyo if most of your sales happen online. You'd pay $20 a month for 500 contacts and more as you grow. For a shop that mainly sells in person, Brevo does the job for less.
-
-### 8. Omniscient
+### 3. Omniscient
 
 - **Best for:** Small businesses that sell to other businesses
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
@@ -347,6 +185,168 @@ Omniscient is worth a look if a few business customers could make a real differe
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-tools-for-small-business&start=crm
 ```
+
+### 4. ChatGPT
+
+- **Best for:** People who are new to AI at work
+- **Pricing:** Free, then $8 a month for Go or $20 for Plus
+
+ChatGPT is a general AI assistant. You describe what you need in normal words, and it writes a draft you can edit. It's useful for job ads, product descriptions, replies to reviews and signs.
+
+Good results depend on the details you give it. It doesn't know your prices, your opening hours or what happened with a customer, so include those in your request.
+
+Here are ChatGPT's main features:
+
+- **Everyday writing:** unlimited normal text messages on Free
+- **Web search:** look up current information, on Free
+- **File uploads:** ask questions about a document, with limits on Free
+- **Data analysis:** upload a spreadsheet and ask about it, with limits on Free
+- **Images:** make pictures, with limits on Free
+- **Higher limits:** on Plus
+
+**Pros**
+
+- **A generous free plan:** Everyday text messages aren't capped, which is enough for most writing.
+- **Nothing to learn:** You type a request the way you'd write to a coworker.
+- **Works for many tasks:** The same tool can draft a post, check a spreadsheet and make an image.
+
+**Cons**
+
+- **It can be wrong:** Answers sound confident either way, so check facts and prices.
+- **Ads on Free:** They appear in some countries.
+- **It starts without context:** You'll need to explain your business each time you want something specific.
+
+Begin here if AI is new to you. One person can go a long way on Free, and $20 a month for Plus makes sense when you keep reaching the limits on files or images.
+
+### 5. Claude
+
+- **Best for:** Longer documents and careful writing
+- **Pricing:** Free, then $17 a month if you pay for a year, or $20 monthly
+
+Claude is an AI assistant that answers questions, writes and works with files you upload. It's well suited to reading long material. You could upload your shop lease and ask what happens if you leave early, then use the answer to prepare questions for a lawyer.
+
+It works with spreadsheets too. Give it last year's sales, and it can help you see which months need extra staff.
+
+Here are Claude's main features:
+
+- **Files:** read documents and spreadsheets, or create new ones, on every plan
+- **Web search:** find current information, on every plan
+- **App connections:** connect the tools you use, on every plan
+- **Memory:** it can remember things about your business, on every plan
+- **Projects:** keep the files and chats on one topic together, up to 5 on Free
+- **Research and Claude Code:** on Pro
+- **Chrome and Microsoft 365:** use Claude inside them, on Pro
+
+**Pros**
+
+- **Helpful with long documents:** Contracts, leases and policies become easier to understand.
+- **A full free plan:** Files, web search, memory and app connections are all included.
+- **It can keep context:** Projects and memory save you from repeating the same background.
+
+**Cons**
+
+- **Usage limits on Free:** Long files use up your allowance faster.
+- **Numbers need checking:** Review its sums before you base a decision on them.
+- **It can't replace a professional:** Have a lawyer or an accountant confirm anything important.
+
+Claude and ChatGPT overlap a lot. Ask both the same question from your own work, then keep the one whose answers you prefer. You rarely need to pay for two.
+
+### 6. Notion
+
+- **Best for:** Writing down how things work in your business
+- **Pricing:** Free, but the AI is on Business at $20 per seat a month, billed yearly
+
+Notion is a workspace for notes, guides, plans and lists. It's a good place to record what only you know, such as how to close the till, which supplier to call and how to handle a return.
+
+On the Business plan, staff can ask Notion's AI a question and get an answer from your own pages. That's most useful once you've written enough for it to draw on.
+
+Here are Notion's main features:
+
+- **Pages and lists:** for instructions, plans, and stock, on every plan
+- **Forms and calendar:** included on Free
+- **Guests:** invite up to 10 outside people on Free
+- **Bigger uploads:** 5 GB per file from Plus, up from 5 MB on Free
+- **Notion Agent:** answers from your pages, on Business
+- **Meeting notes:** also on Business
+
+**Pros**
+
+- **Free to get started:** You can write a full staff guide without paying.
+- **Fewer repeated questions:** New people can look up a process when you're not there.
+- **Flexible:** The same tool holds instructions, stock lists and plans.
+
+**Cons**
+
+- **The AI is expensive for a small team:** Four seats on Business cost $80 a month, billed yearly.
+- **Only a trial below Business:** Free and Plus let you try the AI, then it stops.
+- **Someone has to write it all down:** The answers are only as good as your pages.
+
+Use the free plan to write your guides, starting with the five questions you hear most. Pay for the AI only if your team would use it often. If everyone works side by side, a shared document may be enough.
+
+### 7. Brevo
+
+- **Best for:** Local shops that want to send a newsletter
+- **Pricing:** Free for up to 300 emails a day, then from $9 a month
+
+Brevo is an email marketing platform for sending newsletters and automated messages to your customers. It charges by the number of emails you send. You collect addresses with a sign-up form, design a newsletter, and let its AI write a first draft if you'd like a starting point.
+
+A bike shop could use it to remind people about a spring tune-up. On the Standard plan, which starts at $18 a month, that reminder can go out automatically a year after someone's last repair.
+
+Here are Brevo's main features:
+
+- **Email campaigns:** design and send newsletters, on every plan
+- **AI content generator:** help with writing, on every plan
+- **Sales pipeline:** one is included on Free
+- **Templates and sign-up forms:** from Starter
+- **Automation:** emails that send themselves, from Standard
+- **A/B testing:** compare two versions of an email, from Standard
+- **Text messages:** paid for separately
+
+**Pros**
+
+- **Affordable at low volume:** Paid plans start at $9 a month for 5,000 emails.
+- **A useful free plan:** 300 emails a day is enough for a small list.
+- **AI writing without an upgrade:** You can use the content generator on Free.
+
+**Cons**
+
+- **Automation costs more:** Timed reminders need Standard.
+- **The daily limit slows bigger lists:** With 900 contacts, one newsletter takes three days on Free.
+- **Free is for one user:** You'll share a login or upgrade if two people write emails.
+
+Brevo suits a local business that sends a newsletter once or twice a month. Expect to pay from $9 a month, or from $18 with automation. If you sell online and want emails based on past orders, Klaviyo is the better option.
+
+### 8. Klaviyo
+
+- **Best for:** Online shops
+- **Pricing:** Free for up to 250 people, then from $20 a month
+
+Klaviyo is an email and text marketing platform for online stores. It connects to shop systems such as Shopify and uses each customer's order history, so you can choose who gets a message by what they've bought.
+
+For example, you could write to everyone who bought a child's bike two years ago, since those children may need a larger one now. An AI agent called Composer helps you put the campaign together.
+
+Here are Klaviyo's main features:
+
+- **Segments:** groups based on what people bought or did
+- **Flows:** emails that send themselves, like a reminder about a cart
+- **Composer:** an AI agent that helps you make campaigns
+- **Customer Agent:** AI that answers shoppers, with 10 resolved questions a month on Free
+- **Text messages:** billed per message, with $5 included each month
+- **400+ connections:** including Shopify
+
+**Pros**
+
+- **Precise targeting:** You can base each message on real orders, which keeps it relevant.
+- **Automatic emails for common moments:** Cart reminders and follow-ups run without you.
+- **Free to try:** 250 people and 500 emails a month let you test it with a small list.
+
+**Cons**
+
+- **The price follows your list:** Every group of new contacts can move you up a level.
+- **AI has its own limits:** Heavy use of Composer or Customer Agent costs extra.
+- **Too much for a shop with no website:** Most of its value comes from online order data.
+
+Choose Klaviyo if most of your sales happen online. You'd pay $20 a month for 500 contacts and more as you grow. For a shop that mainly sells in person, Brevo does the job for less.
 
 ### 9. HubSpot
 

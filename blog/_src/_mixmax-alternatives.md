@@ -42,12 +42,12 @@ The second reason is the CRM. Mixmax syncs with one, which means the emails and 
 ## The 8 best Mixmax alternatives
 
 ```tools
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that have outgrown the inbox
+NetHunt | nethunt.com | A CRM in Gmail | $24 per user a month billed yearly | Gmail teams that need a real CRM
+Salesflare | salesflare.com | A CRM with a Gmail and Outlook sidebar | $29 per user a month billed yearly | Small teams, Outlook included
 Gmail and Google Calendar | gmail.com | Mail merge and booking pages you may already have | Included in many Workspace plans | People who use two features of Mixmax
 Calendly | calendly.com | Booking pages | Free for one event type, $10 per seat a month billed yearly | Meetings
 Streak | streak.com | Tracking, mail merge and pipelines inside Gmail | $0, or $49 per user a month billed yearly | Staying in Gmail
-NetHunt | nethunt.com | A CRM in Gmail | $24 per user a month billed yearly | Gmail teams that need a real CRM
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that have outgrown the inbox
-Salesflare | salesflare.com | A CRM with a Gmail and Outlook sidebar | $29 per user a month billed yearly | Small teams, Outlook included
 Apollo | apollo.io | Contact database with sequences | $0, or $49 per seat a month billed yearly | Teams that need new contacts
 HubSpot | hubspot.com | CRM with sequences and meeting links | $90 to $100 per seat a month for sequences | Growing teams with a budget
 ```
@@ -56,142 +56,11 @@ Here's what the four people in the example would pay each month:
 
 ![Yearly billing for four people, per month: Calendly Standard $40, NetHunt Basic Plus $136, Streak Pro $196, Salesflare Pro $196, Apollo Basic $196, Omniscient $236, HubSpot Professional $400 plus onboarding, against Mixmax at $116 to $356](/assets/blog/mixmax-alternatives/four-agents.svg "Per month for four people. HubSpot also has a $1,500 onboarding fee")
 
-## Tools that add to Gmail
-
-### 1. Gmail and Google Calendar
-
-- **Best for:** People who mainly use Mixmax for mail merge and booking links
-- **Pricing:** Included in Workspace Individual, Business Standard, Business Plus and the larger Enterprise plans
-
-Gmail and Google Calendar are the email and calendar apps in Google Workspace, and they cover some of what Mixmax adds. It's worth checking what your Google plan already does before you pay for another tool.
-
-Gmail has [mail merge](https://support.google.com/mail/answer/12921167) on those plans. You write one email, add a tag such as @firstname, attach a spreadsheet, and each person gets their own copy.
-
-Google Calendar has [appointment schedules](https://support.google.com/calendar/answer/10729749), a page of your free times where people can book a meeting. You share it as a link in your email.
-
-Here are the main features that replace parts of Mixmax:
-
-- **Mail merge:** up to 1,500 recipients a day, with no monthly limit
-- **Personal details:** filled in from a Google Sheet
-- **Booking pages:** people choose a time from your calendar
-
-**Pros**
-
-- **No extra cost:** If you're on a supported plan, you can use both today.
-- **Nothing to install:** It works without a browser extension.
-- **High daily limit:** 1,500 people a day is far more than most small teams need.
-
-**Cons**
-
-- **No automatic follow-ups:** You'd have to remember and send the second email yourself.
-- **Not on every plan:** Check yours first, because the lower Workspace plans don't include mail merge.
-- **No shared customer record:** Teammates can't see who has been contacted.
-
-This is the right place to start if you work alone or send one-off messages. Once you rely on second and third emails, choose a tool that sends them for you.
-
-### 2. Calendly
-
-- **Best for:** People who use Mixmax mostly to book meetings
-- **Pricing:** Free for one event type. Standard is $10 a seat a month, billed yearly, and Teams is $16
-
-[Calendly](https://calendly.com/) is a scheduling tool that gives you a booking page with your real availability. You choose the length, the questions and the gaps between meetings, and people pick a time without emailing back and forth.
-
-One person with one type of meeting can stay on the free plan. Standard removes that limit, so the speakers bureau could have separate pages for a 20-minute intro, a call with the speaker and a technical check with the venue.
-
-Here are Calendly's main features:
-
-- **Booking page and browser extension:** on every plan
-- **Unlimited event types:** from Standard
-- **Up to 6 calendars:** from Standard
-- **Automatic reminders:** from Standard
-- **HubSpot and Mailchimp connections:** from Standard
-- **Shared scheduling:** meetings divided between teammates, from Teams
-- **Notetaker:** meeting recaps and transcripts, on the plans that add it
-
-**Pros**
-
-- **Useful for free:** A single meeting link costs nothing.
-- **More control over scheduling:** You can set rules for each type of meeting.
-- **Works with any email tool:** You paste a link, so you don't have to use Gmail.
-
-**Cons**
-
-- **Scheduling only:** It doesn't replace Mixmax's tracking, mail merge or follow-ups.
-- **One calendar on Free:** You need Standard if you keep work and personal calendars apart.
-- **Salesforce needs Teams:** That connection starts at $16 a seat.
-
-Choose Calendly if the meeting link is the reason you have Mixmax. Four people pay $40 a month on Standard. If you also need email sequences, you'll have to pair it with something else on this list.
-
-### 3. Streak
-
-- **Best for:** Teams that want tracking and a simple pipeline without leaving Gmail
-- **Pricing:** Free for the email tools. Pro is $49 a user a month, billed yearly
-
-[Streak](https://www.streak.com/) is a CRM built into Gmail, with email tools such as tracking and mail merge. Because it also works inside your inbox, it feels closest to Mixmax. The free plan includes email and link tracking, saved snippets and a mail merge of 50 emails a day. If that covers what you do, you may not need a paid tool.
-
-Paid plans add pipelines beside your inbox, and mail merge gets automatic follow-ups. A bureau could keep one row for each event and move it from first contact to a confirmed speaker.
-
-Here are Streak's main features:
-
-- **Email and link tracking:** on every plan, Free included
-- **Snippets:** saved text for emails you write often
-- **Mail merge:** 50 emails a day on Free, with follow-ups on paid plans
-- **Pipelines in Gmail:** on every paid plan
-- **Contact enrichment:** on every paid plan
-- **Automations, Slack and Calendly:** from Pro+
-- **MCP:** find deals from Claude, ChatGPT or Gemini, on paid plans
-
-**Pros**
-
-- **A strong free plan:** Tracking and small mail merges cost nothing.
-- **Familiar place to work:** Your team stays in Gmail.
-- **Help with setup:** Paid plans include pipeline setup and data import.
-
-**Cons**
-
-- **No scheduling of its own:** It connects to Calendly, and only on Pro+, at $69 a user.
-- **One plan for the whole team:** If one person needs Pro+, everyone moves up.
-- **Every user is a paid seat:** There's no cheaper view-only option.
-
-Streak is a good fit for Gmail teams that want a light CRM with their tracking. Four people on Pro pay $196 a month. For a full CRM in Gmail at a lower price, compare it with NetHunt.
-
 ## CRMs that work with your inbox
 
 If you use Mixmax's CRM sync, consider a CRM that handles the email as well. You'd have one tool to pay for, and nothing to keep in sync.
 
-### 4. NetHunt
-
-- **Best for:** Gmail teams that want a full CRM in the inbox
-- **Pricing:** Basic is $24 and Basic Plus is $34 a user a month, billed yearly. Business is $60, billed monthly
-
-[NetHunt](https://nethunt.com/) is a CRM that works inside Gmail, where it adds customer records, pipelines and tasks. When you open an email from an organizer, their event, budget and past conversations appear next to it.
-
-Bulk email with open and click reports starts on Basic Plus. Automated sequences start on Business, and they can mix email with messages on what NetHunt calls "Professional Network".
-
-Here are NetHunt's main features:
-
-- **Leads, deals and several pipelines:** on every plan
-- **Mobile apps:** on every plan
-- **Bulk email and analytics:** from Basic Plus
-- **WhatsApp:** from Basic Plus
-- **Sequences and workflows:** from Business
-- **Web forms and sales reports:** from Business
-
-**Pros**
-
-- **CRM and email together:** You don't need a sync between Gmail and another system.
-- **Lower seat price than Streak:** Basic is about half the price of Streak Pro.
-- **Room to add automation:** You can move to Business when you need sequences.
-
-**Cons**
-
-- **Sequences cost more:** Business is $60 a user when you pay monthly, and you have to ask for the yearly price.
-- **No polls or in-email buttons listed:** You'd lose those parts of Mixmax.
-- **Gmail only:** Its site doesn't list Outlook.
-
-NetHunt is worth trying if your team doesn't want to leave Gmail and has outgrown a spreadsheet. Four people on Basic Plus pay $136 a month. If follow-ups are your main need, price Business before you decide.
-
-### 5. Omniscient
+### 1. Omniscient
 
 - **Best for:** B2B teams that want outreach, new leads and the CRM in one place
 - **Pricing:** $59 a seat a month, billed yearly, with every feature. The trial is 14 days, with no card
@@ -247,7 +116,39 @@ Omniscient makes sense when the bureau's problem is finding new clients and keep
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=mixmax-alternatives&start=crm
 ```
 
-### 6. Salesflare
+### 2. NetHunt
+
+- **Best for:** Gmail teams that want a full CRM in the inbox
+- **Pricing:** Basic is $24 and Basic Plus is $34 a user a month, billed yearly. Business is $60, billed monthly
+
+[NetHunt](https://nethunt.com/) is a CRM that works inside Gmail, where it adds customer records, pipelines and tasks. When you open an email from an organizer, their event, budget and past conversations appear next to it.
+
+Bulk email with open and click reports starts on Basic Plus. Automated sequences start on Business, and they can mix email with messages on what NetHunt calls "Professional Network".
+
+Here are NetHunt's main features:
+
+- **Leads, deals and several pipelines:** on every plan
+- **Mobile apps:** on every plan
+- **Bulk email and analytics:** from Basic Plus
+- **WhatsApp:** from Basic Plus
+- **Sequences and workflows:** from Business
+- **Web forms and sales reports:** from Business
+
+**Pros**
+
+- **CRM and email together:** You don't need a sync between Gmail and another system.
+- **Lower seat price than Streak:** Basic is about half the price of Streak Pro.
+- **Room to add automation:** You can move to Business when you need sequences.
+
+**Cons**
+
+- **Sequences cost more:** Business is $60 a user when you pay monthly, and you have to ask for the yearly price.
+- **No polls or in-email buttons listed:** You'd lose those parts of Mixmax.
+- **Gmail only:** Its site doesn't list Outlook.
+
+NetHunt is worth trying if your team doesn't want to leave Gmail and has outgrown a spreadsheet. Four people on Basic Plus pay $136 a month. If follow-ups are your main need, price Business before you decide.
+
+### 3. Salesflare
 
 - **Best for:** Small teams that use Outlook, or a mix of Outlook and Gmail
 - **Pricing:** Growth is $29 and Pro is $49 a user a month, billed yearly. The trial is 30 days
@@ -279,6 +180,105 @@ Here are Salesflare's main features:
 - **Few lead credits:** Growth includes 5 and Pro has 100, so you'll need your own list.
 
 Pick Salesflare if you're on Outlook, or if data entry is what your team avoids. Four people on Pro pay $196 a month. A team that lives in Gmail has more choice, including cheaper options.
+
+## Tools that add to Gmail
+
+### 4. Gmail and Google Calendar
+
+- **Best for:** People who mainly use Mixmax for mail merge and booking links
+- **Pricing:** Included in Workspace Individual, Business Standard, Business Plus and the larger Enterprise plans
+
+Gmail and Google Calendar are the email and calendar apps in Google Workspace, and they cover some of what Mixmax adds. It's worth checking what your Google plan already does before you pay for another tool.
+
+Gmail has [mail merge](https://support.google.com/mail/answer/12921167) on those plans. You write one email, add a tag such as @firstname, attach a spreadsheet, and each person gets their own copy.
+
+Google Calendar has [appointment schedules](https://support.google.com/calendar/answer/10729749), a page of your free times where people can book a meeting. You share it as a link in your email.
+
+Here are the main features that replace parts of Mixmax:
+
+- **Mail merge:** up to 1,500 recipients a day, with no monthly limit
+- **Personal details:** filled in from a Google Sheet
+- **Booking pages:** people choose a time from your calendar
+
+**Pros**
+
+- **No extra cost:** If you're on a supported plan, you can use both today.
+- **Nothing to install:** It works without a browser extension.
+- **High daily limit:** 1,500 people a day is far more than most small teams need.
+
+**Cons**
+
+- **No automatic follow-ups:** You'd have to remember and send the second email yourself.
+- **Not on every plan:** Check yours first, because the lower Workspace plans don't include mail merge.
+- **No shared customer record:** Teammates can't see who has been contacted.
+
+This is the right place to start if you work alone or send one-off messages. Once you rely on second and third emails, choose a tool that sends them for you.
+
+### 5. Calendly
+
+- **Best for:** People who use Mixmax mostly to book meetings
+- **Pricing:** Free for one event type. Standard is $10 a seat a month, billed yearly, and Teams is $16
+
+[Calendly](https://calendly.com/) is a scheduling tool that gives you a booking page with your real availability. You choose the length, the questions and the gaps between meetings, and people pick a time without emailing back and forth.
+
+One person with one type of meeting can stay on the free plan. Standard removes that limit, so the speakers bureau could have separate pages for a 20-minute intro, a call with the speaker and a technical check with the venue.
+
+Here are Calendly's main features:
+
+- **Booking page and browser extension:** on every plan
+- **Unlimited event types:** from Standard
+- **Up to 6 calendars:** from Standard
+- **Automatic reminders:** from Standard
+- **HubSpot and Mailchimp connections:** from Standard
+- **Shared scheduling:** meetings divided between teammates, from Teams
+- **Notetaker:** meeting recaps and transcripts, on the plans that add it
+
+**Pros**
+
+- **Useful for free:** A single meeting link costs nothing.
+- **More control over scheduling:** You can set rules for each type of meeting.
+- **Works with any email tool:** You paste a link, so you don't have to use Gmail.
+
+**Cons**
+
+- **Scheduling only:** It doesn't replace Mixmax's tracking, mail merge or follow-ups.
+- **One calendar on Free:** You need Standard if you keep work and personal calendars apart.
+- **Salesforce needs Teams:** That connection starts at $16 a seat.
+
+Choose Calendly if the meeting link is the reason you have Mixmax. Four people pay $40 a month on Standard. If you also need email sequences, you'll have to pair it with something else on this list.
+
+### 6. Streak
+
+- **Best for:** Teams that want tracking and a simple pipeline without leaving Gmail
+- **Pricing:** Free for the email tools. Pro is $49 a user a month, billed yearly
+
+[Streak](https://www.streak.com/) is a CRM built into Gmail, with email tools such as tracking and mail merge. Because it also works inside your inbox, it feels closest to Mixmax. The free plan includes email and link tracking, saved snippets and a mail merge of 50 emails a day. If that covers what you do, you may not need a paid tool.
+
+Paid plans add pipelines beside your inbox, and mail merge gets automatic follow-ups. A bureau could keep one row for each event and move it from first contact to a confirmed speaker.
+
+Here are Streak's main features:
+
+- **Email and link tracking:** on every plan, Free included
+- **Snippets:** saved text for emails you write often
+- **Mail merge:** 50 emails a day on Free, with follow-ups on paid plans
+- **Pipelines in Gmail:** on every paid plan
+- **Contact enrichment:** on every paid plan
+- **Automations, Slack and Calendly:** from Pro+
+- **MCP:** find deals from Claude, ChatGPT or Gemini, on paid plans
+
+**Pros**
+
+- **A strong free plan:** Tracking and small mail merges cost nothing.
+- **Familiar place to work:** Your team stays in Gmail.
+- **Help with setup:** Paid plans include pipeline setup and data import.
+
+**Cons**
+
+- **No scheduling of its own:** It connects to Calendly, and only on Pro+, at $69 a user.
+- **One plan for the whole team:** If one person needs Pro+, everyone moves up.
+- **Every user is a paid seat:** There's no cheaper view-only option.
+
+Streak is a good fit for Gmail teams that want a light CRM with their tracking. Four people on Pro pay $196 a month. For a full CRM in Gmail at a lower price, compare it with NetHunt.
 
 ## Tools for larger outreach
 

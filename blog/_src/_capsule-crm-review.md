@@ -157,8 +157,8 @@ It can be for one or two people. You get 250 contacts, five custom fields and on
 Name | Domain | What it is | Starting price | Best for
 Capsule | capsulecrm.com | A simple CRM with project boards | [$18 per user a month, billed yearly](https://capsulecrm.com/pricing/) | Service businesses that sell a job and then deliver it
 Copper | copper.com | A CRM that works inside Gmail and Google Calendar | [$23 per seat a month, billed yearly](https://www.copper.com/pricing) | Teams that use Google Workspace all day
-Close | close.com | A sales CRM with calling, email and texting built in | [$35 per user a month, billed yearly](https://www.close.com/pricing) | Teams that sell by phone
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that have to find their buyers first
+Close | close.com | A sales CRM with calling, email and texting built in | [$35 per user a month, billed yearly](https://www.close.com/pricing) | Teams that sell by phone
 ```
 
 ### Copper

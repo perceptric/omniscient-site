@@ -63,11 +63,11 @@ The table shows what three people would pay for the plan that suits cold calling
 Tool | Domain | Dialer | Three callers a month | Best for
 Close | close.com | Power dialer, built in | $297 plus calls | Calling all day
 Freshsales | freshsales.io | Click to call | $27, and ask about call costs | Starting small
+Omniscient | tryomniscient.com | None | $59 for one person | Finding people to call
 HighLevel | gohighlevel.com | Calls and texts | $97 plus phone use | Calling, then texting
 Pipedrive with Aircall | pipedrive.com | Power dialer, in Aircall | $150 plus Pipedrive | A full phone system
 HubSpot | hubspot.com | Click to call | $60 | Warmer calls
 Zoho CRM | zoho.com | Click to call | [$42](https://www.zoho.com/crm/zohocrm-pricing.html) | Phones you already have
-Omniscient | tryomniscient.com | None | $59 for one person | Finding people to call
 ```
 
 Here are the same prices side by side:
@@ -156,165 +156,7 @@ Here are Freshsales' main features:
 
 Freshsales is a good way to find out whether cold calling works for your business without spending much. Once you're past about 40 calls a day, a tool with a power dialer will be worth the higher price.
 
-### 3. HighLevel
-
-- **Best for:** Teams that call and then follow up by text
-- **Pricing:** Starter is $97 a month for the whole business, plus phone use
-
-HighLevel is a sales and marketing platform with a phone system included. It's a good match if your customers often ignore unknown numbers but reply to texts.
-
-When you miss a call, HighLevel can send a text automatically to ask for a better time. Calls, texts and other messages with that person stay in one conversation, so anyone on the team can see where things stand.
-
-The price covers the business, so three callers pay $97 and a fourth wouldn't change it. The platform also includes websites, funnels, calendars and a social media planner. That's a lot to learn if you only need a phone.
-
-Here are HighLevel's main features:
-
-- **Phone system:** buy numbers, make calls, and send texts, on every plan and billed by use
-- **Missed call text-back:** sends a text when you can't pick up
-- **One conversation view:** texts, Messenger, Instagram, WhatsApp, and live chat together
-- **Workflows:** automatic follow-ups and reminders
-- **Calendars and forms:** people can book a time with you
-- **Funnels and websites:** build pages that collect new leads
-- **Social planner:** schedule posts for your social accounts
-- **Email system:** on every plan, also billed by use
-- **WhatsApp add-on:** from $10 a month plus usage
-
-**Pros**
-
-- **One price for the team:** Adding callers doesn't raise the subscription.
-- **Missed calls are followed up:** People get a text even when nobody is free to answer.
-- **All messages in one view:** Texts, Instagram, Messenger and live chat are together, and you can add WhatsApp from $10 a month plus usage.
-- **More than a phone tool:** It can also run your website and booking page.
-
-**Cons**
-
-- **Setup takes time:** Allow several days to learn it and switch on the parts you need.
-- **Phone use is extra:** Calls and texts are billed on top of the subscription.
-- **More than some teams need:** If you only want a list and a dialer, most of the platform will go unused.
-
-HighLevel is good value for a team that calls, texts and runs its own marketing. If you only make calls, Close is more focused, and Freshsales costs less.
-
-### 4. Pipedrive with Aircall
-
-- **Best for:** Teams that want a full phone system next to a simple CRM
-- **Pricing:** Aircall Professional is $50 per user a month, and [Pipedrive's plans](https://www.pipedrive.com/en/pricing) are on top
-
-Pipedrive is a sales CRM that shows your deals on a visual board, and Aircall is a cloud phone system for sales and support teams. This option combines the two.
-
-You load a list from Pipedrive into Aircall's Power Dialer, up to 1,000 numbers at once, and it calls them in order. There's a pause between calls for writing a note. Calls and notes are then saved on the matching record in Pipedrive.
-
-Aircall also shows the person's details during the call, so you don't need to search for them while they wait.
-
-Here are Pipedrive's main features:
-
-- **Visual pipelines:** drag and drop your deals, on every plan
-- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
-- **Automations:** 50 per company on Growth and 150 on Premium
-- **Email sync:** from Growth, with one account a user
-- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
-- **Email sequences:** 5 per company on Growth and 25 on Premium
-- **Forecast view:** your expected revenue by stage, from Growth
-- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
-
-And here's what Aircall adds:
-
-- **Power Dialer:** up to 1,000 numbers in a row, from Professional
-- **Calling campaigns:** with automatic retries, from Professional
-- **Unlimited calls:** within the US and Canada, on every plan
-- **Recordings and transcripts:** on every plan
-- **AI call summaries:** from Professional
-- **Listening in:** a manager can whisper advice or join a call, from Professional
-
-**Pros**
-
-- **Calls are included:** US and Canada calls don't add to the bill, which makes a high volume easier to budget for.
-- **Automatic logging:** Calls and notes are saved to the right record in Pipedrive.
-- **Coaching tools:** Managers can listen, whisper advice or join a call.
-- **Each part can be replaced:** You can change your phone system later and keep the CRM.
-
-**Cons**
-
-- **Two bills:** You pay for Aircall and for Pipedrive seats.
-- **Three-user minimum:** Aircall won't suit a team of one or two.
-- **The $30 plan has no Power Dialer:** You'll need Professional to call through a list.
-
-This pair is a good choice if your team already uses Pipedrive and wants a proper phone system. Aircall costs three people $150 a month. Add the Pipedrive seats before you compare the total with Close, which includes both parts.
-
-### 5. HubSpot
-
-- **Best for:** Calling people who already know your company
-- **Pricing:** Free for two users, then Starter from $20 per seat a month
-
-HubSpot is a CRM platform for sales, marketing and customer service. For calling, it's better suited to warm calls than cold ones. If a warehouse manager fills in a form on your website, you can open her record, see the form and the emails she's opened, and call her from the same page. The call is saved with your notes.
-
-Calling minutes are limited. The amount depends on your plan and resets on the first of the month, so a team making 180 calls a day should check it before signing up. If you need more, you can connect a separate dialer such as JustCall or Kixie.
-
-Here are HubSpot's main features:
-
-- **Contact management:** every contact with their full history of emails, calls, and notes
-- **Email tracking:** get a notification when someone opens your email
-- **Forms and live chat:** leads from your website go straight into the CRM
-- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
-- **Meeting links:** let people book a time on your calendar
-- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
-- **Email templates:** save your best emails and share them with your team
-- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
-- **App marketplace:** connects to over 2,000 apps
-- **Mobile app:** for iPhone and Android
-
-**Pros**
-
-- **Useful context for each call:** Forms, emails and past calls are all on one record.
-- **Free for two people:** You can try the CRM without a time limit.
-- **Add-on dialers:** You can connect a power dialer later without changing CRMs.
-
-**Cons**
-
-- **Limited calling minutes:** A high-volume team may run out before the month ends.
-- **Sequences are costly:** They need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
-- **Free stops at two users:** A team of three needs Starter, at $60 a month.
-
-Choose HubSpot if your calls usually start with a form or an email. For lists of people who haven't heard of you, Close or Pipedrive with Aircall is a better tool for the job.
-
-### 6. Zoho CRM
-
-- **Best for:** Teams that already pay for a phone system
-- **Pricing:** Free for three users. Calling starts on Standard, at [$14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html). Professional is $23 and Enterprise is $40, all billed yearly
-
-Zoho CRM is a sales CRM for tracking leads, deals and follow-ups, and it connects to many outside phone providers. That helps if your company has a phone contract it wants to keep. You call with one click, see the person's details while you talk, and the call is logged afterward.
-
-From Standard, you can also use cadences. A cadence is a planned series of follow-ups, such as a call on Monday, an email on Wednesday and another call on Friday. That's helpful for cold calling, because it reminds you to try each person more than once.
-
-You can keep your list on the Free plan to see whether Zoho suits you. Calling is listed from Standard, so you'll need a paid plan to use it for this.
-
-Here are Zoho CRM's main features:
-
-- **Built-in calling:** from Standard
-- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
-- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
-- **Workflow automation:** on every plan, including Free
-- **Web forms:** on every plan
-- **Sales forecasting:** from Standard
-- **Mass email:** 250 a day for the whole company on Standard and 500 on Professional
-- **Blueprint:** guides every deal through the same steps, from Professional
-- **AI agents, call transcripts, and writing help:** from Professional
-
-**Pros**
-
-- **Keep your phone provider:** You don't have to replace a system you already pay for.
-- **Planned follow-ups:** Cadences cover calls, email, tasks and WhatsApp from the first paid plan.
-- **Free for three people:** A whole small team can test the CRM at no cost.
-- **Workflow automation on Free:** You can set up simple rules before you pay.
-
-**Cons**
-
-- **You set up the phone connection:** It takes more work than a built-in dialer.
-- **Transcripts start on Professional:** Standard doesn't include them.
-- **Many settings to learn:** Allow time for training, especially if nobody has used Zoho before.
-
-Zoho CRM is a sensible choice if your phones are already paid for and you want structured follow-up. Three people pay $42 a month on Standard, billed yearly. If you're starting with no phone system, Freshsales or Close is simpler.
-
-### 7. Omniscient
+### 3. Omniscient
 
 - **Best for:** Building a call list and researching the people on it
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
@@ -374,6 +216,164 @@ Omniscient fits teams whose calls are going well but whose lists are weak. One p
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-cold-calling&start=crm
 ```
+
+### 4. HighLevel
+
+- **Best for:** Teams that call and then follow up by text
+- **Pricing:** Starter is $97 a month for the whole business, plus phone use
+
+HighLevel is a sales and marketing platform with a phone system included. It's a good match if your customers often ignore unknown numbers but reply to texts.
+
+When you miss a call, HighLevel can send a text automatically to ask for a better time. Calls, texts and other messages with that person stay in one conversation, so anyone on the team can see where things stand.
+
+The price covers the business, so three callers pay $97 and a fourth wouldn't change it. The platform also includes websites, funnels, calendars and a social media planner. That's a lot to learn if you only need a phone.
+
+Here are HighLevel's main features:
+
+- **Phone system:** buy numbers, make calls, and send texts, on every plan and billed by use
+- **Missed call text-back:** sends a text when you can't pick up
+- **One conversation view:** texts, Messenger, Instagram, WhatsApp, and live chat together
+- **Workflows:** automatic follow-ups and reminders
+- **Calendars and forms:** people can book a time with you
+- **Funnels and websites:** build pages that collect new leads
+- **Social planner:** schedule posts for your social accounts
+- **Email system:** on every plan, also billed by use
+- **WhatsApp add-on:** from $10 a month plus usage
+
+**Pros**
+
+- **One price for the team:** Adding callers doesn't raise the subscription.
+- **Missed calls are followed up:** People get a text even when nobody is free to answer.
+- **All messages in one view:** Texts, Instagram, Messenger and live chat are together, and you can add WhatsApp from $10 a month plus usage.
+- **More than a phone tool:** It can also run your website and booking page.
+
+**Cons**
+
+- **Setup takes time:** Allow several days to learn it and switch on the parts you need.
+- **Phone use is extra:** Calls and texts are billed on top of the subscription.
+- **More than some teams need:** If you only want a list and a dialer, most of the platform will go unused.
+
+HighLevel is good value for a team that calls, texts and runs its own marketing. If you only make calls, Close is more focused, and Freshsales costs less.
+
+### 5. Pipedrive with Aircall
+
+- **Best for:** Teams that want a full phone system next to a simple CRM
+- **Pricing:** Aircall Professional is $50 per user a month, and [Pipedrive's plans](https://www.pipedrive.com/en/pricing) are on top
+
+Pipedrive is a sales CRM that shows your deals on a visual board, and Aircall is a cloud phone system for sales and support teams. This option combines the two.
+
+You load a list from Pipedrive into Aircall's Power Dialer, up to 1,000 numbers at once, and it calls them in order. There's a pause between calls for writing a note. Calls and notes are then saved on the matching record in Pipedrive.
+
+Aircall also shows the person's details during the call, so you don't need to search for them while they wait.
+
+Here are Pipedrive's main features:
+
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Email sync:** from Growth, with one account a user
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Forecast view:** your expected revenue by stage, from Growth
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
+
+And here's what Aircall adds:
+
+- **Power Dialer:** up to 1,000 numbers in a row, from Professional
+- **Calling campaigns:** with automatic retries, from Professional
+- **Unlimited calls:** within the US and Canada, on every plan
+- **Recordings and transcripts:** on every plan
+- **AI call summaries:** from Professional
+- **Listening in:** a manager can whisper advice or join a call, from Professional
+
+**Pros**
+
+- **Calls are included:** US and Canada calls don't add to the bill, which makes a high volume easier to budget for.
+- **Automatic logging:** Calls and notes are saved to the right record in Pipedrive.
+- **Coaching tools:** Managers can listen, whisper advice or join a call.
+- **Each part can be replaced:** You can change your phone system later and keep the CRM.
+
+**Cons**
+
+- **Two bills:** You pay for Aircall and for Pipedrive seats.
+- **Three-user minimum:** Aircall won't suit a team of one or two.
+- **The $30 plan has no Power Dialer:** You'll need Professional to call through a list.
+
+This pair is a good choice if your team already uses Pipedrive and wants a proper phone system. Aircall costs three people $150 a month. Add the Pipedrive seats before you compare the total with Close, which includes both parts.
+
+### 6. HubSpot
+
+- **Best for:** Calling people who already know your company
+- **Pricing:** Free for two users, then Starter from $20 per seat a month
+
+HubSpot is a CRM platform for sales, marketing and customer service. For calling, it's better suited to warm calls than cold ones. If a warehouse manager fills in a form on your website, you can open her record, see the form and the emails she's opened, and call her from the same page. The call is saved with your notes.
+
+Calling minutes are limited. The amount depends on your plan and resets on the first of the month, so a team making 180 calls a day should check it before signing up. If you need more, you can connect a separate dialer such as JustCall or Kixie.
+
+Here are HubSpot's main features:
+
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Email tracking:** get a notification when someone opens your email
+- **Forms and live chat:** leads from your website go straight into the CRM
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+- **Meeting links:** let people book a time on your calendar
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Email templates:** save your best emails and share them with your team
+- **Breeze:** an AI assistant that researches companies, preps you for calls, and sums up records
+- **App marketplace:** connects to over 2,000 apps
+- **Mobile app:** for iPhone and Android
+
+**Pros**
+
+- **Useful context for each call:** Forms, emails and past calls are all on one record.
+- **Free for two people:** You can try the CRM without a time limit.
+- **Add-on dialers:** You can connect a power dialer later without changing CRMs.
+
+**Cons**
+
+- **Limited calling minutes:** A high-volume team may run out before the month ends.
+- **Sequences are costly:** They need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
+- **Free stops at two users:** A team of three needs Starter, at $60 a month.
+
+Choose HubSpot if your calls usually start with a form or an email. For lists of people who haven't heard of you, Close or Pipedrive with Aircall is a better tool for the job.
+
+### 7. Zoho CRM
+
+- **Best for:** Teams that already pay for a phone system
+- **Pricing:** Free for three users. Calling starts on Standard, at [$14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html). Professional is $23 and Enterprise is $40, all billed yearly
+
+Zoho CRM is a sales CRM for tracking leads, deals and follow-ups, and it connects to many outside phone providers. That helps if your company has a phone contract it wants to keep. You call with one click, see the person's details while you talk, and the call is logged afterward.
+
+From Standard, you can also use cadences. A cadence is a planned series of follow-ups, such as a call on Monday, an email on Wednesday and another call on Friday. That's helpful for cold calling, because it reminds you to try each person more than once.
+
+You can keep your list on the Free plan to see whether Zoho suits you. Calling is listed from Standard, so you'll need a paid plan to use it for this.
+
+Here are Zoho CRM's main features:
+
+- **Built-in calling:** from Standard
+- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
+- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
+- **Workflow automation:** on every plan, including Free
+- **Web forms:** on every plan
+- **Sales forecasting:** from Standard
+- **Mass email:** 250 a day for the whole company on Standard and 500 on Professional
+- **Blueprint:** guides every deal through the same steps, from Professional
+- **AI agents, call transcripts, and writing help:** from Professional
+
+**Pros**
+
+- **Keep your phone provider:** You don't have to replace a system you already pay for.
+- **Planned follow-ups:** Cadences cover calls, email, tasks and WhatsApp from the first paid plan.
+- **Free for three people:** A whole small team can test the CRM at no cost.
+- **Workflow automation on Free:** You can set up simple rules before you pay.
+
+**Cons**
+
+- **You set up the phone connection:** It takes more work than a built-in dialer.
+- **Transcripts start on Professional:** Standard doesn't include them.
+- **Many settings to learn:** Allow time for training, especially if nobody has used Zoho before.
+
+Zoho CRM is a sensible choice if your phones are already paid for and you want structured follow-up. Three people pay $42 a month on Standard, billed yearly. If you're starting with no phone system, Freshsales or Close is simpler.
 
 ## How to start a cold call
 

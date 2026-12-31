@@ -48,13 +48,13 @@ Here are the best customer service CRMs, with the price for a team of five on th
 Tool | Domain | Tickets | Live chat | Price for 5 people
 HubSpot | hubspot.com | Yes | Yes | [$100/month](https://www.hubspot.com/products/service)
 Freshdesk | freshworks.com | Yes | Not on its pricing page | [$95/month](https://www.freshworks.com/freshdesk/pricing/)
+Omniscient | tryomniscient.com | No | No | [$295/month](/pricing/)
 Zoho Desk | zoho.com | Yes | From Standard | [$0 for 3 users](https://www.zoho.com/desk/pricing.html)
 Salesforce | salesforce.com | Yes | From Pro Suite | [$125/month](https://www.salesforce.com/sales/pricing/)
 monday service | monday.com | Yes | Not listed | [$155/month](https://monday.com/service/pricing)
 Brevo | brevo.com | No | Yes | [From $9/month, ask about seats](https://www.brevo.com/pricing/)
 Nutshell | nutshell.com | No | Yes | [$65/month](https://www.nutshell.com/pricing)
 Capsule | capsulecrm.com | No | Not listed | [$90/month](https://capsulecrm.com/pricing/)
-Omniscient | tryomniscient.com | No | No | [$295/month](/pricing/)
 ```
 
 ### 1. HubSpot
@@ -136,243 +136,12 @@ Here are Freshdesk's main features:
 
 Choose Freshdesk if you want solid ticketing at a fair price and don't need sales in the same tool. A team of five pays $95 a month on Growth. If your support team regularly works on open deals too, HubSpot will suit you better.
 
-### 3. Zoho Desk
-
-- **Best for:** Teams of up to three
-- **Pricing:** Free for three users. For the paid plans, [see Zoho Desk's pricing page](https://www.zoho.com/desk/pricing.html)
-
-Zoho Desk is a help desk that turns customer emails into tickets for your team to answer. It's free for up to three people. Zoho CRM has a free plan for three users as well, so a very small company can cover support and sales without paying.
-
-The paid plans build up to a full help desk. You can bring in messages from WhatsApp and Instagram, set up automations, and publish a help center. Zoho also makes many other business apps, which helps if you like to buy from one company.
-
-There are a lot of settings to go through. It's best to give the setup to one person, so your ticket rules stay consistent.
-
-Here are Zoho Desk's main features:
-
-- **Email tickets:** free for three users
-- **Social media:** tickets from Instagram, Facebook, and X, from Express
-- **Web forms:** customers can open a ticket from your site, from Express
-- **Workflows and escalations:** move a ticket up when nobody answers it, from Express
-- **AI agents:** pre-built ones, or build your own, from Express
-- **Live chat and WhatsApp:** from Standard
-- **Knowledge base:** from Standard
-- **Customer happiness ratings:** ask people how you did, from Standard
-- **Phone support:** connects to your phone provider, from Professional
-- **Round-robin assignment:** shares out tickets fairly, from Professional
-- **Audit log and custom modules:** on Enterprise
-
-**Pros**
-
-- **Free for three people:** The free plan isn't a trial, so a small team can stay on it.
-- **Wide channel coverage:** Email, social media, chat and phone are all available as you move up.
-- **Simple to test:** The trial of the paid plans is 15 days and doesn't need a card.
-- **Automation comes early:** Workflows and escalations start on Express, the first paid plan.
-
-**Cons**
-
-- **The free plan is email only:** Live chat and the knowledge base start on Standard.
-- **Setup takes time:** The range of options means more decisions before your team can start.
-- **A team of five has to pay:** The free plan stops at three users.
-
-Zoho Desk is the best free option here for a team of three or fewer that answers by email. Larger teams should confirm the current price on Zoho's site, then compare it with Freshdesk, which is quicker to budget for.
-
-### 4. Salesforce
-
-- **Best for:** Companies that expect to grow into a much larger support team
-- **Pricing:** Starter Suite is $25 per user a month, and Pro Suite is $100. Five people pay $125 or $500
-
-Salesforce is a customizable CRM platform for sales, service and marketing teams. It's known as software for large companies, but smaller ones can begin with Starter Suite, which costs $25 and puts all three areas in one app.
-
-Tickets are called cases here. Emails turn into cases, and your team can see each open one and the stage it's at. Because the same app holds your accounts and deals, an agent can check a customer's history without switching tools.
-
-The main reason to pick it is what comes later. If you expect several support teams, rules for who gets which case, and managers who need detailed reporting, you can add those without moving to another system.
-
-Here are Salesforce's main features:
-
-- **Sales, service, marketing, and commerce:** all in one app on Starter
-- **Automatic sync:** emails, events, and contacts, on Starter
-- **Gmail and Outlook integration:** on every plan
-- **Slack:** included with Starter at no extra cost
-- **Mobile app:** from Starter
-- **Quotes and forecasting:** from Pro Suite
-- **Flow Builder:** for automations, with 5 flows on Pro Suite
-- **API access:** a paid extra on Pro Suite
-- **Deal scoring and call insights:** from Core, at $195 a user
-- **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
-
-**Pros**
-
-- **Service and sales on the first paid plan:** Cases and customer records are together from $25.
-- **Flexible billing on Starter:** You can pay monthly, so there's no yearly commitment at the start.
-- **Plenty of room to expand:** Larger plans add automation, scoring and AI agents to the same data.
-
-**Cons**
-
-- **Live chat costs more:** Real-time chat starts on Pro Suite, at $100 a user.
-- **Automation starts there too:** Starter doesn't have Flow Builder, and Pro Suite includes 5 flows.
-- **Larger setups need an administrator:** Someone has to look after the system as you add teams and rules.
-
-Salesforce makes sense if you expect to need its larger plans within a few years. Starter is fair value for five people at $125 a month. If your team will stay small, HubSpot is easier to start with and has free ticketing.
-
-### 5. monday service
-
-- **Best for:** Teams that already use monday.com
-- **Pricing:** Standard is $31 per seat a month, billed yearly, and Pro is $45. Three seats are $93, so five come to $155 at the same rate
-
-monday service is the help desk from monday.com. Tickets come in by email or through a form, and AI sorts them by category and decides which ones are urgent.
-
-It works well for internal requests too, such as IT or HR questions from coworkers, and you can run those from the same place as customer tickets.
-
-Customers get a portal to follow their requests. Check its size against your customer list, because Standard allows only 10 people and Pro allows 100. That suits coworkers or a few business accounts, but an online shop with thousands of buyers would need another way to share updates.
-
-Here are monday service's main features:
-
-- **Unlimited tickets:** on every plan
-- **Email and forms:** requests come in by email or through a form you build
-- **Two-way email:** connects to Gmail and Outlook
-- **AI ticket triage:** sorts tickets on 1 board with Standard and 3 with Pro
-- **Customer portal:** up to 10 people on Standard and 100 on Pro
-- **Automatic replies:** send ready-made templates, from Pro
-- **Dashboards:** from 1 board on Standard, or 20 on Pro
-- **Free viewers:** as many read-only users as you want
-- **Mobile apps:** for iPhone and Android
-
-**Pros**
-
-- **Unlimited tickets:** A busy month doesn't push you to a higher plan.
-- **AI triage on the first plan:** Standard sorts tickets on one board and Pro sorts them on three.
-- **Useful for internal support:** IT and HR requests can run beside customer tickets.
-- **Free viewers:** Managers can follow progress without a paid seat.
-
-**Cons**
-
-- **Small customer portal:** It covers 10 people on Standard and 100 on Pro.
-- **No live chat listed:** The pricing page doesn't mention it, so ask before you buy if you need chat.
-- **Sales history needs another product:** You'd use monday CRM next to it.
-
-Choose monday service if your company already runs on monday.com and your support is mostly internal or for a small group of accounts. Five people pay about $155 a month on Standard. For a public online shop, Freshdesk costs less and has a customer portal on its first plan.
-
-### 6. Brevo
-
-- **Best for:** Small online shops that mostly answer chats
-- **Pricing:** Free, then from $9 a month. Ask what five users would cost before you sign up
-
-Brevo is an email marketing platform with customer messaging and a basic sales CRM. For service, it has live chat, a chatbot, phone calls, and one inbox for email, WhatsApp and social messages.
-
-For a small shop, that can cover day-to-day support. A chatbot can answer routine questions such as delivery times and pass everything else to you, and the same tool sends your newsletter.
-
-It doesn't have real tickets, though. If a problem takes two weeks and three people to solve, there's no ticket number to track it by. The number of users needs checking as well. The pricing page describes Starter as a plan for single users and lists access for more people on Professional, at $499 a month.
-
-Here are Brevo's main features:
-
-- **Live chat:** talk to people while they're on your site
-- **Chatbot:** answers the questions you get all the time
-- **Universal inbox:** email, WhatsApp, live chat, and social messages together
-- **Phone:** make and receive calls, with recordings
-- **Meetings:** customers can book a time with you
-- **AI help:** sums up chats and improves your replies
-- **Email campaigns:** up to 300 emails a day on Free
-- **Sales pipeline:** track your deals, on the free plan
-- **Marketing automation:** from Standard, at $18 a month
-
-**Pros**
-
-- **Many channels in one inbox:** Email, chat, WhatsApp and social messages arrive together.
-- **Marketing included:** You can answer customers and send campaigns from the same account.
-- **Free to start:** The free plan includes up to 300 emails a day and a sales pipeline.
-
-**Cons**
-
-- **No tickets:** Longer cases are hard to track from start to finish.
-- **Unclear cost for a team:** Access for several users is listed on Professional, which is a large step from $9.
-- **Chat and phone vary by plan:** Confirm which plan includes each one before you rely on it.
-
-Brevo suits one or two people running a shop who want chat and newsletters together. A team that handles 700 requests a month should choose a tool with tickets, such as Freshdesk.
-
-### 7. Nutshell
-
-- **Best for:** Teams that sell and support at the same time
-- **Pricing:** Starts at $13 per user a month, billed yearly. Five people pay $65
-
-Nutshell is a sales CRM with email marketing and tools for talking to website visitors. Web chat, an AI chatbot and forms come with every plan, even the cheapest. That's a useful mix if the people who answer questions also take orders.
-
-For example, a visitor might open the chat to ask about shipping and then ask about a discount for schools. In Nutshell, that second question is already in your CRM as a possible sale, so nobody has to copy it over.
-
-It doesn't have tickets or response targets. It works best when questions are short and get solved in one conversation.
-
-Here are Nutshell's main features:
-
-- **Web chat, forms, and landing pages:** to catch leads from your website, on every plan
-- **AI chatbot:** on every plan
-- **Unlimited contacts and storage:** on every plan
-- **Email sync:** on every plan
-- **Calendar sync:** one-way or two-way, with Google and Office 365
-- **Activity reports and sales quotas:** from Growth
-- **Lead assignment rules:** send new leads to the right rep, from Growth
-- **Sales automation:** from Pro
-- **Meeting scheduler:** from Pro
-- **Email marketing:** an add-on, at $25 a month for 1,000 contacts
-- **Free help:** live support, onboarding, and moving your data over
-
-**Pros**
-
-- **Chat on every plan:** You get web chat and a chatbot from $13 a user.
-- **No contact limit:** Your customer list can grow without a higher bill.
-- **Free setup help:** Onboarding, data migration and live support are included.
-
-**Cons**
-
-- **No tickets:** You can't track a case by number or measure response times.
-- **Limit on open leads:** The $13 plan stops at 100.
-- **Phone support is only on Enterprise:** Other plans get live support through other channels.
-
-Nutshell is a good fit if your chats often turn into orders, and $65 a month for five people is one of the lowest team prices on this list. If most of your messages are about returns and repairs, a help desk will serve you better.
-
-### 8. Capsule
-
-- **Best for:** Small teams with a handful of requests a day
-- **Pricing:** Free for two users, then from $18 per user a month. Five people pay $90
-
-Capsule is a simple CRM with a shared mailbox, so your whole team can answer from an address like support@. Everyone can see what's come in, which helps prevent two people from replying to the same customer, or nobody replying at all.
-
-On Growth, you can use project boards for requests that take several steps. A return, for instance, could move through received, checked, refunded and done.
-
-This approach has a limit. Past about 20 requests a day, moving cards by hand can take more time than it saves.
-
-Here are Capsule's main features:
-
-- **Shared mailbox:** your whole team can answer from an address like sales@, from Starter
-- **Project boards:** manage the work after you win it, with five on Growth
-- **Contacts:** 250 on Free, 30,000 on Starter, and 60,000 on Growth
-- **Email templates:** from Starter
-- **Sales pipelines:** one on Free and five on Growth
-- **Accounting:** connects to Xero and QuickBooks
-- **Email sync:** logs your Gmail and Outlook emails, from Growth
-- **Workflow automations:** from Growth
-- **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
-- **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
-- **AI connectors:** use Capsule from ChatGPT or Claude, from Growth
-
-**Pros**
-
-- **Affordable shared inbox:** The team mailbox starts at $18 a user.
-- **History in the same place:** Sales and customer records sit next to the messages.
-- **Boards for longer requests:** On Growth, you can follow returns and repairs step by step.
-
-**Cons**
-
-- **No tickets:** There are no ticket numbers, queues or response targets.
-- **Boards and automations cost double:** Both need Growth, at $36 a user.
-- **No shared mailbox on Free:** The free plan is better suited to contact records than to support.
-
-Capsule works well for a small team that answers a few emails a day and wants customer records alongside them. Budget $90 a month for five people on Starter. When requests start to slip, that's the time to move to a help desk.
-
-### 9. Omniscient
+### 3. Omniscient
 
 - **Best for:** Account managers who look after a smaller number of large customers
 - **Pricing:** $59 per seat a month, billed yearly, so $295 for five people
 
-[Omniscient](/) is an agentic CRM for B2B teams. It isn't a help desk, and it has no tickets or live chat, which is why it's last on this list. It's here for a different kind of service: looking after perhaps 100 business customers who each expect you to know their account well.
+[Omniscient](/) is an agentic CRM for B2B teams. It isn't a help desk, and it has no tickets or live chat. It's here for a different kind of service: looking after perhaps 100 business customers who each expect you to know their account well.
 
 For that work, the full history matters more than a queue. You can ask its AI agent, Otto, a question such as "what did we agree on the last call?" It looks through your emails and calls and gives an answer with its source:
 
@@ -418,11 +187,242 @@ Here are Omniscient's main features:
 - **No help desk tools:** There are no tickets, live chat or knowledge base.
 - **Higher price for a team:** At $295 a month for five, it's the highest price in the table above.
 
-Consider Omniscient if you manage long relationships with business customers and want new ones as well. For an online shop, or any team that handles a high number of short requests, choose one of the help desks at the top of this list.
+Consider Omniscient if you manage long relationships with business customers and want new ones as well. For an online shop, or any team that handles a high number of short requests, choose one of the help desks here.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-customer-service&start=crm
 ```
+
+### 4. Zoho Desk
+
+- **Best for:** Teams of up to three
+- **Pricing:** Free for three users. For the paid plans, [see Zoho Desk's pricing page](https://www.zoho.com/desk/pricing.html)
+
+Zoho Desk is a help desk that turns customer emails into tickets for your team to answer. It's free for up to three people. Zoho CRM has a free plan for three users as well, so a very small company can cover support and sales without paying.
+
+The paid plans build up to a full help desk. You can bring in messages from WhatsApp and Instagram, set up automations, and publish a help center. Zoho also makes many other business apps, which helps if you like to buy from one company.
+
+There are a lot of settings to go through. It's best to give the setup to one person, so your ticket rules stay consistent.
+
+Here are Zoho Desk's main features:
+
+- **Email tickets:** free for three users
+- **Social media:** tickets from Instagram, Facebook, and X, from Express
+- **Web forms:** customers can open a ticket from your site, from Express
+- **Workflows and escalations:** move a ticket up when nobody answers it, from Express
+- **AI agents:** pre-built ones, or build your own, from Express
+- **Live chat and WhatsApp:** from Standard
+- **Knowledge base:** from Standard
+- **Customer happiness ratings:** ask people how you did, from Standard
+- **Phone support:** connects to your phone provider, from Professional
+- **Round-robin assignment:** shares out tickets fairly, from Professional
+- **Audit log and custom modules:** on Enterprise
+
+**Pros**
+
+- **Free for three people:** The free plan isn't a trial, so a small team can stay on it.
+- **Wide channel coverage:** Email, social media, chat and phone are all available as you move up.
+- **Simple to test:** The trial of the paid plans is 15 days and doesn't need a card.
+- **Automation comes early:** Workflows and escalations start on Express, the first paid plan.
+
+**Cons**
+
+- **The free plan is email only:** Live chat and the knowledge base start on Standard.
+- **Setup takes time:** The range of options means more decisions before your team can start.
+- **A team of five has to pay:** The free plan stops at three users.
+
+Zoho Desk is the best free option here for a team of three or fewer that answers by email. Larger teams should confirm the current price on Zoho's site, then compare it with Freshdesk, which is quicker to budget for.
+
+### 5. Salesforce
+
+- **Best for:** Companies that expect to grow into a much larger support team
+- **Pricing:** Starter Suite is $25 per user a month, and Pro Suite is $100. Five people pay $125 or $500
+
+Salesforce is a customizable CRM platform for sales, service and marketing teams. It's known as software for large companies, but smaller ones can begin with Starter Suite, which costs $25 and puts all three areas in one app.
+
+Tickets are called cases here. Emails turn into cases, and your team can see each open one and the stage it's at. Because the same app holds your accounts and deals, an agent can check a customer's history without switching tools.
+
+The main reason to pick it is what comes later. If you expect several support teams, rules for who gets which case, and managers who need detailed reporting, you can add those without moving to another system.
+
+Here are Salesforce's main features:
+
+- **Sales, service, marketing, and commerce:** all in one app on Starter
+- **Automatic sync:** emails, events, and contacts, on Starter
+- **Gmail and Outlook integration:** on every plan
+- **Slack:** included with Starter at no extra cost
+- **Mobile app:** from Starter
+- **Quotes and forecasting:** from Pro Suite
+- **Flow Builder:** for automations, with 5 flows on Pro Suite
+- **API access:** a paid extra on Pro Suite
+- **Deal scoring and call insights:** from Core, at $195 a user
+- **Agentforce:** AI agents for sales, sold as an add-on for the bigger plans
+
+**Pros**
+
+- **Service and sales on the first paid plan:** Cases and customer records are together from $25.
+- **Flexible billing on Starter:** You can pay monthly, so there's no yearly commitment at the start.
+- **Plenty of room to expand:** Larger plans add automation, scoring and AI agents to the same data.
+
+**Cons**
+
+- **Live chat costs more:** Real-time chat starts on Pro Suite, at $100 a user.
+- **Automation starts there too:** Starter doesn't have Flow Builder, and Pro Suite includes 5 flows.
+- **Larger setups need an administrator:** Someone has to look after the system as you add teams and rules.
+
+Salesforce makes sense if you expect to need its larger plans within a few years. Starter is fair value for five people at $125 a month. If your team will stay small, HubSpot is easier to start with and has free ticketing.
+
+### 6. monday service
+
+- **Best for:** Teams that already use monday.com
+- **Pricing:** Standard is $31 per seat a month, billed yearly, and Pro is $45. Three seats are $93, so five come to $155 at the same rate
+
+monday service is the help desk from monday.com. Tickets come in by email or through a form, and AI sorts them by category and decides which ones are urgent.
+
+It works well for internal requests too, such as IT or HR questions from coworkers, and you can run those from the same place as customer tickets.
+
+Customers get a portal to follow their requests. Check its size against your customer list, because Standard allows only 10 people and Pro allows 100. That suits coworkers or a few business accounts, but an online shop with thousands of buyers would need another way to share updates.
+
+Here are monday service's main features:
+
+- **Unlimited tickets:** on every plan
+- **Email and forms:** requests come in by email or through a form you build
+- **Two-way email:** connects to Gmail and Outlook
+- **AI ticket triage:** sorts tickets on 1 board with Standard and 3 with Pro
+- **Customer portal:** up to 10 people on Standard and 100 on Pro
+- **Automatic replies:** send ready-made templates, from Pro
+- **Dashboards:** from 1 board on Standard, or 20 on Pro
+- **Free viewers:** as many read-only users as you want
+- **Mobile apps:** for iPhone and Android
+
+**Pros**
+
+- **Unlimited tickets:** A busy month doesn't push you to a higher plan.
+- **AI triage on the first plan:** Standard sorts tickets on one board and Pro sorts them on three.
+- **Useful for internal support:** IT and HR requests can run beside customer tickets.
+- **Free viewers:** Managers can follow progress without a paid seat.
+
+**Cons**
+
+- **Small customer portal:** It covers 10 people on Standard and 100 on Pro.
+- **No live chat listed:** The pricing page doesn't mention it, so ask before you buy if you need chat.
+- **Sales history needs another product:** You'd use monday CRM next to it.
+
+Choose monday service if your company already runs on monday.com and your support is mostly internal or for a small group of accounts. Five people pay about $155 a month on Standard. For a public online shop, Freshdesk costs less and has a customer portal on its first plan.
+
+### 7. Brevo
+
+- **Best for:** Small online shops that mostly answer chats
+- **Pricing:** Free, then from $9 a month. Ask what five users would cost before you sign up
+
+Brevo is an email marketing platform with customer messaging and a basic sales CRM. For service, it has live chat, a chatbot, phone calls, and one inbox for email, WhatsApp and social messages.
+
+For a small shop, that can cover day-to-day support. A chatbot can answer routine questions such as delivery times and pass everything else to you, and the same tool sends your newsletter.
+
+It doesn't have real tickets, though. If a problem takes two weeks and three people to solve, there's no ticket number to track it by. The number of users needs checking as well. The pricing page describes Starter as a plan for single users and lists access for more people on Professional, at $499 a month.
+
+Here are Brevo's main features:
+
+- **Live chat:** talk to people while they're on your site
+- **Chatbot:** answers the questions you get all the time
+- **Universal inbox:** email, WhatsApp, live chat, and social messages together
+- **Phone:** make and receive calls, with recordings
+- **Meetings:** customers can book a time with you
+- **AI help:** sums up chats and improves your replies
+- **Email campaigns:** up to 300 emails a day on Free
+- **Sales pipeline:** track your deals, on the free plan
+- **Marketing automation:** from Standard, at $18 a month
+
+**Pros**
+
+- **Many channels in one inbox:** Email, chat, WhatsApp and social messages arrive together.
+- **Marketing included:** You can answer customers and send campaigns from the same account.
+- **Free to start:** The free plan includes up to 300 emails a day and a sales pipeline.
+
+**Cons**
+
+- **No tickets:** Longer cases are hard to track from start to finish.
+- **Unclear cost for a team:** Access for several users is listed on Professional, which is a large step from $9.
+- **Chat and phone vary by plan:** Confirm which plan includes each one before you rely on it.
+
+Brevo suits one or two people running a shop who want chat and newsletters together. A team that handles 700 requests a month should choose a tool with tickets, such as Freshdesk.
+
+### 8. Nutshell
+
+- **Best for:** Teams that sell and support at the same time
+- **Pricing:** Starts at $13 per user a month, billed yearly. Five people pay $65
+
+Nutshell is a sales CRM with email marketing and tools for talking to website visitors. Web chat, an AI chatbot and forms come with every plan, even the cheapest. That's a useful mix if the people who answer questions also take orders.
+
+For example, a visitor might open the chat to ask about shipping and then ask about a discount for schools. In Nutshell, that second question is already in your CRM as a possible sale, so nobody has to copy it over.
+
+It doesn't have tickets or response targets. It works best when questions are short and get solved in one conversation.
+
+Here are Nutshell's main features:
+
+- **Web chat, forms, and landing pages:** to catch leads from your website, on every plan
+- **AI chatbot:** on every plan
+- **Unlimited contacts and storage:** on every plan
+- **Email sync:** on every plan
+- **Calendar sync:** one-way or two-way, with Google and Office 365
+- **Activity reports and sales quotas:** from Growth
+- **Lead assignment rules:** send new leads to the right rep, from Growth
+- **Sales automation:** from Pro
+- **Meeting scheduler:** from Pro
+- **Email marketing:** an add-on, at $25 a month for 1,000 contacts
+- **Free help:** live support, onboarding, and moving your data over
+
+**Pros**
+
+- **Chat on every plan:** You get web chat and a chatbot from $13 a user.
+- **No contact limit:** Your customer list can grow without a higher bill.
+- **Free setup help:** Onboarding, data migration and live support are included.
+
+**Cons**
+
+- **No tickets:** You can't track a case by number or measure response times.
+- **Limit on open leads:** The $13 plan stops at 100.
+- **Phone support is only on Enterprise:** Other plans get live support through other channels.
+
+Nutshell is a good fit if your chats often turn into orders, and $65 a month for five people is one of the lowest team prices on this list. If most of your messages are about returns and repairs, a help desk will serve you better.
+
+### 9. Capsule
+
+- **Best for:** Small teams with a handful of requests a day
+- **Pricing:** Free for two users, then from $18 per user a month. Five people pay $90
+
+Capsule is a simple CRM with a shared mailbox, so your whole team can answer from an address like support@. Everyone can see what's come in, which helps prevent two people from replying to the same customer, or nobody replying at all.
+
+On Growth, you can use project boards for requests that take several steps. A return, for instance, could move through received, checked, refunded and done.
+
+This approach has a limit. Past about 20 requests a day, moving cards by hand can take more time than it saves.
+
+Here are Capsule's main features:
+
+- **Shared mailbox:** your whole team can answer from an address like sales@, from Starter
+- **Project boards:** manage the work after you win it, with five on Growth
+- **Contacts:** 250 on Free, 30,000 on Starter, and 60,000 on Growth
+- **Email templates:** from Starter
+- **Sales pipelines:** one on Free and five on Growth
+- **Accounting:** connects to Xero and QuickBooks
+- **Email sync:** logs your Gmail and Outlook emails, from Growth
+- **Workflow automations:** from Growth
+- **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
+- **AI enrichment and summaries:** fills in details and sums up recent activity, from Growth
+- **AI connectors:** use Capsule from ChatGPT or Claude, from Growth
+
+**Pros**
+
+- **Affordable shared inbox:** The team mailbox starts at $18 a user.
+- **History in the same place:** Sales and customer records sit next to the messages.
+- **Boards for longer requests:** On Growth, you can follow returns and repairs step by step.
+
+**Cons**
+
+- **No tickets:** There are no ticket numbers, queues or response targets.
+- **Boards and automations cost double:** Both need Growth, at $36 a user.
+- **No shared mailbox on Free:** The free plan is better suited to contact records than to support.
+
+Capsule works well for a small team that answers a few emails a day and wants customer records alongside them. Budget $90 a month for five people on Starter. When requests start to slip, that's the time to move to a help desk.
 
 ## How to get fewer support requests
 

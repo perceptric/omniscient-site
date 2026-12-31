@@ -55,10 +55,10 @@ Here's the list, with monthly prices for three people:
 Tool | Domain | How it connects | Three people a month | Best for
 HubSpot | hubspot.com | Its own plugin | [$60](https://www.hubspot.com/products/sales) | Forms and chat in one go
 Jetpack CRM | jetpackcrm.com | It is a plugin | [$0 to start](https://jetpackcrm.com/pricing/) | Quotes and invoices
+Omniscient | tryomniscient.com | Webhook | [$177](/pricing/) | Finding business customers
 FluentCRM | fluentcrm.com | It is a plugin | [$0 to start](https://wordpress.org/plugins/fluent-crm/) | Newsletters
 Pipedrive | pipedrive.com | Form plugin or Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Following up on quotes
 Zoho CRM | zoho.com | Its own plugin | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | A tight budget
-Omniscient | tryomniscient.com | Webhook | [$177](/pricing/) | Finding business customers
 Nutshell | nutshell.com | Zapier, included | [$39](https://www.nutshell.com/pricing) | Help with the setup
 Attio | attio.com | Zapier | [$0](https://attio.com/pricing) | Making it your own
 Salesforce | salesforce.com | Plugins by other makers | [$300 on Pro Suite](https://www.salesforce.com/sales/pricing/) | Larger companies
@@ -141,105 +141,7 @@ Here are Jetpack CRM's main features:
 
 Choose Jetpack CRM if quotes and invoices take up most of your admin time. If your main need is remembering who to call, an outside CRM with a visual pipeline, such as Pipedrive, will be easier to work in.
 
-### 3. FluentCRM
-
-- **Best for:** Newsletters and automatic emails
-- **Pricing:** Free plugin. Pro is $129 a year for one site
-
-FluentCRM is an email marketing tool and contact database that lives in WordPress. It can send a series of emails when somebody signs up, and a different series after they buy something in WooCommerce. A sauna builder might use it to send care instructions a month after each installation.
-
-There's no limit on contacts or emails. You do need a way to deliver the messages. Your own hosting can do it, but a dedicated mail service is safer. If you send 2,000 newsletters from a low-cost hosting plan, many of them could end up in spam.
-
-Here are FluentCRM's main features:
-
-- **Email campaigns:** send or schedule them, with no limit on contacts
-- **Automations:** start when someone signs up, fills in a form, or buys something
-- **Lists and tags:** group people any way you like
-- **Contact profiles:** with notes, calls, and what they bought
-- **WooCommerce:** import your customers and email them based on their orders
-- **Opt-in forms:** simple ones are built in
-- **Your own server:** contacts and emails are stored on your site
-
-**Pros**
-
-- **Unlimited contacts:** Your list can grow without changing the price, even on the free version.
-- **Reacts to activity on your site:** Sign-ups, form entries and purchases can each start an automation.
-- **Priced by website:** Pro costs the same however many people use it.
-
-**Cons**
-
-- **Weak for selling by quote:** It's designed around email, so there's little help with calls and proposals.
-- **Maintenance is yours:** You handle updates and backups.
-- **Sending needs its own setup:** Plan for a mail service as well.
-
-FluentCRM is a very good choice if you have a mailing list and want to keep in touch with it. For a team that sells by quote, it works better alongside another CRM than as the only one.
-
-### 4. Pipedrive
-
-- **Best for:** Following each quote until you get an answer
-- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
-
-Pipedrive is a sales CRM built around a board. Each stage of your process is a column, such as "asked", "visited", "quote sent" and "building", and each customer is a card you move along.
-
-It also has a setting that turns a card red when it has been in one stage for too long. It's worth switching on, because a quote without a reply is easy to miss in a busy week.
-
-To bring in your form entries, check your form plugin first. WPForms, for example, has its own Pipedrive connection. If yours doesn't, Zapier has templates that add Gravity Forms entries to Pipedrive as people.
-
-Here are Pipedrive's main features:
-
-- **Visual pipelines:** drag and drop your deals, on every plan
-- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
-- **Unlimited contacts:** no cap on any plan
-- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
-- **Email sync:** from Growth, with one account a user
-- **Automations:** 50 per company on Growth and 150 on Premium
-
-**Pros**
-
-- **Overdue quotes are easy to spot:** Cards change color when nothing has happened for a while.
-- **Simple to learn:** Most of the daily work happens on one screen.
-- **Unlimited contacts:** Your list can grow without an upgrade.
-
-**Cons**
-
-- **No free plan:** You pay after the 14-day trial.
-- **Forms need a go-between:** Your form plugin or Zapier has to pass the leads on.
-- **Its own web forms cost more:** They're part of Premium, one of the higher plans.
-
-If you send a lot of quotes, Pipedrive is the strongest tool here for following them up. The pricing page couldn't be read for this guide, so check the current price for three people before you decide.
-
-### 5. Zoho CRM
-
-- **Best for:** Teams of three that need a free CRM
-- **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
-
-Zoho CRM is a full sales CRM from Zoho, which makes a wide range of business apps. There's a free plan for three people, and a free WordPress plugin that puts forms on your site and turns the answers into leads. The plugin works with Contact Form 7, so you may be able to keep the form you have.
-
-The plugin has mixed reviews, with 3.2 out of 5 stars on WordPress.org. Send a few test entries before you rely on it.
-
-Here are Zoho CRM's main features:
-
-- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
-- **Web forms:** on every plan
-- **Workflow automation:** on every plan, including Free
-- **Built-in calling:** from Standard
-- **Blueprint:** guides every deal through the same steps, from Professional
-
-**Pros**
-
-- **No cost for three people:** Both the CRM and the plugin are free.
-- **Form entries become leads:** You don't need Zapier for the basic connection.
-- **Automation on the free plan:** You can set up simple follow-up steps without paying.
-
-**Cons**
-
-- **Mixed plugin reviews:** Test it carefully, and again after each update.
-- **Takes time to learn:** There are many menus, so plan a day for setup.
-- **Inbox connection costs extra:** It starts on Standard.
-
-Zoho CRM gives a small team the most for $0. It suits you if someone is willing to turn off the modules you don't need. If you'd prefer a more polished free option, compare it with Attio.
-
-### 6. Omniscient
+### 3. Omniscient
 
 - **Best for:** Companies that sell to businesses and want to find new customers
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
@@ -296,6 +198,104 @@ Choose Omniscient if businesses are your best customers and you'd like more of t
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-wordpress&start=crm
 ```
+
+### 4. FluentCRM
+
+- **Best for:** Newsletters and automatic emails
+- **Pricing:** Free plugin. Pro is $129 a year for one site
+
+FluentCRM is an email marketing tool and contact database that lives in WordPress. It can send a series of emails when somebody signs up, and a different series after they buy something in WooCommerce. A sauna builder might use it to send care instructions a month after each installation.
+
+There's no limit on contacts or emails. You do need a way to deliver the messages. Your own hosting can do it, but a dedicated mail service is safer. If you send 2,000 newsletters from a low-cost hosting plan, many of them could end up in spam.
+
+Here are FluentCRM's main features:
+
+- **Email campaigns:** send or schedule them, with no limit on contacts
+- **Automations:** start when someone signs up, fills in a form, or buys something
+- **Lists and tags:** group people any way you like
+- **Contact profiles:** with notes, calls, and what they bought
+- **WooCommerce:** import your customers and email them based on their orders
+- **Opt-in forms:** simple ones are built in
+- **Your own server:** contacts and emails are stored on your site
+
+**Pros**
+
+- **Unlimited contacts:** Your list can grow without changing the price, even on the free version.
+- **Reacts to activity on your site:** Sign-ups, form entries and purchases can each start an automation.
+- **Priced by website:** Pro costs the same however many people use it.
+
+**Cons**
+
+- **Weak for selling by quote:** It's designed around email, so there's little help with calls and proposals.
+- **Maintenance is yours:** You handle updates and backups.
+- **Sending needs its own setup:** Plan for a mail service as well.
+
+FluentCRM is a very good choice if you have a mailing list and want to keep in touch with it. For a team that sells by quote, it works better alongside another CRM than as the only one.
+
+### 5. Pipedrive
+
+- **Best for:** Following each quote until you get an answer
+- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day free trial
+
+Pipedrive is a sales CRM built around a board. Each stage of your process is a column, such as "asked", "visited", "quote sent" and "building", and each customer is a card you move along.
+
+It also has a setting that turns a card red when it has been in one stage for too long. It's worth switching on, because a quote without a reply is easy to miss in a busy week.
+
+To bring in your form entries, check your form plugin first. WPForms, for example, has its own Pipedrive connection. If yours doesn't, Zapier has templates that add Gravity Forms entries to Pipedrive as people.
+
+Here are Pipedrive's main features:
+
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Unlimited contacts:** no cap on any plan
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Email sync:** from Growth, with one account a user
+- **Automations:** 50 per company on Growth and 150 on Premium
+
+**Pros**
+
+- **Overdue quotes are easy to spot:** Cards change color when nothing has happened for a while.
+- **Simple to learn:** Most of the daily work happens on one screen.
+- **Unlimited contacts:** Your list can grow without an upgrade.
+
+**Cons**
+
+- **No free plan:** You pay after the 14-day trial.
+- **Forms need a go-between:** Your form plugin or Zapier has to pass the leads on.
+- **Its own web forms cost more:** They're part of Premium, one of the higher plans.
+
+If you send a lot of quotes, Pipedrive is the strongest tool here for following them up. The pricing page couldn't be read for this guide, so check the current price for three people before you decide.
+
+### 6. Zoho CRM
+
+- **Best for:** Teams of three that need a free CRM
+- **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
+
+Zoho CRM is a full sales CRM from Zoho, which makes a wide range of business apps. There's a free plan for three people, and a free WordPress plugin that puts forms on your site and turns the answers into leads. The plugin works with Contact Form 7, so you may be able to keep the form you have.
+
+The plugin has mixed reviews, with 3.2 out of 5 stars on WordPress.org. Send a few test entries before you rely on it.
+
+Here are Zoho CRM's main features:
+
+- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
+- **Web forms:** on every plan
+- **Workflow automation:** on every plan, including Free
+- **Built-in calling:** from Standard
+- **Blueprint:** guides every deal through the same steps, from Professional
+
+**Pros**
+
+- **No cost for three people:** Both the CRM and the plugin are free.
+- **Form entries become leads:** You don't need Zapier for the basic connection.
+- **Automation on the free plan:** You can set up simple follow-up steps without paying.
+
+**Cons**
+
+- **Mixed plugin reviews:** Test it carefully, and again after each update.
+- **Takes time to learn:** There are many menus, so plan a day for setup.
+- **Inbox connection costs extra:** It starts on Standard.
+
+Zoho CRM gives a small team the most for $0. It suits you if someone is willing to turn off the modules you don't need. If you'd prefer a more polished free option, compare it with Attio.
 
 ### 7. Nutshell
 
@@ -393,7 +393,7 @@ Here are Salesforce's main features:
 - **Key sales features cost more:** Quotes and forecasting start on Pro Suite, at $300 a month for three people.
 - **Needs someone to manage it:** Setup and changes take regular attention.
 
-Salesforce is a sensible choice for a large company with an administrator. A team of three would pay for a lot it doesn't use, so one of the simpler tools above is a better fit.
+Salesforce is a sensible choice for a large company with an administrator. A team of three would pay for a lot it doesn't use, so one of the simpler tools here is a better fit.
 
 ## How to test your WordPress form
 

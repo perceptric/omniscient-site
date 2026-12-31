@@ -51,8 +51,8 @@ Here are the best CRMs for Tally users. The last column shows what one person wo
 Tool | Domain | How Tally connects | Starting price | One person a month
 Attio | attio.com | Directly | [$0 for 3 seats](https://attio.com/pricing) | $0
 HubSpot | hubspot.com | Zapier, with templates | [$0 for 2 users](https://www.hubspot.com/products/sales) | $0
-Pipedrive | pipedrive.com | Zapier, with templates | [See Pipedrive](https://www.pipedrive.com/en/pricing) | See their site
 Omniscient | tryomniscient.com | Webhook and API | [$59/seat/month](/pricing/) | $59
+Pipedrive | pipedrive.com | Zapier, with templates | [See Pipedrive](https://www.pipedrive.com/en/pricing) | See their site
 Zoho CRM | zoho.com | Zapier, with a template | [$0 for 3 users, then $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html) | $0
 Nimble | nimble.com | Zapier, you build it | [$29.90/seat/month](https://www.nimble.com/pricing/) | $29.90
 Streak | streak.com | Through your Gmail | [$49/user/month](https://www.streak.com/pricing) | $49
@@ -132,40 +132,7 @@ Here are HubSpot's main features:
 
 HubSpot is a strong second choice, and it moves to first place if a newsletter is part of your plan. One person pays nothing on the free plan. If you only need contacts and reminders, Attio is lighter.
 
-### 3. Pipedrive
-
-- **Best for:** Forms where people ask for a quote
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day trial
-
-Pipedrive is a sales CRM that shows each job as a card on a board. You move the card from stage to stage until the work is won, which makes it easy to see how many quotes are still open.
-
-Zapier has templates that create a lead, a deal or a note from a new Tally answer. Starting with leads is usually best, because you can check who's serious before they appear next to your real jobs in the pipeline.
-
-Here are Pipedrive's main features:
-
-- **Visual pipelines:** drag and drop your deals, on every plan
-- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
-- **Unlimited contacts:** no cap on any plan
-- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
-- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
-- **Email sync:** from Growth, with one account a user
-- **Automations:** 50 per company on Growth and 150 on Premium
-
-**Pros**
-
-- **A clear view of every quote:** The board shows what's new, what's pending and what's almost done.
-- **Leads and deals are separate:** Incomplete inquiries don't clutter your pipeline.
-- **Booking is built in:** People can choose a time with you through the scheduler.
-
-**Cons**
-
-- **No free plan:** You'll need to pay after the 14-day trial.
-- **Email sync costs more:** It starts on Growth, the second plan.
-- **The price needs checking:** The pricing page couldn't be read for this guide, so there's no figure here to compare.
-
-Pipedrive is worth paying for if you send quotes every week. If you get only one or two requests a month, a free CRM such as Attio or HubSpot will cover you.
-
-### 4. Omniscient
+### 3. Omniscient
 
 - **Best for:** People who sell to businesses and want more customers than their form brings in
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
@@ -222,6 +189,39 @@ Choose Omniscient when you're ready to go out and find work as well as answer in
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-tally&start=crm
 ```
+
+### 4. Pipedrive
+
+- **Best for:** Forms where people ask for a quote
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). There's a 14-day trial
+
+Pipedrive is a sales CRM that shows each job as a card on a board. You move the card from stage to stage until the work is won, which makes it easy to see how many quotes are still open.
+
+Zapier has templates that create a lead, a deal or a note from a new Tally answer. Starting with leads is usually best, because you can check who's serious before they appear next to your real jobs in the pipeline.
+
+Here are Pipedrive's main features:
+
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Unlimited contacts:** no cap on any plan
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Email sync:** from Growth, with one account a user
+- **Automations:** 50 per company on Growth and 150 on Premium
+
+**Pros**
+
+- **A clear view of every quote:** The board shows what's new, what's pending and what's almost done.
+- **Leads and deals are separate:** Incomplete inquiries don't clutter your pipeline.
+- **Booking is built in:** People can choose a time with you through the scheduler.
+
+**Cons**
+
+- **No free plan:** You'll need to pay after the 14-day trial.
+- **Email sync costs more:** It starts on Growth, the second plan.
+- **The price needs checking:** The pricing page couldn't be read for this guide, so there's no figure here to compare.
+
+Pipedrive is worth paying for if you send quotes every week. If you get only one or two requests a month, a free CRM such as Attio or HubSpot will cover you.
 
 ### 5. Zoho CRM
 
@@ -290,7 +290,7 @@ Here are Nimble's main features:
 - **You build the Tally link:** It takes a little longer than using a template.
 - **Expensive for a quiet form:** $29.90 a month is hard to justify for a handful of answers.
 
-Nimble suits consultants and others whose work depends on knowing people well. If you mainly need to capture form answers, the free tools above already do that.
+Nimble suits consultants and others whose work depends on knowing people well. If you mainly need to capture form answers, the free tools in this guide already do that.
 
 ### 7. Streak
 

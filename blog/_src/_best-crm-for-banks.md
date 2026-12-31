@@ -36,11 +36,11 @@ Price works differently in this market, too. Some banking CRMs charge by asset s
 Tool | Domain | Best for | Pricing | Watch out for
 Abrigo 360 View CRM | abrigo.com | Community banks and credit unions | [Quote, by asset size](https://www.abrigo.com/software/banking-crm/) | Months to set up
 Salesforce Financial Services Cloud | salesforce.com | Regional banks with a CRM team | [From $325/user/month](https://www.salesforce.com/financial-services/pricing/) | Cost for branch staff
+Omniscient | tryomniscient.com | Finding new business customers | [$59/seat/month](/pricing/) | No core connection
 CRMNEXT | businessnext.us | Credit unions that want ready workflows | [Ask in a demo](https://businessnext.us/crmnext/) | No price on its product page
 Creatio Bank.AI | bank.ai | Banks that want to shape their own workflows | [See pricing](https://www.creatio.com/products/pricing) | More to design
 nCino | ncino.com | Commercial loan origination | [Ask in a demo](https://www.ncino.com/solutions/commercial-lending) | Loan work comes first
 Microsoft Dynamics 365 Sales | dynamics.microsoft.com | Banks that run on Microsoft | [From $65/user/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing) | Banking setup is extra work
-Omniscient | tryomniscient.com | Finding new business customers | [$59/seat/month](/pricing/) | No core connection
 HubSpot | hubspot.com | Marketing and website inquiries | [$0 for two users](https://www.hubspot.com/products/sales) | No banking records built in
 ```
 
@@ -122,150 +122,7 @@ Here are Financial Services Cloud's main features:
 
 Choose it if you have several business lines with different processes and people who can maintain the system. A single-state bank with one administrator will often find a CRM made for community institutions easier to live with. Before you sign, ask which users need the $325 license, because that decision has a large effect on the total.
 
-### 3. CRMNEXT
-
-- **Best for:** Credit unions and banks that want service and referral workflows already built
-- **Pricing:** No price on its [product page](https://businessnext.us/crmnext/). You can request a demo and a quote
-
-CRMNEXT is a CRM for banks and credit unions from a company called BusinessNext. It brings fields from the core and your other banking systems onto one screen, and each role can have a layout that fits its work.
-
-Its main appeal is how much comes ready to use. BusinessNext says over 80% of a team's daily workflows are already built, and your staff can adjust them in a visual designer without writing code. That could help a small operations team without developers.
-
-The company's own site lists several credit unions that chose it in 2026, including State Department Federal Credit Union and General Electric Credit Union. If you run a credit union, ask for a reference with a similar core and member count.
-
-Here are CRMNEXT's main features:
-
-- **Customer 360:** data from the core and other systems in one role-based view
-- **Leads and referrals:** colleagues can create, help with and follow opportunities
-- **Insight engine:** suggests products and services for an account holder
-- **Case management:** questions and complaints, with response times tracked
-- **Lending view:** the status of each loan applicant
-- **Workflow designer:** change the prebuilt steps without code
-- **Marketing automation:** email and SMS campaigns to chosen groups
-- **Dashboards:** ready reports and your own, by role
-
-**Pros**
-
-- **A long head start on workflows:** You edit an existing process, which is easier than starting from a blank page.
-- **Strong on service work:** Cases, complaints and response times sit beside sales opportunities.
-- **One view for each role:** Staff see the core data and history that fit their work.
-
-**Cons**
-
-- **Budgeting takes a sales call:** The product page gives no starting price.
-- **Your core needs a direct answer:** The demo form asks which one you use, so confirm the connection in writing.
-- **More than a small sales team needs:** You'd pay attention to service, marketing and lending screens when you only wanted a pipeline.
-
-Put it on your shortlist beside 360 View if member service is as important to you as sales. In the demo, ask the vendor to take a member complaint and then a loan referral through from start to finish. You'll see how close the prebuilt steps are to yours.
-
-### 4. Creatio Bank.AI
-
-- **Best for:** Banks that want to design their own processes without a development team
-- **Pricing:** [See pricing](https://www.creatio.com/products/pricing)
-
-Creatio Bank.AI is a banking CRM and AI platform from Creatio, a company known for software you can change with little or no code. It covers retail banks, commercial banks and credit unions, across sales, service and operations.
-
-For commercial banking, it links parent companies, subsidiaries and guarantors, so a banker can look at the whole group. An AI agent, which is software that carries out steps for you, checks each relationship daily and suggests who needs attention. Another looks for possible referrals. It writes up the reason, and the banker accepts or rejects the idea.
-
-Because so much can be changed, it helps to know how your processes should work before the project starts. Two or three clear process maps are a good start.
-
-Here are Bank.AI's main features:
-
-- **Customer 360:** one profile with relationships, history and group structures
-- **Portfolio management:** a view of each banker's book of customers
-- **Relationship Manager Agent:** daily priorities, call briefs and follow-up notes
-- **Referral Agent:** spots and scores possible introductions, then tracks the result
-- **Lead and opportunity management:** from first contact to onboarding
-- **Renewals:** help preparing for upcoming renewal dates
-- **Case and complaint management:** for service teams
-- **KYC and document tools:** identity checks, and data taken from documents
-
-**Pros**
-
-- **Commercial relationships are well covered:** Guarantors, subsidiaries and renewals are named parts of the product.
-- **Bankers keep the final say on referrals:** Each suggestion comes with its reasoning.
-- **Processes can change with you:** Your team can edit workflows as products and policies change.
-
-**Cons**
-
-- **More decisions at the start:** A flexible platform needs clear choices about steps, fields and access.
-- **AI adds to your review:** Your risk team will want to know what each agent can read, write and send.
-- **The core connection isn't detailed on its banking pages:** Ask for your core by name, and for a customer who uses it.
-
-Creatio is a good match for a bank that has outgrown a fixed product and has a strong operations lead. If you'd prefer to start with a ready-made process, look at CRMNEXT or 360 View first.
-
-### 5. nCino
-
-- **Best for:** Banks where the commercial loan process is the main problem
-- **Pricing:** Its product pages show no price. [Request a demo](https://www.ncino.com/solutions/commercial-lending) for a quote
-
-nCino is a banking platform for loan origination, account opening and client onboarding. It's on this list because a search for a commercial banking CRM can start with a lending problem. A deal has been won, and now documents, approvals and updates are spread across email and shared folders.
-
-nCino puts that work in one system for the front, middle and back office. It can pull figures from financial statements, watch the loan portfolio and remind staff when a covenant is due. (A covenant is a promise in the loan agreement, such as sending yearly financials.)
-
-It works alongside other systems. nCino says its Integration Gateway links core banking systems, CRM platforms and outside data. It has ready connections for major cores from Fiserv, Jack Henry and FIS.
-
-Here are nCino's main features:
-
-- **Commercial loan origination:** from application to closing, across teams
-- **Automated spreading:** AI takes figures from financial statements for credit analysis
-- **Covenant reminders:** alerts before a due date
-- **Relationship and portfolio monitoring:** early warning signs in one view
-- **Document repository:** files organized with your policies in mind
-- **Commercial pricing:** helps relationship managers price a deal against the bank's targets
-- **Integration Gateway:** links to cores, CRMs and data sources
-- **Other lending:** small business, consumer and mortgage
-
-**Pros**
-
-- **Covers what happens after yes:** Credit work, documents and monitoring continue in the same system.
-- **Built for lenders and credit teams:** Everyone can see where a loan stands.
-- **Ready core connections:** Three of the big core providers are named on its integration page.
-
-**Cons**
-
-- **Everyday CRM work isn't its headline:** Ask how it handles prospecting, calls and branch referrals before you treat it as your only CRM.
-- **A project for several departments:** Lending, credit, operations and IT all need a seat at the table.
-- **No public price on its product pages:** You'll need a sales conversation to budget.
-
-Choose nCino if loans slow down between the handshake and the closing. If your loan process is fine and bankers forget to follow up with prospects, one of the first four CRMs will address that more directly. A larger bank may well use both kinds of software.
-
-### 6. Microsoft Dynamics 365 Sales
-
-- **Best for:** Banks that use Microsoft 365 every day and have an IT team or partner
-- **Pricing:** [Sales Professional is $65 per user a month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing), Enterprise is $105 and Premium is $150, paid yearly
-
-Microsoft Dynamics 365 Sales is a general sales CRM that works closely with Outlook, Teams and Excel. Bankers can manage accounts, contacts, leads and opportunities. From Enterprise, Copilot, Microsoft's AI assistant, can sum up an opportunity or help with an email.
-
-Banking details need to be added. Your team or a partner would set up households, referral rules, loan stages and the link to the core. Microsoft's own banking page points to partner products, including VeriPark, which brings customer data and banking processes into one front end.
-
-The license costs much less than Salesforce's banking product. The build is where the bill can grow, so compare both together.
-
-Here are Dynamics 365 Sales' main features:
-
-- **Accounts, contacts and opportunities:** on every plan
-- **Outlook and Microsoft 365 connection:** on every plan
-- **Reports and dashboards:** on every plan
-- **Custom apps:** built with Power Apps, from Enterprise
-- **Copilot in Outlook and Teams:** from Enterprise
-- **Sales engagement and conversation intelligence:** limited amounts on Enterprise
-- **Who knows whom:** shows which colleague can make an introduction, from Enterprise
-- **AI suggestions and data enrichment:** on Premium
-
-**Pros**
-
-- **Familiar surroundings:** Bankers can work with CRM records from Outlook and Teams.
-- **Clear license prices:** 25 people on Enterprise cost $31,500 a year.
-- **Many ways to extend it:** Power Apps and partner products can cover banking needs.
-
-**Cons**
-
-- **No banking process on day one:** Households, referrals and loan stages need to be planned and built.
-- **Extra licenses may apply:** Microsoft says its automation and app tools can need their own licenses.
-
-Dynamics 365 suits a bank that has standardized on Microsoft and wants control over the design. If you don't have anyone to own the project, a CRM that already knows what a household is will save you a lot of work.
-
-### 7. Omniscient
+### 3. Omniscient
 
 - **Best for:** Commercial banking and treasury sales teams that need new business customers
 - **Pricing:** [$59 a seat each month](/pricing/) billed yearly, or $71 billed monthly, with every feature
@@ -310,11 +167,154 @@ Here are Omniscient's main features:
 - **No loan processing or branch referral program:** It covers the sales conversation before an application.
 - **No built-in phone dialer:** Bankers who mainly call will need another tool.
 
-Omniscient is worth a look if your bank already has its customer records in order and five or ten bankers need more first meetings. If you need one CRM for the bank, choose a specialist from the top of this list. Once your review is finished, you can test it with a few bankers for 14 days without a card.
+Omniscient is worth a look if your bank already has its customer records in order and five or ten bankers need more first meetings. If you need one CRM for the bank, choose one of the banking specialists here. Once your review is finished, you can test it with a few bankers for 14 days without a card.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-banks&start=crm
 ```
+
+### 4. CRMNEXT
+
+- **Best for:** Credit unions and banks that want service and referral workflows already built
+- **Pricing:** No price on its [product page](https://businessnext.us/crmnext/). You can request a demo and a quote
+
+CRMNEXT is a CRM for banks and credit unions from a company called BusinessNext. It brings fields from the core and your other banking systems onto one screen, and each role can have a layout that fits its work.
+
+Its main appeal is how much comes ready to use. BusinessNext says over 80% of a team's daily workflows are already built, and your staff can adjust them in a visual designer without writing code. That could help a small operations team without developers.
+
+The company's own site lists several credit unions that chose it in 2026, including State Department Federal Credit Union and General Electric Credit Union. If you run a credit union, ask for a reference with a similar core and member count.
+
+Here are CRMNEXT's main features:
+
+- **Customer 360:** data from the core and other systems in one role-based view
+- **Leads and referrals:** colleagues can create, help with and follow opportunities
+- **Insight engine:** suggests products and services for an account holder
+- **Case management:** questions and complaints, with response times tracked
+- **Lending view:** the status of each loan applicant
+- **Workflow designer:** change the prebuilt steps without code
+- **Marketing automation:** email and SMS campaigns to chosen groups
+- **Dashboards:** ready reports and your own, by role
+
+**Pros**
+
+- **A long head start on workflows:** You edit an existing process, which is easier than starting from a blank page.
+- **Strong on service work:** Cases, complaints and response times sit beside sales opportunities.
+- **One view for each role:** Staff see the core data and history that fit their work.
+
+**Cons**
+
+- **Budgeting takes a sales call:** The product page gives no starting price.
+- **Your core needs a direct answer:** The demo form asks which one you use, so confirm the connection in writing.
+- **More than a small sales team needs:** You'd pay attention to service, marketing and lending screens when you only wanted a pipeline.
+
+Put it on your shortlist beside 360 View if member service is as important to you as sales. In the demo, ask the vendor to take a member complaint and then a loan referral through from start to finish. You'll see how close the prebuilt steps are to yours.
+
+### 5. Creatio Bank.AI
+
+- **Best for:** Banks that want to design their own processes without a development team
+- **Pricing:** [See pricing](https://www.creatio.com/products/pricing)
+
+Creatio Bank.AI is a banking CRM and AI platform from Creatio, a company known for software you can change with little or no code. It covers retail banks, commercial banks and credit unions, across sales, service and operations.
+
+For commercial banking, it links parent companies, subsidiaries and guarantors, so a banker can look at the whole group. An AI agent, which is software that carries out steps for you, checks each relationship daily and suggests who needs attention. Another looks for possible referrals. It writes up the reason, and the banker accepts or rejects the idea.
+
+Because so much can be changed, it helps to know how your processes should work before the project starts. Two or three clear process maps are a good start.
+
+Here are Bank.AI's main features:
+
+- **Customer 360:** one profile with relationships, history and group structures
+- **Portfolio management:** a view of each banker's book of customers
+- **Relationship Manager Agent:** daily priorities, call briefs and follow-up notes
+- **Referral Agent:** spots and scores possible introductions, then tracks the result
+- **Lead and opportunity management:** from first contact to onboarding
+- **Renewals:** help preparing for upcoming renewal dates
+- **Case and complaint management:** for service teams
+- **KYC and document tools:** identity checks, and data taken from documents
+
+**Pros**
+
+- **Commercial relationships are well covered:** Guarantors, subsidiaries and renewals are named parts of the product.
+- **Bankers keep the final say on referrals:** Each suggestion comes with its reasoning.
+- **Processes can change with you:** Your team can edit workflows as products and policies change.
+
+**Cons**
+
+- **More decisions at the start:** A flexible platform needs clear choices about steps, fields and access.
+- **AI adds to your review:** Your risk team will want to know what each agent can read, write and send.
+- **The core connection isn't detailed on its banking pages:** Ask for your core by name, and for a customer who uses it.
+
+Creatio is a good match for a bank that has outgrown a fixed product and has a strong operations lead. If you'd prefer to start with a ready-made process, look at CRMNEXT or 360 View first.
+
+### 6. nCino
+
+- **Best for:** Banks where the commercial loan process is the main problem
+- **Pricing:** Its product pages show no price. [Request a demo](https://www.ncino.com/solutions/commercial-lending) for a quote
+
+nCino is a banking platform for loan origination, account opening and client onboarding. It's on this list because a search for a commercial banking CRM can start with a lending problem. A deal has been won, and now documents, approvals and updates are spread across email and shared folders.
+
+nCino puts that work in one system for the front, middle and back office. It can pull figures from financial statements, watch the loan portfolio and remind staff when a covenant is due. (A covenant is a promise in the loan agreement, such as sending yearly financials.)
+
+It works alongside other systems. nCino says its Integration Gateway links core banking systems, CRM platforms and outside data. It has ready connections for major cores from Fiserv, Jack Henry and FIS.
+
+Here are nCino's main features:
+
+- **Commercial loan origination:** from application to closing, across teams
+- **Automated spreading:** AI takes figures from financial statements for credit analysis
+- **Covenant reminders:** alerts before a due date
+- **Relationship and portfolio monitoring:** early warning signs in one view
+- **Document repository:** files organized with your policies in mind
+- **Commercial pricing:** helps relationship managers price a deal against the bank's targets
+- **Integration Gateway:** links to cores, CRMs and data sources
+- **Other lending:** small business, consumer and mortgage
+
+**Pros**
+
+- **Covers what happens after yes:** Credit work, documents and monitoring continue in the same system.
+- **Built for lenders and credit teams:** Everyone can see where a loan stands.
+- **Ready core connections:** Three of the big core providers are named on its integration page.
+
+**Cons**
+
+- **Everyday CRM work isn't its headline:** Ask how it handles prospecting, calls and branch referrals before you treat it as your only CRM.
+- **A project for several departments:** Lending, credit, operations and IT all need a seat at the table.
+- **No public price on its product pages:** You'll need a sales conversation to budget.
+
+Choose nCino if loans slow down between the handshake and the closing. If your loan process is fine and bankers forget to follow up with prospects, one of the CRMs here will address that more directly. A larger bank may well use both kinds of software.
+
+### 7. Microsoft Dynamics 365 Sales
+
+- **Best for:** Banks that use Microsoft 365 every day and have an IT team or partner
+- **Pricing:** [Sales Professional is $65 per user a month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing), Enterprise is $105 and Premium is $150, paid yearly
+
+Microsoft Dynamics 365 Sales is a general sales CRM that works closely with Outlook, Teams and Excel. Bankers can manage accounts, contacts, leads and opportunities. From Enterprise, Copilot, Microsoft's AI assistant, can sum up an opportunity or help with an email.
+
+Banking details need to be added. Your team or a partner would set up households, referral rules, loan stages and the link to the core. Microsoft's own banking page points to partner products, including VeriPark, which brings customer data and banking processes into one front end.
+
+The license costs much less than Salesforce's banking product. The build is where the bill can grow, so compare both together.
+
+Here are Dynamics 365 Sales' main features:
+
+- **Accounts, contacts and opportunities:** on every plan
+- **Outlook and Microsoft 365 connection:** on every plan
+- **Reports and dashboards:** on every plan
+- **Custom apps:** built with Power Apps, from Enterprise
+- **Copilot in Outlook and Teams:** from Enterprise
+- **Sales engagement and conversation intelligence:** limited amounts on Enterprise
+- **Who knows whom:** shows which colleague can make an introduction, from Enterprise
+- **AI suggestions and data enrichment:** on Premium
+
+**Pros**
+
+- **Familiar surroundings:** Bankers can work with CRM records from Outlook and Teams.
+- **Clear license prices:** 25 people on Enterprise cost $31,500 a year.
+- **Many ways to extend it:** Power Apps and partner products can cover banking needs.
+
+**Cons**
+
+- **No banking process on day one:** Households, referrals and loan stages need to be planned and built.
+- **Extra licenses may apply:** Microsoft says its automation and app tools can need their own licenses.
+
+Dynamics 365 suits a bank that has standardized on Microsoft and wants control over the design. If you don't have anyone to own the project, a CRM that already knows what a household is will save you a lot of work.
 
 ### 8. HubSpot
 

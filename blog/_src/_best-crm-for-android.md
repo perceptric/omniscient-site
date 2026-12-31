@@ -54,13 +54,13 @@ These are the best CRMs for Android, with the month each app was last updated:
 Tool | Domain | Last updated | Five people a month | Best for
 Zoho CRM | zoho.com | December | [$70 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Visiting customers all day
 Pipedrive | pipedrive.com | December | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Trade fairs
+Omniscient | tryomniscient.com | No app | [$295](/pricing/) | Finding people to visit
 Bigin by Zoho CRM | zoho.com | December | [$35 on Express](https://www.bigin.com/pricing.html) | Widgets and watches
 Nutshell | nutshell.com | November | [$65](https://www.nutshell.com/pricing) | Talking instead of typing
 Capsule | capsulecrm.com | October | [$90](https://capsulecrm.com/pricing/) | Places with no signal
 Freshsales | freshsales.io | July | [$45](https://www.freshworks.com/crm/pricing/) | Offline work for less
 HubSpot | hubspot.com | December | [$100](https://www.hubspot.com/products/sales) | Offices that already use it
 Salesflare | salesflare.com | October | [$145](https://salesflare.com/pricing) | Selling to companies
-Omniscient | tryomniscient.com | No app | [$295](/pricing/) | Finding people to visit
 ```
 
 ![Monthly price for five people: Freshsales $45, Nutshell $65, Capsule $90, HubSpot $100, Salesflare $145, Omniscient $295](/assets/blog/best-crm-for-android/five-people.svg)
@@ -138,212 +138,12 @@ Here are Pipedrive's main features:
 
 Choose Pipedrive if most of your sales begin with a meeting in person. The pricing page couldn't be read for this guide, so check the cost for five people first. If you're regularly out of range, Zoho CRM or Capsule is a safer choice.
 
-### 3. Bigin by Zoho CRM
-
-- **Best for:** Small teams that want widgets, tablet and watch support
-- **Pricing:** Free for one user, then Express is $7 per user a month billed yearly
-
-Bigin is Zoho's smaller CRM for simple sales processes. Its Android app makes good use of the platform. Home screen widgets show what's next without opening the app, and there's a layout for tablets.
-
-There's also a Wear OS app. You can mark a task as done on your watch, which helps when your hands are full, or show a QR code with your contact details.
-
-Here are Bigin's main features:
-
-- **Mobile apps:** for iPhone, iPad, Android, and Mac
-- **Built-in phone:** make, receive, and record calls, on every plan
-- **Pipelines:** one on Free, three on Express, and five on Premier
-- **Records:** 500 on Free, 50,000 on Express, and 100,000 on Premier
-- **Business card scanner:** on every plan
-- **Automations:** 3 on Free, 30 on Express, and 50 on Premier
-- **Email and WhatsApp:** connect Gmail, Outlook, or WhatsApp Business, from Express
-- **Sequences and AI writing:** from Premier
-
-**Pros**
-
-- **Strong Android support:** Widgets, a tablet layout and a watch app are all available.
-- **Caller ID:** You can see which customer is calling.
-- **Low price:** Five people pay $35 a month on Express.
-- **Built-in phone on every plan:** You can make, receive and record calls.
-
-**Cons**
-
-- **Few pipelines:** Express includes three, so it suits simpler sales.
-- **Email starts on Express:** The free plan doesn't connect your inbox.
-- **Offline use isn't listed:** Its Google Play page doesn't mention it.
-
-Bigin is a very good match for a small team that finds full CRMs too complex. If you later need more pipelines, automation or forecasting, Zoho CRM is the larger product from the same company.
-
-### 4. Nutshell
-
-- **Best for:** Teams that prefer speaking to typing
-- **Pricing:** Foundation is $13 per user a month, billed yearly
-
-Nutshell is a sales CRM with a rebuilt mobile app, released in September 2026. Its most useful feature on the road is voice logging. After a visit you might say, "They want two pumps before May, they're worried about the slope, and they need a quote by Friday." Nutshell's AI picks out the details and logs the visit on the right record.
-
-You can also scan business cards, see your leads on a map and send emails from the app. Summaries of calls made in the app are available too, though they need the Pro plan.
-
-Here are Nutshell's main features:
-
-- **Email sync:** on every plan
-- **Unlimited contacts and storage:** on every plan
-- **Calendar sync:** one-way or two-way, with Google and Office 365
-- **Activity reports and sales quotas:** from Growth
-- **Sales automation:** from Pro
-- **Free help:** live support, onboarding, and moving your data over
-
-**Pros**
-
-- **Meetings logged by voice:** Notes are more likely to be written, and they end up on the right customer.
-- **Card scanning included:** You don't need a separate app.
-- **Support on every plan:** Live help and onboarding are free.
-
-**Cons**
-
-- **Call summaries cost more:** They're on Pro, at $42 a user.
-- **A limit on open leads:** Foundation stops at 100.
-- **A middling rating:** The app has 3.8 stars on Google Play, so test it well first.
-
-Nutshell suits teams whose visit notes are short or often missing. At $65 a month for five people, it's affordable to try. If you work without a signal, choose an app that lists offline use.
-
-### 5. Capsule
-
-- **Best for:** Working in places without a signal
-- **Pricing:** Free for two users, then Starter is $18 per user a month billed yearly
-
-Capsule is a simple CRM for contacts, sales and follow-up projects. According to its Google Play page, you can read, add and update information offline. Some apps only let you view data without a connection, so this matters if you need to record a serial number or set a task on site.
-
-Otherwise, the app is straightforward. You can see a customer's emails and notes, find their address on a map, and start a call or email from their profile. Its page doesn't list card scanning or voice notes.
-
-Here are Capsule's main features:
-
-- **Contacts:** 250 on Free, 30,000 on Starter, and 60,000 on Growth
-- **Sales pipelines:** one on Free and five on Growth
-- **Project boards:** manage the work after you win it, with five on Growth
-- **Email sync:** logs your Gmail and Outlook emails, from Growth
-- **Workflow automations:** from Growth
-- **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
-
-**Pros**
-
-- **Full offline use:** You can add and change records, and they sync later.
-- **Easy to learn:** There are few screens, so it suits less technical colleagues.
-- **Helps after the sale:** Project boards let you plan the work you've won.
-
-**Cons**
-
-- **A small free plan:** It covers two people and 250 contacts.
-- **Email sync is on the second paid plan:** Growth costs $36 a user.
-- **Fewer phone shortcuts:** There's no card scanner or caller ID listed.
-
-Capsule is the right pick if reliable offline work matters more to you than extra features. Five people pay $90 a month on Starter. Teams that need caller ID or check-ins should compare it with Zoho CRM.
-
-### 6. Freshsales
-
-- **Best for:** Offline work on a small budget
-- **Pricing:** Growth is $9 per user a month, billed yearly
-
-Freshsales is a CRM with phone, chat and email built in. Its Android app has an offline mode, so you can check a customer's details without a connection.
-
-It can also scan documents with the camera. If a customer signs a delivery note, you can photograph it and keep it with their record.
-
-The app was last updated in July 2026, while every other app here has been updated since October. That isn't necessarily a problem, but do test it on your team's phones before you buy.
-
-Here are Freshsales' main features:
-
-- **Phone, chat, and email:** built in, from Growth
-- **Kanban view:** see your deals on a board, from Growth
-- **Contact lifecycle stages:** know who's a lead and who's a customer, from Growth
-- **Email templates and custom fields:** from Growth
-- **Basic workflows:** from Growth
-- **Sales sequences:** automated follow-ups, from Pro
-- **Contact scoring:** see who to call first, from Pro
-
-**Pros**
-
-- **Low price for a team:** Five people pay $45 a month.
-- **Offline mode:** Customer details stay available without a signal.
-- **Document scanning:** Signed paperwork can be saved on the spot.
-- **Phone, chat and email included:** You need fewer separate tools.
-
-**Cons**
-
-- **Less recent updates:** July is the oldest date on this list.
-- **Automatic follow-ups cost more:** Sequences are on Pro, at $39 a user.
-
-Freshsales offers a lot for $9 a user, and it's a good option if offline access and price are your main concerns. Use the 14-day trial on your oldest phone to make sure it runs well.
-
-### 7. HubSpot
-
-- **Best for:** Teams whose office already uses HubSpot
-- **Pricing:** Free for two users, then Starter is from $20 per seat a month
-
-HubSpot is a CRM platform with tools for sales, marketing and customer support. All three share one customer database, and the Android app gives field staff access to the same records. New leads from your website form reach your phone as they come in, along with the contact, the deal and the emails so far.
-
-Because everyone sees the same information, a rep on site and a colleague in the office are less likely to quote different prices.
-
-The app has more than a million downloads and 4.5 stars on Google Play.
-
-Here are HubSpot's main features:
-
-- **Mobile app:** for iPhone and Android
-- **Contact management:** every contact with their full history of emails, calls, and notes
-- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
-- **Meeting links:** let people book a time on your calendar
-- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
-
-**Pros**
-
-- **One record for office and field:** Changes made in either place are visible to both.
-- **Quick access to new leads:** You can follow up from wherever you are.
-- **Popular and well rated:** It has 4.5 stars from a large user base.
-
-**Cons**
-
-- **Few field features listed:** Its page doesn't mention offline work, card scanning or caller ID.
-- **Paid from the third person:** Five people cost $100 a month on Starter.
-- **Expensive to move up:** Professional is $90 to $100 a seat plus $1,500 for onboarding.
-
-HubSpot is the natural choice if your company already uses it. If you're starting fresh and spend your days outside, Zoho CRM gives you more tools for the road at a lower price.
-
-### 8. Salesflare
-
-- **Best for:** Small teams that sell to other companies
-- **Pricing:** Growth is $29 per user a month, billed yearly
-
-Salesflare is a CRM that fills itself in from your emails, calendar and people's email signatures. That saves a lot of typing, which is especially helpful on a phone.
-
-Before a meeting, the app can give you an AI summary of everything that's happened with the customer. It also scans business cards and reminds you when someone needs a follow-up.
-
-Here are Salesflare's main features:
-
-- **Automatic contact details:** pulled from emails, signatures, and social profiles, on every plan
-- **Mobile apps:** for iPhone and Android
-- **Email campaigns:** personalized emails to a list, on every plan
-- **Relationship view:** see who on your team knows whom
-- **Sidebar:** works inside Gmail, Outlook, and LinkedIn, on every plan
-- **No hidden limits:** on contacts, custom fields, or pipelines
-- **Multi-step email workflows:** automatic follow-ups, from Pro
-
-**Pros**
-
-- **Very little data entry:** Most contact details are added for you.
-- **Summaries before meetings:** You can prepare in a minute or two.
-- **A long trial:** You get up to 30 days, with no credit card.
-
-**Cons**
-
-- **Costs more than most here:** Five people pay $145 a month.
-- **Designed for business customers:** It's a weaker fit if you sell to homeowners.
-- **Offline use isn't listed:** Its Google Play page doesn't mention it.
-
-Salesflare works best when your customers are companies and most of your contact with them is by email. If you mainly deal with people by phone or in person, Zoho CRM or Capsule will fit better.
-
-### 9. Omniscient
+### 3. Omniscient
 
 - **Best for:** Finding new businesses to visit
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
 
-[Omniscient](/) is an agentic CRM that covers the sale from finding buyers to closing the deal. It doesn't have an Android app, which is why it's last on this list. You can open it in your phone's browser, but it needs a connection and can't scan cards.
+[Omniscient](/) is an agentic CRM that covers the sale from finding buyers to closing the deal. It doesn't have an Android app. You can open it in your phone's browser, but it needs a connection and can't scan cards.
 
 It's useful for planning the week before you leave. You can ask Otto, its AI agent, for "vineyards and large farms near Fresno, and the person who runs them". You'll get a list with verified work emails, and it can write the first message for you.
 
@@ -392,6 +192,206 @@ Omniscient fits the person who plans the visits and looks for new business custo
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-android&start=crm
 ```
+
+### 4. Bigin by Zoho CRM
+
+- **Best for:** Small teams that want widgets, tablet and watch support
+- **Pricing:** Free for one user, then Express is $7 per user a month billed yearly
+
+Bigin is Zoho's smaller CRM for simple sales processes. Its Android app makes good use of the platform. Home screen widgets show what's next without opening the app, and there's a layout for tablets.
+
+There's also a Wear OS app. You can mark a task as done on your watch, which helps when your hands are full, or show a QR code with your contact details.
+
+Here are Bigin's main features:
+
+- **Mobile apps:** for iPhone, iPad, Android, and Mac
+- **Built-in phone:** make, receive, and record calls, on every plan
+- **Pipelines:** one on Free, three on Express, and five on Premier
+- **Records:** 500 on Free, 50,000 on Express, and 100,000 on Premier
+- **Business card scanner:** on every plan
+- **Automations:** 3 on Free, 30 on Express, and 50 on Premier
+- **Email and WhatsApp:** connect Gmail, Outlook, or WhatsApp Business, from Express
+- **Sequences and AI writing:** from Premier
+
+**Pros**
+
+- **Strong Android support:** Widgets, a tablet layout and a watch app are all available.
+- **Caller ID:** You can see which customer is calling.
+- **Low price:** Five people pay $35 a month on Express.
+- **Built-in phone on every plan:** You can make, receive and record calls.
+
+**Cons**
+
+- **Few pipelines:** Express includes three, so it suits simpler sales.
+- **Email starts on Express:** The free plan doesn't connect your inbox.
+- **Offline use isn't listed:** Its Google Play page doesn't mention it.
+
+Bigin is a very good match for a small team that finds full CRMs too complex. If you later need more pipelines, automation or forecasting, Zoho CRM is the larger product from the same company.
+
+### 5. Nutshell
+
+- **Best for:** Teams that prefer speaking to typing
+- **Pricing:** Foundation is $13 per user a month, billed yearly
+
+Nutshell is a sales CRM with a rebuilt mobile app, released in September 2026. Its most useful feature on the road is voice logging. After a visit you might say, "They want two pumps before May, they're worried about the slope, and they need a quote by Friday." Nutshell's AI picks out the details and logs the visit on the right record.
+
+You can also scan business cards, see your leads on a map and send emails from the app. Summaries of calls made in the app are available too, though they need the Pro plan.
+
+Here are Nutshell's main features:
+
+- **Email sync:** on every plan
+- **Unlimited contacts and storage:** on every plan
+- **Calendar sync:** one-way or two-way, with Google and Office 365
+- **Activity reports and sales quotas:** from Growth
+- **Sales automation:** from Pro
+- **Free help:** live support, onboarding, and moving your data over
+
+**Pros**
+
+- **Meetings logged by voice:** Notes are more likely to be written, and they end up on the right customer.
+- **Card scanning included:** You don't need a separate app.
+- **Support on every plan:** Live help and onboarding are free.
+
+**Cons**
+
+- **Call summaries cost more:** They're on Pro, at $42 a user.
+- **A limit on open leads:** Foundation stops at 100.
+- **A middling rating:** The app has 3.8 stars on Google Play, so test it well first.
+
+Nutshell suits teams whose visit notes are short or often missing. At $65 a month for five people, it's affordable to try. If you work without a signal, choose an app that lists offline use.
+
+### 6. Capsule
+
+- **Best for:** Working in places without a signal
+- **Pricing:** Free for two users, then Starter is $18 per user a month billed yearly
+
+Capsule is a simple CRM for contacts, sales and follow-up projects. According to its Google Play page, you can read, add and update information offline. Some apps only let you view data without a connection, so this matters if you need to record a serial number or set a task on site.
+
+Otherwise, the app is straightforward. You can see a customer's emails and notes, find their address on a map, and start a call or email from their profile. Its page doesn't list card scanning or voice notes.
+
+Here are Capsule's main features:
+
+- **Contacts:** 250 on Free, 30,000 on Starter, and 60,000 on Growth
+- **Sales pipelines:** one on Free and five on Growth
+- **Project boards:** manage the work after you win it, with five on Growth
+- **Email sync:** logs your Gmail and Outlook emails, from Growth
+- **Workflow automations:** from Growth
+- **Reports and dashboards:** forecast, conversions, and lost deals, from Growth
+
+**Pros**
+
+- **Full offline use:** You can add and change records, and they sync later.
+- **Easy to learn:** There are few screens, so it suits less technical colleagues.
+- **Helps after the sale:** Project boards let you plan the work you've won.
+
+**Cons**
+
+- **A small free plan:** It covers two people and 250 contacts.
+- **Email sync is on the second paid plan:** Growth costs $36 a user.
+- **Fewer phone shortcuts:** There's no card scanner or caller ID listed.
+
+Capsule is the right pick if reliable offline work matters more to you than extra features. Five people pay $90 a month on Starter. Teams that need caller ID or check-ins should compare it with Zoho CRM.
+
+### 7. Freshsales
+
+- **Best for:** Offline work on a small budget
+- **Pricing:** Growth is $9 per user a month, billed yearly
+
+Freshsales is a CRM with phone, chat and email built in. Its Android app has an offline mode, so you can check a customer's details without a connection.
+
+It can also scan documents with the camera. If a customer signs a delivery note, you can photograph it and keep it with their record.
+
+The app was last updated in July 2026, while every other app here has been updated since October. That isn't necessarily a problem, but do test it on your team's phones before you buy.
+
+Here are Freshsales' main features:
+
+- **Phone, chat, and email:** built in, from Growth
+- **Kanban view:** see your deals on a board, from Growth
+- **Contact lifecycle stages:** know who's a lead and who's a customer, from Growth
+- **Email templates and custom fields:** from Growth
+- **Basic workflows:** from Growth
+- **Sales sequences:** automated follow-ups, from Pro
+- **Contact scoring:** see who to call first, from Pro
+
+**Pros**
+
+- **Low price for a team:** Five people pay $45 a month.
+- **Offline mode:** Customer details stay available without a signal.
+- **Document scanning:** Signed paperwork can be saved on the spot.
+- **Phone, chat and email included:** You need fewer separate tools.
+
+**Cons**
+
+- **Less recent updates:** July is the oldest date on this list.
+- **Automatic follow-ups cost more:** Sequences are on Pro, at $39 a user.
+
+Freshsales offers a lot for $9 a user, and it's a good option if offline access and price are your main concerns. Use the 14-day trial on your oldest phone to make sure it runs well.
+
+### 8. HubSpot
+
+- **Best for:** Teams whose office already uses HubSpot
+- **Pricing:** Free for two users, then Starter is from $20 per seat a month
+
+HubSpot is a CRM platform with tools for sales, marketing and customer support. All three share one customer database, and the Android app gives field staff access to the same records. New leads from your website form reach your phone as they come in, along with the contact, the deal and the emails so far.
+
+Because everyone sees the same information, a rep on site and a colleague in the office are less likely to quote different prices.
+
+The app has more than a million downloads and 4.5 stars on Google Play.
+
+Here are HubSpot's main features:
+
+- **Mobile app:** for iPhone and Android
+- **Contact management:** every contact with their full history of emails, calls, and notes
+- **Deal pipelines:** see your whole sales cycle on a board and assign tasks
+- **Meeting links:** let people book a time on your calendar
+- **Sequences:** automated follow-ups that stop when someone replies or books, on Professional
+
+**Pros**
+
+- **One record for office and field:** Changes made in either place are visible to both.
+- **Quick access to new leads:** You can follow up from wherever you are.
+- **Popular and well rated:** It has 4.5 stars from a large user base.
+
+**Cons**
+
+- **Few field features listed:** Its page doesn't mention offline work, card scanning or caller ID.
+- **Paid from the third person:** Five people cost $100 a month on Starter.
+- **Expensive to move up:** Professional is $90 to $100 a seat plus $1,500 for onboarding.
+
+HubSpot is the natural choice if your company already uses it. If you're starting fresh and spend your days outside, Zoho CRM gives you more tools for the road at a lower price.
+
+### 9. Salesflare
+
+- **Best for:** Small teams that sell to other companies
+- **Pricing:** Growth is $29 per user a month, billed yearly
+
+Salesflare is a CRM that fills itself in from your emails, calendar and people's email signatures. That saves a lot of typing, which is especially helpful on a phone.
+
+Before a meeting, the app can give you an AI summary of everything that's happened with the customer. It also scans business cards and reminds you when someone needs a follow-up.
+
+Here are Salesflare's main features:
+
+- **Automatic contact details:** pulled from emails, signatures, and social profiles, on every plan
+- **Mobile apps:** for iPhone and Android
+- **Email campaigns:** personalized emails to a list, on every plan
+- **Relationship view:** see who on your team knows whom
+- **Sidebar:** works inside Gmail, Outlook, and LinkedIn, on every plan
+- **No hidden limits:** on contacts, custom fields, or pipelines
+- **Multi-step email workflows:** automatic follow-ups, from Pro
+
+**Pros**
+
+- **Very little data entry:** Most contact details are added for you.
+- **Summaries before meetings:** You can prepare in a minute or two.
+- **A long trial:** You get up to 30 days, with no credit card.
+
+**Cons**
+
+- **Costs more than most here:** Five people pay $145 a month.
+- **Designed for business customers:** It's a weaker fit if you sell to homeowners.
+- **Offline use isn't listed:** Its Google Play page doesn't mention it.
+
+Salesflare works best when your customers are companies and most of your contact with them is by email. If you mainly deal with people by phone or in person, Zoho CRM or Capsule will fit better.
 
 ## How to test a CRM app on your phone
 

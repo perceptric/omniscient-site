@@ -50,190 +50,17 @@ These are the best AI SDR tools:
 
 ```tools
 Tool | Domain | How much it does alone | Starting price | Best for
+Omniscient | tryomniscient.com | Finds, writes, and sorts replies | [$59/seat/month billed yearly](/pricing/) | Outreach and a CRM in one
 Salesforge's Agent Frank | salesforge.ai | All of it, or with you | [$48/month](https://www.salesforge.ai/pricing), plus Frank from $499 | Handing over the whole job
 11x | 11x.ai | Research and writing. Your reps call | [Ask for a price](https://www.11x.ai/) | Larger teams
 Instantly | instantly.ai | Finds people and drafts | [$47/month](https://instantly.ai/pricing) | Trying cold email
 Apollo | apollo.io | Shows you lists and drafts | [$0](https://www.apollo.io/pricing) | Checking each step
 lemlist | lemlist.com | Suggests who and when | [$55/month billed yearly](https://www.lemlist.com/pricing) | Well-timed messages
-Omniscient | tryomniscient.com | Finds, writes, and sorts replies | [$59/seat/month billed yearly](/pricing/) | Outreach and a CRM in one
 Salesforce Agentforce | salesforce.com | You choose | [$0 to start](https://www.salesforce.com/agentforce/pricing/) | Teams on Salesforce
 Clay | clay.com | Whatever you build | [$0](https://www.clay.com/pricing) | Custom research
 ```
 
-### 1. Salesforge's Agent Frank
-
-- **Best for:** Companies that want to hand over the whole job
-- **Pricing:** Salesforge starts at $48 a month, billed monthly. Agent Frank is sold separately, from $499 a month billed every three months
-
-Salesforge is a cold email platform, and Agent Frank is the AI SDR you can add to it. Frank finds people who fit, writes to them, follows up and books meetings.
-
-It has two settings. In co-pilot, it works with you. In auto-pilot, it runs by itself. Starting in co-pilot makes sense, because you'll see how it describes your product before many people read it.
-
-Salesforge says Frank suits deals worth $5,000 to $100,000. Contacts above 2,000 a month cost $0.25 each, and an account manager is included.
-
-Here are the main features you get with Salesforge and Agent Frank:
-
-- **Co-pilot and auto-pilot:** choose how much Frank does alone
-- **Finding and contacting leads:** the search, the writing and the follow-ups
-- **Meeting booking:** interested people go to your calendar
-- **Unlimited senders:** connect as many email addresses as you like
-- **Account manager:** someone to help you with Frank
-
-**Pros**
-
-- **Covers the full job:** Frank goes from finding a contact to booking the meeting, which most tools here don't do by themselves.
-- **You control the pace:** You can move from co-pilot to auto-pilot when you trust the results.
-- **A person to help:** An account manager is included, so you aren't setting it up alone.
-
-**Cons**
-
-- **No self-serve trial:** You need a demo before you can see Frank at work.
-- **A high starting cost:** Three months at $499 comes to $1,497 before you know if it works.
-- **Contacts can add up:** Above 2,000 a month, another 1,000 people cost $250.
-
-Look at Frank if one new customer is worth thousands to you and nobody has time to prospect. If your product costs $50 a month, the numbers are unlikely to work, and Instantly or Apollo is a better place to begin.
-
-### 2. 11x
-
-- **Best for:** Larger teams that also make calls
-- **Pricing:** By quote, after a demo
-
-11x is a company that makes AI sales agents, one for outbound and one for inbound. The outbound agent finds companies, researches each person, and writes emails and social messages. Your reps then make the calls, with the research on screen before they dial.
-
-The inbound agent answers new leads by voice or chat in under a minute. If someone fills in your form at 5 AM, they get a response right away.
-
-It works beside your CRM and keeps both in sync.
-
-Here are 11x's main features:
-
-- **Outbound agent:** research, emails, and social messages
-- **400M contacts:** its own database
-- **Research for calls:** on the screen before you dial
-- **Website visitors:** see who's been looking
-- **Inbound agent:** answers by voice or chat, and books meetings
-- **Objection handling:** helps answer common doubts, such as already having a supplier
-- **CRM sync:** in both directions
-
-**Pros**
-
-- **Outbound and inbound:** One vendor covers new prospects and the leads that come to you.
-- **Better prepared calls:** Reps don't have to look up each company before dialing.
-- **Quick start for its size:** 11x says outbound is running in about two weeks.
-
-**Cons**
-
-- **No public prices:** You can't compare the cost without a sales call.
-- **Needs volume:** A handful of leads a week won't keep the agents busy.
-- **Reps still make outbound calls:** You need people available for that part.
-
-11x is a good match for a company with several reps who should spend their day talking to buyers. It's more than a founder with a list of 200 companies needs.
-
-### 3. Instantly
-
-- **Best for:** Trying an AI SDR without a sales call
-- **Pricing:** $47 a month for 5,000 emails, billed monthly, and leads cost extra
-
-Instantly is a cold email platform with an AI Sales Agent. You enter your website address, and in about 30 seconds the agent has an idea of what you sell and who might buy it. It can then find contacts and draft the emails.
-
-Set aside an hour to correct that first idea. It comes from your homepage, so anything unclear there will show up in your emails.
-
-Its main strength is sending. You can connect as many email accounts as you like, and warm-up is included. The top self-serve plan allows 500,000 emails a month, though a small team should stay far below that.
-
-Here are Instantly's main features:
-
-- **AI Sales Agent:** learns about your business from your website
-- **Unlimited email accounts:** with warm-up, on every plan
-- **450M+ leads:** paid for with separate credits, from $47 a month
-- **A/Z testing:** try different versions of an email
-- **AI Reply Agent:** answers replies, on the $194 bundle
-- **Built-in CRM:** from Hypergrowth, at $107 a month
-
-**Pros**
-
-- **Public prices and a fast start:** You can sign up and send without talking to sales.
-- **Warm-up on every plan:** New addresses build up a good reputation before you send much.
-- **No charge per mailbox:** You can spread emails over several accounts at the same price.
-
-**Cons**
-
-- **Leads are a separate cost:** With contacts included, bundles start at $94 a month.
-- **Automatic replies cost more:** The AI Reply Agent starts on the $194 bundle.
-- **High limits invite mistakes:** Sending too much too soon can harm your domain, so set your own cap.
-
-Instantly is a sensible way to learn if cold email works for you. Expect to pay $94 a month with leads. If you'd like to approve every contact first, Apollo gives you more review along the way.
-
-### 4. Apollo
-
-- **Best for:** People who like to check each step
-- **Pricing:** Free plan, then Basic at $49 per seat a month and Professional at $79, both billed yearly
-
-Apollo is a sales platform that combines a database of business contacts with email campaigns and AI agents. The agents research companies, build a list, write the outreach and follow up, and they ask for your input at key moments.
-
-Free includes a small amount of AI, with 5 assistant chats and research paid for with credits. Apollo suggests Professional for teams that rely on AI features, so it helps to check the limits on your plan first.
-
-Working this way takes a little more of your time than a fully automatic tool. In the first month it's time well spent, because you'll spot poor matches and weak wording before a buyer does.
-
-Here are Apollo's main features:
-
-- **Contact database:** search for people and companies to sell to
-- **Email campaigns:** on every plan, though Free only sends from Gmail
-- **Shared credits:** use them for emails and phone numbers, on every plan
-- **Outlook and other email providers:** on paid plans
-- **Deal pipelines:** track deals next to your outreach
-- **CRM connections:** works with Salesforce and HubSpot
-- **Call recording:** the included minutes depend on your plan, and Apollo suggests Professional for teams that need it
-- **AI notes on your calls:** from Professional
-
-**Pros**
-
-- **You review the work:** Lists and drafts come to you before anything important happens.
-- **A large database:** It has over 240 million contacts, so most business markets are covered.
-- **Free with no time limit:** You can learn how it works before you pay.
-
-**Cons**
-
-- **Heavier AI use points to Professional:** That's $79 a seat, and everyone on the account needs the same plan.
-- **Unused credits expire:** Slow months waste part of what you paid for.
-- **Gmail only on Free:** Outlook users have to start on a paid plan.
-
-Apollo is a low-risk way to start, because you can learn the database and the campaigns on Free. For three people, Basic costs $147 a month and Professional costs $237, both billed yearly. Teams that want the job taken over completely will find it too hands-on.
-
-### 5. lemlist
-
-- **Best for:** Contacting people when something has just changed
-- **Pricing:** $55 a month, billed yearly, for the Email plan
-
-lemlist is an outreach platform for contacting prospects by email, LinkedIn and other channels. Its agents watch for buying signals, such as a company that's growing. When they find one, they suggest who to contact and a sequence to send. A message about something recent gives the reader a clear reason to answer.
-
-The aim is to send fewer emails, each at a better moment. The Email plan covers unlimited users and up to 50,000 emails a month.
-
-Multichannel adds texts, calls and LinkedIn. Be careful with the last one: LinkedIn [doesn't allow unauthorized tools](https://www.linkedin.com/help/linkedin/answer/a1341387) that automate activity on its website, and it can restrict your account.
-
-Here are lemlist's main features:
-
-- **Intent signal agents:** spot a reason to get in touch
-- **650M+ contacts:** find people in its database
-- **Email campaigns:** up to 50,000 emails a month on the Email plan
-- **Warm-up:** gets your email addresses ready
-- **Unified inbox:** all your replies together
-- **LinkedIn and texts:** on Multichannel
-- **CRM connections and API:** including HubSpot, Pipedrive, and Salesforce
-
-**Pros**
-
-- **Relevant timing:** Signals help you explain why you're writing now.
-- **Unlimited users on Email:** A team of five pays the same $55 as one person.
-- **Credits roll over:** What you don't use this month isn't lost.
-
-**Cons**
-
-- **Multichannel is priced per person:** It costs $87 per user a month, billed yearly.
-- **You run the campaigns:** The agents make suggestions, and the rest is up to you.
-- **No free plan:** You get a 14-day trial.
-
-Choose lemlist if you'd rather write to 50 well-chosen companies than 1,000 random ones. For a small team that only sends email, $55 in total is good value. If you want an agent that also books the meeting, look at Agent Frank.
-
-### 6. Omniscient
+### 1. Omniscient
 
 - **Best for:** Small B2B teams that want outreach and a CRM in one place
 - **Pricing:** $59 per seat a month, billed yearly, with every feature and 500 verified contacts a month
@@ -287,6 +114,179 @@ Omniscient fits a small team that writes to a focused list and wants to keep eve
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-sdr-tools&start=crm
 ```
+
+### 2. Salesforge's Agent Frank
+
+- **Best for:** Companies that want to hand over the whole job
+- **Pricing:** Salesforge starts at $48 a month, billed monthly. Agent Frank is sold separately, from $499 a month billed every three months
+
+Salesforge is a cold email platform, and Agent Frank is the AI SDR you can add to it. Frank finds people who fit, writes to them, follows up and books meetings.
+
+It has two settings. In co-pilot, it works with you. In auto-pilot, it runs by itself. Starting in co-pilot makes sense, because you'll see how it describes your product before many people read it.
+
+Salesforge says Frank suits deals worth $5,000 to $100,000. Contacts above 2,000 a month cost $0.25 each, and an account manager is included.
+
+Here are the main features you get with Salesforge and Agent Frank:
+
+- **Co-pilot and auto-pilot:** choose how much Frank does alone
+- **Finding and contacting leads:** the search, the writing and the follow-ups
+- **Meeting booking:** interested people go to your calendar
+- **Unlimited senders:** connect as many email addresses as you like
+- **Account manager:** someone to help you with Frank
+
+**Pros**
+
+- **Covers the full job:** Frank goes from finding a contact to booking the meeting, which most tools here don't do by themselves.
+- **You control the pace:** You can move from co-pilot to auto-pilot when you trust the results.
+- **A person to help:** An account manager is included, so you aren't setting it up alone.
+
+**Cons**
+
+- **No self-serve trial:** You need a demo before you can see Frank at work.
+- **A high starting cost:** Three months at $499 comes to $1,497 before you know if it works.
+- **Contacts can add up:** Above 2,000 a month, another 1,000 people cost $250.
+
+Look at Frank if one new customer is worth thousands to you and nobody has time to prospect. If your product costs $50 a month, the numbers are unlikely to work, and Instantly or Apollo is a better place to begin.
+
+### 3. 11x
+
+- **Best for:** Larger teams that also make calls
+- **Pricing:** By quote, after a demo
+
+11x is a company that makes AI sales agents, one for outbound and one for inbound. The outbound agent finds companies, researches each person, and writes emails and social messages. Your reps then make the calls, with the research on screen before they dial.
+
+The inbound agent answers new leads by voice or chat in under a minute. If someone fills in your form at 5 AM, they get a response right away.
+
+It works beside your CRM and keeps both in sync.
+
+Here are 11x's main features:
+
+- **Outbound agent:** research, emails, and social messages
+- **400M contacts:** its own database
+- **Research for calls:** on the screen before you dial
+- **Website visitors:** see who's been looking
+- **Inbound agent:** answers by voice or chat, and books meetings
+- **Objection handling:** helps answer common doubts, such as already having a supplier
+- **CRM sync:** in both directions
+
+**Pros**
+
+- **Outbound and inbound:** One vendor covers new prospects and the leads that come to you.
+- **Better prepared calls:** Reps don't have to look up each company before dialing.
+- **Quick start for its size:** 11x says outbound is running in about two weeks.
+
+**Cons**
+
+- **No public prices:** You can't compare the cost without a sales call.
+- **Needs volume:** A handful of leads a week won't keep the agents busy.
+- **Reps still make outbound calls:** You need people available for that part.
+
+11x is a good match for a company with several reps who should spend their day talking to buyers. It's more than a founder with a list of 200 companies needs.
+
+### 4. Instantly
+
+- **Best for:** Trying an AI SDR without a sales call
+- **Pricing:** $47 a month for 5,000 emails, billed monthly, and leads cost extra
+
+Instantly is a cold email platform with an AI Sales Agent. You enter your website address, and in about 30 seconds the agent has an idea of what you sell and who might buy it. It can then find contacts and draft the emails.
+
+Set aside an hour to correct that first idea. It comes from your homepage, so anything unclear there will show up in your emails.
+
+Its main strength is sending. You can connect as many email accounts as you like, and warm-up is included. The top self-serve plan allows 500,000 emails a month, though a small team should stay far below that.
+
+Here are Instantly's main features:
+
+- **AI Sales Agent:** learns about your business from your website
+- **Unlimited email accounts:** with warm-up, on every plan
+- **450M+ leads:** paid for with separate credits, from $47 a month
+- **A/Z testing:** try different versions of an email
+- **AI Reply Agent:** answers replies, on the $194 bundle
+- **Built-in CRM:** from Hypergrowth, at $107 a month
+
+**Pros**
+
+- **Public prices and a fast start:** You can sign up and send without talking to sales.
+- **Warm-up on every plan:** New addresses build up a good reputation before you send much.
+- **No charge per mailbox:** You can spread emails over several accounts at the same price.
+
+**Cons**
+
+- **Leads are a separate cost:** With contacts included, bundles start at $94 a month.
+- **Automatic replies cost more:** The AI Reply Agent starts on the $194 bundle.
+- **High limits invite mistakes:** Sending too much too soon can harm your domain, so set your own cap.
+
+Instantly is a sensible way to learn if cold email works for you. Expect to pay $94 a month with leads. If you'd like to approve every contact first, Apollo gives you more review along the way.
+
+### 5. Apollo
+
+- **Best for:** People who like to check each step
+- **Pricing:** Free plan, then Basic at $49 per seat a month and Professional at $79, both billed yearly
+
+Apollo is a sales platform that combines a database of business contacts with email campaigns and AI agents. The agents research companies, build a list, write the outreach and follow up, and they ask for your input at key moments.
+
+Free includes a small amount of AI, with 5 assistant chats and research paid for with credits. Apollo suggests Professional for teams that rely on AI features, so it helps to check the limits on your plan first.
+
+Working this way takes a little more of your time than a fully automatic tool. In the first month it's time well spent, because you'll spot poor matches and weak wording before a buyer does.
+
+Here are Apollo's main features:
+
+- **Contact database:** search for people and companies to sell to
+- **Email campaigns:** on every plan, though Free only sends from Gmail
+- **Shared credits:** use them for emails and phone numbers, on every plan
+- **Outlook and other email providers:** on paid plans
+- **Deal pipelines:** track deals next to your outreach
+- **CRM connections:** works with Salesforce and HubSpot
+- **Call recording:** the included minutes depend on your plan, and Apollo suggests Professional for teams that need it
+- **AI notes on your calls:** from Professional
+
+**Pros**
+
+- **You review the work:** Lists and drafts come to you before anything important happens.
+- **A large database:** It has over 240 million contacts, so most business markets are covered.
+- **Free with no time limit:** You can learn how it works before you pay.
+
+**Cons**
+
+- **Heavier AI use points to Professional:** That's $79 a seat, and everyone on the account needs the same plan.
+- **Unused credits expire:** Slow months waste part of what you paid for.
+- **Gmail only on Free:** Outlook users have to start on a paid plan.
+
+Apollo is a low-risk way to start, because you can learn the database and the campaigns on Free. For three people, Basic costs $147 a month and Professional costs $237, both billed yearly. Teams that want the job taken over completely will find it too hands-on.
+
+### 6. lemlist
+
+- **Best for:** Contacting people when something has just changed
+- **Pricing:** $55 a month, billed yearly, for the Email plan
+
+lemlist is an outreach platform for contacting prospects by email, LinkedIn and other channels. Its agents watch for buying signals, such as a company that's growing. When they find one, they suggest who to contact and a sequence to send. A message about something recent gives the reader a clear reason to answer.
+
+The aim is to send fewer emails, each at a better moment. The Email plan covers unlimited users and up to 50,000 emails a month.
+
+Multichannel adds texts, calls and LinkedIn. Be careful with the last one: LinkedIn [doesn't allow unauthorized tools](https://www.linkedin.com/help/linkedin/answer/a1341387) that automate activity on its website, and it can restrict your account.
+
+Here are lemlist's main features:
+
+- **Intent signal agents:** spot a reason to get in touch
+- **650M+ contacts:** find people in its database
+- **Email campaigns:** up to 50,000 emails a month on the Email plan
+- **Warm-up:** gets your email addresses ready
+- **Unified inbox:** all your replies together
+- **LinkedIn and texts:** on Multichannel
+- **CRM connections and API:** including HubSpot, Pipedrive, and Salesforce
+
+**Pros**
+
+- **Relevant timing:** Signals help you explain why you're writing now.
+- **Unlimited users on Email:** A team of five pays the same $55 as one person.
+- **Credits roll over:** What you don't use this month isn't lost.
+
+**Cons**
+
+- **Multichannel is priced per person:** It costs $87 per user a month, billed yearly.
+- **You run the campaigns:** The agents make suggestions, and the rest is up to you.
+- **No free plan:** You get a 14-day trial.
+
+Choose lemlist if you'd rather write to 50 well-chosen companies than 1,000 random ones. For a small team that only sends email, $55 in total is good value. If you want an agent that also books the meeting, look at Agent Frank.
 
 ### 7. Salesforce Agentforce
 

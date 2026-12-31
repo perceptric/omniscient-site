@@ -57,12 +57,12 @@ Here are the 8 tools, with the part of the job each one helps with:
 Tool | Domain | Helps with | Starts at | Best for
 Affinity | affinity.co | Relationships | [$2,000 per user a year](https://www.affinity.co/pricing) | Deals that come through people you know
 Claude | claude.ai | Reading and models | [$0](https://claude.com/pricing) | The data room
+Omniscient | tryomniscient.com | Finding and following up | [$59 per seat a month](/pricing/) | Writing to owners directly
 ZoomInfo | zoominfo.com | Finding companies | [$3,000 a year](https://www.zoominfo.com/pricing) | Targets with a management team
 Clay | clay.com | Finding companies | [$0](https://www.clay.com/pricing) | Very specific searches
 Fireflies | fireflies.ai | Calls | [$0](https://fireflies.ai/pricing) | Expert and management calls
 ChatGPT | chatgpt.com | Learning | [$0](https://chatgpt.com/pricing) | Getting to know an industry
 Zapier | zapier.com | Reporting | [$0](https://zapier.com/pricing) | Collecting portfolio numbers
-Omniscient | tryomniscient.com | Finding and following up | [$59 per seat a month](/pricing/) | Writing to owners directly
 ```
 
 ### 1. Affinity
@@ -139,182 +139,7 @@ Here are Claude's main features:
 
 Claude is the strongest choice here for the reading part of a deal. Five people on Team pay $100 a month, billed yearly. Review its work as you would a junior colleague's. If your NDAs rule out AI tools altogether, keep it for public research and internal drafts.
 
-### 3. ZoomInfo
-
-- **Best for:** Finding targets that are big enough to have a finance director
-- **Pricing:** Packages start at $3,000 a year
-
-ZoomInfo is a database of companies and the people who run them. It's sold mainly to sales teams, but the same information helps a buyer: how a company is structured, who leads it and how to reach them.
-
-It's most useful for add-ons, which is when a company you own buys a smaller one. If you already owned a business that installs playgrounds, you could look for similar companies in nearby states and get the names of their managers.
-
-Coverage of very small companies is the main thing to check. Use the free trial to look up ten small businesses you already know, and see how many appear with correct details.
-
-Here are ZoomInfo's main features:
-
-- **Company and contact data:** work emails, direct phone numbers, and mobile numbers
-- **Company insights:** size, structure, and who owns what
-- **AI chat and agents:** ask questions and hand over research, from Starter
-- **Conversation intelligence:** call recording and analysis with Chorus, from Starter
-- **CRM enrichment:** fill in missing details in your CRM, with enough credits for basic use on Pro
-- **Pay once per record:** updates to a record are free for 12 months, on every package
-
-**Pros**
-
-- **Shows company structure:** You can see parents and subsidiaries, which helps when a target belongs to a group.
-- **Company and contact data together:** You find the business and the person to write to in one search.
-- **Free updates for a year:** A target you've already looked up stays current without another charge.
-
-**Cons**
-
-- **CRM enrichment can cost much more:** The first package ZoomInfo describes as having enough credits for it is Pro, from $10,000 a year.
-- **Sold through a sales team:** You have to talk to them to get your exact price.
-- **Features you may not use:** Much of it is designed for outbound sales teams.
-
-ZoomInfo is worth trialing if your targets have a few hundred people and a management team. Budget at least $3,000 a year. If you usually buy businesses run by one owner, Clay's website research may find companies that a database misses.
-
-### 4. Clay
-
-- **Best for:** Searches that no database has a filter for
-- **Pricing:** Free, then Flex is $50 a month
-
-Clay is a data platform that finds and fills in details about companies and people. It looks like a spreadsheet, and each column can research something about the companies in it. That makes it useful for testing an investment idea.
-
-Suppose you want metal companies in five states, founded before 2000, where the founder's last name is in the company name, since that often points to family ownership. No database offers that filter. In Clay, you'd build a list of companies and add the question as a column. Its AI agent, Claygent, then visits each website and fills in the answer.
-
-Check the first 20 rows yourself before you run 200. You'll usually find a way to word the question better.
-
-Here are Clay's main features:
-
-- **Claygent:** an AI agent that researches each company on the web, on every plan
-- **Company and people search:** up to 2,000 results every 30 days on Free, and 50,000 on Flex
-- **[150+ data providers](https://www.clay.com/pricing):** buy data from many sources in one place
-- **Waterfalls:** if one provider doesn't have an email, it tries the next, on every plan
-- **Unlimited seats:** on every plan
-- **Phone numbers:** from Flex
-- **Job change and company news signals:** from Launch
-- **CRM sync:** from Growth
-- **Reasoning trace:** see how the agent got to its answer
-
-**Pros**
-
-- **Finds less obvious targets:** You can search by details other buyers may not have thought to check.
-- **No charge per person:** Everyone at the firm can use it on any plan.
-- **Free to test an idea:** The free plan is enough for one small search.
-
-**Cons**
-
-- **Takes time to learn:** Someone at the firm has to own it.
-- **Costs vary:** Credits and actions add up, so a broad search can cost more than planned.
-- **CRM sync is on a high plan:** Growth starts at $495 a month if you pay monthly.
-
-Clay is a strong choice for a firm with a specific thesis and someone who enjoys research. The whole team can work on Flex for $50 a month. If nobody has time to learn it, or your targets are already in a database, ZoomInfo will take less effort.
-
-### 5. Fireflies
-
-- **Best for:** Calls with experts, customers and management
-- **Pricing:** Free, then Pro is $10 per seat a month, billed yearly
-
-Fireflies is an AI notetaker that records calls and transcribes them. You can then search all of your calls at once. During due diligence, that helps you connect what different people said.
-
-Say you speak to six people who know the playground industry. Later in the week, you remember that someone raised a concern about steel prices. A search for "steel" could show that three of them mentioned it, which makes it a question to raise with management.
-
-Ask permission before you record each call. Expert networks, the companies that arrange these conversations, often have their own rules, and so do some countries.
-
-Here are Fireflies' main features:
-
-- **Transcription:** in 100+ languages, on every plan
-- **Meeting apps:** works with Zoom, Google Meet, Teams, and more
-- **AI summaries:** limited on Free, unlimited from Pro
-- **AskFred:** ask an AI assistant about your meetings, on every plan
-- **Search across meetings:** find a word in every call
-- **No-bot option:** the Chrome extension can record Google Meet without a bot
-- **Recording uploads:** add audio or video you already have
-- **Private storage and custom data retention:** on Enterprise
-- **SSO and audit logs:** on Enterprise
-
-**Pros**
-
-- **Low cost:** At $10 a seat, it's one of the cheapest paid tools on this list.
-- **Works across languages:** That helps if you buy companies in more than one country.
-- **Patterns across calls:** Search shows when several people raise the same issue.
-
-**Cons**
-
-- **Small free allowance:** Free gives your whole team 400 minutes of storage.
-- **People may hold back:** A visible bot can make a source more careful about what they say.
-- **Strict data controls cost more:** Private storage and custom retention need Enterprise, at $39 a seat, billed yearly.
-
-Fireflies is good value for firms that make many calls on each deal. Five people on Business pay $95 a month, billed yearly. With only a few calls a month, or sources who don't want to be recorded, written notes will do.
-
-### 6. ChatGPT
-
-- **Best for:** Learning about an industry before a meeting
-- **Pricing:** Free, then Plus is $20 a month
-
-ChatGPT is OpenAI's general AI assistant. For a deal team, it's most helpful early on, when you need to understand an unfamiliar business before you meet the owner.
-
-You could ask how playground equipment is made, what its buyers care about, and what tends to go wrong in that kind of company. In about 20 minutes, you'd have enough background to ask better questions.
-
-Treat its answers as a starting point for your own research. If it says a market is growing, find the original figure before it goes into a memo. Keep the seller's numbers out of personal accounts.
-
-Here are ChatGPT's main features:
-
-- **Text chats:** unlimited for everyday use, even on Free
-- **Deep research:** longer reports on a topic, limited on Free and expanded on Plus
-- **File uploads and data analysis:** limited on Free
-- **Projects:** group chats and files by topic
-- **Scheduled tasks:** ask for something regularly, expanded on Plus
-- **Office add-ins:** for Excel, Word, and PowerPoint
-- **Business and Enterprise plans:** made for companies
-
-**Pros**
-
-- **Little training needed:** You ask in plain language, and many people have used it already.
-- **Generous free plan:** Everyday questions don't require a subscription.
-- **Longer reports when you need them:** Deep research can collect sources on a market for you to check.
-
-**Cons**
-
-- **Facts need checking:** Figures can be out of date or wrong.
-- **Personal plans aren't for deal data:** Free, Go and Plus are designed for individuals, and you have to opt out of training.
-- **Overlaps with Claude:** Paying for both is hard to justify at a small firm.
-
-ChatGPT on Free is enough for industry background. If you want one main assistant for the firm, choose between this and Claude, then pay for the business version. Plus costs $20 a month per person, and it isn't the right plan for confidential documents.
-
-### 7. Zapier
-
-- **Best for:** Getting monthly numbers from the companies you own
-- **Pricing:** Free, then Professional starts at $19.99 a month, billed yearly
-
-Zapier is an automation tool that connects apps, so that an event in one starts an action in another. In private equity, it can take over the routine part of portfolio reporting.
-
-If you own nine companies, someone probably spends time each month asking nine finance teams for their numbers and copying them into one sheet. Zapier could send each company a form on the first of the month, add the answers to that sheet, and post a message in Slack when they arrive. Your team can start with the analysis.
-
-Here are Zapier's main features:
-
-- **10,000+ apps:** including Gmail, Slack, and Google Sheets
-- **Zaps:** automations with two steps on Free, and more from Professional
-- **Webhooks:** connect tools that aren't on the list, from Professional
-- **Zapier MCP:** lets AI apps like Claude and ChatGPT use your other tools, on every plan
-- **Shared Zaps for up to 25 people:** on Team
-- **Single sign-on:** from Team
-
-**Pros**
-
-- **Fits the tools you have:** Portfolio companies can keep their own apps, since it connects to more than 10,000.
-- **No code:** An analyst can build a simple automation without a developer.
-- **Free allowance:** 100 tasks a month covers a small reporting form.
-
-**Cons**
-
-- **Charged by task:** Every action counts, so busy months cost more.
-- **Changes can break it:** If a company edits its spreadsheet, someone has to update the automation.
-- **Financial data passes through it:** Check that each company agrees before you set it up.
-
-Zapier is a low-cost way to remove a monthly chore, starting at $19.99 for the firm. It suits firms with several portfolio companies that report in the same format. If you own one or two, a calendar reminder and a shared template will be simpler.
-
-### 8. Omniscient
+### 3. Omniscient
 
 - **Best for:** Firms that write to owners before there's a banker involved
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
@@ -371,6 +196,181 @@ Omniscient fits firms that source their own deals and build relationships over y
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-tools-for-private-equity&start=crm
 ```
+
+### 4. ZoomInfo
+
+- **Best for:** Finding targets that are big enough to have a finance director
+- **Pricing:** Packages start at $3,000 a year
+
+ZoomInfo is a database of companies and the people who run them. It's sold mainly to sales teams, but the same information helps a buyer: how a company is structured, who leads it and how to reach them.
+
+It's most useful for add-ons, which is when a company you own buys a smaller one. If you already owned a business that installs playgrounds, you could look for similar companies in nearby states and get the names of their managers.
+
+Coverage of very small companies is the main thing to check. Use the free trial to look up ten small businesses you already know, and see how many appear with correct details.
+
+Here are ZoomInfo's main features:
+
+- **Company and contact data:** work emails, direct phone numbers, and mobile numbers
+- **Company insights:** size, structure, and who owns what
+- **AI chat and agents:** ask questions and hand over research, from Starter
+- **Conversation intelligence:** call recording and analysis with Chorus, from Starter
+- **CRM enrichment:** fill in missing details in your CRM, with enough credits for basic use on Pro
+- **Pay once per record:** updates to a record are free for 12 months, on every package
+
+**Pros**
+
+- **Shows company structure:** You can see parents and subsidiaries, which helps when a target belongs to a group.
+- **Company and contact data together:** You find the business and the person to write to in one search.
+- **Free updates for a year:** A target you've already looked up stays current without another charge.
+
+**Cons**
+
+- **CRM enrichment can cost much more:** The first package ZoomInfo describes as having enough credits for it is Pro, from $10,000 a year.
+- **Sold through a sales team:** You have to talk to them to get your exact price.
+- **Features you may not use:** Much of it is designed for outbound sales teams.
+
+ZoomInfo is worth trialing if your targets have a few hundred people and a management team. Budget at least $3,000 a year. If you usually buy businesses run by one owner, Clay's website research may find companies that a database misses.
+
+### 5. Clay
+
+- **Best for:** Searches that no database has a filter for
+- **Pricing:** Free, then Flex is $50 a month
+
+Clay is a data platform that finds and fills in details about companies and people. It looks like a spreadsheet, and each column can research something about the companies in it. That makes it useful for testing an investment idea.
+
+Suppose you want metal companies in five states, founded before 2000, where the founder's last name is in the company name, since that often points to family ownership. No database offers that filter. In Clay, you'd build a list of companies and add the question as a column. Its AI agent, Claygent, then visits each website and fills in the answer.
+
+Check the first 20 rows yourself before you run 200. You'll usually find a way to word the question better.
+
+Here are Clay's main features:
+
+- **Claygent:** an AI agent that researches each company on the web, on every plan
+- **Company and people search:** up to 2,000 results every 30 days on Free, and 50,000 on Flex
+- **[150+ data providers](https://www.clay.com/pricing):** buy data from many sources in one place
+- **Waterfalls:** if one provider doesn't have an email, it tries the next, on every plan
+- **Unlimited seats:** on every plan
+- **Phone numbers:** from Flex
+- **Job change and company news signals:** from Launch
+- **CRM sync:** from Growth
+- **Reasoning trace:** see how the agent got to its answer
+
+**Pros**
+
+- **Finds less obvious targets:** You can search by details other buyers may not have thought to check.
+- **No charge per person:** Everyone at the firm can use it on any plan.
+- **Free to test an idea:** The free plan is enough for one small search.
+
+**Cons**
+
+- **Takes time to learn:** Someone at the firm has to own it.
+- **Costs vary:** Credits and actions add up, so a broad search can cost more than planned.
+- **CRM sync is on a high plan:** Growth starts at $495 a month if you pay monthly.
+
+Clay is a strong choice for a firm with a specific thesis and someone who enjoys research. The whole team can work on Flex for $50 a month. If nobody has time to learn it, or your targets are already in a database, ZoomInfo will take less effort.
+
+### 6. Fireflies
+
+- **Best for:** Calls with experts, customers and management
+- **Pricing:** Free, then Pro is $10 per seat a month, billed yearly
+
+Fireflies is an AI notetaker that records calls and transcribes them. You can then search all of your calls at once. During due diligence, that helps you connect what different people said.
+
+Say you speak to six people who know the playground industry. Later in the week, you remember that someone raised a concern about steel prices. A search for "steel" could show that three of them mentioned it, which makes it a question to raise with management.
+
+Ask permission before you record each call. Expert networks, the companies that arrange these conversations, often have their own rules, and so do some countries.
+
+Here are Fireflies' main features:
+
+- **Transcription:** in 100+ languages, on every plan
+- **Meeting apps:** works with Zoom, Google Meet, Teams, and more
+- **AI summaries:** limited on Free, unlimited from Pro
+- **AskFred:** ask an AI assistant about your meetings, on every plan
+- **Search across meetings:** find a word in every call
+- **No-bot option:** the Chrome extension can record Google Meet without a bot
+- **Recording uploads:** add audio or video you already have
+- **Private storage and custom data retention:** on Enterprise
+- **SSO and audit logs:** on Enterprise
+
+**Pros**
+
+- **Low cost:** At $10 a seat, it's one of the cheapest paid tools on this list.
+- **Works across languages:** That helps if you buy companies in more than one country.
+- **Patterns across calls:** Search shows when several people raise the same issue.
+
+**Cons**
+
+- **Small free allowance:** Free gives your whole team 400 minutes of storage.
+- **People may hold back:** A visible bot can make a source more careful about what they say.
+- **Strict data controls cost more:** Private storage and custom retention need Enterprise, at $39 a seat, billed yearly.
+
+Fireflies is good value for firms that make many calls on each deal. Five people on Business pay $95 a month, billed yearly. With only a few calls a month, or sources who don't want to be recorded, written notes will do.
+
+### 7. ChatGPT
+
+- **Best for:** Learning about an industry before a meeting
+- **Pricing:** Free, then Plus is $20 a month
+
+ChatGPT is OpenAI's general AI assistant. For a deal team, it's most helpful early on, when you need to understand an unfamiliar business before you meet the owner.
+
+You could ask how playground equipment is made, what its buyers care about, and what tends to go wrong in that kind of company. In about 20 minutes, you'd have enough background to ask better questions.
+
+Treat its answers as a starting point for your own research. If it says a market is growing, find the original figure before it goes into a memo. Keep the seller's numbers out of personal accounts.
+
+Here are ChatGPT's main features:
+
+- **Text chats:** unlimited for everyday use, even on Free
+- **Deep research:** longer reports on a topic, limited on Free and expanded on Plus
+- **File uploads and data analysis:** limited on Free
+- **Projects:** group chats and files by topic
+- **Scheduled tasks:** ask for something regularly, expanded on Plus
+- **Office add-ins:** for Excel, Word, and PowerPoint
+- **Business and Enterprise plans:** made for companies
+
+**Pros**
+
+- **Little training needed:** You ask in plain language, and many people have used it already.
+- **Generous free plan:** Everyday questions don't require a subscription.
+- **Longer reports when you need them:** Deep research can collect sources on a market for you to check.
+
+**Cons**
+
+- **Facts need checking:** Figures can be out of date or wrong.
+- **Personal plans aren't for deal data:** Free, Go and Plus are designed for individuals, and you have to opt out of training.
+- **Overlaps with Claude:** Paying for both is hard to justify at a small firm.
+
+ChatGPT on Free is enough for industry background. If you want one main assistant for the firm, choose between this and Claude, then pay for the business version. Plus costs $20 a month per person, and it isn't the right plan for confidential documents.
+
+### 8. Zapier
+
+- **Best for:** Getting monthly numbers from the companies you own
+- **Pricing:** Free, then Professional starts at $19.99 a month, billed yearly
+
+Zapier is an automation tool that connects apps, so that an event in one starts an action in another. In private equity, it can take over the routine part of portfolio reporting.
+
+If you own nine companies, someone probably spends time each month asking nine finance teams for their numbers and copying them into one sheet. Zapier could send each company a form on the first of the month, add the answers to that sheet, and post a message in Slack when they arrive. Your team can start with the analysis.
+
+Here are Zapier's main features:
+
+- **10,000+ apps:** including Gmail, Slack, and Google Sheets
+- **Zaps:** automations with two steps on Free, and more from Professional
+- **Webhooks:** connect tools that aren't on the list, from Professional
+- **Zapier MCP:** lets AI apps like Claude and ChatGPT use your other tools, on every plan
+- **Shared Zaps for up to 25 people:** on Team
+- **Single sign-on:** from Team
+
+**Pros**
+
+- **Fits the tools you have:** Portfolio companies can keep their own apps, since it connects to more than 10,000.
+- **No code:** An analyst can build a simple automation without a developer.
+- **Free allowance:** 100 tasks a month covers a small reporting form.
+
+**Cons**
+
+- **Charged by task:** Every action counts, so busy months cost more.
+- **Changes can break it:** If a company edits its spreadsheet, someone has to update the automation.
+- **Financial data passes through it:** Check that each company agrees before you set it up.
+
+Zapier is a low-cost way to remove a monthly chore, starting at $19.99 for the firm. It suits firms with several portfolio companies that report in the same format. If you own one or two, a calendar reminder and a shared template will be simpler.
 
 ## What should you never paste into an AI tool?
 

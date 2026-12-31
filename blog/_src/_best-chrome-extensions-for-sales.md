@@ -37,277 +37,7 @@ Pick the one or two moments that cost you the most time, and start with a tool f
 
 ## The 8 best Chrome extensions for sales
 
-### 1. HubSpot Sales
-
-- **Best for:** Free email tracking and templates in Gmail or Outlook
-- **Pricing:** [Free for two users](https://www.hubspot.com/products/sales), then from $20 per seat a month
-
-HubSpot Sales is a browser extension that connects your email inbox to HubSpot's CRM. It adds tracking to the email you're already writing. Tick a box before you send, and you'll get a notification when the message is opened or a link is clicked. The activity is saved on the contact in HubSpot's free CRM.
-
-Treat opens as a hint. Some mail apps load images by themselves, which can count as an open even though nobody read the email. For the same reason, it's better not to mention to a customer that you saw them open it.
-
-Here are HubSpot Sales' main features:
-
-- **Open and click tracking:** with notifications, on the free plan
-- **Email templates:** insert a saved message as you write
-- **CRM logging:** emails are recorded on the contact
-- **Contact details beside the email:** see a person's history while you reply
-- **Gmail, Outlook and Office 365:** all supported on desktop
-- **Sequences:** automated follow-ups, on Professional
-
-**Pros**
-
-- **Useful at no cost:** Tracking and templates cover what many small teams need.
-- **Works in both major inboxes:** Mixed teams on Gmail and Outlook can use the same tool.
-- **A CRM comes with it:** Your contacts and emails are organized from the first day.
-
-**Cons**
-
-- **Automated follow-ups are expensive:** Sequences need Professional, at $90 to $100 a seat.
-- **Takes up screen space:** The side panel can feel crowded on a small laptop.
-- **Open data isn't exact:** Privacy features in some mail apps affect the count.
-
-**Pricing (per seat):**
-
-- Free: $0 for two users
-- Starter: from $20/month
-- Professional: $90 to $100/month, by how you pay
-- Enterprise: from $150/month
-
-HubSpot Sales is the best free option on this list, and a safe first choice for one or two people. If you mainly want automated follow-ups, Mixmax offers them for less.
-
-### 2. Mixmax
-
-- **Best for:** Gmail users who book meetings and send quotes by email
-- **Pricing:** [Free for 50 recipients a month](https://www.mixmax.com/pricing), then $29 per user a month for 100, billed yearly
-
-Mixmax is a sales engagement tool that adds scheduling, tracking and automatic follow-ups to Gmail. You can place your available times, a poll or a button inside an email, so the customer can answer with one click. If nobody replies, a sequence follows up after the number of days you set.
-
-You pay by how many people you add to sequences each month. Every paid plan has all the features, so moving up only buys more recipients.
-
-Here are Mixmax's main features:
-
-- **One-click scheduling:** show free times inside the email
-- **Polls and buttons:** collect a quick answer without a form
-- **Sequences:** follow-ups that stop when someone replies
-- **Tracking:** opens, clicks and replies
-- **Templates and snippets:** for messages you send often
-- **CRM sync:** on every paid plan
-
-**Pros**
-
-- **Easier for customers to reply:** Choosing a time takes one click instead of several emails.
-- **Fast to learn:** It works inside Gmail, so there's little to set up.
-- **No features held back:** The $29 plan includes the same tools as the higher ones.
-
-**Cons**
-
-- **Gmail only:** Outlook users will need something else.
-- **Cost follows volume:** Going from 100 to 1,500 recipients raises the price from $29 to $89.
-- **Doesn't replace a CRM:** You'll still need somewhere to track deals.
-
-**Pricing (per user, billed yearly):**
-
-- Free: $0 for 50 people a month
-- $29/month for 100 people
-- $89/month for 1,500 people
-- 14-day trial
-
-Mixmax is worth it if arranging meetings takes up a lot of your week. A team that sends large outreach campaigns should compare Apollo, since Mixmax becomes costly at high volume.
-
-### 3. Streak
-
-- **Best for:** Managing deals without leaving Gmail
-- **Pricing:** [Free for the email tools](https://www.streak.com/pricing). Pipelines start at $49 per user a month, billed yearly
-
-Streak is a CRM built into Gmail. Your pipeline appears as a list in the inbox, and each deal holds its emails, files and notes. If you handle nearly all your sales by email, you may not need another app open.
-
-The free plan is useful without the CRM. It includes email tracking, snippets and up to 50 mail merge emails a day.
-
-Here are Streak's main features:
-
-- **Pipelines in Gmail:** on every paid plan
-- **Email and link tracking:** also on Free
-- **Mail merge:** 50 sends a day on Free, and more when you pay
-- **Contact enrichment:** fills in details about people, on paid plans
-- **MCP:** work with your deals from Claude, ChatGPT or Gemini, on paid plans
-- **Automations and integrations:** Zapier, Slack and Calendly, from Pro+
-
-**Pros**
-
-- **One place to work:** You update a deal from the email that changed it.
-- **Good free tools:** Tracking and small mail merges cost nothing.
-- **No record limits:** Paid plans have unlimited contacts and pipelines.
-
-**Cons**
-
-- **A big step up in price:** Moving from Free to deal tracking costs $49 a user.
-- **It changes your inbox:** Some people like the extra columns, and others find them distracting.
-- **Everyone pays the same:** The whole team shares one plan, and there are no view-only seats.
-
-**Pricing (per user, billed yearly):**
-
-- Free: $0 for the Gmail tools, with no pipelines
-- Pro: $49/month
-- Pro+: $69/month
-- Enterprise: $129/month
-
-Choose Streak if your team works in Gmail and wants to keep it that way. Teams on Outlook, or with managers who only check numbers, will find better value in a separate CRM.
-
-### 4. Apollo
-
-- **Best for:** Finding contacts at a company while you're on its website
-- **Pricing:** [Free to install and start](https://www.apollo.io/pricing). Paid plans begin at $49 per seat a month, billed yearly
-
-Apollo is a sales platform that combines a contact database with outreach tools. Its extension brings that database to the page you're on. Open a company's website, click the extension, and it shows people who work there. You can reveal an email address and add the person to a follow-up sequence from the same panel.
-
-It also works in Gmail and in your CRM, and it has more than a million installs. Finding contact details uses credits, which come with your plan.
-
-Here are Apollo's main features:
-
-- **Contact lookup:** emails and phone numbers on company websites
-- **Sequences:** add someone to a campaign from the page
-- **Calling:** dial from the extension, with recording minutes that depend on your plan
-- **CRM connections:** works with Salesforce and HubSpot
-- **Deal pipelines:** track opportunities next to your outreach
-- **AI notes on calls:** from Professional
-
-**Pros**
-
-- **Quick research:** You go from a company's website to a named contact in a few clicks.
-- **Search and send in one tool:** There's no need to export a list to another app.
-- **Free on every plan:** The extension itself has no extra charge.
-
-**Cons**
-
-- **Credits expire:** Unused ones don't carry over to the next billing cycle.
-- **Shared data:** Your competitors can find the same people, so a personal message matters.
-- **Free sends from Gmail only:** Microsoft users need a paid plan to run campaigns.
-
-**Pricing (per seat, billed yearly):**
-
-- Free: $0, sending from Gmail
-- Basic: $49/month
-- Professional: $79/month
-
-Apollo suits reps who look for new companies every day and want to contact them straight away. If you only need phone numbers now and then, Lusha is simpler.
-
-### 5. Lusha
-
-- **Best for:** Reps who need phone numbers as well as emails
-- **Pricing:** [Free with 40 credits a month](https://www.lusha.com/pricing/). Starter is $37.45 a month with 400 credits, billed yearly
-
-Lusha is a database of business contacts, with work emails and phone numbers you can look up from your browser. Open a profile, a company website or a CRM record, and the panel shows the person's details. Each email comes with a confidence score, so you know how reliable it's likely to be.
-
-An email costs 1 credit and a phone number costs 5, so the free plan covers 40 emails or 8 numbers a month.
-
-Here are Lusha's main features:
-
-- **Emails and phone numbers:** shown beside the page you're on
-- **Confidence scores:** for each email address
-- **Works in several places:** profiles, Sales Navigator, company sites and your CRM
-- **Bulk export:** send several people to a list or CRM at once
-- **CRM export:** Salesforce, HubSpot and others, on every plan
-- **MCP:** use Lusha's data from an AI assistant
-
-**Pros**
-
-- **Good for calling:** Direct numbers help reps reach people who ignore email.
-- **Honest about certainty:** The score helps you avoid sending to a doubtful address.
-- **Simple to use:** The panel does one job, so there's little to learn.
-
-**Cons**
-
-- **Numbers use credits quickly:** At 5 credits each, Starter covers up to 80 numbers a month.
-- **No outreach tools:** You'll need another app to send emails or make calls.
-- **Site rules still apply:** Check the terms of any network before you use it there.
-
-**Pricing (billed yearly):**
-
-- Free: $0 with 40 credits a month
-- Starter: $37.45/month with 400 credits
-- Pro: $52.45/month with 600 credits
-- Premium: $299.95/month with 3,400 credits
-
-Lusha is a good addition for a team that calls prospects and already has a CRM. If you want to find people and email them from the same tool, use Apollo.
-
-### 6. Fireflies
-
-- **Best for:** Automatic notes from Google Meet calls
-- **Pricing:** [Free to start](https://fireflies.ai/pricing). Pro is $10 per seat a month, billed yearly
-
-Fireflies is an AI notetaker that records, transcribes and summarizes meetings. The Chrome extension does this for Google Meet without adding a bot to the call. You see the transcript as people speak, and a summary is ready afterwards. That lets you give the customer your full attention.
-
-Your meetings are kept in a searchable library, and AskFred, its AI assistant, can answer questions about them.
-
-Here are Fireflies' main features:
-
-- **Live transcription:** beside your Google Meet call
-- **AI summaries:** limited on Free and unlimited from Pro
-- **100+ languages:** many of them still in beta
-- **AskFred:** ask what was said or decided
-- **Zoom and Teams:** covered by the Fireflies notetaker
-- **CRM integrations:** on paid plans
-
-**Pros**
-
-- **No extra participant in Meet:** The extension records from your browser.
-- **Easy to search:** You can find a price or a date from an old call.
-- **Affordable for a small team:** Five people pay $50 a month on Pro.
-
-**Cons**
-
-- **You need to tell people:** With no visible bot, guests won't know unless you mention it.
-- **Limited free storage:** The whole team shares 400 minutes.
-- **The extension is for Meet:** Other meeting apps use the bot or the desktop app.
-
-**Pricing (per seat, billed yearly):**
-
-- Free: $0
-- Pro: $10/month
-- Business: $19/month
-- Enterprise: $39/month
-
-Fireflies fits teams that hold most of their meetings in Google Meet. If your CRM already writes call notes, you probably don't need it.
-
-### 7. Claude in Chrome
-
-- **Best for:** One-off browser tasks that no other tool covers
-- **Pricing:** Needs a [paid Claude plan](https://claude.com/pricing), from $17 a month billed yearly or $20 billed monthly
-
-Claude in Chrome is an AI agent that can read a page, click and type while you watch. You might ask it to open twelve supplier websites and list each minimum order in a spreadsheet. It's best for repetitive work that moves between tabs.
-
-Anthropic, the company behind it, says the tool is still risky despite its safety checks. Keep it away from banking and other sensitive accounts, and don't use it to click through LinkedIn, where that kind of automation isn't allowed.
-
-Here are Claude in Chrome's main features:
-
-- **Reads and acts on pages:** clicks, types and fills in forms
-- **Works across several tabs:** in its own tab group
-- **Visible steps:** you can follow what it's doing
-- **Scheduled tasks:** through the Claude desktop app
-- **Admin controls:** Team and Enterprise can limit which sites it uses
-
-**Pros**
-
-- **Very flexible:** You describe the task in plain words, and there's nothing to build.
-- **Saves repetitive copying:** It's helpful for research that would take an hour of switching tabs.
-- **Part of a wider plan:** The same subscription covers Claude for writing and research.
-
-**Cons**
-
-- **Needs supervision:** Watch it work, especially on pages where a click has consequences.
-- **Not always faster:** For a small task, doing it yourself may be quicker.
-- **Chrome only:** Edge, Brave and other browsers aren't supported.
-
-**Pricing:**
-
-- Free: $0, without Claude in Chrome
-- Pro: $17/month if you pay for a year, or $20 monthly
-- Max: from $100/month
-
-Claude in Chrome is a good extra for someone who researches companies or fills in forms often. It doesn't store customer history, so use it next to a CRM.
-
-### 8. Omniscient
+### 1. Omniscient
 
 - **Best for:** B2B teams that want customer history beside the page they're on
 - **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with the extension included
@@ -369,10 +99,281 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 Consider Omniscient if several people in your team talk to the same companies and you're also looking for a CRM. If you're happy with your current one, install that CRM's own extension instead.
 
+### 2. HubSpot Sales
+
+- **Best for:** Free email tracking and templates in Gmail or Outlook
+- **Pricing:** [Free for two users](https://www.hubspot.com/products/sales), then from $20 per seat a month
+
+HubSpot Sales is a browser extension that connects your email inbox to HubSpot's CRM. It adds tracking to the email you're already writing. Tick a box before you send, and you'll get a notification when the message is opened or a link is clicked. The activity is saved on the contact in HubSpot's free CRM.
+
+Treat opens as a hint. Some mail apps load images by themselves, which can count as an open even though nobody read the email. For the same reason, it's better not to mention to a customer that you saw them open it.
+
+Here are HubSpot Sales' main features:
+
+- **Open and click tracking:** with notifications, on the free plan
+- **Email templates:** insert a saved message as you write
+- **CRM logging:** emails are recorded on the contact
+- **Contact details beside the email:** see a person's history while you reply
+- **Gmail, Outlook and Office 365:** all supported on desktop
+- **Sequences:** automated follow-ups, on Professional
+
+**Pros**
+
+- **Useful at no cost:** Tracking and templates cover what many small teams need.
+- **Works in both major inboxes:** Mixed teams on Gmail and Outlook can use the same tool.
+- **A CRM comes with it:** Your contacts and emails are organized from the first day.
+
+**Cons**
+
+- **Automated follow-ups are expensive:** Sequences need Professional, at $90 to $100 a seat.
+- **Takes up screen space:** The side panel can feel crowded on a small laptop.
+- **Open data isn't exact:** Privacy features in some mail apps affect the count.
+
+**Pricing (per seat):**
+
+- Free: $0 for two users
+- Starter: from $20/month
+- Professional: $90 to $100/month, by how you pay
+- Enterprise: from $150/month
+
+HubSpot Sales is the best free option on this list, and a safe first choice for one or two people. If you mainly want automated follow-ups, Mixmax offers them for less.
+
+### 3. Mixmax
+
+- **Best for:** Gmail users who book meetings and send quotes by email
+- **Pricing:** [Free for 50 recipients a month](https://www.mixmax.com/pricing), then $29 per user a month for 100, billed yearly
+
+Mixmax is a sales engagement tool that adds scheduling, tracking and automatic follow-ups to Gmail. You can place your available times, a poll or a button inside an email, so the customer can answer with one click. If nobody replies, a sequence follows up after the number of days you set.
+
+You pay by how many people you add to sequences each month. Every paid plan has all the features, so moving up only buys more recipients.
+
+Here are Mixmax's main features:
+
+- **One-click scheduling:** show free times inside the email
+- **Polls and buttons:** collect a quick answer without a form
+- **Sequences:** follow-ups that stop when someone replies
+- **Tracking:** opens, clicks and replies
+- **Templates and snippets:** for messages you send often
+- **CRM sync:** on every paid plan
+
+**Pros**
+
+- **Easier for customers to reply:** Choosing a time takes one click instead of several emails.
+- **Fast to learn:** It works inside Gmail, so there's little to set up.
+- **No features held back:** The $29 plan includes the same tools as the higher ones.
+
+**Cons**
+
+- **Gmail only:** Outlook users will need something else.
+- **Cost follows volume:** Going from 100 to 1,500 recipients raises the price from $29 to $89.
+- **Doesn't replace a CRM:** You'll still need somewhere to track deals.
+
+**Pricing (per user, billed yearly):**
+
+- Free: $0 for 50 people a month
+- $29/month for 100 people
+- $89/month for 1,500 people
+- 14-day trial
+
+Mixmax is worth it if arranging meetings takes up a lot of your week. A team that sends large outreach campaigns should compare Apollo, since Mixmax becomes costly at high volume.
+
+### 4. Streak
+
+- **Best for:** Managing deals without leaving Gmail
+- **Pricing:** [Free for the email tools](https://www.streak.com/pricing). Pipelines start at $49 per user a month, billed yearly
+
+Streak is a CRM built into Gmail. Your pipeline appears as a list in the inbox, and each deal holds its emails, files and notes. If you handle nearly all your sales by email, you may not need another app open.
+
+The free plan is useful without the CRM. It includes email tracking, snippets and up to 50 mail merge emails a day.
+
+Here are Streak's main features:
+
+- **Pipelines in Gmail:** on every paid plan
+- **Email and link tracking:** also on Free
+- **Mail merge:** 50 sends a day on Free, and more when you pay
+- **Contact enrichment:** fills in details about people, on paid plans
+- **MCP:** work with your deals from Claude, ChatGPT or Gemini, on paid plans
+- **Automations and integrations:** Zapier, Slack and Calendly, from Pro+
+
+**Pros**
+
+- **One place to work:** You update a deal from the email that changed it.
+- **Good free tools:** Tracking and small mail merges cost nothing.
+- **No record limits:** Paid plans have unlimited contacts and pipelines.
+
+**Cons**
+
+- **A big step up in price:** Moving from Free to deal tracking costs $49 a user.
+- **It changes your inbox:** Some people like the extra columns, and others find them distracting.
+- **Everyone pays the same:** The whole team shares one plan, and there are no view-only seats.
+
+**Pricing (per user, billed yearly):**
+
+- Free: $0 for the Gmail tools, with no pipelines
+- Pro: $49/month
+- Pro+: $69/month
+- Enterprise: $129/month
+
+Choose Streak if your team works in Gmail and wants to keep it that way. Teams on Outlook, or with managers who only check numbers, will find better value in a separate CRM.
+
+### 5. Apollo
+
+- **Best for:** Finding contacts at a company while you're on its website
+- **Pricing:** [Free to install and start](https://www.apollo.io/pricing). Paid plans begin at $49 per seat a month, billed yearly
+
+Apollo is a sales platform that combines a contact database with outreach tools. Its extension brings that database to the page you're on. Open a company's website, click the extension, and it shows people who work there. You can reveal an email address and add the person to a follow-up sequence from the same panel.
+
+It also works in Gmail and in your CRM, and it has more than a million installs. Finding contact details uses credits, which come with your plan.
+
+Here are Apollo's main features:
+
+- **Contact lookup:** emails and phone numbers on company websites
+- **Sequences:** add someone to a campaign from the page
+- **Calling:** dial from the extension, with recording minutes that depend on your plan
+- **CRM connections:** works with Salesforce and HubSpot
+- **Deal pipelines:** track opportunities next to your outreach
+- **AI notes on calls:** from Professional
+
+**Pros**
+
+- **Quick research:** You go from a company's website to a named contact in a few clicks.
+- **Search and send in one tool:** There's no need to export a list to another app.
+- **Free on every plan:** The extension itself has no extra charge.
+
+**Cons**
+
+- **Credits expire:** Unused ones don't carry over to the next billing cycle.
+- **Shared data:** Your competitors can find the same people, so a personal message matters.
+- **Free sends from Gmail only:** Microsoft users need a paid plan to run campaigns.
+
+**Pricing (per seat, billed yearly):**
+
+- Free: $0, sending from Gmail
+- Basic: $49/month
+- Professional: $79/month
+
+Apollo suits reps who look for new companies every day and want to contact them straight away. If you only need phone numbers now and then, Lusha is simpler.
+
+### 6. Lusha
+
+- **Best for:** Reps who need phone numbers as well as emails
+- **Pricing:** [Free with 40 credits a month](https://www.lusha.com/pricing/). Starter is $37.45 a month with 400 credits, billed yearly
+
+Lusha is a database of business contacts, with work emails and phone numbers you can look up from your browser. Open a profile, a company website or a CRM record, and the panel shows the person's details. Each email comes with a confidence score, so you know how reliable it's likely to be.
+
+An email costs 1 credit and a phone number costs 5, so the free plan covers 40 emails or 8 numbers a month.
+
+Here are Lusha's main features:
+
+- **Emails and phone numbers:** shown beside the page you're on
+- **Confidence scores:** for each email address
+- **Works in several places:** profiles, Sales Navigator, company sites and your CRM
+- **Bulk export:** send several people to a list or CRM at once
+- **CRM export:** Salesforce, HubSpot and others, on every plan
+- **MCP:** use Lusha's data from an AI assistant
+
+**Pros**
+
+- **Good for calling:** Direct numbers help reps reach people who ignore email.
+- **Honest about certainty:** The score helps you avoid sending to a doubtful address.
+- **Simple to use:** The panel does one job, so there's little to learn.
+
+**Cons**
+
+- **Numbers use credits quickly:** At 5 credits each, Starter covers up to 80 numbers a month.
+- **No outreach tools:** You'll need another app to send emails or make calls.
+- **Site rules still apply:** Check the terms of any network before you use it there.
+
+**Pricing (billed yearly):**
+
+- Free: $0 with 40 credits a month
+- Starter: $37.45/month with 400 credits
+- Pro: $52.45/month with 600 credits
+- Premium: $299.95/month with 3,400 credits
+
+Lusha is a good addition for a team that calls prospects and already has a CRM. If you want to find people and email them from the same tool, use Apollo.
+
+### 7. Fireflies
+
+- **Best for:** Automatic notes from Google Meet calls
+- **Pricing:** [Free to start](https://fireflies.ai/pricing). Pro is $10 per seat a month, billed yearly
+
+Fireflies is an AI notetaker that records, transcribes and summarizes meetings. The Chrome extension does this for Google Meet without adding a bot to the call. You see the transcript as people speak, and a summary is ready afterwards. That lets you give the customer your full attention.
+
+Your meetings are kept in a searchable library, and AskFred, its AI assistant, can answer questions about them.
+
+Here are Fireflies' main features:
+
+- **Live transcription:** beside your Google Meet call
+- **AI summaries:** limited on Free and unlimited from Pro
+- **100+ languages:** many of them still in beta
+- **AskFred:** ask what was said or decided
+- **Zoom and Teams:** covered by the Fireflies notetaker
+- **CRM integrations:** on paid plans
+
+**Pros**
+
+- **No extra participant in Meet:** The extension records from your browser.
+- **Easy to search:** You can find a price or a date from an old call.
+- **Affordable for a small team:** Five people pay $50 a month on Pro.
+
+**Cons**
+
+- **You need to tell people:** With no visible bot, guests won't know unless you mention it.
+- **Limited free storage:** The whole team shares 400 minutes.
+- **The extension is for Meet:** Other meeting apps use the bot or the desktop app.
+
+**Pricing (per seat, billed yearly):**
+
+- Free: $0
+- Pro: $10/month
+- Business: $19/month
+- Enterprise: $39/month
+
+Fireflies fits teams that hold most of their meetings in Google Meet. If your CRM already writes call notes, you probably don't need it.
+
+### 8. Claude in Chrome
+
+- **Best for:** One-off browser tasks that no other tool covers
+- **Pricing:** Needs a [paid Claude plan](https://claude.com/pricing), from $17 a month billed yearly or $20 billed monthly
+
+Claude in Chrome is an AI agent that can read a page, click and type while you watch. You might ask it to open twelve supplier websites and list each minimum order in a spreadsheet. It's best for repetitive work that moves between tabs.
+
+Anthropic, the company behind it, says the tool is still risky despite its safety checks. Keep it away from banking and other sensitive accounts, and don't use it to click through LinkedIn, where that kind of automation isn't allowed.
+
+Here are Claude in Chrome's main features:
+
+- **Reads and acts on pages:** clicks, types and fills in forms
+- **Works across several tabs:** in its own tab group
+- **Visible steps:** you can follow what it's doing
+- **Scheduled tasks:** through the Claude desktop app
+- **Admin controls:** Team and Enterprise can limit which sites it uses
+
+**Pros**
+
+- **Very flexible:** You describe the task in plain words, and there's nothing to build.
+- **Saves repetitive copying:** It's helpful for research that would take an hour of switching tabs.
+- **Part of a wider plan:** The same subscription covers Claude for writing and research.
+
+**Cons**
+
+- **Needs supervision:** Watch it work, especially on pages where a click has consequences.
+- **Not always faster:** For a small task, doing it yourself may be quicker.
+- **Chrome only:** Edge, Brave and other browsers aren't supported.
+
+**Pricing:**
+
+- Free: $0, without Claude in Chrome
+- Pro: $17/month if you pay for a year, or $20 monthly
+- Max: from $100/month
+
+Claude in Chrome is a good extra for someone who researches companies or fills in forms often. It doesn't store customer history, so use it next to a CRM.
+
 ## The 8 extensions compared
 
 ```tools
 Tool | Domain | Helps you with | Starts at | Best for
+Omniscient | tryomniscient.com | Customer history | $59 | Teams selling to companies
 HubSpot Sales | hubspot.com | Email tracking | $0 | A free start
 Mixmax | mixmax.com | Booking meetings | $0 | Gmail senders
 Streak | streak.com | Deals in the inbox | $0 | Working in Gmail
@@ -380,7 +381,6 @@ Apollo | apollo.io | Finding emails | $0 | New companies
 Lusha | lusha.com | Finding phone numbers | $0 | Calling
 Fireflies | fireflies.ai | Meeting notes | $0 | Google Meet
 Claude in Chrome | claude.ai | Repetitive tab work | $17 | One-off tasks
-Omniscient | tryomniscient.com | Customer history | $59 | Teams selling to companies
 ```
 
 ## How many sales extensions do you need?

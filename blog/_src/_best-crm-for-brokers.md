@@ -49,8 +49,8 @@ Here are the best CRMs for brokers, with the cost for six people:
 Tool | Domain | Matching buyers to a listing | Best for | Price for 6 people
 Attio | attio.com | Linked records, on Pro | Your own setup | [$495/month](https://attio.com/pricing)
 Pipedrive | pipedrive.com | Labels and filters | Phone and car | [See Pipedrive](https://www.pipedrive.com/en/pricing)
-Affinity | affinity.co | By who knows whom | Selling companies | [$1,000/month](https://www.affinity.co/pricing)
 Omniscient | tryomniscient.com | Linked records, and it finds new buyers | The missing buyer | [$354/month](/pricing/)
+Affinity | affinity.co | By who knows whom | Selling companies | [$1,000/month](https://www.affinity.co/pricing)
 HubSpot | hubspot.com | Lists and emails | Lots of inquiries | [$120/month](https://www.hubspot.com/products/sales)
 Zoho CRM | zoho.com | Your own modules | Freight and loans | [$84/month](https://www.zoho.com/crm/zohocrm-pricing.html)
 Copper | copper.com | By hand, in Gmail | Small Gmail offices | [$138/month](https://www.copper.com/pricing)
@@ -132,46 +132,7 @@ Here are Pipedrive's main features:
 
 Pipedrive is the quickest start on this list and works well for an office with fewer than ten listings at a time. With more than that, linked records in Attio will be easier to manage.
 
-### 3. Affinity
-
-- **Best for:** Brokers and advisors who sell whole companies
-- **Pricing:** Essential is $2,000 per user a year, billed yearly
-
-Affinity is a relationship CRM for private capital firms and investment banks. In larger deals, there may be only a dozen realistic buyers, and you already know their names. What you need is someone who can introduce you.
-
-Affinity reads your whole team's email and calendar activity and works out who knows whom, and how well. You may find that a colleague met the buyer's finance director a few months ago.
-
-It also supports investment banking work directly, with mandates (deals you've been hired to run) and permissions for confidential information.
-
-Here are Affinity's main features:
-
-- **Relationship scoring:** shows who can make the warmest introduction, on every plan
-- **Automatic email and calendar capture:** on every plan
-- **Deal pipelines:** on every plan
-- **Onboarding and data import:** included on every plan
-- **Notetaker and AI Chat:** from Scale
-- **Gmail, Outlook, and Chrome add-ins and the mobile app:** from Scale
-- **Workflow automations:** from Advanced
-- **Slack and Salesforce integrations:** from Advanced
-- **PitchBook data:** from Advanced, if you have your own PitchBook subscription
-- **Single sign-on:** on Enterprise
-
-**Pros**
-
-- **Introductions are easy to find:** Relationship scores show who has the strongest connection.
-- **Shared history:** Emails and meetings are captured for the whole team.
-- **Suited to confidential deals:** Permissions limit sensitive data to the right people.
-- **Help getting started:** Onboarding and data import are included on every plan.
-
-**Cons**
-
-- **Useful extras cost more:** The mobile app and the Gmail and Outlook add-ins need Scale, at $2,300.
-- **A contract minimum:** Every plan has one, and the page doesn't say how much, so ask.
-- **Hard to justify for smaller fees:** Loan and freight brokers are unlikely to recover the cost.
-
-Affinity is worth the money if a single introduction can lead to a large fee. Six people on Essential pay $12,000 a year, or $1,000 a month. For smaller company sales, Attio gives you linked records at about half the price.
-
-### 4. Omniscient
+### 3. Omniscient
 
 - **Best for:** Finding buyers and sellers you don't know yet
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
@@ -229,6 +190,45 @@ Choose Omniscient if you have good listings and not enough people to contact. Si
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-brokers&start=crm
 ```
+
+### 4. Affinity
+
+- **Best for:** Brokers and advisors who sell whole companies
+- **Pricing:** Essential is $2,000 per user a year, billed yearly
+
+Affinity is a relationship CRM for private capital firms and investment banks. In larger deals, there may be only a dozen realistic buyers, and you already know their names. What you need is someone who can introduce you.
+
+Affinity reads your whole team's email and calendar activity and works out who knows whom, and how well. You may find that a colleague met the buyer's finance director a few months ago.
+
+It also supports investment banking work directly, with mandates (deals you've been hired to run) and permissions for confidential information.
+
+Here are Affinity's main features:
+
+- **Relationship scoring:** shows who can make the warmest introduction, on every plan
+- **Automatic email and calendar capture:** on every plan
+- **Deal pipelines:** on every plan
+- **Onboarding and data import:** included on every plan
+- **Notetaker and AI Chat:** from Scale
+- **Gmail, Outlook, and Chrome add-ins and the mobile app:** from Scale
+- **Workflow automations:** from Advanced
+- **Slack and Salesforce integrations:** from Advanced
+- **PitchBook data:** from Advanced, if you have your own PitchBook subscription
+- **Single sign-on:** on Enterprise
+
+**Pros**
+
+- **Introductions are easy to find:** Relationship scores show who has the strongest connection.
+- **Shared history:** Emails and meetings are captured for the whole team.
+- **Suited to confidential deals:** Permissions limit sensitive data to the right people.
+- **Help getting started:** Onboarding and data import are included on every plan.
+
+**Cons**
+
+- **Useful extras cost more:** The mobile app and the Gmail and Outlook add-ins need Scale, at $2,300.
+- **A contract minimum:** Every plan has one, and the page doesn't say how much, so ask.
+- **Hard to justify for smaller fees:** Loan and freight brokers are unlikely to recover the cost.
+
+Affinity is worth the money if a single introduction can lead to a large fee. Six people on Essential pay $12,000 a year, or $1,000 a month. For smaller company sales, Attio gives you linked records at about half the price.
 
 ### 5. HubSpot
 

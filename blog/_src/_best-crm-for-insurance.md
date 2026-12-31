@@ -63,9 +63,9 @@ This table shows how each CRM handles renewals and what four people would pay on
 Tool | Domain | Renewals | Best for | Price for 4 people
 AgencyBloc | agencybloc.com | Part of the system | Health and life | [From $109/month](https://www.agencybloc.com/pricing/)
 HubSpot | hubspot.com | Automatic series, on Professional | Automation | [$80/month](https://www.hubspot.com/products/sales)
+Omniscient | tryomniscient.com | Your own date fields | Insuring businesses | [$236/month](/pricing/)
 Less Annoying CRM | lessannoyingcrm.com | A daily email with who to call | Simple offices | [$60/month](https://www.lessannoyingcrm.com/pricing)
 Pipedrive | pipedrive.com | Their own board | Lots of open quotes | [See Pipedrive](https://www.pipedrive.com/en/pricing)
-Omniscient | tryomniscient.com | Your own date fields | Insuring businesses | [$236/month](/pricing/)
 Zoho CRM | zoho.com | Policies as their own records | People who like to build | [$56/month](https://www.zoho.com/crm/zohocrm-pricing.html)
 Freshsales | freshsales.io | Your own fields | Calling leads | [$36/month](https://www.freshworks.com/crm/pricing/)
 Salesforce | salesforce.com | Made for brokerages, on Advanced | Many offices | [$400/month](https://www.salesforce.com/sales/pricing/)
@@ -142,79 +142,7 @@ Here are HubSpot's main features:
 
 HubSpot suits an office that plans to automate renewals and gets quote requests online. Four people pay $80 a month on Starter, which is a sensible place to begin until the manual emails take too long. If you never plan to automate, Less Annoying CRM costs less.
 
-### 3. Less Annoying CRM
-
-- **Best for:** Small offices moving from a paper diary
-- **Pricing:** $15 per user a month, plus tax
-
-Less Annoying CRM is a simple CRM for small businesses, with contacts, a calendar, tasks and pipelines. One plan includes everything. Every morning, it emails you a list of the people you need to contact that day. Since a renewal is mostly a call on a certain date, that email covers a large part of the job.
-
-You can add unlimited custom fields. Start with renewal month, carrier and policy type, and you'll be able to pull up everyone who renews in May well ahead of time.
-
-The company counts insurance agents among its customers, and phone support is free if you need help getting set up.
-
-Here are Less Annoying CRM's main features:
-
-- **Daily email:** a list every morning of who you need to get back to
-- **Tasks and reminders:** each follow-up is linked to a contact
-- **Contact history:** notes, follow-ups, meetings, and emails on one page
-- **Email sync:** connect your Google or Outlook inbox and emails get logged for you
-- **Calendar sync:** works with Google and Outlook, and saves meetings to the right contact
-- **Pipelines:** track each lead from start to close
-- **Team sharing:** share your notes and choose who sees what
-- **Integrations:** Mailchimp and Zapier
-- **Mobile app:** for iPhone and Android
-- **Free phone and email support:** for everyone, even during the trial
-
-**Pros**
-
-- **A daily call list:** The morning email means you don't have to open the CRM to know who's due.
-- **One low price:** Every feature is in the $15 plan, so you won't need to upgrade for reminders or email sync.
-- **HIPAA agreement included:** They'll sign one at no extra cost. Health information then has to stay in the fields the agreement lists.
-
-**Cons**
-
-- **Automatic renewal emails aren't listed:** Its pages don't mention them, so expect reminders and send the messages yourself.
-- **No carriers or commissions:** It isn't an agency system, and you'd still need one for policy records.
-
-Choose Less Annoying CRM if your main problem is forgetting to call people back. Four people pay $60 a month before tax, and there's a 30-day trial with no card. Offices that want hands-off email campaigns should look at HubSpot.
-
-### 4. Pipedrive
-
-- **Best for:** Agents with a lot of quotes out
-- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
-
-Pipedrive is a sales CRM that organizes your work on a visual board. Each quote is a card, and you drag it between stages such as "quoted", "considering" and "decided after the holidays". If you have forty quotes open, you can see at a glance which ones need a call, and a card can turn red when it's been still for too long.
-
-A second board works well for renewals. Add each client three months before the policy ends, then move them from "called" to "new offer" to "renewed". Pipedrive's insurance page also describes automatic follow-ups when a policy is due.
-
-Here are Pipedrive's main features:
-
-- **Visual pipelines:** drag and drop your deals, on every plan
-- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
-- **Automations:** 50 per company on Growth and 150 on Premium
-- **Email sync:** from Growth, with one account a user
-- **Unlimited contacts:** no cap on any plan
-- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
-- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
-- **Email sequences:** 5 per company on Growth and 25 on Premium
-- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
-- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
-
-**Pros**
-
-- **Clear view of open quotes:** Every undecided client is on one screen, with stalled ones highlighted.
-- **Separate board for renewals:** New business and existing clients can each follow their own stages.
-- **Easy to learn:** Moving cards across a board takes little training for a small office.
-
-**Cons**
-
-- **Automation isn't on Lite:** Automations and email sync both start on Growth.
-- **Insurance fields are up to you:** Policy types and premiums have to be added by hand.
-
-Pipedrive is a good match for agents who quote every day and lose track of who's still deciding. Check what four seats on Growth cost before you decide, since that's the plan with automation. If renewals are your main concern and quotes are few, a reminder-based tool is simpler.
-
-### 5. Omniscient
+### 3. Omniscient
 
 - **Best for:** Agents who insure businesses
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
@@ -269,6 +197,78 @@ Omniscient makes sense if you want to insure more businesses. Four people pay $2
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-insurance&start=crm
 ```
+
+### 4. Less Annoying CRM
+
+- **Best for:** Small offices moving from a paper diary
+- **Pricing:** $15 per user a month, plus tax
+
+Less Annoying CRM is a simple CRM for small businesses, with contacts, a calendar, tasks and pipelines. One plan includes everything. Every morning, it emails you a list of the people you need to contact that day. Since a renewal is mostly a call on a certain date, that email covers a large part of the job.
+
+You can add unlimited custom fields. Start with renewal month, carrier and policy type, and you'll be able to pull up everyone who renews in May well ahead of time.
+
+The company counts insurance agents among its customers, and phone support is free if you need help getting set up.
+
+Here are Less Annoying CRM's main features:
+
+- **Daily email:** a list every morning of who you need to get back to
+- **Tasks and reminders:** each follow-up is linked to a contact
+- **Contact history:** notes, follow-ups, meetings, and emails on one page
+- **Email sync:** connect your Google or Outlook inbox and emails get logged for you
+- **Calendar sync:** works with Google and Outlook, and saves meetings to the right contact
+- **Pipelines:** track each lead from start to close
+- **Team sharing:** share your notes and choose who sees what
+- **Integrations:** Mailchimp and Zapier
+- **Mobile app:** for iPhone and Android
+- **Free phone and email support:** for everyone, even during the trial
+
+**Pros**
+
+- **A daily call list:** The morning email means you don't have to open the CRM to know who's due.
+- **One low price:** Every feature is in the $15 plan, so you won't need to upgrade for reminders or email sync.
+- **HIPAA agreement included:** They'll sign one at no extra cost. Health information then has to stay in the fields the agreement lists.
+
+**Cons**
+
+- **Automatic renewal emails aren't listed:** Its pages don't mention them, so expect reminders and send the messages yourself.
+- **No carriers or commissions:** It isn't an agency system, and you'd still need one for policy records.
+
+Choose Less Annoying CRM if your main problem is forgetting to call people back. Four people pay $60 a month before tax, and there's a 30-day trial with no card. Offices that want hands-off email campaigns should look at HubSpot.
+
+### 5. Pipedrive
+
+- **Best for:** Agents with a lot of quotes out
+- **Pricing:** [See Pipedrive's pricing page](https://www.pipedrive.com/en/pricing)
+
+Pipedrive is a sales CRM that organizes your work on a visual board. Each quote is a card, and you drag it between stages such as "quoted", "considering" and "decided after the holidays". If you have forty quotes open, you can see at a glance which ones need a call, and a card can turn red when it's been still for too long.
+
+A second board works well for renewals. Add each client three months before the policy ends, then move them from "called" to "new offer" to "renewed". Pipedrive's insurance page also describes automatic follow-ups when a policy is due.
+
+Here are Pipedrive's main features:
+
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Email sync:** from Growth, with one account a user
+- **Unlimited contacts:** no cap on any plan
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
+
+**Pros**
+
+- **Clear view of open quotes:** Every undecided client is on one screen, with stalled ones highlighted.
+- **Separate board for renewals:** New business and existing clients can each follow their own stages.
+- **Easy to learn:** Moving cards across a board takes little training for a small office.
+
+**Cons**
+
+- **Automation isn't on Lite:** Automations and email sync both start on Growth.
+- **Insurance fields are up to you:** Policy types and premiums have to be added by hand.
+
+Pipedrive is a good match for agents who quote every day and lose track of who's still deciding. Check what four seats on Growth cost before you decide, since that's the plan with automation. If renewals are your main concern and quotes are few, a reminder-based tool is simpler.
 
 ### 6. Zoho CRM
 

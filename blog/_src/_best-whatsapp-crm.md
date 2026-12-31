@@ -71,10 +71,10 @@ The table shows which number each tool uses and what four people would pay:
 Tool | Domain | Number it uses | Four people a month | Best for
 Kommo | kommo.com | Business | [$100](https://www.kommo.com/pricing/) | Selling in chats
 respond.io | respond.io | Business | [$79](https://respond.io/pricing) | Lots of chats at once
+Omniscient | tryomniscient.com | Business | [$236](/pricing/) | Sales that also happen by email and on calls
 Zoho CRM | zoho.com | Business | [$56](https://www.zoho.com/crm/zohocrm-pricing.html) | Automatic updates
 NetHunt CRM | nethunt.com | Business or personal | [$136](https://nethunt.com/pricing) | Teams in Gmail
 Pipedrive | pipedrive.com | Business | [See Pipedrive](https://www.pipedrive.com/en/pricing) | A clear pipeline
-Omniscient | tryomniscient.com | Business | [$236](/pricing/) | Sales that also happen by email and on calls
 HubSpot | hubspot.com | Business | [See pricing](https://www.hubspot.com/pricing/sales) | Customer support
 folk | folk.app | Personal | [$96](https://www.folk.app/pricing) | Saving your own chats
 ```
@@ -155,119 +155,7 @@ Here are respond.io's main features:
 
 respond.io is the strongest option here for a high volume of chats. Your team of four would pay $79 a month on Starter. If you have fewer chats but longer sales, Kommo gives you a proper pipeline.
 
-### 3. Zoho CRM
-
-- **Best for:** Sending order updates automatically
-- **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
-
-Zoho CRM is a full sales CRM, and WhatsApp is one of the channels it supports. You can set a rule that sends a customer an approved template when their order ships, so they don't have to ask for an update.
-
-When someone writes to you, a notification appears in the CRM. You can answer with a saved message, and the chat stays with the customer's details. There's also a filter for messages nobody has answered.
-
-Zoho's WhatsApp page doesn't say which plan you need, so confirm that before you buy.
-
-Here are Zoho CRM's main features:
-
-- **WhatsApp:** messages, notifications, saved replies, and templates inside the CRM
-- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
-- **Workflow automation:** on every plan, including Free
-- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
-- **Built-in calling:** from Standard
-- **Web forms:** on every plan
-- **Sales forecasting:** from Standard
-- **Blueprint:** guides every deal through the same steps, from Professional
-- **AI agents, call transcripts, and writing help:** from Professional
-
-**Pros**
-
-- **Automatic updates:** Templates can go out when an order or deal changes.
-- **Low price for a full CRM:** Four people pay $56 a month on Standard, billed yearly.
-- **Follow-ups across channels:** Cadences can combine WhatsApp, email, calls and tasks.
-- **Unanswered messages are easy to find:** A filter shows who's still waiting.
-
-**Cons**
-
-- **The WhatsApp plan isn't clear:** You'll have to ask Zoho which one includes it.
-- **Free covers three people:** A team of four needs a paid plan.
-- **A busy screen:** There are many modules and settings to learn.
-
-Zoho CRM is good value if you want sales, calling and WhatsApp in one system and have time to set it up. If you'd like something simpler that's centered on chat, choose Kommo.
-
-### 4. NetHunt CRM
-
-- **Best for:** Teams that send offers in Gmail and close them on WhatsApp
-- **Pricing:** Basic Plus is $34 per user a month, billed yearly
-
-NetHunt is a CRM that works inside Gmail. Your email, customer records and a tab for chats are all in the same window, and you can answer WhatsApp messages from there. When someone new writes, you can turn them into a customer in a few clicks, and the chat is saved on their record.
-
-It can also connect personal messengers, which most tools on this list can't do. That may let you start before you've set up a business number.
-
-Here are NetHunt CRM's main features:
-
-- **WhatsApp:** read and answer chats and save them on the customer, from Basic Plus
-- **Personal messengers:** from Basic Plus
-- **Gmail and Google Workspace:** the CRM works inside your inbox, on every plan
-- **Leads, deals, and pipelines:** more than one pipeline, on every plan
-- **Email campaigns:** mass emails with results, from Basic Plus
-- **Sales automation:** from Business
-- **Multi-channel sequences:** follow-ups by email and chat, from Business
-- **API and MCP:** connect other tools or an AI app, on every plan
-
-**Pros**
-
-- **Gmail and WhatsApp together:** You can write an offer and answer a chat without changing tools.
-- **Personal numbers are supported:** You aren't forced to set up a business number first.
-- **Shared history:** The whole team can see chats from the business number.
-- **API and MCP on every plan:** You can connect other tools without upgrading.
-
-**Cons**
-
-- **WhatsApp needs Basic Plus:** The $24 Basic plan doesn't include it.
-- **Automation is expensive:** Sales automation starts on Business, at $60 a user billed monthly.
-- **Made for Google:** Teams on Outlook should look elsewhere.
-
-NetHunt is a natural fit for a team that works in Gmail. Four people pay $136 a month on Basic Plus. If you don't use Gmail much, Kommo costs less and does more with chats.
-
-### 5. Pipedrive
-
-- **Best for:** Teams that organize their work around deals
-- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). WhatsApp needs Growth or higher
-
-Pipedrive is a sales CRM known for its visual pipeline, where you drag each deal from one stage to the next. It now has its own WhatsApp connection. Chats are listed in the Sales Inbox, and you can link each one to a deal or person. The deal then has a WhatsApp tab with the full conversation, including photos and voice notes.
-
-The connection is still in beta, and Pipedrive says not every customer has it yet. Only messages from the day you connect will appear.
-
-Here are Pipedrive's main features:
-
-- **WhatsApp:** chats, files, voice notes, and text templates, from Growth, in beta
-- **Visual pipelines:** drag and drop your deals, on every plan
-- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
-- **Email sync:** from Growth, with one account a user
-- **Automations:** 50 per company on Growth and 150 on Premium
-- **Unlimited contacts:** no cap on any plan
-- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
-- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
-- **Email sequences:** 5 per company on Growth and 25 on Premium
-- **Forecast view:** your expected revenue by stage, from Growth
-- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
-- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
-
-**Pros**
-
-- **Chats on the deal:** You can read the whole conversation before you decide on the next step.
-- **Notifications:** You're told when a customer on a linked deal writes back.
-- **A clear pipeline:** The board is easy to understand, which helps new users.
-- **Unlimited contacts:** Every customer who writes in can be saved, on any plan.
-
-**Cons**
-
-- **WhatsApp is in beta:** Your account may not have it, and features could change.
-- **Text templates only:** Templates with pictures or buttons aren't available.
-- **No earlier messages:** Chats from before you connect don't come over.
-
-Choose Pipedrive if a strong pipeline is your priority and WhatsApp is a useful extra. If WhatsApp is essential, confirm that your account has access before you pay, or choose Kommo.
-
-### 6. Omniscient
+### 3. Omniscient
 
 - **Best for:** B2B sales that move between email, calls and WhatsApp
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
@@ -326,6 +214,118 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 ```
 
 Omniscient suits teams that use WhatsApp as one of several ways to talk to a customer. Four people pay $236 a month, compared with $100 for Kommo's Base plan. If nearly all your selling is in chat, Kommo is a better fit, and respond.io is better for a high volume of messages.
+
+### 4. Zoho CRM
+
+- **Best for:** Sending order updates automatically
+- **Pricing:** Free for three users, then Standard is $14 per user a month, billed yearly
+
+Zoho CRM is a full sales CRM, and WhatsApp is one of the channels it supports. You can set a rule that sends a customer an approved template when their order ships, so they don't have to ask for an update.
+
+When someone writes to you, a notification appears in the CRM. You can answer with a saved message, and the chat stays with the customer's details. There's also a filter for messages nobody has answered.
+
+Zoho's WhatsApp page doesn't say which plan you need, so confirm that before you buy.
+
+Here are Zoho CRM's main features:
+
+- **WhatsApp:** messages, notifications, saved replies, and templates inside the CRM
+- **Cadences:** automatic follow-ups by email, task, call, or WhatsApp, from Standard
+- **Workflow automation:** on every plan, including Free
+- **Leads, contacts, and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
+- **Built-in calling:** from Standard
+- **Web forms:** on every plan
+- **Sales forecasting:** from Standard
+- **Blueprint:** guides every deal through the same steps, from Professional
+- **AI agents, call transcripts, and writing help:** from Professional
+
+**Pros**
+
+- **Automatic updates:** Templates can go out when an order or deal changes.
+- **Low price for a full CRM:** Four people pay $56 a month on Standard, billed yearly.
+- **Follow-ups across channels:** Cadences can combine WhatsApp, email, calls and tasks.
+- **Unanswered messages are easy to find:** A filter shows who's still waiting.
+
+**Cons**
+
+- **The WhatsApp plan isn't clear:** You'll have to ask Zoho which one includes it.
+- **Free covers three people:** A team of four needs a paid plan.
+- **A busy screen:** There are many modules and settings to learn.
+
+Zoho CRM is good value if you want sales, calling and WhatsApp in one system and have time to set it up. If you'd like something simpler that's centered on chat, choose Kommo.
+
+### 5. NetHunt CRM
+
+- **Best for:** Teams that send offers in Gmail and close them on WhatsApp
+- **Pricing:** Basic Plus is $34 per user a month, billed yearly
+
+NetHunt is a CRM that works inside Gmail. Your email, customer records and a tab for chats are all in the same window, and you can answer WhatsApp messages from there. When someone new writes, you can turn them into a customer in a few clicks, and the chat is saved on their record.
+
+It can also connect personal messengers, which most tools on this list can't do. That may let you start before you've set up a business number.
+
+Here are NetHunt CRM's main features:
+
+- **WhatsApp:** read and answer chats and save them on the customer, from Basic Plus
+- **Personal messengers:** from Basic Plus
+- **Gmail and Google Workspace:** the CRM works inside your inbox, on every plan
+- **Leads, deals, and pipelines:** more than one pipeline, on every plan
+- **Email campaigns:** mass emails with results, from Basic Plus
+- **Sales automation:** from Business
+- **Multi-channel sequences:** follow-ups by email and chat, from Business
+- **API and MCP:** connect other tools or an AI app, on every plan
+
+**Pros**
+
+- **Gmail and WhatsApp together:** You can write an offer and answer a chat without changing tools.
+- **Personal numbers are supported:** You aren't forced to set up a business number first.
+- **Shared history:** The whole team can see chats from the business number.
+- **API and MCP on every plan:** You can connect other tools without upgrading.
+
+**Cons**
+
+- **WhatsApp needs Basic Plus:** The $24 Basic plan doesn't include it.
+- **Automation is expensive:** Sales automation starts on Business, at $60 a user billed monthly.
+- **Made for Google:** Teams on Outlook should look elsewhere.
+
+NetHunt is a natural fit for a team that works in Gmail. Four people pay $136 a month on Basic Plus. If you don't use Gmail much, Kommo costs less and does more with chats.
+
+### 6. Pipedrive
+
+- **Best for:** Teams that organize their work around deals
+- **Pricing:** [Check Pipedrive's pricing page](https://www.pipedrive.com/en/pricing). WhatsApp needs Growth or higher
+
+Pipedrive is a sales CRM known for its visual pipeline, where you drag each deal from one stage to the next. It now has its own WhatsApp connection. Chats are listed in the Sales Inbox, and you can link each one to a deal or person. The deal then has a WhatsApp tab with the full conversation, including photos and voice notes.
+
+The connection is still in beta, and Pipedrive says not every customer has it yet. Only messages from the day you connect will appear.
+
+Here are Pipedrive's main features:
+
+- **WhatsApp:** chats, files, voice notes, and text templates, from Growth, in beta
+- **Visual pipelines:** drag and drop your deals, on every plan
+- **Rotting deals:** turns a deal red when it sits too long in one stage, once you switch it on
+- **Email sync:** from Growth, with one account a user
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Unlimited contacts:** no cap on any plan
+- **Calendar sync:** one-way or two-way, with Google, Outlook, Office, and Exchange
+- **Scheduler:** let people book you, with Google Meet or Zoom links added to the invite
+- **Email sequences:** 5 per company on Growth and 25 on Premium
+- **Forecast view:** your expected revenue by stage, from Growth
+- **Pipedrive Nova:** AI briefings before meetings and summaries after, on every plan
+- **LeadBooster:** a chatbot, live chat, web forms, and a prospecting tool, from Premium
+
+**Pros**
+
+- **Chats on the deal:** You can read the whole conversation before you decide on the next step.
+- **Notifications:** You're told when a customer on a linked deal writes back.
+- **A clear pipeline:** The board is easy to understand, which helps new users.
+- **Unlimited contacts:** Every customer who writes in can be saved, on any plan.
+
+**Cons**
+
+- **WhatsApp is in beta:** Your account may not have it, and features could change.
+- **Text templates only:** Templates with pictures or buttons aren't available.
+- **No earlier messages:** Chats from before you connect don't come over.
+
+Choose Pipedrive if a strong pipeline is your priority and WhatsApp is a useful extra. If WhatsApp is essential, confirm that your account has access before you pay, or choose Kommo.
 
 ### 7. HubSpot
 

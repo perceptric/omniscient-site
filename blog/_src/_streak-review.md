@@ -164,8 +164,8 @@ col: Consider another tool if
 Name | Domain | What it is | Starting price | Best for
 Streak | streak.com | A CRM inside Gmail | [$49 per user a month, billed yearly](https://www.streak.com/pricing) | Gmail teams whose deals happen by email
 Copper | copper.com | A CRM for Google Workspace with a Gmail sidebar | [$23 per seat a month, billed yearly](https://www.copper.com/pricing) | Google teams that want the CRM in its own window too
-Salesflare | salesflare.com | A sales CRM that fills itself in from your inbox | [$29 per user a month, billed yearly](https://salesflare.com/pricing) | Small teams with both Gmail and Outlook
 Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that also need to find buyers
+Salesflare | salesflare.com | A sales CRM that fills itself in from your inbox | [$29 per user a month, billed yearly](https://salesflare.com/pricing) | Small teams with both Gmail and Outlook
 ```
 
 ### Copper

@@ -59,198 +59,17 @@ Here's how the 8 tools compare, with the lowest starting price for each:
 
 ```tools
 Tool | Domain | What it tells you | Starting price | Best for
+Omniscient | tryomniscient.com | Who, and what they said | [$59/seat/month](/pricing/) | Your own customer history
 ZoomInfo | zoominfo.com | Who, and why now | [$3,000 a year](https://www.zoominfo.com/pricing) | Bigger sales teams
 Apollo | apollo.io | Who | [$0](https://www.apollo.io/pricing) | Finding and emailing in one place
 Cognism | cognism.com | Who, and why now | [Ask for a quote](https://www.cognism.com/pricing) | Calling people in Europe
 LinkedIn Sales Navigator | sales.linkedin.com | Why now | [$119.99/month](https://business.linkedin.com/sell/sales-navigator/compare-plans) | Job changes
 Clay | clay.com | Why now | [$0](https://www.clay.com/pricing) | Custom research
-Omniscient | tryomniscient.com | Who, and what they said | [$59/seat/month](/pricing/) | Your own customer history
 Gong | gong.io | What they said | [Ask for a quote](https://www.gong.io/pricing) | Managers of big teams
 Lusha | lusha.com | Who | [$0](https://www.lusha.com/pricing/) | Quick phone numbers
 ```
 
-### 1. ZoomInfo
-
-- **Best for:** Bigger sales teams that want company data, buying signals and call recording from one vendor
-- **Pricing:** Packages start at $3,000 a year, with a free trial
-
-ZoomInfo is a large database of companies and the people who work at them. It also tracks intent, meaning signs that a company is reading up on something you sell.
-
-The two work together. A cold storage business could see which food companies are researching warehouses, then have ZoomInfo's AI find the people likely to be part of the decision and write a brief before the meeting. It also tells you when a champion, someone who liked working with you, moves to a new company.
-
-You pay with credits. Once you've used a credit on a contact, updates to that record are free for 12 months, so a promotion or a new phone number doesn't cost you again.
-
-Here are ZoomInfo's main features:
-
-- **Company and contact data:** search for companies and the people who work there
-- **Intent and buying signals:** see who's looking into what you sell
-- **Champion job changes:** find out when a person who knows you moves
-- **AI agents and playbooks:** for research and outreach
-- **Meeting briefs and recaps:** plus follow-up emails written for you
-- **WebSights:** see which companies visit your website
-- **Chorus:** records and analyzes your sales calls
-- **Do Not Call lists:** check numbers before you dial
-- **Unlimited users:** you pay for usage, so the whole team can log in
-
-**Pros**
-
-- **Main features in every package:** You won't need to upgrade to reach intent data or call recording.
-- **A year of free updates:** A contact you've paid for stays current for 12 months at no extra cost.
-- **No charge per user:** Everyone on the team can log in, including people who only look things up now and then.
-
-**Cons**
-
-- **High entry price:** $3,000 a year is a lot for a team of one or two.
-- **AI work stops with the credits:** When your credits run out, the agents pause until you add more.
-- **A lot to set up:** Data, intent, agents and call recording come together, so you'll want someone to own the tool.
-
-ZoomInfo makes sense when several people prospect all day and somebody has time to manage it. Budget at least $3,000 a year, and ask what your usual number of lookups would cost. A small team can start with a lighter tool and revisit ZoomInfo as it grows.
-
-### 2. Apollo
-
-- **Best for:** Small teams that want to find people and email them from the same tool
-- **Pricing:** Free plan, then from $49 per seat a month, billed yearly
-
-Apollo is a sales platform that combines a contact database with email outreach and calling. The database has over 240 million contacts. You could search for operations directors at UK food companies, save the ones that fit, and start an email campaign without switching apps.
-
-AI agents handle parts of that work. One looks for new leads and sends you a list to approve. Another writes the emails, and you review the drafts before they go out.
-
-Because the free plan has no time limit, you can judge the data at your own pace. Look up ten customers you already know and check whether the job titles are right and whether each person still works there.
-
-Here are Apollo's main features:
-
-- **Contact database:** search for people and companies to sell to
-- **Shared credits:** use them for emails and phone numbers, on every plan
-- **Email campaigns:** on every plan, though Free only sends from Gmail
-- **CRM connections:** works with Salesforce and HubSpot
-- **Deal pipelines:** track deals next to your outreach
-- **Outlook and other email providers:** on paid plans
-- **Call recording:** the included minutes depend on your plan, and Apollo suggests Professional for teams that need it
-- **AI notes on your calls:** from Professional
-
-**Pros**
-
-- **Data and outreach together:** The people you find go straight into a campaign, with no list to export.
-- **Free plan with no end date:** You can check the data for your market before you spend anything.
-- **You approve the leads:** The agent shows you its list first, so poor matches don't get emailed.
-
-**Cons**
-
-- **One plan for the whole team:** If one rep needs Professional, everyone moves up with them.
-- **Credits expire:** Any you don't use are gone at the end of the billing cycle.
-- **Call notes cost more:** AI notes start on Professional, at $79 a seat.
-
-Apollo is a sensible first choice for a small team that needs names and a way to reach them. Five people on Basic pay $245 a month, billed yearly. If your buyers are mostly in Europe and you reach them by phone, compare its numbers with Cognism's before you commit.
-
-### 3. Cognism
-
-- **Best for:** Teams that call people in Europe
-- **Pricing:** Ask for a quote. Both plans come with five seats
-
-Cognism is a B2B contact database with a focus on Europe, and its mobile numbers are verified by phone. That matters if your reps lose time on switchboards and out-of-date direct lines. On the Pro plan, you can ask for a particular number to be checked when you need it.
-
-It covers timing as well. You can filter for companies that are hiring, that have recently raised money, or where someone has just started a new job. For the cold storage business, a food company hiring a head of logistics would be a good reason to call.
-
-One credit shows you one contact, and you only pay for that person again if they change jobs.
-
-Here are Cognism's main features:
-
-- **Phone-verified mobiles:** numbers that have been checked
-- **Company filters:** by size, industry, and the technology they use
-- **Signals:** hiring, funding, and job changes
-- **Fresh decision-maker data:** refreshed every 30 days
-- **CSV enrichment:** upload a list and fill in what's missing
-- **MCP and API:** use the data from your AI assistant or your own tools
-- **Intent data:** on the Pro plan
-- **Numbers checked on request:** also on Pro
-
-**Pros**
-
-- **Checked mobile numbers:** Phone verification means reps spend less of the day on dead lines.
-- **Simple credits:** One credit is one person, so a month's cost is easy to estimate.
-- **Signals on both plans:** Hiring and funding alerts don't require the bigger package.
-
-**Cons**
-
-- **No public prices:** You'll need a sales conversation before you can compare it with anything else.
-- **Built for five or more:** Both plans include five seats, which is more than a team of two can use.
-- **CRM cleanup is an add-on:** Filling in and updating the contacts already in your CRM costs extra.
-
-Request a quote if your team sells by phone and your buyers are in Europe, and ask for the price of both plans so you can see what intent data adds. If most of your outreach is email, you'd be paying for verified mobiles you rarely dial.
-
-### 4. LinkedIn Sales Navigator
-
-- **Best for:** Finding out when someone changes jobs, and who can introduce you
-- **Pricing:** Core is $119.99 a month, or $1,079.88 a year
-
-Sales Navigator is LinkedIn's paid search and alert tool for salespeople. Its main strength is the source. Members update their own profiles, so a new job often shows up there early.
-
-You search with more than 50 filters, then save the people and companies you want to follow. LinkedIn alerts you when something happens at those accounts. On higher plans, it can also show which of your coworkers already know a buyer, which gives you a warmer way in than a cold call.
-
-Contact data is limited. You'll only see an email or phone number if the person added it to their profile, or if your own CRM or team supplies it.
-
-Here are LinkedIn Sales Navigator's main features:
-
-- **50+ search filters:** find people by role, company size, seniority, and more
-- **Alerts:** hear about job changes and company news
-- **Lead lists:** save the people you want to follow
-- **Account IQ and Lead IQ:** AI summaries of companies and people
-- **Message Assist:** help with writing your first message
-- **50 InMails a month:** messages to people you're not connected with
-- **Relationship Explorer:** find the right people at a company
-- **TeamLink:** see who your coworkers know, from Advanced
-- **CRM sync:** on Advanced Plus
-
-**Pros**
-
-- **First-hand information:** Job titles and moves come from the members themselves.
-- **A natural reason to write:** A job change alert gives you something relevant to open with.
-- **Easy to start small:** You can buy a single seat and pay by the month.
-
-**Cons**
-
-- **Few emails and phone numbers:** You'll need a second tool to reach people outside LinkedIn.
-- **CRM sync needs the top plan:** It's only on Advanced Plus, which has a custom price.
-- **Poor value for light use:** $119.99 a month is hard to justify for one search a week.
-
-Sales Navigator earns its price for teams that win deals through job changes and introductions. Five Core seats cost $599.95 a month. Plan to pair it with a tool that finds email addresses, and skip it if your buyers aren't active on LinkedIn.
-
-### 5. Clay
-
-- **Best for:** Research questions that a normal database can't answer
-- **Pricing:** Free plan, then $50 a month on Flex or from $185 on Launch
-
-Clay is a data platform that finds and fills in details about companies and contacts. It looks like a spreadsheet where each column can go and find something out. Suppose you want to know which of 400 food companies sell frozen products and don't mention a warehouse of their own. No database has a filter for that, and reading 400 websites by hand would take days.
-
-In Clay, you'd write the question as a prompt. Its AI agent, Claygent, visits each website and fills in the column. You can open any answer to see how the agent reached it, so a misunderstanding is easy to spot.
-
-Clay also connects to [more than 150 data providers](https://www.clay.com/pricing). If the first one doesn't have an email address, it can ask the next.
-
-Here are Clay's main features:
-
-- **Claygent:** an AI agent that researches websites and fills in your table
-- **Reasoning trace:** see how it came to each answer
-- **150+ data providers:** ask several sources from one place
-- **Scheduled runs:** repeat the research on a schedule
-- **Job change signals:** from Launch
-- **Email campaigns:** send to your list from Clay, on paid plans
-- **CRM sync:** from Growth
-
-**Pros**
-
-- **Answers very specific questions:** You can research details that no vendor offers as a filter.
-- **Visible reasoning:** Each answer shows its steps, which makes checking a sample quick.
-- **Unlimited seats:** Everyone can use it on any plan, including Free.
-
-**Cons**
-
-- **CRM sync is expensive to reach:** It starts on Growth, at $495 a month.
-- **It takes practice:** Building a good table means learning how prompts, sources and credits fit together.
-- **Credits can go quickly:** Each column can use them, so a badly planned table costs money across every row.
-
-Clay suits a team with someone who enjoys working with data. Expect to pay $185 a month or more on Launch, or $495 if the results have to sync to your CRM. Try each new question on ten rows before you run the full list. If nobody has time to learn it, a ready-made database will be more useful.
-
-### 6. Omniscient
+### 1. Omniscient
 
 - **Best for:** Small B2B teams that want new leads and their full customer history in one CRM
 - **Pricing:** $59 per seat a month, billed yearly, or $71 billed monthly. There's one plan, with call notes and answers included
@@ -307,6 +126,187 @@ Choose Omniscient if your team sells by email and meetings and wants leads and c
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-intelligence-tools&start=crm
 ```
+
+### 2. ZoomInfo
+
+- **Best for:** Bigger sales teams that want company data, buying signals and call recording from one vendor
+- **Pricing:** Packages start at $3,000 a year, with a free trial
+
+ZoomInfo is a large database of companies and the people who work at them. It also tracks intent, meaning signs that a company is reading up on something you sell.
+
+The two work together. A cold storage business could see which food companies are researching warehouses, then have ZoomInfo's AI find the people likely to be part of the decision and write a brief before the meeting. It also tells you when a champion, someone who liked working with you, moves to a new company.
+
+You pay with credits. Once you've used a credit on a contact, updates to that record are free for 12 months, so a promotion or a new phone number doesn't cost you again.
+
+Here are ZoomInfo's main features:
+
+- **Company and contact data:** search for companies and the people who work there
+- **Intent and buying signals:** see who's looking into what you sell
+- **Champion job changes:** find out when a person who knows you moves
+- **AI agents and playbooks:** for research and outreach
+- **Meeting briefs and recaps:** plus follow-up emails written for you
+- **WebSights:** see which companies visit your website
+- **Chorus:** records and analyzes your sales calls
+- **Do Not Call lists:** check numbers before you dial
+- **Unlimited users:** you pay for usage, so the whole team can log in
+
+**Pros**
+
+- **Main features in every package:** You won't need to upgrade to reach intent data or call recording.
+- **A year of free updates:** A contact you've paid for stays current for 12 months at no extra cost.
+- **No charge per user:** Everyone on the team can log in, including people who only look things up now and then.
+
+**Cons**
+
+- **High entry price:** $3,000 a year is a lot for a team of one or two.
+- **AI work stops with the credits:** When your credits run out, the agents pause until you add more.
+- **A lot to set up:** Data, intent, agents and call recording come together, so you'll want someone to own the tool.
+
+ZoomInfo makes sense when several people prospect all day and somebody has time to manage it. Budget at least $3,000 a year, and ask what your usual number of lookups would cost. A small team can start with a lighter tool and revisit ZoomInfo as it grows.
+
+### 3. Apollo
+
+- **Best for:** Small teams that want to find people and email them from the same tool
+- **Pricing:** Free plan, then from $49 per seat a month, billed yearly
+
+Apollo is a sales platform that combines a contact database with email outreach and calling. The database has over 240 million contacts. You could search for operations directors at UK food companies, save the ones that fit, and start an email campaign without switching apps.
+
+AI agents handle parts of that work. One looks for new leads and sends you a list to approve. Another writes the emails, and you review the drafts before they go out.
+
+Because the free plan has no time limit, you can judge the data at your own pace. Look up ten customers you already know and check whether the job titles are right and whether each person still works there.
+
+Here are Apollo's main features:
+
+- **Contact database:** search for people and companies to sell to
+- **Shared credits:** use them for emails and phone numbers, on every plan
+- **Email campaigns:** on every plan, though Free only sends from Gmail
+- **CRM connections:** works with Salesforce and HubSpot
+- **Deal pipelines:** track deals next to your outreach
+- **Outlook and other email providers:** on paid plans
+- **Call recording:** the included minutes depend on your plan, and Apollo suggests Professional for teams that need it
+- **AI notes on your calls:** from Professional
+
+**Pros**
+
+- **Data and outreach together:** The people you find go straight into a campaign, with no list to export.
+- **Free plan with no end date:** You can check the data for your market before you spend anything.
+- **You approve the leads:** The agent shows you its list first, so poor matches don't get emailed.
+
+**Cons**
+
+- **One plan for the whole team:** If one rep needs Professional, everyone moves up with them.
+- **Credits expire:** Any you don't use are gone at the end of the billing cycle.
+- **Call notes cost more:** AI notes start on Professional, at $79 a seat.
+
+Apollo is a sensible first choice for a small team that needs names and a way to reach them. Five people on Basic pay $245 a month, billed yearly. If your buyers are mostly in Europe and you reach them by phone, compare its numbers with Cognism's before you commit.
+
+### 4. Cognism
+
+- **Best for:** Teams that call people in Europe
+- **Pricing:** Ask for a quote. Both plans come with five seats
+
+Cognism is a B2B contact database with a focus on Europe, and its mobile numbers are verified by phone. That matters if your reps lose time on switchboards and out-of-date direct lines. On the Pro plan, you can ask for a particular number to be checked when you need it.
+
+It covers timing as well. You can filter for companies that are hiring, that have recently raised money, or where someone has just started a new job. For the cold storage business, a food company hiring a head of logistics would be a good reason to call.
+
+One credit shows you one contact, and you only pay for that person again if they change jobs.
+
+Here are Cognism's main features:
+
+- **Phone-verified mobiles:** numbers that have been checked
+- **Company filters:** by size, industry, and the technology they use
+- **Signals:** hiring, funding, and job changes
+- **Fresh decision-maker data:** refreshed every 30 days
+- **CSV enrichment:** upload a list and fill in what's missing
+- **MCP and API:** use the data from your AI assistant or your own tools
+- **Intent data:** on the Pro plan
+- **Numbers checked on request:** also on Pro
+
+**Pros**
+
+- **Checked mobile numbers:** Phone verification means reps spend less of the day on dead lines.
+- **Simple credits:** One credit is one person, so a month's cost is easy to estimate.
+- **Signals on both plans:** Hiring and funding alerts don't require the bigger package.
+
+**Cons**
+
+- **No public prices:** You'll need a sales conversation before you can compare it with anything else.
+- **Built for five or more:** Both plans include five seats, which is more than a team of two can use.
+- **CRM cleanup is an add-on:** Filling in and updating the contacts already in your CRM costs extra.
+
+Request a quote if your team sells by phone and your buyers are in Europe, and ask for the price of both plans so you can see what intent data adds. If most of your outreach is email, you'd be paying for verified mobiles you rarely dial.
+
+### 5. LinkedIn Sales Navigator
+
+- **Best for:** Finding out when someone changes jobs, and who can introduce you
+- **Pricing:** Core is $119.99 a month, or $1,079.88 a year
+
+Sales Navigator is LinkedIn's paid search and alert tool for salespeople. Its main strength is the source. Members update their own profiles, so a new job often shows up there early.
+
+You search with more than 50 filters, then save the people and companies you want to follow. LinkedIn alerts you when something happens at those accounts. On higher plans, it can also show which of your coworkers already know a buyer, which gives you a warmer way in than a cold call.
+
+Contact data is limited. You'll only see an email or phone number if the person added it to their profile, or if your own CRM or team supplies it.
+
+Here are LinkedIn Sales Navigator's main features:
+
+- **50+ search filters:** find people by role, company size, seniority, and more
+- **Alerts:** hear about job changes and company news
+- **Lead lists:** save the people you want to follow
+- **Account IQ and Lead IQ:** AI summaries of companies and people
+- **Message Assist:** help with writing your first message
+- **50 InMails a month:** messages to people you're not connected with
+- **Relationship Explorer:** find the right people at a company
+- **TeamLink:** see who your coworkers know, from Advanced
+- **CRM sync:** on Advanced Plus
+
+**Pros**
+
+- **First-hand information:** Job titles and moves come from the members themselves.
+- **A natural reason to write:** A job change alert gives you something relevant to open with.
+- **Easy to start small:** You can buy a single seat and pay by the month.
+
+**Cons**
+
+- **Few emails and phone numbers:** You'll need a second tool to reach people outside LinkedIn.
+- **CRM sync needs the top plan:** It's only on Advanced Plus, which has a custom price.
+- **Poor value for light use:** $119.99 a month is hard to justify for one search a week.
+
+Sales Navigator earns its price for teams that win deals through job changes and introductions. Five Core seats cost $599.95 a month. Plan to pair it with a tool that finds email addresses, and skip it if your buyers aren't active on LinkedIn.
+
+### 6. Clay
+
+- **Best for:** Research questions that a normal database can't answer
+- **Pricing:** Free plan, then $50 a month on Flex or from $185 on Launch
+
+Clay is a data platform that finds and fills in details about companies and contacts. It looks like a spreadsheet where each column can go and find something out. Suppose you want to know which of 400 food companies sell frozen products and don't mention a warehouse of their own. No database has a filter for that, and reading 400 websites by hand would take days.
+
+In Clay, you'd write the question as a prompt. Its AI agent, Claygent, visits each website and fills in the column. You can open any answer to see how the agent reached it, so a misunderstanding is easy to spot.
+
+Clay also connects to [more than 150 data providers](https://www.clay.com/pricing). If the first one doesn't have an email address, it can ask the next.
+
+Here are Clay's main features:
+
+- **Claygent:** an AI agent that researches websites and fills in your table
+- **Reasoning trace:** see how it came to each answer
+- **150+ data providers:** ask several sources from one place
+- **Scheduled runs:** repeat the research on a schedule
+- **Job change signals:** from Launch
+- **Email campaigns:** send to your list from Clay, on paid plans
+- **CRM sync:** from Growth
+
+**Pros**
+
+- **Answers very specific questions:** You can research details that no vendor offers as a filter.
+- **Visible reasoning:** Each answer shows its steps, which makes checking a sample quick.
+- **Unlimited seats:** Everyone can use it on any plan, including Free.
+
+**Cons**
+
+- **CRM sync is expensive to reach:** It starts on Growth, at $495 a month.
+- **It takes practice:** Building a good table means learning how prompts, sources and credits fit together.
+- **Credits can go quickly:** Each column can use them, so a badly planned table costs money across every row.
+
+Clay suits a team with someone who enjoys working with data. Expect to pay $185 a month or more on Launch, or $495 if the results have to sync to your CRM. Try each new question on ten rows before you run the full list. If nobody has time to learn it, a ready-made database will be more useful.
 
 ### 7. Gong
 
