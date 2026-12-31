@@ -1,15 +1,15 @@
 ---
-title: "8 Best Fireflies Alternatives in 2027"
+title: "12 Best Fireflies Alternatives in 2027"
 slug: fireflies-alternatives
 target_keyword: "fireflies alternatives"
-meta_description: "Compare 8 Fireflies alternatives by storage, bots, credits and CRM sync. See what five people would pay each month and how to switch in one quiet week."
+meta_description: "Compare 12 Fireflies alternatives by storage, bots, credits and CRM sync. See what five people would pay each month and how to switch in one quiet week."
 type: alternatives
 topic: crm
 updated: 2026-12-31
-summary: "8 Fireflies.ai alternatives matched to the limit you've reached, with prices for a team of five, pros and cons, and a one-week plan for switching."
+summary: "12 Fireflies.ai alternatives matched to the limit you've reached, with prices for a team of five, pros and cons, and a one-week plan for switching."
 ---
 
-# 8 Best Fireflies Alternatives in 2027
+# 12 Best Fireflies Alternatives in 2027
 
 Fireflies does a lot for its price. It joins your meetings, writes them up and passes the notes to other apps. People tend to look for something else when they run into one particular limit: full storage, a customer who doesn't want a bot, or notes that reach the CRM without changing the deal.
 
@@ -35,7 +35,7 @@ These limits come from the [Fireflies pricing page](https://fireflies.ai/pricing
 kind: table
 # Your limit and what to try next
 What you've noticed | How Fireflies handles it | Try
-Storage is full | 400 minutes for the whole team on Free, 8,000 a seat on Pro | Fathom, tl;dv
+Storage is full | 400 minutes for the whole team on Free, 8,000 a seat on Pro | Fathom, tl;dv, Grain
 AI credits run out | 20 a month on Pro and 30 on Business for AI skills and the assistant | Granola, Circleback
 Long workshops stop early | Two hours a recording on Pro, three on Business | Read AI, Otter Business
 Notes don't change the deal | Summaries and tasks go to your CRM | Omniscient
@@ -52,13 +52,17 @@ Fathom | fathom.ai | Recorder with unlimited free recordings | Free, then $16/mo
 Omniscient | tryomniscient.com | CRM that turns calls into deal updates | $59 a seat/mo billed yearly | Sales teams that want less admin
 Granola | granola.ai | Notepad that works without a bot | Free, then $14 a user/mo | Private or sensitive conversations
 tl;dv | tldv.io | Recorder with on-screen consent | Free, then $18 a seat/mo billed yearly | European teams
+Avoma | avoma.com | Sales notes with coaching add-ons | $19 a recorder seat/mo billed yearly | Few recorders, many readers
 Circleback | circleback.ai | Notes that start automations | Free, then $15 a seat/mo billed yearly | People who like tidy workflows
+Grain | grain.com | Recorder with shareable clips | Free, then $15/mo billed yearly | Sharing customer moments
 MeetGeek | meetgeek.ai | Low-cost recorder with templates | Free, then $9.99 a user/mo billed yearly | Small budgets with CRM sync
+Sybill | sybill.ai | Sales assistant that fills CRM fields | Free, then $30 a user/mo billed yearly | Long sales deals
+Fellow | fellow.ai | Agendas and notes together | Free, then $7 a user/mo billed yearly | Internal team meetings
 Otter | otter.ai | Live captions and transcripts | Free, then $8.33/mo billed yearly | Reading along in real time
 Read AI | read.ai | Meeting notes plus wide search | Free, then $15/mo billed yearly | Searching meetings, email and chat
 ```
 
-## The 8 best Fireflies alternatives
+## The 12 best Fireflies alternatives
 
 ### 1. Fathom
 
@@ -188,7 +192,39 @@ Here are tl;dv's main features:
 
 tl;dv is the thoughtful choice for European sales. If consent and storage location don't matter to your buyers, a cheaper tool will do.
 
-### 5. Circleback
+### 5. Avoma
+
+- **Best for:** sales teams that want notes now and call scoring later.
+- **Pricing:** Startup is $19 a recorder seat a month billed yearly, Organization $29 and Enterprise $39. There's a 14-day trial.
+
+Avoma is a meeting assistant for sales and customer teams, with scheduling built in and call coaching sold as an add-on. It records video, writes the summary and saves the notes to the matching record in your CRM.
+
+You only pay for people who record. A "recorder seat" is for someone whose meetings are captured, and everyone who reads the notes is free. If three of you hold calls and seven read them, you'd pay for three.
+
+That makes the starting price close to Fireflies Business, which is also $19 a seat on yearly billing. The bill changes when you want call scores or forecasts, because each of those add-ons costs more than the first plan itself.
+
+Here are Avoma's main features:
+
+- **Unlimited recordings, transcripts and AI notes** (Startup)
+- **Notes saved to CRM records and follow-up emails** (Startup)
+- **Custom topics, templates and group scheduling** (Organization)
+- **Single sign-on and data retention rules** (Enterprise, from 10 seats)
+- **AI call scoring and coaching tips** (Conversation Intelligence add-on, $29 a seat billed yearly)
+
+**Pros**
+
+- **Readers are free on every plan:** managers and support staff can open any shared call.
+- **CRM notes from the first plan:** Salesforce, HubSpot, Pipedrive, Zoho and Copper are on the list.
+- **Phone calls count too:** it connects to dialers such as Aircall, Dialpad and RingCentral.
+
+**Cons**
+
+- **Coaching raises the price a lot:** Startup plus Conversation Intelligence is $48 a seat.
+- **No free plan:** after the trial, you need a paid seat to keep recording.
+
+Choose Avoma if a few people record and many people read. For notes alone, Circleback and MeetGeek cost less.
+
+### 6. Circleback
 
 - **Best for:** people who want something to happen automatically after each meeting.
 - **Pricing:** Free with 30 days of history. Pro is $15 a seat a month billed yearly, Business $25 and Enterprise $35.
@@ -217,7 +253,37 @@ Here are Circleback's main features:
 
 Pick Circleback if you like your week to run in order. For a manager who listens to calls, it'll feel a little light.
 
-### 6. MeetGeek
+### 7. Grain
+
+- **Best for:** teams that share short clips of what customers said.
+- **Pricing:** Free. Pro is $15 a month for one person billed yearly, and Business is $29 a seat from two seats.
+
+Grain is an AI note taker that lets you cut a recording into clips and share them. When a customer explains a problem better than any summary could, you can send your product team that minute of video.
+
+Its free plan doesn't cap the number of meetings, which helps if Fireflies' shared storage was your problem. The limits are different, though. Each free recording stops at 45 minutes, and your history goes back 30 days. Pro raises that to four hours a meeting and keeps everything.
+
+Here are Grain's main features:
+
+- **Unlimited meetings and AI notes, up to 45 minutes each** (Free)
+- **Clips, playlists and highlight reels**
+- **A bot, or a desktop app that records without one**
+- **Four-hour meetings and full history** (Pro)
+- **HubSpot, Salesforce, topic trackers and coaching** (Business)
+
+**Pros**
+
+- **Easy to pass on the customer's words:** a clip is quicker to watch than a full recording.
+- **Free Lite seats on Business:** colleagues who only watch and read don't add to the bill.
+- **30-day money-back guarantee:** you can try a paid plan with real calls.
+
+**Cons**
+
+- **CRM connections need Business:** that's $29 a seat, compared with $18 for tl;dv Pro.
+- **Free history is short:** a call from two months ago won't be there.
+
+Grain works well when sales, product and support all learn from the same calls. If you rarely share recordings, you'd be paying for something you won't use.
+
+### 8. MeetGeek
 
 - **Best for:** small teams that need CRM sync at the lowest price.
 - **Pricing:** Free for three hours of transcription a month. Pro is $9.99 a user a month billed yearly, Business $17, and Enterprise is custom.
@@ -246,7 +312,71 @@ Here are MeetGeek's main features:
 
 MeetGeek suits a careful budget. Count last month's meeting hours before you choose Pro.
 
-### 7. Otter
+### 9. Sybill
+
+- **Best for:** account executives who want CRM fields filled in after each call.
+- **Pricing:** Free. Pro is $30 a user a month billed yearly, Business $90, and Enterprise is custom.
+
+Sybill is an AI sales assistant that records calls and builds a picture of each deal from your calls and emails. You can ask it what a buyer objected to last month, or have it write the brief for your next meeting.
+
+Compared with Fireflies, it's narrower and goes deeper into sales. The free plan has unlimited recordings, though AI summaries stop at 20 meetings a month for the whole team. Its recorder doesn't show up as a guest in the call, so tell people yourself that you're recording.
+
+The feature that sets it apart from most note takers is CRM Autofill, which writes details such as budget or decision date into the right fields. That starts on Business, at $90 a user.
+
+Here are Sybill's main features:
+
+- **Unlimited recordings and transcripts, stored for three months** (Free)
+- **AI follow-up emails and a mobile app for in-person meetings** (Free)
+- **Unlimited summaries sent to your CRM** (Pro)
+- **CRM Autofill for 10 fields and a deal workspace** (Business)
+- **Unlimited autofill and single sign-on** (Enterprise)
+
+**Pros**
+
+- **Emails and calls together:** its answers draw on the whole conversation with a buyer.
+- **A free plan with sales features:** follow-up drafts and meeting briefs are included.
+- **No add-ons to work out:** each plan has one price.
+
+**Cons**
+
+- **Autofill is expensive:** three people on Business pay $270 a month.
+- **Weekly credits:** Free has 500 and Pro has 2,500, so heavy use of the assistant can reach the limit.
+
+Sybill suits a team with long deals and strict CRM fields. For general meetings, Fathom or Fellow gives you what you need at a lower price.
+
+### 10. Fellow
+
+- **Best for:** managers who want an agenda before the meeting and notes after it.
+- **Pricing:** Free for up to five people. Team is $7 a user a month billed yearly, Business $15 and Enterprise $25.
+
+Fellow is an AI meeting note taker with shared agendas. Your team adds topics before the call, takes notes together during it, and gets a transcript and a list of action items afterwards.
+
+It's the better swap for Fireflies if most of your meetings are internal, such as one-to-ones and weekly planning. It can record from your desktop without a bot, in person with the mobile app, or with a bot that joins the call.
+
+Check the number of notes on each plan. Free gives each person five AI notes in total, and Team gives 10 a month. Business is the first plan without a cap, so most busy teams should start their budget there.
+
+Here are Fellow's main features:
+
+- **Shared agendas and private notes** (Free)
+- **Bot-free desktop recording and transcripts in 100+ languages** (Free)
+- **Links to Notion, Jira, Asana and other project tools** (Team)
+- **Unlimited notes, plus HubSpot and Salesforce** (Business)
+- **AI updates to CRM fields and a custom consent page** (Enterprise, from 10 users)
+
+**Pros**
+
+- **Helps before the meeting too:** a shared agenda makes the notes easier to follow.
+- **Unlimited notes at $15:** that's $4 a seat less than Fireflies Business on yearly billing.
+- **Security on every plan:** it's SOC 2 Type II certified and says it never trains on your data.
+
+**Cons**
+
+- **Small allowances below Business:** 10 notes a month may cover only one week.
+- **Seat limits:** Team stops at 20 people and Business at 50.
+
+Fellow is a good home for team meetings with action items to follow. A team that mainly sells should compare Avoma or tl;dv first.
+
+### 11. Otter
 
 - **Best for:** people who follow a conversation better when they can read it.
 - **Pricing:** Free. Pro is $8.33 a month billed yearly, Business $19.99, and Enterprise is custom.
@@ -275,7 +405,7 @@ Here are Otter's main features:
 
 Otter is a good companion for lectures, interviews and long meetings. Sales teams with more than five sellers should look higher up this list.
 
-### 8. Read AI
+### 12. Read AI
 
 - **Best for:** people who search for answers across meetings, email and messages.
 - **Pricing:** Free for five meetings a month. Pro is $15 a month billed yearly, Enterprise $22.50 and Enterprise+ $29.75.
@@ -308,9 +438,9 @@ Read AI is right for someone who often remembers a promise and can't remember wh
 
 Here's the monthly cost for five people on yearly billing. Each price is for the lowest plan where all five can sync with a CRM:
 
-![Monthly cost for five people with CRM sync on yearly billing: MeetGeek Pro $50, Granola $70, Circleback $75, Read AI $75, tl;dv $90, Otter $100, Fathom $125, and Omniscient $295 with the CRM included. Fireflies Pro is $50](/assets/blog/fireflies-alternatives/five-people.svg "Omniscient is the CRM as well, so compare it with your note taker and CRM together")
+![Monthly cost for five people with CRM sync on yearly billing: MeetGeek Pro $50, Granola $70, Circleback $75, Read AI $75, Fellow $75, tl;dv $90, Avoma $95, Otter $100, Fathom $125, Grain $145, Sybill $150, and Omniscient $295 with the CRM included. Fireflies Pro is $50](/assets/blog/fireflies-alternatives/five-people.svg "Omniscient is the CRM as well, so compare it with your note taker and CRM together")
 
-Granola's price is the same on monthly billing. Omniscient takes the place of the CRM too, so add what you pay for yours before you compare.
+Granola's price is the same on monthly billing. Avoma's is for five people who record, and anyone who only reads is free. Omniscient takes the place of the CRM too, so add what you pay for yours before you compare.
 
 ## How to switch from Fireflies in one week
 
@@ -334,8 +464,12 @@ It's also a nice moment to look at your introduction. Consent rules vary by plac
 - **Your notes don't turn into action:** Omniscient, with or without Fireflies as the recorder.
 - **Customers dislike the bot:** Granola.
 - **You sell in Europe:** tl;dv.
+- **A few people record and many read:** Avoma.
 - **You want automations and your old notes:** Circleback.
+- **You share clips with other teams:** Grain.
 - **You have a small budget:** MeetGeek.
+- **You need CRM fields filled in for long deals:** Sybill.
+- **Most of your meetings are internal:** Fellow.
 - **You want live text:** Otter.
 - **You search across all your apps:** Read AI.
 
@@ -352,9 +486,9 @@ More to read:
 Q: What is the best alternative to Fireflies?
 A: Fathom is the simplest swap, with unlimited recordings on its free plan. For sales teams, Omniscient goes further, because the call updates the deal and prepares the follow-up in the same CRM. Granola is the one to pick if you want no bot.
 Q: Is there a free Fireflies AI alternative?
-A: Fathom and tl;dv both record without a monthly cap for free. Fathom suits longer-term use, since free recordings on tl;dv are kept for up to three months. Circleback, Otter, MeetGeek, Read AI and Granola also have free plans with limits.
+A: Fathom and tl;dv both record without a monthly cap for free. Fathom suits longer-term use, since free recordings on tl;dv are kept for up to three months. Circleback, Grain, Sybill, Fellow, Otter, MeetGeek, Read AI and Granola also have free plans with limits.
 Q: Which Fireflies alternatives work without a bot?
-A: Granola never sends one. Omniscient reads your meeting app's own transcript. Fathom, tl;dv and Circleback let you choose between a bot and recording from your computer.
+A: Granola never sends one. Omniscient reads your meeting app's own transcript. Fathom, tl;dv, Avoma, Circleback, Grain and Fellow let you choose between a bot and recording without one.
 Q: Can you use Omniscient with Fireflies?
 A: Yes. Fireflies can stay as your recorder while Omniscient keeps the deals up to date from the conversation. It's a good way to try it without changing how your team joins calls.
 Q: Can you export your Fireflies recordings?

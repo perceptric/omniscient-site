@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for Fireflies.ai Users (2027)"
+title: "11 Best CRMs for Fireflies.ai Users (2027)"
 slug: best-crm-for-fireflies
 target_keyword: "crm for fireflies.ai"
-meta_description: "Compare 9 CRMs that work with Fireflies.ai. See what each one gets after a call (a note, a new contact, a task or a deal update) and what five people pay."
+meta_description: "Compare 11 CRMs that work with Fireflies.ai. See what each one gets after a call (a note, a new contact, a task or a deal update) and what five people pay."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for Fireflies.ai users, with what lands in each one after a call and what a team of five pays."
+updated: 2026-12-31
+summary: "The 11 best CRMs for Fireflies.ai users, with what lands in each one after a call and what a team of five pays."
 ---
 
-# 9 Best CRMs for Fireflies.ai Users (2027)
+# 11 Best CRMs for Fireflies.ai Users (2027)
 
 If you use Fireflies.ai, your meetings are already recorded and summarized. The next step is getting those summaries into your CRM, so the deal shows what the customer said without anyone retyping it.
 
 How well that works depends on the CRM. Fireflies sends only a note to some of them. To others it sends the note, a new contact and a list of tasks.
 
-This guide compares the 9 best CRMs to use with Fireflies. For each one, you'll see what arrives after a call, the main features, the pros and cons, and the monthly cost for a team of five. By the end, you should have one or two worth trying with your own meetings.
+This guide compares the 11 best CRMs to use with Fireflies. For each one, you'll see what arrives after a call, the main features, the pros and cons, and the monthly cost for a team of five. By the end, you should have one or two worth trying with your own meetings.
 
 ## What to look for in a CRM for Fireflies
 
@@ -28,11 +28,11 @@ Four things make the connection useful after a call:
 
 This chart compares them, based on what Fireflies says about each connection:
 
-![What Fireflies sends to each CRM: HubSpot and Salesforce get deal notes, new contacts and tasks; Attio and Affinity get new contacts and tasks; Pipedrive and Zoho CRM get deal notes and new leads; Close and folk get new contacts](/assets/blog/best-crm-for-fireflies/what-arrives.svg)
+![What Fireflies sends to each CRM: HubSpot and Salesforce get deal notes, new contacts and tasks; Attio and Affinity get new contacts and tasks; Pipedrive and Zoho CRM get deal notes and new leads; Freshsales and Copper get deal notes and new contacts; Close and folk get new contacts](/assets/blog/best-crm-for-fireflies/what-arrives.svg)
 
 You'll need a paid Fireflies plan to connect a CRM. Pro is $10 per seat a month, billed yearly.
 
-## 9 best CRMs for Fireflies in 2027
+## 11 best CRMs for Fireflies in 2027
 
 Prices and features come from each company's website and Fireflies' own integration pages, read in December 2026. The last column is for five people:
 
@@ -43,8 +43,10 @@ HubSpot | hubspot.com | Contact, company, and deal | [$0 for 2 users](https://ww
 Pipedrive | pipedrive.com | Contact, lead, or deal | [See Pipedrive](https://www.pipedrive.com/en/pricing) | See their site
 Attio | attio.com | Person and company | [$0 for 3 seats](https://attio.com/pricing) | $180
 Salesforce | salesforce.com | Lead, contact, or opportunity | [$25/user/month](https://www.salesforce.com/sales/pricing/) | $125
+Freshsales | freshsales.io | Contact, lead, or deal | [$9/user/month](https://www.freshworks.com/crm/pricing/) | $45
 Close | close.com | Contact | [$9/month for one](https://www.close.com/pricing) | $175 plus calls
 folk | folk.app | Person and company | [$24/user/month](https://www.folk.app/pricing) | $240
+Copper | copper.com | Contact, lead, or opportunity | [$23/seat/month](https://www.copper.com/pricing) | $295 on Professional
 Zoho CRM | zoho.com | Lead, contact, or deal | [$0 for 3 users, then $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html) | $70
 Affinity | affinity.co | Person and organization | [$2,000/user/year](https://www.affinity.co/pricing) | About $833
 ```
@@ -83,7 +85,6 @@ Here are Omniscient's main features:
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
 - **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
 **Pros**
@@ -94,7 +95,7 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **More than you need for notes alone:** At $59 a seat, it costs more per person than every other plan in the price table below except Affinity's, and there's no cheaper plan if you only want call summaries saved.
+- **More than you need for notes alone:** At $59 a seat, it's one of the highest prices per person in the table below, and there's no cheaper plan if you only want call summaries saved.
 - **No free plan:** You get a 14-day trial, and then you'll need a paid seat.
 - **Shorter track record:** It's newer than HubSpot or Salesforce, so try it with real deals before you move everything.
 
@@ -246,7 +247,42 @@ Here are Salesforce's main features:
 
 Choose Salesforce if you have an admin or plan to hire one. Five people pay $125 a month on Starter Suite, or $500 on Pro Suite. A five-person team without an admin will find HubSpot easier to run.
 
-### 6. Close
+### 6. Freshsales
+
+- **Best for:** Teams on a small budget that want call notes and a phone in one CRM
+- **Pricing:** Growth is $9 per user a month, Pro is $39 and Enterprise is $59, all billed yearly
+
+Freshsales is a sales CRM from Freshworks with phone, chat and email built in. You see your deals as cards on a board, and each contact has a stage that tells you whether they're a lead or already a customer.
+
+Fireflies saves the summary and transcript to the contact, with a link to the recording. It can link the meeting to a lead or a deal as well. For people who aren't in Freshsales yet, you choose: create them as new contacts, or only log meetings for people you already have.
+
+You can also send past meetings again. That helps if you connect the two tools late, or if you find a month of calls that went to the wrong place.
+
+Here are Freshsales' main features:
+
+- **Phone, chat, and email:** built in, from Growth
+- **Kanban view:** your deals on a board, from Growth
+- **Contact lifecycle stages:** from Growth
+- **Email templates, custom fields, and basic workflows:** from Growth
+- **Sales sequences:** automated follow-ups, from Pro
+- **Contact scoring:** suggests who to call first, from Pro
+- **Deal insights and territories:** from Pro
+
+**Pros**
+
+- **Very low starting price:** Five people pay $45 a month on Growth.
+- **Notes can reach the deal:** Fireflies links meetings to leads, contacts or deals.
+- **You can resend older meetings:** Your call history can be added after you set things up.
+
+**Cons**
+
+- **Follow-ups need Pro:** Automated sequences cost $30 more per person than Growth.
+- **Tasks aren't clearly covered:** Fireflies talks about tracking action items, and doesn't say they become Freshsales tasks. Try one call to find out.
+- **The chatbot costs extra:** After the first 500 sessions, the Freddy AI Agent is $49 per 100 sessions.
+
+Freshsales makes sense if you want call notes on your deals for as little as possible and can send follow-ups by hand. If your team relies on automated emails, compare Pro at $39 with HubSpot and Zoho CRM before you decide.
+
+### 7. Close
 
 - **Best for:** Teams that make a lot of phone calls
 - **Pricing:** Essentials is $35 per user a month, billed yearly. Calls are charged on top
@@ -283,7 +319,7 @@ Here are Close's main features:
 
 Close is a strong choice for teams that sell by phone and also hold video meetings. Five people pay $175 a month on Essentials, plus call costs. Because it has its own notetaker, you may find that your sales team no longer needs Fireflies.
 
-### 7. folk
+### 8. folk
 
 - **Best for:** Partnerships, agencies, and relationship-based sales
 - **Pricing:** Standard is $24 per user a month, billed yearly. Fireflies needs Premium, at $48
@@ -318,7 +354,42 @@ Here are folk's main features:
 
 folk is a good match when your work depends more on people than on sales stages. Five people pay $240 a month on Premium, billed yearly. If you need action items turned into tasks, choose HubSpot or Attio.
 
-### 8. Zoho CRM
+### 9. Copper
+
+- **Best for:** Service businesses that work in Gmail and Google Calendar
+- **Pricing:** Basic is $23 per seat a month, Professional is $59 and Business is $99, billed yearly
+
+Copper is a CRM for Google Workspace. A Chrome extension puts it beside your inbox, so you can look up a client or update a record while you answer their email.
+
+The Fireflies connection covers contacts, leads and opportunities, which is Copper's name for deals. Each entry has the notes, the transcript and the recording. If you switch it on, new people from a meeting are added as contacts.
+
+Think about the plan before you connect the two. Basic has simple pipelines without leads or opportunities, so call notes would go to contacts. To see a client call on the deal itself, you'd need Professional.
+
+Here are Copper's main features:
+
+- **Gmail and Calendar extension:** on every plan
+- **Google Contacts and Drive sync:** on every plan
+- **Task automation and email templates:** on every plan
+- **Sales opportunities with won and lost tracking:** from Professional
+- **Workflow automation, bulk email, and reports:** from Professional
+- **Slack, QuickBooks, Mailchimp, and DocuSign connections:** from Professional
+- **Email series:** automated follow-ups, on Business
+
+**Pros**
+
+- **Works where your email is:** A Gmail team has fewer new screens to learn.
+- **Three places for a note:** Meetings can be logged under a contact, a lead or an opportunity.
+- **Files stay with the client:** Google Drive documents are linked to the same record as your call notes.
+
+**Cons**
+
+- **Deals cost much more than contacts:** Moving from Basic to Professional adds $36 per seat.
+- **Contact limits:** You get 2,500 on Basic and 15,000 on Professional.
+- **Little for Outlook users:** Most of its appeal comes from Google Workspace.
+
+Copper suits an agency or consulting firm that already runs on Google. Five people pay $295 a month on Professional, or $115 on Basic if notes on contacts are enough. A team that uses Outlook should choose HubSpot or Salesforce.
+
+### 10. Zoho CRM
 
 - **Best for:** Teams that want a full CRM at a low price
 - **Pricing:** Free for three users. Billed yearly, Standard is $14 per user a month, Professional is $23 and Enterprise is $40
@@ -342,7 +413,7 @@ Here are Zoho CRM's main features:
 **Pros**
 
 - **Notes on the deal, with the recording:** Anyone on the team can read the summary or play back the call.
-- **Lowest team price here:** Five people pay $70 a month on Standard.
+- **Low team price for what you get:** Five people pay $70 a month on Standard, with follow-ups included.
 - **Automation on every plan:** Even Free includes workflow automation, which other CRMs often keep for higher plans.
 
 **Cons**
@@ -351,9 +422,9 @@ Here are Zoho CRM's main features:
 - **AI starts on Professional:** Standard doesn't include Zoho's agents or call transcripts.
 - **Tasks need a separate connection:** Fireflies describes turning action items into tasks for Zoho Projects, and that's a different product.
 
-Zoho CRM is the best option when price is the deciding factor. Five people pay $70 a month, and a team of three can use the free plan. Allow some time for setup in the first week, since there are many modules to configure.
+Zoho CRM is a strong option when price matters and you still want automated follow-ups. Five people pay $70 a month, and a team of three can use the free plan. Allow some time for setup in the first week, since there are many modules to configure.
 
-### 9. Affinity
+### 11. Affinity
 
 - **Best for:** Venture capital and private equity firms
 - **Pricing:** Essential is $2,000 per user a year, with a contract minimum
@@ -395,6 +466,7 @@ These are the CRM costs on top. All of them are the price per month on yearly bi
 
 | CRM | Plan | Five people a month |
 |---|---|---|
+| Freshsales | Growth | $45 |
 | Zoho CRM | Standard | $70 |
 | HubSpot | Starter | $100 |
 | Salesforce | Starter Suite | $125 |
@@ -402,6 +474,7 @@ These are the CRM costs on top. All of them are the price per month on yearly bi
 | Attio | Plus | $180 |
 | folk | Premium | $240 |
 | Omniscient | One plan | $295 |
+| Copper | Professional | $295 |
 | Affinity | Essential | About $833 |
 
 The higher prices cover different things. Omniscient includes call notes, lead lists and email outreach in its one plan, so it can replace other subscriptions. If you already have those tools and they work well, a cheaper CRM is the better buy.
@@ -428,7 +501,7 @@ To check that the setup works, open a deal that belongs to a teammate. You shoul
 
 ## Which CRM is best for Fireflies?
 
-HubSpot is the best choice for most small teams. It gets notes on the deal, new contacts and tasks, and it's free for two people. Pick Zoho CRM if price matters most, Attio if you want to design your own setup, and Close if you sell by phone.
+HubSpot is the best choice for most small teams. It gets notes on the deal, new contacts and tasks, and it's free for two people. Pick Freshsales or Zoho CRM if price matters most, Copper if you work in Google Workspace, Attio if you want to design your own setup, and Close if you sell by phone.
 
 If you'd like calls to suggest changes to the deal itself, and you also need to find new customers, try [Omniscient](/). Bring your Fireflies transcripts into the free trial and compare its suggestions with what you'd have entered by hand.
 
@@ -444,7 +517,7 @@ You might also like these posts:
 Q: Does Fireflies.ai have a CRM?
 A: No, it records and summarizes your meetings. It keeps a list of the people you've met, but for deals and follow-ups, you'd connect it to a CRM.
 Q: Which CRMs does Fireflies integrate with?
-A: HubSpot, Salesforce, Pipedrive, Attio, Close, folk, Zoho CRM and Affinity are all on its list. So are Copper, Salesflare, Freshsales, monday CRM, GoHighLevel and Microsoft Dynamics 365, plus Redtail and Wealthbox for financial advisors.
+A: HubSpot, Salesforce, Pipedrive, Attio, Close, folk, Zoho CRM, Freshsales, Copper and Affinity are all on its list. So are Salesflare, monday CRM, GoHighLevel and Microsoft Dynamics 365, plus Redtail and Wealthbox for financial advisors.
 Q: Do you need a paid Fireflies plan to connect a CRM?
 A: Yes, app and CRM connections come with the paid plans. Pro is $10 per seat a month billed yearly, or $18 billed monthly.
 Q: Can Fireflies send old meetings to a CRM?

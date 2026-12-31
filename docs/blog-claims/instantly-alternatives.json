@@ -115,6 +115,60 @@
       "claim": "One person contacts 400 new people a month; test campaign of about 50; a consultant writing to 30 people a week; five people with five LinkedIn profiles",
       "status": "example",
       "evidence": "Sample workload"
+    },
+    {
+      "id": "quickmail",
+      "claim": "QuickMail: Starter $49 (1,000 uploaded contacts, 5,000 emails), Growth $99 (25,000, 100,000), Agency $299; unlimited senders, LinkedIn accounts and team members on every plan; free Mailflow warm-up; verification $10 per 1,000; 14-day trial limited to 100 leads, card needed, no automatic charge",
+      "status": "supported",
+      "evidence": "https://quickmail.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "quickmail-features",
+      "claim": "QuickMail: email and LinkedIn steps in one cloud campaign; Deliverability AI checks inboxes daily and swaps weak ones; company-wide stop on a reply; two-way sync with HubSpot and Pipedrive; InMail and voice messages on Growth and Agency",
+      "status": "supported",
+      "evidence": "https://quickmail.com/ and https://quickmail.com/linkedin (read December 31, 2026)"
+    },
+    {
+      "id": "reply",
+      "claim": "Reply.io: Email Volume from $59 monthly or $49 yearly for 1,000 active contacts with unlimited follow-ups; Multichannel $99 a user monthly or $89 yearly; LinkedIn $69 an account, calls and SMS $29; 50 data credits; Jason AI from $500; LinkedIn and calls need a paid subscription",
+      "status": "supported",
+      "evidence": "https://reply.io/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "reply-features",
+      "claim": "Reply.io: email, LinkedIn, WhatsApp, SMS and calls in sequences that adapt to actions; one inbox for emails, texts and social messages",
+      "status": "supported",
+      "evidence": "https://reply.io/ (read December 31, 2026)"
+    },
+    {
+      "id": "woodpecker",
+      "claim": "Woodpecker, billed monthly: Email $39 for 5,000 and $79 for 50,000 emails; Multichannel $68 with 1 LinkedIn account; unlimited contacts, team members, mailboxes and verification; 3 warm-ups, extra ones $5; 100 Lead Finder credits; integrations and API $20 a month; A/B tests with up to 5 versions; condition-based campaigns",
+      "status": "supported",
+      "evidence": "https://woodpecker.co/pricing/ (read December 31, 2026), monthly prices read in a browser"
+    },
+    {
+      "id": "woodpecker-home",
+      "claim": "Woodpecker: 1B+ (more than 1 billion) contacts; trial of 14 days or 500 emails without a card; deliverability monitor",
+      "status": "supported",
+      "evidence": "https://woodpecker.co/ (read December 31, 2026)"
+    },
+    {
+      "id": "new-math",
+      "claim": "QuickMail $49 - Instantly $47 = $2; Instantly $47 - Woodpecker $39 = $8; Reply.io 3 x $99 = $297; 1,000 people x 5 emails = 5,000",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "new-example",
+      "claim": "Two or three founders with LinkedIn profiles; three people contacted in one office; six steps; ten mailboxes; three or four mailboxes",
+      "status": "example",
+      "evidence": "sample situations"
+    },
+    {
+      "id": "count",
+      "claim": "12 tools reviewed in this list",
+      "status": "math",
+      "evidence": "count of the reviews"
     }
   ]
 }

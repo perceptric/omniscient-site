@@ -1,15 +1,15 @@
 ---
-title: "9 Best CRMs for Google Workspace Users (2027)"
+title: "12 Best CRMs for Google Workspace Users (2027)"
 slug: best-crm-for-google-workspace
 target_keyword: "crm for google workspace"
-meta_description: "Compare 9 CRMs for Google Workspace. See which live inside Gmail, which sync mail and calendar for you, how Drive fits in, and what four people would pay."
+meta_description: "Compare 12 CRMs for Google Workspace. See which live inside Gmail, which sync mail and calendar for you, how Drive fits in, and what four people would pay."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for Google Workspace, how each one works with Gmail, Calendar and Drive, and what a team of four would pay."
+updated: 2026-12-31
+summary: "The 12 best CRMs for Google Workspace, how each one works with Gmail, Calendar and Drive, and what a team of four would pay."
 ---
 
-# 9 Best CRMs for Google Workspace Users (2027)
+# 12 Best CRMs for Google Workspace Users (2027)
 
 If your company runs on Google Workspace, you already hold a lot of customer information. It's just spread out. The emails are in Gmail, the meetings are in Calendar, the files are in Drive and the phone numbers are in Contacts.
 
@@ -17,7 +17,7 @@ A CRM brings all of that onto one page per customer. The right one for a Google 
 
 "Works with Google" covers a wide range, though. Some CRMs run entirely inside Gmail. Others connect to it, and a few only save an email when you press a button.
 
-Below are the 9 best CRMs for Google Workspace. You'll see what each one does with Gmail, Calendar and Drive, its main features, its pros and cons, and what a team of four would pay, so you can narrow the list to one or two.
+Below are the 12 best CRMs for Google Workspace. You'll see what each one does with Gmail, Calendar and Drive, its main features, its pros and cons, and what a team of four would pay, so you can narrow the list to one or two.
 
 ## What to look for in a CRM for Google Workspace
 
@@ -48,7 +48,7 @@ Then compare these four points:
 
 The prices in this guide are for a small translation agency with four people, all on Gmail and sharing one Drive.
 
-## 9 best CRMs for Google Workspace in 2027
+## 12 best CRMs for Google Workspace in 2027
 
 Prices and features come from each vendor's website, read in December 2026:
 
@@ -60,8 +60,11 @@ Streak | streak.com | Inside Gmail | [$196](https://www.streak.com/pricing) | Wo
 HubSpot | hubspot.com | Own tab, Gmail connected | [$80](https://www.hubspot.com/products/sales) | Marketing and sales together
 Salesflare | salesflare.com | Own tab, plus a sidebar | [$116](https://salesflare.com/pricing) | Less manual data entry
 NetHunt CRM | nethunt.com | Inside Gmail | [$96](https://nethunt.com/pricing) | Customers on messaging apps
+Nimble | nimble.com | Own tab, plus a Gmail add-in | [$119.60](https://www.nimble.com/pricing/) | Staying in touch
 Attio | attio.com | Own tab, Gmail connected | [$145](https://attio.com/pricing) | Flexible setups
+Pipedrive | pipedrive.com | Own tab, plus a Gmail add-on | [See pricing](https://www.pipedrive.com/en/pricing) | Following quotes
 Capsule | capsulecrm.com | Own tab, plus an add-on | [$72](https://capsulecrm.com/pricing/) | A simple client list
+folk | folk.app | Own tab, plus an extension | [$96](https://www.folk.app/pricing) | Agencies on LinkedIn
 Less Annoying CRM | lessannoyingcrm.com | Own tab, Google connected | [$60](https://www.lessannoyingcrm.com/pricing) | One simple plan
 ```
 
@@ -131,7 +134,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 Copper is a CRM built for Google Workspace. A Chrome extension puts your contacts and deals inside Gmail and Google Calendar, so you can see your history with someone while you write to them. It's also on Google's list of recommended apps for Workspace.
 
-It works with more of Google than any other CRM here. Documents you send from Drive are saved to the customer's record. Reports can go to Google Sheets. If Gemini writes a transcript of your meeting, you can add it to Copper with one click.
+Copper works with a large part of Google. Documents you send from Drive are saved to the customer's record. Reports can go to Google Sheets. If Gemini writes a transcript of your meeting, you can add it to Copper with one click.
 
 The plans need a careful look. Basic includes a pipeline without sales tracking, so you can't mark a deal as won or lost. That starts on Professional. For the translation agency, it's the difference between $92 and $236 a month.
 
@@ -146,7 +149,7 @@ Here are Copper's main features:
 
 **Pros**
 
-- **Broadest Google support here:** It covers Gmail, Calendar, Contacts, Drive, Sheets and Gemini transcripts.
+- **Very broad Google support:** It covers Gmail, Calendar, Contacts, Drive, Sheets and Gemini transcripts.
 - **Files are saved automatically:** Documents from Drive are linked to the client you sent them to.
 - **Little training needed:** People update records from the Google apps they already use.
 
@@ -300,7 +303,42 @@ Here are NetHunt CRM's main features:
 
 NetHunt is good value if you want deals in Gmail and your clients like to use chat apps. Four people pay $96 a month on Basic. If automation is important to you, work out the Business price first and compare it with Streak Pro+.
 
-### 7. Attio
+### 7. Nimble
+
+- **Best for:** People who keep up with a large network
+- **Pricing:** One plan at $29.90 per seat a month, billed yearly
+
+Nimble is a contact-focused CRM that builds its records from the Google data you already have. It combines your contacts, email history and calendar appointments, so each person has a page before you've typed anything.
+
+You can use it from Gmail through an add-in, or in its own tab. Its browser extension, called Prospector, goes a bit further: highlight a client's name in a Google Doc or Sheet and their details appear beside it.
+
+For the translation agency, reminders may be the most useful part. You can ask Nimble to nudge you every month about a client who only sends work now and then.
+
+Here are Nimble's main features:
+
+- **Google Calendar sync:** two-way, with more than one calendar
+- **Drive files:** attach them to a person or a deal
+- **Stay-in-touch reminders:** weekly, monthly, or whatever you choose
+- **Email open and click tracking:** for messages you send through Gmail
+- **Group messages:** up to 1,000 personalized emails per user a month
+- **AI Sequences:** follow-up emails sent in order from your own address
+- **25,000 contacts:** shared by the whole account
+
+**Pros**
+
+- **One plan to understand:** Deals, tasks and sequences are all in it, so there's no upgrade to plan for.
+- **Broad Google support:** Gmail, Calendar, Contacts, Drive, Docs and Sheets are covered.
+- **Good for quiet clients:** Reminders help you write before somebody forgets you.
+
+**Cons**
+
+- **Newsletters cost extra:** The email marketing add-on is $15 a month for the company.
+- **2GB of storage per person:** Agencies with large files should keep them in Drive.
+- **No free plan listed:** You'd use the trial to decide.
+
+Nimble suits a business that gets most of its work from repeat clients and referrals. Four people pay $119.60 a month. If you handle many deals at once and want detailed reports on them, HubSpot or Pipedrive will give you more to work with.
+
+### 8. Attio
 
 - **Best for:** Teams that have outgrown a client spreadsheet
 - **Pricing:** Free for three seats. Plus is $40 a month with one seat and $35 for each extra one, billed yearly
@@ -335,7 +373,42 @@ Here are Attio's main features:
 
 Attio is an excellent choice for a small team that wants to shape its own CRM, and it's hard to beat for a team of three. If you'd like something that works without much setup, consider Capsule or Less Annoying CRM.
 
-### 8. Capsule
+### 9. Pipedrive
+
+- **Best for:** Teams that want a clear board of deals
+- **Pricing:** See [Pipedrive's pricing](https://www.pipedrive.com/en/pricing). There's a 14-day free trial with no card needed
+
+Pipedrive is a sales CRM built around a board, where each deal is a card you drag from one stage to the next. It has its own tab, and a Gmail add-on brings the important parts into your inbox.
+
+Open an email from a client and the add-on's side panel shows whether they're already in Pipedrive. You can add them if they aren't, start a deal, write a note or book the next activity without leaving the message.
+
+Google Drive connects too, through a feature called Smart Docs. A translation agency could keep a quote template in Drive and have Pipedrive fill in the client's name and price from the deal.
+
+Here are Pipedrive's main features:
+
+- **Gmail add-on:** see and edit people, deals, activities, and notes in a side panel
+- **Calendar sync:** one-way or two-way with Google Calendar
+- **Google Meet links:** added to meetings you create in Pipedrive
+- **Smart Docs:** quotes and contracts filled in from your deals, on Premium and as an add-on below it
+- **Email sync:** from Growth, with one account a user
+- **Automations:** 50 per company on Growth and 150 on Premium
+- **Visual pipelines:** on every plan
+
+**Pros**
+
+- **Easy to follow:** Everyone can see where each deal stands by looking at the board.
+- **No contact limit:** You can bring in your full Google Contacts list.
+- **Documents start from the deal:** That saves copying names and prices into a quote.
+
+**Cons**
+
+- **Email sync isn't on Lite:** On the entry plan, you log emails yourself.
+- **Smart Docs costs more on lower plans:** It's an add-on for Lite and Growth.
+- **Deal limits:** Lite allows 2,500 leads and deals a seat, and closed ones count too.
+
+Choose Pipedrive if you send quotes and need to see at a glance which ones are waiting. Price it on Growth, because a Google team will want emails to save themselves. If you only need a client list with history, Less Annoying CRM is a gentler start.
+
+### 10. Capsule
 
 - **Best for:** A simple client list with deals
 - **Pricing:** Free for two users, then from $18 per user a month, billed yearly
@@ -370,7 +443,42 @@ Here are Capsule's main features:
 
 Capsule is a good fit if you want a small, clear CRM and don't mind saving emails yourself. Four people pay $72 a month on Starter, or $144 on Growth with automatic sync. At that second price, compare it with Salesflare, which logs emails for $116.
 
-### 9. Less Annoying CRM
+### 11. folk
+
+- **Best for:** Agencies that find clients on LinkedIn as well as by email
+- **Pricing:** Standard is $24 per user a month and Premium is $48, billed yearly
+
+folk is a CRM that organizes people into shared lists, a bit like a team address book with stages. Connect Gmail and every email with a contact appears on their profile, so your colleagues can read the history without searching their own inboxes.
+
+New people are easy to add. Its browser extension, folkX, saves someone from Gmail, LinkedIn or another website, and you can import the contacts you already keep in Google. When you write from folk, the email goes out from your Gmail address.
+
+Check two limits before you choose Standard. It shows only the last 30 interactions with each contact, and it doesn't include deals as separate records.
+
+Here are folk's main features:
+
+- **Email, calendar, and WhatsApp sync:** on every plan, with one account a person on Standard
+- **folkX extension:** save people from Gmail, LinkedIn, and other sites, on every plan
+- **Unlimited contacts:** on every plan
+- **Pipeline views:** a board of your contacts by stage, on every plan
+- **Deals and dashboards:** from Premium
+- **Email sequences:** from Premium
+- **Zapier, Make, and API access:** from Premium
+
+**Pros**
+
+- **Quick to fill:** Google imports and folkX save a lot of typing.
+- **WhatsApp history too:** Chats can sit beside emails on the same profile.
+- **Light to use:** Lists and boards are easy to understand on the first day.
+
+**Cons**
+
+- **Short history on Standard:** Older emails with a regular client drop out of view.
+- **Deals need Premium:** Four people would then pay $192 a month.
+- **One synced account on Standard:** Each person has to pick between email and WhatsApp.
+
+folk is a nice choice for a small agency that sells through relationships and is active on LinkedIn. Four people pay $96 a month on Standard. If Google Drive is central to your work, Copper or Attio connects to it more closely.
+
+### 12. Less Annoying CRM
 
 - **Best for:** Small teams that want one simple plan
 - **Pricing:** $15 per user a month, plus tax
@@ -410,9 +518,9 @@ Less Annoying CRM is a great pick for a team that's new to CRMs or wants to keep
 
 This chart shows what the four-person translation agency would pay each month:
 
-![Monthly price for four people: Less Annoying CRM $60, Capsule $72, HubSpot $80, Copper $92, NetHunt $96, Salesflare $116, Attio $145, Streak $196, Omniscient $236](/assets/blog/best-crm-for-google-workspace/four-people.svg)
+![Monthly price for four people: Less Annoying CRM $60, Capsule $72, HubSpot $80, Copper $92, folk $96, NetHunt $96, Salesflare $116, Nimble $119.60, Attio $145, Streak $196, Omniscient $236](/assets/blog/best-crm-for-google-workspace/four-people.svg)
 
-It uses each tool's lowest paid plan that fits four people and includes a pipeline, so check that the plan has what you need. Copper goes from $92 to $236 if you want to track won deals. Capsule doubles to $144 if you want emails saved automatically.
+It uses each tool's lowest paid plan that fits four people and includes a pipeline, so check that the plan has what you need. Pipedrive isn't in the chart, so check its pricing page for a current quote. Copper goes from $92 to $236 if you want to track won deals. Capsule doubles to $144 if you want emails saved automatically.
 
 ## How to get Google Workspace ready for a CRM
 
@@ -432,7 +540,7 @@ Step four is worth the wait. It's much easier to correct a sharing setting when 
 
 Choose Copper if you want your CRM to feel like part of Google. Choose Streak if you want to stay in Gmail all day, or NetHunt if you'd like that at a lower price and your customers use chat apps.
 
-HubSpot is the easiest free start for two people, and Attio is free for three. If you want something your team can learn quickly, Less Annoying CRM is a great pick.
+HubSpot is the easiest free start for two people, and Attio is free for three. If you want something your team can learn quickly, Less Annoying CRM is a great pick. Nimble is made for keeping up with repeat clients, and Pipedrive for following a lot of quotes at once.
 
 If your records are in order but you'd like more customers to write to, try [Omniscient](/). It works with your current Gmail account and helps you find new people to contact.
 
@@ -447,7 +555,7 @@ Here are a few more posts you might like:
 Q: Does Google have its own CRM?
 A: Google Workspace doesn't come with one. You can get by with Contacts, Gmail and Sheets for a while, but you won't have a pipeline or one shared history for each customer.
 Q: Which CRM works inside Gmail?
-A: Copper, Streak and NetHunt all show your CRM in the Gmail window. Salesflare has a sidebar and Capsule has an add-on, while the full CRM stays in its own tab.
+A: Copper, Streak and NetHunt all show your CRM in the Gmail window. Salesflare has a sidebar, and Capsule, Pipedrive and Nimble have add-ons, while the full CRM stays in its own tab.
 Q: What's the best free CRM for Google Workspace?
 A: HubSpot is free for two users and connects to Gmail. Attio is free for three. Capsule is free for two people and 250 contacts.
 Q: Is it safe to connect Gmail to a CRM?

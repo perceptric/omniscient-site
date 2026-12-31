@@ -70,7 +70,7 @@
     },
     {
       "id": "count",
-      "claim": "The list covers 9 tools",
+      "claim": "The list covers 11 tools",
       "status": "supported",
       "evidence": "docs/blog-prices.md"
     },
@@ -199,6 +199,48 @@
       "claim": "HubSpot Professional totals at the $90 and $100 rates",
       "status": "math",
       "evidence": "3 x $90 = $270; 3 x $90 = $270 and 3 x $100 = $300"
+    },
+    {
+      "id": "salesflare",
+      "claim": "Salesflare: Growth $29 with single email campaigns and 5 lead credits; Pro $49 a user a month yearly with workflows of multiple emails and 100 lead credits; extra 250 credits $39 a month; details from emails, signatures and social profiles; Gmail, Outlook and LinkedIn sidebar; opens, clicks and website visits tracked; 30-day trial, no card",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "salesflare-sequences",
+      "claim": "Salesflare follow-ups run until people reply, open, click or unsubscribe; sequences are included from Pro",
+      "status": "supported",
+      "evidence": "https://salesflare.com/sales-engagement/email-sequences (read December 31, 2026)"
+    },
+    {
+      "id": "salesflare-quota",
+      "claim": "Salesflare workflow quota is 200 emails an hour and 2,000 a day on Google Workspace; the rest go out over the next hours or days",
+      "status": "supported",
+      "evidence": "https://howto.salesflare.com/en/articles/1464320-what-s-the-email-quota-limit-for-workflows (read December 31, 2026)"
+    },
+    {
+      "id": "nutshell",
+      "claim": "Nutshell: Foundation $13, Growth $25, Pro $42 a user a month yearly; sales automation and meeting scheduler from Pro; unlimited contacts and storage, email and calendar sync on every plan; email marketing $25 a month for 1,000 contacts; Engagement add-on with two-way SMS $16 a user a month; free onboarding, data migration and live support",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "nutshell-sequences",
+      "claim": "Nutshell personal email sequences (Nutshell Pro) start when a lead enters a pipeline stage and stop on a reply, a later stage of your choice or when the lead closes; sender can be the lead assignee with a connected mailbox; senders confirm templates first; emails with missing details wait in Need attention",
+      "status": "supported",
+      "evidence": "https://support.nutshell.com/en/articles/8429055-sales-email-automate-personal-email-sequences (read December 31, 2026)"
+    },
+    {
+      "id": "nutshell-email",
+      "claim": "Nutshell sequences stop on a reply, can be sent in bulk to contacts, tracks opens and clicks, reports on sequences, AI writes emails and sequences",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/crm/email (read December 31, 2026)"
+    },
+    {
+      "id": "new-math",
+      "claim": "Three people: Salesflare Pro 3 x 49 = $147; Nutshell Pro 3 x 42 = $126; Salesflare Pro costs 49 - 29 = $20 more than Growth; 9 of 11 tools start sequences above their cheapest plan (all but Omniscient and Nimble)",
+      "status": "math",
+      "evidence": "https://salesflare.com/pricing and https://www.nutshell.com/pricing"
     }
   ]
 }

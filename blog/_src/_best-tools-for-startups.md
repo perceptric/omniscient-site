@@ -1,17 +1,17 @@
 ---
-title: "9 Best Tools for Startups in 2027"
+title: "12 Best Tools for Startups in 2027"
 slug: best-tools-for-startups
 target_keyword: "tools for startups"
-meta_description: "The 9 tools a startup of four needs for work, building and selling, with the free plan, the price later and the day you should start paying for each one."
+meta_description: "The 12 tools a startup of four needs for work, building and selling, with the free plan, the price later and the day you should start paying for each one."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "9 tools that cover work, building and selling for a startup of four, with what's free, what it costs later and when to start paying."
+updated: 2026-12-31
+summary: "12 tools that cover work, building and selling for a startup of four, with what's free, what it costs later and when to start paying."
 ---
 
-# 9 Best Tools for Startups in 2027
+# 12 Best Tools for Startups in 2027
 
-A new company can run on about nine tools, and most of them are free for the first few months. The hard part is knowing which ones to get first, and when a paid plan is worth the money.
+A new company can run on about twelve tools, and most of them are free for the first few months. The hard part is knowing which ones to get first, and when a paid plan is worth the money.
 
 This guide covers the best tools for startups in the order you're likely to need them. For each one, you'll see what it does, its main features, the pros and cons, and the point where it makes sense to start paying. Prices are worked out for a team of four.
 
@@ -31,7 +31,7 @@ It also helps to ask which job a tool does. A young startup has three main ones,
 
 ```graphic
 kind: cols
-# Nine tools, three jobs
+# Twelve tools, three jobs
 > Start on the left and move right when you need to
 col: Work together | [= Day one]
 + Google Workspace
@@ -41,13 +41,16 @@ col: Build and learn | [= Week one]
 + Claude
 + Lovable
 + Granola
++ Figma
++ GitHub
 col: Sell | [= First customers]
 + Calendly
++ Stripe
 + Omniscient
 + Zapier
 ```
 
-## 9 best tools for startups in 2027
+## 12 best tools for startups in 2027
 
 Here are the best startup tools. The prices are for four people, on the first paid plan that makes sense, billed yearly where that's offered:
 
@@ -59,8 +62,11 @@ Omniscient | tryomniscient.com | 14-day trial | [$236 a month](/pricing/) | Find
 Notion | notion.com | Yes | [$40 a month](https://www.notion.com/pricing) | Writing things down
 Claude | claude.ai | Yes | [$68 a month](https://claude.com/pricing) | Writing, research and code
 Lovable | lovable.dev | Yes | [$25 a month](https://lovable.dev/pricing) | Your first version
+Figma | figma.com | Yes | [$16 a month for one designer](https://www.figma.com/pricing/) | Designing screens
+GitHub | github.com | Yes | [$16 a month](https://github.com/pricing) | Storing your code
 Granola | granola.ai | Yes | [$56 a month, or a free year](https://www.granola.ai/pricing) | Customer calls
 Calendly | calendly.com | Yes | [$40 a month](https://calendly.com/pricing) | Booking meetings
+Stripe | stripe.com | No monthly fee | [2.9% plus 30 cents a card payment](https://stripe.com/pricing) | Getting paid
 Zapier | zapier.com | Yes | [$19.99 a month](https://zapier.com/pricing) | Connecting the others
 ```
 
@@ -295,7 +301,77 @@ Here are Lovable's main features:
 
 Choose Lovable if nobody on the team codes or you want to test an idea quickly. Show the free version to five people first, and pay the $25 if at least two ask when they can use it. Plan on involving a developer once customers depend on the product.
 
-### 7. Granola
+### 7. Figma
+
+- **Best for:** Designing screens together before anyone builds them
+- **Pricing:** Free to start. On Professional, a full seat is $16 a month and a developer seat is $12, billed yearly
+
+Figma is a design tool that runs in your browser, where several people can work on the same file. You draw the screens of your app, link them together, and get a clickable version called a prototype. People can try it as if it were real.
+
+This is helpful once your first rough version has taught you what customers want. The band app founders could draw the "return an instrument" screens, watch a music teacher try them, and move a confusing button in a few minutes. Making the same change in finished code takes longer.
+
+You won't all need a paid seat. On a paid plan, anyone can view and comment on your files for free, so one designer's seat may be enough for the team.
+
+Here are Figma's main features:
+
+- **Design files and prototypes:** on every plan
+- **UI kits and templates:** ready-made buttons, menus and screens, on every plan
+- **Figma Make:** describe an idea and get a working prototype
+- **FigJam and Figma Slides:** a whiteboard and a presentation tool in the same account
+- **Unlimited files and folders:** from Professional
+- **Shared design libraries:** reuse the same buttons and colors in every file, from Professional
+- **AI credits:** 150 a day on Starter, up to 500 a month, and 3,000 a month with a full seat
+
+**Pros**
+
+- **Easy to get opinions:** Send a link and people can comment right on the screen you mean.
+- **Low cost for a small team:** One paid seat can cover the person who designs.
+- **Useful beyond the app:** The same tool can make your pitch slides and website mockups.
+
+**Cons**
+
+- **The free plan has a file limit:** Your team gets one folder with three files, plus unlimited personal drafts.
+- **It takes practice:** Someone who has never designed before will need a few evenings with the tutorials.
+- **Some overlap with Lovable:** If you're happy building straight from a written prompt, you may not need both.
+
+Figma is worth adding when at least one founder cares about design, or when you're about to pay a developer to build something. Pay the $16 when three shared files aren't enough. If Lovable already gives you screens people understand, leave this one for later.
+
+### 8. GitHub
+
+- **Best for:** Storing your code safely and working on it together
+- **Pricing:** Free. Team is $4 per user a month
+
+GitHub is a platform where developers store code, track changes to it and review each other's work. Every change is saved with a note on who made it and why. If a Friday update breaks the sign-out page, you can go back to Thursday's version.
+
+The free plan is generous for a new company. You get as many private projects as you like, with no limit on the people who work on them. It also has a simple task board, so developers can keep bugs beside the code.
+
+If nobody writes code yet, you can skip it for now. Set it up when the first developer starts, and make sure the account belongs to the company. A contractor's personal account is a risky place for the only copy of your product.
+
+Here are GitHub's main features:
+
+- **Private and public repositories:** unlimited on every plan (a repository is a project's folder of code)
+- **Pull requests:** a teammate checks a change before it goes in, on every plan
+- **Issues and Projects:** lists and boards for bugs and tasks, on every plan
+- **Actions:** runs your tests automatically, with 2,000 minutes a month on Free and 3,000 on Team
+- **Dependabot:** warns you about security problems in code you borrowed, on every plan
+- **Required reviewers:** stop unreviewed changes in private projects, from Team
+- **GitHub Copilot:** AI help with writing code, with a limited free version
+
+**Pros**
+
+- **Free for the whole team:** Four people can share private projects without paying.
+- **A full history:** You can see and undo any change.
+- **Developers know it:** A new hire can usually start without training.
+
+**Cons**
+
+- **Made for people who code:** Founders without a technical background will find it confusing.
+- **Safety rules cost extra:** Requiring a review on private code starts on Team.
+- **Community support on Free:** You'll get help from the support team once you pay.
+
+Get GitHub as soon as someone on the team writes code. Move to Team, at $16 a month for four people, when you want every change reviewed before customers see it.
+
+### 9. Granola
 
 - **Best for:** Remembering what your first customers said
 - **Pricing:** Free, then Business is $14 per user a month
@@ -331,7 +407,7 @@ Here are Granola's main features:
 
 If you're talking to customers every week, apply for the free year before you pay for anything. Without it, Business costs $56 a month for four people. Teams that rarely take calls will be fine on Basic.
 
-### 8. Calendly
+### 10. Calendly
 
 - **Best for:** Booking calls without a long email thread
 - **Pricing:** Free, then Standard is $10 per seat a month, billed yearly
@@ -366,7 +442,42 @@ Here are Calendly's main features:
 
 Free is a good fit until you need a second meeting type or people start missing calls. Four seats on Standard cost $40 a month, though you may only need one or two. If you choose Google Workspace Standard, it includes booking pages, so check those first.
 
-### 9. Zapier
+### 11. Stripe
+
+- **Best for:** Taking card payments online
+- **Pricing:** 2.9% plus 30 cents for each domestic card payment. Subscriptions add 0.7%
+
+Stripe is a payments platform that lets a business accept cards and other payment methods online. There's no monthly fee on the standard plan, so it costs nothing until a customer pays you.
+
+You don't need a finished app to use it. With a payment link, you type in a product name and a price, and Stripe gives you a web address where people can pay. The band app could email one to its first school on the day the school says yes.
+
+Work the fee into your price. If a school pays $40 a month by card as a subscription, Stripe keeps about $1.74 and you receive $38.26. On a $5 plan, the 30 cents alone is 6% of the price, so very cheap monthly plans lose a larger share.
+
+Here are Stripe's main features:
+
+- **Payment links:** take one-time or recurring payments with no code
+- **Checkout:** a ready-made payment page for your website or app, included with payments
+- **Subscriptions:** charge customers every month or year, for 0.7% of the amount
+- **Invoices:** useful for schools that can't pay by card, for 0.4% of each paid invoice
+- **Over 125 payment methods:** cards, wallets, bank payments and more
+- **Tax:** works out sales tax and VAT, for an extra fee
+- **Radar:** checks payments for fraud, from 5 cents each
+
+**Pros**
+
+- **Nothing to pay before you sell:** The fee only applies when money comes in.
+- **You can start without a developer:** A payment link takes a few minutes to create.
+- **Room to grow:** Subscriptions, invoices and tax can be added to the same account later.
+
+**Cons**
+
+- **Fees add up:** On $10,000 of $40 subscriptions, you'd pay around $435 a month.
+- **Extras are charged separately:** Subscriptions, invoices and tax each have their own rate.
+- **Deeper setups need code:** Charging by use, or building payments into your app, is a job for a developer.
+
+Open a Stripe account when someone first agrees to pay you. If you sell a few large contracts a year, ask for a bank transfer, because a percentage of a big invoice is a lot to give away.
+
+### 12. Zapier
 
 - **Best for:** Making your other tools work together
 - **Pricing:** Free, then Professional starts at $19.99 a month, billed yearly
@@ -403,11 +514,11 @@ Zapier becomes useful once you have a few customers and repeat the same copying 
 
 ## How much do these tools cost for four people?
 
-Here's what each one comes to per month once you start paying. Google Workspace is another $28 on top of these:
+Here's what each one comes to per month once you start paying. Google Workspace is another $28 on top of these, and Stripe takes a share of each sale:
 
-![Monthly cost for four people once you pay: Zapier $19.99, Lovable $25, Slack $29, Notion $40, Calendly $40, Granola $56, Claude $68, Omniscient $236](/assets/blog/best-tools-for-startups/four-people.svg)
+![Monthly cost for four people once you pay: Figma $16 for one designer, GitHub $16, Zapier $19.99, Lovable $25, Slack $29, Notion $40, Calendly $40, Granola $56, Claude $68, Omniscient $236](/assets/blog/best-tools-for-startups/four-people.svg)
 
-Paying for all nine would cost about $542 a month, and you won't need that at the start. In the first few months, you could manage with Google Workspace and two seats of Claude Pro, which comes to $62.
+Paying for all of them would cost about $574 a month before Stripe's fees, and you won't need that at the start. In the first few months, you could manage with Google Workspace and two seats of Claude Pro, which comes to $62.
 
 ## Which tools can a startup wait on?
 
@@ -436,7 +547,7 @@ Subscriptions add up when nobody reviews them. Once a month, spend ten minutes o
 
 ## Which startup tools should you get first?
 
-On day one, get Google Workspace, and use Slack and Notion for free. In the first weeks, add Claude for everyday work and Lovable to build something you can show. Before your first customer call, apply for Granola's free year and set up a Calendly link.
+On day one, get Google Workspace, and use Slack and Notion for free. In the first weeks, add Claude for everyday work and Lovable to build something you can show. If someone on the team codes, set up GitHub's free plan too. Before your first customer call, apply for Granola's free year and set up a Calendly link. Open a Stripe account when the first person agrees to pay.
 
 Around your tenth customer, or when a second person starts selling, it's time for a CRM. You can [try Omniscient](/product/ask-ai/) free for 14 days without a card.
 
@@ -450,11 +561,11 @@ These guides may help with the next step:
 
 ```faq
 Q: What tools does a startup need?
-A: Start with email, chat, a place to write things down and an AI assistant. Then add something to build with, a way to book meetings, and a CRM once you've got around ten customers.
+A: Start with email, chat, a place to write things down and an AI assistant. Then add something to build with, a way to book meetings and take payments, and a CRM once you've got around ten customers.
 Q: What free tools are best for startups?
-A: Slack, Notion, Claude, Lovable, Granola, Calendly and Zapier all have free plans. Granola also gives accepted startups 12 months of its Business plan for free.
+A: Slack, Notion, Claude, Lovable, Figma, GitHub, Granola, Calendly and Zapier all have free plans, and Stripe has no monthly fee. Granola also gives accepted startups 12 months of its Business plan for free.
 Q: How much should a startup spend on software?
-A: Spend as little as you can until a free plan gets in your way. If four people paid for every tool on this list, it would come to about $542 a month.
+A: Spend as little as you can until a free plan gets in your way. If four people paid for every tool on this list, it would come to about $574 a month, plus Stripe's fee on each sale.
 Q: When does a startup need a CRM?
 A: You need one when you can't say from memory where every customer conversation stands. A good rule of thumb is around ten customers, or when a second person starts selling.
 ```

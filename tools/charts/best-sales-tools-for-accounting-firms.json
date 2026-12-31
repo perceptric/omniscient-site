@@ -1,0 +1,16 @@
+[
+ {"file":"ten-clients.svg","svgTitle":"Yearly fees from ten new clients by service","desc":"Ten tax returns at $900 bring $9,000. Ten bookkeeping clients at $400 a month bring $48,000. Ten bookkeeping and advisory clients at $850 a month bring $102,000.","type":"bars","label":"Yearly fees from 10 new clients","title":"The service you sell changes the year",
+  "rows":[
+   {"label":"Business tax return, $900 a year","value":9000,"display":"$9,000"},
+   {"label":"Bookkeeping, $400 a month","value":48000,"display":"$48,000"},
+   {"label":"Bookkeeping and advice, $850 a month","value":102000,"display":"$102,000","hero":true}
+  ],"foot":"Sample fees. Use your own prices."},
+ {"file":"quiet-months.svg","svgTitle":"A selling year for an accounting firm","desc":"May: review your clients. June: choose one niche. July: start reaching out. October: send proposals. December: bring clients in.","type":"flow","label":"From the end of tax season to the next one","title":"Find clients while it's quiet","prefix":"Step",
+  "items":[
+   {"icon":"users","name":"May","text":"Review the clients you like"},
+   {"icon":"target","name":"June","text":"Choose one niche"},
+   {"icon":"mail","name":"July","text":"Start reaching out"},
+   {"icon":"file","name":"October","text":"Send proposals"},
+   {"icon":"check","name":"December","text":"Bring clients in"}
+  ]}
+]

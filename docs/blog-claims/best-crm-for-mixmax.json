@@ -181,6 +181,48 @@
       "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
       "status": "supported",
       "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
+    },
+    {
+      "id": "mm-new",
+      "claim": "Mixmax lists Zoho CRM and Microsoft Dynamics 365: contacts join sequences and sales activity syncs back, both marked With Zapier",
+      "status": "supported",
+      "evidence": "https://www.mixmax.com/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "zapier-none",
+      "claim": "Zapier says Mixmax has not yet built an integration there and suggests webhooks, custom actions or code",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/mixmax/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "zoho",
+      "claim": "Zoho CRM: free for 3 users and 5,000 records; Standard $14, Professional $23, Enterprise $40 a user a month billed yearly; inbox connection, forecasting and cadences from Standard; 100,000 records and 10 custom fields a module on Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html and https://www.zoho.com/crm/zohocrm-pricing.html (read December 2026; docs/blog-tool-facts.md and docs/blog-prices.md)"
+    },
+    {
+      "id": "streak",
+      "claim": "Streak: Pro $49, Pro+ $69, Enterprise $129 a user a month billed yearly; pipelines in Gmail, shared email history, magic fields and enrichment on every paid plan; integrations and automations from Pro+; free plan with tracking and 50 mail merge sends a day; one plan for the whole team",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing (read December 31, 2026); the one-plan rule from docs/blog-tool-facts.md"
+    },
+    {
+      "id": "streak-none",
+      "claim": "Neither integrations page lists the other product",
+      "status": "supported",
+      "evidence": "https://www.streak.com/integrations and https://www.mixmax.com/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "dynamics",
+      "claim": "Dynamics 365 Sales: Professional $65, Enterprise $105, Premium $150 a user a month, paid yearly; Microsoft 365, dashboards and mobile app on every plan; Copilot from Enterprise; enrichment on Premium",
+      "status": "supported",
+      "evidence": "https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "new-sums",
+      "claim": "Three people: Zoho Standard 3 x $14 = $42, with Mixmax $87 = $129; HubSpot $60 - $42 = $18; Streak 3 x $49 = $147, with Mixmax $234; Dynamics 3 x $65 = $195, with Mixmax $282; 11 tools reviewed",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
     }
   ]
 }

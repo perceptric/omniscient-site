@@ -106,7 +106,7 @@
     },
     {
       "id": "count",
-      "claim": "10 tools compared",
+      "claim": "12 tools compared",
       "status": "math",
       "evidence": "Count of the numbered reviews"
     },
@@ -121,6 +121,30 @@
       "claim": "A target company viewed ads 40 times; 2,000 companies that look like a fit; top 50 accounts; 50 logistics companies; budget under $1,000 a month",
       "status": "example",
       "evidence": "Round numbers used to explain a situation"
+    },
+    {
+      "id": "factors",
+      "claim": "Factors.ai: Lite $199 a month after trial, Basic $6,000 a year, Growth $20,000, Enterprise from $36,000; 1,500 companies a month on Lite, 3,000 on Basic; Slack and Teams alerts on Lite; segments and CRM sync on Basic; custom scoring and buyer journey on Growth; impression control and LinkedIn and Google audience sync on Enterprise; Scout is an add-on",
+      "status": "supported",
+      "evidence": "https://www.factors.ai/pricing and https://www.factors.ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "recotap",
+      "claim": "Recotap Standard $1,499 a month billed yearly, Enterprise custom; LinkedIn is the only ad network; ad and landing page personalization by rules on existing pages, usable in email; Bombora and website intent built in; budget control per account; HubSpot and Salesforce; no personalized video ads yet; own templates allowed",
+      "status": "supported",
+      "evidence": "https://www.recotap.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "new-sums",
+      "claim": "Factors.ai Lite: 12 x $199 = $2,388; Growth less Basic: $20,000 - $6,000 = $14,000; Recotap: 12 x $1,499 = $17,988",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "new-example",
+      "claim": "Three people from one account read the pricing page a week after an ad click",
+      "status": "example",
+      "evidence": "a sample situation"
     }
   ]
 }

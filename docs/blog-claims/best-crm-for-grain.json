@@ -205,6 +205,54 @@
       "claim": "HubSpot Starter $120 + two Grain Business seats $58 = $178, about half of $354; Attio Pro for six $100 + 5 x $79 = $495",
       "status": "math",
       "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "zap-zoho",
+      "claim": "Grain pairs with Zoho CRM on Zapier: a recording added can create, find or update a module entry",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/grain/integrations/zoho-crm and https://zapier.com/apps/zoho-crm/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "zoho-plans",
+      "claim": "Zoho CRM: Free for 3 users with 5,000 records; Standard $14, Professional $23, Enterprise $40 a user a month billed yearly; 100,000 records, forecasting, calling and 10 custom fields a module on Standard; workflow automation and web forms on every plan; Blueprint, call transcription and AI agents from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html and https://www.zoho.com/crm/zohocrm-pricing.html (docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "zap-salesflare",
+      "claim": "Grain pairs with Salesflare on Zapier; Salesflare actions include Create Meeting and Create Internal Note, which needs an account",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/grain/integrations/salesflare and https://zapier.com/apps/salesflare/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "salesflare-plans",
+      "claim": "Salesflare: Growth $29 and Pro $49 a user a month billed yearly; contact details from emails, signatures and social profiles, sidebar and campaigns on every plan; multi-step workflows, permissions and dashboards from Pro; 30-day trial with no card",
+      "status": "supported",
+      "evidence": "https://salesflare.com/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "zap-streak",
+      "claim": "Grain pairs with Streak on Zapier; Streak actions include Create Meeting / Call Log on a box and Create Comment on a box",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/grain/integrations/streak and https://zapier.com/apps/streak/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "streak-plans",
+      "claim": "Streak: Pro $49 and Pro+ $69 a user a month billed yearly; Zapier, Slack and Calendly from Pro+; the whole team on one plan; no view-only price; 150 AI credits a user on Pro+; setup help on paid plans",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "new-six",
+      "claim": "6 x $14 = $84; 6 x $29 = $174; 6 x $69 = $414; 3 x $69 = $207; Less Annoying CRM $90 less Zoho $84 = $6",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "list-count",
+      "claim": "The list has 11 tools",
+      "status": "math",
+      "evidence": "count of the numbered reviews in this post"
     }
   ]
 }

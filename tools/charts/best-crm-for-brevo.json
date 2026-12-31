@@ -1,1 +1,50 @@
-[{"file":"with-brevo.svg","svgTitle":"The CRM and Brevo together, three people","desc":"Monthly cost for three people, CRM plus the Brevo plan: Attio Free with Brevo Standard $18, Salesflare Growth $105, Omniscient $195, Salesforce Starter Suite with Brevo Professional $574. From the vendors' pricing pages, December 2026.","type":"bars","label":"Three people, a month","title":"The CRM and Brevo together","rows":[{"label":"Attio","logo":"attio.com","value":18,"display":"$18"},{"label":"Salesflare","logo":"salesflare.com","value":105,"display":"$105"},{"label":"Omniscient","logo":"tryomniscient.com","value":195,"display":"$195","hero":true},{"label":"Salesforce","logo":"salesforce.com","value":574,"display":"$574"}],"foot":"Salesforce needs Brevo Professional. The others use Brevo Standard."}]
+[
+ {
+  "file": "with-brevo.svg",
+  "svgTitle": "The CRM and Brevo together, three people",
+  "desc": "Monthly cost for three people, CRM plus the Brevo plan: Attio Free with Brevo Standard $18, Bigin Express $39, monday CRM Standard $69, Salesflare Growth $105, Omniscient $195, Salesforce Starter Suite with Brevo Professional $574. From the vendors' pricing pages, December 2026.",
+  "type": "bars",
+  "label": "Three people, a month",
+  "title": "The CRM and Brevo together",
+  "rows": [
+   {
+    "label": "Attio",
+    "logo": "attio.com",
+    "value": 18,
+    "display": "$18"
+   },
+   {
+    "label": "Bigin",
+    "logo": "bigin.com",
+    "value": 39,
+    "display": "$39"
+   },
+   {
+    "label": "monday CRM",
+    "logo": "monday.com",
+    "value": 69,
+    "display": "$69"
+   },
+   {
+    "label": "Salesflare",
+    "logo": "salesflare.com",
+    "value": 105,
+    "display": "$105"
+   },
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 195,
+    "display": "$195",
+    "hero": true
+   },
+   {
+    "label": "Salesforce",
+    "logo": "salesforce.com",
+    "value": 574,
+    "display": "$574"
+   }
+  ],
+  "foot": "Salesforce needs Brevo Professional. The others use Brevo Standard."
+ }
+]

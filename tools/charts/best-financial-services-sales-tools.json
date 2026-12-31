@@ -1,12 +1,74 @@
 [
- {"file":"four-routes.svg","svgTitle":"Four ways financial advisors meet new clients","desc":"Life events: FINNY and WealthFeed. Warm introductions: Aidentified. Matched investors: SmartAsset AMP. Professional partners: Omniscient.","type":"cards","label":"Start with one","title":"Four ways to meet your next client","cols":2,"items":[
- {"icon":"activity","name":"Life events","text":"Someone sells a business, inherits or retires","tag":"FINNY, WealthFeed"},
- {"icon":"users","name":"Warm introductions","text":"A client knows the person you'd like to meet","tag":"Aidentified"},
- {"icon":"search","name":"Matched investors","text":"A person asks a website to find them an advisor","tag":"SmartAsset AMP"},
- {"icon":"briefcase","name":"Professional partners","text":"Accountants and attorneys refer their clients","tag":"Omniscient","hero":true}]},
- {"file":"yearly-cost.svg","svgTitle":"Yearly cost of four prospecting tools","desc":"For one advisor who wins $5 million in new assets: Omniscient $708, Aidentified Premium $2,388, WealthFeed $2,399, FINNY $10,600.","type":"bars","label":"One advisor, $5 million of new assets","title":"What each tool costs in a year","rows":[
- {"label":"Omniscient","logo":"tryomniscient.com","value":708,"display":"$708","hero":true},
- {"label":"Aidentified Premium","value":2388,"display":"$2,388"},
- {"label":"WealthFeed","value":2399,"display":"$2,399"},
- {"label":"FINNY","value":10600,"display":"$10,600"}],"foot":"The tools find different people. With no new clients, FINNY costs $600."}
+ {
+  "file": "four-routes.svg",
+  "svgTitle": "Four ways financial advisors meet new clients",
+  "desc": "Life events: FINNY and WealthFeed. Warm introductions: Aidentified. Matched investors: SmartAsset AMP. Professional partners: Omniscient.",
+  "type": "cards",
+  "label": "Start with one",
+  "title": "Four ways to meet your next client",
+  "cols": 2,
+  "items": [
+   {
+    "icon": "activity",
+    "name": "Life events",
+    "text": "Someone sells a business, inherits or retires",
+    "tag": "FINNY, WealthFeed"
+   },
+   {
+    "icon": "users",
+    "name": "Warm introductions",
+    "text": "A client knows the person you'd like to meet",
+    "tag": "Aidentified"
+   },
+   {
+    "icon": "search",
+    "name": "Matched investors",
+    "text": "A person asks a website to find them an advisor",
+    "tag": "SmartAsset AMP"
+   },
+   {
+    "icon": "briefcase",
+    "name": "Professional partners",
+    "text": "Accountants and attorneys refer their clients",
+    "tag": "Omniscient",
+    "hero": true
+   }
+  ]
+ },
+ {
+  "file": "yearly-cost.svg",
+  "svgTitle": "Yearly cost of four prospecting tools",
+  "desc": "For one advisor who wins $5 million in new assets: Omniscient $708, Aidentified Premium $2,388, WealthFeed $2,399, FINNY $10,600.",
+  "type": "bars",
+  "label": "One advisor, $5 million of new assets",
+  "title": "What each tool costs in a year",
+  "rows": [
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 708,
+    "display": "$708",
+    "hero": true
+   },
+   {
+    "label": "Aidentified Premium",
+    "value": 2388,
+    "display": "$2,388",
+    "logo": "aidentified.com"
+   },
+   {
+    "label": "WealthFeed",
+    "value": 2399,
+    "display": "$2,399",
+    "logo": "wealthfeed.com"
+   },
+   {
+    "label": "FINNY",
+    "value": 10600,
+    "display": "$10,600",
+    "logo": "finny.com"
+   }
+  ],
+  "foot": "The tools find different people. With no new clients, FINNY costs $600."
+ }
 ]

@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs With Email Sequences in 2027"
+title: "11 Best CRMs With Email Sequences in 2027"
 slug: best-crm-with-email-sequences
 target_keyword: "crm with email sequences"
-meta_description: "9 CRMs with email sequences built in. See which plan you need, how many sequences you get, whether they stop on a reply and what three people pay a month."
+meta_description: "11 CRMs with email sequences built in. See which plan you need, how many sequences you get, whether they stop on a reply and what three people pay a month."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs that send your follow-ups for you, with the plan you need, the limits and what three people pay."
+updated: 2026-12-31
+summary: "The 11 best CRMs that send your follow-ups for you, with the plan you need, the limits and what three people pay."
 ---
 
-# 9 Best CRMs With Email Sequences in 2027
+# 11 Best CRMs With Email Sequences in 2027
 
 If you email 40 people on Monday, you'll need to follow up with most of them later in the week. That's easy to miss when customers and meetings take over, and some of the people you don't get back to would have been interested.
 
 An email sequence solves this. You write the first email and the follow-ups together, choose how many days to wait between them, and the CRM sends each one. When someone replies, it should stop so you can continue the conversation yourself.
 
-Many CRMs offer sequences now, but often on a higher plan than the one they advertise, and some limit how many you can have. This guide covers the 9 best CRMs with email sequences, the plan you need for each, and what a team of three would pay. At the end, there's a three-email sequence you can adapt.
+Many CRMs offer sequences now, but often on a higher plan than the one they advertise, and some limit how many you can have. This guide covers the 11 best CRMs with email sequences, the plan you need for each, and what a team of three would pay. At the end, there's a three-email sequence you can adapt.
 
 ## What to look for in a CRM with email sequences
 
@@ -34,9 +34,9 @@ The third question matters most. If you've just agreed on a price with a buyer a
 
 The prices below are for a team of three that sells acoustic panels to restaurants and wants one sequence with three emails. They use yearly billing, except for HubSpot, which is shown at its $100 rate. Paid for the full year, HubSpot is $90 a seat, or $270 a month for three.
 
-![Bar chart of what three people pay each month for a plan with sequences: monday CRM $84, Nimble $90, Freshsales $117, folk $144, Omniscient $177, Attio $258, Close $297 and HubSpot $300](/assets/blog/best-crm-with-email-sequences/three.svg "What three people pay for the first plan with full sequences")
+![Bar chart of what three people pay each month for a plan with sequences: monday CRM $84, Nimble $90, Freshsales $117, Nutshell $126, folk $144, Salesflare $147, Omniscient $177, Attio $258, Close $297 and HubSpot $300](/assets/blog/best-crm-with-email-sequences/three.svg "What three people pay for the first plan with full sequences")
 
-## 9 best CRMs with email sequences in 2027
+## 11 best CRMs with email sequences in 2027
 
 Here are the best CRMs that can send your follow-ups for you:
 
@@ -48,8 +48,10 @@ HubSpot | hubspot.com | Professional | Yes | [$270 to $300/month](https://www.hu
 Pipedrive | pipedrive.com | Growth | Not listed | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Attio | attio.com | Pro | Yes | [$258/month](https://attio.com/pricing)
 folk | folk.app | Premium | Not listed | [$144/month](https://www.folk.app/pricing)
+Salesflare | salesflare.com | Pro | Yes | [$147/month](https://salesflare.com/pricing)
 monday CRM | monday.com | Pro | Not listed | [$84/month](https://mondaycrm.ai/pricing)
 Freshsales | freshsales.io | Pro | Not listed | [$117/month](https://www.freshworks.com/crm/pricing/)
+Nutshell | nutshell.com | Pro | Yes | [$126/month](https://www.nutshell.com/pricing)
 Nimble | nimble.com | The only plan | Not listed | [$89.70/month](https://www.nimble.com/pricing/)
 ```
 
@@ -90,7 +92,7 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **No upgrade for sequences:** They're part of the one plan, along with LinkedIn steps and testing up to three versions of an email. Seven of the nine tools here start sequences on a higher plan.
+- **No upgrade for sequences:** They're part of the one plan, along with LinkedIn steps and testing up to three versions of an email. Nine of the 11 tools here start sequences on a higher plan.
 - **Contacts are included:** Each seat comes with 500 verified contacts a month, so you may not need a separate database.
 - **Email and LinkedIn in one workflow:** You can alternate between them for people who rarely answer email.
 
@@ -100,7 +102,7 @@ Here are Omniscient's main features:
 - **Not the cheapest way to send sequences:** Three people pay $177 a month, compared with $84 on monday CRM and about $90 on Nimble.
 - **No built-in dialer:** Reps who follow up by phone will need a separate calling tool.
 
-Omniscient suits teams that want to find new customers and follow up with them in one place. Three people pay $177 a month, with 1,500 verified contacts between them. If you already have your list and only need the follow-ups, monday CRM, Nimble and Freshsales cost less. If your team makes more calls than it sends emails, choose Close.
+Omniscient suits teams that want to find new customers and follow up with them in one place. Three people pay $177 a month, with 1,500 verified contacts between them. If you already have your list and only need the follow-ups, monday CRM, Nimble, Freshsales and Nutshell are among those that cost less. If your team makes more calls than it sends emails, choose Close.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-with-email-sequences&start=crm
@@ -280,7 +282,41 @@ Here are folk's main features:
 
 folk is a good fit for writing thoughtful emails to a modest number of people. Three people pay $144 a month. If you need high volume or a list of new contacts each week, look at Omniscient or Nimble.
 
-### 7. monday CRM
+### 7. Salesflare
+
+- **Best for:** Small B2B teams that want contact details filled in for them
+- **Pricing:** Pro is $49 per user a month, billed yearly
+
+Salesflare is a CRM for small B2B companies that collects customer details from your emails, email signatures and social profiles. It works inside Gmail, Outlook and LinkedIn, so you can look up a restaurant owner's record while you're writing to her.
+
+Its sequences are called email workflows. You choose who should get them, write the steps, and decide what ends them. That can be a reply, an unsubscribe, or a smaller sign of interest such as an open or a click. For a first email, a reply is usually the better choice, because an open doesn't tell you that the person wants to talk.
+
+The emails come from a mailbox you've connected. Salesflare limits each mailbox to 200 an hour, and to 2,000 a day on Google Workspace. If your list is longer than that, it sends the rest over the following hours or days.
+
+Here are Salesflare's main features:
+
+- **Multi-step email workflows:** automatic follow-ups, from Pro
+- **Email campaigns:** one personalized email to a list, from Growth
+- **Automatic contact details:** taken from emails, signatures and social profiles, on every plan
+- **Email and website tracking:** see opens, clicks and the pages a person visits on your site
+- **Sidebar:** works in Gmail, Outlook and LinkedIn, on every plan
+- **Lead credits:** 5 on Growth and 100 on Pro, for finding new people
+
+**Pros**
+
+- **You decide what stops a sequence:** Replies, opens, clicks and unsubscribes can all end it.
+- **Less typing before you send:** Names and company details are often filled in already, which helps when your emails use them.
+- **A long trial:** You get 30 days without entering a card, enough time to run a full sequence.
+
+**Cons**
+
+- **Growth sends only one email:** Follow-ups after the first message need Pro, which costs $20 more per user.
+- **Lead credits are limited:** Another 250 a month cost $39, so finding many new people adds to the bill.
+- **Email is the only automatic channel:** Its sequence page describes email steps, so plan calls and LinkedIn messages separately.
+
+Salesflare is a good match for a small team that dislikes updating records by hand. Three people pay $147 a month on Pro. If calls are part of your follow-up, Close handles both, and if you need hundreds of new contacts a month, Omniscient includes them.
+
+### 8. monday CRM
 
 - **Best for:** Teams on a budget that already use monday.com
 - **Pricing:** Pro is $28 per seat a month, billed yearly, with at least three seats
@@ -312,7 +348,7 @@ Here are monday CRM's main features:
 
 monday CRM costs the least on this list for a team of three, as long as its sequences do what you need in the trial. If you work alone, Nimble costs less, because you'd only pay for one seat.
 
-### 8. Freshsales
+### 9. Freshsales
 
 - **Best for:** Teams that want phone and chat in the same tool
 - **Pricing:** Pro is $39 per user a month, billed yearly
@@ -345,7 +381,42 @@ Here are Freshsales' main features:
 
 Freshsales is a solid mid-priced option for a team that calls, chats and emails. Three people pay $117 a month, which is $60 less than they'd pay for Omniscient. Choose Freshsales for the phone and chat, and Omniscient if you need new contacts.
 
-### 9. Nimble
+### 10. Nutshell
+
+- **Best for:** Teams that want follow-ups to start when a deal changes stage
+- **Pricing:** Pro is $42 per user a month, billed yearly
+
+Nutshell is a CRM and email marketing tool for small and mid-sized sales teams. Its sequences can be linked to your sales pipeline, which is the set of stages a deal passes through. When you move a restaurant to "Quote sent," for example, Nutshell can start the follow-ups for that stage.
+
+They end when the person replies, when you close the deal, or when the deal reaches a later stage that you've picked. Before anything goes out in your name for the first time, Nutshell asks you to approve the template. It also holds back emails with a missing name or address, so you can fix them first.
+
+If you have more than one rep, the emails can come from whoever owns the deal. Each of them needs to connect their own mailbox.
+
+Here are Nutshell's main features:
+
+- **Personal email sequences:** started by a pipeline stage or sent to a group, on Pro
+- **AI writing help:** drafts emails and whole sequences for you to edit
+- **Email tracking:** opens and clicks, with reports on how each sequence performs
+- **Unlimited contacts and storage:** on every plan
+- **Email and calendar sync:** on every plan
+- **Meeting scheduler:** from Pro
+- **Newsletters:** an add-on priced by contacts, at $25 a month for 1,000
+
+**Pros**
+
+- **Follow-ups match the deal:** A person who has a quote gets different emails from someone you've just met.
+- **A check before sending:** Emails with missing details wait for you in their own folder.
+- **Free help with the move:** Onboarding, data migration and live support come at no extra cost.
+
+**Cons**
+
+- **Automatic sequences need Pro:** Foundation is $13 and Growth is $25, but you can't rely on either for this.
+- **Every rep has some setup to do:** Each sender connects a mailbox and approves the templates.
+- **Texting costs extra:** Two-way texts come with an add-on at $16 per user a month.
+
+Nutshell suits a team with a clear sales process and different messages for each stage. Three people pay $126 a month on Pro. It's less useful if you mostly write to strangers who aren't in your pipeline yet, and Omniscient or HubSpot would be a better choice for that.
+
+### 11. Nimble
 
 - **Best for:** Small teams that want one simple price
 - **Pricing:** $29.90 per seat a month, billed yearly
@@ -448,7 +519,7 @@ When someone answers, reply the same day while they're still interested. In Omni
 
 ## Which CRM is best for email sequences?
 
-Close is the best choice if your team also sells by phone. On a tight budget, monday CRM has the lowest listed price for a team of three, and Nimble does for one person. If your company already runs on HubSpot, sequences are a good reason to consider Professional.
+Close is the best choice if your team also sells by phone. On a tight budget, monday CRM has the lowest listed price for a team of three, and Nimble does for one person. If your company already runs on HubSpot, sequences are a good reason to consider Professional. Nutshell is worth a look if you want each stage of a deal to have its own emails.
 
 If you'd like help finding people and writing the emails, try [Omniscient](/), which includes both in every seat.
 
@@ -464,7 +535,7 @@ Here are a few more posts you might like:
 Q: What is an email sequence in a CRM?
 A: It's a set of emails that goes to one person over days or weeks. You write them once, choose the waiting time, and the CRM sends them. A good one stops when the person replies.
 Q: Which CRM includes sequences on its cheapest plan?
-A: Nimble and Omniscient each have a single plan, and both include sequences. Nimble is $29.90 a seat a month and Omniscient is $59, billed yearly. The other seven on this list start them on a higher plan.
+A: Nimble and Omniscient each have a single plan, and both include sequences. Nimble is $29.90 a seat a month and Omniscient is $59, billed yearly. The other nine on this list start them on a higher plan.
 Q: How many emails should a sequence have?
 A: Three is a good start for people who don't know you yet. Add another one only if you have something new to say.
 Q: Are email sequences legal?

@@ -1,19 +1,19 @@
 ---
-title: "8 Best CRMs for Multiple Businesses in 2027"
+title: "12 Best CRMs for Multiple Businesses in 2027"
 slug: crm-for-multiple-businesses
 target_keyword: "crm for multiple businesses"
-meta_description: "8 CRMs for owners who run two or more companies, brands or startups. See when to share one account, when to split, and what each choice costs per month."
+meta_description: "12 CRMs for owners who run two or more companies, brands or startups. See when to share one account, when to split, and what each choice costs per month."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 8 best CRMs if you run more than one company, how to choose between one account and several, and what seven people pay."
+updated: 2026-12-31
+summary: "The 12 best CRMs if you run more than one company, how to choose between one account and several, and what seven people pay."
 ---
 
-# 8 Best CRMs for Multiple Businesses in 2027
+# 12 Best CRMs for Multiple Businesses in 2027
 
 Running two or three businesses usually means two or three customer lists, and some people appear on more than one of them. Most CRMs are designed around a single company, so you'll have to decide how to fit yours in.
 
-By the end of this guide, you'll know whether your businesses should share an account and which CRM suits the setup you choose. For each of the 8 best CRMs for multiple businesses, you'll see how it separates companies, its main features, its pros and cons, and the monthly cost for a team of seven.
+By the end of this guide, you'll know whether your businesses should share an account and which CRM suits the setup you choose. For each of the 12 best CRMs for multiple businesses, you'll see how it separates companies, its main features, its pros and cons, and the monthly cost for a team of seven.
 
 It's worth settling the account question before you compare tools. Splitting one account into two later is much harder than starting with two.
 
@@ -58,7 +58,7 @@ These points matter more for you than for a single-company buyer:
 - **Privacy:** If you have partners, find out which plan lets you hide records.
 - **More than one inbox:** Each business has its own email address, so each inbox needs to connect.
 
-## 8 best CRMs for multiple businesses in 2027
+## 12 best CRMs for multiple businesses in 2027
 
 Prices and features come from each company's own website and help pages, read in December 2026. The last column is for seven people sharing one account:
 
@@ -68,9 +68,13 @@ Attio | attio.com | A field, or a linked table on Pro | Shared customers | [$250
 Pipedrive | pipedrive.com | A pipeline each | Clear sales steps | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Omniscient | tryomniscient.com | A field and a pipeline | One view of a customer | [$413/month](/pricing/)
 Clarify | clarify.ai | A workspace each | Larger teams on a small budget | [$40/month](https://www.clarify.ai/pricing)
+Odoo | odoo.com | A company each, on Custom | CRM plus accounting and stock | [$427/month](https://www.odoo.com/pricing)
 monday CRM | monday.com | A workspace each, from Standard | Sales plus projects | [$170/month for 10 seats](https://mondaycrm.ai/pricing)
+HighLevel | gohighlevel.com | A sub-account each | Separate brands and websites | [$81/month plus usage](https://www.gohighlevel.com/pricing)
+Close | close.com | An organization each | Phone sales, no overlap | [$345/month for three companies](https://www.close.com/pricing)
 Capsule | capsulecrm.com | A pipeline each, from Growth | Small companies with simple sales | [$252/month](https://capsulecrm.com/pricing/)
 HubSpot | hubspot.com | Ask about your plan | Several websites | [$140/month](https://www.hubspot.com/products/sales)
+Nutshell | nutshell.com | A pipeline each, from Pro | Private pipelines on Business | [$294/month](https://www.nutshell.com/pricing)
 Less Annoying CRM | lessannoyingcrm.com | A pipeline each | Simple setup and pricing | [$105/month](https://www.lessannoyingcrm.com/pricing)
 ```
 
@@ -185,7 +189,6 @@ Here are Omniscient's main features:
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
 **Pros**
@@ -196,7 +199,7 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **The highest price in the table:** Seven people pay $413 a month, compared with $250 on Attio Plus, and there's no cheaper plan if you only need contacts and pipelines.
+- **One of the higher prices in the table:** Seven people pay $413 a month, compared with $250 on Attio Plus, and there's no cheaper plan if you only need contacts and pipelines.
 - **Every account needs its own seats:** If you give a partner's company a separate account, someone who works in both needs a paid seat in each.
 - **B2B only:** It's designed for selling to other businesses, so it won't suit a company that serves the public.
 
@@ -244,7 +247,41 @@ Here are Clarify's main features:
 
 Clarify is the best value here for bigger teams and for owners who want their companies fully separate. Seven people in one workspace pay $40 a month. If you rely on automated workflows, monday CRM includes them for far less.
 
-### 5. monday CRM
+### 5. Odoo
+
+- **Best for:** Owners who want customers, invoices and stock for every company in one system
+- **Pricing:** The Custom plan has a list price of $61 per user a month, billed yearly
+
+Odoo is a suite of business apps that includes a CRM, accounting, inventory and a website builder. It has a setting made for this exact situation, called multi-company. You register each business in the same database, and staff get access to one or several of them.
+
+A menu at the top of the screen shows which company you're working in. You can tick two or three at once to see their combined figures. Contacts are shared by default, and if you fill in the "Company" field on a contact, only people logged in to that company can see it. Invoices and quotations always stay with the company that made them.
+
+It can also handle sales between your own businesses. If the print shop buys boxes from the packaging company, Odoo can create the matching order or bill on the other side.
+
+Here are Odoo's main features:
+
+- **Multi-company:** several businesses in one database, on Custom
+- **Pipeline board:** drag deals between stages
+- **Quotations and invoices:** kept separate for each company
+- **AI lead scoring:** shows which leads to call first
+- **Accounting, inventory and website apps:** included in the user price
+- **External API:** on Custom
+
+**Pros**
+
+- **Built for a group of companies:** You don't have to imitate the separation with fields and boards.
+- **Shared or private contacts:** You choose for each record, so a common customer needs only one page.
+- **Combined reports:** You can see all your companies' numbers together.
+
+**Cons**
+
+- **Multi-company moves you to Custom:** Turning it on with Standard, which lists at $31.10, triggers an upgrade.
+- **More setup than a plain CRM:** Accounting and tax settings have to be right for each company.
+- **Shared contacts are the default:** You'll need to restrict the private ones yourself.
+
+Odoo is the strongest option if you want to run the whole back office of several companies together. Seven people pay $427 a month at the list price. If you only need to follow deals, that's a lot of system to learn, and Pipedrive or Less Annoying CRM would get you started sooner.
+
+### 6. monday CRM
 
 - **Best for:** Businesses where the work starts after the sale
 - **Pricing:** Starts at $12 per seat a month, billed yearly, with at least three seats
@@ -280,7 +317,76 @@ Here are monday CRM's main features:
 
 Choose monday CRM if you want sales and project work in one place. A pack of 10 seats is $170 a month on Standard, or $120 on Basic if one workspace is enough. Owners who only need a contact list and a pipeline can get that for less from Less Annoying CRM.
 
-### 6. Capsule
+### 7. HighLevel
+
+- **Best for:** Local or online businesses that need separate marketing for each brand
+- **Pricing:** Starter is $97 a month, or $970 a year, for up to three sub-accounts
+
+HighLevel is a sales and marketing platform with a CRM, websites, calendars and messaging. It was made for agencies that look after many clients. Each client gets a sub-account, which is a separate space with its own contacts, pipelines and conversations.
+
+An owner can use sub-accounts in the same way, with one for each company. Starter allows three, exactly enough for the example in this guide. Unlimited removes the limit for $297 a month.
+
+This setup also helps if you sell a business. HighLevel can transfer a complete sub-account to somebody else's HighLevel account, with its contacts and conversation history. You'd need to agree on what happens to phone numbers and email settings.
+
+Here are HighLevel's main features:
+
+- **Sub-accounts:** three on Starter and no limit on Unlimited
+- **Unlimited users and contacts:** on every plan
+- **CRM and pipelines:** for each sub-account
+- **Website and landing page builder:** with forms and surveys
+- **Email and text campaigns:** messages are billed by use
+- **Booking calendars:** let customers choose a time
+- **Workflow automation:** on every plan
+
+**Pros**
+
+- **One price for the whole team:** Staff in all three companies can join without extra seats.
+- **A clean split from the start:** Each brand has its own contacts, website and messages.
+- **Marketing is included:** You won't need a separate newsletter or booking tool for every company.
+
+**Cons**
+
+- **No shared customer page:** Someone who buys from two companies has a record in each sub-account.
+- **Usage costs extra:** Calls, texts, emails and some AI features are added to the bill.
+- **Add-ons are priced per sub-account:** WhatsApp is $10 a month for each one, so three companies pay three times.
+
+HighLevel is a good fit when your companies have different customers and need websites, bookings and campaigns. Seven people pay about $81 a month with yearly billing, plus usage. If the same customers buy from several of your businesses, Attio or Omniscient will give you a clearer picture.
+
+### 8. Close
+
+- **Best for:** Companies that sell by phone and must keep their data apart
+- **Pricing:** Essentials is $35 per user a month and Growth is $99, billed yearly. Calls and texts cost extra
+
+Close is a sales CRM with calling, texting and email in one window. It lets you run several organizations under one subscription, and each one is completely separate. Leads, notes and settings are never shared between them.
+
+Growth comes with two organizations in total. On Essentials, each extra one is $50 a month, and you can add more on either plan at that price. They all have to be on the same plan, so you can't keep a small company on a cheaper one.
+
+People can belong to more than one organization and switch with a menu in the corner. An admin has to add them to each, which means a partner in the catering company only ever sees catering.
+
+Here are Close's main features:
+
+- **Several organizations:** two on Growth, with extra ones at $50 a month each
+- **Calls and texts:** made from the CRM and billed by use
+- **Shared inbox:** emails, calls and texts from leads in one list
+- **Workflows:** automated follow-ups, from Growth
+- **Power Dialer:** works through a call list, from Growth
+- **Unlimited leads:** from Essentials
+
+**Pros**
+
+- **A true separation:** There are no shared records to hide or sort out later.
+- **Quick switching:** You can move from one company to another without logging out.
+- **Phone included:** Every company can make and record its sales calls in the CRM.
+
+**Cons**
+
+- **No way to share a customer:** The 60 people who buy from two companies would be entered twice.
+- **Everyone is on one plan:** Adding automated follow-ups for one business raises the price for all of them.
+- **The phone bill varies:** Set a monthly budget for each company's calls.
+
+Close works well for owners whose companies make a lot of sales calls and don't overlap. Seven people pay $245 a month on Essentials, and two extra organizations bring it to $345 before calls. For shared customers, choose Attio, and for lighter needs, Capsule costs less.
+
+### 9. Capsule
 
 - **Best for:** Two to five small companies with simple sales
 - **Pricing:** Free for two users. Starter is $18 per user a month and Growth is $36, billed yearly
@@ -318,7 +424,7 @@ Here are Capsule's main features:
 
 Capsule is a sensible middle option for an owner with a handful of small companies and a need for basic privacy. Seven people pay $252 a month on Growth. If you expect to keep adding businesses, Attio or Less Annoying CRM leaves you more room.
 
-### 7. HubSpot
+### 10. HubSpot
 
 - **Best for:** Businesses that each have a website bringing in leads
 - **Pricing:** Free for two users, then Starter from $20 per seat a month
@@ -355,7 +461,42 @@ Here are HubSpot's main features:
 
 HubSpot is worth it if websites bring in most of your customers and you want marketing tools as well. Seven people pay $140 a month on Starter. If your customers mostly come from referrals or repeat orders, you'd be paying for tools you may not use.
 
-### 8. Less Annoying CRM
+### 11. Nutshell
+
+- **Best for:** Owners who may need to hide a whole pipeline later
+- **Pricing:** Pro is $42 per user a month and Business is $59, billed yearly
+
+Nutshell is a CRM and email marketing tool for small and mid-sized sales teams. Pro includes five custom pipelines and Business has ten, so each of your companies can have one or two with its own stages.
+
+By default, every pipeline is open to the whole team. On Business, you can limit one to certain people or teams. Everyone else stops seeing it, and its deals disappear from their lists and reports. Someone who's assigned a deal in it can still open that deal, so check who owns what before you rely on this.
+
+That gives you a gradual path. You can start with open pipelines, then move to Business when a partner or a manager joins who should only see one company.
+
+Here are Nutshell's main features:
+
+- **Custom pipelines:** 5 on Pro, 10 on Business and no limit on Enterprise
+- **Pipeline visibility:** choose who can see each one, from Business
+- **Sales automation:** tasks and follow-up emails for each stage, from Pro
+- **Unlimited contacts and storage:** on every plan
+- **Forms and landing pages:** on every plan
+- **Quotes and invoices:** an add-on at $79 a month
+- **Free setup help:** onboarding and data migration
+
+**Pros**
+
+- **A person can be in several companies:** Access is set for each pipeline, so you aren't limited to one group per user.
+- **Help with moving in:** Its team transfers your data at no charge, useful when you have several lists.
+- **Different automation for each business:** Every pipeline has its own tasks and emails.
+
+**Cons**
+
+- **Privacy is on the fourth plan:** Going from Pro to Business adds $17 per user.
+- **Shared email marketing cost:** Newsletters are priced by the number of contacts from all your companies.
+- **Contacts aren't hidden by the pipeline setting:** The help page only describes leads, so ask how contact details are handled.
+
+Nutshell suits a team of five to fifteen that sells in stages and wants free support. Seven people pay $294 a month on Pro or $413 on Business. If you need privacy for less, Less Annoying CRM lets you decide who sees what on its $15 plan.
+
+### 12. Less Annoying CRM
 
 - **Best for:** Owners who want simple software with one price
 - **Pricing:** $15 per user a month, plus tax
@@ -431,10 +572,13 @@ If the idea is still active on that date, move it to its own account before inve
 ## Which CRM is best for your businesses?
 
 - **Your companies share customers:** Attio
-- **You need to hide one company's deals from another team:** Pipedrive on Premium
+- **You need to hide one company's deals from another team:** Pipedrive on Premium, or Nutshell on Business
 - **You sell to businesses and want each customer's full history in one place:** Omniscient
 - **You have a big team and a small budget:** Clarify
+- **You want invoices and stock for every company too:** Odoo
 - **You need to manage the work after the sale:** monday CRM
+- **Each company needs its own marketing and website:** HighLevel
+- **You sell by phone and nothing should be shared:** Close
 - **You run a few small companies and need basic permissions:** Capsule
 - **Each business has a website that brings in leads:** HubSpot
 - **You want one simple plan:** Less Annoying CRM
@@ -455,7 +599,7 @@ A: Yes. Make a pipeline for each business and add a field that says which one a 
 Q: What is the best CRM for two small companies?
 A: Attio or Capsule if you want one shared account. If you'd like two separate ones at a low cost, Attio is free for up to three seats in each.
 Q: How do you keep teams from seeing each other's customers?
-A: You need permissions. In Pipedrive, separate visibility groups start on the Premium plan, and Attio lets you set access by team or person from Pro. You can also use separate accounts.
+A: You need permissions. In Pipedrive, separate visibility groups start on the Premium plan, Nutshell can limit a pipeline to chosen people on Business, and Attio lets you set access by team or person from Pro. You can also use separate accounts.
 Q: Can you share customers between your companies?
 A: Your CRM can do it, but check the law first. A customer who gave their details to one company may not have agreed to hear from another.
 ```

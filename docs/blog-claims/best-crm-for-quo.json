@@ -223,6 +223,42 @@
       "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
       "status": "supported",
       "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
+    },
+    {
+      "id": "quo-housecall",
+      "claim": "Quo imports Housecall Pro customers and refreshes hourly; recordings and AI summaries of calls and texts go to the most recent job; one-way from Housecall Pro; needs Housecall Pro MAX or XL and an API key; Quo Business or Scale",
+      "status": "supported",
+      "evidence": "https://www.quo.com/integrations/housecall-pro (read December 31, 2026)"
+    },
+    {
+      "id": "housecall-plans",
+      "claim": "Housecall Pro billed yearly: Basic $59 (1 user), Essentials $149 (5 users), Max $299 (8 users); scheduling, booking, quotes, payments and reviews on every plan; GPS from Essentials; service plans, route optimization and API on Max",
+      "status": "supported",
+      "evidence": "https://www.housecallpro.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "quo-jobtread",
+      "claim": "Contacts sync in both directions; calls and texts logged on the customer activity timeline; \"Read and Write\" access needed; Quo Business or Scale",
+      "status": "supported",
+      "evidence": "https://www.quo.com/integrations/jobtread (read December 31, 2026)"
+    },
+    {
+      "id": "jobtread-plan",
+      "claim": "JobTread: $199 a month with 1 internal user, $20 for each of users 2 to 10; 20% off yearly; every feature; free implementation, training and support; free vendor, subcontractor and customer users, and some field crew",
+      "status": "supported",
+      "evidence": "https://www.jobtread.com/pricing and https://www.jobtread.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "new-sums",
+      "claim": "JobTread $199 + 2 x $20 = $239; with Quo $239 + $69 = $308; Housecall Pro Max $299 + $69 = $368; $299 is about twice $149; 11 tools reviewed",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "new-example",
+      "claim": "A noisy pump, a two-month project with darker tiles, a 30-minute pool clean",
+      "status": "example",
+      "evidence": "sample situations"
     }
   ]
 }

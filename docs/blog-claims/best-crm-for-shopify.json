@@ -181,6 +181,60 @@
       "claim": "Three Omniscient seats cost $177 a month billed yearly, and one costs $59",
       "status": "math",
       "evidence": "3 x $59 = $177. Seat price from https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "simplydepo-shopify",
+      "claim": "SimplyDepo connects directly to Shopify: two-way inventory sync as a total stock level, products and variants, and orders, payments, refunds and fulfillment from SimplyDepo to Shopify; available in the trial with setup help",
+      "status": "supported",
+      "evidence": "https://simplydepo.com/integrations/shopify/ (read December 31, 2026)"
+    },
+    {
+      "id": "simplydepo-plans",
+      "claim": "SimplyDepo: $69 a rep a month for 1 to 5 reps, $59 for 6 to 15, $49 for 16 to 49; no minimum users, no setup fee, free onboarding and training, 30-day trial; SimplyAI $19 a rep; CRM, B2B portal, pricing engine, routes, photo audits, offline orders; the page has monthly and yearly buttons with the same figure shown",
+      "status": "supported",
+      "evidence": "https://simplydepo.com/pricing/ and https://simplydepo.com/crm-for-distributors/ (read December 31, 2026)"
+    },
+    {
+      "id": "ac-shopify",
+      "claim": "ActiveCampaign built its own Shopify integration, which sends orders, carts and store data for emails, automations and segments, and can add a Shopify buy button to a landing page",
+      "status": "supported",
+      "evidence": "https://www.activecampaign.com/apps/shopify-integration (read December 31, 2026)"
+    },
+    {
+      "id": "ac-plans",
+      "claim": "ActiveCampaign, 1,000 contacts billed yearly: Starter $15 with 1 user, Plus $49 with 1 user, Pro $79 with 3 users, Enterprise $145; multi-step automation and 250+ templates on every plan; landing pages from Plus; conditional content and predictive sending from Pro; Enhanced CRM (Pipelines and sales engagement) is a paid add-on from Plus",
+      "status": "supported",
+      "evidence": "https://www.activecampaign.com/pricing (read in a browser December 31, 2026)"
+    },
+    {
+      "id": "zoho-shopify",
+      "claim": "Zapier templates create Zoho CRM entries for abandoned Shopify carts and create Shopify orders from new or updated Zoho CRM entries; new customer and paid order triggers exist",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/shopify/integrations/zoho-crm (read December 31, 2026)"
+    },
+    {
+      "id": "zoho-plans",
+      "claim": "Zoho CRM: Free for 3 users and 5,000 records with workflow automation; Standard $14 a user a month billed yearly with 100,000 records, cadences, forecasting and 250 mass emails a day; Blueprint from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html and https://www.zoho.com/crm/zohocrm-pricing.html (docs/blog-tool-facts.md; yearly prices re-read December 31, 2026)"
+    },
+    {
+      "id": "new-sums",
+      "claim": "SimplyDepo 3 x $69 = $207; Zoho CRM Standard 3 x $14 = $42; ActiveCampaign Pro includes 3 users, so $79",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "new-example",
+      "claim": "60 bottles for a deli, a ten-day wait before a review request, 5,000 shoppers",
+      "status": "example",
+      "evidence": "sample numbers for the hot sauce example"
+    },
+    {
+      "id": "list-count",
+      "claim": "The list has 12 tools",
+      "status": "math",
+      "evidence": "count of the numbered reviews in this post"
     }
   ]
 }

@@ -148,7 +148,7 @@
     },
     {
       "id": "contacts-three",
-      "claim": "3 x 750 = 2,250 verified contacts a month on Email for three seats; $0 + $47 = $47 with a free CRM; 100 leads at 3 a month = 33 months, nearly three years",
+      "claim": "3 x 500 = 1,500 verified contacts a month for three seats; $0 + $47 = $47 with a free CRM; 100 leads at 3 a month = 33 months, nearly three years; folk $144 + $47 = $191; Streak $147 + $47 = $194",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
@@ -211,6 +211,84 @@
       "claim": "3 x 500 = 1,500 verified contacts; folk $144 + Instantly $47 = $191; Streak $147 + $47 = $194, both above $177",
       "status": "math",
       "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "in-highlevel",
+      "claim": "Instantly built a HighLevel integration: a reply or engagement pushes a new or updated contact into HighLevel, where workflows can send texts, create call tasks or move the pipeline",
+      "status": "supported",
+      "evidence": "https://instantly.ai/marketplace/highlevel (read December 31, 2026)"
+    },
+    {
+      "id": "highlevel-plans",
+      "claim": "HighLevel: Starter $97 a month with 3 sub-accounts, Unlimited $297 with unlimited sub-accounts and a white-label desktop app; month to month; unlimited contacts and users; workflow builder, funnels, forms, calendars; texts, emails and calls charged by use; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.gohighlevel.com/pricing (read in a browser December 31, 2026)"
+    },
+    {
+      "id": "in-zoho",
+      "claim": "Instantly built a Zoho CRM integration: replies can create or update entries, convert leads, add notes and tags; a new or updated contact or entry can start a campaign",
+      "status": "supported",
+      "evidence": "https://instantly.ai/marketplace/zoho-crm (read December 31, 2026)"
+    },
+    {
+      "id": "zoho-plans",
+      "claim": "Zoho CRM: Free for 3 users, 5,000 records, workflow automation, 50 individual emails a user a day; Standard $14 a user a month billed yearly, 100,000 records, cadences, forecasting, calling; Blueprint, AI agents and call transcription from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html and https://www.zoho.com/crm/zohocrm-pricing.html (docs/blog-tool-facts.md; yearly prices re-read December 31, 2026)"
+    },
+    {
+      "id": "in-monday",
+      "claim": "Instantly built a monday.com integration: Lead Replied can create an item and post the reply as an update; an interested lead can move to a group; a created item can add a lead to a campaign; a column change can update the lead",
+      "status": "supported",
+      "evidence": "https://instantly.ai/marketplace/monday (read December 31, 2026)"
+    },
+    {
+      "id": "monday-plans",
+      "claim": "monday CRM: Basic $12, Standard $17, Pro $28 a seat a month billed yearly, from 3 seats; 1,000, 10,000 and 100,000 contacts and deals; 250 and 25,000 automations; two-way email from Standard; sequences on Pro; free viewers and unlimited pipelines",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (docs/blog-tool-facts.md; re-read December 31, 2026)"
+    },
+    {
+      "id": "in-copper",
+      "claim": "Instantly built a Copper integration: replies can create a person, opportunity, lead or task and log activity; new leads, stage and status changes and task updates in Copper can start a workflow",
+      "status": "supported",
+      "evidence": "https://instantly.ai/marketplace/copper (read December 31, 2026)"
+    },
+    {
+      "id": "copper-plans",
+      "claim": "Copper: Basic $23, Professional $59, Business $99 a seat a month billed yearly; 2,500, 15,000 and unlimited contacts; opportunities, won and lost, deal totals, workflow automation, bulk email and reports from Professional; email series on Business; works inside Gmail and Calendar",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (docs/blog-tool-facts.md, December 26, 2026)"
+    },
+    {
+      "id": "zap-salesforce",
+      "claim": "Zapier templates create Salesforce leads and contacts from Instantly events, update leads, and update an Instantly lead's status from a Salesforce field; Instantly's marketplace has no Salesforce page",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/instantly/integrations/salesforce and https://instantly.ai/marketplace (read December 31, 2026)"
+    },
+    {
+      "id": "salesforce-plans",
+      "claim": "Salesforce: Starter Suite $25 a user a month, Pro Suite $100 billed yearly; email, event and contact sync and Slack on Starter; quotes, forecasting and 5 flows on Pro Suite; API a paid extra on Pro Suite",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (docs/blog-prices.md, December 30, 2026)"
+    },
+    {
+      "id": "new-sums",
+      "claim": "Zoho Standard 3 x $14 = $42; monday Standard 3 x $17 = $51; Copper Professional 3 x $59 = $177, $59 - $23 = $36 more a seat, $177 + Instantly Growth $47 = $224; Salesforce Starter 3 x $25 = $75; HighLevel Starter $97 flat",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "new-example",
+      "claim": "An agency with three dental clinics as clients; a tenth user",
+      "status": "example",
+      "evidence": "sample agency"
+    },
+    {
+      "id": "list-count",
+      "claim": "The list has 14 tools",
+      "status": "math",
+      "evidence": "count of the numbered reviews in this post"
     }
   ]
 }

@@ -1,0 +1,15 @@
+[
+ {"file":"three-buyers.svg","svgTitle":"Three healthcare buyers compared","desc":"Independent practice: the owner and practice manager decide, they ask if it saves staff time, usually the shortest sale. Surgery center: the administrator and surgeons decide, they ask what it costs per case. Hospital: a committee and purchasing decide, they ask for evidence and a contract, usually the longest sale.","type":"compare","label":"Who you're selling to","title":"Three buyers, three kinds of sale",
+  "cols":[
+   {"name":"Practice","sub":"Usually the shortest sale","items":[{"name":"Who decides","text":"Owner and manager"},{"name":"First question","text":"Will it save staff time?"},{"name":"You need","text":"A name and a visit"}]},
+   {"name":"Surgery center","sub":"Somewhere in between","items":[{"name":"Who decides","text":"Administrator and surgeons"},{"name":"First question","text":"What does it cost per case?"},{"name":"You need","text":"Procedure data"}]},
+   {"name":"Hospital","sub":"Usually the longest sale","items":[{"name":"Who decides","text":"Committee and purchasing"},{"name":"First question","text":"Where is the evidence?"},{"name":"You need","text":"A map of the people"}]}
+  ]},
+ {"file":"narrow-list.svg","svgTitle":"Narrowing a state to 60 practices","desc":"1,150 orthopedic providers, 420 surgeons, 180 in independent groups, 60 to visit first.","type":"bars","label":"Example: one state, one specialty","title":"From a public file to 60 good visits",
+  "rows":[
+   {"label":"Orthopedic providers","value":1150,"display":"1,150"},
+   {"label":"Surgeons","value":420,"display":"420"},
+   {"label":"In independent groups","value":180,"display":"180"},
+   {"label":"To visit first","value":60,"display":"60","hero":true}
+  ],"foot":"Your numbers depend on the state and specialty."}
+]

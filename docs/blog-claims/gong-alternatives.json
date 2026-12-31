@@ -1,132 +1,180 @@
 {
- "evidence_scope": "Each vendor's own pricing, product and help pages, plus the law pages named below, read December 26 to 31, 2026",
- "checked": "2026-12-31",
- "claims": [
-  {
-   "id": "omni-price",
-   "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly, or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month. 14-day trial with 300 verified contacts and 1,000 AI credits, no card. Extra LinkedIn accounts $25 a month. A mobile number uses 10 contacts.",
-   "status": "supported",
-   "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
-  },
-  {
-   "id": "omni-notes",
-   "claim": "Omniscient reads the transcripts Google Meet, Zoom and Teams create, with no bot; writes a summary, action items and buyer quotes, saved on the deal; suggests stage, amount and next step with the quote; one-page brief before meetings; works with Fireflies, Fathom, Otter, tl;dv and Read.ai; an uploaded recording becomes notes and next steps",
-   "status": "supported",
-   "evidence": "https://tryomniscient.com/product/meetings/ , https://tryomniscient.com/product/calls-email-intelligence/ and https://tryomniscient.com/pricing/, read December 31, 2026"
-  },
-  {
-   "id": "omni-outreach",
-   "claim": "Omniscient runs email, text and LinkedIn steps in one workflow, emails go from your own mailboxes, follow-ups stop on a reply, meeting or unsubscribe, replies are sorted, LinkedIn steps go out automatically or wait in your To do; it finds leads with verified work emails; AI agents find leads",
-   "status": "supported",
-   "evidence": "https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/pricing/, read December 31, 2026"
-  },
-  {
-   "id": "omni-ask",
-   "claim": "Ask Otto answers questions about any customer or deal and shows the email or call the answer came from; call notes and briefs use no AI credits; CRM with pipeline board, imports from HubSpot, Salesforce, Attio, Pipedrive or a file; Claude and ChatGPT access through MCP",
-   "status": "supported",
-   "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
-  },
-  {
-   "id": "omni-limits",
-   "claim": "Omniscient has no recorder, no phone dialer and no call scoring",
-   "status": "supported",
-   "evidence": "docs/omniscient-description.md and .claude/skills/omniscient-positioning/SKILL.md, read December 31, 2026"
-  },
-  {
-   "id": "omni-shots",
-   "claim": "Product screenshots: Lumen Health growing from 120 to 200 seats, 80 more seats, board on the 16th, $36,000 and $48,000; Brightline Freight, $96,000, Chicago 40 drivers, close date Dec 18 and Dec 22, security answers by Friday; a workflow that waits 3 days",
-   "status": "supported",
-   "evidence": "docs/omniscient-description.md; screenshots in assets/blog/product viewed December 31, 2026, read December 31, 2026"
-  },
-  {
-   "id": "gong",
-   "claim": "Gong is a revenue AI platform that records and analyzes calls, emails and meetings; no public prices: licenses per user plus a platform fee that depends on the number of users, integrations free, custom proposal; Foundation core with Engage, Forecast, Enable and Data Cloud apps; connects to Salesforce, HubSpot and Dynamics 365; 5,000+ customers; 300+ integrations; trackers, scorecards, deal warnings, AI agents",
-   "status": "supported",
-   "evidence": "https://www.gong.io/pricing , https://www.gong.io/platform , https://help.gong.io/ and https://help.gong.io/docs/plans-and-seats, read December 31, 2026"
-  },
-  {
-   "id": "gong-export",
-   "claim": "Gong exports call data as a CSV by email with one row per call; the Export reports to CSV permission is needed",
-   "status": "supported",
-   "evidence": "https://help.gong.io/docs/download-call-data, read December 31, 2026"
-  },
-  {
-   "id": "gong-rec",
-   "claim": "Gong's recorder joins as a participant or imports native Zoom recordings; meetings should be on the calendar 30 minutes ahead; consent page available and people can opt out; in some regions everyone must be told or agree and the stricter rule usually applies",
-   "status": "supported",
-   "evidence": "https://help.gong.io/docs/faqs-about-call-recording and https://help.gong.io/docs/about-recording-consent, read December 31, 2026"
-  },
-  {
-   "id": "avoma",
-   "claim": "Avoma: Startup $29 monthly or $19 yearly per recorder seat (up to 25 seats), Organization $39 or $29 (up to 100), Enterprise $39 yearly (min 10 seats). Add-ons per seat: Conversation Intelligence $35 or $29, Revenue Intelligence $35 or $29, Lead Router $25 or $19. View-only seats free. 14-day trial, no card. 70+ languages. Salesforce, HubSpot, Zoho, Pipedrive, Copper; Zoom, Teams, Meet, Webex, GoToMeeting; dialers Aircall, Dialpad, RingCentral, Zoom Phone; bot or botless",
-   "status": "supported",
-   "evidence": "https://www.avoma.com/pricing , https://www.avoma.com/conversation-intelligence and https://www.avoma.com/revenue-intelligence, read December 31, 2026"
-  },
-  {
-   "id": "claap",
-   "claim": "Claap, from the company behind lemlist: Basic $0 (10 videos a user, 300 minutes); Pro $32 yearly or $40 monthly (1,000 minutes a month, 500 AI credits); Business $60 or $75 (unlimited time, CRM auto-complete, AI coaching, deal insights); Enterprise custom. Free Basic licenses for people who don't record, 5 Basic and 50 paid at most. 99+ languages. HubSpot, Salesforce, Attio, Pipedrive. Brings history from Gong, Modjo, Fathom and Clari. 15-minute setup. Scorecards for MEDDIC",
-   "status": "supported",
-   "evidence": "https://www.claap.io/pricing and https://www.claap.io/, read December 31, 2026"
-  },
-  {
-   "id": "jiminny",
-   "claim": "Jiminny: conversation intelligence platform, quote only; plans Capture, Scale and Grow; Recording, Analyst and Listener seats; minimum 12-month contract billed yearly; no platform fee, one-time setup fee; 14-day trial, no card; Salesforce, HubSpot, Pipedrive; Ask Jiminny; deal risk alerts; coaching; SOC 2 Type II",
-   "status": "supported",
-   "evidence": "https://jiminny.com/pricing and https://jiminny.com/product/conversation-intelligence, read December 31, 2026"
-  },
-  {
-   "id": "sybill",
-   "claim": "Sybill: Free $0 with 500 credits a week, unlimited recordings, 20 AI summaries and briefs a month per team, 3 months storage; Pro $30 yearly or $36 monthly; Business $90 or $108 with CRM Autofill for 10 fields, API and MCP; Enterprise custom, unlimited autofill. 14-day trial. 100+ languages. Recorder that isn't visible in the call. ISO 27001, SOC 2",
-   "status": "supported",
-   "evidence": "https://www.sybill.ai/pricing and https://www.sybill.ai/, read December 31, 2026"
-  },
-  {
-   "id": "grain",
-   "claim": "Grain: Free unlimited meetings up to 45 minutes, 30-day history; Pro $15 yearly or $19 monthly for one person, 4 hours; Business $29 or $39 a seat, 2-seat minimum, 8 hours, HubSpot and Salesforce, coaching, topic trackers, talk time, free Lite seats; Enterprise custom. 30-day money back. Free through your Gong contract plus recording migration. SOC 2 Type II, data in the US. In most regions you must inform participants",
-   "status": "supported",
-   "evidence": "https://grain.com/pricing and https://grain.com/, read December 31, 2026"
-  },
-  {
-   "id": "modjo",
-   "claim": "Modjo: priced by recording licenses, listener licenses unlimited and free, all features included, 30-day onboarding with an account manager; data hosted in France; 100+ languages; best from 3 reps; HubSpot, Salesforce, Dynamics 365, Pipedrive, Sellsy; AI call scoring and CRM filling; 600+ revenue teams; SOC 2 Type II",
-   "status": "supported",
-   "evidence": "https://www.modjo.ai/en , https://www.modjo.ai/en/pricing and https://www.modjo.ai/en/integrations, read December 31, 2026"
-  },
-  {
-   "id": "weflow",
-   "claim": "Weflow: revenue AI for Salesforce teams; yearly billing per user: Conversation Intelligence $39, Deal Intelligence & Forecasting $39, bundles Foundation $49, Business $59, Enterprise $79; minimum 10 users; 25 agent actions a month included, 500 for $299; view-only free; data in Salesforce; 300+ companies; SOC 2 Type II",
-   "status": "supported",
-   "evidence": "https://www.weflow.ai/pricing and https://www.weflow.ai/product/deal-intelligence-forecasting, read December 31, 2026"
-  },
-  {
-   "id": "outreach",
-   "claim": "Outreach: AI agent platform for revenue teams; quote, seats plus AI credits, no platform fee, support included; Amplify Essentials 10,000 credits, Core 25,000, Plus 50,000, Pro 100,000 with forecasting; scenario planner and roll-ups; live content cards; Zoom, Teams, Meet, Webex",
-   "status": "supported",
-   "evidence": "https://www.outreach.ai/pricing and https://www.outreach.ai/platform/features/forecasting, read December 31, 2026"
-  },
-  {
-   "id": "linkedin",
-   "claim": "LinkedIn doesn't allow third-party software that automates activity",
-   "status": "supported",
-   "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387, read December 31, 2026"
-  },
-  {
-   "id": "ten",
-   "claim": "Ten people a month on yearly billing: Grain Business $290, Avoma Startup with Conversation Intelligence $480, Weflow Business $590, Omniscient $590, Claap Business $600, Sybill Business $900",
-   "status": "math",
-   "evidence": "10 x 29; 10 x (19 + 29); 10 x 59; 10 x 59; 10 x 60; 10 x 90"
-  },
-  {
-   "id": "avoma-sum",
-   "claim": "Avoma Startup with both add-ons is $77 a seat a month",
-   "status": "math",
-   "evidence": "19 + 29 + 29 = 77"
-  },
-  {
-   "id": "grain-off",
-   "claim": "A 30-second clip; a team of five to twenty; ten thousand recordings",
-   "status": "example",
-   "evidence": "Everyday illustrations"
-  }
- ]
+  "evidence_scope": "Each vendor's own pricing, product and help pages, plus the law pages named below, read December 26 to 31, 2026",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "omni-price",
+      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly, or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month. 14-day trial with 300 verified contacts and 1,000 AI credits, no card. Extra LinkedIn accounts $25 a month. A mobile number uses 10 contacts.",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "omni-notes",
+      "claim": "Omniscient reads the transcripts Google Meet, Zoom and Teams create, with no bot; writes a summary, action items and buyer quotes, saved on the deal; suggests stage, amount and next step with the quote; one-page brief before meetings; works with Fireflies, Fathom, Otter, tl;dv and Read.ai; an uploaded recording becomes notes and next steps",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/ , https://tryomniscient.com/product/calls-email-intelligence/ and https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "omni-outreach",
+      "claim": "Omniscient runs email, text and LinkedIn steps in one workflow, emails go from your own mailboxes, follow-ups stop on a reply, meeting or unsubscribe, replies are sorted, LinkedIn steps go out automatically or wait in your To do; it finds leads with verified work emails; AI agents find leads",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "omni-ask",
+      "claim": "Ask Otto answers questions about any customer or deal and shows the email or call the answer came from; call notes and briefs use no AI credits; CRM with pipeline board, imports from HubSpot, Salesforce, Attio, Pipedrive or a file; Claude and ChatGPT access through MCP",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "omni-limits",
+      "claim": "Omniscient has no recorder, no phone dialer and no call scoring",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and .claude/skills/omniscient-positioning/SKILL.md, read December 31, 2026"
+    },
+    {
+      "id": "omni-shots",
+      "claim": "Product screenshots: Lumen Health growing from 120 to 200 seats, 80 more seats, board on the 16th, $36,000 and $48,000; Brightline Freight, $96,000, Chicago 40 drivers, close date Dec 18 and Dec 22, security answers by Friday; a workflow that waits 3 days",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md; screenshots in assets/blog/product viewed December 31, 2026, read December 31, 2026"
+    },
+    {
+      "id": "gong",
+      "claim": "Gong is a revenue AI platform that records and analyzes calls, emails and meetings; no public prices: licenses per user plus a platform fee that depends on the number of users, integrations free, custom proposal; Foundation core with Engage, Forecast, Enable and Data Cloud apps; connects to Salesforce, HubSpot and Dynamics 365; 5,000+ customers; 300+ integrations; trackers, scorecards, deal warnings, AI agents",
+      "status": "supported",
+      "evidence": "https://www.gong.io/pricing , https://www.gong.io/platform , https://help.gong.io/ and https://help.gong.io/docs/plans-and-seats, read December 31, 2026"
+    },
+    {
+      "id": "gong-export",
+      "claim": "Gong exports call data as a CSV by email with one row per call; the Export reports to CSV permission is needed",
+      "status": "supported",
+      "evidence": "https://help.gong.io/docs/download-call-data, read December 31, 2026"
+    },
+    {
+      "id": "gong-rec",
+      "claim": "Gong's recorder joins as a participant or imports native Zoom recordings; meetings should be on the calendar 30 minutes ahead; consent page available and people can opt out; in some regions everyone must be told or agree and the stricter rule usually applies",
+      "status": "supported",
+      "evidence": "https://help.gong.io/docs/faqs-about-call-recording and https://help.gong.io/docs/about-recording-consent, read December 31, 2026"
+    },
+    {
+      "id": "avoma",
+      "claim": "Avoma: Startup $29 monthly or $19 yearly per recorder seat (up to 25 seats), Organization $39 or $29 (up to 100), Enterprise $39 yearly (min 10 seats). Add-ons per seat: Conversation Intelligence $35 or $29, Revenue Intelligence $35 or $29, Lead Router $25 or $19. View-only seats free. 14-day trial, no card. 70+ languages. Salesforce, HubSpot, Zoho, Pipedrive, Copper; Zoom, Teams, Meet, Webex, GoToMeeting; dialers Aircall, Dialpad, RingCentral, Zoom Phone; bot or botless",
+      "status": "supported",
+      "evidence": "https://www.avoma.com/pricing , https://www.avoma.com/conversation-intelligence and https://www.avoma.com/revenue-intelligence, read December 31, 2026"
+    },
+    {
+      "id": "claap",
+      "claim": "Claap, from the company behind lemlist: Basic $0 (10 videos a user, 300 minutes); Pro $32 yearly or $40 monthly (1,000 minutes a month, 500 AI credits); Business $60 or $75 (unlimited time, CRM auto-complete, AI coaching, deal insights); Enterprise custom. Free Basic licenses for people who don't record, 5 Basic and 50 paid at most. 99+ languages. HubSpot, Salesforce, Attio, Pipedrive. Brings history from Gong, Modjo, Fathom and Clari. 15-minute setup. Scorecards for MEDDIC",
+      "status": "supported",
+      "evidence": "https://www.claap.io/pricing and https://www.claap.io/, read December 31, 2026"
+    },
+    {
+      "id": "jiminny",
+      "claim": "Jiminny: conversation intelligence platform, quote only; plans Capture, Scale and Grow; Recording, Analyst and Listener seats; minimum 12-month contract billed yearly; no platform fee, one-time setup fee; 14-day trial, no card; Salesforce, HubSpot, Pipedrive; Ask Jiminny; deal risk alerts; coaching; SOC 2 Type II",
+      "status": "supported",
+      "evidence": "https://jiminny.com/pricing and https://jiminny.com/product/conversation-intelligence, read December 31, 2026"
+    },
+    {
+      "id": "sybill",
+      "claim": "Sybill: Free $0 with 500 credits a week, unlimited recordings, 20 AI summaries and briefs a month per team, 3 months storage; Pro $30 yearly or $36 monthly; Business $90 or $108 with CRM Autofill for 10 fields, API and MCP; Enterprise custom, unlimited autofill. 14-day trial. 100+ languages. Recorder that isn't visible in the call. ISO 27001, SOC 2",
+      "status": "supported",
+      "evidence": "https://www.sybill.ai/pricing and https://www.sybill.ai/, read December 31, 2026"
+    },
+    {
+      "id": "grain",
+      "claim": "Grain: Free unlimited meetings up to 45 minutes, 30-day history; Pro $15 yearly or $19 monthly for one person, 4 hours; Business $29 or $39 a seat, 2-seat minimum, 8 hours, HubSpot and Salesforce, coaching, topic trackers, talk time, free Lite seats; Enterprise custom. 30-day money back. Free through your Gong contract plus recording migration. SOC 2 Type II, data in the US. In most regions you must inform participants",
+      "status": "supported",
+      "evidence": "https://grain.com/pricing and https://grain.com/, read December 31, 2026"
+    },
+    {
+      "id": "modjo",
+      "claim": "Modjo: priced by recording licenses, listener licenses unlimited and free, all features included, 30-day onboarding with an account manager; data hosted in France; 100+ languages; best from 3 reps; HubSpot, Salesforce, Dynamics 365, Pipedrive, Sellsy; AI call scoring and CRM filling; 600+ revenue teams; SOC 2 Type II",
+      "status": "supported",
+      "evidence": "https://www.modjo.ai/en , https://www.modjo.ai/en/pricing and https://www.modjo.ai/en/integrations, read December 31, 2026"
+    },
+    {
+      "id": "weflow",
+      "claim": "Weflow: revenue AI for Salesforce teams; yearly billing per user: Conversation Intelligence $39, Deal Intelligence & Forecasting $39, bundles Foundation $49, Business $59, Enterprise $79; minimum 10 users; 25 agent actions a month included, 500 for $299; view-only free; data in Salesforce; 300+ companies; SOC 2 Type II",
+      "status": "supported",
+      "evidence": "https://www.weflow.ai/pricing and https://www.weflow.ai/product/deal-intelligence-forecasting, read December 31, 2026"
+    },
+    {
+      "id": "outreach",
+      "claim": "Outreach: AI agent platform for revenue teams; quote, seats plus AI credits, no platform fee, support included; Amplify Essentials 10,000 credits, Core 25,000, Plus 50,000, Pro 100,000 with forecasting; scenario planner and roll-ups; live content cards; Zoom, Teams, Meet, Webex",
+      "status": "supported",
+      "evidence": "https://www.outreach.ai/pricing and https://www.outreach.ai/platform/features/forecasting, read December 31, 2026"
+    },
+    {
+      "id": "linkedin",
+      "claim": "LinkedIn doesn't allow third-party software that automates activity",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387, read December 31, 2026"
+    },
+    {
+      "id": "ten",
+      "claim": "Ten people a month on yearly billing: Grain Business $290, Avoma Startup with Conversation Intelligence $480, Weflow Business $590, Omniscient $590, Claap Business $600, Sybill Business $900",
+      "status": "math",
+      "evidence": "10 x 29; 10 x (19 + 29); 10 x 59; 10 x 59; 10 x 60; 10 x 90"
+    },
+    {
+      "id": "avoma-sum",
+      "claim": "Avoma Startup with both add-ons is $77 a seat a month",
+      "status": "math",
+      "evidence": "19 + 29 + 29 = 77"
+    },
+    {
+      "id": "grain-off",
+      "claim": "A 30-second clip; a team of five to twenty; ten thousand recordings",
+      "status": "example",
+      "evidence": "Everyday illustrations"
+    },
+    {
+      "id": "fathom",
+      "claim": "Fathom: Free; Team $15 a user a month billed yearly and Business $25, 2-user minimum; Enterprise $35; unlimited recordings; CRM sync for up to 3 users per domain below Business; Business adds CRM field sync, Deal View, coaching metrics and AI scorecards; 90-day guarantee; Business free through your contract plus data migration when switching from Gong or similar; HubSpot and Salesforce",
+      "status": "supported",
+      "evidence": "https://www.fathom.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "fireflies",
+      "claim": "Fireflies a seat a month billed yearly: Pro $10 with 8,000 minutes of storage, Business $19 with unlimited storage, 30 AI credits, conversation intelligence and team analytics, Enterprise $39; 25+ CRMs; talk time, topic trackers, question detection, sentiment",
+      "status": "supported",
+      "evidence": "https://fireflies.ai/pricing and https://fireflies.ai/integrations/crm (read December 31, 2026)"
+    },
+    {
+      "id": "tldv",
+      "claim": "tl;dv: Free with unlimited recordings and AI notes for 10 meetings; Pro $18 a seat billed yearly with unlimited AI notes and personal CRM integrations; Business $29 with playbook monitoring, objection handling, multi-meeting insights, team CRM integrations and no usage-based AI fees; Enterprise custom; 3-hour recordings; unlimited viewers; 100+ languages; made in Germany",
+      "status": "supported",
+      "evidence": "https://tldv.io/app/pricing/ (read in a browser December 31, 2026)"
+    },
+    {
+      "id": "tldv-coach",
+      "claim": "tl;dv builds scorecards from criteria described in your own words, scores link to quotes, objection patterns by rep; consent mode asks everyone and records nothing if anyone declines",
+      "status": "supported",
+      "evidence": "https://tldv.io/features/coaching/ and https://tldv.io/ (read December 31, 2026)"
+    },
+    {
+      "id": "salesloft",
+      "claim": "Salesloft: quote per user, no platform fee, not credits; packages Engage IQ, Forecast IQ, Revenue System; every package has Conversation Intelligence, CRM Sync and Analytics; dialer add-on; merged with Clari on December 3, 2025, integration ongoing; live guidance during calls",
+      "status": "supported",
+      "evidence": "https://www.salesloft.com/pricing , https://www.salesloft.com/clari-salesloft-merger and https://www.salesloft.com/platform/conversation-intelligence-software (read December 31, 2026)"
+    },
+    {
+      "id": "chorus",
+      "claim": "Chorus is included in every ZoomInfo package; Starter starts at $3K ($3,000) a year and Pro at $10K ($10,000); captures calls, meetings and emails; coaching, deal momentum, win and loss themes; credits",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/pricing and https://www.zoominfo.com/products/chorus (read December 31, 2026)"
+    },
+    {
+      "id": "new-math",
+      "claim": "Ten people: Fireflies Business 10 x 19 = $190, Fathom Business 10 x 25 = $250, tl;dv Business 10 x 29 = $290; the list covers 14 tools",
+      "status": "math",
+      "evidence": "Prices in this log"
+    },
+    {
+      "id": "new-examples",
+      "claim": "Six months left on a contract; teams of four, five to thirty and five to forty are illustrations",
+      "status": "example",
+      "evidence": "In the text"
+    }
+  ]
 }

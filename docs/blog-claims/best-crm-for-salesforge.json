@@ -193,6 +193,48 @@
       "claim": "Omniscient team totals and comparisons on yearly billing: 2 x $59 = $118; 2 x 500 = 1,000 contacts; $118 - $96 = $22 (Salesforge Growth with HubSpot Free); $192 - $118 = $74 (Growth with folk Premium)",
       "status": "math",
       "evidence": "$59 a seat from https://tryomniscient.com/pricing/, read December 31, 2026; the other prices are in this log"
+    },
+    {
+      "id": "zap-labels",
+      "claim": "Salesforge on Zapier has triggers for Label Changed, Email Reply, Email Bounce and Contact Unsubscribe; Capsule CRM and LeadConnector are listed",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/salesforge/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "zap-highlevel",
+      "claim": "LeadConnector and Salesforge templates: stop campaigns when a contact unsubscribes; update contacts on a bounce. Zapier sends its \"highlevel\" address to the LeadConnector app",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/leadconnector/integrations/salesforge and https://zapier.com/apps/highlevel/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "zap-copper",
+      "claim": "Copper pairs with Salesforge on Zapier; Copper lists Zapier on every plan",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/salesforge/integrations/copper (read December 31, 2026) and docs/blog-prices.md"
+    },
+    {
+      "id": "capsule",
+      "claim": "Capsule: free for 2 users and 250 contacts with 1 pipeline; Starter $18, Growth $36 a user a month billed yearly; 30,000 contacts, templates and shared mailbox from Starter; email sync, automations, 5 pipelines and 5 project boards from Growth",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "highlevel",
+      "claim": "HighLevel: Starter $97 a month with unlimited users and contacts, for one business or a few clients; workflows, two-way SMS and email, calendars, websites, payments; calls, texts and some AI charged by use",
+      "status": "supported",
+      "evidence": "https://www.gohighlevel.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "copper",
+      "claim": "Copper: Basic $23, Professional $59, Business $99 a seat billed yearly; won or lost tracking, automation, reports and bulk email from Professional; 2,500 and 15,000 contacts; email series on Business; 14-day trial",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (read December 26, 2026; docs/blog-prices.md)"
+    },
+    {
+      "id": "new-sums",
+      "claim": "Two people: Capsule 2 x $18 = $36 and 2 x $36 = $72; Copper 2 x $59 = $118; Streak $138 - $118 = $20; 11 tools reviewed",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
     }
   ]
 }

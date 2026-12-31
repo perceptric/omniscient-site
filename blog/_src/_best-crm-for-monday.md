@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for monday.com Users (2027)"
+title: "11 Best CRMs for monday.com Users (2027)"
 slug: best-crm-for-monday
 target_keyword: "crm for monday.com"
-meta_description: "Compare 9 CRMs for monday.com users. See when monday CRM is enough, which others send won deals to your boards, and what a sales team of three would pay."
+meta_description: "Compare 11 CRMs for monday.com users. See when monday CRM is enough, which others send won deals to your boards, and what a sales team of three would pay."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for monday.com users, how each one gets a won deal onto your board, and what three sellers would pay."
+updated: 2026-12-31
+summary: "The 11 best CRMs for monday.com users, how each one gets a won deal onto your board, and what three sellers would pay."
 ---
 
-# 9 Best CRMs for monday.com Users (2027)
+# 11 Best CRMs for monday.com Users (2027)
 
 Many teams that run projects in monday.com also track their clients on one of its boards. A simple board works for a while, but sales follow a different pattern from projects. A buyer can go quiet for six weeks and then want to start within days, and a task board has no natural place for that history.
 
 You have two main options. You can add monday CRM, which runs on the same platform, or connect a separate sales tool and keep your boards for delivery.
 
-This guide will help you choose between them. It reviews the 9 best CRMs for monday.com users, with the main features and trade-offs of each, how a won deal reaches your board, and what a sales team of three would pay.
+This guide will help you choose between them. It reviews the 11 best CRMs for monday.com users, with the main features and trade-offs of each, how a won deal reaches your board, and what a sales team of three would pay.
 
 ## What to look for in a CRM for monday.com
 
@@ -41,7 +41,7 @@ doc | New item on the board | The delivery team picks it up
 
 To keep prices easy to compare, the examples use a company of twelve that builds trade show booths. Three people sell, and everyone uses monday.com. The prices are for those three sellers.
 
-## 9 best CRMs for monday.com in 2027
+## 11 best CRMs for monday.com in 2027
 
 Prices and features come from each vendor's website, and connection details from monday.com and Zapier. All were read in December 2026:
 
@@ -55,6 +55,8 @@ Close | close.com | Partner app or Zapier | [$105 plus calls](https://www.close.
 Salesforce | salesforce.com | Listed by monday.com, plus Zapier | [$75](https://www.salesforce.com/sales/pricing/) | Big sales departments
 Zoho CRM | zoho.com | Zapier, both ways | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Small budgets
 Attio | attio.com | Zapier, into Attio | [$0](https://attio.com/pricing) | Flexible setups
+Insightly | insightly.com | Zapier, both ways | [$87 plus onboarding](https://www.insightly.com/pricing/) | Longer, complex deals
+folk | folk.app | Zapier, on Premium | [$144](https://www.folk.app/pricing) | Work from referrals
 Streak | streak.com | Zapier, into Streak | [$207](https://www.streak.com/pricing) | Gmail teams
 ```
 
@@ -352,7 +354,77 @@ Here are Attio's main features:
 
 Attio is an excellent free option if someone on your team enjoys setting up tools. A fourth person would move you to Plus, at $145 a month for four, billed yearly. If you'd rather copy a finished connection, choose Pipedrive or Zoho CRM.
 
-### 9. Streak
+### 9. Insightly
+
+- **Best for:** Teams with a longer sales process and several people to coordinate
+- **Pricing:** Plus is $29 per user a month, Professional is $49 and Enterprise is $99, billed yearly. Onboarding is $1,500
+
+Insightly is a CRM platform that also has project management built in. Leads, contacts, companies and opportunities (its word for deals) are separate records that link to each other. That helps when one trade show booth involves the client, a design agency and a venue.
+
+It connects to monday.com with Zapier. A Zap can start when a chosen field changes on an opportunity, such as its status moving to won, and then create an item on your board. It works in reverse as well, so a changed column on the board can update a record in Insightly.
+
+Think about whether you need the project tools. They're included from Plus, and they do a job your monday.com boards already do. If you'll never use them, part of the price goes to something you have.
+
+Here are Insightly's main features:
+
+- **Contacts, companies and opportunities:** kept as linked records, so one deal can show everyone involved
+- **Projects:** turn a won deal into work with tasks, from Plus
+- **Workflow automation:** from Professional
+- **Lead routing:** sends new leads to the right seller, from Professional
+- **Custom objects:** track something unusual, such as venues, from Professional
+- **Shareable dashboards:** up to 100 on Professional
+- **Quotes and price books:** on Enterprise
+
+**Pros**
+
+- **A precise trigger for the handover:** You choose the exact field that starts the Zap, so small edits don't create extra items.
+- **Linked records:** You can see every company and person involved in one deal.
+- **Accounting connections:** It links to QuickBooks and Xero, which helps when a won deal needs an invoice.
+
+**Cons**
+
+- **A required setup fee:** The $1,500 onboarding costs more than a year of Plus for three people, which is $1,044.
+- **Automation starts on Professional:** That's $20 more a user than Plus.
+- **Overlap with monday.com:** You'd have project tools in two places, so agree on which one the team uses.
+
+Insightly fits a company with complex deals and the budget to set it up properly. Three people pay $87 a month on Plus, before onboarding. For three sellers with simple deals, HubSpot or Zoho CRM gets you started at a lower cost.
+
+### 10. folk
+
+- **Best for:** Agencies and studios that win work through people they know
+- **Pricing:** Standard is $24 per user a month and Premium is $48, billed yearly. The Zapier link needs Premium
+
+folk is a CRM that organizes people into groups, such as past clients, event organizers and partners. Each group can be a table or a board, and you can give it its own fields. If much of your work comes from referrals, you can see who you haven't spoken to for a while.
+
+The handover to monday.com runs on Zapier. folk can start a Zap when a status field on a person or company changes. You could add a status called "Won" and have the Zap create a board item when someone gets it. There's no ready-made template listed for the pair, so you'd build it from the two steps yourself.
+
+Its browser extension is handy for this kind of business. When an event organizer writes to you on LinkedIn, you can save them to the right group from the same page.
+
+Here are folk's main features:
+
+- **folkX extension:** save contacts from LinkedIn, Gmail and any website, on every plan
+- **Email, calendar and WhatsApp sync:** on every plan
+- **Pipeline views:** a board of your contacts, on every plan
+- **Unlimited contacts:** on every plan
+- **Deals and custom objects:** from Premium
+- **Email sequences:** automated follow-ups, from Premium
+- **API, Zapier and Make:** from Premium
+
+**Pros**
+
+- **Quick to fill:** Saving a person takes a click, so the list grows as you work.
+- **WhatsApp history included:** Chats with a client sit beside the emails, even on Standard.
+- **Groups suit referral work:** Partners and past clients each get their own view.
+
+**Cons**
+
+- **The connection doubles the price:** Standard has no Zapier access, so you need the $48 plan.
+- **You build the Zap yourself:** Allow time to test it with a practice contact.
+- **Light on sales management:** Deals only start on Premium, and larger teams may want more reports.
+
+folk is a good match for a small studio that grows through its network. Three people pay $144 a month on Premium. If you run many deals through fixed stages, Pipedrive gives you more help with each one.
+
+### 11. Streak
 
 - **Best for:** Sellers who work in Gmail all day
 - **Pricing:** Pro is $49 per user a month and Pro+ is $69, billed yearly. The Zapier link needs Pro+
@@ -391,11 +463,11 @@ Streak is a comfortable choice for a Gmail team that answers many client questio
 
 This is what three sellers would pay each month:
 
-![Monthly price for three sellers: Zoho CRM $0, Attio $0, monday CRM $51, HubSpot $60, Salesforce $75, Close $105, Omniscient $177, Streak $207](/assets/blog/best-crm-for-monday/three-people.svg)
+![Monthly price for three sellers: Zoho CRM $0, Attio $0, monday CRM $51, HubSpot $60, Salesforce $75, Insightly $87, Close $105, folk $144, Omniscient $177, Streak $207](/assets/blog/best-crm-for-monday/three-people.svg)
 
-The chart uses the plan that best fits this setup in each case: Standard for monday CRM, Starter for HubSpot and Salesforce, Essentials for Close, and Pro+ for Streak. Omniscient has one plan. Pipedrive isn't included because its prices couldn't be confirmed.
+The chart uses the plan that best fits this setup in each case: Standard for monday CRM, Starter for HubSpot and Salesforce, Plus for Insightly, Essentials for Close, Premium for folk, and Pro+ for Streak. Omniscient has one plan. Pipedrive isn't included because its prices couldn't be confirmed.
 
-Two costs aren't shown: Zapier, if your CRM needs it, and what you already pay for monday.com.
+Three costs aren't shown: Zapier, if your CRM needs it, Insightly's $1,500 onboarding, and what you already pay for monday.com.
 
 ## How to send a won deal to a monday.com board
 
@@ -423,7 +495,7 @@ You email and call every day | [~ Pipedrive or Close] | You need a sales tool th
 You need more leads | [= Omniscient] | You need new people to talk to first
 ```
 
-If your boards work well and clients find you, monday CRM keeps everything in one place. If you're pursuing deals every day, Pipedrive is the stronger sales tool, and Close is better if you do it by phone. Zoho CRM and Attio both let three people start for free.
+If your boards work well and clients find you, monday CRM keeps everything in one place. If you're pursuing deals every day, Pipedrive is the stronger sales tool, and Close is better if you do it by phone. folk suits a studio that grows through referrals, and Insightly suits longer deals with several companies involved. Zoho CRM and Attio both let three people start for free.
 
 If your sellers need more people to contact, try [Omniscient](/). It finds companies that match your best clients and helps you write to them.
 

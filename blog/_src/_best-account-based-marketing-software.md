@@ -1,19 +1,19 @@
 ---
-title: "10 Best Account-Based Marketing Software Tools in 2027"
+title: "12 Best Account-Based Marketing Software Tools in 2027"
 slug: best-account-based-marketing-software
 target_keyword: "account based marketing software"
-meta_description: "Compare the 10 best account-based marketing software tools in 2027, from a free LinkedIn tool to full ABM platforms, with prices, pros, cons and a first plan."
+meta_description: "Compare the 12 best account-based marketing software tools in 2027, from a free LinkedIn tool to full ABM platforms, with prices, pros, cons and a first plan."
 type: best-of
 topic: crm
 updated: 2026-12-31
-summary: "The 10 best ABM tools for small and large teams, with real prices, pros and cons, and a 12-week plan for a first program with 30 accounts."
+summary: "The 12 best ABM tools for small and large teams, with real prices, pros and cons, and a 12-week plan for a first program with 30 accounts."
 ---
 
-# 10 Best Account-Based Marketing Software Tools in 2027
+# 12 Best Account-Based Marketing Software Tools in 2027
 
 Account-based marketing, or ABM, starts with a list of companies you'd love to work with. Marketing and sales then give those companies their full attention, in place of trying to reach everyone.
 
-Account based marketing software helps you choose the companies, show them relevant ads and pages, and notice when they respond. The tools range from free to well over $30,000 a year, so it's worth knowing which parts you need. This guide compares ten of them, shows what an entry plan costs in the first year, and ends with a plan for running your first program with 30 accounts.
+Account based marketing software helps you choose the companies, show them relevant ads and pages, and notice when they respond. The tools range from free to well over $30,000 a year, so it's worth knowing which parts you need. This guide compares 12 of them, shows what an entry plan costs in the first year, and ends with a plan for running your first program with 30 accounts.
 
 ## What does ABM software do?
 
@@ -31,22 +31,24 @@ The quickest way to narrow your list is to look at how your team works right now
 
 ABM platforms are often sold by the year, and ads are paid for on top. Here's what the entry plan costs for 12 months at the tools with public prices:
 
-![First-year cost of an entry plan: ZenABM $708, Omniscient with three seats $2,124, HubSpot $12,600 with onboarding, Propensity $24,000, N.Rich $35,520 and Vector $36,000](/assets/blog/best-account-based-marketing-software/first-year.svg "Software only. Ads are extra with every tool that runs them")
+![First-year cost of an entry plan: ZenABM $708, Omniscient with three seats $2,124, Factors.ai $2,388, HubSpot $12,600 with onboarding, Recotap $17,988, Propensity $24,000, N.Rich $35,520 and Vector $36,000](/assets/blog/best-account-based-marketing-software/first-year.svg "Software only. Ads are extra with every tool that runs them")
 
 HubSpot's figure is $800 a month for Marketing Hub Professional plus $3,000 for onboarding. Omniscient's is for three people. Each tool does a different set of jobs, so use the chart to see which group fits your budget, and compare features within that group.
 
-## 10 best ABM software tools in 2027
+## 12 best ABM software tools in 2027
 
 ```tools
 Tool | Domain | What it's for | Starting price | Best for
 HubSpot | hubspot.com | CRM and marketing with ABM tools | [$800 a month](https://www.hubspot.com/pricing/marketing) | Starting ABM inside a CRM you know
 ZenABM | zenabm.com | Tracks which companies respond to ads | [$0](https://zenabm.com/pricing) | Teams that run LinkedIn ads
 Omniscient | tryomniscient.com | CRM with email and LinkedIn outreach | [$59 a seat a month](/pricing/) | Small teams doing outreach to chosen accounts
+Factors.ai | factors.ai | Account tracking, alerts and ad audiences | [$199 a month](https://www.factors.ai/pricing) | Learning which visitors are target accounts
 Demandbase | demandbase.com | Full ABM platform | [Custom, through sales](https://www.demandbase.com/pricing/) | Larger marketing and sales teams
 6sense | 6sense.com | Account scoring and ads | [See pricing](https://6sense.com/pricing/) | Deciding which accounts come first
 N.Rich | nrich.io | Ads to target accounts | [$2,960 a month](https://nrich.io/pricing) | Paying for ad engagement
 AdRoll ABM | adroll.com | Account-based ads | [Custom, through sales](https://www.adroll.com/account-based-marketing-platform) | Ads across many channels
 Vector | vector.co | Ads aimed at individual people | [$36,000 a year](https://www.vector.co/pricing) | Reaching the right contacts, by name
+Recotap | recotap.com | Personalized LinkedIn ads and pages | [$1,499 a month](https://www.recotap.com/pricing/) | LinkedIn campaigns for each account
 Userled | userled.io | Personalized ads and pages | [Custom, through sales](https://www.userled.io/pricing) | Content made for each account
 Propensity | propensity.com | Ads and email to contacts | [$2,000 a month](https://www.propensity.com/pricing) | Ready-made campaign plans
 ```
@@ -156,7 +158,42 @@ Choose it when your ABM program is a few people and a list of companies to talk 
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-account-based-marketing-software&start=crm
 ```
 
-### 4. Demandbase
+### 4. Factors.ai
+
+- **Best for:** Growing marketing teams that want to see which companies are paying attention
+- **Pricing:** Lite is $199 a month after a free trial. Basic is $6,000 a year, Growth $20,000 and Enterprise from $36,000
+
+Factors.ai is an account-based marketing and analytics platform. It identifies companies that visit your website, combines those visits with ad and CRM activity, and shows how each account is moving toward a purchase.
+
+That helps with a common gap in ABM. You may know that a target account clicked an ad, but not that three people from the same company read your pricing page a week later. Factors.ai puts both on one timeline and can alert the right salesperson in Slack or Microsoft Teams.
+
+The plans add more ABM as they go up. Lite and Basic are mainly about spotting and sorting accounts. Growth adds custom scoring, and Enterprise adds control over how often each account sees your LinkedIn ads.
+
+Here are Factors.ai's main features:
+
+- **Company identification:** up to 1,500 companies a month on Lite and 3,000 on Basic
+- **Slack and Microsoft Teams alerts:** from Lite
+- **Account segments:** by company details and behavior, from Basic
+- **CRM data sync:** from Basic
+- **Account scoring and the full buyer journey:** from Growth
+- **Ad audiences for LinkedIn and Google:** updated for you, on Enterprise
+- **Scout:** an AI agent that watches accounts, sold as an add-on
+
+**Pros**
+
+- **You can start on one part of ABM:** Lite shows which companies visit before you spend on a full platform.
+- **Ads and website visits together:** You can see what an account did after it saw your campaign.
+- **Prices for every plan are public:** You can compare the steps before a demo.
+
+**Cons**
+
+- **The ad controls are at the top:** Limiting how often an account sees an ad starts on Enterprise, from $36,000 a year.
+- **Large steps between plans:** Moving from Basic to Growth adds $14,000 a year.
+- **It needs website traffic:** A site with few visitors won't give it much to identify.
+
+Choose Factors.ai if people already visit your site and you want to know which target accounts they work for. If your website is new and quiet, reaching out to people directly will teach you more in the first few months.
+
+### 5. Demandbase
 
 - **Best for:** Marketing and sales departments with a long list of accounts
 - **Pricing:** Custom, through sales, with a platform fee and a flat fee per user
@@ -187,7 +224,7 @@ Here are Demandbase's main features:
 
 Demandbase is one to shortlist when you have hundreds of target accounts and a marketing operations person. Smaller teams can get their first results with HubSpot or ZenABM and return later.
 
-### 5. 6sense
+### 6. 6sense
 
 - **Best for:** Teams with too many good accounts who need to know where to start
 - **Pricing:** [See pricing](https://6sense.com/pricing/). Ads are paid for separately
@@ -218,7 +255,7 @@ Here are 6sense's main features:
 
 Consider 6sense if your problem is choosing between many good companies. If you can name your top 50 accounts from memory, spend your budget on reaching them.
 
-### 6. N.Rich
+### 7. N.Rich
 
 - **Best for:** Marketing teams that want to show ads and articles only to chosen companies
 - **Pricing:** GTM Scale is $2,960 a month and GTM Command $4,770, billed yearly. Ad spend is extra
@@ -249,7 +286,7 @@ Here are N.Rich's main features:
 
 N.Rich fits a company that already has good articles and a steady marketing budget. If this would be your first paid campaign, learn on LinkedIn first with a small amount.
 
-### 7. AdRoll ABM
+### 8. AdRoll ABM
 
 - **Best for:** Teams that want account-based ads in many places, with help running them
 - **Pricing:** Custom, through sales
@@ -280,7 +317,7 @@ Here are AdRoll ABM's main features:
 
 AdRoll ABM is worth a call if you believe in advertising and want guidance. Teams that win customers mostly through conversations will use less of it.
 
-### 8. Vector
+### 9. Vector
 
 - **Best for:** Marketing teams that want their ads seen by particular people
 - **Pricing:** From $36,000 a year for Growth, on an annual contract
@@ -311,7 +348,41 @@ Here are Vector's main features, on every plan:
 
 Vector suits a team that spends thousands on LinkedIn ads every month and wants them better aimed. With a small ad budget, the software would cost more than the ads.
 
-### 9. Userled
+### 10. Recotap
+
+- **Best for:** B2B software companies that run personalized LinkedIn campaigns
+- **Pricing:** Standard is $1,499 a month, billed yearly. Enterprise is custom
+
+Recotap is an ABM platform for LinkedIn advertising. It sorts your accounts by how ready they seem to buy, then shows each group, or each single company, ads written for it.
+
+A practical problem with LinkedIn campaigns is that a few large companies can use up most of the budget. Recotap lets you control the spending for each account, so smaller names on your list are seen too.
+
+It also changes the page people land on after a click. You keep your existing landing page and set rules in Recotap, such as showing a banking case study to visitors from banks. Those pages can be used in your email campaigns as well.
+
+Here are Recotap's main features, on both plans:
+
+- **LinkedIn ABM campaigns:** for one account or many, with automated steps
+- **Ad personalization:** using its templates or your own
+- **Landing page personalization:** headlines, images, case studies and buttons
+- **Account stages and scoring:** based on where each company is in its decision
+- **Intent data:** from Bombora and your own website
+- **CRM connections:** HubSpot, Salesforce and others
+
+**Pros**
+
+- **Ads and pages match:** The visitor sees the same message before and after the click.
+- **Bombora data is included:** You don't need a separate contract to see which companies are researching your topic.
+- **Spending control by account:** A big company can't take the whole budget.
+
+**Cons**
+
+- **LinkedIn is the only ad network:** You'll need another tool for display, video or Google ads.
+- **A yearly bill of $17,988:** LinkedIn ads are paid for on top.
+- **No personalized video ads yet:** Recotap says they're planned.
+
+Recotap is a good match if LinkedIn already brings you customers and you want each account to see something relevant. If you only need to know which companies respond, ZenABM does that for much less.
+
+### 11. Userled
 
 - **Best for:** Creating ads and landing pages for each target account
 - **Pricing:** Custom, through sales. LinkedIn Ads and Microsites are separate plans
@@ -342,7 +413,7 @@ Here are Userled's main features:
 
 Userled is a good addition once your account list and message are working. If you're still learning what your accounts care about, make the first few pages by hand.
 
-### 10. Propensity
+### 12. Propensity
 
 - **Best for:** Small marketing teams that want ready-made ABM campaigns
 - **Pricing:** Essential is $2,000 a month, Strategic $3,000 and Unlimited $4,000
@@ -410,7 +481,8 @@ LinkedIn needs [at least 300 members in an audience](https://www.linkedin.com/he
 - **You're a small sales-led team:** Omniscient, for the contacts, outreach and CRM together.
 - **You have hundreds of accounts and two departments:** Compare Demandbase and 6sense in the same month, with the same list.
 - **Ads are your main plan:** N.Rich if you like paying for engagement, AdRoll ABM for the range of places, and Vector to reach chosen people.
-- **You need content for each account:** Userled.
+- **You want to know who's on your website:** Factors.ai, starting with Lite.
+- **You need content for each account:** Recotap if you run LinkedIn ads and want targeting in the same tool, and Userled if you also want pages your sales team can make.
 - **You want a campaign plan to follow:** Propensity.
 
 If two of these sound right, choose the one that needs fewer new habits from your team. ABM depends on people working from the same list every week, and a tool they already open makes that easier.

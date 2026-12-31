@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for Lusha Users (2027)"
+title: "14 Best CRMs for Lusha Users (2027)"
 slug: best-crm-for-lusha
 target_keyword: "crm for lusha"
-meta_description: "Compare 9 CRMs for Lusha users. See which take a new contact in one click, which refresh old records, what two people pay, and how to save your credits."
+meta_description: "Compare 14 CRMs for Lusha users. See which take a new contact in one click, which refresh old records, what two people pay, and how to save your credits."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for Lusha, how a contact gets into each one, what two people pay, and how to make your credits last."
+updated: 2026-12-31
+summary: "The 14 best CRMs for Lusha, how a contact gets into each one, what two people pay, and how to make your credits last."
 ---
 
-# 9 Best CRMs for Lusha Users (2027)
+# 14 Best CRMs for Lusha Users (2027)
 
 Lusha gives you a buyer's email address and phone number. What you do with those details afterwards decides whether the credits were well spent, and that part happens in your CRM.
 
 A good match for Lusha takes a new contact in one click, tells you when you already have that person, and reminds you to follow up while the details are still current.
 
-This guide covers the 9 best CRMs for Lusha users. For each one, you'll learn how a contact gets in, the main features, the pros and cons, and the price for two people, since Lusha's Pro plan comes with two seats. Near the end, there's also a section on how credits are used and how to make them last.
+This guide covers the 14 best CRMs for Lusha users. For each one, you'll learn how a contact gets in, the main features, the pros and cons, and the price for two people, since Lusha's Pro plan comes with two seats. Near the end, there's also a section on how credits are used and how to make them last.
 
 ## How does a Lusha contact get into your CRM?
 
@@ -24,9 +24,9 @@ It depends on the CRM. Some have a direct connection. Others need Zapier, a serv
 ```graphic
 kind: rows
 # How a Lusha contact gets into each CRM
-Send it from Lusha, with your fields matched up | [+ HubSpot, Salesforce, Pipedrive, Zoho CRM] | An admin sets it up once
+Send it from Lusha, with your fields matched up | [+ HubSpot, Salesforce, Pipedrive, Zoho CRM, Bullhorn] | An admin sets it up once
 Send it from Lusha, with a connection by the CRM | [+ Capsule] | On every Capsule plan
-Zapier | [~ monday CRM, Close, Salesflare] | Or import a file
+Zapier | [~ Attio, Close, Copper, monday CRM, Salesflare, Bigin, Streak] | Or import a file
 Nothing to send | [= Omniscient] | It finds the people itself
 ```
 
@@ -43,7 +43,7 @@ Use these points to compare your options:
 - **Enough room for your list:** Some free plans fill up within a few months.
 - **Context before you call:** A few options show recent news about a person, which gives you a relevant way to open the conversation.
 
-## 9 best CRMs for Lusha users in 2027
+## 14 best CRMs for Lusha users in 2027
 
 Here are the best CRMs to use with Lusha:
 
@@ -55,9 +55,14 @@ Pipedrive | pipedrive.com | Direct, can update old records | [See Pipedrive](htt
 Salesforce | salesforce.com | Direct, updates in bulk | [$50](https://www.salesforce.com/sales/pricing/) | Large databases
 Zoho CRM | zoho.com | Direct, fills in new leads | [$0, or $28 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Website leads
 Capsule | capsulecrm.com | Direct, one click | [$0 or $36](https://capsulecrm.com/pricing/) | A simple setup
+Attio | attio.com | Zapier or a file | [$0](https://attio.com/pricing) | Records that fill themselves in
 Close | close.com | Zapier or a file | [$70 plus calls](https://www.close.com/pricing) | Selling by phone
+Bullhorn | bullhorn.com | Direct, one by one or in bulk | [$198](https://www.bullhorn.com/pricing/) | Staffing agencies
+Copper | copper.com | Zapier or a file | [$46](https://www.copper.com/pricing) | Google Workspace teams
 monday CRM | monday.com | Zapier | [$36, three seats](https://mondaycrm.ai/pricing) | monday.com users
 Salesflare | salesflare.com | Zapier | [$58](https://salesflare.com/pricing) | Following up
+Bigin | bigin.com | Zapier or a file | [$14](https://www.bigin.com/pricing.html) | The lowest paid price
+Streak | streak.com | Zapier or a file | [$98, or $138 with Zapier](https://www.streak.com/pricing) | Working from Gmail
 ```
 
 ### 1. HubSpot
@@ -303,7 +308,40 @@ Here are Capsule's main features:
 
 Capsule is a sensible pick if you value simplicity over a long feature list. Starter costs two people $36 a month. If you need email sync and automations, compare Growth at $72 for two with the other direct connections here.
 
-### 7. Close
+### 7. Attio
+
+- **Best for:** Startups that want a modern free CRM and only buy a few contacts a week
+- **Pricing:** Free for three seats. Plus is $40 a month with one seat and $35 for each one after, billed yearly
+
+Attio is a customizable CRM that creates contacts and companies from your email and calendar, then fills in missing details. That second part affects how you use Lusha. Attio already adds basic information about a company, so you can save your Lusha credits for the things you still need, such as a direct phone number.
+
+Lusha doesn't list a connection for Attio. Both work with Zapier, so you can build a rule that looks up new people with Lusha and adds the details to their record. For a whole list, importing a file is simpler and uses fewer credits.
+
+Here are Attio's main features:
+
+- **Automatic records:** built from the emails and meetings you already have, on every plan
+- **Enrichment:** company and contact details added for you, on every plan
+- **Room for a long list:** 50,000 records on Free
+- **Email and calendar sync:** on every plan, with full email sharing from Plus
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Ask Attio:** answers questions about your records, on every plan
+- **Sequences and call recording:** from Pro
+
+**Pros**
+
+- **Free for a small team:** Three people can use it, and the record limit is generous.
+- **Fewer lookups to pay for:** Its own enrichment covers some of what you'd otherwise buy.
+- **Flexible lists:** You can group Lusha contacts by campaign, region or whatever suits your plan.
+
+**Cons**
+
+- **No connection from Lusha itself:** You have to set up Zapier or import files.
+- **Teammates can't read synced emails on Free:** They see the subject line and who was involved.
+- **Email sequences start on Pro:** Two people would pay $179 a month.
+
+Attio is a good free choice for a startup that wants its CRM to stay tidy with little typing. Two people pay nothing on Free or $75 a month on Plus. If you send contacts from Lusha every day, HubSpot is also free for two and has the direct connection.
+
+### 8. Close
 
 - **Best for:** Teams that buy phone numbers to call them
 - **Pricing:** Essentials is $35 per user a month, billed yearly, with calls charged on top
@@ -338,7 +376,78 @@ Here are Close's main features:
 
 Close is the best CRM here for phone sales. Two people pay $70 a month on Essentials plus calls, or $198 on Growth for the dialer. If phone numbers are only a backup for email, a cheaper CRM with a direct Lusha connection makes more sense.
 
-### 8. monday CRM
+### 9. Bullhorn
+
+- **Best for:** Staffing and recruiting agencies that look up candidates and clients
+- **Pricing:** Starter is $99 per user a month and Core is $165. Pro and Max are quoted by sales
+
+Bullhorn is a recruiting system that combines a CRM for client companies with applicant tracking for candidates. An agency uses Lusha for both sides: to reach a candidate who hasn't replied to a message, and to find the hiring manager at a company it wants to work with.
+
+This is one of the connections Lusha built itself. You match Lusha's fields to your leads, candidates, contacts and companies in Bullhorn, then look people up one at a time or as a group. Before it reveals new details, a check called the Bullhorn Identifier tells you whether the person is already in your system.
+
+Say you've found 40 nurses for a hospital contract. You could add phone numbers to all of them in one pass, and skip the ones you already have.
+
+Here are Bullhorn's main features:
+
+- **Applicant tracking and client management:** from Starter
+- **Custom fields:** from Core
+- **LinkedIn connections and an email sidebar:** from Core
+- **Marketplace:** more than 300 partner products, from Core
+- **Sales pipeline:** for winning new client companies, from Pro
+- **AI search and match:** suggests candidates for a role, from Pro
+- **Automated outreach and screening:** on Max
+
+**Pros**
+
+- **Candidates and clients in one system:** Lusha can fill in both kinds of record.
+- **Group lookups:** A new list of candidates can be completed at once.
+- **Checks for duplicates first:** You avoid paying for someone your agency already knows.
+- **Free setup help:** Implementation is included on Starter, Core and Pro.
+
+**Cons**
+
+- **Only for recruiting:** A company selling software or services won't use most of it.
+- **The sales pipeline starts on Pro:** You have to ask for that price.
+- **Check the plan before you buy:** Partner connections are listed from Core, so ask whether Starter works with Lusha.
+
+Bullhorn is the right choice here if you place people for a living. Two people pay $198 a month on Starter. Any other kind of B2B team will get more for its money from HubSpot, Pipedrive or Zoho CRM.
+
+### 10. Copper
+
+- **Best for:** Teams on Google Workspace that find most of their buyers on LinkedIn
+- **Pricing:** Billed yearly, Basic is $23 per seat a month, Professional is $59 and Business is $99
+
+Copper is a CRM made for Google Workspace. It opens beside your Gmail inbox, and it syncs with Google Contacts and Calendar.
+
+Copper can add someone from LinkedIn in one click on every plan, which covers the name and job. Lusha's part is the email address or phone number. You can link the two through Zapier, so that a new person in Copper is looked up with Lusha automatically. If you only need details for a few people, use the Lusha extension on their profile and copy them over.
+
+Pay attention to the contact limit as you plan. Basic holds 2,500, and an active Lusha user can add several hundred a month.
+
+Here are Copper's main features:
+
+- **Gmail and Calendar extension:** update a contact without leaving Google, on every plan
+- **LinkedIn contact saving:** on every plan
+- **Task automation:** creates reminders for you, on every plan
+- **Zapier:** on every plan
+- **Bulk email and open tracking:** from Professional
+- **Workflow automation and reports:** from Professional
+- **Email series:** automatic follow-ups, on Business
+
+**Pros**
+
+- **Little to learn for Gmail users:** Contacts and deals appear next to your messages.
+- **LinkedIn saving is built in:** You only use Lusha credits for the details you're missing.
+- **Zapier works on Basic:** You don't have to upgrade to link the two.
+
+**Cons**
+
+- **The first two plans have contact limits:** 2,500 on Basic and 15,000 on Professional.
+- **Won and lost deals need Professional:** Basic has pipelines but doesn't track results.
+- **Automatic follow-ups are on the top plan:** That's $99 a seat.
+
+Copper suits a small Google-based team with a steady, modest flow of new contacts. Two people pay $46 a month on Basic or $118 on Professional. If you buy hundreds of contacts each month, pick a CRM without a contact cap, such as Pipedrive.
+
+### 11. monday CRM
 
 - **Best for:** Teams that already manage their work in monday.com
 - **Pricing:** Starts at $12 per seat a month billed yearly, with a minimum of three seats
@@ -374,7 +483,7 @@ Here are monday CRM's main features:
 
 monday CRM is the right choice if your company already runs on monday.com. If it doesn't, a CRM with a direct Lusha connection will save you more time.
 
-### 9. Salesflare
+### 12. Salesflare
 
 - **Best for:** Small teams that want follow-up with less data entry
 - **Pricing:** Growth is $29 per user a month, billed yearly
@@ -409,6 +518,75 @@ Here are Salesflare's main features:
 
 Salesflare suits teams that build longer relationships by email. Two people pay $58 a month on Growth. If you add 100 new people a month from Lusha, choose a CRM with a direct connection.
 
+### 13. Bigin
+
+- **Best for:** Very small teams moving their leads out of a spreadsheet
+- **Pricing:** Free for one user. Billed yearly, Express is $7 per user a month and Premier is $12
+
+Bigin is a small-business CRM from Zoho, built around simple pipelines. It's a separate product from Zoho CRM, and that matters here: Lusha has a direct connection to Zoho CRM and doesn't list one for Bigin.
+
+You can bring contacts over as a file, or use Zapier to look up each new person. Bigin has its own phone feature on every plan, so once a number is saved you can call it from the contact's page and keep a record of the call.
+
+Here are Bigin's main features:
+
+- **Pipelines:** one on Free, three on Express and five on Premier
+- **Built-in phone:** make, receive and record calls, on every plan
+- **Web forms and a booking page:** on every plan
+- **Records:** 500 on Free, 50,000 on Express and 100,000 on Premier
+- **Automations:** 3 on Free, 30 on Express and 50 on Premier
+- **Gmail, Outlook and WhatsApp Business:** from Express
+- **Sequences and duplicate cleanup:** from Premier
+
+**Pros**
+
+- **A very low price:** Two people pay $14 a month on Express.
+- **Calling at every level:** You can use Lusha phone numbers without adding a separate dialer.
+- **Plenty of room once you pay:** Express holds 50,000 records.
+
+**Cons**
+
+- **Free covers one person:** A second user means moving to Express.
+- **No connection from Lusha:** Zoho CRM is the product to choose if you want that.
+- **Duplicate cleanup is on Premier:** On Express you'll have to check imported files yourself.
+
+Bigin works for a team of two that wants something easy and has a small budget. If you'd use the Lusha connection every day, Zoho CRM is free for three users and worth the extra setup.
+
+### 14. Streak
+
+- **Best for:** People who do nearly all their selling from Gmail
+- **Pricing:** Billed yearly, Pro is $49 per user a month and Pro+ is $69
+
+Streak is a CRM built into Gmail. Your pipeline appears as a list inside your inbox, and each deal keeps its emails with it.
+
+For Lusha users, it fits a routine of writing to a small number of people carefully. You look up an address, send a personal email from Gmail, and add the person to a pipeline. Email tracking then shows whether they opened it. Linking the two apps with Zapier is possible, though only from Pro+. On Pro, you'd import a file.
+
+Streak has its own contact enrichment on every paid plan. Try that first, and use Lusha for the phone numbers and addresses it can't supply.
+
+Here are Streak's main features:
+
+- **Pipelines inside Gmail:** on every paid plan
+- **Unlimited contacts and records:** on every paid plan
+- **Email and link tracking:** on every plan, including Free
+- **Mail merge:** send a personalized email to a list from Gmail
+- **Contact enrichment:** on every paid plan
+- **Zapier, Slack and automations:** from Pro+
+- **Setup help:** pipeline setup, data import and training, on every paid plan
+
+**Pros**
+
+- **You stay in your inbox:** There's no second app to open after you find an address.
+- **No limit on contacts:** You can keep everyone you've ever looked up.
+- **Help with the import:** Streak's team will help you bring in your existing Lusha list.
+
+**Cons**
+
+- **Free has no pipelines:** The free plan only covers email tools such as tracking.
+- **Zapier costs more:** Two people pay $138 a month on Pro+, against $98 on Pro.
+- **One plan for everyone:** You can't put a single person on Pro+ to run the Lusha link.
+- **Gmail only:** It won't suit a team on Outlook.
+
+Streak is a comfortable choice if your work starts and ends in Gmail and you contact people in small numbers. For larger lists, or for calling, Close and Pipedrive are better equipped.
+
 ## How to make 600 Lusha credits last a month
 
 A verified email costs one credit and a phone number costs five, so a person with both uses six. This is what the 600 credits on Lusha's smallest Pro plan can buy:
@@ -436,7 +614,7 @@ Before you start calling, check the rules where your customers live. Some countr
 
 HubSpot is the best CRM for most small teams using Lusha. The free plan covers two people, and the direct connection checks for duplicates before it spends credits.
 
-Capsule is a good alternative if you want something simpler. Choose Close if you plan to call most of the numbers you buy, and Zoho CRM if your leads come through your website. Salesforce is best kept for companies that already use it.
+Capsule is a good alternative if you want something simpler. Choose Close if you plan to call most of the numbers you buy, and Zoho CRM if your leads come through your website. Recruiting agencies should look at Bullhorn first. Salesforce is best kept for companies that already use it.
 
 If you mostly write emails, you may not need two tools. The [Omniscient](/) trial includes 300 verified contacts, so you can look up a few people you'd normally find in Lusha and compare the results.
 
@@ -449,7 +627,7 @@ For more help choosing, see:
 
 ```faq
 Q: Which CRMs does Lusha integrate with?
-A: Lusha has its own connections for HubSpot, Salesforce, Pipedrive, Zoho CRM and Bullhorn. Capsule has a direct one too, and monday CRM, Close and Salesflare can be linked through Zapier.
+A: Lusha has its own connections for HubSpot, Salesforce, Pipedrive, Zoho CRM and Bullhorn. Capsule has a direct one too, and CRMs such as Attio, Close, Copper, monday CRM, Salesflare, Bigin and Streak can be linked through Zapier.
 Q: Can you export to a CRM on Lusha's free plan?
 A: Yes, CRM export is on every plan. Free comes with 40 credits a month. The scheduled updates, called CRM Auto-Sync, start on Premium.
 Q: How many credits does a phone number use?

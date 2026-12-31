@@ -1,1 +1,92 @@
-[{"file":"five-people.svg","svgTitle":"What five people pay a month with CRM sync, billed yearly","desc":"MeetGeek Pro $50, Fireflies Pro $50, Granola Business $70, Circleback Pro $75, Read AI Pro $75, tl;dv Pro $90, Otter Business $100, Fathom Business $125, Omniscient $295 with the CRM included.","type":"bars","label":"Five people, billed yearly","title":"Monthly cost with CRM sync for everyone","rows":[{"label":"Omniscient, CRM included","logo":"tryomniscient.com","value":295,"display":"$295","hero":true},{"label":"Fathom Business","value":125,"display":"$125"},{"label":"Otter Business","value":99.95,"display":"$100"},{"label":"tl;dv Pro","value":90,"display":"$90"},{"label":"Circleback Pro","value":75,"display":"$75"},{"label":"Read AI Pro","value":75,"display":"$75"},{"label":"Granola Business","value":70,"display":"$70"},{"label":"MeetGeek Pro","value":49.95,"display":"$50"},{"label":"Fireflies Pro","value":50,"display":"$50"}],"foot":"Prices on each vendor's site, December 31, 2026, rounded to the dollar. The others connect to a CRM you pay for separately."}]
+[
+ {
+  "file": "five-people.svg",
+  "svgTitle": "What five people pay a month with CRM sync, billed yearly",
+  "desc": "MeetGeek Pro $50, Fireflies Pro $50, Granola Business $70, Circleback Pro $75, Read AI Pro $75, Fellow Business $75, tl;dv Pro $90, Avoma Startup $95, Otter Business $100, Fathom Business $125, Grain Business $145, Sybill Pro $150, Omniscient $295 with the CRM included.",
+  "type": "bars",
+  "label": "Five people, billed yearly",
+  "title": "Monthly cost with CRM sync for everyone",
+  "rows": [
+   {
+    "label": "Omniscient, CRM included",
+    "logo": "tryomniscient.com",
+    "value": 295,
+    "display": "$295",
+    "hero": true
+   },
+   {
+    "label": "Sybill Pro",
+    "value": 150,
+    "display": "$150",
+    "logo": "sybill.ai"
+   },
+   {
+    "label": "Grain Business",
+    "value": 145,
+    "display": "$145",
+    "logo": "grain.com"
+   },
+   {
+    "label": "Fathom Business",
+    "value": 125,
+    "display": "$125",
+    "logo": "fathom.ai"
+   },
+   {
+    "label": "Otter Business",
+    "value": 99.95,
+    "display": "$100",
+    "logo": "otter.ai"
+   },
+   {
+    "label": "Avoma Startup",
+    "value": 95,
+    "display": "$95",
+    "logo": "avoma.com"
+   },
+   {
+    "label": "tl;dv Pro",
+    "value": 90,
+    "display": "$90",
+    "logo": "tldv.io"
+   },
+   {
+    "label": "Circleback Pro",
+    "value": 75,
+    "display": "$75",
+    "logo": "circleback.ai"
+   },
+   {
+    "label": "Read AI Pro",
+    "value": 75,
+    "display": "$75",
+    "logo": "read.ai"
+   },
+   {
+    "label": "Fellow Business",
+    "value": 75,
+    "display": "$75",
+    "logo": "fellow.ai"
+   },
+   {
+    "label": "Granola Business",
+    "value": 70,
+    "display": "$70",
+    "logo": "granola.ai"
+   },
+   {
+    "label": "Fireflies Pro",
+    "value": 50,
+    "display": "$50",
+    "logo": "fireflies.ai"
+   },
+   {
+    "label": "MeetGeek Pro",
+    "value": 49.95,
+    "display": "$50",
+    "logo": "meetgeek.ai"
+   }
+  ],
+  "foot": "Prices on each vendor's site, December 31, 2026, rounded to the dollar. The others connect to a CRM you pay for separately."
+ }
+]

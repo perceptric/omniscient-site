@@ -82,9 +82,9 @@
     },
     {
       "id": "granola-affinity",
-      "claim": "Adds notes only, never edits or deletes; suggests people and companies",
+      "claim": "Granola saves notes to the matching meeting, people, organizations and opportunities, by click or from a folder; edits in Granola overwrite the synced note, and deleting it in Granola deletes the copy",
       "status": "supported",
-      "evidence": "https://www.granola.ai/integrations/affinity"
+      "evidence": "https://docs.granola.ai/help-center/sharing/integrations/affinity.md (read December 31, 2026)"
     },
     {
       "id": "clarify-granola",
@@ -148,9 +148,9 @@
     },
     {
       "id": "granola-affinity-key",
-      "claim": "Each person connects with their own Affinity API key and the same email address in both tools",
+      "claim": "Granola is enabled once for the Affinity organization, then each person signs in with their own Affinity account",
       "status": "supported",
-      "evidence": "https://www.granola.ai/integrations/affinity (read December 30, 2026)"
+      "evidence": "https://docs.granola.ai/help-center/sharing/integrations/affinity.md (read December 31, 2026)"
     },
     {
       "id": "zoho-standard",
@@ -231,10 +231,10 @@
       "evidence": "docs/blog-tool-facts.md and docs/blog-features.md (each vendor's own pages, December 26, 2026)"
     },
     {
-      "id": "six-direct",
-      "claim": "Six CRMs in the list need no Zapier for Granola: HubSpot, Attio, Affinity, Pipedrive, Salesforce and Clarify",
+      "id": "eight-direct",
+      "claim": "Eight CRMs in the list need no Zapier for Granola: HubSpot, Attio, Affinity, Pipedrive, Salesforce, Clarify, Day AI and 4Degrees",
       "status": "math",
-      "evidence": "5 native connections on Granola plus Clarify's own, from the claims above"
+      "evidence": "5 connections built by Granola plus 3 built by the vendors, from the claims above"
     },
     {
       "id": "salesforce-core",
@@ -253,6 +253,48 @@
       "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
       "status": "supported",
       "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
+    },
+    {
+      "id": "dayai-granola",
+      "claim": "Day AI syncs notes, transcripts and attendees from Granola folders with API access, including their history; a Granola admin creates a Workspace API key (Business and Enterprise) and a Day AI Owner pastes it; imported notes are visible to the whole workspace; answers link to sources; a beta connector lets each person search their own notes; scheduled skills",
+      "status": "supported",
+      "evidence": "https://day.ai/guides/connect-granola-to-day-ai and https://day.ai/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "dayai-plans",
+      "claim": "Day AI: Free $0 for teammates once there is a Professional agent; Turbo $24, Professional $60, Executive $200 an agent a month at annual rates; tasks and email drafts from Turbo; pipeline and campaign sequences from Professional; 5 skill slots on Professional; contact identification on Executive; at least one Professional or Executive agent per workspace; recording and Gmail capture on every plan",
+      "status": "supported",
+      "evidence": "https://day.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "4degrees",
+      "claim": "4Degrees Standard starts at $1,500 per user a year, one seat allowed; imports Granola, Fathom, Fireflies and Otter notes automatically; unlimited AI, data rooms, onboarding, migration and a success manager on both plans; Dealroom and Crunchbase data; PitchBook, Grata and Inven need own subscription; SSO and API on Enterprise",
+      "status": "supported",
+      "evidence": "https://www.4degrees.ai/pricing and https://www.4degrees.ai/integrations (read December 31, 2026)"
+    },
+    {
+      "id": "monday",
+      "claim": "monday CRM: Basic $12, Standard $17, Pro $28 a seat a month billed yearly, from 3 seats, sold in packs; Basic 1,000 contacts and deals and 5 columns a board; two-way email and 250 automations on Standard, 25,000 on Pro; sequences on Pro; unlimited pipelines, free viewers and 24/7 support on every plan",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (read December 26 and 27, 2026; docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "monday-granola",
+      "claim": "Zapier has a template that creates monday.com items when notes are added to a Granola folder",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/granola/integrations/monday (read December 31, 2026)"
+    },
+    {
+      "id": "new-sums",
+      "claim": "Day AI: 1 x $60 = $60, 5 x $60 = $300 a month, $60 x 12 = $720 a year; 4Degrees: 5 x $1,500 = $7,500 a year, $625 a month, $2,000 - $1,500 = $500 less than Affinity Essential; monday CRM: 5 x $12 = $60, 5 x $17 = $85",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "granola-pipedrive",
+      "claim": "Granola creates a Meeting activity in Pipedrive on the chosen contact, organization or deal, by click or from a folder, matching by email address",
+      "status": "supported",
+      "evidence": "https://docs.granola.ai/help-center/sharing/integrations/pipedrive.md (read December 31, 2026)"
     }
   ]
 }

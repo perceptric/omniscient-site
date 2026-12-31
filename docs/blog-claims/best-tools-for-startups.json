@@ -133,6 +133,42 @@
       "claim": "Zapier: 10,000+ apps; two-step Zaps, MCP and 100 tasks on Free; multi-step Zaps, webhooks and 750 tasks from Professional; Team $69 with 25 users and shared Zaps",
       "status": "supported",
       "evidence": "https://zapier.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "figma",
+      "claim": "Figma: Starter free with unlimited drafts, one team with one folder and 3 files, 150 AI credits a day up to 500 a month; Professional billed yearly: full seat $16 a month with 3,000 AI credits, dev seat $12; unlimited files and projects and team libraries from Professional; free viewing and commenting for others on a paid plan; Figma Make, FigJam, Slides",
+      "status": "supported",
+      "evidence": "https://www.figma.com/pricing/ (annual billing selected) and https://help.figma.com/hc/en-us/articles/360040328273 (read December 31, 2026)"
+    },
+    {
+      "id": "github",
+      "claim": "GitHub: Free with unlimited public and private repositories and collaborators, Issues and Projects, pull requests, Dependabot, 2,000 CI/CD minutes and community support; Team $4 a user a month with required reviewers, 3,000 minutes and web-based support; Copilot free for up to 2,000 completions a month",
+      "status": "supported",
+      "evidence": "https://github.com/pricing (read in a browser December 31, 2026)"
+    },
+    {
+      "id": "stripe",
+      "claim": "Stripe standard pricing: 2.9% + $0.30 per successful domestic card transaction, pay as you go; Subscriptions 0.7% of volume; Invoicing 0.4% per paid invoice; Checkout included; Radar from $0.05 per screened transaction; Tax priced separately; 125+ payment methods; payment links need no code and take one-time or recurring payments",
+      "status": "supported",
+      "evidence": "https://stripe.com/pricing and https://stripe.com/payments/payment-links (read in a browser December 31, 2026)"
+    },
+    {
+      "id": "stripe-sums",
+      "claim": "$40 x 2.9% = $1.16 + $0.30 + 0.7% ($0.28) = $1.74, leaving $38.26; $0.30 / $5 = 6%; $10,000 is 250 payments of $40, and 250 x $1.74 = $435",
+      "status": "math",
+      "evidence": "from stripe.com/pricing"
+    },
+    {
+      "id": "new-total",
+      "claim": "Figma 1 x $16 = $16; GitHub Team 4 x $4 = $16; $541.99 + $32 = $573.99, about $574 before Stripe fees",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "list-count",
+      "claim": "The list has 12 tools",
+      "status": "math",
+      "evidence": "count of the numbered reviews in this post"
     }
   ]
 }

@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for PandaDoc Users (2027)"
+title: "14 Best CRMs for PandaDoc Users (2027)"
 slug: best-crm-for-pandadoc
 target_keyword: "crm for pandadoc"
-meta_description: "Compare 9 CRMs for PandaDoc users. See which build a quote from the deal, which show if it was opened, what four people pay, and which PandaDoc plan you need."
+meta_description: "Compare 14 CRMs for PandaDoc users. See which build a quote from the deal, which show if it was opened, what four people pay, and which PandaDoc plan you need."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for PandaDoc, what each connection fills in and tells you afterward, and what a team of four would pay."
+updated: 2026-12-31
+summary: "The 14 best CRMs for PandaDoc, what each connection fills in and tells you afterward, and what a team of four would pay."
 ---
 
-# 9 Best CRMs for PandaDoc Users (2027)
+# 14 Best CRMs for PandaDoc Users (2027)
 
 When PandaDoc isn't connected to your CRM, someone types each price twice: once on the deal and again in the quote. That takes time, and it's easy to type $1,850 when the price is $18,500.
 
 A good connection removes the second step. The client's name, the products and the price come from the deal, and once the document is sent, the CRM shows you whether it's been opened or signed.
 
-Not every connection does all of that. This guide explains what each of the 9 best CRMs for PandaDoc users can really do, so you can choose with confidence. You'll find the main features, the pros and cons, and the cost for a team of four. One of them, Omniscient, has no PandaDoc connection, and its section explains when it still makes sense.
+Not every connection does all of that. This guide explains what each of the 14 best CRMs for PandaDoc users can really do, so you can choose with confidence. You'll find the main features, the pros and cons, and the cost for a team of four. One of them, Omniscient, has no PandaDoc connection, and its section explains when it still makes sense.
 
 ## What to look for in a CRM for PandaDoc
 
@@ -44,7 +44,7 @@ For four people, Business costs $120 a month more than Starter. If only two of y
 
 The prices in this guide are for a company of four that builds school playgrounds. Its quotes include several products, such as slides, swings and rubber flooring, and a school board usually has to approve them.
 
-## 9 best CRMs for PandaDoc in 2027
+## 14 best CRMs for PandaDoc in 2027
 
 Here are the best CRMs for PandaDoc users:
 
@@ -55,9 +55,14 @@ Pipedrive | pipedrive.com | Inside Pipedrive, with statuses | [See Pipedrive](ht
 Omniscient | tryomniscient.com | None, you save the link | [$236](/pricing/) | The work around the quote
 Attio | attio.com | Editor and status on the deal | [$145](https://attio.com/pricing) | Startups
 Nutshell | nutshell.com | Built in, signing updates the lead | [$52](https://www.nutshell.com/pricing) | Help with the setup
+Copper | copper.com | Inside Copper, with statuses | [$236](https://www.copper.com/pricing) | Google Workspace teams
 Salesforce | salesforce.com | Inside Salesforce, paid add-on | [$400](https://www.salesforce.com/sales/pricing/) | Approvals
+monday CRM | monday.com | Inside monday, with notifications | [$60, five seats](https://mondaycrm.ai/pricing) | Work that starts after the signature
 Zoho CRM | zoho.com | Inside Zoho, with statuses | [$56](https://www.zoho.com/crm/zohocrm-pricing.html) | Companies on Zoho
 Freshsales | freshsales.io | Inside Freshsales, with statuses | [$36](https://www.freshworks.com/crm/pricing/) | Following up by phone
+Salesmate | salesmate.io | Built by Salesmate, with statuses | [$92](https://www.salesmate.io/pricing/) | Follow-up after the quote
+Microsoft Dynamics 365 Sales | dynamics.microsoft.com | Inside Dynamics, with products | [$260](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing) | Microsoft companies
+Brevo | brevo.com | Inside Brevo, attaches the signed PDF | [$499, or $18 for one](https://www.brevo.com/pricing/) | One to three people
 folk | folk.app | Create from a contact | [$192](https://www.folk.app/pricing) | Small studios
 ```
 
@@ -266,7 +271,42 @@ Here are Nutshell's main features:
 
 Nutshell offers strong value for standard quotes and is a good choice if no one on your team wants to manage integrations. Four people pay $52 a month on Foundation. If you expect more than 100 open leads, budget for Growth.
 
-### 6. Salesforce
+### 6. Copper
+
+- **Best for:** Service companies that run on Gmail and Google Drive
+- **Pricing:** Professional is $59 per seat a month, billed yearly. Basic is $23, but doesn't list PandaDoc
+
+Copper is a CRM for Google Workspace that opens inside Gmail. With PandaDoc connected, you can start a document from an opportunity, a person, a company or a lead, and the details fill in from Copper, including your custom fields.
+
+Statuses come back too. You can see whether a document is sent, waiting for approval, completed or expired without leaving the CRM. The expired status is worth watching, because a school board that meets once a month can easily miss a 30-day quote.
+
+The files stay in PandaDoc and open from Copper, so a long list of proposals doesn't fill up your CRM storage.
+
+Here are Copper's main features:
+
+- **Gmail and Google Calendar extension:** see the deal beside the email, on every plan
+- **Google Drive sync:** on every plan
+- **Task automation:** on every plan
+- **PandaDoc and other integrations:** from Professional
+- **Won and lost tracking:** from Professional
+- **Workflow automation and pipeline reports:** from Professional
+- **Email series and custom reports:** on Business
+
+**Pros**
+
+- **Documents from four kinds of record:** You can quote a new lead before you've created a deal.
+- **Approval and expiry are visible:** You can step in when a quote is waiting for approval or has run out.
+- **Comfortable for Google teams:** Most of the work happens beside the inbox you already use.
+
+**Cons**
+
+- **The cheap plan won't do:** PandaDoc is listed from Professional, which is more than twice the price of Basic.
+- **15,000 contacts on Professional:** Business removes the limit, at $99 a seat.
+- **It needs Google Workspace:** A company on Outlook should look elsewhere.
+
+Copper is a good fit for an agency, consultancy or contractor that lives in Google's apps. Four people on Professional pay $236 a month. If you're watching your budget, Nutshell or HubSpot Starter will create quotes from your deals for much less.
+
+### 7. Salesforce
 
 - **Best for:** Larger companies with approval rules for pricing and discounts
 - **Pricing:** Starter Suite is $25 per user a month. Pro Suite is $100, billed yearly
@@ -302,7 +342,41 @@ Here are Salesforce's main features:
 
 Salesforce is worth it if you already use it or need formal approvals. Four people on Pro Suite pay $400 a month before PandaDoc. If you don't need approval rules, HubSpot and Pipedrive let you create and track PandaDoc quotes with less setup.
 
-### 7. Zoho CRM
+### 8. monday CRM
+
+- **Best for:** Companies that deliver a project after each signed quote
+- **Pricing:** Billed yearly, Basic is $12 per seat a month, Standard is $17 and Pro is $28. Four people need a pack of five seats
+
+monday CRM is the sales version of monday.com, where deals, contacts and projects are kept on boards you design. PandaDoc works inside it: you create a document using details from the board, send it, and get a notification when the client does something with it.
+
+The benefit shows up once a quote is signed. A playground builder has to order parts, book a crew and plan a delivery. That work can go on a project board in the same account, with the sales history a click away.
+
+Before you choose a plan, ask monday which one supports the PandaDoc app. The entry plan is limited, with five columns on a board, and a quote with a client, value, stage, owner and date already uses all of them.
+
+Here are monday CRM's main features:
+
+- **Custom boards and pipelines:** as many pipelines as you like, on every plan
+- **Two-way email:** Gmail and Outlook, from Standard
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **Free viewers:** let a crew leader read a board without a paid seat
+- **Mass email and sequences:** from Pro
+- **Support:** 24/7, on every plan
+
+**Pros**
+
+- **Sales and delivery share a system:** The people doing the work can see what was promised.
+- **Live updates on documents:** You're told when a client opens or signs.
+- **Flexible layout:** You can add columns that match how you price your work.
+
+**Cons**
+
+- **You pay for a seat you don't use:** Seats come in packs, so four people buy five.
+- **Basic is small:** It holds 1,000 contacts and deals together.
+- **Some setup first:** You decide what each board and column is for before quotes can use them.
+
+monday CRM is best when the job after the sale is as much work as the sale. Five seats cost $60 a month on Basic or $85 on Standard. If you only need to send quotes and see their status, Pipedrive has less to set up.
+
+### 9. Zoho CRM
 
 - **Best for:** Companies that already use other Zoho apps
 - **Pricing:** Free for up to three users. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
@@ -336,7 +410,7 @@ Here are Zoho CRM's main features:
 
 Zoho CRM is a solid choice if your company already works in Zoho. Four people pay $56 a month on Standard. If you don't use Zoho yet, HubSpot and Pipedrive are easier to start with.
 
-### 8. Freshsales
+### 10. Freshsales
 
 - **Best for:** Teams on a tight budget that follow up on quotes by phone
 - **Pricing:** Growth is $9 per user a month, billed yearly
@@ -345,7 +419,7 @@ Freshsales is a sales CRM from Freshworks with a phone, chat and email built in 
 
 The PandaDoc connection fills your template with details from Freshsales and notifies you when someone reads or approves the document. You can also follow its status from the CRM.
 
-It has the lowest listed price on this page, at $36 a month for four people.
+It has the lowest listed price for four people on this page, at $36 a month.
 
 Here are Freshsales' main features:
 
@@ -374,7 +448,110 @@ Here are Freshsales' main features:
 
 Freshsales is the best budget option, especially if your quotes tend to be signed after a phone call. If you want products to sync both ways between the deal and the quote, HubSpot is worth the higher price.
 
-### 9. folk
+### 11. Salesmate
+
+- **Best for:** Small sales teams that want automatic steps after a quote is sent
+- **Pricing:** Billed yearly, Basic is $23 per user a month, Pro is $39 and Business is $63
+
+Salesmate is a CRM with sales, marketing and support tools, plus calling and texting as add-ons. Its team built the PandaDoc connection. You prepare proposals, quotes and contracts inside Salesmate and send them to a contact from there.
+
+Salesmate shows what the client does with the document, such as opening it, changing it or signing it. You can use those events to start the next step. For example, a signed contract could create a task to send the first invoice.
+
+Its automations are called Smart Flows and are part of every plan, with a monthly credit allowance for each user. That's unusual at this price, since Pipedrive, Nutshell and Copper all keep sales automation for higher plans.
+
+Here are Salesmate's main features:
+
+- **Pipelines, contacts and activities:** on every plan
+- **Email sync, templates and tracking:** on every plan
+- **Meeting scheduler and web forms:** on every plan
+- **Smart Flows:** automations with 5,000 credits per user a month on Basic
+- **Products and quotes:** from Pro
+- **Sequences:** from Pro
+- **Power dialer and custom modules:** on Business
+
+**Pros**
+
+- **Automation from the first plan:** You can build a follow-up process without upgrading.
+- **Document events in the CRM:** Opens, edits and signatures can lead to a next step.
+- **A long trial:** You get 15 days with all features and as many teammates as you like.
+
+**Cons**
+
+- **Product lists start on Pro:** Teams that sell from a price list will need the $39 plan.
+- **Calls and texts are extra:** They're sold as add-ons.
+- **Salesmate supports the connection:** If a document doesn't fill in correctly, ask its team first instead of PandaDoc's.
+
+Salesmate gives a small team a lot of automation for the money. Four people pay $92 a month on Basic or $156 on Pro. If products need to stay the same in the deal and the quote after a change, HubSpot's two-way sync is a better match.
+
+### 12. Microsoft Dynamics 365 Sales
+
+- **Best for:** Established companies that use Outlook, Teams and other Microsoft tools
+- **Pricing:** Billed yearly, Sales Professional is $65 per user a month, Enterprise is $105 and Premium is $150
+
+Microsoft Dynamics 365 Sales is Microsoft's CRM for managing leads, deals and customer accounts. The PandaDoc connection brings products and prices from Dynamics into a proposal or quote, along with information from your other fields.
+
+It tracks when a document is received, how it's read and when it's signed. Managers can also keep one library of approved templates, which helps when several teams send quotes and the wording needs to be the same.
+
+Dynamics is normally set up by an IT team or a Microsoft partner, so include that work in your budget and timeline.
+
+Here are Dynamics 365 Sales' main features:
+
+- **Leads, deals and accounts:** on every plan
+- **Microsoft 365 connection:** on every plan
+- **Reports and dashboards:** on every plan
+- **Customization:** limited on Professional and wider from Enterprise
+- **Copilot:** summaries, email help and meeting help, from Enterprise
+- **Data enrichment and suggested actions:** on Premium
+
+**Pros**
+
+- **Uses your product data:** Prices go into the document from the system where you keep them.
+- **One template library:** Each team sends approved wording.
+- **Familiar surroundings:** It connects with the Microsoft apps your staff already know.
+
+**Cons**
+
+- **Setup takes specialist help:** A team of four rarely has someone to look after it.
+- **AI starts at $105:** Copilot isn't part of Professional.
+- **Among the more expensive options:** Even the first plan costs three times as much as HubSpot Starter.
+
+Choose Dynamics if your company already runs on Microsoft's business software. Four people on Professional pay $260 a month. A small team that only likes Outlook can use Pipedrive or HubSpot with it and be ready much sooner.
+
+### 13. Brevo
+
+- **Best for:** One to three people who send newsletters and quotes from the same tool
+- **Pricing:** Free plan. Starter is $9 a month and Standard is $18, each with one user included. Professional is $499 with 10 seats
+
+Brevo is an email marketing platform with a sales pipeline included. The pipeline is lighter than a full CRM, though the PandaDoc connection is one of the more complete ones here.
+
+You choose a template from a deal or company record, and your deal amount, company name and contact details go into it. If the deal changes while the document is being prepared, the new values carry over. Brevo gets a note each time the document is sent, viewed or completed, and the signed PDF is attached to the record.
+
+That last part is useful a year later, when a client asks what they agreed to and you don't want to search a second system.
+
+Here are Brevo's main features:
+
+- **Sales pipeline:** with stages you choose, on the free plan
+- **Email campaigns:** newsletters and promotions, on every plan
+- **Forms:** collect new leads from your website
+- **Marketing automation:** follow-up emails based on what people do, from Standard
+- **Phone, meetings and shared inbox:** part of its sales tools, so check which plan includes each one
+- **WhatsApp and contact scoring:** from Professional
+
+**Pros**
+
+- **The signed copy is saved for you:** There's no download and upload after each deal.
+- **Changes carry over:** An updated amount reaches a document that's still in progress.
+- **Marketing is included:** You can stay in touch with past clients from the same account.
+
+**Cons**
+
+- **Awkward for four people:** Standard allows up to three seats, and the next plan is $499 a month.
+- **A basic pipeline:** Larger sales teams will miss detailed forecasts and reports.
+- **Prices grow with email volume:** Sending more emails moves you to a higher tier.
+
+Brevo is a smart pick for an owner who does both the marketing and the selling. For our sample team of four, HubSpot Starter costs $80 and gives everyone a seat.
+
+### 14. folk
 
 - **Best for:** Small studios that write a custom proposal for each client
 - **Pricing:** Premium is $48 per user a month, billed yearly
@@ -416,7 +593,7 @@ This is the monthly CRM cost for a company of four:
 
 ![Monthly CRM price for four people: Freshsales $36, Nutshell $52, HubSpot $80, Attio $145, folk $192, Omniscient $236, Salesforce Pro Suite $400](/assets/blog/best-crm-for-pandadoc/four-people.svg)
 
-The chart uses Growth for Freshsales, Foundation for Nutshell, Starter for HubSpot, Plus for Attio and Premium for folk. Omniscient has one plan, which includes call notes. Zoho CRM isn't in the chart, and Standard would be $56.
+The chart uses Growth for Freshsales, Foundation for Nutshell, Starter for HubSpot, Plus for Attio and Premium for folk. Omniscient has one plan, which includes call notes. A few others aren't in the chart: Zoho CRM Standard would be $56, monday CRM Basic $60 for five seats, Salesmate Basic $92, Copper Professional $236 and Dynamics 365 Sales Professional $260.
 
 Then add PandaDoc Business, at $49 for each person who creates documents. For two people, that's $98.
 
@@ -438,7 +615,7 @@ The test is the best way to catch a wrong price before a client sees it. Repeat 
 
 HubSpot and Pipedrive are the best CRMs for PandaDoc for most small teams. PandaDoc works inside both of them, and you can go from a deal to a sent quote without copying anything. HubSpot is stronger for product lists, and Pipedrive is simpler to learn.
 
-Attio is a very good option for startups, Nutshell is ideal if you'd like help with the setup, and Freshsales has the lowest price. If you only send a few quotes and mainly need more clients, [Omniscient](/) can help with finding them and keeping track of what they ask for.
+Attio is a very good option for startups, Nutshell is ideal if you'd like help with the setup, and Freshsales has the lowest price for a team of four. Copper is the natural pick for Google Workspace, and Dynamics 365 for companies built around Microsoft. If you only send a few quotes and mainly need more clients, [Omniscient](/) can help with finding them and keeping track of what they ask for.
 
 Before you decide, take one recent quote and rebuild it during a free trial. You'll see exactly which details carry over and which ones you'd still type yourself.
 
@@ -449,7 +626,7 @@ These guides cover two of the tools in more detail:
 
 ```faq
 Q: Which CRMs does PandaDoc integrate with?
-A: It works inside HubSpot, Salesforce and Pipedrive, and it also lists Zoho, Freshsales, Insightly, Nutshell, ActiveCampaign and Brevo. Attio and folk have PandaDoc connections too.
+A: It works inside HubSpot, Salesforce and Pipedrive, and it also lists Zoho, Freshsales, Nutshell, Copper, monday CRM, Salesmate, Microsoft Dynamics, Insightly, ActiveCampaign and Brevo. Attio and folk have PandaDoc connections too.
 Q: Do you need PandaDoc Business for a CRM connection?
 A: PandaDoc lists CRM integrations from the Business plan, at $49 a seat a month billed yearly. The Salesforce connection is a paid add-on on top of that.
 Q: Can a signed document update the deal?

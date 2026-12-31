@@ -1,19 +1,19 @@
 ---
-title: "9 Best Gong Alternatives in 2027"
+title: "14 Best Gong Alternatives in 2027"
 slug: gong-alternatives
 target_keyword: "gong alternatives"
-meta_description: "Compare 9 Gong alternatives for call recording, coaching, deal updates and outreach. See what ten people would pay and how to leave without losing your calls."
+meta_description: "Compare 14 Gong alternatives for call recording, coaching, deal updates and outreach. See what ten people would pay and how to leave without losing your calls."
 type: alternatives
 topic: crm
 updated: 2026-12-31
-summary: "9 Gong alternatives sorted by what you use Gong for, with prices, pros and cons, a cost comparison for ten people and a plan for leaving safely."
+summary: "14 Gong alternatives sorted by what you use Gong for, with prices, pros and cons, a cost comparison for ten people and a plan for leaving safely."
 ---
 
-# 9 Best Gong Alternatives in 2027
+# 14 Best Gong Alternatives in 2027
 
 Gong helped many sales teams hear their customers properly for the first time. It records calls, studies them, and gives managers a place to coach. If you're looking around now, it may be because a renewal is close, your team has changed size, or you only use a few of its features.
 
-This guide compares 9 Gong alternatives by the job you'd want them to do. You'll find public prices where they exist, a cost comparison for ten people, and a calm plan for leaving with your recordings and history in hand. There's also a section on when staying with Gong is the better decision.
+This guide compares 14 Gong alternatives by the job you'd want them to do. You'll find public prices where they exist, a cost comparison for ten people, and a calm plan for leaving with your recordings and history in hand. There's also a section on when staying with Gong is the better decision.
 
 Here are three quick answers:
 
@@ -48,10 +48,10 @@ Before any demo, ask three people on your team what they opened Gong for in the 
 kind: table
 # What did you open Gong for last month?
 If you mostly... | You need | Start with
-Coached from recordings | Scorecards, playlists and comments | Avoma, Jiminny, Claap
+Coached from recordings | Scorecards, playlists and comments | Avoma, Jiminny, Fathom
 Checked what a buyer promised | Notes and updates on the deal | Omniscient, Sybill
-Sent sequences with Engage | Outreach that stops on a reply | Omniscient, Outreach
-Prepared the forecast | Roll-ups and deal warnings | Weflow, Outreach
+Sent sequences with Engage | Outreach that stops on a reply | Omniscient, Outreach, Salesloft
+Prepared the forecast | Roll-ups and deal warnings | Weflow, Salesloft
 ```
 
 ```tools
@@ -61,12 +61,17 @@ Claap | claap.io | Call recorder with coaching and CRM filling | Free, then $32 
 Jiminny | jiminny.com | Conversation intelligence with coaching first | Custom pricing, through sales | Managers who coach
 Sybill | sybill.ai | AI assistant for sellers | Free, then $30 a seat/mo billed yearly | Sellers who dislike admin
 Grain | grain.com | Recorder with clips and simple coaching | Free, then $15/mo billed yearly | Small teams that share customer stories
+Fathom | fathom.ai | Meeting assistant with scorecards | Free, then $15 a user/mo billed yearly, 2 users or more | Teams still under a Gong contract
+Fireflies.ai | fireflies.ai | AI notetaker with call statistics | Free, then $10 a seat/mo billed yearly | Notes for the whole company
 Modjo | modjo.ai | European conversation platform | Custom pricing, through sales | Teams that need data kept in Europe
+tl;dv | tldv.io | Meeting recorder with coaching scorecards | Free, then $18 a seat/mo billed yearly | Teams selling in several languages
 Weflow | weflow.ai | Revenue AI inside Salesforce | $49 a user/mo billed yearly, 10 users or more | Salesforce teams
 Outreach | outreach.ai | Outreach platform with call analysis and forecasting | Custom pricing, through sales | Larger outbound teams
+Salesloft | salesloft.com | Revenue platform with calls, outreach and forecasting | Custom pricing, through sales | Larger teams replacing several Gong products
+Chorus by ZoomInfo | zoominfo.com | Conversation intelligence with contact data | From $3,000 a year | Teams that also need contact data
 ```
 
-## The 9 best Gong alternatives
+## The 14 best Gong alternatives
 
 ### 1. Avoma
 
@@ -258,7 +263,68 @@ Here are Grain's main features:
 
 Grain is a lovely fit for a team of five to twenty that talks about customers a lot. Get the contract offer confirmed in writing.
 
-### 7. Modjo
+### 7. Fathom
+
+- **Best for:** teams with time left on a Gong contract who want a cheaper recorder with scorecards.
+- **Pricing:** Free for one person. Billed yearly, Team is $15 a user a month and Business is $25, each with two users or more. Enterprise is $35.
+
+Fathom is an AI meeting assistant that records calls, writes summaries and sends them to your CRM. Business is the plan to compare with Gong, because it adds AI scorecards, coaching metrics and a Deal View that sums up every call on a deal.
+
+Fathom has an offer for people coming from Gong or a similar tool. You get Business free until your current contract runs out, and it includes moving your data. For a manager with six months left to pay, that means the team can start learning the new tool without a second bill.
+
+Here are Fathom's main features:
+
+- **Unlimited recordings and transcripts** (every plan)
+- **HubSpot and Salesforce sync** (every plan, for up to 3 users a company below Business)
+- **CRM fields updated after meetings** (Business)
+- **AI scorecards and coaching metrics** (Business)
+- **Deal View** (Business)
+
+**Pros**
+
+- **Help with the overlap:** the Gong offer covers both the cost and the move.
+- **Low price for coaching:** ten people pay $250 a month on Business.
+- **A 90-day guarantee:** you have a full quarter to decide on a paid team plan.
+
+**Cons**
+
+- **CRM sync is limited on cheaper plans:** a team of four or more needs Business for everyone to have it.
+- **No forecast or outreach product:** you'd need other tools if you used Gong Forecast or Engage.
+
+Fathom is a sensible move for a team of five to thirty that wants recordings, notes and simple scoring. Ask what "data migration" includes, and whether your audio and video come across along with the transcripts.
+
+### 8. Fireflies.ai
+
+- **Best for:** companies where many departments need meeting notes and sales needs a few call statistics.
+- **Pricing:** Free to start. Pro is $10 a seat a month billed yearly, Business $19 and Enterprise $39.
+
+Fireflies.ai is an AI notetaker that records meetings and makes them searchable. It connects to more than 25 CRMs, which is a wider choice than most tools in this guide offer.
+
+Business has the parts a former Gong user will look for first. It shows how much each person talked, picks out questions, reads the tone of the conversation and tracks topics you choose, such as a competitor's name. Admins get statistics for the whole team.
+
+Here are Fireflies' main features:
+
+- **Unlimited transcripts and summaries** (Pro)
+- **CRM and app connections** (Pro)
+- **Talk time, topic trackers and tone** (Business)
+- **Team statistics for admins** (Business)
+- **Unlimited storage** (Business)
+
+**Pros**
+
+- **Easy to give to everyone:** ten people on Business cost $190 a month.
+- **It probably knows your CRM:** HubSpot, Salesforce, Pipedrive, Zoho CRM and Copper are all covered.
+- **Useful outside sales:** recruiters and project teams can work from the same tool.
+
+**Cons**
+
+- **Light on coaching:** it measures calls well, but a manager will need to build their own review routine.
+- **Some AI tasks use credits:** Business includes 30, so check what your team would run.
+- **Storage is capped on Pro:** you get 8,000 minutes a seat.
+
+Fireflies works for a company that wants good notes everywhere and only checks a few numbers per seller. If you score calls against a checklist each week, Avoma, Fathom or Jiminny will suit you better.
+
+### 9. Modjo
 
 - **Best for:** European companies and teams with many listeners.
 - **Pricing:** Custom pricing, through sales, based on recording licenses. Listeners are free and unlimited.
@@ -288,7 +354,38 @@ Here are Modjo's main features:
 
 Modjo is worth a call if your customers are in Europe. Ask whether your Gong recordings can be moved.
 
-### 8. Weflow
+### 10. tl;dv
+
+- **Best for:** teams that sell in several languages and want scorecards without a sales meeting.
+- **Pricing:** Free to begin. Pro is $18 a seat a month billed yearly, Business $29, and Enterprise is custom.
+
+tl;dv is a meeting recorder with AI notes and sales coaching, made in Germany. It transcribes calls in over 100 languages, and people who only watch recordings don't need a paid seat.
+
+The coaching works from your own words. You describe what a good discovery call includes, and tl;dv builds a scorecard from that. Each score links to the quote behind it, so a seller can see why they got it. It also collects the objections that come up most and shows how each person answered.
+
+Here are tl;dv's main features:
+
+- **Unlimited recordings, with AI notes for 10 meetings** (Free)
+- **Unlimited AI notes and personal CRM connections** (Pro)
+- **Scorecards, playbook checks and objection patterns** (Business)
+- **CRM connections for the whole team** (Business)
+- **Reports across many meetings** (Business)
+
+**Pros**
+
+- **Scores you can check:** the exact sentence is one click away.
+- **No separate charge for AI on Business:** the seat price covers it.
+- **Careful with consent:** it can ask everyone on the call, and record nothing if someone says no.
+
+**Cons**
+
+- **Coaching starts on Business:** Pro is mostly for your own notes.
+- **Three-hour limit:** a long workshop would need two recordings.
+- **No forecast roll-up:** it isn't meant to replace Gong Forecast.
+
+tl;dv is a good match for an international team of five to forty that coaches from recordings. Test it with a call in each language you sell in before you decide.
+
+### 11. Weflow
 
 - **Best for:** Salesforce teams who used Gong for pipeline checks as well as calls.
 - **Pricing:** Foundation is $49 a user a month, Business $59 and Enterprise $79, billed yearly with 10 users or more.
@@ -318,7 +415,7 @@ Here are Weflow's main features:
 
 Weflow is a sound choice for a Salesforce company with ten or more people. Everyone else can skip it.
 
-### 9. Outreach
+### 12. Outreach
 
 - **Best for:** larger outbound teams that used both Gong and Engage.
 - **Pricing:** Custom pricing, through sales. You pay for seats and AI credits, with no platform fee.
@@ -347,13 +444,77 @@ Here are Outreach's main features:
 
 Outreach suits a sales development team with a manager who runs sequences all day. For five sellers, it's likely to be too much.
 
+### 13. Salesloft
+
+- **Best for:** larger teams that used Gong together with Engage and Forecast.
+- **Pricing:** Custom pricing, through sales. It's a price for each user, with no platform fee.
+
+Salesloft is a revenue platform for outreach, calls and forecasting. It merged with Clari in December 2025, so Clari's forecasting product now belongs to the same company.
+
+There are three packages, and all of them include conversation intelligence and CRM sync. Engage IQ is for sellers who run sequences, Forecast IQ is for leaders, and Revenue System has both. That lets you give a manager a different package from a seller.
+
+What a buyer says on a call can become a CRM update or a task in the seller's day. The seller can also get guidance on screen while the customer is still talking.
+
+Here are Salesloft's main features:
+
+- **Conversation intelligence** (every package)
+- **CRM sync and reports** (every package)
+- **Cadences, which are planned series of emails, calls and tasks** (Engage IQ and Revenue System)
+- **Forecasts and pipeline checks** (Forecast IQ and Revenue System)
+- **Phone dialer** (add-on)
+
+**Pros**
+
+- **Covers most of what Gong sells:** calls, outreach and the forecast are all available.
+- **Packages by role:** leaders and sellers don't have to buy the same thing.
+- **No credits:** you pay for each person, so the bill is easier to predict.
+
+**Cons**
+
+- **The two products are still being joined:** ask which parts share one login and one set of data today.
+- **The dialer costs extra:** add it to the quote if your team calls a lot.
+- **A large project:** moving calls, sequences and a forecast together needs a dedicated owner.
+
+Salesloft belongs in your comparison if you're replacing three Gong applications at once. If you only used Gong to record and coach, a smaller tool will be easier to run.
+
+### 14. Chorus by ZoomInfo
+
+- **Best for:** teams that need contact data as well as call recording.
+- **Pricing:** Included in ZoomInfo packages. Starter begins at $3,000 a year and Pro at $10,000.
+
+Chorus is a conversation intelligence product owned by ZoomInfo. It captures calls, meetings and emails, then helps managers see what top sellers do differently and why deals are won or lost.
+
+You now get it as part of a ZoomInfo package. The same purchase includes ZoomInfo's database of companies and contacts, so you can go from a call to finding the other people involved in the decision. That could replace two bills if you're already paying for a separate data tool.
+
+Here are Chorus' main features:
+
+- **Call recording, transcripts and insights** (every package)
+- **Coaching and team performance**
+- **Deal momentum and relationship tracking**
+- **Win and loss themes from customer calls**
+- **Company and contact data from ZoomInfo**
+
+**Pros**
+
+- **Made for the same job as Gong:** managers will recognize the coaching and deal views.
+- **Contact data included:** sellers can look up the next person to call.
+- **A public starting price:** you know the smallest yearly amount before you talk to sales.
+
+**Cons**
+
+- **You're buying a data platform:** it's a lot to pay for if you only want recordings.
+- **Some usage is counted in credits:** ask what your team would use in a typical month.
+- **The final price takes a call:** the site only shows where each package begins.
+
+Chorus is worth a quote if ZoomInfo is already on your list, or already in your budget. A team that has its own source of leads can record calls for much less elsewhere.
+
 ## What would ten people pay?
 
 This compares the tools with public prices, for ten people on yearly billing. Each figure is for a plan with CRM sync, since most teams leaving Gong need it:
 
-![Monthly cost for ten people on yearly billing: Grain Business $290, Avoma with coaching $480, Weflow Business $590, Omniscient $590 including the CRM, Claap Business $600 and Sybill Business $900](/assets/blog/gong-alternatives/ten-people.svg "Omniscient's price includes the CRM itself. The others connect to one you already pay for")
+![Monthly cost for ten people on yearly billing: Fireflies Business $190, Fathom Business $250, Grain Business $290, tl;dv Business $290, Avoma with coaching $480, Weflow Business $590, Omniscient $590 including the CRM, Claap Business $600 and Sybill Business $900](/assets/blog/gong-alternatives/ten-people.svg "Omniscient's price includes the CRM itself. The others connect to one you already pay for")
 
-Avoma's figure is Startup with Conversation Intelligence for everyone. It would be less if only some people need coaching. Jiminny, Modjo and Outreach give a quote.
+Avoma's figure is Startup with Conversation Intelligence for everyone. It would be less if only some people need coaching. Jiminny, Modjo, Outreach and Salesloft give a quote, and ZoomInfo only shows a starting price for the packages that include Chorus.
 
 ## How to leave Gong without losing your calls
 
@@ -375,11 +536,15 @@ One reminder while you set things up. Consent rules differ between places, and [
 
 - **You'd miss coaching the most:** Avoma, or Jiminny if you'd like more help.
 - **You want deals, follow-ups and outreach looked after in one CRM:** Omniscient.
-- **You need your old calls in the new tool:** Claap, or Grain for a small team.
+- **You need your old calls in the new tool:** Claap, or Grain or Fathom if you also want help with the overlap.
 - **Your sellers want less admin:** Sybill.
 - **Your data has to stay in Europe:** Modjo.
 - **You run on Salesforce:** Weflow.
+- **You sell in several languages:** tl;dv.
+- **The whole company needs meeting notes:** Fireflies.ai.
 - **You run a large outbound team:** Outreach.
+- **You used Gong for calls, outreach and the forecast:** Salesloft.
+- **You need contact data too:** Chorus by ZoomInfo.
 
 Choose two, try them with the same five calls, and let a seller and a manager vote separately. They need different things, and it helps to hear both.
 
@@ -392,15 +557,15 @@ Related guides:
 
 ```faq
 Q: What is the best alternative to Gong?
-A: Avoma is the closest match for recording and coaching at a public price. Omniscient is the better choice for a small team that wants notes, deal updates, outreach and a CRM together. Large outbound teams should look at Outreach.
+A: Avoma is the closest match for recording and coaching at a public price. Omniscient is the better choice for a small team that wants notes, deal updates, outreach and a CRM together. Large outbound teams should look at Outreach or Salesloft.
 Q: Is there a free alternative to Gong?
-A: Grain, Claap and Sybill all have free plans for trying them with a few calls. Coaching and CRM fields are on paid plans in each case. Omniscient has a 14-day free trial.
+A: Grain, Claap, Sybill, Fathom, Fireflies.ai and tl;dv all have free plans for trying them with a few calls. Coaching features are on paid plans in each case. Omniscient has a 14-day free trial.
 Q: How much does Gong cost?
 A: Gong doesn't publish amounts. It charges for each user, plus a platform fee that depends on how many users you have, and you get the figures in a proposal.
 Q: Can you move your recordings out of Gong?
-A: You can export call details as a spreadsheet if you have the right permission. Claap and Grain both say they can bring over your Gong recordings, so ask for a small test first.
+A: You can export call details as a spreadsheet if you have the right permission. Claap and Grain both say they can bring over your Gong recordings, and Fathom offers data migration, so ask for a small test first.
 Q: What's a good Gong alternative for a small business?
-A: Omniscient covers the CRM, call notes and outreach for $59 a seat a month billed yearly. If you already have a CRM and only want recordings and simple coaching, Grain Business is $29 a seat.
+A: Omniscient covers the CRM, call notes and outreach for $59 a seat a month billed yearly. If you already have a CRM and only want recordings and simple coaching, Fathom Business is $25 a user and Grain Business is $29 a seat.
 ```
 
 ```cta

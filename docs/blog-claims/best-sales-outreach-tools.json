@@ -109,6 +109,42 @@
       "claim": "Teams of two to twenty; six to ten callers; ten users; fourteen people; twenty companies",
       "status": "example",
       "evidence": "Sample team sizes"
+    },
+    {
+      "id": "outplay",
+      "claim": "Outplay: free plan for 1 user with manual email, click-to-dial, 2,000 active prospects a month; Pro $4,999 a year up to 10 users with multichannel automation, CRM integrations, unlimited mailboxes and warm-up, 10 US numbers; Premium $7,999 a year up to 30 users, 20 US numbers, 2,000 minutes a month; annual billing; 7-day trial; LinkedIn automation an add-on; A/B testing, rulesets, centralized inbox and AI mail writer on every plan; Salesforce, HubSpot, Pipedrive, Zoho CRM, Dynamics 365",
+      "status": "supported",
+      "evidence": "https://outplay.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "outplay-home",
+      "claim": "Outplay sequences run across email, phone, SMS and WhatsApp and move people with action-based triggers; coaching tools; you bring your own list of leads",
+      "status": "supported",
+      "evidence": "https://outplay.ai/ (read December 31, 2026)"
+    },
+    {
+      "id": "mixmax",
+      "claim": "Mixmax: free for 50 recipients a month with limited features; $29 for 100 and $89 for 1,500 recipients, per user a month billed yearly; all features on every paid plan; sequences with email, calls, tasks and LinkedIn steps; tracking, scheduling, AI meeting notes, CRM sync, MCP; dialer $9 a member a month plus usage; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.mixmax.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "mixmax-seq",
+      "claim": "Mixmax sequences send from your Gmail in the same thread and end on a reply, a booking or a poll answer; Review and Personalize shows each version before sending",
+      "status": "supported",
+      "evidence": "https://www.mixmax.com/product/sequences (read December 31, 2026)"
+    },
+    {
+      "id": "new-math",
+      "claim": "Outplay Pro $4,999 / 12 = about $417 a month, about $42 each for ten users and $104 each for four; four Mixmax users 4 x $89 = $356; 40 people a week passes 100 in week three",
+      "status": "math",
+      "evidence": "https://outplay.ai/pricing and https://www.mixmax.com/pricing"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 11 tools",
+      "status": "math",
+      "evidence": "11 rows in the post's tools table, one for each review"
     }
   ]
 }

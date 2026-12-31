@@ -1,19 +1,19 @@
 ---
-title: "8 Best Pipeline Management Software Tools in 2027"
+title: "12 Best Pipeline Management Software Tools in 2027"
 slug: best-pipeline-management-software
 target_keyword: "pipeline management software"
-meta_description: "Compare 8 pipeline management tools for a team of five. See the monthly price, how each one spots stuck deals, and how to name stages people actually use."
+meta_description: "Compare 12 pipeline management tools for a team of five. See the monthly price, how each one spots stuck deals, and how to name stages people actually use."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "Compare 8 pipeline management tools by features and by what a team of five pays, then set up stages and a weekly review that keep your pipeline accurate."
+updated: 2026-12-31
+summary: "Compare 12 pipeline management tools by features and by what a team of five pays, then set up stages and a weekly review that keep your pipeline accurate."
 ---
 
-# 8 Best Pipeline Management Software Tools in 2027
+# 12 Best Pipeline Management Software Tools in 2027
 
 A good sales pipeline tells you three things at a glance: which deals are moving, which ones are stuck and how much you can expect to close. Most tools can draw the board. They differ in how they keep it up to date, and in what they do when a deal goes silent.
 
-This guide compares eight pipeline management tools for a team of five that sells to other businesses. You'll see what each one does, its pros and cons, and what five people would pay every month. At the end, there's advice on naming your stages and a 15-minute weekly review, because the setup matters as much as the software.
+This guide compares 12 pipeline management tools for a team of five that sells to other businesses. You'll see what each one does, its pros and cons, and what five people would pay every month. At the end, there's advice on naming your stages and a 15-minute weekly review, because the setup matters as much as the software.
 
 ## What is pipeline management software?
 
@@ -38,7 +38,7 @@ Say a $30,000 deal has been in "negotiation" since October, and nobody has heard
 
 If most of your problem deals are missing a next step, look for reminders. If the records are simply out of date, look for a tool that updates them from emails and calls.
 
-## The 8 best pipeline management tools
+## The 12 best pipeline management tools
 
 ### 1. Omniscient
 
@@ -193,7 +193,42 @@ Here are monday CRM's main features:
 
 Choose monday CRM if your work continues after the contract is signed. Five people pay $60 a month on Basic, or $85 on Standard with email sync. If your process ends at the sale, Pipedrive is quicker to set up.
 
-### 5. Close
+### 5. Attio
+
+- **Best for:** Teams that want to design their own pipeline
+- **Pricing:** [Free for three people](https://attio.com/pricing). Plus is $40 a month with one seat, then $35 per extra seat. Pro is $100 with one seat, then $79, billed yearly
+
+Attio is a CRM you can shape to match how your team sells. A pipeline is a board view of your deals, and you can make several from the same records. One might show new sales by stage, and another only this quarter's renewals.
+
+It's good at showing you how long things take. Set a target time for a stage, and the counter on a card turns red once the deal has been there too long. You can also sort the board by time in stage, which gives you the order for your weekly review.
+
+Company and contact records are created from your email and calendar, so you won't type in every new person. You still move the deals yourself, or set up a workflow for the changes that follow a rule.
+
+Here are Attio's main features:
+
+- **Board views:** drag one deal or a whole group at once, on every plan
+- **Time in stage:** a target for each stage, with a counter on every card
+- **Column totals:** add up deal value for each stage
+- **Workflows:** automations that run on monthly credits, on every plan
+- **Ask Attio:** answers questions about your deals, on every plan
+- **Time in stage reports:** show where deals slow down, from Pro
+- **Sequences and call intelligence:** from Pro
+
+**Pros**
+
+- **Stuck deals turn red:** Each stage can have its own limit, since a legal review takes longer than a first call.
+- **A good free plan:** Three people get boards, workflows and email sync.
+- **Several views of the same deals:** A manager and a rep can each have a board that suits their work.
+
+**Cons**
+
+- **You design it:** Somebody has to decide on the stages and fields before the team starts.
+- **Reports on slow stages need Pro:** Five people would pay $416 a month there.
+- **Plus stops at ten people:** An eleventh teammate means moving to Pro.
+
+Attio is a great fit if your sales process doesn't match a standard board. Five people pay $180 a month on Plus. If you'd rather have the stages and steps ready on the first day, Pipedrive takes less planning.
+
+### 6. Close
 
 - **Best for:** Teams that move deals forward by phone
 - **Pricing:** Solo is [$9 a month](https://www.close.com/pricing) for one person. Essentials is $35 per user, Growth $99 and Scale $139, all billed yearly. Calls and texts cost extra
@@ -225,7 +260,42 @@ Here are Close's main features:
 
 Close is the strongest option here for phone sales. Five people pay $175 a month on Essentials, plus call and text charges. If you rarely call, you'd be paying for tools you won't use.
 
-### 6. Salesflare
+### 7. Zoho CRM
+
+- **Best for:** Teams that need every deal to follow the same steps
+- **Pricing:** [Free for three users](https://www.zoho.com/crm/zohocrm-pricing.html). Standard is $14 per user a month, Professional $23 and Enterprise $40, billed yearly
+
+Zoho CRM is a sales CRM with a lot of control over process at a fairly low price. Its standout feature for pipelines is Blueprint. You draw the path a deal has to take, and reps are guided from one step to the next.
+
+Imagine that nobody should send a contract until the budget is confirmed. With Blueprint, the deal can't move to the contract stage until that field is filled in. The board stays reliable because the rule is part of it.
+
+You can also keep separate pipelines for different kinds of sales, such as new customers and renewals. Free has one, Standard allows five and Professional allows ten.
+
+Here are Zoho CRM's main features:
+
+- **Board view for deals:** on every plan
+- **Several pipelines:** five on Standard and ten on Professional
+- **Workflow automation:** on every plan, including Free
+- **Sales forecasting:** from Standard, with five forecasts
+- **Cadences:** follow-ups by email, task, call or WhatsApp, from Standard
+- **Blueprint:** three guided processes on Professional and 50 on Enterprise
+- **AI agents and call transcripts:** from Professional
+
+**Pros**
+
+- **Steps people can't skip:** Required details are collected before a deal moves on.
+- **Forecasts on the first paid plan:** At $14 a user, that's earlier than HubSpot or Salesforce.
+- **Room for different sales:** Renewals don't have to share stages with new business.
+
+**Cons**
+
+- **Blueprint isn't on Standard:** You need Professional, at $23.
+- **Ten custom fields on Standard:** Teams that track many details will run out.
+- **Setup takes patience:** There are many settings, so give one person the job of learning them.
+
+Zoho CRM is a smart pick for a manager who wants a consistent process without a large budget. Five people pay $70 a month on Standard or $115 on Professional. If your team resists rules, a lighter tool such as Streak or Pipedrive may get used more.
+
+### 8. Salesflare
 
 - **Best for:** Small B2B teams that want less data entry and more reminders
 - **Pricing:** [From $29 per user a month](https://salesflare.com/pricing) on Growth, then Pro at $49 and Enterprise at $99 from five users, all billed yearly
@@ -258,7 +328,42 @@ Here are Salesflare's main features:
 
 Salesflare is a strong pick if your deals stall because people forget to follow up. Five people pay $145 a month on Growth. If you want calls handled in the same tool, look at Close.
 
-### 7. Copper
+### 9. Freshsales
+
+- **Best for:** Small teams that want a phone and a pipeline at a low price
+- **Pricing:** [Growth is $9 per user a month](https://www.freshworks.com/crm/pricing/), Pro $39 and Enterprise $59, billed yearly
+
+Freshsales is a sales CRM with a phone, chat and email already in it. Your deals sit on a board, and you can call or write to the buyer from the same place.
+
+It can highlight what it calls "rotten deals". You decide how many days a deal should take, and Freshsales marks the ones that have gone past it. That gives you a short list to work through each week.
+
+The first plan has the board and basic automation. If you'd like Freshsales to suggest which deals to focus on, that feature is called deal insights and starts on Pro.
+
+Here are Freshsales' main features:
+
+- **Board view:** your deals by stage, from Growth
+- **Rotten deals:** highlights deals that are older than the age you set
+- **Phone, chat, and email:** built in, from Growth
+- **Basic workflows and custom fields:** from Growth
+- **Deal insights and contact scoring:** from Pro
+- **Sales sequences:** automated follow-ups, from Pro
+- **Forecasting insights:** on Enterprise
+
+**Pros**
+
+- **Low starting price:** Five people pay $45 a month on Growth.
+- **Contact the buyer from the deal:** Calls, chats and emails stay on the record.
+- **Late deals are marked for you:** You don't have to search the board for them.
+
+**Cons**
+
+- **A big step to Pro:** The price goes from $9 to $39 a user when you need sequences or scoring.
+- **Forecasting insights cost the most:** They're on Enterprise, at $59.
+- **The chatbot is billed separately:** After 500 trial sessions, it's $49 per 100.
+
+Freshsales is a good first CRM if you want calling and a pipeline together for very little. Stay on Growth while your process is simple. If you make calls all day and need to move quickly through a list, Close is better equipped for that.
+
+### 10. Copper
 
 - **Best for:** Teams that run on Google Workspace
 - **Pricing:** [Basic is $23 per seat a month](https://www.copper.com/pricing), Professional $59 and Business $99, billed yearly
@@ -293,7 +398,42 @@ Here are Copper's main features:
 
 Copper is a comfortable choice for a Google Workspace team that wants its CRM in Gmail. Five people pay $295 a month on Professional. If that's too much, Streak also works in Gmail and costs $50 less for five.
 
-### 8. Streak
+### 11. Salesforce
+
+- **Best for:** Companies that expect to add more teams and rules
+- **Pricing:** [Starter Suite is $25 per user a month](https://www.salesforce.com/sales/pricing/). Pro Suite is $100 and Core is $195, billed yearly
+
+Salesforce is a CRM platform that can manage almost any sales process, from one simple board to several regions with their own approvals. Starter Suite is the small-team version, with sales, service and marketing in one app.
+
+Starter includes an AI assistant called Agentforce Coworker. You can ask it about a deal in a chat, and it updates the record after you confirm. It also syncs emails and events, so part of each deal's history fills in without typing.
+
+The strongest pipeline tools are on the higher plans. Forecasting starts on Pro Suite. Deal scoring and the tools for inspecting a whole team's pipeline are on Core.
+
+Here are Salesforce's main features:
+
+- **Automatic sync:** emails, events, and contacts, on Starter
+- **Agentforce Coworker:** answers questions and updates records after you confirm, on Starter
+- **Slack:** included with Starter
+- **Quotes and forecasting:** from Pro Suite
+- **Flow Builder:** for automations, with 5 flows on Pro Suite
+- **Deal scoring and call insights:** from Core
+- **Approval processes:** from Core
+
+**Pros**
+
+- **Hard to outgrow:** You can add teams, rules and reports for many years.
+- **Updates by chat:** Reps can change a deal without opening the full record.
+- **Trial with no card:** You get 30 days with Starter Suite.
+
+**Cons**
+
+- **Forecasting is a big jump:** It takes five people from $125 to $500 a month.
+- **Automation isn't on Starter:** Flow Builder begins on Pro Suite.
+- **It needs an owner:** Most companies have an admin who looks after it.
+
+Salesforce makes sense if you already know you'll need approvals, regions or detailed permissions. Five people pay $125 a month on Starter Suite. If you just want a team of five to keep its deals current, HubSpot or Pipedrive will be ready sooner.
+
+### 12. Streak
 
 - **Best for:** People who want the pipeline inside their Gmail inbox
 - **Pricing:** [Free for Gmail tools](https://www.streak.com/pricing) without pipelines. Pro is $49 per user a month, Pro+ $69 and Enterprise $129, billed yearly
@@ -325,21 +465,25 @@ Here are Streak's main features:
 
 Streak is ideal for a small team that lives in Gmail. Five people pay $245 a month on Pro. With several hundred open deals, a full-screen CRM such as Pipedrive will be easier to read.
 
-## All 8 compared
+## All 12 compared
 
 ```tools
 Tool | Domain | How deals get updated | Five people a month | Best for
 Omniscient | tryomniscient.com | Suggested from emails and calls | $295 | No time to update
+Freshsales | freshsales.io | By you, with late deals marked | $45 | Calls on a budget
 monday CRM | monday.com | By you, with AI alerts | $60 | Work after the sale
 HubSpot | hubspot.com | By you | $100 | Starting free
+Zoho CRM | zoho.com | By you, in set steps | $115 | A strict process
+Salesforce | salesforce.com | By you, or by asking its AI | $125 | Growing companies
 Salesflare | salesflare.com | By you, with reminders | $145 | Less data entry
 Close | close.com | By you | $175 plus calls | Phone sales
+Attio | attio.com | By you, with time limits | $180 | Your own setup
 Streak | streak.com | By you, in Gmail | $245 | Gmail inboxes
 Copper | copper.com | By you, with AI flags | $295 | Google Workspace
 Pipedrive | pipedrive.com | By you, with stuck-deal alerts | See Pipedrive's site | A clear board
 ```
 
-![Five people a month: monday CRM $60, HubSpot $100, Salesflare $145, Close $175, Streak $245, Copper $295, Omniscient $295](/assets/blog/best-pipeline-management-software/five-people.svg)
+![Five people a month: Freshsales $45, monday CRM $60, HubSpot $100, Zoho CRM $115, Salesforce $125, Salesflare $145, Close $175, Attio $180, Streak $245, Copper $295, Omniscient $295](/assets/blog/best-pipeline-management-software/five-people.svg)
 
 ## How to name your pipeline stages
 
@@ -376,6 +520,8 @@ Try to make closing a deal feel normal. When people aren't criticized for markin
 
 Pipedrive is the best starting point if you want a clear board and nothing extra. Choose monday CRM when delivery follows the sale, and Close when your team sells by phone. Streak and Copper both suit Gmail users, with Streak the simpler and cheaper of the two. HubSpot lets two people begin for free, and Salesflare helps if follow-ups keep getting missed.
 
+If your process has rules, Zoho CRM can hold everyone to the same steps. Attio lets you design the board yourself, and Freshsales has the lowest total for a team of five, at $45 a month. Salesforce is for companies that expect to add more teams later.
+
 If the main problem is that nobody has time to update the CRM, see how [Omniscient suggests deal updates](/product/calls-email-intelligence/) from your conversations.
 
 Pick two tools and enter the same ten real deals in each. After a week, you'll know which one your team opens without being asked, and that's a good sign it's the right one.
@@ -390,7 +536,7 @@ Q: What are the stages of a sales pipeline?
 A: A simple pipeline has five: the buyer replied, explained the problem, reviewed the price, brought in the person who controls the budget, and gave a start date.
 
 Q: Is there free pipeline management software?
-A: Yes. HubSpot is free for two people and includes a deal board. A spreadsheet with a column for each stage also works for your first ten deals.
+A: Yes. HubSpot is free for two people and includes a deal board. Attio and Zoho CRM are free for three. A spreadsheet with a column for each stage also works for your first ten deals.
 
 Q: How often should you clean your pipeline?
 A: Once a week, for about 15 minutes. Close anything that hasn't moved in a month, unless the buyer gave you a date to come back.

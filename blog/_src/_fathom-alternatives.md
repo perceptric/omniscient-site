@@ -1,19 +1,19 @@
 ---
-title: "8 Best Fathom Alternatives in 2027"
+title: "12 Best Fathom Alternatives in 2027"
 slug: fathom-alternatives
 target_keyword: "fathom alternatives"
-meta_description: "Compare 8 alternatives to Fathom, the AI notetaker, for CRM updates, coaching and privacy. See prices for a team of four and a ten-call check to choose."
+meta_description: "Compare 12 alternatives to Fathom, the AI notetaker, for CRM updates, coaching and privacy. See prices for a team of four and a ten-call check to choose."
 type: alternatives
 topic: crm
 updated: 2026-12-31
-summary: "8 alternatives to the Fathom AI notetaker, with prices for a team of four, pros and cons, and a ten-call check that shows which kind of tool you need."
+summary: "12 alternatives to the Fathom AI notetaker, with prices for a team of four, pros and cons, and a ten-call check that shows which kind of tool you need."
 ---
 
-# 8 Best Fathom Alternatives in 2027
+# 12 Best Fathom Alternatives in 2027
 
 Fathom is often the first AI notetaker people love. It's free, the summaries arrive quickly, and there's no meter counting your minutes. The questions start when a second and third colleague join, and you want everyone's calls in the CRM or a way to help each other improve.
 
-This guide compares 8 Fathom alternatives for that next stage. For each one, you'll see what it does differently, what it costs and who it suits. There's also a quick check that uses your last ten calls, so you can see which kind of tool you need before you try any of them. (This is about Fathom the AI notetaker. Fathom Analytics is a separate product.)
+This guide compares 12 Fathom alternatives for that next stage. For each one, you'll see what it does differently, what it costs and who it suits. There's also a quick check that uses your last ten calls, so you can see which kind of tool you need before you try any of them. (This is about Fathom the AI notetaker. Fathom Analytics is a separate product.)
 
 If you'd like a short answer:
 
@@ -52,12 +52,16 @@ Omniscient | tryomniscient.com | CRM that updates deals and drafts follow-ups | 
 Fireflies | fireflies.ai | Note taker with many connections | Free, then $10 a seat/mo billed yearly | Teams with lots of apps
 Grain | grain.com | Recorder made for clips and team learning | Free, then $15/mo billed yearly | Sharing customer moments
 Granola | granola.ai | Notepad that needs no bot | Free, then $14 a user/mo | People who take their own notes
+MeetGeek | meetgeek.ai | Note taker with automations | Free, then $9.99 a user/mo billed yearly | CRM sync at a low price
 Avoma | avoma.com | Meeting assistant with coaching add-ons | $19 a seat/mo billed yearly | Teams with a sales manager
+Fellow | fellow.ai | Note taker with agendas and access rules | Free, then $7 a user/mo billed yearly | Companies with strict privacy needs
 Sybill | sybill.ai | Assistant that writes a seller's admin | Free, then $30 a seat/mo billed yearly | Busy account executives
+Read AI | read.ai | Meeting notes plus search across your messages | Free, then $15 a user/mo billed yearly | Improving how you speak in meetings
+Bluedot | bluedothq.com | Recorder that never sends a bot | Free, then $14 a user/mo billed yearly | Video without a visible notetaker
 Circleback | circleback.ai | Notes with automatic next actions | Free, then $15 a seat/mo billed yearly | Moving your Fathom history
 ```
 
-## The 8 best Fathom alternatives
+## The 12 best Fathom alternatives
 
 ### 1. tl;dv
 
@@ -216,7 +220,38 @@ Here are Granola's main features:
 
 Granola is lovely for investors, consultants and founders. A sales team that learns from recordings should stay with a recorder.
 
-### 6. Avoma
+### 6. MeetGeek
+
+- **Best for:** small teams that want calls in the CRM for about $10 a person.
+- **Pricing:** Free. Pro is $9.99 a user a month billed yearly, or $15.99 monthly. Business is $17 or $27.
+
+MeetGeek is an AI meeting assistant that takes notes and then starts the work that follows. Pro syncs with HubSpot, Salesforce and Pipedrive, so a fourth or fifth colleague can connect without going up to Fathom Business.
+
+The number to check is hours. Pro includes 20 hours of transcription a month for each user, and an extra hour is $0.50. If you sit in calls for more than an hour each working day, compare the Business plan, which has no limit.
+
+Here are MeetGeek's main features:
+
+- **Three hours of transcription a month** (Free)
+- **Recording with or without a bot** (Free)
+- **CRM sync, meeting templates and AI agents** (Pro)
+- **Team analytics and shared spaces** (Business)
+- **Notices that a call is being recorded** (Business)
+
+**Pros**
+
+- **CRM sync for less:** $15 a user below Fathom Business, on yearly billing.
+- **Choose where data is stored:** the US or the EU.
+- **Works with automation tools:** Zapier, Make and n8n are supported.
+
+**Cons**
+
+- **Small free plan:** three hours a month, while Fathom's has no limit.
+- **Video starts on Business:** Pro keeps the audio, for six months.
+- **No call scorecards on the plan list:** a coaching team should look at Fathom Business or Avoma.
+
+MeetGeek is good value if notes in the CRM are the main thing you need. Teams that share video clips will be happier with Grain or tl;dv.
+
+### 7. Avoma
 
 - **Best for:** a team that's about to have its first sales manager.
 - **Pricing:** Startup is $19 a recorder seat a month billed yearly, Organization $29 and Enterprise $39. Each sales add-on is $29.
@@ -246,7 +281,38 @@ Here are Avoma's main features:
 
 Avoma is a careful long-term choice for teams that sell by phone and video. If you need scorecards now and little else, Fathom Business is better value.
 
-### 7. Sybill
+### 8. Fellow
+
+- **Best for:** companies where someone has to approve how meetings are recorded.
+- **Pricing:** Free. Team is $7 a user a month billed yearly, Business $15 and Enterprise $25 from 10 users.
+
+Fellow is an AI meeting note taker with controls for who may record, who can see a meeting and how long it's kept. It also helps before the call, with shared agendas that you and your colleagues prepare together.
+
+That makes it interesting for a company that sells in health, finance or law. Someone can pause the recording when a sensitive subject comes up, and an administrator can set different rules for different teams.
+
+Here are Fellow's main features:
+
+- **Meeting agendas** (Free)
+- **Ten AI notes a month for each user** (Team)
+- **Unlimited AI notes and recordings** (Business)
+- **HubSpot and Salesforce, plus sales summaries** (Business)
+- **AI updates to CRM fields, and hiding private details in transcripts** (Enterprise)
+
+**Pros**
+
+- **Clear rules about recordings:** useful when a security team asks questions.
+- **Covers the whole meeting:** the agenda and the notes stay together.
+- **Private comments on calls:** a manager can coach someone without an audience.
+
+**Cons**
+
+- **The free plan is a sample:** five AI notes for each user, ever.
+- **Field updates need Enterprise:** Fathom Business has them for the same $25, from two users.
+- **Two main CRMs:** Pipedrive and Attio teams should check with Fellow first.
+
+Fellow suits careful companies where sales is one of many teams that meet customers. If you're four sellers in a hurry, tl;dv will be quicker to set up.
+
+### 9. Sybill
 
 - **Best for:** account executives with full calendars and many open deals.
 - **Pricing:** Free. Pro is $30 a seat a month billed yearly, Business $90, and Enterprise is custom.
@@ -275,7 +341,71 @@ Here are Sybill's main features:
 
 Sybill is worth trying if email writing eats your afternoons. Price it beside Omniscient, which drafts follow-ups and includes the CRM.
 
-### 8. Circleback
+### 10. Read AI
+
+- **Best for:** people who'd like feedback on how they come across in meetings.
+- **Pricing:** Free. Pro is $15 a user a month billed yearly, Enterprise $22.50 and Enterprise+ $29.75.
+
+Read AI is a meeting assistant that also searches your emails, messages and documents. You can ask what a customer said about price and get an answer that draws on the call and the thread that came after it.
+
+Its coaching is personal. After a meeting, you see your talking speed and the filler words you used. Fathom's scorecards help a manager check calls against a method, while this is closer to a private mirror.
+
+Here are Read AI's main features:
+
+- **Five meeting transcripts a month** (Free)
+- **Search across meetings, email and messages** (Free)
+- **Unlimited transcripts, with HubSpot and Salesforce** (Pro)
+- **Audio and video playback, with highlights** (Enterprise)
+- **HIPAA support and storage in the EU or Canada** (Enterprise+)
+
+**Pros**
+
+- **Finds things outside of meetings:** good if your deals live in long email threads.
+- **Gentle self-coaching:** you can improve without anyone else listening.
+- **Unlimited storage:** included on every paid plan.
+
+**Cons**
+
+- **You pay more to watch a call again:** playback isn't on Pro, and Fathom includes it for free.
+- **Free meetings stop at one hour:** paid plans allow four.
+- **It rates people's engagement:** tell your guests, since some won't expect it.
+
+Read AI is helpful for managers and founders who live between calls and their inbox. A team that replays calls together should stay with Fathom or choose Grain.
+
+### 11. Bluedot
+
+- **Best for:** sellers who want video of the call and no extra participant in it.
+- **Pricing:** Free for five meetings. Basic is $14 a user a month billed yearly, Pro $20 and Business $32.
+
+Bluedot is an AI note taker that records from your own device. It works with Google Meet, Zoom, Teams and Slack on Mac or Windows, and there's an app for meetings in person.
+
+It's the closest answer to Fathom's bot-free mode, which is a beta for Mac. Compared with Granola, Bluedot can keep the video as well as the text. You can also make and record phone calls from the app with your own number.
+
+Since nobody sees a notetaker join, asking for permission is entirely up to you. Say it at the start of each call.
+
+Here are Bluedot's main features:
+
+- **Unlimited audio meetings of up to one hour** (Basic)
+- **Video, with no limit on length** (Pro)
+- **Your own note templates** (Pro)
+- **CRM connections and single sign-on** (Business)
+- **Summaries in over 100 languages**
+
+**Pros**
+
+- **Video and no bot together:** few recorders manage both.
+- **You pay for people who record:** colleagues who only read notes are free.
+- **Works away from your desk:** iPhone, Android and Apple Watch are covered.
+
+**Cons**
+
+- **CRM sync is on the top plan:** at $32, it's $7 more than Fathom Business.
+- **Five free meetings in total:** you'll need to decide quickly.
+- **Leaving means losing recordings:** they're deleted a month after you cancel, so download them first.
+
+Bluedot is worth its price when a bot would upset your customers and you still need the recording. If text is enough, Granola costs $14 with the CRM included.
+
+### 12. Circleback
 
 - **Best for:** people who want to take their Fathom meetings with them.
 - **Pricing:** Free with 30 days of history. Pro is $15 a seat a month billed yearly, Business $25 and Enterprise $35.
@@ -313,13 +443,17 @@ kind: table
 # Four people with CRM sync, billed yearly
 Tool and plan | Per month | What to know
 Fireflies Pro | $40 | 8,000 minutes of storage each
+MeetGeek Pro | $40 | 20 hours of transcription each
 Granola Business | $56 | Same price on monthly billing
 Circleback Pro | $60 | One year of recordings
+Fellow Business | $60 | HubSpot and Salesforce
+Read AI Pro | $60 | No playback of calls
 tl;dv Pro | $72 | CRM field mapping included
 Avoma Startup | $76 | Call scoring costs extra
 Fathom Business | $100 | Coaching and field sync included
 Grain Business | $116 | Free seats for people who only watch
 Sybill Pro | $120 | Summaries only; fields start on Business
+Bluedot Business | $128 | Video with no bot
 Omniscient | $236 | The CRM, lead lists and outreach are included
 ```
 
@@ -342,7 +476,10 @@ Then take one minute for consent. Rules vary by country and state, so check the 
 - **You're tired of typing after calls:** Omniscient, with Fathom as the recorder if you like it.
 - **Your CRM isn't on Fathom's list:** Fireflies.
 - **The whole company learns from customers:** Grain.
-- **You'd rather have no bot:** Granola.
+- **You'd rather have no bot:** Granola for text, or Bluedot for video.
+- **You want CRM sync on a small budget:** MeetGeek.
+- **A security team has to approve it:** Fellow.
+- **You want to speak better in meetings:** Read AI.
 - **A sales manager is joining:** Avoma, or Fathom Business.
 - **Emails take up your afternoons:** Sybill.
 - **You want your old meetings to come along:** Circleback.
@@ -358,9 +495,9 @@ You might also find these useful:
 
 ```faq
 Q: What is the best Fathom alternative?
-A: tl;dv is the closest swap, and it maps notes to CRM fields on a lower plan than Fathom does. Omniscient is the better pick for salespeople who want each call to update the deal and lead to a follow-up. Granola is best if you don't want a bot.
+A: tl;dv is the closest swap, and it maps notes to CRM fields on a lower plan than Fathom does. Omniscient is the better pick for salespeople who want each call to update the deal and lead to a follow-up. Granola and Bluedot are best if you don't want a bot.
 Q: Is there a free alternative to Fathom?
-A: tl;dv, Fireflies, Grain, Granola, Sybill and Circleback all have free plans. Fathom's own free plan is among the most generous, so check the limits on history and AI notes before you move.
+A: tl;dv, Fireflies, Grain, Granola, MeetGeek, Sybill, Read AI and Circleback all have free plans you can keep using. Fellow and Bluedot give you five free notes or meetings to try. Fathom's own free plan is among the most generous, so check the limits on history and AI notes before you move.
 Q: Can you use Fathom with Omniscient?
 A: Yes. Fathom records the call, and Omniscient turns the conversation into notes, deal updates and a follow-up draft. Your team can keep the recorder it knows.
 Q: Does Fathom limit CRM access?

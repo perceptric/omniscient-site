@@ -193,6 +193,42 @@
       "claim": "Omniscient for three people: 3 x 59 = $177 a month; contacts 3 x 500 = 1,500 a month",
       "status": "math",
       "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "insightly-monday",
+      "claim": "Insightly's Zapier triggers include an updated field on a record of a chosen object such as an opportunity, and it can create and update records; monday.com triggers include a changed column value and it can create items",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/monday/integrations/insightly (read December 31, 2026)"
+    },
+    {
+      "id": "insightly-plans",
+      "claim": "Insightly: Plus $29, Professional $49, Enterprise $99 a user a month billed yearly; $1,500 guided onboarding required; projects from Plus; workflows, lead routing and custom objects from Professional; up to 100 shareable dashboards on Professional; quotes and price books on Enterprise; QuickBooks and Xero",
+      "status": "supported",
+      "evidence": "https://www.insightly.com/pricing/ and https://www.insightly.com/crm/ (read December 30, 2026)"
+    },
+    {
+      "id": "folk-monday",
+      "claim": "folk's Zapier triggers include an updated custom field, such as a status, on a person or company; no ready-made template is listed for folk and monday.com",
+      "status": "supported",
+      "evidence": "https://zapier.com/apps/monday/integrations/folk (read December 31, 2026)"
+    },
+    {
+      "id": "folk-plans",
+      "claim": "folk: Standard $24, Premium $48 a user a month billed yearly; folkX, email, calendar and WhatsApp sync, pipeline views and unlimited contacts on every plan; deals, custom objects, sequences, API and Zapier from Premium",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (docs/blog-features.md, December 26, 2026)"
+    },
+    {
+      "id": "new-sums",
+      "claim": "Insightly Plus 3 x $29 = $87 a month, $1,044 a year, less than the $1,500 onboarding; Professional $49 - $29 = $20 more; folk Premium 3 x $48 = $144, twice the $24 Standard price",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "list-count",
+      "claim": "The list has 11 tools",
+      "status": "math",
+      "evidence": "count of the numbered reviews in this post"
     }
   ]
 }

@@ -1,0 +1,150 @@
+{
+ "evidence_scope": "Product and pricing pages of all 11 tools, plus US Department of Education, USAC and FTC pages, December 31, 2026",
+ "checked": "2026-12-31",
+ "claims": [
+  {
+   "id": "om-price",
+   "claim": "Omniscient costs $59 a seat a month billed yearly, or $71 monthly, on one plan with every feature; 14-day trial without a card",
+   "status": "supported",
+   "evidence": "https://www.tryomniscient.com/pricing/ (docs/blog-prices.md, re-read December 31, 2026)"
+  },
+  {
+   "id": "om-contacts",
+   "claim": "500 verified contacts a month with each seat and 4 cents for each extra one; 1,000 AI credits; one LinkedIn account and 2 prospecting agents per seat; a mobile number uses 10 contacts",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md, from tryomniscient.com/pricing read December 30, 2026"
+  },
+  {
+   "id": "om-features",
+   "claim": "Search of more than 800 million professionals, hiring signals, website visitors, email from your own mailbox with follow-ups that stop on a reply, custom fields, workflows, one timeline, Chrome extension, notes from Google Meet, Zoom and Teams transcripts",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md"
+  },
+  {
+   "id": "om-gaps",
+   "claim": "Omniscient has no phone dialer, quoting, proposal writing, e-signature or newsletters, and no industry-specific data",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md and .claude/skills/omniscient-positioning/SKILL.md"
+  },
+  {
+   "id": "linkedin-rule",
+   "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+   "status": "supported",
+   "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, in the shared fact sheets)"
+  },
+  {
+   "id": "salesnav",
+   "claim": "Sales Navigator Core $1,079.88 a year (about $89.99 a month) or $119.99 monthly, Advanced $1,799.88 or $159.99; CRM connection on Advanced Plus, by quote; job change alerts; no email addresses or phone numbers",
+   "status": "supported",
+   "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (read December 31, 2026, in docs/blog-tool-facts.md)"
+  },
+  {
+   "id": "hep",
+   "claim": "HigherEd Direct by Higher Education Publications: 150,000+ administrators at 4,400+ institutions, records checked by editors, 46,422 administrator changes from October 2025 to September 2026; 20 credits free, 50 for $49, 200 for $149, 1,000 for $599, one credit per contact, credits don't expire, no subscription, CSV export, custom packages from 5,000 credits",
+   "status": "supported",
+   "evidence": "https://hepinc.com/ and https://hepinc.com/pricing (read December 31, 2026)"
+  },
+  {
+   "id": "starbridge",
+   "claim": "Starbridge: sells to government, K-12 and higher education; buying signals, competitor spend, RFP finder and writer, sequences, contract vehicle access, Salesforce, HubSpot, Slack, Claude and ChatGPT; demo only",
+   "status": "supported",
+   "evidence": "https://starbridge.ai/ and https://starbridge.ai/features/integration (read December 31, 2026)"
+  },
+  {
+   "id": "burbio",
+   "claim": "Burbio: K-12 only; board minutes, budgets, bonds, RFPs, vendor payments, curriculum, construction and superintendent trackers, state grants, contacts with email and phone, daily or weekly alerts, MCP; demo and custom data preview",
+   "status": "supported",
+   "evidence": "https://about.burbio.com/ (read December 31, 2026)"
+  },
+  {
+   "id": "mch",
+   "claim": "MCH: 6,124,828 school personnel (more than 6 million) in the US and Canada, 4,764,885 school and district people with email (over 4.7 million), checked against NCES and state agencies, sample file, list builder, email deployment, DataLocity for education data",
+   "status": "supported",
+   "evidence": "https://www.mchdata.com/data/education/k-12-education and https://www.mchdata.com/services/integration/crm-integration-solutions (read December 31, 2026)"
+  },
+  {
+   "id": "agile",
+   "claim": "Agile Ed: only education since 2009, 18,000+ district profiles, Pre-K to higher ed plus public libraries, EdIntel, engagement channels, Salesforce integration, consultants in every engagement; no price shown",
+   "status": "supported",
+   "evidence": "https://agile-ed.com/ (read December 31, 2026)"
+  },
+  {
+   "id": "ipeds",
+   "claim": "IPEDS: free federal data on postsecondary institutions; custom files with up to 250 variables; institution lookup, Data Feedback Report, Trend Generator; and a free public school search from the same agency",
+   "status": "supported",
+   "evidence": "https://nces.ed.gov/ipeds/use-the-data and https://nces.ed.gov/ccd/schoolsearch/ (read December 31, 2026)"
+  },
+  {
+   "id": "loom",
+   "claim": "Loom: Starter $0 with 25 videos of up to 5 minutes; Business $18 and Business + AI $24 a user a month, billed monthly; transcripts in 50+ languages; viewer insights on Starter; password-protected videos and no branding from Business; AI titles and summaries on Business + AI",
+   "status": "supported",
+   "evidence": "https://www.loom.com/pricing (viewed in a browser with Monthly selected) (read December 31, 2026)"
+  },
+  {
+   "id": "element",
+   "claim": "Element451: plans from $20,000 a year, priced by enrollment and support tier; 400+ institutions; Element CRM and Bolt agents that work beside existing systems; application reading, fraud detection, landing pages, events, shared inbox",
+   "status": "supported",
+   "evidence": "https://element451.com/pricing and https://element451.com/ (read December 31, 2026)"
+  },
+  {
+   "id": "slate",
+   "claim": "Slate by Technolutions is used by 2,000+ colleges and universities",
+   "status": "supported",
+   "evidence": "https://technolutions.com/ (read December 31, 2026)"
+  },
+  {
+   "id": "keystone",
+   "claim": "Keystone: 100M+ (100 million) student visitors a year, 5,000 partner institutions, Keystone Hub, social and email campaigns, lead nurturing, student fairs in the UK and Nordics, up to 11 languages; by request",
+   "status": "supported",
+   "evidence": "https://www.keg.com/higher-education-marketing (read December 31, 2026)"
+  },
+  {
+   "id": "ferpa",
+   "claim": "FERPA gives parents, and students from 18 or in college, rights over education records; the department has a page for edtech vendors",
+   "status": "supported",
+   "evidence": "https://studentprivacy.ed.gov/faq/what-ferpa and https://studentprivacy.ed.gov/audience/education-technology-vendors (read December 31, 2026)"
+  },
+  {
+   "id": "erate",
+   "claim": "E-Rate applicants must wait at least 28 days after certifying FCC Form 470 before choosing a provider",
+   "status": "supported",
+   "evidence": "https://www.usac.org/e-rate/applicant-process/competitive-bidding/ (read December 31, 2026)"
+  },
+  {
+   "id": "eandi",
+   "claim": "E&I is a purchasing cooperative with contracts for higher education and K-12 members",
+   "status": "supported",
+   "evidence": "https://www.eandi.org/ (read December 31, 2026)"
+  },
+  {
+   "id": "canspam",
+   "claim": "US commercial email needs honest subject lines, a postal address and a way to opt out; it covers business email",
+   "status": "supported",
+   "evidence": "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business (read December 31, 2026, in the shared claim logs; the page refused automated requests later that day)"
+  },
+  {
+   "id": "seats",
+   "claim": "Three Omniscient seats cost $177 a month",
+   "status": "math",
+   "evidence": "3 x $59 = $177"
+  },
+  {
+   "id": "list",
+   "claim": "60 colleges with 3 people each is 180 people, which a 200-credit pack at $149 covers",
+   "status": "math",
+   "evidence": "60 x 3 = 180; 180 is under 200"
+  },
+  {
+   "id": "revenue",
+   "claim": "2 contracts at $24,000 a year is $48,000",
+   "status": "math",
+   "evidence": "2 x $24,000. The price, 12 meetings, 4 pilots and 2 contracts are examples"
+  },
+  {
+   "id": "samples",
+   "claim": "61% retention, 90 or 900 colleges, ten target schools, 30 miles, a four-minute video, five customers, a list of 60 colleges and the dates in the calendar",
+   "status": "example",
+   "evidence": "Sample sizes for illustration"
+  }
+ ]
+}

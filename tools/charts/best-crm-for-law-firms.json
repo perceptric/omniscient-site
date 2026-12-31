@@ -7,13 +7,49 @@
   "label": "Price a month for five people",
   "title": "What a five-person firm pays each month",
   "rows": [
-   {"label": "HubSpot", "logo": "hubspot.com", "value": 100, "display": "$100+"},
-   {"label": "Capsule", "logo": "capsulecrm.com", "value": 180, "display": "$180"},
-   {"label": "Omniscient", "logo": "tryomniscient.com", "value": 295, "display": "$295", "hero": true},
-   {"label": "Lawcus", "value": 395, "display": "$395"},
-   {"label": "PracticePanther", "value": 445, "display": "$445"},
-   {"label": "CosmoLex", "value": 495, "display": "$495"},
-   {"label": "MyCase", "value": 500, "display": "$500"}
+   {
+    "label": "HubSpot",
+    "logo": "hubspot.com",
+    "value": 100,
+    "display": "$100+"
+   },
+   {
+    "label": "Capsule",
+    "logo": "capsulecrm.com",
+    "value": 180,
+    "display": "$180"
+   },
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 295,
+    "display": "$295",
+    "hero": true
+   },
+   {
+    "label": "Lawcus",
+    "value": 395,
+    "display": "$395",
+    "logo": "lawcus.com"
+   },
+   {
+    "label": "PracticePanther",
+    "value": 445,
+    "display": "$445",
+    "logo": "practicepanther.com"
+   },
+   {
+    "label": "CosmoLex",
+    "value": 495,
+    "display": "$495",
+    "logo": "cosmolex.com"
+   },
+   {
+    "label": "MyCase",
+    "value": 500,
+    "display": "$500",
+    "logo": "mycase.com"
+   }
   ],
   "foot": "HubSpot Starter, Capsule Growth, Lawcus Elite, PracticePanther Business, CosmoLex Core, MyCase Pro. HubSpot starts at $20 a seat; the rest are billed yearly."
  },
@@ -26,12 +62,37 @@
   "title": "From the first call to an open matter",
   "cols": 2,
   "items": [
-   {"icon": "phone", "name": "Answer the inquiry", "text": "Reply the same day and note who sent them"},
-   {"icon": "users", "name": "Ask for the names", "text": "Everyone involved, and the type of matter"},
-   {"icon": "shield", "name": "Check for conflicts", "text": "Before you hear the full story", "out": "Stop there"},
-   {"icon": "calendar", "name": "Hold the consultation", "text": "Book it with a reminder the day before"},
-   {"icon": "pencil", "name": "Send the agreement", "text": "Follow up if it isn't signed in two days"},
-   {"icon": "briefcase", "name": "Open the matter", "text": "Pass the names, notes and source along"}
+   {
+    "icon": "phone",
+    "name": "Answer the inquiry",
+    "text": "Reply the same day and note who sent them"
+   },
+   {
+    "icon": "users",
+    "name": "Ask for the names",
+    "text": "Everyone involved, and the type of matter"
+   },
+   {
+    "icon": "shield",
+    "name": "Check for conflicts",
+    "text": "Before you hear the full story",
+    "out": "Stop there"
+   },
+   {
+    "icon": "calendar",
+    "name": "Hold the consultation",
+    "text": "Book it with a reminder the day before"
+   },
+   {
+    "icon": "pencil",
+    "name": "Send the agreement",
+    "text": "Follow up if it isn't signed in two days"
+   },
+   {
+    "icon": "briefcase",
+    "name": "Open the matter",
+    "text": "Pass the names, notes and source along"
+   }
   ]
  }
 ]

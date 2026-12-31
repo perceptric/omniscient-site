@@ -211,6 +211,36 @@
       "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
       "status": "supported",
       "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
+    },
+    {
+      "id": "freshsales",
+      "claim": "Freshsales a user a month billed annually: Growth $9 with phone, chat, email, kanban view, lifecycle stages, templates, custom fields, basic workflows; Pro $39 with sales sequences, contact scoring, deal insights, territories; Enterprise $59; Freddy AI Agent 500 sessions included once, then $49 per 100",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "copper",
+      "claim": "Copper a seat a month billed annually: Basic $23 without sales opportunities or leads, 2,500 contacts; Professional $59 with 15,000 contacts, workflow automation, bulk email, reports; Business $99 with email series; Gmail extension on every plan",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (docs/blog-prices.md, re-read December 26, 2026)"
+    },
+    {
+      "id": "ff-freshsales",
+      "claim": "Notes, summaries and transcripts under the contact, linked to leads, contacts or deals, optional new contacts, recording link, action item tracking, resync of past meetings",
+      "status": "supported",
+      "evidence": "https://fireflies.ai/integrations/crm/freshsales (read December 31, 2026)"
+    },
+    {
+      "id": "ff-copper",
+      "claim": "Logs under contacts, leads or opportunities with transcript, recording and notes; new contacts if enabled",
+      "status": "supported",
+      "evidence": "https://fireflies.ai/integrations/crm/copper (read December 31, 2026)"
+    },
+    {
+      "id": "new-math",
+      "claim": "Freshsales 5 x 9 = $45, Pro is 39 - 9 = $30 more; Copper 5 x 59 = $295, 5 x 23 = $115, 59 - 23 = $36 more; the list covers 11 CRMs",
+      "status": "math",
+      "evidence": "Prices in this log"
     }
   ]
 }

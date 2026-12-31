@@ -1,25 +1,25 @@
 ---
-title: "10 Best B2B Data Providers in 2027"
+title: "11 Best B2B Data Providers in 2027"
 slug: best-b2b-data-providers
 target_keyword: "b2b data providers"
-meta_description: "Compare the 10 best B2B data providers in 2027 by what they sell, what a credit buys and what it costs, plus a way to test each one on your own market first."
+meta_description: "Compare the 11 best B2B data providers in 2027 by what they sell, what a credit buys and what it costs, plus a way to test each one on your own market first."
 type: best-of
 topic: crm
 updated: 2026-12-31
-summary: "10 B2B data providers compared, with prices, what one credit buys, a test you can run on your own market, and a short note on privacy rules."
+summary: "11 B2B data providers compared, with prices, what one credit buys, a test you can run on your own market, and a short note on privacy rules."
 ---
 
-# 10 Best B2B Data Providers in 2027
+# 11 Best B2B Data Providers in 2027
 
 You know which companies you'd like to sell to, and you need the names, emails and phone numbers of the right people there. B2B data providers sell exactly that. The hard part is choosing one, because most of them promise hundreds of millions of contacts, and that number says little about the few thousand people you care about.
 
-This guide compares 10 B2B data providers. You'll see what each one is, what a credit buys, its main features, and its pros and cons. After the reviews, there's a test with worked numbers that shows which provider is right for your market, and a short note on privacy rules.
+This guide compares 11 B2B data providers. You'll see what each one is, what a credit buys, its main features, and its pros and cons. After the reviews, there's a test with worked numbers that shows which provider is right for your market, and a short note on privacy rules.
 
 ## What kind of B2B data do you need?
 
 "B2B data" covers a few different products, and it's easy to pay for the wrong one. Most buyers are looking for one of these:
 
-- **A contact database with a search screen:** You filter by job title, industry and location, then save the people who fit. This is what most people mean by B2B contact database software. ZoomInfo, Cognism, Apollo, Lusha, UpLead and Omniscient all work this way.
+- **A contact database with a search screen:** You filter by job title, industry and location, then save the people who fit. This is what most people mean by B2B contact database software. ZoomInfo, Cognism, Apollo, SalesIntel, Lusha, UpLead and Omniscient all work this way.
 - **A lookup tool:** You already know the person or the company, and you need an email or a phone number. RocketReach and Hunter are good at this.
 - **Raw data for your own product:** A developer pulls records through an API, which is a way for two programs to exchange data. People Data Labs and Coresignal sell this.
 
@@ -43,13 +43,14 @@ Provider | An email | A mobile number
 {hunter.io} Hunter | 1 | [- Not on the plan list]
 ```
 
-## The 10 best B2B data providers
+## The 11 best B2B data providers
 
 ```tools
 Omniscient | tryomniscient.com | An agentic CRM with a contact database and outreach built in | [$59 per seat a month, billed yearly](/pricing/) | Teams that need contacts and a place to work them
 ZoomInfo | zoominfo.com | Company and contact data with buying signals | From [$3,000 a year](https://www.zoominfo.com/pricing) | Larger teams that sell mostly in the US
 Cognism | cognism.com | Contact database with phone-checked mobiles | [Custom](https://www.cognism.com/pricing) | Teams that call people in Europe
 Apollo | apollo.io | Contact database with email and calling built in | [$0](https://www.apollo.io/pricing), or $49 per seat a month billed yearly | Small teams that want data and outreach
+SalesIntel | salesintel.io | Human-checked contact database with no credit limits | [Custom](https://salesintel.io/pricing/) | Teams that look up contacts all day
 Lusha | lusha.com | Contact database with a browser extension | [$0](https://www.lusha.com/pricing/), or $37.45 a month billed yearly | One or two people who need quick answers
 UpLead | uplead.com | Contact database that checks emails at download | [$74 a month, billed yearly](https://www.uplead.com/pricing/) | Clean email lists for one user
 RocketReach | rocketreach.co | Lookup tool for emails and phone numbers | [$399 a year](https://rocketreach.co/pricing) | Finding named people
@@ -132,7 +133,7 @@ Here are ZoomInfo's main features:
 
 **Cons**
 
-- **The highest starting price here:** $3,000 a year is a lot for two or three people.
+- **The highest published starting price here:** $3,000 a year is a lot for two or three people.
 - **Work pauses without credits:** If the pool runs out, tasks stop until you add more.
 
 ZoomInfo fits a company with several teams using the same data all year. If you only need a few hundred contacts a month, start with a smaller provider and come back when you outgrow it.
@@ -203,7 +204,41 @@ Here are Apollo's main features:
 
 Apollo is a good match for a small team that emails first and calls second. Three seats on Basic cost $147 a month, billed yearly.
 
-### 5. Lusha
+### 5. SalesIntel
+
+- **Best for:** Teams that look up a lot of contacts and don't want to count credits
+- **Pricing:** Custom pricing, through sales. One plan with unlimited users
+
+[SalesIntel](https://salesintel.io/) is a B2B data platform with a contact database that's checked by human researchers. It lists over 200 million contacts and more than 54 million verified mobile numbers, along with company details and the technology each company uses.
+
+Its pricing works differently from most of this list. Exports and enrichment aren't limited by credits, and you can add as many colleagues as you like. That's useful if sales, marketing and operations all need the data, or if you regularly fill in missing details across a large CRM.
+
+When a person or company is missing, you can ask its researchers to find them. This service is called Research on Demand, and each user gets 10 requests a month.
+
+Here are SalesIntel's main features:
+
+- **Contacts with email and mobile:** included in the plan
+- **Company size, industry and technology:** included in the plan
+- **RevDriver+ extension:** look people up from your browser
+- **Contact, company and inbound lead enrichment:** included in the plan
+- **CRM and outreach connections:** Salesforce, HubSpot, Microsoft Dynamics, Zoho, Salesloft and Outreach
+- **Advanced intent data and website visitor tracking:** paid add-ons
+
+**Pros**
+
+- **No credits to ration:** A rep can look up a mobile number without using up the team's allowance.
+- **People fill the gaps:** You can request a contact the database doesn't have.
+- **Support is included:** Every customer gets onboarding and a customer success manager.
+
+**Cons**
+
+- **No public price:** You'll need a sales call before you can compare it with ZoomInfo.
+- **Research requests are limited:** At 10 a user each month, they're for important accounts only.
+- **Buying signals cost more:** Basic intent is included, and the advanced version is an add-on.
+
+Choose SalesIntel if several people use contact data every day and credits keep running out. For one or two people with a short list, Lusha or UpLead costs less and shows its price.
+
+### 6. Lusha
 
 - **Best for:** One or two people who need a phone number or email quickly
 - **Pricing:** Free with 40 credits a month. Billed yearly, Starter is $37.45 a month with 400 credits and Pro is $52.45 with 600
@@ -235,7 +270,7 @@ Here are Lusha's main features:
 
 Lusha works well for a founder or a single rep with a short list. A team that needs thousands of records a month will find larger allowances elsewhere.
 
-### 6. UpLead
+### 7. UpLead
 
 - **Best for:** One person who wants clean email lists
 - **Pricing:** Essentials is $74 a month billed yearly or $99 monthly. Plus is $149 or $199. Professional is custom pricing, through sales
@@ -267,7 +302,7 @@ Here are UpLead's main features:
 
 UpLead is worth it for a short list of large accounts, where a bounce is costly. For high volumes, Hunter or Apollo will be cheaper.
 
-### 7. RocketReach
+### 8. RocketReach
 
 - **Best for:** Finding the details of people you can already name
 - **Pricing:** Billed yearly, Essentials is $399 a year, Pro + Phone is $899 and Ultimate + Phone is $1,699. Billed monthly, they're $69, $119 and $209 a month
@@ -300,7 +335,7 @@ Here are RocketReach's main features:
 
 Pick RocketReach if your list already has names on it. If you're still working out who to contact, a database with a stronger search is the better start.
 
-### 8. Hunter
+### 9. Hunter
 
 - **Best for:** Teams that work only by email and want to know where each address came from
 - **Pricing:** Free with 50 credits a month. Billed yearly, Starter is $34 a month, Growth is $104 and Scale is $209
@@ -331,7 +366,7 @@ Here are Hunter's main features:
 
 Hunter is a low-cost choice for email outreach, content partnerships and press lists. If phone calls bring in your deals, choose Cognism or Lusha.
 
-### 9. People Data Labs
+### 10. People Data Labs
 
 - **Best for:** Developers adding people and company data to a product
 - **Pricing:** Free for up to 100 records a month, with contact details hidden. Pro starts at $98 a month for 350 records, and Enterprise is custom pricing, through sales
@@ -361,7 +396,7 @@ Here are People Data Labs' main features:
 
 Choose People Data Labs when data is a part you're building with. If you need a list for next week's calls, one of the ready-made databases will get you there sooner.
 
-### 10. Coresignal
+### 11. Coresignal
 
 - **Best for:** Research, investment and custom scoring based on public data
 - **Pricing:** Mini is $49 a month with 2,500 credits, Starter is $199 with 12,000 and Pro is $499 with 35,000, billed monthly
@@ -444,6 +479,7 @@ Before you sign, ask where the data comes from, whether people are told they're 
 
 - **Several teams share the data all year:** ZoomInfo.
 - **You phone people in Europe:** Cognism.
+- **Many people look up contacts every day:** SalesIntel, which has no credit limit on exports.
 - **You want data and outreach at a low price:** Apollo.
 - **You also need a CRM to keep it all in:** Omniscient.
 - **You need a few numbers a week:** Lusha, or RocketReach if you know the names.

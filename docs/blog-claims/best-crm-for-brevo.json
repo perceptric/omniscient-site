@@ -211,6 +211,54 @@
       "claim": "3 x 500 = 1,500 verified contacts; $177 + Brevo Standard $18 = $195; $177 / $87 = 2.03, about twice Salesflare",
       "status": "math",
       "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "brevo-bigin",
+      "claim": "Bigin and Brevo: contacts sync between the two, workflows with Zapier, Zoho Flow or Brevo inbound webhooks",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/integrations/bigin/ (read December 31, 2026)"
+    },
+    {
+      "id": "brevo-monday",
+      "claim": "monday.com and Brevo: contact sync, campaign performance in boards, emails when item statuses change; Enterprise experts handle setup through Zapier or another platform such as Make",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/integrations/monday-com/ (read December 31, 2026)"
+    },
+    {
+      "id": "brevo-odoo-sync",
+      "claim": "Odoo and Brevo: real-time contact list sync; create, schedule and track campaigns from Odoo; campaigns triggered by orders and renewals; TeqStars connector is a paid add-on",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/integrations/odoo/ (read December 31, 2026)"
+    },
+    {
+      "id": "odoo-connector",
+      "claim": "The TeqStars Brevo connector is listed at $319.78, about $320",
+      "status": "supported",
+      "evidence": "https://apps.odoo.com/apps/modules/browse?search=brevo (read December 31, 2026)"
+    },
+    {
+      "id": "bigin",
+      "claim": "Bigin: Free for 1 user, 500 records, 3 automations; Express $7 a user a month billed yearly, 50,000 records, 3 pipelines, 30 automations, email and WhatsApp; Premier $12, 5 pipelines, 50 automations, sequences; phone, web forms and booking page on every plan",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html (read December 31, 2026)"
+    },
+    {
+      "id": "monday",
+      "claim": "monday CRM a seat a month billed yearly: Basic $12 with 1,000 contacts and deals, Standard $17 with 10,000 and 250 automations a month, Pro $28 with 100,000, 25,000 automations and sequences; from 3 seats, packs of 3 and 5; unlimited free viewers",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (docs/blog-tool-facts.md, read December 27, 2026)"
+    },
+    {
+      "id": "odoo",
+      "claim": "Odoo list prices billed yearly: one app free with unlimited users, Standard $31.10 a user a month, Custom $61; Standard is hosted on Odoo Online without custom modules; Custom can use Odoo.sh, hosting not included, or on-premise",
+      "status": "supported",
+      "evidence": "https://www.odoo.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "new-math",
+      "claim": "Three people: Bigin 3 x 7 = $21, plus $18 = $39; monday Standard 3 x 17 = $51, plus $18 = $69; Odoo Custom 3 x 61 = $183, plus $18 = $201; the list covers 11 CRMs",
+      "status": "math",
+      "evidence": "Prices in this log"
     }
   ]
 }

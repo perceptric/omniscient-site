@@ -70,7 +70,7 @@
     },
     {
       "id": "count",
-      "claim": "The list covers 8 tools",
+      "claim": "The list covers 12 tools",
       "status": "supported",
       "evidence": "docs/blog-prices.md"
     },
@@ -145,6 +145,66 @@
       "claim": "Omniscient for seven people: 7 x 59 = $413 a month; contacts 7 x 500 = 3,500 a month",
       "status": "math",
       "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "odoo-multi",
+      "claim": "Odoo multi-company: several companies in one database, users get access to one or more, company selector can select several at once, contacts shared by default and restricted with the Company field, quotations and invoices visible only in their company, inter-company transactions create matching orders or bills; enabling it on Standard triggers an upsell to Custom",
+      "status": "supported",
+      "evidence": "https://www.odoo.com/documentation/19.0/applications/general/companies/multi_company.html (read December 31, 2026)"
+    },
+    {
+      "id": "odoo-price",
+      "claim": "Odoo list prices billed yearly: Standard $31.10 and Custom $61 a user a month, all apps included; Multi-Company and External API on Custom",
+      "status": "supported",
+      "evidence": "https://www.odoo.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "odoo-crm",
+      "claim": "Odoo CRM has a pipeline board, AI lead scoring and quotations",
+      "status": "supported",
+      "evidence": "https://www.odoo.com/app/crm (read December 31, 2026)"
+    },
+    {
+      "id": "highlevel",
+      "claim": "HighLevel: Starter $97 a month or $970 a year with 3 sub-accounts; Unlimited $297 a month with unlimited sub-accounts; unlimited users and contacts; CRM and pipelines, website builder, email and SMS, calendars, workflow automation; calls, texts, emails and some AI billed by use; WhatsApp $10 a month per sub-account",
+      "status": "supported",
+      "evidence": "https://www.gohighlevel.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "highlevel-transfer",
+      "claim": "A HighLevel sub-account can be transferred whole to another agency account with contacts and conversations; phone numbers and email services are handled separately",
+      "status": "supported",
+      "evidence": "https://help.gohighlevel.com/support/solutions/articles/155000002031-sub-account-transfer-guide (read December 31, 2026)"
+    },
+    {
+      "id": "close-orgs",
+      "claim": "Close additional organizations are completely separate with no data sharing; Growth and Scale come with two in total, others $50 a month each; always on the same plan as the primary; admins add users; users switch with a toggle",
+      "status": "supported",
+      "evidence": "https://help.close.com/account-management/secondary-organization (read December 31, 2026)"
+    },
+    {
+      "id": "close-plans",
+      "claim": "Close Essentials $35 and Growth $99 a user a month yearly; calling, texts and unlimited leads on Essentials, workflows and Power Dialer from Growth; usage billed on top",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "nutshell-plans",
+      "claim": "Nutshell Pro $42 with 5 pipelines and sales automation, Business $59 with 10, Enterprise unlimited, a user a month yearly; unlimited contacts, forms and landing pages on every plan; Proposals and Invoices $79 a month; free onboarding and data migration",
+      "status": "supported",
+      "evidence": "https://www.nutshell.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "nutshell-visibility",
+      "claim": "Nutshell pipeline visibility is on Business and above; restricts a pipeline to chosen users or teams; its leads leave lists, reports and dashboards; a person assigned to a lead can still see it",
+      "status": "supported",
+      "evidence": "https://support.nutshell.com/en/articles/16121568-pipelines-manage-pipeline-visibility (read December 31, 2026)"
+    },
+    {
+      "id": "new-math",
+      "claim": "Seven people: Odoo Custom 7 x 61 = $427; HighLevel 970 / 12 = about $81; Close Essentials 7 x 35 = $245, plus 2 x 50 = $345; Nutshell Pro 7 x 42 = $294, Business 7 x 59 = $413, difference 59 - 42 = $17",
+      "status": "math",
+      "evidence": "The pricing pages above"
     }
   ]
 }

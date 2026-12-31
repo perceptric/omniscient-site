@@ -1,0 +1,18 @@
+[
+ {"file":"who-decides.svg","svgTitle":"Five people in a college purchase","desc":"The department lead needs proof it helps students. IT needs security and sign-on answers. Procurement needs a contract route. The budget owner needs a yearly cost. Legal needs a student data agreement.","type":"cards","label":"One college purchase","title":"Five people, five questions","cols":2,
+  "items":[
+   {"icon":"users","name":"Department lead","text":"Will this help our students and staff?"},
+   {"icon":"plug","name":"IT and security","text":"Does it work with our sign-on? Is it safe?"},
+   {"icon":"file","name":"Procurement","text":"Which contract can we buy it on?"},
+   {"icon":"dollar","name":"Budget owner","text":"What does it cost each year?"},
+   {"icon":"check","name":"Legal","text":"How is student data protected?"}
+  ]},
+ {"file":"budget-year.svg","svgTitle":"A college sales year counted back from July 1","desc":"August: choose colleges. October: first meetings. January: run a pilot. March: help with the budget request. July: sign and set up.","type":"flow","label":"If the budget year starts July 1","title":"Count back from the day the money opens","prefix":"Step",
+  "items":[
+   {"icon":"search","name":"August","text":"Choose your colleges"},
+   {"icon":"chat","name":"October","text":"First conversations"},
+   {"icon":"check","name":"January","text":"Run a small pilot"},
+   {"icon":"dollar","name":"March","text":"Help with the budget request"},
+   {"icon":"file","name":"July","text":"Sign and set up"}
+  ]}
+]

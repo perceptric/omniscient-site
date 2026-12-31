@@ -253,6 +253,78 @@
       "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
       "status": "supported",
       "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
+    },
+    {
+      "id": "pd-copper",
+      "claim": "Create from Copper opportunities, people, companies or leads; details and custom fields fill in; statuses sent, expired, completed or awaiting approval; files stay out of Copper storage",
+      "status": "supported",
+      "evidence": "https://www.pandadoc.com/integrations/crm/copper-formerly-prosperworks/ (read December 31, 2026)"
+    },
+    {
+      "id": "copper-plans",
+      "claim": "Copper: Basic $23, Professional $59, Business $99 a seat a month billed yearly; PandaDoc, workflows, reports and won or lost tracking from Professional; 15,000 contacts on Professional; Drive sync, extension and task automation on every plan",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (read December 26, 2026; docs/blog-prices.md)"
+    },
+    {
+      "id": "pd-monday",
+      "claim": "Create, send, track and eSign PandaDoc documents inside monday CRM with variables from the board and real-time notifications",
+      "status": "supported",
+      "evidence": "https://www.pandadoc.com/integrations/crm/mondaydotcom/ (read December 31, 2026)"
+    },
+    {
+      "id": "monday-plans",
+      "claim": "monday CRM: Basic $12, Standard $17, Pro $28 a seat a month billed yearly; seat packs of 3, 5, 10; Basic 5 columns a board and 1,000 contacts and deals; 250 automations on Standard, 25,000 on Pro; sequences on Pro",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (read December 26 and 27, 2026; docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "pd-salesmate",
+      "claim": "Built by Salesmate; create and share proposals, contracts and quotes in Salesmate; see when a prospect clicked, changed or signed; automate follow-up tasks and post-signature workflows",
+      "status": "supported",
+      "evidence": "https://www.pandadoc.com/integrations/crm/salesmate/ (read December 31, 2026)"
+    },
+    {
+      "id": "salesmate-plans",
+      "claim": "Salesmate billed yearly: Basic $23, Pro $39, Business $63 a user a month; Smart Flows on every plan with 5,000 credits a user a month on Basic; products, quotes and sequences from Pro; power dialer and custom modules on Business; calling and texting as add-ons; 15-day trial with unlimited teammates",
+      "status": "supported",
+      "evidence": "https://www.salesmate.io/pricing/ (read December 31, 2026), in a browser for the yearly toggle"
+    },
+    {
+      "id": "pd-dynamics",
+      "claim": "Product and pricing data go into proposals; tracks when documents are received, read and signed; central template library",
+      "status": "supported",
+      "evidence": "https://www.pandadoc.com/integrations/crm/microsoft-dynamics-crm/ (read December 31, 2026)"
+    },
+    {
+      "id": "dynamics-plans",
+      "claim": "Dynamics 365 Sales: Professional $65, Enterprise $105, Premium $150 a user a month, paid yearly; Microsoft 365 and dashboards on every plan; limited customization on Professional; Copilot from Enterprise; enrichment and recommended actions on Premium",
+      "status": "supported",
+      "evidence": "https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "pd-brevo",
+      "claim": "Create from Brevo records; deal amount, company and contact fields fill in; changes to the deal update documents in progress; notes logged when sent, viewed or completed; signed PDF attached",
+      "status": "supported",
+      "evidence": "https://www.pandadoc.com/integrations/crm/brevo/ (read December 31, 2026)"
+    },
+    {
+      "id": "brevo-plans",
+      "claim": "Brevo: free plan with a sales pipeline; Starter $9 and Standard $18 a month with 1 seat included, up to 3 seats on Standard; Professional $499 a month with 10 seats; marketing automation from Standard; WhatsApp and contact scoring from Professional",
+      "status": "supported",
+      "evidence": "https://www.brevo.com/pricing/, https://www.brevo.com/pricing.md and https://www.brevo.com/products/sales-platform/ (read December 31, 2026)"
+    },
+    {
+      "id": "new-four",
+      "claim": "Four people: Copper 4 x $59 = $236; monday CRM 5 x $12 = $60 and 5 x $17 = $85; Salesmate 4 x $23 = $92 and 4 x $39 = $156; Dynamics 4 x $65 = $260, and $65 is more than 3 x $20",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "new-example",
+      "claim": "A 30-day quote and a school board that meets once a month",
+      "status": "example",
+      "evidence": "a sample situation"
     }
   ]
 }

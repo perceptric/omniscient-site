@@ -1,0 +1,150 @@
+{
+ "evidence_scope": "Product and pricing pages of all 12 tools, IRS and Department of Labor pages, and federal regulations at Cornell LII, December 31, 2026",
+ "checked": "2026-12-31",
+ "claims": [
+  {
+   "id": "om-price",
+   "claim": "Omniscient costs $59 a seat a month billed yearly, or $71 monthly, on one plan with every feature; 14-day trial without a card",
+   "status": "supported",
+   "evidence": "https://www.tryomniscient.com/pricing/ (docs/blog-prices.md, re-read December 31, 2026)"
+  },
+  {
+   "id": "om-contacts",
+   "claim": "500 verified contacts a month with each seat and 4 cents for each extra one; 1,000 AI credits; one LinkedIn account and 2 prospecting agents per seat; a mobile number uses 10 contacts",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md, from tryomniscient.com/pricing read December 30, 2026"
+  },
+  {
+   "id": "om-features",
+   "claim": "Search of more than 800 million professionals, hiring signals, website visitors, email from your own mailbox with follow-ups that stop on a reply, custom fields, workflows, one timeline, Chrome extension, notes from Google Meet, Zoom and Teams transcripts",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md"
+  },
+  {
+   "id": "om-gaps",
+   "claim": "Omniscient has no phone dialer, quoting, proposal writing, e-signature or newsletters, and no industry-specific data",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md and .claude/skills/omniscient-positioning/SKILL.md"
+  },
+  {
+   "id": "linkedin-rule",
+   "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+   "status": "supported",
+   "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, in the shared fact sheets)"
+  },
+  {
+   "id": "salesnav",
+   "claim": "Sales Navigator Core $1,079.88 a year (about $89.99 a month) or $119.99 monthly, Advanced $1,799.88 or $159.99; CRM connection on Advanced Plus, by quote; job change alerts; no email addresses or phone numbers",
+   "status": "supported",
+   "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (read December 31, 2026, in docs/blog-tool-facts.md)"
+  },
+  {
+   "id": "ignition",
+   "claim": "Ignition yearly billing: Solo $39 a month (under $150,000 revenue, 20 active clients), Core $109 (50 active clients, 3 users), Pro $239 (350, 15 users, client portal, projects), Pro+ $439 (deals pipeline); monthly billing $49, $169, $289, $549; deals pipeline and online forms $49 a month as add-ons; bulk proposals from Core",
+   "status": "supported",
+   "evidence": "https://www.ignitionapp.com/pricing (both toggles viewed in a browser) (read December 31, 2026)"
+  },
+  {
+   "id": "anchor",
+   "claim": "Anchor: $5 per successful payment, no subscription, unlimited clients, seats and proposals, ACH free, cards 2.9% + $0.30 paid by clients by default, QuickBooks Online and Xero, automated yearly increases",
+   "status": "supported",
+   "evidence": "https://www.sayanchor.com/pricing (read December 31, 2026)"
+  },
+  {
+   "id": "alignable",
+   "claim": "Alignable: Guest $0; Member $29 a month or $23 billed yearly, 15 new connections; Premium $49, 25 new connections and inbound button; US and Canada; Allie drafts and you approve",
+   "status": "supported",
+   "evidence": "https://www.alignable.com/pricing and https://www.alignable.com/ (read December 31, 2026)"
+  },
+  {
+   "id": "taxplaniq",
+   "claim": "TaxPlanIQ from $397 (Basic, 12 plans a year, 1 user), $697 (Standard, 2 users), $997 (Growth, 5 users) monthly, or $337, $592 and $847 billed yearly; more than 130 strategies; projections, reviews and email templates on Growth; AI assistant on Standard and Growth",
+   "status": "supported",
+   "evidence": "https://www.taxplaniq.com/pricing and https://www.taxplaniq.com/ (both toggles viewed in a browser) (read December 31, 2026)"
+  },
+  {
+   "id": "5500",
+   "claim": "Form 5500 filings, which cover 401(k) and other benefit plans, can be searched and downloaded as data sets at no charge, $0",
+   "status": "supported",
+   "evidence": "https://www.dol.gov/agencies/ebsa/employers-and-advisers/plan-administration-and-compliance/reporting-and-filing/form-5500 (read December 31, 2026)"
+  },
+  {
+   "id": "audit",
+   "claim": "Plans with fewer than 100 participants can have the independent accountant's examination waived, with conditions",
+   "status": "supported",
+   "evidence": "https://www.law.cornell.edu/cfr/text/29/2520.104-46 (read December 31, 2026)"
+  },
+  {
+   "id": "levitate",
+   "claim": "Levitate: accounting edition; one plan with every feature, price from sales; AI email campaigns per client, Keep in Touch, texting, social posts, Google reviews, secure upload links, Success Specialist",
+   "status": "supported",
+   "evidence": "https://www.levitate.ai/industry/accounting and https://www.levitate.ai/plans (read December 31, 2026)"
+  },
+  {
+   "id": "xero",
+   "claim": "Xero advisor directory lists firms with trained staff and eight or more clients on Xero; the partner program is free to join, $0, and includes a free Xero subscription for the practice",
+   "status": "supported",
+   "evidence": "https://www.xero.com/us/advisors/ and https://www.xero.com/us/partner-programme/ (read December 31, 2026)"
+  },
+  {
+   "id": "cpasite",
+   "claim": "CPA Site Solutions: Silver $90, Gold $111, Platinum $137, Diamond $166.50 a month; 60-day trial on the first three; 69 designs on Silver, 160+ on Gold; portal and newsletter on every plan; traffic statistics and secure email from Platinum; call tracking and reputation monitoring on Diamond",
+   "status": "supported",
+   "evidence": "https://www.cpasitesolutions.com/pricing/ (read December 31, 2026)"
+  },
+  {
+   "id": "calendly",
+   "claim": "Calendly: Free with one event type and one calendar; reminders from Standard; round-robin on Teams; Standard $12 monthly or $10 yearly; Teams $20 or $16",
+   "status": "supported",
+   "evidence": "https://calendly.com/pricing (read December 31, 2026)"
+  },
+  {
+   "id": "crunchbase",
+   "claim": "Crunchbase Pro $49 a month billed annually for the first year, or $99 monthly; funding data, company profiles, saved searches, Chrome extension",
+   "status": "supported",
+   "evidence": "https://www.crunchbase.com/buy/select-product (read December 31, 2026, in facts-best-saas-sales-tools.md)"
+  },
+  {
+   "id": "7216",
+   "claim": "Section 7216 rules: preparers may keep a list with contact details, entity type and form number to solicit return preparation; it can't be used to solicit other services without consent",
+   "status": "supported",
+   "evidence": "https://www.law.cornell.edu/cfr/text/26/301.7216-2 and https://www.irs.gov/tax-professionals/section-7216-information-center (read December 31, 2026)"
+  },
+  {
+   "id": "c230",
+   "claim": "Circular 230 section 10.30: no false or misleading statements; a lawful solicitation must be identified as such and, if applicable, name the source used to choose the recipient",
+   "status": "supported",
+   "evidence": "https://www.law.cornell.edu/cfr/text/31/10.30 (read December 31, 2026)"
+  },
+  {
+   "id": "ten",
+   "claim": "10 clients: $900 x 10 = $9,000; $400 x 12 x 10 = $48,000; $850 x 12 x 10 = $102,000",
+   "status": "math",
+   "evidence": "Sample fees multiplied out"
+  },
+  {
+   "id": "anchormath",
+   "claim": "25 payments at $5 is $125; at 20 payments Anchor costs $100, less than Ignition Core at $109",
+   "status": "math",
+   "evidence": "25 x 5 = 125; 20 x 5 = 100"
+  },
+  {
+   "id": "outreach",
+   "claim": "20 a week for 12 weeks is about 240 businesses",
+   "status": "math",
+   "evidence": "20 x 12 = 240"
+  },
+  {
+   "id": "budget",
+   "claim": "$59 plus $39 is $98 a month",
+   "status": "math",
+   "evidence": "59 + 39 = 98"
+  },
+  {
+   "id": "samples",
+   "claim": "Eight practices, 10 to 50 employees, 40 good matches, $18,000 saving and $4,000 fee, 30 attorneys, 24 conversations, five partners, $60 invoice, 20 minutes twice a week",
+   "status": "example",
+   "evidence": "Sample sizes and prices for illustration"
+  }
+ ]
+}

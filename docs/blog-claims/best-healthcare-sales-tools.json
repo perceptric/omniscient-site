@@ -1,0 +1,156 @@
+{
+ "evidence_scope": "Product and pricing pages of all 14 tools, plus CMS, OIG and AdvaMed pages, December 31, 2026",
+ "checked": "2026-12-31",
+ "claims": [
+  {
+   "id": "om-price",
+   "claim": "Omniscient costs $59 a seat a month billed yearly, or $71 monthly, on one plan with every feature; 14-day trial without a card",
+   "status": "supported",
+   "evidence": "https://www.tryomniscient.com/pricing/ (docs/blog-prices.md, re-read December 31, 2026)"
+  },
+  {
+   "id": "om-contacts",
+   "claim": "500 verified contacts a month with each seat and 4 cents for each extra one; 1,000 AI credits; one LinkedIn account and 2 prospecting agents per seat; a mobile number uses 10 contacts",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md, from tryomniscient.com/pricing read December 30, 2026"
+  },
+  {
+   "id": "om-features",
+   "claim": "Search of more than 800 million professionals, hiring signals, website visitors, email from your own mailbox with follow-ups that stop on a reply, custom fields, workflows, one timeline, Chrome extension, notes from Google Meet, Zoom and Teams transcripts",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md"
+  },
+  {
+   "id": "om-gaps",
+   "claim": "Omniscient has no phone dialer, quoting, proposal writing, e-signature or newsletters, and no industry-specific data",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md and .claude/skills/omniscient-positioning/SKILL.md"
+  },
+  {
+   "id": "linkedin-rule",
+   "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+   "status": "supported",
+   "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, in the shared fact sheets)"
+  },
+  {
+   "id": "salesnav",
+   "claim": "Sales Navigator Core $1,079.88 a year (about $89.99 a month) or $119.99 monthly, Advanced $1,799.88 or $159.99; CRM connection on Advanced Plus, by quote; job change alerts; no email addresses or phone numbers",
+   "status": "supported",
+   "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (read December 31, 2026, in docs/blog-tool-facts.md)"
+  },
+  {
+   "id": "definitive",
+   "claim": "Definitive Healthcare: Turbo covers 9K+ (9,000) hospital and IDN profiles, 3.5M+ (3.5 million) clinicians, 130K+ (130,000) physician groups, 14K+ (14,000) surgery centers, medical and prescription claims, sources shown; Carevoyance for medtech; custom pricing, single products, bundles and extra seats",
+   "status": "supported",
+   "evidence": "https://www.definitivehc.com/ and https://www.definitivehc.com/pricing (read December 31, 2026)"
+  },
+  {
+   "id": "acuity",
+   "claim": "AcuityMD: medtech platform, 500+ customers, 330+ million patients in its claims data, targeting, territories, contracts, care journeys, pipeline, mobile app, CRM and ERP integrations; demo only",
+   "status": "supported",
+   "evidence": "https://www.acuitymd.com/ and https://www.acuitymd.com/platform (read December 31, 2026)"
+  },
+  {
+   "id": "alpha",
+   "claim": "Alpha Sophia: Max plan on request with 5 users in the platform fee; about 80% of US medical claims; search by procedure and diagnosis; Excel export; CRM integration by custom work; Claude, ChatGPT and Cursor",
+   "status": "supported",
+   "evidence": "https://www.alphasophia.com/pricing and https://www.alphasophia.com/ (read December 31, 2026)"
+  },
+  {
+   "id": "medscout",
+   "claim": "MedScout: medtech, monthly data updates, Strategies AI agents, referrals, payer mix, field access, CRM integrations; two-week MCP trial with no subscription; no price shown",
+   "status": "supported",
+   "evidence": "https://www.medscout.ai/ , https://www.medscout.ai/integrations and https://www.medscout.ai/trial-medscout-mcp (read December 31, 2026)"
+  },
+  {
+   "id": "npi",
+   "claim": "NPI Registry: free, $0, search by name, specialty (taxonomy), city, state and authorized official; hourly query limits; full download file",
+   "status": "supported",
+   "evidence": "https://npiregistry.cms.hhs.gov/search (read December 31, 2026)"
+  },
+  {
+   "id": "pdc",
+   "claim": "Provider Data Catalog: free, $0, Medicare files for hospitals, clinicians, nursing homes, hospice, home health, dialysis and others with quality measures",
+   "status": "supported",
+   "evidence": "https://data.cms.gov/provider-data/ (read December 31, 2026)"
+  },
+  {
+   "id": "open",
+   "claim": "Open Payments: free, $0, payments from drug and device companies to providers and teaching hospitals, data through December 2025, next update January 2027, search and downloads",
+   "status": "supported",
+   "evidence": "https://openpaymentsdata.cms.gov/ (read December 31, 2026)"
+  },
+  {
+   "id": "reporting",
+   "claim": "Manufacturers and GPOs of covered drugs, devices, biologicals and medical supplies report payments",
+   "status": "supported",
+   "evidence": "https://www.cms.gov/priorities/key-initiatives/open-payments/program-participants/reporting-entities (read December 31, 2026)"
+  },
+  {
+   "id": "mch",
+   "claim": "MCH Healthcare: hospital roles by department, bed count, teaching status and EHR filters, over 300 (more than 300) specialties, licensing priced by use, data and duration, email deployment, list builder",
+   "status": "supported",
+   "evidence": "https://mchhealthcare.com/about/pricing-licensing/ , https://mchhealthcare.com/hospitals-health-systems/ and https://mchhealthcare.com/physician-provider-data/ (read December 31, 2026)"
+  },
+  {
+   "id": "badger",
+   "claim": "Badger Maps: Business $58 a user a month yearly or $69 monthly, Enterprise $95 or $109; 14-day free plan; up to 120 stops; Veeva, Salesforce and HubSpot sync; lead search",
+   "status": "supported",
+   "evidence": "https://www.badgermapping.com/pricing/ (read December 31, 2026)"
+  },
+  {
+   "id": "showpad",
+   "claim": "Showpad: healthcare and medical device edition; Professional, Advanced and Expert by quote; roleplay and certifications from Advanced; Field Seller Agent on Expert; online or offline; Bigtincan now combined with Showpad",
+   "status": "supported",
+   "evidence": "https://www.showpad.com/pricing , https://www.showpad.com/showpad-for-healthcare-and-medical-industries and https://www.bigtincan.com/ (read December 31, 2026)"
+  },
+  {
+   "id": "ghx",
+   "claim": "GHX Vendor Credentialing (Vendormate): plans for organizations and individuals, no prices on the page; training courses that upload to the profile; mobile app that bypasses kiosks; Credentialing Advantage with unlimited reps; managed service",
+   "status": "supported",
+   "evidence": "https://www.ghx.com/vendor-credentialing-suppliers/ (read December 31, 2026)"
+  },
+  {
+   "id": "veeva",
+   "claim": "Veeva Vault CRM: life sciences; Approved Email, Events Management, Align, call reports with AI; 14 of the top 20 (20 largest) biopharmas selected it",
+   "status": "supported",
+   "evidence": "https://www.veeva.com/products/crm-suite/ (read December 31, 2026)"
+  },
+  {
+   "id": "aks",
+   "claim": "The Anti-Kickback Statute makes paying for referrals in federal health care programs a crime, and remuneration includes anything of value, such as meals and stays",
+   "status": "supported",
+   "evidence": "https://oig.hhs.gov/compliance/physician-education/fraud-abuse-laws/ (read December 31, 2026)"
+  },
+  {
+   "id": "advamed",
+   "claim": "AdvaMed publishes a Code of Ethics on interactions with health care professionals",
+   "status": "supported",
+   "evidence": "https://www.advamed.org/member-center/resource-library/advamed-code-of-ethics/ (read December 31, 2026)"
+  },
+  {
+   "id": "shot",
+   "claim": "The screenshot shows 48 leads found for heads of operations",
+   "status": "example",
+   "evidence": "Sample account in assets/blog/product/otto-find-leads.webp, viewed December 31, 2026"
+  },
+  {
+   "id": "visits",
+   "claim": "8 visits instead of 6 a day over 20 working days is 40 more a month",
+   "status": "math",
+   "evidence": "2 x 20 = 40"
+  },
+  {
+   "id": "days",
+   "claim": "60 offices at 6 visits a day is 10 days",
+   "status": "math",
+   "evidence": "60 / 6 = 10"
+  },
+  {
+   "id": "samples",
+   "claim": "1,150, 420, 180 and 60 in the territory example; 20 to 200 employees; 25 health systems; 40 offices; sales times of 3 to 8 weeks, 2 to 6 months and 6 to 12 months; the 14th",
+   "status": "example",
+   "evidence": "Sample sizes and a rough guide, worded as such"
+  }
+ ]
+}

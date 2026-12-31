@@ -199,6 +199,60 @@
       "claim": "Omniscient team totals and comparisons on yearly billing: 4 x $59 = $236, the same as 4 x $59 on Copper Professional; Attio Pro $100 + 3 x $79 = $337",
       "status": "math",
       "evidence": "$59 a seat from https://tryomniscient.com/pricing/, read December 31, 2026; the other prices are in this log"
+    },
+    {
+      "id": "nimble-google",
+      "claim": "Nimble combines Google contacts, email history and calendar into records; Gmail add-in; two-way sync with several Google Calendars; Drive files upload to contacts and deals; highlight a name in Docs or Sheets for contact info; open and click tracking for messages sent via Gmail",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/google-workspace/ (read December 31, 2026)"
+    },
+    {
+      "id": "nimble-plan",
+      "claim": "Nimble: one plan at $29.90 a seat a month billed yearly; 25,000 contacts per account; 1,000 group messages per license a month; 2GB storage per member; email marketing add-on $15 a month company-wide; AI Sequences, deals, tasks and pipelines included; free trial",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "pipedrive-gmail",
+      "claim": "Pipedrive Gmail add-on: side panel checks whether the sender exists; add, view and edit person details, deals, activities and notes in Gmail",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/pipedrive-gmail-add-on (read December 31, 2026)"
+    },
+    {
+      "id": "pipedrive-docs",
+      "claim": "Smart Docs connects Google Drive, templates fill from fields; on Premium and Ultimate, add-on for Lite and Growth",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/smart-docs (read December 31, 2026)"
+    },
+    {
+      "id": "pipedrive-plans",
+      "claim": "Pipedrive: email sync from Growth with 1 account a user; automations 50 a company on Growth, 150 on Premium; 2,500 leads and deals a seat on Lite, closed ones count; no contact limit; 14-day trial with no card; one-way or two-way calendar sync; Google Meet links",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans, https://support.pipedrive.com/en/article/usage-limits-in-pipedrive, https://support.pipedrive.com/en/article/calendar-sync, https://support.pipedrive.com/en/article/pipedrive-integration-google-meet (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "folk-google",
+      "claim": "folk syncs Gmail conversations to the contact, sends from your Gmail address, saves people with folkX and imports contacts from Google",
+      "status": "supported",
+      "evidence": "https://www.folk.app/integrations/gmail (read December 31, 2026)"
+    },
+    {
+      "id": "folk-plans",
+      "claim": "folk: Standard $24 and Premium $48 a user a month billed yearly; last 30 interactions and 1 synced account a member on Standard; deals, dashboards, sequences, API, Zapier and Make from Premium; unlimited contacts",
+      "status": "supported",
+      "evidence": "https://www.folk.app/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "new-four",
+      "claim": "4 x $29.90 = $119.60; folk 4 x $24 = $96 and 4 x $48 = $192",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "list-count",
+      "claim": "The list has 12 tools",
+      "status": "math",
+      "evidence": "count of the numbered reviews in this post"
     }
   ]
 }

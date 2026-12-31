@@ -2,11 +2,17 @@
  {
   "file": "six-people.svg",
   "svgTitle": "What six people pay for a CRM next to Grain",
-  "desc": "Monthly price for six people: monday CRM Basic $120, Less Annoying CRM $90, HubSpot Starter $120, Salesforce Starter Suite $150, Close Essentials $210, Attio Plus $215, Omniscient $354. From the vendors' pricing pages, December 2026.",
+  "desc": "Monthly price for six people: Zoho CRM Standard $84, Less Annoying CRM $90, monday CRM Basic $120, HubSpot Starter $120, Salesforce Starter Suite $150, Salesflare Growth $174, Close Essentials $210, Attio Plus $215, Omniscient $354, Streak Pro+ $414. From the vendors' pricing pages, December 2026.",
   "type": "bars",
   "label": "Six people, a month",
   "title": "The CRM on its own",
   "rows": [
+   {
+    "label": "Zoho CRM",
+    "logo": "zoho.com",
+    "value": 84,
+    "display": "$84"
+   },
    {
     "label": "Less Annoying",
     "logo": "lessannoyingcrm.com",
@@ -32,6 +38,12 @@
     "display": "$150"
    },
    {
+    "label": "Salesflare",
+    "logo": "salesflare.com",
+    "value": 174,
+    "display": "$174"
+   },
+   {
     "label": "Close",
     "logo": "close.com",
     "value": 210,
@@ -49,6 +61,12 @@
     "value": 354,
     "display": "$354",
     "hero": true
+   },
+   {
+    "label": "Streak",
+    "logo": "streak.com",
+    "value": 414,
+    "display": "$414"
    }
   ],
   "foot": "Grain is extra. Omniscient writes its own call notes. Close is before calls. monday CRM is priced for its next pack of seats."

@@ -1,0 +1,132 @@
+{
+ "evidence_scope": "Product and pricing pages of all 11 tools and the Railroad Commission of Texas, December 31, 2026",
+ "checked": "2026-12-31",
+ "claims": [
+  {
+   "id": "om-price",
+   "claim": "Omniscient costs $59 a seat a month billed yearly, or $71 monthly, on one plan with every feature; 14-day trial without a card",
+   "status": "supported",
+   "evidence": "https://www.tryomniscient.com/pricing/ (docs/blog-prices.md, re-read December 31, 2026)"
+  },
+  {
+   "id": "om-contacts",
+   "claim": "500 verified contacts a month with each seat and 4 cents for each extra one; 1,000 AI credits; one LinkedIn account and 2 prospecting agents per seat; a mobile number uses 10 contacts",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md, from tryomniscient.com/pricing read December 30, 2026"
+  },
+  {
+   "id": "om-features",
+   "claim": "Search of more than 800 million professionals, hiring signals, website visitors, email from your own mailbox with follow-ups that stop on a reply, custom fields, workflows, one timeline, Chrome extension, notes from Google Meet, Zoom and Teams transcripts",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md"
+  },
+  {
+   "id": "om-gaps",
+   "claim": "Omniscient has no phone dialer, quoting, proposal writing, e-signature or newsletters, and no industry-specific data",
+   "status": "supported",
+   "evidence": "docs/omniscient-description.md and .claude/skills/omniscient-positioning/SKILL.md"
+  },
+  {
+   "id": "linkedin-rule",
+   "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+   "status": "supported",
+   "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, in the shared fact sheets)"
+  },
+  {
+   "id": "energydomain",
+   "claim": "Energy Domain: demo only; rigs updated daily, 94% to 99% of the Baker Hughes rig count; pre-permits strongest in Texas and not on the RRC public map; AOI email alerts; allocated production; MCP for Claude",
+   "status": "supported",
+   "evidence": "https://www.energydomain.com/data/rig-activity and https://www.energydomain.com/data/pre-permits-submitted-permits (read December 31, 2026)"
+  },
+  {
+   "id": "welldb",
+   "claim": "WellDatabase: Lite $0, Essential $250 a user a month yearly or $300 monthly, Plus $500 or $600, Pro $1,000 or $1,200; all states and Canada on all plans; exports of 5,000 wells a month on Essential; production on Lite",
+   "status": "supported",
+   "evidence": "https://welldatabase.com/compare-plans and https://welldatabase.com/ (read December 31, 2026)"
+  },
+  {
+   "id": "rrc",
+   "claim": "Railroad Commission of Texas drilling permit (W-1) query: free ($0), search by county, operator, dates, well type, depth, New Drill purpose and pending status; nightly permit files to download",
+   "status": "supported",
+   "evidence": "https://webapps2.rrc.texas.gov/EWA/drillingPermitsQueryAction.do and https://www.rrc.texas.gov/resource-center/research/data-sets-available-for-download/ (read December 31, 2026)"
+  },
+  {
+   "id": "shalexp",
+   "claim": "ShaleXP: Core Access $99.99 monthly or $83.33 a month billed $999.90 a year; Texas Plus $149.99 or $1,499.90 a year; 7-day trial without exports; weekly updates; royalty owners and midstream sales for Texas; FracFocus data; 3D maps",
+   "status": "supported",
+   "evidence": "https://www.shalexp.com/pricing and https://www.shalexp.com/faq (read December 31, 2026)"
+  },
+  {
+   "id": "rextag",
+   "claim": "Rextag: free ($0) Basic DataLink account with the well production and completions layer; Premium from $1,000 up to $50,000 by commodity and region; pipelines, facilities, power, planned projects, energy directory, GIS files",
+   "status": "supported",
+   "evidence": "https://rextag.com/pages/faq and https://rextag.com/pages/energy-datalink-subscription (read December 31, 2026)"
+  },
+  {
+   "id": "iir",
+   "claim": "Industrial Info Resources: PECWeb tracks projects, planned outages and turnarounds, plants, equipment and contacts, with labor analytics and primary research since 1983; price by consultation",
+   "status": "supported",
+   "evidence": "https://www.industrialinfo.com/ (read December 31, 2026)"
+  },
+  {
+   "id": "avetta",
+   "claim": "Avetta for suppliers: one profile reused across clients, compliance tasks, worker management, Find Projects, optional hands-on support; no price on the page",
+   "status": "supported",
+   "evidence": "https://www.avetta.com/suppliers-contractors (read December 31, 2026)"
+  },
+  {
+   "id": "isn",
+   "claim": "ISNetworld collects contractor safety, insurance and training information for hiring clients",
+   "status": "supported",
+   "evidence": "https://www.isnetworld.com/en (read December 31, 2026)"
+  },
+  {
+   "id": "utilityapi",
+   "claim": "UtilityAPI: free ($0) in network; elsewhere 12 months of data is $12 a meter; one free collection a month; pay as you go; bill and interval data with the customer's authorization; monthly, weekly or daily monitoring",
+   "status": "supported",
+   "evidence": "https://utilityapi.com/pricing (read December 31, 2026)"
+  },
+  {
+   "id": "aurora",
+   "claim": "Aurora Solar: Basic $135 a user a month yearly or $159 monthly, Premium $220 or $259; 1 user and 50 projects a month; battery and shade reports on Premium; site models from $9.99; Enterprise custom",
+   "status": "supported",
+   "evidence": "https://aurorasolar.com/pricing/ (read December 31, 2026)"
+  },
+  {
+   "id": "opensolar",
+   "claim": "OpenSolar is free of charge for solar professionals",
+   "status": "supported",
+   "evidence": "https://www.opensolar.com/ (read December 31, 2026)"
+  },
+  {
+   "id": "salesrabbit",
+   "claim": "SalesRabbit Field App: Team $59 a user a month billed monthly, Pro $49 yearly or $75 monthly, Enterprise custom; scheduling and gamification on Pro; buyer scores; SOLO, Salesforce and HubSpot",
+   "status": "supported",
+   "evidence": "https://www.salesrabbit.com/pricing and https://www.salesrabbit.com/industries/solar (read December 31, 2026)"
+  },
+  {
+   "id": "shot",
+   "claim": "The screenshot shows four people in sales at a sample company",
+   "status": "example",
+   "evidence": "assets/blog/product/extension-find-people.webp, viewed December 31, 2026"
+  },
+  {
+   "id": "count",
+   "claim": "The post compares 11 tools",
+   "status": "math",
+   "evidence": "11 rows in the tools table and 11 reviews"
+  },
+  {
+   "id": "month",
+   "claim": "5 new operators a week is about 20 a month",
+   "status": "math",
+   "evidence": "5 x 4 = 20"
+  },
+  {
+   "id": "samples",
+   "claim": "18 permits, 7 operators, 5 left, 2 quotes, past 7 days, two counties, 25 minutes, twelve 500-barrel tanks, the 20th",
+   "status": "example",
+   "evidence": "Sample numbers in a worked example"
+  }
+ ]
+}

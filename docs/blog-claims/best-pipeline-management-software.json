@@ -127,6 +127,72 @@
       "claim": "Omniscient team totals and comparisons on yearly billing: 5 x $59 = $295, the same as 5 x $59 on Copper Professional; HubSpot Professional 5 x $90 = $450",
       "status": "math",
       "evidence": "$59 a seat from https://tryomniscient.com/pricing/, read December 31, 2026; the other prices are in this log"
+    },
+    {
+      "id": "attio-board",
+      "claim": "Attio kanban views on all plans: drag cards singly or in groups, several views, calculations per stage; Track time in stage with a target time, after which the counter on the card turns red; sort by time in stage",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/managing-your-data/views/create-and-manage-kanban-views (read December 31, 2026)"
+    },
+    {
+      "id": "attio-stage-report",
+      "claim": "Attio Time in stage reports are on Pro and higher",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/managing-your-data/dashboard-and-reports/set-up-a-time-in-stage-report (read December 31, 2026)"
+    },
+    {
+      "id": "attio-plans",
+      "claim": "Attio: Free for 3 seats; Plus $40 with 1 seat then $35 a seat, up to 10 seats; Pro $100 with 1 seat then $79, billed yearly; workflows, Ask Attio and email sync on every plan; sequences and call intelligence from Pro; records created from email and calendar",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "zoho-pipes",
+      "claim": "Zoho CRM: kanban view on Free for deals and activities; default pipeline only on Free, 5 pipelines on Standard, 10 on Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html (read December 31, 2026)"
+    },
+    {
+      "id": "zoho-plans",
+      "claim": "Zoho CRM: Free for 3 users; Standard $14, Professional $23, Enterprise $40 a user a month billed yearly; workflows on every plan; 5 forecasts and cadences from Standard; 10 custom fields a module on Standard; Blueprint from Professional with 3, 50 on Enterprise; AI agents and call transcription from Professional",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html and https://www.zoho.com/crm/zohocrm-pricing.html (docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "fresh-pipe",
+      "claim": "Freshsales: multiple pipelines; Rotten deals: assign a deal age and it highlights deals that are rotting",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/features/ (read December 31, 2026)"
+    },
+    {
+      "id": "fresh-plans",
+      "claim": "Freshsales: Growth $9, Pro $39, Enterprise $59 a user a month billed yearly; kanban, phone, chat, email, basic workflows and custom fields on Growth; sequences, contact scoring and deal insights from Pro; forecasting insights on Enterprise; 500 AI agent sessions once, then $49 per 100",
+      "status": "supported",
+      "evidence": "https://www.freshworks.com/crm/pricing/ (read December 31, 2026; docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "sf-coworker",
+      "claim": "Agentforce Coworker is included in Starter Suite, answers questions from Salesforce data and updates records after you confirm; 30-day trial with no card",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/small-business/starter/ (read December 31, 2026) and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "sf-plans",
+      "claim": "Salesforce: Starter Suite $25, Pro Suite $100, Core $195 a user a month; quotes, forecasting and Flow Builder with 5 flows from Pro Suite; deal scoring, call insights, advanced pipeline management and approvals from Core; Slack and email, event and contact sync on Starter",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (docs/blog-tool-facts.md, December 30, 2026)"
+    },
+    {
+      "id": "new-five",
+      "claim": "5 x $9 = $45; 5 x $14 = $70; 5 x $23 = $115; 5 x $25 = $125; 5 x $100 = $500; Attio Plus $40 + 4 x $35 = $180, Pro $100 + 4 x $79 = $416",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "list-count",
+      "claim": "The list has 12 tools",
+      "status": "math",
+      "evidence": "count of the numbered reviews in this post"
     }
   ]
 }

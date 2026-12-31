@@ -1,0 +1,17 @@
+[
+ {"file":"well-stages.svg","svgTitle":"The stages of a well and who is needed","desc":"Permit: pads, roads, tanks. Drilling: bits, mud, casing, fuel. Completion: sand, water, frac crews. Production: pumps, chemicals, repairs. Plugging: cement and cleanup.","type":"flow","label":"The life of a well","title":"Each stage needs different suppliers","hero":0,
+  "items":[
+   {"icon":"file","name":"Permit","text":"Pads, roads and tanks"},
+   {"icon":"target","name":"Drilling","text":"Bits, mud, casing and fuel"},
+   {"icon":"zap","name":"Completion","text":"Sand, water and frac crews"},
+   {"icon":"chart","name":"Production","text":"Pumps, chemicals and repairs"},
+   {"icon":"check","name":"Plugging","text":"Cement and site cleanup"}
+  ]},
+ {"file":"who-buys.svg","svgTitle":"Who buys what at an oil company","desc":"Drilling manager: rigs, bits, mud, casing, rentals. Completions engineer: sand, water, frac, wireline. Production foreman: pumps, chemicals, repairs, hauling. Supply chain: contracts, insurance, approved lists.","type":"cards","label":"At an operator","title":"Four people to know, and what they buy","cols":2,
+  "items":[
+   {"icon":"target","name":"Drilling manager","text":"Rigs, bits, mud, casing and rentals"},
+   {"icon":"zap","name":"Completions engineer","text":"Sand, water, frac and wireline"},
+   {"icon":"user","name":"Production foreman","text":"Pumps, chemicals, repairs and hauling"},
+   {"icon":"file","name":"Supply chain","text":"Contracts, insurance and the approved list","hero":true}
+  ]}
+]

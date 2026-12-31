@@ -181,6 +181,48 @@
       "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
       "status": "supported",
       "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
+    },
+    {
+      "id": "ac-streak",
+      "claim": "Streak: middleware app, bi-directional, all four plans; creates or updates a contact and adds it to a box you choose; pipeline changes can reach ActiveCampaign",
+      "status": "supported",
+      "evidence": "https://www.activecampaign.com/apps/streak-integration (read December 31, 2026)"
+    },
+    {
+      "id": "ac-nimble",
+      "claim": "Nimble: built by ActiveCampaign, labelled Outbound, all four plans; shares contacts between the two and keeps contact details current in both; deals not mentioned",
+      "status": "supported",
+      "evidence": "https://www.activecampaign.com/apps/nimble-integration (read December 31, 2026)"
+    },
+    {
+      "id": "ac-zoho",
+      "claim": "Zoho is named among the standard CRM integrations included on all four plans; no details of the sync there",
+      "status": "supported",
+      "evidence": "https://www.activecampaign.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "zoho",
+      "claim": "Zoho CRM: free for 3 users with 5,000 records; Standard $14 a user a month billed yearly with cadences, forecasting, calling and 10 custom fields a module; Professional $23 with AI agents and call transcripts",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html and https://www.zoho.com/crm/comparison.html (docs/blog-prices.md, read in December 2026)"
+    },
+    {
+      "id": "streak",
+      "claim": "Streak: free plan without pipelines; Pro $49 a user a month billed yearly, Pro+ $69 with automations and integrations; everyone on one plan; unlimited contacts, pipelines, setup help and MCP on paid plans",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing (docs/blog-tool-facts.md; page opened December 31, 2026)"
+    },
+    {
+      "id": "nimble",
+      "claim": "Nimble: one plan, $29.90 a seat a month billed yearly or $35.90 monthly; 25,000 contacts; 1,000 group messages a month per license; web chat and forms $12 a month per team; sequences, Prospector, Microsoft 365 and Google Workspace; 14-day trial, no card; free 1:1 calls and daily Q&A",
+      "status": "supported",
+      "evidence": "https://www.nimble.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "new-math",
+      "claim": "Zoho 4 x 14 = $56; Streak Pro+ 2 x 69 = $138, 69 - 49 = $20 more; Nimble 2 x 29.90 = $59.80; the list covers 12 CRMs",
+      "status": "math",
+      "evidence": "Prices in this log"
     }
   ]
 }

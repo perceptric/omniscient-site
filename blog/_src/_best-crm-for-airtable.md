@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for Airtable Users (2027)"
+title: "11 Best CRMs for Airtable Users (2027)"
 slug: best-crm-for-airtable
 target_keyword: "crm for airtable"
-meta_description: "Compare 9 CRMs for Airtable users. See which ones read your base, which sync both ways, what each costs for five people, and when to stay in Airtable."
+meta_description: "Compare 11 CRMs for Airtable users. See which ones read your base, which sync both ways, what each costs for five people, and when to stay in Airtable."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for Airtable, how each one connects to your base, what five people pay, and when to stay where you are."
+updated: 2026-12-31
+summary: "The 11 best CRMs for Airtable, how each one connects to your base, what five people pay, and when to stay where you are."
 ---
 
-# 9 Best CRMs for Airtable Users (2027)
+# 11 Best CRMs for Airtable Users (2027)
 
 An Airtable base can work very well as a first CRM. You can add any field you like, give each teammate a view, and change the whole thing in an afternoon.
 
 It gets harder as the team grows. A base doesn't log your emails or calls by itself, so someone has to type in every update. Rows go out of date, and two people can end up contacting the same buyer with different prices.
 
-You don't have to give up your base to fix that. Most of the CRMs here can work alongside Airtable. This guide explains how each of the 9 best options connects to it, what the main features are, where each one falls short and what five people would pay. It'll also help you decide whether you need to move at all.
+You don't have to give up your base to fix that. Most of the CRMs here can work alongside Airtable. This guide explains how each of the 11 best options connects to it, what the main features are, where each one falls short and what five people would pay. It'll also help you decide whether you need to move at all.
 
 ## Should you move your CRM out of Airtable?
 
@@ -56,7 +56,7 @@ Check these points before you choose:
 - **How much you can change:** You're used to adding any field you want. See whether the CRM allows it, and on which plan.
 - **Your Airtable plan:** One of the best connections here only works with Airtable's Enterprise tier.
 
-## 9 best CRMs for Airtable in 2027
+## 11 best CRMs for Airtable in 2027
 
 These are the best CRMs for Airtable users. Prices and features come from each vendor's website, read in December 2026:
 
@@ -68,14 +68,16 @@ Pipedrive | pipedrive.com | Zapier, both ways | [See Pipedrive](https://www.pipe
 HubSpot | hubspot.com | Zapier, both ways | [$100](https://www.hubspot.com/products/sales) | Marketing and sales together
 Salesforce | salesforce.com | Native, on Airtable Enterprise | [$125](https://www.salesforce.com/sales/pricing/) | Larger companies
 Close | close.com | Two-way with Whalesync | [$175 plus calls and the sync](https://www.close.com/pricing) | Teams that call a lot
+monday CRM | monday.com | Zapier, both ways | [$85 on Standard](https://mondaycrm.ai/pricing) | Teams that like boards
 Nutshell | nutshell.com | Set up for you by Nutshell | [$65](https://www.nutshell.com/pricing) | Help with setup
+Zoho CRM | zoho.com | Zapier, into Zoho CRM | [$70](https://www.zoho.com/crm/zohocrm-pricing.html) | Small budgets
 folk | folk.app | Zapier, into folk | [$240](https://www.folk.app/pricing) | Relationship lists
 Airtable | airtable.com | It's already there | [$100 on Team](https://www.airtable.com/pricing) | One or two sellers
 ```
 
 This chart puts the CRM prices side by side. They're for the lowest plan that suits this setup, billed yearly where that's offered:
 
-![Monthly price for five people: Nutshell $65, HubSpot $100, Salesforce $125, Close $175, Attio $180, folk $240, Omniscient $295](/assets/blog/best-crm-for-airtable/five-people.svg)
+![Monthly price for five people: Nutshell $65, Zoho CRM $70, monday CRM $85, HubSpot $100, Salesforce $125, Close $175, Attio $180, folk $240, Omniscient $295](/assets/blog/best-crm-for-airtable/five-people.svg)
 
 ### 1. Omniscient
 
@@ -315,7 +317,42 @@ Here are Close's main features:
 
 Pick Close if your base and CRM have to match every day and your team sells by phone. Five people pay $175 a month on Essentials, before calls and Whalesync. If you rarely call customers, Pipedrive or Attio is better value.
 
-### 7. Nutshell
+### 7. monday CRM
+
+- **Best for:** Teams that like boards and want sales and delivery in one app
+- **Pricing:** Basic is $12 per seat a month, Standard is $17 and Pro is $28, billed yearly. Plans start at three seats
+
+monday CRM is a sales CRM made of boards, where each row is a contact or deal and each column is something you track about it. That layout is close to an Airtable grid, so most of your team will know what to do on the first day. The difference is that contacts, deals and email are already set up for selling.
+
+Zapier has templates for both directions. A new Airtable record can create an item on a monday.com board, and a changed column on the board can update the record in your base. You need one workflow for each direction, so plan for two.
+
+Look closely at the plan before you import. Basic only allows 5 columns on a board, and a typical base has many more fields than that. Standard allows 15, so it's the plan to price if you're coming from Airtable.
+
+Here are monday CRM's main features:
+
+- **Unlimited pipelines:** change them yourself, on every plan
+- **Free viewers:** as many read-only people as you want, on every plan
+- **Contacts and deals:** up to 1,000 on Basic, 10,000 on Standard and 100,000 on Pro
+- **Two-way email:** with Gmail and Outlook, from Standard
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **Email sequences and mass emails:** from Pro
+- **24/7 support:** on every plan
+
+**Pros**
+
+- **A layout you already know:** Rows, columns and views work much as they do in a base.
+- **Updates in both directions:** Zapier's templates can change existing Airtable records as well as add new ones.
+- **Viewers are free:** Your warehouse or design team can check a deal without a paid seat.
+
+**Cons**
+
+- **Columns are limited:** With 15 on Standard, a wide table has to be trimmed before it moves.
+- **Contacts and deals share one cap:** A base with 1,200 people is already too big for Basic.
+- **Seats come in packs:** A team of six pays for ten, because the sizes go from five to ten.
+
+monday CRM makes sense if your team thinks in rows and columns and wants a tool where the sales parts are ready. Five people pay $85 a month on Standard, billed yearly. If your base depends on many linked tables, Attio on Pro will hold that structure better.
+
+### 8. Nutshell
 
 - **Best for:** Teams that want someone else to manage the connection
 - **Pricing:** From $13 per user a month, billed yearly
@@ -339,7 +376,7 @@ Here are Nutshell's main features:
 **Pros**
 
 - **The connection is managed for you:** Nutshell covers the Zapier cost as well as the setup.
-- **Lowest paid price here:** Five people pay $65 a month on Foundation.
+- **Low starting price:** Five people pay $65 a month on Foundation, the lowest figure in the chart above.
 - **Free data migration:** Its team moves your records over, which helps if your base is large.
 
 **Cons**
@@ -350,7 +387,42 @@ Here are Nutshell's main features:
 
 Nutshell is great value for a team that wants a standard CRM and help with the setup. Five people pay $65 a month on Foundation, or $210 on Pro with automation. If you like to build your own system, Attio will suit you better.
 
-### 8. folk
+### 9. Zoho CRM
+
+- **Best for:** Small budgets, and teams that want updates to flow in from the base
+- **Pricing:** Free for three users. Standard is $14 per user a month and Professional is $23, billed yearly
+
+Zoho CRM is a full sales CRM from Zoho, a company that also makes accounting, email and help desk software. It comes with leads, contacts, accounts and deals already set up, so you match your Airtable fields to its fields when you import.
+
+Zapier's templates for the pair run from Airtable into Zoho CRM. A new record in your base can create a lead or deal, and an edited record can update the one that's already there. To send changes back, you'd build your own workflow in Zapier, since there's no ready-made template for that direction.
+
+The free plan is useful for a trial run. Three people can import part of the base, work from the CRM for two weeks and see what they miss, all before paying.
+
+Here are Zoho CRM's main features:
+
+- **Leads, contacts and deals:** on every plan, with 5,000 records on Free and 100,000 on Standard
+- **Workflow automation:** on every plan, including Free
+- **Web forms:** on every plan
+- **Cadences:** automatic follow-ups by email, task, call or WhatsApp, from Standard
+- **Sales forecasting:** from Standard
+- **Built-in calling:** from Standard
+- **Blueprint:** guides every deal through the same steps, from Professional
+
+**Pros**
+
+- **Edits carry over from Airtable:** A corrected phone number in the base can update the record in Zoho CRM.
+- **A working free plan:** Three users get workflow automation at no cost.
+- **Follow-ups at a low price:** Cadences start on Standard, while several CRMs here keep them for a plan above $40 a user.
+
+**Cons**
+
+- **Few custom fields on Standard:** You get 10 for each type of record, so a base with 25 extra fields needs Professional.
+- **No template back to Airtable:** Changes made in the CRM need a workflow you build yourself.
+- **Free is small:** It stops at three users and 5,000 records, and those records include everything you store.
+
+Zoho CRM is a sensible pick when price matters and your base uses mostly standard fields. Five people pay $70 a month on Standard, or $115 on Professional. If you want the freedom to design every table, you'll be happier with Attio or by staying in Airtable.
+
+### 10. folk
 
 - **Best for:** Agencies and partnerships that rely on relationships
 - **Pricing:** Standard is $24 per user a month and Premium is $48, billed yearly
@@ -386,7 +458,7 @@ Here are folk's main features:
 
 folk is a good home for relationships such as partners, press and repeat clients. Five people pay $240 a month on Premium. If you track many deals with several stages, Attio or Pipedrive handles that better.
 
-### 9. Airtable
+### 11. Airtable
 
 - **Best for:** One or two sellers with a base that already works
 - **Pricing:** There's a free plan. Team is $20 per user a month, billed yearly
@@ -438,7 +510,7 @@ The last step is the one teams most often leave for later. If both lists stay op
 
 ## Which CRM is best for Airtable?
 
-Choose Attio if you want to design your own system. Choose Close with Whalesync if the two tools need to match every day. If you'd like someone else to manage the connection, Nutshell will do it for you.
+Choose Attio if you want to design your own system. Choose Close with Whalesync if the two tools need to match every day. If you'd like someone else to manage the connection, Nutshell will do it for you. monday CRM is the easiest change for a team that likes working in rows and columns, and Zoho CRM is a good place to start if you have three people and no budget yet.
 
 If your base works well but you need more people to sell to, import your CSV into [Omniscient](/) and ask Otto for companies similar to your ten best customers.
 

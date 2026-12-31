@@ -235,6 +235,60 @@
       "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
       "status": "supported",
       "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
+    },
+    {
+      "id": "attio",
+      "claim": "Attio: Free $0 for 3 seats and 50,000 records; Plus $40 a month with 1 seat then $35 a seat billed yearly; Pro $100 then $79; records from email and calendar, enrichment, workflows and Ask Attio on every plan; full email sharing from Plus; sequences and call recording from Pro",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing (read December 26, 2026; docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "zapier-lusha",
+      "claim": "Lusha can enrich a new CRM contact as a step in a Zap; Attio, Close, Copper, Salesflare, Bigin and Streak are on Zapier; Lusha does not list Attio, Copper, Bigin or Streak among its own integrations",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/integrations/zapier/, https://www.lusha.com/integrations/, https://attio.com/apps/zapier, https://zapier.com/apps/copper/integrations/lusha-connect, https://zapier.com/apps/bigin/integrations/lusha-connect and https://zapier.com/apps/streak/integrations/lusha-connect (read December 31, 2026)"
+    },
+    {
+      "id": "lusha-bullhorn",
+      "claim": "Lusha maps leads, candidates, contacts and companies to Bullhorn, enriches in bulk or one at a time, and the Bullhorn Identifier checks for existing records first",
+      "status": "supported",
+      "evidence": "https://www.lusha.com/integrations/bullhorn/ (read December 31, 2026)"
+    },
+    {
+      "id": "bullhorn",
+      "claim": "Bullhorn Starter $99 and Core $165 a user a month, Pro and Max quoted; client management on Starter; custom fields, LinkedIn, email sidebar and 300+ marketplace partners from Core; sales pipeline and AI search and match from Pro; outreach and screening on Max; free implementation on Starter, Core and Pro",
+      "status": "supported",
+      "evidence": "https://www.bullhorn.com/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "copper",
+      "claim": "Copper: Basic $23, Professional $59, Business $99 a seat a month billed yearly; 2,500 and 15,000 contacts, unlimited on Business; Zapier, LinkedIn saving and task automation on every plan; bulk email, tracking, workflows, reports and won or lost tracking from Professional; email series on Business",
+      "status": "supported",
+      "evidence": "https://www.copper.com/pricing (read December 26, 2026; docs/blog-prices.md)"
+    },
+    {
+      "id": "bigin",
+      "claim": "Bigin: Free for 1 user with 500 records, 1 pipeline and 3 automations; Express $7 a user billed yearly with 50,000 records, 3 pipelines, 30 automations, email and WhatsApp; Premier $12 with 100,000 records, 5 pipelines, 50 automations, sequences and duplicate cleanup; phone, forms and booking on every plan",
+      "status": "supported",
+      "evidence": "https://www.bigin.com/pricing.html (read December 31, 2026)"
+    },
+    {
+      "id": "streak",
+      "claim": "Streak: Pro $49, Pro+ $69 a user a month billed yearly; Free has no pipelines; unlimited contacts, enrichment and setup help on paid plans; Zapier and automations from Pro+; one plan for the whole team",
+      "status": "supported",
+      "evidence": "https://www.streak.com/pricing (read December 26, 2026; docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "new-two",
+      "claim": "Two people: Attio Plus $40 + $35 = $75, Pro $100 + $79 = $179; Bullhorn 2 x $99 = $198; Copper 2 x $23 = $46 and 2 x $59 = $118; Bigin 2 x $7 = $14; Streak 2 x $49 = $98 and 2 x $69 = $138",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "new-examples",
+      "claim": "40 nurses for a hospital contract; several hundred contacts a month",
+      "status": "example",
+      "evidence": "sample situations"
     }
   ]
 }

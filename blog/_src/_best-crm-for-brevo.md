@@ -1,21 +1,21 @@
 ---
-title: "8 Best CRMs for Brevo Users (2027)"
+title: "11 Best CRMs for Brevo Users (2027)"
 slug: best-crm-for-brevo
 target_keyword: "crm for brevo"
-meta_description: "Compare 8 CRMs for Brevo users, including Brevo's own. See what syncs, which way it goes, which links need a bigger Brevo plan, and what three people would pay."
+meta_description: "Compare 11 CRMs for Brevo users, including Brevo's own. See what syncs, which way it goes, which need a bigger Brevo plan, and what three people would pay."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 8 best CRMs to use with Brevo, how each one connects, which Brevo plan you need, and what three people would pay."
+updated: 2026-12-31
+summary: "The 11 best CRMs to use with Brevo, how each one connects, which Brevo plan you need, and what three people would pay."
 ---
 
-# 8 Best CRMs for Brevo Users (2027)
+# 11 Best CRMs for Brevo Users (2027)
 
 Brevo tells you who opened your newsletter and who clicked on your prices. A CRM picks up from there. It records who should call each person, what they said and what happens next.
 
 The two work best when they share information, and the way they connect varies a lot. You can link some CRMs to Brevo yourself with a tool like Zapier. Others need one of Brevo's higher plans, which can cost several times more than the CRM.
 
-Here, you'll find the 8 best CRMs for Brevo users, including the one Brevo already gives you. Each review covers how it connects, its main features, its pros and cons, and the price for a team of three, so you can choose a pair that fits your budget.
+Here, you'll find the 11 best CRMs for Brevo users, including the one Brevo already gives you. Each review covers how it connects, its main features, its pros and cons, and the price for a team of three, so you can choose a pair that fits your budget.
 
 ## Do you need a separate CRM?
 
@@ -48,9 +48,12 @@ CRM | The link | What to know
 {attio.com} Attio | [~ Zapier] | You choose the steps
 {zoho.com} Zoho CRM | [~ Zapier] | Or through ApiX-Drive
 {salesflare.com} Salesflare | [~ Zapier] | You choose the steps
+{bigin.com} Bigin | [~ Zapier or webhooks] | Zoho Flow works too
+{monday.com} monday CRM | [~ Zapier or Make] | Brevo Enterprise can set it up
+{odoo.com} Odoo | [+ Real-time sync] | Paid connector from TeqStars
 ```
 
-## 8 best CRMs for Brevo in 2027
+## 11 best CRMs for Brevo in 2027
 
 The prices below are for a training company with three people and 4,000 contacts in Brevo. They come from each vendor's website, read in December 2026:
 
@@ -63,7 +66,10 @@ Pipedrive | pipedrive.com | Emails when a deal moves | Zapier, Make or n8n | [Se
 Salesforce | salesforce.com | Brevo Professional users | Two-way sync | [$75](https://www.salesforce.com/sales/pricing/)
 Attio | attio.com | A free CRM for three people | Zapier | [$0](https://attio.com/pricing)
 Zoho CRM | zoho.com | Teams already on Zoho | Zapier or ApiX-Drive | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html)
+Bigin | bigin.com | Leaving a spreadsheet | Zapier, Zoho Flow or webhooks | [$21 on Express](https://www.bigin.com/pricing.html)
 Salesflare | salesflare.com | Less manual data entry | Zapier | [$87](https://salesflare.com/pricing)
+monday CRM | monday.com | Sales plus client projects | Zapier or Make | [$51 on Standard](https://mondaycrm.ai/pricing)
+Odoo | odoo.com | CRM with invoices and stock | Paid connector | [$183 on Custom, plus hosting](https://www.odoo.com/pricing)
 ```
 
 ### 1. Omniscient
@@ -102,7 +108,6 @@ Here are Omniscient's main features:
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
 **Pros**
@@ -343,7 +348,42 @@ Here are Zoho CRM's main features:
 
 Zoho CRM makes sense if your company already runs on Zoho, or if you want forecasting at a low price. Three people pay nothing on Free, or $42 a month on Standard. If you're choosing from scratch and three people is your limit, Attio's free plan holds ten times as many records.
 
-### 8. Salesflare
+### 8. Bigin
+
+- **Best for:** Small teams leaving a spreadsheet
+- **Pricing:** Free for one user. Express is $7 per user a month and Premier is $12, billed yearly
+
+Bigin is a small pipeline CRM made by Zoho for companies that find a full CRM too much. Most of the work happens on one board, with your contacts and tasks attached to each deal.
+
+Brevo has a page for this connection. It says contacts sync between the two, and that you can build the steps with Zapier, Zoho Flow or Brevo's inbound webhooks. A webhook is a message one app sends to another when something happens. For example, a new contact in Bigin could be added to your Brevo welcome list.
+
+Express holds 50,000 records, so 4,000 contacts and their companies fit comfortably. Free stops at 500 records and one person, which makes it a way to test the board before you pay.
+
+Here are Bigin's main features:
+
+- **Pipelines:** one on Free, three on Express, and five on Premier
+- **Built-in phone:** make and record calls, on every plan
+- **Web forms and booking page:** on every plan
+- **Email and WhatsApp:** connect Gmail, Outlook or WhatsApp Business, from Express
+- **Automations:** 3 on Free, 30 on Express, and 50 on Premier
+- **Sequences and AI writing:** from Premier
+- **Mobile apps:** for iPhone, iPad and Android
+
+**Pros**
+
+- **Low cost for a team:** Three people pay $21 a month on Express.
+- **Your list fits:** Even the first paid plan has plenty of room for a newsletter list.
+- **Quick to learn:** There are fewer screens than in Zoho CRM, so new users can start on day one.
+
+**Cons**
+
+- **Free is for one person:** The training company would need Express from the start.
+- **You build the link:** Brevo's guide uses webhooks, which take some patience if you've never set one up. Zapier is the easier route.
+- **You may outgrow it:** Forecasting and complex sales processes are better handled in Zoho CRM.
+
+Bigin is a sensible first CRM for a team that has one simple sales process and a tight budget. If your three people could manage with Attio's free plan, compare the two for a week. Pick Bigin if you want a phone and booking page included.
+
+### 9. Salesflare
 
 - **Best for:** Small teams that want less manual data entry
 - **Pricing:** From $29 per user a month, billed yearly
@@ -379,17 +419,84 @@ Here are Salesflare's main features:
 
 Salesflare is a good fit for a small team that sells by email and doesn't always keep records up to date. Three people pay $87 a month on Growth, billed yearly. If you need a free CRM, choose Attio, and if you want a two-way link with Brevo, choose Pipedrive.
 
+### 10. monday CRM
+
+- **Best for:** Teams that manage client work and sales together
+- **Pricing:** Basic is $12 per seat a month, Standard $17 and Pro $28, billed yearly. Plans start at three seats
+
+monday CRM is a sales CRM built on monday.com's boards, where each row is a deal and each column is a detail you choose. A training company could track a sale on one board and the course that follows on another.
+
+Brevo describes contact syncing, campaign results inside monday.com boards, and emails that go out when a status changes. When a course is marked "Booked", for instance, Brevo could send the joining instructions.
+
+There are two ways to set this up. Brevo's page says its Enterprise experts can do it with you, and it names Zapier and Make as the tools behind it. A small team can use Zapier directly, since that connector is part of every Brevo plan.
+
+Here are monday CRM's main features:
+
+- **Unlimited pipelines:** change them yourself, on every plan
+- **Free viewers:** unlimited read-only users, on every plan
+- **Contacts and deals:** 1,000 on Basic, 10,000 on Standard, and 100,000 on Pro
+- **Two-way email:** with Gmail and Outlook, from Standard
+- **Automations:** 250 a month on Standard and 25,000 on Pro
+- **Email sequences:** from Pro
+
+**Pros**
+
+- **Sales and delivery side by side:** The people who run the course can see what was promised.
+- **Status changes can send emails:** Brevo lists this as one of the main uses of the connection.
+- **Free access for others:** An accountant or trainer can look without a paid seat.
+
+**Cons**
+
+- **Basic is too small for a big list:** 4,000 contacts need Standard, which allows 10,000 contacts and deals together.
+- **Seats come in packs:** A fourth person means paying for five seats.
+- **Automation limit on Standard:** 250 a month could run out if every sign-up triggers one.
+
+monday CRM is worth trying if winning a customer is the start of a project for your team. Three people pay $51 a month on Standard. If you only need to track sales, Pipedrive's board is more focused.
+
+### 11. Odoo
+
+- **Best for:** Companies that want CRM, invoices and stock in one system
+- **Pricing:** One app is free. Standard is $31.10 per user a month and Custom is $61, billed yearly
+
+Odoo is a set of business apps that includes a CRM, invoicing, stock, a website and more. The CRM shows deals on a board, and a won deal can become a quote and an invoice in the same system.
+
+Its Brevo connection goes deeper than most. Contact lists sync in real time, and you can create, schedule and track Brevo campaigns from Odoo. Orders and renewals can start a campaign too.
+
+You'll pay more to get it. The connector comes from a company called TeqStars, and it was listed at about $320 in Odoo's app store when this guide was written. It's a custom module, and Odoo's online version doesn't run those on Standard. You'd need the Custom plan, hosted on Odoo.sh or your own server.
+
+Here are Odoo's main features:
+
+- **CRM pipeline:** deals, activities and lead tracking
+- **Quotes and invoices:** made from the deal
+- **Every Odoo app:** on Standard and Custom
+- **Website, forms, and live chat:** linked to the CRM
+- **Odoo Studio, custom modules, and API:** on Custom
+
+**Pros**
+
+- **Campaigns based on real orders:** You can write to people who bought a course last year and haven't renewed.
+- **One record from lead to invoice:** Your team doesn't copy details into accounting.
+- **A free way to try the CRM:** One app costs nothing, for any number of users.
+
+**Cons**
+
+- **The full setup is expensive:** Three people pay $183 a month on Custom, before hosting and the connector.
+- **It needs technical help:** Installing and updating a module is a job for a developer or an Odoo partner.
+- **Too much for a simple pipeline:** You'd be learning a business system to track a few deals.
+
+Odoo makes sense if you already run your company on it, or plan to. If you only want a CRM beside your newsletter, Pipedrive or Bigin will be working long before Odoo is set up.
+
 ## How much would you pay for both?
 
 The CRM's price is only part of the cost, because the connection can decide which Brevo plan you need. This chart adds the two together for a team of three. It uses Brevo Standard at $18 a month, and Professional for Salesforce:
 
-![Monthly cost for three people with the CRM and Brevo together: Attio $18, Salesflare $105, Omniscient $195, Salesforce $574](/assets/blog/best-crm-for-brevo/with-brevo.svg)
+![Monthly cost for three people with the CRM and Brevo together: Attio $18, Bigin $39, monday CRM $69, Salesflare $105, Omniscient $195, Salesforce $574](/assets/blog/best-crm-for-brevo/with-brevo.svg)
 
 Zoho CRM isn't in the chart. With Brevo Standard, three people would pay $18 a month on Zoho's free plan, or $60 with Zoho CRM Standard.
 
 Brevo's price goes up with the number of emails you send, so check the figure for your own volume. Zapier also has its own pricing if you use it heavily.
 
-If you use Odoo, Brevo lists a connection for that too. It's a paid add-on from a company called TeqStars.
+Odoo isn't in the chart either. Three people on Custom with Brevo Standard would pay $201 a month, and you'd add hosting and the price of the connector to that.
 
 ## What should you sync?
 
@@ -409,7 +516,7 @@ Set up unsubscribes from day one too. Someone who leaves your newsletter shouldn
 
 ## Which CRM is best for Brevo?
 
-If one person handles a few deals, use the CRM inside Brevo. Small teams should connect Pipedrive, or choose Attio to keep costs at zero. If you're on Brevo Professional or Enterprise, HubSpot and Salesforce are worth the setup.
+If one person handles a few deals, use the CRM inside Brevo. Small teams should connect Pipedrive, or choose Attio to keep costs at zero. Bigin is a low-cost choice with a phone included, and monday CRM suits teams that deliver projects after the sale. If you're on Brevo Professional or Enterprise, HubSpot and Salesforce are worth the setup.
 
 If you don't have enough new people to talk to, a sync won't change that. In that case, try [Omniscient](/) alongside Brevo for two weeks and see who it finds.
 

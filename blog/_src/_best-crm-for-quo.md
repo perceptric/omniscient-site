@@ -1,21 +1,21 @@
 ---
-title: "9 Best CRMs for Quo (Formerly OpenPhone) Users (2027)"
+title: "11 Best CRMs for Quo (Formerly OpenPhone) Users (2027)"
 slug: best-crm-for-quo
 target_keyword: "crm for quo"
-meta_description: "Compare 9 CRMs for Quo (formerly OpenPhone) users. See which log every call and text, which sync contacts both ways, and what a team of three people pays."
+meta_description: "Compare 11 CRMs for Quo (formerly OpenPhone) users. See which log every call and text, which sync contacts both ways, and what a team of three people pays."
 type: best-of
 topic: crm
-updated: 2026-12-30
-summary: "The 9 best CRMs for Quo, what each one saves from your calls and texts, and what a team of three would pay."
+updated: 2026-12-31
+summary: "The 11 best CRMs for Quo, what each one saves from your calls and texts, and what a team of three would pay."
 ---
 
-# 9 Best CRMs for Quo (Formerly OpenPhone) Users (2027)
+# 11 Best CRMs for Quo (Formerly OpenPhone) Users (2027)
 
 Quo, which was called OpenPhone until it changed its name, keeps your team's calls, texts and voicemails in one shared place. It doesn't hold the rest of the customer's story, such as open quotes, past jobs and email history. That's what a CRM is for.
 
 With the two connected, each call and text is saved on the right customer, and the person's name appears when they ring. Anyone on the team can pick up the conversation without asking around.
 
-This guide compares the 9 best CRMs for Quo users. You'll see what each one saves from your calls, the main features, the pros and cons, and the price for a team of three. Seven have a direct Quo connection and one connects through Zapier. The last, Omniscient, doesn't connect at all, and its section explains which teams it still suits.
+This guide compares the 11 best CRMs for Quo users. You'll see what each one saves from your calls, the main features, the pros and cons, and the price for a team of three. Nine have a direct Quo connection and one connects through Zapier. The last, Omniscient, doesn't connect at all, and its section explains which teams it still suits.
 
 ## What to look for in a CRM for Quo
 
@@ -26,7 +26,7 @@ Most of these connections save calls, texts and voicemails with a short AI summa
 - **Recordings:** A summary is quick to read, but a recording lets you check exactly what was agreed.
 - **Which lines are saved:** You'll usually want the sales line in your CRM and private lines left out.
 
-This is how the seven direct connections compare, based on Quo's own pages:
+This is how the nine direct connections compare, based on Quo's own pages:
 
 ```graphic
 kind: table
@@ -37,18 +37,20 @@ HubSpot | [+ Both ways] | [+ Yes]
 Attio | [+ Both ways] | [+ Yes]
 HighLevel | [+ Both ways] | [= Not listed]
 monday CRM | [+ Both ways] | [= Not listed]
+JobTread | [+ Both ways] | [= Not listed]
 Salesforce | [~ CRM to Quo] | [+ Yes]
 Pipedrive | [~ CRM to Quo] | [= Not listed]
 Zoho CRM | [~ CRM to Quo] | [= Not listed]
+Housecall Pro | [~ CRM to Quo] | [= Not listed]
 ```
 
 ### Which Quo plan do you need?
 
-All seven direct connections need Quo's Business or Scale plan. [Business](https://www.quo.com/pricing) costs $23 per user a month billed yearly, or $33 monthly. It's also the plan where AI summaries and transcripts start to cover all your calls.
+All nine direct connections need Quo's Business or Scale plan. [Business](https://www.quo.com/pricing) costs $23 per user a month billed yearly, or $33 monthly. It's also the plan where AI summaries and transcripts start to cover all your calls.
 
 The prices in this guide are for a pool cleaning company with three people who all answer the phone. Quo Business would cost them $69 a month, and the CRM is on top of that.
 
-## 9 best CRMs for Quo in 2027
+## 11 best CRMs for Quo in 2027
 
 Here are the best CRMs for Quo users:
 
@@ -60,7 +62,9 @@ Omniscient | tryomniscient.com | Nothing directly | [$177](/pricing/) | Selling 
 Attio | attio.com | Calls, texts, voicemails, summaries | [$0](https://attio.com/pricing) | Startups
 HighLevel | gohighlevel.com | Those plus recordings | [$97 in total](https://www.gohighlevel.com/pricing) | Agencies
 monday CRM | monday.com | Calls, texts, summaries, recording links | [$36](https://mondaycrm.ai/pricing) | Jobs that start with a call
+Housecall Pro | housecallpro.com | Calls, texts, summaries, recordings | [$299 in total](https://www.housecallpro.com/pricing/) | Home services with a full schedule
 Zoho CRM | zoho.com | Calls, texts, voicemails, summaries, recordings | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Very small budgets
+JobTread | jobtread.com | Calls and texts | [$239, billed monthly](https://www.jobtread.com/pricing) | Builders and remodelers
 Salesforce | salesforce.com | Calls, texts, voicemails, summaries | [$75](https://www.salesforce.com/sales/pricing/) | Larger companies
 Nutshell | nutshell.com | Finished calls | [$39](https://www.nutshell.com/pricing) | Help with the setup
 ```
@@ -148,7 +152,7 @@ Pipedrive is a strong choice if you spend as much time following up on quotes as
 - **Best for:** B2B teams that sell in video meetings and by email
 - **Pricing:** $59 per seat a month, billed yearly, or $71 billed monthly. There's one plan, with meeting notes included
 
-[Omniscient](/) is an agentic CRM for the whole sale, from finding leads to closing deals. It has no phone line and no Quo connection. If most of your day is calls and texts, any of the other eight CRMs will suit you better.
+[Omniscient](/) is an agentic CRM for the whole sale, from finding leads to closing deals. It has no phone line and no Quo connection. If most of your day is calls and texts, any of the other ten CRMs will suit you better.
 
 It's worth considering if Quo only handles first contact. In many B2B companies, someone calls with a question, and the sale then moves to video meetings and email.
 
@@ -190,7 +194,7 @@ Here are Omniscient's main features:
 
 - **No Quo connection:** Calls and texts won't be logged automatically.
 - **No phone line:** You can't call from it, and texts are only a step in an outreach sequence.
-- **Highest price in the table:** Three people pay $177 a month, and there's no cheaper plan if you only need contacts and a pipeline.
+- **Costs more than the other general CRMs here:** Three people pay $177 a month, and there's no cheaper plan if you only need contacts and a pipeline.
 - **No free plan:** There's a 14-day trial, with no card needed.
 
 Omniscient isn't suited to a local service business like the pool company in this guide. It's a better match for a B2B team that books meetings and wants more of them.
@@ -308,7 +312,42 @@ Here are monday CRM's main features:
 
 monday CRM is the best fit for the pool cleaning company in this example. Three people pay $36 a month on Basic or $51 on Standard. If your calls lead to a sale with no work to schedule afterwards, HubSpot is simpler.
 
-### 7. Zoho CRM
+### 7. Housecall Pro
+
+- **Best for:** Home service companies with several technicians on the road each day
+- **Pricing:** Basic is $59 a month, Essentials is $149 and Max is $299, billed yearly. The Quo connection needs Max
+
+Housecall Pro is software for running a home service business, from the first booking to the paid invoice. It keeps customer records as a CRM does, and it also schedules jobs, sends technicians out and collects payment.
+
+Quo files each call or text under the customer's most recent job, with a summary and the recording. So when a pool customer rings to say the pump is noisy again, the technician can hear exactly what they said before driving over.
+
+Housecall Pro stays in charge of the data. Quo brings in your customers and refreshes them every hour, and nothing you type in Quo goes back. Add a new customer in Housecall Pro first.
+
+Here are Housecall Pro's main features:
+
+- **Scheduling and dispatch:** assign a technician to each job, on every plan
+- **Online booking:** from your website or Google, on every plan
+- **Quotes, invoices and payments:** on every plan
+- **Review requests:** on every plan
+- **Technician locations on a map:** from Essentials
+- **Recurring service plans:** for monthly or yearly maintenance, on Max
+- **Route optimization:** puts the day's jobs in a sensible order, on Max
+
+**Pros**
+
+- **Calls are saved with the job:** The person doing the work sees what was discussed.
+- **Suits regular visits:** Service plans and routes are useful for weekly pool cleaning.
+- **Eight users on Max:** A growing crew won't pay more at first.
+
+**Cons**
+
+- **Only Max connects to Quo:** That's twice the price of Essentials, so make sure you'd use the other features.
+- **One-way contacts:** Corrections have to be made in Housecall Pro.
+- **Not for other kinds of sales:** A software company or an agency should choose HubSpot or Attio.
+
+Housecall Pro is worth its price when scheduling is as big a headache as phone calls. For three people it's $299 a month, so a small crew can begin with monday CRM and move once the calendar gets crowded.
+
+### 8. Zoho CRM
 
 - **Best for:** Teams of three that want full call records without paying for a CRM
 - **Pricing:** Free for up to three users and 5,000 records. Billed yearly, [Standard is $14 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), Professional is $23 and Enterprise is $40
@@ -341,7 +380,42 @@ Here are Zoho CRM's main features:
 
 Zoho CRM is excellent value if you have time to configure it. Three people may pay nothing beyond Quo, or $42 a month if they need Standard. If you'd prefer a shorter setup, Attio is also free for three.
 
-### 8. Salesforce
+### 9. JobTread
+
+- **Best for:** Builders, remodelers and pool installers with long projects
+- **Pricing:** $199 a month with one user included, plus $20 for each extra office user. Paying yearly takes 20% off
+
+JobTread is a construction management platform that covers leads, estimates, schedules and job costs. Its CRM follows a project from the first inquiry to the signed contract, and the same record continues through the build.
+
+Quo saves calls and texts on the customer's activity timeline, and contacts sync in both directions. During a two-month project, that history can settle a question such as who agreed to the darker tiles.
+
+When you connect it, change the access setting to "Read and Write". Quo's instructions say the default is read only, and calls won't be saved that way.
+
+Here are JobTread's main features:
+
+- **Leads and a construction CRM:** on the one plan, which has every feature
+- **Estimates and a price list:** build a budget from your own costs
+- **Contracts with electronic signatures:** sent to the customer online
+- **Schedules, daily logs and photos:** kept on each job
+- **Job costing:** compare what you planned to spend with what you spent
+- **Portals:** customers and subcontractors can log in for free
+
+**Pros**
+
+- **Two-way contacts:** A number changed in Quo is changed in JobTread too.
+- **Nothing held back:** You don't have to compare plans.
+- **Free setup and training:** Someone helps you start, at no extra charge.
+- **Field crews can be free:** People who only add photos and check off tasks don't need a paid seat.
+
+**Cons**
+
+- **High starting price:** One person pays $199 a month before anyone joins.
+- **Too much for short jobs:** A 30-minute pool clean doesn't need budgets and daily logs.
+- **Voicemails and summaries aren't mentioned:** Quo's page only lists calls and texts.
+
+JobTread fits companies that build things over weeks or months. Three office users pay $239 on monthly billing. If you mostly do quick service visits, Housecall Pro or monday CRM will feel lighter.
+
+### 10. Salesforce
 
 - **Best for:** Phone teams inside a larger company that already uses Salesforce
 - **Pricing:** Starter Suite is $25 per user a month. Pro Suite is $100, billed yearly
@@ -379,7 +453,7 @@ Here are Salesforce's main features:
 
 Choose Salesforce if the rest of your company already works in it. Three people pay $75 a month on Starter. A small business choosing its first CRM will be better served by HubSpot or Attio.
 
-### 9. Nutshell
+### 11. Nutshell
 
 - **Best for:** Small teams that want the connection set up for them
 - **Pricing:** Foundation is $13 per user a month, billed yearly
@@ -423,13 +497,13 @@ This chart adds both bills for three people, with Quo Business at $69:
 
 ![Quo Business plus the CRM for three people: Attio $69, Zoho CRM $69, monday CRM $105, HubSpot $129, Salesforce $144](/assets/blog/best-crm-for-quo/with-quo.svg)
 
-It uses monday CRM on Basic, HubSpot on Starter and Salesforce on Starter. With HighLevel, the total would be $166.
+It uses monday CRM on Basic, HubSpot on Starter and Salesforce on Starter. With HighLevel, the total would be $166. The two trade tools cost more because they run your jobs as well: $308 with JobTread on monthly billing, and $368 with Housecall Pro Max.
 
 Quo adds taxes and fees at checkout. If you text customers in the US, there's also a one-time $19.50 registration fee and a small monthly one, so leave some room in the budget.
 
 ## How to connect Quo to your CRM
 
-You'll need to be an owner or admin in Quo for some of these connections. The steps are similar for all seven:
+You'll need to be an owner or admin in Quo for some of these connections. The steps are similar for all nine, though Housecall Pro also asks for a key you copy from your account:
 
 1. **Clean up your numbers.** Add the country code to each one in your CRM. Without it, a call may not be matched to the right person.
 2. **Open Quo on the web or your computer.** Go to your workspace settings, then Integrations, and choose your CRM.
@@ -453,9 +527,9 @@ If you record calls, tell people at the start. The rules depend on where you and
 
 ## Which CRM is best for Quo?
 
-HubSpot is the best CRM for Quo for most small teams, thanks to its two-way contacts and click-to-call. If there are exactly three of you, Attio offers a similar connection for free. For calls that turn into visits, monday CRM is the better choice.
+HubSpot is the best CRM for Quo for most small teams, thanks to its two-way contacts and click-to-call. If there are exactly three of you, Attio offers a similar connection for free. For calls that turn into visits, monday CRM is the better choice, and Housecall Pro is the step up when you have a full crew to schedule.
 
-Choose Pipedrive if you follow up on a lot of quotes, HighLevel if you run an agency, and Nutshell if you'd like the setup done for you. If the phone is only the first step and you sell through meetings, consider [Omniscient](/).
+Choose Pipedrive if you follow up on a lot of quotes, HighLevel if you run an agency, JobTread if you build or remodel, and Nutshell if you'd like the setup done for you. If the phone is only the first step and you sell through meetings, consider [Omniscient](/).
 
 Once you've picked one, connect your main line only and make a few test calls this week. It's a small start, and it will show you quickly whether your team has what it needs.
 
