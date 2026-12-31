@@ -1,0 +1,186 @@
+{
+  "evidence_scope": "Pricing and product pages of the 10 vendors, opened December 31, 2026 (HubSpot and Apollo pricing in a browser); Omniscient from docs/omniscient-description.md; HubSpot sequences from docs/blog-tool-facts.md",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "omniscient",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly or $71 monthly; 14-day trial, no free plan; per seat 500 verified contacts, 1,000 AI credits, 1 LinkedIn account and 2 prospecting agents; extra contacts 4 cents, extra credits 1 cent; unused contacts stay; unlimited outreach emails; Market Signals, website visitors, CRM, call notes with no bot, MCP, API, about 100 apps; 808 million professionals; no phone dialer; newer than HubSpot",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md (read December 30 and 31, 2026)"
+    },
+    {
+      "id": "omniscient-shots",
+      "claim": "Screenshots show 48 leads found, 5 website visitors, and a workflow with a 3 day wait",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and the product images in assets/blog/product"
+    },
+    {
+      "id": "clay-price",
+      "claim": "Free $0; Flex $50 a month; Launch $167 a month billed yearly or $185 monthly; Growth $446 a month billed yearly or $495 monthly; users unlimited on every plan",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing"
+    },
+    {
+      "id": "clay-features",
+      "claim": "150+ data providers (the page also says 200+); waterfalls and Claygent on every plan; phone numbers from Flex; up to 1,000 active leads in sequences on Flex, unlimited from Launch; signals from Launch; CRM sync, webhooks and website de-anonymization from Growth; no charge when an enrichment returns no result; data credits and actions are separate",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing"
+    },
+    {
+      "id": "clay-example",
+      "claim": "Claygent-style question: whether a company's website has a free trial button",
+      "status": "supported",
+      "evidence": "https://www.clay.com/"
+    },
+    {
+      "id": "apollo-price",
+      "claim": "Free $0 with no time limit; Basic $49 and Professional $79 a seat a month billed yearly; all seats on one plan; unused credits expire each cycle; Free connects Gmail only",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing"
+    },
+    {
+      "id": "apollo-features",
+      "claim": "240 million contacts and 30 million companies; 1 credit per email, 8 per phone number; 2 sequences per team on Free, unlimited from Basic; A/B testing from Professional; intent topics 1, 6, 6; workflows per team 2, 5, 50; works with Salesforce and HubSpot",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing"
+    },
+    {
+      "id": "apollo-agents",
+      "claim": "Lead Discovery sends a list to approve, Sequence Creation drafts sequences after approval, Sequence Optimization proposes fixes to live sequences",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/"
+    },
+    {
+      "id": "cr-price",
+      "claim": "Essential $2,500 a month billed annually with 5 seats, 100,000 contacts, 5,000 research credits and 2,500 Prospector credits; Advanced custom with 250,000 contacts; Enterprise custom; website de-anonymization 1,000 a month on Essential and Advanced; product signals add-on until Enterprise; CRM, sales engagement and Slack integrations and MCP on every plan",
+      "status": "supported",
+      "evidence": "https://www.commonroom.io/pricing/"
+    },
+    {
+      "id": "cr-features",
+      "claim": "Person360 joins signals to one person; GitHub, Slack, Discord, LinkedIn and X sources; surfaces in Slack, email and Salesforce",
+      "status": "supported",
+      "evidence": "https://www.commonroom.io/ and https://www.commonroom.io/integrations/"
+    },
+    {
+      "id": "cr-ai",
+      "claim": "RoomieAI ranks accounts and people, researches and drafts outreach; Spark Brief is a daily email",
+      "status": "supported",
+      "evidence": "https://www.commonroom.io/product/roomie-ai/"
+    },
+    {
+      "id": "unify-price",
+      "claim": "Free $0 up to 3 seats; Base $20 and Pro $60 a seat billed monthly; Business custom, billed annually; managed mailboxes $25 each a month; hard cap on credits; top-ups carry over for up to 12 months",
+      "status": "supported",
+      "evidence": "https://www.unifygtm.com/pricing"
+    },
+    {
+      "id": "unify-features",
+      "claim": "1.1 billion people and 65 million companies, multi-channel sequences and click-to-call on every plan; email and phone enrichment, job change and hiring signals from Base; read-only CRM sync on Pro, read-write on Business; website intent, product signals and signal-triggered automations on Business",
+      "status": "supported",
+      "evidence": "https://www.unifygtm.com/pricing"
+    },
+    {
+      "id": "unify-chat",
+      "claim": "List building, research and sequencing from one chat, for example 100 people at companies hiring for a role",
+      "status": "supported",
+      "evidence": "https://www.unifygtm.com/"
+    },
+    {
+      "id": "default-price",
+      "claim": "Growth $12,000 a year with 24,000 enrichment credits and 200,000 workflow runs; routing and scheduling seat $540 a year; visitor identification on every plan at 3 credits a visitor; a full enrichment waterfall typically uses 6 or more credits",
+      "status": "supported",
+      "evidence": "https://www.default.com/pricing"
+    },
+    {
+      "id": "default-features",
+      "claim": "Forms or the Forms SDK, enrichment, qualification against the ideal customer profile, round robin that skips people out of office, scheduler opens the assigned rep's calendar, logs of which rule decided, nurture sequence for those who don't qualify",
+      "status": "supported",
+      "evidence": "https://www.default.com/"
+    },
+    {
+      "id": "hubspot-price",
+      "claim": "Free $0 for 2 users; Starter $20 a seat, lower for new customers; Professional $90 to $100 a seat plus $1,500 onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-crm",
+      "claim": "Free CRM with 1,000 contacts, no end date, forms, live chat, meeting links, Breeze Assistant; 2,000 apps",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm"
+    },
+    {
+      "id": "hubspot-seq",
+      "claim": "Sequences need Professional or Enterprise",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences (read December 26, 2026, docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "hubspot-agent",
+      "claim": "Prospecting agent $1 per lead it recommends; watches funding, leadership changes and site visits; sources contacts and drafts emails; Agent builder",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales/ai-prospecting-agent"
+    },
+    {
+      "id": "attio",
+      "claim": "Free up to 3 seats with 250 workspace credits; Plus up to 10 seats; Pro $100 a month with 1 seat then $79 a seat billed yearly; custom objects, sequences, call intelligence and product usage from Pro; workflows, agents, Ask Attio, enrichment, MCP and API on every plan",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "gong",
+      "claim": "No public prices; licenses per user plus a platform fee",
+      "status": "supported",
+      "evidence": "https://www.gong.io/pricing"
+    },
+    {
+      "id": "gong-features",
+      "claim": "Captures every customer interaction; agents for pipeline review, coaching and deal risk; custom agents in plain English; Engage, Enable; 300 partners and integrations",
+      "status": "supported",
+      "evidence": "https://www.gong.io/platform"
+    },
+    {
+      "id": "gong-engage",
+      "claim": "Engage covers email, phone and LinkedIn; Gong Enrich fills contact data gaps",
+      "status": "supported",
+      "evidence": "https://www.gong.io/platform/sales-engagement-software"
+    },
+    {
+      "id": "n8n",
+      "claim": "Starter €20 and Pro €50 a month billed annually; 2,500 and 10,000 workflow executions; unlimited users, workflows and every integration; an execution is one run whatever the number of steps; a schedule every 5 minutes makes about 8,600 to 8,900 executions a month; human approval for tool calls; code steps in JavaScript or Python; self-hosted Community Edition",
+      "status": "supported",
+      "evidence": "https://n8n.io/pricing/"
+    },
+    {
+      "id": "n8n-features",
+      "claim": "500+ native integrations, any model, open any past run, self-host",
+      "status": "supported",
+      "evidence": "https://n8n.io/"
+    },
+    {
+      "id": "teams",
+      "claim": "Omniscient 5 x $59 = $295; Apollo Basic 5 x $49 = $245; Unify Pro 5 x $60 = $300; Attio Pro $100 + 4 x $79 = $416; Common Room $2,500 x 12 = $30,000 a year; Default 5 x $540 = $2,700, plus $12,000 = $14,700 a year",
+      "status": "math",
+      "evidence": "the prices above"
+    },
+    {
+      "id": "month",
+      "claim": "150 companies with the signal, 60 fit, 2 contacts each = 120, 100 verified emails, 5 a day over 20 working days, 6 replies, 3 meetings",
+      "status": "example",
+      "evidence": "A sample month, worded as 'suppose' and 'if'"
+    },
+    {
+      "id": "month-math",
+      "claim": "$59 / 3 meetings = about $20; 100 people x 10 minutes = 1,000 minutes, almost 17 hours",
+      "status": "math",
+      "evidence": "from the sample month"
+    },
+    {
+      "id": "samples",
+      "claim": "20 demo requests a month, a workflow with 30 steps, 50 people for a data test, first 20 emails and a 20 company trial",
+      "status": "example",
+      "evidence": "Sample sizes used as advice or examples"
+    }
+  ]
+}

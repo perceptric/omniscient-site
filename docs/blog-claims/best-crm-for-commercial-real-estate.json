@@ -1,0 +1,216 @@
+{
+  "evidence_scope": "Vendor pages of the 9 tools opened December 31, 2026. Pipedrive plan limits, HubSpot free limits and some Salesforce details come from docs/blog-tool-facts.md and docs/blog-features.md (read November 20 to December 30, 2026).",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "omniscient",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; 500 verified contacts per seat, extra 4 cents each; 2 prospecting agents and 1 LinkedIn account per seat; unlimited outreach emails; follow-ups stop on reply or booked meeting; Gmail and Outlook sync up to a year back; custom objects and fields; 14-day trial, no card; no phone dialer; notes from Google Meet, Zoom and Teams transcripts; Market Signals; imports from HubSpot, Salesforce, Attio, Pipedrive or a spreadsheet",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md (read 2026-12-31)"
+    },
+    {
+      "id": "omniscient-5",
+      "claim": "Five people pay $295 a month",
+      "status": "math",
+      "evidence": "5 x $59 = $295"
+    },
+    {
+      "id": "omniscient-gaps",
+      "claim": "No property, ownership, lease or comp data, no offering memorandums, listing syndication or commission payouts",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, full feature list and lead filters (read 2026-12-31)"
+    },
+    {
+      "id": "omniscient-search",
+      "claim": "The example search asks for heads of operations at logistics companies in the Midwest with 200 to 2,000 employees",
+      "status": "example",
+      "evidence": "assets/blog/product/otto-find-leads.webp, worded as 'say you represent industrial tenants'"
+    },
+    {
+      "id": "buildout",
+      "claim": "Custom pricing through sales, billed per user per month; Essentials, Core and Signature; contacts, prospecting, documents, listing sites and syndication to 18+ sites on every package; dialer, AI assistant, drip campaigns, commissions and QuickBooks sync from Core; custom agents on Signature; AI underwriting and email marketing delivery are add-ons",
+      "status": "supported",
+      "evidence": "https://www.buildout.com/pricing"
+    },
+    {
+      "id": "buildout-prospecting",
+      "claim": "Search by address, owner name or LLC; sales history, debt and loan maturity; people behind ownership entities; flags properties likely to sell in the next 12 months and shows the signals",
+      "status": "supported",
+      "evidence": "https://www.buildout.com/platform/prospecting"
+    },
+    {
+      "id": "buildout-crm",
+      "claim": "Inquiries from website, email campaigns and 18+ listing platforms flow into the deal record and match to existing contacts",
+      "status": "supported",
+      "evidence": "https://www.buildout.com/platform/crm"
+    },
+    {
+      "id": "apto",
+      "claim": "Buildout owns Rethink and Apto; Apto is no longer available for new sales and is maintained only for existing customers",
+      "status": "supported",
+      "evidence": "https://www.buildout.com/blog-posts/best-apto-alternatives-for-cre-brokers and https://www.buildout.com/company-news/buildout-rethink"
+    },
+    {
+      "id": "ascendix",
+      "claim": "Foundations $79 and Enterprise $99 per user a month, billed annually, Salesforce license included; AI Suite from $39 a month per organization, needs Enterprise; map search, Composer documents, stacking plans, commission calculations and up to 20 custom objects on Enterprise; CRE records, iOS and Android, Outlook and Gmail on every plan; email support, scheduled video calls and help center, no phone support",
+      "status": "supported",
+      "evidence": "https://ascendix.com/ascendixre-pricing/"
+    },
+    {
+      "id": "ascendix-crm",
+      "claim": "Built on Salesforce; tiered commission plans, house splits and payouts tied to deal data; geo search of contacts, properties and leases",
+      "status": "supported",
+      "evidence": "https://ascendix.com/ascendixre-commercial-real-estate-crm/"
+    },
+    {
+      "id": "ascendix-5",
+      "claim": "Five people pay $395 on Foundations or $495 on Enterprise",
+      "status": "math",
+      "evidence": "5 x $79 = $395; 5 x $99 = $495"
+    },
+    {
+      "id": "clientlook",
+      "claim": "$1,068 per user a year, effectively $89 a month, or $129 month to month; 10-day trial, then $129 a month; comps, listings converted to comps, LightBox data service with over 155 million records nationwide; unlimited support, customization and personalized training; remote data entry; iPhone and Android apps",
+      "status": "supported",
+      "evidence": "https://www.lightboxre.com/product/clientlook"
+    },
+    {
+      "id": "clientlook-5",
+      "claim": "Five people pay the equivalent of $445 a month on the annual plan",
+      "status": "math",
+      "evidence": "5 x $89 = $445 (5 x $1,068 / 12)"
+    },
+    {
+      "id": "clientlook-commission",
+      "claim": "The product page doesn't mention commission splits, so the post says to ask",
+      "status": "supported",
+      "evidence": "https://www.lightboxre.com/product/clientlook"
+    },
+    {
+      "id": "realnex",
+      "claim": "KRM $129 per user on annual billing plus a one-time $99 implementation fee per user; Navigator $199 plus $149; priced per user; modules sold separately and upgradeable to Navigator; Insights dashboards included; MarketPlace has a free tier. The amount has no 'a month' label: it sits beside $134 and $159 monthly options with 'Save 20%', so it's a monthly figure",
+      "status": "supported",
+      "evidence": "https://www.realnex.com/pricing"
+    },
+    {
+      "id": "realnex-krm",
+      "claim": "Property records with comps, stacking plans, floor plans and leases; alerts months ahead of lease expirations; Timelines for tasks, reminders and sequences",
+      "status": "supported",
+      "evidence": "https://www.realnex.com/commercial-real-estate-crm"
+    },
+    {
+      "id": "realnex-tenant",
+      "claim": "Tenant size, location, budget, timing, lease expirations and renewal options; Bridge tour book app where clients rate spaces",
+      "status": "supported",
+      "evidence": "https://www.realnex.com/solutions/tenant-reps"
+    },
+    {
+      "id": "realnex-5",
+      "claim": "Five people pay $645 for KRM or $995 for Navigator, plus $495 or $745 once",
+      "status": "math",
+      "evidence": "5 x $129 = $645; 5 x $199 = $995; 5 x $99 = $495; 5 x $149 = $745"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Free for two users; Starter from $20 a seat, less for new customers; Professional $90 to $100 plus $1,500 onboarding, with sequences",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales"
+    },
+    {
+      "id": "hubspot-free",
+      "claim": "1,000 contacts on Free; forms, chat, meeting links, pipelines, mobile app",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (docs/blog-features.md)"
+    },
+    {
+      "id": "hubspot-listings",
+      "claim": "Listings store information about a property or unit to be bought, sold or rented, and must be activated",
+      "status": "supported",
+      "evidence": "https://developers.hubspot.com/docs/api-reference/latest/crm/objects/listings/guide.md"
+    },
+    {
+      "id": "hubspot-re",
+      "claim": "The real estate page covers contacts, transactions and pipelines and doesn't mention leases or comps",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm/real-estate"
+    },
+    {
+      "id": "hubspot-5",
+      "claim": "Five people pay $100 a month on Starter",
+      "status": "math",
+      "evidence": "5 x $20 = $100"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "14-day trial with no card; unlimited contacts; email sync from Growth, one account a user; automations 50 on Growth and 150 on Premium; sequences 5 on Growth and 25 on Premium; rotting deals. No price quoted because the pricing page blocks automated readers",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "pipedrive-re",
+      "claim": "Its page names land, residential, commercial and industrial property, and suggests pipelines for properties, investors and buyers; mobile notes and property details",
+      "status": "supported",
+      "evidence": "https://www.pipedrive.com/en/industries/real-estate-crm"
+    },
+    {
+      "id": "attio",
+      "claim": "Free for up to three seats; Pro $100 a month with one seat, then $79 a seat, billed yearly; custom objects, formulas, sequences and call intelligence on Pro; 12 objects on Pro; MCP, workflows and Ask Attio on every plan",
+      "status": "supported",
+      "evidence": "https://attio.com/pricing"
+    },
+    {
+      "id": "attio-5",
+      "claim": "Five people pay $416 a month on Pro",
+      "status": "math",
+      "evidence": "$100 + 4 x $79 = $416"
+    },
+    {
+      "id": "salesforce",
+      "claim": "Starter Suite $25, billed monthly or annually; Pro Suite $100, billed annually; 5 flows and paid API access on Pro Suite; quotes and forecasting from Pro Suite",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/"
+    },
+    {
+      "id": "salesforce-objects",
+      "claim": "Custom objects start on Pro Suite",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/small-business/starter/"
+    },
+    {
+      "id": "salesforce-5",
+      "claim": "Five people pay $500 on Pro Suite, four times the Starter price per user",
+      "status": "math",
+      "evidence": "5 x $100 = $500; $100 / $25 = 4"
+    },
+    {
+      "id": "lease-timing",
+      "claim": "Tenants over 25,000 square feet normally start 18 to 24 months ahead; 10,000 to 25,000 about 12 months ahead",
+      "status": "supported",
+      "evidence": "https://aquilacommercial.com/learning-center/renewing-your-commercial-lease-reasons-to-renew-early/"
+    },
+    {
+      "id": "schedule",
+      "claim": "A sample schedule for a 20,000 square foot tenant: 18, 15, 12 and 9 months",
+      "status": "example",
+      "evidence": "A suggested plan, starting before the AQUILA window"
+    },
+    {
+      "id": "llc",
+      "claim": "State LLC databases are usually run by the Secretary of State; not every state lists owners online; an LLC can be registered in another state",
+      "status": "supported",
+      "evidence": "https://www.buildout.com/blog-posts/find-out-who-owns-an-llc"
+    },
+    {
+      "id": "commission",
+      "claim": "12,000 square feet at $25 for five years is $1.5 million; 4% is $60,000; half is $30,000; 60% of that is $18,000",
+      "status": "math",
+      "evidence": "12,000 x $25 x 5 = $1,500,000; x 4% = $60,000; / 2 = $30,000; x 60% = $18,000. Worded as 'say'"
+    },
+    {
+      "id": "counts",
+      "claim": "Four CRE specialists and five general CRMs; a lease 'in 2028' is a sample question",
+      "status": "example",
+      "evidence": "Buildout, AscendixRE, ClientLook, RealNex; Omniscient, HubSpot, Pipedrive, Attio, Salesforce"
+    }
+  ]
+}

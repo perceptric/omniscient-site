@@ -85,6 +85,12 @@
       "claim": "Box seller's messages and three months: InMail 60 sent, 14 answered, 6 samples, 2 customers; email 240, 17, 5, 1; 8 and 3 minutes; 500 pieces; 40 pharmacies; fewer than 500 characters; 30% as a bad subject line; 3 to 6 words",
       "status": "example",
       "evidence": "Sample seller and numbers"
+    },
+    {
+      "id": "omniscient-one-plan",
+      "claim": "One plan at $59 a seat a month billed yearly, with 1 LinkedIn account a seat",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ read December 31, 2026"
     }
   ]
 }

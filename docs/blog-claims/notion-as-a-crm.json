@@ -74,6 +74,12 @@
       "claim": "Notion Plus is $10 per member a month billed yearly, $12 billed monthly; two members on yearly billing is $20 a month; custom database automations start on Plus; the Free plan has a limit on blocks, after which you can't add new content",
       "status": "supported",
       "evidence": "https://www.notion.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "omniscient-one-plan",
+      "claim": "One plan at $59 a seat a month billed yearly, with every feature included",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ read December 31, 2026"
     }
   ]
 }

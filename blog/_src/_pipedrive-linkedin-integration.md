@@ -142,7 +142,7 @@ Pipedrive works well if you like its visual pipeline and your LinkedIn needs sto
 
 If your team works in Sales Navigator all day, choose a CRM from LinkedIn's partner list and check which plan the link needs. [HubSpot](/blog/hubspot-crm-review/) and [Salesforce](/blog/salesforce-review/) are both on it.
 
-[Omniscient](/) is worth a look if logging takes up too much of your week. It's an agentic CRM that saves emails and meetings to the right record on every plan. On Pro, it adds call notes and suggests the new stage and next step after a call. For LinkedIn, it can put [steps in your To do](/product/outreach/) so you send each message yourself on the right day. From the Multichannel plan, it can also send requests and messages from your own account and bring the replies into your inbox.
+[Omniscient](/) is worth a look if logging takes up too much of your week. It's an agentic CRM that saves emails and meetings to the right record. It also writes call notes and suggests the new stage and next step after a call. For LinkedIn, it can put [steps in your To do](/product/outreach/) so you send each message yourself on the right day. It can also send requests and messages from your own account and bring the replies into your inbox.
 
 It has limits here too. It doesn't read profiles in the background, it isn't on LinkedIn's partner list, and LinkedIn's rules on automation apply to its automatic steps. If you're already happy with Pipedrive, the setup in this guide will probably cover what you need.
 

@@ -2,11 +2,11 @@
 title: "Sales Stack for Solopreneurs: A Practical Guide (2027)"
 slug: sales-stack-for-solopreneurs
 target_keyword: "solopreneur tools"
-meta_description: "Solopreneur tools for selling on your own: a stack that costs nothing, one for $27 a month and one for $66, plus a weekly hour that keeps new work coming in."
+meta_description: "Solopreneur tools for selling on your own: a stack that costs nothing, one for $27 a month and one for $86, plus a weekly hour that keeps new work coming in."
 type: how-to
 topic: crm
 updated: 2026-12-30
-summary: "Three sales stacks for people who work alone, at $0, $27 and $66 a month, and the one weekly hour that makes any of them work."
+summary: "Three sales stacks for people who work alone, at $0, $27 and $86 a month, and the one weekly hour that makes any of them work."
 ---
 
 # Sales Stack for Solopreneurs: A Practical Guide (2027)
@@ -32,7 +32,7 @@ kind: cards
 # Choose the lowest-cost stack that solves your problem
 clock | $0 a month | You forget to contact people. A calendar, a sheet and a booking link fix that
 spark | $27 a month | You're short of time. Add reminders and more AI help with writing
-person | $66 a month | You want new customers. Add a CRM that finds and follows up
+person | $86 a month | You want new customers. Add a CRM that finds and follows up
 ```
 
 The two paid totals use yearly billing. Paying by the month costs more.
@@ -90,11 +90,11 @@ The detail about the key comes from your own notes, so it's worth writing down o
 
 Choose this stack if you have enough customers but too little time to keep up with messages.
 
-## Stack 3: $66 a month
+## Stack 3: $86 a month
 
 The third stack is for growth in a specific direction. Perhaps you'd like more hotels as customers, because they own several pianos and book regularly.
 
-Keep the two paid tools above and add a CRM that can find new contacts. **[Omniscient](/)** is an agentic CRM with lead finding and email outreach built in. Its Email plan is $39 a month for one person, billed yearly, with 750 verified contacts included each month.
+Keep the two paid tools above and add a CRM that can find new contacts. **[Omniscient](/)** is an agentic CRM with lead finding and email outreach built in. It costs $59 a month for one person, billed yearly, with 500 verified contacts included each month.
 
 You describe the people you'd like to reach, such as "general managers of hotels with a lounge, within 100 miles", and get a list with work emails. You can then send a short series of emails from your own mailbox, which stops when someone replies. Your contacts, emails and deals stay in the same place.
 
@@ -108,10 +108,10 @@ You describe the people you'd like to reach, such as "general managers of hotels
 **Cons**
 
 - **Costs more than a simple customer list needs:** If you aren't looking for new customers, you won't use much of it.
-- **Call features cost extra:** Call notes and questions about your deals are on the Pro plan, at $139 a month billed yearly.
+- **No free plan:** After the 14-day trial, you pay for the full plan even in a quiet month.
 - **No phone dialer:** If you win work mainly by calling, look at a CRM designed for that.
 
-To check whether it's worth it, compare the price with one new customer. If a hotel has four pianos, that's eight visits a year, or $1,280. The Email plan costs $468 a year, so one hotel would cover it. If you don't have time to contact hotels each week, wait until you do.
+To check whether it's worth it, compare the price with one new customer. If a hotel has four pianos, that's eight visits a year, or $1,280. Omniscient costs $708 a year, so one hotel would cover it. If you don't have time to contact hotels each week, wait until you do.
 
 ### Free CRMs to consider first
 
@@ -156,7 +156,7 @@ kind: rows
 # Signs that it's time for the next step
 You work through the list every week | [+ Stay] | The free stack is doing its job
 People miss visits or replies take days | [= Go to $27] | Reminders and faster writing will help most
-Your existing customers can't fill the calendar | [= Go to $66] | Lead finding starts to earn back its cost
+Your existing customers can't fill the calendar | [= Go to $86] | Lead finding starts to earn back its cost
 A second person needs the same history | [~ Shared CRM] | Move your list before they start
 ```
 

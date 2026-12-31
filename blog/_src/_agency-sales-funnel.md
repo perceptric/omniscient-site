@@ -156,7 +156,7 @@ A spreadsheet with names, next steps and dates works well until you have about 1
 - **Following up:** Emails go out from your own mailbox, and they stop when someone answers.
 - **Staying in touch with past clients:** It notices when a contact changes jobs, which could be a reason to get back in touch.
 
-List building and email outreach start on the Email plan, at $39 a seat a month, billed yearly. Omniscient doesn't manage projects or track hours, so you'd keep a separate tool for those. If you have a handful of clients and work only through referrals, a spreadsheet and the referral email above will cover what you need.
+List building and email outreach are part of its one plan, at $59 a seat a month, billed yearly. Omniscient doesn't manage projects or track hours, so you'd keep a separate tool for those. If you have a handful of clients and work only through referrals, a spreadsheet and the referral email above will cover what you need.
 
 ![A list of people in Omniscient with their email, job title and company](/assets/blog/product/people-list.webp "People in Omniscient, with their email, job title and company")
 

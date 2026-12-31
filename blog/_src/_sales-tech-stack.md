@@ -116,21 +116,21 @@ There's a good case for a specialist tool in the layer that matters most to your
 
 ### The same team on a combined platform
 
-**[Omniscient](/)** is an agentic CRM that covers several of these layers: the customer record, lead finding, outreach by email and LinkedIn, meeting notes and briefs, and forecasts and reports. Those meeting and forecast features are on Pro, at $139 per seat a month billed yearly. After the audit, the team would pay:
+**[Omniscient](/)** is an agentic CRM that covers several of these layers: the customer record, lead finding, outreach by email and LinkedIn, meeting notes and briefs, and reports. Every feature is on its one plan, at $59 per seat a month billed yearly. After the audit, the team would pay:
 
 | Tool | Seats | Per month |
 |---|---|---|
-| Omniscient Pro | 24 | $3,336 |
+| Omniscient | 24 | $1,416 |
 | PandaDoc Business | 9 | $441 |
 | Calendly Teams | 20 | $320 |
 | Slack Pro | 24 | $174 |
-| **Total** | | **$4,271** |
+| **Total** | | **$2,351** |
 
-This includes 1,500 verified contacts per seat each month. Slack is listed again because it no longer comes with the CRM.
+This includes 500 verified contacts per seat each month. Slack is listed again because it no longer comes with the CRM.
 
 ![An answer from Otto in Omniscient about which deals need attention this week](/assets/blog/product/otto-deals-this-week.webp "Otto in Omniscient, answering a question about which deals need attention")
 
-After the audit, the original stack costs $6,412, so the difference is about $2,100 a month. Price is only part of the decision, though.
+After the audit, the original stack costs $6,412, so the difference is about $4,100 a month. Price is only part of the decision, though.
 
 **Reasons to choose the combined stack**
 
@@ -189,7 +189,7 @@ A: All the software a sales team uses together: usually a CRM in the middle, plu
 Q: What should a sales tech stack include?
 A: Six things: a customer record, a way to find leads, outreach, meeting tools, quotes and signatures, and reporting. One product can cover several of these.
 Q: How much does a sales tech stack cost?
-A: It depends mostly on the CRM. A 24-person team with a large CRM and six other tools comes to about $290 per person a month at list prices. With one platform for most of it, the same team can be closer to $180.
+A: It depends mostly on the CRM. A 24-person team with a large CRM and six other tools comes to about $290 per person a month at list prices. With one platform for most of it, the same team can be closer to $98.
 Q: How many tools should a sales team use?
 A: As few as cover the job. For most teams that's between four and seven. If no one can say who owns a tool, check whether you still need it.
 Q: How often should you review your sales tech stack?

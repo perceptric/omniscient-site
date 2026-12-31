@@ -1,0 +1,168 @@
+{
+  "evidence_scope": "Vendor pricing and product pages for the 9 tools, the North Carolina State Bar rules, and Pennsylvania Rule 7.3 at Cornell LII",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "lawmatics-plans",
+      "claim": "Custom quotes only; three-user minimum on Essential and Premium, 5 on Enterprise; Essential has 500 contacts, 10 automations, 50 e-signatures, basic conflict checking, forms, booking, pipelines and no two-way texting; Premium has 10,000 contacts (more sold separately), unlimited automations, advanced conflict checking, 50 texts a month, round-robin scheduling, email marketing and password-protected forms",
+      "status": "supported",
+      "evidence": "https://www.lawmatics.com/pricing"
+    },
+    {
+      "id": "lawmatics-product",
+      "claim": "Legal intake, CRM and marketing platform; forms, automatic replies by email, booking, reminders, e-signed agreements; connects to MyCase, PracticePanther and Filevine",
+      "status": "supported",
+      "evidence": "https://www.lawmatics.com/"
+    },
+    {
+      "id": "lawmatics-conflict",
+      "claim": "Conflict search covers contacts, matters, notes and custom fields and flags matches during intake",
+      "status": "supported",
+      "evidence": "https://www.lawmatics.com/legal-crm/conflict-check-software"
+    },
+    {
+      "id": "lawmatics-clio",
+      "claim": "A matter can sync to Clio Manage when the person hires the firm, with notes and custom fields. Clio Grow is Clio's intake and CRM product",
+      "status": "supported",
+      "evidence": "https://www.lawmatics.com/integrations/clio"
+    },
+    {
+      "id": "mycase-plans",
+      "claim": "Basic $50, Pro $100 yearly or $120 monthly, Advanced $130; legal CRM, intake forms, unlimited e-signature, unlimited two-way texting and workflows from Pro; time, invoices and trust accounting on every plan; client portal limited on Basic; 10-day trial, no card; conflict check tracking offered (the page shows it both under Advanced and in Basic, so the post names no plan)",
+      "status": "supported",
+      "evidence": "https://www.mycase.com/pricing/"
+    },
+    {
+      "id": "mycase-crm",
+      "claim": "Lead becomes a matter with intake record, signed agreement and consultation fee; conditional forms per practice area; unlimited lead forms; referral source reporting; conflict checks",
+      "status": "supported",
+      "evidence": "https://www.mycase.com/features/legal-crm-software/"
+    },
+    {
+      "id": "lawruler-plans",
+      "claim": "Quote only; Pro and Premium include up to 3 users and a one-time onboarding fee; automations 3, 100, unlimited; contacts 10,000, 15,000, unlimited; two-way SMS and MMS, custom forms with file requests and outbound referral tracking on every plan; email campaigns and marketing source reporting not in Pro",
+      "status": "supported",
+      "evidence": "https://www.lawruler.com/pricing/"
+    },
+    {
+      "id": "lawruler-product",
+      "claim": "Legal CRM with intake, marketing automation and built-in softphone; prioritizes who to call; scheduled texts and emails; one-click e-signature",
+      "status": "supported",
+      "evidence": "https://www.lawruler.com/legal-crm-software/"
+    },
+    {
+      "id": "lawruler-intake",
+      "claim": "Forms adapt to answers and practice area; conflict checks are named",
+      "status": "supported",
+      "evidence": "https://www.lawruler.com/client-intake-software/"
+    },
+    {
+      "id": "leaddocket",
+      "claim": "Lead Docket is Filevine's client intake tool; web forms, chat and calls; automatic SMS and email replies; AI that summarizes and prioritizes leads; source reports and client acquisition cost by channel; fees by card or ACH; the page does not mention conflict checks",
+      "status": "supported",
+      "evidence": "https://www.filevine.com/platform/intake-and-lead-tracking/"
+    },
+    {
+      "id": "leaddocket-price",
+      "claim": "All packages are custom built; Intake package lists Lead Docket, referral fee tracking, online payments, Lead Docket Automation (integrates with case files) and Leads AI",
+      "status": "supported",
+      "evidence": "https://www.filevine.com/pricing/"
+    },
+    {
+      "id": "pp-plans",
+      "claim": "Solo $49, Essential $69, Business $89, Business Pro $114 a user a month billed yearly; intake forms, texting and unlimited e-signature from Business; accounting on Business Pro; workflows on every plan; Mailchimp sync; Gmail, Outlook and Exchange sync; 7-day trial",
+      "status": "supported",
+      "evidence": "https://www.practicepanther.com/pricing/"
+    },
+    {
+      "id": "pp-crm",
+      "claim": "Intake forms create contacts; tags for client, prospect and professional contact; alerts to possible conflicts",
+      "status": "supported",
+      "evidence": "https://www.practicepanther.com/features/legal-crm/"
+    },
+    {
+      "id": "interaction",
+      "claim": "LexisNexis CRM for law firms; relationship scoring; demo request with no price shown; company and legal news content",
+      "status": "supported",
+      "evidence": "https://www.lexisnexis.com/en-us/products/interaction/default.page"
+    },
+    {
+      "id": "interaction-use",
+      "claim": "LexisNexis says 61% of the Am Law 100 use it; automatic capture; inside Outlook, Word and Excel",
+      "status": "supported",
+      "evidence": "https://www.lexisnexis.com/en-us/products/interaction/why-interaction-plus/built-for-legal.page"
+    },
+    {
+      "id": "interaction-bd",
+      "claim": "Shows who knows a client, engagement scoring, planning and opportunity tracking, lists by interest, sector or region, contact capture from signatures; referral sources",
+      "status": "supported",
+      "evidence": "https://www.lexisnexis.com/en-us/products/interaction/by-role/BD-and-Marketing.page"
+    },
+    {
+      "id": "omniscient",
+      "claim": "$59 a seat a month billed yearly, one plan with every feature; 500 verified contacts per seat, extra ones 4 cents; 2 agents per seat; unlimited outreach email; Gmail and Outlook sync up to a year; custom fields; roles and field permissions; 14-day trial, no card; no free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omniscient-product",
+      "claim": "Otto drafts emails; each person picks how much of their email the team sees; meeting briefs; Chrome extension; notes from Meet, Zoom and Teams transcripts; no matters, invoicing or trust accounting",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md (read 2026-12-31)"
+    },
+    {
+      "id": "hubspot",
+      "claim": "Free at $0 for two users; Starter from $20 a seat; Professional $90 to $100 plus $1,500 onboarding, with sequences; over 2,000 apps",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales (plan prices read 2026-12-30, docs/blog-prices.md; page re-read 2026-12-31)"
+    },
+    {
+      "id": "capsule",
+      "claim": "Free for two users with 250 contacts and one pipeline; Starter $18 with 30,000 contacts and templates; Growth $36 with 60,000 contacts, five pipelines, project boards, automations and email logging",
+      "status": "supported",
+      "evidence": "https://capsulecrm.com/pricing/"
+    },
+    {
+      "id": "rule-118",
+      "claim": "North Carolina Rule 1.18: duties to a person who consults about a matter even if no relationship follows; comment 2 on warnings when inviting information; comment 4 on limiting the first consultation",
+      "status": "supported",
+      "evidence": "https://www.ncbar.gov/for-lawyers/ethics/rules-of-professional-conduct/rule-118-duties-to-prospective-client/"
+    },
+    {
+      "id": "rule-73-nc",
+      "claim": "North Carolina Rule 7.3 restricts live person-to-person solicitation for gain, with exceptions for lawyers, prior relationships and people who routinely use that type of legal service for business; no solicitation after a request to stop",
+      "status": "supported",
+      "evidence": "https://www.ncbar.gov/for-lawyers/ethics/rules-of-professional-conduct/rule-73-direct-contact-with-potential-clients/"
+    },
+    {
+      "id": "rule-73-pa",
+      "claim": "Pennsylvania's Rule 7.3 lists exceptions for lawyers and for family, close personal or prior professional relationships only",
+      "status": "supported",
+      "evidence": "https://www.law.cornell.edu/regulations/pennsylvania/204-Pa-Code-r-7.3"
+    },
+    {
+      "id": "five",
+      "claim": "Five people: HubSpot 5 x $20 = $100, Capsule Growth 5 x $36 = $180, Omniscient 5 x $59 = $295, PracticePanther Business 5 x $89 = $445, MyCase Pro 5 x $100 = $500",
+      "status": "math",
+      "evidence": "Prices above, multiplied by 5"
+    },
+    {
+      "id": "sources",
+      "claim": "60 inquiries: 35 + 13 + 12; 9 clients: 3 + 2 + 4; $4,500 / 3 = $1,500; $800 / 2 = $400; $200 / 4 = $50; 35 - 3 = 32",
+      "status": "math",
+      "evidence": "Sample month, worded as 'Say your firm had 60 inquiries'"
+    },
+    {
+      "id": "examples",
+      "claim": "Six-lawyer employment practice, HR heads at manufacturers with 200 to 1,000 employees in Ohio, list of 30 people at five a week for six weeks, three partners, last ten clients, quarterly calls, first question names, two-day follow-up, sample emails",
+      "status": "example",
+      "evidence": "In the text"
+    },
+    {
+      "id": "count",
+      "claim": "The list covers 9 tools; four things to ask on a demo; eight situations; three legal tools without public prices",
+      "status": "math",
+      "evidence": "Counted in the post"
+    }
+  ]
+}

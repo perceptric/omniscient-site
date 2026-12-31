@@ -151,11 +151,11 @@ It's time to consider a change if you notice two or more of these:
 - A client is contacted twice in one day by different people.
 - The ten-minute Friday review takes an hour.
 
-[Omniscient](/) is one option at that point. It's an agentic CRM that syncs Gmail or Outlook and your calendar, so emails and meetings are saved to the right person and deal. On the Pro plan, it also [writes notes from Zoom, Google Meet and Teams calls](/product/meetings/) and suggests the next step. You can import your list as a CSV and recreate your properties as [custom fields](/product/data-model/).
+[Omniscient](/) is one option at that point. It's an agentic CRM that syncs Gmail or Outlook and your calendar, so emails and meetings are saved to the right person and deal. It also [writes notes from Zoom, Google Meet and Teams calls](/product/meetings/) and suggests the next step. You can import your list as a CSV and recreate your properties as [custom fields](/product/data-model/).
 
 ![A pipeline board in Omniscient](/assets/blog/product/pipeline-board.webp "A pipeline board in Omniscient")
 
-Plans start at $39 per seat a month, billed yearly, and Pro is $139. That's a big step up from Notion, so it makes sense once missed follow-ups or time spent on logging cost you more than the subscription. It also won't replace Notion for project documents, and many teams could sensibly keep both: Notion for the work, and a CRM for sales.
+It costs $59 per seat a month, billed yearly, with every feature included. That's a big step up from Notion, so it makes sense once missed follow-ups or time spent on logging cost you more than the subscription. It also won't replace Notion for project documents, and many teams could sensibly keep both: Notion for the work, and a CRM for sales.
 
 If you'd like to compare other tools for very small teams, see our guide to the [best CRMs for founders](/blog/best-crm-for-founders/).
 

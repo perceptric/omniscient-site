@@ -46,15 +46,15 @@
     },
     {
       "id": "omniscient",
-      "claim": "Omniscient Pro $139 per seat a month billed yearly, 1,500 verified contacts a seat a month included; notes, briefs, forecasts and reports on Pro",
+      "claim": "Omniscient's one plan costs $59 per seat a month billed yearly, with 500 verified contacts a seat a month and every feature included",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/"
     },
     {
       "id": "math",
-      "claim": "$4,680 + $686 + $522 + $456 + $384 + $174 + $69 = $6,971; about $290 per person; just under $84,000 a year; $174 + $64 + $76 + $245 = $559 a month, $6,708 a year; $6,412 after the audit; $3,336 + $441 + $320 + $174 = $4,271, close to $180 per person; $6,412 - $4,271 = $2,141",
+      "claim": "$4,680 + $686 + $522 + $456 + $384 + $174 + $69 = $6,971; about $290 per person; just under $84,000 a year; $174 + $64 + $76 + $245 = $559 a month, $6,708 a year; $6,412 after the audit; $1,416 + $441 + $320 + $174 = $2,351, close to $98 per person; $6,412 - $2,351 = $4,061",
       "status": "math",
-      "evidence": "6,971/24 = 290.46; 6,971 x 12 = 83,652; 6,971 - 559 = 6,412; 5 x 49 = 245; 4 x 19 = 76; 4 x 16 = 64; 24 x 139 = 3,336; 4,271/24 = 177.96"
+      "evidence": "6,971/24 = 290.46; 6,971 x 12 = 83,652; 6,971 - 559 = 6,412; 5 x 49 = 245; 4 x 19 = 76; 4 x 16 = 64; 24 x 59 = 1,416; 2,351/24 = 97.96"
     },
     {
       "id": "example",
@@ -64,9 +64,9 @@
     },
     {
       "id": "omniscient-new-sums",
-      "claim": "Omniscient sums on the new plans: $6,412 - $4,271 = $2,141, about $2,100",
+      "claim": "Omniscient sums on the one plan: $6,412 - $2,351 = $4,061, about $4,100",
       "status": "math",
-      "evidence": "$6,412 - $4,271 = $2,141, about $2,100. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
+      "evidence": "$6,412 - $2,351 = $4,061, about $4,100. Plan price from https://tryomniscient.com/pricing/ read December 31, 2026"
     }
   ]
 }

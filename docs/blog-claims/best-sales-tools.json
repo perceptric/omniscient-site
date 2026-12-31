@@ -1,0 +1,258 @@
+{
+  "evidence_scope": "Pricing, product and help pages of the 13 vendors, read December 31, 2026; Pipedrive's pricing page blocks our reader, so its help center was read instead",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "omniscient",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; each seat adds 500 verified contacts, 1,000 AI credits, 1 LinkedIn account and 2 lead-finding agents; extra contacts 4 cents each; 800 million+ professionals (808M in the table); unlimited emails and mailboxes; smart stop; sorted replies; email and LinkedIn in one workflow, with an option to keep a LinkedIn step to do by hand; Chrome extension for LinkedIn and Sales Navigator; pipeline board, custom fields, one timeline per customer; call notes, meeting briefs; email and calendar sync; answers show the email or call they came from; 14-day trial, no card; MCP",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
+    },
+    {
+      "id": "omniscient-limits",
+      "claim": "No free plan, no phone dialer, no call recording bot, no coaching view, no newsletters; unused contacts stay; notes from Google Meet, Zoom and Teams transcripts with no bot; about 100 apps including Slack; newer product than most big CRMs",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and docs/blog-prices.md (pricing page read 2026-12-31)"
+    },
+    {
+      "id": "sales-nav-prices",
+      "claim": "Core $119.99 a month or $1,079.88 a year; Advanced $159.99 a month or $1,799.88 a year; Advanced Plus by request; Core for individual sellers, Advanced adds seat management and centralized billing, Advanced Plus adds CRM integrations with Salesforce, HubSpot, Microsoft Dynamics and Oracle",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (read 2026-12-31)"
+    },
+    {
+      "id": "sales-nav-features",
+      "claim": "50+ filters such as function, seniority and years at company; saved searches with alerts; job and role change alerts; adding leads to the CRM only on Advanced Plus",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator (read 2026-12-31)"
+    },
+    {
+      "id": "sales-nav-inmail",
+      "claim": "InMail messages on every plan; no email addresses or phone numbers listed among its features",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (plan table with InMail read 2026-12-30, docs/blog-claims/best-prospecting-tools.json)"
+    },
+    {
+      "id": "sales-nav-limit",
+      "claim": "Up to 2,500 lead results per search",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/sales-navigator/answer/a106030 (read 2026-12-31)"
+    },
+    {
+      "id": "linkedin-policy",
+      "claim": "LinkedIn doesn't permit unauthorized third party software that copies data from or automates activity on its site; accounts may be restricted",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read 2026-12-31)"
+    },
+    {
+      "id": "apollo-prices",
+      "claim": "Free $0; Basic $49 and Professional $79 a seat billed annually; $65 and $99 billed monthly; Free 900 credits a year (75 a month), Basic 30,000 a year (2,500 a month); email 1 credit, phone number 8; US dialer 1 credit per 30 seconds",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (yearly and monthly views read 2026-12-31)"
+    },
+    {
+      "id": "apollo-features",
+      "claim": "2 sequences on Free, unlimited from Basic; advanced filters, 6 intent topics, email warm-up, CRM integrations, deal management and US dialer from Basic; call recording 150 minutes on Free and Basic, 4,000 on Professional; A/B testing and AI lead scoring on Professional; 250 daily emails on Free and Basic, unlimited on Professional; free plan has no time limit; credits pooled, reset each cycle including add-ons; one plan for the whole account; Salesforce and HubSpot",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "apollo-size",
+      "claim": "240 million+ contacts and 30M+ accounts",
+      "status": "supported",
+      "evidence": "https://www.apollo.io/ (read 2026-12-31)"
+    },
+    {
+      "id": "clay-prices",
+      "claim": "Free; Flex $50 a month, monthly only; Launch $167 a month billed yearly, from $185 monthly; Growth $446 billed yearly, from $495 monthly",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "clay-features",
+      "claim": "150+ data providers (FAQ; the table says 200+), waterfalls, Claygent, own API key and unlimited seats on every plan; phone numbers from Flex; sequences for up to 1,000 leads on Flex and unlimited from Launch; job change and company news signals from Launch; CRM sync up to 250,000 records on Growth; data credits and actions counted separately",
+      "status": "supported",
+      "evidence": "https://www.clay.com/pricing (read 2026-12-31; 150+ wording from docs/blog-claims/best-ai-tools-for-sales.json, read 2026-12-30)"
+    },
+    {
+      "id": "claygent",
+      "claim": "Claygent researches the web and every decision comes with a reasoning trace",
+      "status": "supported",
+      "evidence": "https://www.clay.com/claygent (read 2026-12-31)"
+    },
+    {
+      "id": "zoominfo-prices",
+      "claim": "Starter packages start at $3K a year; Enterprise by quote; unlimited users; pay once per contact or company with updates free for 12 months; credit package with ZoomInfo and Workflow credits, or unmetered; Starter includes signals, agents, apps, Chorus conversation intelligence",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "zoominfo-features",
+      "claim": "420 million+ contacts, 145 million+ companies, 300+ attributes such as technology and funding, intent, website visitor tracking, CRM export",
+      "status": "supported",
+      "evidence": "https://www.zoominfo.com/products/sales (read 2026-12-31)"
+    },
+    {
+      "id": "lemlist",
+      "claim": "Email $55 a month billed yearly or $69 monthly with unlimited users and senders and 50,000 emails; Multichannel $87 a user yearly or $109 monthly with LinkedIn, SMS, calls and VoIP, power and parallel dialer add-ons; warm-up included in all plans; 650 million+ leads; AI agents for signals, enrichment and messages; HubSpot, Salesforce, Pipedrive; unified inbox; manual steps; enrichment add-on $16 a month billed yearly for 2,000 credits, 400 emails or 80 phones; credits roll over while subscribed",
+      "status": "supported",
+      "evidence": "https://www.lemlist.com/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "hubspot-prices",
+      "claim": "Free $0 for up to 2 users; Starter $20 a seat, lower for new customers; Professional from $90 a seat plus a required one-time $1,500 onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read 2026-12-31)"
+    },
+    {
+      "id": "hubspot-features",
+      "claim": "Email templates 3 on Free and up to 10,000 from Starter; 1 meetings link on Free, 1,000 from Starter; notetaker from Starter; calling 500 minutes on Starter and 3,000 on Professional; sequences, conversation intelligence, forecasting and playbooks on Professional; 2,000+ integrations",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read 2026-12-31)"
+    },
+    {
+      "id": "hubspot-free",
+      "claim": "Free CRM with no expiration date, contacts, deals, pipelines, forms and chat; more than 2,000 apps",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (read 2026-12-31)"
+    },
+    {
+      "id": "hubspot-notetaker",
+      "claim": "Notetaker works with Google Meet, Teams and Zoom, on Sales Hub Starter, Professional and Enterprise",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales/ai-notetaker (read 2026-12-31)"
+    },
+    {
+      "id": "pipedrive-plans",
+      "claim": "Lite, Growth, Premium and Ultimate; forecast and sequences (manual emails and follow-up tasks) from Growth; LeadBooster with chatbot, web forms and Prospector from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans (read 2026-12-31)"
+    },
+    {
+      "id": "pipedrive-limits",
+      "claim": "2,500 leads and deals a seat on Lite, counting won and lost ones; automations 50 a company on Growth and 150 on Premium; 1 synced email account a user on Growth, 3 on Premium; no contact limit",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/usage-limits-in-pipedrive (read 2026-12-31)"
+    },
+    {
+      "id": "pipedrive-scheduler",
+      "claim": "Meeting scheduler on Growth and higher, one active general availability link on Growth",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/scheduler (read 2026-12-31)"
+    },
+    {
+      "id": "pipedrive-email",
+      "claim": "Email sync on Growth and higher",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/email-sync (read 2026-12-31)"
+    },
+    {
+      "id": "pipedrive-ai",
+      "claim": "AI email creation from Premium",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/pipedrive-ai (read 2026-12-31)"
+    },
+    {
+      "id": "pipedrive-other",
+      "claim": "14-day trial; drag-and-drop pipelines on every plan; a deal that sits too long turns red once switched on. The pricing page blocks our reader, so no price is given",
+      "status": "supported",
+      "evidence": "docs/blog-tool-facts.md and docs/blog-features.md (support.pipedrive.com, read 2026-12-26)"
+    },
+    {
+      "id": "aircall",
+      "claim": "Essentials $30 a license billed yearly or $40 monthly; Professional $50 or $70; 3 users minimum; 1 number included, extra $6 a month; calls in US and Canada unlimited under terms of use; recordings, transcripts, phone menus and 250+ integrations from Essentials; Power Dialer, AI call summary, live monitoring, whispering and the Salesforce integration from Professional",
+      "status": "supported",
+      "evidence": "https://aircall.io/pricing/ (yearly and monthly views read 2026-12-31)"
+    },
+    {
+      "id": "calendly",
+      "claim": "Free with one event type and one calendar; Standard $10 a seat billed yearly or $12 monthly with unlimited event types, up to 6 calendars, reminders, HubSpot, Zapier; Teams $16 or $20 with round-robin, routing and Salesforce; Notetaker is an add-on to Standard or Teams",
+      "status": "supported",
+      "evidence": "https://calendly.com/pricing (yearly and monthly views read 2026-12-31)"
+    },
+    {
+      "id": "fireflies",
+      "claim": "Free; Pro $10 a seat billed yearly or $18 monthly; Business $19 or $29; 100+ languages; summaries limited on Free, unlimited from Pro; storage 400 minutes a team on Free, 8,000 a seat on Pro; integrations from Pro; conversation intelligence and team analytics from Business; AskFred limited on Free; Zoom, Google Meet, Teams; recording through the Chrome extension without a bot; free booking links in Fireflies Scheduler",
+      "status": "supported",
+      "evidence": "https://fireflies.ai/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "pandadoc",
+      "claim": "Free for 5 documents a month; Starter $19 a seat billed yearly or $35 monthly; Business $49 or $65; unlimited documents from Starter; templates up to 5 on Free and Starter, unlimited from Business; CRM integrations, content library, custom branding, approvals and up to 3 deal rooms on Business; Salesforce is a paid add-on; tracking and notifications, e-signatures and email and chat support day and night on every plan",
+      "status": "supported",
+      "evidence": "https://www.pandadoc.com/pricing/ (read 2026-12-31)"
+    },
+    {
+      "id": "gong-price",
+      "claim": "No public price; licenses per user plus a platform fee by number of users",
+      "status": "supported",
+      "evidence": "https://www.gong.io/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "gong-features",
+      "claim": "Captures calls, emails and meetings; topics, objections, competitor mentions and buying signals; scorecards and coaching; flags quiet deals; pipeline and forecasting; AI agents for summaries and CRM updates; 300+ integrations including Salesforce, Zoom and Slack",
+      "status": "supported",
+      "evidence": "https://www.gong.io/conversation-intelligence and https://www.gong.io/platform (read 2026-12-31)"
+    },
+    {
+      "id": "nav-month",
+      "claim": "$89.99 a month for Core on yearly billing",
+      "status": "math",
+      "evidence": "$1,079.88 / 12 = $89.99"
+    },
+    {
+      "id": "zoominfo-month",
+      "claim": "About $250 a month",
+      "status": "math",
+      "evidence": "$3,000 / 12 = $250"
+    },
+    {
+      "id": "omniscient-5",
+      "claim": "Five people pay $295",
+      "status": "math",
+      "evidence": "5 x $59 = $295"
+    },
+    {
+      "id": "lemlist-3",
+      "claim": "Three people pay $261 on Multichannel; four people send for the same $55",
+      "status": "math",
+      "evidence": "3 x $87 = $261; Email plan has unlimited users"
+    },
+    {
+      "id": "aircall-3",
+      "claim": "One person pays $90",
+      "status": "math",
+      "evidence": "3 x $30 = $90"
+    },
+    {
+      "id": "fireflies-half",
+      "claim": "About 13 half-hour calls",
+      "status": "math",
+      "evidence": "400 / 30 = 13.3"
+    },
+    {
+      "id": "stack-1",
+      "claim": "$0 on free plans, $59 with Apollo Basic and Fireflies Pro",
+      "status": "math",
+      "evidence": "$49 + $10 = $59"
+    },
+    {
+      "id": "stack-5",
+      "claim": "$385 first draft; $285 without Calendly and Fireflies, saving $1,200 a year; Omniscient version $333, $48 more; $57 to $77 each",
+      "status": "math",
+      "evidence": "HubSpot 5 x $20 = $100; Apollo 3 x $49 = $147; Calendly 5 x 10 = 50; Fireflies 5 x 10 = 50; PandaDoc 2 x $19 = $38; total 385; 385 - 100 = 285; 100 x 12 = 1,200; 295 + 38 = 333; 333 - 285 = 48; 285 / 5 = 57; 385 / 5 = 77"
+    },
+    {
+      "id": "stack-12",
+      "claim": "$1,919 a month; $420 avoided; Omniscient version $1,333",
+      "status": "math",
+      "evidence": "HubSpot 12 x $90 = $1,080; Apollo 6 x $49 = $294; Aircall 6 x $50 = $300; PandaDoc 5 x $49 = $245; total 1,919. Calendly Teams 12 x 16 = 192 + Fireflies Business 12 x 19 = 228 = 420. Omniscient 12 x $59 = $708 + Calendly Teams 5 x $16 = $80 + 300 + 245 = 1,333"
+    },
+    {
+      "id": "team-sizes",
+      "claim": "One, five and twelve people with sample roles, a manager with 15 reps, a 30-minute intro call, about ten reps as a rough point to consider Gong, two weeks of testing",
+      "status": "example",
+      "evidence": "Sample teams and rules of thumb, worded as examples. The 24-person team is the example in the linked sales tech stack guide"
+    }
+  ]
+}

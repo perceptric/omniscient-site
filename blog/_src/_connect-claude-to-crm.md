@@ -151,7 +151,7 @@ For longer questions, HubSpot suggests using Claude's latest models. It also hel
 
 Claude helps when you open it and ask. If you want something to happen after every call, or as soon as an email arrives, set it up in the CRM. Most of the CRMs in this guide have workflows or AI features for this, and the plan they start on varies.
 
-[Omniscient](/) is one example. It's an agentic CRM for B2B teams, which means it has a built-in agent that does some of the work for you. On the Pro plan, it writes notes from your Google Meet, Zoom and Teams transcripts and suggests what to change on the deal. The suggestions are ringed in this screenshot:
+[Omniscient](/) is one example. It's an agentic CRM for B2B teams, which means it has a built-in agent that does some of the work for you. It writes notes from your Google Meet, Zoom and Teams transcripts and suggests what to change on the deal. The suggestions are ringed in this screenshot:
 
 ![A deal in Omniscient with suggested updates to the close date and next step ringed, each with buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "Suggested updates on a deal in Omniscient after a call")
 

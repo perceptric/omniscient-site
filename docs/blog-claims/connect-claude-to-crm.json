@@ -76,7 +76,7 @@
     },
     {
       "id": "omniscient",
-      "claim": "Address https://app.tryomniscient.com/api/mcp, owner or admin approves, read only or read and write, every plan; 14-day trial; call notes and deal suggestions on Pro",
+      "claim": "Address https://app.tryomniscient.com/api/mcp, owner or admin approves, read only or read and write, every plan; 14-day trial; call notes and deal suggestions included",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/mcp and https://tryomniscient.com/pricing"
     },

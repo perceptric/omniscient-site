@@ -28,13 +28,13 @@
     },
     {
       "id": "omniscient",
-      "claim": "Email $39 per seat a month billed yearly with 750 verified contacts, lead lists, email outreach that stops on a reply, email and calendar sync; Pro $139 for call notes and questions about deals; no phone dialer",
+      "claim": "$59 per seat a month billed yearly with 500 verified contacts and every feature, 14-day trial, lead lists, email outreach that stops on a reply, email and calendar sync; no phone dialer",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/"
     },
     {
       "id": "math",
-      "claim": "$27 = $10 + $17; $66 = $27 + $39; $4,800 = 30 x $160; about five contacts a week; $1,280 = 4 pianos x 2 x $160; $468 = 12 x $39",
+      "claim": "$27 = $10 + $17; $86 = $27 + $59; $4,800 = 30 x $160; about five contacts a week; $1,280 = 4 pianos x 2 x $160; $708 = 12 x $59",
       "status": "math",
       "evidence": "280 visits / 52 weeks = 5.4"
     },

@@ -1,0 +1,162 @@
+{
+  "evidence_scope": "The vendors' own pricing and feature pages, opened December 31, 2026; HubSpot plan prices from the shared price sheet, read December 30, 2026",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "omniscient-price",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; 500 verified contacts and 1,000 AI credits a seat a month; extra contacts 4 cents; 1 LinkedIn account and 2 prospecting agents per seat; unlimited outreach emails and mailboxes; contacts shared by the team; 14-day trial, no card; no free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
+    },
+    {
+      "id": "omniscient-features",
+      "claim": "Lead lists from a sentence, follow-ups that stop on a reply, Gmail or Outlook sync up to a year back, custom objects and fields with links between records, meeting notes from Google Meet, Zoom and Teams transcripts, Chrome extension finds people, emails and the email pattern from a company website; no estimating, takeoffs, job management or bid invitations",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, read from https://tryomniscient.com/pricing/ and the extension code (December 30, 2026)"
+    },
+    {
+      "id": "omniscient-5",
+      "claim": "A team of five pays $295 a month billed yearly",
+      "status": "math",
+      "evidence": "5 x $59 = $295"
+    },
+    {
+      "id": "followup-price",
+      "claim": "Starter free for up to 3 users with core CRM, ERP integration and 1 free onboarding call; Professional $99 a user a month billed annually or $119 paid monthly on an annual agreement; proposals, unlimited automations and custom dashboards on Professional; implementation and training $3,000 per office, 4 to 6 weeks; 10 users $11,880 a year",
+      "status": "supported",
+      "evidence": "https://www.followupcrm.com/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "followup-features",
+      "claim": "Bid log with project name, amount and due date tied to the lead or contact; bid-to-win ratio; activities with due dates; Gmail or Outlook with replies threaded; lead tools log and organize inquiries; subcontractors and GCs",
+      "status": "supported",
+      "evidence": "https://www.followupcrm.com/features/bid-log-feature, https://www.followupcrm.com/features/crm-feature, https://www.followupcrm.com/features/lead-tracker-feature (read 2026-12-31)"
+    },
+    {
+      "id": "followup-ai",
+      "claim": "Voice AI enters data, marked In Beta on the homepage; won jobs go into Sage, Foundation or Viewpoint",
+      "status": "supported",
+      "evidence": "https://www.followupcrm.com/ and https://www.followupcrm.com/ai-features-followup-crm (read 2026-12-31)"
+    },
+    {
+      "id": "unanet",
+      "claim": "CRM built for architecture, engineering and construction, also called Unanet CRM by Cosential; project experience and resume database, proposal templates, pre-qualification packages, Champ Agents, keeps who knows each client when staff retire; integrations with Procore, Sage, Viewpoint, Trimble and Deltek; no price on the page",
+      "status": "supported",
+      "evidence": "https://unanet.com/crm-aec/crm-overview (read 2026-12-31)"
+    },
+    {
+      "id": "unanet-pipeline",
+      "claim": "Drag and drop pipeline in Outlook, weighted go/no-go forms, win rates by stage, opportunities by person, practice or firm",
+      "status": "supported",
+      "evidence": "https://unanet.com/crm-aec/pipeline (read 2026-12-31)"
+    },
+    {
+      "id": "buildr",
+      "claim": "Preconstruction software for commercial general contractors with CRM, estimating, bidding, forecasting and workforce planning; Kit reads RFPs and prepares a lead for review; configurable go/no-go; Procore integration; unlimited seats; trial with your data; mobile",
+      "status": "supported",
+      "evidence": "https://buildr.com/ and https://buildr.com/crm/ (read 2026-12-31)"
+    },
+    {
+      "id": "buildr-price",
+      "claim": "Pricing is customized around the company and products; unlimited users",
+      "status": "supported",
+      "evidence": "https://buildr.com/pricing/ (read 2026-12-31)"
+    },
+    {
+      "id": "buildr-bids",
+      "claim": "Invitations, reminders and AI bid leveling by scope",
+      "status": "supported",
+      "evidence": "https://buildr.com/bidding (read 2026-12-31)"
+    },
+    {
+      "id": "cf-price",
+      "claim": "Basic $49 a month for 1 user, Standard $105 for 3, Plus $166 for 8 ($1,997 a year at renewal), Pro $221 for 15, Unlimited $332, billed annually; 30-day trial; 100-day money-back guarantee from Plus; Opportunities and custom fields marked from Standard, Leads Manager and Bid Management from Plus (marks read in the page code)",
+      "status": "supported",
+      "evidence": "https://contractorforeman.com/plans/ (read 2026-12-31)"
+    },
+    {
+      "id": "cf-features",
+      "claim": "Opportunities hold due dates, stages, notes and documents, multiple jobs per client stay separate, one click to an estimate or project; Leads Manager website form, sources and stages; invite vendors and compare bids side by side; directory with insurance expiration alerts; retainage billing; QuickBooks and Xero",
+      "status": "supported",
+      "evidence": "https://contractorforeman.com/features/project-management/opportunities/, https://contractorforeman.com/features/people/leads-manager/, https://contractorforeman.com/features/financials/bid-management/ (read 2026-12-31)"
+    },
+    {
+      "id": "cf-8",
+      "claim": "Eight people on Plus pay about $21 each",
+      "status": "math",
+      "evidence": "$166 / 8 = $20.75"
+    },
+    {
+      "id": "bt-price",
+      "claim": "Custom quote; unlimited users and projects; 10% off when paid annually upfront; built for builders who oversee 5 or more projects a year",
+      "status": "supported",
+      "evidence": "https://buildertrend.com/pricing/ (read 2026-12-31)"
+    },
+    {
+      "id": "bt-features",
+      "claim": "CRM designed to help home builders; leads from website form, Excel file or mobile app; salesperson, confidence and projected sale date; proposal templates with e-signatures; automated email marketing; client portal; converts sales to jobs",
+      "status": "supported",
+      "evidence": "https://buildertrend.com/sales-process/construction-crm/ (read 2026-12-31)"
+    },
+    {
+      "id": "bt-commercial",
+      "claim": "Buildertrend says it's not for every type of commercial contractor; best for retail, dining, medical, dental, office and residential developments; bid packages to subcontractors with deadlines and reminders",
+      "status": "supported",
+      "evidence": "https://buildertrend.com/commercial-construction-software/ and https://buildertrend.com/financial-tools/construction-bidding-software/ (read 2026-12-31)"
+    },
+    {
+      "id": "jn-price",
+      "claim": "Quote only; Essentials up to 3 users, Pro up to 10, Premium up to 19, Enterprise 20+; boards 3, 5, unlimited; active automations 10, 30, 100; unlimited contacts, estimates and invoices; 14-day trial, no card",
+      "status": "supported",
+      "evidence": "https://www.jobnimbus.com/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "jn-features",
+      "claim": "Eagleview and HOVER measurements, good/better/best options homeowners can sign, material orders to ABC Supply, SRS Distribution or QXO, card and ACH payments, financing; sales tools aimed at homeowners",
+      "status": "supported",
+      "evidence": "https://www.jobnimbus.com/sales and https://www.jobnimbus.com/industries/roofing-software (read 2026-12-31)"
+    },
+    {
+      "id": "hubspot-price",
+      "claim": "Free at $0 for up to 2 users and 1,000 contacts; Starter from $20 a seat; Professional $90 to $100 a seat plus $1,500 onboarding; sequences on Professional",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, plan prices read 2026-12-30)"
+    },
+    {
+      "id": "hubspot-features",
+      "claim": "Contacts, deal pipelines, forms, live chat, meeting links, Breeze, over 2,000 apps",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm (read 2026-12-31)"
+    },
+    {
+      "id": "monday",
+      "claim": "Basic $12, Standard $17, Pro $28 a seat a month billed yearly (page shows $18, $25, $41 monthly and 33% off yearly); 3-seat minimum, packs of 3, 5, 10, 15; columns per board 5, 15, 75; contacts and deals 1,000, 10,000, 100,000; automations 250 and 25,000 a month; email sequences from Pro; free viewers and unlimited pipelines",
+      "status": "supported",
+      "evidence": "https://mondaycrm.ai/pricing (read 2026-12-31)"
+    },
+    {
+      "id": "monday-3",
+      "claim": "Standard for 3 seats is $51 a month",
+      "status": "math",
+      "evidence": "3 x $17 = $51"
+    },
+    {
+      "id": "monday-7",
+      "claim": "Seven people pay for ten seats",
+      "status": "math",
+      "evidence": "Packs of 3, 5 and 10: the next pack above 5 is 10"
+    },
+    {
+      "id": "example-bids",
+      "claim": "60 bids at 12 hours each, 720 hours, 10 wins, about 17%; GC A 20 bids 6 wins 40 hours, GC B 15 bids 3 wins 60 hours, GC C 25 bids 1 win 300 hours; the sample email uses the same 25 bids and one win",
+      "status": "example",
+      "evidence": "Example sizes. 60 x 12 = 720; 10 / 60 = 16.7%; 20 x 12 / 6 = 40; 15 x 12 / 3 = 60; 25 x 12 / 1 = 300"
+    },
+    {
+      "id": "example-other",
+      "claim": "Ten bid invitations a year from one GC, three GCs on one project, GCs in Texas with 50 to 500 employees, four current GCs, a 15-person trade contractor, two weeks and 20 results in the follow-up steps, four go/no-go questions, five real bids to test",
+      "status": "example",
+      "evidence": "Sample sizes and suggestions, worded as 'may', 'say' or advice"
+    }
+  ]
+}

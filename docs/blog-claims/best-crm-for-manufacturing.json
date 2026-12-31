@@ -1,0 +1,234 @@
+{
+  "evidence_scope": "Vendor pricing, product and help pages of the 9 tools, read December 31, 2026",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "omniscient",
+      "claim": "One plan at $59 a seat a month billed yearly or $71 monthly; 500 verified contacts and 1,000 AI credits a seat; 2 lead-finding agents and 1 LinkedIn account per seat; unlimited outreach emails; Gmail and Outlook sync up to a year back; about 100 apps including QuickBooks; API and webhooks; custom objects; website visitors; 14-day trial, no card; no free plan",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31); docs/omniscient-description.md (read 2026-12-30)"
+    },
+    {
+      "id": "omniscient-limits",
+      "claim": "No phone dialer, stock, production or invoicing features",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and COOK.md limits, read 2026-12-31"
+    },
+    {
+      "id": "omniscient-5",
+      "claim": "Five people pay $295",
+      "status": "math",
+      "evidence": "5 x $59 = $295"
+    },
+    {
+      "id": "prospect-price",
+      "claim": "Professional is $482 a month with 4 users included and $88 for each extra user; Start-Up is $243 for companies with turnover under £2M; annual contract paid monthly (12 months); 14-day trial with no card",
+      "status": "supported",
+      "evidence": "https://www.prospectsoft.com/en-us/pricing/"
+    },
+    {
+      "id": "prospect-features",
+      "claim": "Quoting, order processing, unlimited customer accounts and products, special prices per customer; Missing Order Alerts; RFM segments; links to Katana, Xero, QuickBooks Online, Sage 50, SAP, Access FactoryMaster and custom ERPs; separate eCommerce packages with B2B portals; made for wholesalers, distributors and manufacturers",
+      "status": "supported",
+      "evidence": "https://www.prospectsoft.com/en-us/pricing/, https://www.prospectsoft.com/crm/missing-orders-report/, https://www.prospectsoft.com/crm/quoting-software/, https://www.prospectsoft.com/integrations/katana/, https://www.prospectsoft.com/crm/"
+    },
+    {
+      "id": "prospect-5",
+      "claim": "Five people pay $570 a month",
+      "status": "math",
+      "evidence": "$482 + $88 = $570"
+    },
+    {
+      "id": "method-price",
+      "claim": "Quick Start $35, CRM Pro $59 a user a month; annual prepay takes 10% off; 10-day trial; plans can be mixed per person; monthly billing can be cancelled any time; sales pipeline not on Quick Start, partial on Pro, full on Enterprise",
+      "status": "supported",
+      "evidence": "https://www.method.me/crm-quickbooks/pricing/"
+    },
+    {
+      "id": "method-features",
+      "claim": "Two-way sync with QuickBooks Online and Desktop; estimates become sales orders and invoices; customer portal to approve and pay; stages such as design, quality control and ready to ship",
+      "status": "supported",
+      "evidence": "https://www.method.me/industries/manufacturing-crm-software/"
+    },
+    {
+      "id": "method-inventory",
+      "claim": "Method's inventory management works with QuickBooks Online only",
+      "status": "supported",
+      "evidence": "https://www.method.me/crm-quickbooks/inventory-management-software/"
+    },
+    {
+      "id": "method-5",
+      "claim": "Five people pay $295 a month on monthly billing",
+      "status": "math",
+      "evidence": "5 x $59 = $295"
+    },
+    {
+      "id": "method-size",
+      "claim": "A shop of 5 to 30 people",
+      "status": "example",
+      "evidence": "Our advice on who it suits, worded as a recommendation"
+    },
+    {
+      "id": "sugar-price",
+      "claim": "SugarCRM is now SugarAI; Sugar Sell Standard+ $68 and Advanced+ $98 a user a month billed annually; forecasting, mail and calendar, geo mapping, meeting preparation, AI summaries and Smart Prompts from Advanced+; Precision+ packages add Sugar Predict with pricing from sales; suited to mid- to large-size organizations; implementation takes from a couple of weeks to a few months",
+      "status": "supported",
+      "evidence": "https://sugarai.com/pricing"
+    },
+    {
+      "id": "sugar-erp",
+      "claim": "Sugar Predict reads ERP order and invoice history to show slipping accounts, products no longer bought and cross-sell gaps; connects to more than 180 ERP systems",
+      "status": "supported",
+      "evidence": "https://sugarai.com/product/sugar-predict"
+    },
+    {
+      "id": "sugar-mfg",
+      "claim": "Manufacturing is one of the main industries SugarAI serves",
+      "status": "supported",
+      "evidence": "https://sugarai.com/industries/manufacturing"
+    },
+    {
+      "id": "sugar-5",
+      "claim": "Five people on Advanced+ pay $490 a month",
+      "status": "math",
+      "evidence": "5 x $98 = $490"
+    },
+    {
+      "id": "sf-price",
+      "claim": "Manufacturing Cloud Sales Core $275 a user a month billed annually; annual contract required; sales agreement management, advanced forecasting and program-based business included",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/manufacturing/cloud/pricing/"
+    },
+    {
+      "id": "sf-agreements",
+      "claim": "Manufacturing Cloud for Sales tracks sales agreements against customer order data, and Rebate Management covers channel rebates",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/manufacturing/operations-management-software/"
+    },
+    {
+      "id": "sf-agents",
+      "claim": "AI Partner Sales Assistant finds products and builds quotes for channel sales",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/manufacturing/cloud/"
+    },
+    {
+      "id": "sf-regular",
+      "claim": "Starter Suite $25 a user a month; Pro Suite $100 billed yearly is the first plan with quotes",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (docs/blog-prices.md and docs/blog-tool-facts.md, read 2026-12-30)"
+    },
+    {
+      "id": "sf-5",
+      "claim": "Five people pay $1,375 a month, or $16,500 a year",
+      "status": "math",
+      "evidence": "5 x $275 = $1,375; $1,375 x 12 = $16,500"
+    },
+    {
+      "id": "sf-example",
+      "claim": "A customer agreed to 12,000 units and has taken 4,000 by July",
+      "status": "example",
+      "evidence": "Worded as 'if a customer agreed to'"
+    },
+    {
+      "id": "dyn-price",
+      "claim": "Sales Professional $65 and Sales Enterprise $105 a user a month paid yearly; quotes, orders, invoices, products, bundles, price lists, mobile app and Microsoft 365 on every plan; forecasting, territories, custom apps and Copilot from Enterprise",
+      "status": "supported",
+      "evidence": "https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing"
+    },
+    {
+      "id": "dyn-bc",
+      "claim": "Reps can use Business Central price lists and check item availability in a sales order, and orders transfer to Business Central; customers, units, currencies and price groups must be coupled first",
+      "status": "supported",
+      "evidence": "https://learn.microsoft.com/en-us/dynamics365/business-central/marketing-integrate-dynamicscrm"
+    },
+    {
+      "id": "dyn-5",
+      "claim": "Five people pay $325 a month on Professional, $525 on Enterprise",
+      "status": "math",
+      "evidence": "5 x $65 = $325; 5 x $105 = $525"
+    },
+    {
+      "id": "zoho-price",
+      "claim": "Professional $23 and Enterprise $40 a user a month billed yearly",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (US prices read in a browser)"
+    },
+    {
+      "id": "zoho-features",
+      "claim": "Products, price books, quotes, sales orders, purchase orders, portals and 3 Blueprints on Professional; 50 Blueprints and territories on Enterprise; 10 product configurations on Professional and 50 on Enterprise; 10 custom fields a module on Standard and 155 on Professional; cadences and forecasting from Standard",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/comparison.html"
+    },
+    {
+      "id": "zoho-5",
+      "claim": "Five people pay $115 a month on Professional, $200 on Enterprise",
+      "status": "math",
+      "evidence": "5 x $23 = $115; 5 x $40 = $200"
+    },
+    {
+      "id": "hub-price",
+      "claim": "Free at $0 for two users; Professional $90 to $100 a seat plus required $1,500 onboarding; Enterprise from $150; sequences, forecasting and conversation intelligence on Professional; Revenue Hub has its own seat price; free view-only seats on paid plans",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read in a browser 2026-12-31); docs/blog-tool-facts.md for view-only seats and the two-user limit"
+    },
+    {
+      "id": "hub-quotes",
+      "claim": "Legacy quotes aren't available to accounts created after Sept. 3, 2025; quotes now sit in Revenue Hub Professional or Enterprise",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/quotes/set-up-legacy-quotes"
+    },
+    {
+      "id": "hub-objects",
+      "claim": "Custom objects need Enterprise; the product library is on every plan",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/object-settings/create-custom-objects, https://knowledge.hubspot.com/products/create-and-manage-products"
+    },
+    {
+      "id": "hub-apps",
+      "claim": "Over 2,000 app connections; free CRM has no expiration date",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm"
+    },
+    {
+      "id": "hub-5",
+      "claim": "Five people pay from $450 a month",
+      "status": "math",
+      "evidence": "5 x $90 = $450"
+    },
+    {
+      "id": "pd-plans",
+      "claim": "Lite, Growth, Premium and Ultimate; Lite holds 2,500 leads and deals a seat; email sync, forecast view and automations (50 a company) from Growth, 150 automations on Premium; unlimited contacts",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/new-pipedrive-plans, https://support.pipedrive.com/en/article/usage-limits-in-pipedrive (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "pd-products",
+      "claim": "Products with prices, taxes and variations add up a deal's value; Smart Docs creates quotes and is included on Premium and above, an add-on on Lite and Growth; rotting deals turn red once switched on",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/products, https://support.pipedrive.com/en/article/smart-docs, https://support.pipedrive.com/en/article/the-rotting-feature"
+    },
+    {
+      "id": "pd-size",
+      "claim": "A team of two to ten",
+      "status": "example",
+      "evidence": "Our advice on who it suits"
+    },
+    {
+      "id": "quotes-math",
+      "claim": "40 quotes a month at $18,000 each, 10 won; two more wins add $36,000",
+      "status": "math",
+      "evidence": "2 x $18,000 = $36,000, from a sample workload worded as 'say'"
+    },
+    {
+      "id": "reorder-math",
+      "claim": "500 parts a month and an order of 2,000 last about four months",
+      "status": "math",
+      "evidence": "2,000 / 500 = 4 months, worded as 'if a customer uses'"
+    },
+    {
+      "id": "samples",
+      "claim": "Conveyor parts, plants with 100 to 1,000 people, 316 stainless brackets and 1,000 pieces, five best customers, a list of 50 plants, 20 largest accounts",
+      "status": "example",
+      "evidence": "Sample searches, a sample email and suggested starting sizes"
+    }
+  ]
+}

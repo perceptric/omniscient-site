@@ -1,0 +1,35 @@
+[
+ {
+  "file": "price-for-five.svg",
+  "svgTitle": "What five people pay a month",
+  "desc": "HubSpot Starter from $100, Capsule Growth $180, Omniscient $295, PracticePanther Business $445 and MyCase Pro $500 a month for five people.",
+  "type": "bars",
+  "label": "Price a month for five people",
+  "title": "What a five-person firm pays each month",
+  "rows": [
+   {"label": "HubSpot", "logo": "hubspot.com", "value": 100, "display": "$100+"},
+   {"label": "Capsule", "logo": "capsulecrm.com", "value": 180, "display": "$180"},
+   {"label": "Omniscient", "logo": "tryomniscient.com", "value": 295, "display": "$295", "hero": true},
+   {"label": "PracticePanther", "value": 445, "display": "$445"},
+   {"label": "MyCase", "value": 500, "display": "$500"}
+  ],
+  "foot": "HubSpot Starter, Capsule Growth, PracticePanther Business, MyCase Pro. HubSpot starts at $20 a seat; the rest are billed yearly."
+ },
+ {
+  "file": "intake-steps.svg",
+  "svgTitle": "Six steps from first call to open matter",
+  "desc": "Answer the inquiry, ask for names only, run the conflict check, hold the consultation, send the engagement agreement, then open the matter. A conflict ends the path at step three.",
+  "type": "steps",
+  "label": "Client intake",
+  "title": "From the first call to an open matter",
+  "cols": 2,
+  "items": [
+   {"icon": "phone", "name": "Answer the inquiry", "text": "Reply the same day and note who sent them"},
+   {"icon": "users", "name": "Ask for the names", "text": "Everyone involved, and the type of matter"},
+   {"icon": "shield", "name": "Check for conflicts", "text": "Before you hear the full story", "out": "Stop there"},
+   {"icon": "calendar", "name": "Hold the consultation", "text": "Book it with a reminder the day before"},
+   {"icon": "pencil", "name": "Send the agreement", "text": "Follow up if it isn't signed in two days"},
+   {"icon": "briefcase", "name": "Open the matter", "text": "Pass the names, notes and source along"}
+  ]
+ }
+]

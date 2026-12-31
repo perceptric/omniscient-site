@@ -318,7 +318,7 @@ Reply quickly as well. When a lead asks for a price, try to answer that day, bec
 
 If someone on your team can spend an hour a day on sales, software may cover enough of the work. It can cost much less than an agency, though your team has to write to people, answer them and take the meetings.
 
-[Omniscient](/) is one option for this. It's an agentic CRM for B2B teams, and its AI agent, Otto, builds a lead list from a description of your buyer. Otto finds verified work emails, writes the first message and sends follow-ups until the person replies. This starts at [$39 per seat a month](/pricing/) on Email, billed yearly, with 750 verified contacts included. Multichannel is $79 and includes automatic LinkedIn steps from one account.
+[Omniscient](/) is one option for this. It's an agentic CRM for B2B teams, and its AI agent, Otto, builds a lead list from a description of your buyer. Otto finds verified work emails, writes the first message and sends follow-ups until the person replies. It costs [$59 per seat a month](/pricing/), billed yearly, with 500 verified contacts and LinkedIn steps from one account included.
 
 ![Otto finds companies in Omniscient](/assets/blog/product/otto-find-leads.webp "A lead list built from a one-sentence description")
 

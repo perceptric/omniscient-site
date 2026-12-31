@@ -162,7 +162,7 @@ The tag finds interest, and your team does the rest. When a demo request comes i
 
 [Omniscient](/) is an agentic CRM, so once the deal is there, emails and calls with that person collect on it automatically. That way, you can look back in three months and see which ads led to customers.
 
-It also has [its own way to identify visitors](/product/prospecting/). On the Pro and Enterprise plans, it matches some website visits to **companies**, so you can see, for example, that a firm came back four times this week. Pro costs $139 a seat a month, billed yearly.
+It also has [its own way to identify visitors](/product/prospecting/). It matches some website visits to **companies**, so you can see, for example, that a firm came back four times this week. A seat costs $59 a month, billed yearly.
 
 This feature does a different job from the Insight Tag. It doesn't build LinkedIn audiences or count your ad conversions, so if you advertise on LinkedIn, you'll still want the tag.
 

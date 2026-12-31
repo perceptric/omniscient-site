@@ -1,0 +1,162 @@
+{
+  "evidence_scope": "Vendor product and pricing pages for the 8 tools, OCC, Federal Register and NCUA guidance, all opened December 31, 2026",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "abrigo-core",
+      "claim": "360 View CRM is built for community banks and credit unions; Abrigo acquired 360 View and made it the foundation of its Banking CRM Platform; connects to more than 15 cores including FIS, Fiserv, Jack Henry, Finastra, CSI, DCI, COCC and Corelation; priced by asset size, through sales; households; API; modules in stages; free live and self-paced training; administrator and committee recommended; implementation three to six months",
+      "status": "supported",
+      "evidence": "https://www.abrigo.com/software/banking-crm/"
+    },
+    {
+      "id": "abrigo-features",
+      "claim": "Referral tracking to account opening with automatic close-out; pipeline with close probability and security; two-way Outlook sync; incident escalation; more than 150 standard reports; predictive modeling; implementation about six months; connects to Abrigo's loan origination",
+      "status": "supported",
+      "evidence": "https://www.abrigo.com/software/banking-crm/360-view/"
+    },
+    {
+      "id": "fsc-price",
+      "claim": "Financial Services Cloud Sales Core $325, Advanced $500, Max $700 per user a month billed annually; Digital Origination $175,000 per org a year, included in Max and an add-on for Core and Advanced; backup, full sandbox and Security Center from Advanced",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/financial-services/pricing/"
+    },
+    {
+      "id": "fsc-features",
+      "claim": "Flexible Hierarchies, householding, referral routing, deal management, onboarding templates and KYC data models, account plans, AI agents, core data in one view, 30-day free trial with no card",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/financial-services/cloud/sales/"
+    },
+    {
+      "id": "fsc-25",
+      "claim": "25 users on Sales Core cost $97,500 a year",
+      "status": "math",
+      "evidence": "25 x $325 x 12 = $97,500"
+    },
+    {
+      "id": "crmnext",
+      "claim": "CRMNEXT is BusinessNext's CRM for banks and credit unions; customer 360 with role-based layout from core data; over 80% of daily workflows prebuilt, no-code designer; leads and referrals, insight engine, lending status, cases, marketing by email and SMS, dashboards; product page shows no price, offers a demo; demo form asks for the core system",
+      "status": "supported",
+      "evidence": "https://businessnext.us/crmnext/"
+    },
+    {
+      "id": "crmnext-2026",
+      "claim": "State Department Federal Credit Union and General Electric Credit Union selected BusinessNext in 2026",
+      "status": "supported",
+      "evidence": "https://businessnext.us/"
+    },
+    {
+      "id": "bankai",
+      "claim": "Creatio Bank.AI is a banking CRM and AI platform for retail, commercial banks and credit unions; links parents, subsidiaries and guarantors; renewals; KYC, document processing, case and complaint management",
+      "status": "supported",
+      "evidence": "https://www.bank.ai/segments/commercial-banking (features also listed at https://www.bank.ai/)"
+    },
+    {
+      "id": "bankai-agents",
+      "claim": "Relationship Manager Agent checks activity daily, ranks follow-ups, drafts briefs and recaps; Referral Agent spots and scores referrals, explains why, banker accepts or rejects, tracks results",
+      "status": "supported",
+      "evidence": "https://www.bank.ai/grow/relationship-manager-agent and https://www.bank.ai/grow/referral-agent"
+    },
+    {
+      "id": "ncino",
+      "claim": "nCino commercial loan origination across front, middle and back offices; automated spreading; covenant due date reminders; portfolio monitoring; document repository; page shows no price",
+      "status": "supported",
+      "evidence": "https://www.ncino.com/solutions/commercial-lending"
+    },
+    {
+      "id": "ncino-int",
+      "claim": "Integration Gateway connects core systems, CRM platforms and third-party data; pre-built connectors for Fiserv, Jack Henry and FIS; commercial pricing for relationship managers",
+      "status": "supported",
+      "evidence": "https://www.ncino.com/solutions/integrations and https://www.ncino.com/retail-and-commercial-banks"
+    },
+    {
+      "id": "dynamics",
+      "claim": "Dynamics 365 Sales Professional $65, Enterprise $105, Premium $150 per user a month, paid yearly; Microsoft 365 connection and dashboards; Copilot from Enterprise; Power Automate and Power Apps need additional licenses; enrichment on Premium",
+      "status": "supported",
+      "evidence": "https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing"
+    },
+    {
+      "id": "dynamics-features",
+      "claim": "Limited sales engagement and conversation intelligence, who knows whom and custom apps from Enterprise",
+      "status": "supported",
+      "evidence": "https://learn.microsoft.com/en-us/dynamics365/sales/overview (plan split from docs/blog-features.md)"
+    },
+    {
+      "id": "veripark",
+      "claim": "Microsoft's banking page lists VeriPark, which consolidates customer data and banking processes into one front end",
+      "status": "supported",
+      "evidence": "https://www.microsoft.com/en-us/ai/financial-services/banking"
+    },
+    {
+      "id": "dyn-25",
+      "claim": "25 people on Enterprise cost $31,500 a year",
+      "status": "math",
+      "evidence": "25 x $105 x 12 = $31,500"
+    },
+    {
+      "id": "omniscient",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 monthly; 500 verified contacts a seat, extra 4 cents each; 2 prospecting agents and 1 LinkedIn account per seat; unlimited outreach emails; roles, field permissions, single sign-on and audit logs; 14-day trial with no card",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "omniscient-sec",
+      "claim": "Email sharing is set per inbox: everything, only that it happened, or nothing; the page doesn't mention a SOC 2 report, a core banking connection or bank rules",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/security/"
+    },
+    {
+      "id": "omniscient-5",
+      "claim": "Five bankers cost $295 a month",
+      "status": "math",
+      "evidence": "5 x $59 = $295"
+    },
+    {
+      "id": "hubspot",
+      "claim": "HubSpot free at $0 for two users; Starter from $20 a seat with lower prices for new customers; Professional $90 to $100 plus $1,500 onboarding, with sequences",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/sales (today: $20 list, $100 Professional); $90 and the $1,500 fee from docs/blog-prices.md, read 2026-12-30"
+    },
+    {
+      "id": "hubspot-crm",
+      "claim": "Free CRM: up to two users and 1,000 contacts; over 2,000 apps; user permissions",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/products/crm"
+    },
+    {
+      "id": "hubspot-sensitive",
+      "claim": "Only certain types of sensitive data can be stored in HubSpot",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/account-security/store-sensitive-data"
+    },
+    {
+      "id": "occ",
+      "claim": "Interagency guidance (OCC, Federal Reserve, FDIC) applies to all banks with third-party relationships; practices match risk profile, complexity and criticality; covers the life cycle",
+      "status": "supported",
+      "evidence": "https://www.occ.gov/news-issuances/bulletins/2023/bulletin-2023-17.html"
+    },
+    {
+      "id": "lifecycle",
+      "claim": "Life cycle: planning, due diligence and selection, contract negotiation, ongoing monitoring, termination; using third parties doesn't diminish a bank's responsibility",
+      "status": "supported",
+      "evidence": "https://www.govinfo.gov/content/pkg/FR-2023-06-09/html/2023-12340.htm"
+    },
+    {
+      "id": "ncua",
+      "claim": "NCUA Supervisory Letter 07-01 (status active) asks examiners to look at planning, due diligence, and risk measurement, monitoring and control, and lists an exit strategy",
+      "status": "supported",
+      "evidence": "https://ncua.gov/regulation-supervision/letters-credit-unions-other-guidance/evaluating-third-party-relationships-0"
+    },
+    {
+      "id": "referral-ex",
+      "claim": "Sample: 12 branches with two business referrals a week each; three out of four contacted; 24 still waiting",
+      "status": "example",
+      "evidence": "Sample worded as 'suppose': 12 x 2 = 24 a week; 24 x 4 = 96; 96 x 1/4 = 24"
+    },
+    {
+      "id": "omni-ex",
+      "claim": "Sample search: wholesale companies with 50 to 300 employees in three counties; a team of five or ten bankers; a form with 15 fields",
+      "status": "example",
+      "evidence": "A sample request worded as 'say'"
+    }
+  ]
+}

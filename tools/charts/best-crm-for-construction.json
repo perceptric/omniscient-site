@@ -1,0 +1,27 @@
+[
+  {
+    "file": "home-or-commercial.svg",
+    "svgTitle": "What home remodelers and commercial contractors need from a CRM",
+    "desc": "Two kinds of construction sales. Home remodelers and roofers sell to homeowners, often in days or weeks, and need site visits, estimates and e-signatures, and payments. Commercial contractors and suppliers sell to general contractors, owners and architects, often over months, and need bid due dates, go/no-go decisions and a record of each general contractor.",
+    "type": "compare",
+    "label": "Before you compare tools",
+    "title": "Who signs your contracts?",
+    "cols": [
+      { "name": "A homeowner", "sub": "Remodeling, roofing, siding", "items": [{ "name": "How the job starts", "text": "They call you" }, { "name": "What you send", "text": "Estimate" }, { "name": "What to track", "text": "Leads, visits" }, { "name": "After the job", "text": "Referrals" }] },
+      { "name": "Another business", "sub": "Commercial work and supply", "hero": true, "items": [{ "name": "How the job starts", "text": "Bid invite" }, { "name": "What you send", "text": "Bid or quote" }, { "name": "What to track", "text": "GCs, due dates" }, { "name": "After the job", "text": "The next bid" }] }
+    ]
+  },
+  {
+    "file": "hours-per-win.svg",
+    "svgTitle": "Estimating hours spent for each job won, by general contractor",
+    "desc": "An example with 12 hours of estimating per bid. General contractor A: 20 bids, 6 wins, 40 hours per win. General contractor B: 15 bids, 3 wins, 60 hours per win. General contractor C: 25 bids, 1 win, 300 hours per win.",
+    "type": "bars",
+    "label": "Example: 60 bids at 12 hours each",
+    "title": "Estimating hours for each job won",
+    "rows": [
+      { "label": "GC A: 20 bids, 6 wins", "value": 40, "display": "40 hours" },
+      { "label": "GC B: 15 bids, 3 wins", "value": 60, "display": "60 hours" },
+      { "label": "GC C: 25 bids, 1 win", "value": 300, "display": "300 hours", "hero": true }
+    ]
+  }
+]

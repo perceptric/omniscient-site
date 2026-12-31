@@ -225,7 +225,7 @@ Most of these prompts ask you to paste emails or notes, and collecting them take
 
 The first is to [connect your CRM to Claude](/product/mcp/), if your CRM has an MCP server. Claude can then look up the history itself, and you can keep using the same prompts.
 
-The second is a CRM that prepares some of this for you. [Omniscient](/) is an agentic CRM for B2B teams that keeps your emails and meetings on the right record. On the Pro plan, it writes a brief before each call, similar to prompt 5, and drafts follow-ups from what was said, similar to prompt 4:
+The second is a CRM that prepares some of this for you. [Omniscient](/) is an agentic CRM for B2B teams that keeps your emails and meetings on the right record. It writes a brief before each call, similar to prompt 5, and drafts follow-ups from what was said, similar to prompt 4:
 
 ![A meeting brief in Omniscient with who is coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A meeting brief in Omniscient, ready before the call")
 
@@ -253,11 +253,11 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **Briefs, drafts and skills need Pro:** That's $139 per seat a month, billed yearly.
+- **No free plan:** After the 14-day trial, it's $59 per seat a month, billed yearly.
 - **Less suited to open-ended work:** Claude is a better choice for practicing objections or writing a proposal from scratch.
 - **You'd be moving your CRM:** If yours already connects to Claude, that's the simpler first step.
 
-Choose Omniscient if you repeat prompts 4, 5 and 6 every day and want them handled inside your CRM. If you only use a few prompts a week, Claude by itself is enough. Two salespeople on Pro pay $278 a month, billed yearly.
+Choose Omniscient if you repeat prompts 4, 5 and 6 every day and want them handled inside your CRM. If you only use a few prompts a week, Claude by itself is enough. Two salespeople pay $118 a month, billed yearly.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=claude-prompts-for-sales&start=crm

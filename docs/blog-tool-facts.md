@@ -630,3 +630,225 @@ Strengths:
 Leave out: The billing term for the $12 and $20 card prices, and the $20 and $34 monthly prices, come from the structured data in dex.html. It also lists quarterly billing at $16 and $27/month. Outlook is listed under Professional, but the FAQ says you can connect a Google Calendar or Outlook account without naming a plan. The page does not say how many credits one contact briefing uses.
 
 Sources: https://getdex.com/pricing
+
+# More tools (read on each company's own site, December 31, 2026)
+
+## New tool facts (read December 31, 2026)
+
+### Definitions
+- Abrigo 360 View CRM: a CRM made for community banks and credit unions
+- Salesforce Financial Services Cloud: a version of Salesforce for banks, wealth managers and insurers
+- CRMNEXT: BusinessNext's CRM for banks and credit unions
+- Creatio Bank.AI: a banking CRM and AI platform from Creatio (creatio.com/industries/banking redirects to bank.ai)
+- nCino: a banking platform for loan origination, account opening and onboarding
+- SugarCRM is now SugarAI (sugarai.com); its site speaks to manufacturers and distributors, so it was left out
+
+### Facts and sources
+- 360 View CRM is built for community banks and credit unions; Abrigo acquired 360 View and made it the foundation of its Banking CRM Platform; connects to more than 15 cores including FIS, Fiserv, Jack Henry, Finastra, CSI, DCI, COCC and Corelation; priced by asset size, through sales; households; API; modules in stages; free live and self-paced training; administrator and committee recommended; implementation three to six months. Source: https://www.abrigo.com/software/banking-crm/
+- Referral tracking to account opening with automatic close-out; pipeline with close probability and security; two-way Outlook sync; incident escalation; more than 150 standard reports; predictive modeling; implementation about six months; connects to Abrigo's loan origination. Source: https://www.abrigo.com/software/banking-crm/360-view/
+- Financial Services Cloud Sales Core $325, Advanced $500, Max $700 per user a month billed annually; Digital Origination $175,000 per org a year, included in Max and an add-on for Core and Advanced; backup, full sandbox and Security Center from Advanced. Source: https://www.salesforce.com/financial-services/pricing/
+- Flexible Hierarchies, householding, referral routing, deal management, onboarding templates and KYC data models, account plans, AI agents, core data in one view, 30-day free trial with no card. Source: https://www.salesforce.com/financial-services/cloud/sales/
+- CRMNEXT is BusinessNext's CRM for banks and credit unions; customer 360 with role-based layout from core data; over 80% of daily workflows prebuilt, no-code designer; leads and referrals, insight engine, lending status, cases, marketing by email and SMS, dashboards; product page shows no price, offers a demo; demo form asks for the core system. Source: https://businessnext.us/crmnext/
+- State Department Federal Credit Union and General Electric Credit Union selected BusinessNext in 2026. Source: https://businessnext.us/
+- Creatio Bank.AI is a banking CRM and AI platform for retail, commercial banks and credit unions; links parents, subsidiaries and guarantors; renewals; KYC, document processing, case and complaint management. Source: https://www.bank.ai/segments/commercial-banking (features also listed at https://www.bank.ai/)
+- Relationship Manager Agent checks activity daily, ranks follow-ups, drafts briefs and recaps; Referral Agent spots and scores referrals, explains why, banker accepts or rejects, tracks results. Source: https://www.bank.ai/grow/relationship-manager-agent and https://www.bank.ai/grow/referral-agent
+- nCino commercial loan origination across front, middle and back offices; automated spreading; covenant due date reminders; portfolio monitoring; document repository; page shows no price. Source: https://www.ncino.com/solutions/commercial-lending
+- Integration Gateway connects core systems, CRM platforms and third-party data; pre-built connectors for Fiserv, Jack Henry and FIS; commercial pricing for relationship managers. Source: https://www.ncino.com/solutions/integrations and https://www.ncino.com/retail-and-commercial-banks
+- Dynamics 365 Sales Professional $65, Enterprise $105, Premium $150 per user a month, paid yearly; Microsoft 365 connection and dashboards; Copilot from Enterprise; Power Automate and Power Apps need additional licenses; enrichment on Premium. Source: https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing
+- Limited sales engagement and conversation intelligence, who knows whom and custom apps from Enterprise. Source: https://learn.microsoft.com/en-us/dynamics365/sales/overview (plan split from docs/blog-features.md)
+- Microsoft's banking page lists VeriPark, which consolidates customer data and banking processes into one front end. Source: https://www.microsoft.com/en-us/ai/financial-services/banking
+- One plan with every feature: $59 a seat a month billed yearly, $71 monthly; 500 verified contacts a seat, extra 4 cents each; 2 prospecting agents and 1 LinkedIn account per seat; unlimited outreach emails; roles, field permissions, single sign-on and audit logs; 14-day trial with no card. Source: https://tryomniscient.com/pricing/
+- Email sharing is set per inbox: everything, only that it happened, or nothing; the page doesn't mention a SOC 2 report, a core banking connection or bank rules. Source: https://tryomniscient.com/security/
+- HubSpot free at $0 for two users; Starter from $20 a seat with lower prices for new customers; Professional $90 to $100 plus $1,500 onboarding, with sequences. Source: https://www.hubspot.com/products/sales (today: $20 list, $100 Professional); $90 and the $1,500 fee from docs/blog-prices.md, read 2026-12-30
+- Free CRM: up to two users and 1,000 contacts; over 2,000 apps; user permissions. Source: https://www.hubspot.com/products/crm
+- Only certain types of sensitive data can be stored in HubSpot. Source: https://knowledge.hubspot.com/account-security/store-sensitive-data
+- Interagency guidance (OCC, Federal Reserve, FDIC) applies to all banks with third-party relationships; practices match risk profile, complexity and criticality; covers the life cycle. Source: https://www.occ.gov/news-issuances/bulletins/2023/bulletin-2023-17.html
+- Life cycle: planning, due diligence and selection, contract negotiation, ongoing monitoring, termination; using third parties doesn't diminish a bank's responsibility. Source: https://www.govinfo.gov/content/pkg/FR-2023-06-09/html/2023-12340.htm
+- NCUA Supervisory Letter 07-01 (status active) asks examiners to look at planning, due diligence, and risk measurement, monitoring and control, and lists an exit strategy. Source: https://ncua.gov/regulation-supervision/letters-credit-unions-other-guidance/evaluating-third-party-relationships-0
+
+## Facts for tools not yet in the shared docs (read December 31, 2026)
+
+### buildout
+
+Definition: a software platform for commercial real estate brokerages, with a CRM, prospecting, listing marketing and back office
+
+- Custom pricing through sales, billed per user per month; Essentials, Core and Signature; contacts, prospecting, documents, listing sites and syndication to 18+ sites on every package; dialer, AI assistant, drip campaigns, commissions and QuickBooks sync from Core; custom agents on Signature; AI underwriting and email marketing delivery are add-ons (https://www.buildout.com/pricing)
+- Search by address, owner name or LLC; sales history, debt and loan maturity; people behind ownership entities; flags properties likely to sell in the next 12 months and shows the signals (https://www.buildout.com/platform/prospecting)
+- Inquiries from website, email campaigns and 18+ listing platforms flow into the deal record and match to existing contacts (https://www.buildout.com/platform/crm)
+
+### ascendix
+
+Definition: a commercial real estate CRM built on Salesforce
+
+- Foundations $79 and Enterprise $99 per user a month, billed annually, Salesforce license included; AI Suite from $39 a month per organization, needs Enterprise; map search, Composer documents, stacking plans, commission calculations and up to 20 custom objects on Enterprise; CRE records, iOS and Android, Outlook and Gmail on every plan; email support, scheduled video calls and help center, no phone support (https://ascendix.com/ascendixre-pricing/)
+- Built on Salesforce; tiered commission plans, house splits and payouts tied to deal data; geo search of contacts, properties and leases (https://ascendix.com/ascendixre-commercial-real-estate-crm/)
+- Five people pay $395 on Foundations or $495 on Enterprise (5 x $79 = $395; 5 x $99 = $495)
+
+### clientlook
+
+Definition: a CRM for commercial real estate brokers, owned by LightBox
+
+- $1,068 per user a year, effectively $89 a month, or $129 month to month; 10-day trial, then $129 a month; comps, listings converted to comps, LightBox data service with over 155 million records nationwide; unlimited support, customization and personalized training; remote data entry; iPhone and Android apps (https://www.lightboxre.com/product/clientlook)
+- Five people pay the equivalent of $445 a month on the annual plan (5 x $89 = $445 (5 x $1,068 / 12))
+- The product page doesn't mention commission splits, so the post says to ask (https://www.lightboxre.com/product/clientlook)
+
+### realnex
+
+Definition: a commercial real estate platform with a CRM (KRM), financial analysis, listings and tour books
+
+- KRM $129 per user on annual billing plus a one-time $99 implementation fee per user; Navigator $199 plus $149; priced per user; modules sold separately and upgradeable to Navigator; Insights dashboards included; MarketPlace has a free tier. The amount has no 'a month' label: it sits beside $134 and $159 monthly options with 'Save 20%', so it's a monthly figure (https://www.realnex.com/pricing)
+- Property records with comps, stacking plans, floor plans and leases; alerts months ahead of lease expirations; Timelines for tasks, reminders and sequences (https://www.realnex.com/commercial-real-estate-crm)
+- Tenant size, location, budget, timing, lease expirations and renewal options; Bridge tour book app where clients rate spaces (https://www.realnex.com/solutions/tenant-reps)
+- Five people pay $645 for KRM or $995 for Navigator, plus $495 or $745 once (5 x $129 = $645; 5 x $199 = $995; 5 x $99 = $495; 5 x $149 = $745)
+
+### Apto
+
+- Buildout owns Rethink and Apto; Apto is no longer available for new sales and is maintained only for existing customers (https://www.buildout.com/blog-posts/best-apto-alternatives-for-cre-brokers and https://www.buildout.com/company-news/buildout-rethink)
+
+### HubSpot listings record
+
+- Listings store information about a property or unit to be bought, sold or rented, and must be activated (https://developers.hubspot.com/docs/api-reference/latest/crm/objects/listings/guide.md)
+
+## Facts for best-crm-for-construction (all read December 31, 2026)
+
+### Definitions
+| Tool | What it is |
+|---|---|
+| Followup CRM (followupcrm.com) | a construction CRM for tracking leads, bids and follow-ups |
+| Unanet CRM (unanet.com) | a CRM for architecture, engineering and construction firms, also called Unanet CRM by Cosential |
+| Buildr (buildr.com) | a preconstruction platform for commercial general contractors, with a CRM as one part |
+| Contractor Foreman (contractorforeman.com) | a construction management tool with CRM features |
+| Buildertrend (buildertrend.com) | a construction management platform with a CRM, proposals, schedules and a client portal |
+| JobNimbus (jobnimbus.com) | a CRM and job management tool for roofing and other exterior contractors |
+
+### Prices
+- Followup CRM (https://www.followupcrm.com/pricing): Starter free, up to 3 users, core CRM, ERP integration, 1 onboarding call. Professional $99/user/month billed annually or $119 paid monthly, annual agreement either way; card lists 10 users; proposals, unlimited automations, custom dashboards. Implementation $3,000 per office, 4 to 6 weeks. Enterprise custom. 30-day money-back guarantee on feature pages.
+- Buildr (https://buildr.com/pricing/): custom, unlimited users.
+- Contractor Foreman (https://contractorforeman.com/plans/): billed annually, Basic $49/month (1 user, $588 a year), Standard $105 (3, $1,264), Plus $166 (8, $1,997), Pro $221 (15, $2,654), Unlimited $332 ($3,984). 30-day trial; 100-day money back from Plus. Marks in the page code: Opportunities and Custom Fields from Standard; Leads Manager and Bid Management from Plus.
+- Buildertrend (https://buildertrend.com/pricing/): custom quote, unlimited users and projects, 10% off paid annually upfront. For builders with 5+ projects a year.
+- JobNimbus (https://www.jobnimbus.com/pricing): custom quote. Essentials 3 users, Pro 10, Premium 19, Enterprise 20+. Boards 3/5/unlimited. Active automations 10/30/100/unlimited. 14-day trial, no card.
+- Unanet CRM (https://unanet.com/crm-aec/crm-overview): no price on the page.
+
+### Features
+- Followup CRM: https://www.followupcrm.com/features/bid-log-feature, /features/crm-feature, /features/lead-tracker-feature, /ai-features-followup-crm (voice AI marked In Beta on the homepage)
+- Unanet CRM: https://unanet.com/crm-aec/pipeline (drag and drop in Outlook, weighted go/no-go forms and gates, win rates)
+- Buildr: https://buildr.com/crm/, https://buildr.com/bidding (Kit reads RFPs; go/no-go; bid leveling; Procore integration)
+- Contractor Foreman: https://contractorforeman.com/features/project-management/opportunities/, /features/people/leads-manager/, /features/financials/bid-management/
+- Buildertrend: https://buildertrend.com/sales-process/construction-crm/, /commercial-construction-software/ ("not for every type of commercial contractor"), /financial-tools/construction-bidding-software/ (collects bids from subs)
+- JobNimbus: https://www.jobnimbus.com/sales, /industries/roofing-software
+
+### Left out
+- Procore: its preconstruction page covers estimating, prequalification and collecting bids; procore.com/crm returns 404.
+- Pipedrive: pricing page returns 403.
+
+## Facts for tools not yet in the shared docs (read December 31, 2026)
+
+### Definitions
+| Tool | What it is |
+|---|---|
+| Lawmatics | a client intake tool, CRM and marketing platform for law firms |
+| MyCase | a practice management platform for law firms, with a CRM built in |
+| Law Ruler | a legal CRM with client intake, marketing automation and a built-in phone |
+| Lead Docket | a client intake tool for law firms, part of Filevine |
+| PracticePanther | a practice management platform for law firms, with contact records and intake |
+| InterAction+ | a LexisNexis CRM for managing a law firm's client relationships |
+
+### Prices
+- Lawmatics (lawmatics.com/pricing): custom quote. Essential 3 users min, 500 contacts, 10 automations, 50 e-signatures, basic conflict check, no texting. Premium 3 users min, 10,000 contacts, unlimited automations, advanced conflict check, 50 texts/mo. Enterprise 5 users min, 100 texts/mo.
+- MyCase (mycase.com/pricing): Basic $50/$60, Pro $100/$120, Advanced $130/$150 a user a month, yearly/monthly. CRM and intake from Pro. 10-day trial, no card.
+- Law Ruler (lawruler.com/pricing): custom quote. Pro and Premium include up to 3 users plus onboarding fee; Enterprise 10 users min. Automations 3/100/unlimited. Contacts 10,000/15,000/unlimited.
+- Lead Docket (filevine.com/pricing): custom, in the Intake package.
+- PracticePanther (practicepanther.com/pricing): Solo $49/$59, Essential $69/$79, Business $89/$99, Business Pro $114/$124, yearly/monthly. Intake forms, texting and e-sign from Business. 7-day trial.
+- InterAction+ (lexisnexis.com/en-us/products/interaction): demo request, no price shown.
+
+### Doubts
+- MyCase: "Conflict Check Tracking" is listed under Advanced on the plan cards and marked Included on Basic, Pro and Advanced in the table on the same page. The post names no plan.
+- Clio: clio.com and help.clio.com return 403, so Clio Grow isn't reviewed. Its one-line description comes from Lawmatics' Clio integration page.
+- ABA: americanbar.org returns 403, so the post links the North Carolina State Bar and Pennsylvania (Cornell LII) rules.
+
+## New tool facts (read December 31, 2026)
+| Tool | What it is |
+|---|---|
+| Prospect CRM (prospectsoft.com, by The Access Group) | a CRM for wholesalers, distributors and manufacturers that shows stock and product data next to each customer |
+| Method CRM (method.me) | a CRM that syncs both ways with QuickBooks (a Xero version exists too) |
+| SugarAI (sugarai.com, formerly SugarCRM) | a B2B sales CRM for companies with many accounts and large product lists |
+| Dynamics 365 Sales | Microsoft's CRM for leads, deals, quotes, orders and price lists |
+
+- Professional is $482 a month with 4 users included and $88 for each extra user; Start-Up is $243 for companies with turnover under £2M; annual contract paid monthly (12 months); 14-day trial with no card. Source: https://www.prospectsoft.com/en-us/pricing/
+- Quoting, order processing, unlimited customer accounts and products, special prices per customer; Missing Order Alerts; RFM segments; links to Katana, Xero, QuickBooks Online, Sage 50, SAP, Access FactoryMaster and custom ERPs; separate eCommerce packages with B2B portals; made for wholesalers, distributors and manufacturers. Source: https://www.prospectsoft.com/en-us/pricing/, https://www.prospectsoft.com/crm/missing-orders-report/, https://www.prospectsoft.com/crm/quoting-software/, https://www.prospectsoft.com/integrations/katana/, https://www.prospectsoft.com/crm/
+- Quick Start $35, CRM Pro $59 a user a month; annual prepay takes 10% off; 10-day trial; plans can be mixed per person; monthly billing can be cancelled any time; sales pipeline not on Quick Start, partial on Pro, full on Enterprise. Source: https://www.method.me/crm-quickbooks/pricing/
+- Two-way sync with QuickBooks Online and Desktop; estimates become sales orders and invoices; customer portal to approve and pay; stages such as design, quality control and ready to ship. Source: https://www.method.me/industries/manufacturing-crm-software/
+- Method's inventory management works with QuickBooks Online only. Source: https://www.method.me/crm-quickbooks/inventory-management-software/
+- SugarCRM is now SugarAI; Sugar Sell Standard+ $68 and Advanced+ $98 a user a month billed annually; forecasting, mail and calendar, geo mapping, meeting preparation, AI summaries and Smart Prompts from Advanced+; Precision+ packages add Sugar Predict with pricing from sales; suited to mid- to large-size organizations; implementation takes from a couple of weeks to a few months. Source: https://sugarai.com/pricing
+- Sugar Predict reads ERP order and invoice history to show slipping accounts, products no longer bought and cross-sell gaps; connects to more than 180 ERP systems. Source: https://sugarai.com/product/sugar-predict
+- Manufacturing is one of the main industries SugarAI serves. Source: https://sugarai.com/industries/manufacturing
+- Manufacturing Cloud Sales Core $275 a user a month billed annually; annual contract required; sales agreement management, advanced forecasting and program-based business included. Source: https://www.salesforce.com/manufacturing/cloud/pricing/
+- Manufacturing Cloud for Sales tracks sales agreements against customer order data, and Rebate Management covers channel rebates. Source: https://www.salesforce.com/manufacturing/operations-management-software/
+- AI Partner Sales Assistant finds products and builds quotes for channel sales. Source: https://www.salesforce.com/manufacturing/cloud/
+- Starter Suite $25 a user a month; Pro Suite $100 billed yearly is the first plan with quotes. Source: https://www.salesforce.com/sales/pricing/ (docs/blog-prices.md and docs/blog-tool-facts.md, read 2026-12-30)
+- Sales Professional $65 and Sales Enterprise $105 a user a month paid yearly; quotes, orders, invoices, products, bundles, price lists, mobile app and Microsoft 365 on every plan; forecasting, territories, custom apps and Copilot from Enterprise. Source: https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing
+- Reps can use Business Central price lists and check item availability in a sales order, and orders transfer to Business Central; customers, units, currencies and price groups must be coupled first. Source: https://learn.microsoft.com/en-us/dynamics365/business-central/marketing-integrate-dynamicscrm
+- Professional $23 and Enterprise $40 a user a month billed yearly. Source: https://www.zoho.com/crm/zohocrm-pricing.html (US prices read in a browser)
+- Products, price books, quotes, sales orders, purchase orders, portals and 3 Blueprints on Professional; 50 Blueprints and territories on Enterprise; 10 product configurations on Professional and 50 on Enterprise; 10 custom fields a module on Standard and 155 on Professional; cadences and forecasting from Standard. Source: https://www.zoho.com/crm/comparison.html
+- Free at $0 for two users; Professional $90 to $100 a seat plus required $1,500 onboarding; Enterprise from $150; sequences, forecasting and conversation intelligence on Professional; Revenue Hub has its own seat price; free view-only seats on paid plans. Source: https://www.hubspot.com/pricing/sales (read in a browser 2026-12-31); docs/blog-tool-facts.md for view-only seats and the two-user limit
+- Legacy quotes aren't available to accounts created after Sept. 3, 2025; quotes now sit in Revenue Hub Professional or Enterprise. Source: https://knowledge.hubspot.com/quotes/set-up-legacy-quotes
+- Custom objects need Enterprise; the product library is on every plan. Source: https://knowledge.hubspot.com/object-settings/create-custom-objects, https://knowledge.hubspot.com/products/create-and-manage-products
+- Over 2,000 app connections; free CRM has no expiration date. Source: https://www.hubspot.com/products/crm
+- Lite, Growth, Premium and Ultimate; Lite holds 2,500 leads and deals a seat; email sync, forecast view and automations (50 a company) from Growth, 150 automations on Premium; unlimited contacts. Source: https://support.pipedrive.com/en/article/new-pipedrive-plans, https://support.pipedrive.com/en/article/usage-limits-in-pipedrive (docs/blog-tool-facts.md)
+- Products with prices, taxes and variations add up a deal's value; Smart Docs creates quotes and is included on Premium and above, an add-on on Lite and Growth; rotting deals turn red once switched on. Source: https://support.pipedrive.com/en/article/products, https://support.pipedrive.com/en/article/smart-docs, https://support.pipedrive.com/en/article/the-rotting-feature
+
+## Facts from best-gtm-tools, read December 31, 2026 (tools not yet in the shared docs)
+
+### Definitions
+- Common Room: a buyer intelligence platform that joins signals about people and companies from many sources into one profile (https://www.commonroom.io/)
+- Unify: an outbound sales platform where reps build lists, research accounts and write sequences by chatting with an AI agent (https://www.unifygtm.com/)
+- Default: a platform for inbound leads, covering forms, enrichment, qualification, routing and scheduling (https://www.default.com/)
+- n8n: an automation platform for building workflows and AI agents, hosted or self-hosted (https://n8n.io/)
+
+### Clay (https://www.clay.com/pricing)
+- Free $0 (100 credits, 500 actions); Flex $50/month (monthly only); Launch $167/month yearly or $185 monthly; Growth $446 yearly or $495 monthly; Enterprise custom. Unlimited users.
+- Page conflicts: 150+ and 200+ providers; the FAQ says Free includes the Sequencer and phone starts on Launch, the table says no campaigns on Free and phones from Flex; rollover differs too. The post follows the table and leaves out rollover.
+
+### Common Room (https://www.commonroom.io/pricing/)
+- Essential $2,500/month billed annually, 5 seats, 100k contacts, 5k research credits, 2.5k Prospector credits, 1k website identifications/month. Advanced (15 seats, 250k) and Enterprise (30 seats, 750k) custom. Product signals add-on below Enterprise. MCP on every plan.
+- Dialer, Engage, coaching and forecast are listed under Zoom.
+
+### Unify (https://www.unifygtm.com/pricing)
+- Free $0, up to 3 seats; Base $20/seat, 800 credits; Pro $60/seat, 2,400 credits (14-day trial, no card); all billed monthly. Business custom, billed annually.
+- CRM sync read-only on Pro, read-write on Business. Website intent, product signals, automated plays and power dialer on Business.
+- Email lookup averages 1 credit, phone 4. Top-ups last up to 12 months.
+
+### Default (https://www.default.com/pricing)
+- Growth $12,000/year (24,000 credits, 200,000 runs); Enterprise $25,000/year (60,000 credits, 600,000 runs). Routing + Scheduling seat $540/year, Scheduling seat $240/year. Extra credits $0.10.
+
+### n8n (https://n8n.io/pricing/)
+- Starter €20, Pro €50, Business €667 (self-hosted only) a month billed annually; 2.5K, 10K, 40K executions. Enterprise custom. Unlimited users and workflows. Prices were shown in euros.
+
+### Apollo additions (https://www.apollo.io/pricing, in a browser)
+- Email 1 credit, phone 8. Sequences: 2 per team on Free, unlimited from Basic; A/B from Professional. Workflows per team 2, 5, 50, 500. Intent topics 1, 6, 6, 12.
+
+### Gong (https://www.gong.io/pricing)
+- Per-user licenses plus a platform fee by number of users. No public figures.
+
+## Facts for tools not yet in the shared docs (read on the vendors' own sites, December 31, 2026)
+
+### Definitions
+| Tool | What it is | Source |
+|---|---|---|
+| LinkedIn Sales Navigator | LinkedIn's paid search and alert tool for salespeople | https://business.linkedin.com/sell/sales-navigator |
+| ZoomInfo | a business data platform with contacts, company details and buying signals | https://www.zoominfo.com/products/sales |
+| PandaDoc | a document tool for creating, sending and signing proposals, quotes and contracts | https://www.pandadoc.com/ |
+
+### Prices and limits
+- Sales Navigator: Core $119.99/month or $1,079.88/year; Advanced $159.99/month or $1,799.88/year; Advanced Plus by request (CRM integration there only). https://business.linkedin.com/sell/sales-navigator/compare-plans
+- Apollo: monthly prices now read: Basic $65, Professional $99. Yearly $49 and $79. Free 75 credits a month, Basic 2,500, Professional 4,000. Email 1 credit, phone 8. Call recording 150 minutes on Free and Basic, 4,000 on Professional. https://www.apollo.io/pricing
+- Clay: yearly Launch $167/month, Growth $446/month; monthly from $185 and $495; Flex $50 monthly only. https://www.clay.com/pricing
+- ZoomInfo: Starter from $3K a year, unlimited users, pay once per record with free updates for 12 months; 420M+ contacts, 145M+ companies. https://www.zoominfo.com/pricing
+- lemlist: Email $55 yearly or $69 monthly, unlimited users, 50,000 emails; Multichannel $87 or $109 a user; enrichment add-on $16 for 2,000 credits. https://www.lemlist.com/pricing
+- Aircall: Essentials $30 yearly or $40 monthly; Professional $50 or $70; 3 licenses minimum; extra number $6. https://aircall.io/pricing/
+- Calendly: Standard $10 yearly or $12 monthly; Teams $16 or $20; Notetaker is an add-on. https://calendly.com/pricing
+- Fireflies: Pro $10 yearly or $18 monthly; Business $19 or $29; Free 400 minutes of storage a team. https://fireflies.ai/pricing
+- PandaDoc: Free 5 documents a month; Starter $19 yearly or $35 monthly; Business $49 or $65; CRM integrations on Business, Salesforce a paid add-on. https://www.pandadoc.com/pricing/
+- Gong: no public price; license per user plus a platform fee. https://www.gong.io/pricing
+- HubSpot Sales Hub: notetaker, 500 calling minutes and 1,000 meeting links on Starter. https://www.hubspot.com/pricing/sales, https://www.hubspot.com/products/sales/ai-notetaker
+- Pipedrive: meeting scheduler and email sync from Growth. https://support.pipedrive.com/en/article/scheduler

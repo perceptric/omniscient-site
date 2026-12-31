@@ -404,7 +404,7 @@ Add your business address in the system's emergency settings as well. If someone
 
 A phone system handles the call. It doesn't always keep track of what was agreed afterwards, such as who promised to send the quote. If your customers are other businesses, a CRM can do that part.
 
-Omniscient isn't on the list because it has no phone numbers or dialer. It works next to a phone system. It brings in your emails, meetings and WhatsApp Business chats, and [Otto, its AI agent, keeps track of what was promised](/product/calls-email-intelligence/). Plans start at $39 per seat a month billed yearly, and call notes are on Pro, at $139.
+Omniscient isn't on the list because it has no phone numbers or dialer. It works next to a phone system. It brings in your emails, meetings and WhatsApp Business chats, and [Otto, its AI agent, keeps track of what was promised](/product/calls-email-intelligence/). Its one plan costs $59 per seat a month billed yearly, and call notes are included.
 
 For customers who email, the Chrome extension shows their history beside the message in Gmail:
 
