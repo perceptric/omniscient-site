@@ -387,7 +387,7 @@ Salesforce is the right choice when your phone team is a full department. Six pe
 
 It's included because many teams have both kinds of call. Short questions come in by phone, while larger purchases are discussed on video. Omniscient is made for the second kind.
 
-On Pro, it reads the transcript that Zoom, Google Meet or Teams already creates, so there's no bot in the meeting. You get notes, action items and what the customer said:
+It reads the transcript that Zoom, Google Meet or Teams already creates, so there's no bot in the meeting. You get notes, action items and what the customer said:
 
 ![Call notes in Omniscient with a summary, action items and quotes](/assets/blog/product/call-notes.webp "Notes from a Google Meet call, with the next steps at the bottom")
 
@@ -424,16 +424,16 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Meeting notes without a bot:** Your customers don't see an extra participant in the call.
-- **Records fill in from email:** Messages and meetings are saved to the right customer on every plan.
-- **Finds new customers too:** Lead lists and email outreach are included from $39 a seat.
+- **Records fill in from email:** Messages and meetings are saved to the right customer for you.
+- **Finds new customers too:** Lead lists and email outreach are part of the $59 seat.
 
 **Cons**
 
 - **No phone connection:** Aircall, RingCentral and Ringover aren't supported.
 - **No built-in phone:** Reps can't call from the CRM.
-- **Notes need Pro:** That's $100 more per seat than the Email plan.
+- **One plan only:** There's no cheaper option if you just want notes from your video calls.
 
-Omniscient works well for teams that sell over video and email. Six people pay $234 a month on Email or $834 on Pro. If your phone rings throughout the day, choose Nutshell to keep your current system or Close to replace it.
+Omniscient works well for teams that sell over video and email. Six people pay $354 a month. If your phone rings throughout the day, choose Nutshell to keep your current system or Close to replace it.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-aircall&start=crm

@@ -59,8 +59,8 @@ Attio | attio.com | Yes | Not listed | [$0](https://attio.com/pricing)
 Dex | getdex.com | Not listed | Not listed | [$144/year](https://getdex.com/pricing)
 Less Annoying CRM | lessannoyingcrm.com | Yes | Not listed | [$180/year](https://www.lessannoyingcrm.com/pricing)
 folk | folk.app | Yes | Finds emails | [$288/year](https://www.folk.app/pricing)
-Omniscient | tryomniscient.com | Yes | Yes | [$468/year](/pricing/)
 Streak | streak.com | Yes | Not listed | [$588/year](https://www.streak.com/pricing)
+Omniscient | tryomniscient.com | Yes | Yes | [$708/year](/pricing/)
 ```
 
 Paid prices are with yearly billing where it's offered. "Not listed" means the vendor's page didn't mention the feature when it was read in December 2026.
@@ -313,10 +313,45 @@ Here are folk's main features:
 
 folk is a good fit if you send pitches every week, and Standard costs $288 a year. If you work with a handful of regular clients, a free tool will cover what you need.
 
-### 8. Omniscient
+### 8. Streak
+
+- **Best for:** Freelancers who do all their work in Gmail
+- **Pricing:** Pro is $49 a month billed yearly
+
+Streak adds a CRM to Gmail. Your quotes appear as a board next to your inbox, so there's no separate app to open.
+
+The free version includes the email tools only. You can see when someone opens your email and send up to 50 mail merge messages a day. Pipelines start on Pro.
+
+For one person, that's expensive. Pro has the second-highest yearly price in the table, and several free tools here include a pipeline.
+
+Here are Streak's main features:
+
+- **Pipelines inside Gmail:** your deals sit right next to your inbox, on every paid plan
+- **Email and link tracking:** see who opened and clicked, even on the free plan
+- **Snippets:** reusable bits of text for emails you write a lot
+- **Unlimited contacts, pipelines, and records:** on every paid plan
+- **Mail merge:** 50 sends a day on the free plan, and more when you pay
+- **MCP:** find deals and update records from Claude, ChatGPT, or Gemini
+- **Automations and integrations:** Zapier, Slack, and Calendly, from Pro+
+
+**Pros**
+
+- **No extra app:** You manage quotes in the inbox you already use.
+- **Helpful free email tools:** Open tracking is useful even if you never upgrade.
+- **No limits on paid plans:** Contacts, pipelines and records are unlimited.
+
+**Cons**
+
+- **High price for one person:** Pro costs $588 a year.
+- **No free pipelines:** The free plan won't track your quotes.
+- **Gmail only:** It isn't an option if you use Outlook.
+
+The free email tools are worth trying if you use Gmail. Pay for Pro only if keeping your quotes inside your inbox is important to you. Otherwise, Bigin or Attio gives you a pipeline at no cost.
+
+### 9. Omniscient
 
 - **Best for:** Freelancers who want to choose their next clients
-- **Pricing:** Email is $39 a month billed yearly, or $47 month to month
+- **Pricing:** $59 a month billed yearly, or $71 month to month, with every feature
 
 [Omniscient](/) is an agentic CRM that finds potential clients, helps you contact them and tracks the deals that follow. Most tools on this list focus on the clients you already have.
 
@@ -350,13 +385,13 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Search, outreach and CRM together:** One seat covers all three, so you don't need separate tools.
-- **Plenty of contacts:** You get 750 verified contacts a month, and unused ones stay with you.
-- **Trial without a card:** You can try everything in Pro for 14 days.
+- **Plenty of contacts:** You get 500 verified contacts a month, and unused ones stay with you.
+- **Trial without a card:** You can try every feature for 14 days.
 
 **Cons**
 
-- **No free plan:** The lowest price is $468 a year, against $0 for four other tools here.
-- **Call notes cost more:** Notes and questions about your clients start on Pro, at $139 a month.
+- **Highest yearly price here:** It costs $708 a year, against $0 for four other tools in the table.
+- **One plan only:** There's no cheaper option if you just want a contact list and a pipeline.
 - **No newsletters:** You'd need another tool for bulk email.
 
 Omniscient makes sense if you do larger projects and want to approach clients yourself. If one new client is worth $5,000, a single project covers the yearly cost. If three regular clients already keep you busy, you don't need it, and Bigin's free plan is a better choice.
@@ -365,46 +400,11 @@ Omniscient makes sense if you do larger projects and want to approach clients yo
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-freelancers&start=crm
 ```
 
-### 9. Streak
-
-- **Best for:** Freelancers who do all their work in Gmail
-- **Pricing:** Pro is $49 a month billed yearly
-
-Streak adds a CRM to Gmail. Your quotes appear as a board next to your inbox, so there's no separate app to open.
-
-The free version includes the email tools only. You can see when someone opens your email and send up to 50 mail merge messages a day. Pipelines start on Pro.
-
-For one person, that's expensive. Pro has the highest yearly price in the table, and several free tools here include a pipeline.
-
-Here are Streak's main features:
-
-- **Pipelines inside Gmail:** your deals sit right next to your inbox, on every paid plan
-- **Email and link tracking:** see who opened and clicked, even on the free plan
-- **Snippets:** reusable bits of text for emails you write a lot
-- **Unlimited contacts, pipelines, and records:** on every paid plan
-- **Mail merge:** 50 sends a day on the free plan, and more when you pay
-- **MCP:** find deals and update records from Claude, ChatGPT, or Gemini
-- **Automations and integrations:** Zapier, Slack, and Calendly, from Pro+
-
-**Pros**
-
-- **No extra app:** You manage quotes in the inbox you already use.
-- **Helpful free email tools:** Open tracking is useful even if you never upgrade.
-- **No limits on paid plans:** Contacts, pipelines and records are unlimited.
-
-**Cons**
-
-- **High price for one person:** Pro costs $588 a year.
-- **No free pipelines:** The free plan won't track your quotes.
-- **Gmail only:** It isn't an option if you use Outlook.
-
-The free email tools are worth trying if you use Gmail. Pay for Pro only if keeping your quotes inside your inbox is important to you. Otherwise, Bigin or Attio gives you a pipeline at no cost.
-
 ## How much does a CRM cost a freelancer per year?
 
 Monthly prices can look small, so here's what each one adds up to over a year:
 
-![Bar chart of yearly prices for one person: Bigin, Capsule, HubSpot and Attio $0, Dex $144, Less Annoying CRM $180, folk $288, Omniscient $468 and Streak $588](/assets/blog/best-crm-for-freelancers/one-year.svg "What one person pays for a year")
+![Bar chart of yearly prices for one person: Bigin, Capsule, HubSpot and Attio $0, Dex $144, Less Annoying CRM $180, folk $288, Streak $588 and Omniscient $708](/assets/blog/best-crm-for-freelancers/one-year.svg "What one person pays for a year")
 
 To judge whether a paid tool is worth it, compare it with the value of one extra project. If a project brings in $1,200, for example, then one more would pay for a $180 CRM for over six years. If a free plan does the same job for you, choose that.
 

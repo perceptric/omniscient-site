@@ -141,7 +141,7 @@ You could have around 100 conversations in three months, and by number 30 the de
 
 After 20 calls, read all your notes in one sitting. The same phrases tend to come up again and again. Use them on your website, because they describe the problem the way your buyers do.
 
-A spreadsheet will do for this stage. If you'd prefer to have it done automatically, [Omniscient](/for/founders/) is an agentic CRM that keeps the emails and calls for each person, along with what they said. On the Pro plan, you can ask "what do museums complain about most?" and get an answer with quotes. It can also [find the next hundred people](/product/prospecting/) and keep track of [your follow-ups](/product/outreach/).
+A spreadsheet will do for this stage. If you'd prefer to have it done automatically, [Omniscient](/for/founders/) is an agentic CRM that keeps the emails and calls for each person, along with what they said. You can ask "what do museums complain about most?" and get an answer with quotes. It can also [find the next hundred people](/product/prospecting/) and keep track of [your follow-ups](/product/outreach/).
 
 ![Otto in Omniscient drafting an email to a customer](/assets/blog/product/otto-email-draft.webp "Otto, Omniscient's built-in agent, drafting an email to a customer")
 

@@ -180,7 +180,7 @@ Many come from listening to customers. When you explain something in passing and
 
 Notes also made the meeting example possible. The seller could open with the two tables and the $140 because both had been written down after the earlier conversation.
 
-If note-taking is hard to keep up with, software can help. [Omniscient](/product/meetings/), an agentic CRM for B2B teams, writes notes from Zoom, Google Meet, and Teams calls on its Pro plan. Before the next meeting, you get a short brief on what the customer told you last time.
+If note-taking is hard to keep up with, software can help. [Omniscient](/product/meetings/), an agentic CRM for B2B teams, writes notes from Zoom, Google Meet, and Teams calls. Before the next meeting, you get a short brief on what the customer told you last time.
 
 ![Call notes in Omniscient with the main points and next steps](/assets/blog/product/call-notes.webp "What you learned on the call, and who does what next")
 

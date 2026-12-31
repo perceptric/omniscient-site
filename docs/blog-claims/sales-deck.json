@@ -11,6 +11,6 @@
     {"id": "omniscient-timeline", "claim": "Emails, meetings, calls and WhatsApp chats land on the account's timeline", "status": "supported", "evidence": "https://tryomniscient.com/product/calls-email-intelligence/"},
     {"id": "omniscient-ask", "claim": "You can ask Omniscient about any deal or account in plain words, get a list of deals, and see the quote and date behind an answer", "status": "supported", "evidence": "https://tryomniscient.com/product/ask-ai/"},
     {"id": "omniscient-brief", "claim": "Omniscient writes a one-page brief before each customer meeting: who's coming, what they said last time, what's still open", "status": "supported", "evidence": "https://tryomniscient.com/product/meetings/"},
-    {"id": "pricing", "claim": "Asking about deals starts on Pro, $139 per seat a month billed yearly", "status": "supported", "evidence": "https://tryomniscient.com/pricing/"}
+    {"id": "pricing", "claim": "Asking about deals is included at $59 per seat a month billed yearly", "status": "supported", "evidence": "https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html)"}
   ]
 }

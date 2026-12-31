@@ -2,7 +2,7 @@
  {
   "file": "six-people.svg",
   "svgTitle": "Monthly price for six Outlook users",
-  "desc": "Freshsales Growth $54; Less Annoying CRM $90; HubSpot Starter $120; Nutshell Growth $150; Salesflare Growth $174; Nimble $179; Attio Plus $215; Omniscient Email $234; folk Premium $288; Dynamics 365 Pro $390.",
+  "desc": "Freshsales Growth $54; Less Annoying CRM $90; HubSpot Starter $120; Nutshell Growth $150; Salesflare Growth $174; Nimble $179; Attio Plus $215; folk Premium $288; Omniscient $354; Dynamics 365 Pro $390.",
   "type": "bars",
   "label": "Six people, billed yearly",
   "title": "What six Outlook users pay a month",
@@ -50,17 +50,17 @@
     "display": "$215"
    },
    {
-    "label": "Omniscient Email",
-    "logo": "tryomniscient.com",
-    "value": 234.0,
-    "display": "$234",
-    "hero": true
-   },
-   {
     "label": "folk Premium",
     "logo": "folk.app",
     "value": 288.0,
     "display": "$288"
+   },
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 354,
+    "display": "$354",
+    "hero": true
    },
    {
     "label": "Dynamics 365 Pro",

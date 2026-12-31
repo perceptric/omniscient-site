@@ -112,7 +112,7 @@
  {
   "file": "seat-prices.svg",
   "svgTitle": "First paid seat on each Salesforce alternative, billed yearly",
-  "desc": "Price per seat a month on yearly billing, on each alternative's first paid plan, as of November 2026: Freshsales Growth $9, Twenty Pro $9, monday CRM Basic $12 from 3 seats, Copper Basic $23, Salesflare Growth $29, Attio Plus $35 for each user after the first and Omniscient Email $39. Outlined for comparison: Salesforce Starter Suite at $25 and Salesforce Pro Suite at $100. Plans include different features. Not shown: HubSpot, Close, folk and Nutshell, which price their first plan in other ways, and Pipedrive and Zoho CRM, whose paid plans are on their sites.",
+  "desc": "Price per seat a month on yearly billing, on each alternative's first paid plan, as of November 2026: Freshsales Growth $9, Twenty Pro $9, monday CRM Basic $12 from 3 seats, Copper Basic $23, Salesflare Growth $29, Attio Plus $35 for each user after the first and Omniscient $59. Outlined for comparison: Salesforce Starter Suite at $25 and Salesforce Pro Suite at $100. Plans include different features. Not shown: HubSpot, Close, folk and Nutshell, which price their first plan in other ways, and Pipedrive and Zoho CRM, whose paid plans are on their sites.",
   "type": "bars",
   "label": "Per seat a month, billed yearly",
   "title": "First paid seat on each Salesforce alternative",
@@ -160,10 +160,10 @@
     "group": 1
    },
    {
-    "label": "Omniscient Email",
+    "label": "Omniscient",
     "logo": "tryomniscient.com",
-    "value": 39,
-    "display": "$39",
+    "value": 59,
+    "display": "$59",
     "group": 1
    },
    {
@@ -187,7 +187,7 @@
   "file": "hiring-year-2027.svg",
   "type": "bars",
   "svgTitle": "What a year costs a startup that goes from four sellers to ten",
-  "desc": "Freshsales Enterprise $4,956; Attio Pro $6,888; Salesforce Pro Suite $8,400; HubSpot Professional $9,900; Omniscient Pro $11,676",
+  "desc": "Freshsales Enterprise $4,956; Omniscient $4,956; Attio Pro $6,888; Salesforce Pro Suite $8,400; HubSpot Professional $9,900",
   "label": "Four people for six months, then ten",
   "title": "A year on the first plan with a forecast",
   "rows": [
@@ -196,6 +196,13 @@
     "logo": "freshsales.io",
     "value": 4956,
     "display": "$4,956"
+   },
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 4956,
+    "display": "$4,956",
+    "hero": true
    },
    {
     "label": "Attio Pro",
@@ -214,15 +221,8 @@
     "logo": "hubspot.com",
     "value": 9900,
     "display": "$9,900"
-   },
-   {
-    "label": "Omniscient Pro",
-    "logo": "tryomniscient.com",
-    "value": 11676,
-    "display": "$11,676",
-    "hero": true
    }
   ],
-  "foot": "Before startup discounts. Omniscient includes 1,500 verified contacts a seat each month. HubSpot includes $1,500 of onboarding."
+  "foot": "Before startup discounts. Omniscient includes 500 verified contacts a seat each month. HubSpot includes $1,500 of onboarding."
  }
 ]

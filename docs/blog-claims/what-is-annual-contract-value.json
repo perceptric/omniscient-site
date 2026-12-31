@@ -65,9 +65,9 @@
     },
     {
       "id": "omniscient-2",
-      "claim": "Suggested amounts from calls are on Pro, with the sentence they came from; custom fields on every plan; 14-day trial",
+      "claim": "Suggested amounts from calls are included, with the sentence they came from; custom fields included; 14-day trial",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing and docs/omniscient-description.md (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md, as of 2026-12-31"
     }
   ]
 }

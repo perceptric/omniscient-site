@@ -35,9 +35,9 @@
     },
     {
       "id": "omniscient-limits",
-      "claim": "Asking about customers and call notes start on Pro; no bulk marketing email",
+      "claim": "Asking about customers and call notes are included with every seat; no bulk marketing email",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md, Honest trade-offs"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html) and .claude/skills/omniscient-positioning/SKILL.md, Honest trade-offs"
     }
   ]
 }

@@ -47,9 +47,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Emails and call notes are added to the record; call notes come with Pro",
+      "claim": "Emails and call notes are added to the record; call notes are included",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/email-sync/ and https://tryomniscient.com/product/meetings/ ; .claude/skills/omniscient-positioning/SKILL.md"
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31) and https://tryomniscient.com/product/email-sync/ and https://tryomniscient.com/product/meetings/ ; .claude/skills/omniscient-positioning/SKILL.md"
     },
     {
       "id": "example",

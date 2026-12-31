@@ -127,7 +127,7 @@ Organizations become companies, and people are matched by email to avoid duplica
 
 Activities, products and custom fields aren't imported, so take the exports and carry over your open activities as described above. When you connect your mailbox, up to a year of email is added to the right people.
 
-After the move, Otto, Omniscient's built-in agent, can suggest next steps from new emails and call notes on the Pro plan. Each suggestion shows the sentence it came from, such as "Could you come by Wednesday to look at the roof?"
+After the move, Otto, Omniscient's built-in agent, can suggest next steps from new emails and call notes. Each suggestion shows the sentence it came from, such as "Could you come by Wednesday to look at the roof?"
 
 Reps can also update deals while they're on LinkedIn. The Chrome extension shows a deal next to the person's profile, and they can change the stage or amount there.
 

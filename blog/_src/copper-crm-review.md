@@ -177,7 +177,7 @@ This chart shows what you gain at each step:
 
 On yearly billing, five people pay $115 a month on Basic, $295 on Professional and $495 on Business. Here's how that compares with Omniscient, one of the alternatives covered below:
 
-![What a team of 5 users pays a month on yearly billing: Copper Basic $115, Professional $295 and Business $495; Omniscient Email $195, Multichannel $395 and Pro $695](team-cost.svg "A team of 5 users, billed yearly")
+![What a team of 5 users pays a month on yearly billing: Copper Basic $115, Professional $295 and Business $495; Omniscient $295](team-cost.svg "A team of 5 users, billed yearly")
 
 For nine people, the same plans cost $207, $531 and $891. Moving from Basic to Professional would add $324 a month at that size.
 
@@ -223,7 +223,7 @@ Copper works well when clients keep coming back or referring others. It's a hard
 
 These four CRMs cover those gaps:
 
-- **Omniscient** finds new clients and works with Gmail and Outlook. Automated follow-ups are on every plan, from $39 a seat a month billed yearly.
+- **Omniscient** finds new clients and works with Gmail and Outlook. Automated follow-ups are included, at $59 a seat a month billed yearly.
 - **HubSpot** keeps sales and marketing in one database, which helps if both teams share the same contacts.
 - **Close** has calling on every plan, so it suits teams that sell by phone.
 - **folk** fits teams whose work comes from LinkedIn and WhatsApp. Email sequences are on Premium, at $48 a user a month billed yearly.
@@ -236,23 +236,23 @@ For a longer list, see the [best CRMs for startups](/blog/best-crm-for-startups/
 
 Here are Omniscient's main features:
 
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
-- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
-- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
-- **Sorted replies:** interested, not interested, and out of office, on every plan
-- **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Pipeline board:** drag deals from the first call to won, on every plan
-- **Custom objects and fields:** track whatever your business needs, on every plan
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
+- **AI agents for leads:** they look for new people around the clock, with 2 per seat
+- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
+- **Sorted replies:** interested, not interested, and out of office
+- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **Pipeline board:** drag deals from the first call to won
+- **Custom objects and fields:** track whatever your business needs
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
-- **Website visitors:** see which companies are looking at your site, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+- **Website visitors:** see which companies are looking at your site
 
 Like Copper, Omniscient has a panel that opens beside Gmail. It lists the people in the email you're reading, and a click opens their record:
 
@@ -266,27 +266,27 @@ Emails from Gmail or Outlook are filed under the right company. The list also sh
 
 ![The Emails table in Omniscient showing the latest threads, whether the last message was sent or received, and the company each belongs to](/assets/blog/product/emails-list.webp "Every sales thread, matched to its company")
 
-On Pro, Otto writes your notes after a call and adds them to the deal, next to the emails and your next meeting:
+Otto writes your notes after a call and adds them to the deal, next to the emails and your next meeting:
 
 ![A deal's activity in Omniscient: an upcoming meeting, an email from the customer and a past call with Otto's notes](/assets/blog/product/deal-timeline.webp "Emails, meetings and call notes on one timeline")
 
-All of it is kept in [Omniscience](/product/omniscience/), a memory your whole team shares. If you take over a client from a coworker, you can ask what they were promised and see the quote with its date. Otto also follows [skills](/product/skills/), which are set steps for each sales job. Both of these are on Pro.
+All of it is kept in [Omniscience](/product/omniscience/), a memory your whole team shares. If you take over a client from a coworker, you can ask what they were promised and see the quote with its date. Otto also follows [skills](/product/skills/), which are set steps for each sales job.
 
-[Omniscient's plans](/pricing/) cost $39 per seat a month on Email, $79 on Multichannel and $139 on Pro, billed yearly. Enterprise has a custom price. For nine people, that's $351, $711 or $1,251 a month.
+[Omniscient's one plan](/pricing/) costs $59 per seat a month billed yearly, or $71 billed monthly. For nine people, that's $531 a month on yearly billing.
 
-The closest match to Copper Professional is Email, which includes the pipeline board, follow-ups and lead finding, and costs nine people $180 less a month. If you need a forecast, Copper is the cheaper option, because Omniscient's is on Pro.
+That's the same price as Copper Professional. Omniscient's seat includes the pipeline board, automated follow-ups, lead finding, call notes and a forecast. In Copper, automated follow-ups need Business, at $891 a month for nine people. If you only manage contacts and projects, Copper Basic costs much less, at $207.
 
 Copper is stronger in other areas. Omniscient has no project management or bulk marketing email, and it's a newer product. This chart sums up the choice:
 
 ```graphic
 kind: rows
 # Copper Professional or Omniscient?
-> A seat a month, billed yearly: Copper Professional $59, Omniscient from $39
+> A seat a month, billed yearly: Copper Professional $59, Omniscient $59
 You run client projects after the sale | [~ Copper] | Project management comes with every plan
 Your next clients are people you don't know yet | [+ Omniscient] | Otto builds the lead list
 You email 300 past clients at once | [~ Copper] | Omniscient has no bulk marketing email
 Half the company uses Outlook | [+ Omniscient] | It works with Gmail and Outlook
-You want your client calls written up | [+ Omniscient] | Call notes are on Pro, at $139 a seat
+You want your client calls written up | [+ Omniscient] | Call notes come with every seat
 ```
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=copper-crm-review&start=crm)**
@@ -309,7 +309,7 @@ A: Yes. The Chrome extension shows client details next to each email, on every p
 Q: How many contacts can you store in Copper CRM?
 A: Up to 2,500 on Basic, up to 15,000 on Professional, and as many as you want on Business. Suppliers and past clients count too. If you're close to 2,500 already, check the price of Professional now, because one large import could take you over.
 Q: What CRM should you use if you need more than Copper's Gmail tools?
-A: Omniscient is a good fit if you need new clients. Otto finds leads and writes your outreach from $39 a seat a month billed yearly, and Pro at $139 adds call notes and suggested deal updates. If you mainly want sales and marketing together, HubSpot may be the better pick.
+A: Omniscient is a good fit if you need new clients. Otto finds leads, writes your outreach and call notes, and suggests deal updates, for $59 a seat a month billed yearly. If you mainly want sales and marketing together, HubSpot may be the better pick.
 ```
 
 ```cta

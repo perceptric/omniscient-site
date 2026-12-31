@@ -95,7 +95,7 @@
  {
   "file": "seat-prices.svg",
   "svgTitle": "Price per seat a month, billed yearly: the lowest paid plan and the first plan with email sequences",
-  "desc": "Price per seat a month on yearly billing. folk: Standard $24, email sequences on Premium at $48. Omniscient: Email $39, with email sequences included. Attio: Plus $35, sequences on Pro at $79. Salesflare: Growth $29, email workflows on Pro at $49. Copper: Basic $23, email series on Business at $99. Streak: Pro $49, with mail merge and automatic follow ups. Twenty: Pro $9, with workflows on every plan. Nimble: one plan at $29.90. Dex: Premium $12, mail merge on Professional at $20. Close: Solo $9 for one user, workflows on Growth at $99. Not shown: HubSpot, Pipedrive, Breakcold and Clarify.",
+  "desc": "Price per seat a month on yearly billing. folk: Standard $24, email sequences on Premium at $48. Omniscient: one plan at $59, with email sequences included. Attio: Plus $35, sequences on Pro at $79. Salesflare: Growth $29, email workflows on Pro at $49. Copper: Basic $23, email series on Business at $99. Streak: Pro $49, with mail merge and automatic follow ups. Twenty: Pro $9, with workflows on every plan. Nimble: one plan at $29.90. Dex: Premium $12, mail merge on Professional at $20. Close: Solo $9 for one user, workflows on Growth at $99. Not shown: HubSpot, Pipedrive, Breakcold and Clarify.",
   "type": "matrix",
   "label": "Per seat a month, billed yearly",
   "title": "Lowest paid plan and first plan with email sequences",
@@ -120,8 +120,8 @@
    {
     "name": "Omniscient",
     "cells": [
-     "$39 Email",
-     "$39 Email, unlimited campaigns"
+     "$59 one plan",
+     "$59, unlimited campaigns"
     ],
     "logo": "tryomniscient.com",
     "hero": true
@@ -197,7 +197,7 @@
   "file": "five-people-2027.svg",
   "type": "bars",
   "svgTitle": "What five people pay a month for deals and automatic email logging",
-  "desc": "Clarify Starter $40; Twenty Pro $45; HubSpot Starter $100; Salesflare Growth $145; Nimble $149.50; Attio Plus $180; Capsule Growth $180; Omniscient Email $195; folk Premium $240; Streak Pro $245; Copper Professional $295; Affinity Essential $833",
+  "desc": "Clarify Starter $40; Twenty Pro $45; HubSpot Starter $100; Salesflare Growth $145; Nimble $149.50; Attio Plus $180; Capsule Growth $180; folk Premium $240; Streak Pro $245; Copper Professional $295; Omniscient $295; Affinity Essential $833",
   "label": "Five people, a month",
   "title": "Deals, and email that logs itself",
   "rows": [
@@ -244,13 +244,6 @@
     "display": "$180"
    },
    {
-    "label": "Omniscient Email",
-    "logo": "tryomniscient.com",
-    "value": 195,
-    "display": "$195",
-    "hero": true
-   },
-   {
     "label": "folk Premium",
     "logo": "folk.app",
     "value": 240,
@@ -261,6 +254,13 @@
     "logo": "streak.com",
     "value": 245,
     "display": "$245"
+   },
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 295,
+    "display": "$295",
+    "hero": true
    },
    {
     "label": "Copper Professional",

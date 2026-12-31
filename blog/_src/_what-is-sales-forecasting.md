@@ -160,11 +160,11 @@ Most errors come from the data behind the forecast. Check these four first:
 
 Outdated amounts are simple to correct, as long as someone remembers to do it. A CRM, which is software that keeps your customers and deals in one place, can help with that part.
 
-[Omniscient](/product/meetings/), an agentic CRM for B2B teams, reads the notes from your calls on its Pro plan and suggests a new amount, close date or next step for the deal. Each suggestion shows what the customer said, so you can check where it came from.
+[Omniscient](/product/meetings/), an agentic CRM for B2B teams, reads the notes from your calls and suggests a new amount, close date or next step for the deal. Each suggestion shows what the customer said, so you can check where it came from.
 
 ![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A suggested close date in Omniscient, based on what the customer said on a call")
 
-Its forecast is also on the Pro plan, so the two lower plans won't cover this need. Pro makes sense if your team has regular sales calls and many open deals. If you only have about ten deals, a spreadsheet is enough.
+The forecast is included too, at $59 a seat a month billed yearly. That makes sense if your team has regular sales calls and many open deals. If you only have about ten deals, a spreadsheet is enough.
 
 ## Final thoughts
 

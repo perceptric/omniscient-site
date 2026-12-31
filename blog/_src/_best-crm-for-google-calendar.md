@@ -33,7 +33,7 @@ Here's how they compare, including whether each one writes notes after a Google 
 
 ```tools
 Tool | Domain | Best for | Starting price | Notes after a Meet call
-Omniscient | tryomniscient.com | Meeting briefs and follow-ups | [$59/seat/month](/pricing/) | Yes, on Pro, no bot
+Omniscient | tryomniscient.com | Meeting briefs and follow-ups | [$59/seat/month](/pricing/) | Yes, no bot
 Attio | attio.com | Importing your past meetings | [$0 for 3 seats](https://attio.com/pricing) | Yes, on Pro
 HubSpot | hubspot.com | Free booking links | [$0 for 2 users](https://www.hubspot.com/products/sales) | Yes, from Starter
 Copper | copper.com | Working inside Google Calendar | [$23/seat/month](https://www.copper.com/pricing) | Not listed
@@ -47,9 +47,9 @@ Pipedrive | pipedrive.com | Meetings and deals on one board | [See Pipedrive](ht
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want help before and after every customer meeting
-- **Pricing:** Starts at $39 per seat a month, billed yearly. The meeting features are on Pro, at $139
+- **Pricing:** $59 per seat a month, billed yearly, with every feature
 
-[Omniscient](/) is an agentic CRM that connects your calendar, emails and calls. Calendar sync is on every plan and goes back up to a year. On Pro, you also get a one-page brief before each call, with who's coming, what they said last time and what's still open.
+[Omniscient](/) is an agentic CRM that connects your calendar, emails and calls. Calendar sync goes back up to a year. You also get a one-page brief before each call, with who's coming, what they said last time and what's still open.
 
 ![A meeting brief in Omniscient showing who's coming, what they said last time and the open questions](/assets/blog/product/meeting-prep.webp "A one-page brief before the call")
 
@@ -90,11 +90,11 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **Meeting features need Pro:** Briefs, notes and follow-up drafts cost $100 more per seat than Email.
+- **No cheaper plan:** If you only need calendar sync, $59 a seat is a lot to pay.
 - **Depends on Meet transcripts:** Your Google Workspace plan has to include them.
 - **No free plan:** There's a 14-day trial with no card.
 
-Omniscient suits teams with several customer calls a day, where writing notes and follow-ups takes up real time. Two people on Pro would pay $278 a month, and you can compare [all of its plans here](/pricing/). If you only want your events copied to a contact, Less Annoying CRM does that for far less.
+Omniscient suits teams with several customer calls a day, where writing notes and follow-ups takes up real time. Two people would pay $118 a month, and you can see [what's included here](/pricing/). If you only want your events copied to a contact, Less Annoying CRM does that for far less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-google-calendar&start=crm
@@ -415,7 +415,7 @@ The right choice depends on what you want to happen around your meetings:
 - **Events in both places:** Less Annoying CRM keeps it simple.
 - **Past meetings imported for free:** Attio brings in your history.
 - **A booking link for new leads:** HubSpot includes one at no cost.
-- **Preparation, notes and follow-ups:** [Omniscient](/) covers all three on Pro.
+- **Preparation, notes and follow-ups:** [Omniscient](/) covers all three.
 
 Connect one calendar to your top choice and look back at last week's meetings. If the right people and dates are there, you've found a CRM you can rely on.
 

@@ -114,7 +114,7 @@ They get to the end | [~ Take a break] | Wait three to six months, then try with
 
 These rules matter most when your emails are automated. If someone agrees to talk and receives a scheduled "just following up" an hour later, it looks as though nobody read their reply.
 
-If you use software for follow-ups, check that it stops by itself. In [Omniscient](/product/outreach/), a CRM with outreach built in, emails go out from your own mailbox and the follow-ups end when someone replies or books a meeting. LinkedIn steps can wait on your to-do list with the text ready, or go out from your own account. One LinkedIn account is included from the Multichannel plan, and it's $25 a month per account on the Email plan. It doesn't have a phone dialer, so a team that sells mainly by phone would need a separate calling tool or a CRM with calling built in.
+If you use software for follow-ups, check that it stops by itself. In [Omniscient](/product/outreach/), a CRM with outreach built in, emails go out from your own mailbox and the follow-ups end when someone replies or books a meeting. LinkedIn steps can wait on your to-do list with the text ready, or go out from your own account. One LinkedIn account is included with each seat, and extra ones are $25 a month each. It doesn't have a phone dialer, so a team that sells mainly by phone would need a separate calling tool or a CRM with calling built in.
 
 ![An Omniscient workflow that starts when a deal moves to Proposal, waits three days, then tells the owner if the buyer replied or sends a reply if they didn't](/assets/blog/product/workflow.webp "A follow-up that checks for a reply before it does anything")
 

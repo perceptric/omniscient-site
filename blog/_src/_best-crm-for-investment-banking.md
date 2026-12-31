@@ -53,7 +53,7 @@ This table shows how the nine compare on access controls and yearly cost. The pr
 ```tools
 Tool | Domain | Best for | Walls between deal teams | Price for 6 people
 Affinity | affinity.co | Relationship-heavy banks | On Enterprise | [$12,000/year](https://www.affinity.co/pricing)
-Omniscient | tryomniscient.com | Staying close to owners | Roles on Enterprise | [$10,008/year on Pro](/pricing/)
+Omniscient | tryomniscient.com | Staying close to owners | Roles and field permissions | [$4,248/year](/pricing/)
 Salesforce | salesforce.com | Large banks | Ask your setup partner | [$7,200/year](https://www.salesforce.com/sales/pricing/)
 Attio | attio.com | Buyer lists your way | By team or person, from Pro | [$2,580/year](https://attio.com/pricing)
 Dynamics 365 Sales | microsoft.com | Microsoft firms | Ask your setup partner | [$4,680/year](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
@@ -104,11 +104,11 @@ Affinity is the first one to consider if your bank has the budget. Six people pa
 ### 2. Omniscient
 
 - **Best for:** Boutiques that need to stay in touch with hundreds of owners
-- **Pricing:** [From $39 per seat a month](/pricing/), billed yearly. Pro is $139
+- **Pricing:** [$59 per seat a month](/pricing/), billed yearly
 
 [Omniscient](/) is an agentic CRM for B2B teams, and it's strongest in the years before a mandate. Your team connects Gmail or Outlook, and up to a year of emails and meetings is added to the right owner's record. New ones are added as they happen, so a banker can check who last spoke to an owner before getting in touch.
 
-On Pro, it writes up your video calls and keeps the details. If an owner mentions that his daughter might take over the business, that's on his record before your next call. You can also ask its AI agent, Otto, about anyone you cover. Here's what one of its briefs looks like:
+It also writes up your video calls and keeps the details. If an owner mentions that his daughter might take over the business, that's on his record before your next call. You can also ask its AI agent, Otto, about anyone you cover. Here's what one of its briefs looks like:
 
 ![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact comes with the words behind it")
 
@@ -142,17 +142,16 @@ Here are Omniscient's main features:
 
 - **Coverage and sourcing together:** It finds owners and keeps up with them in the same place.
 - **Answers with sources:** Each one comes with the quote and the date, so a banker can check it before a meeting.
-- **Custom records:** You can set up your own record types for mandates or buyers on every plan.
+- **Custom records:** You can set up your own record types for mandates or buyers.
 
 **Cons**
 
-- **Key features need Pro:** Call notes, meeting briefs and asking questions all start at $139 a seat.
-- **No formal deal walls:** Roles, field permissions and audit logs are on Enterprise, and it isn't designed around information barriers.
+- **No formal deal walls:** Roles, field permissions and audit logs are included, but it isn't designed around information barriers.
 - **No SOC 2 report listed:** SOC 2 is an outside auditor's report on how a company protects customer data. Omniscient's [security page](/security/) doesn't mention one, so ask about it before your compliance team starts its review.
 - **Not made for banking:** You'd set up the mandate and buyer records yourself.
 - **Shorter track record:** It's newer than most tools here, so test it with real owners first.
 
-Choose Omniscient if your main difficulty is staying in touch with 700 owners. Six people pay $10,008 a year on Pro. If two of your teams must not see each other's deals, look at Affinity's Enterprise plan or Salesforce.
+Choose Omniscient if your main difficulty is staying in touch with 700 owners. Six people pay $4,248 a year. If two of your teams must not see each other's deals, look at Affinity's Enterprise plan or Salesforce.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-investment-banking&start=crm

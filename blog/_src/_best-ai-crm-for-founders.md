@@ -51,7 +51,7 @@ This table shows each tool with its price for one person. Yearly plans are shown
 
 ```tools
 Tool | Domain | Most useful for | Writes up your calls | Price for one person
-Omniscient | tryomniscient.com | Finding customers and following up | Yes, on Pro | [$39 or $139/month](/pricing/)
+Omniscient | tryomniscient.com | Finding customers and following up | Yes | [$59/month](/pricing/)
 Clarify | clarify.ai | Call notes on a free plan | Yes | [$0 or $40/month](https://www.clarify.ai/pricing)
 Day AI | day.ai | Working through an AI assistant | Yes | [$60/month](https://day.ai/pricing)
 Lightfield | lightfield.com | Saving email, calls and Slack | Yes | [Ask for a price](https://lightfield.com/pricing)
@@ -65,7 +65,7 @@ Twenty | twenty.com | Technical founders | From Organization | [$9 or $19/month]
 ### 1. Omniscient
 
 - **Best for:** Founders who need to find customers and follow up with them
-- **Pricing:** Email is $39 a month and Pro is $139, both billed yearly
+- **Pricing:** $59 a month for one person, billed yearly, or $71 billed monthly
 
 [Omniscient](/) is an agentic CRM that covers the whole sale, from finding a buyer to closing the deal. "Agentic" means it has an AI agent, called Otto, that does work for you as well as storing records.
 
@@ -75,7 +75,7 @@ To find new customers, you describe who you're looking for, such as "dog groomin
 
 ![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Saving a person from their LinkedIn profile")
 
-On Pro, Otto also handles the work after a call. You get notes, action items and suggested changes to the deal:
+Otto also handles the work after a call. You get notes, action items and suggested changes to the deal:
 
 ![Call notes in Omniscient with a summary, action items and quotes from the customer](/assets/blog/product/call-notes.webp "A call summary with the action items below it")
 
@@ -105,19 +105,19 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Lead finding on the first plan:** The $39 plan includes lead lists, 750 verified contacts a month and outreach, so you can use it before you have a pipeline.
+- **Lead finding included:** The $59 price covers lead lists, 500 verified contacts a month and outreach, so you can use it before you have a pipeline.
 - **Follow-ups that stop on time:** Automatic emails end when someone replies, so buyers don't get a reminder after they've answered.
 - **One place for the whole sale:** Leads, emails and deals share the same records, which means you don't have to connect three tools.
-- **A full trial:** You can try everything in Pro for 14 days without a card.
+- **A full trial:** You can try every feature for 14 days without a card.
 
 **Cons**
 
-- **Call notes need Pro:** Notes, briefs and deal updates start at $139 a month, which is a lot for a company with little revenue.
+- **One price only:** There's no cheaper plan, so you pay $59 a month even if you only want call notes or a contact list.
 - **No phone dialer:** If you sell by cold calling, you'll need a separate calling tool.
 - **No free plan:** After the trial, you need a paid seat to keep using it.
 - **Newer product:** It has a shorter track record than HubSpot, so use the trial on real deals.
 
-Choose Omniscient if a shortage of customers is what's holding the company back. One founder pays $39 a month on Email, and a founder with one salesperson pays $78. If you have a handful of customers and no budget yet, the free plans from Clarify and Attio are a better place to begin.
+Choose Omniscient if a shortage of customers is what's holding the company back. One founder pays $59 a month, and a founder with one salesperson pays $118. If you have a handful of customers and no budget yet, the free plans from Clarify and Attio are a better place to begin.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-crm-for-founders&start=crm
@@ -453,7 +453,7 @@ The time you save on typing makes these easier to fit in.
 
 If you have no budget, start with Clarify if you take many calls, or Attio if most of your selling is by email. Both have free plans that are good enough for real work.
 
-If you need more customers and can spend a little on getting them, look at [Omniscient](/). The $39 plan finds people and emails them for you. Pro, at $139, adds call notes, follow-up drafts and deal updates.
+If you need more customers and can spend a little on getting them, look at [Omniscient](/). For $59 a month, it finds people and emails them for you, and it also covers call notes, follow-up drafts and deal updates.
 
 Whichever you choose, connect it to your inbox this week and test it on your current deals. You'll soon see how much time it gives back to you. Best of luck with your next few customers!
 

@@ -42,9 +42,8 @@ Tool | Three sellers | Two readers | Total
 {day.ai} Day AI, an agent each | $180 | [+ Free] | $180
 {clarify.ai} Clarify Starter | $40 for everyone | [+ Free] | $40
 {hubspot.com} HubSpot Professional | $270 to $300 | [+ Free] | $270 to $300
-{tryomniscient.com} Omniscient Email | $117 | [= $78] | $195
-{tryomniscient.com} Omniscient Pro | $417 | [= $278] | $695
-note: Clarify's AI runs on shared credits. HubSpot adds $1,500 once for onboarding. Omniscient's call notes are on Pro.
+{tryomniscient.com} Omniscient | $177 | [= $118] | $295
+note: Clarify's AI runs on shared credits. HubSpot adds $1,500 once for onboarding.
 ```
 
 With one shared agent, Day AI is among the least expensive options. With three, it's $180 a month, paid upfront for the year, so the first payment is $2,160.
@@ -99,9 +98,9 @@ Now let's go through them.
 ### 1. Omniscient
 
 - **Best for:** Teams where most people sell and need new customers
-- **Pricing:** [Starts at $39 per seat a month](/pricing/), billed yearly. Multichannel is $79, Pro is $139, and Enterprise has a custom price
+- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, or $71 billed monthly. There's one plan, with every feature included
 
-[Omniscient](/) is an agentic CRM that covers the sale from the first lead to the closed deal. Finding new companies, which takes the $800 agent on Day AI, is part of the $39 seat. You describe who you want to sell to, and Otto, the built-in AI agent, returns a list of people with verified work emails.
+[Omniscient](/) is an agentic CRM that covers the sale from the first lead to the closed deal. Finding new companies, which takes the $800 agent on Day AI, is part of the $59 seat. You describe who you want to sell to, and Otto, the built-in AI agent, returns a list of people with verified work emails.
 
 A workflow then emails them from your own mailbox, follows up after a wait, and stops when they reply.
 
@@ -109,7 +108,7 @@ What customers tell you is saved to their record. Each fact below comes with the
 
 ![The Lumen Health record in Omniscient with Otto's brief at the top and three facts ringed, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "A customer record with the words behind each fact")
 
-On Pro, you can also ask Otto which deals need attention this week. In this example, he lists three deals, what each one is waiting on, and an amount that's out of date, with an offer to correct it:
+For a quick overview, ask Otto which deals need attention this week. In this example, he lists three deals, what each one is waiting on, and an amount that's out of date, with an offer to correct it:
 
 ![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000 with the Confirm button ringed](/assets/blog/product/otto-deals-this-week.webp "Three deals to look at first, and what each one is waiting on")
 
@@ -139,20 +138,20 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Lead finding on the first plan:** [Lead lists with work emails](/product/find-leads/) and [automatic follow-ups](/product/workflows/) are included from $39 a seat.
-- **AI in the seat price:** [Otto comes with every plan](/pricing/), so there's no separate AI agent to buy.
-- **Proof behind the answers:** On Pro, you get [notes and deal updates from your meetings](/product/meetings/) and [answers with the quote behind them](/product/ask-ai/).
-- **Shared ways of working:** [Skills](/product/skills/), also on Pro, let the whole team prepare for meetings and wrap up calls the same way.
-- **Works with other AI apps:** You can [use it from Claude or ChatGPT](/product/mcp/) on every plan.
+- **Lead finding in every seat:** [Lead lists with work emails](/product/find-leads/) and [automatic follow-ups](/product/workflows/) are included in the $59 price.
+- **AI in the seat price:** [Otto comes with every seat](/pricing/), along with 1,000 AI credits a month, so there's no separate AI agent to buy.
+- **Proof behind the answers:** You get [notes and deal updates from your meetings](/product/meetings/) and [answers with the quote behind them](/product/ask-ai/).
+- **Shared ways of working:** [Skills](/product/skills/) let the whole team prepare for meetings and wrap up calls the same way.
+- **Works with other AI apps:** You can [use it from Claude or ChatGPT](/product/mcp/) with every seat.
 
 **Cons**
 
 - **Everyone needs a paid seat:** People who only read cost as much as people who sell, while Day AI lets them in for free.
-- **Costs more than one shared agent:** Five people on Email pay $195 a month, compared with $60 for one Day AI agent.
-- **Meeting features are on Pro:** Call notes, deal updates and the forecast cost $695 a month for five people.
+- **Costs more than one shared agent:** Five people pay $295 a month, compared with $60 for one Day AI agent.
+- **Heavy use can cost extra:** A quick question to Otto takes 1 AI credit and a deep answer takes 20. If your team uses up its monthly credits, more are 1 cent each.
 - **Shorter track record:** It's a newer product, so use the 14-day trial to check it on real deals.
 
-Choose Omniscient if finding customers is your main goal and most of your team sells. A team of five pays from $195 a month. If you only want meeting notes and an up-to-date pipeline for a few people, a shared Day AI agent does that for much less.
+Choose Omniscient if finding customers is your main goal and most of your team sells. A team of five pays $295 a month. If you only want meeting notes and an up-to-date pipeline for a few people, a shared Day AI agent does that for much less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=day-ai-alternatives&start=crm
@@ -356,7 +355,7 @@ Here are Monaco's main features:
 - **Work continues after the credits end:** Agents keep running, and you're billed each month for what they use.
 - **Hard to forecast:** The cost depends on the size of your market and how much outreach you send.
 
-Monaco fits a startup that has raised money, sells to a large market and wants experienced help. With a smaller budget, Omniscient or Apollo can find leads from under $50 a seat.
+Monaco fits a startup that has raised money, sells to a large market and wants experienced help. With a smaller budget, Omniscient or Apollo can find leads for under $60 a seat a month.
 
 ### 7. Apollo.io
 
@@ -485,11 +484,11 @@ Each tool charges in its own way. This chart groups them by what you pay for:
 
 For a team of five on yearly billing, the monthly cost looks like this:
 
-![What a team of 5 pays a month on yearly billing: Omniscient Email $195, Multichannel $395 and Pro $695; Day AI $60 for one Professional agent with teammates free; Clarify Starter $40 for unlimited seats; HubSpot Starter from $100; folk Standard $120; Close Essentials $175; Attio Plus $180; Apollo.io Basic $245. Lightfield sells yearly plans through sales, and Monaco starts with a $10,000 upfront commit in credits.](team-cost.svg)
+![What a team of 5 pays a month on yearly billing: Omniscient $295; Day AI $60 for one Professional agent with teammates free; Clarify Starter $40 for unlimited seats; HubSpot Starter from $100; folk Standard $120; Close Essentials $175; Attio Plus $180; Apollo.io Basic $245. Lightfield sells yearly plans through sales, and Monaco starts with a $10,000 upfront commit in credits.](team-cost.svg)
 
-The $60 for Day AI is one agent shared by all five people. With one for each of three sellers, it's $180, which is close to the $195 you'd pay for Omniscient's Email plan.
+The $60 for Day AI is one agent shared by all five people. With one for each of three sellers, it's $180, compared with $295 for Omniscient.
 
-Those two prices buy different things. Omniscient Email finds new companies and sends the outreach, while Day AI's Professional agent looks after your pipeline.
+Those two prices buy different things. Omniscient finds new companies and sends the outreach, while Day AI's Professional agent looks after your pipeline.
 
 ## When should you stay with Day AI?
 
@@ -526,7 +525,7 @@ Then run both tools side by side for about two weeks, which gives you time to co
 5. Rebuild your automations: Start with the ones you used most, and try them on a small list first.
 ```
 
-If you move to Omniscient, those instructions can become skills on the Pro plan. Skills are saved playbooks that Otto follows, so everyone gets the same kind of meeting prep. Here's where each job would go:
+If you move to Omniscient, those instructions can become skills. Skills are saved playbooks that Otto follows, so everyone gets the same kind of meeting prep. Here's where each job would go:
 
 ```graphic
 kind: table
@@ -566,7 +565,7 @@ These guides go further on the same topic:
 Q: What is a Day AI alternative?
 A: It's an AI CRM that saves your emails and meetings, keeps your deals up to date and helps you find buyers, without charging per agent. Most of them charge by the seat, by the workspace or with credits.
 Q: How do Day AI alternatives keep CRM records up to date?
-A: They read your email, calendar and meetings, then fill in the CRM for you. Some change records on their own and some ask first. On Omniscient Pro, you see the suggested change with the customer's own words next to it.
+A: They read your email, calendar and meetings, then fill in the CRM for you. Some change records on their own and some ask first. In Omniscient, you see the suggested change with the customer's own words next to it.
 Q: Is a Day AI alternative better for a growing team?
 A: It can be if you're mostly hiring sellers, because each one may want their own $60 agent. If you're mostly adding people who only need to read, Day AI is hard to beat, since they join for free.
 Q: What features should you look for in a Day AI alternative?

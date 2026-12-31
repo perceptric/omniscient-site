@@ -190,7 +190,7 @@ If the call shows that the buyer doesn't need your product, tell them. You'll sa
 
 Write up your notes on the same day, while you still remember the buyer's exact words. Add them to the deal in your CRM so that colleagues can find them.
 
-If your calls are on Zoom, Google Meet or Teams, software can do most of this. [Omniscient](/product/meetings/), an agentic CRM, writes the notes after a call on its Pro plan and suggests the next step, with the buyer's own words beside it. It also fills in budget, decision maker and timing from what was said.
+If your calls are on Zoom, Google Meet or Teams, software can do most of this. [Omniscient](/product/meetings/), an agentic CRM, writes the notes after a call and suggests the next step, with the buyer's own words beside it. It also fills in budget, decision maker and timing from what was said.
 
 ![Call notes in Omniscient with a short summary, what we learned and next steps with an owner](/assets/blog/product/call-notes.webp "Call notes in Omniscient, with a summary, what was learned and the next steps")
 

@@ -144,7 +144,7 @@ Several of these methods depend on remembering who's waiting for an answer, whic
 - **Follow-up (1 and 5):** it shows emails [waiting for a reply](/product/email-sync/) and flags [deals that have gone quiet](/for/founders/).
 - **New leads (2):** each one gets an owner and a first email [as soon as it comes in](/solutions/inbound/).
 - **Outreach (12):** it [finds companies](/product/prospecting/) similar to your best customers and [sends follow-ups](/product/outreach/) that stop when someone replies.
-- **Data entry (15):** it writes notes from your calls on the Pro plan.
+- **Data entry (15):** it writes notes from your calls.
 
 ![Otto in Omniscient listing the deals that need attention this week](/assets/blog/product/otto-deals-this-week.webp "Otto, Omniscient's built-in agent, listing the deals that need attention this week")
 

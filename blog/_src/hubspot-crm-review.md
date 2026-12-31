@@ -219,7 +219,7 @@ The [HubSpot pricing guide](/blog/hubspot-crm-pricing/) goes through every plan 
 
 A good time to compare is when you've outgrown Starter and haven't yet paid for Professional. These five each suit a different kind of team:
 
-- **Omniscient:** for B2B teams that need to find new customers and want AI to keep deals up to date. Lead lists and email outreach are on every plan, from $39 a seat a month, billed yearly.
+- **Omniscient:** for B2B teams that need to find new customers and want AI to keep deals up to date. Lead lists, email outreach and the forecast come in one plan, at $59 a seat a month, billed yearly.
 - **Attio:** for teams that want to design their own data model. Sequences start on Pro, which is $337 a month for four people, billed yearly.
 - **Pipedrive:** for sales teams that plan their work around pipeline stages. Sequences start on Growth, its second plan.
 - **Close:** for teams that sell by phone. The power dialer starts on Growth, at $99 a user a month billed yearly.
@@ -233,23 +233,23 @@ HubSpot connects your sales team to your marketing. [Omniscient](/) is an agenti
 
 Here are Omniscient's main features:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
-- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro and 5 on Enterprise
-- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel and 1,500 on Pro
-- **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page, on every plan
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
-- **Sorted replies:** interested, not interested and out of office, on every plan
-- **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
-- **Pipeline board:** drag deals from the first call to won, on every plan
-- **Custom objects and fields:** track whatever your business needs, on every plan
-- **Clean data:** merges duplicates, fills in missing details and lets you undo changes, on every plan
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive or a file, on every plan
-- **MCP, API and about 100 apps:** use your CRM from Claude, ChatGPT or Cursor, and connect tools like Slack, on every plan
-- **Call notes and meeting briefs:** from Zoom, Google Meet and Teams, with no bot in the call, on Pro
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
+- **AI agents for leads:** they look for new people around the clock, with 2 per seat
+- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
+- **Sorted replies:** interested, not interested and out of office
+- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
+- **Pipeline board:** drag deals from the first call to won
+- **Custom objects and fields:** track whatever your business needs
+- **Clean data:** merges duplicates, fills in missing details and lets you undo changes
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive or a file
+- **MCP, API and about 100 apps:** use your CRM from Claude, ChatGPT or Cursor, and connect tools like Slack
+- **Call notes and meeting briefs:** from Zoom, Google Meet and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
-- **Website visitors:** see which companies are looking at your site, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+- **Website visitors:** see which companies are looking at your site
 
 Many teams find their buyers on LinkedIn, so the Chrome extension can save up to 10 people from a search in one click and look up their work emails.
 
@@ -257,7 +257,7 @@ Many teams find their buyers on LinkedIn, so the Chrome extension can save up to
 
 ### Meeting briefs
 
-On Pro, Otto, Omniscient's AI agent, writes a short brief before each meeting. It covers who's coming, where the deal stands and what's still open. In this one, it points out that the buyer now wants more seats than the deal shows:
+Otto, Omniscient's AI agent, writes a short brief before each meeting. It covers who's coming, where the deal stands and what's still open. In this one, it points out that the buyer now wants more seats than the deal shows:
 
 ![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A prep brief for an expansion review")
 
@@ -273,12 +273,12 @@ Otto works from [skills](/product/skills/), which are written instructions for o
 
 ### What each one costs
 
-[Omniscient](/pricing/) is $39 per seat a month on Email, $79 on Multichannel and $139 on Pro, billed yearly. Enterprise has a custom price, and none of the plans has an onboarding fee.
+[Omniscient](/pricing/) has one plan with every feature. It's $59 per seat a month billed yearly, or $71 billed monthly, and there's no onboarding fee.
 
-For the same four people:
+For the same four people, with automatic follow-ups and a forecast:
 
-- **Automatic follow-ups only:** Omniscient Email is $156 a month, or $1,872 a year. That's less than a third of the first year on HubSpot Professional.
-- **Follow-ups and a forecast:** Omniscient Pro is $556 a month, or $6,672 a year. HubSpot costs less here, at $5,820 to $6,300 in the first year and $4,320 to $4,800 after that.
+- **Omniscient:** $236 a month, or $2,832 a year on yearly billing.
+- **HubSpot Professional:** $5,820 to $6,300 in the first year, and $4,320 to $4,800 after that. If follow-ups by hand are enough, Starter costs less than either, from $20 a seat a month.
 
 HubSpot is the better choice if you send newsletters or your reps need a dialer, because Omniscient has neither. Omniscient is also a newer product with a shorter track record.
 
@@ -296,7 +296,7 @@ For a feature-by-feature comparison, see [Omniscient vs HubSpot](/blog/omniscien
 
 Choose HubSpot if sales and marketing work closely together. Start on the free plan, and work out the cost of Professional early, because that's where sequences and the forecast begin.
 
-If you only need help with sales, [Omniscient](/) is worth a trial. It has [lead finding](/product/find-leads/) and [a shared memory of your conversations](/product/omniscience/) with no onboarding fee, though its Pro plan costs more than HubSpot Professional for a team that needs a forecast.
+If you only need help with sales, [Omniscient](/) is worth a trial. It has [lead finding](/product/find-leads/) and [a shared memory of your conversations](/product/omniscience/) with no onboarding fee, and it costs less than HubSpot Professional for a team that needs a forecast.
 
 To decide between them, take one real sales inquiry and work it through both, from the first reply to the next meeting. An hour of that will tell you more than any feature list. Best of luck with your choice!
 
@@ -310,7 +310,7 @@ A: No, they expire at the end of each monthly period. You get 500 a month on Sta
 Q: Is HubSpot good for small businesses?
 A: Yes, especially if you do your own marketing. Two people can use it for free, and funded startups can get 90% off the first year. Check the Professional price early, because that's where automatic follow-ups start.
 Q: What's the best CRM if you need more than HubSpot's sales tools?
-A: Omniscient is a good option if you need to find new customers. Lead finding starts at $39 a seat a month, billed yearly, and Pro at $139 adds meeting briefs, deal updates and a forecast. If you sell mostly by phone, Close is a better fit.
+A: Omniscient is a good option if you need to find new customers. It costs $59 a seat a month, billed yearly, with lead finding, meeting briefs, deal updates and a forecast. If you sell mostly by phone, Close is a better fit.
 ```
 
 ```cta

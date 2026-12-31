@@ -10,9 +10,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Email $39, Multichannel $79 and Pro $139 a seat a month yearly, Enterprise custom price; 750, 1,000 and 1,500 verified contacts a seat a month, extra $0.04, $0.04 and $0.03; LinkedIn sending from Multichannel; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Email; call notes, briefs, follow-up drafts, deal updates, forecast, skills on Pro, no free seats; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 300 verified contacts, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each; unlimited outreach emails and mailboxes; contacts and credits shared by the team, unused ones stay; roles, single sign-on, SCIM and audit logs included; about 100 apps; 14-day trial of everything with 300 verified contacts and 1,000 AI credits, no card; no free plan; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing"
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
     },
     {
       "id": "attio",
@@ -58,7 +58,7 @@
     },
     {
       "id": "math",
-      "claim": "Three people: Capsule 3 x 18 = $54, Growth 3 x 36 = $108; Omniscient 3 x 39 = $117; folk 3 x 24 = $72, 3 x 48 = $144; monday 3 x 12 = $36, 3 x 17 = $51; Copper 3 x 23 = $69, 3 x 59 = $177; Streak 3 x 49 = $147; LACRM 3 x 15 = $45; HubSpot 3 x 20 = $60; 5 messages x 50 weeks = 250, one in 50 is 5",
+      "claim": "Three people: Capsule 3 x 18 = $54, Growth 3 x 36 = $108; Omniscient 3 x 59 = $177; folk 3 x 24 = $72, 3 x 48 = $144; monday 3 x 12 = $36, 3 x 17 = $51; Copper 3 x 23 = $69, 3 x 59 = $177; Streak 3 x 49 = $147; LACRM 3 x 15 = $45; HubSpot 3 x 20 = $60; 5 messages x 50 weeks = 250, one in 50 is 5",
       "status": "math",
       "evidence": "docs/blog-prices.md"
     },
@@ -70,9 +70,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: everything in the list is in the one plan, with 500 verified contacts a month, 2 lead-finding agents and 1 LinkedIn account per seat; about 100 apps",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
     },
     {
       "id": "omniscient-extension",

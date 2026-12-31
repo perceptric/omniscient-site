@@ -2,7 +2,7 @@
  {
   "file": "three-people.svg",
   "svgTitle": "Monthly cost for three people",
-  "desc": "Clarify Starter $40; Less Annoying CRM $45; Capsule Starter $54; Copper Basic $69; folk Standard $72; Salesflare Growth $87; Nimble $90; Omniscient Email $117; Streak Pro $147.",
+  "desc": "Clarify Starter $40; Less Annoying CRM $45; Capsule Starter $54; Copper Basic $69; folk Standard $72; Salesflare Growth $87; Nimble $90; Streak Pro $147; Omniscient $177.",
   "type": "bars",
   "label": "Three people, billed yearly",
   "title": "First paid plan, a month",
@@ -50,19 +50,19 @@
     "display": "$90"
    },
    {
-    "label": "Omniscient Email",
-    "logo": "tryomniscient.com",
-    "value": 117.0,
-    "display": "$117",
-    "hero": true
-   },
-   {
     "label": "Streak Pro",
     "logo": "streak.com",
     "value": 147.0,
     "display": "$147"
+   },
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 177,
+    "display": "$177",
+    "hero": true
    }
   ],
-  "foot": "Clarify charges for the workspace. Omniscient includes 2,250 verified contacts a month for three seats."
+  "foot": "Clarify charges for the workspace. Omniscient includes 1,500 verified contacts a month for three seats."
  }
 ]

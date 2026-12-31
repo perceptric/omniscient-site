@@ -145,11 +145,11 @@ It's the natural option if your team already uses one of those plans, because yo
 
 ### Omniscient
 
-[Omniscient](/) is an agentic CRM for B2B teams. On the Pro plan, fields such as metrics, economic buyer, decision date and champion fill in from your [calls](/product/meetings/) and emails, each with the sentence it came from. If your team uses its own version of MEDDICC, you can add your own fields with clear names, and it looks for those too.
+[Omniscient](/) is an agentic CRM for B2B teams. Fields such as metrics, economic buyer, decision date and champion fill in from your [calls](/product/meetings/) and emails, each with the sentence it came from. If your team uses its own version of MEDDICC, you can add your own fields with clear names, and it looks for those too.
 
 ![Facts on a record in Omniscient, each with the quote it came from: next step, timeline and an open question](/assets/blog/product/facts-with-quotes.webp "Facts on a record in Omniscient, each with its source quote")
 
-Pro costs $139 a seat a month billed yearly. It works from the transcripts that Zoom, Google Meet and Teams create. To see who else might be involved in a decision, you can use the Chrome extension, which shows the people you know at a company beside its website.
+Omniscient costs $59 a seat a month billed yearly. It works from the transcripts that Zoom, Google Meet and Teams create. To see who else might be involved in a decision, you can use the Chrome extension, which shows the people you know at a company beside its website.
 
 ![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "A company's record in Omniscient, beside its website")
 

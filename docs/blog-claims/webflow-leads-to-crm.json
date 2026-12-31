@@ -12,6 +12,6 @@
     {"id": "attio", "claim": "Attio through Zapier with Create or Update Record matched by email; Fillout forms", "status": "supported", "evidence": "https://webflow.com/integrations/attio"},
     {"id": "omniscient", "claim": "Workflow starts from a form or webhook, round robin owner, Slack alert, first email from the owner's mailbox", "status": "supported", "evidence": "https://tryomniscient.com/product/workflows/"},
     {"id": "example", "claim": "Padel court builder, Ana Duarte, 4 courts, four quote requests, Field 3 and Field 4", "status": "example", "evidence": "Sample business"},
-    {"id": "pricing", "claim": "Omniscient starts at $39 per seat a month billed yearly; 14-day free trial", "status": "supported", "evidence": "https://tryomniscient.com/pricing/"}
+    {"id": "pricing", "claim": "Omniscient costs $59 per seat a month billed yearly; 14-day free trial", "status": "supported", "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md, as of 2026-12-31"}
   ]
 }

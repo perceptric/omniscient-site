@@ -15,7 +15,7 @@ Comparing AI-powered CRM platforms by their starting price can lead you to the w
 
 This guide compares the 11 best AI-powered CRM platforms on the plan you'd actually need. For each one, you'll see where the AI starts, the main features, the pros and cons, and what 10 sellers would pay. If you're short on time, these three are good places to begin:
 
-- **AI, leads and outreach in one seat price:** Omniscient, at $390 a month for 10 sellers on Email, or $1,390 with call notes and deal updates
+- **AI, leads and outreach in one seat price:** Omniscient, at $590 a month for 10 sellers, with call notes and deal updates included
 - **Lowest cost:** Clarify, if you keep track of your credits
 - **Microsoft companies:** Microsoft Dynamics 365 Sales
 
@@ -95,21 +95,21 @@ What will decide it for your team?
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want lead finding, outreach and the CRM in one tool
-- **Pricing:** $39 per seat a month for Email, $79 for Multichannel and $139 for Pro, billed yearly
+- **Pricing:** $59 per seat a month billed yearly, or $71 billed monthly, with every feature
 
-[Omniscient](/) is an agentic CRM that covers the sale from finding a lead to closing the deal. The AI is [part of the seat](/pricing/), so ten sellers pay $390 a month on Email or $1,390 on Pro.
+[Omniscient](/) is an agentic CRM that covers the sale from finding a lead to closing the deal. The AI is [part of the seat](/pricing/), with 1,000 AI credits a month for each person, so ten sellers pay $590 a month.
 
 You tell Otto, the built-in agent, who your buyer is. It [finds people who match](/product/find-leads/) with their work emails, and you can contact them [from your own mailbox](/product/outreach/).
 
-On Pro, Otto also drafts replies using your customer history. In this example, it gives a buyer her price and answers a security question that her coworker asked in a separate email:
+Otto also drafts replies using your customer history. In this example, it gives a buyer her price and answers a security question that her coworker asked in a separate email:
 
 ![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "One reply that answers two people. The seller edits it and sends it.")
 
-The pipeline board is on every plan. Each column shows how many deals are in it and what they're worth:
+The pipeline board is included as well. Each column shows how many deals are in it and what they're worth:
 
 ![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board")
 
-The Chrome extension is included too. From a LinkedIn or Sales Navigator search, a rep can save up to 10 people in one click, and their work emails are looked up automatically.
+There's also a Chrome extension. From a LinkedIn or Sales Navigator search, a rep can save up to 10 people in one click, and their work emails are looked up automatically.
 
 ![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Ten people from one search, ready to save")
 
@@ -135,16 +135,16 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Contacts are included:** Each seat has at least 750 verified contacts a month, so you don't need a separate lead database.
-- **Outreach on the first plan:** Replies are sorted by interest, so reps can start with the people who want to talk.
-- **Answers with a source:** On Pro, [every answer has the quote behind it](/product/ask-ai/), and so do the [deal updates after a call](/product/meetings/).
-- **Shared ways of working:** [Skills](/product/skills/) on Pro help everyone follow the same steps.
-- **Website visitors:** On Pro, you can see [which companies visited your site](/product/prospecting/).
+- **Contacts are included:** Each seat has 500 verified contacts a month, so you don't need a separate lead database.
+- **Outreach in the same seat:** Replies are sorted by interest, so reps can start with the people who want to talk.
+- **Answers with a source:** [Every answer has the quote behind it](/product/ask-ai/), and so do the [deal updates after a call](/product/meetings/).
+- **Shared ways of working:** [Skills](/product/skills/) help everyone follow the same steps.
+- **Website visitors:** You can see [which companies visited your site](/product/prospecting/).
 - **Connections:** It works with [Claude, ChatGPT, Slack and more](/integrations/).
 
 **Cons**
 
-- **Call notes need Pro:** Moving up from Email adds $1,000 a month for ten sellers.
+- **No cheaper plan:** Ten sellers pay $590 a month, even if they only need a pipeline board.
 - **Every login is a paid seat:** HubSpot and monday CRM let people view records for free.
 - **No phone dialer:** Teams that sell by phone will need another tool.
 - **Shorter track record:** It's newer than most of the platforms here.
@@ -442,7 +442,7 @@ Clarify gives you unlimited seats and charges for the work the AI does. It recor
 
 Because it publishes how many credits common tasks use, you can estimate your bill. If ten sellers hold four meetings a week each, that's 160 a month. Each summary costs 30 credits, so you'd use 4,800 of the 5,000 included in Starter for $40.
 
-That leaves only 200 credits for everything else. If you need more, Starter goes up to 40,000 credits for $320 a month. That's still less than ten seats of Freshsales Pro or Omniscient Email.
+That leaves only 200 credits for everything else. If you need more, Starter goes up to 40,000 credits for $320 a month. That's still less than ten seats of Freshsales Pro or Omniscient.
 
 Here are Clarify's main features:
 
@@ -548,7 +548,7 @@ Freshsales is a sensible first step for a team with a small budget and a long li
 
 ![Five ways AI-powered CRM platforms charge for AI: Omniscient includes AI in the seat; HubSpot and Attio give each plan a monthly AI allowance; Day AI prices each agent; Clarify charges credits with unlimited seats; and Salesforce, Microsoft Dynamics 365 Sales, Zoho CRM, Freshsales, monday CRM and Lightfield tie more AI to higher plans, add-ons or a sales quote](/assets/blog/ai-powered-crm-platforms/ai-pricing.svg)
 
-- **AI in the seat:** Omniscient's seat price covers its AI and a number of verified contacts each month. Extra contacts are 3 to 4 cents each. If your team will use the AI heavily, ask how much each seat includes.
+- **AI in the seat:** Omniscient's seat price includes 1,000 AI credits and 500 verified contacts a month. Finding leads, sorting email, call notes and meeting briefs don't use credits. Extra contacts are 4 cents each, and extra credits are 1 cent each.
 - **A monthly allowance:** HubSpot and Attio renew your credits each month. monday CRM gives them once.
 - **Per agent:** Day AI charges a flat rate for each one.
 - **Credits with unlimited seats:** Clarify charges for the work and doesn't count people.
@@ -576,12 +576,11 @@ These are the platforms with public prices, on yearly billing, from lowest to hi
 
 - **Clarify Starter:** $40 a month, if you mostly use it for about 160 meeting summaries
 - **Day AI:** $120 a month for two Professional agents, or $600 if every seller gets one
-- **Omniscient Email:** $390 a month, with lead finding and outreach
 - **Freshsales Pro:** $390 a month, before any chatbot sessions
+- **Omniscient:** $590 a month, with lead finding, outreach, call notes, deal updates, answers and the forecast
 - **Attio Pro:** $811 a month
 - **HubSpot Professional:** from $900 a month, plus $1,500 once
 - **Microsoft Dynamics 365 Sales Enterprise:** $1,050 a month
-- **Omniscient Pro:** $1,390 a month, with call notes, deal updates, answers and the forecast
 - **Salesforce Core with Agentforce for Sales:** from $3,450 a month
 
 monday CRM, Zoho CRM and Lightfield aren't listed because you'd need a price or a quote from them first.
@@ -592,7 +591,7 @@ These plans don't all do the same things, so the lowest price isn't always the b
 
 These are the prices you'll see first:
 
-![Lowest paid plan on each platform, billed yearly: Freshsales $9 a user, monday CRM $12 a seat, HubSpot from $20 a seat, Salesforce $25 a user, Omniscient $39 a seat, Attio $40 a month with 1 seat, Clarify $40 a month for the workspace, Day AI $60 for the first agent, and Microsoft Dynamics 365 Sales $65 a user](/assets/blog/ai-powered-crm-platforms/lowest-plans.svg)
+![Lowest paid plan on each platform, billed yearly: Freshsales $9 a user, monday CRM $12 a seat, HubSpot from $20 a seat, Salesforce $25 a user, Attio $40 a month with 1 seat, Clarify $40 a month for the workspace, Omniscient $59 a seat, Day AI $60 for the first agent, and Microsoft Dynamics 365 Sales $65 a user](/assets/blog/ai-powered-crm-platforms/lowest-plans.svg)
 
 And these are the plans to budget for if you want the main AI features:
 
@@ -605,7 +604,7 @@ Platform | Lowest plan | Budget for | What you get for it
 {hubspot.com} HubSpot | From $20 | [= From $90 on Professional] | 3,000 credits, sequences
 {salesforce.com} Salesforce | $25 | [= From $345 on Core] | Deal scoring, Agentforce for Sales
 {dynamics.microsoft.com} Dynamics 365 Sales | $65 | [= $105 on Enterprise] | Copilot, prebuilt agents
-{tryomniscient.com} Omniscient | $39 | [= $139 on Pro] | Call notes, deal updates, answers
+{tryomniscient.com} Omniscient | $59 | [= $59, the only plan] | Call notes, deal updates, answers
 ```
 
 ## How to choose an AI-powered CRM platform
@@ -636,7 +635,7 @@ Most of them do. Before you start, check that the AI is included, so you're test
 
 - **Free plans with AI:** Clarify gives you 1,000 credits a month for unlimited people. Attio gives 200 Ask Attio credits a month to each of up to 3 people. HubSpot includes Breeze for 2.
 - **Free plans without the agents:** Salesforce has a Free Suite, and Zoho CRM is free for 3 users. Zoho also has a free trial of Professional, where the agents are.
-- **Free trials:** Omniscient and Attio both give you 14 days of Pro. Salesforce gives you 30 days, and monday CRM and Freshsales give you 14. Dynamics 365 has a trial too.
+- **Free trials:** Omniscient gives you 14 days with every feature, and Attio gives you 14 days of Pro. Salesforce gives you 30 days, and monday CRM and Freshsales give you 14. Dynamics 365 has a trial too.
 - **No free test:** Day AI is only free for teammates once you have a paid agent, and Lightfield starts with a sales call.
 
 ## Which AI-powered CRM platform should you choose?
@@ -646,7 +645,7 @@ Most of them do. Before you start, check that the AI is included, so you're test
 - **Sales and marketing on one platform:** HubSpot
 - **A large company with an admin:** Salesforce
 - **A process that needs its own structure:** Attio
-- **Finding customers and managing deals [in one shared memory](/product/omniscience/):** [Omniscient](/), with Email for leads and outreach, or Pro if you want call notes too
+- **Finding customers and managing deals [in one shared memory](/product/omniscience/):** [Omniscient](/), with leads, outreach and call notes in one plan
 
 Whoever you speak to, ask two questions: which plan includes the AI, and what happens when the credits run out? Clear answers to both will save you from an unexpected bill. We hope this helps you find a platform your sellers enjoy using.
 
@@ -673,7 +672,7 @@ Q: What features should an AI-powered CRM platform have?
 A: Email and calendar capture, meeting notes, agents for routine work, answers with sources, and clear pricing. One shared memory helps too, so everyone gets answers from the same history.
 
 Q: Which platform is best for teams that need more than an AI add-on?
-A: Omniscient is a good fit for B2B teams. Every seat includes AI, it helps from finding leads to closing deals, and call notes and answers come with Pro. If you work in Microsoft 365, look at Dynamics 365 Sales. If you sell by phone, a CRM built around calling, such as Close, will suit you better.
+A: Omniscient is a good fit for B2B teams. Every seat includes AI credits, call notes and answers, and it helps from finding leads to closing deals. If you work in Microsoft 365, look at Dynamics 365 Sales. If you sell by phone, a CRM built around calling, such as Close, will suit you better.
 ```
 
 ```cta

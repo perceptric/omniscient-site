@@ -161,13 +161,13 @@ With 20 customers, you can probably remember when you last spoke to each one. Wi
 
 A CRM is software that keeps your customers and your conversations with them in one place. Even a basic one can show you when you were last in touch with someone.
 
-[Omniscient](/for/customer-success/), an agentic CRM for B2B teams, goes further on its Pro plan. You can ask which customers have gone quiet, or what an office complained about last time, and get an answer with the quote and the date. That's helpful before a renewal call, especially if the person who used to manage the account has left.
+[Omniscient](/for/customer-success/), an agentic CRM for B2B teams, goes further. You can ask which customers have gone quiet, or what an office complained about last time, and get an answer with the quote and the date. That's helpful before a renewal call, especially if the person who used to manage the account has left.
 
 It also sends a short summary each morning, so you can see the day's follow-ups in one place:
 
 ![A morning digest email from Omniscient with today's meetings, the emails to answer and the deals that need attention](/assets/blog/product/morning-digest.webp "The morning summary from Omniscient, with meetings, emails to answer and deals that need attention")
 
-There are limits to know about. Asking questions about customers isn't included in the two lower plans, and Omniscient is a newer product with a shorter track record than the big CRMs.
+There are limits to know about. Omniscient has one plan, at $59 a seat a month billed yearly, which may be more than you need for a simple customer list. It's also a newer product with a shorter track record than the big CRMs.
 
 If you'd like to start with something simpler, use a spreadsheet with three columns: the customer, the last time you spoke and how it's going. Review it on the first Monday of every month.
 

@@ -340,15 +340,15 @@
     },
     {
       "id": "omni-plans",
-      "claim": "Omniscient, a seat a month billed yearly (monthly in brackets): Email $39 ($47) with 750 verified contacts, pipeline board and unlimited outreach emails; Multichannel $79 ($95) with 1,000 contacts and LinkedIn automation; Pro $139 ($167) with 1,500 contacts, call notes, deal updates, deal reviews, forecast and website visitors; Enterprise custom price; 14-day trial of Pro with 300 contacts, no card",
+      "claim": "Omniscient has one plan: $59 a seat a month billed yearly or $71 billed monthly, with every feature. Each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents, with unlimited outreach emails and mailboxes. Extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each. Roles, SSO, SCIM and audit logs are included. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omni-team",
-      "claim": "Five Omniscient seats cost $195, $395 or $695 a month billed yearly",
+      "claim": "Five Omniscient seats cost $295 a month billed yearly",
       "status": "math",
-      "evidence": "5 x $39, 5 x $79, 5 x $139"
+      "evidence": "5 x $59; $59 a seat from https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "salesforce-credits",
@@ -370,15 +370,15 @@
     },
     {
       "id": "salesforce-team-of-12",
-      "claim": "Twelve users: Starter Suite $300, Omniscient Email $468, Pro Suite $1,200, Omniscient Pro $1,668, Core $2,340",
+      "claim": "Twelve users: Starter Suite $300, Omniscient $708, Pro Suite $1,200, Core $2,340",
       "status": "math",
-      "evidence": "12 x $25, 12 x $39, 12 x $100, 12 x $139, 12 x $195"
+      "evidence": "12 x $25, 12 x $59, 12 x $100, 12 x $195; $59 a seat from https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "salesforce-gaps",
-      "claim": "For five a month: Starter Suite is $70 less than Omniscient Email; Omniscient Pro is $195 more than Pro Suite ($2,340 a year) and $280 less than Core",
+      "claim": "For five a month: Starter Suite is $170 less than Omniscient; Omniscient is $205 less than Pro Suite ($2,460 a year) and $680 less than Core",
       "status": "math",
-      "evidence": "$195 - $125, 12 x ($695 - $500), $975 - $695"
+      "evidence": "$295 - $125, 12 x ($500 - $295), $975 - $295; $59 a seat from https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "example-sizes",
@@ -406,15 +406,15 @@
     },
     {
       "id": "omni-leads-of-5",
-      "claim": "Five Omniscient Email seats include 3,750 verified contacts a month",
+      "claim": "Five Omniscient seats include 2,500 verified contacts a month",
       "status": "math",
-      "evidence": "5 x 750"
+      "evidence": "5 x 500; $59 a seat from https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: every feature is in the one plan. 500 verified contacts and 2 AI agents per seat, about 100 apps, LinkedIn automation with one account per seat, call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omniscient-extension",

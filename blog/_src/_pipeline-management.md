@@ -170,7 +170,7 @@ A spreadsheet is fine for one seller with 20 or 30 deals. Add a column for the n
 
 It gets harder once several people share the sheet, because someone has to type in every reply and call. A CRM (customer relationship management software) keeps that history with the deal.
 
-[Omniscient](/product/agentic-crm/) is an agentic CRM that covers the whole sales motion, from finding leads to closing deals. For pipeline work, emails and calls land on the right deal, and its agent, Otto, suggests a next step or a new close date based on what the buyer said. Before a review, you can ask which deals need attention, or which ones over $10,000 have no next step, and get a list. The pipeline board comes with every plan, while asking about deals and the suggested updates start on [Pro](/pricing/).
+[Omniscient](/product/agentic-crm/) is an agentic CRM that covers the whole sales motion, from finding leads to closing deals. For pipeline work, emails and calls land on the right deal, and its agent, Otto, suggests a next step or a new close date based on what the buyer said. Before a review, you can ask which deals need attention, or which ones over $10,000 have no next step, and get a list. The pipeline board, asking about deals and the suggested updates are all part of its [one plan](/pricing/).
 
 ![Asking Omniscient which deals need attention this week, with three deals, the reason for each and an update to confirm](/assets/blog/product/otto-deals-this-week.webp "Omniscient lists the deals that need attention, with the reason for each")
 

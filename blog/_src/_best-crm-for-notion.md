@@ -129,13 +129,13 @@ Clarify is a good choice if your account plans and research live in Notion and y
 ### 3. Omniscient
 
 - **Best for:** B2B teams that want records kept up to date for them and also need new customers
-- **Pricing:** Email is $39 per seat a month and Pro is $139, billed yearly
+- **Pricing:** $59 per seat a month, billed yearly, with every feature included
 
 [Omniscient](/) is an agentic CRM for the whole sales motion, from finding leads to closing deals. When you connect Gmail or Outlook, up to a year of past emails and meetings is sorted onto the right people and companies. Owner and last contact are filled in from the start, with no formula to maintain:
 
 ![A list of companies in Omniscient with owner and last contact filled in](/assets/blog/product/companies-list.webp "Owner and last contact, with no formula")
 
-On Pro, it writes your call notes too. You can ask Otto, its AI agent, "What did the hospital say about night shifts?" and get an answer with the email or call behind it.
+It writes your call notes too. You can ask Otto, its AI agent, "What did the hospital say about night shifts?" and get an answer with the email or call behind it.
 
 Notion is on its list of about 100 apps. You can also connect both Omniscient and Notion to Claude or ChatGPT through MCP, a standard way for AI apps to use your other tools. That lets you ask one question that draws on a customer's record and their project page together.
 
@@ -166,16 +166,16 @@ Here are Omniscient's main features:
 **Pros**
 
 - **History from day one:** Up to a year of email and meetings is added when you connect your inbox.
-- **Customization on every plan:** Custom objects and fields don't need an upgrade, as they do on Attio and folk.
-- **Finds new customers as well:** Lead lists and outreach are included from the Email plan.
+- **Customization included:** Custom objects and fields don't need an upgrade, as they do on Attio and folk.
+- **Finds new customers as well:** Lead lists and outreach are included in the price.
 
 **Cons**
 
-- **AI notes and answers cost more:** Both need Pro, at $139 a seat.
+- **Higher starting price:** At $59 a seat, it has the highest listed starting price in the table.
 - **No free plan:** After the 14-day trial, you'll need a paid seat.
 - **Less detail on the Notion link:** If you want a page created in Notion for each won deal, Attio documents that far more clearly.
 
-Omniscient is worth a trial if manual updates are the reason you're leaving Notion and you also need new leads. A team of six pays $234 a month on Email or $834 on Pro. For a more flexible database at no cost, start with Attio.
+Omniscient is worth a trial if manual updates are the reason you're leaving Notion and you also need new leads. A team of six pays $354 a month. For a more flexible database at no cost, start with Attio.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-notion&start=crm

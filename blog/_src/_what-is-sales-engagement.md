@@ -128,7 +128,7 @@ A sales engagement platform is software that helps you contact many people witho
 
 Ask about step five before you buy. If the two tools don't stay in sync, your outreach tool may not know that a buyer has signed, and a new customer could receive an email written for strangers.
 
-One way to avoid this is to use a product that covers both jobs. [Omniscient](/product/outreach/) is an agentic CRM that also handles outreach. Emails go out from your own mailbox, and the follow-ups stop when someone replies or books a meeting. You can add LinkedIn messages to the same sequence, and one LinkedIn account is included from the Multichannel plan.
+One way to avoid this is to use a product that covers both jobs. [Omniscient](/product/outreach/) is an agentic CRM that also handles outreach. Emails go out from your own mailbox, and the follow-ups stop when someone replies or books a meeting. You can add LinkedIn messages to the same sequence, and one LinkedIn account is included with each seat.
 
 Every email is saved with the company it belongs to, so anyone on your team can see what's already been said before they call:
 

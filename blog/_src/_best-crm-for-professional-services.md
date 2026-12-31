@@ -35,7 +35,7 @@ Here are the best CRMs for professional services firms:
 
 ```tools
 Tool | Domain | Best for | Records activity automatically | Price for 10 people
-Omniscient | tryomniscient.com | Firms that don't log their contacts | Yes | [$390/month on Email](/pricing/)
+Omniscient | tryomniscient.com | Firms that don't log their contacts | Yes | [$590/month](/pricing/)
 Affinity | affinity.co | Firms that win work by introduction | Yes | [$20,000/year](https://www.affinity.co/pricing)
 Salesforce | salesforce.com | Large firms | With setup | [$250/month](https://www.salesforce.com/sales/pricing/)
 Dynamics 365 Sales | microsoft.com | Outlook firms | Partly | [$650/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
@@ -48,16 +48,16 @@ Pipedrive | pipedrive.com | Many small tenders | Emails, from Growth | [See Pipe
 
 And here are the monthly prices next to each other:
 
-![Bar chart of the monthly price for ten people: Capsule $180, HubSpot $200, Salesforce Starter $250, Attio $355, Omniscient $390, Copper $590, Dynamics $650 and Affinity $1,667](/assets/blog/best-crm-for-professional-services/ten-people.svg "Price for ten client-facing people on the plan listed in the table")
+![Bar chart of the monthly price for ten people: Capsule $180, HubSpot $200, Salesforce Starter $250, Attio $355, Omniscient $590, Copper $590, Dynamics $650 and Affinity $1,667](/assets/blog/best-crm-for-professional-services/ten-people.svg "Price for ten client-facing people on the plan listed in the table")
 
 ### 1. Omniscient
 
 - **Best for:** Firms whose partners have many contacts and little time to record them
-- **Pricing:** Starts at $39 per seat a month, billed yearly. Asking it questions is on Pro, at $139
+- **Pricing:** $59 per seat a month, billed yearly, with every feature included
 
 [Omniscient](/) is an agentic CRM that builds client histories from email and calendar. Each partner connects their account once. It goes back up to a year and files every email and meeting under the right client.
 
-On Pro, you can ask questions in plain words, such as "Who here has spoken to the city's building department?" Its AI agent, Otto, replies with names, dates and the emails behind them, so you can find an introduction before you bid.
+You can ask questions in plain words, such as "Who here has spoken to the city's building department?" Its AI agent, Otto, replies with names, dates and the emails behind them, so you can find an introduction before you bid.
 
 Each person decides what the rest of the firm can see from their inbox. It can be the full emails, only the fact that they spoke, or nothing, and certain people and companies can be left out completely:
 
@@ -89,18 +89,18 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Histories without data entry:** Client records build up from email and calendar on every plan.
+- **Histories without data entry:** Client records build up from email and calendar.
 - **Privacy set by each person:** Partners control their own inbox, which makes it easier for them to agree.
-- **Answers across the firm:** On Pro, anyone can ask who has spoken to a contact and see the source.
+- **Answers across the firm:** Anyone can ask who has spoken to a contact and see the source.
 - **Helps with new business:** It can find and contact new clients as well.
 
 **Cons**
 
 - **No project or billing tools:** Timesheets and invoices need separate software.
-- **Questions and call notes need Pro:** That's $1,390 a month for ten people.
-- **Access controls are on Enterprise:** Roles, permissions and audit logs aren't on the lower plans.
+- **No cheaper plan:** Ten people pay $590 a month, compared with $180 for Capsule Starter.
+- **Shorter track record:** It's a newer product than Salesforce or Dynamics 365, so try it with a few real clients first.
 
-Omniscient is a good fit if your main problem is that client knowledge never gets written down. Ten people pay $390 a month on Email, which already builds the history. If you want one system for clients, projects and billing, look for practice management software instead.
+Omniscient is a good fit if your main problem is that client knowledge never gets written down. Ten people pay $590 a month. If you want one system for clients, projects and billing, look for practice management software instead.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-professional-services&start=crm

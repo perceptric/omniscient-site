@@ -231,14 +231,14 @@ The trial includes Premium features, so it's easy to rely on them before you kno
 
 ## How does folk compare with other CRMs on price?
 
-For five people, folk Premium is $240 a month. That's less than Attio Pro, Copper Professional and Close Growth. It's $45 more than Omniscient Email, which also has deals and automated follow-up emails.
+For five people, folk Premium is $240 a month. That's less than Attio Pro, Copper Professional and Close Growth. It's also $55 less than Omniscient, which adds lead finding to deals and automated follow-up emails.
 
-![What a team of 5 users pays a month on yearly billing: folk Standard $120 and Premium $240; Omniscient Email $195, Multichannel $395 and Pro $695; Attio Plus $180 and Pro $416; Copper Basic $115 and Professional $295; Close Essentials $175 and Growth $495, plus calling and SMS usage](compare.svg "A team of 5 users, billed yearly")
+![What a team of 5 users pays a month on yearly billing: folk Standard $120 and Premium $240; Omniscient $295; Attio Plus $180 and Pro $416; Copper Basic $115 and Professional $295; Close Essentials $175 and Growth $495, plus calling and SMS usage](compare.svg "A team of 5 users, billed yearly")
 
 Here's what each one costs per person a month, billed yearly:
 
 - **folk:** [$24 on Standard and $48 on Premium](https://www.folk.app/pricing). A good match if your deals start with people you know.
-- **Omniscient:** [$39 on Email, $79 on Multichannel, and $139 on Pro](/pricing/). Suited to teams that also need to find new people.
+- **Omniscient:** [$59 for its one plan](/pricing/). Suited to teams that also need to find new people.
 - **Attio:** [$40 on Plus and $100 on Pro](https://attio.com/pricing) for the first user, then $35 and $79 for each extra one. It works well if you like designing your own setup, and it's free for up to three people.
 - **Copper:** [$23 on Basic and $59 on Professional](https://www.copper.com/pricing). The natural option for teams on Google Workspace.
 - **Close:** [$35 on Essentials and $99 on Growth](https://www.close.com/pricing), plus calling and texting. Best if you sell by phone.
@@ -253,7 +253,7 @@ You describe who you sell to, and Otto, its built-in AI agent, returns a list of
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "48 people to write to, from one sentence")
 
-On Pro, Otto also writes your call notes and suggests the next step. Everything is kept in [Omniscience](/product/omniscience/), a memory your team shares, so you can ask what a customer agreed to months later:
+Otto also writes your call notes and suggests the next step. Everything is kept in [Omniscience](/product/omniscience/), a memory your team shares, so you can ask what a customer agreed to months later:
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Asking Otto what a customer agreed to")
 
@@ -281,16 +281,15 @@ Like folkX, Omniscient's Chrome extension saves people from LinkedIn. It can sav
 
 ![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "A LinkedIn search, saved to your CRM")
 
-[Omniscient's plans](/pricing/), billed yearly:
+[Omniscient has one plan](/pricing/), with every feature:
 
-- **Email:** $39 per seat a month, with 750 verified contacts and unlimited outreach emails. That's $117 for three people.
-- **Multichannel:** $79 per seat a month, with 1,000 verified contacts and LinkedIn automation. That's $237 for three.
-- **Pro:** $139 per seat a month, with 1,500 verified contacts, call notes, website visitors and the forecast. That's $417 for three.
-- **Enterprise:** a custom price, with SSO, SCIM and audit logs.
+- **Price:** $59 per seat a month billed yearly, or $71 billed monthly. That's $177 a month for three people on yearly billing.
+- **With each seat:** 500 verified contacts and 1,000 AI credits a month, one LinkedIn account, and unlimited outreach emails.
+- **Extras:** 4 cents for each extra verified contact, 1 cent for each extra AI credit, and $25 a month for each extra LinkedIn account.
 
-Billed monthly, the first three cost $47, $95 and $167. You can try Pro free for 14 days without a card.
+You can try everything free for 14 days without a card.
 
-There are trade-offs. Omniscient has no phone dialer, bulk marketing email or WhatsApp sync. Call notes are only on Pro, which costs far more than folk Premium. It's also a newer product with a shorter track record.
+There are trade-offs. Omniscient has no phone dialer, bulk marketing email or WhatsApp sync. It costs $11 a seat more than folk Premium, and there's no cheaper plan. It's also a newer product with a shorter track record.
 
 If your network already brings in enough work and you don't need deals, folk Standard is the better value.
 
@@ -300,7 +299,7 @@ If your network already brings in enough work and you don't need deals, folk Sta
 
 folk is worth the price if most of your work comes from people you know. Standard, at $24, is fair for an organized contact list and a simple pipeline. Premium, at $48, makes sense once you use deals and sequences every week.
 
-If you've already contacted most of your network and need new buyers, a contact manager won't solve that. [Omniscient](/) has [lead finding](/product/find-leads/) and [a shared memory](/product/omniscience/) from its first plan, and Pro adds [skills](/product/skills/) for each sales job.
+If you've already contacted most of your network and need new buyers, a contact manager won't solve that. [Omniscient](/) has [lead finding](/product/find-leads/) and [a shared memory](/product/omniscience/), along with [skills](/product/skills/) for each sales job.
 
 If you can't decide, add the last ten people you met to both free trials. After a week, you'll have a good sense of which one makes following up easier.
 
@@ -314,7 +313,7 @@ A: You save 20%. Standard drops from $30 to $24 and Premium drops from $60 to $4
 Q: What limits does folk have on each plan?
 A: Standard has 500 email finds, 2,000 AI fields, 1,500 Workflow Assistant runs and 2,000 messages per person a month. It also only shows the last 30 interactions per contact. Premium has 1,000, 5,000, 10,000 and 5,000, and shows the full history.
 Q: What should you use if you need more than folk offers?
-A: If you need to find new customers, consider Omniscient. It builds lead lists and sends follow-ups from $39 a seat a month, billed yearly. If you want to design your own CRM, look at Attio.
+A: If you need to find new customers, consider Omniscient. It builds lead lists and sends follow-ups for $59 a seat a month, billed yearly. If you want to design your own CRM, look at Attio.
 ```
 
 ```cta

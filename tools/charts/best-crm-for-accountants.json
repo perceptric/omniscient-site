@@ -2,7 +2,7 @@
  {
   "file": "six.svg",
   "svgTitle": "Monthly CRM cost for six people",
-  "desc": "monday CRM Basic $120; Nutshell Foundation $78; Less Annoying CRM $90; Capsule Starter $108; HubSpot Starter $120; Nimble $179; Omniscient Email $234; Copper Professional $354.",
+  "desc": "monday CRM Basic $120; Nutshell Foundation $78; Less Annoying CRM $90; Capsule Starter $108; HubSpot Starter $120; Nimble $179; Omniscient $354; Copper Professional $354.",
   "type": "bars",
   "label": "per month",
   "title": "A CRM for a firm of six",
@@ -44,10 +44,10 @@
     "display": "$179"
    },
    {
-    "label": "Omniscient Email",
+    "label": "Omniscient",
     "logo": "tryomniscient.com",
-    "value": 234,
-    "display": "$234",
+    "value": 354,
+    "display": "$354",
     "hero": true
    },
    {

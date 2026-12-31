@@ -136,7 +136,7 @@ They support each other. When your company publishes something helpful, share it
 
 Once someone becomes a real prospect, add them to the place where your team keeps customers, with a line about what you discussed. You can do this by hand in any CRM.
 
-The [Omniscient Chrome extension](/product/chrome-extension/) lets you save someone while you're on their LinkedIn profile, and it shows whether they're in your CRM already. If you're planning a comment, a message and then an email, its [outreach](/product/outreach/) feature sends the emails and lists the LinkedIn steps for you to do yourself. It can also send connection requests and messages automatically from your own account, though LinkedIn's rule on automation is a good reason to think that through first. One LinkedIn account is included from the Multichannel plan, and it's a paid extra on the Email plan.
+The [Omniscient Chrome extension](/product/chrome-extension/) lets you save someone while you're on their LinkedIn profile, and it shows whether they're in your CRM already. If you're planning a comment, a message and then an email, its [outreach](/product/outreach/) feature sends the emails and lists the LinkedIn steps for you to do yourself. It can also send connection requests and messages automatically from your own account, though LinkedIn's rule on automation is a good reason to think that through first. One LinkedIn account is included with each seat.
 
 For social selling, it's better to write the LinkedIn messages yourself. The approach relies on a personal connection, and you'll notice details that a prepared message would miss.
 

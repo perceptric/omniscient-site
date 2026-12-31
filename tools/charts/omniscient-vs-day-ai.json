@@ -2,7 +2,7 @@
  {
   "file": "pricing.svg",
   "svgTitle": "How Day AI and Omniscient charge",
-  "desc": "How Day AI and Omniscient charge. Day AI prices each agent a month, billed annually: Free $0 for teammates who capture meetings and email, Turbo $24 for task help and email drafts, Professional $60 for pipeline and campaign sequences, Executive $200 for campaigns from lists or customer memory and contact identification, and Super $800 on annual plans only for prospecting net-new accounts. Every workspace needs at least one Professional or Executive agent. Omniscient prices each seat a month, billed yearly: Email $39 with 750 verified contacts a month, a pipeline board and unlimited outreach emails; Multichannel $79 with 1,000 contacts and LinkedIn requests and messages; Pro $139 with 1,500 contacts, call notes, deal updates, the forecast and website visitors; Enterprise at a custom price, with SSO and audit logs. From day.ai/pricing and tryomniscient.com/pricing, December 2026.",
+  "desc": "How Day AI and Omniscient charge. Day AI prices each agent a month, billed annually: Free $0 for teammates who capture meetings and email, Turbo $24 for task help and email drafts, Professional $60 for pipeline and campaign sequences, Executive $200 for campaigns from lists or customer memory and contact identification, and Super $800 on annual plans only for prospecting net-new accounts. Every workspace needs at least one Professional or Executive agent. Omniscient prices each seat a month, billed yearly: one plan at $59 with every feature, including 500 verified contacts and 1,000 AI credits a month, unlimited outreach emails, one LinkedIn account, call notes, deal updates and the forecast. From day.ai/pricing and tryomniscient.com/pricing, December 2026.",
   "type": "plans",
   "label": "Pricing",
   "title": "How each one charges",
@@ -47,31 +47,11 @@
     "note": "Prospecting net-new accounts, annual plans only"
    },
    {
-    "name": "Email",
+    "name": "Omniscient",
     "logo": "tryomniscient.com",
-    "price": "$39",
+    "price": "$59",
     "unit": "/ seat",
-    "note": "750 verified contacts a month, pipeline board, unlimited emails"
-   },
-   {
-    "name": "Multichannel",
-    "logo": "tryomniscient.com",
-    "price": "$79",
-    "unit": "/ seat",
-    "note": "1,000 contacts a month, plus LinkedIn requests and messages"
-   },
-   {
-    "name": "Pro",
-    "logo": "tryomniscient.com",
-    "price": "$139",
-    "unit": "/ seat",
-    "note": "1,500 contacts a month, call notes, deal updates and forecast"
-   },
-   {
-    "name": "Enterprise",
-    "logo": "tryomniscient.com",
-    "price": "Custom",
-    "note": "SSO, SCIM, audit logs and unlimited records"
+    "note": "Every feature, 500 verified contacts and 1,000 AI credits a month"
    }
   ],
   "foot": "Day AI prices are per agent, billed annually. Omniscient prices are per seat, billed yearly. December 2026."
@@ -82,7 +62,7 @@
   "label": "Team of 5",
   "title": "Monthly bill for five people",
   "svgTitle": "What a team of 5 pays a month on Day AI and Omniscient",
-  "desc": "What a team of 5 pays a month. On Day AI, billed annually: one Professional agent with four free teammates costs $60, one Professional and four Turbo agents cost $156, and five Professional agents cost $300. On Omniscient, billed yearly: Email costs $195, Multichannel $395 and Pro $695. From day.ai/pricing and tryomniscient.com/pricing, December 2026.",
+  "desc": "What a team of 5 pays a month. On Day AI, billed annually: one Professional agent with four free teammates costs $60, one Professional and four Turbo agents cost $156, and five Professional agents cost $300. On Omniscient, billed yearly: five seats cost $295. From day.ai/pricing and tryomniscient.com/pricing, December 2026.",
   "rows": [
    {
     "label": "Day AI, 1 Professional agent and 4 free teammates",
@@ -106,24 +86,10 @@
     "group": 1
    },
    {
-    "label": "Omniscient Email",
+    "label": "Omniscient, 5 seats",
     "logo": "tryomniscient.com",
-    "value": 195,
-    "display": "$195",
-    "group": 2
-   },
-   {
-    "label": "Omniscient Multichannel",
-    "logo": "tryomniscient.com",
-    "value": 395,
-    "display": "$395",
-    "group": 2
-   },
-   {
-    "label": "Omniscient Pro",
-    "logo": "tryomniscient.com",
-    "value": 695,
-    "display": "$695",
+    "value": 295,
+    "display": "$295",
     "group": 2
    }
   ],

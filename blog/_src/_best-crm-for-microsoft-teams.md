@@ -44,7 +44,7 @@ Here are the best CRMs that work with Microsoft Teams:
 
 ```tools
 Tool | Domain | Alerts in a channel | Teams calls saved | Starting price
-Omniscient | tryomniscient.com | In Slack only | Yes, on Pro, no guest | [$59/seat/month](/pricing/)
+Omniscient | tryomniscient.com | In Slack only | Yes, no guest | [$59/seat/month](/pricing/)
 Dynamics 365 Sales | microsoft.com | Ask first | Some, from Enterprise | [$65/user/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
 HubSpot | hubspot.com | Yes | Yes, admin install | [$0 for 2 users](https://www.hubspot.com/products/sales)
 Attio | attio.com | Not listed | Yes, on Pro | [$0 for 3 seats](https://attio.com/pricing)
@@ -100,15 +100,14 @@ Here are Omniscient's main features:
 
 - **No bot in the meeting:** This helps if your company restricts outside guests in Teams.
 - **Answers with evidence:** You can read the customer's words behind each answer before you act on it.
-- **Finds new customers too:** Lead lists and email outreach are on every plan.
+- **Finds new customers too:** Lead lists and email outreach are included.
 
 **Cons**
 
 - **No alerts in Teams channels:** Deal alerts go to Slack only.
-- **The call features need Pro:** Both call notes and asking Otto start at $139 a seat.
 - **Relies on Teams transcripts:** If IT doesn't allow them, the call notes won't work.
 
-Choose Omniscient if the important details come up on calls and your team loses time looking for them later. Twelve people pay $468 a month on Email or $1,668 on Pro. If you mainly want a channel message when a deal is won, HubSpot or Pipedrive is a better fit.
+Choose Omniscient if the important details come up on calls and your team loses time looking for them later. Twelve people pay $708 a month. If you mainly want a channel message when a deal is won, HubSpot or Pipedrive is a better fit.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-microsoft-teams&start=crm
@@ -424,13 +423,13 @@ Here's what the 12 salespeople would pay per month for the plan that fits, bille
 |---|---|---|
 | Nutshell | Foundation, for logged meetings | $156 |
 | HubSpot | Starter | $240 |
+| Omniscient | One plan, with call notes and asking Otto | $708 |
 | Attio | Pro, for call recording | $969 |
 | Dynamics 365 Sales | Enterprise, before extra licenses | $1,260 |
-| Omniscient | Pro, for call notes and asking Otto | $1,668 |
 
-Omniscient costs the most in this table. The price also covers lead lists, email outreach and a forecast, so it's reasonable if you'd use those too. If you only need meetings logged, Nutshell does that for far less.
+Omniscient is in the middle of this table. The price also covers lead lists, email outreach and a forecast, so it's a better deal if you'd use those too. If you only need meetings logged, Nutshell does that for far less.
 
-Starting with a smaller group keeps the risk low. Three people on Omniscient Pro cost $417 a month, which is enough to judge whether it helps.
+Starting with a smaller group keeps the risk low. Three people on Omniscient cost $177 a month, which is enough to judge whether it helps.
 
 ## What to ask your IT admin before you start
 

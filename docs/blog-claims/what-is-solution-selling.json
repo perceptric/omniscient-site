@@ -35,9 +35,9 @@
     },
     {
       "id": "omniscient-pro",
-      "claim": "Asking about any customer, with facts and quotes from calls, is on the Pro plan",
+      "claim": "Asking about any customer, with facts and quotes from calls, is included; $59 a seat a month billed yearly",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md, as of 2026-12-31"
     }
   ]
 }

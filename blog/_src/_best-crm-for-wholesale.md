@@ -78,7 +78,7 @@ HubSpot | hubspot.com | Not listed | Shops and shoppers together | [$0 for 2 use
 ### 1. Omniscient
 
 - **Best for:** Brands that want to get into more shops
-- **Pricing:** Starts at $39 per seat a month, billed yearly. Asking its AI about your customers needs Pro, at $139
+- **Pricing:** $59 per seat a month, billed yearly, with every feature included
 
 [Omniscient](/) is an agentic CRM that finds new buyers, contacts them and keeps the history with each one. For a wholesale brand, the lead search is the main draw. You can describe the kind of shop you want, or start from one that already sells well for you, and get a list of similar companies with people to contact and their verified work emails.
 
@@ -88,7 +88,7 @@ If you come across a promising shop yourself, open its website and the Chrome ex
 
 ![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "Finding a contact from a company's website")
 
-It helps with existing stockists too. Omniscient saves your emails with each shop and flags accounts that have gone quiet. On Pro, you can ask Otto, its AI agent, a question such as "Who got samples in September and hasn't ordered?" That depends on you keeping sample and order dates in fields on each shop.
+It helps with existing stockists too. Omniscient saves your emails with each shop and flags accounts that have gone quiet. You can also ask Otto, its AI agent, a question such as "Who got samples in September and hasn't ordered?" That depends on you keeping sample and order dates in fields on each shop.
 
 Otto can also draft an email to each of them, using what you've discussed before:
 
@@ -117,18 +117,18 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Finds shops like your best ones:** You can start a search from an existing stockist, which is quicker than building a list by hand.
-- **Outreach from your own mailbox:** Follow-ups stop when a buyer replies, on every plan.
-- **Fields for wholesale details:** You can add sample dates, reorder cycles and stocked products on the $39 plan.
+- **Outreach from your own mailbox:** Follow-ups stop when a buyer replies.
+- **Fields for wholesale details:** You can add sample dates, reorder cycles and stocked products.
 - **Quiet accounts are flagged:** You can see which regulars have stopped writing and get in touch sooner.
 
 **Cons**
 
 - **No stock, order forms or invoices:** You'll keep a separate tool for operations.
 - **Small independents can be hard to find:** Business databases often have less information on very small shops, so check coverage for your market.
-- **Asking about customers needs Pro:** That's $100 more per seat than the Email plan.
+- **Higher price for a small team:** Two people pay $118 a month, compared with $36 on Capsule Starter.
 - **No free plan:** There's a 14-day trial, and then each seat is paid.
 
-Choose Omniscient if your goal is to grow from 140 shops to 300. Two people pay $78 a month on Email or $278 on Pro. The trial includes 300 verified contacts, so search for your type of shop first and look at the quality of the results. If you're happy with your current stockists, Capsule or Pipedrive will be enough.
+Choose Omniscient if your goal is to grow from 140 shops to 300. Two people pay $118 a month. The trial includes 300 verified contacts, so search for your type of shop first and look at the quality of the results. If you're happy with your current stockists, Capsule or Pipedrive will be enough.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-wholesale&start=crm

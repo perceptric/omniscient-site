@@ -180,11 +180,11 @@ If you already use HubSpot, connect the app, since it needs no new software. Thr
 ### 4. Omniscient
 
 - **Best for:** Teams that lose details between sales and delivery
-- **Pricing:** Starts at $39 per seat a month, billed yearly. Asking questions about a customer is on Pro, at $139
+- **Pricing:** $59 per seat a month, billed yearly, with every feature
 
 [Omniscient](/) is an agentic CRM that covers the sale from finding a buyer to closing the deal, and keeps the emails and meetings from it on one record. It can't open an Asana project by itself. You'd need a developer to connect the two with [webhooks](/developers/), or you'd copy the brief over by hand.
 
-Its strength is the content of the handover. On Pro, a project manager can ask Otto, its AI agent, what was agreed with the customer. The answer might list two rooms, a wide camera and no installation on Fridays:
+Its strength is the content of the handover. A project manager can ask Otto, its AI agent, what was agreed with the customer. The answer might list two rooms, a wide camera and no installation on Fridays:
 
 ![Otto answering what was agreed with a customer, with a source for each point](/assets/blog/product/otto-what-they-agreed.webp "What was agreed with a customer, with a source for each point")
 
@@ -217,16 +217,16 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Sourced answers:** You can open the email or call behind each promise.
-- **Call notes written for you:** On Pro, details from sales calls are recorded without extra typing.
-- **Finds new customers:** Lead lists and email outreach are included on every plan.
+- **Call notes written for you:** Details from sales calls are recorded without extra typing.
+- **Finds new customers:** Lead lists and email outreach are included with every seat.
 
 **Cons**
 
 - **No ready-made Asana connection:** You need a developer, or a manual copy for each project.
 - **A paid seat for each user:** There are no free viewers for the delivery team.
-- **Handover features cost more:** Asking about a customer needs Pro, at $139 a seat.
+- **Heavy use can cost extra:** Questions to Otto use AI credits. Each seat has 1,000 a month, and extra ones are 1 cent each.
 
-Omniscient is worth considering if your projects start on time but with missing or wrong information. Three sales seats cost $117 a month on Email or $417 on Pro, and installers don't need a seat if the brief goes into Asana. If you mainly want won deals to become projects, choose Pipedrive or Attio.
+Omniscient is worth considering if your projects start on time but with missing or wrong information. Three sales seats cost $177 a month, and installers don't need a seat if the brief goes into Asana. If you mainly want won deals to become projects, choose Pipedrive or Attio.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-asana&start=crm

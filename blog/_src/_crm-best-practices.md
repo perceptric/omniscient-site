@@ -139,7 +139,7 @@ AI is good at data entry: writing up a call, filling in a field from an email or
 
 It can't replace clear rules. If your team doesn't agree on what "Quoted" means, AI will apply that confusion to every deal. Write your stage definitions first, then automate.
 
-[Omniscient](/product/agentic-crm/) is an agentic CRM that covers several of these habits. Emails and meetings are filed under the right customer. After a call, Otto, its built-in agent, suggests a new stage, amount or next step with the customer's words beside it. You can also [merge duplicates and undo it](/product/clean-data/) if a merge was wrong. Naming rules, stage definitions and the weekly meeting are still up to your team, and the call features start on the Pro plan.
+[Omniscient](/product/agentic-crm/) is an agentic CRM that covers several of these habits. Emails and meetings are filed under the right customer. After a call, Otto, its built-in agent, suggests a new stage, amount or next step with the customer's words beside it. You can also [merge duplicates and undo it](/product/clean-data/) if a merge was wrong. Naming rules, stage definitions and the weekly meeting are still up to your team.
 
 ![Suggested updates on a deal in Omniscient: a new close date and next step, each with buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, taken from the conversation")
 

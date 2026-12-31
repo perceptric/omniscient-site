@@ -12,6 +12,6 @@
     {"id": "omniscient-knowledge", "claim": "Omniscient answers from the pricing pages, playbook files and links you add to Knowledge", "status": "supported", "evidence": "https://tryomniscient.com/product/ask-ai/"},
     {"id": "omniscient-skills", "claim": "Skills are steps you write down in plain words and share with the team, and Omniscient follows them", "status": "supported", "evidence": "https://tryomniscient.com/product/agentic-crm/"},
     {"id": "omniscient-noscore", "claim": "Omniscient has no phone dialer, call recording bot, rep scorecards or coaching view", "status": "supported", "evidence": ".claude/skills/omniscient-positioning/SKILL.md"},
-    {"id": "omniscient-price", "claim": "Asking Otto and skills are on Pro, $139 a seat a month billed yearly", "status": "supported", "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md"}
+    {"id": "omniscient-price", "claim": "$59 a seat a month billed yearly, with asking Otto and skills included", "status": "supported", "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31) and docs/omniscient-description.md"}
   ]
 }

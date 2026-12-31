@@ -178,7 +178,7 @@ Your customers have probably described your value well already, on a call or in 
 
 Keep a running list, even if it's a note on your phone. Copy their exact words, because a summary tends to turn into your own language.
 
-A CRM can collect these for you. [Omniscient](/product/meetings/) is an agentic CRM for B2B teams, and on its Pro plan it writes up your calls and saves facts about each customer next to the quote they came from. You can also [ask it](/product/ask-ai/) why customers chose you, and see what they said:
+A CRM can collect these for you. [Omniscient](/product/meetings/) is an agentic CRM for B2B teams, and it writes up your calls and saves facts about each customer next to the quote they came from. You can also [ask it](/product/ask-ai/) why customers chose you, and see what they said:
 
 ![Facts about a customer in Omniscient, each with the quote it came from](/assets/blog/product/facts-with-quotes.webp "Each fact comes with the customer's own sentence")
 

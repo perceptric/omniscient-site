@@ -113,9 +113,9 @@ With four of the five in place, you can start looking for someone. If the third 
 
 You don't need a complex system. You do need one place where every conversation is stored, because a handover is slow when the history is spread across your inbox and your memory. A shared spreadsheet can work while you have only a few customers.
 
-A CRM that records conversations automatically saves you the data entry. [Omniscient](/for/founders/) is an agentic CRM that adds your emails and meetings to the right customer. On the Pro plan, it writes call notes too, and you can ask it questions: on Monday, "who's waiting for a reply?" and on Friday, "what did people say about the price this month?"
+A CRM that records conversations automatically saves you the data entry. [Omniscient](/for/founders/) is an agentic CRM that adds your emails and meetings to the right customer. It writes call notes too, and you can ask it questions: on Monday, "who's waiting for a reply?" and on Friday, "what did people say about the price this month?"
 
-If you've written down how you handle a task, Pro also lets you save it as a [skill](/product/skills/) for Otto, its built-in agent, so it works the same way. When your first salesperson starts, they can read how each of the 15 customers came to buy.
+If you've written down how you handle a task, Omniscient also lets you save it as a [skill](/product/skills/) for Otto, its built-in agent, so it works the same way. When your first salesperson starts, they can read how each of the 15 customers came to buy.
 
 ![A morning overview in Omniscient of what needs attention today](/assets/blog/product/morning-digest.webp "The daily digest in Omniscient, showing what needs attention")
 

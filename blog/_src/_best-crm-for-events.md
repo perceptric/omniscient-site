@@ -61,11 +61,11 @@ Zoho CRM | zoho.com | Its own event app | Its own survey app | [$0 for 3 users, 
 ### 1. Omniscient
 
 - **Best for:** Teams that depend on sponsors and repeat clients
-- **Pricing:** Starts at $39 per seat a month, billed yearly. Call notes and follow-up drafts are on Pro, at $139
+- **Pricing:** $59 per seat a month, billed yearly, with every feature
 
 [Omniscient](/) is an agentic CRM that finds potential buyers, contacts them and keeps the full history with each company. For event teams, that history is important, because sponsors agree to many small details by phone and email long before the day.
 
-Your emails and meetings are saved to the right company on every plan. On Pro, Omniscient also writes notes from Zoom, Google Meet and Teams calls. You can then ask Otto, its AI agent, "What did we promise the brewery?" and get the answer with the call or email it came from.
+Your emails and meetings are saved to the right company. Omniscient also writes notes from Zoom, Google Meet and Teams calls. You can then ask Otto, its AI agent, "What did we promise the brewery?" and get the answer with the call or email it came from.
 
 After the event, Otto can draft follow-ups based on what you discussed. You can edit each one before you send it.
 
@@ -98,18 +98,17 @@ Here are Omniscient's main features:
 **Pros**
 
 - **One record per sponsor:** Emails and meetings are collected for you, so a colleague can take over a relationship without a long handover.
-- **Finds new sponsors:** Lead lists and email outreach are included from $39 a seat.
-- **Promises are easy to check:** On Pro, answers point to the call or email where something was agreed.
+- **Finds new sponsors:** Lead lists and email outreach are included in the $59 seat.
+- **Promises are easy to check:** Answers point to the call or email where something was agreed.
 - **Follow-ups stop on a reply:** You can contact many sponsors at once without sending an awkward reminder.
 
 **Cons**
 
 - **No event planning tools:** Ticketing, floor plans and run sheets need separate software.
-- **The after-event help is on Pro:** Drafts, call notes and answers cost $100 more per seat than Email.
 - **No newsletters:** It doesn't send bulk marketing email to attendees.
-- **No free plan:** You can try Pro for 14 days before paying.
+- **No free plan:** You can try every feature for 14 days before paying.
 
-Omniscient is a strong choice if most of your income comes from companies that could book you again. Five people pay $195 a month on Email or $695 on Pro. If organizing the event is the harder part of your work, look at monday CRM first.
+Omniscient is a strong choice if most of your income comes from companies that could book you again. Five people pay $295 a month. If organizing the event is the harder part of your work, look at monday CRM first.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-events&start=crm

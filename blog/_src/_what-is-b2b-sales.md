@@ -155,7 +155,7 @@ You don't need to be outgoing to do well. Careful listeners who take good notes 
 
 The third skill gets harder once you have 20 deals open at the same time. A CRM helps with that. It's software that keeps your customers, conversations, and deals in one place.
 
-[Omniscient](/product/omniscience/) is one example. It saves your emails and call notes on the right deal, so before you call Paul, you can ask what he was worried about and read the answer in his own words. Call notes and asking questions about a deal start on the Pro plan. Here's an example answer:
+[Omniscient](/product/omniscience/) is one example. It saves your emails and call notes on the right deal, so before you call Paul, you can ask what he was worried about and read the answer in his own words. Here's an example answer:
 
 ![Otto answering what a buyer agreed to on the last call, with what is still open and an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Look up what they agreed to before you call them again")
 

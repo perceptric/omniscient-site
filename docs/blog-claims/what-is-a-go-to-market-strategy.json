@@ -41,9 +41,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Finds people to talk to, keeps emails and deals together; call notes and questions about them (Ask Otto) are on Pro",
+      "claim": "Finds people to talk to, keeps emails and deals together; call notes and questions about them (Ask Otto) are included",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/ask-ai/, https://tryomniscient.com/product/find-leads/ and https://tryomniscient.com/pricing (read December 30, 2026)"
+      "evidence": "https://tryomniscient.com/product/ask-ai/, https://tryomniscient.com/product/find-leads/ and https://tryomniscient.com/pricing (pricing as of 2026-12-31)"
     }
   ]
 }

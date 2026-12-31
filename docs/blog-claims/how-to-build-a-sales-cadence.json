@@ -47,15 +47,15 @@
     },
     {
       "id": "omniscient-li",
-      "claim": "LinkedIn steps can wait in To do to be sent by hand, or go out from your own account, included from Multichannel; there is no phone dialer",
+      "claim": "LinkedIn steps can wait in To do to be sent by hand, or go out from your own account, one account included with each seat; there is no phone dialer",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing and docs/omniscient-description.md"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html) and docs/omniscient-description.md"
     },
     {
       "id": "omniscient-li-price",
-      "claim": "LinkedIn costs $25 a month per account on the Email plan",
+      "claim": "Extra LinkedIn accounts cost $25 a month each",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html)"
     }
   ]
 }

@@ -712,15 +712,15 @@
     },
     {
       "id": "omni-plans",
-      "claim": "Omniscient: Email $39 billed yearly or $47 monthly, 750 verified contacts, pipeline board, unlimited outreach emails; Multichannel $79 or $95, 1,000 contacts, LinkedIn; Pro $139 or $167, 1,500 contacts, call notes, Ask Otto and forecast; Enterprise custom price; extra contacts 4 cents (3 on Pro); 14-day trial of Pro, no card",
+      "claim": "Omniscient has one plan: $59 a seat a month billed yearly or $71 billed monthly, with every feature. Each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents, with unlimited outreach emails and mailboxes. Extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each. Roles, SSO, SCIM and audit logs are included. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omni-team",
-      "claim": "Five Omniscient seats cost $195 on Email, $395 on Multichannel or $695 on Pro a month billed yearly",
+      "claim": "Five Omniscient seats cost $295 a month billed yearly",
       "status": "math",
-      "evidence": "5 x $39, 5 x $79, 5 x $139"
+      "evidence": "5 x $59; $59 a seat from https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "count",
@@ -844,9 +844,9 @@
     },
     {
       "id": "omni-team-of-10",
-      "claim": "Ten Omniscient seats cost $390 on Email, $790 on Multichannel or $1,390 on Pro a month billed yearly",
+      "claim": "Ten Omniscient seats cost $590 a month billed yearly",
       "status": "math",
-      "evidence": "10 x $39, 10 x $79, 10 x $139"
+      "evidence": "10 x $59; $59 a seat from https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "salesforce-team-of-10",
@@ -952,9 +952,9 @@
     },
     {
       "id": "omni-features-app",
-      "claim": "Website visitors, meeting briefs and deal reviews are on Pro; SSO, SCIM and audit logs are on Enterprise; Otto makes demo decks and proposals; the morning digest goes out on weekdays",
+      "claim": "Website visitors, meeting briefs and deal reviews are included; SSO, SCIM and audit logs are included; Otto makes demo decks and proposals; the morning digest goes out on weekdays",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/, and the app code read 2026-12-27 (src/lib/plans.ts, src/lib/digest.ts, src/lib/skills/defs/win.ts)"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026), and the app code read 2026-12-27 (src/lib/plans.ts, src/lib/digest.ts, src/lib/skills/defs/win.ts)"
     },
     {
       "id": "features-salesforce",
@@ -1018,9 +1018,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: every feature is in the one plan. 500 verified contacts and 2 AI agents per seat, about 100 apps, LinkedIn automation with one account per seat, call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omniscient-extension",

@@ -4,9 +4,9 @@
   "claims": [
     {
       "id": "omniscient",
-      "claim": "$39 Email with lead lists, outreach, workflows, pipeline and 750 verified contacts a seat a month; $79 Multichannel with LinkedIn; $139 Pro with call notes, briefs, forecast and Ask Otto; extra contacts $0.04, or $0.03 on Pro; 14-day trial, 300 verified contacts, no card; no dialer",
+      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Per seat: 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; unlimited outreach emails and mailboxes; contacts and credits are shared by the team and unused ones stay. Extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each. Roles, SSO, SCIM and audit logs are included. 14-day trial of every feature with 300 contacts and 1,000 AI credits, no card; no free plan; no dialer",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "hubspot",
@@ -100,9 +100,9 @@
     },
     {
       "id": "ten",
-      "claim": "10 seats: monday 28 = $280; Omniscient 39 = $390; Freshsales 39 = $390 and 9 = $90; Nutshell 42 = $420; folk 48 = $480; Copper Business 99 = $990; Attio 100 + 9 x 79 = $811; Close 99 = $990; HubSpot 100 = $1,000 and 20 = $200; Salesforce 100 = $1,000",
+      "claim": "10 seats: monday 28 = $280; Omniscient 59 = $590; Freshsales 39 = $390 and 9 = $90; Nutshell 42 = $420; folk 48 = $480; Copper Business 99 = $990; Attio 100 + 9 x 79 = $811; Close 99 = $990; HubSpot 100 = $1,000 and 20 = $200; Salesforce 100 = $1,000",
       "status": "math",
-      "evidence": "https://attio.com/pricing"
+      "evidence": "https://attio.com/pricing; Omniscient: https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "leads",
@@ -184,9 +184,9 @@
     },
     {
       "id": "features-omniscient",
-      "claim": "Feature list: Lead lists: describe your buyer in a sentence and get a list of people with verified work emails; Email outreach: write a sequence once and it goes out from your own mailbox until someone replies; Pipeline board: drag deals from the first call to won; Email sync: works with Gmail and Outlook, and goes back up to a year; Calendar sync: your meetings get saved to the right person and deal by themselves; Clean data: merges duplicates, fills in missing details, and lets you undo changes; Custom objects and fields: track whatever your business needs, not just contacts and deals; Chrome extension: save people from LinkedIn and Sales Navigator; MCP: use your CRM from Claude, ChatGPT, or Cursor; LinkedIn automation: connection requests and messages, included from Multichannel; Call notes and meeting briefs: from Zoom, Google Meet, and Teams, on Pro; Ask Otto and deal updates: ask about any customer, and approve suggested changes to your deals, on Pro; Sales forecast: see what's likely to close, on Pro",
+      "claim": "Feature list: Lead lists: describe your buyer in a sentence and get a list of people with verified work emails; Email outreach: write a sequence once and it goes out from your own mailbox until someone replies; Pipeline board: drag deals from the first call to won; Email sync: works with Gmail and Outlook, and goes back up to a year; Calendar sync: your meetings get saved to the right person and deal by themselves; Clean data: merges duplicates, fills in missing details, and lets you undo changes; Custom objects and fields: track whatever your business needs, not just contacts and deals; Chrome extension: save people from LinkedIn and Sales Navigator; MCP: use your CRM from Claude, ChatGPT, or Cursor; LinkedIn automation: connection requests and messages, with 1 account included per seat; Call notes and meeting briefs: from Zoom, Google Meet, and Teams; Ask Otto and deal updates: ask about any customer, and approve suggested changes to your deals; Sales forecast: see what's likely to close",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (and docs/blog-tool-facts.md)"
+      "evidence": "https://tryomniscient.com/pricing (and docs/blog-tool-facts.md); Omniscient: https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "features-pipedrive",
@@ -220,15 +220,15 @@
     },
     {
       "id": "omniscient-linkedin-addon",
-      "claim": "LinkedIn automation: 1 account included on Multichannel and Pro, $25 a month per account on any plan",
+      "claim": "LinkedIn automation: 1 account included with each seat, $25 a month for each extra account",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "omniscient-full",
-      "claim": "808 million professionals; 750, 1,000 and 1,500 verified contacts a seat a month; 1, 2 and 5 AI agents per seat; unused contacts stay; Email $39, Multichannel $79 with 1 LinkedIn account, Pro $139, LinkedIn $25 a month per account; about 100 apps; A/B/C testing from Multichannel; follow-up drafts, notes, briefs, Ask Otto, forecast, deal reviews and website visitors on Pro; SSO and audit logs on Enterprise; 14-day trial with 300 verified contacts",
+      "claim": "Every feature in the list is included in Omniscient's one plan, with 500 verified contacts a seat a month, 4 cents for each extra one, 2 AI agents and 1 LinkedIn account per seat; about 100 apps; 808 million professionals; A/B/C testing and permissions, SSO and audit logs included; 14-day trial with 300 verified contacts",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "omniscient-extension",

@@ -110,8 +110,8 @@ Many small teams start with operational and collaborative needs. Analytical feat
 [Omniscient](/) is an agentic CRM for B2B teams that covers all three types:
 
 - **Operational:** it has a pipeline for your deals, [email outreach](/product/outreach/) and [workflows](/product/workflows/) that handle repeated steps.
-- **Analytical:** you [ask a question](/product/ask-ai/) in plain words and get an answer with the customer quotes behind it, on the Pro plan.
-- **Collaborative:** emails and calendar meetings are added to the customer's record automatically, and call notes are too on Pro, so everyone reads the same history. In the chair rental example, the locked gate could be on record without anyone typing it in.
+- **Analytical:** you [ask a question](/product/ask-ai/) in plain words and get an answer with the customer quotes behind it.
+- **Collaborative:** emails and calendar meetings are added to the customer's record automatically, and so are call notes, so everyone reads the same history. In the chair rental example, the locked gate could be on record without anyone typing it in.
 
 ![The pipeline board in Omniscient, with deals in each stage](/assets/blog/product/pipeline-board.webp "The pipeline board in Omniscient, showing the deals in each stage")
 

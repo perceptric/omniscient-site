@@ -29,9 +29,9 @@
     },
     {
       "id": "omniscient-ask",
-      "claim": "Ask Otto what they agreed to and what's still open, across calls and emails, on Pro",
+      "claim": "Ask Otto what they agreed to and what's still open, across calls and emails, included in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/product/meetings/; Pro plan per https://tryomniscient.com/pricing"
+      "evidence": "https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/product/meetings/; plan per https://tryomniscient.com/pricing/ and docs/omniscient-description.md, as of 2026-12-31"
     }
   ]
 }

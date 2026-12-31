@@ -124,7 +124,7 @@ A simple split helps. The person who looks after the customer notices the need a
 
 For this to work, both teams need the same history. If a customer tells support in April that they're opening in Denver, sales should be able to see it that month.
 
-A shared CRM solves this. [Omniscient](/solutions/expansion/) puts emails and meetings from everyone on the team on the same company record. On the Pro plan, you can also [ask](/product/ask-ai/) "which customers mentioned a new office this year?" and get a list with quotes. If you have a small number of customers, the table above and a shared notes file can cover the same need.
+A shared CRM solves this. [Omniscient](/solutions/expansion/) puts emails and meetings from everyone on the team on the same company record. You can also [ask](/product/ask-ai/) "which customers mentioned a new office this year?" and get a list with quotes. If you have a small number of customers, the table above and a shared notes file can cover the same need.
 
 ![A customer record in Omniscient with facts from past conversations](/assets/blog/product/company-record.webp "A customer record in Omniscient, with facts from past conversations")
 

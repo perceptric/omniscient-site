@@ -4,9 +4,9 @@
   "claims": [
     {
       "id": "omniscient",
-      "claim": "Omniscient: Email $39 (750 verified contacts a month), Multichannel $79 (1,000 and 1 LinkedIn account), Pro $139 (1,500 and 1 LinkedIn account) a seat a month billed yearly ($47, $95, $167 monthly), Enterprise custom; extra contacts from $0.03, LinkedIn $25 an account; 14-day trial of Pro with 300 verified contacts, no card. No free seats. Pipeline board, email outreach, custom objects, workflows and MCP on every plan; opens and clicks from Multichannel; call notes, deal updates, meeting briefs, forecast and Ask Otto on Pro; roles, SSO and audit logs on Enterprise",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each; unlimited outreach emails and mailboxes; contacts and credits shared by the team, unused ones stay; roles, single sign-on, SCIM and audit logs included; about 100 apps; 14-day trial of everything with 300 verified contacts and 1,000 AI credits, no card; no free plan; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing"
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
     },
     {
       "id": "monday",
@@ -58,7 +58,7 @@
     },
     {
       "id": "math",
-      "claim": "monday CRM: 5 seats x $12 = $60, Standard 5 x $17 = $85, 3 seats = $36, six people pay for a pack of ten; for five people: Omniscient Email 5 x 39 = $195 and Pro 5 x 139 = $695, folk Premium 5 x 48 = $240, Copper Professional 5 x 59 = $295, Nutshell Growth 5 x 25 = $125",
+      "claim": "monday CRM: 5 seats x $12 = $60, Standard 5 x $17 = $85, 3 seats = $36, six people pay for a pack of ten; for five people: Omniscient 5 x 59 = $295, folk Premium 5 x 48 = $240, Copper Professional 5 x 59 = $295, Nutshell Growth 5 x 25 = $125",
       "status": "math",
       "evidence": "https://monday.com/crm/pricing and the prices in this log"
     },
@@ -70,9 +70,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: everything in the list is in the one plan, with 500 verified contacts a month, 2 lead-finding agents and 1 LinkedIn account per seat; about 100 apps",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
     },
     {
       "id": "omniscient-extension",
@@ -112,9 +112,9 @@
     },
     {
       "id": "omniscient-bulk",
-      "claim": "Omniscient doesn't send newsletters or other bulk marketing emails; follow-up drafts are on Pro",
+      "claim": "Omniscient doesn't send newsletters or other bulk marketing emails; follow-up drafts are included",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (docs/omniscient-description.md, read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
     },
     {
       "id": "features-monday-crm",
@@ -178,7 +178,7 @@
     },
     {
       "id": "math-plans",
-      "claim": "Five people a month: HubSpot Starter $100, folk Standard $120, Capsule Growth $180, Nutshell Foundation $65; two people on Capsule Starter $36; Omniscient Pro $139 - $39 = $100 more a seat than Email",
+      "claim": "Five people a month: HubSpot Starter $100, folk Standard $120, Capsule Growth $180, Nutshell Foundation $65; two people on Capsule Starter $36",
       "status": "math",
       "evidence": "docs/blog-prices.md; seats x the seat price"
     },

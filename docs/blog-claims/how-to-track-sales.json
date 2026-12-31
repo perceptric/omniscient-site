@@ -10,6 +10,6 @@
     {"id": "omniscient-timeline", "claim": "Emails, meetings, calls and WhatsApp chats land on the account's timeline", "status": "supported", "evidence": "https://tryomniscient.com/product/calls-email-intelligence/"},
     {"id": "omniscient-suggest", "claim": "Omniscient suggests stage, amount and next step changes after a call or email with the buyer's words beside each one, and you accept or skip", "status": "supported", "evidence": "https://tryomniscient.com/product/meetings/"},
     {"id": "omniscient-ask", "claim": "You can ask Omniscient about any deal or account in plain words, get a list of deals, and see the quote and date behind an answer", "status": "supported", "evidence": "https://tryomniscient.com/product/ask-ai/"},
-    {"id": "omniscient-price", "claim": "Plans start at $39 a seat a month billed yearly and include email and calendar sync and CSV import; Pro is $139, with deal updates and asking Otto", "status": "supported", "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md"}
+    {"id": "omniscient-price", "claim": "$59 a seat a month billed yearly, including email and calendar sync, CSV import, deal updates and asking Otto", "status": "supported", "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md, as of 2026-12-31"}
   ]
 }

@@ -163,7 +163,7 @@ For the third message, ask what Martin said. A question such as "Has he had a ch
 
 For many people, the slow part is remembering what was said. If your demos are on Zoom, Google Meet or Teams, turn on the transcript and work from that.
 
-[Omniscient](/product/meetings/) is an agentic CRM that handles several of these steps on its Pro plan. After the demo, the summary and action items are on the deal, and its agent, Otto, drafts the follow-up from what was said. It also suggests a new stage and next step, with the quote beside each.
+[Omniscient](/product/meetings/) is an agentic CRM that handles several of these steps. After the demo, the summary and action items are on the deal, and its agent, Otto, drafts the follow-up from what was said. It also suggests a new stage and next step, with the quote beside each.
 
 ![Call notes in Omniscient: a short summary of the meeting, what was learned and the next steps with an owner for each](/assets/blog/product/call-notes.webp "Call notes in Omniscient after a meeting, with next steps and an owner for each")
 

@@ -55,7 +55,7 @@ Prices in this table are for 11 people on the plan that suits a fund best, bille
 ```tools
 Tool | Domain | Collects email and meetings | Fund structure | Price for 11 people
 Affinity | affinity.co | Yes | Made for it | [From $22,000/year](https://www.affinity.co/pricing)
-Omniscient | tryomniscient.com | Yes | You add it | [$1,529/month on Pro](/pricing/)
+Omniscient | tryomniscient.com | Yes | You add it | [$649/month](/pricing/)
 Salesforce | salesforce.com | With setup | Anything, with an admin | [$1,100/month on Pro Suite](https://www.salesforce.com/sales/pricing/)
 Dynamics 365 Sales | microsoft.com | Yes, from Outlook | With a partner | [$715/month on Professional](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
 Attio | attio.com | Yes | You design it | [$890/month on Pro](https://attio.com/pricing)
@@ -107,15 +107,15 @@ Affinity is the strongest choice when introductions bring in most of your commit
 ### 2. Omniscient
 
 - **Best for:** Smaller firms with most of their history in email
-- **Pricing:** Pro is $139 per seat a month, billed yearly
+- **Pricing:** $59 per seat a month, billed yearly, with every feature
 
 [Omniscient](/) is an agentic CRM that builds its records from your email, calendar and calls. For an investment firm, its value is in finding out what was said and when. Each email and meeting is saved to the right person and company, so an investor's record reads as one timeline:
 
 ![A timeline of a relationship in Omniscient with emails, calls and changes over time](/assets/blog/product/deal-timeline.webp "Emails, calls and changes for one relationship, in order")
 
-On Pro, you can ask Otto, its AI agent, a question such as "What did we tell them about fees?" The answer comes with the email or call behind it, so you can check the wording before you reply. Otto also prepares a one-page brief ahead of each meeting.
+You can ask Otto, its AI agent, a question such as "What did we tell them about fees?" The answer comes with the email or call behind it, so you can check the wording before you reply. Otto also prepares a one-page brief ahead of each meeting.
 
-Omniscient isn't set up for funds when you sign up. You'd add your own objects for funds, mandates and commitments, then link them to each allocator. The [data model](/product/data-model/) allows this on every plan.
+Omniscient isn't set up for funds when you sign up. You'd add your own objects for funds, mandates and commitments, then link them to each allocator. The [data model](/product/data-model/) allows this.
 
 ![The Companies object in Omniscient with a list of its fields and their types](/assets/blog/product/data-model.webp "You choose the fields, such as fund size or mandate")
 
@@ -148,7 +148,7 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Answers show their source:** Each reply links to the original email or call, which matters when fees or terms are involved.
-- **Your own structure on every plan:** You can add objects for funds and mandates without moving to a higher tier.
+- **Your own structure:** You can add objects for funds and mandates without paying extra.
 - **Meeting briefs:** A one-page summary replaces the search through old threads before each meeting.
 - **Helps you find allocators:** You can describe the investors you want to meet and get a list of people with work emails.
 
@@ -156,10 +156,8 @@ Here are Omniscient's main features:
 
 - **No relationship scoring:** It won't tell you which colleague has the warmest connection.
 - **One year of inbox history:** Fundraising often runs longer than that, so plan an import.
-- **Controls need Enterprise:** Roles, single sign-on and audit logs are only on the top plan.
-- **The most useful parts are on Pro:** Briefs, notes and answers need the $139 seat.
 
-Omniscient is a good fit for a small firm that wants its conversations organized and easy to search. Eleven people pay $1,529 a month on Pro. If you need relationship scores, choose Affinity. If compliance requires detailed supplier paperwork, look at Salesforce or Dynamics.
+Omniscient is a good fit for a small firm that wants its conversations organized and easy to search. Eleven people pay $649 a month. If you need relationship scores, choose Affinity. If compliance requires detailed supplier paperwork, look at Salesforce or Dynamics.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-asset-management&start=crm

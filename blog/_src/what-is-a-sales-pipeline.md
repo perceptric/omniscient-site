@@ -147,7 +147,7 @@ Four numbers, checked once a month, are enough for most small teams:
 
 Keeping a pipeline current is harder than building one, because updates are easy to put off on a busy day. Two habits help. Write down the next step while you're still on the call, when the details are fresh. And keep everything in one place, so you never have to work out which version is right.
 
-Software can take on some of this work. Many CRMs show your deals on a board, and some suggest updates from your conversations. [Omniscient](/product/agentic-crm/), an agentic CRM for B2B teams, is one of them. On its Pro plan, it reads your call notes and suggests the new stage, amount or next step, with the buyer's words next to it. Here are two suggestions on a deal:
+Software can take on some of this work. Many CRMs show your deals on a board, and some suggest updates from your conversations. [Omniscient](/product/agentic-crm/), an agentic CRM for B2B teams, is one of them. It reads your call notes and suggests the new stage, amount or next step, with the buyer's words next to it. Here are two suggestions on a deal:
 
 ![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 

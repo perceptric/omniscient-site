@@ -4,9 +4,9 @@
   "claims": [
     {
       "id": "omniscient",
-      "claim": "Gmail sync with up to a year of past emails; replies first; drafts; three privacy levels; $39 Email with 750 verified contacts and $139 Pro; extension for LinkedIn, Gmail and company sites; 14-day trial",
+      "claim": "Gmail sync with up to a year of past emails; replies first; drafts; three privacy levels; one plan at $59 a seat a month billed yearly ($71 monthly) with 500 verified contacts; extension for LinkedIn, Gmail and company sites; 14-day trial",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/email-sync and https://tryomniscient.com/pricing and https://tryomniscient.com/product/chrome-extension"
+      "evidence": "https://tryomniscient.com/product/email-sync and https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html) and https://tryomniscient.com/product/chrome-extension"
     },
     {
       "id": "streak",
@@ -76,9 +76,9 @@
     },
     {
       "id": "five",
-      "claim": "5 seats: Omniscient 39 = $195; Nutshell 13 = $65 and 42 = $210; folk 24 = $120 and 48 = $240; Salesflare 29 = $145 and 49 = $245; Streak 49 = $245 and 69 = $345; Attio Plus 40 + 4 x 35 = $180, Pro 100 + 4 x 79 = $416; Copper 23 = $115 and 99 = $495",
+      "claim": "5 seats: Omniscient 59 = $295; Nutshell 13 = $65 and 42 = $210; folk 24 = $120 and 48 = $240; Salesflare 29 = $145 and 49 = $245; Streak 49 = $245 and 69 = $345; Attio Plus 40 + 4 x 35 = $180, Pro 100 + 4 x 79 = $416; Copper 23 = $115 and 99 = $495",
       "status": "math",
-      "evidence": "https://attio.com/pricing"
+      "evidence": "https://attio.com/pricing and https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html)"
     },
     {
       "id": "example",
@@ -94,9 +94,9 @@
     },
     {
       "id": "features-omniscient",
-      "claim": "Feature list: Gmail sync: up to a year of past emails, matched to the right people and companies; Chrome extension: save people from LinkedIn and Sales Navigator; Lead lists: describe your buyer in a sentence and get a list of people with verified work emails; Email outreach: write a sequence once and it goes out from your own mailbox until someone replies; Calendar sync: your meetings get saved to the right person and deal by themselves; Pipeline board: drag deals from the first call to won; Clean data: merges duplicates, fills in missing details, and lets you undo changes; Custom objects and fields: track whatever your business needs, not just contacts and deals; MCP: use your CRM from Claude, ChatGPT, or Cursor; LinkedIn automation: connection requests and messages, included from Multichannel; Call notes and meeting briefs: from Zoom, Google Meet, and Teams, on Pro; Ask Otto and deal updates: ask about any customer, and approve suggested changes to your deals, on Pro; Sales forecast: see what's likely to close, on Pro",
+      "claim": "Feature list: Gmail sync: up to a year of past emails, matched to the right people and companies; Chrome extension: save people from LinkedIn and Sales Navigator; Lead lists: describe your buyer in a sentence and get a list of people with verified work emails; Email outreach: write a sequence once and it goes out from your own mailbox until someone replies; Calendar sync: your meetings get saved to the right person and deal by themselves; Pipeline board: drag deals from the first call to won; Clean data: merges duplicates, fills in missing details, and lets you undo changes; Custom objects and fields: track whatever your business needs, not just contacts and deals; MCP: use your CRM from Claude, ChatGPT, or Cursor; LinkedIn automation: connection requests and messages, one account included per seat; Call notes and meeting briefs: from Zoom, Google Meet, and Teams; Ask Otto and deal updates: ask about any customer, and approve suggested changes to your deals; Sales forecast: see what's likely to close",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html) (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     },
     {
       "id": "features-streak",
@@ -160,9 +160,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "808 million professionals; 750, 1,000 and 1,500 verified contacts a seat a month; 1, 2 and 5 AI agents per seat; unused contacts stay; Email $39, Multichannel $79 with 1 LinkedIn account, Pro $139, LinkedIn $25 a month per account; about 100 apps; A/B/C testing from Multichannel; follow-up drafts, notes, briefs, Ask Otto, forecast, deal reviews and website visitors on Pro; SSO and audit logs on Enterprise; 14-day trial with 300 verified contacts",
+      "claim": "808 million professionals; one plan, $59 a seat a month billed yearly, with every feature; per seat 500 verified contacts and 1,000 AI credits a month, 2 AI agents and 1 LinkedIn account, extra LinkedIn accounts $25 a month each; unused contacts stay; about 100 apps; A/B/C testing, follow-up drafts, notes, briefs, Ask Otto, forecast, deal reviews, website visitors, SSO and audit logs included; 14-day trial with 300 verified contacts",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html)"
     },
     {
       "id": "omniscient-extension",
@@ -172,9 +172,9 @@
     },
     {
       "id": "five-more",
-      "claim": "5 seats: Omniscient Pro 139 = $695, which is $100 more a seat than Email; Copper Professional 59 = $295; HubSpot Starter 20 = $100, Professional 90 to 100 = $450 to $500; Nutshell Growth 25 = $125; Nimble 29.90 = $149.50; Salesflare Pro is $20 more than Growth",
+      "claim": "5 seats: Copper Professional 59 = $295; HubSpot Starter 20 = $100, Professional 90 to 100 = $450 to $500; Nutshell Growth 25 = $125; Nimble 29.90 = $149.50; Salesflare Pro is $20 more than Growth",
       "status": "math",
-      "evidence": "docs/blog-prices.md"
+      "evidence": "docs/blog-prices.md and https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html)"
     },
     {
       "id": "hubspot-prices",

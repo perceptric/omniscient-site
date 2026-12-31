@@ -153,7 +153,7 @@ A spreadsheet is fine for one list of 20 companies. If you plan to repeat this e
 
 ![A workflow in Omniscient that waits three days, checks for a reply and then sends a follow-up in the same thread](/assets/blog/product/workflow.webp "A workflow in Omniscient that follows up by email and stops when somebody answers")
 
-Omniscient can also send the request and the message from your own LinkedIn account. One account is included on the Multichannel plan, at $79 a seat a month billed yearly, and on the Email plan it's $25 a month per account. LinkedIn's rules on automation apply to any tool, Omniscient included, so sending by hand is the safer choice for a short list. It doesn't comment on posts for you, so step 4 stays manual.
+Omniscient can also send the request and the message from your own LinkedIn account. One account is included with each seat, at $59 a seat a month billed yearly, and extra accounts are $25 a month each. LinkedIn's rules on automation apply to any tool, Omniscient included, so sending by hand is the safer choice for a short list. It doesn't comment on posts for you, so step 4 stays manual.
 
 ## Common mistakes to avoid
 

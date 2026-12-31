@@ -76,15 +76,15 @@
     },
     {
       "id": "omni-plans",
-      "claim": "Omniscient: Email $39 billed yearly or $47 monthly, 750 verified contacts, pipeline board, unlimited outreach emails; Multichannel $79 or $95, 1,000 contacts, LinkedIn; Pro $139 or $167, 1,500 contacts, call notes, Ask Otto and forecast; Enterprise custom price; extra contacts 4 cents (3 on Pro); 14-day trial of Pro, no card",
+      "claim": "Omniscient has one plan, called Omniscient: $59 a seat a month billed yearly or $71 billed monthly, with every feature. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; outreach emails and mailboxes are unlimited; contacts and credits are shared by the team and unused ones stay; extra contacts are 4 cents each, AI credits 1 cent each and LinkedIn accounts $25 a month each; roles, SSO, SCIM and audit logs are included; the 14-day trial has every feature, 300 contacts and 1,000 AI credits, no card, and there's no free plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omni-team",
-      "claim": "Five Omniscient seats cost $195 on Email, $395 on Multichannel or $695 on Pro a month billed yearly",
+      "claim": "Five Omniscient seats cost $295 a month billed yearly",
       "status": "math",
-      "evidence": "5 x $39, 5 x $79, 5 x $139"
+      "evidence": "5 x $59"
     },
     {
       "id": "hubspot-free-contacts",
@@ -130,9 +130,9 @@
     },
     {
       "id": "omni-team-of-7",
-      "claim": "Seven Omniscient seats billed yearly: Email $273 a month or $3,276 a year, Multichannel $553 a month, Pro $973 a month or $11,676 a year",
+      "claim": "Seven Omniscient seats billed yearly cost $413 a month or $4,956 a year",
       "status": "math",
-      "evidence": "7 x $39, 12 x $273, 7 x $79, 7 x $139, 12 x $973"
+      "evidence": "7 x $59, 12 x $413"
     },
     {
       "id": "example-buyer-quote",
@@ -154,21 +154,21 @@
     },
     {
       "id": "first-year-gap-7",
-      "claim": "For seven people, HubSpot Professional costs $1,776 to $2,616 less than Omniscient Pro in the first year",
+      "claim": "For seven people, Omniscient costs $4,104 to $4,944 less than HubSpot Professional in the first year, a little over half the price",
       "status": "math",
-      "evidence": "$11,676 minus $9,900, and $11,676 minus $9,060"
+      "evidence": "$9,060 minus $4,956, and $9,900 minus $4,956; 4,956 / 9,900 = 50% and 4,956 / 9,060 = 55%"
     },
     {
       "id": "omni-leads-of-7",
-      "claim": "Seven Omniscient seats include 5,250 verified contacts a month on Email and 10,500 on Pro",
+      "claim": "Seven Omniscient seats include 3,500 verified contacts a month",
       "status": "math",
-      "evidence": "7 x 750 and 7 x 1,500"
+      "evidence": "7 x 500"
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: each Omniscient seat has 500 verified contacts a month, 2 AI agents that look for leads and 1 LinkedIn account; about 100 apps; every feature in the list, including call notes, briefs, Ask Otto, deal updates, forecast, deal reviews, website visitors and skills, is in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omniscient-extension",

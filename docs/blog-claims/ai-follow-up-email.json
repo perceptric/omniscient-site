@@ -10,6 +10,6 @@
     {"id": "omniscient", "claim": "Omniscient writes notes and action items from Zoom, Google Meet and Teams transcripts; Otto drafts follow-ups in your tone; you send from your own inbox", "status": "supported", "evidence": "https://tryomniscient.com/product/meetings/ , https://tryomniscient.com/product/email-sync/ and https://tryomniscient.com/pricing/"},
     {"id": "example", "claim": "A 30-minute call; ten minutes saved and two spent checking; under 130 words; the finished email is around 100 words", "status": "example", "evidence": "Sample situation: a stock software seller and a brewery with two sites; word count of the sample email"},
     {"id": "length", "claim": "100 to 150 words covers most calls", "status": "example", "evidence": "Rule of thumb, worded as advice"},
-{"id":"omniscient-price","claim":"Pro $139 a seat a month billed yearly","status":"supported","evidence":"https://tryomniscient.com/pricing (read December 29, 2026)"}
+{"id":"omniscient-price","claim":"One plan, $59 a seat a month billed yearly, with call notes and follow-up drafts included","status":"supported","evidence":"https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html)"}
 ]
 }

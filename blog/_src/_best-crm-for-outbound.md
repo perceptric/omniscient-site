@@ -49,7 +49,7 @@ Here are the monthly prices for a team of four:
 
 ```tools
 Tool | Domain | Best for | Leads included | Price for 4 reps
-Omniscient | tryomniscient.com | Finding and emailing in one place | 3,000 a month | [$156/month](/pricing/)
+Omniscient | tryomniscient.com | Finding and emailing in one place | 2,000 a month | [$236/month](/pricing/)
 Close | close.com | Calling | Not listed | [$396/month plus calls](https://www.close.com/pricing)
 Apollo | apollo.io | Teams that only do outbound | With credits | [$196/month](https://www.apollo.io/pricing)
 Attio | attio.com | Building your own system | Not listed | [$337/month](https://attio.com/pricing)
@@ -65,7 +65,7 @@ Each price is for the cheapest paid plan with sequences, because outbound is har
 ### 1. Omniscient
 
 - **Best for:** B2B teams whose outbound runs mainly on email and LinkedIn
-- **Pricing:** [$39 per seat a month](/pricing/), billed yearly, with 750 verified contacts per seat. Multichannel is $79 and Pro is $139
+- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with every feature and 500 verified contacts a month per seat
 
 [Omniscient](/) is an agentic CRM that finds leads, emails them and manages the deals that follow. You start with a description of your buyer. If you sell safety training, you could ask for "safety managers at food factories in Ohio with over 200 people". Its AI agent, Otto, returns a list with work emails.
 
@@ -99,18 +99,17 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Leads in the seat price:** Four seats include up to 3,000 verified contacts a month, and unused ones stay with you.
+- **Leads in the seat price:** Four seats include 2,000 verified contacts a month, and unused ones stay with you.
 - **One system for the whole process:** Leads, emails and deals share the same records, so there's no sync to maintain between them.
-- **Outreach on the first plan:** Email sequences don't require an upgrade.
+- **Email and LinkedIn in every seat:** Sequences don't require an upgrade, and one LinkedIn account is included.
 
 **Cons**
 
 - **No phone dialer:** Teams that sell by phone should choose Close.
-- **LinkedIn is extra on Email:** It costs $25 a month per account, or it's included from Multichannel.
-- **Call notes and forecast need Pro:** That's $100 more per seat than Email.
+- **Costs more than some rivals:** Freshsales, monday CRM, folk and Apollo all cost less for four people.
 - **Shorter track record:** It's a newer product than most on this list.
 
-Omniscient is a strong fit if most of your outbound happens in writing and you want the CRM to supply the leads. Four reps pay $156 a month on Email. If calling is your main channel, you'd need a second tool, so start with Close.
+Omniscient is a strong fit if most of your outbound happens in writing and you want the CRM to supply the leads. Four reps pay $236 a month. If calling is your main channel, you'd need a second tool, so start with Close.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-outbound&start=crm
@@ -329,7 +328,7 @@ Here are Freshsales' main features:
 - **No sequences on Growth:** The $9 price won't cover automated outreach.
 - **Forecasting insights need Enterprise:** That's $59 a user.
 
-Freshsales is the best low-cost pick for a team with a list ready to go. Four people pay $156 a month on Pro, the same as four Omniscient seats on Email. The difference is what's included: Freshsales has a phone, and Omniscient has the leads.
+Freshsales is the best low-cost pick for a team with a list ready to go. Four people pay $156 a month on Pro, compared with $236 for four Omniscient seats. What's included differs too: Freshsales has a phone, and Omniscient has the leads.
 
 ### 8. monday CRM
 

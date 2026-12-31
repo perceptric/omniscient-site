@@ -121,7 +121,7 @@ Before you step back, check whether one of these applies:
 
 Stalled deals are hard to notice from memory, especially when several colleagues speak to the same person. Record each conversation, and read the history before you invest more time. If nothing has changed over the last three contacts, ask one of the questions above.
 
-A CRM makes this easier. [Omniscient](/product/ask-ai/), an agentic CRM, keeps the emails, calls and meetings for each deal on one record. On the Pro plan, you can ask "which deals have had more than three meetings and still no budget or date?" and review those first. It can also show you what's [missing from a deal](/product/omniscience/), such as a contact who can approve the purchase.
+A CRM makes this easier. [Omniscient](/product/ask-ai/), an agentic CRM, keeps the emails, calls and meetings for each deal on one record. You can ask "which deals have had more than three meetings and still no budget or date?" and review those first. It can also show you what's [missing from a deal](/product/omniscience/), such as a contact who can approve the purchase.
 
 ![The timeline of a deal in Omniscient, with every email, call and meeting](/assets/blog/product/deal-timeline.webp "A deal timeline in Omniscient, which shows whether the last few contacts led to a next step")
 

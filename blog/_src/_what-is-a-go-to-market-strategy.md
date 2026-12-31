@@ -163,7 +163,7 @@ Look out for these as you plan:
 - **Leaving out the number.** It's hard to say whether you've "gained some traction". You'll know for certain whether you have ten customers.
 - **Forgetting what people tell you.** The first month brings a lot of useful feedback, and much of it is lost by the third month if nobody writes it down.
 
-A shared document is enough for keeping notes at the start. As the number of conversations grows, a CRM can take over some of the writing. [Omniscient](/for/founders/) helps you find people to talk to and keeps your emails and deals together. On the Pro plan, it also takes notes from your calls and answers questions about them.
+A shared document is enough for keeping notes at the start. As the number of conversations grows, a CRM can take over some of the writing. [Omniscient](/for/founders/) helps you find people to talk to and keeps your emails and deals together. It also takes notes from your calls and answers questions about them.
 
 In month three, for example, you could ask what a customer agreed to and see where they said it:
 

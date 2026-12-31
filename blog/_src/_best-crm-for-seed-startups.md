@@ -50,7 +50,7 @@ Here are the best CRMs for seed-stage startups, with prices billed yearly:
 
 ```tools
 Tool | Domain | Best at | Free option | Price for 4 people
-Omniscient | tryomniscient.com | Handing over the founder's knowledge | 14-day trial | [$556/month on Pro, or $278 for 2 sellers](/pricing/)
+Omniscient | tryomniscient.com | Handing over the founder's knowledge | 14-day trial | [$236/month, or $118 for 2 sellers](/pricing/)
 Attio | attio.com | Your own data model | 3 seats | [$145/month](https://attio.com/pricing)
 HubSpot | hubspot.com | Familiar to every hire | 2 users | [About $80/month](https://www.hubspot.com/products/sales)
 Clarify | clarify.ai | One price for everyone | 1,000 credits | [$40/month](https://www.clarify.ai/pricing)
@@ -68,7 +68,7 @@ Twenty | twenty.com | Open source | Self-hosted | [$36/month](https://twenty.com
 - **Best for:** Founders who are handing sales over to a first hire
 - **Pricing:** $59 per seat a month, billed yearly, with every feature
 
-[Omniscient](/) is an agentic CRM that covers the whole sale, from finding customers to closing deals. When you connect your inbox, up to a year of emails and meetings is sorted onto the right people and companies. On Pro, your calls are written up there too, with quotes from the customer.
+[Omniscient](/) is an agentic CRM that covers the whole sale, from finding customers to closing deals. When you connect your inbox, up to a year of emails and meetings is sorted onto the right people and companies. Your calls are written up there too, with quotes from the customer.
 
 This gives a new salesperson the history they missed. They can open an early customer's record and read what problem it had, who supported the purchase and what nearly stopped it:
 
@@ -102,17 +102,17 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Your inbox becomes shared history:** Up to a year of past email is organized for you, on every plan.
+- **Your inbox becomes shared history:** Up to a year of past email is organized for you.
 - **Prospecting is included:** Finding leads, emailing them and tracking the deals happen in the same tool.
-- **Questions about past deals:** On Pro, a new hire can ask "why did our first customers buy?" and read the sources.
+- **Questions about past deals:** A new hire can ask "why did our first customers buy?" and read the sources.
 
 **Cons**
 
 - **No free plan:** You need a paid seat after the 14-day trial.
-- **Pro is expensive for a small team:** Four seats cost $556 a month, the highest of the prices shown in the table above.
+- **Higher price for a team of four:** Four seats cost $236 a month, the highest of the prices shown in the table above.
 - **No phone dialer:** Startups that sell by phone should look at Close.
 
-Omniscient is a strong fit if your customer knowledge is stuck in your inbox and you need more customers soon. To control the cost, buy Pro seats only for the people who sell. Two of those are $278 a month. You could also put all four people on Email for $156, without call notes or deal updates.
+Omniscient is a strong fit if your customer knowledge is stuck in your inbox and you need more customers soon. To control the cost, buy seats only for the people who sell. Two of those are $118 a month.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-seed-startups&start=crm
@@ -501,13 +501,13 @@ Twenty is a great match for a technical team that wants control at a low cost. S
 
 Prices change a lot between 4 people and 12. Here's what a seat for everyone would cost a year from now:
 
-![Monthly cost for 12 people: Clarify $40, Twenty $108, HubSpot Starter $240, Salesflare $348, Close $420, folk Premium $576, Attio Pro $969, HubSpot Professional $1,200 and Omniscient Pro $1,668](/assets/blog/best-crm-for-seed-startups/cost.svg)
+![Monthly cost for 12 people: Clarify $40, Twenty $108, HubSpot Starter $240, Salesflare $348, Close $420, folk Premium $576, Omniscient $708, Attio Pro $969 and HubSpot Professional $1,200](/assets/blog/best-crm-for-seed-startups/cost.svg)
 
 HubSpot Professional is shown at $100 a seat. On its $90 rate, 12 people pay $1,080. Onboarding is extra.
 
-Omniscient Pro is the most expensive in this chart, at $1,668 a month for 12 seats. You may not need that many, because engineers and designers can often do without a sales seat.
+Omniscient falls between folk Premium and Attio Pro, at $708 a month for 12 seats. You may not need that many, because engineers and designers can often do without a sales seat.
 
-Two sellers on Pro pay $278 a month. All 12 people on the Email plan, without call notes, would pay $468.
+Two sellers on Omniscient pay $118 a month.
 
 The same approach works for every tool here. Count the people who talk to customers first, then compare plans for that number.
 

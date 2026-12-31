@@ -47,7 +47,7 @@ Here's how they compare. Prices are in US dollars and billed yearly, and the las
 
 ```tools
 Tool | Domain | How it works with Gmail | Starting price | First plan with email sync
-Omniscient | tryomniscient.com | Background sync, a side panel, and outreach from your mailbox | [$59/seat/month](/pricing/) | Email
+Omniscient | tryomniscient.com | Background sync, a side panel, and outreach from your mailbox | [$59/seat/month](/pricing/) | The only plan
 Streak | streak.com | Inside Gmail | [$49/user/month for the CRM](https://www.streak.com/pricing) | Pro
 Copper | copper.com | Inside Gmail and Google Calendar | [$23/seat/month](https://www.copper.com/pricing) | Basic
 HubSpot | hubspot.com | Connected inbox | [$0 for two users](https://www.hubspot.com/products/crm/gmail) | Free
@@ -63,7 +63,7 @@ Clarify | clarify.ai | Background sync with Gmail, Calendar and Meet | [$0](http
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want to find new customers and keep their CRM up to date while they work in Gmail
-- **Pricing:** Starts at $39 per seat a month, billed yearly. Multichannel is $79 and Pro is $139
+- **Pricing:** $59 per seat a month, billed yearly, or $71 billed monthly
 
 [Omniscient](/product/email-sync/) is an agentic CRM. That means it has a built-in AI agent, called Otto, which finds leads, writes outreach and helps keep your records current.
 
@@ -73,7 +73,7 @@ The Chrome extension brings those records into Gmail. When you open an email, it
 
 ![The Omniscient side panel next to an open email in Gmail, listing the two people in it, one saved and one new](/assets/blog/product/extension-gmail.webp "Everyone in the email, next to your inbox")
 
-On Pro, Otto can also draft a reply from your past conversations, so you don't have to search old threads for a price. You edit the draft, then send it from Gmail.
+Otto can also draft a reply from your past conversations, so you don't have to search old threads for a price. You edit the draft, then send it from Gmail.
 
 ![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A reply based on what you've already talked about")
 
@@ -85,40 +85,39 @@ Privacy is set by each person. You can share full threads, only the fact that yo
 
 Here are Omniscient's main features:
 
-- **Gmail sync:** up to a year of past emails, matched to the right people and companies, on every plan
-- **Calendar sync:** your meetings are saved to the right person and deal automatically, on every plan
-- **Chrome extension:** see and save people from Gmail, LinkedIn, Sales Navigator, and company websites, on every plan
-- **Email templates:** your team's own messages, ready to use while you write in Gmail, on every plan
-- **Inbox privacy:** each person picks what the team can see, on every plan
+- **Gmail sync:** up to a year of past emails, matched to the right people and companies
+- **Calendar sync:** your meetings are saved to the right person and deal automatically
+- **Chrome extension:** see and save people from Gmail, LinkedIn, Sales Navigator, and company websites
+- **Email templates:** your team's own messages, ready to use while you write in Gmail
+- **Inbox privacy:** each person picks what the team can see
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
 - **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Email outreach:** unlimited emails from your own mailboxes, with daily limits and bounce protection, on every plan
+- **Email outreach:** unlimited emails from your own mailboxes, with daily limits and bounce protection
 - **Sorted replies:** interested, not interested, and out of office
 - **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs, not just contacts and deals, on every plan
+- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **MCP and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack and Notion, on every plan
+- **MCP and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack and Notion
 - **LinkedIn automation:** connection requests and messages, with one account included per seat
-- **A/B/C testing, opens, and clicks:** from Multichannel
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, on Pro
+- **A/B/C testing, opens, and clicks:** try up to three versions of an email
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast:** see what's likely to close, on Pro
+- **Sales forecast:** see what's likely to close
 
 **Pros**
 
 - **A full record from the start:** Up to a year of past Gmail messages is matched to the right people, so you aren't starting with an empty CRM.
 - **Customer history beside the email:** The extension shows who's in a thread and what you've discussed, without leaving Gmail.
-- **Lead finding on every plan:** You can build a list and email it from your own address, with 750 verified contacts a month on the first plan.
+- **Lead finding included:** You can build a list and email it from your own address, with 500 verified contacts a month for each seat.
 - **Personal control over privacy:** Each teammate decides how much of their inbox the others can see.
 
 **Cons**
 
 - **The pipeline is in a separate app:** You can see a person's deals in the Gmail panel, but the board itself opens in Omniscient.
-- **Reply drafts need Pro:** Drafts, call notes and the forecast cost $139 a seat, which is $100 more than Email.
-- **LinkedIn can cost extra:** Outreach there is $25 a month per account on Email, and one account is included from Multichannel.
+- **No cheaper plan for email sync alone:** You pay $59 a seat even if you only want Gmail sync, which Nutshell offers from $13 a user.
 - **Manual extension setup:** It isn't in the Chrome Web Store yet, so installing it takes a few extra steps.
 
-Omniscient suits B2B teams that need new leads as well as a tidy record of the customers they have. Five people pay $195 a month on Email or $695 on Pro. If you'd like the whole pipeline inside Gmail, Streak or Copper will fit you better.
+Omniscient suits B2B teams that need new leads as well as a tidy record of the customers they have. Five people pay $295 a month. If you'd like the whole pipeline inside Gmail, Streak or Copper will fit you better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-gmail&start=crm
@@ -503,7 +502,7 @@ Clarify is a good way for a larger group to try an AI CRM on a small budget, sin
 
 The plan with email sync often isn't the one that sends automated follow-ups. This chart shows what five people would pay each month for both:
 
-![Monthly cost for five Gmail users: Nutshell $65 for sync and $210 with automated follow-up, Copper $115 and $495, folk $120 and $240, Salesflare $145 and $245, Omniscient $195 for both, Attio $180 and $416, Streak $245 and $345](/assets/blog/best-crm-for-gmail/five-people.svg)
+![Monthly cost for five Gmail users: Nutshell $65 for sync and $210 with automated follow-up, Copper $115 and $495, folk $120 and $240, Salesflare $145 and $245, Attio $180 and $416, Streak $245 and $345, Omniscient $295 for both](/assets/blog/best-crm-for-gmail/five-people.svg)
 
 The Attio figure uses Plus, since that's the first plan where teammates can read each other's emails. HubSpot and Clarify aren't in the chart because both sync Gmail for free. Pipedrive is left out because its pricing page couldn't be read, so check it directly.
 
@@ -516,7 +515,7 @@ Start with where you want to work:
 - **In the inbox:** Choose Streak, or Copper if you use the rest of Google Workspace.
 - **On a free plan:** HubSpot covers two people, Attio covers three, and Clarify has no seat limit.
 - **With less typing:** Salesflare fills in contacts from email signatures.
-- **With new leads coming in too:** [Omniscient](/) saves your emails, finds the next people to contact and, on Pro, drafts your replies.
+- **With new leads coming in too:** [Omniscient](/) saves your emails, finds the next people to contact and drafts your replies.
 
 Before you pay, run a short test. Connect your work account and look up a customer you've emailed for months, to see whether the full history is there. Then reply to them from Gmail and check that the message appears in the CRM on its own. If both work, you can be fairly confident it'll hold up in daily use.
 

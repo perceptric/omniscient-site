@@ -45,7 +45,7 @@ Here are the best CRMs that work with Zoom:
 
 ```tools
 Tool | Domain | After the call you get | Extra guest in the call? | Plan you need
-Omniscient | tryomniscient.com | Notes, quotes, deal updates | No | [Pro, $139/seat](/pricing/)
+Omniscient | tryomniscient.com | Notes, quotes, deal updates | No | [One plan, $59/seat](/pricing/)
 Attio | attio.com | Recording and transcript | Yes | [Pro, from $100/month](https://attio.com/pricing)
 Clarify | clarify.ai | Summary and tasks | Yes | [Free, 1,000 credits](https://www.clarify.ai/pricing)
 Capsule | capsulecrm.com | Zoom's summary and tasks | No | [Check your plan](https://capsulecrm.com/pricing/)
@@ -99,15 +99,15 @@ Here are Omniscient's main features:
 
 - **No extra guest:** Notes come from Zoom's own transcript, so customers only see your team in the call.
 - **Suggestions you can check:** Each proposed deal change comes with the customer's words, which makes a wrong one easy to spot.
-- **Covers more than calls:** Lead lists and email outreach are on every plan, so it can also help you book the demos.
+- **Covers more than calls:** Lead lists and email outreach are included, so it can also help you book the demos.
 
 **Cons**
 
-- **Call notes need Pro:** At $139 a seat, that's more than most tools on this list charge for the same job.
+- **A high price for call notes alone:** Three people pay $177 a month, compared with $40 for Clarify and $60 for Day AI.
 - **Depends on a Zoom setting:** Transcripts must be turned on in Zoom before any notes can be written.
 - **No phone dialer:** If your reps also call all day, Close is a better fit.
 
-Omniscient makes sense when demos turn into deals and someone has to keep those deals current. The payroll team would pay $417 a month for three Pro seats. If you only want a written summary of each call, Clarify costs much less, and Capsule is worth a look too.
+Omniscient makes sense when demos turn into deals and someone has to keep those deals current. The payroll team would pay $177 a month for three seats. If you only want a written summary of each call, Clarify costs much less, and Capsule is worth a look too.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-zoom&start=crm
@@ -432,10 +432,10 @@ Because call notes often sit on a higher plan, starting prices are a poor guide.
 | Clarify | Starter, for the extra credits | $40 |
 | Day AI | Professional, one agent | $60 |
 | Nutshell | Business | $177 |
+| Omniscient | The only plan | $177 |
 | Attio | Pro | $258 |
-| Omniscient | Pro | $417 |
 
-Omniscient costs the most in this table. Its price also covers deal updates, follow-up drafts, lead lists, email outreach and 1,500 verified contacts per seat each month. If you already pay for some of those separately, add them up before you compare. If you don't need them, a cheaper tool is the better buy.
+Omniscient costs the same as Nutshell and much more than Clarify or Day AI. Its price also covers deal updates, follow-up drafts, lead lists, email outreach and 500 verified contacts per seat each month. If you already pay for some of those separately, add them up before you compare. If you don't need them, a cheaper tool is the better buy.
 
 Remember to include Zoom in your budget. A CRM that uses cloud recording means you'll need a paid Zoom plan too.
 

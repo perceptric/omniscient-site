@@ -157,7 +157,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 
-Plans start at $39 per seat a month, billed yearly, and features that use meeting transcripts start on Pro, at $139. It's a good fit if you want sales outreach, email and deals in one system with few connections to maintain.
+It costs $59 per seat a month, billed yearly, with every feature included. It's a good fit if you want sales outreach, email and deals in one system with few connections to maintain.
 
 Choose something else if your business depends on a specialized industry tool that already has a ready-made app for HubSpot or Salesforce. Both have been available for longer, and HubSpot's marketplace alone has over 2,000 apps, compared with about 100 for Omniscient. Choose the CRM that works with your most important tool.
 

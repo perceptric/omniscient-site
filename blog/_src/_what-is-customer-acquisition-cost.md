@@ -133,7 +133,7 @@ These five steps start with the ones that cost the least:
 4. **Contact fewer people, and choose them more carefully.** Look at who said yes the fastest last year, and find more companies like them. Hours spent on poor fits are part of your CAC too.
 5. **Reduce your salespeople's admin work.** In this example, the salesperson is the largest cost. If a third of their week goes into typing notes and updating lists, that's $7,000 a quarter.
 
-Software can help with the last step. Omniscient, an agentic CRM for B2B teams, [fills in much of the CRM for you](/blog/crm-with-automatic-data-entry/). Emails and meetings land on the right customer on every plan, and call notes are added on the Pro plan:
+Software can help with the last step. Omniscient, an agentic CRM for B2B teams, [fills in much of the CRM for you](/blog/crm-with-automatic-data-entry/). Emails and meetings land on the right customer, and call notes are added for you:
 
 ![Call notes in Omniscient with the summary and action items filled in](/assets/blog/product/call-notes.webp "Call notes in Omniscient, with a summary and action items")
 

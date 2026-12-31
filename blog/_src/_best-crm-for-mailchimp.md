@@ -409,16 +409,16 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Identifies promising readers:** Missing details are filled in and each person gets a fit score, so you know who to write to first.
-- **Contacts included:** Each seat comes with 750 verified contacts a month.
+- **Contacts included:** Each seat comes with 500 verified contacts a month.
 - **One place for the conversation:** Emails, meetings and deals are on the same page.
 
 **Cons**
 
 - **No newsletter connection:** You'd export and import a file, because there's no sync with Mailchimp or beehiiv.
 - **No bulk email:** It doesn't send newsletters or other marketing campaigns to a full list.
-- **Call notes and forecast need Pro:** Those start at $139 a seat.
+- **One plan only:** There's no cheaper option if you just want to email a short list of readers.
 
-Consider Omniscient if your newsletter does well but doesn't lead to enough sales meetings. You'd keep Mailchimp for the newsletter and pay $39 a seat for personal outreach. If you want one tool for both, choose HubSpot or Brevo.
+Consider Omniscient if your newsletter does well but doesn't lead to enough sales meetings. You'd keep Mailchimp for the newsletter and pay $59 a seat for personal outreach. If you want one tool for both, choose HubSpot or Brevo.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-mailchimp&start=crm

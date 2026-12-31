@@ -4,15 +4,15 @@
   "claims": [
     {
       "id": "omni-prices",
-      "claim": "Email $39 (750 verified contacts a month), Multichannel $79 (1,000 and 1 LinkedIn account), Pro $139 (1,500 and 1 LinkedIn account) a seat a month billed yearly ($47, $95, $167 monthly), Enterprise custom price. Extra contacts $0.04, or $0.03 on Pro. 14-day trial of Pro with 300 verified contacts, no card. No free seats. About 100 apps",
+      "claim": "Omniscient has one plan: $59 a seat a month billed yearly or $71 billed monthly, with every feature. Each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents, with unlimited outreach emails and mailboxes. Extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each. Roles, SSO, SCIM and audit logs are included. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omni-five",
-      "claim": "5 x 39 = $195, 5 x 69 = $345",
+      "claim": "Five Omniscient seats cost $295 a month billed yearly",
       "status": "math",
-      "evidence": "https://tryomniscient.com/pricing"
+      "evidence": "5 x $59; $59 a seat from https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "example-week",
@@ -154,15 +154,15 @@
     },
     {
       "id": "omniscient-new-plans",
-      "claim": "Omniscient plans: $139: Pro, billed yearly; $167: Pro, billed monthly; $95: Multichannel, billed monthly; 1,500: verified contacts a seat each month on Pro; 750: verified contacts a seat each month on Email",
+      "claim": "Omniscient has one plan: $59 a seat a month billed yearly or $71 billed monthly, with every feature. Each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents, with unlimited outreach emails and mailboxes. Extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each. Roles, SSO, SCIM and audit logs are included. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omniscient-new-sums",
-      "claim": "Omniscient sums on the new plans: 5 x $139 = $695; 5 x 750 = 3,750",
+      "claim": "Five Omniscient seats cost $295 a month and include 2,500 verified contacts a month",
       "status": "math",
-      "evidence": "5 x $139 = $695; 5 x 750 = 3,750. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
+      "evidence": "5 x $59; 5 x 500; $59 a seat from https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "features-hubspot",
@@ -226,9 +226,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: every feature is in the one plan. 500 verified contacts and 2 AI agents per seat, about 100 apps, LinkedIn automation with one account per seat, call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omniscient-extension",

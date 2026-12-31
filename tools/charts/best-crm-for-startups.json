@@ -111,7 +111,7 @@
  {
   "file": "sellers-2027.svg",
   "svgTitle": "Monthly bill for 20 people when only the 12 sellers have paid seats",
-  "desc": "monday CRM Pro $420 for 15 seats instead of $560; HubSpot Professional $1,200 instead of $2,000; Omniscient Pro $2,780 for all 20 seats.",
+  "desc": "monday CRM Pro $420 for 15 seats instead of $560; Omniscient $1,180 for all 20 seats; HubSpot Professional $1,200 instead of $2,000.",
   "type": "bars",
   "label": "Per month",
   "title": "20 people, 12 of them sellers",
@@ -123,17 +123,17 @@
     "display": "$420"
    },
    {
+    "label": "Omniscient, 20 seats",
+    "logo": "tryomniscient.com",
+    "value": 1180,
+    "display": "$1,180",
+    "hero": true
+   },
+   {
     "label": "HubSpot Professional",
     "logo": "hubspot.com",
     "value": 1200,
     "display": "$1,200"
-   },
-   {
-    "label": "Omniscient Pro, 20 seats",
-    "logo": "tryomniscient.com",
-    "value": 2780,
-    "display": "$2,780",
-    "hero": true
    }
   ],
   "foot": "With everyone on a paid seat: monday CRM $560, HubSpot $2,000. Omniscient has no free seats, so all 20 are paid."

@@ -22,9 +22,9 @@
     },
     {
       "id": "omni",
-      "claim": "Omniscient: Email $39, Multichannel $79, Pro $139 a seat a month billed yearly with 750, 1,000 and 1,500 verified contacts, Enterprise custom price; forecast, call notes and deal updates on Pro; single sign-on on Enterprise; custom objects on every plan; 14-day trial with 300 verified contacts, no card; no dialer",
+      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents, with unlimited outreach emails and mailboxes. Extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each. 14-day trial of every feature with 300 verified contacts, no card; no free plan; forecast, call notes, deal updates, single sign-on and custom objects included; no dialer",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omni-pages",
@@ -256,9 +256,9 @@
     },
     {
       "id": "five",
-      "claim": "Five people a month: Starter Suite $125, Pro Suite $500, Freshsales $45, $195 and $295, HubSpot Professional $450 to $500, Omniscient $195 and $695, Attio Pro $416 or about $83 after 80% off, Close $175 and $495, Salesflare Enterprise $495 and $75 more for monthly Pro, monday CRM Standard $85, Nutshell Growth $125, Copper Professional $295, folk Premium $240, Twenty $45",
+      "claim": "Five people a month: Starter Suite $125, Pro Suite $500, Freshsales $45, $195 and $295, HubSpot Professional $450 to $500, Omniscient $295, Attio Pro $416 or about $83 after 80% off, Close $175 and $495, Salesflare Enterprise $495 and $75 more for monthly Pro, monday CRM Standard $85, Nutshell Growth $125, Copper Professional $295, folk Premium $240, Twenty $45",
       "status": "math",
-      "evidence": "5 x 25, 100, 9, 39, 59, 90, 100, 39, 139, 100+4x79, 416x0.2, 35, 99, 99, 64-49, 17, 25, 59, 48, 9"
+      "evidence": "5 x 25, 100, 9, 39, 59, 90, 100, 59, 100+4x79, 416x0.2, 35, 99, 99, 64-49, 17, 25, 59, 48, 9"
     },
     {
       "id": "monday-upfront",
@@ -268,15 +268,15 @@
     },
     {
       "id": "seven",
-      "claim": "Seven people: Omniscient Email $273, Pro $973, Pro Suite $700",
+      "claim": "Seven people: Omniscient $413, Pro Suite $700",
       "status": "math",
-      "evidence": "7 x 39, 7 x 139, 7 x 100"
+      "evidence": "7 x 59, 7 x 100"
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list and plan: one plan with everything in the list; 500 verified contacts, 1,000 AI credits, 1 LinkedIn account and 2 AI agents per seat; about 100 apps; LinkedIn automation, call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors included",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omniscient-extension",

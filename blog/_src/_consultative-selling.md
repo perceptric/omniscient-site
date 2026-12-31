@@ -132,7 +132,7 @@ These four problems are common, and each one is manageable once you know to look
 
 Good advice depends on remembering details. If the hotel owner mentioned the floodlight in October, you can call in March and ask whether guests are staying outside longer. That's a thoughtful question, and it's hard to do from memory when you look after 60 customers.
 
-Notes solve this, and software can help you keep them. [Omniscient](/product/meetings/) is an agentic CRM for B2B teams. On its Pro plan, it keeps notes and quotes from each call and gives you a short brief before the next one, covering what the customer said, what you promised and who else was there. A colleague who takes over sees the same history, so the customer doesn't have to start again. With only a few customers, a careful set of notes in a shared document can do the same job.
+Notes solve this, and software can help you keep them. [Omniscient](/product/meetings/) is an agentic CRM for B2B teams. It keeps notes and quotes from each call and gives you a short brief before the next one, covering what the customer said, what you promised and who else was there. A colleague who takes over sees the same history, so the customer doesn't have to start again. With only a few customers, a careful set of notes in a shared document can do the same job.
 
 ![A meeting brief in Omniscient with the people attending and open points from last time](/assets/blog/product/meeting-prep.webp "Who's attending and what's still open, ready before the call")
 

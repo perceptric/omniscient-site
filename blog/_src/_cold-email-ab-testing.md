@@ -146,7 +146,7 @@ For most small teams, this is the more practical plan. You can always run a full
 
 A spreadsheet and two saved templates are enough for a first test. You'll split the list and count the replies yourself, which is manageable with a few hundred people.
 
-An outreach tool can handle the sending and the split. [Omniscient](/product/outreach/), an agentic CRM with email outreach, can run up to three versions of an email in a workflow. It also marks each reply, for example as Interested or Not interested, which makes the right group easier to count. The feature starts on the Multichannel plan, so it's a better fit if you'll use it regularly than for a single test.
+An outreach tool can handle the sending and the split. [Omniscient](/product/outreach/), an agentic CRM with email outreach, can run up to three versions of an email in a workflow. It also marks each reply, for example as Interested or Not interested, which makes the right group easier to count. Omniscient costs $59 per seat a month, billed yearly, so it's a better fit if you'll use it regularly than for a single test.
 
 Keep the sample size in mind with any tool. Three versions need the number from the table three times, once for each group.
 

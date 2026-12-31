@@ -57,9 +57,9 @@ kind: rows
 > A month. HubSpot depends on how you pay, the rest is yearly billing.
 {zoho.com} Zoho CRM Standard | [+ $70] | On the first paid plan
 {freshsales.io} Freshsales Enterprise | [+ $295] | Forecasting insights are on the top plan
+{tryomniscient.com} Omniscient | [+ $295] | Call notes, briefs and 500 verified contacts a seat come with it
 {hubspot.com} HubSpot Professional | [~ $450 to $500] | Plus $1,500 once for onboarding
 {salesforce.com} Salesforce Pro Suite | [~ $500] | Quotes and 5 flows come with it
-{tryomniscient.com} Omniscient Pro | [~ $695] | Call notes, briefs and 1,500 verified contacts a seat come with it
 ```
 
 ## 13 best Salesforce alternatives for startups in 2027
@@ -84,13 +84,13 @@ What does your startup want next?
 ### 1. Omniscient
 
 - **Best for:** B2B founders who want a flexible CRM without running it as a second job
-- **Pricing:** Starts at $39 per seat a month, billed yearly. The forecast and call notes are on Pro, at $139
+- **Pricing:** $59 per seat a month billed yearly, or $71 billed monthly, with the forecast and every other feature
 
 [Omniscient](/product/agentic-crm/) is an agentic CRM that finds leads, emails them and tracks the deals that follow. Setup is where it differs most from Salesforce. You enter your website address, and Otto, the built-in AI agent, reads the site and sets up your pipeline, your fields and the words your business uses:
 
 ![Otto's first question in Omniscient, asking for a company website so it can set up the pipeline, fields and words for the business](/assets/blog/product/setup-with-otto.webp "Setup starts with your website address")
 
-After that, records fill in from your email and calendar. On Pro, they also fill in from calls. If a customer says they need security answers by Friday, Otto suggests a new next step and a new close date:
+After that, records fill in from your email, calendar and calls. If a customer says they need security answers by Friday, Otto suggests a new next step and a new close date:
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A suggested close date and next step, taken from the conversation")
 
@@ -125,19 +125,18 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Setup without an admin:** You can add [objects and fields](/product/data-model/) yourself after Otto creates the first version.
-- **Outreach on every plan:** [Finding leads](/product/find-leads/) and [emailing them](/product/workflows/) are included from Email.
-- **Records that show their source:** On Pro, [deal updates](/product/meetings/) and [answers](/product/ask-ai/) come with the quote behind them.
-- **A shared playbook:** [Skills](/product/skills/) help new reps handle common jobs the same way as everyone else, on Pro.
+- **Outreach in every seat:** [Finding leads](/product/find-leads/) and [emailing them](/product/workflows/) are included.
+- **Records that show their source:** [Deal updates](/product/meetings/) and [answers](/product/ask-ai/) come with the quote behind them.
+- **A shared playbook:** [Skills](/product/skills/) help new reps handle common jobs the same way as everyone else.
 - **A Salesforce importer:** It brings in [accounts, people, opportunities and notes](/integrations/), and also imports from HubSpot, Attio and Pipedrive.
 
 **Cons**
 
-- **An expensive forecast:** It's only on Pro, so Zoho CRM and Freshsales cost much less if that's all you need.
-- **Security controls are on Enterprise:** SSO, SCIM and audit logs come with a custom price.
+- **No cheaper plan:** Every seat is $59, so Zoho CRM costs much less if a forecast is all you need.
 - **No phone dialer:** A calling team should choose Close.
 - **Some Salesforce data stays behind:** Files, tasks and custom objects aren't imported.
 
-Omniscient is a good fit if you want to run prospecting and deals from one place and have nobody to manage a CRM. Five people pay $195 a month on Email or $695 on Pro. Multichannel, at $79 a seat, adds LinkedIn. All [three plans are listed here](/pricing/), and the 14-day trial includes everything in Pro with no card. If you're leaving Salesforce purely to cut costs and don't need lead finding, start with Zoho CRM.
+Omniscient is a good fit if you want to run prospecting and deals from one place and have nobody to manage a CRM. Five people pay $295 a month, and that includes the forecast, LinkedIn outreach and single sign-on. The [full price list is here](/pricing/), and the 14-day trial includes every feature with no card. If you're leaving Salesforce purely to cut costs and don't need lead finding, start with Zoho CRM.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=salesforce-alternatives-for-startups&start=crm
@@ -661,7 +660,7 @@ Twenty | twenty.com | Not rated | Open source, free to self-host | [$9/user/mont
 
 And here's how some of the first paid plans look next to Salesforce:
 
-![Price per seat a month on yearly billing, on each alternative's first paid plan: Freshsales Growth $9, Twenty Pro $9, monday CRM Basic $12 from 3 seats, Copper Basic $23, Salesflare Growth $29, Attio Plus $35 for each user after the first and Omniscient Email $39. Outlined for comparison: Salesforce Starter Suite at $25 and Salesforce Pro Suite at $100. Not shown: HubSpot, Close, folk and Nutshell, which price their first plan in other ways, and Pipedrive and Zoho CRM.](seat-prices.svg)
+![Price per seat a month on yearly billing, on each alternative's first paid plan: Freshsales Growth $9, Twenty Pro $9, monday CRM Basic $12 from 3 seats, Copper Basic $23, Salesflare Growth $29, Attio Plus $35 for each user after the first and Omniscient $59. Outlined for comparison: Salesforce Starter Suite at $25 and Salesforce Pro Suite at $100. Not shown: HubSpot, Close, folk and Nutshell, which price their first plan in other ways, and Pipedrive and Zoho CRM.](seat-prices.svg)
 
 ## When should a startup stay on Salesforce?
 
@@ -690,7 +689,7 @@ Before you compare features, decide who will set the CRM up and when. If nobody 
 Then work through these questions:
 
 - **What does it need to do best?** It might be finding leads, logging calls or forecasting. Choose the CRM that's strongest at that one job.
-- **What will it cost in a year?** Price it for the team you expect to have. Going from five to seven people takes Omniscient Email from $195 to $273 a month, Omniscient Pro from $695 to $973, and Salesforce Pro Suite from $500 to $700.
+- **What will it cost in a year?** Price it for the team you expect to have. Going from five to seven people takes Omniscient from $295 to $413 a month, and Salesforce Pro Suite from $500 to $700.
 - **How is AI priced?** Some CRMs include it in the seat. Others use credits that can run out before the month ends.
 - **Who moves your data?** Close and Nutshell do it for free. With the rest, check that accounts, contacts, leads and opportunities all come over.
 - **Can your newest person use it?** Ask them to add a deal and find last week's emails. If they manage without help, you won't need an admin.
@@ -761,7 +760,7 @@ Q: How do Salesforce alternatives keep CRM data up to date?
 A: They connect to Gmail or Outlook and your calendar, then save each email and meeting to the right customer. Some also read your call notes and suggest a new stage, amount or next step.
 
 Q: How much can a startup save by leaving Salesforce?
-A: It depends on what you need. Five people pay $500 a month for Pro Suite, billed yearly. For a forecast, Zoho CRM Standard is $70 and Freshsales Enterprise is $295. If a board and outreach are enough, Omniscient Email is $195. Omniscient Pro, with the forecast and call notes, is $695, which is more than Pro Suite.
+A: It depends on what you need. Five people pay $500 a month for Pro Suite, billed yearly. For a forecast, Zoho CRM Standard is $70, and Freshsales Enterprise and Omniscient are $295 each. Omniscient's price also covers lead finding and call notes.
 
 Q: What features should a Salesforce alternative have?
 A: Email and calendar sync, a visual pipeline, custom fields and objects, a Salesforce import and a forecast. Lead finding and call notes are also worth having, because they take up a lot of time in a small team.

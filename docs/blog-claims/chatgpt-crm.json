@@ -70,9 +70,9 @@
     },
     {
       "id": "omniscient-price",
-      "claim": "MCP is on every plan. The Email plan is $39 a seat a month billed yearly, call notes are on Pro, and the trial is 14 days",
+      "claim": "MCP comes with every Omniscient seat, at $59 a month billed yearly. Call notes are included, there is no free plan, and the trial is 14 days",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "prompt-numbers",
@@ -94,15 +94,15 @@
     },
     {
       "id": "omniscient-new-plans",
-      "claim": "Omniscient plans: 750: verified contacts a seat each month on Email",
+      "claim": "Omniscient includes 500 verified contacts a seat each month",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: each Omniscient seat has 500 verified contacts a month, 2 AI agents that look for leads and 1 LinkedIn account; about 100 apps; every feature in the list, including call notes, briefs, Ask Otto, deal updates, forecast, deal reviews, website visitors and skills, is in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omniscient-extension",

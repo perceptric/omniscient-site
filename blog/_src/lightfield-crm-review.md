@@ -223,23 +223,23 @@ tryomniscient.com | Omniscient | Otto suggests the change and shows the buyer's 
 
 Here are Omniscient's main features:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
-- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro and 5 on Enterprise
-- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel and 1,500 on Pro
-- **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page, on every plan
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
-- **Sorted replies:** interested, not interested and out of office, on every plan
-- **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
-- **Pipeline board:** drag deals from the first call to won, on every plan
-- **Custom objects and fields:** track whatever your business needs, on every plan
-- **Clean data:** merges duplicates, fills in missing details and lets you undo changes, on every plan
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive or a file, on every plan
-- **MCP, API and about 100 apps:** use your CRM from Claude, ChatGPT or Cursor, and connect tools like Slack, on every plan
-- **Call notes and meeting briefs:** from Zoom, Google Meet and Teams, with no bot in the call, on Pro
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
+- **AI agents for leads:** they look for new people around the clock, with 2 per seat
+- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
+- **Sorted replies:** interested, not interested and out of office
+- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
+- **Pipeline board:** drag deals from the first call to won
+- **Custom objects and fields:** track whatever your business needs
+- **Clean data:** merges duplicates, fills in missing details and lets you undo changes
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive or a file
+- **MCP, API and about 100 apps:** use your CRM from Claude, ChatGPT or Cursor, and connect tools like Slack
+- **Call notes and meeting briefs:** from Zoom, Google Meet and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
-- **Website visitors:** see which companies are looking at your site, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+- **Website visitors:** see which companies are looking at your site
 
 The Chrome extension also shows your past emails and meetings with someone beside their LinkedIn profile, which helps when you're getting ready for a call.
 
@@ -247,13 +247,13 @@ The Chrome extension also shows your past emails and meetings with someone besid
 
 ### The reason behind every deal update
 
-On Pro, Omniscient's agent, Otto, reads your call notes and emails for changes such as a new budget or date. He suggests the update and shows what the buyer said, so whoever owns the forecast can check it:
+Omniscient's agent, Otto, reads your call notes and emails for changes such as a new budget or date. He suggests the update and shows what the buyer said, so whoever owns the forecast can check it:
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
 ### Outreach by email and LinkedIn
 
-You describe who you sell to, and Otto returns a list of people with their work emails. That's on every plan. LinkedIn connection requests and messages can go in the same sequence as your emails. They're included from Multichannel, or cost $25 a month per account on Email, and your team writes the messages.
+You describe who you sell to, and Otto returns a list of people with their work emails. That comes with every seat. LinkedIn connection requests and messages can go in the same sequence as your emails. One LinkedIn account is included with each seat, extra ones are $25 a month each, and your team writes the messages.
 
 Workflows can follow up later in the deal too. This one waits three days after a proposal and replies in the same thread if the buyer hasn't answered:
 
@@ -261,22 +261,22 @@ Workflows can follow up later in the deal too. This one waits three days after a
 
 ### A shared memory you can ask
 
-Every conversation goes into [Omniscience](/product/omniscience/), Omniscient's shared memory. On Pro, anyone on the team can ask what was agreed on a call, even if they weren't on it:
+Every conversation goes into [Omniscience](/product/omniscience/), Omniscient's shared memory. Anyone on the team can ask what was agreed on a call, even if they weren't on it:
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Asking Otto what a customer agreed to")
 
 ### What it costs
 
-[Omniscient](/pricing/) is $39 per seat a month on Email, $79 on Multichannel and $139 on Pro, billed yearly. Enterprise has a custom price. Pro is the closest match to Lightfield, because it's the plan with call notes and deal updates.
+[Omniscient](/pricing/) is $59 per seat a month, billed yearly, or $71 billed monthly. There's one plan, and it includes call notes, deal updates and every other feature.
 
 For that same team of 12:
 
-- **The five sellers only:** $195 a month on Email, $395 on Multichannel or $695 on Pro
-- **All 12 people:** $468, $948 or $1,668 a month
+- **The five sellers only:** $295 a month
+- **All 12 people:** $708 a month
 
 Omniscient has no viewer seats, so everyone who signs in needs a paid seat. That's a point for Lightfield if most of your team only looks things up. Omniscient also has no phone dialer or bulk marketing email, and it's a newer product with a shorter track record.
 
-You can try Pro free for 14 days without a card, and import your data from HubSpot, Salesforce, Attio or Pipedrive.
+You can try every feature free for 14 days without a card, and import your data from HubSpot, Salesforce, Attio or Pipedrive.
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=lightfield-crm-review&start=crm)**
 
@@ -284,7 +284,7 @@ You can try Pro free for 14 days without a card, and import your data from HubSp
 
 Lightfield is worth a sales call if you've raised money, you're paying for several sales tools, and you want records that stay current with little effort. Count your capture seats and add up your current tools first, because those two numbers will tell you whether the quote is good.
 
-If you'd rather start this week at a price you can see, [Omniscient](/) has [lead finding](/product/find-leads/) and [the shared memory](/product/omniscience/) from its first plan, with call notes and Otto's [skills](/product/skills/) on Pro.
+If you'd rather start this week at a price you can see, [Omniscient](/) has [lead finding](/product/find-leads/), [the shared memory](/product/omniscience/), call notes and Otto's [skills](/product/skills/) in one plan.
 
 Whichever you try, run one real customer call through it and read the notes and updates closely. That's the quickest way to see whether you'd trust it with the rest of your pipeline. Good luck with the demo!
 
@@ -298,7 +298,7 @@ A: It's the seat that syncs your email and meetings, records your calls and upda
 Q: Does Lightfield CRM have AI agents?
 A: Yes. They run outreach, flag deals at risk and point out where to focus. You can also build automations with them, which use your shared credits.
 Q: What is a good Lightfield alternative with public pricing?
-A: Omniscient finds leads from $39 a seat a month, billed yearly, and Pro at $139 adds call notes and deal updates. If you'd rather design your own CRM, look at Attio.
+A: Omniscient finds leads, writes call notes and suggests deal updates for $59 a seat a month, billed yearly. If you'd rather design your own CRM, look at Attio.
 ```
 
 ```cta

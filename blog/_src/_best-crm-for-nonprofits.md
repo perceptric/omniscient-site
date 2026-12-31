@@ -49,7 +49,7 @@ HubSpot | hubspot.com | Stories and newsletters | 40% off the bigger plans | [$8
 Zoho CRM | zoho.com | Doing everything in one place | $5,000 in credits | [$56/month on Standard](https://www.zoho.com/crm/zohocrm-pricing.html)
 Less Annoying CRM | lessannoyingcrm.com | Teams that change a lot | Not listed | [$60/month](https://www.lessannoyingcrm.com/pricing)
 Capsule | capsulecrm.com | Grants with deadlines | 30% off | [$72/month before the discount](https://capsulecrm.com/pricing/)
-Omniscient | tryomniscient.com | Partners and major donors | Not listed | [$156/month](/pricing/)
+Omniscient | tryomniscient.com | Partners and major donors | Not listed | [$236/month](/pricing/)
 Brevo | brevo.com | Letters to lots of donors | Not listed | [From $9/month](https://www.brevo.com/pricing/)
 folk | folk.app | Press and local allies | Not listed | [$96/month](https://www.folk.app/pricing)
 Attio | attio.com | Building your own setup | Not listed | [$145/month](https://attio.com/pricing)
@@ -243,11 +243,11 @@ Capsule is the best match on this list for a small team with many deadlines. Bec
 ### 6. Omniscient
 
 - **Best for:** Nonprofits that depend on partners and a few major donors
-- **Pricing:** [Email is $39 per seat a month](/pricing/), billed yearly. Pro, with meeting briefs and call notes, is $139
+- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with meeting briefs and call notes included
 
 [Omniscient](/) is an agentic CRM built for B2B sales teams. In a nonprofit, it fits one part of the work: looking after companies and foundations through email and meetings. It doesn't take donations, produce receipts or send newsletters, and its pricing page doesn't list a nonprofit discount.
 
-If 40 partners provide most of your funding, the details of those relationships sit in your inbox and calendar. Omniscient saves that history to the right record automatically. On Pro, you can ask its AI agent, Otto, what was agreed with a foundation last spring, and the answer links to the email or call it came from. You also get a brief before each meeting:
+If 40 partners provide most of your funding, the details of those relationships sit in your inbox and calendar. Omniscient saves that history to the right record automatically. You can ask its AI agent, Otto, what was agreed with a foundation last spring, and the answer links to the email or call it came from. You also get a brief before each meeting:
 
 ![A brief before a meeting in Omniscient, with past conversations and open questions](/assets/blog/product/meeting-prep.webp "Who's coming, where things stand, and what to ask them")
 
@@ -280,7 +280,7 @@ Here are Omniscient's main features:
 **Cons**
 
 - **No donation tools:** You'll need separate software for gifts and receipts.
-- **Meeting features cost more:** Briefs and call notes start on Pro, at $100 more per seat.
+- **Highest price in the table:** Four people pay $236 a month, and there's no cheaper plan for a simple contact list.
 - **No free plan or listed nonprofit discount:** Salesforce, HubSpot, Zoho and Capsule all offer one or the other.
 - **Shorter track record:** It's a newer product, so try it with a few real partners first.
 
@@ -288,7 +288,7 @@ Here are Omniscient's main features:
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-nonprofits&start=crm
 ```
 
-Omniscient is worth considering for corporate partnerships and major donors, next to the tool that handles your gifts. One seat costs $39 a month on Email, and four cost $156. If most of your income is small donations, another option on this list will serve you better.
+Omniscient is worth considering for corporate partnerships and major donors, next to the tool that handles your gifts. One seat costs $59 a month, and four cost $236. If most of your income is small donations, another option on this list will serve you better.
 
 ### 7. Brevo
 

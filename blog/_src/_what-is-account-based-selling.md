@@ -151,7 +151,7 @@ Five people at each of ten companies is too much for one person to remember, esp
 
 Keep everything about a company in one place, and agree that everyone checks it before they write. A shared document is fine for three companies or so. Beyond that, a CRM will save you time.
 
-[Omniscient](/product/omniscience/) is one option. It collects your team's emails, calls, and meetings on the company's page. You can see who supports you, who signs, and who's missing, for example when nobody from finance has joined a conversation yet. Call notes start on the Pro plan. Here's a company's page:
+[Omniscient](/product/omniscience/) is one option. It collects your team's emails, calls, and meetings on the company's page. You can see who supports you, who signs, and who's missing, for example when nobody from finance has joined a conversation yet. Here's a company's page:
 
 ![The Lumen Health record in Omniscient with a brief at the top and facts from past conversations](/assets/blog/product/company-record.webp "A company page in Omniscient, with a brief and what people there have said")
 

@@ -171,7 +171,7 @@ With five deals, a spreadsheet is fine for this. With fifty, a CRM will save you
 
 ![The pipeline board in Omniscient with deals in columns and the value of each](/assets/blog/product/pipeline-board.webp "Add up the column totals in the pipeline board, and you have the top half of the formula")
 
-The board is on every Omniscient plan. On Pro, it can also suggest a new stage or amount after a call, and you can ask questions such as "Which deals should close this month?" If you only need a simple board and don't want those extras, the lower plans or another basic CRM will be enough.
+The board is included with every Omniscient seat. Omniscient can also suggest a new stage or amount after a call, and you can ask questions such as "Which deals should close this month?" If you only need a simple board and don't want those extras, a more basic CRM will be enough.
 
 ## Final thoughts
 

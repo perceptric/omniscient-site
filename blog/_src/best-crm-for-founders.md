@@ -93,7 +93,7 @@ How do most of your deals start?
 ### 1. Omniscient
 
 - **Best for:** Founders who sell through email and meetings and need more customers
-- **Pricing:** Starts at [$39 a month](/pricing/) for one seat, billed yearly. Call notes and answers about your deals are on Pro, at $139
+- **Pricing:** [$59 a month](/pricing/) for one seat billed yearly, or $71 billed monthly, with every feature
 
 [Omniscient](/) is an agentic CRM that helps you find customers, contact them and manage the deals that follow. You describe who you want to sell to, and you get people with verified work emails. A workflow then writes to them from your own mailbox and follows up, so outreach continues in weeks when the product needs your full attention.
 
@@ -101,7 +101,7 @@ Each weekday morning, it sends a short email with your meetings, the people wait
 
 ![A morning digest email from Omniscient: two meetings today, three emails to answer and two deals that need attention](/assets/blog/product/morning-digest.webp "Your sales day in one email")
 
-On Pro, the built-in agent, Otto, can draft the reply as well. This one answers a question about price and another about security:
+The built-in agent, Otto, can draft the reply as well. This one answers a question about price and another about security:
 
 ![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A follow-up drafted by Otto, ready to edit and send")
 
@@ -133,15 +133,15 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Leads and outreach on the first plan:** You can build a list and email it from $39 a month.
+- **Leads and outreach in one seat:** You can build a list, email it and track the deals for $59 a month.
 - **A clear start to the day:** The morning email shows who to answer first.
 - **Inbox privacy settings:** You choose what teammates see, and a do not track list keeps investors out.
 - **A useful history for your first hire:** A new salesperson can read what was said before they joined.
 
 **Cons**
 
-- **No free plan:** You'll pay at least $39 a month after the 14-day trial.
-- **Pro is expensive for one person:** Call notes and answers from Otto cost $139 a month.
+- **No free plan:** You'll pay at least $59 a month after the 14-day trial.
+- **A higher price for one seat:** There's no smaller plan, and folk, Salesflare and Close all start for less.
 - **No phone dialer:** If you sell by calling, Close is a better fit.
 - **More than you need for a few deals:** With only two or three open, a free CRM is enough.
 
@@ -676,7 +676,7 @@ On the first day, ask them to read five deals from start to finish and tell you 
 
 ![A deal's activity in Omniscient: an upcoming meeting, an email from the customer and a past call with Otto's notes](/assets/blog/product/deal-timeline.webp "What a new rep reads first: the meeting, the email and the call notes")
 
-They'll also need to know how you price and what you're willing to promise, so start writing that down now. In Omniscient, it goes in [Knowledge](/product/knowledge/), and Otto uses it when drafting emails. On Pro, your rep can also run the same [skills](/product/skills/) you use to research an account or prepare for a meeting.
+They'll also need to know how you price and what you're willing to promise, so start writing that down now. In Omniscient, it goes in [Knowledge](/product/knowledge/), and Otto uses it when drafting emails. Your rep can also run the same [skills](/product/skills/) you use to research an account or prepare for a meeting.
 
 If you plan to hire several people, our list of the [best CRMs for startups](/blog/best-crm-for-startups/) shows how the bill grows with each one.
 
@@ -694,8 +694,7 @@ CRM | Just you | You and one seller
 {close.com} Close | $9 on Solo | $70 on Essentials
 {folk.app} folk Standard | $24 | $48
 {salesflare.com} Salesflare Growth | $29 | $58
-{tryomniscient.com} Omniscient Email | $39 | $78
-{tryomniscient.com} Omniscient Pro | $139 | $278
+{tryomniscient.com} Omniscient | $59 | $118
 ```
 
 Close has the largest jump, from $9 to $70. Solo is for one person only, so both of you would move to Essentials. That's still a fair price, and it's good to know before you hire.

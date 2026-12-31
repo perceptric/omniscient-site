@@ -117,16 +117,16 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **New contacts come with every plan:** You get names and verified work emails without buying a separate database.
-- **Automatic follow-ups on the first plan:** In Copper, the email series is on Business, at $99 a seat.
+- **New contacts come with every seat:** You get names and verified work emails without buying a separate database.
+- **Automatic follow-ups included:** They're part of the $59 seat. In Copper, the email series is on Business, at $99 a seat.
 - **Works with Gmail and Outlook:** Mixed teams can share one system.
-- **A full pipeline from $39:** The board that takes deals from the first call to won is on every plan.
+- **Everything in one plan:** The pipeline board, call notes and the forecast come with every seat.
 
 **Cons**
 
 - **The pipeline board is in a separate app:** The extension shows people and their deals in Gmail, but you open Omniscient to see the whole board.
 - **No bulk marketing email:** Newsletters and announcements need another tool.
-- **Call features need Pro:** Call notes, meeting briefs and the forecast start at $139 a seat.
+- **No low-cost plan:** Every seat is $59, while Copper Basic is $23 if you only need contacts and projects.
 - **A shorter track record:** It's a newer product than Copper.
 
 Omniscient fits best when referrals alone don't bring in enough work, and someone on the team will run outreach every week.
@@ -138,12 +138,12 @@ The rows on sales tracking and new leads are the most useful ones to start with,
 | | Copper | Omniscient |
 |---|---|---|
 | Email and calendar | Gmail and Google Calendar, right inside them | Gmail, Outlook and your calendar, in a separate app |
-| Contacts | 2,500 on Basic, 15,000 on Professional, unlimited on Business | Companies, people and opportunities on every plan |
-| Sales tracking | From Professional | Pipeline board on every plan, forecast on Pro |
-| Finding new leads | Fills in details for people you add | Lead lists with 750 verified contacts a seat each month on Email, 1,000 on Multichannel and 1,500 on Pro |
-| Sending email | Bulk email from Professional, email series on Business | Unlimited outreach emails on every plan, plus LinkedIn, included from Multichannel |
-| Calls | Connects to JustCall and RingCentral, from Professional | Notes, action items and key quotes from Meet, Zoom and Teams, on Pro |
-| AI | Writes and rewrites emails, from Professional | Finds leads and drafts emails on every plan, and sums up calls on Pro |
+| Contacts | 2,500 on Basic, 15,000 on Professional, unlimited on Business | Companies, people and opportunities |
+| Sales tracking | From Professional | Pipeline board and forecast, included |
+| Finding new leads | Fills in details for people you add | Lead lists with 500 verified contacts a seat each month |
+| Sending email | Bulk email from Professional, email series on Business | Unlimited outreach emails, plus LinkedIn with one account a seat |
+| Calls | Connects to JustCall and RingCentral, from Professional | Notes, action items and key quotes from Meet, Zoom and Teams |
+| AI | Writes and rewrites emails, from Professional | Finds leads, drafts emails and sums up calls, with 1,000 AI credits a seat each month |
 | Client projects | Yes, on every plan | No, but you can build custom objects and fields |
 | Connects to | Zapier on every plan. Slack, QuickBooks, DocuSign and an API from Professional | MCP for Claude, ChatGPT and Cursor, plus a REST API with webhooks |
 
@@ -159,7 +159,7 @@ Both tools save your emails for you. In Copper, a person then moves the deal alo
 
 ![A Copper pipeline board with Discovery Call Booked, Demo and Negotiation stages, deal cards with company, contact and value, and a Pipeline card flags panel with High Value and Slipping flags turned on](/assets/blog/copper-crm-review/copper-pipeline.webp "A pipeline board with card flags. Image: Copper help center")
 
-In Omniscient, Otto suggests the update itself, on Pro. If a client mentions a budget and a deadline on a call, you'd see something like this:
+In Omniscient, Otto suggests the update itself. If a client mentions a budget and a deadline on a call, you'd see something like this:
 
 ```graphic
 kind: quote
@@ -184,13 +184,13 @@ Copper's AI email tools help with writing, and they start on Professional. They 
 
 For a team that sends a lot of similar emails, that may be all the AI you need.
 
-Otto does a wider set of jobs, because he can read your team's whole history with a client. That shared memory is called [Omniscience](/product/omniscience/). On Pro, you can ask "What did we say was included in the price?" and get the answer with the exact words and the date. It's especially handy when a client calls with a question about something a coworker agreed to.
+Otto does a wider set of jobs, because he can read your team's whole history with a client. That shared memory is called [Omniscience](/product/omniscience/). You can ask "What did we say was included in the price?" and get the answer with the exact words and the date. It's especially handy when a client calls with a question about something a coworker agreed to.
 
 The same facts appear on the client's page, each with the sentence it came from:
 
 ![The Lumen Health record in Omniscient with Otto's brief at the top and three facts ringed, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "A client record with the words behind each fact")
 
-You can also teach Otto how your business works. [Skills](/product/skills/), on Pro, are steps he follows for jobs you repeat, such as wrapping up a call. [Knowledge](/product/knowledge/) holds your prices and past projects, so his drafts use the right details.
+You can also teach Otto how your business works. [Skills](/product/skills/) are steps he follows for jobs you repeat, such as wrapping up a call. [Knowledge](/product/knowledge/) holds your prices and past projects, so his drafts use the right details.
 
 ### Who you're emailing
 
@@ -212,18 +212,18 @@ Copper Basic has the lowest price here, at $23 a seat. Before you choose it, che
 
 Basic's pipelines come ["without Sales Tracking"](https://support.copper.com/en/articles/9533612-working-with-new-pipelines). You can move a deal through its stages, but you can't mark it as won or lost, and you can't see what each stage is worth. Both of those start on Professional, at $59.
 
-If you need sales tracking, the closest comparison is Copper Professional and Omniscient Email:
+If you need sales tracking, the closest comparison is Copper Professional and Omniscient, which cost the same:
 
 ```graphic
 kind: cols
-# What $59 and $39 a seat buy
+# What $59 a seat buys
 col: {copper.com} Copper Professional, $59 | [~ For clients you have]
 + Each client's record inside Gmail
 + Won, Lost and what each stage is worth
 + One email to all your past clients
 - You find the new contacts yourself
-col: {tryomniscient.com} Omniscient Email, $39 | [+ For clients you need]
-+ 750 verified contacts a month per seat
+col: {tryomniscient.com} Omniscient, $59 | [+ For clients you need]
++ 500 verified contacts a month per seat
 + A pipeline board, and custom objects and fields
 + Unlimited outreach emails, drafted by Otto
 - No bulk marketing email, and no pipeline board inside Gmail
@@ -235,30 +235,27 @@ Prices are from each vendor's site in December 2026.
 
 | | Copper | Omniscient |
 |---|---|---|
-| First paid plan | Basic, $23 per seat a month billed yearly | Email, $39 per seat a month billed yearly |
-| Second paid plan | Professional, $59 per seat a month billed yearly | Multichannel, $79 per seat a month billed yearly |
-| Third paid plan | Business, $99 per seat a month billed yearly | Pro, $139 per seat a month billed yearly |
-| Above that | None | Enterprise, custom price |
-| Monthly billing | Basic $29, Professional $69 and Business $134 per seat | Email $47, Multichannel $95 and Pro $167 per seat |
-| Extras | Personal onboarding for eligible yearly Professional and Business plans | Extra verified contacts at 4 cents each, or 3 cents on Pro |
-| Trial | 14 days free, no credit card | 14 days of Pro free, no credit card |
+| Billed yearly | Basic $23, Professional $59 and Business $99 per seat a month | One plan, $59 per seat a month |
+| Billed monthly | Basic $29, Professional $69 and Business $134 per seat | $71 per seat |
+| Extras | Personal onboarding for eligible yearly Professional and Business plans | Extra verified contacts at 4 cents each, AI credits at 1 cent each, and LinkedIn accounts at $25 a month each |
+| Trial | 14 days free, no credit card | 14 days of every feature free, no credit card |
 
-![Copper and Omniscient prices per seat a month, billed yearly. Copper: Basic $23, Professional $59 and Business $99. Omniscient: Email $39, Multichannel $79, Pro $139 and Enterprise at a custom price](pricing.svg)
+![Copper and Omniscient prices per seat a month, billed yearly. Copper: Basic $23, Professional $59 and Business $99. Omniscient: one plan at $59](pricing.svg)
 
 ### What a team of five pays
 
 On yearly billing, five people would pay this every month:
 
 - **Copper:** $115 on Basic, $295 on Professional, or $495 on Business
-- **Omniscient:** $195 on Email, $395 on Multichannel, or $695 on Pro
+- **Omniscient:** $295, with every feature
 
-![What a team of 5 users pays a month on yearly billing: Copper Basic $115, Professional $295 and Business $495; Omniscient Email $195, Multichannel $395 and Pro $695](team-cost.svg)
+![What a team of 5 users pays a month on yearly billing: Copper Basic $115, Professional $295 and Business $495; Omniscient $295](team-cost.svg)
 
-For a pipeline with sales tracking, Omniscient Email costs $100 a month less than Copper Professional. This board is on every Omniscient plan:
+For a pipeline with sales tracking, Omniscient and Copper Professional cost the same. This is Omniscient's board:
 
 ![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board")
 
-Call notes, meeting briefs and the forecast are on Pro, which costs more than any Copper plan. For five people, it's $500 a month more than Email. That's easier to justify if your team has client calls most days, because everyone saves the time they'd spend on notes.
+Call notes, meeting briefs, the forecast and automatic follow-ups are all included in that price. In Copper, the email series that sends follow-ups is on Business, which costs five people $200 a month more than Omniscient.
 
 If you only need organized contacts and client projects, Copper Basic is the better value of the two. Copper's prices are in US dollars before tax, and the [Copper pricing guide](/blog/copper-crm-pricing/) explains everything that Basic leaves out.
 
@@ -301,9 +298,9 @@ A simple way to decide is to look at where your last five clients came from.
 
 - You need to meet people outside your network
 - Some of your team uses Outlook
-- You often have to check what a client said on a call, which is on Pro
+- You often have to check what a client said on a call
 
-In short, Copper is the better fit for keeping clients, and Omniscient is the better fit for finding them. If you go with Omniscient, begin with Email at $39, and move up only when you need the call notes.
+In short, Copper is the better fit for keeping clients, and Omniscient is the better fit for finding them. If you go with Omniscient, there's one plan at $59 a seat, so call notes are included from the start.
 
 Both have a 14-day free trial with no credit card. Try starting them on the same Monday with the same few clients, and see which one your team still opens in the second week.
 
@@ -311,15 +308,15 @@ To look further, compare more [Copper alternatives](/blog/copper-crm-alternative
 
 ```faq
 Q: What is the main difference between Omniscient and Copper?
-A: Copper works inside Gmail and Google Calendar, and it's great for keeping existing clients and projects organized. Omniscient is a separate app that helps you find new clients. Its AI agent, Otto, builds lead lists on every plan. On Pro, he also takes notes from your calls and suggests changes to your deals.
+A: Copper works inside Gmail and Google Calendar, and it's great for keeping existing clients and projects organized. Omniscient is a separate app that helps you find new clients. Its AI agent, Otto, builds lead lists, takes notes from your calls and suggests changes to your deals.
 Q: Is Omniscient cheaper than Copper?
-A: It depends on what you need. Copper Basic has the lowest price, at $23 a seat a month compared with $39 for Omniscient Email, both billed yearly. Basic can't track won and lost deals, though. For that you'd need Copper Professional at $59, so Omniscient costs less. If you want call notes, Omniscient Pro at $139 costs more than Copper Business at $99.
+A: It depends on the Copper plan you need. Copper Basic is cheaper, at $23 a seat a month compared with $59 for Omniscient, both billed yearly. Basic can't track won and lost deals, though. For that you'd need Copper Professional, which is also $59. If you want automated follow-ups, Omniscient costs less, because Copper has them on Business at $99.
 Q: Does Omniscient work with Gmail like Copper does?
 A: Partly. Omniscient syncs with Gmail and Outlook, and its Chrome extension shows people and their deals beside an email in Gmail. The pipeline board and everything else are in its own app. If your team wants the whole CRM inside Gmail, choose Copper.
 Q: Can you move your data from Copper to Omniscient?
 A: Yes. Export your contacts, companies and deals from Copper, then import the files. Omniscient merges the duplicates for you, and you can undo any merge that looks wrong. Keep Copper running until you've checked that everything came over.
 Q: Which CRM is better for finding new customers?
-A: Omniscient. Every plan comes with lead lists and verified work emails, and Otto drafts the follow-ups. Copper is the better pick if your job is mostly looking after clients you already have.
+A: Omniscient. Every seat comes with lead lists and verified work emails, and Otto drafts the follow-ups. Copper is the better pick if your job is mostly looking after clients you already have.
 ```
 
 ```cta

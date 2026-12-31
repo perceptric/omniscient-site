@@ -51,7 +51,7 @@ Here are the best CRMs for coaches, with the monthly price for one person:
 ```tools
 Tool | Domain | Best for | Booking page | Price for one coach
 Capsule | capsulecrm.com | A free and simple start | Not listed | [$0](https://capsulecrm.com/pricing/)
-Omniscient | tryomniscient.com | Finding clients and following up | No | [$39 or $139/month](/pricing/)
+Omniscient | tryomniscient.com | Finding clients and following up | No | [$59/month](/pricing/)
 Bigin | zoho.com | Bookings and forms on a free plan | Yes | [$0](https://www.bigin.com/pricing.html)
 HubSpot | hubspot.com | Coaches who write or speak | Yes | [$0 or $20/month](https://www.hubspot.com/products/sales)
 folk | folk.app | Clients who come by introduction | Not listed | [$24/month](https://www.folk.app/pricing)
@@ -102,11 +102,11 @@ Capsule is a good place to begin if you've never used a CRM. If you work alone, 
 ### 2. Omniscient
 
 - **Best for:** Business and executive coaches who want more clients
-- **Pricing:** $39 a month billed yearly, or $139 with call notes and follow-up drafts
+- **Pricing:** $59 a month billed yearly, with every feature
 
 [Omniscient](/) is an agentic CRM for people who sell to businesses. It finds potential clients, keeps your emails and meetings on one record per person, and helps you follow up.
 
-On Pro, it reads the transcript from your Zoom, Google Meet or Teams call and writes the notes. They cover what the person said, what you learned and what you promised to do:
+It reads the transcript from your Zoom, Google Meet or Teams call and writes the notes. They cover what the person said, what you learned and what you promised to do:
 
 ![Call notes in Omniscient with a summary, next steps and quotes](/assets/blog/product/call-notes.webp "Notes from a call, with next steps and quotes")
 
@@ -140,18 +140,17 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Follow-ups based on the call:** On Pro, drafts use what the person told you, which saves writing time after a busy day.
-- **Finds clients for you:** Lead lists with verified emails are on every plan, and most CRMs here don't have them.
-- **Full trial:** The 14 days include everything in Pro, and you don't need a card.
+- **Follow-ups based on the call:** Drafts use what the person told you, which saves writing time after a busy day.
+- **Finds clients for you:** Lead lists with verified emails are included, and most CRMs here don't have them.
+- **Full trial:** The 14 days include every feature, and you don't need a card.
 
 **Cons**
 
 - **No coaching admin:** There's no booking page, packages or payments.
-- **Call notes need Pro:** Notes and follow-up drafts cost $139 a month.
 - **Made for selling to businesses:** The lead search won't help a life coach find private clients.
-- **No free plan:** After the trial, the lowest price is $39 a month.
+- **No free plan:** After the trial, it costs $59 a month.
 
-Omniscient suits coaches who work with leaders or teams and want a steady flow of new conversations. One person pays $39 a month to find and email prospects, or $139 with call notes. Life coaches, and anyone just starting out, will be better served by Capsule or Bigin.
+Omniscient suits coaches who work with leaders or teams and want a steady flow of new conversations. One person pays $59 a month to find and email prospects, with call notes included. Life coaches, and anyone just starting out, will be better served by Capsule or Bigin.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-coaches&start=crm

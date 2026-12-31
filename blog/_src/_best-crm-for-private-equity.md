@@ -54,7 +54,7 @@ This table compares the nine on sourcing and yearly cost:
 ```tools
 Tool | Domain | Best for | Finds companies for you | Price for 8 people
 Affinity | affinity.co | Firms that get deals through relationships | Suggestions, from Advanced | [$16,000/year](https://www.affinity.co/pricing)
-Omniscient | tryomniscient.com | Finding owners yourself | Yes | [$3,744/year on Email](/pricing/)
+Omniscient | tryomniscient.com | Finding owners yourself | Yes | [$5,664/year](/pricing/)
 Attio | attio.com | Firms that like to build | Not listed | [$7,836/year on Pro](https://attio.com/pricing)
 Salesforce | salesforce.com | Firms with several funds | Not listed | [$9,600/year](https://www.salesforce.com/sales/pricing/)
 Dynamics 365 Sales | microsoft.com | Microsoft firms | Not listed | [$6,240/year](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
@@ -105,7 +105,7 @@ Affinity is the first choice if bankers bring you most of your deals and the bud
 ### 2. Omniscient
 
 - **Best for:** Firms that want to reach owners directly
-- **Pricing:** [Starts at $39 per seat a month](/pricing/), billed yearly. Pro is $139
+- **Pricing:** [$59 per seat a month](/pricing/), billed yearly
 
 [Omniscient](/) is an agentic CRM for B2B teams, and in private equity its main strength is sourcing. It helps you find and contact owners before a sale process starts, when there's less competition.
 
@@ -144,18 +144,17 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Sourcing and tracking together:** You can find owners, write to them and manage the deal in one tool.
-- **Contacts included:** Each seat has 750 verified contacts a month on the first plan.
-- **Searchable deal history:** On Pro, you can ask why you passed on a company and see the email behind the answer.
+- **Contacts included:** Each seat has 500 verified contacts a month.
+- **Searchable deal history:** You can ask why you passed on a company and see the email behind the answer.
 
 **Cons**
 
 - **No fund tools:** It has no fund accounting and no investor portal, so you'd keep separate software for those.
-- **Limited deal privacy:** Roles and field permissions are on Enterprise, and there's no formal wall between deal teams.
+- **Limited deal privacy:** Roles and field permissions are included, but there's no formal wall between deal teams.
 - **No SOC 2 report listed:** SOC 2 is an outside auditor's report on how a company protects customer data. Omniscient's [security page](/security/) doesn't mention one, so ask about it if your investors or compliance team expect to see one.
-- **Meeting features need Pro:** Call notes and briefs aren't on the $39 plan.
 - **Shorter track record:** It's newer than Affinity and Salesforce, and it isn't built only for private capital.
 
-Omniscient is a good choice if you want to generate your own deals. Eight people pay $3,744 a year on Email, which covers finding and writing to owners, or $13,344 on Pro. If all of your deals come from bankers, Affinity is designed more closely around that work.
+Omniscient is a good choice if you want to generate your own deals. Eight people pay $5,664 a year, which covers finding and writing to owners as well as call notes and briefs. If all of your deals come from bankers, Affinity is designed more closely around that work.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-private-equity&start=crm
@@ -429,7 +428,7 @@ Owners can usually tell whether you've read about their company or only about it
 - Who else in the family works there
 - One question that isn't about money
 
-You can prepare that by hand. On Omniscient's Pro plan, a page like this is created before each meeting:
+You can prepare that by hand. In Omniscient, a page like this is created before each meeting:
 
 ![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "Why you're meeting, who's coming, and three things to ask")
 

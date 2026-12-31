@@ -59,7 +59,7 @@ Here's the full list, with what a team of five would pay each month:
 Tool | Domain | Best for | Handy for real estate | Price for 5 people
 HubSpot | hubspot.com | Agents with their own website | Forms and booking links | [$100/month](https://www.hubspot.com/products/sales)
 Pipedrive | pipedrive.com | Teams with lots of showings | A map of contacts near you | [See Pipedrive](https://www.pipedrive.com/en/pricing)
-Omniscient | tryomniscient.com | Commercial property and investors | Emails and WhatsApp in one place | [$195/month](/pricing/)
+Omniscient | tryomniscient.com | Commercial property and investors | Emails and WhatsApp in one place | [$295/month](/pricing/)
 Close | close.com | Calling new leads right away | Calls and texts built in | [$175/month plus calls](https://www.close.com/pricing)
 Nutshell | nutshell.com | Catching website visitors | A landing page for each property | [$65/month](https://www.nutshell.com/pricing)
 Less Annoying CRM | lessannoyingcrm.com | Solo agents | A daily list of who to call | [$75/month plus tax](https://www.lessannoyingcrm.com/pricing)
@@ -138,7 +138,7 @@ Pipedrive is the strongest choice here for a busy team that's often on the road.
 ### 3. Omniscient
 
 - **Best for:** Commercial property, investors, and agencies that rely on referrals
-- **Pricing:** [From $39 per seat a month](/pricing/), billed yearly. Pro is $139
+- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with every feature
 
 [Omniscient](/) is an agentic CRM for B2B teams, and in real estate it suits commercial work best. You might handle ten deals a year there, each involving a landlord, a tenant and their lawyers, with conversations spread over many months.
 
@@ -175,17 +175,17 @@ Here are Omniscient's main features:
 **Pros**
 
 - **One history per person:** Emails, meetings and WhatsApp chats are kept together.
-- **Your own record types:** You can add properties or units on every plan.
-- **Finds commercial buyers:** Lead search is included from the first plan.
+- **Your own record types:** You can add properties or units.
+- **Finds commercial buyers:** Lead search is included with every seat.
 
 **Cons**
 
 - **Not made for home sales:** It doesn't list homes or help you run open houses.
 - **No phone dialer:** If you respond to leads by calling, Close is a better fit.
-- **Meeting tools need Pro:** Call notes and briefs cost $100 more per seat than Email.
+- **A high price for a simple contact list:** Omniscient and Copper have the highest listed prices in the table, at $295 for five people.
 - **Shorter track record:** It's newer than most CRMs on this list.
 
-Omniscient suits teams with a small number of large, slow deals. Five people pay $195 a month on Email. If you sell family homes and most of your leads come from portals, a tool made for agents will serve you much better.
+Omniscient suits teams with a small number of large, slow deals. Five people pay $295 a month. If you sell family homes and most of your leads come from portals, a tool made for agents will serve you much better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-real-estate&start=crm
@@ -363,7 +363,7 @@ Here are Copper's main features:
 - **Contact limit:** Professional stops at 15,000.
 - **Made for Google:** An office that uses Outlook would lose the main benefit.
 
-Copper is a comfortable choice for a team on Google Workspace. Five people pay $295 a month on Professional, which is the highest of the prices listed here. If you don't need the Gmail integration, Pipedrive or Nutshell will cover similar ground.
+Copper is a comfortable choice for a team on Google Workspace. Five people pay $295 a month on Professional, which ties with Omniscient for the highest of the prices listed here. If you don't need the Gmail integration, Pipedrive or Nutshell will cover similar ground.
 
 ### 9. Salesforce
 

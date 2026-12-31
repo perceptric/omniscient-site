@@ -131,7 +131,7 @@ This takes about five minutes to write. It saves time on both sides, because you
 
 You may already have what you need. If your sales calls from the last six months are saved, there could be dozens of conversations to learn from.
 
-In [Omniscient](/product/ask-ai/), you can ask "What do housekeeping managers complain about most?" or "What almost stopped people from buying?" The answers come with quotes, so you can copy your customers' own words into the persona. Asking about customers starts on the Pro plan.
+In [Omniscient](/product/ask-ai/), you can ask "What do housekeeping managers complain about most?" or "What almost stopped people from buying?" The answers come with quotes, so you can copy your customers' own words into the persona.
 
 It's still worth talking with two or three people afterwards. On a sales call, buyers tend to hold some things back, such as what their boss thinks or how close they came to choosing someone else.
 

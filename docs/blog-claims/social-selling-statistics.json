@@ -71,9 +71,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Side panel on LinkedIn profiles shows CRM status and saves people in one click; LinkedIn steps wait in To do or go out from your own account from Multichannel",
+      "claim": "Side panel on LinkedIn profiles shows CRM status and saves people in one click; LinkedIn steps wait in To do or go out from your own account, with one LinkedIn account included per seat",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/chrome-extension/ and https://tryomniscient.com/product/outreach/"
+      "evidence": "https://tryomniscient.com/product/chrome-extension/ and https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html)"
     }
   ]
 }

@@ -146,7 +146,7 @@ Sales Navigator is LinkedIn's paid search tool for sellers. It can filter compan
 
 ![Asking Omniscient for a list of leads by role, place and company size](/assets/blog/product/otto-find-leads.webp "Describe the company size you want in Omniscient, and it builds the list")
 
-Plans start at $39 a seat a month, billed yearly. It suits teams that want company data, outreach and deals in one system. If you only need to check a few companies a month, the free sources above are enough.
+It costs $59 a seat a month, billed yearly. It suits teams that want company data, outreach and deals in one system. If you only need to check a few companies a month, the free sources above are enough.
 
 Company size is an estimate for most private firms, and that applies to every tool, Omniscient included. Use the figure to filter your list, and check the companies that matter most by hand.
 

@@ -29,9 +29,9 @@
     },
     {
       "id": "omniscient-review",
-      "claim": "Deal reviews show what's going well on a deal, what's missing and what to do next, from real calls; on Pro",
+      "claim": "Deal reviews show what's going well on a deal, what's missing and what to do next, from real calls; included in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
     },
     {
       "id": "omniscient-board",
@@ -47,9 +47,9 @@
     },
     {
       "id": "omniscient-price",
-      "claim": "Pipeline board, email sync and custom fields on every plan from $39 a seat a month billed yearly; deal updates and deal reviews on Pro at $139 billed yearly",
+      "claim": "$59 a seat a month billed yearly, with the pipeline board, email sync, custom fields, call notes, deal updates and deal reviews included",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ (docs/omniscient-description.md, read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
     }
   ]
 }

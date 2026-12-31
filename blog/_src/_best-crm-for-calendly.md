@@ -102,7 +102,7 @@ HubSpot is the best choice if your priority is having every booking recorded cor
 ### 2. Omniscient
 
 - **Best for:** Teams that want to be prepared for the call and follow up afterwards
-- **Pricing:** Starts at $39 per seat a month, billed yearly. Meeting briefs and call notes are on Pro, at $139
+- **Pricing:** $59 per seat a month, billed yearly, with every feature
 
 [Omniscient](/) is an agentic CRM for B2B sales, and it reaches Calendly through your calendar. Calendly adds the booking to Google Calendar or Outlook, and Omniscient syncs with that calendar. There's no direct Calendly connection.
 
@@ -114,7 +114,7 @@ The brief is a one-page summary of who you're meeting, what their company does a
 
 ![A meeting brief in Omniscient with who is coming, their company and past conversations](/assets/blog/product/meeting-prep.webp "A meeting brief, ready before the call")
 
-After the call, Pro gives you notes, suggested changes to the deal and a draft follow-up email. If you'd like to look someone up yourself, open their LinkedIn profile and the Chrome extension shows your team's history with them.
+After the call, you get notes, suggested changes to the deal and a draft follow-up email. If you'd like to look someone up yourself, open their LinkedIn profile and the Chrome extension shows your team's history with them.
 
 ![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "A contact's record beside their LinkedIn profile")
 
@@ -143,17 +143,16 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Nothing extra to connect:** Bookings arrive through the calendar you already sync, so Zapier isn't needed.
-- **Preparation and follow-up in one tool:** Pro gives you a brief before the call, then notes and a draft email after it.
-- **Helps fill your calendar:** Lead lists and email outreach are on every plan, so you can bring in more bookings as well.
+- **Preparation and follow-up in one tool:** You get a brief before the call, then notes and a draft email after it.
+- **Helps fill your calendar:** Lead lists and email outreach come with every seat, so you can bring in more bookings as well.
 
 **Cons**
 
 - **No direct Calendly connection:** You rely on the calendar event for the details.
 - **Booking answers don't fill in fields:** If you report on those answers, this will be a problem.
-- **Briefs and notes need Pro:** The $39 plan syncs the meeting but doesn't write it up.
-- **No free plan:** You get a 14-day trial, then pay per seat.
+- **No free plan:** You get a 14-day trial, then pay $59 a seat.
 
-Choose Omniscient if the time before and after the call is where you lose deals. Three seats cost $117 a month on Email or $417 on Pro. If you need every form answer in its own field, HubSpot, Close or Salesforce will suit you better.
+Choose Omniscient if the time before and after the call is where you lose deals. Three seats cost $177 a month. If you need every form answer in its own field, HubSpot, Close or Salesforce will suit you better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-calendly&start=crm
@@ -464,7 +463,7 @@ HubSpot is the best starting point for most people. You can begin on the free pl
 
 Choose Close if you arrange most calls by phone and text. Choose Nutshell if you're a small team and want someone else to set up the connection.
 
-If bookings are already recorded well and you'd like to be better prepared, look at [Omniscient](/) on Pro, which covers the brief, the notes and the follow-up.
+If bookings are already recorded well and you'd like to be better prepared, look at [Omniscient](/), which covers the brief, the notes and the follow-up.
 
 Once you've picked one, run the five test bookings above with your real booking page. You'll know within an hour whether it handles your calls the way you need. Good luck with the setup!
 

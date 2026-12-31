@@ -34,7 +34,7 @@ This table shows what one person pays each month, on yearly billing where it's o
 
 ```tools
 Tool | Domain | Best for | One person pays | Watch out for
-Omniscient | tryomniscient.com | Finding new clients | [$39/month](/pricing/) | No free plan
+Omniscient | tryomniscient.com | Finding new clients | [$59/month](/pricing/) | No free plan
 folk | folk.app | Consultants with a big network | [$24/month](https://www.folk.app/pricing) | Deals need Premium
 HubSpot | hubspot.com | Consultants who publish content | [$0](https://www.hubspot.com/products/sales) | Many features to navigate
 Less Annoying CRM | lessannoyingcrm.com | Keeping it simple | [$15/month](https://www.lessannoyingcrm.com/pricing) | No lead finding
@@ -48,7 +48,7 @@ Clarify | clarify.ai | Meeting notes | [$0](https://www.clarify.ai/pricing) | 1,
 ### 1. Omniscient
 
 - **Best for:** Consultants who need a steady flow of new clients
-- **Pricing:** $39 a month for one person, billed yearly. Call notes are on Pro, at $139
+- **Pricing:** $59 a month for one person, billed yearly, with every feature
 
 [Omniscient](/) is an agentic CRM that helps you find clients as well as keep track of them. Say you're a supply chain consultant. You could type "operations directors at food manufacturers with 100 to 500 people in the Midwest" and get a list of people with their work emails.
 
@@ -56,7 +56,7 @@ You pick the ones who look like a good fit, and Otto, its AI agent, drafts a sho
 
 ![A list of matching people in Omniscient after a request in plain words, with names, titles and companies](/assets/blog/product/otto-find-leads.webp "You pick who's worth a message")
 
-On Pro, it also keeps what your clients tell you. If someone asks you to get back in touch after a budget round, that's saved on their record along with their exact words.
+It also keeps what your clients tell you. If someone asks you to get back in touch after a budget round, that's saved on their record along with their exact words.
 
 ![Facts about a customer in Omniscient, each shown with the sentence from the email or call it came from](/assets/blog/product/facts-with-quotes.webp "What the client said, saved with the quote")
 
@@ -88,16 +88,16 @@ Here are Omniscient's main features:
 
 - **Finds people who match your ideal client:** You describe them in a sentence, and there's no separate database to buy.
 - **A head start on outreach:** The first email is drafted for you, which helps if you find prospecting hard to begin.
-- **Enough contacts for one person:** The first plan includes 750 verified ones a month.
-- **A record of what clients said:** On Pro, you can check the quote behind a date or a request.
+- **Enough contacts for one person:** The price includes 500 verified ones a month.
+- **A record of what clients said:** You can check the quote behind a date or a request.
 
 **Cons**
 
-- **No free plan:** After the 14-day trial, you pay from $39 a month.
+- **No free plan:** After the 14-day trial, you pay $59 a month.
 - **No invoicing or time tracking:** You'll still need another tool for billing.
-- **Call notes are on Pro:** That's $100 a month more for a solo consultant.
+- **The highest starting price here:** Every other tool in the table costs less for one person.
 
-Omniscient is worth paying for when you need more clients than your network brings in. If your work comes from past clients and referrals, and you're happy with that, folk or Dex will cost less and suit you better. You can compare [all of its plans here](/pricing/).
+Omniscient is worth paying for when you need more clients than your network brings in. If your work comes from past clients and referrals, and you're happy with that, folk or Dex will cost less and suit you better. You can see [what's included here](/pricing/).
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-consultants&start=crm
@@ -348,7 +348,7 @@ Here are Streak's main features:
 
 **Cons**
 
-- **Expensive for one person:** [$49 a month](https://www.streak.com/pricing) is the highest first price on this list.
+- **Expensive for one person:** [$49 a month](https://www.streak.com/pricing) is one of the highest first prices on this list.
 - **The free plan has no pipelines:** It includes email tools only.
 - **Gmail only:** It won't work with Outlook.
 

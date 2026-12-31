@@ -436,15 +436,15 @@
     },
     {
       "id": "omni-plans",
-      "claim": "Omniscient: Email $39 billed yearly or $47 monthly, 750 verified contacts, pipeline board; Multichannel $79 or $95, 1,000 contacts, 1 LinkedIn account; Pro $139 or $167, 1,500 contacts, call notes, briefs, deal updates, forecast and Ask Otto; Enterprise custom price; unlimited emails; 14-day trial of Pro, no card; monthly costs about 20% more",
+      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents, with unlimited outreach emails and mailboxes. Extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each. 14-day trial of every feature with 300 verified contacts, no card; no free plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omni-team",
-      "claim": "Five Omniscient seats cost $195, $395 or $695 a month billed yearly",
+      "claim": "Five Omniscient seats cost $295 a month billed yearly",
       "status": "math",
-      "evidence": "5 x $39, 5 x $79, 5 x $139"
+      "evidence": "5 x $59"
     },
     {
       "id": "team",
@@ -490,9 +490,9 @@
     },
     {
       "id": "omni-team-of-4",
-      "claim": "Four Omniscient seats cost $156 a month, $1,872 a year on Email, or $556 a month, $6,672 a year on Pro",
+      "claim": "Four Omniscient seats cost $236 a month, or $2,832 a year, billed yearly",
       "status": "math",
-      "evidence": "4 x $39, 12 x $156; 4 x $139, 12 x $556"
+      "evidence": "4 x $59 = $236; 12 x $236 = $2,832"
     },
     {
       "id": "graphic-math-1",
@@ -514,9 +514,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list and plan: one plan with everything in the list; 500 verified contacts, 1,000 AI credits, 1 LinkedIn account and 2 AI agents per seat; about 100 apps; LinkedIn automation, call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors included",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omniscient-extension",

@@ -35,9 +35,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Notes from Zoom, Google Meet and Teams transcripts with quotes, and a brief before the next call, from the Pro plan",
+      "claim": "Notes from Zoom, Google Meet and Teams transcripts with quotes, and a brief before the next call, included in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/meetings/ and docs/omniscient-description.md"
+      "evidence": "https://tryomniscient.com/product/meetings/ and docs/omniscient-description.md and https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html)"
     },
     {
       "id": "stages",

@@ -183,7 +183,7 @@ Three habits make them easier to use:
 
 If your calls happen on Zoom, Google Meet or Teams, software can write most of the note for you.
 
-[Omniscient](/product/calls-email-intelligence/) is an agentic CRM for the whole sales motion. For calls, it reads the transcript those apps create and saves a summary, action items and the buyer's key quotes on the deal. It also suggests the next step and any change to the stage or amount. It works with notetakers such as Fathom and Fireflies, and you can upload a recording. Call notes start on the [Pro plan](/pricing/).
+[Omniscient](/product/calls-email-intelligence/) is an agentic CRM for the whole sales motion. For calls, it reads the transcript those apps create and saves a summary, action items and the buyer's key quotes on the deal. It also suggests the next step and any change to the stage or amount. It works with notetakers such as Fathom and Fireflies, and you can upload a recording. Call notes are included in its [one plan](/pricing/).
 
 ![Call notes on a deal in Omniscient: a short summary, what we learned and next steps with names](/assets/blog/product/call-notes.webp "Call notes saved on the deal in Omniscient")
 

@@ -85,7 +85,7 @@ Twenty | twenty.com | Open source | [$9/user/month](https://twenty.com/pricing) 
 ### 1. Omniscient
 
 - **Best for:** B2B teams that find and contact new customers
-- **Pricing:** Starts at $39 per seat a month, billed yearly. Multichannel, with LinkedIn, is $79, and Pro, with call notes and the forecast, is $139
+- **Pricing:** $59 per seat a month, billed yearly, or $71 billed monthly. There's one plan, with every feature
 
 [Omniscient](/) is an agentic CRM, which means an AI agent does part of the work. The agent is called Otto, and it helps from the first list of leads to the closed deal. That lets one product take the place of a lead database, an email tool and a CRM.
 
@@ -97,48 +97,47 @@ The Chrome extension brings the CRM to LinkedIn, Sales Navigator, Gmail, and com
 
 ![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save and one already in the CRM](/assets/blog/product/extension-search-list.webp "Save a page of search results from the side panel")
 
-Once a conversation starts, emails and meetings are added to the right customer. On Pro, Otto writes the notes after a call, drafts the follow-up, and suggests what to change on the deal, with the customer's own words next to it. You can also ask questions such as "what did they say about security?" and get an answer with the quote and the date.
+Once a conversation starts, emails and meetings are added to the right customer. Otto writes the notes after a call, drafts the follow-up, and suggests what to change on the deal, with the customer's own words next to it. You can also ask questions such as "what did they say about security?" and get an answer with the quote and the date.
 
 ![The Omniscient pipeline board, with deals in columns by stage](/assets/blog/product/pipeline-board.webp "Every deal, from the first call to won")
 
 Here are Omniscient's main features:
 
-- **Lead lists:** describe your buyer in a sentence, or filter by title, industry, company size, revenue, and location, on every plan
+- **Lead lists:** describe your buyer in a sentence, or filter by title, industry, company size, revenue, and location
 - **AI agents for leads:** they look for new people around the clock, with 2 per seat
 - **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
-- **Market Signals:** see which companies are hiring for what you sell, on every plan
-- **Chrome extension:** save people and companies, and see their record beside the page, on every plan
-- **Email outreach:** unlimited emails from your own mailboxes, with daily limits and bounce protection, on every plan
+- **Market Signals:** see which companies are hiring for what you sell
+- **Chrome extension:** save people and companies, and see their record beside the page
+- **Email outreach:** unlimited emails from your own mailboxes, with daily limits and bounce protection
 - **Sorted replies:** interested, not interested, and out of office
 - **LinkedIn automation:** connection requests and messages, with one account included per seat
-- **A/B/C testing, opens, and clicks:** from Multichannel
+- **A/B/C testing, opens, and clicks:** try up to three versions of an email and see which one gets replies
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won, or switch to a table, spreadsheet, calendar, or list, on every plan
-- **Custom objects and fields:** track whatever your business needs, with formulas and linked records, on every plan
+- **Pipeline board:** drag deals from the first call to won, or switch to a table, spreadsheet, calendar, or list
+- **Custom objects and fields:** track whatever your business needs, with formulas and linked records
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
 - **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack and Stripe, on every plan
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack and Stripe
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
-- **Permissions, SSO, and audit logs:** on Enterprise
+- **Permissions, SSO, and audit logs:** included in every seat
 
 **Pros**
 
-- **Leads are included:** The first plan has 750 verified contacts per seat every month, and unused ones stay with you.
-- **Extension on every plan:** You can save people from LinkedIn and see their records without paying for a higher plan.
-- **Answers with a source:** On Pro, each answer shows what the customer said and when.
-- **A full trial:** You get all of Pro for 14 days, with 300 verified contacts and no card.
+- **Leads are included:** Each seat has 500 verified contacts every month, and unused ones stay with you.
+- **Extension included:** You can save people from LinkedIn and see their records at no extra cost.
+- **Answers with a source:** Each answer shows what the customer said and when.
+- **A full trial:** You get every feature for 14 days, with 300 verified contacts and no card.
 
 **Cons**
 
-- **Call notes and the forecast are on Pro:** At $139, it costs $100 more per seat than Email.
-- **LinkedIn costs extra on Email:** It's $25 a month per account, or included from Multichannel at $79.
+- **No cheaper plan:** If you only want a simple contact list, $59 a seat may be more than you need.
 - **No built-in phone dialer:** Close is a better fit if your team calls all day.
 - **A younger product:** It has a shorter track record than most of this list, so use the trial on real deals.
 
-Choose Omniscient if finding the next customer is the hard part of your job. Ten people pay $390 a month on Email. If marketing already brings you more leads than you can handle, HubSpot will suit you better. You can compare [the plans here](/pricing/).
+Choose Omniscient if finding the next customer is the hard part of your job. Ten people pay $590 a month. If marketing already brings you more leads than you can handle, HubSpot will suit you better. You can see [what's included here](/pricing/).
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-software&start=crm
@@ -399,7 +398,7 @@ Here are Nutshell's main features:
 - **Open leads are capped:** Foundation holds 100, so you may need Growth, at $25.
 - **Automation starts on Pro:** It costs more than three times the Foundation price.
 
-Nutshell is a friendly first CRM, especially if you'd value a person to talk to during setup. Ten people on Pro pay $420 a month. If your priority is AI that updates deals for you, compare it with Omniscient Pro.
+Nutshell is a friendly first CRM, especially if you'd value a person to talk to during setup. Ten people on Pro pay $420 a month. If your priority is AI that updates deals for you, compare it with Omniscient.
 
 ### 9. monday CRM
 
@@ -649,11 +648,11 @@ The price you see first is for the lowest plan, which rarely includes automated 
 
 This chart shows what ten people would pay each month for the first plan that has it:
 
-![Monthly cost for ten people on the first plan with automated follow-up: monday CRM Pro $280, Omniscient Email $390, Freshsales Pro $390, Nutshell Pro $420, folk Premium $480, Attio Pro $811, Copper Business $990, Close Growth $990, HubSpot Professional $1,000 and Salesforce Pro Suite $1,000](/assets/blog/best-crm-software/ten-people.svg)
+![Monthly cost for ten people on the first plan with automated follow-up: monday CRM Pro $280, Freshsales Pro $390, Nutshell Pro $420, folk Premium $480, Omniscient $590, Attio Pro $811, Copper Business $990, Close Growth $990, HubSpot Professional $1,000 and Salesforce Pro Suite $1,000](/assets/blog/best-crm-software/ten-people.svg)
 
 The step can be large. Freshsales goes from $90 to $390, and HubSpot goes from $200 to as much as $1,000 before onboarding. HubSpot's total is $900 if you pay at its lower Professional rate. Zoho CRM isn't in the chart, but its Standard plan includes follow-up cadences for $140 a month.
 
-Look at costs outside the seat price too. With Close, that's your calls. With a CRM that doesn't include leads, it's the database you'd buy next to it. Omniscient's $390 includes 7,500 verified contacts a month, and extra ones are $0.04 each.
+Look at costs outside the seat price too. With Close, that's your calls. With a CRM that doesn't include leads, it's the database you'd buy next to it. Omniscient's $590 includes 5,000 verified contacts a month, and extra ones are $0.04 each.
 
 ## How to test a CRM in one week
 
@@ -673,7 +672,7 @@ If you only have time for one, choose the fourth. When a coworker can pick up a 
 
 The best CRM is the one your team will still be using in six months, so match it to how you already sell.
 
-Choose Close if you're on the phone all day, HubSpot if marketing brings in your leads, and Less Annoying CRM if you want something simple at a low price. If you sell to other businesses and need to find your next customer, [Omniscient](/) covers that from the first plan.
+Choose Close if you're on the phone all day, HubSpot if marketing brings in your leads, and Less Annoying CRM if you want something simple at a low price. If you sell to other businesses and need to find your next customer, [Omniscient](/) covers that in its one plan.
 
 Once you have two names, run the one-week test above with a coworker. It's a small amount of work that can save you a second move later. Good luck with your search!
 
@@ -691,7 +690,7 @@ A: Pipedrive and Less Annoying CRM. Pipedrive is one drag-and-drop board, and Le
 Q: Is there good free CRM software?
 A: Yes. HubSpot is free for two users, Attio for three seats and Zoho CRM for three users. Check what each free plan leaves out, because automated follow-up usually needs a paid one.
 Q: How much does CRM software cost for ten people?
-A: If you want automated follow-up, it goes from about $140 a month for Zoho CRM Standard to as much as $1,000 for HubSpot or Salesforce. Omniscient Email is $390, billed yearly, and that includes 7,500 verified contacts a month.
+A: If you want automated follow-up, it goes from about $140 a month for Zoho CRM Standard to as much as $1,000 for HubSpot or Salesforce. Omniscient is $590, billed yearly, and that includes 5,000 verified contacts a month.
 Q: How long does it take to set up a CRM?
 A: A small team can connect email and add its live deals in a day. Salesforce and Dynamics 365 take longer, because someone has to set up the fields, permissions and processes first.
 ```

@@ -47,9 +47,9 @@
     },
     {
       "id": "omniscient-price",
-      "claim": "From $39 a seat a month billed yearly with 750 verified contacts; outreach on every plan; A/B/C testing from Multichannel at $79",
+      "claim": "One plan, $59 a seat a month billed yearly, with 500 verified contacts a month, outreach and A/B/C testing included",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ (docs/omniscient-description.md, read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html)"
     }
   ]
 }

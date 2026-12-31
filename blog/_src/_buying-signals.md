@@ -170,11 +170,11 @@ Signals are easy to forget. A question about training that stands out on Tuesday
 
 After each call, write one line about anything the customer asked that relates to life after the purchase. Keep it on their record in your CRM, next to their emails and website visits. A question about brackets may not mean much alone. Together with a new person in copy and three visits in a week, it points clearly to an active project.
 
-[Omniscient](/product/prospecting/) is a CRM that can collect many of these signals for you. It shows which saved contacts have changed jobs, and which companies are hiring for roles that match what you sell. The Pro plan also lists the companies that visited your website:
+[Omniscient](/product/prospecting/) is a CRM that can collect many of these signals for you. It shows which saved contacts have changed jobs, and which companies are hiring for roles that match what you sell. It also lists the companies that visited your website:
 
 ![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "The Visitors page in Omniscient, with the companies that visited and how many pages they viewed")
 
-Pro also goes through your calls and emails and suggests updates to the deal, like a new date or a next step. Each suggestion comes with the customer's own words, so you can check what was said.
+Omniscient also goes through your calls and emails and suggests updates to the deal, like a new date or a next step. Each suggestion comes with the customer's own words, so you can check what was said.
 
 ![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A suggested close date and next step for a deal in Omniscient")
 

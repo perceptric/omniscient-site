@@ -29,9 +29,9 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Meeting notes and briefs start on Omniscient's Pro plan",
+      "claim": "Meeting notes and briefs are included with every Omniscient seat",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ (docs/omniscient-description.md, read 2026-12-29)"
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md, as of 2026-12-31"
     }
   ]
 }

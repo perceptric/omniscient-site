@@ -176,7 +176,7 @@ Add it to the lead's record in your CRM right after the call, while the details 
 
 Use their own words where you can. "Second clinic opens in March, partner handles the money, receptionist has to like it" will tell you much more in three weeks than "9/10, hot".
 
-Some CRMs can take the notes for you. [Omniscient](/product/meetings/) writes notes from Zoom, Google Meet, and Teams calls on its Pro plan. It also picks out the budget, the decision maker, and the timing, and shows you the quote each one came from:
+Some CRMs can take the notes for you. [Omniscient](/product/meetings/) writes notes from Zoom, Google Meet, and Teams calls. It also picks out the budget, the decision maker, and the timing, and shows you the quote each one came from:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Call notes with a summary, what was learned and the next steps")
 

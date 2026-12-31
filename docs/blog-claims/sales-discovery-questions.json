@@ -41,9 +41,9 @@
     },
     {
       "id": "omniscient-facts",
-      "claim": "Budget, decision maker and timing fields fill in from what the buyer said, with the quote, on Pro",
+      "claim": "Budget, decision maker and timing fields fill in from what the buyer said, with the quote",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/meetings/"
+      "evidence": "https://tryomniscient.com/product/meetings/; https://tryomniscient.com/pricing/ and docs/omniscient-description.md, as of 2026-12-31"
     }
   ]
 }

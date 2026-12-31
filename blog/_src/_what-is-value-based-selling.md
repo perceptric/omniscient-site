@@ -136,7 +136,7 @@ Try to change what's included before you change the price. Lowering the price fo
 
 The figures in the table came up at different points in a conversation. Write them down as you hear them, along with who said each one. If you have to fill gaps with industry averages later, your half page will be less convincing.
 
-[Omniscient](/product/meetings/), an agentic CRM, can help with this on its Pro plan. It writes notes from your calls with the exact quotes, so you can open the deal and see "about $900 a month" next to who said it and when. You can also [ask a question](/product/ask-ai/), such as "what did they say the old door costs them?" If you only run a few of these calculations a year, a spreadsheet and careful notes will do the job.
+[Omniscient](/product/meetings/), an agentic CRM, can help with this. It writes notes from your calls with the exact quotes, so you can open the deal and see "about $900 a month" next to who said it and when. You can also [ask a question](/product/ask-ai/), such as "what did they say the old door costs them?" If you only run a few of these calculations a year, a spreadsheet and careful notes will do the job.
 
 ![Facts from calls and emails in Omniscient, each with a quote and a date](/assets/blog/product/facts-with-quotes.webp "Facts from calls and emails in Omniscient, with the quote behind each")
 

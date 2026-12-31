@@ -185,7 +185,7 @@ It's also fine to return to a good topic. Many of your readers won't have seen t
 
 At some point, a reader may ask you to look at their own case. Suggest a call soon, and write down which post brought them to you. After six months, you'll know which topics lead to work.
 
-A spreadsheet is enough if you handle the inquiries yourself. If several people answer them, a CRM makes it easier to share the history. [Omniscient](/) is an agentic CRM for B2B teams: you add the person and note the post, and their emails and call notes are then added to the record. Call notes come with the Pro plan. It doesn't write or schedule LinkedIn posts, so you'd still use LinkedIn itself for that.
+A spreadsheet is enough if you handle the inquiries yourself. If several people answer them, a CRM makes it easier to share the history. [Omniscient](/) is an agentic CRM for B2B teams: you add the person and note the post, and their emails and call notes are then added to the record. It doesn't write or schedule LinkedIn posts, so you'd still use LinkedIn itself for that.
 
 ![A company record in Omniscient with its people, emails and what's been agreed](/assets/blog/product/company-record.webp "A company record with its people, emails and what's been agreed")
 

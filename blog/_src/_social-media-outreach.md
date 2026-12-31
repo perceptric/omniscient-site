@@ -154,7 +154,7 @@ A CRM can keep the history together. [Omniscient](/) lets you store the list, pu
 
 ![A person's list in Omniscient](/assets/blog/product/people-list.webp "A list in Omniscient, with each person's job and company")
 
-It starts at $39 per seat a month, billed yearly. From the Multichannel plan, at $79 per seat a month billed yearly, one LinkedIn account is included, and Omniscient can send the steps from it at a slow daily pace. LinkedIn's rules on automation still apply to your account, so sending by hand is the careful choice for a list of 25.
+It costs $59 per seat a month, billed yearly. One LinkedIn account is included with each seat, and Omniscient can send the steps from it at a slow daily pace. LinkedIn's rules on automation still apply to your account, so sending by hand is the careful choice for a list of 25.
 
 If your main job is answering comments and messages from a large audience, choose a social inbox tool, since it's designed for that.
 

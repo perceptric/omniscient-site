@@ -158,13 +158,13 @@ When you compare tools, check for these basics:
 
 ### Omniscient
 
-[Omniscient](/product/agentic-crm/) is an agentic CRM for B2B teams, and it covers most of that list. Emails and meetings are saved on the deal's timeline on every plan, and you can add custom fields for whatever your business tracks. It also finds new leads and sends outreach, so the whole sale can stay in one system.
+[Omniscient](/product/agentic-crm/) is an agentic CRM for B2B teams, and it covers most of that list. Emails and meetings are saved on the deal's timeline, and you can add custom fields for whatever your business tracks. It finds new leads and sends outreach too, so the whole sale can stay in one system.
 
-The Pro plan adds notes from your calls. After each one, it suggests what to change on the deal, such as a new amount, date or next step, and shows the sentence each suggestion is based on. A deal review then tells you what's going well, what's missing and what to do next. In the example above, that could draw your attention to Marc before April.
+It also writes notes from your calls. After each one, it suggests what to change on the deal, such as a new amount, date or next step, and shows the sentence each suggestion is based on. A deal review then tells you what's going well, what's missing and what to do next. In the example above, that could draw your attention to Marc before April.
 
 ![A deal in Omniscient with its stages, a short summary of where it stands, the next meeting and the activity timeline](/assets/blog/product/deal-brief.webp "A deal page in Omniscient, with a summary built from emails and calls")
 
-The pipeline board and email sync are on every plan, from $39 per seat a month, billed yearly. Call notes, deal updates and deal reviews are on Pro, at $139 per seat a month, billed yearly.
+Omniscient costs $59 per seat a month, billed yearly. That includes the pipeline board, email sync, call notes, deal updates and deal reviews.
 
 Some teams will need something different. If your quotes have hundreds of parts and discount rules, add quoting software beside your CRM. If your team sells by phone all day, look at a CRM with a built-in dialer, such as Close.
 

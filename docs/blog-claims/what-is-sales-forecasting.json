@@ -65,9 +65,9 @@
     },
     {
       "id": "omniscient-pro",
-      "claim": "Call notes, suggested amount, close date and next step with the customer's words, and the forecast are on Pro; 14-day trial, no card",
+      "claim": "Call notes, suggested amount, close date and next step with the customer's words, and the forecast are included at $59 a seat a month billed yearly; 14-day trial, no card",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md"
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31) and docs/omniscient-description.md"
     }
   ]
 }

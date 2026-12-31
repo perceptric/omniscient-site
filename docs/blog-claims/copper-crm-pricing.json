@@ -88,9 +88,9 @@
     },
     {
       "id": "same-price",
-      "claim": "Copper Professional costs $59 a seat, $20 more than Omniscient Email and $10 more than Salesflare Pro",
+      "claim": "Copper Professional costs $59 a seat, the same as Omniscient and $10 more than Salesflare Pro",
       "status": "math",
-      "evidence": "$59-$39; $59-$49"
+      "evidence": "$59-$59; $59-$49; https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "close",
@@ -106,15 +106,15 @@
     },
     {
       "id": "omni-plans",
-      "claim": "Omniscient: Email $39 billed yearly or $47 monthly, 750 verified contacts, pipeline board, unlimited outreach emails; Multichannel $79 or $95, 1,000 contacts, LinkedIn; Pro $139 or $167, 1,500 contacts, call notes, Ask Otto and forecast; Enterprise custom price; extra contacts 4 cents (3 on Pro); 14-day trial of Pro, no card",
+      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Per seat: 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; unlimited outreach emails and mailboxes; contacts and credits are shared by the team and unused ones stay. Extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each. Roles, SSO, SCIM and audit logs are included. 14-day trial of every feature with 300 contacts and 1,000 AI credits, no card; no free plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "omni-team",
-      "claim": "Five Omniscient seats cost $195 on Email, $395 on Multichannel or $695 on Pro a month",
+      "claim": "Five Omniscient seats cost $295 a month billed yearly",
       "status": "math",
-      "evidence": "5 x $39, 5 x $79, 5 x $139"
+      "evidence": "5 x $59; https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "omni-limits",
@@ -142,15 +142,15 @@
     },
     {
       "id": "five-seat-gap",
-      "claim": "Five Omniscient Email seats cost $100 a month less than five Copper Professional seats, billed yearly",
+      "claim": "Five Omniscient seats cost the same as five Copper Professional seats and $200 a month less than five Copper Business seats, billed yearly",
       "status": "math",
-      "evidence": "$295 - $195 = $100; https://www.copper.com/pricing and https://tryomniscient.com/pricing"
+      "evidence": "$295 - $295 = $0; $495 - $295 = $200; https://www.copper.com/pricing and https://tryomniscient.com/pricing/"
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Every feature in the list is included in Omniscient's one plan, with 500 verified contacts a seat a month, 4 cents for each extra one, 2 AI agents and 1 LinkedIn account per seat; about 100 apps",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "omniscient-extension",

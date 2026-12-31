@@ -29,9 +29,9 @@
     },
     {
       "id": "omniscient-pro-limits",
-      "claim": "Asking Otto about customers, call notes and skills start on Pro",
+      "claim": "Asking Otto about customers, call notes and skills are included in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026) and docs/omniscient-description.md"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html) and docs/omniscient-description.md"
     }
   ]
 }

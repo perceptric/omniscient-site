@@ -53,9 +53,9 @@
     },
     {
       "id": "omniscient-pro",
-      "claim": "Asking Otto about customers and suggested updates start on the Pro plan",
+      "claim": "Asking Otto about customers and suggested updates are included; one plan, $59 a seat a month billed yearly",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/, in docs/omniscient-description.md"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html), in docs/omniscient-description.md"
     }
   ]
 }

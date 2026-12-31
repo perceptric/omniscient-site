@@ -2,7 +2,7 @@
  {
   "file": "pricing.svg",
   "svgTitle": "How Lightfield and Omniscient charge",
-  "desc": "How Lightfield and Omniscient charge. Lightfield sells yearly plans through its sales team: Growth for up to 20 seats, with base credits and up to 750,000 records; Enterprise for 21 seats and up, with custom record limits; an extra capture seat costs $200 a month, billed annually. Omniscient, per seat a month billed yearly: Email $39 with 750 verified contacts a month, a pipeline board and unlimited outreach emails; Multichannel $79 with 1,000 contacts and LinkedIn requests and messages; Pro $139 with 1,500 contacts, call notes, deal updates, the forecast and website visitors; Enterprise at a custom price, with SSO and audit logs. From lightfield.com/pricing and tryomniscient.com/pricing, December 2026.",
+  "desc": "How Lightfield and Omniscient charge. Lightfield sells yearly plans through its sales team: Growth for up to 20 seats, with base credits and up to 750,000 records; Enterprise for 21 seats and up, with custom record limits; an extra capture seat costs $200 a month, billed annually. Omniscient, per seat a month billed yearly: one plan at $59 with every feature, including 500 verified contacts and 1,000 AI credits a month, unlimited outreach emails, one LinkedIn account, call notes, deal updates and the forecast. From lightfield.com/pricing and tryomniscient.com/pricing, December 2026.",
   "type": "plans",
   "label": "Pricing",
   "title": "How each one charges",
@@ -32,31 +32,11 @@
     "note": "Billed annually"
    },
    {
-    "name": "Email",
+    "name": "Omniscient",
     "logo": "tryomniscient.com",
-    "price": "$39",
+    "price": "$59",
     "unit": "/ seat",
-    "note": "750 verified contacts a month, pipeline board, unlimited emails"
-   },
-   {
-    "name": "Multichannel",
-    "logo": "tryomniscient.com",
-    "price": "$79",
-    "unit": "/ seat",
-    "note": "1,000 contacts a month, plus LinkedIn requests and messages"
-   },
-   {
-    "name": "Pro",
-    "logo": "tryomniscient.com",
-    "price": "$139",
-    "unit": "/ seat",
-    "note": "1,500 contacts a month, call notes, deal updates and forecast"
-   },
-   {
-    "name": "Enterprise",
-    "logo": "tryomniscient.com",
-    "price": "Custom",
-    "note": "SSO, SCIM, audit logs and unlimited records"
+    "note": "Every feature, 500 verified contacts and 1,000 AI credits a month"
    }
   ],
   "foot": "From lightfield.com/pricing and tryomniscient.com/pricing, December 2026. Omniscient prices are billed yearly."
@@ -64,7 +44,7 @@
  {
   "file": "getting-started.svg",
   "svgTitle": "How you get started with Lightfield and Omniscient",
-  "desc": "How you get started. Lightfield: request a demo, its agent and team move your old CRM data and rebuild your data model, on Enterprise it can run beside Salesforce or HubSpot with a two-way sync, and plans are billed annually. Omniscient: a 14-day free trial of Pro with no credit card, connect your inbox and calendar in minutes, import from HubSpot, Salesforce, Attio or Pipedrive, and pay yearly or monthly.",
+  "desc": "How you get started. Lightfield: request a demo, its agent and team move your old CRM data and rebuild your data model, on Enterprise it can run beside Salesforce or HubSpot with a two-way sync, and plans are billed annually. Omniscient: a 14-day free trial of every feature with no credit card, connect your inbox and calendar in minutes, import from HubSpot, Salesforce, Attio or Pipedrive, and pay yearly or monthly.",
   "type": "compare",
   "label": "Getting started",
   "title": "Your first week with each one",
@@ -98,7 +78,7 @@
     "items": [
      {
       "name": "14-day free trial",
-      "text": "Pro, with 300 verified contacts and no credit card"
+      "text": "Every feature, 300 verified contacts, no credit card"
      },
      {
       "name": "Connect in minutes",
@@ -110,7 +90,7 @@
      },
      {
       "name": "Yearly or monthly",
-      "text": "From $39 a seat, monthly costs about 20% more"
+      "text": "$59 a seat billed yearly, or $71 monthly"
      }
     ]
    }

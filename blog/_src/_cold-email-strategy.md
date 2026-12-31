@@ -173,7 +173,7 @@ For the other 440, use a tool that sends follow-ups and stops when someone repli
 
 ![Otto in Omniscient finding companies that match a description](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from a one-sentence description")
 
-These features are on every plan, from $39 per seat a month, billed yearly, with 750 verified contacts a month. That's more than the 480 roasters in this example need. Testing versions of an email against each other starts on Multichannel, at $79.
+These features are all included at $59 per seat a month, billed yearly, with 500 verified contacts a month. That's more than the 480 roasters in this example need. You can also test up to three versions of an email against each other.
 
 It suits a small team that wants leads, outreach and deals in one system. It has no phone dialer, so if your plan depends on 80 calls a day, [Close](/blog/close-crm-review/) is a better fit.
 

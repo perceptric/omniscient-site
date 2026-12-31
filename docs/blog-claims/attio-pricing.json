@@ -274,15 +274,15 @@
     },
     {
       "id": "omni-plans",
-      "claim": "Omniscient: Email $39 billed yearly or $47 monthly, 750 verified contacts a seat a month, pipeline board and custom objects; Multichannel $79 or $95, 1,000 verified contacts and 1 LinkedIn account; Pro $139 or $167, 1,500 verified contacts, call notes, meeting briefs, deal updates, forecast, deal reviews and Ask Otto; Enterprise at a custom price with SSO and audit logs; unlimited outreach emails on every plan; 14-day trial of Pro, no card; monthly costs about 20% more",
+      "claim": "Omniscient has one plan: $59 a seat a month billed yearly or $71 billed monthly, with every feature. Each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents, with unlimited outreach emails and mailboxes. Extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each. Roles, SSO, SCIM and audit logs are included. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omni-team",
-      "claim": "Five Omniscient seats cost $195, $395 or $695 a month billed yearly",
+      "claim": "Five Omniscient seats cost $295 a month billed yearly",
       "status": "math",
-      "evidence": "5 x $39, 5 x $79, 5 x $139"
+      "evidence": "5 x $59; $59 a seat from https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "attio-plan-limits",
@@ -352,9 +352,9 @@
     },
     {
       "id": "others-team-of-6",
-      "claim": "Six seats: Omniscient $234, $474, $834; Copper Professional $354; Salesflare Pro $294",
+      "claim": "Six seats: Omniscient $354; Copper Professional $354; Salesflare Pro $294",
       "status": "math",
-      "evidence": "6 x 39, 6 x 79, 6 x 139, 6 x 59, 6 x 49"
+      "evidence": "6 x 59, 6 x 59, 6 x 49; $59 a seat from https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "team-size",
@@ -382,9 +382,9 @@
     },
     {
       "id": "five-seat-gap",
-      "claim": "Five seats on Attio Plus cost $15 a month less than on Omniscient Email, billed yearly",
+      "claim": "Five seats on Attio Plus cost $115 a month less than on Omniscient, billed yearly",
       "status": "math",
-      "evidence": "$195 - $180 = $15; https://attio.com/pricing and https://tryomniscient.com/pricing"
+      "evidence": "$295 - $180 = $115; https://attio.com/pricing; $59 a seat from https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "features-attio",
@@ -394,9 +394,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: every feature is in the one plan. 500 verified contacts and 2 AI agents per seat, about 100 apps, LinkedIn automation with one account per seat, call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omniscient-extension",

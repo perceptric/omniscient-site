@@ -167,7 +167,7 @@ If you can only do part of this plan, begin here:
 - **Give the mentor official time.** A lower target makes the support reliable.
 - **Keep knowledge where new reps can find it.** That includes past conversations, prices and answers to common questions, so they don't have to wait for a colleague.
 
-A CRM can help with the third one. **[Omniscient](/for/sales/)** is an agentic CRM that keeps every email and meeting on the customer's record, so a rep who takes over an account can read what happened before. These features are useful during a ramp, and they need the Pro plan:
+A CRM can help with the third one. **[Omniscient](/for/sales/)** is an agentic CRM that keeps every email and meeting on the customer's record, so a rep who takes over an account can read what happened before. These features are useful during a ramp:
 
 - **Ask Otto:** A rep can ask, "Why did Gym Central say no last year?" and get an answer with the quote and the date.
 - **[Knowledge](/product/knowledge/):** You add your price list and playbook, and Otto uses them to answer questions such as how you respond to "Why not use tap water?"
@@ -175,7 +175,7 @@ A CRM can help with the third one. **[Omniscient](/for/sales/)** is an agentic C
 
 ![The skills library in Omniscient, with ready-made skills such as Find leads, Research an account and Draft an email](/assets/blog/product/skills.webp "The skills library in Omniscient, with ready-made skills your team can share")
 
-Pro costs $139 a seat a month, billed yearly. Omniscient doesn't have scorecards or a coaching view for managers, and it isn't training software. If you're hiring twenty people at a time, choose a dedicated sales training tool. For one or two new reps, a shared page, a calendar and a mentor with enough time will cover most of what you need.
+Omniscient costs $59 a seat a month, billed yearly. It doesn't have scorecards or a coaching view for managers, and it isn't training software. If you're hiring twenty people at a time, choose a dedicated sales training tool. For one or two new reps, a shared page, a calendar and a mentor with enough time will cover most of what you need.
 
 ## Conclusion
 

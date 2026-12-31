@@ -2,7 +2,7 @@
  {
   "file": "ten-people.svg",
   "svgTitle": "Price for ten people",
-  "desc": "Capsule $180; HubSpot $200; Salesforce $250; Attio $355; Omniscient $390; Copper $590; Dynamics $650; Affinity $1,667.",
+  "desc": "Capsule $180; HubSpot $200; Salesforce $250; Attio $355; Omniscient $590; Copper $590; Dynamics $650; Affinity $1,667.",
   "type": "bars",
   "label": "Price a month for ten people",
   "title": "Capsule has the lowest price in this chart and Affinity costs about nine times more",
@@ -34,8 +34,8 @@
    {
     "label": "Omniscient",
     "logo": "tryomniscient.com",
-    "value": 390.0,
-    "display": "$390",
+    "value": 590,
+    "display": "$590",
     "hero": true
    },
    {

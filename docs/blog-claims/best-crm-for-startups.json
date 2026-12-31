@@ -10,9 +10,9 @@
     },
     {
       "id": "omni",
-      "claim": "Email $39, Multichannel $79, Pro $139 a seat yearly, Enterprise custom price; 750, 1,000 and 1,500 verified contacts a seat a month, extra contacts $0.04, $0.04, $0.03; lead lists, outreach and the pipeline board on Email; LinkedIn on Multichannel; call notes with no bot, asking about any customer, skills and the forecast on Pro; roles, SSO and audit logs on Enterprise; imports from HubSpot, Salesforce, Attio and Pipedrive; 14-day trial of Pro, no card; the page lists no startup program and no free plan",
+      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Per seat: 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; unlimited outreach emails and mailboxes; contacts and credits are shared by the team and unused ones stay. Extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each. Roles, SSO, SCIM and audit logs are included. 14-day trial of every feature with 300 contacts and 1,000 AI credits, no card; no free plan; imports from HubSpot, Salesforce, Attio and Pipedrive; the page lists no startup program",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "omni-dialer",
@@ -286,27 +286,27 @@
     },
     {
       "id": "m-five",
-      "claim": "Five people a month on yearly billing: Omniscient Email $195, HubSpot Professional $450 to $500, Attio Plus $180, Attio Pro $416 (about $83 at 80% off, $291 at 30% off), monday Pro $140 ($1,680 a year), Close Essentials $175, Salesflare Growth $145, Copper Professional $295, Twenty Pro $45",
+      "claim": "Five people a month on yearly billing: Omniscient $295, HubSpot Professional $450 to $500, Attio Plus $180, Attio Pro $416 (about $83 at 80% off, $291 at 30% off), monday Pro $140 ($1,680 a year), Close Essentials $175, Salesflare Growth $145, Copper Professional $295, Twenty Pro $45",
       "status": "math",
-      "evidence": "5 x 39 = 195; 5 x 90 = 450; 5 x 100 = 500; 40 + 4 x 35 = 180; 100 + 4 x 79 = 416; 416 x 0.2 = 83; 416 x 0.7 = 291; 5 x 28 = 140; 140 x 12 = 1,680; 5 x 35 = 175; 5 x 29 = 145; 5 x 59 = 295; 5 x 9 = 45"
+      "evidence": "5 x 59 = 295; 5 x 90 = 450; 5 x 100 = 500; 40 + 4 x 35 = 180; 100 + 4 x 79 = 416; 416 x 0.2 = 83; 416 x 0.7 = 291; 5 x 28 = 140; 140 x 12 = 1,680; 5 x 35 = 175; 5 x 29 = 145; 5 x 59 = 295; 5 x 9 = 45; Omniscient: https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "m-eleven",
-      "claim": "Eleven people a month on yearly billing: Omniscient Email $429, Pro $1,529, Salesforce Starter $275, Pro Suite $1,100, Close Essentials $385, Growth $1,089, Salesflare Growth $319, Streak Pro $539, Twenty Pro $99, Attio Pro $890",
+      "claim": "Eleven people a month on yearly billing: Omniscient $649, Salesforce Starter $275, Pro Suite $1,100, Close Essentials $385, Growth $1,089, Salesflare Growth $319, Streak Pro $539, Twenty Pro $99, Attio Pro $890",
       "status": "math",
-      "evidence": "11 x 39 = 429; 11 x 139 = 1,529; 11 x 25 = 275; 11 x 100 = 1,100; 11 x 35 = 385; 11 x 99 = 1,089; 11 x 29 = 319; 11 x 49 = 539; 11 x 9 = 99; 100 + 10 x 79 = 890"
+      "evidence": "11 x 59 = 649; 11 x 25 = 275; 11 x 100 = 1,100; 11 x 35 = 385; 11 x 99 = 1,089; 11 x 29 = 319; 11 x 49 = 539; 11 x 9 = 99; 100 + 10 x 79 = 890; Omniscient: https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "m-small",
-      "claim": "Two people: Omniscient Email $78, Close Essentials $70, Salesflare Growth $58, Twenty Pro $18. Three on Salesflare Growth $87",
+      "claim": "Two people: Omniscient $118, Close Essentials $70, Salesflare Growth $58, Twenty Pro $18. Three on Salesflare Growth $87",
       "status": "math",
-      "evidence": "2 x 39 = 78; 2 x 35 = 70; 2 x 29 = 58; 2 x 9 = 18; 3 x 29 = 87"
+      "evidence": "2 x 59 = 118; 2 x 35 = 70; 2 x 29 = 58; 2 x 9 = 18; 3 x 29 = 87; Omniscient: https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Every feature in the list is included in Omniscient's one plan, with 500 verified contacts a seat a month, 4 cents for each extra one, 2 AI agents and 1 LinkedIn account per seat; about 100 apps",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "omniscient-extension",

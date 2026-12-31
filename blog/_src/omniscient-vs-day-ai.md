@@ -21,7 +21,7 @@ This guide shows what you get with each one, how their agents work, and what a t
 
 **Day AI** is the better choice when one or two people sell and everyone else needs their meetings and emails remembered. A team of four can use it for $60 a month.
 
-**Omniscient** is the better choice when you need to find your next customers. The same four people pay $156 a month, because each one needs a seat, and that includes lead lists and email outreach.
+**Omniscient** is the better choice when you need to find your next customers. The same four people pay $236 a month, because each one needs a seat, and that includes lead lists, email outreach and call notes.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
@@ -79,7 +79,7 @@ Day AI is a good choice for teams with plenty of customer conversations and only
 
 ![Omniscient homepage](tool:tryomniscient.com)
 
-Otto helps with each stage of a sale. He finds people for you to contact and drafts your emails. On Pro, he also prepares you for the meeting, writes the notes after it and suggests what to change on the deal.
+Otto helps with each stage of a sale. He finds people for you to contact and drafts your emails. He also prepares you for the meeting, writes the notes after it and suggests what to change on the deal.
 
 Here's what those deal updates look like. When a buyer says they need to be live sooner, Otto suggests a new close date and next step, with the buyer's words to support them:
 
@@ -111,15 +111,15 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Leads on the first plan:** Each $39 seat has 750 verified contacts a month.
+- **Leads in every seat:** Each $59 seat has 500 verified contacts a month.
 - **Outreach is included:** You can email a list and follow up without an extra tool.
 - **Ready to use quickly:** You ask one agent for what you need, with no roster to design.
-- **A trial of everything in Pro:** It lasts 14 days, with no credit card.
+- **A trial of every feature:** It lasts 14 days, with no credit card.
 
 **Cons**
 
 - **Every person needs a paid seat:** That adds up when only one or two people sell.
-- **Meeting features are on Pro:** Call notes and the forecast start at $139 a seat.
+- **Heavy use of Otto can cost extra:** Each seat has 1,000 AI credits a month, and more are 1 cent each. Day AI has no usage fees.
 - **No bulk marketing email:** You'd need another tool for a newsletter.
 - **A young product:** It has a shorter history than most CRMs.
 
@@ -132,13 +132,13 @@ This table covers the main differences. [Day AI's pricing page](https://day.ai/p
 | | Day AI | Omniscient |
 |---|---|---|
 | How you pay | Per agent, with free teammates | Per seat, and everyone needs one |
-| Getting started | You need at least one Professional or Executive agent | 14 days of Pro free |
-| Memory | Email, calendar, meetings and Slack | Email, calendar and notes, with calls on Pro |
+| Getting started | You need at least one Professional or Executive agent | 14 days free, with every feature |
+| Memory | Email, calendar, meetings and Slack | Email, calendar, calls and notes |
 | Agents | One or more for each person, with their own jobs | One for the whole team |
-| Pipeline | From Professional | On every plan, with the forecast on Pro |
-| Finding buyers | People at companies you name on Executive, and brand-new companies on Super | Lead lists on every plan, with 750 to 1,500 verified contacts a seat each month |
-| Outreach | Sequences from Professional, campaigns from your lists on Executive | Unlimited emails on every plan, plus LinkedIn, included from Multichannel |
-| Calls | A notetaker for Zoom, Meet and Teams, and it connects to Gong, Granola and Fireflies | Notes, action items and key quotes from Meet, Zoom and Teams, on Pro |
+| Pipeline | From Professional | A board and a forecast in every seat |
+| Finding buyers | People at companies you name on Executive, and brand-new companies on Super | Lead lists, with 500 verified contacts a seat each month |
+| Outreach | Sequences from Professional, campaigns from your lists on Executive | Unlimited emails, plus LinkedIn, with one account included per seat |
+| Calls | A notetaker for Zoom, Meet and Teams, and it connects to Gong, Granola and Fireflies | Notes, action items and key quotes from Meet, Zoom and Teams |
 | Your other CRM | Can read and update Salesforce and HubSpot | Imports from HubSpot, Salesforce, Attio and Pipedrive |
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=omniscient-vs-day-ai&start=crm)**
@@ -153,13 +153,13 @@ Both tools can help you find buyers, but at very different prices. On Day AI, it
 
 Super takes a lot of research off your hands. It's sold on yearly plans only, so it comes to $9,600 a year. That can make sense for a company that relies on outbound sales, but it's a big step for a team of four.
 
-On Omniscient, [lead lists](/product/find-leads/) are on every plan. You describe who you want, name a company, or point to customers you'd like more of. Otto also tells you where he looked, so you can see whether he understood the request:
+On Omniscient, [lead lists](/product/find-leads/) come with every seat. You describe who you want, name a company, or point to customers you'd like more of. Otto also tells you where he looked, so you can see whether he understood the request:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "Otto says where it looked, then shows the closest matches")
 
-Four people on the $39 plan have 3,000 verified contacts a month between them. Most small teams will find that's more than they can follow up with properly, so there's usually no need to buy a higher plan for the contacts alone.
+Four people have 2,000 verified contacts a month between them. Most small teams will find that's more than they can follow up with properly, so there's usually no need to buy extra ones.
 
-Pro is worth it for the call notes and deal updates. It also shows which companies have visited your website, which gives you a good reason to get in touch:
+Omniscient also shows which companies have visited your website, which gives you a good reason to get in touch:
 
 ![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "Companies visiting your website")
 
@@ -183,13 +183,13 @@ Deal risk flag | [+ Slot 5] | Watches for stalled deals
 A sixth job | [- No slot left] | You'd need another agent or a higher tier
 ```
 
-With Omniscient, everyone asks the same agent. On Pro, you can ask Otto about any customer, and he answers from [Omniscience](/product/omniscience/), the shared memory of your team's emails, calls and notes. Each fact comes with a quote and a date.
+With Omniscient, everyone asks the same agent. You can ask Otto about any customer, and he answers from [Omniscience](/product/omniscience/), the shared memory of your team's emails, calls and notes. Each fact comes with a quote and a date.
 
 That makes it easy to check a detail, such as whether setup was included in the price. It also helps when you missed the call:
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Asking Otto what a customer agreed to")
 
-Otto has [skills](/product/skills/) as well, also on Pro. These are ready-made steps for jobs such as researching an account or wrapping up a call, and you can write your own:
+Otto has [skills](/product/skills/) as well. These are ready-made steps for jobs such as researching an account or wrapping up a call, and you can write your own:
 
 ![Omniscient's skills library with Find leads, Research an account and Draft an email](/assets/blog/product/skills.webp "Ready-made skills, shared by the whole team")
 
@@ -203,7 +203,7 @@ Here's a common situation. You come home from an event with 60 new contacts, and
 
 On Day AI, a Professional agent can draft and send sequences. To start from a list you already have, like those 60 people, you need an Executive agent at $200 a month. If you already pay for Instantly, Apollo or Outreach, your agents can work with those too.
 
-On Omniscient, you add the 60 people to a [workflow](/product/workflows/). It sends the emails from your own mailbox, waits between each one, and can stop when someone replies or books a meeting. That's on every plan, with no limit on emails. LinkedIn requests and messages are included from Multichannel, at $79, or you can add them to Email for $25 a month per account.
+On Omniscient, you add the 60 people to a [workflow](/product/workflows/). It sends the emails from your own mailbox, waits between each one, and can stop when someone replies or books a meeting. There's no limit on emails. LinkedIn requests and messages are included for one account per seat, and more accounts are $25 a month each.
 
 When someone writes back with a question, Otto can draft the answer for you to edit and send:
 
@@ -219,16 +219,16 @@ Here's what that means for four people when only one of them sells:
 kind: table
 # Who you'd pay for when one person sells
 > A team of four on yearly billing, a month
-Person | {day.ai} Day AI | {tryomniscient.com} Omniscient Email
-Runs sales | One Professional agent, $60 | One seat, $39
-Leads client projects | [+ Free teammate] | One seat, $39
-Joins client calls | [+ Free teammate] | One seat, $39
-Handles support emails | [+ Free teammate] | One seat, $39
-Total | $60 | $156
-What it includes | Memory and five automated jobs | 3,000 verified contacts and unlimited outreach emails
+Person | {day.ai} Day AI | {tryomniscient.com} Omniscient
+Runs sales | One Professional agent, $60 | One seat, $59
+Leads client projects | [+ Free teammate] | One seat, $59
+Joins client calls | [+ Free teammate] | One seat, $59
+Handles support emails | [+ Free teammate] | One seat, $59
+Total | $60 | $236
+What it includes | Memory and five automated jobs | 2,000 verified contacts, unlimited outreach emails and call notes
 ```
 
-If you mainly want your team's conversations remembered, Day AI costs far less. For the same four people, call notes on Omniscient need Pro, which is $556 a month.
+If you mainly want your team's conversations remembered, Day AI costs far less. Omniscient makes more sense when all four people would use the leads and outreach in their seats.
 
 ```callout
 Prices are from each vendor's site in December 2026.
@@ -236,14 +236,12 @@ Prices are from each vendor's site in December 2026.
 
 | | Day AI | Omniscient |
 |---|---|---|
-| Free option | $0 for teammates, once you have a Professional agent or higher | None, but there's a 14-day trial of Pro |
-| Cheapest | Turbo, $24 per agent a month | Email, $39 per seat a month |
-| Middle | Professional, $60 per agent a month | Multichannel, $79 per seat a month |
-| Higher | Executive, $200 per agent a month | Pro, $139 per seat a month |
-| Top | Super, $800 per agent a month | Enterprise, custom price |
-| Billing | Prices shown are for a year paid upfront, which saves 20% | Yearly, or monthly at $47, $95 or $167 |
+| Free option | $0 for teammates, once you have a Professional agent or higher | None, but there's a 14-day trial of every feature |
+| Paid options | Per agent a month: Turbo $24, Professional $60, Executive $200 or Super $800 | One plan with every feature, $59 per seat a month |
+| Extras | No usage fees | Extra verified contacts are 4 cents each, AI credits 1 cent each, and LinkedIn accounts $25 a month each |
+| Billing | Prices shown are for a year paid upfront, which saves 20% | Prices shown are billed yearly, or it's $71 billed monthly |
 
-![How Day AI and Omniscient charge. Day AI per agent a month, billed annually: Free $0, Turbo $24, Professional $60, Executive $200 and Super $800 on annual plans only, with at least one Professional or Executive agent per workspace. Omniscient per seat a month, billed yearly: Email $39, Multichannel $79 and Pro $139, with a custom price on Enterprise](pricing.svg)
+![How Day AI and Omniscient charge. Day AI per agent a month, billed annually: Free $0, Turbo $24, Professional $60, Executive $200 and Super $800 on annual plans only, with at least one Professional or Executive agent per workspace. Omniscient per seat a month, billed yearly: $59 for one plan with every feature](pricing.svg)
 
 ### What a team of four pays
 
@@ -252,15 +250,15 @@ These are the most likely options:
 - **One Professional agent and three free teammates:** $60 a month, or $720 upfront for the year
 - **One Professional agent and three Turbo agents:** $132 a month
 - **One Executive agent and three free teammates:** $200 a month, and it can find people at companies you name
-- **Four Omniscient seats:** $156 a month on Email, $316 on Multichannel, or $556 on Pro
+- **Four Omniscient seats:** $236 a month, with lead lists, outreach and call notes for everyone
 
-If the first option does everything you need, choose Day AI. If you also want new contacts, compare the $200 option with Omniscient at $156, because that's the point where Omniscient becomes the cheaper one.
+If the first option does everything you need, choose Day AI. If you also want new contacts, compare the $200 option with Omniscient at $236. Day AI is $36 cheaper there if you already know which companies you want to reach. To have it find brand-new companies, you'd need a Super agent at $800, and Omniscient costs far less than that.
 
 Before you add Turbo agents to save money, check what you want them to do. They can't look after your deals, because pipeline work starts on Professional.
 
 Here's the same comparison for five people:
 
-![What a team of 5 pays a month. On Day AI, billed annually: one Professional agent with four free teammates $60, one Professional and four Turbo agents $156, and five Professional agents $300. On Omniscient, billed yearly: Email $195, Multichannel $395 and Pro $695](team-cost.svg "A team of 5, a month")
+![What a team of 5 pays a month. On Day AI, billed annually: one Professional agent with four free teammates $60, one Professional and four Turbo agents $156, and five Professional agents $300. On Omniscient, billed yearly, five seats are $295](team-cost.svg "A team of 5, a month")
 
 Larger teams get a discount on Day AI, starting at 10% off once you have 21 agents.
 
@@ -302,9 +300,9 @@ A good way to begin is with one Professional agent, adding your teammates for fr
 
 - You need new contacts from the first month
 - Everyone on your team talks to customers, so each seat gets used
-- You want to see the customer's exact words before a deal gets changed, which is on Pro
+- You want to see the customer's exact words before a deal gets changed
 
-Here, the Email plan is a sensible start. Write to the best 20 people on your first list, and see how many reply before you think about a higher plan.
+Here, the 14-day trial is a sensible start. Write to the best 20 people on your first list, and see how many reply before you pay for seats.
 
 So the winner depends on where your customers come from. If they come to you, Day AI is the better value. If you go out and find them, Omniscient gives you more for the price.
 
@@ -314,13 +312,13 @@ To compare them on your own work, take three real deals and run them through bot
 Q: What is the main difference between Omniscient and Day AI?
 A: What you pay for. Day AI charges per agent, and teammates are free once you have a Professional agent. Omniscient charges per seat, and each seat comes with verified contacts and email outreach. Day AI gives each person their own agents, while Omniscient has one agent, Otto, for the whole team.
 Q: How much does Day AI cost compared to Omniscient?
-A: Day AI is $24 per agent a month on Turbo, $60 on Professional, $200 on Executive and $800 on Super, billed yearly. You need at least one Professional or Executive agent. Omniscient is $39 per seat a month on Email, $79 on Multichannel and $139 on Pro, billed yearly, with a custom price for Enterprise.
+A: Day AI is $24 per agent a month on Turbo, $60 on Professional, $200 on Executive and $800 on Super, billed yearly. You need at least one Professional or Executive agent. Omniscient has one plan, at $59 per seat a month billed yearly or $71 billed monthly.
 Q: Does Omniscient have a free trial?
-A: Yes. You get everything in Pro for 14 days, with 300 verified contacts and no credit card. There's no free plan after that. To get the most from the trial, connect your inbox, describe one type of buyer, and check whether the people on the list are ones you'd want to meet.
+A: Yes. You get every feature for 14 days, with 300 verified contacts and no credit card. There's no free plan after that. To get the most from the trial, connect your inbox, describe one type of buyer, and check whether the people on the list are ones you'd want to meet.
 Q: Can you move your data from Day AI to Omniscient?
 A: Yes. Ask Day AI's team to export your people, organizations and opportunities, then import the files. Omniscient merges duplicates for you. Your agents' skills and feedback may not be in the export, so make a list of the ones you want to rebuild.
 Q: Which AI CRM includes lead finding?
-A: Omniscient has it on every plan, with at least 750 verified contacts a seat each month. Day AI finds contacts at companies you name from Executive, at $200 per agent, and finds brand-new companies on Super.
+A: Omniscient includes it, with 500 verified contacts a seat each month. Day AI finds contacts at companies you name from Executive, at $200 per agent, and finds brand-new companies on Super.
 ```
 
 ```cta

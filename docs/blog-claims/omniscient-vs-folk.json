@@ -100,15 +100,15 @@
     },
     {
       "id": "omni-plans",
-      "claim": "Omniscient: Email $39 billed yearly or $47 monthly, 750 verified contacts a seat a month, pipeline board and custom objects; Multichannel $79 or $95, 1,000 verified contacts and 1 LinkedIn account; Pro $139 or $167, 1,500 verified contacts, call notes, meeting briefs, deal updates, forecast, deal reviews and Ask Otto; Enterprise at a custom price with SSO and audit logs; unlimited outreach emails on every plan; 14-day trial of Pro, no card; monthly costs about 20% more",
+      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents, with unlimited outreach emails and mailboxes. Extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each. 14-day trial of every feature with 300 verified contacts, no card; no free plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omni-team",
-      "claim": "Five Omniscient seats cost $195, $395 or $695 a month billed yearly",
+      "claim": "Five Omniscient seats cost $295 a month billed yearly",
       "status": "math",
-      "evidence": "5 x $39, 5 x $79, 5 x $139"
+      "evidence": "5 x $59"
     },
     {
       "id": "example-list",
@@ -130,15 +130,15 @@
     },
     {
       "id": "omni-team-of-6",
-      "claim": "Six Omniscient seats cost $234 on Email, $474 on Multichannel or $834 on Pro a month, billed yearly",
+      "claim": "Six Omniscient seats cost $354 a month, billed yearly",
       "status": "math",
-      "evidence": "6 x $39, 6 x $79, 6 x $139"
+      "evidence": "6 x $59"
     },
     {
       "id": "folk-gap-6",
-      "claim": "Omniscient Email costs $54 a month less than folk Premium for six people",
+      "claim": "folk Premium costs $66 a month less than Omniscient for six people",
       "status": "math",
-      "evidence": "$288 - $234"
+      "evidence": "$354 - $288"
     },
     {
       "id": "folk-team-of-5",
@@ -154,9 +154,9 @@
     },
     {
       "id": "graphic-math-1",
-      "claim": "Six Omniscient Email seats include 4,500 verified contacts a month",
+      "claim": "Six Omniscient seats include 3,000 verified contacts a month",
       "status": "math",
-      "evidence": "6 x 750 = 4,500"
+      "evidence": "6 x 500 = 3,000"
     },
     {
       "id": "sample-figures",
@@ -172,15 +172,15 @@
     },
     {
       "id": "omniscient-linkedin-addon",
-      "claim": "LinkedIn automation: 1 account included on Multichannel and Pro, $25 a month per account on any plan",
+      "claim": "LinkedIn automation: 1 account included per seat, more accounts $25 a month each",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list and plan: one plan with everything in the list; 500 verified contacts, 1,000 AI credits, 1 LinkedIn account and 2 AI agents per seat; about 100 apps; LinkedIn automation, call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors included",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omniscient-extension",

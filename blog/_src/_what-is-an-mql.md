@@ -157,7 +157,7 @@ A spreadsheet is fine to start with. Make one row per person and one column per 
 
 It becomes harder to manage when your emails are in one tool, your webinar list is in another, and your call notes are somewhere else. At that point, a CRM helps by keeping everything about a person in one place.
 
-In [Omniscient](/solutions/inbound/), for example, each person gets a fit score based on your best customers. You can also set up a workflow that gives a new lead to the right salesperson and alerts them in Slack. On the Pro plan, you can see which companies have been looking at your website:
+In [Omniscient](/solutions/inbound/), for example, each person gets a fit score based on your best customers. You can set up a workflow that gives a new lead to the right salesperson and alerts them in Slack. You can also see which companies have been looking at your website:
 
 ![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "Companies that visited your website, with pages and visits for each")
 

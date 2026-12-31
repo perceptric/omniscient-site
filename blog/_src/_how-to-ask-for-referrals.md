@@ -159,7 +159,7 @@ Your CRM can help you keep that list. In [Omniscient](/product/ask-ai/), an agen
 
 ![Facts in Omniscient with the customer's quote and the date](/assets/blog/product/facts-with-quotes.webp "Facts on a customer record in Omniscient, each with the quote and date behind it")
 
-Asking about your customers is part of Omniscient's Pro plan. If you have a few dozen customers and one person who talks to all of them, a spreadsheet with three columns will do the job well.
+Omniscient costs $59 per seat a month, billed yearly. If you have a few dozen customers and one person who talks to all of them, a spreadsheet with three columns will do the job well.
 
 ## Mistakes to avoid
 

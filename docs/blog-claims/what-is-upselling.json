@@ -23,9 +23,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Emails and meetings from the team land on the same company; ask across them with quotes on the Pro plan",
+      "claim": "Emails and meetings from the team land on the same company; ask across them with quotes",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/solutions/expansion/, https://tryomniscient.com/product/ask-ai/ and docs/omniscient-description.md"
+      "evidence": "https://tryomniscient.com/solutions/expansion/, https://tryomniscient.com/product/ask-ai/ and docs/omniscient-description.md and https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html)"
     }
   ]
 }

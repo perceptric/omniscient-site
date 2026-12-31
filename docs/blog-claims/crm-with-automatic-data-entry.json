@@ -10,9 +10,9 @@
     },
     {
       "id": "omni-prices",
-      "claim": "Email $39, Multichannel $79, Pro $139 a seat a month billed yearly, Enterprise custom price; 750, 1,000 and 1,500 verified contacts a seat a month; 14-day trial of all of Pro, no card; email and meeting sync on Email; AI call notes, deal updates, uploading a recording and fields filled by rules on Pro; forms on all plans",
+      "claim": "Omniscient has one plan, called Omniscient: $59 a seat a month billed yearly or $71 billed monthly, with every feature. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; outreach emails and mailboxes are unlimited; contacts and credits are shared by the team and unused ones stay; extra contacts are 4 cents each, AI credits 1 cent each and LinkedIn accounts $25 a month each; roles, SSO, SCIM and audit logs are included; the 14-day trial has every feature, 300 contacts and 1,000 AI credits, no card, and there's no free plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omni-email",
@@ -226,21 +226,15 @@
     },
     {
       "id": "bill",
-      "claim": "Five people a month: Clarify $40, Day AI $60, HubSpot $100, folk $120, Streak $245, Attio $416, Omniscient $695, Affinity $958, Salesforce $975",
+      "claim": "Five people a month: Clarify $40, Day AI $60, HubSpot $100, folk $120, Streak $245, Omniscient $295, Attio $416, Affinity $958, Salesforce $975",
       "status": "math",
-      "evidence": "5x20=100; 5x24=120; 5x49=245; 100+4x79=416; 5x139=695; 5x2,300/12=958; 5x195=975"
+      "evidence": "5x20=100; 5x24=120; 5x49=245; 100+4x79=416; 5x59=295; 5x2,300/12=958; 5x195=975"
     },
     {
       "id": "count",
       "claim": "The post compares 13 CRMs",
       "status": "math",
       "evidence": "13 numbered entries"
-    },
-    {
-      "id": "omniscient-new-sums",
-      "claim": "Omniscient sums on the new plans: 5 x 1,500 = 7,500",
-      "status": "math",
-      "evidence": "5 x 1,500 = 7,500. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
     },
     {
       "id": "features-hubspot",
@@ -358,9 +352,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: each Omniscient seat has 500 verified contacts a month, 2 AI agents that look for leads and 1 LinkedIn account; about 100 apps; every feature in the list, including call notes, briefs, Ask Otto, deal updates, forecast, deal reviews, website visitors and skills, is in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omniscient-extension",
@@ -370,9 +364,9 @@
     },
     {
       "id": "m-verdicts",
-      "claim": "Five people a month: Omniscient Email $195, Salesflare Growth $145, Copper Basic $115 and Professional $295, folk Premium $240; Affinity Essential for five is $10,000 a year; one extra Lightfield capture seat is $2,400 a year",
+      "claim": "Five people a month: Omniscient $295, Salesflare Growth $145, Copper Basic $115 and Professional $295, folk Premium $240; Affinity Essential for five is $10,000 a year; one extra Lightfield capture seat is $2,400 a year",
       "status": "math",
-      "evidence": "5x39, 5x29, 5x23, 5x59, 5x48, 5x2,000, 12x200"
+      "evidence": "5x59, 5x29, 5x23, 5x59, 5x48, 5x2,000, 12x200"
     },
     {
       "id": "copper-pro",

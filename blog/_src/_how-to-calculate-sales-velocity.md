@@ -166,7 +166,7 @@ If your result looks surprising, check these first:
 
 The last one is common because updating records is easy to postpone. A spreadsheet works if you fill it in regularly, and it only needs the name, value, start date and end date of each deal, plus whether you won.
 
-A CRM can take over part of that work. [Omniscient](/product/meetings/), for example, adds synced emails and meetings to the customer's timeline as they happen. On the Pro plan, it can also suggest a new stage or amount after a call. You can scroll back through a deal to see where contact stopped:
+A CRM can take over part of that work. [Omniscient](/product/meetings/), for example, adds synced emails and meetings to the customer's timeline as they happen. It can also suggest a new stage or amount after a call. You can scroll back through a deal to see where contact stopped:
 
 ![The timeline of a deal in Omniscient with emails, calls and meetings in order](/assets/blog/product/deal-timeline.webp "A deal timeline in Omniscient, which makes long gaps between contacts easy to spot")
 

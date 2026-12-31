@@ -440,9 +440,9 @@ A free CRM does a good job of storing the customers you already have. It usually
 
 To decide whether you need more, count the hours you spend each week copying emails, updating deals and looking for people to contact. If that time adds up every week, a paid tool may be worth more to you than it costs.
 
-[Omniscient](/) is one to consider if you need more business customers. It costs $39 a seat a month, billed yearly, and includes 750 verified contacts a month. You describe who you want to sell to, and Otto, its AI agent, finds them, emails them from your address and keeps your records updated.
+[Omniscient](/) is one to consider if you need more business customers. It costs $59 a seat a month, billed yearly, and includes 500 verified contacts a month. You describe who you want to sell to, and Otto, its AI agent, finds them, emails them from your address and keeps your records updated.
 
-On Pro, at $139, it also goes through your calls and suggests updates to your deals, like this:
+It also goes through your calls and suggests updates to your deals, like this:
 
 ![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
@@ -452,23 +452,23 @@ The Chrome extension helps when you find someone yourself. Open their LinkedIn p
 
 Here are Omniscient's main features:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
-- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
-- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
-- **Sorted replies:** interested, not interested, and out of office, on every plan
-- **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
-- **Pipeline board:** drag deals from the first call to won, on every plan
-- **Custom objects and fields:** track whatever your business needs, on every plan
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
+- **AI agents for leads:** they look for new people around the clock, with 2 per seat
+- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
+- **Sorted replies:** interested, not interested, and out of office
+- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
+- **Pipeline board:** drag deals from the first call to won
+- **Custom objects and fields:** track whatever your business needs
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
-- **Website visitors:** see which companies are looking at your site, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+- **Website visitors:** see which companies are looking at your site
 
 It does have limits to weigh up. There's no free plan, only a 14-day trial with no card, and it has no phone dialer. If you have 30 customers and plenty of work, one of the free plans above will serve you well.
 
@@ -498,7 +498,7 @@ A: No, Google doesn't have its own CRM. You can connect a free one such as HubSp
 Q: What is the catch with a free CRM?
 A: The limits. Most free CRMs cap your users, contacts or emails, and leave out automated follow-up. When you go over the user limit, you usually pay for every person on the team.
 Q: Does Omniscient have a free plan?
-A: No. Omniscient has a 14-day trial with 300 verified contacts and no card. After that, it starts at $39 a seat a month, billed yearly, with 750 verified contacts a month included.
+A: No. Omniscient has a 14-day trial with 300 verified contacts and no card. After that, it costs $59 a seat a month, billed yearly, with 500 verified contacts a month included.
 ```
 
 ```cta

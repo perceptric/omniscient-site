@@ -134,7 +134,7 @@ You can combine these. Ask a few questions to check that your insight fits, shar
 
 Insights often come from hearing the same thing many times. After 50 conversations with laundries, the Tuesday problem would be easy to spot. If those calls are spread across several colleagues, each person sees only a small part of it. A shared folder of call notes, reviewed once a month, is a simple way to start.
 
-A CRM that stores conversations can speed this up. In [Omniscient](/product/ask-ai/), you can ask a question across your calls and emails, such as "what do laundries say about busy days?", and read the answers with quotes. It also prepares a [brief before each meeting](/product/meetings/), which helps when you're tailoring the message to the people in the room. Both features start on the Pro plan.
+A CRM that stores conversations can speed this up. In [Omniscient](/product/ask-ai/), you can ask a question across your calls and emails, such as "what do laundries say about busy days?", and read the answers with quotes. It also prepares a [brief before each meeting](/product/meetings/), which helps when you're tailoring the message to the people in the room.
 
 ![Otto in Omniscient answering a question with what was said on calls](/assets/blog/product/otto-what-they-agreed.webp "Otto, Omniscient's built-in agent, answering a question from past calls")
 

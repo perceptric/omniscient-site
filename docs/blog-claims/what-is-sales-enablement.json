@@ -53,9 +53,9 @@
     },
     {
       "id": "omniscient-pro",
-      "claim": "Meeting briefs, call notes and asking Otto start on Pro",
+      "claim": "Meeting briefs, call notes and asking Otto are included in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and docs/blog-prices.md"
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31) and docs/blog-prices.md"
     }
   ]
 }

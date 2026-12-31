@@ -156,7 +156,7 @@ Tomas, curator from the group | His opening in May | Ask how it went
 
 A notebook or a spreadsheet is enough for about twenty people. If your contacts turn into clients and you start to lose track of quotes and calls, a [simple CRM](/blog/best-crm-for-founders/) becomes useful.
 
-[Omniscient](/) is one option for people who sell to other businesses. It keeps your emails and meetings on each person's record, and its Chrome extension saves people from their LinkedIn profiles. It starts at $39 per seat a month, billed yearly, so it's hard to justify until your network brings in regular client work.
+[Omniscient](/) is one option for people who sell to other businesses. It keeps your emails and meetings on each person's record, and its Chrome extension saves people from their LinkedIn profiles. It costs $59 per seat a month, billed yearly, so it's hard to justify until your network brings in regular client work.
 
 ## A 15-minute weekly routine
 

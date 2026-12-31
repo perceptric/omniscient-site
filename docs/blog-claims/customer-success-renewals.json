@@ -35,9 +35,9 @@
     },
     {
       "id": "omniscient-pro",
-      "claim": "Asking Otto about customers and suggested updates start on the Pro plan",
+      "claim": "Asking Otto about customers and suggested updates are included in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/, in docs/omniscient-description.md"
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md, as of 2026-12-31"
     }
   ]
 }

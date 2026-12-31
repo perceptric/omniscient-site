@@ -164,11 +164,11 @@ col: CRM | [= Paid, mostly]
 - Costs money every month
 ```
 
-**[Omniscient](/product/agentic-crm/)** is an agentic CRM for teams that sell to other businesses. Emails and meetings land on each customer's record without being logged by hand, and you can bring your companies and contacts over as a CSV file. On the Pro plan, it suggests stage and next step changes from what the customer wrote or said, and you can ask it a question from step 1 directly, such as "Which quotes haven't had an answer in two weeks?"
+**[Omniscient](/product/agentic-crm/)** is an agentic CRM for teams that sell to other businesses. Emails and meetings land on each customer's record without being logged by hand, and you can bring your companies and contacts over as a CSV file. It suggests stage and next step changes from what the customer wrote or said, and you can ask it a question from step 1 directly, such as "Which quotes haven't had an answer in two weeks?"
 
 ![A CSV file being imported into Omniscient, with each column matched to a field](/assets/blog/product/import-csv.webp "Importing a CSV file into Omniscient, with each column matched to a field")
 
-Plans start at $39 a seat a month, billed yearly, and Pro is $139. For two people with a handful of open deals, the spreadsheet above costs little or nothing and does the job well.
+It costs $59 a seat a month, billed yearly. For two people with a handful of open deals, the spreadsheet above costs little or nothing and does the job well.
 
 Omniscient tracks deals with other businesses, so it isn't made for counting daily shop sales. A point-of-sale system or your online shop's own reports will suit that better. To compare more options, see the guide to [CRMs for startups](/blog/best-crm-for-startups/).
 

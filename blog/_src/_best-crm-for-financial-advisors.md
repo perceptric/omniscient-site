@@ -62,7 +62,7 @@ Here are the best general CRMs for financial advisors:
 ```tools
 Tool | Domain | Households | Good at | Price for 5 people
 Salesforce | salesforce.com | With setup | Large, regulated firms | [$125/month on Starter](https://www.salesforce.com/sales/pricing/)
-Omniscient | tryomniscient.com | You add a field | Client memory and briefs | [$695/month on Pro](/pricing/)
+Omniscient | tryomniscient.com | You add a field | Client memory and briefs | [$295/month](/pricing/)
 HubSpot | hubspot.com | You add a field | Talks, letters, sign-ups | [$100/month](https://www.hubspot.com/products/sales)
 Zoho CRM | zoho.com | You add a field | Clear steps on a budget | [$70/month on Standard](https://www.zoho.com/crm/zohocrm-pricing.html)
 Dynamics 365 Sales | microsoft.com | With a partner | Microsoft firms | [$325/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
@@ -115,9 +115,9 @@ Salesforce is a strong option for a large firm with a compliance team and an IT 
 ### 2. Omniscient
 
 - **Best for:** Advisors whose business depends on personal relationships
-- **Pricing:** Starts at $39 per seat a month, billed yearly. Client call notes are on Pro, at $139
+- **Pricing:** $59 per seat a month, billed yearly, with every feature
 
-[Omniscient](/) is an agentic CRM that reads your email and calendar and files each conversation under the right client. On Pro, it also writes the notes from your Zoom, Google Meet and Teams calls, and keeps key points in the client's own words.
+[Omniscient](/) is an agentic CRM that reads your email and calendar and files each conversation under the right client. It also writes the notes from your Zoom, Google Meet and Teams calls, and keeps key points in the client's own words.
 
 Before the next review, you get a one-page brief. If a client mentioned a wedding in spring, it's there when you prepare for the autumn meeting:
 
@@ -154,18 +154,17 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Automatic client history:** Email and meetings are recorded without manual entry.
-- **Review preparation:** On Pro, you get a brief before every meeting, which saves reading through old messages.
+- **Review preparation:** You get a brief before every meeting, which saves reading through old messages.
 - **Clear data policy:** Your emails and calls are never used to train AI models.
-- **Helps you find new clients:** Lead lists and email outreach are on every plan.
+- **Helps you find new clients:** Lead lists and email outreach come with every seat.
 
 **Cons**
 
 - **No built-in households:** You have to add the field and link family members yourself.
-- **Access controls cost more:** Roles, permissions and audit logs are on Enterprise.
 - **No SOC 2 report listed:** Its security page doesn't mention one, so ask if your compliance team requires it.
-- **Highest price shown in the table:** Five people on Pro pay $695 a month.
+- **Higher price than most:** Five people pay $295 a month. Of the prices in the table above, that's the same as Copper, and only Dynamics 365 is higher.
 
-Omniscient suits advisors who win and keep clients by knowing them well. If only three advisors use it, Pro comes to $417 a month. If you need portfolio data next to the client, a specialist CRM is the better choice.
+Omniscient suits advisors who win and keep clients by knowing them well. If only three advisors use it, it comes to $177 a month. If you need portfolio data next to the client, a specialist CRM is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-financial-advisors&start=crm

@@ -104,7 +104,7 @@ Who sells today?
 ### 1. Omniscient
 
 - **Best for:** Startups that want to find leads, email them, and track deals in one tool
-- **Pricing:** Starts at [$39 per seat a month](/pricing/), billed yearly. The forecast and call notes are on Pro, at $139
+- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, or $71 billed monthly. There's one plan, with every feature
 
 Omniscient is an agentic CRM for B2B teams. It's a good match for early startups because it helps with finding customers, which is usually the hardest part before there are any deals to manage.
 
@@ -116,7 +116,7 @@ Those people can go straight into a workflow that sends the first email and the 
 
 ![The Emails table in Omniscient showing the latest threads, whether the last message was sent or received, and the company each belongs to](/assets/blog/product/emails-list.webp "Every sales thread, matched to its company")
 
-It's also useful once you start hiring. On Pro, a new rep can ask what a customer agreed to on the last call. In this answer, Otto finds the start date and the reason they haven't signed yet:
+It's also useful once you start hiring. A new rep can ask what a customer agreed to on the last call. In this answer, Otto finds the start date and the reason they haven't signed yet:
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "A new rep catches up with one question")
 
@@ -143,23 +143,23 @@ Here are Omniscient's main features:
 - **[Ask Otto and deal updates](/product/ask-ai/):** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
-- **Skills:** write down how you do a job once, and Otto does it that way for the whole team, on Pro
+- **Skills:** write down how you do a job once, and Otto does it that way for the whole team
 
 **Pros**
 
 - **Leads and pipeline in one tool:** You can go from no contacts to open deals without buying a separate data or outreach product.
-- **Contacts included in the seat:** The first plan comes with 750 verified contacts per seat every month.
-- **Faster handovers:** On Pro, new hires can ask about any account and read the answer with its source.
-- **No separate AI charge:** The AI is included in the price of the seat, so it won't change your bill from month to month.
+- **Contacts included in the seat:** Each seat comes with 500 verified contacts every month.
+- **Faster handovers:** New hires can ask about any account and read the answer with its source.
+- **AI credits included:** Each seat comes with 1,000 AI credits a month, and finding leads, call notes and meeting briefs don't use any.
 
 **Cons**
 
 - **No free plan:** There's a 14-day trial, and after that you'll need to pay.
 - **Every user needs a paid seat:** There's no free viewer seat for people who only want to look at the pipeline.
-- **A large step up to Pro:** With the forecast and call notes, eleven people pay $1,529 a month, compared with $429 on Email.
+- **No cheaper plan:** Eleven people pay $649 a month, even if some of them only need a simple contact list.
 - **No phone dialer:** If your first reps will sell by phone, Close is the better choice.
 
-Omniscient is worth trying first if your main problem is finding customers and your buyers answer email. Five people pay $195 a month on Email. Two founders with no budget should start with HubSpot's free plan and come back when they're ready to do outreach.
+Omniscient is worth trying first if your main problem is finding customers and your buyers answer email. Five people pay $295 a month. Two founders with no budget should start with HubSpot's free plan and come back when they're ready to do outreach.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-startups&start=crm
@@ -723,12 +723,12 @@ kind: table
 # The bill at two, five and eleven people
 > A month, on yearly billing
 CRM | 2 people | 5 people | 11 people
-{tryomniscient.com} Omniscient Email | $78 | $195 | $429
+{tryomniscient.com} Omniscient | $118 | $295 | $649
 {attio.com} Attio | $0 on Free | $180 on Plus | $890 on Pro
 {close.com} Close Essentials | $70 | $175 | $385
 {salesflare.com} Salesflare Growth | $58 | $145 | $319
 {twenty.com} Twenty Pro (cloud) | $18 | $45 | $99
-note: Omniscient Email includes lead lists, outreach and the board. Its forecast is on Pro, at $139 a seat. Close bills calls and texts on top.
+note: Omniscient includes lead lists, outreach, call notes and a forecast. Close bills calls and texts on top.
 ```
 
 Most of them add the same amount for each new seat. Attio is different because it moves from Free to Plus to Pro as you hire.
@@ -753,7 +753,7 @@ Pick two from this list and test them side by side:
 
 There's a simple way to check whether a CRM is working. Give a coworker a deal they know nothing about and ask what should happen next, using only the CRM. If they can answer, your next hire will be able to as well.
 
-New people also need to learn how you sell. In Omniscient, you can write that down as a [skill](/product/skills/) on Pro, such as how you qualify a lead or word a follow-up. The rep picks it from a list, and Otto follows those steps:
+New people also need to learn how you sell. In Omniscient, you can write that down as a [skill](/product/skills/), such as how you qualify a lead or word a follow-up. The rep picks it from a list, and Otto follows those steps:
 
 ![Omniscient's skills library with Find leads, Research an account and Draft an email](/assets/blog/product/skills.webp "Ready-made skills for finding leads, research and email")
 
@@ -779,7 +779,7 @@ Some vendors help with this. Close brings your data over from HubSpot, Salesforc
 
 Start with what you're missing right now:
 
-- **Customers:** [Omniscient](/) finds leads, emails them and tracks the deals from $39 a seat. You can [try it free for 14 days](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-startups&start=crm).
+- **Customers:** [Omniscient](/) finds leads, emails them and tracks the deals for $59 a seat. You can [try it free for 14 days](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-startups&start=crm).
 - **Budget:** HubSpot is free for two people, and Zoho CRM and Attio are free for three.
 - **A tool your first rep will use:** Pipedrive takes the least training.
 - **A phone system:** Close has calling and texting on every plan.
@@ -799,7 +799,7 @@ A: Usually when more than one person sells. If you're on your own with a handful
 Q: What features should a startup CRM have?
 A: Email and calendar sync, a simple pipeline, a forecast, and a price that still works at five and eleven people. Lead lists and call notes save you from buying extra tools.
 Q: Which CRM is best for startups that need more than a pipeline?
-A: Omniscient is a good fit if you also need to find leads and follow up with them, because both are on its first plan. If marketing and sales work closely together, choose HubSpot. If you sell by phone, look at Close.
+A: Omniscient is a good fit if you also need to find leads and follow up with them, because both are included in every seat. If marketing and sales work closely together, choose HubSpot. If you sell by phone, look at Close.
 ```
 
 ```cta

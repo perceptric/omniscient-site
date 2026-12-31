@@ -71,53 +71,53 @@
  },
  {
   "file": "plans.svg",
-  "svgTitle": "Omniscient plans a month, billed yearly",
-  "desc": "Omniscient plans a month per seat, billed yearly: Email $39 with 750 verified contacts a month, a pipeline board and unlimited outreach emails; Multichannel $79 with 1,000 contacts and LinkedIn requests and messages; Pro $139 with 1,500 contacts, call notes, deal updates, the forecast and website visitors; Enterprise at a custom price, with SSO and audit logs. The 14-day free trial is on Pro, no card needed. Monthly billing costs about 20% more. From tryomniscient.com, December 2026.",
+  "svgTitle": "Omniscient pricing, billed yearly",
+  "desc": "Omniscient pricing, billed yearly: one plan at $59 per seat a month with every feature, including 500 verified contacts, 1,000 AI credits and 1 LinkedIn account; extra contacts are $0.04 each, extra AI credits $0.01 each and extra LinkedIn accounts $25 a month each. The 14-day free trial has every feature, no card needed. Billed monthly, a seat is $71. From tryomniscient.com, December 2026.",
   "type": "plans",
   "label": "Omniscient pricing",
-  "title": "A month, billed yearly",
+  "title": "One plan, with every feature",
   "head": [
-   "Plan",
+   "Item",
    "Price",
    "Details"
   ],
-  "hero": 2,
   "rows": [
    {
-    "name": "Email",
+    "name": "Omniscient",
     "logo": "tryomniscient.com",
-    "price": "$39",
+    "price": "$59",
     "unit": "/ seat",
-    "note": "750 verified contacts a month, pipeline board, unlimited emails"
+    "note": "A month, billed yearly. 500 verified contacts, 1,000 AI credits, 1 LinkedIn account"
    },
    {
-    "name": "Multichannel",
+    "name": "Extra contacts",
     "logo": "tryomniscient.com",
-    "price": "$79",
-    "unit": "/ seat",
-    "note": "1,000 contacts a month, plus LinkedIn requests and messages"
+    "price": "$0.04",
+    "unit": "each",
+    "note": "Once your team has used the verified contacts included"
    },
    {
-    "name": "Pro",
+    "name": "Extra AI credits",
     "logo": "tryomniscient.com",
-    "price": "$139",
-    "unit": "/ seat",
-    "note": "1,500 contacts a month, call notes, deal updates and forecast",
-    "tag": "Free trial"
+    "price": "$0.01",
+    "unit": "each",
+    "note": "A quick question to Otto takes 1, and a deep answer takes 20"
    },
    {
-    "name": "Enterprise",
+    "name": "Extra LinkedIn",
     "logo": "tryomniscient.com",
-    "price": "Custom",
-    "note": "SSO, SCIM, audit logs and unlimited records"
+    "price": "$25",
+    "unit": "/ month",
+    "note": "For each account beyond the one in every seat"
    }
   ],
-  "foot": "14-day free trial of Pro, no card needed. Monthly billing costs about 20% more."
+  "foot": "14-day free trial with every feature, no card needed. Billed monthly, a seat is $71.",
+  "hero": 0
  },
  {
   "file": "team-cost.svg",
   "svgTitle": "What a team of 5 pays a month, billed yearly",
-  "desc": "What a team of 5 users pays a month on yearly billing: Salesforce Starter Suite $125, Pro Suite $500 and Core $975; Omniscient Email $195, Multichannel $395 and Pro $695. From salesforce.com and tryomniscient.com, December 2026.",
+  "desc": "What a team of 5 users pays a month on yearly billing: Salesforce Starter Suite $125, Pro Suite $500 and Core $975; Omniscient $295. From salesforce.com and tryomniscient.com, December 2026.",
   "type": "bars",
   "label": "Team of 5",
   "title": "Monthly bill, billed yearly",
@@ -144,24 +144,10 @@
     "group": 1
    },
    {
-    "label": "Omniscient Email",
+    "label": "Omniscient",
     "logo": "tryomniscient.com",
-    "value": 195,
-    "display": "$195",
-    "group": 2
-   },
-   {
-    "label": "Omniscient Multichannel",
-    "logo": "tryomniscient.com",
-    "value": 395,
-    "display": "$395",
-    "group": 2
-   },
-   {
-    "label": "Omniscient Pro",
-    "logo": "tryomniscient.com",
-    "value": 695,
-    "display": "$695",
+    "value": 295,
+    "display": "$295",
     "group": 2
    }
   ],

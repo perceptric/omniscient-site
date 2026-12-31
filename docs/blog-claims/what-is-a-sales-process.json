@@ -41,9 +41,9 @@
     },
     {
       "id": "omniscient-skills-pro",
-      "claim": "Skills and call notes are on the Pro plan",
+      "claim": "Skills and call notes are included in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (docs/omniscient-description.md, read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
     }
   ]
 }

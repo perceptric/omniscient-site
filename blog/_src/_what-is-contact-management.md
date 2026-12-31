@@ -103,7 +103,7 @@ People change jobs and phone numbers, so even a careful list needs some attentio
 
 [Omniscient](/product/email-sync/) is an agentic CRM that handles much of the last point. Connect your inbox and calendar, and the people you write to and meet are added with their conversation history. You can [merge duplicates](/product/clean-data/) in it, and it fills in missing details as well.
 
-Plans start at $39 a seat a month billed yearly. On Pro, at $139, you also get notes after calls, and you can ask a question such as "Who's Anne from the brewery?" and [get an answer](/product/ask-ai/) from past emails and meetings.
+It costs $59 a seat a month billed yearly. You also get notes after calls, and you can ask a question such as "Who's Anne from the brewery?" and [get an answer](/product/ask-ai/) from past emails and meetings.
 
 ![A list of people in Omniscient with their company, job title and contact details](/assets/blog/product/people-list.webp "Contacts in Omniscient, with each person's company, title and details")
 

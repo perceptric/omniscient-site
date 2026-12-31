@@ -11,9 +11,9 @@
     },
     {
       "id": "omniscient-campaign",
-      "claim": "Describe who you want to reach and Otto writes the emails, on every plan",
+      "claim": "Describe who you want to reach and Otto writes the emails, included in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ (AI campaign builder; Does Omniscient contact them for me?)"
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31) (AI campaign builder; Does Omniscient contact them for me?)"
     },
     {
       "id": "omniscient-history",
@@ -35,9 +35,9 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Email outreach is on every plan; follow-up drafts after a call start on Pro; no bulk marketing email",
+      "claim": "Email outreach and follow-up drafts after a call are included in the one plan; no bulk marketing email",
       "status": "supported",
-      "evidence": "docs/omniscient-description.md, read on https://tryomniscient.com/pricing/ on December 29, 2026"
+      "evidence": "docs/omniscient-description.md, https://tryomniscient.com/pricing/ (read 2026-12-31)"
     }
   ]
 }

@@ -120,11 +120,11 @@ It depends on where your questions lead. If most of them are about your own cust
 
 ### Omniscient
 
-[Omniscient](/) is an agentic CRM for B2B teams, and it covers both routes. Otto, its built-in agent, answers questions about your customers and prepares a brief before each meeting, using the emails, calls and deals saved in the CRM. Those two features are on the Pro plan.
+[Omniscient](/) is an agentic CRM for B2B teams, and it covers both routes. Otto, its built-in agent, answers questions about your customers and prepares a brief before each meeting, using the emails, calls and deals saved in the CRM.
 
 ![A brief on a deal in Omniscient, saying where the deal stands and what the CFO is waiting for, with the next meeting under it](/assets/blog/product/deal-brief.webp "A deal brief in Omniscient, built from emails and meetings")
 
-It also [connects to Claude and ChatGPT through MCP](/product/mcp/) on every plan, as read only or as read and write. The server is fairly small, with tools to search, open, list and update records and add a note. If you want an AI app that can also work with marketing emails and build reports from the chat, HubSpot's connector covers more.
+It also [connects to Claude and ChatGPT through MCP](/product/mcp/), as read only or as read and write. The server is fairly small, with tools to search, open, list and update records and add a note. If you want an AI app that can also work with marketing emails and build reports from the chat, HubSpot's connector covers more.
 
 For quick checks, the Chrome extension shows who's in an email and opens their record beside Gmail.
 
@@ -142,7 +142,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 
-Plans start at $39 a seat a month billed yearly, and Pro is $139.
+There's one plan with all of this, at $59 a seat a month billed yearly. Each seat comes with 1,000 AI credits a month, and a quick question to Otto uses one.
 
 Omniscient makes sense if you're choosing a CRM and want lead finding, outreach and deals in one system. If you already have a CRM that works well for you, connect it to your AI app first, since that takes far less effort than switching.
 

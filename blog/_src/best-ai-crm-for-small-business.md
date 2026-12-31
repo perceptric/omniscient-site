@@ -52,7 +52,7 @@ Here are the best AI CRMs for small business. Prices are in US dollars, on yearl
 
 ```tools
 Tool | Domain | Rating | Best for | Starting price
-Omniscient | tryomniscient.com | - | Finding customers and following up | $39/seat/month
+Omniscient | tryomniscient.com | - | Finding customers and following up | $59/seat/month
 HubSpot | hubspot.com | - | Starting for free | $0 for two users
 Nutshell | nutshell.com | - | Getting help from a real person | $13/user/month
 Bigin by Zoho CRM | zoho.com | - | Replacing a spreadsheet | $0, then $7/user/month
@@ -90,7 +90,7 @@ What do you need most?
 ### 1. Omniscient
 
 - **Best for:** Small businesses that sell to other businesses and want more customers
-- **Pricing:** Starts at [$39 per seat a month](/pricing/), billed yearly. Call notes and deal updates are on Pro, at $139
+- **Pricing:** [$59 per seat a month](/pricing/) billed yearly, or $71 billed monthly, with every feature
 
 Omniscient is an agentic CRM, which means its AI agent, Otto, does part of the sales work. It covers finding customers, emailing them and keeping track of each deal.
 
@@ -100,7 +100,7 @@ You start by describing who you'd like to sell to in plain words, such as "heads
 
 The people you pick are emailed from your own address, with follow-ups that stop once they reply.
 
-Two plans make sense for most small businesses. Email has the lead lists, the outreach, and the pipeline, and it's $195 a month for five people. Pro adds the call notes and deal updates, and it's $695 for five. Email is the better starting point unless your day is full of calls.
+There's one plan, and it's $295 a month for five people. It has the lead lists, the outreach, the pipeline, the call notes and the deal updates. If you only need somewhere to keep contacts and deals, Bigin costs much less.
 
 If you come across a promising company yourself, the Chrome extension can find the right person there. Open the company's website, choose someone and save them with their work email:
 
@@ -129,17 +129,17 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Leads and outreach in one tool:** You don't need to pay for a separate lead list and email tool.
-- **Contacts are included:** The first plan has 750 verified contacts per seat every month.
+- **Contacts are included:** Each seat has 500 verified contacts a month.
 - **Sorted replies:** Interested people are separated from the rest, so you know who to answer first.
-- **A full trial:** You can use everything in Pro for 14 days without a card.
+- **A full trial:** You can use every feature for 14 days without a card.
 
 **Cons**
 
 - **No free plan:** Everyone who uses it needs a paid seat.
-- **Call notes cost more:** Those and Ask Otto are only on Pro, at $139 a seat.
+- **A higher price than most:** Five people pay $295 a month, the most in the cost chart below.
 - **Not made for shops or salons:** It's for selling to other businesses, so a booking tool will suit walk-in trade better.
 
-Choose Omniscient if finding customers is the hard part of your business. Five people pay $195 a month on Email. If you have no budget yet, HubSpot or Clarify is a better first step.
+Choose Omniscient if finding customers is the hard part of your business. Five people pay $295 a month. If you have no budget yet, HubSpot or Clarify is a better first step.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-crm-for-small-business&start=crm
@@ -377,7 +377,7 @@ Here are Freshsales' main features:
 - **Chatbot costs can rise:** After the first 500 sessions, a busy site could cost more than the CRM itself.
 - **Forecasting is on the top plan:** Those insights need Enterprise, at $59.
 
-Freshsales is good value as a phone and email CRM. Choose Growth if you mainly need the channels, and budget for Pro if you want the AI. For meeting notes and call summaries, look at Clarify or Omniscient Pro.
+Freshsales is good value as a phone and email CRM. Choose Growth if you mainly need the channels, and budget for Pro if you want the AI. For meeting notes and call summaries, look at Clarify or Omniscient.
 
 ### 8. monday CRM
 
@@ -527,7 +527,7 @@ Streak is a comfortable choice if your business runs in Gmail and you want your 
 
 The lowest price on the page is often for the plan without the AI. This chart shows what five people would pay on a plan that includes it:
 
-![Monthly cost for five people on the plan with the AI, billed yearly: Clarify $40, monday CRM $85, Salesforce $125, Salesflare $145, Omniscient $195, Freshsales $195, Nutshell $210 and Streak $245](/assets/blog/best-ai-crm-for-small-business/cost-for-five.svg)
+![Monthly cost for five people on the plan with the AI, billed yearly: Clarify $40, monday CRM $85, Salesforce $125, Salesflare $145, Freshsales $195, Nutshell $210, Streak $245 and Omniscient $295](/assets/blog/best-ai-crm-for-small-business/cost-for-five.svg)
 
 HubSpot isn't in the chart because its assistant is on the free plan. Bigin's Premier plan would be $60 a month for five people. For Pipedrive, check the price in your currency on its own site.
 
@@ -573,7 +573,7 @@ A: If you sell to other businesses, Omniscient is a strong choice, since it find
 Q: Is there a free AI CRM for small business?
 A: Yes. HubSpot's free CRM has an AI assistant for up to two users and 1,000 contacts. Clarify's free plan has unlimited seats and 1,000 AI credits a month, which is about 33 meeting summaries.
 Q: How much does an AI CRM cost for a small business?
-A: On a plan that includes the AI, five people pay anywhere from $40 a month with Clarify to $245 with Streak. Omniscient is $195 a month for five on Email, or $695 on Pro with call notes and deal updates.
+A: On a plan that includes the AI, five people pay anywhere from $40 a month with Clarify to $295 with Omniscient. Omniscient's price includes 2,500 verified contacts a month, along with call notes and deal updates.
 Q: Do you need technical skills to use an AI CRM?
 A: No. You connect your inbox, import a spreadsheet and name your stages. If you'd like help, Nutshell does onboarding and data migration for free.
 Q: Is an AI CRM safe for customer data?

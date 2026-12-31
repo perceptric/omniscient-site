@@ -183,7 +183,7 @@ Whichever you choose, introduce it gradually:
 3. **Work out its accuracy.** If fewer than 90% of the results are right, improve the instructions and test again.
 4. **Then let it act without approval,** and only for the low-risk part of the job.
 
-Omniscient, for instance, lets you begin with questions about your pipeline. Its agent, Otto, reads your deals and tells you which ones need attention and why. Asking Otto starts on the Pro plan, at $139 per seat a month, billed yearly.
+Omniscient, for instance, lets you begin with questions about your pipeline. Its agent, Otto, reads your deals and tells you which ones need attention and why. Omniscient costs $59 per seat a month, billed yearly, and includes 1,000 AI credits a month for those questions.
 
 ![An answer from Otto in Omniscient listing this week's deals, with what needs attention for each](/assets/blog/product/otto-deals-this-week.webp "Otto in Omniscient, answering which deals need attention this week")
 

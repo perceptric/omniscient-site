@@ -29,9 +29,9 @@
     },
     {
       "id": "omniscient-pro",
-      "claim": "Meeting notes and briefs are on the Pro plan",
+      "claim": "Meeting notes and briefs are included in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
     }
   ]
 }

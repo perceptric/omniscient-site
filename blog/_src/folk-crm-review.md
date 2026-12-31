@@ -162,9 +162,9 @@ Prices are from folk's site in December 2026.
 
 ![What each folk plan adds: Standard has pipelines, email campaigns, contact enrichment and AI assistants; Premium adds deals and custom objects, email sequences, dashboards, workspace roles and API access; Enterprise adds custom limits, group-level permissions, security controls and a dedicated account manager](plan-adds.svg "What each folk plan adds")
 
-On yearly billing, five people pay $120 a month on Standard, $240 on Premium, or from $400 on Enterprise. This chart sets those totals beside Omniscient's plans:
+On yearly billing, five people pay $120 a month on Standard, $240 on Premium, or from $400 on Enterprise. This chart sets those totals beside Omniscient's one plan:
 
-![What a team of 5 users pays a month: folk Standard $120, Premium $240 and Enterprise from $400; Omniscient Email $195, Multichannel $395 and Pro $695, billed yearly](team-cost.svg "A team of 5 users")
+![What a team of 5 users pays a month: folk Standard $120, Premium $240 and Enterprise from $400; Omniscient $295, billed yearly](team-cost.svg "A team of 5 users")
 
 Most sales teams should budget for Premium. For five people, the extra $120 a month pays for deals, sequences, and email and WhatsApp sync together. folk's team will also import the data from your current CRM.
 
@@ -211,7 +211,7 @@ If folk isn't quite right, one of these may be:
 - **Attio** lets you design your own CRM. Five people on Plus pay $180 a month, billed yearly.
 - **Copper** works inside Gmail. You'd need Professional, at $59 a seat a month billed yearly, to track won and lost deals.
 - **HubSpot** suits teams that do a lot of marketing, and it's free for 2 people.
-- **Omniscient** finds customers outside your network, from $39 a seat a month billed yearly.
+- **Omniscient** finds customers outside your network, for $59 a seat a month billed yearly.
 
 You can compare more options in these guides to the [best CRMs for startups](/blog/best-crm-for-startups/) and [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/).
 
@@ -223,23 +223,23 @@ Beyond that, the choice depends on where your customers come from. folk helps yo
 
 Here are Omniscient's main features:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
-- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
-- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
-- **Sorted replies:** interested, not interested, and out of office, on every plan
-- **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
-- **Pipeline board:** drag deals from the first call to won, on every plan
-- **Custom objects and fields:** track whatever your business needs, on every plan
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
+- **AI agents for leads:** they look for new people around the clock, with 2 per seat
+- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
+- **Sorted replies:** interested, not interested, and out of office
+- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
+- **Pipeline board:** drag deals from the first call to won
+- **Custom objects and fields:** track whatever your business needs
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
-- **Website visitors:** see which companies are looking at your site, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+- **Website visitors:** see which companies are looking at your site
 
 Both products have a Chrome extension for LinkedIn. Omniscient's looks up a work email for each person you save and gives them a fit score, which helps you decide who to contact first:
 
@@ -249,13 +249,13 @@ Both products have a Chrome extension for LinkedIn. Omniscient's looks up a work
 
 You describe your ideal client to Otto, the built-in AI agent, and get back a list of people with work emails. A workflow can then email them and follow up.
 
-Pro also shows which companies have visited your website. Repeat visits can be a useful sign of interest:
+Omniscient also shows which companies have visited your website. Repeat visits can be a useful sign of interest:
 
 ![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "Companies visiting your website")
 
 ### Keeping deals updated
 
-Also on Pro, Otto writes the notes after a call. If the buyer mentions a budget or a date, he suggests a change to the deal and shows what they said:
+Otto writes the notes after a call. If the buyer mentions a budget or a date, he suggests a change to the deal and shows what they said:
 
 ```graphic
 kind: quote
@@ -274,9 +274,9 @@ Customer conversations are kept in [Omniscience](/product/omniscience/), a memor
 
 ### What it costs
 
-[Omniscient](/pricing/) is $39 per seat a month on Email, $79 on Multichannel and $139 on Pro, billed yearly. Enterprise has a custom price.
+[Omniscient](/pricing/) has one plan with every feature. It's $59 per seat a month billed yearly, or $71 billed monthly.
 
-For five people, Email is $195 a month, which is $45 less than folk Premium. Pro is $695, so if you mainly want summaries of your phone calls, folk costs much less, with call recording on every plan.
+For five people, that's $295 a month on yearly billing, which is $55 more than folk Premium. If you mainly want summaries of your phone calls, folk costs less, with call recording on every plan.
 
 Omniscient has no phone dialer or bulk marketing email, and it's newer than folk with a shorter track record. For one announcement to 300 people, folk is the better tool.
 
@@ -286,7 +286,7 @@ Omniscient has no phone dialer or bulk marketing email, and it's newer than folk
 
 folk is a very good CRM for consultants, founders and small teams that sell through relationships. Choose Premium if you can, at $240 a month for five people, because most people who use both email and WhatsApp will outgrow Standard.
 
-It's a weaker choice if you manage a large pipeline or need a steady supply of new leads. For that, consider [Omniscient](/), which has [lead finding](/product/find-leads/) and [a memory](/product/omniscience/) of every conversation, plus [skills](/product/skills/) for each sales job on Pro.
+It's a weaker choice if you manage a large pipeline or need a steady supply of new leads. For that, consider [Omniscient](/), which has [lead finding](/product/find-leads/) and [a memory](/product/omniscience/) of every conversation, plus [skills](/product/skills/) for each sales job.
 
 Both have a 14-day free trial with no card. Add the last five people you met to each one, write your follow-ups, and you'll soon know which one you'd enjoy using every day.
 
@@ -300,7 +300,7 @@ A: Yes. The folkX extension saves people from LinkedIn and Sales Navigator, and 
 Q: What AI features does folk CRM include?
 A: You get Research, Follow-up and Recap assistants, a Workflow Assistant and AI fields on every plan. Standard has 2,000 AI fields and 1,500 workflow runs a month. Premium has 5,000 and 10,000. You can also connect Claude or ChatGPT.
 Q: What should you use if folk's network tools aren't enough?
-A: Omniscient is a good next step if you need new buyers. It finds leads and emails them from $39 a seat a month, billed yearly, and call notes and deal updates are on Pro at $139. If you want sales and marketing together, look at HubSpot.
+A: Omniscient is a good next step if you need new buyers. It finds leads, emails them, and writes call notes and deal updates, for $59 a seat a month, billed yearly. If you want sales and marketing together, look at HubSpot.
 ```
 
 ```cta

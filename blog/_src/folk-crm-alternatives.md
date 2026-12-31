@@ -53,8 +53,8 @@ kind: table
 Plan | A month | Next to folk Premium
 {folk.app} folk Premium | $192 | [= Same]
 {lessannoyingcrm.com} Less Annoying CRM | $60 before tax | [+ $132 less]
-{tryomniscient.com} Omniscient Email | $156 | [+ $36 less]
 {streak.com} Streak Pro | $196 | [~ $4 more]
+{tryomniscient.com} Omniscient | $236 | [- $44 more]
 {copper.com} Copper Professional | $236 | [- $44 more]
 note: Billed yearly, except Less Annoying CRM, which has one monthly price
 ```
@@ -115,7 +115,7 @@ What do you need next?
 ### 1. Omniscient
 
 - **Best for:** B2B teams that need to meet new buyers as well as track deals
-- **Pricing:** Starts at [$39 per seat a month](/pricing/), billed yearly. Multichannel is $79 and Pro is $139
+- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, or $71 billed monthly. There's one plan, with every feature
 
 [Omniscient](/) is an agentic CRM, which means it has an AI agent, called Otto, that carries out sales tasks for you. It keeps your contacts and conversations together as folk does, and it can also find people you haven't met.
 
@@ -127,7 +127,7 @@ If you use folkX today, the Chrome extension covers similar ground. It saves the
 
 ![People just saved from a LinkedIn search in the Omniscient side panel](/assets/blog/product/extension-saved-list.webp "Saved from a LinkedIn search, with work emails looked up for you")
 
-Emails and meetings are then saved to each person's record. On Pro, Otto uses that history to draft your follow-ups:
+Emails and meetings are then saved to each person's record. Otto uses that history to draft your follow-ups:
 
 ![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A follow-up drafted by Otto, ready to edit and send")
 
@@ -150,19 +150,18 @@ Here are Omniscient's main features:
 - **[Ask Otto and deal updates](/product/ask-ai/):** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
-- **[Skills](/product/skills/):** teach Otto how your team likes things done, on Pro
+- **[Skills](/product/skills/):** teach Otto how your team likes things done
 
 **Pros**
 
-- **Deals, sequences and lead lists on the first plan:** folk keeps the first two for Premium and doesn't have the third.
-- **Lower cost than folk Premium:** Four people pay $156 a month on the Email plan, against $192.
-- **Room for your own structure:** Custom objects and fields are on every plan.
+- **Deals, sequences and lead lists in one plan:** folk keeps the first two for Premium and doesn't have the third.
+- **LinkedIn automation included:** Each seat comes with one LinkedIn account for connection requests and messages.
+- **Room for your own structure:** Custom objects and fields are included.
 
 **Cons**
 
-- **Call notes and the forecast are on Pro:** Four people on that plan pay $556 a month.
-- **LinkedIn automation can cost extra:** It's $25 a month per account on the Email plan, and one account is included from Multichannel.
-- **No free plan:** You get a 14-day trial of Pro, without a card.
+- **Higher cost than folk Premium:** Four people pay $236 a month, compared with $192, and there's no cheaper plan.
+- **No free plan:** You get a 14-day trial of every feature, without a card.
 - **No phone dialer:** Teams that sell by phone should look at Close.
 
 Omniscient is a good fit if you've contacted most of the people you know and need a steady flow of new ones. If you're happy with your network and only want deals at a lower price than Premium, look at Nimble first.

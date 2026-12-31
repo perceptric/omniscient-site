@@ -143,7 +143,7 @@ Check any quote before you repeat it, too. Open the original email or note and c
 
 ## How to prep for meetings in Omniscient
 
-[Omniscient](/product/meetings/) is an agentic CRM that prepares a brief before each customer meeting. It shows who's coming, what they said last time, where the deal stands and which questions are still open. The brief is built from your synced emails and past calls. For someone you've never met, it uses what's known about their company. Meeting briefs are part of the Pro plan, at $139 a seat a month billed yearly.
+[Omniscient](/product/meetings/) is an agentic CRM that prepares a brief before each customer meeting. It shows who's coming, what they said last time, where the deal stands and which questions are still open. The brief is built from your synced emails and past calls. For someone you've never met, it uses what's known about their company. Meeting briefs are included, at $59 a seat a month billed yearly.
 
 ![A prep brief in Omniscient with why you're meeting, who's coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A meeting brief in Omniscient, with open items and questions to ask")
 

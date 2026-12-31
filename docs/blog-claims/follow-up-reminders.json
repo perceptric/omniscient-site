@@ -10,6 +10,6 @@
     {"id": "outlook", "claim": "Outlook flags: Today, Tomorrow, This Week, Next Week; Add Reminder with date and time; Follow Up on a message before sending", "status": "supported", "evidence": "https://support.microsoft.com/en-us/outlook/send-an-email-message-with-a-follow-up-reminder-in-outlook and https://support.microsoft.com/en-us/outlook/flag-email-messages-for-follow-up"},
     {"id": "omniscient", "claim": "Emails that still need an answer at the top; next steps from meetings; a workflow that waits and notifies the owner", "status": "supported", "evidence": "https://tryomniscient.com/product/email-sync/, https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/product/workflows/"},
     {"id": "example", "claim": "An insurance broker: Marek's policy ends March 31, call set for February 3 at 11, told on January 12; a block from 11:00 to 11:30; 15 clients or 300 policies", "status": "example", "evidence": "Sample broker and dates. 31 12 30"},
-    {"id": "pricing", "claim": "Every plan includes email sync and workflows, from $39 per seat a month billed yearly; meeting next steps and deal updates start on Pro, $139 per seat a month billed yearly", "status": "supported", "evidence": "https://tryomniscient.com/pricing/"}
+    {"id": "pricing", "claim": "$59 per seat a month billed yearly, with email sync, workflows, meeting next steps and deal updates included", "status": "supported", "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"}
   ]
 }

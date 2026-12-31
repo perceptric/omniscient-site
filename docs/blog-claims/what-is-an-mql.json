@@ -41,9 +41,9 @@
     },
     {
       "id": "omniscient-score",
-      "claim": "Omniscient gives each person a fit score based on your best customers, on every plan; website visitors are on Pro",
+      "claim": "Omniscient gives each person a fit score based on your best customers, and shows website visitors; both are included",
       "status": "supported",
-      "evidence": "docs/omniscient-description.md, https://tryomniscient.com/pricing/"
+      "evidence": "docs/omniscient-description.md, https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html)"
     },
     {
       "id": "omniscient-route",

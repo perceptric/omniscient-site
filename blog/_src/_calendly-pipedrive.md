@@ -145,9 +145,9 @@ When you've finished, delete the test records so that nobody contacts them later
 
 A booking gives you a name, a time and a deal. What was said in the meeting still has to be written down, and your next step depends on it.
 
-**[Omniscient](/)** is an agentic CRM that covers that part as well. It reads your Gmail or Outlook and your calendar, and on the Pro plan it takes notes from Zoom, Google Meet and Teams calls. Pro also [suggests the next step and stage](/product/meetings/) with the customer's words beside each suggestion. A [booked meeting can also start a workflow](/product/workflows/), such as an alert in Slack or a first email. Pro costs $139 a seat a month, billed yearly.
+**[Omniscient](/)** is an agentic CRM that covers that part as well. It reads your Gmail or Outlook and your calendar, and it takes notes from Zoom, Google Meet and Teams calls. It also [suggests the next step and stage](/product/meetings/) with the customer's words beside each suggestion. A [booked meeting can also start a workflow](/product/workflows/), such as an alert in Slack or a first email. It costs $59 a seat a month, billed yearly, with all of this included.
 
-![A meeting brief in Omniscient, with who is coming and what was said before](/assets/blog/product/meeting-prep.webp "A meeting brief in Omniscient, on the Pro plan")
+![A meeting brief in Omniscient, with who is coming and what was said before](/assets/blog/product/meeting-prep.webp "A meeting brief in Omniscient")
 
 Omniscient has no booking page, so you'd keep Calendly for that, and moving to it means changing your CRM. If Pipedrive suits you and bookings are the only gap, a Zap is a much smaller change. For a closer look at what Pipedrive does well, read the [Pipedrive review](/blog/pipedrive-review/).
 

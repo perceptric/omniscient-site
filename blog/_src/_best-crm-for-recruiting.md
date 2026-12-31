@@ -50,7 +50,7 @@ Here are the best CRMs for recruiters, with the monthly price for a team of thre
 
 ```tools
 Tool | Domain | Client side | Candidate side | Price for 3 people
-Omniscient | tryomniscient.com | Job changes, hiring signals, history | No | [$117/month](/pricing/)
+Omniscient | tryomniscient.com | Job changes, hiring signals, history | No | [$177/month](/pricing/)
 Attio | attio.com | Good | Small, careful lists | [$0](https://attio.com/pricing)
 folk | folk.app | Good | Long-term contacts | [$144/month](https://www.folk.app/pricing)
 Pipedrive | pipedrive.com | Good | One pipeline per role | [See Pipedrive](https://www.pipedrive.com/en/pricing)
@@ -74,7 +74,7 @@ Each morning, it sends a short email with the day's meetings and the messages wa
 
 To find new clients, you describe the companies you like working with. You get a list of people there with verified work emails, and you can email them from your own mailbox.
 
-On Pro, it writes up your briefing calls. If a client says candidates must have worked in a family business, that requirement is in the notes when you start the search.
+It writes up your briefing calls too. If a client says candidates must have worked in a family business, that requirement is in the notes when you start the search.
 
 The Chrome extension shows your history while you browse. Open a company's page, and you'll see your past work with them and everyone you know there:
 
@@ -105,15 +105,15 @@ Here are Omniscient's main features:
 - **Early signs of hiring:** Job changes and open roles give you a timely reason to call.
 - **Client search included:** You can find new companies and email them without a second tool.
 - **Works beside LinkedIn:** The extension saves up to 10 people in one click.
-- **Briefings on record:** On Pro, client requirements are written up from the call.
+- **Briefings on record:** Client requirements are written up from the call.
 
 **Cons**
 
 - **Not an ATS:** It doesn't parse CVs or post to job boards, so you'd keep a separate tool for candidates.
-- **Call notes need Pro:** They start at $139 a seat.
+- **One of the higher prices here:** Three people pay $177 a month, the same as Copper and more than folk or HubSpot.
 - **No phone dialer:** If you win clients through cold calls, Close is a better fit.
 
-Omniscient suits agencies that are short on clients. Three recruiters pay $117 a month on Email or $417 on Pro. If you have plenty of roles and struggle to keep up with applications, invest in an ATS first.
+Omniscient suits agencies that are short on clients. Three recruiters pay $177 a month. If you have plenty of roles and struggle to keep up with applications, invest in an ATS first.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-recruiting&start=crm

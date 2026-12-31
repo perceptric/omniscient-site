@@ -61,7 +61,7 @@ Here are the best marketing CRMs:
 ```tools
 Tool | Domain | Sends campaigns | Shows what they earned | Starting price
 HubSpot | hubspot.com | Yes | Yes | [$20/seat/month](https://www.hubspot.com/products/marketing)
-Omniscient | tryomniscient.com | No | Yes, from email and calls | [$139/seat/month on Pro](/pricing/)
+Omniscient | tryomniscient.com | No | Yes, from email and calls | [$59/seat/month](/pricing/)
 ActiveCampaign | activecampaign.com | Yes | With the pipeline add-on | [$15/month for 1,000 contacts](https://www.activecampaign.com/pricing)
 Brevo | brevo.com | Yes | Simple pipeline | [$0 for 300 emails a day](https://www.brevo.com/pricing/)
 Nutshell | nutshell.com | As an extra | Yes | [$13/user/month](https://www.nutshell.com/pricing)
@@ -113,7 +113,7 @@ HubSpot is the best all-in-one choice for marketing if you'll use most of it. Bu
 ### 2. Omniscient
 
 - **Best for:** Teams that already send campaigns and want to see which ones bring in customers
-- **Pricing:** Pro is $139 per seat a month billed yearly, and plans start at $39
+- **Pricing:** $59 per seat a month, billed yearly, with every feature
 
 [Omniscient](/for/marketing/) is an agentic CRM that covers the whole sale, from finding leads to closing deals. For marketing, it takes over when a lead arrives. Someone fills in a form or responds to a lead ad, they're given an owner, and that person gets a Slack alert. The first email can go out right away.
 
@@ -121,7 +121,7 @@ From then on, emails and calls are saved on the deal. You can ask "Which lead so
 
 ![The Omniscient pipeline with deals by stage and amount](/assets/blog/product/pipeline-board.webp "Deals by stage, with the amount each one is worth")
 
-It also helps you build a target list. Name your best customers and ask for similar companies. On Pro, you can see which companies visited your website, including those that never filled in a form:
+It also helps you build a target list. Name your best customers and ask for similar companies. You can see which companies visited your website, including those that never filled in a form:
 
 ![Companies that visited the website, listed in Omniscient](/assets/blog/product/website-visitors.webp "Companies that visited your site, whether or not they filled in a form")
 
@@ -158,10 +158,9 @@ Here are Omniscient's main features:
 **Cons**
 
 - **No newsletters or bulk campaigns:** You'll need to keep a separate email tool.
-- **The reporting features need Pro:** Asking questions and website visitors cost $139 a seat.
 - **Every user needs a paid seat:** That adds up if the whole marketing team wants access.
 
-Omniscient suits teams whose campaigns already run well but whose results are unclear. Three seats on Pro cost $417 a month. If you need a tool to send your newsletter, choose Brevo or ActiveCampaign.
+Omniscient suits teams whose campaigns already run well but whose results are unclear. Three seats cost $177 a month. If you need a tool to send your newsletter, choose Brevo or ActiveCampaign.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-marketing-teams&start=crm

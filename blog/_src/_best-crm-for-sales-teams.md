@@ -43,7 +43,7 @@ Here are the best CRMs for sales teams, with the monthly price for 12 people:
 
 ```tools
 Tool | Domain | Strongest for | Check first | Price for 12 people
-Omniscient | tryomniscient.com | Teams that sell by email and meetings | No phone dialer | [$1,668/month](/pricing/)
+Omniscient | tryomniscient.com | Teams that sell by email and meetings | No phone dialer | [$708/month](/pricing/)
 HubSpot | hubspot.com | Sales and marketing together | Onboarding fee | [$1,080 to $1,200/month](https://www.hubspot.com/products/sales)
 Pipedrive | pipedrive.com | Getting reps to use it | Limits per plan | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Salesforce | salesforce.com | Complex sales processes | Needs an admin | [$1,200/month](https://www.salesforce.com/sales/pricing/)
@@ -54,16 +54,16 @@ Nutshell | nutshell.com | Teams that hire often | Shared AI limits | [$504/month
 monday CRM | monday.com | Sales and delivery together | Seats come in packs | [$420/month for 15 seats](https://mondaycrm.ai/pricing)
 ```
 
-Each price is for the plan that suits a team this size. For most tools, that's the plan where automatic follow-ups start. Omniscient includes follow-ups from $39, but it's priced on Pro here because call notes and the forecast start there.
+Each price is for the plan that suits a team this size. For most tools, that's the plan where automatic follow-ups start. Omniscient has one plan, so its price also covers call notes and the forecast.
 
 ### 1. Omniscient
 
 - **Best for:** B2B teams that sell by email and meetings and struggle to keep the CRM current
-- **Pricing:** Pro is $139 per seat a month billed yearly, and Email is $39
+- **Pricing:** $59 per seat a month, billed yearly, with every feature
 
 [Omniscient](/) is an agentic CRM for the whole sales motion, from finding leads to closing deals. Emails and meetings are matched to the right company, person and deal, so a rep doesn't have to log them one by one.
 
-On Pro, its AI agent, Otto, writes up each call and suggests what should change on the deal. If a customer says "we want to be done by the 18th", the rep sees a new close date with that sentence beside it:
+Its AI agent, Otto, writes up each call and suggests what should change on the deal. If a customer says "we want to be done by the 18th", the rep sees a new close date with that sentence beside it:
 
 ![Suggested updates to deals in Omniscient](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested next to the old ones")
 
@@ -73,7 +73,7 @@ The Chrome extension lets a rep update a deal while looking at someone's LinkedI
 
 ![A deal being edited in the Omniscient side panel, next to a LinkedIn profile](/assets/blog/product/extension-edit-deal.webp "Stage, amount, close date, and next step, right next to the profile")
 
-You can find new customers in the same place. Describe who you're looking for, and you get names with verified work emails. Pro includes 18,000 verified contacts a month for 12 people.
+You can find new customers in the same place. Describe who you're looking for, and you get names with verified work emails. With 12 seats, you have 6,000 verified contacts a month.
 
 Here are Omniscient's main features:
 
@@ -99,15 +99,15 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **Highest price here for 12 people:** At $1,668 a month on Pro, it's the most expensive of the eight prices listed above. Email comes to $468, without the forecast or call notes.
+- **Cheaper options for 12 people:** At $708 a month, it costs more than Nutshell, Freshsales and monday CRM.
 - **No phone dialer:** Reps who call through lists all day will be better served by Close.
-- **The meeting tools are on Pro only:** Email and Multichannel don't include call notes, the forecast or deal updates.
+- **Heavy AI use can cost extra:** Questions to Otto use AI credits. Each seat has 1,000 a month, and extra ones are 1 cent each.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-sales-teams&start=crm
 ```
 
-Omniscient is a good match if your team lives in email and meetings and the CRM is usually out of date. If you mostly need a pipeline board and reminders, Freshsales or Nutshell will cost less than a third as much.
+Omniscient is a good match if your team lives in email and meetings and the CRM is usually out of date. If you mostly need a pipeline board and reminders, Freshsales or Nutshell will cost roughly a third less.
 
 ### 2. HubSpot
 
@@ -405,7 +405,7 @@ Pick monday CRM if work tends to go missing between closing a sale and deliverin
 
 Here's the monthly bill for each tool side by side:
 
-![Bar chart of monthly prices for 12 people: monday CRM $420, Freshsales $468, Nutshell $504, Attio $969, Close $1,188, HubSpot $1,200, Salesforce $1,200 and Omniscient $1,668](/assets/blog/best-crm-for-sales-teams/twelve.svg "Monthly cost for 12 people on the plan recommended above")
+![Bar chart of monthly prices for 12 people: monday CRM $420, Freshsales $468, Nutshell $504, Omniscient $708, Attio $969, Close $1,188, HubSpot $1,200 and Salesforce $1,200](/assets/blog/best-crm-for-sales-teams/twelve.svg "Monthly cost for 12 people on the plan recommended above")
 
 These prices use yearly billing, except for HubSpot. If you pay HubSpot for the whole year, it comes down to $1,080 a month. Remember to add the $1,500 onboarding fee there, and calls and texts for Close.
 
@@ -466,7 +466,7 @@ Start two trials with three of your reps, and use their own deals. After two wee
 Q: What is the best CRM for a sales team?
 A: It depends on how your team sells. Close is a strong choice for phone sales, HubSpot works well when sales and marketing share customers, and Omniscient suits teams that sell by email and meetings and want less data entry.
 Q: How much does a CRM cost for a 12-person sales team?
-A: On the plans compared here, it ranges from $420 a month with monday CRM to $1,668 a month with Omniscient Pro. Phone calls and onboarding can add to that.
+A: On the plans compared here, it ranges from $420 a month with monday CRM to $1,200 a month with HubSpot or Salesforce. Phone calls and onboarding can add to that.
 Q: How do you get sales reps to use the CRM?
 A: Pick one that saves them time in the first week, and let them test it with their own deals. Then remove the fields nobody uses, so there's less to fill in.
 Q: What should a sales manager look at every week?

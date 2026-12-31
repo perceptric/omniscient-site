@@ -164,7 +164,7 @@ What we'll change about it:
 
 A CRM (customer relationship management software) can do the counting if the dates in it are accurate. HubSpot, for example, has a [report on how many days deals take to close](https://knowledge.hubspot.com/reports/create-sales-reports-in-the-sales-analytics-suite) and another on the time spent in each stage. Both need a Sales Hub subscription.
 
-[Omniscient](/product/agentic-crm/), an agentic CRM, is more helpful for spotting the waits themselves. Emails and meetings land on the deal without anyone logging them, so you can see when either side last did something. On the [Pro plan](/pricing/), you can ask "which deals haven't had a reply in two weeks?" and get a list. A [workflow](/product/workflows/) can also alert the owner when a proposal has gone a few days without an answer. If you mainly want ready-made reports on cycle length, HubSpot is the more direct choice.
+[Omniscient](/product/agentic-crm/), an agentic CRM, is more helpful for spotting the waits themselves. Emails and meetings land on the deal without anyone logging them, so you can see when either side last did something. You can also ask "which deals haven't had a reply in two weeks?" and get a list, which is included in [the price](/pricing/). A [workflow](/product/workflows/) can also alert the owner when a proposal has gone a few days without an answer. If you mainly want ready-made reports on cycle length, HubSpot is the more direct choice.
 
 ![A follow-up workflow in Omniscient: when a deal moves to proposal, wait 3 days, check for a reply, then notify the owner or send an email in the same thread](/assets/blog/product/workflow.webp "A workflow that checks for a reply three days after a proposal")
 

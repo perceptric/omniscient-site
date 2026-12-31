@@ -60,7 +60,7 @@ Here are the best CRMs for venture capital:
 Tool | Domain | Best for | Creates records from your inbox | Price for 5 people
 Affinity | affinity.co | Warm introductions | Yes | [$10,000/year](https://www.affinity.co/pricing)
 Attio | attio.com | Newer funds | Yes | [$2,160/year](https://attio.com/pricing)
-Omniscient | tryomniscient.com | Finding companies, and remembering them | Yes | [$8,340/year on Pro](/pricing/)
+Omniscient | tryomniscient.com | Finding companies, and remembering them | Yes | [$3,540/year](/pricing/)
 folk | folk.app | Angels and syndicates | Not listed | [$2,880/year](https://www.folk.app/pricing)
 Streak | streak.com | Solo investors on Gmail | Not listed | [$2,940/year](https://www.streak.com/pricing)
 Copper | copper.com | Google teams | Google contacts | [$3,540/year](https://www.copper.com/pricing)
@@ -149,7 +149,7 @@ Attio is a strong starting point for a new fund. Five people pay $2,160 a year o
 
 [Omniscient](/) is an agentic CRM that finds people, contacts them and keeps every conversation in one shared memory. For a fund, that covers both sourcing and looking back at past discussions.
 
-On Pro, you can ask its AI agent, Otto, a question such as "What did we tell her last spring?" The answer comes with the email or call it's based on. Here's how one looks:
+You can ask its AI agent, Otto, a question such as "What did we tell her last spring?" The answer comes with the email or call it's based on. Here's how one looks:
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Ask what was said on a call, and get it in a few lines")
 
@@ -189,9 +189,8 @@ Here are Omniscient's main features:
 
 - **Not made for venture funds:** You'd set up your own stages and fields, such as a reason for passing.
 - **No portfolio features:** There are no cap tables, company metrics or investor portal.
-- **Questions and call notes need Pro:** The $39 plan covers sourcing, outreach and the pipeline.
 
-Omniscient fits a fund that wants to reach founders early and keep a searchable record of every conversation. Five people pay $8,340 a year on Pro. If introductions are your main source of deals, choose Affinity, and if cost matters most, Attio is cheaper.
+Omniscient fits a fund that wants to reach founders early and keep a searchable record of every conversation. Five people pay $3,540 a year. If introductions are your main source of deals, choose Affinity, and if cost matters most, Attio is cheaper.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-vcs&start=crm

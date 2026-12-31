@@ -243,11 +243,11 @@ When you compare prices, look at Growth first. The Lite price is lower, but it w
 
 This chart shows what a few other CRMs charge for their first team plan:
 
-![The first team plan per seat a month on yearly billing: Omniscient Email $39, folk Standard $24, Attio Plus $35 per added seat and Close Essentials $35](compare.svg "First team plan per seat a month on other CRMs, billed yearly")
+![The first team plan per seat a month on yearly billing: Omniscient $59, folk Standard $24, Attio Plus $35 per added seat and Close Essentials $35](compare.svg "First team plan per seat a month on other CRMs, billed yearly")
 
 A first plan often leaves out something you need, so check the second one too. Here's what a team of four would pay a month, billed yearly:
 
-- **[Omniscient](/pricing/):** $156 on Email, which has lead finding, email outreach, and the pipeline board. It's $316 on Multichannel with LinkedIn, and $556 on Pro with call notes and the forecast
+- **[Omniscient](/pricing/):** $236. There's one plan, and it has lead finding, email and LinkedIn outreach, the pipeline board, call notes and the forecast
 - **[folk](https://www.folk.app/pricing):** $96 on Standard or $192 on Premium. You need Premium to track deals as their own records
 - **[Attio](https://attio.com/pricing):** $145 on Plus or $337 on Pro. It's a good choice if you want to design your own setup
 - **[Close](https://www.close.com/pricing):** $140 on Essentials or $396 on Growth, plus calls and texts. It suits teams that sell by phone
@@ -258,7 +258,7 @@ For more detail, there's a full [Pipedrive review](/blog/pipedrive-review/), a l
 
 The choice depends on whether you need to manage more deals or find them.
 
-Choose Pipedrive if you have enough deals and want to keep them organized. You get a forecast on its second plan, while Omniscient's starts on Pro, at $139 a seat billed yearly. Pipedrive has also been around longer, and it offers a newsletter add-on, which Omniscient doesn't.
+Choose Pipedrive if you have enough deals and want to keep them organized. It has four plans, so you can start with fewer features, while Omniscient has one plan at $59 a seat, billed yearly. Pipedrive has also been around longer, and it offers a newsletter add-on, which Omniscient doesn't.
 
 Choose [Omniscient](/) if you need more deals to work on. You describe your buyer, and its AI agent, Otto, builds a list of people with work emails. You can then contact them from your own mailbox.
 
@@ -282,11 +282,11 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
-You can add people from LinkedIn as well. The Chrome extension is on every plan, and it fills in the title, company and work email of the people you save.
+You can add people from LinkedIn as well. The Chrome extension comes with every seat, and it fills in the title, company and work email of the people you save.
 
 ![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "A new lead with job details and a work email")
 
-On Pro, Otto also drafts a follow-up after your call. You edit it and send it from your own inbox:
+Otto also drafts a follow-up after your call. You edit it and send it from your own inbox:
 
 ![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A follow-up drafted by Otto")
 
@@ -294,7 +294,7 @@ You can ask which deals to work on this week too, and the answer shows what each
 
 ![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000 with the Confirm button ringed](/assets/blog/product/otto-deals-this-week.webp "This week's deals, and what each one is waiting on")
 
-Omniscient has no phone dialer, its call notes need Pro, and it's a newer product, so use the trial to check that it covers your process. If you already use Pipedrive, you can import your data. The trial is 14 days of Pro, with no credit card.
+Omniscient has no phone dialer, there's no cheaper plan for a simple deal board, and it's a newer product, so use the trial to check that it covers your process. If you already use Pipedrive, you can import your data. The 14-day trial has every feature, with no credit card.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=pipedrive-pricing&start=crm

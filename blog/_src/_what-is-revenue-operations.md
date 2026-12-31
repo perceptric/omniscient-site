@@ -156,7 +156,7 @@ You can also add your own fields to a company, so every team works from the same
 
 ![The Companies object in Omniscient with a list of its fields and their types](/assets/blog/product/data-model.webp "The fields on a company record in Omniscient, with room to add your own")
 
-There are limits to consider. Call notes and the forecast start on the Pro plan, and field permissions, which can matter once many people share the same records, are only on Enterprise. It's also a newer product with a shorter track record than the big CRMs.
+There are limits to consider. There's one plan at $59 a seat a month, billed yearly, so it may be more than you need if you only want a simple contact list. It's also a newer product with a shorter track record than the big CRMs.
 
 To compare more options, see this list of [CRMs for B2B software companies](/blog/best-crm-for-b2b-saas/).
 

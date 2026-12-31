@@ -12,6 +12,6 @@
     {"id": "salesnav", "claim": "Filters for company headcount and headcount growth over 12 months", "status": "supported", "evidence": "https://www.linkedin.com/help/sales-navigator/answer/a1452817"},
     {"id": "omniscient", "claim": "Industry, size and location fill in with a source; list from a sentence such as software companies in Berlin with 20 to 100 people", "status": "supported", "evidence": "https://tryomniscient.com/product/clean-data/ and https://tryomniscient.com/product/find-leads/"},
     {"id": "example", "claim": "A first aid trainer with 80 local companies and a line at 50 people: 46 + 21 + 13 = 80; sample sizes 300 and 25, 120, 12, 40 and 80; a 51-200 range as a sample", "status": "example", "evidence": "Sample business and rules of thumb"},
-    {"id": "omniscient-price", "claim": "Plans start at $39 a seat a month, billed yearly", "status": "supported", "evidence": "https://tryomniscient.com/pricing/"}
+    {"id": "omniscient-price", "claim": "$59 a seat a month, billed yearly", "status": "supported", "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md, as of 2026-12-31"}
   ]
 }

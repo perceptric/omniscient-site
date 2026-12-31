@@ -186,7 +186,7 @@ If your buyers answer the phone, Close is the best choice here. Four people pay 
 ### 4. Omniscient
 
 - **Best for:** B2B teams that want to find leads and manage customers in one CRM
-- **Pricing:** From [$59 per seat a month, billed yearly](/pricing/), with 750 verified contacts per seat. Call notes and deal updates are on Pro, at $139
+- **Pricing:** [$59 per seat a month, billed yearly](/pricing/), with 500 verified contacts a month per seat. Call notes and deal updates are included
 
 [Omniscient](/) is an agentic CRM that covers the sale from the first lead to the closed deal. It has its own lead search, so some teams won't need Apollo alongside it. You describe who you're looking for in a sentence, and its AI agent, Otto, builds the list.
 
@@ -223,17 +223,17 @@ Here are Omniscient's main features:
 **Pros**
 
 - **No list to move:** Leads, emails and deals are in the same system from the start.
-- **Contacts included:** The smallest plan has 750 verified contacts per seat a month, and unused ones stay with you.
-- **Replies are sorted:** Interested, not interested and out of office replies are separated for you on every plan.
+- **Contacts included:** Each seat comes with 500 verified contacts a month, and unused ones stay with you.
+- **Replies are sorted:** Interested, not interested and out of office replies are separated for you.
 
 **Cons**
 
 - **No ready-made Apollo or Clay connection:** You'd use a file import or the API.
 - **No phone dialer:** Close is a better fit for teams that call.
-- **Call notes and Ask Otto cost more:** Both start on Pro, at $139 a seat.
+- **Higher starting price:** At $59 a seat, it costs more to start than any other tool here with a listed price.
 - **Shorter track record:** It's a newer product than HubSpot, Salesforce or Pipedrive.
 
-Omniscient makes sense if you use Apollo mostly for names and emails and would like one subscription in place of two. Four people pay $156 a month on Email or $556 on Pro. If your process depends on Clay tables, choose Attio.
+Omniscient makes sense if you use Apollo mostly for names and emails and would like one subscription in place of two. Four people pay $236 a month. If your process depends on Clay tables, choose Attio.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-apollo&start=crm
@@ -421,9 +421,9 @@ Some teams do, and some can manage with fewer tools. Adding up the cost makes th
 | Setup | The math | Total |
 |---|---|---|
 | Apollo Basic and Attio Plus | $196 + $145 | $341 |
-| Omniscient on Email | 4 × $39 | $156 |
+| Omniscient | 4 × $59 | $236 |
 
-Apollo's Basic plan is [$49 a seat](https://www.apollo.io/pricing). The $156 includes 3,000 verified contacts a month, so the example team's 1,000 names would fit. Clay would be an extra cost on top of the first setup.
+Apollo's Basic plan is [$49 a seat](https://www.apollo.io/pricing). The $236 includes 2,000 verified contacts a month, so the example team's 1,000 names would fit. Clay would be an extra cost on top of the first setup.
 
 A lower price isn't always a reason to switch. If your team knows Apollo's filters well, or one of your Clay tables regularly books meetings, that's likely worth more than the difference. If you're not sure what each tool adds, list the last ten deals you won and note where each one started.
 

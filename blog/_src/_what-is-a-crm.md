@@ -118,7 +118,7 @@ A CRM also costs money, often per person per month, and someone has to look afte
 2. **Connect your email and calendar on the first day.** Much of your history can then come in without any typing.
 3. **Use it in your meetings.** When the weekly sales meeting runs from the CRM, everyone has a reason to keep their deals current.
 
-You can also choose a CRM that does more of the data entry for you. [Omniscient](/product/agentic-crm/), for example, syncs Gmail or Outlook so emails and meetings are saved to the right customer. On its Pro plan, it also suggests deal updates after a call and shows the customer's words behind each one.
+You can also choose a CRM that does more of the data entry for you. [Omniscient](/product/agentic-crm/), for example, syncs Gmail or Outlook so emails and meetings are saved to the right customer. It also suggests deal updates after a call and shows the customer's words behind each one.
 
 It has no phone dialer and doesn't send bulk marketing emails, so a team that relies on either should look at other tools. This list of [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/) compares several options.
 

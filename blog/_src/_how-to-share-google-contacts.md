@@ -128,7 +128,7 @@ That becomes a problem when somebody leaves. The contacts were in their account,
 
 ![A company record in Omniscient with its people, emails and meetings in one place](/assets/blog/product/company-record.webp "A company record in Omniscient, with the history the whole team can see")
 
-Omniscient starts at $39 per seat a month, billed yearly, and there's no free plan after the 14-day trial. That price makes sense if you sell to other companies and several people follow up with the same customers. A studio of four that only needs a tidy phone list can use delegate access in the Google account it already has. If you'd like to compare a few options, the guide to the [best CRMs for founders](/blog/best-crm-for-founders/) covers light ones as well.
+Omniscient costs $59 per seat a month, billed yearly, and there's no free plan after the 14-day trial. That price makes sense if you sell to other companies and several people follow up with the same customers. A studio of four that only needs a tidy phone list can use delegate access in the Google account it already has. If you'd like to compare a few options, the guide to the [best CRMs for founders](/blog/best-crm-for-founders/) covers light ones as well.
 
 ## Tidy the list before you share it
 

@@ -171,7 +171,7 @@ That suggests making the information you already have easier to reach before you
 
 ### Where Omniscient fits
 
-[Omniscient](/) is an agentic CRM built around this problem. Emails, calls and meetings are [logged on the customer's record](/product/email-sync/) automatically. Your team can then [ask questions about them](/product/ask-ai/) in plain words and get answers with the quote and the date, which is part of the Pro plan.
+[Omniscient](/) is an agentic CRM built around this problem. Emails, calls and meetings are [logged on the customer's record](/product/email-sync/) automatically. Your team can then [ask questions about them](/product/ask-ai/) in plain words and get answers with the quote and the date.
 
 ![Otto in Omniscient answering a question about what a customer agreed to](/assets/blog/product/otto-what-they-agreed.webp "Omniscient's agent, Otto, answering a question about what a customer agreed to")
 

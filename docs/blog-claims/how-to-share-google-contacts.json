@@ -13,6 +13,6 @@
     {"id": "other", "claim": "People you email are kept in Other contacts", "status": "supported", "evidence": "https://support.google.com/contacts/answer/1069522"},
     {"id": "omniscient", "claim": "Gmail sync puts people and emails on shared records, duplicates merge, three sharing levels for an inbox, made for B2B teams", "status": "supported", "evidence": "https://tryomniscient.com/product/email-sync/ and https://tryomniscient.com/product/whatsapp/ (What the team sees)"},
     {"id": "example", "claim": "An architecture studio of four with 900 contacts, six for the engineer, fifteen years, one roofer; 'three requests'; ten minutes of tidying", "status": "example", "evidence": "Sample business"},
-    {"id": "pricing", "claim": "Omniscient starts at $39 per seat a month billed yearly, 14-day free trial, no free plan", "status": "supported", "evidence": "https://tryomniscient.com/pricing/"}
+    {"id": "pricing", "claim": "Omniscient costs $59 per seat a month billed yearly, 14-day free trial, no free plan", "status": "supported", "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md, as of 2026-12-31"}
   ]
 }

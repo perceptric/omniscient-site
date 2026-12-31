@@ -271,25 +271,25 @@ If you also need new customers, or your notes are always behind, [Omniscient](/)
 
 Here are Omniscient's main features:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
-- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
-- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
-- **Sorted replies:** interested, not interested, and out of office, on every plan
-- **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
-- **Pipeline board:** drag deals from the first call to won, on every plan
-- **Custom objects and fields:** track whatever your business needs, on every plan
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
+- **AI agents for leads:** they look for new people around the clock, with 2 per seat
+- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
+- **Sorted replies:** interested, not interested, and out of office
+- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
+- **Pipeline board:** drag deals from the first call to won
+- **Custom objects and fields:** track whatever your business needs
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
-- **Website visitors:** see which companies are looking at your site, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+- **Website visitors:** see which companies are looking at your site
 
-The Chrome extension is on every plan. When you open someone's LinkedIn profile, their deals, emails, and notes appear beside it:
+The Chrome extension is included. When you open someone's LinkedIn profile, their deals, emails, and notes appear beside it:
 
 ![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "What your team knows, next to their profile")
 
@@ -297,17 +297,17 @@ To find leads, you describe the people you want to reach. Otto returns a list, a
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "Otto's list of buyers, before anyone is saved")
 
-On Pro, Otto also writes up your video calls and suggests what to change on the deal, with the buyer's own words next to each suggestion:
+Otto also writes up your video calls and suggests what to change on the deal, with the buyer's own words next to each suggestion:
 
 ![An Omniscient opportunity with Otto's brief, a timeline of meetings and emails, and fields such as amount, close date and next step on the right](/assets/blog/product/deal-record.webp "Everything about one deal on one page")
 
 Emails, calls, and notes go into [Omniscience](/product/omniscience/), a memory the whole team shares. Otto also follows [skills](/product/skills/), which are set steps for each job, so two people who ask the same question get the same kind of answer.
 
-[Omniscient's plans](/pricing/) are $39 a seat on Email, $79 on Multichannel, and $139 on Pro, billed yearly. Enterprise is custom. For six people, that's $234, $474, or $834 a month.
+[Omniscient has one plan](/pricing/) with every feature, at $59 a seat a month billed yearly or $71 billed monthly. For six people, that's $354 a month on yearly billing.
 
-For automated follow-ups, it has the lowest price of the three: $234 for six people, compared with $495 on Attio Pro and $540 to $600 on HubSpot Professional. If you want call notes too, Attio Pro and HubSpot Professional both cost less than Omniscient Pro. Omniscient also has no free plan, no phone dialer and no bulk marketing email, and it's the newest of the three.
+For automated follow-ups, it has the lowest price of the three: $354 for six people, compared with $495 on Attio Pro and $540 to $600 on HubSpot Professional. Call notes are part of that price too. If you don't need follow-ups, HubSpot Starter, from $120, and Attio Plus, at $215, both cost less. Omniscient also has no free plan, no phone dialer and no bulk marketing email, and it's the newest of the three.
 
-You can bring your companies, contacts, deals, and notes over from either CRM. The trial is 14 days of Pro with no credit card.
+You can bring your companies, contacts, deals, and notes over from either CRM. The trial has every feature for 14 days, with no credit card.
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=attio-vs-hubspot&start=crm)**
 
@@ -318,12 +318,12 @@ You can bring your companies, contacts, deals, and notes over from either CRM. T
 How does your team usually sell?
   Forms, ads and email campaigns: HubSpot (hubspot.com) | Marketing and sales on one record
   Email to people you know: Attio (attio.com) | Objects you design, sequences on Pro
-  From finding leads to closing deals in one CRM: Omniscient (tryomniscient.com) | Lead lists and outreach from the first plan
+  From finding leads to closing deals in one CRM: Omniscient (tryomniscient.com) | Lead lists and outreach in every seat
 ```
 
 - **Choose Attio** if you track more than companies and deals, and you mostly email people you already know. Six people pay $495 a month for the plan with sequences.
 - **Choose HubSpot** if many of your leads come from your website, or your team sells by phone. Budget $540 to $600 a month for six people on Professional, plus onboarding.
-- **Choose Omniscient** if you need more people to talk to and want less manual record keeping, from $234 a month for six.
+- **Choose Omniscient** if you need more people to talk to and want less manual record keeping, at $354 a month for six.
 
 Attio is the more flexible CRM, and HubSpot is the more complete platform. If you aren't doing any marketing yet, Attio is the simpler place to start. If your website already brings in leads, HubSpot will show your reps where each one came from.
 
@@ -344,7 +344,7 @@ A: Yes. Attio is free for up to 3 users with email and calendar sync, and new wo
 Q: Is Attio or HubSpot better for startups?
 A: Attio suits startups that want to design their own records, and HubSpot suits those whose leads come from marketing. Both have startup programs. Attio takes 80% off yearly Pro in the first year and 30% in the second. That's for venture-backed startups with up to 10 seats that apply within 90 days of opening their workspace.
 Q: What should you use if you need more than Attio or HubSpot?
-A: Omniscient is worth a look if you also need to find customers. Otto finds leads on every plan, and on Pro it writes up your calls and suggests deal updates. The AI is in the seat price. If you depend on marketing campaigns, HubSpot is still the better choice.
+A: Omniscient is worth a look if you also need to find customers. Otto finds leads, writes up your calls and suggests deal updates. Each seat comes with 1,000 AI credits a month. If you depend on marketing campaigns, HubSpot is still the better choice.
 ```
 
 ```cta

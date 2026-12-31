@@ -59,9 +59,9 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Asking about deals starts on Omniscient's Pro plan",
+      "claim": "Asking about deals is included in Omniscient's one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ (docs/omniscient-description.md, read 2026-12-29)"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html)"
     }
   ]
 }

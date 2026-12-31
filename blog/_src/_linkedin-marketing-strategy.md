@@ -150,7 +150,7 @@ If you have no requests but plenty of the right followers, it's reasonable to co
 
 Good inquiries can still be lost if they wait in a shared inbox. Before week eight, agree with your sales team who answers, how quickly, and where each inquiry is recorded. Note the source as well, so you can see months later which deals started on LinkedIn.
 
-Any CRM can do this with one extra field. [Omniscient](/) is an agentic CRM for B2B teams. Emails and call notes from those inquiries are added to the deal, and once the source is filled in, you can [ask in plain words](/product/ask-ai/) which open deals came from LinkedIn. Asking about any deal and call notes both come with the Pro plan.
+Any CRM can do this with one extra field. [Omniscient](/) is an agentic CRM for B2B teams. Emails and call notes from those inquiries are added to the deal, and once the source is filled in, you can [ask in plain words](/product/ask-ai/) which open deals came from LinkedIn. Asking about any deal and call notes are both included, at $59 a seat a month billed yearly.
 
 ![Deals in Omniscient laid out by stage, with amounts and owners](/assets/blog/product/pipeline-board.webp "Each inquiry has an owner and a stage")
 

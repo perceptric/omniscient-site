@@ -196,15 +196,15 @@
     },
     {
       "id": "omni-plans",
-      "claim": "Omniscient: Email $39 billed yearly or $47 monthly, 750 verified contacts, pipeline board; Multichannel $79 or $95, 1,000 contacts, 1 LinkedIn account; Pro $139 or $167, 1,500 contacts, call notes, briefs, deal updates, forecast and Ask Otto; Enterprise custom price; unlimited emails; 14-day trial of Pro, no card; monthly costs about 20% more",
+      "claim": "Omniscient has one plan: $59 a seat a month billed yearly or $71 billed monthly, with every feature. Each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents, with unlimited outreach emails and mailboxes. Extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each. Roles, SSO, SCIM and audit logs are included. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omni-team",
-      "claim": "Five Omniscient seats cost $195, $395 or $695 a month billed yearly",
+      "claim": "Five Omniscient seats cost $295 a month billed yearly",
       "status": "math",
-      "evidence": "5 x $39, 5 x $79, 5 x $139"
+      "evidence": "5 x $59; $59 a seat from https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "example-buyer-quote",
@@ -238,15 +238,15 @@
     },
     {
       "id": "omni-team-of-6",
-      "claim": "Six Omniscient seats cost $234 on Email, $474 on Multichannel or $834 on Pro a month, billed yearly",
+      "claim": "Six Omniscient seats cost $354 a month, billed yearly",
       "status": "math",
-      "evidence": "6 x $39, 6 x $79, 6 x $139"
+      "evidence": "6 x $59; $59 a seat from https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "close-gap-6",
-      "claim": "For six people, Omniscient Email costs $360 a month less than Close Growth, and Omniscient Pro costs $240 a month more",
+      "claim": "For six people, Omniscient costs $240 a month less than Close Growth and $144 more than Close Essentials",
       "status": "math",
-      "evidence": "$594 - $234; $834 - $594"
+      "evidence": "$594 - $354; $354 - $210; $59 a seat from https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "close-minutes",
@@ -298,9 +298,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: every feature is in the one plan. 500 verified contacts and 2 AI agents per seat, about 100 apps, LinkedIn automation with one account per seat, call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omniscient-extension",

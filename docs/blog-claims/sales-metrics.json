@@ -47,9 +47,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Emails and meetings land on the right deal; on Pro, call notes are saved and a new stage or amount is suggested with the buyer's words; ask questions in plain words on Pro; the board shows the value of each stage",
+      "claim": "Emails and meetings land on the right deal; call notes are saved and a new stage or amount is suggested with the buyer's words; ask questions in plain words; the board shows the value of each stage",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/meetings/, https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/pricing (read December 30, 2026)"
+      "evidence": "https://tryomniscient.com/product/meetings/, https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/pricing/ (read 2026-12-31)"
     },
     {
       "id": "numbering",
@@ -59,9 +59,9 @@
     },
     {
       "id": "omniscient-trial",
-      "claim": "14-day free trial of everything in Pro",
+      "claim": "14-day free trial of every feature",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing"
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
     }
   ]
 }

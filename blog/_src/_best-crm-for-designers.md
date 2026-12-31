@@ -47,7 +47,7 @@ Prices in this table are per month for three people, using yearly billing where 
 ```tools
 Tool | Domain | Best for | Projects too | Price for 3 people
 Capsule | capsulecrm.com | A small studio that wants clients and projects together | Yes, on Growth | [$54/month](https://capsulecrm.com/pricing/)
-Omniscient | tryomniscient.com | Finding clients and staying in touch | No | [$117/month](/pricing/)
+Omniscient | tryomniscient.com | Finding clients and staying in touch | No | [$177/month](/pricing/)
 Attio | attio.com | Studios that want a clean, flexible design | You build it | [$0](https://attio.com/pricing)
 folk | folk.app | Work that comes through referrals | No | [$72/month](https://www.folk.app/pricing)
 monday CRM | monday.com | Video teams and photo shoots | Yes | [$36/month](https://monday.com/crm/pricing)
@@ -99,7 +99,7 @@ Capsule is the best all-round choice for a small studio. Budget $108 a month for
 ### 2. Omniscient
 
 - **Best for:** Studios that need more business clients, or a steadier flow of them
-- **Pricing:** Starts at $39 per seat a month, billed yearly, or $117 for three people
+- **Pricing:** $59 per seat a month, billed yearly, or $177 for three people
 
 [Omniscient](/) is an agentic CRM that finds potential clients, writes to them and keeps the history of each relationship. You describe who you'd like to work with in a sentence, such as "marketing managers at small hotels in Portugal", and get a list of people with verified work emails.
 
@@ -109,7 +109,7 @@ You can also start from a company you've noticed yourself. Open its website, cli
 
 ![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "Finding a contact from a company's website")
 
-It's helpful for past clients too. Up to a year of emails is added to the right people, so you can see when you last spoke. On Pro, Otto can draft a note based on those conversations:
+It's helpful for past clients too. Up to a year of emails is added to the right people, so you can see when you last spoke. Otto can also draft a note based on those conversations:
 
 ![Otto drafting a personal email to a past client](/assets/blog/product/otto-email-draft.webp "A draft email that uses past conversations")
 
@@ -135,18 +135,18 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Brings in new clients:** Lead lists and outreach are included on the first plan, along with 750 verified contacts a month.
+- **Brings in new clients:** Lead lists and outreach are included, along with 500 verified contacts a month for each seat.
 - **Works while you're on a project:** Follow-ups go out on schedule, so busy months don't stop your outreach.
-- **You may need only one seat:** If one person handles new business, the cost is $39 a month.
+- **You may need only one seat:** If one person handles new business, the cost is $59 a month.
 
 **Cons**
 
 - **No project tools:** Invoices, mood boards and project plans need separate software.
-- **Drafts from past conversations need Pro:** That plan is $139 a seat.
+- **The highest price here for three people:** The other tools in the table start at $147 a month or less.
 - **Made for business clients:** It isn't suited to wedding or family photography.
 - **No free plan:** You get a 14-day trial before you need to pay.
 
-Choose Omniscient if quiet months are your biggest problem and you work for companies. One seat costs $39 a month and three cost $117. If you have enough work and need to organize it, Capsule is the better choice.
+Choose Omniscient if quiet months are your biggest problem and you work for companies. One seat costs $59 a month and three cost $177. If you have enough work and need to organize it, Capsule is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-designers&start=crm
@@ -338,7 +338,7 @@ Here are Streak's main features:
 - **One plan for the whole team:** If one person needs automations, everyone moves up.
 - **Gmail only:** It isn't an option for Outlook users.
 
-Streak is easy to adopt if you already work in Gmail, and it's the most expensive starting price on this list for three people. Three people pay $147 a month on Pro. If the inbox approach appeals to you but the price doesn't, look at Copper Basic for $69.
+Streak is easy to adopt if you already work in Gmail, but it has one of the highest starting prices on this list. Three people pay $147 a month on Pro. If the inbox approach appeals to you but the price doesn't, look at Copper Basic for $69.
 
 ### 8. Less Annoying CRM
 

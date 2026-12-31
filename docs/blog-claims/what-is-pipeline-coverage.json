@@ -65,9 +65,9 @@
     },
     {
       "id": "omniscient-pro",
-      "claim": "Deal updates and asking Otto about deals are on Pro; the pipeline board is on every plan; 14-day trial",
+      "claim": "Deal updates, asking Otto about deals and the pipeline board are included with every seat; 14-day trial",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html) and docs/omniscient-description.md"
     }
   ]
 }

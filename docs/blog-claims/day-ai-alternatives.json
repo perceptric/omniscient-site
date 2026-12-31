@@ -814,15 +814,15 @@
     },
     {
       "id": "omni-plans",
-      "claim": "Omniscient: Email $39 billed yearly or $47 monthly, 750 verified contacts, pipeline board, unlimited outreach emails; Multichannel $79 or $95, 1,000 contacts, LinkedIn; Pro $139 or $167, 1,500 contacts, call notes, Ask Otto and forecast; Enterprise custom price; extra contacts 4 cents (3 on Pro); 14-day trial of Pro, no card",
+      "claim": "Omniscient has one plan, called Omniscient: $59 a seat a month billed yearly or $71 billed monthly, with every feature. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; outreach emails and mailboxes are unlimited; contacts and credits are shared by the team and unused ones stay; extra contacts are 4 cents each, AI credits 1 cent each and LinkedIn accounts $25 a month each; roles, SSO, SCIM and audit logs are included; the 14-day trial has every feature, 300 contacts and 1,000 AI credits, no card, and there's no free plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omni-team",
-      "claim": "Five Omniscient seats cost $195 on Email, $395 on Multichannel or $695 on Pro a month billed yearly",
+      "claim": "Five Omniscient seats cost $295 a month billed yearly",
       "status": "math",
-      "evidence": "5 x $39, 5 x $79, 5 x $139"
+      "evidence": "5 x $59"
     },
     {
       "id": "count",
@@ -892,15 +892,15 @@
     },
     {
       "id": "graphic-math-1",
-      "claim": "Three Omniscient seats cost $117 on Email and $417 on Pro",
+      "claim": "Three Omniscient seats cost $177",
       "status": "math",
-      "evidence": "3 x 39 = 117, 3 x 139 = 417"
+      "evidence": "3 x 59 = 177"
     },
     {
       "id": "graphic-math-2",
-      "claim": "Two Omniscient seats cost $78 on Email and $278 on Pro",
+      "claim": "Two Omniscient seats cost $118",
       "status": "math",
-      "evidence": "2 x 39 = 78, 2 x 139 = 278"
+      "evidence": "2 x 59 = 118"
     },
     {
       "id": "vendor-picture-figures",
@@ -916,9 +916,9 @@
     },
     {
       "id": "omni-features-app",
-      "claim": "Website visitors, meeting briefs and deal reviews are on Pro; SSO, SCIM and audit logs are on Enterprise; Otto makes demo decks and proposals; the morning digest goes out on weekdays",
+      "claim": "Agents that look for leads around the clock, website visitors, call notes, meeting briefs, deal reviews, SSO, SCIM and audit logs are all in the one Omniscient plan; Otto makes demo decks and proposals; the morning digest goes out on weekdays",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/, and the app code read 2026-12-27 (src/lib/plans.ts, src/lib/digest.ts, src/lib/skills/defs/win.ts)"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026), and the app code read 2026-12-27 (src/lib/digest.ts, src/lib/skills/defs/win.ts)"
     },
     {
       "id": "features-hubspot",
@@ -976,9 +976,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: each Omniscient seat has 500 verified contacts a month, 2 AI agents that look for leads and 1 LinkedIn account; about 100 apps; every feature in the list, including call notes, briefs, Ask Otto, deal updates, forecast, deal reviews, website visitors and skills, is in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omniscient-extension",

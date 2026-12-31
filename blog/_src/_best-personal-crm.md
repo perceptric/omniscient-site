@@ -13,7 +13,7 @@ summary: "The 9 best personal CRMs, what one person pays for each, and a simple 
 
 A personal CRM helps you stay in touch with the people who matter to you. It's a private address book that keeps your notes about each person, shows when you last spoke, and reminds you to get back in contact.
 
-You may want one to keep up with old friends, or because much of your work comes through people you know. Those two needs call for different tools, and prices range from free to $39 a month.
+You may want one to keep up with old friends, or because much of your work comes through people you know. Those two needs call for different tools, and prices range from free to $59 a month.
 
 This guide covers the 9 best personal CRMs and what each one costs for a single person. A few suit friends and family, while others are business tools that also work well for one person. At the end, you'll find a simple routine for using whichever one you choose.
 
@@ -48,7 +48,7 @@ Nimble | nimble.com | Contacts in many places | Yes | [$29.90/month](https://www
 Bigin | bigin.com | Very small companies | From Express | [$0](https://www.bigin.com/pricing.html)
 Less Annoying CRM | lessannoyingcrm.com | Small companies | Yes | [$15/month](https://www.lessannoyingcrm.com/pricing)
 Twenty | twenty.com | Teams with a developer | With email connected | [$0 if you host it](https://twenty.com/pricing)
-Omniscient | tryomniscient.com | Sales and founders | Yes | [$39/month](/pricing/)
+Omniscient | tryomniscient.com | Sales and founders | Yes | [$59/month](/pricing/)
 ```
 
 ### 1. Dex
@@ -329,7 +329,7 @@ Twenty is a good match if privacy comes first and you're comfortable running a s
 ### 9. Omniscient
 
 - **Best for:** People who sell, raise money or hire through their network
-- **Pricing:** Email is $39 a month billed yearly
+- **Pricing:** $59 a month, billed yearly
 
 [Omniscient](/) is an agentic CRM for sales, with lead lists, outreach and deal tracking. It isn't designed for birthdays or family, so it comes last in this guide. It becomes relevant when your network is how you earn a living, for example if you're a founder raising money or a consultant who works on referrals.
 
@@ -371,8 +371,7 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **Expensive for one person:** It's $39 a month, with no free plan after the 14-day trial.
-- **AI answers and call notes cost more:** Both start on Pro, at $139.
+- **Expensive for one person:** It's $59 a month, with no free plan after the 14-day trial.
 - **Too much for personal use:** Forecasts, lead lists and outreach don't help you keep up with friends.
 
 Consider Omniscient if your contacts are also your customers, investors or partners. For everyone else, Dex is cheaper and a much better fit.

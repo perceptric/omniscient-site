@@ -115,7 +115,7 @@ A list of companies to sell to | [+ There on day one] | You describe the buyer, 
 Outreach | [+ Monaco's team sets it up] | You build it
 Your current pipeline | [+ Monaco's team imports it] | You run the import
 A sales expert | [+ Included] | [- Not included]
-Cost to start | $10,000 upfront | From $39 a seat a month, billed yearly
+Cost to start | $10,000 upfront | $59 a seat a month, billed yearly
 ```
 
 ## How much does Monaco cost?
@@ -153,9 +153,9 @@ Monaco doesn't publish how many credits each action uses, but it will give you a
 
 This chart puts the $10,000 next to a full year of Omniscient for five people:
 
-![What it takes to start: Monaco begins with a $10,000 upfront commit in credits, which it says covers about the first three months for most customers; a team of 5 pays $8,340 for a full year on Omniscient Pro, $4,740 on Omniscient Multichannel and $2,340 on Omniscient Email, billed yearly](start-cost.svg "What you pay to begin")
+![What it takes to start: Monaco begins with a $10,000 upfront commit in credits, which it says covers about the first three months for most customers; a team of 5 pays $3,540 for a full year of Omniscient, billed yearly](start-cost.svg "What you pay to begin")
 
-For four people, a year of Omniscient is $1,872 on Email, $3,792 on Multichannel or $6,672 on Pro.
+For four people, a year of Omniscient is $2,832.
 
 The two prices don't buy the same thing, so compare them with care. Monaco's includes setup and a person's time. With Omniscient, your own team does that work.
 
@@ -199,23 +199,23 @@ Monaco runs much of the sales work with you. [Omniscient](/) gives your team the
 
 Here are Omniscient's main features:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
-- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro and 5 on Enterprise
-- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel and 1,500 on Pro
-- **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page, on every plan
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
-- **Sorted replies:** interested, not interested and out of office, on every plan
-- **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
-- **Pipeline board:** drag deals from the first call to won, on every plan
-- **Custom objects and fields:** track whatever your business needs, on every plan
-- **Clean data:** merges duplicates, fills in missing details and lets you undo changes, on every plan
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive or a file, on every plan
-- **MCP, API and about 100 apps:** use your CRM from Claude, ChatGPT or Cursor, and connect tools like Slack, on every plan
-- **Call notes and meeting briefs:** from Zoom, Google Meet and Teams, with no bot in the call, on Pro
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
+- **AI agents for leads:** they look for new people around the clock, with 2 per seat
+- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
+- **Sorted replies:** interested, not interested and out of office
+- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
+- **Pipeline board:** drag deals from the first call to won
+- **Custom objects and fields:** track whatever your business needs
+- **Clean data:** merges duplicates, fills in missing details and lets you undo changes
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive or a file
+- **MCP, API and about 100 apps:** use your CRM from Claude, ChatGPT or Cursor, and connect tools like Slack
+- **Call notes and meeting briefs:** from Zoom, Google Meet and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
-- **Website visitors:** see which companies are looking at your site, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+- **Website visitors:** see which companies are looking at your site
 
 The Chrome extension is useful when a rep is looking at a company's website. It finds the right people there and saves them with their work emails:
 
@@ -235,7 +235,7 @@ You describe your buyer in plain words, such as "operations leads at software co
 
 ### Keeping deals current
 
-On Pro, Otto suggests changes based on what buyers say. If someone mentions on a call that they can't switch until next quarter, he suggests a new next step and shows that sentence beside it.
+Otto suggests changes based on what buyers say. If someone mentions on a call that they can't switch until next quarter, he suggests a new next step and shows that sentence beside it.
 
 Every email, meeting and call note is saved on the deal, so anyone can look back over what happened:
 
@@ -245,11 +245,11 @@ The same history goes into [Omniscience](/product/omniscience/), a memory your t
 
 ### What it costs
 
-[Omniscient](/pricing/) is $39 per seat a month on Email, $79 on Multichannel and $139 on Pro, billed yearly. Enterprise has a custom price.
+[Omniscient](/pricing/) is $59 per seat a month, billed yearly, or $71 billed monthly. There's one plan, and it has every feature.
 
-Email includes 750 verified contacts a month per seat, the pipeline board and unlimited outreach emails, which is enough to run outbound by email. Multichannel adds LinkedIn. Call notes, deal updates and the forecast are on Pro.
+Each seat includes 500 verified contacts a month, one LinkedIn account and unlimited outreach emails, along with the pipeline board, call notes, deal updates and the forecast. Extra contacts are 4 cents each. You also get 1,000 AI credits a month with each seat, and more are 1 cent each.
 
-There's no sales expert to help you, no phone dialer and no bulk marketing email. Omniscient is also a newer product with a shorter track record. You can try Pro free for 14 days without a card.
+There's no sales expert to help you, no phone dialer and no bulk marketing email. Omniscient is also a newer product with a shorter track record. You can try every feature free for 14 days without a card.
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=monaco-crm-review&start=crm)**
 
@@ -257,7 +257,7 @@ There's no sales expert to help you, no phone dialer and no bulk marketing email
 
 It can be, if you've raised a round, you know who you sell to, and nobody on the team has run sales before. In that situation, the setup and the sales expert could save you a lot of early work. Take the demo, and ask what month four is likely to cost.
 
-If you don't have $10,000 to commit before your first ten customers, start smaller. [Omniscient](/) has [lead finding](/product/find-leads/) and [a shared memory](/product/omniscience/) on every plan, and [skills](/product/skills/) for each sales job on Pro.
+If you don't have $10,000 to commit before your first ten customers, start smaller. [Omniscient](/) has [lead finding](/product/find-leads/), [a shared memory](/product/omniscience/) and [skills](/product/skills/) for each sales job in every seat.
 
 A useful test for either one is to build a list, write to the ten best names on it, and see who replies. Those replies will tell you how ready you are for a bigger investment. Good luck with it!
 
@@ -271,7 +271,7 @@ A: It builds a list of companies to sell to, watches for a good time to contact 
 Q: Who is Monaco CRM for?
 A: It suits companies that have raised money, especially where a founder or a small team does the selling. Monaco also says teams of 20 to more than 40 users run on it. If you don't know who your buyer is yet, it's better to work that out first.
 Q: What is a good alternative to Monaco with per-seat pricing?
-A: Omniscient finds leads and sends your outreach from $39 a seat a month, billed yearly. Pro at $139 adds call notes and deal updates. If you want to build your own CRM, look at Attio.
+A: Omniscient finds leads, sends your outreach, writes call notes and suggests deal updates for $59 a seat a month, billed yearly. If you want to build your own CRM, look at Attio.
 ```
 
 ```cta

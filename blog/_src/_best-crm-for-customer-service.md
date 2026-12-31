@@ -54,7 +54,7 @@ monday service | monday.com | Yes | Not listed | [$155/month](https://monday.com
 Brevo | brevo.com | No | Yes | [From $9/month, ask about seats](https://www.brevo.com/pricing/)
 Nutshell | nutshell.com | No | Yes | [$65/month](https://www.nutshell.com/pricing)
 Capsule | capsulecrm.com | No | Not listed | [$90/month](https://capsulecrm.com/pricing/)
-Omniscient | tryomniscient.com | No | No | [$695/month on Pro](/pricing/)
+Omniscient | tryomniscient.com | No | No | [$295/month](/pricing/)
 ```
 
 ### 1. HubSpot
@@ -370,11 +370,11 @@ Capsule works well for a small team that answers a few emails a day and wants cu
 ### 9. Omniscient
 
 - **Best for:** Account managers who look after a smaller number of large customers
-- **Pricing:** Pro is $139 per seat a month, billed yearly, so $695 for five people. Plans start at $39
+- **Pricing:** $59 per seat a month, billed yearly, so $295 for five people
 
 [Omniscient](/) is an agentic CRM for B2B teams. It isn't a help desk, and it has no tickets or live chat, which is why it's last on this list. It's here for a different kind of service: looking after perhaps 100 business customers who each expect you to know their account well.
 
-For that work, the full history matters more than a queue. On Pro, you can ask its AI agent, Otto, a question such as "what did we agree on the last call?" It looks through your emails and calls and gives an answer with its source:
+For that work, the full history matters more than a queue. You can ask its AI agent, Otto, a question such as "what did we agree on the last call?" It looks through your emails and calls and gives an answer with its source:
 
 ![Otto answering what was agreed with a customer, with the source for each point](/assets/blog/product/otto-what-they-agreed.webp "What was agreed with a customer, and what's still open")
 
@@ -409,15 +409,14 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Easy handovers:** Emails, meetings and notes are on one timeline, so a new account manager can take over with the full history.
-- **Less preparation:** Briefs and call notes are written for you, on Pro.
+- **Less preparation:** Briefs and call notes are written for you.
 - **Answers with sources:** You can open the email or call behind each point before you repeat it to a customer.
-- **Finds new customers too:** Lead lists and outreach are on every plan.
+- **Finds new customers too:** Lead lists and outreach are part of every seat.
 
 **Cons**
 
 - **No help desk tools:** There are no tickets, live chat or knowledge base.
-- **Service features need Pro:** Briefs, call notes and questions to Otto aren't on the $39 plan.
-- **Higher price for a team:** At $695 a month for five, it's the highest price in the table above.
+- **Higher price for a team:** At $295 a month for five, it's the highest price in the table above.
 
 Consider Omniscient if you manage long relationships with business customers and want new ones as well. For an online shop, or any team that handles a high number of short requests, choose one of the help desks at the top of this list.
 

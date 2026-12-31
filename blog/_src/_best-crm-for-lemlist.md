@@ -118,13 +118,13 @@ Clarify is a great choice for a lemlist team that wants a quick setup. A team of
 ### 3. Omniscient
 
 - **Best for:** Small B2B teams that want leads, emails, and deals in one tool
-- **Pricing:** [Email is $39 per seat a month](/pricing/), billed yearly. Multichannel is $79 and Pro is $139
+- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with every feature
 
 [Omniscient](/) is an agentic CRM that sends outreach itself, so it's an alternative to lemlist or Smartlead more than a companion. You describe who you want to reach, such as "dental clinics in the north of England with two or more dentists", and it builds a list with verified work emails. Its AI agent, Otto, writes the first email and the follow-ups.
 
 They go out from your own mailboxes, each with its own daily limit. When someone replies, their follow-ups stop, and the reply is sorted as interested, not interested or out of office. The conversation is already on the right record, so there's nothing to sync.
 
-On Pro, Otto can also draft a follow-up after a call:
+Otto can also draft a follow-up after a call:
 
 ![Otto drafting a personal reply to a prospect](/assets/blog/product/otto-email-draft.webp "A draft to start from, ready for you to edit")
 
@@ -155,17 +155,16 @@ Here are Omniscient's main features:
 **Pros**
 
 - **One tool in place of several:** The lead list, the emails and the CRM are all part of the seat.
-- **Contacts included:** The first plan has 750 verified contacts per seat a month.
+- **Contacts included:** Each seat has 500 verified contacts a month.
 - **Use your own mailboxes:** You can connect as many as you like, which helps you send more while keeping each one within its limit.
 
 **Cons**
 
 - **No ready-made lemlist or Smartlead connection:** You'd need the API to link either one.
-- **LinkedIn costs extra on Email:** It's $25 a month per account, or included from Multichannel.
 - **No free plan:** After the 14-day trial, you'll need a paid seat.
 - **Shorter track record:** It's newer than the specialist sending tools and most CRMs here.
 
-Omniscient is worth trying if you're a small team paying separately for a lead database, a sending tool and a CRM. Three people pay $117 a month on Email. If your lemlist setup already works well, or you send tens of thousands of emails a month for clients, keep the specialist and pick another CRM from this list.
+Omniscient is worth trying if you're a small team paying separately for a lead database, a sending tool and a CRM. Three people pay $177 a month. If your lemlist setup already works well, or you send tens of thousands of emails a month for clients, keep the specialist and pick another CRM from this list.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-lemlist&start=crm
@@ -381,7 +380,7 @@ Here's what three people would pay, with yearly billing where there's a choice. 
 | HubSpot | $60 | Starter |
 | Salesforce | $75 | Starter Suite |
 | Close | $105 | Essentials |
-| Omniscient | $117 | Email, with sending and 2,250 verified contacts |
+| Omniscient | $177 | One plan, with sending and 1,500 verified contacts |
 
 Omniscient has the highest price in this table. It includes the lead list and the sending, which you'd otherwise pay for separately. If you only need a place to manage replies, one of the cheaper options is the better value.
 
@@ -458,7 +457,7 @@ A: Its integrations page lists HubSpot, Salesforce, Pipedrive, Attio and Zoho CR
 Q: Should you put every cold email contact in your CRM?
 A: It's better to add people when they reply and keep the rest in the sending tool. Share one "do not contact" list between the two.
 Q: Can a CRM replace a cold email tool?
-A: For smaller volumes, often yes. Omniscient sends outreach on every plan, Attio from Pro and Close from Growth. If you send very large volumes or run campaigns for clients, a specialist still makes sense.
+A: For smaller volumes, often yes. Omniscient includes outreach with every seat, Attio has it from Pro and Close from Growth. If you send very large volumes or run campaigns for clients, a specialist still makes sense.
 ```
 
 ```cta

@@ -70,7 +70,7 @@
  {
   "file": "start-cost.svg",
   "svgTitle": "What it takes to start",
-  "desc": "What it takes to start: Monaco begins with a $10,000 upfront commit in credits, which it says covers about the first three months for most customers; a team of 5 pays $8,340 for a full year on Omniscient Pro, $4,740 on Omniscient Multichannel and $2,340 on Omniscient Email, billed yearly. From monaco.com/pricing and tryomniscient.com, December 2026.",
+  "desc": "What it takes to start: Monaco begins with a $10,000 upfront commit in credits, which it says covers about the first three months for most customers; a team of 5 pays $3,540 for a full year of Omniscient, billed yearly. From monaco.com/pricing and tryomniscient.com, December 2026.",
   "type": "bars",
   "label": "Getting started",
   "title": "What you pay to begin",
@@ -83,24 +83,10 @@
     "group": 1
    },
    {
-    "label": "Omniscient Pro, team of 5",
+    "label": "Omniscient, team of 5",
     "logo": "tryomniscient.com",
-    "value": 8340,
-    "display": "$8,340",
-    "group": 1
-   },
-   {
-    "label": "Omniscient Multichannel, team of 5",
-    "logo": "tryomniscient.com",
-    "value": 4740,
-    "display": "$4,740",
-    "group": 1
-   },
-   {
-    "label": "Omniscient Email, team of 5",
-    "logo": "tryomniscient.com",
-    "value": 2340,
-    "display": "$2,340",
+    "value": 3540,
+    "display": "$3,540",
     "group": 1
    }
   ],

@@ -52,7 +52,7 @@ Here are the best LinkedIn CRMs, side by side:
 
 ```tools
 Tool | Domain | Save a profile | LinkedIn messages in the CRM | Starting price
-Omniscient | tryomniscient.com | One click, with work email | Replies, on Multichannel at $79 | [$59/seat/month](/pricing/)
+Omniscient | tryomniscient.com | One click, with work email | Replies | [$59/seat/month](/pricing/)
 folk | folk.app | One click | Not listed | [$24/user/month](https://www.folk.app/pricing)
 Clarify | clarify.ai | Through your account | Yes | [$40/month for the team](https://www.clarify.ai/pricing)
 Salesflare | salesflare.com | Sidebar | Not listed | [$29/user/month](https://salesflare.com/pricing)
@@ -80,7 +80,7 @@ You can also save people from a search on LinkedIn or Sales Navigator, up to 10 
 
 ![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Save up to 10 people from a search in one click")
 
-There are two ways to message them. Omniscient can line up the LinkedIn messages for you to send by hand. On Multichannel, it can also send connection requests and messages from your LinkedIn account, combined with your emails. That second option belongs in the "It acts for you" row above, so review LinkedIn's rules before you turn it on.
+There are two ways to message them. Omniscient can line up the LinkedIn messages for you to send by hand. It can also send connection requests and messages from your LinkedIn account, combined with your emails. That second option belongs in the "It acts for you" row above, so review LinkedIn's rules before you turn it on.
 
 Everyone you save is kept in one list with their company, job title and last contact:
 
@@ -111,15 +111,15 @@ Here are Omniscient's main features:
 - **Work emails included:** You can move a conversation to email without a separate lookup tool.
 - **Shared team history:** The extension shows what your coworkers already know about a person.
 - **A choice about sending:** You decide whether LinkedIn messages go out by hand or automatically.
-- **The full sale in one seat:** Leads, outreach and a pipeline board are on every plan.
+- **The full sale in one seat:** Leads, outreach and a pipeline board are all included, along with one LinkedIn account.
 
 **Cons**
 
-- **Partial LinkedIn inbox:** It brings in replies, on Multichannel, and doesn't copy your whole message history.
-- **LinkedIn sending costs extra on Email:** It's $25 a month per account.
+- **Partial LinkedIn inbox:** It brings in replies and doesn't copy your whole message history.
+- **Extra LinkedIn accounts cost more:** Each one beyond the account in your seat is $25 a month.
 - **Manual extension install:** It isn't in the Chrome Web Store yet, so adding it takes a few extra steps.
 
-Omniscient fits best if LinkedIn is a main source of new customers. Two people pay [$78 a month](/pricing/) on Email or $158 on Multichannel. If you mostly want to stay in touch with people you know, Dex is cheaper and designed for that.
+Omniscient fits best if LinkedIn is a main source of new customers. Two people pay [$118 a month](/pricing/). If you mostly want to stay in touch with people you know, Dex is cheaper and designed for that.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-linkedin&start=crm

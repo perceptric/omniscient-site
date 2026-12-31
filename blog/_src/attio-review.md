@@ -186,9 +186,9 @@ Ultra is for bigger teams. You get SQL access, a data connector, unlimited objec
 
 ### What does a small team pay?
 
-Five people pay $180 a month on Plus or $416 on Pro. This chart shows those totals next to Omniscient's:
+Five people pay $180 a month on Plus or $416 on Pro. This chart shows those totals next to Omniscient's one plan:
 
-![What a team of 5 users pays a month on yearly billing: Attio Plus $180, Attio Pro $416 and Attio Ultra $1,000; Omniscient Email $195, Multichannel $395 and Pro $695](team-cost.svg "A team of 5 users, billed yearly")
+![What a team of 5 users pays a month on yearly billing: Attio Plus $180, Attio Pro $416 and Attio Ultra $1,000; Omniscient $295](team-cost.svg "A team of 5 users, billed yearly")
 
 For seven people, Plus is $250 a month and Pro is $574. The $324 difference is worth paying if you need one of the features Pro adds:
 
@@ -264,7 +264,7 @@ The 90 days start when you create the workspace, even if you're only looking aro
 
 If one of those cons rules Attio out, these CRMs are worth a look:
 
-- **Omniscient** has custom objects and email follow-ups on every plan, and AI in the seat price.
+- **Omniscient** has custom objects, email follow-ups and call notes in its one plan, with 1,000 AI credits a month per seat.
 - **folk** suits teams whose deals come from people they know on LinkedIn. Its Chrome extension saves contacts from there on every plan.
 - **Twenty** is open source, and you can host it yourself.
 - **HubSpot** also sends marketing email in bulk. Sequences start on Professional, which has a one-time $1,500 onboarding fee.
@@ -278,23 +278,23 @@ The two start from different places. Attio gives you the building blocks for you
 
 Here are Omniscient's main features:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
-- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
-- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
-- **Sorted replies:** interested, not interested, and out of office, on every plan
-- **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
-- **Pipeline board:** drag deals from the first call to won, on every plan
-- **Custom objects and fields:** track whatever your business needs, on every plan
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
+- **AI agents for leads:** they look for new people around the clock, with 2 per seat
+- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
+- **Sorted replies:** interested, not interested, and out of office
+- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
+- **Pipeline board:** drag deals from the first call to won
+- **Custom objects and fields:** track whatever your business needs
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
-- **Website visitors:** see which companies are looking at your site, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+- **Website visitors:** see which companies are looking at your site
 
 When you save someone from LinkedIn with the Chrome extension, it looks up their work email and gives them a fit score out of 100, based on who you sell to:
 
@@ -312,12 +312,12 @@ Otto follows [skills](/product/skills/), which are set steps for jobs like resea
 
 ![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "The quote and its age sit with each fact")
 
-[Omniscient's plans](/pricing/) are $39 per seat a month on Email, $79 on Multichannel, and $139 on Pro, billed yearly. Enterprise is custom. For seven people, that's $273, $553, or $973.
+[Omniscient has one plan](/pricing/) with every feature. It's $59 per seat a month billed yearly, or $71 billed monthly. For seven people, that's $413 a month on yearly billing.
 
 Compared with Attio Pro at $574 a month, the better value depends on what you need:
 
-- **Custom objects and email follow-ups:** Omniscient costs less. Both are on Email at $273, and so is [finding leads](/product/find-leads/).
-- **Call notes:** Attio costs less. Omniscient has them on Pro at $973, which also comes with LinkedIn automation, a forecast, and 1,500 verified contacts a seat each month.
+- **Custom objects, email follow-ups and call notes:** Omniscient costs less, at $413. That also covers [finding leads](/product/find-leads/), LinkedIn automation, a forecast, and 500 verified contacts a seat each month.
+- **Standard records only:** Attio costs less. Seven people pay $250 on Plus, and Omniscient has no cheaper plan.
 - **Startup pricing:** Attio costs far less if you qualify, at about $115 a month in year one.
 
 Omniscient also has no free plan, doesn't send bulk marketing email, and is newer than Attio. Choose Attio if you need a free start or want to build your own apps on the CRM.
@@ -348,7 +348,7 @@ A: Yes, quite a lot of it. There's Ask Attio, custom agents, a web agent, and Ca
 Q: What is Attio best for?
 A: Teams whose sales process doesn't fit a standard CRM. From Pro, a startup can add records for partners or products, and a fund can track its deal flow and portfolio. It's also a good fit for developers, since the API, webhooks, MCP server and App SDK are on every plan.
 Q: What should teams use if they need more than Attio's flexible data model?
-A: Omniscient is a good option if you also need new customers. Otto finds leads and writes your outreach from $39 a seat a month billed yearly, and Pro at $139 adds call notes and suggested deal updates. If you want something open source that you can host yourself, take a look at Twenty.
+A: Omniscient is a good option if you also need new customers. Otto finds leads, writes your outreach and call notes, and suggests deal updates, for $59 a seat a month billed yearly. If you want something open source that you can host yourself, take a look at Twenty.
 ```
 
 ```cta

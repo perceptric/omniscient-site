@@ -35,9 +35,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Ask across calls and emails, with quotes; briefs before meetings; both from the Pro plan",
+      "claim": "Ask across calls and emails, with quotes; briefs before meetings; both included in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/ask-ai/, https://tryomniscient.com/product/meetings/ and docs/omniscient-description.md"
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31) and https://tryomniscient.com/product/ask-ai/, https://tryomniscient.com/product/meetings/ and docs/omniscient-description.md"
     }
   ]
 }

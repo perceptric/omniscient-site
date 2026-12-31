@@ -67,7 +67,7 @@ Freshsales | freshsales.io | Yes, add-in | Ask first | [$9/user/month](https://w
 
 ![Inbox sharing settings in Omniscient, where each person chooses how much of their email the team can see](/assets/blog/product/inbox-sharing.webp "Each person sets what the team can read")
 
-It can also build lead lists. Ask Otto, its AI agent, for "operations managers at wineries in Oregon", then choose who to contact. The emails are sent from your Outlook address, and follow-ups stop when someone answers. On Pro, it writes notes from your Teams calls too.
+It can also build lead lists. Ask Otto, its AI agent, for "operations managers at wineries in Oregon", then choose who to contact. The emails are sent from your Outlook address, and follow-ups stop when someone answers. It writes notes from your Teams calls too.
 
 The Chrome extension has two uses for Outlook teams. In Outlook on the web, it adds your team's email templates. On LinkedIn, it saves a person to the CRM and looks up their work email.
 
@@ -96,17 +96,17 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Starts with your existing email:** Up to a year of Outlook history becomes customer records, so you don't begin with an empty CRM.
-- **Lead finding is included:** Each seat has at least 750 verified contacts a month, and outreach is sent from your own address.
+- **Lead finding is included:** Each seat has 500 verified contacts a month, and outreach is sent from your own address.
 - **Choice over inbox privacy:** There are three levels, and each person sets their own.
-- **Notes from Teams calls:** Pro uses the meeting's transcript, so no bot joins the call.
+- **Notes from Teams calls:** It uses the meeting's transcript, so no bot joins the call.
 
 **Cons**
 
 - **Limited inside Outlook:** The extension only adds templates there. The panel with customer records works in Gmail.
 - **No free plan:** You get a 14-day trial, and then every user needs a paid seat.
-- **Call notes need Pro:** At $139 a seat, that's a large step up from the Email plan.
+- **Costs more than most tools here:** Six people pay $354 a month, and only Dynamics 365 comes to more in the chart below.
 
-Choose Omniscient if your team needs more customers and is happy to manage them in a separate window. Six people [pay $234 a month](/pricing/) on Email, with 4,500 verified contacts included. If you'd rather work from your inbox all day, Salesflare or Nimble will suit you better.
+Choose Omniscient if your team needs more customers and is happy to manage them in a separate window. Six people [pay $354 a month](/pricing/), with 3,000 verified contacts a month included. If you'd rather work from your inbox all day, Salesflare or Nimble will suit you better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-outlook&start=crm
@@ -484,7 +484,7 @@ Freshsales is a good value for a small team that wants to call, email and track 
 
 Here's what a team of six would pay each month, billed yearly:
 
-![Monthly price for six Outlook users: Freshsales $54, Less Annoying CRM $90, HubSpot Starter $120, Nutshell $150, Salesflare $174, Nimble $179, Attio Plus $215, Omniscient Email $234, folk Premium $288, Dynamics 365 $390](/assets/blog/best-crm-for-outlook/six-people.svg)
+![Monthly price for six Outlook users: Freshsales $54, Less Annoying CRM $90, HubSpot Starter $120, Nutshell $150, Salesflare $174, Nimble $179, Attio Plus $215, folk Premium $288, Omniscient $354, Dynamics 365 $390](/assets/blog/best-crm-for-outlook/six-people.svg)
 
 These totals use the plan named at the end of each review, which isn't always the vendor's lowest-priced one. Pipedrive is missing because its price page couldn't be read.
 

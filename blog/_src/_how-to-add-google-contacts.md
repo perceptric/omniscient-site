@@ -160,7 +160,7 @@ For a few dozen people, a "last contact" column in a spreadsheet is usually enou
 
 ![Importing a CSV file into Omniscient](/assets/blog/product/import-csv.webp "Omniscient can import the same CSV file")
 
-Plans start at $39 per seat a month, billed yearly, after a 14-day free trial. It's more than you need for personal contacts or a simple address list, and Google Contacts is the better choice there. To see what else this kind of tool does, read [what an AI CRM is](/blog/what-is-an-ai-crm/).
+It costs $59 per seat a month, billed yearly, after a 14-day free trial. It's more than you need for personal contacts or a simple address list, and Google Contacts is the better choice there. To see what else this kind of tool does, read [what an AI CRM is](/blog/what-is-an-ai-crm/).
 
 ## Conclusion
 

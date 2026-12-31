@@ -16,15 +16,15 @@
     },
     {
       "id": "omni",
-      "claim": "Omniscient: Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price; pipeline board on Email; call notes and asking about deals on Pro; everyone picks what the team sees of their inbox; 14-day trial (two weeks) with 300 verified contacts, no card",
+      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Per seat: 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; unlimited outreach emails and mailboxes; contacts and credits are shared by the team and unused ones stay. Extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each. Roles, SSO, SCIM and audit logs are included. 14-day trial of every feature with 300 contacts and 1,000 AI credits, no card; no free plan; everyone picks what the team sees of their inbox",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "omni-pages",
-      "claim": "Omniscient: lead lists from one sentence with graded work emails; sends from your own mailbox and stops on reply; LinkedIn steps by hand from To do, or sent from your own account on Multichannel; extension saves the profile you're on or up to 10 people at a time; past email up to a year; job changes; WhatsApp needs a WhatsApp Business number, a personal number can't connect",
+      "claim": "Omniscient: lead lists from one sentence with graded work emails; sends from your own mailbox and stops on reply; LinkedIn steps by hand from To do, or sent from your own account; extension saves the profile you're on or up to 10 people at a time; past email up to a year; job changes; WhatsApp needs a WhatsApp Business number, a personal number can't connect",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/find-leads/, /product/outreach/, /product/chrome-extension/, /product/email-sync/, /product/clean-data/, /product/whatsapp/"
+      "evidence": "https://tryomniscient.com/product/find-leads/, /product/outreach/, /product/chrome-extension/, /product/email-sync/, /product/clean-data/, /product/whatsapp/; Omniscient: https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "shot",
@@ -136,15 +136,15 @@
     },
     {
       "id": "five",
-      "claim": "Five people a month: Clarify $40, Twenty $45, HubSpot Starter $100, Salesflare $145, Nimble $149.50, Attio Plus $180, Capsule Growth $180, Omniscient $195, folk Standard $120 and Premium $240 (the gap is $120), Streak $245, Copper $295, Affinity $833",
+      "claim": "Five people a month: Clarify $40, Twenty $45, HubSpot Starter $100, Salesflare $145, Nimble $149.50, Attio Plus $180, Capsule Growth $180, Omniscient $295, folk Standard $120 and Premium $240 (the gap is $120), Streak $245, Copper $295, Affinity $833",
       "status": "math",
-      "evidence": "5x9, 5x20, 5x29, 5x29.90, 40+4x35, 5x36, 5x39, 5x24, 5x48, 5x49, 5x59, 5x2,000/12"
+      "evidence": "5x9, 5x20, 5x29, 5x29.90, 40+4x35, 5x36, 5x59, 5x24, 5x48, 5x49, 5x59, 5x2,000/12; Omniscient: https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "other-math",
-      "claim": "Six people on folk Premium $288; Attio Pro for five $416; HubSpot Professional for five $500; Affinity for five $10,000 a year; Streak costs $5 more than folk Premium; six tools in the chart sit between $100 and $200",
+      "claim": "Six people on folk Premium $288; Attio Pro for five $416; HubSpot Professional for five $500; Affinity for five $10,000 a year; Streak costs $5 more than folk Premium; five tools in the chart sit between $100 and $200",
       "status": "math",
-      "evidence": "6x48; 100+4x79; 5x100; 5x2,000; 245-240; HubSpot, Salesflare, Nimble, Attio, Capsule, Omniscient"
+      "evidence": "6x48; 100+4x79; 5x100; 5x2,000; 245-240; HubSpot, Salesflare, Nimble, Attio, Capsule; Omniscient: https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "count",
@@ -244,9 +244,9 @@
     },
     {
       "id": "four-people",
-      "claim": "Four people a month, billed yearly: folk Standard $96 and Premium $192 ($240 for five); Less Annoying CRM $60 before tax ($132 less); Omniscient Email $156 ($36 less) and Pro $556; Streak Pro $196 ($4 more) and Pro+ $276; Copper Professional $236 ($44 more); HubSpot Professional $360 to $400; Attio Plus $145 and Pro $337; Salesflare Pro $196; Close Essentials $140 and Growth $396; Nimble about $120; Twenty Pro $36",
+      "claim": "Four people a month, billed yearly: folk Standard $96 and Premium $192 ($240 for five); Less Annoying CRM $60 before tax ($132 less); Omniscient $236 ($44 more); Streak Pro $196 ($4 more) and Pro+ $276; Copper Professional $236 ($44 more); HubSpot Professional $360 to $400; Attio Plus $145 and Pro $337; Salesflare Pro $196; Close Essentials $140 and Growth $396; Nimble about $120; Twenty Pro $36",
       "status": "math",
-      "evidence": "4x24, 4x48, 5x48, 4x15, 4x39, 4x139, 4x49, 4x69, 4x59, 4x90 to 4x100, 40+3x35, 100+3x79, 4x49, 4x35, 4x99, 4x29.90, 4x9"
+      "evidence": "4x24, 4x48, 5x48, 4x15, 4x59, 4x49, 4x69, 4x59, 4x90 to 4x100, 40+3x35, 100+3x79, 4x49, 4x35, 4x99, 4x29.90, 4x9; Omniscient: https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "lacrm",
@@ -256,9 +256,9 @@
     },
     {
       "id": "omni-linkedin-addon",
-      "claim": "An extra Omniscient LinkedIn account costs $25 a month on any plan",
+      "claim": "An extra Omniscient LinkedIn account costs $25 a month",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and docs/blog-prices.md"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "hubspot-pro",
@@ -286,15 +286,15 @@
     },
     {
       "id": "omniscient-linkedin-addon",
-      "claim": "LinkedIn automation: 1 account included on Multichannel and Pro, $25 a month per account on any plan",
+      "claim": "LinkedIn automation: 1 account included with each seat, $25 a month for each extra account",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Every feature in the list is included in Omniscient's one plan, with 500 verified contacts a seat a month, 4 cents for each extra one, 2 AI agents and 1 LinkedIn account per seat; about 100 apps",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "omniscient-extension",

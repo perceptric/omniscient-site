@@ -185,7 +185,7 @@ Steps 1 and 2 take the most time, and how long depends on the quality of your re
 
 ![A brief for a deal in Omniscient, with a short summary of where it stands and what's still open](/assets/blog/product/deal-brief.webp "A deal brief in Omniscient, useful for slides 1, 3 and 8")
 
-Asking about deals starts on the Pro plan, at $139 per seat a month, billed yearly. Omniscient doesn't make slides, so you'd still build the deck in Google Slides, PowerPoint or a similar tool. If you only prepare a few decks a year, careful notes in your current CRM will be enough.
+Asking about deals is included in its one plan, at $59 per seat a month, billed yearly. Omniscient doesn't make slides, so you'd still build the deck in Google Slides, PowerPoint or a similar tool. If you only prepare a few decks a year, careful notes in your current CRM will be enough.
 
 ## Conclusion
 

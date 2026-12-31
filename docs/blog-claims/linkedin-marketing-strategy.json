@@ -53,9 +53,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Emails and call notes are added to the deal; ask in plain words about deals; call notes and asking about any deal come with Pro",
+      "claim": "Emails and call notes are added to the deal; ask in plain words about deals; call notes and asking about any deal are included at $59 a seat a month billed yearly",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/product/email-sync/ ; .claude/skills/omniscient-positioning/SKILL.md"
+      "evidence": "https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/product/email-sync/ ; .claude/skills/omniscient-positioning/SKILL.md and https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html)"
     },
     {
       "id": "example",

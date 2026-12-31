@@ -2,10 +2,10 @@
  {
   "file": "one-year.svg",
   "svgTitle": "Price for one person",
-  "desc": "Bigin $0; Capsule $0; HubSpot $0; Attio $0; Dex $144; Less Annoying CRM $180; folk $288; Omniscient $468; Streak $588.",
+  "desc": "Bigin $0; Capsule $0; HubSpot $0; Attio $0; Dex $144; Less Annoying CRM $180; folk $288; Streak $588; Omniscient $708.",
   "type": "bars",
   "label": "One freelancer, one year",
-  "title": "Four tools are free and the rest cost $144 to $588 a year",
+  "title": "Four tools are free and the rest cost $144 to $708 a year",
   "rows": [
    {
     "label": "Bigin",
@@ -50,19 +50,19 @@
     "display": "$288"
    },
    {
-    "label": "Omniscient",
-    "logo": "tryomniscient.com",
-    "value": 468.0,
-    "display": "$468",
-    "hero": true
-   },
-   {
     "label": "Streak",
     "logo": "streak.com",
     "value": 588.0,
     "display": "$588"
+   },
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 708,
+    "display": "$708",
+    "hero": true
    }
   ],
-  "foot": "Vendors' pricing pages, December 27, 2026. Paid monthly or yearly at the plan named in the text."
+  "foot": "Vendors' pricing pages, December 27, 2026 (Omniscient: December 31). Paid monthly or yearly at the plan named in the text."
  }
 ]

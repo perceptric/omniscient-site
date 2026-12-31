@@ -146,7 +146,7 @@ It also flags accounts that have gone quiet or lost a key contact, which covers 
 
 ![The fields on a company in Omniscient, including Health as a select field next to ARR and Plan](/assets/blog/product/data-model.webp "Health is a field you set up yourself, with the words your team uses")
 
-**The drawback** is that it doesn't work out points from product logins. If use of your product is your main signal, you'd have to send that data in through the [API](/developers/), or pick a tool with a points-based score builder. Asking Otto and suggested updates also start on the Pro plan.
+**The drawback** is that it doesn't work out points from product logins. If use of your product is your main signal, you'd have to send that data in through the [API](/developers/), or pick a tool with a points-based score builder. There's also no cheaper plan for health tracking alone, since every seat costs $59 a month, billed yearly.
 
 ### HubSpot Service Hub
 

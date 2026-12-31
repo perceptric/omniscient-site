@@ -137,11 +137,11 @@ Coaching needs a person. Software is most helpful with two other parts of the fi
 
 Take the summary before a call. Your salesperson should know who they're meeting, what was said last time, and what's still open. Collecting that by hand might take 15 minutes. For someone with five calls in a day, that's over an hour, so it often gets skipped.
 
-[Omniscient](/product/meetings/) is an agentic CRM that can prepare it for you. On its Pro plan, it writes a one-page brief before each meeting, and notes with next steps afterward:
+[Omniscient](/product/meetings/) is an agentic CRM that can prepare it for you. It writes a one-page brief before each meeting, and notes with next steps afterward:
 
 ![A meeting brief in Omniscient with who's attending, where the deal stands and what to ask](/assets/blog/product/meeting-prep.webp "Who's coming, what's still open, and what to ask")
 
-Pro also lets you [ask it questions](/product/ask-ai/). If a hospital brings up bacteria and you'd like to know what a colleague told the last one, you can ask and get the answer with the quote it came from.
+You can also [ask it questions](/product/ask-ai/). If a hospital brings up bacteria and you'd like to know what a colleague told the last one, you can ask and get the answer with the quote it came from.
 
 It doesn't replace coaching, and it has no rep scorecards or coaching view. Plan to sit down with your newer people every week as well. Someone who listens to the call with them can point out habits, such as talking for too long before asking a question, and suggest what to try next time.
 

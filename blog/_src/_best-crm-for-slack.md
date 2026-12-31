@@ -56,7 +56,7 @@ These are the best CRMs that work with Slack:
 
 ```tools
 Tool | Domain | Ask it a question | Change a deal from Slack | Starting price
-Omniscient | tryomniscient.com | Yes, in any channel | In the app | [$139/seat/month on Pro](/pricing/)
+Omniscient | tryomniscient.com | Yes, in any channel | In the app | [$59/seat/month](/pricing/)
 Attio | attio.com | Yes | Yes | [$0 for 3 seats](https://attio.com/pricing)
 HubSpot | hubspot.com | Thread summaries | Yes | [$0 for 2 users](https://www.hubspot.com/products/sales)
 Nutshell | nutshell.com | Not listed | Yes | [$13/user/month](https://www.nutshell.com/pricing)
@@ -72,7 +72,7 @@ Capsule | capsulecrm.com | Not listed | Not listed | [$0 for 2 users](https://ca
 ### 1. Omniscient
 
 - **Best for:** Teams that keep asking each other for updates in Slack
-- **Pricing:** Pro is $139 per seat a month billed yearly, and alerts work from $39
+- **Pricing:** $59 per seat a month, billed yearly, with every feature
 
 [Omniscient](/) is an agentic CRM that covers the whole sale, from finding leads to closing deals. In Slack, you can type "@Omniscient where are we with Harborview?" and get the deal's stage, the last thing the customer said and what's still open.
 
@@ -114,15 +114,15 @@ Here are Omniscient's main features:
 
 - **Questions answered in the channel:** Anyone on the team can ask about a customer without opening the CRM.
 - **Sources attached:** Each answer links to the email or call behind it, so it can be checked.
-- **Alerts on every plan:** Stage changes can be posted to Slack from $39 a seat.
+- **Alerts included:** Stage changes can be posted to Slack at no extra cost.
 
 **Cons**
 
-- **Questions need Pro:** At $139 a seat, this is the highest price shown in the table above.
+- **High starting price:** At $59 a seat, it shares the highest price in the table above with Copper Professional.
 - **No deal changes from Slack:** You update the deal in the app.
 - **Answers are visible to the channel:** Think about who's in it before you ask about price or terms.
 
-Choose Omniscient if "where are we with them?" is a daily question for your team. Five people pay $695 a month on Pro. If you only want won-deal alerts, the Email plan is enough at $195. To move deals from Slack itself, choose Attio or Nutshell.
+Choose Omniscient if "where are we with them?" is a daily question for your team. Five people pay $295 a month. If you only want won-deal alerts, Nutshell costs less, from $13 a user. To move deals from Slack itself, choose Attio or Nutshell.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-slack&start=crm

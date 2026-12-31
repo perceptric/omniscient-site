@@ -160,7 +160,7 @@ Look at these every three months. Weekly numbers move around too much to tell yo
 
 The "how did you hear about us" answers are most useful when they're all in one place, and a field in your CRM works well for that. A spreadsheet is fine if you only have a few new customers a month.
 
-In [Omniscient](/for/marketing/), an agentic CRM for B2B teams, you can also ask what people said on their calls. You could type "which customers mentioned our videos?" and get an answer with quotes from the conversations. Asking about customers and saving call notes both start on the Pro plan. Omniscient doesn't send bulk marketing email, so you'd need a separate tool for the monthly newsletter.
+In [Omniscient](/for/marketing/), an agentic CRM for B2B teams, you can also ask what people said on their calls. You could type "which customers mentioned our videos?" and get an answer with quotes from the conversations. Asking about customers and saving call notes are both included with every seat. Omniscient doesn't send bulk marketing email, so you'd need a separate tool for the monthly newsletter.
 
 ![Otto answering a question about which deals need attention this week in Omniscient](/assets/blog/product/otto-deals-this-week.webp "Asking Otto, Omniscient's built-in agent, a question about open deals")
 

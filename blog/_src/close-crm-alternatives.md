@@ -33,7 +33,7 @@ col: Calling | [+ You dial from the CRM]
 + {zoho.com} Zoho CRM, from Standard
 + {hubspot.com} HubSpot, from Sales Hub Starter
 col: Call notes | [~ You talk somewhere else]
-~ {tryomniscient.com} Omniscient, for Zoom, Meet and Teams, on Pro
+~ {tryomniscient.com} Omniscient, for Zoom, Meet and Teams
 ~ {folk.app} folk, for calls you record in its mobile app
 ~ {nutshell.com} Nutshell, call summaries on every plan
 ~ {attio.com} Attio, call intelligence on Pro
@@ -79,7 +79,7 @@ This table compares them side by side. Prices are in US dollars, billed yearly:
 
 ```tools
 Tool | Domain | Best for | Can you call from it? | Starting price
-Omniscient | tryomniscient.com | Selling over email and video calls | No, but it writes notes from video calls on Pro | [$59/seat/month](/pricing/)
+Omniscient | tryomniscient.com | Selling over email and video calls | No, but it writes notes from video calls | [$59/seat/month](/pricing/)
 HubSpot | hubspot.com | Sales and marketing together | Yes, from Starter | [Free, then from $20/seat/month](https://www.hubspot.com/pricing/sales)
 Pipedrive | pipedrive.com | A clear pipeline board | Not the main focus | [See pricing](https://www.pipedrive.com/en/pricing)
 Zoho CRM | zoho.com | Calls and emails in one routine | Yes, from Standard | [Free, then $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html)
@@ -112,19 +112,19 @@ What does your team need most?
 ### 1. Omniscient
 
 - **Best for:** Teams that win deals over email and video calls
-- **Pricing:** [Starts at $39 per seat a month](/pricing/), billed yearly. Multichannel is $79, Pro is $139, and Enterprise is custom
+- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, or $71 billed monthly. There's one plan, with every feature included
 
 In Close, you usually bring a list and work through it. [Omniscient](/) is an agentic CRM that starts one step earlier. You tell Otto, its built-in AI agent, who you want to sell to, and it finds people with their work emails. You choose who to save:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "One sentence in, 48 leads out. The rep picks which ones to save.")
 
-A workflow then emails them from your own mailbox and follows up until they answer. It can send LinkedIn connection requests and messages too. That's included from Multichannel, or $25 a month per account on Email.
+A workflow then emails them from your own mailbox and follows up until they answer. It can send LinkedIn connection requests and messages too. One LinkedIn account comes with each seat, and more are $25 a month each.
 
 The Chrome extension covers the people you find yourself. From a LinkedIn profile, you can save someone, get their work email, and add them to a workflow without leaving the page:
 
 ![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "From a LinkedIn profile to a follow-up sequence")
 
-Your meetings stay on Zoom, Google Meet, or Teams. On Pro, Otto writes the notes and lists the next steps for each side:
+Your meetings stay on Zoom, Google Meet, or Teams. Otto writes the notes and lists the next steps for each side:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a Google Meet call, with next steps for each side")
 
@@ -140,40 +140,40 @@ set: Close date | Jan 31 | Mar 31
 
 Here are Omniscient's main features:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
-- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
-- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
-- **Sorted replies:** interested, not interested, and out of office, on every plan
-- **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
-- **Pipeline board:** drag deals from the first call to won, on every plan
-- **Custom objects and fields:** track whatever your business needs, on every plan
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
+- **AI agents for leads:** they look for new people around the clock, with 2 per seat
+- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
+- **Sorted replies:** interested, not interested, and out of office
+- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
+- **Pipeline board:** drag deals from the first call to won
+- **Custom objects and fields:** track whatever your business needs
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
-- **Website visitors:** see which companies are looking at your site, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+- **Website visitors:** see which companies are looking at your site
 
 **Pros**
 
 - **Finds leads for you:** You can [describe a buyer and get a list](/product/find-leads/), with work emails included.
 - **Replies sorted by interest:** [Interested people are easy to spot](/product/outreach/), so you can answer them first.
-- **Gmail and Outlook support:** [Both sync your email and calendar](/product/email-sync/) on every plan.
-- **Less writing after meetings:** On Pro, [calls turn into notes and deal updates](/product/meetings/). You can also [ask about any customer and see the quote behind the answer](/product/ask-ai/).
-- **Repeatable work:** Pro includes [skills](/product/skills/), so your team can handle a job the same way each time.
-- **AI on the first plan:** Otto [finds leads on every plan](/pricing/), so you don't have to start on Pro.
+- **Gmail and Outlook support:** [Both sync your email and calendar](/product/email-sync/), with up to a year of history.
+- **Less writing after meetings:** [Calls turn into notes and deal updates](/product/meetings/). You can also [ask about any customer and see the quote behind the answer](/product/ask-ai/).
+- **Repeatable work:** With [skills](/product/skills/), your team can handle a job the same way each time.
+- **One plan with every feature:** Lead finding, call notes and the forecast [come with each seat](/pricing/), so there's no bigger plan to move up to.
 
 **Cons**
 
 - **No phone dialer:** If you work through a call list every day, stay with Close or budget for a separate calling app.
-- **Call notes and the forecast need Pro:** That's $556 a month for four people, compared with $396 for Close Growth.
+- **No cheaper plan:** Four people pay $236 a month, so a team that only needs contacts and a board will spend less with Freshsales or Zoho CRM.
 - **No free plan:** You can use the 14-day trial to decide.
 
-Omniscient is a strong choice for teams that sell mostly by email and video and want help finding leads. Four people pay $156 a month on the Email plan. If calling is a large part of your day, look at Freshsales or Zoho CRM below.
+Omniscient is a strong choice for teams that sell mostly by email and video and want help finding leads. Four people pay $236 a month. If calling is a large part of your day, look at Freshsales or Zoho CRM below.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=close-crm-alternatives&start=crm
@@ -571,7 +571,7 @@ folk is a lovely fit if you sell through your network. If you track a lot of dea
 
 This chart shows the first paid seat for each one, next to Close Essentials at $35:
 
-![The first paid seat for a team, a month on yearly billing: Close Essentials $35; Omniscient Email $39; Freshsales Growth $9; monday CRM Basic $12; Copper Basic $23; folk Standard $24; Salesflare Growth $29; Attio Plus $35 for each added user, after $40 for the workspace and first user. HubSpot, Pipedrive and Zoho CRM list their paid prices on their own sites, and Nutshell lists $13 per user a month.](seat-prices.svg)
+![The first paid seat for a team, a month on yearly billing: Close Essentials $35; Omniscient $59; Freshsales Growth $9; monday CRM Basic $12; Copper Basic $23; folk Standard $24; Salesflare Growth $29; Attio Plus $35 for each added user, after $40 for the workspace and first user. HubSpot, Pipedrive and Zoho CRM list their paid prices on their own sites, and Nutshell lists $13 per user a month.](seat-prices.svg)
 
 The chart doesn't give a figure for Zoho CRM, which starts at $14 on Standard.
 
@@ -580,8 +580,8 @@ The first plan often leaves out automated follow-up. With it included, four peop
 - **Zoho CRM Standard:** $56, with built-in calling
 - **monday CRM Pro:** $140, because seats come in packs and four people pay for five
 - **Freshsales Pro:** $156, and it has a phone
-- **Omniscient Email:** $156, with 750 verified contacts per seat a month. Pro is $556 and adds call notes and the forecast
 - **Salesflare Pro:** $196, with no dialer
+- **Omniscient:** $236, with 500 verified contacts per seat a month, call notes and the forecast
 - **Close Growth:** $396, with the Power Dialer. Calls and texts are extra
 
 If you choose one without a phone and you still make calls, add the price of a calling app to your budget.
@@ -645,7 +645,7 @@ Start by counting last week's calls, because that number narrows the list quickl
 
 If your team makes a lot of them, stay with Close. If it makes some, Freshsales and Zoho CRM both let you keep calling for less. And if you hardly call at all, you can choose a CRM for its other strengths.
 
-In that last group, [Omniscient](/) is the one to try if you want help finding leads and following up. On Pro, it writes up your video calls too. You can [try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=close-crm-alternatives&start=crm) for 14 days. HubSpot is better for marketing, and Pipedrive is better for a simple board.
+In that last group, [Omniscient](/) is the one to try if you want help finding leads and following up. It writes up your video calls too. You can [try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=close-crm-alternatives&start=crm) for 14 days. HubSpot is better for marketing, and Pipedrive is better for a simple board.
 
 Once you have two favorites, connect one real inbox to each and make a call. Then check where the notes end up. We hope that gives you a clear answer, and a CRM your team enjoys using.
 
@@ -658,7 +658,7 @@ These posts may help too:
 Q: What is a Close CRM alternative?
 A: It's a sales CRM you can use in place of Close to track your leads, deals, calls, emails and meetings. People usually look for one when the dialer gets expensive, or when most of their deals start with an email.
 Q: Which Close CRM alternatives have built-in calling?
-A: Freshsales has it on its $9 Growth plan, Zoho CRM has it from Standard, and HubSpot has it from Starter. Salesflare, Copper, folk and Omniscient don't have a dialer. Omniscient does write notes from Zoom, Google Meet and Teams calls on Pro.
+A: Freshsales has it on its $9 Growth plan, Zoho CRM has it from Standard, and HubSpot has it from Starter. Salesflare, Copper, folk and Omniscient don't have a dialer. Omniscient does write notes from Zoom, Google Meet and Teams calls.
 Q: Is a Close CRM alternative cheaper for a growing sales team?
 A: It can be, if only some of you use the phone. Everyone shares one plan in Close, so one person who needs the Power Dialer moves the whole team to Growth at $99 a user.
 Q: What features should you look for in a Close CRM alternative?

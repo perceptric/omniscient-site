@@ -37,7 +37,7 @@ Take extra care with the last point. A customer who already knows someone at you
 
 Then write down the three questions you most need answered. If the conversation drifts, those are the ones to come back to before time runs out.
 
-On days with several calls, software can do this research for you. Omniscient, an agentic CRM, prepares a page like this before each meeting on its Pro plan:
+On days with several calls, software can do this research for you. Omniscient, an agentic CRM, prepares a page like this before each meeting:
 
 ![A prep brief in Omniscient listing why the meeting is happening, who's coming, where things stand, open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A meeting brief in Omniscient: who's coming, where things stand and three questions to ask")
 
@@ -183,7 +183,7 @@ Send it within the hour, while the details are fresh for both of you. Keep it to
 
 Your contact may well forward this to their manager, so write it so that someone who missed the call can follow it.
 
-The follow-up is easy to put off when you have three calls in a row. [Omniscient](/product/meetings/) can prepare it from the Zoom, Google Meet or Teams transcript. On the Pro plan, you get notes and next steps after the call, plus a draft of the email:
+The follow-up is easy to put off when you have three calls in a row. [Omniscient](/product/meetings/) can prepare it from the Zoom, Google Meet or Teams transcript. You get notes and next steps after the call, plus a draft of the email:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Call notes in Omniscient, with a summary, what was learned and the next steps")
 

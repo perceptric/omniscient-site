@@ -35,9 +35,9 @@
     },
     {
       "id": "omniscient-suggest",
-      "claim": "After a call Omniscient suggests deal updates with the customer's words behind each, on the Pro plan",
+      "claim": "After a call Omniscient suggests deal updates with the customer's words behind each",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html)"
     },
     {
       "id": "omniscient-limits",

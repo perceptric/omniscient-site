@@ -233,16 +233,16 @@ These five steps can lower the bill or help you avoid paying for more than you n
 
 This is what five people would pay for the plan alone:
 
-![What a team of 5 pays a month on yearly billing: Close Essentials $175 and Growth $495, plus calls and texts; Omniscient Email $195, Multichannel $395 and Pro $695; Copper Basic $115 and Professional $295; Salesflare Growth $145 and Pro $245](compare.svg "A team of 5 users, billed yearly")
+![What a team of 5 pays a month on yearly billing: Close Essentials $175 and Growth $495, plus calls and texts; Omniscient $295; Copper Basic $115 and Professional $295; Salesflare Growth $145 and Pro $245](compare.svg "A team of 5 users, billed yearly")
 
 | CRM | First plan for a team, per user a month | Next plan up, per user a month | Free trial |
 |---|---|---|---|
 | Close | [Essentials, $35](https://www.close.com/pricing) | [Growth, $99](https://www.close.com/pricing) | 14 days, no credit card |
-| Omniscient | [Email, $39](/pricing/) | [Multichannel, $79](/pricing/) | 14 days, no credit card |
+| Omniscient | [Omniscient, $59](/pricing/) | None, because one plan has every feature | 14 days, no credit card |
 | Copper | [Basic, $23](https://www.copper.com/pricing) | [Professional, $59](https://www.copper.com/pricing) | 14 days, no credit card |
 | Salesflare | [Growth, $29](https://salesflare.com/pricing) | [Pro, $49](https://salesflare.com/pricing) | 30 days, no credit card |
 
-Growth is one of the more expensive plans in this group, but it also replaces a separate phone system. If you'd pay for one of those anyway, the gap is much smaller.
+Growth is the most expensive plan in this group, but it also replaces a separate phone system. If you'd pay for one of those anyway, the gap is much smaller.
 
 Copper is a good option if your team works in Gmail, though you'd need a separate app like JustCall for calls. Salesflare is a simpler CRM for small B2B teams, and its popular plan is about half the price of Growth.
 
@@ -252,33 +252,33 @@ Copper is a good option if your team works in Gmail, though you'd need a separat
 
 It's an agentic CRM, which means an AI agent does part of the job. The agent, Otto, finds leads, writes outreach emails and helps keep deals up to date. Here are Omniscient's main features:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
-- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
-- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
-- **Sorted replies:** interested, not interested, and out of office, on every plan
-- **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
-- **Pipeline board:** drag deals from the first call to won, on every plan
-- **Custom objects and fields:** track whatever your business needs, on every plan
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
+- **AI agents for leads:** they look for new people around the clock, with 2 per seat
+- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
+- **Sorted replies:** interested, not interested, and out of office
+- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
+- **Pipeline board:** drag deals from the first call to won
+- **Custom objects and fields:** track whatever your business needs
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
-- **Website visitors:** see which companies are looking at your site, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+- **Website visitors:** see which companies are looking at your site
 
-The Chrome extension comes with every plan. In Gmail, it shows who's in the email you're reading and opens their record next to it.
+The Chrome extension comes with every seat. In Gmail, it shows who's in the email you're reading and opens their record next to it.
 
 ![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "The people in an email, next to your inbox")
 
-On Pro, Otto can also draft replies from what it knows about the customer. Say a buyer asks for a price in one email, and her IT person asks about single sign-on in another. Otto drafts one reply that answers both:
+Otto can also draft replies from what it knows about the customer. Say a buyer asks for a price in one email, and her IT person asks about single sign-on in another. Otto drafts one reply that answers both:
 
 ![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft from Otto. The rep edits it and presses send.")
 
-Before a meeting, Pro gives you a brief with what's still open and what to ask:
+Before a meeting, you get a brief with what's still open and what to ask:
 
 ![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A prep brief, ready before the call")
 
@@ -286,16 +286,16 @@ Everything is saved in [Omniscience](/product/omniscience/), a shared memory of 
 
 ![A deal's activity in Omniscient: an upcoming meeting, an email from the customer and a past call with Otto's notes](/assets/blog/product/deal-timeline.webp "Emails, meetings and call notes on one timeline")
 
-[Omniscient's plans](/pricing/), billed yearly, are:
+[Omniscient has one plan](/pricing/), with every feature in it:
 
-- **Email:** $39 per seat a month, with 750 verified contacts a month and the pipeline board. Five seats are $195.
-- **Multichannel:** $79 per seat a month, with 1,000 verified contacts and LinkedIn messages from your own account. Five seats are $395.
-- **Pro:** $139 per seat a month, with 1,500 verified contacts, call notes, meeting briefs, and the forecast. Five seats are $695, which is $200 more than Close Growth before calls and texts.
-- **Enterprise:** a custom price, with roles, single sign-on, and audit logs.
+- **Price:** $59 per seat a month billed yearly, or $71 billed monthly. On yearly billing, five seats are $295 a month. That's $120 more than Close Essentials and $200 less than Close Growth, before calls and texts.
+- **In each seat:** 500 verified contacts and 1,000 AI credits a month, one LinkedIn account, and unlimited outreach emails.
+- **Extras:** verified contacts are 4 cents each, AI credits are 1 cent each, and LinkedIn accounts are $25 a month each.
+- **For bigger teams:** roles, single sign-on, and audit logs are included.
 
-Automated follow-ups are the clearest point of comparison. Close includes them from Growth at $99, and Omniscient includes them from Email at $39.
+Automated follow-ups are the clearest point of comparison. Close includes them from Growth at $99, and Omniscient includes them in its $59 seat.
 
-Omniscient has limits to weigh too. It's newer than Close, there's no free plan, it doesn't send bulk marketing email, and call notes start on Pro.
+Omniscient has limits to weigh too. It's newer than Close, there's no free plan, it doesn't send bulk marketing email, and there's no cheaper plan if you only need a basic CRM.
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=close-crm-pricing&start=crm)**
 
@@ -324,7 +324,7 @@ For a team that sells by phone, yes. These are the points that should carry the 
 - **You work through call lists every day:** Growth.
 - **You have a manager who coaches live calls:** Scale.
 
-If your team mostly sells by email and in meetings, much of what you'd pay for in Close is calling you won't use. A CRM like Omniscient, with [lead finding](/product/find-leads/) on every plan and saved [skills](/product/skills/) for each sales job on Pro, is likely to suit you better.
+If your team mostly sells by email and in meetings, much of what you'd pay for in Close is calling you won't use. A CRM like Omniscient, with [lead finding](/product/find-leads/) and saved [skills](/product/skills/) for each sales job, is likely to suit you better.
 
 If you're between two plans, count how many calls your team made last week and compare it with the cost per call shown above. Then try the plan on monthly billing before you commit to a year. With real usage numbers in hand, the choice should feel much easier.
 
@@ -344,7 +344,7 @@ A: It depends on how much you call. On Essentials, at $35 a user, you dial and f
 Q: Can users on the same Close account have different plans?
 A: No. Everyone shares one plan. If two people need the Power Dialer, the whole team moves to Growth. Pick the plan for your heaviest user first, then work out the price for everyone.
 Q: What's a good CRM for teams that sell by email and meetings instead of phone?
-A: Omniscient is worth a look. Otto finds leads and writes your outreach emails from $39 a seat a month billed yearly, and Pro adds call notes and deal updates at $139. If your team is dialing all day, Close is the better choice.
+A: Omniscient is worth a look. Otto finds leads, writes your outreach emails, takes call notes and suggests deal updates, for $59 a seat a month billed yearly. If your team is dialing all day, Close is the better choice.
 ```
 
 ```cta

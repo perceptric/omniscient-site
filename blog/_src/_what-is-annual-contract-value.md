@@ -147,7 +147,7 @@ With ten customers, a spreadsheet works well. Add a column each for the total, t
 
 As your list grows, it helps to store the figure on the deal itself so you can sort and compare without copying. Many CRMs, which are tools for keeping track of customers, let you add a field for it.
 
-In Omniscient, for example, you can [add your own fields](/product/data-model/) on any plan, such as contract length and yearly value. On the Pro plan, it also reads your call transcripts. If a customer says they'd like a second wall, you get [a suggested new amount](/product/meetings/) with the sentence it came from. If you only want a place to store the yearly value, a basic CRM or the spreadsheet above is enough.
+In Omniscient, for example, you can [add your own fields](/product/data-model/), such as contract length and yearly value. It also reads your call transcripts. If a customer says they'd like a second wall, you get [a suggested new amount](/product/meetings/) with the sentence it came from. If you only want a place to store the yearly value, a basic CRM or the spreadsheet above is enough.
 
 ![A deal record in Omniscient with the amount, stage and details at the side](/assets/blog/product/deal-record.webp "A deal record in Omniscient, with the amount, the next step and room for your own fields")
 

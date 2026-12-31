@@ -161,7 +161,7 @@ You need four fields on each customer: renewal date, yearly value, notice period
 
 A spreadsheet won't show you what customers have said, though. A comment such as "we're looking at our suppliers in the autumn" can sit in the middle of an email about passwords, where only one person sees it.
 
-[Omniscient](/for/customer-success/) is built for that part. It's an agentic CRM that keeps emails, meetings and notes on the right customer. You add the renewal date to the company, and you can see what renews in the next 90 days with a brief for each account. Accounts that have gone quiet or lost a key contact are flagged. While you prepare for the 90-day conversation, you can ask, "What did Maple House say about inspections?" and get the line with a name and a date. Asking questions like this starts on the Pro plan.
+[Omniscient](/for/customer-success/) is built for that part. It's an agentic CRM that keeps emails, meetings and notes on the right customer. You add the renewal date to the company, and you can see what renews in the next 90 days with a brief for each account. Accounts that have gone quiet or lost a key contact are flagged. While you prepare for the 90-day conversation, you can ask, "What did Maple House say about inspections?" and get the line with a name and a date.
 
 ![A customer's record in Omniscient with a short brief, and three facts each with the email line it came from](/assets/blog/product/company-record.webp "What the customer needs, when they need it, and the sentence behind each fact")
 

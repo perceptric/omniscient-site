@@ -176,7 +176,7 @@ Attio's API is a good fit for a team with a developer. It's on every plan, it co
 
 [Omniscient](/) is an agentic CRM for B2B teams, and its [API](/developers/) covers less ground than Attio's. It handles companies, people, deals, notes and your own record types, with the same four calls for each, plus webhooks. There's no SQL and no app SDK, so Attio is the better choice if you want to build your own tools on top of a CRM.
 
-Omniscient may leave you with less to build. It files emails and meetings on the right record, finds leads and, on the Pro plan, suggests deal updates. If your list of projects is mostly about removing data entry, see what a CRM does by default before you write code.
+Omniscient may leave you with less to build. It files emails and meetings on the right record, finds leads and suggests deal updates. If your list of projects is mostly about removing data entry, see what a CRM does by default before you write code.
 
 ![The Companies object in Omniscient with a list of its fields and their types](/assets/blog/product/data-model.webp "The Companies object in Omniscient, with its fields and their types")
 

@@ -160,7 +160,7 @@ A process only helps if people use it after the first week. These four habits ma
 - **Leave some room.** Everyone has to find out who signs, but they can ask in their own way.
 - **Keep data entry short.** If every call means 20 minutes of forms, people will understandably start to skip them. Ask only for details you'll use.
 
-Some CRMs can take on part of that data entry. In [Omniscient](/product/skills/), you can write down how your team does a job, such as wrapping up a call or preparing for a meeting. This is called a skill, and Otto, the built-in AI agent, follows it. Otto also reads your call notes and suggests what to update on the deal. Skills and call notes are on the Pro plan.
+Some CRMs can take on part of that data entry. In [Omniscient](/product/skills/), you can write down how your team does a job, such as wrapping up a call or preparing for a meeting. This is called a skill, and Otto, the built-in AI agent, follows it. Otto also reads your call notes and suggests what to update on the deal.
 
 ![Omniscient's skills library with Find leads, Research an account and Draft an email](/assets/blog/product/skills.webp "Each skill is one job, done the way your team likes it")
 

@@ -124,7 +124,7 @@ Two habits make the handover smoother still:
 
 This is common on days with several calls in a row, and details are easy to lose by the afternoon. Software can help here.
 
-[Omniscient](/product/meetings/) is a CRM that can write up your calls from the transcript, including the next steps, on its Pro plan. Everything about a customer stays on one page, so whoever takes over can read it first or [ask a question about it](/product/ask-ai/), which is a Pro feature too:
+[Omniscient](/product/meetings/) is a CRM that can write up your calls from the transcript, including the next steps. Everything about a customer stays on one page, so whoever takes over can read it first or [ask a question about it](/product/ask-ai/):
 
 ![The Lumen Health record in Omniscient with a brief at the top and facts from past conversations, each with the customer's own words](/assets/blog/product/company-record.webp "A company record in Omniscient, with a brief and what the customer said")
 

@@ -37,7 +37,7 @@ This table shows the first plan with automated follow-up, and the monthly bill f
 
 ```tools
 Tool | Domain | Best for | First plan with follow-up | Five sellers pay
-Omniscient | tryomniscient.com | Finding leads and closing them in one tool | [Email, $39](/pricing/) | $195
+Omniscient | tryomniscient.com | Finding leads and closing them in one tool | [One plan, $59](/pricing/) | $295
 Pipedrive | pipedrive.com | Running your team from a board | [Growth](https://www.pipedrive.com/en/pricing) | Check Growth
 Close | close.com | Phone sales | [Growth, $99](https://www.close.com/pricing) | $495 plus calls
 HubSpot | hubspot.com | Website leads | [Professional, $90 to $100](https://www.hubspot.com/products/sales) | $450 to $500
@@ -53,11 +53,11 @@ Salesforce | salesforce.com | Teams that will grow a lot | [Ask Salesforce](http
 ### 1. Omniscient
 
 - **Best for:** B2B teams that have to find their own customers
-- **Pricing:** Starts at $39 per seat a month, billed yearly. Call notes and the forecast are on Pro, at $139
+- **Pricing:** $59 per seat a month, billed yearly, with every feature
 
 [Omniscient](/) is an agentic CRM that covers the whole sales process, from building a lead list to closing the deal. You can type something like "safety managers at food factories in Ohio", and Otto, its AI agent, returns a list of people with their work emails. Your rep picks who to contact, and a sequence goes out from their own mailbox until someone replies.
 
-On Pro, Otto also goes through your sales calls and suggests the next step and close date, with the customer's own words behind each one. Managers can ask questions about the pipeline in plain language, such as "which deals went quiet this week?", and get a list with the reasons:
+Otto also goes through your sales calls and suggests the next step and close date, with the customer's own words behind each one. Managers can ask questions about the pipeline in plain language, such as "which deals went quiet this week?", and get a list with the reasons:
 
 ![Otto answering a question about this week's deals with a list of deals and the reason each one needs attention](/assets/blog/product/otto-deals-this-week.webp "Ask about your deals and get the list")
 
@@ -87,29 +87,28 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Leads and follow-up on the first plan:** [Lead lists](/product/find-leads/) and [sequences](/product/outreach/) are both included at $39, where most CRMs here keep sequences for a higher plan.
-- **Contacts included in the price:** Each seat gets 750 verified contacts a month, so a small team may not need a separate database.
-- **Less admin after calls:** On Pro, [notes and deal updates](/product/meetings/) are prepared for the rep.
-- **Quick answers for managers:** Also on Pro, you can ask about any deal before a meeting.
+- **Leads and follow-up in one plan:** [Lead lists](/product/find-leads/) and [sequences](/product/outreach/) are both included at $59, where most CRMs here keep sequences for a higher plan.
+- **Contacts included in the price:** Each seat gets 500 verified contacts a month, so a small team may not need a separate database.
+- **Less admin after calls:** [Notes and deal updates](/product/meetings/) are prepared for the rep.
+- **Quick answers for managers:** You can ask about any deal before a meeting.
 
 **Cons**
 
 - **No phone dialer:** Reps who cold call all day will work faster in Close.
-- **Forecast and call notes need Pro:** That's $100 more per seat than Email.
-- **Role permissions are on Enterprise:** Smaller plans can't limit access by role.
+- **One plan only:** There's no cheaper option if you already have leads and only need a pipeline.
 - **No free plan:** You get a 14-day trial, and then you'll need paid seats.
 
-Omniscient fits a team that needs more pipeline and has no one to build lists full time. If your reps already have plenty of leads and you mainly want them organized, Pipedrive or Freshsales will cost less to run.
+Omniscient fits a team that needs more pipeline and has no one to build lists full time. If your reps already have plenty of leads and you mainly want them organized, look at Pipedrive, or at Freshsales, which is $195 for five people.
 
 #### Omniscient pricing
 
-Here are [Omniscient's plans](/pricing/), billed yearly:
+[Omniscient has one plan](/pricing/) with every feature:
 
-- **Email:** $39 per seat a month
-- **Multichannel:** $79 per seat a month, with LinkedIn
-- **Pro:** $139 per seat a month
+- **Price:** $59 per seat a month billed yearly, or $71 billed monthly
+- **Each seat includes:** 500 verified contacts, 1,000 AI credits, one LinkedIn account and two agents that look for leads
+- **Extras:** 4 cents per contact, 1 cent per AI credit and $25 a month per LinkedIn account
 
-A team of five pays $195 a month on Email, with up to 3,750 new contacts included, or $695 on Pro.
+A team of five pays $295 a month, with 2,500 new contacts a month included.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-small-sales-teams&start=crm
@@ -483,11 +482,11 @@ Salesforce is a dependable long-term choice, though it's a lot for a small team 
 
 Here's the monthly price for the first plan with automated follow-up, billed yearly:
 
-![Monthly cost of automated follow-up for five sellers: monday CRM $140, Freshsales $195, Omniscient $195, Nutshell $210, folk $240, Salesflare $245, Attio $416, Close $495 plus calls, HubSpot $500](/assets/blog/best-crm-for-small-sales-teams/follow-up.svg)
+![Monthly cost of automated follow-up for five sellers: monday CRM $140, Freshsales $195, Nutshell $210, folk $240, Salesflare $245, Omniscient $295, Attio $416, Close $495 plus calls, HubSpot $500](/assets/blog/best-crm-for-small-sales-teams/follow-up.svg)
 
 HubSpot is shown at the top of its price range, and at $90 a seat it would be $450. Two CRMs aren't in the chart. Pipedrive's prices couldn't be read, and Salesforce's pricing page doesn't make clear which plan includes automated follow-up.
 
-When you compare these, remember where your leads will come from. With most of them, you'd pay for a contact database as well. Omniscient's price includes 3,750 verified contacts a month for a team of five.
+When you compare these, remember where your leads will come from. With most of them, you'd pay for a contact database as well. Omniscient's price includes 2,500 verified contacts a month for a team of five.
 
 ## How to run your weekly sales meeting with a CRM
 
@@ -510,9 +509,9 @@ Your main source of business should decide it:
 - **Phone calls:** Close.
 - **Leads from marketing:** HubSpot.
 - **Deals you already have and want organized:** Pipedrive.
-- **Customers your team has to find:** [Omniscient](/), which combines the CRM, the leads and the sequences for $195 a month.
+- **Customers your team has to find:** [Omniscient](/), which combines the CRM, the leads and the sequences for $295 a month.
 
-If you'd also like call notes and forecasting from Omniscient, Pro is $695 for five people, the highest price in this guide. It's sensible to start on Email and upgrade once you know you'd use them.
+Omniscient's price also covers call notes and forecasting. If you already have enough leads, five CRMs in the chart above cost less for the same team.
 
 Most of these tools have a free trial of at least 14 days. Load ten real deals into your top two, run one weekly meeting from each, and ask your reps which they'd rather keep.
 

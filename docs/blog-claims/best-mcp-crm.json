@@ -4,15 +4,15 @@
   "claims": [
     {
       "id": "omniscient",
-      "claim": "MCP on every plan for Claude, ChatGPT and Cursor; tools search, get_record, list_records, update_record, add_note; owner or admin approves; read only or read and write; turn off any time",
+      "claim": "MCP included in the one plan for Claude, ChatGPT and Cursor; tools search, get_record, list_records, update_record, add_note; owner or admin approves; read only or read and write; turn off any time",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/mcp"
     },
     {
       "id": "omniscient-prices",
-      "claim": "Email $39, Multichannel $79, Pro $139 a seat yearly with 750, 1,000 and 1,500 verified contacts, Enterprise custom price; 14-day trial, no card",
+      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents, with unlimited outreach emails and mailboxes. Extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each. 14-day trial of every feature with 300 verified contacts, no card; no free plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "hubspot",
@@ -178,9 +178,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list and plan: one plan with everything in the list; 500 verified contacts, 1,000 AI credits, 1 LinkedIn account and 2 AI agents per seat; about 100 apps; LinkedIn automation, call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors included",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omniscient-extension",

@@ -156,7 +156,7 @@ So look at your CRM first. If your team keeps it up to date, stay with it and co
 
 ### Omniscient
 
-**[Omniscient](/)** is an agentic CRM for B2B teams that keeps those records up to date by itself. Emails and meetings are saved on the right customer automatically. On the Pro plan, it writes call notes, picks out what was promised and suggests updates to the deal. Pro also includes a brief before each meeting. There's a morning digest too, and you can connect Claude to it for wider questions.
+**[Omniscient](/)** is an agentic CRM for B2B teams that keeps those records up to date by itself. Emails and meetings are saved on the right customer automatically. After a call, it writes the notes, picks out what was promised and suggests updates to the deal. You also get a brief before each meeting. There's a morning digest too, and you can connect Claude to it for wider questions.
 
 ![Meeting prep in Omniscient with the people, the open questions and what was agreed](/assets/blog/product/meeting-prep.webp "Meeting prep in Omniscient, made from the emails and meetings already on the record")
 
@@ -176,7 +176,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 
-Plans start at $39 per seat a month, billed yearly. The meeting features in this guide start on Pro, at $139, so a team of four would pay $556 a month. That's worth considering if your records are incomplete and you also want lead finding and outreach in the same place. If your CRM is in good shape, or you mainly want help with writing, Claude on its own may be enough, and you won't have to move your data.
+Omniscient costs $59 per seat a month, billed yearly, with the meeting features in this guide included, so a team of four would pay $236 a month. That's worth considering if your records are incomplete and you also want lead finding and outreach in the same place. If your CRM is in good shape, or you mainly want help with writing, Claude on its own may be enough, and you won't have to move your data.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=claude-for-sales&start=crm

@@ -122,7 +122,7 @@ It's useful to know who signs. Spend time with the rest of the group as well, si
 
 With six people on their side and several colleagues on yours, details get lost easily. The maintenance lead may have asked about Sunday repairs on a call you didn't join, and he'll expect you to know. A shared document works for one deal at a time, if everyone keeps it up to date.
 
-A CRM is easier when you have several deals like this. [Omniscient](/product/omniscience/) puts emails and meetings on the deal, whoever on your team took part. It shows who your champion is and who has the final say, along with what they said, and it points out when someone is missing, such as finance. On the Pro plan, a [brief before each meeting](/product/meetings/) lists who's coming and what they asked last time.
+A CRM is easier when you have several deals like this. [Omniscient](/product/omniscience/) puts emails and meetings on the deal, whoever on your team took part. It shows who your champion is and who has the final say, along with what they said, and it points out when someone is missing, such as finance. A [brief before each meeting](/product/meetings/) lists who's coming and what they asked last time.
 
 ![A deal in Omniscient with a brief on who is involved and what's still open](/assets/blog/product/deal-brief.webp "A deal brief in Omniscient, with who's involved and what's still open")
 

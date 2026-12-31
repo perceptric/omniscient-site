@@ -111,7 +111,7 @@ Use a support tool made for it. HubSpot has a customer agent that answers from y
 
 ### For AI that helps your team
 
-Here you need one shared record of each customer. [Omniscient](/for/customer-success/) is a CRM that keeps emails, meetings and WhatsApp Business chats on the right customer. It writes a brief before each call, and it shows renewals coming up with a flag on accounts that have gone quiet. You can also ask what someone said about cargo bikes and get the quote with its date. Briefs and questions about customers start on the Pro plan, at $139 per seat a month billed yearly.
+Here you need one shared record of each customer. [Omniscient](/for/customer-success/) is a CRM that keeps emails, meetings and WhatsApp Business chats on the right customer. It writes a brief before each call, and it shows renewals coming up with a flag on accounts that have gone quiet. You can also ask what someone said about cargo bikes and get the quote with its date. Briefs and questions about customers are included in its price of $59 per seat a month, billed yearly.
 
 ![A customer brief in Omniscient with facts underneath: next step, timeline and an open question, each with the exact words the customer used](/assets/blog/product/facts-with-quotes.webp "Facts about a customer in Omniscient, each with the sentence it came from")
 

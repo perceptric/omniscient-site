@@ -136,7 +136,7 @@ Attio suits teams that want basic company facts filled in with no setup.
 
 **[Omniscient](/)** is an agentic CRM for the whole sales motion, and it covers two of the three sources: company and contact data, and your own conversations. When you save a company, its industry, size and location fill in. When you save a person, it looks for a work email and grades it from A to F. Every value shows its source, and you can undo a fill.
 
-On the Pro plan, it also fills [fields you create yourself](/product/data-model/) from your emails and calls. It suggests a value and shows the sentence it came from, which is how the uniform company would capture a contract end date.
+It also fills [fields you create yourself](/product/data-model/) from your emails and calls. It suggests a value and shows the sentence it came from, which is how the uniform company would capture a contract end date.
 
 ![A company record in Omniscient with a short brief and the facts from its emails, each with the sentence it came from](/assets/blog/product/company-record.webp "A company record, with the email behind each fact")
 

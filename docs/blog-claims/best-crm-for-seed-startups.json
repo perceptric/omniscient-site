@@ -4,9 +4,9 @@
   "claims": [
     {
       "id": "omniscient",
-      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Email; call notes, briefs, follow-up drafts, deal updates, forecast, and skills on Pro; every person needs a seat; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 300 verified contacts, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
+      "claim": "One plan, Omniscient: $59 a seat a month billed yearly or $71 billed monthly, with every feature; per seat 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; extra contacts $0.04, AI credits $0.01, LinkedIn accounts $25 a month each; contacts and credits shared by the team, unused ones stay; unlimited outreach emails and mailboxes; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API, call notes, briefs, follow-up drafts, deal updates, Ask Otto, forecast, deal reviews, skills and website visitors all included; every person needs a seat; roles, SSO, SCIM and audit logs included; about 100 apps; 14-day trial of everything with 300 verified contacts and 1,000 AI credits, no card, no free plan; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing"
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md, as of 2026-12-31"
     },
     {
       "id": "attio",
@@ -70,13 +70,13 @@
     },
     {
       "id": "math4",
-      "claim": "Four seats: Omniscient Pro 4 x 139 = $556, two sellers 2 x 139 = $278, Email 4 x 39 = $156; Attio Plus 40 + 3 x 35 = $145; HubSpot 4 x 20 = $80; Close 4 x 35 = $140; folk 4 x 48 = $192; Salesflare 4 x 29 = $116; Twenty 4 x 9 = $36",
+      "claim": "Four seats: Omniscient 4 x 59 = $236, two sellers 2 x 59 = $118; Attio Plus 40 + 3 x 35 = $145; HubSpot 4 x 20 = $80; Close 4 x 35 = $140; folk 4 x 48 = $192; Salesflare 4 x 29 = $116; Twenty 4 x 9 = $36",
       "status": "math",
       "evidence": "docs/blog-prices.md"
     },
     {
       "id": "math12",
-      "claim": "Twelve seats: Twenty $108; HubSpot Starter $240; Salesflare $348; Close $420; folk Premium $576; Omniscient Pro $1,668, Email $468; Attio Pro 100 + 11 x 79 = $969; HubSpot Professional $1,200",
+      "claim": "Twelve seats: Twenty $108; HubSpot Starter $240; Salesflare $348; Close $420; folk Premium $576; Omniscient 12 x 59 = $708; Attio Pro 100 + 11 x 79 = $969; HubSpot Professional $1,200",
       "status": "math",
       "evidence": "docs/blog-prices.md"
     },
@@ -106,9 +106,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "One plan, Omniscient: $59 a seat a month billed yearly or $71 billed monthly, with every feature; per seat 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; extra contacts $0.04, AI credits $0.01, LinkedIn accounts $25 a month each; contacts and credits shared by the team, unused ones stay; unlimited outreach emails and mailboxes; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API, call notes, briefs, follow-up drafts, deal updates, Ask Otto, forecast, deal reviews, skills and website visitors all included; every person needs a seat; roles, SSO, SCIM and audit logs included; about 100 apps; 14-day trial of everything with 300 verified contacts and 1,000 AI credits, no card, no free plan; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md, as of 2026-12-31"
     },
     {
       "id": "omniscient-extension",

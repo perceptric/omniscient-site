@@ -55,48 +55,48 @@
  },
  {
   "file": "plans.svg",
-  "svgTitle": "Omniscient plans a month, billed yearly",
-  "desc": "Omniscient plans a month, billed yearly: Email $39 per seat; Multichannel $79 per seat; Pro $139 per seat; Enterprise at a custom price. The 14-day free trial is of Pro, no card needed. Monthly billing costs about 20% more. From tryomniscient.com, December 2026.",
+  "svgTitle": "Omniscient's one plan and its extras",
+  "desc": "Omniscient has one plan with every feature: $59 per seat a month billed yearly, or $71 billed monthly. Extra verified contacts are 4 cents each after 500 a seat each month; extra AI credits are 1 cent each after 1,000 a seat each month; extra LinkedIn accounts are $25 a month each after the one in each seat. The 14-day free trial has every feature, no card needed. From tryomniscient.com, December 2026.",
   "type": "plans",
   "label": "Omniscient pricing",
-  "title": "A month, billed yearly",
+  "title": "One plan and its extras",
   "head": [
-   "Plan",
+   "Item",
    "Price",
    "Details"
   ],
   "hero": 0,
   "rows": [
    {
-    "name": "Email",
+    "name": "Omniscient",
     "logo": "tryomniscient.com",
-    "price": "$39",
-    "unit": "/ seat",
-    "note": "750 verified contacts, email outreach, the CRM and pipeline board"
+    "price": "$59",
+    "unit": "/ seat a month",
+    "note": "Every feature, billed yearly, or $71 billed monthly"
    },
    {
-    "name": "Multichannel",
+    "name": "Extra contacts",
     "logo": "tryomniscient.com",
-    "price": "$79",
-    "unit": "/ seat",
-    "note": "1,000 verified contacts, adds LinkedIn and A/B/C testing"
+    "price": "$0.04",
+    "unit": "each",
+    "note": "After the 500 a month in each seat"
    },
    {
-    "name": "Pro",
+    "name": "Extra AI credits",
     "logo": "tryomniscient.com",
-    "price": "$139",
-    "unit": "/ seat",
-    "note": "1,500 verified contacts, adds call notes, Ask Otto and the forecast"
+    "price": "$0.01",
+    "unit": "each",
+    "note": "After the 1,000 a month in each seat"
    },
    {
-    "name": "Enterprise",
+    "name": "Extra LinkedIn",
     "logo": "tryomniscient.com",
-    "price": "Custom",
-    "unit": "",
-    "note": "Adds single sign-on, roles and audit logs"
+    "price": "$25",
+    "unit": "/ month",
+    "note": "For each account after the one in each seat"
    }
   ],
-  "foot": "14-day free trial of Pro. Monthly billing costs about 20% more."
+  "foot": "14-day free trial with every feature, no card needed."
  },
  {
   "file": "switch.svg",

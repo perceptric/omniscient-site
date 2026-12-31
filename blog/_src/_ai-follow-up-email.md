@@ -160,7 +160,7 @@ Start a new email, choose the Copilot icon and then Draft. If you make the same 
 
 With a chat app, you move the call notes to the AI and the email back again. A CRM that already holds your calls and emails removes that step.
 
-[Omniscient](/product/meetings/) is an agentic CRM that takes the transcripts from Zoom, Google Meet and Teams and writes up notes and next steps. Otto, its built-in agent, then drafts the follow-up in your tone, and you [send it from your own inbox](/product/email-sync/). Call notes and follow-up drafts are part of the Pro plan, at $139 a seat a month billed yearly.
+[Omniscient](/product/meetings/) is an agentic CRM that takes the transcripts from Zoom, Google Meet and Teams and writes up notes and next steps. Otto, its built-in agent, then drafts the follow-up in your tone, and you [send it from your own inbox](/product/email-sync/). Call notes and follow-up drafts are included in its one plan, at $59 a seat a month billed yearly.
 
 ![Otto, the agent in Omniscient, with an email draft that answers a customer's pricing question and a colleague's question about single sign-on](/assets/blog/product/otto-email-draft.webp "A follow-up draft in Omniscient that answers the customer's questions")
 

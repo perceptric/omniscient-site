@@ -178,7 +178,7 @@ Good tracking depends on up-to-date deals. When every deal shows its current sta
 
 For three people, a shared spreadsheet can do the job as long as someone updates it every week.
 
-If those updates keep slipping, a CRM can take over some of the work. [Omniscient](/product/meetings/), for example, is an agentic CRM for B2B teams. On its Pro plan, it suggests changes to a deal's stage and amount based on what the customer said on the call. That means less typing for your team and a board that stays closer to the real state of each deal. If you have only a few deals open at a time, the spreadsheet is likely enough for now.
+If those updates keep slipping, a CRM can take over some of the work. [Omniscient](/product/meetings/), for example, is an agentic CRM for B2B teams. It suggests changes to a deal's stage and amount based on what the customer said on the call. That means less typing for your team and a board that stays closer to the real state of each deal. If you have only a few deals open at a time, the spreadsheet is likely enough for now.
 
 ![The pipeline board in Omniscient with deals by stage](/assets/blog/product/pipeline-board.webp "Every open deal by stage, so you can see what's left to win")
 

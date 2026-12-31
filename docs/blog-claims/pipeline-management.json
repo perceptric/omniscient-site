@@ -71,9 +71,9 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "The pipeline board is on every Omniscient plan; asking about deals and suggested deal updates start on Pro",
+      "claim": "The pipeline board, asking about deals and suggested deal updates are included in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ (docs/omniscient-description.md, read 2026-12-29)"
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
     }
   ]
 }

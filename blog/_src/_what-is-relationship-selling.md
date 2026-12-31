@@ -112,7 +112,7 @@ A customer who rarely calls | [~ This month] | Check whether something is bother
 A contact who changes companies | [+ This week] | Congratulate them, and meet whoever takes over
 ```
 
-A CRM can take on more of this work. [Omniscient](/product/omniscience/) puts emails and meetings on the right customer's record by itself, so you can read what you last talked about before a visit. It can also [tell you](/product/prospecting/) when a contact moves to another company, which is a natural reason to get in touch. On the Pro plan, you can [ask](/product/ask-ai/) which customers you haven't spoken to for a while.
+A CRM can take on more of this work. [Omniscient](/product/omniscience/) puts emails and meetings on the right customer's record by itself, so you can read what you last talked about before a visit. It can [tell you](/product/prospecting/) when a contact moves to another company, which is a natural reason to get in touch. You can also [ask](/product/ask-ai/) which customers you haven't spoken to for a while.
 
 ![A company record in Omniscient with facts from past conversations and the people who work there](/assets/blog/product/company-record.webp "A company record in Omniscient, with facts from past conversations")
 

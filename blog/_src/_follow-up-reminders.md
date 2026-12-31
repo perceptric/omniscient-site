@@ -131,7 +131,7 @@ A reminder only exists if you set it. The follow-ups that get missed are often t
 
 A CRM can help here, because it keeps each client's history and can show you who's waiting.
 
-[Omniscient](/product/email-sync/) is one option for B2B sales teams. It puts your emails and meetings on each client's record, and the emails that still need an answer sit at the top. You can also [set a rule](/product/workflows/) that alerts you when a quote has had no reply for three days. Those parts come with every plan, from $39 per seat a month, billed yearly. On the Pro plan, at $139 per seat a month billed yearly, its agent Otto also reads your meeting transcripts and suggests the next step on a deal.
+[Omniscient](/product/email-sync/) is one option for B2B sales teams. It puts your emails and meetings on each client's record, and the emails that still need an answer sit at the top. You can also [set a rule](/product/workflows/) that alerts you when a quote has had no reply for three days. Its agent Otto also reads your meeting transcripts and suggests the next step on a deal. Everything is included for $59 per seat a month, billed yearly.
 
 ![A workflow in Omniscient that waits three days after a proposal and then notifies the owner or sends a reply](/assets/blog/product/workflow.webp "A workflow can take over the follow-ups you'd otherwise set by hand every time")
 

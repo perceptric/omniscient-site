@@ -153,11 +153,11 @@ After two months you may have open conversations with a dozen people across Link
 
 A spreadsheet with four columns works well at first: name, last thing they said, next date and source. Set a weekly reminder to read through it.
 
-When that becomes hard to keep up to date, a CRM can help. **[Omniscient](/)** is an agentic CRM that's useful once a conversation moves beyond LinkedIn comments. Emails and meetings land on the person's record without being logged by hand. On the Pro plan, notes from Zoom, Google Meet and Teams calls are added too, and before a call you can read a [short brief](/product/meetings/) with what was said last time. Pro costs $139 a seat a month, billed yearly.
+When that becomes hard to keep up to date, a CRM can help. **[Omniscient](/)** is an agentic CRM that's useful once a conversation moves beyond LinkedIn comments. Emails and meetings land on the person's record without being logged by hand. Notes from Zoom, Google Meet and Teams calls are added too, and before a call you can read a [short brief](/product/meetings/) with what was said last time. It costs $59 a seat a month, billed yearly.
 
 ![A meeting brief in Omniscient with who is coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A meeting brief in Omniscient, with what was said and what's still open")
 
-LinkedIn steps can also wait as reminders in your [To do](/product/outreach/) for you to send by hand. If you prefer, Omniscient can send them from your own LinkedIn account. One account is included from the Multichannel plan, at $79 a seat a month billed yearly, and on the Email plan it's $25 a month per account. For 30 people you want to know well, sending them yourself is the better choice, because each message can reflect what the person said.
+LinkedIn steps can also wait as reminders in your [To do](/product/outreach/) for you to send by hand. If you prefer, Omniscient can send them from your own LinkedIn account. One account is included with each seat, and extra ones are $25 a month each. For 30 people you want to know well, sending them yourself is the better choice, because each message can reflect what the person said.
 
 Omniscient doesn't write your LinkedIn comments or messages, so the daily routine is still yours to do. If LinkedIn is your only channel and you have a handful of conversations, the spreadsheet is enough.
 

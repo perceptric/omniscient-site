@@ -167,7 +167,7 @@ Next, practice with a colleague for ten minutes. Ask them to play the store mana
 
 Counting helps as well. Say price came up in 18 of the last 30 deals you lost. That's 60%, which suggests a cause beyond how you answer. You might be talking to stores that are too small, or your entry plan might cost too much for them.
 
-To count reliably, you need a record of what people said. [Omniscient](/product/ask-ai/), an agentic CRM for B2B teams, keeps one on its Pro plan. It saves facts from your calls with the customer's own words next to each one. You can ask why people said no this quarter, and get a [brief](/product/meetings/) before the next meeting that covers the concerns they raised last time. If you handle only a few deals a month, a shared page with dates and quotes will give you the same insight.
+To count reliably, you need a record of what people said. [Omniscient](/product/ask-ai/), an agentic CRM for B2B teams, keeps one for you. It saves facts from your calls with the customer's own words next to each one. You can ask why people said no this quarter, and get a [brief](/product/meetings/) before the next meeting that covers the concerns they raised last time. If you handle only a few deals a month, a shared page with dates and quotes will give you the same insight.
 
 ![Facts from past conversations in Omniscient, with the customer's own words](/assets/blog/product/facts-with-quotes.webp "What they still want to know, in their own words")
 

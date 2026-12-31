@@ -50,11 +50,11 @@ Salesforce | salesforce.com | Yes, with DocuSign's apps | Data written back | [$
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want more deals, and a clear view of who has to approve each one
-- **Pricing:** Starts at $39 per seat a month, billed yearly. Deal briefs are on Pro, at $139
+- **Pricing:** $59 per seat a month, billed yearly, with every feature
 
 [Omniscient](/) is an agentic CRM that covers finding customers, outreach and managing deals. It doesn't have a ready-made DocuSign connection. You'd send envelopes from DocuSign as you do today, or have a developer link the two with the [API and webhooks](/developers/).
 
-Where it helps is the stage before the contract. A contract can stall when there's an approver you didn't know about, such as someone in finance. On Pro, Omniscient reads your emails and call transcripts and shows who decides, when they need it, and which questions are still open:
+Where it helps is the stage before the contract. A contract can stall when there's an approver you didn't know about, such as someone in finance. Omniscient reads your emails and call transcripts and shows who decides, when they need it, and which questions are still open:
 
 ![A deal brief in Omniscient with the decision maker, the timing and the questions that are still open](/assets/blog/product/deal-brief.webp "Who decides, when they need it and what's still open")
 
@@ -86,15 +86,15 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Shows who's involved in the decision:** On Pro, you can see who signs and who approves before you prepare the contract.
-- **Adds new deals:** Lead lists and outreach are part of every plan.
+- **Shows who's involved in the decision:** You can see who signs and who approves before you prepare the contract.
+- **Adds new deals:** Lead lists and outreach are included.
 - **Keeps the history together:** Emails and meetings are saved to the right deal.
 
 **Cons**
 
 - **No ready-made DocuSign connection:** You can't start an envelope from a deal without custom development.
 - **Signed copies are added by hand:** They won't appear on the record automatically.
-- **Deal briefs need Pro:** That's $139 a seat, compared with $39 on Email.
+- **No cheaper plan:** Every seat is $59, even for someone who only checks on a contract.
 
 Omniscient suits a team whose bigger challenge is finding customers and getting decisions made. If your main need is to prepare 30 contracts a month, choose Pipedrive or HubSpot, which both work with DocuSign directly.
 

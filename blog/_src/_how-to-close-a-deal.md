@@ -154,11 +154,11 @@ Many details come together just before a deal closes. Check for these four:
 
 A short checklist for each deal covers most of this. With three open deals, a note on your desk is enough.
 
-With more deals than you can easily keep in mind, a CRM can help. [Omniscient](/product/ask-ai/) is an agentic CRM for B2B teams. On its Pro plan, you can ask Otto, its built-in agent, what a customer agreed to and what's still open. Otto looks through your calls and emails to find the answer:
+With more deals than you can easily keep in mind, a CRM can help. [Omniscient](/product/ask-ai/) is an agentic CRM for B2B teams. You can ask Otto, its built-in agent, what a customer agreed to and what's still open. Otto looks through your calls and emails to find the answer:
 
 ![Otto listing what a buyer agreed to on the last call and what is still open](/assets/blog/product/otto-what-they-agreed.webp "What they said yes to, and what they're still waiting for")
 
-Pro also suits founders who sell alongside other work, because they can [see which deals have gone quiet](/for/founders/) and choose one to follow up on.
+It also suits founders who sell alongside other work, because they can [see which deals have gone quiet](/for/founders/) and choose one to follow up on.
 
 ## Final thoughts
 

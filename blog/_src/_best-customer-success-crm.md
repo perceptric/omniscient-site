@@ -48,7 +48,7 @@ Here are the best CRMs for customer success:
 
 ```tools
 Tool | Domain | Notices a quiet account | Health score | Starting price
-Omniscient | tryomniscient.com | Yes, from email and calls | Your own field | [$139/seat/month on Pro](/pricing/)
+Omniscient | tryomniscient.com | Yes, from email and calls | Your own field | [$59/seat/month](/pricing/)
 HubSpot | hubspot.com | With rules you set | Yes, on Professional | [$20/seat/month](https://www.hubspot.com/products/service)
 Attio | attio.com | With a workflow | You build it | [$0 for 3 seats](https://attio.com/pricing)
 Salesforce | salesforce.com | With automation | You build it | [$25/user/month](https://www.salesforce.com/sales/pricing/)
@@ -64,7 +64,7 @@ Copper | copper.com | Not listed | Not listed | [$23/seat/month](https://www.cop
 ### 1. Omniscient
 
 - **Best for:** Teams that want early warning when an account goes quiet
-- **Pricing:** Pro is $139 per seat a month billed yearly, and plans start at $39
+- **Pricing:** $59 per seat a month, billed yearly, with every feature
 
 [Omniscient](/for/customer-success/) is an agentic CRM that covers the whole customer relationship, from the first sale to the renewal. It reads the emails and calls you already have with customers. If an account that used to write every week hasn't answered in three weeks, it's flagged for you. Renewals due in the next 90 days are listed too:
 
@@ -112,9 +112,9 @@ Here are Omniscient's main features:
 
 - **No built-in usage tracking:** You'd have to send product data in through the API.
 - **No support tickets:** Teams that handle support need another tool for that.
-- **The key features need Pro:** Call notes and asking questions start at $139 a seat.
+- **Heavy use can cost extra:** Questions to Otto use AI credits. Each seat has 1,000 a month, and extra ones are 1 cent each.
 
-Omniscient fits teams whose renewals depend on relationships and conversations. Three seats on Pro cost $417 a month. If your work centers on support tickets, HubSpot is the better choice. If it depends on usage data, look at one of the dedicated platforms above.
+Omniscient fits teams whose renewals depend on relationships and conversations. Three seats cost $177 a month. If your work centers on support tickets, HubSpot is the better choice. If it depends on usage data, look at one of the dedicated platforms above.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-customer-success-crm&start=crm

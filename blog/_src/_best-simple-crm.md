@@ -50,15 +50,15 @@ Clarify | clarify.ai | Not paying per person | [$0 with 1,000 credits](https://w
 ### 1. Omniscient
 
 - **Best for:** People who'd rather ask for something than learn menus
-- **Pricing:** Starts at $39 per seat a month, billed yearly. Asking about customers and deals is on Pro, at $139
+- **Pricing:** $59 per seat a month, billed yearly, with every feature
 
 [Omniscient](/) is an agentic CRM with an AI agent called Otto that you talk to in plain language. If you type "find event planners in Austin", you get a list of people with their work emails. Your own emails are saved to the right customer automatically, so there's nothing to log.
 
-On Pro, you can ask for an email as well. Otto writes a draft based on your past conversations, and you edit it before it goes out:
+You can ask for an email as well. Otto writes a draft based on your past conversations, and you edit it before it goes out:
 
 ![A follow-up email drafted by Otto in Omniscient after a short request, ready to edit and send](/assets/blog/product/otto-email-draft.webp "A follow-up draft, ready to edit")
 
-Pro also lets you ask questions about any customer or deal, such as "who haven't we answered this week?".
+You can also ask questions about any customer or deal, such as "who haven't we answered this week?".
 
 Adding people from LinkedIn takes one step. You open their profile, press save in the Chrome extension, and Omniscient looks up their work email.
 
@@ -87,18 +87,18 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Plain-language requests:** You can describe the people you're looking for instead of setting up filters.
-- **Records that fill themselves in:** Emails and contacts are saved for you on every plan.
-- **New customers as well as old ones:** Each seat includes 750 verified contacts a month on the first plan.
-- **An easy trial:** You get 14 days of everything in Pro, with no card.
+- **Records that fill themselves in:** Emails and contacts are saved for you.
+- **New customers as well as old ones:** Each seat includes 500 verified contacts a month.
+- **An easy trial:** You get 14 days of every feature, with no card.
 
 **Cons**
 
 - **Many features to grow into:** It covers the whole sales process, which is more than a basic contact list needs.
-- **Questions and drafts are on Pro:** The simplest ways to use Otto cost $100 more per seat than Email.
+- **The highest bill in the chart below:** Three people pay $177 a month, and there's no cheaper plan.
 - **No free plan:** Several CRMs here cost nothing for one or two people.
 - **No phone dialer or project boards:** You'd need other tools for those.
 
-Omniscient is simple in the sense that it does much of the work for you, and it's a good fit if you also want more customers. Three people pay $117 a month on Email. If you only need a place to keep names and phone numbers, Less Annoying CRM is cheaper and easier to learn. You can compare [all of Omniscient's plans here](/pricing/).
+Omniscient is simple in the sense that it does much of the work for you, and it's a good fit if you also want more customers. Three people pay $177 a month. If you only need a place to keep names and phone numbers, Less Annoying CRM is cheaper and easier to learn. You can see [what Omniscient includes here](/pricing/).
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-simple-crm&start=crm
@@ -471,7 +471,7 @@ Clarify costs nothing to start, so it's [well worth testing](https://www.clarify
 
 A simple CRM isn't always a cheap one. Here's what three people would pay each month on the first paid plan:
 
-![Monthly cost for three people: Clarify $40, Less Annoying CRM $45, Capsule $54, Copper $69, folk $72, Salesflare $87, Nimble $90, Omniscient $117, Streak $147](/assets/blog/best-simple-crm/three-people.svg)
+![Monthly cost for three people: Clarify $40, Less Annoying CRM $45, Capsule $54, Copper $69, folk $72, Salesflare $87, Nimble $90, Streak $147, Omniscient $177](/assets/blog/best-simple-crm/three-people.svg)
 
 Two CRMs aren't in the chart. Bigin would be $21 a month on Express, and Pipedrive's US prices couldn't be read, so check its page. Make sure too that the first paid plan has what you need. On Capsule and Copper, for example, some teams will have to move up.
 

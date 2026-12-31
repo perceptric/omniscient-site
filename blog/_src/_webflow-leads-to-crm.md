@@ -138,7 +138,7 @@ Answer these four questions before you switch the connection on:
 
 Some CRMs can handle most of this for you. In [Omniscient](/), one [workflow](/product/workflows/) can cover the owner, the first email and the alert. It starts from a form or a webhook, assigns the lead to the next person in line, posts in Slack and sends the first email from that person's own mailbox.
 
-Omniscient doesn't have an app in Webflow's marketplace, so you'd connect the two with a webhook and probably need a developer's help. Plans start at $39 per seat a month, billed yearly. If you want an app you can install inside Webflow, HubSpot is the easier choice.
+Omniscient doesn't have an app in Webflow's marketplace, so you'd connect the two with a webhook and probably need a developer's help. It costs $59 per seat a month, billed yearly. If you want an app you can install inside Webflow, HubSpot is the easier choice.
 
 ![A workflow in Omniscient with a trigger, waits and emails](/assets/blog/product/workflow.webp "A workflow in Omniscient, from the trigger to the follow-up")
 

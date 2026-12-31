@@ -41,9 +41,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Notes and quotes from calls; ask questions and see quote and date; both from the Pro plan",
+      "claim": "Notes and quotes from calls; ask questions and see quote and date; both included in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/meetings/, https://tryomniscient.com/product/ask-ai/ and docs/omniscient-description.md"
+      "evidence": "https://tryomniscient.com/product/meetings/, https://tryomniscient.com/product/ask-ai/ and docs/omniscient-description.md; https://tryomniscient.com/pricing/ and docs/omniscient-description.md, as of 2026-12-31"
     },
     {
       "id": "years",

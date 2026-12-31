@@ -77,9 +77,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Five tools, every plan, read only or read and write; Otto answers questions and prepares briefs",
+      "claim": "Five tools, included, read only or read and write; Otto answers questions and prepares briefs",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/mcp/ and https://tryomniscient.com/product/meetings/"
+      "evidence": "https://tryomniscient.com/product/mcp/ and https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html)"
     },
     {
       "id": "saving",
@@ -95,9 +95,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list and price: one plan with every feature, $59 a seat a month billed yearly or $71 billed monthly; each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; about 100 apps; LinkedIn automation, call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors included",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html)"
     },
     {
       "id": "omniscient-extension",
@@ -105,6 +105,6 @@
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension and the extension's own code, version 2.11 (read December 29, 2026)"
     },
-{"id":"omniscient-price","claim":"Email plan $39 a seat a month billed yearly; Pro $139 a seat a month billed yearly","status":"supported","evidence":"https://tryomniscient.com/pricing (read December 29, 2026)"}
+{"id":"omniscient-price","claim":"One plan, $59 a seat a month billed yearly; 1,000 AI credits a month per seat, and a quick question to Otto uses 1","status":"supported","evidence":"https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html)"}
 ]
 }

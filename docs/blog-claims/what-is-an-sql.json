@@ -29,9 +29,9 @@
     },
     {
       "id": "omniscient-notes",
-      "claim": "On Pro, Omniscient writes call notes with next steps from the transcript, and keeps emails, meetings and notes on one record",
+      "claim": "Omniscient writes call notes with next steps from the transcript, and keeps emails, meetings and notes on one record",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/meetings/ and docs/omniscient-description.md"
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31) and https://tryomniscient.com/product/meetings/ and docs/omniscient-description.md"
     },
     {
       "id": "omniscient-ask",
@@ -47,9 +47,9 @@
     },
     {
       "id": "omniscient-ask-pro",
-      "claim": "Asking questions about a customer starts on the Pro plan",
+      "claim": "Asking questions about a customer is included in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing"
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
     }
   ]
 }

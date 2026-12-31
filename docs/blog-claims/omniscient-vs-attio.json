@@ -244,15 +244,15 @@
     },
     {
       "id": "omni-plans",
-      "claim": "Omniscient: Email $39 billed yearly or $47 monthly, 750 verified contacts a seat a month, pipeline board and custom objects; Multichannel $79 or $95, 1,000 verified contacts and 1 LinkedIn account; Pro $139 or $167, 1,500 verified contacts, call notes, meeting briefs, deal updates, forecast, deal reviews and Ask Otto; Enterprise at a custom price with SSO and audit logs; unlimited outreach emails on every plan; 14-day trial of Pro, no card; monthly costs about 20% more",
+      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Per seat: 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; unlimited outreach emails and mailboxes; contacts and credits are shared by the team and unused ones stay. Extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each. Roles, SSO, SCIM and audit logs are included. 14-day trial of every feature with 300 contacts and 1,000 AI credits, no card; no free plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "omni-team",
-      "claim": "Five Omniscient seats cost $195, $395 or $695 a month billed yearly",
+      "claim": "Five Omniscient seats cost $295 a month billed yearly",
       "status": "math",
-      "evidence": "5 x $39, 5 x $79, 5 x $139"
+      "evidence": "5 x $59; https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "attio-objects",
@@ -268,9 +268,9 @@
     },
     {
       "id": "omni-team-of-8",
-      "claim": "Eight Omniscient seats cost $312 on Email or $1,112 on Pro a month, billed yearly",
+      "claim": "Eight Omniscient seats cost $472 a month, billed yearly",
       "status": "math",
-      "evidence": "8 x $39, 8 x $139"
+      "evidence": "8 x $59; https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "attio-startup-8",
@@ -280,9 +280,9 @@
     },
     {
       "id": "attio-gap",
-      "claim": "For eight people, Attio Plus is $27 a month cheaper than Omniscient Email, Omniscient Email is $341 cheaper than Attio Pro, Attio Pro is $459 cheaper than Omniscient Pro, and Attio Pro with the startup discount is $181 cheaper than Omniscient Email",
+      "claim": "For eight people, Attio Plus is $187 a month cheaper than Omniscient, Omniscient is $181 cheaper than Attio Pro, and Attio Pro with the startup discount is $341 cheaper than Omniscient",
       "status": "math",
-      "evidence": "$312 - $285 = $27; $653 - $312 = $341; $1,112 - $653 = $459; $312 - $131 = $181"
+      "evidence": "$472 - $285 = $187; $653 - $472 = $181; $472 - $131 = $341; https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "attio-team-of-11",
@@ -304,27 +304,27 @@
     },
     {
       "id": "graphic-math-1",
-      "claim": "With the startup discount, Attio Pro is $181 cheaper than Omniscient Email for eight",
+      "claim": "With the startup discount, Attio Pro is $341 cheaper than Omniscient for eight",
       "status": "math",
-      "evidence": "312 - 131 = 181"
+      "evidence": "472 - 131 = 341; https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "graphic-math-2",
-      "claim": "Eleven Omniscient Email seats cost $429",
+      "claim": "Eleven Omniscient seats cost $649",
       "status": "math",
-      "evidence": "11 x 39 = 429"
+      "evidence": "11 x 59 = 649; https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "graphic-math-3",
-      "claim": "Omniscient Email is $461 cheaper than Attio Pro for eleven",
+      "claim": "Omniscient is $241 cheaper than Attio Pro for eleven",
       "status": "math",
-      "evidence": "890 - 429 = 461"
+      "evidence": "890 - 649 = 241; https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "graphic-math-4",
-      "claim": "With single sign-on, Attio Pro costs $893 for eight; Omniscient Enterprise has a custom price",
+      "claim": "With single sign-on, Attio Pro costs $893 for eight and Omniscient $472, a gap of $421",
       "status": "math",
-      "evidence": "653 + 8 x 30 = 893"
+      "evidence": "653 + 8 x 30 = 893; 893 - 472 = 421; https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "vendor-picture-figures",
@@ -346,15 +346,15 @@
     },
     {
       "id": "omniscient-linkedin-addon",
-      "claim": "LinkedIn automation: 1 account included on Multichannel and Pro, $25 a month per account on any plan",
+      "claim": "LinkedIn automation: 1 account included with each seat, $25 a month for each extra account",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Every feature in the list is included in Omniscient's one plan, with 500 verified contacts a seat a month, 4 cents for each extra one, 2 AI agents and 1 LinkedIn account per seat; about 100 apps",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31)"
     },
     {
       "id": "omniscient-extension",

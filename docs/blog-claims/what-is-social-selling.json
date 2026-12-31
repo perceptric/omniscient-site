@@ -41,9 +41,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Chrome extension adds people from LinkedIn and shows if they're in the CRM; LinkedIn steps by hand, or sent from your own account, included from Multichannel and a paid extra on Email",
+      "claim": "Chrome extension adds people from LinkedIn and shows if they're in the CRM; LinkedIn steps by hand, or sent from your own account, with one account included per seat",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/chrome-extension/, https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/product/chrome-extension/, https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/pricing/ (read 2026-12-31)"
     }
   ]
 }

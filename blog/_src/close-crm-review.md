@@ -161,9 +161,9 @@ They're billed on top of every plan. Each one is cheap, but a busy team should b
 
 ### What would a team of 5 pay?
 
-For the plan alone, it's $175 a month on Essentials, $495 on Growth, or $695 on Scale. The chart shows those next to Omniscient's plans, since the two are compared later on:
+For the plan alone, it's $175 a month on Essentials, $495 on Growth, or $695 on Scale. The chart shows those next to Omniscient's one plan, since the two are compared later on:
 
-![What a team of 5 users pays a month on yearly billing: Close Essentials $175, Growth $495 and Scale $695, plus calling and SMS usage; Omniscient Email $195, Multichannel $395 and Pro $695](team-cost.svg "A team of 5 users, billed yearly")
+![What a team of 5 users pays a month on yearly billing: Close Essentials $175, Growth $495 and Scale $695, plus calling and SMS usage; Omniscient $295](team-cost.svg "A team of 5 users, billed yearly")
 
 Next, add the phone. Say each person makes 25 calls a day, up to two minutes each, for 20 days a month. That's 2,500 calls. With [Close's US rates](https://close.com/rates/united-states), the bill on Growth looks like this:
 
@@ -228,23 +228,23 @@ Close is strongest once you have a list of people to call. [Omniscient](/) start
 
 Here are Omniscient's main features:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails, on every plan
-- **AI agents for leads:** they look for new people around the clock, with 1 per seat, 2 on Pro, and 5 on Enterprise
-- **Verified contacts:** 750 a month per seat on Email, 1,000 on Multichannel, and 1,500 on Pro
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page, on every plan
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies, on every plan
-- **Sorted replies:** interested, not interested, and out of office, on every plan
-- **LinkedIn automation:** connection requests and messages, included from Multichannel
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year, on every plan
-- **Pipeline board:** drag deals from the first call to won, on every plan
-- **Custom objects and fields:** track whatever your business needs, on every plan
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes, on every plan
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file, on every plan
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack, on every plan
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call, on Pro
+- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
+- **AI agents for leads:** they look for new people around the clock, with 2 per seat
+- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
+- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
+- **Sorted replies:** interested, not interested, and out of office
+- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
+- **Pipeline board:** drag deals from the first call to won
+- **Custom objects and fields:** track whatever your business needs
+- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
+- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
+- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
+- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next, on Pro
-- **Website visitors:** see which companies are looking at your site, on Pro
+- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+- **Website visitors:** see which companies are looking at your site
 
 With the Chrome extension, you can save someone from LinkedIn and have their job title, company and work email filled in for you.
 
@@ -254,19 +254,19 @@ For a whole list, you ask Otto, the AI agent inside Omniscient. Describe who you
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "A lead list from one sentence. You pick which people to save.")
 
-After a video call, on Pro, Otto writes your notes and lists the next steps for each side:
+After a video call, Otto writes your notes and lists the next steps for each side:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a Google Meet call")
 
-Every email and meeting goes into one shared memory called [Omniscience](/product/omniscience/). On Pro, you can ask what a customer agreed to months later, and see where the answer came from:
+Every email and meeting goes into one shared memory called [Omniscience](/product/omniscience/). You can ask what a customer agreed to months later, and see where the answer came from:
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Asking Otto what a customer agreed to")
 
-Also on Pro, Otto follows [skills](/product/skills/) for each job, which are set steps your team can add to.
+Otto also follows [skills](/product/skills/) for each job, which are set steps your team can add to.
 
-[Omniscient's plans](/pricing/) are $39 per seat a month on Email, $79 on Multichannel, and $139 on Pro, billed yearly. Enterprise is custom. For five people, that's $195, $395, or $695.
+[Omniscient's one plan](/pricing/) is $59 per seat a month billed yearly, or $71 billed monthly, and it has every feature. For five people, that's $295 a month on yearly billing.
 
-If automated email follow-ups are what you need, Email costs five people $300 a month less than Close Growth. If you want the call notes and deal updates, Pro costs the same as Close Scale.
+If automated email follow-ups are what you need, Omniscient costs five people $200 a month less than Close Growth, where Workflows start. If you don't need them, Close Essentials is $120 a month less than Omniscient, and it has an AI Notetaker for meetings too.
 
 Omniscient has its own limits. It has no phone dialer, it doesn't send bulk marketing email, there's no free plan, and it's a newer product than Close. If your team is on the phone all day, Close is the better choice.
 
@@ -290,7 +290,7 @@ A: Growth. It calls through your list one lead after another, and you can drop a
 Q: What AI features does Close CRM have?
 A: Every plan has Chloe, an assistant that answers questions about your pipeline, preps calls and creates tasks, plus an AI Notetaker for meetings. Growth adds AI Playbooks, Auto Updates and Lead Summaries. It runs on monthly credits, from 500 on Solo to 2,000 per user on Scale.
 Q: What's a good CRM for teams that need more than calling tools?
-A: It depends on what's missing. Omniscient finds leads and drafts outreach from $39 a seat a month billed yearly, and Pro at $139 adds call notes and suggested deal updates. If you mostly want sales and marketing in one place, HubSpot may fit you better.
+A: It depends on what's missing. Omniscient finds leads, drafts outreach, writes call notes and suggests deal updates for $59 a seat a month billed yearly. If you mostly want sales and marketing in one place, HubSpot may fit you better.
 ```
 
 ```cta

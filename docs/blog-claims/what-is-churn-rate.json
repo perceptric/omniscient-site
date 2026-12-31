@@ -53,9 +53,9 @@
     },
     {
       "id": "trial",
-      "claim": "14-day free trial of everything in Pro; asking Otto about any customer is on Pro",
+      "claim": "14-day free trial of every feature; asking Otto about any customer is included",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing"
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
     },
     {
       "id": "digest",
@@ -65,9 +65,9 @@
     },
     {
       "id": "omniscient-limits",
-      "claim": "Asking about customers isn't on Email or Multichannel; newer product with a shorter track record",
+      "claim": "One plan at $59 a seat a month billed yearly, no cheaper one; newer product with a shorter track record",
       "status": "supported",
-      "evidence": "docs/omniscient-description.md and https://tryomniscient.com/pricing/"
+      "evidence": "docs/omniscient-description.md and https://tryomniscient.com/pricing/ (read 2026-12-31)"
     }
   ]
 }

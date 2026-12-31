@@ -160,7 +160,7 @@ Here are Omniscient's main features:
 
 Omniscient is a good choice if you want to find leads, email them and manage the deals in one place. It's less helpful for very small local businesses, such as a two-person shop with only a Facebook page, because they may not appear in a database of professionals. For those, a map search and a phone call work better. If you're happy with your CRM and only need contact data, a separate lead database will be simpler.
 
-Plans start at $39 a seat a month billed yearly, with 750 verified contacts included. Budget $139 a seat if you also want the features on Pro.
+Omniscient costs $59 a seat a month billed yearly, with every feature and 500 verified contacts a month for each seat. Extra contacts are $0.04 each.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=ai-lead-list&start=crm

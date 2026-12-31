@@ -29,9 +29,9 @@
     },
     {
       "id": "omniscient-pro",
-      "claim": "Asking Otto about customers and skills both start on Pro",
+      "claim": "Asking Otto about customers and skills are both included in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and docs/blog-prices.md"
+      "evidence": "https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html) and docs/blog-prices.md"
     }
   ]
 }
