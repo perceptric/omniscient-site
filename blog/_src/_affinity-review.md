@@ -164,7 +164,7 @@ If the price or the investor focus doesn't suit you, these cover different parts
 
 If you came to Affinity because it logs activity automatically, but you run a sales team, you can get that part without the fund features.
 
-[Omniscient](/) also builds its records from email and calendar. It then covers the sales work: finding new companies and sending follow-ups on every plan, with call notes, suggested deal updates and a forecast on Pro. Plans cost $39, $79 or $139 a seat a month, billed yearly.
+[Omniscient](/) also builds its records from email and calendar. It then covers the sales work: finding new companies, sending follow-ups, writing call notes, suggesting deal updates and forecasting. There's one plan, at $59 a seat a month, billed yearly. That's $708 a year for each person, well below Affinity's $2,000 for Essential, though it doesn't do the same job for an investment firm.
 
 ![A company list in Omniscient with owners, last contact and deal value filled in](/assets/blog/product/companies-list.webp "The company list in Omniscient, with owners, last contact and deal value")
 

@@ -61,18 +61,18 @@ Tool | Domain | How it connects | Five people a month | Best for
 HubSpot | hubspot.com | App in Webflow | [$100](https://www.hubspot.com/products/sales) | Most marketing teams
 Attio | attio.com | Zapier or a form tool | [$180](https://attio.com/pricing) | Software companies
 Pipedrive | pipedrive.com | Its own form or Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | A clear sales board
-Omniscient | tryomniscient.com | Its own form or the API | [$695 on Pro](/pricing/) | Visitors who don't fill in the form
+Omniscient | tryomniscient.com | Its own form or the API | [$295](/pricing/) | Visitors who don't fill in the form
 ActiveCampaign | activecampaign.com | App in Webflow | [By contacts](https://www.activecampaign.com/pricing) | Automatic emails
 Copper | copper.com | Its own form or Zapier | [$115](https://www.copper.com/pricing) | Google teams
 monday CRM | monday.com | Its own form or Zapier | [$60](https://mondaycrm.ai/pricing) | Agencies
 Salesforce | salesforce.com | Web-to-Lead or Zapier | [$125](https://www.salesforce.com/sales/pricing/) | Large companies
 ```
 
-This chart compares the plan that best fits five people in each tool:
+This chart shows a plan for five people in each tool:
 
-![Monthly price for five people: monday CRM $60, HubSpot $100, Copper $115, Salesforce $125, Attio $180, Omniscient $695](/assets/blog/best-crm-for-webflow/five-people.svg)
+![Monthly price for five people: monday CRM $60, HubSpot $100, Copper $115, Salesforce $125, Attio $180, Omniscient $295](/assets/blog/best-crm-for-webflow/five-people.svg)
 
-Omniscient is the most expensive in the chart because it's shown on Pro, the plan that identifies the companies visiting your website. Its Email plan is $195 for five.
+Omniscient is the most expensive in the chart. It has one plan with every feature, including lead lists, outreach and the list of companies visiting your website, while the others are shown on their first paid plans.
 
 ### 1. HubSpot
 
@@ -189,11 +189,11 @@ Choose Pipedrive if salespeople will be the main users and you want a clear proc
 ### 4. Omniscient
 
 - **Best for:** Finding out which companies visited your site and left
-- **Pricing:** Pro is $139 per seat a month, billed yearly, and Email is $39
+- **Pricing:** $59 per seat a month, billed yearly, with every feature
 
 [Omniscient](/) is an agentic CRM for business-to-business sales. Most CRMs begin their work when someone fills in your form. If 100 people look at your demo page in a week and two of them fill it in, Omniscient can help you see which companies were among the other 98.
 
-On Pro, you can see which companies visited, how many pages they viewed, and how often they came back:
+You can see which companies visited, how many pages they viewed, and how often they came back:
 
 ![Companies that visited a website, listed in Omniscient](/assets/blog/product/website-visitors.webp "The companies that visited, with the pages they viewed and their number of visits")
 
@@ -234,14 +234,14 @@ Here are Omniscient's main features:
 **Cons**
 
 - **No Webflow app:** Connecting your native form takes a developer.
-- **Website visitors need Pro:** That's $695 a month for five people, the highest price in the chart.
+- **The highest price in the chart:** Five people pay $295 a month, and there's no cheaper plan if you only want to store form replies.
 - **No newsletters:** For bulk marketing email, you'd add a tool such as ActiveCampaign.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-webflow&start=crm
 ```
 
-Omniscient makes sense if you spend money on traffic and most visitors leave without contacting you. Five people pay $695 a month on Pro, or $195 on Email if you only want lead lists and outreach. If you just need a place for form replies, HubSpot does that for much less.
+Omniscient makes sense if you spend money on traffic and most visitors leave without contacting you. Five people pay $295 a month. If you just need a place for form replies, HubSpot does that for $100.
 
 ### 5. ActiveCampaign
 
@@ -442,5 +442,5 @@ A: Yes, you need an active Site plan or a paid Workspace to embed code. If you d
 ```
 
 ```cta
-See which companies visited your Webflow site this week. Try everything in Pro free for 14 days.
+See which companies visited your Webflow site this week. Try every feature free for 14 days.
 ```

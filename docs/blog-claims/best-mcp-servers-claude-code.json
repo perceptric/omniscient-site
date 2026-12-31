@@ -4,9 +4,9 @@
   "claims": [
     {
       "id": "omniscient-prices",
-      "claim": "Email is $39 a seat a month billed yearly and Pro is $139 a seat billed yearly. 14-day trial, no Free plan",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly. Each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents. Extra contacts $0.04 each, extra AI credits $0.01 each, extra LinkedIn accounts $25 a month each; a mobile number takes 10 contacts. Contacts and credits are shared by the team and unused ones stay. Unlimited outreach emails and mailboxes. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan, no cheaper plan, no free seats, no phone dialer. About 100 apps, including Slack, Stripe, Notion, Zendesk and QuickBooks; website forms. Works with Fireflies, Fathom, Otter, tl;dv and Read.ai, and writes notes from Google Meet, Zoom and Teams with no bot in the call",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and docs/blog-prices.md"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "cc-add",
@@ -22,9 +22,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: everything in the list is in the one plan, including call notes, briefs, Ask Otto, deal updates, forecast, deal reviews, website visitors, MCP and API, with 500 verified contacts a month, 2 lead-finding agents and 1 LinkedIn account per seat; about 100 apps",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -100,9 +100,9 @@
     },
     {
       "id": "own",
-      "claim": "Omniscient's MCP address; search and get records; an owner or admin approves; read only or read and write; every plan",
+      "claim": "Omniscient's MCP address; search and get records; an owner or admin approves; read only or read and write; included with every seat",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/mcp/ (read December 30, 2026)"
+      "evidence": "https://tryomniscient.com/product/mcp/ (read December 30, 2026) (pricing read December 31, 2026)"
     },
     {
       "id": "example",

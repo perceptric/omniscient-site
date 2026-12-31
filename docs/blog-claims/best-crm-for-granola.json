@@ -105,22 +105,16 @@
       "evidence": "sums from the prices above"
     },
     {
-      "id": "omniscient-new-plans",
-      "claim": "Omniscient plans: $139: Pro, billed yearly; 1,500: verified contacts a seat each month on Pro; 750: verified contacts a seat each month on Email",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
-    },
-    {
       "id": "omniscient-new-sums",
-      "claim": "Omniscient sums on the new plans: 5 x $139 = $695",
+      "claim": "Omniscient for five people: 5 x $59 = $295 a month, which is $15 below folk Premium with Granola ($310) and above Attio with Granola ($250)",
       "status": "math",
-      "evidence": "5 x $139 = $695. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
+      "evidence": "5 x $59 = $295. https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: everything in the list is in the one plan, with 500 verified contacts a month, 2 lead-finding agents and 1 LinkedIn account per seat; about 100 apps",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -130,9 +124,9 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Email $39 a seat a month billed yearly, Multichannel $79, Pro $139 with 1,500 verified contacts, call notes, briefs, deal updates and Ask Otto; Enterprise custom. 14-day trial of Pro, no card, no Free plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai; Granola isn't on that list. Notes from Google Meet, Zoom and Teams with no bot in the call",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents; extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each; unlimited outreach emails and mailboxes; 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card; no free plan; call notes, briefs, deal updates and Ask Otto included. Works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai; Granola isn't on that list. Notes from Google Meet, Zoom and Teams with no bot in the call",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing, docs/omniscient-description.md and .claude/skills/omniscient-positioning/SKILL.md (read December 30, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026; docs/omniscient-description.md"
     },
     {
       "id": "granola-startups",

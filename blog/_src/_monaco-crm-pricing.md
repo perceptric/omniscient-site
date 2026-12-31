@@ -6,7 +6,7 @@ meta_description: "Monaco CRM pricing in 2027: what the $10,000 upfront commitme
 type: pricing
 topic: crm
 updated: 2026-12-30
-summary: "What Monaco's $10,000 commitment includes, how to estimate your monthly bill after it, and how a first year compares with four other options."
+summary: "What Monaco's $10,000 commitment includes, how to estimate your monthly bill after it, and how a first year compares with three other CRMs."
 ---
 
 # Monaco CRM Pricing: Plans and Costs Explained (2027)
@@ -127,14 +127,13 @@ The first two answers matter most, because they tell you what you'll pay for as 
 
 Most CRMs charge for people, and Monaco charges for work. The fairest comparison is the same team over a full year. This chart shows five people:
 
-![First-year software cost for five people: Omniscient Email $2,340, Omniscient Multichannel $4,740, Attio Pro $4,992, HubSpot Sales Hub Professional $7,500 with onboarding, Omniscient Pro $8,340, and Monaco $10,000 upfront plus usage after the credits](/assets/blog/monaco-crm-pricing/first-year.svg)
+![First-year software cost for five people: Omniscient $3,540, Attio Pro $4,992, HubSpot Sales Hub Professional $7,500 with onboarding, and Monaco $10,000 upfront plus usage after the credits](/assets/blog/monaco-crm-pricing/first-year.svg)
 
 These prices don't cover the same things, so check what each one includes:
 
 - **HubSpot Professional** costs $90 to $100 a seat a month, depending on how you pay, plus $1,500 once for onboarding. The chart uses $100. You bring your own list of companies.
 - **Attio Pro** costs $100 a month with one seat, then $79 for each extra one, billed yearly. It has sequences and call recording, and extra credits cost more.
-- **Omniscient Multichannel** costs $79 a seat a month, billed yearly. It finds people and writes to them by email and LinkedIn, with 5,000 verified contacts a month for a team of five.
-- **Omniscient Pro** costs $139 a seat a month, billed yearly, and adds call notes, suggested deal updates and a forecast. That's more than HubSpot in the first year, with 7,500 verified contacts a month included.
+- **Omniscient** costs $59 a seat a month, billed yearly, for its one plan. It finds people and writes to them by email and LinkedIn, with 2,500 verified contacts a month for a team of five. Call notes, suggested deal updates and a forecast are included too. Your team does the setup.
 - **Monaco** includes the list, the outreach and a person to set it up.
 
 For a full picture, add the tools you pay for around your CRM, such as a contact database, a sequencing tool and a call recorder. Include the hours someone spends connecting them. If the total is close to $3,000 a month, Monaco's price is in the same range.
@@ -170,14 +169,14 @@ Do you have $10,000 to spend on finding customers now?
 
 ![Otto returning a list of people who match a description, with names, job titles, companies and work emails](/assets/blog/product/otto-find-leads.webp "One sentence in, a list of people out")
 
-You choose who to add, 50 leads at a time. A workflow then emails them from your own mailbox and follows up until they reply. On Multichannel, the same workflow can send LinkedIn messages from your own account. On Pro, Otto also writes the call notes and suggests updates to the deal.
+You choose who to add, 50 leads at a time. A workflow then emails them from your own mailbox and follows up until they reply. The same workflow can send LinkedIn messages from your own account. Otto also writes the call notes and suggests updates to the deal.
 
 Here's what it costs for five people, billed yearly:
 
-- **Email:** $195 a month, with 3,750 verified contacts a month
-- **Multichannel:** $395 a month, with 5,000 contacts and LinkedIn
-- **Pro:** $695 a month, with 7,500 contacts, call notes and a forecast
-- **Enterprise:** a custom price
+- **Seats:** $295 a month, or $3,540 for the year, with every feature
+- **Verified contacts:** 2,500 a month for the team, and 4 cents for each extra one
+- **AI credits:** 5,000 a month for the team, and 1 cent for each extra one
+- **LinkedIn:** one account per person, and $25 a month for each extra one
 
 Monaco has an important advantage: one of its people builds the setup with you. With Omniscient, your team does that work. It's also a newer product with a shorter track record, and it has no phone dialer. If you have the budget and nobody to run outbound, Monaco is the better fit.
 
@@ -203,7 +202,7 @@ A: Monaco says the first $10,000 covers about three months for most customers. I
 Q: Does Monaco charge per user?
 A: No. Users and agents are unlimited, so adding a teammate doesn't change the price.
 Q: What is a cheaper alternative to Monaco?
-A: Omniscient starts at $39 a seat a month billed yearly, with 750 verified contacts a month included. It also finds leads, sends outreach and tracks deals, but your team sets it up instead of the vendor.
+A: Omniscient costs $59 a seat a month billed yearly, with 500 verified contacts a month included. It also finds leads, sends outreach and tracks deals, but your team sets it up instead of the vendor.
 ```
 
 ```cta

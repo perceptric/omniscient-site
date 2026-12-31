@@ -55,13 +55,13 @@ Capsule | capsulecrm.com | Based in Manchester | [$108](https://capsulecrm.com/p
 HubSpot | hubspot.com | EU data center | [$120](https://www.hubspot.com/products/sales) | Website inquiries
 Zoho CRM | zoho.com | Data in London | [$84](https://www.zoho.com/crm/zohocrm-pricing.html) | Keeping data in the UK
 Salesforce | salesforce.com | Priced in pounds | [£120](https://www.salesforce.com/uk/sales/pricing/) | Bigger companies
-Omniscient | tryomniscient.com | Finds UK companies | [$234](/pricing/) | Finding new customers
+Omniscient | tryomniscient.com | Finds UK companies | [$354](/pricing/) | Finding new customers
 Pipedrive | pipedrive.com | Easy to learn | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Teams new to CRMs
 Attio | attio.com | Began in London | [$215](https://attio.com/pricing) | Startups
 monday CRM | monday.com | Sale and job together | [$120](https://mondaycrm.ai/pricing) | Fitting and installs
 ```
 
-![Monthly price in US dollars for a UK team of six: Capsule $108, HubSpot $120, monday CRM $120, Attio $215, Omniscient $234](/assets/blog/best-crm-uk/team-of-six.svg)
+![Monthly price in US dollars for a UK team of six: Capsule $108, HubSpot $120, monday CRM $120, Attio $215, Omniscient $354](/assets/blog/best-crm-uk/team-of-six.svg)
 
 Zoho CRM isn't in the chart. Six people pay $84 a month on Standard, which is less than any total shown.
 
@@ -219,7 +219,7 @@ Salesforce makes sense if you're growing quickly, or if a large customer expects
 
 Say your salespeople know every restaurant owner in Leeds, but you want to work with pub groups in Bristol. You could ask for "property and operations managers at pub groups in the south west with more than ten sites". Otto, the AI agent, [finds the people](/product/find-leads/) and their verified work emails. It then writes a first email and the follow-ups, which are sent from your own mailbox.
 
-On Pro, Omniscient also writes up your video calls and suggests changes to the deal. If a customer asks you to call back after the bank holiday, you'll see a new date to accept:
+Omniscient also writes up your video calls and suggests changes to the deal. If a customer asks you to call back after the bank holiday, you'll see a new date to accept:
 
 ![Suggested changes to a deal in Omniscient after a call](/assets/blog/product/suggested-updates.webp "A new close date and next step, ready to accept or dismiss")
 
@@ -250,17 +250,17 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Precise searches:** You can look for customers by region, company size and job title, which suits a move into a new area.
-- **Email sync on the first plan:** It's included at $39, along with outreach and follow-ups that stop when someone replies.
-- **Quick answers about customers:** On Pro, you can [ask it anything](/product/ask-ai/) about a customer's emails and calls.
+- **Email sync in every seat:** Capsule and Pipedrive keep it for their Growth plans. Here it's included, along with outreach and follow-ups that stop when someone replies.
+- **Quick answers about customers:** You can [ask it anything](/product/ask-ai/) about a customer's emails and calls.
 
 **Cons**
 
-- **The highest price in the chart:** You also pay in dollars, so the cost in pounds will vary.
+- **The highest price in the chart:** Six people pay $354 a month, compared with $215 on Attio Plus. You also pay in dollars, so the cost in pounds will vary.
 - **Data location isn't listed:** If your customers ask where data is stored, get a written answer first.
 - **No phone dialer:** You'd make calls from your usual phone.
 - **Companies only:** It won't help you find homeowners.
 
-Omniscient is a good choice if you need more companies to quote for. Six seats are $234 a month on Email and $834 on Pro, but fitters don't need one. Two seats for the two people who sell are $78. If you already get plenty of inquiries and want to keep track of them, Capsule does that for less.
+Omniscient is a good choice if you need more companies to quote for. Six seats are $354 a month, but the fitters don't need one. Two seats for the two people who sell are $118. If you already get plenty of inquiries and want to keep track of them, Capsule does that for less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-uk&start=crm

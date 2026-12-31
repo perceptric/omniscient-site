@@ -310,11 +310,11 @@ Claude in Chrome is a good extra for someone who researches companies or fills i
 ### 8. Omniscient
 
 - **Best for:** B2B teams that want customer history beside the page they're on
-- **Pricing:** [From $39 per seat a month](/pricing/), billed yearly. The extension is on every plan
+- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with the extension included
 
 [Omniscient](/) is an agentic CRM, and its extension puts the CRM in Chrome's side panel. When you open someone's profile, it shows whether your team already knows them, who spoke to them last, and any open deal. That helps you avoid introducing yourself to a person your colleague met in May.
 
-If the person is new, you can save them with their company and work email, or save up to ten people at once from a search. For LinkedIn messages, you can work through a list and send each one yourself. From the Multichannel plan, a workflow can send them from your own account.
+If the person is new, you can save them with their company and work email, or save up to ten people at once from a search. For LinkedIn messages, you can work through a list and send each one yourself. A workflow can also send them from your own account, and one LinkedIn account comes with each seat.
 
 This is the kind of company record behind the panel:
 
@@ -358,15 +358,14 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - **Only useful with the CRM:** The extension has no purpose if your team doesn't use Omniscient.
 - **No open notifications in the panel:** If you want an alert for each open, HubSpot Sales does that for free.
-- **No free plan:** After the 14-day trial, you need a paid seat.
+- **The highest starting price here:** After the 14-day trial, a seat is $59 a month, while the other seven are free to start or cost $17.
 
 **Pricing (per seat, billed yearly):**
 
-- Email: $39/month, with 750 verified contacts a month
-- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
-- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
-- Enterprise: custom price
-- The trial includes Pro, with 300 verified contacts and no card
+- One plan: $59/month, with every feature and 500 verified contacts a month
+- Extra contacts: 4 cents each
+- Extra LinkedIn accounts: $25/month each
+- 14-day trial of every feature, with 300 verified contacts and no card
 
 Consider Omniscient if several people in your team talk to the same companies and you're also looking for a CRM. If you're happy with your current one, install that CRM's own extension instead.
 
@@ -381,7 +380,7 @@ Apollo | apollo.io | Finding emails | $0 | New companies
 Lusha | lusha.com | Finding phone numbers | $0 | Calling
 Fireflies | fireflies.ai | Meeting notes | $0 | Google Meet
 Claude in Chrome | claude.ai | Repetitive tab work | $17 | One-off tasks
-Omniscient | tryomniscient.com | Customer history | $39 | Teams selling to companies
+Omniscient | tryomniscient.com | Customer history | $59 | Teams selling to companies
 ```
 
 ## How many sales extensions do you need?

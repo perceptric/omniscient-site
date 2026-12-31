@@ -46,9 +46,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Omniscient: Email $39 (750 verified contacts a month), Multichannel $79 (1,000 and 1 LinkedIn account), Pro $139 (1,500 and 1 LinkedIn account) a seat a month billed yearly ($47, $95, $167 monthly), Enterprise custom; extra contacts from $0.03, LinkedIn $25 an account; 14-day trial of Pro with 300 verified contacts, no card. No free seats. Pipeline board, email outreach, custom objects, workflows and MCP on every plan; opens and clicks from Multichannel; call notes, deal updates, meeting briefs, forecast and Ask Otto on Pro; roles, SSO and audit logs on Enterprise",
+      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents, shared by the team; extra contacts are 4 cents each, AI credits 1 cent each and LinkedIn accounts $25 a month each; a mobile number counts as 10 contacts. Outreach emails and mailboxes are unlimited. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan, no phone dialer, no call recorder bot",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "mb-nut",
@@ -106,7 +106,7 @@
     },
     {
       "id": "math",
-      "claim": "Six reps: Nutshell 6 x 13 = $78, 6 x 42 = $252; Zoho 6 x 14 = $84, RouteIQ 6 x 9 = $54, together $138; Capsule 6 x 18 = $108; HubSpot 6 x 20 = $120; Salesforce 6 x 25 = $150, 6 x 100 = $600; Salesflare 6 x 29 = $174; Omniscient 6 x 39 = $234, 6 x 139 = $834; 6 reps x 40 minutes x 4 days = 16 hours",
+      "claim": "Six reps: Nutshell 6 x 13 = $78, 6 x 42 = $252; Zoho 6 x 14 = $84, RouteIQ 6 x 9 = $54, together $138; Capsule 6 x 18 = $108; HubSpot 6 x 20 = $120; Salesforce 6 x 25 = $150, 6 x 100 = $600; Salesflare 6 x 29 = $174; 6 reps x 40 minutes x 4 days = 16 hours",
       "status": "math",
       "evidence": "Prices in this log"
     },
@@ -123,16 +123,10 @@
       "evidence": "docs/blog-prices.md"
     },
     {
-      "id": "omniscient-new-sums",
-      "claim": "Omniscient sums on the new plans: 6 x $139 = $834",
-      "status": "math",
-      "evidence": "6 x $139 = $834. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
-    },
-    {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: each Omniscient seat has 500 verified contacts a month, 2 AI agents that look for leads and 1 LinkedIn account; about 100 apps; every feature in the list, including call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors, is in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -235,6 +229,12 @@
       "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
       "status": "supported",
       "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
+    },
+    {
+      "id": "omniscient-totals",
+      "claim": "Omniscient team totals and comparisons on yearly billing: 6 x $59 = $354; 6 x 500 = 3,000 contacts; Nutshell Foundation 6 x $13 = $78",
+      "status": "math",
+      "evidence": "$59 a seat from https://tryomniscient.com/pricing/, read December 31, 2026; the other prices are in this log"
     }
   ]
 }

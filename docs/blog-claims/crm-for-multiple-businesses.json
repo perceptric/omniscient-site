@@ -16,9 +16,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Email $39, Multichannel $79 and Pro $139 a seat a month yearly, Enterprise custom price; 750, 1,000 and 1,500 verified contacts a seat a month, extra $0.04, $0.04 and $0.03; LinkedIn sending from Multichannel; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Email; call notes, briefs, follow-up drafts, deal updates, forecast, Ask Otto and skills on Pro; roles, field permissions, SSO and audit logs on Enterprise; about 100 apps; 14-day trial, no card; Gmail and Outlook sync up to a year back, and each person picks how much of their email the team sees; notes from Zoom, Google Meet and Microsoft Teams with no bot; extra mailboxes $5 a month each",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each; unlimited outreach emails and mailboxes; contacts and credits shared by the team, unused ones stay; roles, single sign-on, SCIM and audit logs included; about 100 apps; 14-day trial of everything with 300 verified contacts and 1,000 AI credits, no card; no free plan; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing and https://tryomniscient.com/product/email-sync/ (read December 30, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "clarify",
@@ -58,7 +58,7 @@
     },
     {
       "id": "math",
-      "claim": "Seven people: Attio 40 + 6 x 35 = $250, 100 + 6 x 79 = $574; Omniscient 7 x 39 = $273, 7 x 139 = $973; Clarify 3 x 40 = $120; monday sells a pack of 10: 10 x 12 = $120, 10 x 17 = $170; Capsule 7 x 36 = $252; HubSpot 7 x 20 = $140; LACRM 7 x 15 = $105; Clarify Free 1,000 credits / 30 a summary = about 33 meetings",
+      "claim": "Seven people: Attio 40 + 6 x 35 = $250, 100 + 6 x 79 = $574; Clarify 3 x 40 = $120; monday sells a pack of 10: 10 x 12 = $120, 10 x 17 = $170; Capsule 7 x 36 = $252; HubSpot 7 x 20 = $140; LACRM 7 x 15 = $105; Clarify Free 1,000 credits / 30 a summary = about 33 meetings",
       "status": "math",
       "evidence": "docs/blog-prices.md"
     },
@@ -82,9 +82,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: everything in the list is in the one plan, with 500 verified contacts a month, 2 lead-finding agents and 1 LinkedIn account per seat; about 100 apps",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -139,6 +139,12 @@
       "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
       "status": "supported",
       "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
+    },
+    {
+      "id": "omniscient-new-sums",
+      "claim": "Omniscient for seven people: 7 x 59 = $413 a month; contacts 7 x 500 = 3,500 a month",
+      "status": "math",
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     }
   ]
 }

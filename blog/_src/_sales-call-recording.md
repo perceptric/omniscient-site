@@ -167,7 +167,7 @@ Share it with your team before the first recording, since they're on the calls t
 
 Months later, you can ask "What did Ramon say about the ramp?" and get his words, with the date.
 
-Omniscient doesn't record calls itself. It has no phone built in, and it doesn't send a bot to your meetings. If your team sells mainly by phone, Close or another CRM with calling will suit you better. Meeting notes are part of the Pro plan, at $139 per seat a month, billed yearly.
+Omniscient doesn't record calls itself. It has no phone built in, and it doesn't send a bot to your meetings. If your team sells mainly by phone, Close or another CRM with calling will suit you better. Meeting notes come with every seat, at $59 a month billed yearly. There's no cheaper plan for notes alone, so a note-taking app is enough if you don't need a CRM.
 
 ![Meeting notes in Omniscient, made from a transcript, with key points and next steps](/assets/blog/product/call-notes.webp "Meeting notes in Omniscient, made from a call transcript")
 

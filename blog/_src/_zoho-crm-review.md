@@ -179,7 +179,7 @@ Less Annoying CRM has one plan with everything included, and free phone support.
 
 ### Omniscient
 
-[Omniscient](/) takes the opposite approach to Zoho: there's less to configure, and its AI agent does more of the daily work. You connect your email and calendar, and each message is matched to the right customer. On Pro, at $139 a seat billed yearly, it also suggests a new stage, amount or next step after a Zoom, Google Meet or Teams call, with the customer's words beside each one.
+[Omniscient](/) takes the opposite approach to Zoho: there's less to configure, and its AI agent does more of the daily work. You connect your email and calendar, and each message is matched to the right customer. It also suggests a new stage, amount or next step after a Zoom, Google Meet or Teams call, with the customer's words beside each one.
 
 ![A deal in Omniscient with a suggested close date and next step, each waiting for a yes or no](/assets/blog/product/suggested-updates.webp "A new close date and next step, taken from the conversation")
 
@@ -207,7 +207,7 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
-It costs more than Zoho, there's no free plan, and roles and field permissions are only on Enterprise. It also doesn't handle purchase orders or enforce required steps the way Blueprint does.
+It costs more than Zoho, and there's no free plan. Nine people would pay $531 a month billed yearly, compared with $207 on Zoho Professional or $360 on Enterprise. It also doesn't handle purchase orders or enforce required steps the way Blueprint does.
 
 For the wine importer, Zoho CRM is the better choice, because it needs a fixed credit check, purchase orders and regions. A nine-person software team with thirty demos a week would get more from Omniscient, since call notes and deal updates take up most of its admin time.
 

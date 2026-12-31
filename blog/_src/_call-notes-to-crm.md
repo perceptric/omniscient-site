@@ -120,7 +120,7 @@ You can update the fields while you check the note, which takes about 20 seconds
 
 ## How It Works in Omniscient
 
-On the Pro plan, [Omniscient](/product/meetings/) handles both the note and the fields. You connect Zoom, Google Meet or Teams once. After a call, the summary, action items and the buyer's key quotes are on the deal. If you already use Fireflies, Fathom, Otter, tl;dv or Read.ai, it works with those, and you can upload a recording too.
+[Omniscient](/product/meetings/) is an agentic CRM that handles both the note and the fields. You connect Zoom, Google Meet or Teams once. After a call, the summary, action items and the buyer's key quotes are on the deal. If you already use Fireflies, Fathom, Otter, tl;dv or Read.ai, it works with those, and you can upload a recording too.
 
 ![Call notes in Omniscient with what we learned, who signs, and next steps with names](/assets/blog/product/call-notes.webp "Call notes on the customer's record, with next steps and who owns them")
 
@@ -148,11 +148,11 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **Call notes start on Pro:** That's $139 per seat a month, billed yearly, so it's more than you need if you only want notes.
+- **No smaller plan for notes alone:** Each seat is $59 a month, billed yearly, and includes the whole CRM, so it's more than you need if you only want notes.
 - **It relies on a transcript:** Someone still has to turn on transcription in the meeting app or upload a recording.
 - **No phone dialer:** If your team mostly makes cold calls by phone, a calling CRM such as Close is a better match.
 
-Choose Omniscient if you hold your sales calls on Zoom, Google Meet or Teams and want the notes, deal updates and outreach in one CRM. If you like the CRM you have, a separate notetaker costs less effort than moving. For two salespeople, Pro comes to $278 a month, billed yearly.
+Choose Omniscient if you hold your sales calls on Zoom, Google Meet or Teams and want the notes, deal updates and outreach in one CRM. If you like the CRM you have, a separate notetaker costs less effort than moving. For two salespeople, it comes to $118 a month, billed yearly.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=call-notes-to-crm&start=crm

@@ -137,13 +137,13 @@ If your team is on HubSpot, try this agent before you buy a separate tool. Three
 ### 3. Omniscient
 
 - **Best for:** Small B2B teams that want help from the first email to the signed deal
-- **Pricing:** From $39 per seat a month, billed yearly. Deal help is on Pro, at $139
+- **Pricing:** $59 per seat a month, billed yearly, with every feature
 
 [Omniscient](/) is an agentic CRM. Its built-in agent, Otto, works on the same records your team uses, so it can help at every stage of a sale.
 
 For new business, you describe who you'd like to meet in one sentence, such as "Office managers in Columbus at companies with 50 to 200 people." Otto finds them with verified work emails and drafts the outreach. Replies are sorted into interested, not interested and out of office.
 
-On Pro, Otto also works on your open deals. It reads your emails and meeting notes, and you can ask which deals need attention:
+Otto also works on your open deals. It reads your emails and meeting notes, and you can ask which deals need attention:
 
 ![A list of deals that need attention this week, from Otto](/assets/blog/product/otto-deals-this-week.webp "Ask which deals need you this week, and get the reason for each one")
 
@@ -176,17 +176,17 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Agent and CRM in one price:** You don't pay separately for each, and there's no sync to maintain between them.
-- **Covers both ends of the sale:** It finds new people on every plan and helps with open deals on Pro.
-- **Facts come with a source:** On Pro, you can check an answer against the customer's own words.
+- **Covers both ends of the sale:** It finds new people and helps with open deals, in the same seat.
+- **Facts come with a source:** You can check an answer against the customer's own words.
 
 **Cons**
 
 - **No phone calls:** It doesn't make or answer them, so phone teams need another tool.
 - **Replaces your CRM:** It isn't an add-on for the one you already use.
-- **Deal help is on Pro:** Call notes, answers and deal updates cost $100 more per seat than Email.
+- **Heavy use can cost extra:** Each seat has 1,000 AI credits a month. A team that asks Otto questions all day may need more, at 1 cent each.
 - **Newer product:** It has a shorter track record than Salesforce or HubSpot, so try it on live deals during the trial.
 
-Choose Omniscient if you sell mostly by email and video calls and you're ready to pick a new CRM. Five people pay $195 a month on Email or $695 on Pro, billed yearly. If you need leads answered by phone at night, 11x is built for that. Teams that are settled on Salesforce or HubSpot should start with the agents those products offer.
+Choose Omniscient if you sell mostly by email and video calls and you're ready to pick a new CRM. Five people pay $295 a month, billed yearly, which is $50 more than Apollo Basic and includes the CRM and deal help. If you need leads answered by phone at night, 11x is built for that. Teams that are settled on Salesforce or HubSpot should start with the agents those products offer.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-sales-agents&start=crm
@@ -435,7 +435,7 @@ Q: What is an AI sales agent?
 A: It's software that you give a goal, like "find offices that need a cleaner". It works out the steps, does the work, and comes back with results or questions. A normal automation only follows fixed rules.
 
 Q: How much does an AI sales agent cost?
-A: You can start for $0 with Apollo, Clay, or Agentforce. HubSpot's prospecting agent costs $1 per lead it recommends, on top of a paid seat. Omniscient starts at $39 a seat a month, billed yearly. 11x, Outreach, and Gong give you a quote.
+A: You can start for $0 with Apollo, Clay, or Agentforce. HubSpot's prospecting agent costs $1 per lead it recommends, on top of a paid seat. Omniscient is $59 a seat a month, billed yearly. 11x, Outreach, and Gong give you a quote.
 
 Q: Can an AI sales agent make phone calls?
 A: Some can. 11x answers new leads by voice and can call them back. Omniscient doesn't make or answer calls, and works with your emails, meetings, and CRM.

@@ -22,9 +22,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Omniscient: Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price, 14-day trial with 300 verified contacts and no card; pipeline board, outreach, past and new email sync, custom objects, workflows and MCP on every plan; call notes from Zoom, Meet and Teams transcripts, deal updates with quotes, forecast, and asking about deals on Pro; roles and field permissions and SSO on Enterprise; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn steps wait in To do or are sent from Multichannel; no dialer, no bulk newsletters",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each; unlimited outreach emails and mailboxes; contacts and credits shared by the team, unused ones stay; roles, single sign-on, SCIM and audit logs included; about 100 apps; 14-day trial of everything with 300 verified contacts and 1,000 AI credits, no card; no free plan; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot; pipeline board, outreach, custom objects, workflows, MCP, call notes, deal updates with quotes, forecast and asking about deals included; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn steps wait in To do or are sent for you; no dialer, no bulk newsletters",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and the product pages"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "plans",
@@ -64,9 +64,9 @@
     },
     {
       "id": "math",
-      "claim": "80x30=2,400, 400x1=400, 400x3=1,200, total 4,000 of 5,000, 1,000 left; 83 meetings; $40 for three is $13 each and for ten $4; $480 and $12,000 a year; Omniscient for three $117 and $417",
+      "claim": "80x30=2,400, 400x1=400, 400x3=1,200, total 4,000 of 5,000, 1,000 left; 83 meetings; $40 for three is $13 each and for ten $4; $480 and $12,000 a year; Omniscient for three $177",
       "status": "math",
-      "evidence": "5,000/2/30=83.3; 40/3; 40/10; 40x12; 1,000x12; 3x39; 3x139"
+      "evidence": "5,000/2/30=83.3; 40/3; 40/10; 40x12; 1,000x12; 3x59"
     },
     {
       "id": "example",
@@ -76,9 +76,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: everything in the list is in the one plan, with 500 verified contacts a month, 2 lead-finding agents and 1 LinkedIn account per seat; about 100 apps",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",

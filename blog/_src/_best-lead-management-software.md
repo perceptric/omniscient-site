@@ -49,12 +49,12 @@ Nutshell | nutshell.com | Catching | $52 | Local companies
 monday CRM | monday.com | Sharing | $60 | Teams that like boards
 HubSpot | hubspot.com | Catching | $80 | Lots of website leads
 Close | close.com | Speed | $140 plus calls | Phone sales
-Omniscient | tryomniscient.com | Keeping | $156 | Selling to companies
+Omniscient | tryomniscient.com | Keeping | $236 | Selling to companies
 Pipedrive | pipedrive.com | Chasing | See Pipedrive's site | Clear next steps
 Zoho CRM | zoho.com | Sharing | $56 | Detailed rules
 ```
 
-![Four people a month: Freshsales $36, Nutshell $52, monday CRM $60, HubSpot $80, Close $140, Omniscient $156](/assets/blog/best-lead-management-software/four-people.svg)
+![Four people a month: Freshsales $36, Nutshell $52, monday CRM $60, HubSpot $80, Close $140, Omniscient $236](/assets/blog/best-lead-management-software/four-people.svg)
 
 Zoho CRM isn't in the chart. At $56 a month on Standard, it sits between Nutshell and monday CRM.
 
@@ -302,11 +302,11 @@ monday CRM suits teams that manage projects as well as sales. You'd pay $60 a mo
 ### 8. Omniscient
 
 - **Best for:** Small teams that sell to other companies
-- **Pricing:** Per seat and billed yearly, Email is [$39 a month](/pricing/) with 750 verified contacts, Multichannel is $79 with 1,000 and Pro is $139 with 1,500. Enterprise is a custom price
+- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with every feature and 500 verified contacts a month for each seat
 
 [Omniscient](/) is an agentic CRM for B2B sales. Leads from your website forms arrive with an alert for their owner, and a [workflow](/product/workflows/) can send the first email and follow up until they reply.
 
-It's most helpful with leads who aren't ready yet. Every email and meeting is saved on the record, so when someone says "after the holidays", you can see the full background when you return to them. On Pro, a brief sums up the deal and suggests what to do next:
+It's most helpful with leads who aren't ready yet. Every email and meeting is saved on the record, so when someone says "after the holidays", you can see the full background when you return to them. A brief sums up the deal and suggests what to do next:
 
 ![Suggested next steps on a deal in Omniscient](/assets/blog/product/deal-brief.webp "Who they are, what they want, and what to do next")
 
@@ -344,10 +344,10 @@ Here are Omniscient's main features:
 
 - **Made for selling to companies:** Its lead lists won't help you reach homeowners.
 - **No phone dialer:** Reps call from their own phones.
-- **No free plan:** You get a 14-day trial of Pro with 300 verified contacts, and no card is needed.
-- **The highest listed price for four here:** You're paying for lead finding and outreach as well as lead management.
+- **No free plan:** You get a 14-day trial of every feature with 300 verified contacts, and no card is needed.
+- **The highest entry price listed here:** Four people pay $236 a month, compared with $36 on Freshsales Growth, and there's no cheaper plan if you only need lead management.
 
-Omniscient fits a B2B team that sells by email and meetings and wants more leads as well as better follow-up. Four people pay $156 a month on Email. If your customers are homeowners, choose Close or Freshsales.
+Omniscient fits a B2B team that sells by email and meetings and wants more leads as well as better follow-up. Four people pay $236 a month, with call notes and automatic follow-ups included. That's less than Close Growth, at $396, where Close's workflows start. If your customers are homeowners, choose Close or Freshsales.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-lead-management-software&start=crm

@@ -57,7 +57,7 @@ Here are the best CRMs for LA businesses, with the monthly price for a team of f
 Tool | Domain | LA trade | Five people a month | Best for
 Copper | copper.com | Production, post | [$115](https://www.copper.com/pricing) | Teams on Gmail
 Kommo | kommo.com | Brands, shops | [$125](https://www.kommo.com/pricing/) | Selling in messages
-Omniscient | tryomniscient.com | Agencies, studios | [$195](/pricing/) | Finding new clients
+Omniscient | tryomniscient.com | Agencies, studios | [$295](/pricing/) | Finding new clients
 Attio | attio.com | Startups | [$180](https://attio.com/pricing) | Sales that keep changing
 Close | close.com | Solar, remodeling | [$175 plus calls](https://www.close.com/pricing) | Calling
 Pipedrive | pipedrive.com | Import, wholesale | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Orders in stages
@@ -65,7 +65,7 @@ Less Annoying CRM | lessannoyingcrm.com | Family businesses | [$75](https://www.
 HubSpot | hubspot.com | Clinics, gyms | [$100](https://www.hubspot.com/products/sales) | Ads and forms
 ```
 
-![Monthly price for a team of five in Los Angeles: Less Annoying CRM $75, HubSpot $100, Copper $115, Kommo $125, Close $175, Attio $180, Omniscient $195](/assets/blog/best-crm-los-angeles/team-of-five.svg)
+![Monthly price for a team of five in Los Angeles: Less Annoying CRM $75, HubSpot $100, Copper $115, Kommo $125, Close $175, Attio $180, Omniscient $295](/assets/blog/best-crm-los-angeles/team-of-five.svg)
 
 These are the lowest plans that hold five people, billed yearly wherever that's an option. Several tools keep important features for a higher plan, and each review says where that applies.
 
@@ -149,7 +149,7 @@ Kommo is the best option here if most of your sales begin on Instagram or WhatsA
 ### 3. Omniscient
 
 - **Best for:** Agencies and studios that need a steady flow of clients
-- **Pricing:** Starts at $39 per seat a month, billed yearly. Call notes and Ask Otto are on Pro, at $139
+- **Pricing:** $59 per seat a month, billed yearly, with every feature
 
 [Omniscient](/) is an agentic CRM for businesses that sell to other businesses. It addresses a common agency problem: when a big project takes everyone's time, nobody looks for the next one, and the following months are empty.
 
@@ -186,17 +186,17 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Search, outreach and deals in one seat:** You don't need a separate lead database or email tool.
-- **Contacts on the first plan:** Email includes 750 verified contacts a month per seat.
-- **Answers with a source:** On Pro, you can [ask Otto](/product/ask-ai/) what a client said and open the email or call it came from.
+- **Contacts included:** Each seat comes with 500 verified contacts a month.
+- **Answers with a source:** You can [ask Otto](/product/ask-ai/) what a client said and open the email or call it came from.
 
 **Cons**
 
 - **No Instagram inbox:** Kommo is better for shops that sell through messages.
 - **No phone dialer:** Close is better for calling homeowners.
-- **Meeting features need Pro:** Call notes and Ask Otto cost $139 a seat.
+- **The highest price in the chart:** There's one plan at $59 a seat, which is a lot if you only need shared client records.
 - **Business contacts only:** It finds people at companies, so it won't reach shoppers or homeowners.
 
-Omniscient is a good investment for an agency or studio with uneven months. Five people pay $195 a month on Email or $695 on Pro. If your customers are consumers, one of the other seven will serve you better.
+Omniscient is a good investment for an agency or studio with uneven months. Five people pay $295 a month, the same as Copper Professional. If your customers are consumers, one of the other seven will serve you better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-los-angeles&start=crm

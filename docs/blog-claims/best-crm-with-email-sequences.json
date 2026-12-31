@@ -4,9 +4,9 @@
   "claims": [
     {
       "id": "omniscient",
-      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API on Email; call notes, briefs, follow-up drafts, deal updates, forecast, and skills on Pro; every person needs a seat; roles, SSO and audit logs on Enterprise; about 100 apps; 14-day trial with 300 verified contacts, no card; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot; LinkedIn is $25 a month per account on Email and one account is included from Multichannel; A/B/C testing from Multichannel; follow-ups stop on a reply, a booked meeting or an unsubscribe",
+      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents. Extra contacts are 4 cents each, AI credits 1 cent each and LinkedIn accounts $25 a month each. The team shares contacts and credits, and unused ones stay. Outreach emails and mailboxes are unlimited. Call notes, briefs, Ask Otto, deal updates, forecast, A/B/C testing, custom objects, MCP and API, roles, SSO, SCIM and audit logs are included. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan and no phone dialer. Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot; follow-ups stop on a reply, a booked meeting or an unsubscribe",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (reread December 30, 2026) and docs/omniscient-description.md"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026, and docs/omniscient-description.md"
     },
     {
       "id": "close",
@@ -58,9 +58,9 @@
     },
     {
       "id": "math",
-      "claim": "Three people: Omniscient 3 x 39 = $117; Close 3 x 99 = $297; HubSpot 3 x 100 = $300; Attio Pro 100 + 2 x 79 = $258; folk 3 x 48 = $144; monday 3 x 28 = $84; Freshsales 3 x 39 = $117; Nimble 3 x 29.90 = $89.70, about $90",
+      "claim": "Three people: Omniscient 3 x 59 = $177; Close 3 x 99 = $297; HubSpot 3 x 100 = $300; Attio Pro 100 + 2 x 79 = $258; folk 3 x 48 = $144; monday 3 x 28 = $84; Freshsales 3 x 39 = $117; Nimble 3 x 29.90 = $89.70, about $90",
       "status": "math",
-      "evidence": "docs/blog-prices.md"
+      "evidence": "docs/blog-prices.md; Omniscient from https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "example",
@@ -76,15 +76,15 @@
     },
     {
       "id": "omniscient-new-sums",
-      "claim": "Omniscient sums on the new plans: 3 x 750 = 2,250",
+      "claim": "Three Omniscient seats share 1,500 verified contacts a month and cost $60 a month more than Freshsales Pro",
       "status": "math",
-      "evidence": "3 x 750 = 2,250. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
+      "evidence": "3 x 500 = 1,500; $177 - $117 = $60. Seat price from https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: each Omniscient seat has 500 verified contacts a month, 2 AI agents that look for leads and 1 LinkedIn account; extra contacts are 4 cents each; about 100 apps; every feature in the list, including call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors, is in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",

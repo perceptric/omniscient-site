@@ -58,13 +58,13 @@ Attio | attio.com | Its own app | [$0](https://attio.com/pricing) | People who l
 folk | folk.app | Its own app | [$48](https://www.folk.app/pricing) | Staying in touch
 Copper | copper.com | Inside Gmail, in Chrome | [$46](https://www.copper.com/pricing) | Google studios
 HubSpot | hubspot.com | Browser or iPad app | [$0](https://www.hubspot.com/products/sales) | Clients from your website
-Omniscient | tryomniscient.com | Browser | [$78](/pricing/) | Finding new clients
+Omniscient | tryomniscient.com | Browser | [$118](/pricing/) | Finding new clients
 Pipedrive | pipedrive.com | Browser or iPad app | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Dragging cards around
 Streak | streak.com | Inside Gmail, in Chrome | [$98](https://www.streak.com/pricing) | Never leaving Gmail
 Capsule | capsulecrm.com | Browser or phone app | [$0](https://capsulecrm.com/pricing/) | Keeping it small
 ```
 
-![Monthly price for two people: Attio $0, HubSpot $0, Capsule $0, Copper $46, folk $48, Omniscient $78, Streak $98](/assets/blog/best-crm-for-mac/two-people.svg)
+![Monthly price for two people: Attio $0, HubSpot $0, Capsule $0, Copper $46, folk $48, Streak $98, Omniscient $118](/assets/blog/best-crm-for-mac/two-people.svg)
 
 ### 1. Attio
 
@@ -217,7 +217,7 @@ HubSpot is a very good free option if your website brings in work. If most of yo
 
 You describe who you want to reach, for example "furniture brands in the Midwest with their own online shop, and whoever is in charge of marketing". Otto, its AI agent, returns a list of people with verified work emails, drafts a message for each one, and follows up if they don't answer.
 
-On Pro, it also keeps track of your calls. After a long conversation, you can ask what the client agreed to:
+It also keeps track of your calls. After a long conversation, you can ask what the client agreed to:
 
 ![Otto answering what a client agreed to on the last call, with a next step to confirm](/assets/blog/product/otto-what-they-agreed.webp "Ask what was agreed, and save the next step")
 
@@ -247,15 +247,15 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **It finds clients for you:** [Lead lists](/product/find-leads/) with verified emails are on every plan.
+- **It finds clients for you:** [Lead lists](/product/find-leads/) with verified emails come with every seat.
 - **It handles the outreach:** Otto [writes the messages and follows up](/product/outreach/) from your own mailbox.
-- **Answers about any client:** On Pro, you can [ask what was said or agreed](/product/ask-ai/).
+- **Answers about any client:** You can [ask what was said or agreed](/product/ask-ai/).
 
 **Cons**
 
 - **No Mac app:** You'll need the browser or a Dock shortcut.
-- **No free plan:** Two people pay $78 a month after the trial, while three CRMs here are free for two.
-- **Call features cost more:** Notes and answers need Pro, at $139 a seat.
+- **The highest price listed for two:** You'd pay $118 a month after the trial, while three CRMs here are free for two people.
+- **For business clients only:** It finds people through their work, so it won't help much if you sell to families or couples.
 
 Omniscient is worth trying if you need more clients than you have now and they're businesses. If you have enough work and mainly want a good Mac app to organize it, choose Attio.
 

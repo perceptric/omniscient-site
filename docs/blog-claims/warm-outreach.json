@@ -23,10 +23,15 @@
     },
     {
       "id": "omni-price",
-      "claim": "Email outreach from $39 per seat a month billed yearly; asking about customers on Pro at $139",
+      "claim": "Omniscient is $59 per seat a month billed yearly, one plan with email outreach and asking about customers included; no cheaper plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
-{"id":"omni-dialer","claim":"Omniscient has no built-in phone dialer","status":"supported","evidence":".claude/skills/omniscient-positioning/SKILL.md"}
-]
+    {
+      "id": "omni-dialer",
+      "claim": "Omniscient has no built-in phone dialer",
+      "status": "supported",
+      "evidence": ".claude/skills/omniscient-positioning/SKILL.md"
+    }
+  ]
 }

@@ -160,7 +160,7 @@ You may already have what you need, so check your CRM's settings before you buy 
 
 ### How Omniscient handles it
 
-[Omniscient](/) is an agentic CRM, so automation, lead finding and deals are in the same product. A workflow can start from a new lead, a changed stage, a booked meeting, an incoming email, a schedule or another app. It sends your team's own templates from the rep's mailbox and stops when the buyer replies. On the Pro plan it also writes up calls and suggests deal updates.
+[Omniscient](/) is an agentic CRM, so automation, lead finding and deals are in the same product. A workflow can start from a new lead, a changed stage, a booked meeting, an incoming email, a schedule or another app. It sends your team's own templates from the rep's mailbox and stops when the buyer replies. It also writes up calls and suggests deal updates.
 
 It doesn't have a phone dialer, and it doesn't send newsletters to a whole list. If your reps call a hundred people a day, Close is a better fit. If you need marketing email as well, look at HubSpot.
 

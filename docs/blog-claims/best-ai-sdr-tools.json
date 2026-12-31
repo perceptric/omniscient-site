@@ -34,9 +34,9 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts a month; Multichannel $79 or $95 with 1,000 and LinkedIn sending from your own account; Pro $139 or $167 with 1,500; Enterprise custom price. Extra contacts $0.04 each, $0.03 on Pro. LinkedIn on Email $25 a month per account. 14-day trial of Pro with 300 verified contacts, no card. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Email, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. No free seats. Five seats: 5 x 39 = $195, 5 x 79 = $395, 5 x 139 = $695. No phone dialer, no Free plan",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat adds 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents. Extra contacts $0.04 (4 cents), extra AI credits $0.01 (1 cent), extra LinkedIn accounts $25 a month; a mobile number counts as 10 contacts. The team shares contacts and credits, and unused ones stay. A deep answer from Otto takes 20 credits and an AI step in a workflow 10. Unlimited outreach emails and mailboxes. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan, no cheaper plan, no phone dialer, no bulk newsletters. Every person needs a seat",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "agentforce-plans",
@@ -76,13 +76,13 @@
     },
     {
       "id": "sum",
-      "claim": "1,000 - 750 included = 250; 250 x $0.04 = $10; $39 + $10 = $49; $49 / 3 = $16.33, about $16; 1,000 - 30 = 970; 30 - 4 = 26",
+      "claim": "1,000 - 500 included = 500; 500 x $0.04 = $20; $59 + $20 = $79; $79 / 3 = $26.33, about $26; 1,000 - 30 = 970; 30 - 4 = 26",
       "status": "math",
       "evidence": "the sums in the post"
     },
     {
       "id": "own",
-      "claim": "Sends from your own mailbox, stops on reply, keeps replies on the record; LinkedIn messages go out from your own account from Multichannel, or by hand",
+      "claim": "Sends from your own mailbox, stops on reply, keeps replies on the record; LinkedIn messages go out from your own account, one with each seat, or by hand",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/outreach/"
     },
@@ -94,9 +94,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list, all included in the one plan: lead lists, 2 AI agents for leads per seat, 500 verified contacts a seat a month, Chrome extension, email outreach, sorted replies, LinkedIn automation with one account per seat, Gmail and Outlook sync up to a year back, pipeline board, custom objects and fields, clean data, import, MCP, API and about 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks, call notes and briefs from Zoom, Google Meet and Teams with no bot, uploaded recordings, Ask Otto, deal updates, skills, forecast, deal reviews and website visitors",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -166,7 +166,7 @@
     },
     {
       "id": "team-costs",
-      "claim": "3 x $49 = $147 (Apollo Basic); 3 x $39 = $117 (Omniscient Email); 1,000 x $0.25 = $250 (Agent Frank)",
+      "claim": "3 x $49 = $147 (Apollo Basic); 3 x $59 = $177 (Omniscient); 1,000 x $0.25 = $250 (Agent Frank)",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },

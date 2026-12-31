@@ -148,7 +148,7 @@ Attio's strength is its flexible data model, and some teams need something else 
 
 ### Omniscient
 
-If setup is your main concern, [Omniscient](/) is one alternative. It's an agentic CRM for B2B teams with a sales setup already in place. It reads your team's emails and meetings and, on the Pro plan, suggests deal updates based on what was said. In the audio guide example, emails and meetings with all four contacts would be filed on their records automatically.
+If setup is your main concern, [Omniscient](/) is one alternative. It's an agentic CRM for B2B teams with a sales setup already in place. It reads your team's emails and meetings, and suggests deal updates based on what was said. In the audio guide example, emails and meetings with all four contacts would be filed on their records automatically.
 
 It's less flexible than Attio, so choose Attio if you need many linked record types. Omniscient also doesn't record calls. It works from the transcripts that Zoom, Google Meet and Teams make. You can enter the same complicated deal in both trials and compare them side by side.
 

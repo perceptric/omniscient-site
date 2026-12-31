@@ -362,7 +362,7 @@ Here's a question like that in Omniscient. The answer lists the people, the date
 
 A free plan is ideal when you're small and can work within its limits. A trial is better when you want to see a complete product in a short time and have the budget to continue.
 
-[Omniscient](/) is one example. It's an agentic CRM for B2B sales with no free plan, so it isn't ranked above. The 14-day trial includes everything in Pro, with 300 verified contacts and no credit card. In that time, you can describe who you sell to and get a list of people, email them from your own address, and have your call notes written for you.
+[Omniscient](/) is one example. It's an agentic CRM for B2B sales with no free plan, so it isn't ranked above. The 14-day trial includes every feature, with 300 verified contacts and no credit card. In that time, you can describe who you sell to and get a list of people, email them from your own address, and have your call notes written for you.
 
 ![A list of leads that Omniscient found from one sentence, with names, job titles, and companies](/assets/blog/product/otto-find-leads.webp "Describe who you're looking for, and get a list back")
 
@@ -397,8 +397,8 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **It isn't free after 14 days:** Plans start [from $39 a seat](/pricing/) a month, billed yearly, for finding and emailing customers.
-- **Most of the AI for deals is on Pro:** Call notes, questions and deal updates cost $139 a seat.
+- **It isn't free after 14 days:** A seat is [$59 a month](/pricing/), billed yearly, and there's no cheaper plan if you only need a simple contact list.
+- **Questions use AI credits:** Each seat comes with 1,000 a month, so a team that asks Otto questions all day may need extra ones at 1 cent each.
 
 If you need something that stays free, one of the seven CRMs above is the better choice.
 

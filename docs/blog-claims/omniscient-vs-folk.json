@@ -193,6 +193,12 @@
       "claim": "Omniscient connects a WhatsApp Business number; a personal number can't connect",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/whatsapp/ (read December 30, 2026)"
+    },
+    {
+      "id": "price-gap",
+      "claim": "Omniscient at $59 is $11 more than folk Premium at $48, both a seat a month billed yearly",
+      "status": "supported",
+      "evidence": "Arithmetic from https://tryomniscient.com/pricing/, read December 31, 2026 and folk.app/pricing"
     }
   ]
 }

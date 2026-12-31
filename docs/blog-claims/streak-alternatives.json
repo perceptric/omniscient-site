@@ -10,15 +10,15 @@
     },
     {
       "id": "six",
-      "claim": "Six people: Streak Pro $294, Pro+ $414; LACRM $90; NetHunt $144; Salesflare $174; Attio Plus $215; Omniscient Email $234; Copper Professional $354; folk $144 and $288; Nutshell $78, $150 and $252; Close $210 and $594; four HubSpot seats $80 and $360",
+      "claim": "Six people: Streak Pro $294, Pro+ $414; LACRM $90; NetHunt $144; Salesflare $174; Attio Plus $215; Omniscient $354; Copper Professional $354; folk $144 and $288; Nutshell $78, $150 and $252; Close $210 and $594; four HubSpot seats $80 and $360",
       "status": "math",
-      "evidence": "6x49, 6x69, 6x15, 6x24, 6x29, 40+5x35, 6x39, 6x59; 6x24, 6x48; 6x13, 6x25, 6x42; 6x35, 6x99; 4x20, 4x90"
+      "evidence": "6x49, 6x69, 6x15, 6x24, 6x29, 40+5x35, 6x59 (Omniscient and Copper); 6x24, 6x48; 6x13, 6x25, 6x42; 6x35, 6x99; 4x20, 4x90"
     },
     {
       "id": "omni",
-      "claim": "Omniscient Email $39, Multichannel $79, Pro $139 a seat a month billed yearly; every user is a paid seat; workflows on every plan; 14-day trial without a card; Gmail and Outlook, leads and outreach from own mailbox; no dialer",
+      "claim": "Omniscient $59 a seat a month billed yearly, one plan with every feature; every user is a paid seat; workflows included; 14-day trial without a card; Gmail and Outlook, leads and outreach from own mailbox; no dialer",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/, /product/email-sync/, /product/outreach/"
+      "evidence": "https://tryomniscient.com/pricing/, /product/email-sync/, /product/outreach/ (pricing read December 31, 2026)"
     },
     {
       "id": "nethunt",
@@ -100,21 +100,21 @@
     },
     {
       "id": "omniscient-new-plans",
-      "claim": "Omniscient plans: $139: Pro, billed yearly; 1,000: verified contacts a seat each month on Multichannel; 1,500: verified contacts a seat each month on Pro; 750: verified contacts a seat each month on Email",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly. Each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents. Extra contacts $0.04 each, extra AI credits $0.01 each, extra LinkedIn accounts $25 a month each; a mobile number takes 10 contacts. Contacts and credits are shared by the team and unused ones stay. Unlimited outreach emails and mailboxes. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan, no cheaper plan, no free seats, no phone dialer. About 100 apps, including Slack, Stripe, Notion, Zendesk and QuickBooks; website forms. Works with Fireflies, Fathom, Otter, tl;dv and Read.ai, and writes notes from Google Meet, Zoom and Teams with no bot in the call",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-new-sums",
-      "claim": "Omniscient sums on the new plans: 6 x $139 = $834",
+      "claim": "6 x $59 = $354; $354 - $294 (Streak Pro) = $60; $414 (Streak Pro+) - $354 = $60",
       "status": "math",
-      "evidence": "6 x $139 = $834. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
+      "evidence": "Plan price from https://tryomniscient.com/pricing/, read December 31, 2026; Streak totals from this log"
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: everything in the list is in the one plan, including call notes, briefs, Ask Otto, deal updates, forecast, deal reviews, website visitors, MCP and API, with 500 verified contacts a month, 2 lead-finding agents and 1 LinkedIn account per seat; about 100 apps",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",

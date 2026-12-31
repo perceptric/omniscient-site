@@ -145,7 +145,7 @@ These products are built around studying sales conversations. Gong captures call
 
 **Best for:** small B2B teams that coach by talking to each other and want call notes in their CRM.
 
-Omniscient is an agentic CRM that covers lead finding, outreach and deals. On the [Pro plan](/pricing/), it reads the transcripts from Zoom, Google Meet and Teams, writes the notes and answers questions about them. You can ask, "In which calls last week did we agree a date?" and get the calls with the quotes. You can also save your way of reviewing a call as a skill, so everyone uses the same questions.
+Omniscient is an agentic CRM that covers lead finding, outreach and deals. It reads the transcripts from Zoom, Google Meet and Teams, writes the notes and answers questions about them. You can ask, "In which calls last week did we agree a date?" and get the calls with the quotes. You can also save your way of reviewing a call as a skill, so everyone uses the same questions.
 
 ![Call notes in Omniscient, with a short summary, what we learned and the next steps](/assets/blog/product/call-notes.webp "The notes after a call, with the next steps")
 
@@ -165,7 +165,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 
-It isn't a dedicated coaching tool. There are no rep scorecards, no coaching view and no recording bot, and it has no built-in dialer. Pro costs $139 per seat a month, billed yearly, so five reps would pay $695. That's good value if you'd use the CRM and outreach too. If you need to score calls for thirty reps, choose a conversation intelligence tool.
+It isn't a dedicated coaching tool. There are no rep scorecards, no coaching view and no recording bot, and it has no built-in dialer. It costs [$59 per seat a month](/pricing/), billed yearly, so five reps would pay $295. That's less than five seats of HubSpot Professional or Close Scale, though both of those have features made for coaching. It's good value if you'd use the CRM and outreach too. If you need to score calls for thirty reps, choose a conversation intelligence tool.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=ai-call-coaching&start=crm

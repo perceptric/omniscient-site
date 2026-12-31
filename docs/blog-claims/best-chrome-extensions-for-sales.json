@@ -46,9 +46,9 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Email $39 a seat billed yearly with 750 verified contacts; Multichannel $79 with 1,000 and one LinkedIn account; Pro $139 with 1,500; Enterprise custom price. 14-day trial of Pro with 300 verified contacts, no card. No Free plan",
+      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents, shared by the team; extra contacts are 4 cents each, AI credits 1 cent each and LinkedIn accounts $25 a month each; a mobile number counts as 10 contacts. Outreach emails and mailboxes are unlimited. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan, no phone dialer, no call recorder bot",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "hubx",
@@ -111,16 +111,10 @@
       "evidence": "the example day"
     },
     {
-      "id": "omniscient-new-plans",
-      "claim": "Omniscient plans: $139: Pro, billed yearly; 750: verified contacts a seat each month on Email",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
-    },
-    {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: each Omniscient seat has 500 verified contacts a month, 2 AI agents that look for leads and 1 LinkedIn account; about 100 apps; every feature in the list, including call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors, is in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",

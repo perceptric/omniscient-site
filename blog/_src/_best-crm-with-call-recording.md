@@ -67,12 +67,12 @@ folk | folk.app | Calls from its mobile app | $120 | Calls on the go
 Nutshell with Aircall | nutshell.com | Phone calls | $215 | An office phone system
 Twenty | twenty.com | Meetings | $95 | Open source software
 Zoho CRM | zoho.com | Through your phone provider | [$115](https://www.zoho.com/crm/zohocrm-pricing.html) | Phones you already have
-Omniscient | tryomniscient.com | Nothing, it reads your transcripts | $695 | Using what was said
+Omniscient | tryomniscient.com | Nothing, it reads your transcripts | [$295](/pricing/) | Using what was said
 ```
 
 Here are the prices side by side:
 
-![Monthly price for five people: Clarify $0, Twenty $95, folk $120, Nutshell with Aircall $215, Close $225, Attio $416, Omniscient $695](/assets/blog/best-crm-with-call-recording/five-people.svg)
+![Monthly price for five people: Clarify $0, Twenty $95, folk $120, Nutshell with Aircall $215, Close $225, Omniscient $295, Attio $416](/assets/blog/best-crm-with-call-recording/five-people.svg)
 
 Zoho CRM isn't in the chart, because recording depends on a phone provider you'd pay separately.
 
@@ -339,11 +339,11 @@ Zoho CRM makes sense if you already have phones you like and want calls saved in
 ### 8. Omniscient
 
 - **Best for:** Teams that already record calls and want to use what's in them
-- **Pricing:** Pro, which has the call notes, is $139 per seat a month, billed yearly
+- **Pricing:** $59 per seat a month, billed yearly, with call notes and every other feature
 
 [Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. It reads call transcripts, but it doesn't record calls. There's also no bot for your meetings and no phone line. If you need a recorder, choose one of the seven tools above.
 
-It's useful when you already have recordings that nobody has time to review. On Pro, Omniscient reads the transcripts that Zoom, Google Meet and Teams create. It also works with notetakers such as Fireflies, Fathom, Otter and tl;dv, and you can upload a recording yourself. It then writes down what was decided, who signs and what each person promised:
+It's useful when you already have recordings that nobody has time to review. Omniscient reads the transcripts that Zoom, Google Meet and Teams create. It also works with notetakers such as Fireflies, Fathom, Otter and tl;dv, and you can upload a recording yourself. It then writes down what was decided, who signs and what each person promised:
 
 ![Notes from a call in Omniscient, with what was learned and the next steps](/assets/blog/product/call-notes.webp "What you learned, and what each person said they'd do")
 
@@ -385,7 +385,7 @@ Here are Omniscient's main features:
 **Cons**
 
 - **No recorder:** You'll need Zoom, Google Meet, Teams or a notetaker to create the transcript.
-- **Highest monthly total in the table:** Call notes need Pro, which is $695 a month for five people.
+- **Costs more than most of the recorders here:** Five people pay $295 a month. Only Attio's total is higher, and Attio does the recording too.
 - **No phone line or dialer:** Phone calls have to come from another tool.
 
 ```try

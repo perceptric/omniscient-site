@@ -56,7 +56,7 @@ The prices below are for a training company with three people and 4,000 contacts
 
 ```tools
 Tool | Domain | Best for | How it links to Brevo | Three people a month
-Omniscient | tryomniscient.com | Finding new customers | File, API or webhooks | [$117](/pricing/)
+Omniscient | tryomniscient.com | Finding new customers | File, API or webhooks | [$177](/pricing/)
 Brevo Sales | brevo.com | A short list of deals | Part of Brevo | [$0 to start](https://www.brevo.com/pricing/see-all-features/)
 HubSpot | hubspot.com | Keeping both in sync | Two-way sync | [$60](https://www.hubspot.com/products/sales)
 Pipedrive | pipedrive.com | Emails when a deal moves | Zapier, Make or n8n | [See Pipedrive](https://www.pipedrive.com/en/pricing)
@@ -115,9 +115,10 @@ Here are Omniscient's main features:
 
 - **No direct Brevo connection:** Moving data takes a file import or some developer time.
 - **No newsletters:** You'll still need Brevo for messages to your whole list.
-- **No free plan:** There's a 14-day trial, and then paid seats start at $39.
+- **A higher price than most here:** Three people pay $177 a month, and there's no cheaper plan if you only need a place to keep your deals.
+- **No free plan:** You get a 14-day trial, and then every user needs a paid seat.
 
-Omniscient is a good partner for Brevo when your newsletter performs well but you don't have enough new conversations. Three people pay $117 a month on Email, billed yearly, with 2,250 verified contacts between them. If your main goal is a live sync with your Brevo list, pick another tool here.
+Omniscient is a good partner for Brevo when your newsletter performs well but you don't have enough new conversations. Three people pay $177 a month, billed yearly, with 1,500 verified contacts between them. That's about twice what Salesflare costs, so it makes the most sense if you'll use the lead lists and outreach. If your main goal is a live sync with your Brevo list, pick another tool here.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-brevo&start=crm
@@ -382,7 +383,7 @@ Salesflare is a good fit for a small team that sells by email and doesn't always
 
 The CRM's price is only part of the cost, because the connection can decide which Brevo plan you need. This chart adds the two together for a team of three. It uses Brevo Standard at $18 a month, and Professional for Salesforce:
 
-![Monthly cost for three people with the CRM and Brevo together: Attio $18, Salesflare $105, Omniscient $135, Salesforce $574](/assets/blog/best-crm-for-brevo/with-brevo.svg)
+![Monthly cost for three people with the CRM and Brevo together: Attio $18, Salesflare $105, Omniscient $195, Salesforce $574](/assets/blog/best-crm-for-brevo/with-brevo.svg)
 
 Zoho CRM isn't in the chart. With Brevo Standard, three people would pay $18 a month on Zoho's free plan, or $60 with Zoho CRM Standard.
 

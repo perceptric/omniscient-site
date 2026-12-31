@@ -89,11 +89,11 @@ HubSpot with Claude | hubspot.com | A classic CRM that you talk to from an AI ap
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want one CRM for the whole sales motion
-- **Pricing:** Email is $39 per seat a month, Multichannel is $79 and Pro is $139, all billed yearly. Enterprise has a custom price
+- **Pricing:** One plan with every feature, at $59 per seat a month billed yearly or $71 billed monthly
 
 [Omniscient](/) is an agentic CRM for B2B teams, which means it has an AI agent that finds leads, runs outreach and keeps deals up to date. You describe the companies you want in a sentence, and Otto, its AI agent, returns a list of people with verified work emails.
 
-Once conversations begin, every email, call and meeting goes into one shared memory, called [Omniscience](/product/omniscience/). On Pro, Otto uses it to prepare meetings, draft follow-ups and answer questions such as "Who asked for Portuguese this year?" It also suggests changes to your deals:
+Once conversations begin, every email, call and meeting goes into one shared memory, called [Omniscience](/product/omniscience/). Otto uses it to prepare meetings, draft follow-ups and answer questions such as "Who asked for Portuguese this year?" It also suggests changes to your deals:
 
 ![Suggested updates on a deal in Omniscient, a new close date and a next step, each with buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, straight from the conversation")
 
@@ -125,16 +125,17 @@ Here are Omniscient's main features:
 
 - **Sources on every suggestion:** You can read the customer's own words before you accept a change, and undo it later if needed.
 - **Honest about gaps:** Otto says so when it doesn't have an answer.
-- **Starts before the first email:** Lead finding and outreach are on every plan.
+- **Starts before the first email:** Lead finding and outreach are included in every seat.
 - **Works in other AI apps:** You can use your CRM data from [Claude or ChatGPT](/product/mcp/).
 
 **Cons**
 
-- **The deal AI is on Pro:** Call notes, suggested updates and questions about deals cost $139 a seat.
+- **No free or cheaper plan:** After the 14-day trial, every seat is $59 a month, while Attio is free for up to 3 seats.
+- **Heavy use can cost extra:** Each seat has 1,000 AI credits a month. A team that asks Otto questions all day may need more, at 1 cent each.
 - **No phone dialer:** Teams that call all day will need a separate tool.
 - **Newer product:** It has a shorter track record than HubSpot, so try it on real deals during the trial.
 
-Choose Omniscient if you want AI to help with finding customers as well as managing them. The translation agency would pay $1,112 a month for eight people on Pro, or $312 on the Email plan without the deal AI. If you already have plenty of leads and a small budget, Attio's free plan is a lower-cost place to begin.
+Choose Omniscient if you want AI to help with finding customers as well as managing them. The translation agency would pay $472 a month for eight people, which is $181 less than Attio Pro, the Attio plan with call notes. If you already have plenty of leads and a small budget, Attio's free plan is a lower-cost place to begin.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=ai-first-crm&start=crm

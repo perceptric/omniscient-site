@@ -51,7 +51,7 @@ Zapier | zapier.com | In the background | [$0](https://zapier.com/pricing) | Mov
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want one CRM to find leads, plan the day and manage deals
-- **Pricing:** From $39 per seat a month, billed yearly, or $139 on Pro with call notes and answers
+- **Pricing:** $59 per seat a month, billed yearly, with call notes and answers included
 
 [Omniscient](/) is an agentic CRM. It keeps your customers and deals in one place, and its agent, Otto, handles much of the routine work around them, from finding new buyers to following up.
 
@@ -59,7 +59,7 @@ It's useful at the start of the day. A morning email lists your meetings, the me
 
 ![A morning digest listing which deals need attention](/assets/blog/product/morning-digest.webp "Your day in one email: meetings, emails to answer, and deals to look at")
 
-There's less typing than in a traditional CRM, because it reads your synced emails and, on Pro, your meeting notes. Pro also lets you [ask questions](/product/ask-ai/) such as "What did the law firm say about the lease?"
+There's less typing than in a traditional CRM, because it reads your synced emails and your meeting notes. You can also [ask questions](/product/ask-ai/) such as "What did the law firm say about the lease?"
 
 To find new people, you describe them. "Office managers at companies with 50 to 300 people in Denver" returns names with verified work emails. And when you're viewing someone on LinkedIn, the Chrome extension shows the emails and meetings you've already had:
 
@@ -88,17 +88,17 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Emails are logged for you:** Messages and meetings land on the right customer without any typing.
-- **One tool for several jobs:** Lead lists, outreach and the pipeline are included from $39 a seat.
-- **Quick call prep:** On Pro, you can ask about a customer and get an answer with its source.
+- **One tool for several jobs:** Lead lists, outreach and the pipeline are all included in the $59 seat.
+- **Quick call prep:** You can ask about a customer and get an answer with its source.
 
 **Cons**
 
 - **A team decision:** It replaces your CRM, so one rep can't adopt it alone.
 - **No phone dialer:** Reps who call all day will need something else for that.
-- **AI for calls and deals is on Pro:** Notes, deal updates and answers cost $139 a seat.
+- **No cheaper plan:** Every seat is $59, which is a lot if you only want call notes or a list of leads.
 - **No free plan:** There's a 14-day trial, and then you need a paid seat.
 
-Omniscient is a good fit if your team is choosing a CRM, or if the one you have is mostly empty. Five reps pay $195 a month on Email or $695 on Pro, billed yearly. If your company is happy with its CRM, or you sell mainly by phone, the other tools here will be easier to add.
+Omniscient is a good fit if your team is choosing a CRM, or if the one you have is mostly empty. Five reps pay $295 a month, billed yearly. If your company is happy with its CRM, or you sell mainly by phone, the other tools here will be easier to add.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-tools-for-sales&start=crm

@@ -51,7 +51,7 @@ Prices and features come from each vendor's website, and connection details from
 
 ```tools
 Tool | Domain | After a good reply | Three people a month | Best for
-Omniscient | tryomniscient.com | Already in the CRM | [$117](/pricing/) | Fewer, better emails
+Omniscient | tryomniscient.com | Already in the CRM | [$177](/pricing/) | Fewer, better emails
 Instantly CRM | instantly.ai | Already in the inbox | [$107, sending included](https://instantly.ai/pricing) | Trying it without a new tool
 Close | close.com | Lead, contact, and opportunity | [$105 plus calls](https://www.close.com/pricing) | Calling right away
 HubSpot | hubspot.com | Reply synced back | [$60](https://www.hubspot.com/products/sales) | Using lists you have
@@ -106,17 +106,17 @@ Here are Omniscient's main features:
 **Pros**
 
 - **No handover to build:** Leads, emails, replies and deals are in the same system.
-- **Contacts come with the seat:** You get 750 verified contacts a month per person on the first plan, so there may be no separate list to buy.
-- **Replies are sorted on every plan:** Out-of-office messages are kept apart from people who want to talk.
+- **Contacts come with the seat:** You get 500 verified contacts a month per person, so there may be no separate list to buy.
+- **Replies are sorted for you:** Out-of-office messages are kept apart from people who want to talk.
 
 **Cons**
 
 - **Not made for mass sending:** Agencies that send very high volumes should stay with Instantly.
 - **No ready-made Instantly connection:** Using both together takes developer time.
-- **Call notes and deal questions need Pro:** That's $139 a seat, compared with $39 on Email.
+- **The highest price listed here:** Three people pay $177 a month, and there's no cheaper plan for a team that only needs somewhere to manage replies.
 - **No free plan:** The trial lasts 14 days.
 
-Choose Omniscient if you'd rather write to 300 well-matched people than 5,000 possible ones. Three people pay $117 a month on Email, billed yearly. If high volume works for your business, keep Instantly and pair it with one of the other CRMs here.
+Choose Omniscient if you'd rather write to 300 well-matched people than 5,000 possible ones. Three people pay $177 a month, billed yearly, with the outreach included. If high volume works for your business, keep Instantly and pair it with one of the other CRMs here.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-instantly&start=crm
@@ -398,17 +398,17 @@ Here are Streak's main features:
 - **No pipelines on Free:** The free version only includes email tools.
 - **Its own automations need Pro+:** They start at $69 a user, for the whole team.
 
-Choose Streak if your team does nearly all its work in Gmail. Three people pay $147 a month on Pro, the highest total in this guide. If you're open to a CRM in its own tab, Attio offers a comparable connection for free.
+Choose Streak if your team does nearly all its work in Gmail. Three people pay $147 a month on Pro, the second-highest total in this guide. If you're open to a CRM in its own tab, Attio offers a comparable connection for free.
 
 ## What does a CRM for Instantly cost for three people?
 
 This chart shows the monthly price for a team of three on the plan that best suits this setup. Pipedrive isn't included because its prices couldn't be read:
 
-![Monthly price for three people: Attio $0, Nutshell $39, HubSpot $60, Close $105, Instantly CRM $107 with sending, Omniscient $117, folk $144, Streak $147](/assets/blog/best-crm-for-instantly/three-people.svg)
+![Monthly price for three people: Attio $0, Nutshell $39, HubSpot $60, Close $105, Instantly CRM $107 with sending, folk $144, Streak $147, Omniscient $177](/assets/blog/best-crm-for-instantly/three-people.svg)
 
-These prices don't all cover the same things. Instantly CRM's $107 includes the sending. Omniscient's $117 includes outreach and 2,250 verified contacts a month across the three seats. With the others, you'd still pay for Instantly on top, from $47 a month.
+These prices don't all cover the same things. Instantly CRM's $107 includes the sending. Omniscient has the highest price in the chart, at $177, and that includes outreach and 1,500 verified contacts a month across the three seats. With the others, you'd still pay for Instantly on top, from $47 a month. That brings folk to $191 and Streak to $194, so both cost more than Omniscient once you add sending.
 
-That means a free CRM with Instantly costs $47 a month in total, which is still the lowest combination here.
+A free CRM with Instantly costs $47 a month in total, which is the lowest combination here.
 
 ## How to connect your CRM to Instantly
 

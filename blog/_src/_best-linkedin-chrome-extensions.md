@@ -311,7 +311,7 @@ Nutshell is a good value first CRM. If you save lots of new people, you'll reach
 ### 8. Omniscient
 
 - **Best for:** B2B teams whose members often contact the same people
-- **Pricing:** [From $39 per seat a month](/pricing/), billed yearly. The extension is on every plan
+- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with one plan for everyone. The extension is included
 
 [Omniscient](/) is an agentic CRM for the whole sale, from finding leads to closing the deal. Its extension opens in a side panel. Before you save someone, it shows whether a colleague has already been in touch, for example by email in March, along with any open deal.
 
@@ -323,7 +323,7 @@ Each person also gets a fit score out of 100, based on the type of customer you 
 
 ![A person saved from LinkedIn in the Omniscient side panel, with a fit score and the reasons behind it](/assets/blog/product/extension-fit-score.webp "A fit score and the reasons for it")
 
-For LinkedIn messages, there are two options. You can keep them in a list and send each one yourself, or, from the Multichannel plan, put them in a workflow that sends them from your own account at a steady daily pace. The second option is automation, so read LinkedIn's rules above before you turn it on.
+For LinkedIn messages, there are two options. You can keep them in a list and send each one yourself, or put them in a workflow that sends them from your own account at a steady daily pace. The second option is automation, so read LinkedIn's rules above before you turn it on.
 
 Here are Omniscient's main features:
 
@@ -352,24 +352,23 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Pros**
 
 - **Shows existing relationships:** [The panel tells you](/product/chrome-extension/) who on your team knows the person and what was said.
-- **Work emails included:** Every seat comes with verified contacts, starting at 750 a month.
+- **Work emails included:** Every seat comes with 500 verified contacts a month.
 - **The record keeps growing:** [Email sync](/product/email-sync/) adds later conversations, so the context is there months later.
 
 **Cons**
 
-- **LinkedIn automation costs more:** It's included from Multichannel, at $79, or $25 a month per account on Email.
+- **The highest starting price here:** At $59 a seat, it costs more than four times as much as Nutshell, and there's no cheaper plan.
+- **One LinkedIn account per seat:** If you want to send from more, each extra account is $25 a month.
 - **Needs the full CRM:** The extension isn't available as a separate tool.
 - **No free plan:** The trial lasts 14 days.
 
 **Pricing (per seat, billed yearly):**
 
-- Email: $39/month with 750 verified contacts
-- Multichannel: $79/month with 1,000 contacts, adds LinkedIn
-- Pro: $139/month with 1,500 contacts, adds call notes and Ask Otto
-- Enterprise: custom price
-- The trial includes Pro, with 300 verified contacts and no card
+- One plan: $59/month, or $71 billed monthly
+- 500 verified contacts and 1,000 AI credits a month with each seat
+- 14-day trial of every feature, with 300 verified contacts and no card
 
-Omniscient fits a B2B team that wants lead finding, outreach and a CRM together. If all you need is a place to save profiles, Nutshell or folk costs less.
+Omniscient fits a B2B team that wants lead finding, outreach and a CRM together. If all you need is a place to save profiles, Nutshell or folk costs less than half as much.
 
 ## The 8 extensions compared
 
@@ -382,12 +381,12 @@ Salesflare | salesflare.com | When you click | $29 | Small sales teams
 Copper | copper.com | When you click | $23 | Google Workspace
 Close | close.com | When you click, via a partner | $9 for one, $35 for teams | Teams that call
 Nutshell | nutshell.com | When you click | $13 | Small budgets
-Omniscient | tryomniscient.com | When you click | $39 | Teams that share contacts
+Omniscient | tryomniscient.com | When you click | $59 | Teams that share contacts
 ```
 
 What you're paying for is mainly the CRM behind the extension. Close is shown at its team price, because its $9 plan covers one person only:
 
-![Starting price per person: Dex $12, Nutshell $13, Copper $23, folk $24, Salesflare $29, Nimble $29.90, Close $35, Omniscient $39](/assets/blog/best-linkedin-chrome-extensions/start.svg)
+![Starting price per person: Dex $12, Nutshell $13, Copper $23, folk $24, Salesflare $29, Nimble $29.90, Close $35, Omniscient $59](/assets/blog/best-linkedin-chrome-extensions/start.svg)
 
 ## What to note when you save someone
 

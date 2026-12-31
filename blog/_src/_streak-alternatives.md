@@ -67,7 +67,7 @@ Say you run a translation agency. Four people work with clients, and two founder
 
 Here's what the same team would pay elsewhere, using the first plan on each tool that's suitable for tracking deals:
 
-![Monthly cost for six people billed yearly: Less Annoying CRM $90, NetHunt Basic $144, Salesflare Growth $174, Attio Plus $215, Omniscient Email $234, Streak Pro $294, Copper Professional $354](six-people.svg "From each vendor's pricing page, December 2026. Less Annoying CRM has one monthly price")
+![Monthly cost for six people billed yearly: Less Annoying CRM $90, NetHunt Basic $144, Salesflare Growth $174, Attio Plus $215, Streak Pro $294, Copper Professional $354, Omniscient $354](six-people.svg "From each vendor's pricing page, December 2026. Less Annoying CRM has one monthly price")
 
 Copper has a low starting price, but it costs more than Streak here because its $23 plan doesn't track won and lost deals. NetHunt is the only tool on the chart that keeps your pipeline inside Gmail and also costs less than Streak.
 
@@ -76,7 +76,7 @@ Copper has a low starting price, but it costs more than Streak here because its 
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want one CRM for finding buyers and managing deals
-- **Pricing:** From [$39 per seat a month](/pricing/), billed yearly, with a 14-day free trial and no card
+- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with every feature, a 14-day free trial and no card
 
 [Omniscient](/) is an agentic CRM that covers the whole sales motion. It's most relevant to teams leaving Streak because they need more than their inbox can offer, starting with new people to contact.
 
@@ -114,18 +114,19 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pros**
 
-- **New buyers included:** Each seat comes with 750 verified contacts a month on the first plan, and Streak has no lead database.
+- **New buyers included:** Each seat comes with 500 verified contacts a month, and Streak has no lead database.
 - **Gmail and Outlook:** A colleague with a Microsoft account can use it like everyone else.
-- **Automations on every plan:** You don't have to move up a level to set up workflows, as you do with Streak Pro+.
+- **Automations included:** Workflows come with every seat, while Streak starts them on Pro+ at $69.
 
 **Cons**
 
 - **The pipeline isn't in Gmail:** Your team would need to open a separate app to manage deals.
+- **More expensive than Streak Pro:** It's $59 a seat, compared with $49, and there's no cheaper plan.
 - **Viewers pay too:** Like Streak, it charges a full seat for people who only look.
 - **No phone dialer:** Teams that call prospects need another tool.
 - **A shorter track record:** It's newer than most products on this list.
 
-Omniscient makes sense if your next problem is finding customers. All six people at the agency would need a seat, so that's $234 a month on Email, which is less than Streak Pro. Multichannel, with LinkedIn messages and 1,000 contacts, is $79 a seat. Pro, with call notes and deal suggestions, is $139 a seat, or $834 for the team, all billed yearly. If keeping deals in Gmail matters most, choose NetHunt.
+Omniscient makes sense if your next problem is finding customers. All six people at the agency would need a seat, so that's $354 a month, billed yearly. It's $60 more than Streak Pro and $60 less than Streak Pro+, with lead lists, LinkedIn messages and call notes included. If your only complaint is price, or if keeping deals in Gmail matters most, choose NetHunt.
 
 ### 2. NetHunt
 

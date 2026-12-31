@@ -164,9 +164,9 @@ Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motio
 
 If the phone is your main sales tool, choose Freshsales. [Omniscient](/) doesn't have a dialer.
 
-The choice is closer at $39 a user, where Freshsales Pro and Omniscient Email cost the same. Freshsales gives you the phone, contact scoring and sequences. Omniscient gives you outreach from your own mailboxes, 750 verified contacts a month for each seat, workflows and your own record types.
+Freshsales is also the cheaper of the two for most teams. Omniscient has one plan, at $59 a seat billed yearly, so five people pay $295 a month, compared with $195 on Freshsales Pro. Pro gives you the phone, contact scoring and sequences. Omniscient gives you outreach from your own mailboxes and 500 verified contacts a month for each seat.
 
-On Omniscient Pro, at $139 a seat billed yearly, notes from video calls also become suggested updates to the deal.
+The prices meet at Freshsales Enterprise, which is also $59 a user. That's the plan you'd need for custom modules and forecasting insights, while Omniscient includes your own record types and a forecast in every seat. Its notes from video calls also become suggested updates to the deal.
 
 ![Notes from a customer call in Omniscient with the main points and the next step](/assets/blog/product/call-notes.webp "Call notes in Omniscient, made from the transcript of a video call")
 

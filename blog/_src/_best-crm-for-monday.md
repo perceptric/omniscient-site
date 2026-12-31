@@ -47,7 +47,7 @@ Prices and features come from each vendor's website, and connection details from
 
 ```tools
 Tool | Domain | Link to monday.com | Three people a month | Best for
-Omniscient | tryomniscient.com | Webhook or API | [$117](/pricing/) | Winning new clients
+Omniscient | tryomniscient.com | Webhook or API | [$177](/pricing/) | Winning new clients
 monday CRM | monday.com | Same platform | [$51](https://mondaycrm.ai/pricing) | One login for everyone
 Pipedrive | pipedrive.com | Zapier, both ways | [See Pipedrive](https://www.pipedrive.com/en/pricing) | A board made for deals
 HubSpot | hubspot.com | Listed by monday.com, plus Zapier | [$60](https://www.hubspot.com/products/sales) | Leads from marketing
@@ -65,7 +65,7 @@ Streak | streak.com | Zapier, into Streak | [$207](https://www.streak.com/pricin
 
 [Omniscient](/) is an agentic CRM, which means an AI agent does some of the sales work for you. The agent is called Otto. You describe who you'd like to sell to, and Otto finds matching people and writes the first emails.
 
-The booth company could ask for "marketing managers at medical device companies in the Midwest". It would get a list of people with verified work emails, and the outreach would go out from the seller's own mailbox. On Pro, Otto also writes up calls and suggests what to change on the deal.
+The booth company could ask for "marketing managers at medical device companies in the Midwest". It would get a list of people with verified work emails, and the outreach would go out from the seller's own mailbox. Otto also writes up calls and suggests what to change on the deal.
 
 There's no ready-made monday.com connection. Omniscient has its own workflows, and a developer can use the [API and webhooks](/developers/) to create a board item when a deal is won. (A webhook is an automatic message one app sends another.) If you don't have anyone to set that up, Pipedrive or Close will be easier.
 
@@ -98,16 +98,16 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Starts before the first conversation:** It [finds new clients](/product/find-leads/) and helps you write to them, so sales can grow without waiting for inquiries.
-- **Contacts are included:** Each seat comes with 750 verified contacts a month on the first plan.
-- **Automation from the first plan:** [Workflows](/product/workflows/) are on every plan, so follow-ups don't require an upgrade.
+- **Contacts are included:** Each seat comes with 500 verified contacts a month, so three sellers share 1,500.
+- **Automation in every seat:** [Workflows](/product/workflows/) are part of the one plan, so follow-ups don't require an upgrade.
 
 **Cons**
 
 - **The monday.com link needs a developer:** There's no app or ready-made Zap to switch on.
 - **No free viewers:** Everyone who logs in needs a paid seat, so your delivery team would stay in monday.com.
-- **Call notes cost more:** Notes and deal suggestions are on Pro, at $139 a seat.
+- **A higher price for a simple handover:** Three sellers pay $177 a month, compared with $51 for monday CRM on Standard, and there's no cheaper plan.
 
-Choose Omniscient if your delivery team has capacity and your sellers need more people to contact. Three people pay $117 a month on Email, billed yearly. If you have enough clients and only want an easier handover, monday CRM does that for less.
+Choose Omniscient if your delivery team has capacity and your sellers need more people to contact. Three people pay $177 a month, billed yearly, with call notes and deal suggestions included. If you have enough clients and only want an easier handover, monday CRM does that for less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-monday&start=crm
@@ -391,9 +391,9 @@ Streak is a comfortable choice for a Gmail team that answers many client questio
 
 This is what three sellers would pay each month:
 
-![Monthly price for three sellers: Zoho CRM $0, Attio $0, monday CRM $51, HubSpot $60, Salesforce $75, Close $105, Omniscient $117, Streak $207](/assets/blog/best-crm-for-monday/three-people.svg)
+![Monthly price for three sellers: Zoho CRM $0, Attio $0, monday CRM $51, HubSpot $60, Salesforce $75, Close $105, Omniscient $177, Streak $207](/assets/blog/best-crm-for-monday/three-people.svg)
 
-The chart uses the plan that best fits this setup in each case: Standard for monday CRM, Starter for HubSpot and Salesforce, Essentials for Close, Email for Omniscient, and Pro+ for Streak. Pipedrive isn't included because its prices couldn't be confirmed.
+The chart uses the plan that best fits this setup in each case: Standard for monday CRM, Starter for HubSpot and Salesforce, Essentials for Close, and Pro+ for Streak. Omniscient has one plan. Pipedrive isn't included because its prices couldn't be confirmed.
 
 Two costs aren't shown: Zapier, if your CRM needs it, and what you already pay for monday.com.
 

@@ -62,7 +62,7 @@ monday CRM | monday.com | Calls, texts, summaries, recording links | [$36](https
 Zoho CRM | zoho.com | Calls, texts, voicemails, summaries, recordings | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Very small budgets
 Salesforce | salesforce.com | Calls, texts, voicemails, summaries | [$75](https://www.salesforce.com/sales/pricing/) | Larger companies
 Nutshell | nutshell.com | Finished calls | [$39](https://www.nutshell.com/pricing) | Help with the setup
-Omniscient | tryomniscient.com | Nothing directly | [$417](/pricing/) | Selling by video and email
+Omniscient | tryomniscient.com | Nothing directly | [$177](/pricing/) | Selling by video and email
 ```
 
 ### 1. HubSpot
@@ -364,13 +364,13 @@ Nutshell is a good low-cost option if you talk to customers more than you text t
 ### 9. Omniscient
 
 - **Best for:** B2B teams that sell in video meetings and by email
-- **Pricing:** Starts at $39 per seat a month, billed yearly. Meeting notes are on Pro, at $139
+- **Pricing:** $59 per seat a month, billed yearly, or $71 billed monthly. There's one plan, with meeting notes included
 
 [Omniscient](/) is an agentic CRM for the whole sale, from finding leads to closing deals. It has no phone line and no Quo connection. If most of your day is calls and texts, any of the eight CRMs above will suit you better.
 
 It's worth considering if Quo only handles first contact. In many B2B companies, someone calls with a question, and the sale then moves to video meetings and email.
 
-On Pro, Omniscient writes notes from Zoom, Google Meet and Teams meetings and suggests what to change on the deal. If an important conversation happened by phone, you can upload the recording and get notes from that too.
+Omniscient writes notes from Zoom, Google Meet and Teams meetings and suggests what to change on the deal. If an important conversation happened by phone, you can upload the recording and get notes from that too.
 
 ![Notes and next steps on a deal after a meeting in Omniscient](/assets/blog/product/deal-timeline.webp "Meetings, emails and call notes on one deal")
 
@@ -400,15 +400,15 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Meetings become updates:** [Notes and suggested deal changes](/product/meetings/) save reps from typing up calls, on Pro.
+- **Meetings become updates:** [Notes and suggested deal changes](/product/meetings/) save reps from typing up calls.
 - **Accepts uploaded recordings:** A phone call can still be added to the deal.
-- **Lead finding on every plan:** You can [build a list of new customers](/product/find-leads/) from $39 a seat.
+- **Lead finding in every seat:** You can [build a list of new customers](/product/find-leads/), with 500 verified contacts a month for each person.
 
 **Cons**
 
 - **No Quo connection:** Calls and texts won't be logged automatically.
 - **No phone line:** You can't call from it, and texts are only a step in an outreach sequence.
-- **Highest price here:** Three people on Pro pay $417 a month.
+- **Highest price in the table:** Three people pay $177 a month, and there's no cheaper plan if you only need contacts and a pipeline.
 - **No free plan:** There's a 14-day trial, with no card needed.
 
 Omniscient isn't suited to a local service business like the pool company in this guide. It's a better match for a B2B team that books meetings and wants more of them.
@@ -476,5 +476,5 @@ A: Attio and Zoho CRM are both free for three people, and HubSpot is free for tw
 ```
 
 ```cta
-Turn your next meeting into notes and find your next customers. Try everything in Pro free for 14 days.
+Turn your next meeting into notes and find your next customers. Try every feature in Omniscient free for 14 days.
 ```

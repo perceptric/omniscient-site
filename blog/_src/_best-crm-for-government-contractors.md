@@ -70,13 +70,13 @@ Deltek GovWin IQ | deltek.com | Yes, early | Use it with a CRM | [Under $400 to 
 Salesforce | salesforce.com | Not listed | If you build it | [$500](https://www.salesforce.com/sales/pricing/) | Larger firms
 Microsoft Dynamics 365 | microsoft.com | Not listed | If you build it | [$325](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing) | Microsoft shops
 HubSpot | hubspot.com | Not listed | Rename the stages | [$100](https://www.hubspot.com/products/sales) | First contracts
-Omniscient | tryomniscient.com | No, finds partners | Rename the stages | [$195](/pricing/) | Meeting primes
+Omniscient | tryomniscient.com | No, finds partners | Rename the stages | [$295](/pricing/) | Meeting primes
 monday CRM | monday.com | Not listed | On boards | [$60](https://mondaycrm.ai/pricing) | Proposal month
 ```
 
-![Monthly price for a growth team of five: monday CRM $60, HubSpot $100, Dynamics 365 $325, Salesforce $500, Omniscient $695](/assets/blog/best-crm-for-government-contractors/growth-team.svg)
+![Monthly price for a growth team of five: monday CRM $60, HubSpot $100, Omniscient $295, Dynamics 365 $325, Salesforce $500](/assets/blog/best-crm-for-government-contractors/growth-team.svg)
 
-The chart uses Omniscient's Pro plan, which includes call notes. The Email plan is $195 for five.
+Omniscient has one plan, so its $295 includes call notes and every other feature. Dynamics 365 is shown on Sales Professional, and Salesforce on Pro Suite.
 
 ### 1. Unanet
 
@@ -273,7 +273,7 @@ You can also search LinkedIn yourself and save people from the results, up to 10
 
 ![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Choose the people you want and save them together")
 
-On Pro, Omniscient [writes up your calls](/product/meetings/) and lists the next steps. If a prime needs a second supplier nine months from now, you can [ask Otto](/product/ask-ai/) what they told you in the spring.
+Omniscient also [writes up your calls](/product/meetings/) and lists the next steps. If a prime needs a second supplier nine months from now, you can [ask Otto](/product/ask-ai/) what they told you in the spring.
 
 ![Notes and next steps after a call, in Omniscient](/assets/blog/product/call-notes.webp "What was learned on the call, and who does what next")
 
@@ -301,16 +301,16 @@ Here are Omniscient's main features:
 
 - **Finds partnership contacts:** You can list the right people at 30 primes without researching each one.
 - **Consistent follow-up:** Messages go out on schedule, which helps when your team is busy with a proposal.
-- **Useful long-term memory:** On Pro, answers about past conversations show the email or call they came from.
+- **Useful long-term memory:** Answers about past conversations show the email or call they came from.
 
 **Cons**
 
 - **No bid search:** It doesn't find opportunities or read solicitations.
 - **No government compliance features:** Keep CUI out of it.
-- **Call notes need Pro:** That's $100 more per seat than Email.
+- **A higher price than HubSpot Starter:** Five people pay $295 a month, compared with $100, and there's no cheaper plan if you only need a pipeline.
 - **General sales stages:** You'll rename them for capture work, as with HubSpot.
 
-Omniscient fits small contractors who win work through partners. Five people pay $195 a month on Email or $695 on Pro. If you write large proposals every month, Unanet should come first.
+Omniscient fits small contractors who win work through partners. Five people pay $295 a month, which is a little less than Dynamics 365 Sales Professional. If you write large proposals every month, Unanet should come first.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-government-contractors&start=crm

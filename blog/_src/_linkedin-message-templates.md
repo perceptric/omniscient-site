@@ -330,7 +330,7 @@ If Priya says "ask me in September", you need a way to remember it. Calendar rem
 
 [Omniscient](/) is an agentic CRM for B2B teams where you can put a LinkedIn message [in a sequence next to your emails](/product/outreach/). You write the words yourself, since Omniscient doesn't write LinkedIn messages. On the day, the message can appear in your To do for you to send on LinkedIn, and the follow-ups stop when somebody replies.
 
-It can also send the connection request or message from your own LinkedIn account. [Each seat](/pricing/) includes one LinkedIn account, at $59 a month, billed yearly. It starts slowly and keeps a steady daily pace. LinkedIn's rule on automation applies here too, so consider that before you turn it on.
+It can also send the connection request or message from your own LinkedIn account. Each seat is [$59 a month](/pricing/), billed yearly, and includes one LinkedIn account. It starts slowly and keeps a steady daily pace. LinkedIn's rule on automation applies here too, so consider that before you turn it on.
 
 ![A sequence in Omniscient that waits, checks for a reply and then goes on to the next step](/assets/blog/product/workflow.webp "A sequence that waits, checks for a reply and then moves to the next step")
 

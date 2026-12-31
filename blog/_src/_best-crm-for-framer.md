@@ -56,13 +56,13 @@ This table shows how each CRM connects to Framer and what two founders would pay
 Tool | Domain | How it connects to Framer | Two people a month | Best for
 Attio | attio.com | Webhook | [$0](https://attio.com/pricing) | Most startups
 HubSpot | hubspot.com | Plugin by Framer | [$0](https://www.hubspot.com/products/sales) | The quickest setup
-Omniscient | tryomniscient.com | Webhook to its API | [$78](/pricing/) | Finding the right customers
+Omniscient | tryomniscient.com | Webhook to its API | [$118](/pricing/) | Finding the right customers
 folk | folk.app | Webhook, on Premium | [$96](https://www.folk.app/pricing) | Personal emails
 Nutshell | nutshell.com | Its own form | [$26](https://www.nutshell.com/pricing) | Demo requests
 Twenty | twenty.com | Webhook to its API | [$18](https://twenty.com/pricing) | Teams with a developer
 ```
 
-![Monthly price for two people: Attio $0, HubSpot $0, Twenty $18, Nutshell $26, Omniscient $78, folk $96](/assets/blog/best-crm-for-framer/two-founders.svg)
+![Monthly price for two people: Attio $0, HubSpot $0, Twenty $18, Nutshell $26, folk $96, Omniscient $118](/assets/blog/best-crm-for-framer/two-founders.svg)
 
 ### 1. Attio
 
@@ -158,7 +158,7 @@ You can also check people one at a time. When you save someone from LinkedIn wit
 
 ![A person saved from LinkedIn in the Omniscient side panel, with a fit score and the reasons behind it](/assets/blog/product/extension-fit-score.webp "How well this person fits, and what the score is based on")
 
-There's no Framer plugin. Your form's webhook can reach Omniscient's [API](/developers/), which every plan includes, but you may need a developer or a tool like Make to connect the two.
+There's no Framer plugin. Your form's webhook can reach Omniscient's [API](/developers/), which comes with every seat, but you may need a developer or a tool like Make to connect the two.
 
 Here are Omniscient's main features:
 
@@ -182,7 +182,7 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Finds buyers beyond your waitlist:** You [describe your customer](/product/find-leads/) and get people with verified work emails, on the first plan.
+- **Finds buyers beyond your waitlist:** You [describe your customer](/product/find-leads/) and get people with verified work emails.
 - **Outreach in the same place:** The first email, the follow-ups and the replies are all handled in the CRM.
 - **Fit scores with reasons:** You can see who to contact first and why.
 - **Unlimited emails:** You send from your own mailboxes and don't pay per message.
@@ -191,8 +191,8 @@ Here are Omniscient's main features:
 
 - **No Framer plugin:** Connecting your form takes more work than it does with HubSpot.
 - **No newsletters:** You'll need another tool to send updates to your whole waitlist.
-- **No free plan:** There's a 14-day trial, and then two founders pay $78 a month.
-- **Call notes cost more:** Notes and deal updates from calls are on Pro, at $139 a seat billed yearly.
+- **The highest price here for two people:** There's a 14-day trial, and then two founders pay $118 a month.
+- **No free or cheaper plan:** If you only need a place to keep your signups, Attio or HubSpot does that for free.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-framer&start=crm

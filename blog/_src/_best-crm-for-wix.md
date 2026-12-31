@@ -57,10 +57,10 @@ Zoho CRM | zoho.com | Zapier | [$0, or $42 on Standard](https://www.zoho.com/crm
 monday CRM | monday.com | Zapier | [$36](https://mondaycrm.ai/pricing) | Requests and jobs together
 HubSpot | hubspot.com | Zapier | [$60](https://www.hubspot.com/products/sales) | Letting people book a visit
 Streak | streak.com | Gmail | [$147](https://www.streak.com/pricing) | Teams that work in Gmail
-Omniscient | tryomniscient.com | API | [$39 for one](/pricing/) | Finding schools and hotels
+Omniscient | tryomniscient.com | API | [$59 for one](/pricing/) | Finding schools and hotels
 ```
 
-![Monthly price for three people: Zoho CRM $0, Freshsales $27, monday CRM $36, Omniscient for one $39, Less Annoying CRM $45, HubSpot $60, Streak $147](/assets/blog/best-crm-for-wix/three-people.svg)
+![Monthly price for three people: Zoho CRM $0, Freshsales $27, monday CRM $36, Less Annoying CRM $45, Omniscient for one $59, HubSpot $60, Streak $147](/assets/blog/best-crm-for-wix/three-people.svg)
 
 Omniscient is counted with one seat, since only one person would need to look for new business.
 
@@ -274,7 +274,7 @@ Here are Streak's main features:
 
 **Cons**
 
-- **The highest price here for three people:** Pro comes to $147 a month.
+- **A high price for three people:** Pro comes to $147 a month.
 - **Zapier needs the $69 plan:** Everyone on the team has to be on the same plan, so you'd pay it three times.
 - **Gmail only:** It won't work if anyone uses another email service.
 
@@ -323,19 +323,19 @@ Here are Omniscient's main features:
 
 - **You choose who to approach:** You can [search for the kind of customer you want](/product/find-leads/) by location, type and size.
 - **Help with the first email:** Otto writes a draft, which is useful if you've never contacted businesses before.
-- **Small to start with:** One person can run it on the lowest plan.
+- **One seat is enough:** One person can run it for the whole team, and that seat has every feature.
 
 **Cons**
 
 - **It can't find private homes:** The search covers people at companies.
 - **No ready link to Wix forms:** You'd need a developer, or you'd type requests in.
-- **No free plan:** There's a 14-day trial, and then it's $39 a month.
+- **No free or cheaper plan:** There's a 14-day trial, and then one seat is $59 a month, more than three people pay for Less Annoying CRM.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-wix&start=crm
 ```
 
-Omniscient is a good addition when you want steady work from schools, hotels or offices. One seat costs $39 a month on Email. If home visits already keep your team busy, you don't need it, and Less Annoying CRM will serve you better.
+Omniscient is a good addition when you want steady work from schools, hotels or offices. One seat costs $59 a month. If home visits already keep your team busy, you don't need it, and Less Annoying CRM will serve you better.
 
 ## How to turn a Wix form into a booked job
 

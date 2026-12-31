@@ -93,12 +93,6 @@
       "evidence": "docs/blog-prices.md"
     },
     {
-      "id": "omniscient-new-plans",
-      "claim": "Omniscient's one plan, $59 a seat a month billed yearly, includes call notes and deal updates",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md, as of 2026-12-31"
-    },
-    {
       "id": "features-hubspot",
       "claim": "Feature list: Contact management: up to 1,000 contacts with their full history; Deal pipeline: see your sales on a board; Tasks and activities: keep your to-dos next to your customers; Reporting dashboard: see how sales are going; Email tracking: find out when someone opens your email; Email templates: reuse your best emails; Forms and chatbot builder: collect leads from your website; Shared inbox and ticketing: keep customer questions in one place; Breeze: an AI assistant that researches companies and sums up records; Mobile app: for iPhone and Android; Over 2,000 app connections: through the HubSpot marketplace",
       "status": "supported",
@@ -166,9 +160,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "One plan, Omniscient: $59 a seat a month billed yearly or $71 billed monthly, with every feature; per seat 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; extra contacts $0.04, AI credits $0.01, LinkedIn accounts $25 a month each; contacts and credits shared by the team, unused ones stay; unlimited outreach emails and mailboxes; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API, call notes, briefs, follow-up drafts, deal updates, Ask Otto, forecast, deal reviews, skills and website visitors all included; every person needs a seat; roles, SSO, SCIM and audit logs included; about 100 apps; 14-day trial of everything with 300 verified contacts and 1,000 AI credits, no card, no free plan; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
+      "claim": "Feature list: each Omniscient seat has 500 verified contacts a month, 2 AI agents that look for leads and 1 LinkedIn account; about 100 apps; every feature in the list, including call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors, is in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md, as of 2026-12-31"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -199,6 +193,18 @@
       "claim": "Zoho CRM Standard: 3 x 14 = $42 and 4 x 14 = $56; Bigin Express: 2 x 7 = $14 and 4 x 7 = $28",
       "status": "math",
       "evidence": "docs/blog-prices.md (https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December) and https://www.bigin.com/pricing.html (read December 30, 2026)"
+    },
+    {
+      "id": "omniscient-totals",
+      "claim": "Omniscient team totals and comparisons on yearly billing: 4 x $59 = $236, more than $196, the highest total in the chart",
+      "status": "math",
+      "evidence": "$59 a seat from https://tryomniscient.com/pricing/, read December 31, 2026; the other prices are in this log"
+    },
+    {
+      "id": "omniscient-new-plans",
+      "claim": "Omniscient's one plan, $59 a seat a month billed yearly, includes call notes and deal updates",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md, as of 2026-12-31"
     }
   ]
 }

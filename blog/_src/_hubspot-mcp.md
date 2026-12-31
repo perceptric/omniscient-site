@@ -133,7 +133,7 @@ Close | close.com | A CRM with calling built in | [$9 a month for one user, bill
 
 ### 1. Omniscient
 
-[Omniscient](/) is an agentic CRM for B2B teams. It finds leads, sends outreach from your own mailbox and keeps deals current. Its [MCP server](/product/mcp/) is on every plan and works with Claude, ChatGPT and Cursor. You can make the connection read only, which is a simple way to begin.
+[Omniscient](/) is an agentic CRM for B2B teams. It finds leads, sends outreach from your own mailbox and keeps deals current. Its [MCP server](/product/mcp/) comes with every seat and works with Claude, ChatGPT and Cursor. You can make the connection read only, which is a simple way to begin.
 
 It saves each email and meeting on the right record and keeps the customer's words behind each fact, so an AI app can quote what a customer said:
 
@@ -157,17 +157,17 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **MCP on the lowest plan:** The server is included from $39 per seat a month, billed yearly.
+- **MCP and call notes in one plan:** Both are included at $59 per seat a month, billed yearly, so your AI app can use what was said on calls too.
 - **Leads and outreach included:** You can find buyers and email them without adding another tool.
 - **Import from HubSpot:** You can bring your existing records with you.
 
 **Cons**
 
 - **No marketing or support tools:** It has no bulk marketing email, no landing pages and no help desk, so it can't replace all of HubSpot.
-- **Call notes start on Pro:** That plan is $139 per seat a month, billed yearly.
+- **Costs more than a basic CRM:** Five people pay $295 a month, compared with $180 on Attio Plus or $175 on Close Essentials.
 - **No free plan:** There's a 14-day trial, while HubSpot lets two people use its CRM for free.
 
-Choose Omniscient if sales is your main use for a CRM and you want lead finding in the same place. Stay with HubSpot if marketing emails or tickets run your business. For five people, seats cost $195 a month on Email or $695 on Pro, billed yearly.
+Choose Omniscient if sales is your main use for a CRM and you want lead finding in the same place. Stay with HubSpot if marketing emails or tickets run your business. For five people, seats cost $295 a month, billed yearly. That's less than Attio Pro, at $416.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=hubspot-mcp&start=crm

@@ -64,7 +64,7 @@ Apollo | apollo.io | Who | [$0](https://www.apollo.io/pricing) | Finding and ema
 Cognism | cognism.com | Who, and why now | [Ask for a quote](https://www.cognism.com/pricing) | Calling people in Europe
 LinkedIn Sales Navigator | sales.linkedin.com | Why now | [$119.99/month](https://business.linkedin.com/sell/sales-navigator/compare-plans) | Job changes
 Clay | clay.com | Why now | [$0](https://www.clay.com/pricing) | Custom research
-Omniscient | tryomniscient.com | Who, and what they said | [$59/seat/month](/pricing/), or $139 with call notes | Your own customer history
+Omniscient | tryomniscient.com | Who, and what they said | [$59/seat/month](/pricing/) | Your own customer history
 Gong | gong.io | What they said | [Ask for a quote](https://www.gong.io/pricing) | Managers of big teams
 Lusha | lusha.com | Who | [$0](https://www.lusha.com/pricing/) | Quick phone numbers
 ```
@@ -253,17 +253,17 @@ Clay suits a team with someone who enjoys working with data. Expect to pay $185 
 ### 6. Omniscient
 
 - **Best for:** Small B2B teams that want new leads and their full customer history in one CRM
-- **Pricing:** From $39 per seat a month, billed yearly. Call notes and answers are on Pro, at $139
+- **Pricing:** $59 per seat a month, billed yearly, or $71 billed monthly. There's one plan, with call notes and answers included
 
 [Omniscient](/) is an agentic CRM for B2B teams, which means an AI agent does part of the sales work. Its job is wider than that of the data tools on this list. It covers the whole sale, from finding a buyer to closing the deal, and keeps every email and meeting on the right record.
 
-For contact data, you describe the people you want in a sentence and its agent, Otto, [finds them](/product/find-leads/) with verified work emails. That works on every plan.
+For contact data, you describe the people you want in a sentence and its agent, Otto, [finds them](/product/find-leads/) with verified work emails. Each seat comes with 500 verified contacts a month.
 
-Its history of your own conversations is where it differs most. If a buyer said in October that the new factory opens in spring and that long contracts are a problem, no outside database will have that. Omniscient keeps your synced emails on that buyer's record on every plan. On Pro, it also takes facts like these from your calls and emails and saves them on the deal, each with the sentence it came from:
+Its history of your own conversations is where it differs most. If a buyer said in October that the new factory opens in spring and that long contracts are a problem, no outside database will have that. Omniscient keeps your synced emails on that buyer's record. It also takes facts like these from your calls and emails and saves them on the deal, each with the sentence it came from:
 
 ![Facts about a deal in Omniscient, each with its quote](/assets/blog/product/facts-with-quotes.webp "What a customer said, and the words they used")
 
-Before the next call, Pro also lets you [ask Otto](/product/ask-ai/) what the buyer was worried about and get an answer from your own history with them.
+Before the next call, you can [ask Otto](/product/ask-ai/) what the buyer was worried about and get an answer from your own history with them.
 
 The Chrome extension brings the same record into your browser. On a company's website, it shows the people you know there and any open deals:
 
@@ -291,18 +291,18 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Answers from your own history:** Otto uses what was said in emails and calls, and shows the quote behind each fact, on Pro.
-- **Lead lists on every plan:** Finding people and emailing them starts at $39 a seat.
+- **Answers from your own history:** Otto uses what was said in emails and calls, and shows the quote behind each fact.
+- **Leads and call notes in one price:** Both come with the $59 seat. On Apollo, AI call notes start on Professional, at $79.
 - **No separate CRM to sync:** New contacts are saved in the same place you manage your deals.
 
 **Cons**
 
 - **More than a data tool:** If you're happy with your current CRM, you'd be buying a second one.
-- **Call notes cost more:** Notes and Ask Otto need Pro, at $100 more per seat than Email.
+- **No cheaper plan for contact data alone:** Apollo starts at $49 a seat and Lusha at $37.45, so they cost less if a list is all you need.
 - **No free plan:** You get a 14-day trial, and then you'll need a paid seat.
 - **Shorter track record:** It's newer than ZoomInfo or Gong, so test it on real deals first.
 
-Choose Omniscient if your team sells by email and meetings and wants leads and customer history together. Five people pay $195 a month on Email or $695 on Pro, billed yearly. For intent data, ZoomInfo is the better option, and teams that depend on European mobile numbers should speak to Cognism first.
+Choose Omniscient if your team sells by email and meetings and wants leads and customer history together. Five people pay $295 a month, billed yearly, compared with $245 on Apollo Basic. For intent data, ZoomInfo is the better option, and teams that depend on European mobile numbers should speak to Cognism first.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-intelligence-tools&start=crm

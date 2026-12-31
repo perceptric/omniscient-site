@@ -171,7 +171,7 @@ What do you want most from it?
 
 [Omniscient](/) is an agentic CRM for B2B teams that covers lead finding, outreach and deals. To connect it, you paste one address into [Claude, ChatGPT or Cursor](/product/mcp/). An owner or admin approves it and picks read only, or read and write. The tools are search, open a record, list, update and add a note.
 
-It saves your emails and meetings on the right record automatically, which gives an AI app more to work with. On Pro, it also suggests the next step after a call, and you can ask Otto, its built-in agent, questions without leaving the CRM.
+It saves your emails and meetings on the right record automatically, which gives an AI app more to work with. It also suggests the next step after a call, and you can ask Otto, its built-in agent, questions without leaving the CRM.
 
 ![Otto in Omniscient answering which deals need attention this week, with three deals, the reason for each, and a change waiting for a click on Confirm](/assets/blog/product/otto-deals-this-week.webp "The same kind of question in Omniscient, asked to Otto, its built-in agent")
 
@@ -194,16 +194,16 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Quick to connect:** One address and one approval are enough, with no consumer keys to share.
-- **MCP on every plan:** It's included from $39 per seat a month, billed yearly.
+- **MCP in every seat:** It's part of the one plan, at $59 per seat a month billed yearly, along with call notes and deal updates.
 - **Less logging by hand:** Emails and meetings reach the record without a rep entering them.
 
 **Cons**
 
 - **Less depth than Salesforce:** It has no quoting, order management or B2B store.
-- **Call notes and deal updates need Pro:** That's $139 per seat a month, billed yearly.
+- **No free or cheaper plan:** HubSpot and Attio let a very small team connect an AI app for free, while Omniscient has a 14-day trial and then a paid seat for each person.
 - **A shorter track record:** It's a newer product, which may matter if your company has strict buying rules.
 
-Choose Omniscient if you're a smaller B2B team that wants one CRM for finding leads and closing deals. Stay with Salesforce if you rely on complex quoting or many departments share the system. For eight people, seats cost $312 a month on Email or $1,112 on Pro, billed yearly.
+Choose Omniscient if you're a smaller B2B team that wants one CRM for finding leads and closing deals. Stay with Salesforce if you rely on complex quoting or many departments share the system. For eight people, seats cost $472 a month, billed yearly.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=salesforce-mcp&start=crm

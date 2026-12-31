@@ -121,7 +121,7 @@ Salesforce | salesforce.com | A large CRM with Agentforce agents for every depar
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want one agent to help at every step of the sale
-- **Pricing:** Per seat a month, billed yearly, Email is [$39](/pricing/), Multichannel is $79 and Pro is $139. Enterprise has a custom price
+- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with every feature, or $71 billed monthly
 
 [Omniscient](/) is an agentic CRM with one built-in agent, Otto. Instead of buying a separate agent for each job, you choose a skill: find leads, research an account, prep a meeting, wrap up a call or review the pipeline.
 
@@ -129,9 +129,9 @@ You can also [write your own skill](/product/skills/) in plain words, much like 
 
 ![The skills library in Omniscient, with cards for finding leads, researching an account and drafting an email](/assets/blog/product/skills.webp "Each skill is one job with fixed steps")
 
-Prospecting agents work separately, looking for new leads that match your description. You get one per seat, or two on Pro. Workflows can then send emails and follow-ups on their own.
+Prospecting agents work separately, looking for new leads that match your description. You get two with each seat. Workflows can then send emails and follow-ups on their own.
 
-On Pro, Otto also reads your calls and emails and suggests changes to a deal. Each suggestion shows the sentence it came from, so a rep can check it quickly.
+Otto also reads your calls and emails and suggests changes to a deal. Each suggestion shows the sentence it came from, so a rep can check it quickly.
 
 You can add people from LinkedIn as well. The Chrome extension saves someone, looks up their work email and adds them to a workflow:
 
@@ -161,17 +161,18 @@ Here are Omniscient's main features:
 
 - **One agent for many jobs:** Skills, answers and deal updates all come from Otto, so there's one place to set the rules.
 - **Suggestions show their source:** You see the quote behind a new amount or date, which makes a wrong one easy to spot.
-- **Prospecting on every plan:** Lead lists and an agent that keeps looking for new people start at $39 a seat.
+- **Prospecting in every seat:** Lead lists and two agents that keep looking for new people are included. On Day AI, finding new companies takes the $800 Super agent.
 - **Your own skills:** You can write down how your best rep does a job, and the whole team can use it.
 
 **Cons**
 
-- **The deal and call agents are on Pro:** Skills, asking Otto and deal updates start at $139 a seat, $100 more than Email.
+- **A higher price to start:** Five people pay $295 a month, compared with $100 on HubSpot Starter or $180 on Attio Plus, and there's no cheaper plan.
+- **Heavy use can cost extra:** Each seat includes 1,000 AI credits a month. A deep answer from Otto takes 20 and an AI step in a workflow takes 10, and extra credits are 1 cent each.
 - **No phone calls:** It doesn't dial or answer, so phone teams will want Close.
 - **No website support agent:** For chat with visitors and support questions, HubSpot is the better choice.
 - **Shorter track record:** It's newer than HubSpot and Salesforce, so use the 14-day trial on real deals.
 
-Choose Omniscient if you sell to other businesses by email and meetings, and you want agents for both prospecting and deals. Five people pay $195 a month on Email, or $695 on Pro.
+Choose Omniscient if you sell to other businesses by email and meetings, and you want agents for both prospecting and deals. Five people pay $295 a month, with call notes included. That's less than the $416 they'd pay for Attio Pro, the plan where Attio adds call recording.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-ai-agents&start=crm

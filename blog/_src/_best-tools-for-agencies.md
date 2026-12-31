@@ -36,7 +36,7 @@ spark | Repeated writing and admin | Claude, ChatGPT, Zapier | [= Routine work]
 ### 1. Omniscient
 
 - **Best for:** Agencies that need a steady flow of new business clients
-- **Pricing:** [From $39 per seat a month](/pricing/), billed yearly, with 750 verified contacts. Multichannel is $79, Pro is $139 and Enterprise is a custom price
+- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with every feature and 500 verified contacts a month
 
 [Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. For agencies, it helps with a common cycle. When projects are busy, nobody has time to look for clients, and when a big project ends, there's a gap. Omniscient keeps the search going while the team is working.
 
@@ -72,20 +72,20 @@ Here are Omniscient's main features:
 
 - **Finds clients during busy months:** [Prospecting](/product/prospecting/) continues in the background, so your pipeline doesn't depend on spare time.
 - **Keeps every conversation:** [Past emails and meetings](/product/omniscience/) stay with the client, which helps when someone returns months later.
-- **Contacts are included:** Each seat has 750 verified contacts a month on the first plan.
+- **Contacts are included:** Each seat has 500 verified contacts a month, and the team shares them.
 
 **Cons**
 
 - **No project management:** You'll need another tool to plan and deliver the work.
-- **No free plan:** You can try Pro for 14 days with 300 verified contacts and no card, then you'll need a paid seat.
+- **No free plan:** You can try every feature for 14 days with 300 verified contacts and no card, then you'll need a paid seat.
 - **For business clients:** If your clients are consumers, the lead lists won't help.
-- **Call notes start on Pro:** Agencies that want meeting notes in the CRM pay $139 a seat, which includes 1,500 contacts.
+- **A higher price than Apollo Basic:** A seat costs $59, compared with $49, and there's no cheaper plan if you only want a list of prospects.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-tools-for-agencies&start=crm
 ```
 
-Choose Omniscient if winning clients is what holds your agency back. Two people pay $78 a month on Email, or $158 on Multichannel with 1,000 contacts each and LinkedIn steps. If most of your work comes from referrals and you only need to organize it, Copper is simpler.
+Choose Omniscient if winning clients is what holds your agency back. Two people pay $118 a month, with 1,000 contacts between them, LinkedIn steps and call notes included. If most of your work comes from referrals and you only need to organize it, Copper is simpler.
 
 ### 2. Apollo
 
@@ -482,7 +482,7 @@ Zapier is worth adding once your main tools are settled. Client setup needs seve
 
 ```tools
 Tool | Domain | Main job | Starts at | Best for
-Omniscient | tryomniscient.com | Finding clients | $39 | A steady pipeline
+Omniscient | tryomniscient.com | Finding clients | $59 | A steady pipeline
 Apollo | apollo.io | Prospect lists | $0 | Wide markets
 Calendly | calendly.com | Booking calls | $0 | First meetings
 Copper | copper.com | Client contacts | $23 | Google Workspace agencies
@@ -505,15 +505,15 @@ Say your agency has eight people: two who sell and six who deliver the work. The
 kind: table
 # An example setup for eight people
 Tool | Who uses it | A month
-Omniscient Email | Two people who sell | $78
+Omniscient | Two people who sell | $118
 Slack Pro | All eight | $58
 Notion Plus | All eight | $80
 Calendly | One person, on Free | $0
 Claude Pro | Three people who write | $60
-Total | | [= $276]
+Total | | [= $316]
 ```
 
-That's about $35 per person a month. Omniscient, Slack and Notion are priced with yearly billing, and Claude is billed monthly.
+That's about $40 per person a month. Omniscient, Slack and Notion are priced with yearly billing, and Claude is billed monthly.
 
 Projects can live in Notion at first. When deadlines start to clash, add a dedicated board such as monday, and you'll know exactly what you need from it.
 
@@ -549,7 +549,7 @@ Q: What is the best CRM for an agency?
 A: Omniscient is a good choice if you need new business clients. Copper suits agencies that want their contacts inside Gmail, and HighLevel is better if you want to resell software to your own clients.
 
 Q: How much should an agency spend on software?
-A: The example setup for eight people comes to about $276 a month, or roughly $35 each. If you pay far more, look for tools that do the same job.
+A: The example setup for eight people comes to about $316 a month, or roughly $40 each. If you pay far more, look for tools that do the same job.
 
 Q: Do agencies need separate tools for sales and projects?
 A: Often, yes. Sales tools keep track of people and conversations, and project tools keep track of tasks and dates. monday CRM covers both if you'd rather have one place.

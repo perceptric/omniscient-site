@@ -36,7 +36,7 @@ Capsule Growth costs $36 a person billed yearly, or $180 a month for five. That 
 
 If you only upgraded for email sync, you can pay much less. This is what five people would pay for a plan that logs emails automatically:
 
-![Monthly cost for five people on a plan with automatic email logging: Nutshell $65, Less Annoying CRM $75, monday CRM $85, Salesflare $145, Nimble $149.50, Capsule $180, Omniscient $195](email-sync.svg "Billed yearly, December 2026. Less Annoying CRM has one monthly price")
+![Monthly cost for five people on a plan with automatic email logging: Nutshell $65, Less Annoying CRM $75, monday CRM $85, Salesflare $145, Nimble $149.50, Capsule $180, Omniscient $295](email-sync.svg "Billed yearly, December 2026. Less Annoying CRM has one monthly price")
 
 ```graphic
 kind: cols
@@ -73,13 +73,13 @@ Nimble | nimble.com | A contact manager for Google and Microsoft | [$29.90 per s
 ### 1. Omniscient
 
 - **Best for:** B2B companies that want to reach buyers they don't know yet
-- **Pricing:** Email is $39 per seat a month, Multichannel is $79 and Pro is $139, all billed yearly. Enterprise has a custom price. There's a 14-day trial with no card
+- **Pricing:** $59 per seat a month, billed yearly, with every feature. There's a 14-day trial with no card
 
 [Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. Its work starts before the first conversation. Capsule keeps your existing customers organized, and Omniscient adds a way to find the next ones.
 
 The playground company could ask for "facilities managers at school districts in Oregon that have more than ten schools". Otto, the built-in agent, [returns a list](/product/find-leads/) with verified work emails and drafts messages that go out from your own mailbox. Replies and meetings are then saved on the right record.
 
-On Pro, you also get a brief before each call with what was discussed last time:
+You also get a brief before each call with what was discussed last time:
 
 ![A short brief on a deal in Omniscient](/assets/blog/product/deal-brief.webp "The state of a deal in Omniscient, ready before the next call")
 
@@ -109,18 +109,17 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Lead finding built in:** Each seat includes 750 verified contacts a month, so you can build a list for a new region yourself.
-- **Email sync on the first plan:** It also brings in up to a year of past emails, which gives your team context from day one.
+- **Lead finding built in:** Each seat includes 500 verified contacts a month, so you can build a list for a new region yourself.
+- **Email sync included:** It also brings in up to a year of past emails, which gives your team context from day one.
 - **Outreach from the same record:** Follow-ups stop when someone replies, and the conversation stays on the contact.
 
 **Cons**
 
 - **No project boards:** You'd need another tool to manage the work after a deal is won.
 - **No newsletters:** It isn't designed for bulk marketing email.
-- **Slightly higher price:** Five seats cost $195 a month, against $180 on Capsule Growth.
-- **Call notes are on Pro:** That plan is $139 a seat.
+- **A much higher price than Capsule:** Five seats cost $295 a month, against $180 on Capsule Growth, and there's no cheaper plan.
 
-Choose Omniscient if you've already sold to most of the customers you know. If your sales are steady and delivery is the bigger challenge, Capsule or monday CRM will help more.
+Choose Omniscient if you've already sold to most of the customers you know. The extra $115 a month for five people makes sense when you'll use it to find new ones. If your sales are steady and delivery is the bigger challenge, Capsule or monday CRM will help more.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=capsule-crm-alternatives&start=crm

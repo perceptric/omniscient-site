@@ -44,7 +44,7 @@ To compare them, take a translation agency that sells to medical device makers. 
 
 On Mailshake, that's Email Outreach at $49 plus one extra mailbox at $12, or **$61 a month** billed monthly. You can measure the others against that number:
 
-![Monthly bill for three reps and 600 new prospects: Instantly Growth $47, Mailshake $61, lemlist Email $69, Salesforge Growth $96, Omniscient Email $141, Apollo Basic $147, HubSpot Professional $300 plus onboarding, Close Growth $327](/assets/blog/mailshake-alternatives/three-reps.svg "Billed monthly, except Apollo, which shows its yearly price. A plus means setup fees or call minutes are extra")
+![Monthly bill for three reps and 600 new prospects: Instantly Growth $47, Mailshake $61, lemlist Email $69, Salesforge Growth $96, Apollo Basic $147, Omniscient $213, HubSpot Professional $300 plus onboarding, Close Growth $327](/assets/blog/mailshake-alternatives/three-reps.svg "Billed monthly, except Apollo, which shows its yearly price. A plus means setup fees or call minutes are extra")
 
 Mixmax and Outreach aren't in the chart. Mixmax's price depends on how many people each rep writes to, and Outreach only gives prices by quote.
 
@@ -203,17 +203,17 @@ Apollo is the strongest choice here for building lists. Three people pay $147 a 
 ### 5. Omniscient
 
 - **Best for:** B2B teams that want the leads, the outreach and the deals in one CRM
-- **Pricing:** Email is $47 per seat a month, or $39 billed yearly. Multichannel is $95, or $79 billed yearly
+- **Pricing:** $71 per seat a month, or $59 billed yearly, with every feature
 
 [Omniscient](/product/outreach/) is an agentic CRM with outreach built in. You describe your buyer, get a list of people with work emails, and add them to a workflow. The emails go out from your own mailbox and stop when someone answers. Replies are sorted as Interested, Not interested or Out of office.
 
-The main difference from Mailshake is what happens next. The person who replied already has a record in the CRM, with the whole conversation on it, and their meetings and deals are added to the same place. On Pro, you can ask Otto, the built-in AI agent, what a buyer said months ago.
+The main difference from Mailshake is what happens next. The person who replied already has a record in the CRM, with the whole conversation on it, and their meetings and deals are added to the same place. You can also ask Otto, the built-in AI agent, what a buyer said months ago.
 
 The same type of workflow can also follow up later in the sale, for example after you send a quote:
 
 ![A workflow in Omniscient: a deal moves to Proposal, the workflow waits three days, checks for a reply, then alerts the owner or sends an email](/assets/blog/product/workflow.webp "A workflow that follows up after a proposal")
 
-With Multichannel, LinkedIn connection requests and messages can be sent from your own account, using words your team wrote. You can also keep those steps as reminders and send them by hand, which is the more careful option given LinkedIn's rules.
+LinkedIn connection requests and messages can be sent from your own account, using words your team wrote. You can also keep those steps as reminders and send them by hand, which is the more careful option given LinkedIn's rules.
 
 To add someone you find on LinkedIn, use the Chrome extension. It looks up their work email and can put them straight into a workflow:
 
@@ -242,14 +242,14 @@ Here are Omniscient's main features:
 **Pros**
 
 - **No handover between tools:** A reply, the meeting and the deal are all on one record.
-- **Contacts are included:** Email comes with 750 verified ones per seat each month.
-- **Unlimited outreach emails:** They're on every plan, within a safe daily limit for each mailbox.
+- **Contacts are included:** Each seat comes with 500 verified ones a month, so the agency's three reps would share 1,500.
+- **Unlimited outreach emails:** You can connect as many mailboxes as you like, and each one has a safe daily limit.
+- **LinkedIn in the same price:** One account is included with each seat, so three reps pay $213 a month, compared with $327 on lemlist's Multichannel plan.
 - **A trial without a card:** You have 14 days to test it.
 
 **Cons**
 
-- **Higher cost for a team:** Three people pay $141 a month on Email, billed monthly, compared with $61 at Mailshake.
-- **LinkedIn costs extra on Email:** It's $25 a month per account there, or included from Multichannel.
+- **Higher cost for a team:** Three people pay $213 a month, billed monthly, compared with $61 at Mailshake. There's no cheaper plan if you only want to send emails.
 - **LinkedIn risk:** Automatic sending carries the same account risk as it does with Salesforge and lemlist.
 - **No phone dialer:** Mailshake's Sales Engagement plan and Close both have one.
 

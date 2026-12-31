@@ -1,4 +1,4 @@
-[{"file":"three-sellers.svg","svgTitle":"What three sellers pay a month","desc":"Monthly cost for three people billed yearly: Twenty Pro $27, Notion Plus $30, Less Annoying CRM $45, monday CRM Standard $51, HubSpot Starter $60, folk Standard $72, Attio Plus $110, Omniscient Email $117, Streak Pro $147.","type":"bars","label":"Three sellers, per month","title":"The bill on the first plan that does the job","rows":[
+[{"file":"three-sellers.svg","svgTitle":"What three sellers pay a month","desc":"Monthly cost for three people billed yearly: Twenty Pro $27, Notion Plus $30, Less Annoying CRM $45, monday CRM Standard $51, HubSpot Starter $60, folk Standard $72, Attio Plus $110, Streak Pro $147, Omniscient $177.","type":"bars","label":"Three sellers, per month","title":"The bill on the first plan that does the job","rows":[
 {"label":"Twenty Pro","logo":"twenty.com","value":27,"display":"$27"},
 {"label":"Notion Plus","logo":"notion.com","value":30,"display":"$30"},
 {"label":"Less Annoying CRM","logo":"lessannoyingcrm.com","value":45,"display":"$45"},
@@ -6,5 +6,5 @@
 {"label":"HubSpot Starter","logo":"hubspot.com","value":60,"display":"$60"},
 {"label":"folk Standard","logo":"folk.app","value":72,"display":"$72"},
 {"label":"Attio Plus","logo":"attio.com","value":110,"display":"$110"},
-{"label":"Omniscient Email","logo":"tryomniscient.com","value":117,"display":"$117","hero":true},
-{"label":"Streak Pro","logo":"streak.com","value":147,"display":"$147"}]}]
+{"label":"Streak Pro","logo":"streak.com","value":147,"display":"$147"},
+{"label":"Omniscient","logo":"tryomniscient.com","value":177,"display":"$177","hero":true}]}]

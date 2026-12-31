@@ -64,10 +64,10 @@ Nutshell | nutshell.com | Order details | [$75](https://www.nutshell.com/pricing
 Pipedrive | pipedrive.com | With an add-on | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Lots of open quotes
 Copper | copper.com | Yes | [$177](https://www.copper.com/pricing) | Teams that work in Gmail
 Zoho CRM | zoho.com | Not listed | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | No budget
-Omniscient | tryomniscient.com | No | [$39 for one person](/pricing/) | Finding more customers
+Omniscient | tryomniscient.com | No | [$59 for one person](/pricing/) | Finding more customers
 ```
 
-![Monthly price for a team of three: Zoho CRM $0, Omniscient for one person $39, Capsule $54, HubSpot $60, Nutshell $75, Copper $177](/assets/blog/best-crm-for-xero/team-of-three.svg)
+![Monthly price for a team of three: Zoho CRM $0, Capsule $54, Omniscient for one person $59, HubSpot $60, Nutshell $75, Copper $177](/assets/blog/best-crm-for-xero/team-of-three.svg)
 
 Copper is shown on Professional, because that's the plan its Xero connection starts on.
 
@@ -337,16 +337,16 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Builds on your customer list:** You can turn a pattern in your best accounts into a list of similar businesses.
-- **Email and follow-ups are included:** Outreach is part of the first plan and stops when someone writes back.
-- **Finds old details quickly:** On Pro, you can [ask Otto](/product/ask-ai/) what a customer said about price.
+- **Email and follow-ups are included:** Outreach comes with every seat and stops when someone writes back.
+- **Finds old details quickly:** You can [ask Otto](/product/ask-ai/) what a customer said about price.
 
 **Cons**
 
 - **No Xero connection:** Your customers come in as a file, and you'd have to import again to refresh them.
 - **No invoices or payments:** Nobody can check a balance from the CRM.
-- **Call notes need Pro:** That plan is $139 a seat, and it's also where you can ask Otto questions.
+- **A higher price per person:** At $59, one seat costs more than three times Capsule's Starter, and there's no cheaper plan.
 
-Omniscient is a good choice if you need more business customers. It costs $39 a month for one person, and only the person who sells needs a seat. If late payers are the problem you want to solve, pick HubSpot or Capsule.
+Omniscient is a good choice if you need more business customers. It costs $59 a month for one person, which is close to what all three pay for HubSpot Starter. Only the person who sells needs a seat, and giving one to all three would cost $177. If late payers are the problem you want to solve, pick HubSpot or Capsule.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-xero&start=crm

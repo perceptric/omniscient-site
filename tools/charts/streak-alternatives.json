@@ -1,8 +1,8 @@
-[{"file":"six-people.svg","svgTitle":"What six people pay a month","desc":"Six people a month, billed yearly: Less Annoying CRM $90, NetHunt Basic $144, Salesflare Growth $174, Attio Plus $215, Omniscient Email $234, Streak Pro $294, Copper Professional $354.","type":"bars","label":"Team of 6","title":"A month, billed yearly","rows":[
+[{"file":"six-people.svg","svgTitle":"What six people pay a month","desc":"Six people a month, billed yearly: Less Annoying CRM $90, NetHunt Basic $144, Salesflare Growth $174, Attio Plus $215, Streak Pro $294, Copper Professional $354, Omniscient $354.","type":"bars","label":"Team of 6","title":"A month, billed yearly","rows":[
 {"label":"Less Annoying CRM","logo":"lessannoyingcrm.com","value":90,"display":"$90","group":1},
 {"label":"NetHunt Basic","logo":"nethunt.com","value":144,"display":"$144","group":1},
 {"label":"Salesflare Growth","logo":"salesflare.com","value":174,"display":"$174","group":1},
 {"label":"Attio Plus","logo":"attio.com","value":215,"display":"$215","group":1},
-{"label":"Omniscient Email","logo":"tryomniscient.com","value":234,"display":"$234","hero":true,"group":1},
 {"label":"Streak Pro","logo":"streak.com","value":294,"display":"$294","group":1},
-{"label":"Copper Professional","logo":"copper.com","value":354,"display":"$354","group":1}],"foot":"Less Annoying CRM has one monthly price"}]
+{"label":"Copper Professional","logo":"copper.com","value":354,"display":"$354","group":1},
+{"label":"Omniscient","logo":"tryomniscient.com","value":354,"display":"$354","hero":true,"group":1}],"foot":"Less Annoying CRM has one monthly price"}]

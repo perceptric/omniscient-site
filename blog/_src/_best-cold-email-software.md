@@ -51,11 +51,11 @@ Mailshake | mailshake.com | 50 credits | $49 | Email and phone
 lemlist | lemlist.com | Yes, with credits | $55 | Personalized emails
 Mixmax | mixmax.com | No | $87 | Short lists in Gmail
 Salesforge | salesforge.ai | Separate product | $96 | Several languages
-Omniscient | tryomniscient.com | 750 a person | $117 | Replies kept in a CRM
 Apollo | apollo.io | Yes, with credits | $147 | Finding contacts
+Omniscient | tryomniscient.com | 500 a person | $177 | Replies kept in a CRM
 ```
 
-![Three people a month: Woodpecker $29, Instantly $47, Mailshake $49, lemlist $55, Mixmax $87, Salesforge $96, Omniscient $117, Apollo $147](/assets/blog/best-cold-email-software/three-people.svg)
+![Three people a month: Woodpecker $29, Instantly $47, Mailshake $49, lemlist $55, Mixmax $87, Salesforge $96, Apollo $147, Omniscient $177](/assets/blog/best-cold-email-software/three-people.svg)
 
 ### 1. Instantly
 
@@ -250,7 +250,7 @@ Here are Apollo's main features:
 
 **Cons**
 
-- **Every seat is charged:** At $147 a month for three, Basic is the highest price in the table above.
+- **Every seat is charged:** Basic is $147 a month for three, and only Omniscient costs more in the table above.
 - **One plan for everyone:** If one rep needs Professional, the whole team moves up.
 - **Credits expire:** Anything you don't use in a billing cycle is lost.
 
@@ -292,7 +292,7 @@ Mixmax is a good match for account managers and founders who write to a few peop
 ### 8. Omniscient
 
 - **Best for:** Teams that want outreach and replies in the same CRM
-- **Pricing:** Per seat and billed yearly, Email is [$39 a month](/pricing/) with 750 verified contacts, Multichannel is $79 with 1,000 and Pro is $139 with 1,500. Enterprise is a custom price
+- **Pricing:** [$59 per seat a month](/pricing/) billed yearly, or $71 billed monthly. There's one plan, with 500 verified contacts a month and one LinkedIn account in each seat
 
 [Omniscient](/) is an agentic CRM with cold email included. You describe who you want to reach, and Otto, its AI agent, finds them with verified work emails and writes the messages. They go out from your own mailbox.
 
@@ -330,16 +330,15 @@ Here are Omniscient's main features:
 
 - **[Finding, writing and following up together](/product/outreach/):** You don't need a separate database and sending tool.
 - **No copying into a CRM:** Replies are already on the customer's record.
-- **Contacts are in the price:** Three seats share 2,250 verified contacts a month.
+- **Contacts are in the price:** Three seats share 1,500 verified contacts a month.
 
 **Cons**
 
-- **Each person pays:** Larger teams will find volume-based tools cheaper.
+- **The highest price in the table:** Each person pays, so three people cost $177 a month. If you already have a list and a CRM, a volume-based tool is much cheaper.
 - **A daily limit per mailbox:** It protects your address, and it rules out very large campaigns.
-- **LinkedIn costs more:** Automatic messages come with Multichannel, at $79 a seat, or as a $25 add-on per account on Email.
 - **No phone dialer:** For calls, look at Mailshake.
 
-Omniscient makes sense for a small team that sends focused campaigns and wants to manage the deals that follow. Three people pay $117 a month on Email, and there's a 14-day trial of Pro with 300 verified contacts and no card. If you plan to send 100,000 emails a month, Instantly is the better tool.
+Omniscient makes sense for a small team that sends focused campaigns and wants to manage the deals that follow. Three people pay $177 a month, and there's a 14-day trial of every feature with 300 verified contacts and no card. If you plan to send 100,000 emails a month, Instantly is the better tool.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-cold-email-software&start=crm

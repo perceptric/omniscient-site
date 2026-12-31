@@ -1,7 +1,7 @@
-[{"file":"five-people.svg","svgTitle":"What five people pay for a CRM next to Webflow","desc":"Monthly price for five people: monday CRM Basic $60, HubSpot Starter $100, Copper Basic $115, Salesforce Starter Suite $125, Attio Plus $180, Omniscient Pro $695. From the vendors' pricing pages, December 2026.","type":"bars","label":"Five people, a month","title":"Before Zapier and add-ons","rows":[
+[{"file":"five-people.svg","svgTitle":"What five people pay for a CRM next to Webflow","desc":"Monthly price for five people: monday CRM Basic $60, HubSpot Starter $100, Copper Basic $115, Salesforce Starter Suite $125, Attio Plus $180, Omniscient $295. From the vendors' pricing pages, December 2026.","type":"bars","label":"Five people, a month","title":"Before Zapier and add-ons","rows":[
 {"label":"monday CRM","logo":"monday.com","value":60,"display":"$60"},
 {"label":"HubSpot","logo":"hubspot.com","value":100,"display":"$100"},
 {"label":"Copper","logo":"copper.com","value":115,"display":"$115"},
 {"label":"Salesforce","logo":"salesforce.com","value":125,"display":"$125"},
 {"label":"Attio","logo":"attio.com","value":180,"display":"$180"},
-{"label":"Omniscient Pro","logo":"tryomniscient.com","value":695,"display":"$695","hero":true}],"foot":"Pipedrive and ActiveCampaign: see their sites."}]
+{"label":"Omniscient","logo":"tryomniscient.com","value":295,"display":"$295","hero":true}],"foot":"Pipedrive and ActiveCampaign: see their sites."}]

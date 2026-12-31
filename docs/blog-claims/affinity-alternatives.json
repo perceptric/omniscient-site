@@ -40,9 +40,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Omniscient: Email $39 (750 verified contacts a month), Multichannel $79 (1,000 and 1 LinkedIn account), Pro $139 (1,500 and 1 LinkedIn account) a seat a month billed yearly ($47, $95, $167 monthly), Enterprise custom; extra contacts from $0.03, LinkedIn $25 an account; 14-day trial of Pro with 300 verified contacts, no card. No free seats. Pipeline board, email outreach, custom objects, workflows and MCP on every plan; opens and clicks from Multichannel; call notes, deal updates, meeting briefs, forecast and Ask Otto on Pro; roles, SSO and audit logs on Enterprise",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each; unlimited outreach emails and mailboxes; contacts and credits shared by the team, unused ones stay; roles, single sign-on, SCIM and audit logs included; about 100 apps; 14-day trial of everything with 300 verified contacts and 1,000 AI credits, no card; no free plan; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot; no investor features; no phone dialer",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and the product pages"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "streak",
@@ -94,9 +94,9 @@
     },
     {
       "id": "math",
-      "claim": "Eight people a year: Affinity Advanced $21,600; Salesforce $9,600; Attio Pro $7,836; Omniscient $6,624 and $3,744; Streak $4,704 and $6,624; Copper $5,664; folk $4,608; Dex $3,744; Clarify $480; Twenty $1,824; Notion $960 and $1,920; Nimble $2,870, one person $359",
+      "claim": "Eight people a year: Affinity Advanced $21,600; Salesforce $9,600; Attio Pro $7,836; Streak $4,704 and $6,624; Copper $5,664; folk $4,608; Dex $3,744; Clarify $480; Twenty $1,824; Notion $960 and $1,920; Nimble $2,870, one person $359",
       "status": "math",
-      "evidence": "8x2,700; 8x100x12; (100+7x79)x12; 8x69x12, 8x39x12; 8x49x12, 8x69x12; 8x59x12; 8x48x12; 8x39x12; 40x12; 8x19x12; 8x10x12, 8x20x12; 8x29.90x12=2,870.40; 29.90x12=358.80"
+      "evidence": "8x2,700; 8x100x12; (100+7x79)x12; 8x49x12, 8x69x12; 8x59x12; 8x48x12; 8x39x12; 40x12; 8x19x12; 8x10x12, 8x20x12; 8x29.90x12=2,870.40; 29.90x12=358.80"
     },
     {
       "id": "count",
@@ -112,15 +112,15 @@
     },
     {
       "id": "omniscient-new-sums",
-      "claim": "Omniscient sums on the new plans: 8 seats x $139 x 12 = $13,344",
+      "claim": "Omniscient for eight people a year: 8 x 59 x 12 = $5,664",
       "status": "math",
-      "evidence": "8 seats x $139 x 12 = $13,344. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: everything in the list is in the one plan, with 500 verified contacts a month, 2 lead-finding agents and 1 LinkedIn account per seat; about 100 apps",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",

@@ -76,21 +76,21 @@
     },
     {
       "id": "ten",
-      "claim": "10 x $100 = $1,000; 10 x $20 = $200; 10 x $39 = $390, 10 x $139 = $1,390; 10 x $65 = $650; $40 + 9 x $35 = $355; 10 x $12 = $120; $3,000 / 12 = $250",
+      "claim": "10 x $100 = $1,000; 10 x $20 = $200; 10 x $59 = $590; 10 x $65 = $650; $40 + 9 x $35 = $355; 10 x $12 = $120; $3,000 / 12 = $250",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
     {
       "id": "omniscient-new-sums",
-      "claim": "Omniscient sums on the new plans: 10 x 750 = 7,500",
+      "claim": "Omniscient for ten people: 10 x 59 = $590 a month and 10 x 500 = 5,000 verified contacts; HubSpot Starter $200 + ZoomInfo $250 = $450, Salesforce Pro Suite $1,000 + $250 = $1,250, so $590 sits between the two",
       "status": "math",
-      "evidence": "10 x 750 = 7,500. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
+      "evidence": "Multiplication and sums. Omniscient prices from https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: everything in the list is in the one plan, with 500 verified contacts a month, 2 lead-finding agents and 1 LinkedIn account per seat; about 100 apps",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -100,9 +100,9 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts a month; Multichannel $79 or $95 with 1,000 and LinkedIn sending from your own account; Pro $139 or $167 with 1,500; Enterprise custom price. Extra contacts $0.04 each, $0.03 on Pro. LinkedIn on Email $25 a month per account. 14-day trial of Pro with 300 verified contacts, no card. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Email, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. No free seats. Five seats: 5 x 39 = $195, 5 x 79 = $395, 5 x 139 = $695. No phone dialer, no Free plan",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each; unlimited outreach emails and mailboxes; contacts and credits shared by the team, unused ones stay; about 100 apps; MCP, API, call notes, meeting briefs, deal updates, forecast and website visitors included; 14-day trial of everything with 300 verified contacts and 1,000 AI credits, no card; no free plan; no phone dialer; no call recorder; no bulk newsletters",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "zi-zoho",

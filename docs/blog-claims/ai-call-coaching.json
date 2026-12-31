@@ -23,7 +23,7 @@
     },
     {
       "id": "omni",
-      "claim": "Call notes and questions about calls from Pro, transcripts from Zoom, Google Meet and Teams, skills; no recording bot, scorecards or coaching view",
+      "claim": "Call notes and questions about calls are included; transcripts from Zoom, Google Meet and Teams, skills; no recording bot, scorecards or coaching view",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/product/skills/ and .claude/skills/omniscient-positioning/SKILL.md"
     },
@@ -41,9 +41,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: each Omniscient seat has 500 verified contacts a month, 2 AI agents that look for leads and 1 LinkedIn account; about 100 apps; every feature in the list, including call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors, is in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -71,15 +71,15 @@
     },
     {
       "id": "omni-price",
-      "claim": "Pro $139 per seat a month billed yearly; no built-in dialer",
+      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents, shared by the team; extra contacts are 4 cents each, AI credits 1 cent each and LinkedIn accounts $25 a month each; a mobile number counts as 10 contacts. Outreach emails and mailboxes are unlimited. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan, no phone dialer, no call recorder bot",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
-      "id": "omni-total",
-      "claim": "5 x $139 = $695 a month",
+      "id": "omniscient-totals",
+      "claim": "Omniscient team totals and comparisons on yearly billing: 5 x $59 = $295; HubSpot Professional 5 x $90 = $450; Close Scale 5 x $139 = $695",
       "status": "math",
-      "evidence": "Multiplication"
+      "evidence": "$59 a seat from https://tryomniscient.com/pricing/, read December 31, 2026; the other prices are in this log"
     }
   ]
 }

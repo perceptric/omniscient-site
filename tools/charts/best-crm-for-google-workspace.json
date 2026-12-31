@@ -1,4 +1,4 @@
-[{"file":"four-people.svg","svgTitle":"What four people pay for a CRM with Google Workspace","desc":"Monthly price for four people: Less Annoying CRM $60, Capsule Starter $72, HubSpot Starter $80, Copper Basic $92, NetHunt Basic $96, Salesflare Growth $116, Attio Plus $145, Omniscient Email $156, Streak Pro $196. From the vendors' pricing pages, December 2026.","type":"bars","label":"Four people, a month","title":"What four people pay","rows":[
+[{"file":"four-people.svg","svgTitle":"What four people pay for a CRM with Google Workspace","desc":"Monthly price for four people: Less Annoying CRM $60, Capsule Starter $72, HubSpot Starter $80, Copper Basic $92, NetHunt Basic $96, Salesflare Growth $116, Attio Plus $145, Streak Pro $196, Omniscient $236. From the vendors' pricing pages, December 2026.","type":"bars","label":"Four people, a month","title":"What four people pay","rows":[
 {"label":"Less Annoying","logo":"lessannoyingcrm.com","value":60,"display":"$60"},
 {"label":"Capsule","logo":"capsulecrm.com","value":72,"display":"$72"},
 {"label":"HubSpot","logo":"hubspot.com","value":80,"display":"$80"},
@@ -6,5 +6,5 @@
 {"label":"NetHunt","logo":"nethunt.com","value":96,"display":"$96"},
 {"label":"Salesflare","logo":"salesflare.com","value":116,"display":"$116"},
 {"label":"Attio","logo":"attio.com","value":145,"display":"$145"},
-{"label":"Omniscient","logo":"tryomniscient.com","value":156,"display":"$156","hero":true},
-{"label":"Streak","logo":"streak.com","value":196,"display":"$196"}],"foot":"The lowest paid plan of each, billed yearly. Copper's sales tracking starts at $59 a seat."}]
+{"label":"Streak","logo":"streak.com","value":196,"display":"$196"},
+{"label":"Omniscient","logo":"tryomniscient.com","value":236,"display":"$236","hero":true}],"foot":"The lowest paid plan of each, billed yearly. Copper's sales tracking starts at $59 a seat."}]

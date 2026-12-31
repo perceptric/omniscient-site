@@ -46,9 +46,9 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Email $39 a seat billed yearly with 750 verified contacts; Multichannel $79 with 1,000 and one LinkedIn account; Pro $139 with 1,500; Enterprise custom price; LinkedIn on Email $25 a month per account; 14-day trial of Pro with 300 verified contacts, no card. Ask Otto and call notes start on Pro, $100 more than Email",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents; extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each; unlimited outreach emails and mailboxes; 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card; no free plan; Ask Otto and call notes included",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026; docs/omniscient-description.md"
     },
     {
       "id": "snav2",
@@ -105,16 +105,10 @@
       "evidence": "the example routine"
     },
     {
-      "id": "omniscient-new-plans",
-      "claim": "Omniscient plans: $139: Pro, billed yearly; $79: Multichannel, billed yearly; 1,000: verified contacts a seat each month on Multichannel; 1,500: verified contacts a seat each month on Pro; 750: verified contacts a seat each month on Email",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
-    },
-    {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: everything in the list is in the one plan, with 500 verified contacts a month, 2 lead-finding agents and 1 LinkedIn account per seat; about 100 apps",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",

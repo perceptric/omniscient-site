@@ -1,9 +1,62 @@
-[{"file":"three-people.svg","svgTitle":"What three people pay a month for sales engagement","desc":"Monthly price for three people: Freshsales Growth $27, lemlist Email $55, Mixmax $87, JustCall Team $87, Close Essentials $105 before minutes, Omniscient Email $117, Nutshell Pro $126, Apollo Basic $147. From the vendors' pricing pages, December 2026.","type":"bars","label":"Three people, a month","title":"Monthly price for a team of three","rows":[
-{"label":"Freshsales","logo":"freshsales.io","value":27,"display":"$27"},
-{"label":"lemlist","logo":"lemlist.com","value":55,"display":"$55"},
-{"label":"Mixmax","logo":"mixmax.com","value":87,"display":"$87"},
-{"label":"JustCall","logo":"justcall.io","value":87,"display":"$87"},
-{"label":"Close","logo":"close.com","value":105,"display":"$105"},
-{"label":"Omniscient","logo":"tryomniscient.com","value":117,"display":"$117","hero":true},
-{"label":"Nutshell","logo":"nutshell.com","value":126,"display":"$126"},
-{"label":"Apollo","logo":"apollo.io","value":147,"display":"$147"}],"foot":"Freshsales sends automatic follow-ups from Pro. Close is before minutes."}]
+[
+ {
+  "file": "three-people.svg",
+  "svgTitle": "What three people pay a month for sales engagement",
+  "desc": "Monthly price for three people: Freshsales Growth $27, lemlist Email $55, Mixmax $87, JustCall Team $87, Close Essentials $105 before minutes, Nutshell Pro $126, Apollo Basic $147, Omniscient $177. From the vendors' pricing pages, December 2026.",
+  "type": "bars",
+  "label": "Three people, a month",
+  "title": "Monthly price for a team of three",
+  "rows": [
+   {
+    "label": "Freshsales",
+    "logo": "freshsales.io",
+    "value": 27,
+    "display": "$27"
+   },
+   {
+    "label": "lemlist",
+    "logo": "lemlist.com",
+    "value": 55,
+    "display": "$55"
+   },
+   {
+    "label": "Mixmax",
+    "logo": "mixmax.com",
+    "value": 87,
+    "display": "$87"
+   },
+   {
+    "label": "JustCall",
+    "logo": "justcall.io",
+    "value": 87,
+    "display": "$87"
+   },
+   {
+    "label": "Close",
+    "logo": "close.com",
+    "value": 105,
+    "display": "$105"
+   },
+   {
+    "label": "Nutshell",
+    "logo": "nutshell.com",
+    "value": 126,
+    "display": "$126"
+   },
+   {
+    "label": "Apollo",
+    "logo": "apollo.io",
+    "value": 147,
+    "display": "$147"
+   },
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 177,
+    "display": "$177",
+    "hero": true
+   }
+  ],
+  "foot": "Freshsales sends automatic follow-ups from Pro. Close is before minutes."
+ }
+]

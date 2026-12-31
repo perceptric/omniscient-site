@@ -46,7 +46,7 @@ Many CRMs are listed in the Claude or ChatGPT directory, so you can connect by n
 
 | CRM | Server address | Included in |
 |---|---|---|
-| Omniscient | `https://app.tryomniscient.com/api/mcp` | Every plan |
+| Omniscient | `https://app.tryomniscient.com/api/mcp` | Its one plan |
 | Attio | `https://mcp.attio.com/mcp` | Every plan |
 | Pipedrive | `https://mcp.pipedrive.ai/mcp` | Every plan, with token limits |
 | Close | `https://mcp.close.com/mcp` | Every plan |
@@ -165,7 +165,7 @@ If the counts are wrong, ask why. The server may return only the first page of r
 
 ## Omniscient's MCP server
 
-[Omniscient](/) is an agentic CRM that covers a B2B team's sales work from finding leads to closing deals. [Its MCP server](/product/mcp/) is on every plan and works with Claude, ChatGPT and Cursor.
+[Omniscient](/) is an agentic CRM that covers a B2B team's sales work from finding leads to closing deals. [Its MCP server](/product/mcp/) comes with every seat and works with Claude, ChatGPT and Cursor.
 
 An owner or admin approves the connection and chooses read only, or read and write. The server has five tools: search, open a record, list, update and add a note. Because emails and meetings are saved on the right record as they happen, an AI app can answer questions about what a customer said as well as what stage a deal is in.
 
@@ -187,7 +187,7 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Included on every plan:** You can use the MCP server from $39 per seat a month, billed yearly.
+- **Included in the price:** There's one plan, at $59 per seat a month billed yearly, and the MCP server comes with it.
 - **Read-only connections:** You can start with lookups and allow changes later.
 - **A short list of tools:** With five of them, an admin can review what the AI may do in a few minutes.
 - **Changes are easy to trace:** Each field keeps a history of who changed it and when.
@@ -195,10 +195,10 @@ Here are Omniscient's main features:
 **Cons**
 
 - **Fewer actions than HubSpot:** The server doesn't work with marketing emails or landing pages, because Omniscient has no bulk marketing tools.
-- **Call notes need Pro:** On Email and Multichannel, an AI app won't find notes from your meetings unless you add them yourself.
+- **No cheaper plan:** If you only want to ask an AI app about a simple contact list, $59 a seat may be more than you need.
 - **No phone dialer:** Teams that sell mainly by phone will be better served by Close.
 
-Choose it if you want AI apps to read real customer conversations and you'd like lead finding and outreach in the same CRM. If you already run your marketing or support in another CRM, that CRM's own server is the simpler choice. A team of five pays $195 a month on the Email plan or $695 on Pro, billed yearly.
+Choose it if you want AI apps to read real customer conversations and you'd like lead finding and outreach in the same CRM. If you already run your marketing or support in another CRM, that CRM's own server is the simpler choice. A team of five pays $295 a month, billed yearly.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-mcp-server&start=crm
@@ -218,7 +218,7 @@ A: No. If your CRM vendor runs the server, you choose it from a directory or pas
 Q: Is a CRM MCP server the same as an API?
 A: No. An API lets programs exchange data in a fixed way. An MCP server tells an AI app which actions are available, so it can choose one that fits your question. Many MCP servers use the CRM's API behind the scenes.
 Q: Does a CRM MCP server cost extra?
-A: Omniscient, Attio, Pipedrive, Close and folk include it in every plan. Pipedrive sets token limits by plan. You may also need a paid plan for your AI app.
+A: Attio, Pipedrive, Close and folk include it in every plan, and Omniscient includes it in its one plan. Pipedrive sets token limits by plan. You may also need a paid plan for your AI app.
 Q: Can you limit an AI app to read-only access?
 A: Often, yes. Omniscient and Close let you choose it when you connect. In Claude, you can also block a connector's write tools, even if the CRM would allow them.
 ```

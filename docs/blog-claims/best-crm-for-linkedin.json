@@ -153,12 +153,6 @@
       "evidence": "https://www.linkedin.com/help/linkedin/answer/a1339364"
     },
     {
-      "id": "omniscient-new-sums",
-      "claim": "Two people: 2 x $59 = $118 a month",
-      "status": "math",
-      "evidence": "2 x $59 = $118. https://tryomniscient.com/pricing/ and docs/omniscient-description.md, as of 2026-12-31"
-    },
-    {
       "id": "omniscient-full",
       "claim": "One plan, Omniscient: $59 a seat a month billed yearly or $71 billed monthly, with every feature; per seat 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; extra contacts $0.04, AI credits $0.01, LinkedIn accounts $25 a month each; contacts and credits shared by the team, unused ones stay; unlimited outreach emails and mailboxes; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API, call notes, briefs, follow-up drafts, deal updates, Ask Otto, forecast, deal reviews, skills and website visitors all included; every person needs a seat; roles, SSO, SCIM and audit logs included; about 100 apps; 14-day trial of everything with 300 verified contacts and 1,000 AI credits, no card, no free plan; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
       "status": "supported",
@@ -259,6 +253,12 @@
       "claim": "HubSpot Professional is $90 to $100 a seat by how you pay, plus $1,500 onboarding; two seats are $180 to $200 a month",
       "status": "math",
       "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, re-read December 30, 2026); 2 x 90 = 180, 2 x 100 = 200"
+    },
+    {
+      "id": "omniscient-totals",
+      "claim": "Two people: 2 x $59 = $118. Of the prices listed, only HubSpot Professional ($90 to $100) is above $59",
+      "status": "math",
+      "evidence": "seats x $59; https://tryomniscient.com/pricing/, read December 31, 2026"
     }
   ]
 }

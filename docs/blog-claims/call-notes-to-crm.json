@@ -35,9 +35,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Reads Zoom, Meet and Teams transcripts with no bot; summary, action items and quotes on the deal; suggests stage, amount, next step; works with Fireflies, Fathom, Otter, tl;dv, Read.ai; upload a recording; notes start on Pro; no dialer",
+      "claim": "Reads Zoom, Meet and Teams transcripts with no bot; summary, action items and quotes on the deal; suggests stage, amount, next step; works with Fireflies, Fathom, Otter, tl;dv, Read.ai; upload a recording; notes included in the one plan; no dialer",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md"
+      "evidence": "https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (pricing read December 31, 2026)"
     },
     {
       "id": "close",
@@ -59,9 +59,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: 500 verified contacts a month and 2 AI agents per seat, 4 cents for each extra contact; about 100 apps; LinkedIn automation with 1 account per seat; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors, all in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -71,9 +71,9 @@
     },
     {
       "id": "omniscient-cost",
-      "claim": "Pro $139 a seat a month billed yearly x 2 = $278; call notes on Pro",
+      "claim": "One plan, $59 a seat a month billed yearly, call notes included; 2 x $59 = $118",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     }
   ]
 }

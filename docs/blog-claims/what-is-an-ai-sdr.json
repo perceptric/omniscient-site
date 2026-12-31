@@ -29,9 +29,9 @@
     },
     {
       "id": "omniscient-price",
-      "claim": "Email plan from $39 per seat a month billed yearly with 750 verified contacts; Multichannel $79 with one LinkedIn account; LinkedIn $25 a month per account on Email; no phone dialer",
+      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents. Extra contacts are 4 cents, extra AI credits 1 cent, extra LinkedIn accounts $25 a month each. Outreach emails and mailboxes are unlimited. A quick question to Otto takes 1 AI credit, an AI step in a workflow 10, a deep answer 20; call notes and meeting briefs take none. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan and no phone dialer",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ (read December 29, 2026) and .claude/skills/omniscient-positioning/SKILL.md"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     }
   ]
 }

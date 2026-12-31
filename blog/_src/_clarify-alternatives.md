@@ -55,7 +55,7 @@ The starting price only tells you part of the cost, so it helps to see what each
 | Tool | People | AI and automation |
 |---|---|---|
 | Clarify | Free to add | Credits, shared by everyone |
-| Omniscient | Counted | Included in the plan, with 750 new contacts a seat or more |
+| Omniscient | Counted | 1,000 AI credits and 500 new contacts a seat each month, more for sale |
 | Attio | Counted | Credits per plan, more for sale |
 | Day AI | Free teammates | A flat price per agent |
 | Lightfield | Capture seats counted | Pooled credits |
@@ -68,13 +68,13 @@ Every one of these tools limits something. Choose the measure you can forecast m
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want outreach, a pipeline and workflows at a price per person
-- **Pricing:** From [$39 per seat a month](/pricing/), billed yearly, with a 14-day free trial
+- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with every feature and a 14-day free trial
 
 [Omniscient](/) is an agentic CRM for the whole sales motion, from finding the next customer to closing the deal. Otto, its built-in agent, works from a shared memory of your team's emails, meetings and notes. It overlaps with Clarify in several places: both build records from your inbox and calendar, both find leads, and both answer questions about your deals.
 
-The main difference is cost. Workflows are on every Omniscient plan, so the training company above could send a template, wait ten days and alert the deal's owner if nobody replied, all from the first plan. On Clarify, workflow automation starts on Growth.
+The main difference is where automation starts. Workflows come with every Omniscient seat, so the training company above could send a template, wait ten days and alert the deal's owner if nobody replied. On Clarify, workflow automation starts on Growth.
 
-![A workflow in Omniscient that starts when something happens on a deal and then takes the next steps](/assets/blog/product/workflow.webp "Workflows are on every Omniscient plan")
+![A workflow in Omniscient that starts when something happens on a deal and then takes the next steps](/assets/blog/product/workflow.webp "Workflows come with every Omniscient seat")
 
 There's also a Chrome extension. In Gmail, it shows who's in an email and opens their record, and on LinkedIn it saves people with their work email.
 
@@ -106,20 +106,19 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pros**
 
-- **Workflows on the first plan:** You can automate follow-ups and alerts from $39 a seat, where Clarify asks for a $1,000 plan.
-- **Custom objects on every plan:** You won't meet the two-object limit that Clarify Starter has.
-- **A steady bill:** Seats set the price, so a month with more meetings costs the same as a slow one.
-- **New contacts included:** Each seat comes with at least 750 verified contacts a month.
+- **Workflows included:** You can automate follow-ups and alerts at $59 a seat, where Clarify asks for a $1,000 plan.
+- **Custom objects included:** You won't meet the two-object limit that Clarify Starter has.
+- **Meetings don't use credits:** Call notes and meeting briefs take none, so a month with more calls costs the same as a slow one.
+- **New contacts included:** Each seat comes with 500 verified contacts a month.
 
 **Cons**
 
 - **No phone dialer:** Clarify has one, so a team that calls for a living would need a separate tool.
 - **No recorder of its own:** It reads transcripts from Zoom, Meet, Teams or your notetaker, while Clarify can record the call itself.
-- **Call notes need Pro:** Notes and questions about deals start at $139 a seat, and Clarify includes them on its free plan, within your credits.
-- **Every user is a paid seat:** Eight people who only look in now and then would cost nothing extra on Clarify.
-- **LinkedIn costs more:** It's part of Multichannel at $79 a seat, or $25 a month per account on Email. Clarify includes LinkedIn steps from its $40 plan.
+- **Every user is a paid seat:** Clarify Starter is $40 a month for the whole team, and people who only look in now and then cost nothing extra.
+- **Some AI work uses credits:** A deep answer from Otto takes 20 of the 1,000 each seat gets a month, and an AI step in a workflow takes 10. Extra credits are 1 cent each.
 
-Choose Omniscient if you want lead finding, outreach and automation in one CRM and can forecast your headcount. Four people pay $156 a month on Email, $316 on Multichannel or $556 on Pro, billed yearly. If you mostly need call summaries for a large, occasional team, Clarify is the better value.
+Choose Omniscient if you want lead finding, outreach and automation in one CRM and can forecast your headcount. Four people pay $236 a month, billed yearly. If you mostly need call summaries for a large, occasional team, Clarify is the better value.
 
 ### 2. Attio
 
@@ -460,13 +459,13 @@ Monaco is for a company with funding and a clear need for new pipeline. The upfr
 ```tree
 # Where to go after Clarify
 What matters most in your next CRM?
-  A bill without AI credits: Omniscient, Day AI
+  A bill without AI credits: Day AI
   Workflows at a lower price: Omniscient, Attio
   Selling by phone: Close
   A simpler CRM: Salesflare, Pipedrive
 ```
 
-For the four-person training company, the answer depends on what it's missing. If the team only needs more meeting summaries, the next credit step on Clarify is the cheapest solution. If it needs follow-ups that run on their own, several tools offer that for far less than $1,000 a month, including Omniscient Email at $156 for four people.
+For the four-person training company, the answer depends on what it's missing. If the team only needs more meeting summaries, the next credit step on Clarify is the cheapest solution. If it needs follow-ups that run on their own, several tools offer that for far less than $1,000 a month, including Omniscient at $236 for four people.
 
 ## How to switch from Clarify
 
@@ -482,7 +481,7 @@ A: It has a free plan with unlimited seats, 1,000 credits a month and 20,000 rec
 Q: What happens when Clarify credits run out?
 A: AI features pause until the next billing cycle, unless you're on a paid plan and turn on extra credits. Meetings are still recorded. Clarify emails you when you reach 80%, 90% and 100% of your allowance.
 Q: Which Clarify alternatives don't use credits?
-A: Day AI says it has no usage pricing. Omniscient charges per seat, with a set number of new contacts included each month. Attio, Lightfield, Twenty and Monaco all use credits in some form.
+A: Day AI says it has no usage pricing. Omniscient includes 1,000 AI credits a month with each seat, and call notes don't use any. Attio, Lightfield, Twenty and Monaco all use credits in some form too.
 ```
 
 ```cta

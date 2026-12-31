@@ -171,11 +171,11 @@ Close includes calling, texting and email on every plan, with calls and texts ch
 
 ### Omniscient
 
-[Omniscient](/) covers the stage before Capsule begins. You describe a buyer, and it [builds a list of people](/product/find-leads/) with work emails, then [runs the outreach](/product/outreach/) from your own mailbox. Emails and meetings are saved to the right record without a setting for each contact. On Pro, it also writes up your calls and suggests updates to the deal.
+[Omniscient](/) covers the stage before Capsule begins. You describe a buyer, and it [builds a list of people](/product/find-leads/) with work emails, then [runs the outreach](/product/outreach/) from your own mailbox. Emails and meetings are saved to the right record without a setting for each contact. It also writes up your calls and suggests updates to the deal.
 
 ![A list of leads found by Omniscient from one sentence, with names, job titles and companies, and a button to save them](/assets/blog/product/otto-find-leads.webp "Omniscient finding people from a plain description")
 
-It costs from $39 a seat a month billed yearly, with 750 verified contacts, so five people pay $195, close to the $180 of Capsule Growth. The Pro plan with call notes is $139 a seat.
+It costs $59 a seat a month billed yearly, with 500 verified contacts and call notes included. Five people pay $295, which is $115 more than Capsule Growth. The extra cost makes sense if you'd use it to find new customers, and there's no cheaper plan if you wouldn't.
 
 Omniscient is built for winning customers, and it doesn't have Capsule's project boards for the weeks of work that follow. If delivery is the harder part of your business, Capsule is the better buy.
 

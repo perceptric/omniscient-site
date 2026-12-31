@@ -64,11 +64,11 @@ Glue Up | glueup.com | Yes, both | [From $250/month](https://www.glueup.com/pric
 HubSpot | hubspot.com | You build it | [$60/month](https://www.hubspot.com/products/sales) | Recruiting online
 Less Annoying CRM | lessannoyingcrm.com | Not listed | [$45/month](https://www.lessannoyingcrm.com/pricing) | Small offices
 Zoho CRM | zoho.com | You build it | [$0, or $42/month on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Tight budgets
-Omniscient | tryomniscient.com | No | [$39/month for one person](/pricing/) | Finding sponsors
+Omniscient | tryomniscient.com | No | [$59/month for one person](/pricing/) | Finding sponsors
 Salesforce | salesforce.com | With extra setup | [$75/month](https://www.salesforce.com/sales/pricing/) | National associations
 ```
 
-![Monthly price for an association office: Zoho CRM $0, Omniscient for one person $39, Less Annoying CRM $45, HubSpot $60, Salesforce $75, Glue Up from $250](/assets/blog/best-crm-for-membership-organizations/office.svg)
+![Monthly price for an association office: Zoho CRM $0, Less Annoying CRM $45, Omniscient for one person $59, HubSpot $60, Salesforce $75, Glue Up from $250](/assets/blog/best-crm-for-membership-organizations/office.svg)
 
 WildApricot isn't in the chart, and it's $154 a month for 500 contacts. It and Glue Up cost more, and they also do much more of the administration. With a general CRM, you'll still need a way to take payments.
 
@@ -260,7 +260,7 @@ Zoho CRM is excellent value when you have a reliable person to build and documen
 ### 6. Omniscient
 
 - **Best for:** Finding sponsors and new company members
-- **Pricing:** Starts at $39 per seat a month, billed yearly. Asking Otto about your sponsors is on Pro, at $139
+- **Pricing:** $59 per seat a month, billed yearly, with every feature
 
 [Omniscient](/) is an agentic CRM for B2B teams that finds companies, contacts them and keeps track of the conversations. An association can use it for recruitment and sponsorship. It doesn't manage members or collect dues.
 
@@ -298,16 +298,16 @@ Here are Omniscient's main features:
 
 - **Builds your invitation list:** You get companies with a named contact and an email for each.
 - **Sends from your own mailbox:** Invitations and follow-ups come from an address people recognize.
-- **Helps you look after sponsors:** On Pro, you can [ask Otto](/product/ask-ai/) which ones you haven't heard from lately.
+- **Helps you look after sponsors:** You can [ask Otto](/product/ask-ai/) which ones you haven't heard from lately.
 
 **Cons**
 
 - **No membership administration:** Dues, event sign-ups and badges need separate software.
 - **No member login:** People can't update their own details or register through it.
 - **Companies only:** It isn't useful for a club whose members are private individuals.
-- **No free plan:** You get a 14-day trial of Pro, and then pay per seat.
+- **A higher price per person:** There's no free or cheaper plan after the 14-day trial. Three staff would pay $177 a month, compared with $60 on HubSpot Starter.
 
-Omniscient works best beside your membership software, for associations that need sponsors or company members. One person on Email costs $39 a month. If dues and renewals are your main concern, choose WildApricot first.
+Omniscient works best beside your membership software, for associations that need sponsors or company members. One person costs $59 a month, so you may only need a seat for whoever looks after sponsors. If dues and renewals are your main concern, choose WildApricot first.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-membership-organizations&start=crm
@@ -403,7 +403,7 @@ A: It's software that keeps your members, renewals, events and conversations tog
 Q: What's the best free CRM for a membership organization?
 A: Zoho CRM is free for three people and HubSpot is free for two. You'd need to set up renewals yourself and find a way to collect dues.
 Q: How much does membership software cost?
-A: WildApricot starts at $66 a month for 100 contacts and is $154 for 500. Glue Up starts at $3,000 a year. General CRMs on this list go from free to $39 a person on their first paid plan, and more for bigger plans.
+A: WildApricot starts at $66 a month for 100 contacts and is $154 for 500. Glue Up starts at $3,000 a year. General CRMs on this list go from free to $59 a person on their first paid plan, and more for bigger plans.
 Q: Do nonprofits get a discount on CRMs?
 A: Some do. HubSpot takes 40% off Professional and Enterprise for registered nonprofits that are new customers. Salesforce gives approved nonprofits 10 licenses at no cost. Check the eligibility rules, because not every association qualifies.
 Q: How do you keep members from leaving?

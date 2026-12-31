@@ -130,13 +130,13 @@ The "reached" number is the exception. Copy it from LinkedIn once a month, since
 
 ### Using Omniscient for the later stages
 
-[Omniscient](/) is an agentic CRM that's most useful here from stage 3 onward. Once you've added a person, your emails and meetings with them are saved to their record, and deals sit on a pipeline board. On the Pro plan, it also [writes call notes and suggests a new stage and next step](/product/meetings/) after a call.
+[Omniscient](/) is an agentic CRM that's most useful here from stage 3 onward. Once you've added a person, your emails and meetings with them are saved to their record, and deals sit on a pipeline board. It also [writes call notes and suggests a new stage and next step](/product/meetings/) after a call.
 
-You can plan the messages as well. An [outreach workflow](/product/outreach/) can send the emails and put a LinkedIn step in your To do on the right day. From the Multichannel plan, it can also send connection requests and messages from your own LinkedIn account. LinkedIn's rules on automation apply there too, so for a handful of names a week, sending them by hand is the simpler route.
+You can plan the messages as well. An [outreach workflow](/product/outreach/) can send the emails and put a LinkedIn step in your To do on the right day. It can also send connection requests and messages from your own LinkedIn account, and one account is included with each seat. LinkedIn's rules on automation apply there too, so for a handful of names a week, sending them by hand is the simpler route.
 
 ![An Omniscient pipeline board with deals in the Lead, Discovery, Demo and Proposal stages](/assets/blog/product/pipeline-board.webp "The later funnel stages as a pipeline board in Omniscient")
 
-Omniscient doesn't watch LinkedIn for comments, so you'd still handle stages 1 and 2 yourself. Plans start at $39 per seat a month, billed yearly. If you only have a few conversations at a time, start with a spreadsheet and move when it becomes hard to keep up.
+Omniscient doesn't watch LinkedIn for comments, so you'd still handle stages 1 and 2 yourself. It costs $59 per seat a month, billed yearly, and there's no free or cheaper plan. If you only have a few conversations at a time, start with a spreadsheet and move when it becomes hard to keep up.
 
 ## Do you need ads in the funnel?
 

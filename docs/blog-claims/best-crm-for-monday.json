@@ -4,9 +4,9 @@
   "claims": [
     {
       "id": "omniscient-plans",
-      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts a month; Multichannel $79 or $95 with 1,000; Pro $139 or $167 with 1,500; Enterprise custom price. 14-day trial of Pro with 300 verified contacts, no card. No Free plan and no free seats. Workflows, webhooks and API on every plan; call notes and deal suggestions on Pro. No monday.com connection listed",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each; unlimited outreach emails and mailboxes; contacts and credits shared by the team, unused ones stay; roles, single sign-on, SCIM and audit logs included; about 100 apps; 14-day trial of everything with 300 verified contacts and 1,000 AI credits, no card; no free plan; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot; no free seats; workflows, webhooks and API included; no monday.com connection listed",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "monday-plans",
@@ -82,13 +82,13 @@
     },
     {
       "id": "omni-workflow",
-      "claim": "Workflows, API and webhooks on every plan, including an event when a deal changes stage",
+      "claim": "Workflows, API and webhooks are in the one plan, including an event when a deal changes stage",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/workflows/ (read December 30, 2026)"
     },
     {
       "id": "three",
-      "claim": "3 x $39 = $117; 3 x $17 = $51; 3 x $20 = $60; 3 x $35 = $105; 3 x $25 = $75; 3 x $69 = $207; Attio Plus for four 40 + 3 x 35 = $145; Salesforce Pro Suite $100 is four times $25; 50,000 records are ten times 5,000",
+      "claim": "3 x $17 = $51; 3 x $20 = $60; 3 x $35 = $105; 3 x $25 = $75; 3 x $69 = $207; Attio Plus for four 40 + 3 x 35 = $145; Salesforce Pro Suite $100 is four times $25; 50,000 records are ten times 5,000",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
@@ -99,16 +99,10 @@
       "evidence": "a sample team"
     },
     {
-      "id": "omniscient-new-plans",
-      "claim": "Omniscient plans: 1,500: verified contacts a seat each month on Pro; 750: verified contacts a seat each month on Email",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
-    },
-    {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: everything in the list is in the one plan, with 500 verified contacts a month, 2 lead-finding agents and 1 LinkedIn account per seat; about 100 apps",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -193,6 +187,12 @@
       "claim": "HubSpot Sales Hub Professional: $90 to $100 a seat a month depending on how you pay, plus a one-time $1,500 onboarding fee",
       "status": "supported",
       "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026; docs/blog-prices.md)"
+    },
+    {
+      "id": "omniscient-new-sums",
+      "claim": "Omniscient for three people: 3 x 59 = $177 a month; contacts 3 x 500 = 1,500 a month",
+      "status": "math",
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     }
   ]
 }

@@ -367,6 +367,12 @@
       "claim": "Omniscient comes with a monthly amount of AI credits, shared by the team",
       "status": "supported",
       "evidence": "docs/pricing.md in the Omniscient app repo (read December 30, 2026); not on https://tryomniscient.com/pricing/ yet"
+    },
+    {
+      "id": "omniscient-credit-use",
+      "claim": "A quick question to Otto takes 1 AI credit, an AI step in a workflow 10, a deep answer 20 and Think harder 40",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     }
   ]
 }

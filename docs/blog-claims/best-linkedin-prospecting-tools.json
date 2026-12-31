@@ -10,9 +10,9 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts a month; Multichannel $79 or $95 with 1,000 and LinkedIn sending from your own account; Pro $139 or $167 with 1,500; Enterprise custom price. Extra contacts $0.04 each, $0.03 on Pro. LinkedIn on Email $25 a month per account. 14-day trial of Pro with 300 verified contacts, no card. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Email, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. No free seats. Five seats: 5 x 39 = $195, 5 x 79 = $395, 5 x 139 = $695. No phone dialer, no Free plan",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each; unlimited outreach emails and mailboxes; contacts and credits shared by the team, unused ones stay; roles, single sign-on, SCIM and audit logs included; about 100 apps; 14-day trial of everything with 300 verified contacts and 1,000 AI credits, no card; no free plan; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot; no free seats; no phone dialer",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "folk-plans",
@@ -82,7 +82,7 @@
     },
     {
       "id": "own",
-      "claim": "Extension saves on click, finds a work email, shows owner, deal stage and past emails; LinkedIn steps by hand from To do, or sent from your own account on Multichannel",
+      "claim": "Extension saves on click, finds a work email, shows owner, deal stage and past emails; LinkedIn steps by hand from To do, or sent from your own account",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension/"
     },
@@ -112,9 +112,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: everything in the list is in the one plan, with 500 verified contacts a month, 2 lead-finding agents and 1 LinkedIn account per seat; about 100 apps",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -178,13 +178,13 @@
     },
     {
       "id": "omniscient-linkedin",
-      "claim": "LinkedIn on Email is $25 a month per account; one account is included from Multichannel; LinkedIn steps can also be sent by hand",
+      "claim": "One LinkedIn account is included with each seat and extra ones are $25 a month each; LinkedIn steps can also be sent by hand",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing and docs/blog-features.md (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "team-math",
-      "claim": "Sales Navigator Core 5 x $119.99 = $599.95; folk Standard 3 x $24 = $72; Apollo Basic 5 x $49 = $245; Nimble 3 x $29.90 = $89.70; Omniscient Multichannel 5 x $79 = $395; Lusha Premium $299.95 / Pro $52.45 is about 5.7 times; Lusha Starter 400 / 5 = 80 numbers",
+      "claim": "Sales Navigator Core 5 x $119.99 = $599.95; folk Standard 3 x $24 = $72; Apollo Basic 5 x $49 = $245; Nimble 3 x $29.90 = $89.70; Omniscient 5 x $59 = $295; Lusha Premium $299.95 / Pro $52.45 is about 5.7 times; Lusha Starter 400 / 5 = 80 numbers",
       "status": "math",
       "evidence": "the prices above"
     },

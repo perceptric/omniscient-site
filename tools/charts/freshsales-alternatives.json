@@ -2,7 +2,7 @@
  {
   "file": "seven-people.svg",
   "svgTitle": "What seven people cost a month with automatic follow-ups",
-  "desc": "Zoho CRM Standard $98; Freshsales Pro $273; Omniscient Email $273; monday CRM Pro $280; Nutshell Pro $294; Salesflare Pro $343; Attio Pro $574; HubSpot Professional $630; Close Growth $693",
+  "desc": "Zoho CRM Standard $98; Freshsales Pro $273; monday CRM Pro $280; Nutshell Pro $294; Salesflare Pro $343; Omniscient $413; Attio Pro $574; HubSpot Professional $630; Close Growth $693",
   "type": "bars",
   "label": "Seven people, billed yearly",
   "title": "A month, with automatic follow-ups",
@@ -18,13 +18,6 @@
     "logo": "freshsales.io",
     "value": 273,
     "display": "$273"
-   },
-   {
-    "label": "Omniscient Email",
-    "logo": "tryomniscient.com",
-    "value": 273,
-    "display": "$273",
-    "hero": true
    },
    {
     "label": "monday CRM Pro",
@@ -43,6 +36,13 @@
     "logo": "salesflare.com",
     "value": 343,
     "display": "$343"
+   },
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 413,
+    "display": "$413",
+    "hero": true
    },
    {
     "label": "Attio Pro",

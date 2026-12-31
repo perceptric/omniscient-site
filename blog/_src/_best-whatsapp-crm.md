@@ -74,12 +74,12 @@ respond.io | respond.io | Business | [$79](https://respond.io/pricing) | Lots of
 Zoho CRM | zoho.com | Business | [$56](https://www.zoho.com/crm/zohocrm-pricing.html) | Automatic updates
 NetHunt CRM | nethunt.com | Business or personal | [$136](https://nethunt.com/pricing) | Teams in Gmail
 Pipedrive | pipedrive.com | Business | [See Pipedrive](https://www.pipedrive.com/en/pricing) | A clear pipeline
-Omniscient | tryomniscient.com | Business | [$156](/pricing/) | Sales that also happen by email and on calls
+Omniscient | tryomniscient.com | Business | [$236](/pricing/) | Sales that also happen by email and on calls
 HubSpot | hubspot.com | Business | [See pricing](https://www.hubspot.com/pricing/sales) | Customer support
 folk | folk.app | Personal | [$96](https://www.folk.app/pricing) | Saving your own chats
 ```
 
-![Monthly price for a team of four: respond.io $79, folk $96, Kommo $100, NetHunt $136, Omniscient $156](/assets/blog/best-whatsapp-crm/team-of-four.svg)
+![Monthly price for a team of four: respond.io $79, folk $96, Kommo $100, NetHunt $136, Omniscient $236](/assets/blog/best-whatsapp-crm/team-of-four.svg)
 
 Kommo's price is for six months paid at once, and the others are for yearly billing. WhatsApp's own fees can come on top, and they're explained after the reviews.
 
@@ -280,7 +280,7 @@ You connect your [WhatsApp Business number](/product/whatsapp/), and each chat i
 
 You can answer WhatsApp messages from the person's page. After 24 hours, you choose one of your approved templates. Your old chats are also brought in when you connect.
 
-On Pro, you can [ask questions](/product/ask-ai/) such as "What did we promise the Lisbon hotel?" and get an answer with the words it came from.
+You can also [ask questions](/product/ask-ai/) such as "What did we promise the Lisbon hotel?" and get an answer with the words it came from.
 
 The Chrome extension shows the same record beside a LinkedIn profile:
 
@@ -312,20 +312,20 @@ Here are Omniscient's main features:
 - **Every channel on one record:** Emails, meetings and WhatsApp chats appear together, so you don't have to piece the story together.
 - **Old chats come over:** You start with your history, which Pipedrive and HubSpot don't offer.
 - **New contacts are added:** A new number that writes in becomes a person in the CRM.
-- **Finds customers as well:** It can [build a list of buyers](/product/find-leads/), such as architects in Porto, on every plan.
+- **Finds customers as well:** It can [build a list of buyers](/product/find-leads/), such as architects in Porto.
 
 **Cons**
 
 - **No bulk WhatsApp messages or chatbot:** Kommo and respond.io have both.
 - **Business number required:** A personal WhatsApp number won't work.
-- **Questions and call notes need Pro:** That's $139 a seat, billed yearly.
+- **The highest price in the chart:** It's $59 a seat, billed yearly, and there's no cheaper plan if you only need WhatsApp chats.
 - **No free plan:** You get a 14-day trial, then pay for each seat.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-whatsapp-crm&start=crm
 ```
 
-Omniscient suits teams that use WhatsApp as one of several ways to talk to a customer. Four people pay $156 a month on Email, or $556 on Pro. If nearly all your selling is in chat, Kommo is a better fit, and respond.io is better for a high volume of messages.
+Omniscient suits teams that use WhatsApp as one of several ways to talk to a customer. Four people pay $236 a month, compared with $100 for Kommo's Base plan. If nearly all your selling is in chat, Kommo is a better fit, and respond.io is better for a high volume of messages.
 
 ### 7. HubSpot
 

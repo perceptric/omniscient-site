@@ -49,7 +49,7 @@ The prices below are for a company of four that sells playground equipment to sc
 
 ```tools
 Tool | Domain | Best for | Link to ActiveCampaign | Your team a month
-Omniscient | tryomniscient.com | Finding buyers and running calls | File, API or webhooks | [$278 for two sellers](/pricing/)
+Omniscient | tryomniscient.com | Finding buyers and running calls | File, API or webhooks | [$118 for two sellers](/pricing/)
 ActiveCampaign's own CRM | activecampaign.com | Short sales | Part of it | [See their site](https://www.activecampaign.com/pricing)
 Pipedrive | pipedrive.com | Most small teams | Deals out, contacts in | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Salesforce | salesforce.com | Companies on Enterprise | Two-way, Enterprise only | [$50 for two sellers](https://www.salesforce.com/sales/pricing/)
@@ -67,7 +67,7 @@ Capsule | capsulecrm.com | Simple contact management | New contacts, one way | [
 
 [Omniscient](/) is an agentic CRM that handles the sales side of the work, from finding buyers to tracking deals. ActiveCampaign reaches the people on your list, and Omniscient helps you find and contact those who aren't on it.
 
-For example, you could ask for heads of primary schools in Oregon and get names with work emails. Your sellers then write to them from their own mailboxes. On Pro, Otto, the AI agent, writes up each call and suggests changes to the deal, with the customer's own words beside them.
+For example, you could ask for heads of primary schools in Oregon and get names with work emails. Your sellers then write to them from their own mailboxes. Otto, the AI agent, writes up each call and suggests changes to the deal, with the customer's own words beside them.
 
 An open deal brings that history together on one page:
 
@@ -102,16 +102,16 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Reaches people outside your list:** [Lead search](/product/find-leads/) gives sellers new buyers to contact when sign-ups are slow.
-- **Less writing after calls:** [Call notes and next steps](/product/meetings/) are drafted from the transcript on Pro.
+- **Less writing after calls:** [Call notes and next steps](/product/meetings/) are drafted from the transcript, on every seat.
 - **Seats for sellers only:** Your marketing team can stay in ActiveCampaign, so you pay for two people in this example.
 
 **Cons**
 
 - **No ready-made ActiveCampaign link:** Without a developer, you'll move contacts by file.
 - **No newsletters:** It doesn't replace ActiveCampaign for bulk email.
-- **Call notes cost more:** They're on Pro, which is $100 a seat above the first plan.
+- **A higher price than simpler CRMs:** Two seats cost $118 a month, while Freshsales Growth covers all four people for $36.
 
-Omniscient suits teams whose automations work well but whose sellers have too few people to speak to. Two sellers pay $278 a month on Pro, or $78 on Email if you only need lead finding and outreach. For an automatic link to ActiveCampaign, Pipedrive is the better choice.
+Omniscient suits teams whose automations work well but whose sellers have too few people to speak to. Two sellers pay $118 a month, with lead finding, outreach and call notes included. For an automatic link to ActiveCampaign, Pipedrive is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-activecampaign&start=crm

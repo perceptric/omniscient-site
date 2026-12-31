@@ -74,13 +74,13 @@ Each review starts with how similar the tool feels to Airtable, so you know how 
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want emails, meetings and new leads recorded without typing
-- **Pricing:** Email is $39 per seat a month, Multichannel is $79 and Pro is $139, all billed yearly
+- **Pricing:** One plan with every feature, at $59 per seat a month billed yearly or $71 billed monthly
 
 [Omniscient](/) is an agentic CRM for finding customers and tracking the deals that follow. It feels somewhat like Airtable, with tables, boards, calendars, custom objects and formulas, but the sales parts are already built:
 
 ![Deals in Omniscient on a pipeline board, with a company, amount, date and owner on each card](/assets/blog/product/pipeline-board.webp "A pipeline board that's ready when you sign up")
 
-Once you connect Gmail or Outlook, emails and meetings are saved on the right person and company. On Pro, Otto, the built-in AI agent, also writes the notes after a Zoom, Google Meet or Teams call. It then suggests what to change on the deal, with the customer's words beside each suggestion.
+Once you connect Gmail or Outlook, emails and meetings are saved on the right person and company. Otto, the built-in AI agent, also writes the notes after a Zoom, Google Meet or Teams call. It then suggests what to change on the deal, with the customer's words beside each suggestion.
 
 You can also use it to [find people to sell to](/product/find-leads/). Describe the buyer in a sentence and you'll get a list with work emails, which you can then contact from your own mailbox. If you find someone on LinkedIn, the Chrome extension fills in their title, company and work email:
 
@@ -108,18 +108,18 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Much less logging:** Emails and meetings reach the right record on every plan.
+- **Much less logging:** Emails and meetings reach the right record by themselves, and calls are written up for you.
 - **Still flexible:** You can add your own objects, fields and formulas, as you would in a base.
-- **Lead finding included:** Each Email seat comes with 750 verified contacts a month.
+- **Lead finding included:** Each seat comes with 500 verified contacts a month.
 - **Imports from a file:** You can bring your tables over as CSVs.
 
 **Cons**
 
 - **Made for sales:** If your base also tracks booth inventory, freelancers or time off, those tables should stay in Airtable.
-- **Meeting notes need Pro:** The first plan won't write up your calls or suggest deal updates.
+- **The highest price in the comparison below:** Three people pay $177 a month, and there's no cheaper plan if you only want a contact list.
 - **No free plan:** There's a 14-day trial, so a very small team on a tight budget may prefer Attio.
 
-Choose Omniscient if keeping records current and finding new buyers are both taking up your time. Three people pay $117 a month on Email or $417 on Pro. If you only want a tidy database with email sync, Attio or Less Annoying CRM will cost you less.
+Choose Omniscient if keeping records current and finding new buyers are both taking up your time. Three people pay $177 a month, with call notes included. That's less than the $258 they'd pay on Attio Pro, where Attio's call notes start. If you only want a tidy database with email sync, Attio or Less Annoying CRM will cost you less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=airtable-crm-alternatives&start=crm
@@ -381,7 +381,7 @@ Here are Streak's main features:
 - **Automations need Pro+:** If your base has several, compare the $69 plan.
 - **One plan for everyone:** You can't put just one person on the higher tier.
 
-Streak is a comfortable step for a small team that works in Gmail all day. Three people pay $147 a month on Pro, the highest price in the comparison below, so make sure working inside the inbox is worth it to you. For a cheaper tool with email sync, see Less Annoying CRM.
+Streak is a comfortable step for a small team that works in Gmail all day. Three people pay $147 a month on Pro, one of the highest prices in the comparison below, so make sure working inside the inbox is worth it to you. For a cheaper tool with email sync, see Less Annoying CRM.
 
 ### 9. Less Annoying CRM
 
@@ -424,7 +424,7 @@ Less Annoying CRM is a great match if building and maintaining a system is the p
 
 This chart shows the first plan that logs or organizes your sales well enough to replace the base. For monday CRM, that's Standard, because of email sync. For HubSpot, it's three Starter seats, since the free plan covers two people:
 
-![Monthly cost for three sellers, billed yearly: Twenty Pro $27, Notion Plus $30, Less Annoying CRM $45, monday CRM Standard $51, HubSpot Starter $60, folk Standard $72, Attio Plus $110, Omniscient Email $117, Streak Pro $147](/assets/blog/airtable-crm-alternatives/three-sellers.svg "Twenty, Notion, monday, folk, Attio, Omniscient and Streak on yearly billing. Checked December 2026")
+![Monthly cost for three sellers, billed yearly: Twenty Pro $27, Notion Plus $30, Less Annoying CRM $45, monday CRM Standard $51, HubSpot Starter $60, folk Standard $72, Attio Plus $110, Streak Pro $147, Omniscient $177](/assets/blog/airtable-crm-alternatives/three-sellers.svg "Twenty, Notion, monday, folk, Attio, Omniscient and Streak on yearly billing. Checked December 2026")
 
 Attio can also cost nothing here, because three seats fit on its free plan.
 

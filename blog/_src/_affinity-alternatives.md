@@ -39,7 +39,7 @@ Two other names belong in your research: 4Degrees and DealCloud. Both are made f
 
 ## What eight people would pay
 
-![Yearly cost for eight people: Affinity Advanced $21,600, Omniscient Pro $13,344, Salesforce Pro Suite $9,600, Attio Pro $7,836, Streak Pro+ $6,624, Copper Professional $5,664, folk Premium $4,608, Dex Team $3,744 and Clarify Starter $480](eight-people.svg "Eight people for a year, at each vendor's yearly price")
+![Yearly cost for eight people: Affinity Advanced $21,600, Salesforce Pro Suite $9,600, Attio Pro $7,836, Streak Pro+ $6,624, Omniscient $5,664, Copper Professional $5,664, folk Premium $4,608, Dex Team $3,744 and Clarify Starter $480](eight-people.svg "Eight people for a year, at each vendor's yearly price")
 
 Clarify is so much lower because it charges for the whole workspace, with AI work paid for in credits. Its section below explains the limits.
 
@@ -228,11 +228,11 @@ Here are Salesforce's main features:
 ### 6. Omniscient
 
 - **Best for:** B2B companies that sell products or services and don't need fund features
-- **Pricing:** Email is $39 a seat a month, Multichannel is $79 and Pro is $139, all billed yearly. Enterprise is custom.
+- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly. There's one plan, with every feature.
 
 [Omniscient](/) is an agentic CRM for B2B sales teams, which means an AI agent does part of the work. It doesn't have fund features. Some companies choose Affinity because it fills itself in, then find they're paying for LP and fund tools they never open. If you're a consultancy, a software firm or a data provider, a sales CRM is likely to be a better match.
 
-Omniscient logs email and meetings automatically, finds companies that fit your description, and writes to them from your own mailbox. On Pro, Otto, its AI agent, can review your deals and tell you which ones need attention.
+Omniscient logs email and meetings automatically, finds companies that fit your description, and writes to them from your own mailbox. Otto, its AI agent, can review your deals and tell you which ones need attention.
 
 ![Otto in Omniscient listing the deals that need attention this week with the reasons](/assets/blog/product/otto-deals-this-week.webp "Asking Otto which deals need attention this week")
 
@@ -262,18 +262,18 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Finds new customers too:** Lead lists with verified work emails are on every plan, so you may not need a separate contact database.
+- **Finds new customers too:** Lead lists with verified work emails come with every seat, so you may not need a separate contact database.
 - **Outreach and pipeline together:** Emails, replies and deals stay on one record from the first message.
-- **Outreach on the first plan:** The Email plan covers lists, outreach and the pipeline board for $39 a seat a month.
+- **Call notes and forecasting in the price:** Eight people pay $5,664 a year for everything, compared with $7,836 on Attio Pro and $9,600 on Salesforce Pro Suite.
 
 **Cons**
 
 - **No investor features:** It doesn't have relationship scores, LP or fund tracking, or a PitchBook link.
-- **Call notes and forecasting need Pro:** At $139 a seat, that makes it the most expensive option after Affinity in the chart above.
+- **No cheaper plan for a contact list:** If you mostly need to keep in touch with people, folk starts at $24 a user a month and Nimble costs $29.90.
 - **No phone dialer:** Teams that sell by phone will need another tool for calls.
 - **A newer product:** It has a shorter track record than most of the CRMs here.
 
-**The verdict:** Consider Omniscient if you sell to other businesses and want lead finding, outreach and the CRM in one place. If you invest for a living, one of the first five will suit you better. Eight people pay $3,744 a year on Email, or $13,344 on Pro.
+**The verdict:** Consider Omniscient if you sell to other businesses and want lead finding, outreach and the CRM in one place. If you invest for a living, one of the first five will suit you better. Eight people pay $5,664 a year.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=affinity-alternatives&start=crm

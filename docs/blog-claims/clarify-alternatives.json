@@ -10,9 +10,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Omniscient: Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price, 14-day trial with 300 verified contacts and no card; pipeline board, outreach, past and new email sync, custom objects, workflows and MCP on every plan; call notes from Zoom, Meet and Teams transcripts, deal updates with quotes, forecast, and asking about deals on Pro; roles and field permissions and SSO on Enterprise; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn steps wait in To do or are sent from Multichannel; no dialer, no bulk newsletters",
+      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents. Extra contacts are 4 cents, extra AI credits 1 cent, extra LinkedIn accounts $25 a month each. Outreach emails and mailboxes are unlimited. A quick question to Otto takes 1 AI credit, an AI step in a workflow 10, a deep answer 20; call notes and meeting briefs take none. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan and no phone dialer. Workflows, custom objects and call notes included; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; no call recorder, no bulk newsletters",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and the product pages"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026 and docs/omniscient-description.md"
     },
     {
       "id": "attio",
@@ -94,9 +94,9 @@
     },
     {
       "id": "math",
-      "claim": "4 people x 12 meetings x 52 / 12 = 208 meetings, 6,240 credits, plus 1,500 emails = 7,740. Four seats: Omniscient $156, $316 and $556; Attio Plus $145, Pro $337; Day AI $60 to $240, one agent for a year $720; Close $140 and $396; Salesflare $116 and $196; folk $96 and $192; HubSpot $80 and $360; Twenty $36; a Lightfield capture seat for a year $2,400",
+      "claim": "4 people x 12 meetings x 52 / 12 = 208 meetings, 6,240 credits, plus 1,500 emails = 7,740. Four seats: Attio Plus $145, Pro $337; Day AI $60 to $240, one agent for a year $720; Close $140 and $396; Salesflare $116 and $196; folk $96 and $192; HubSpot $80 and $360; Twenty $36; a Lightfield capture seat for a year $2,400",
       "status": "math",
-      "evidence": "208x30=6,240; +1,500; 4x39, 4x79, 4x139; 40+3x35; 100+3x79; 4x60, 12x60; 4x35, 4x99; 4x29, 4x49; 4x24, 4x48; 4x20, 4x90; 4x9; 12x200"
+      "evidence": "208x30=6,240; +1,500; 40+3x35; 100+3x79; 4x60, 12x60; 4x35, 4x99; 4x29, 4x49; 4x24, 4x48; 4x20, 4x90; 4x9; 12x200"
     },
     {
       "id": "count",
@@ -112,9 +112,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list, all in the one plan: lead lists, 2 prospecting agents a seat, 500 verified contacts a seat a month, Chrome extension, unlimited email outreach, sorted replies, LinkedIn automation with 1 account a seat, email and calendar sync up to a year back, pipeline board, custom objects, clean data, import, MCP, API and about 100 apps, call notes and briefs with no bot, Ask Otto, deal updates, forecast, deal reviews and website visitors",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -124,7 +124,7 @@
     },
     {
       "id": "feature-lists",
-      "claim": "LinkedIn on Omniscient Email is $25 a month per account; Attio Free has 250 workspace credits and 200 Ask Attio credits per user, Plus 1,500 and 1,000; Close Call Assistant is $50 a month plus $0.02 a recorded minute; Salesflare extra lead credits are 250 for $39 a month and data import is on Enterprise; Pipedrive has 50 automations and 5 sequences a company on Growth, 150 and 25 on Premium, Nova on every plan; folk syncs 1 account per member on Standard; Twenty Pro has 1 credit per user a month and packs from $20; Lightfield roles and audit logs on Enterprise from 21 seats",
+      "claim": "Attio Free has 250 workspace credits and 200 Ask Attio credits per user, Plus 1,500 and 1,000; Close Call Assistant is $50 a month plus $0.02 a recorded minute; Salesflare extra lead credits are 250 for $39 a month and data import is on Enterprise; Pipedrive has 50 automations and 5 sequences a company on Growth, 150 and 25 on Premium, Nova on every plan; folk syncs 1 account per member on Standard; Twenty Pro has 1 credit per user a month and packs from $20; Lightfield roles and audit logs on Enterprise from 21 seats",
       "status": "supported",
       "evidence": "docs/blog-features.md and docs/blog-tool-facts.md (vendor pages read December 26 to 29, 2026)"
     },
@@ -139,6 +139,12 @@
       "claim": "Twenty LinkedIn messaging: 1 account per member on Organization; on Pro the docs list $7 per account a month and the pricing table marks it not included",
       "status": "supported",
       "evidence": "https://docs.twenty.com/user-guide/billing/capabilities/pricing-plans.md and https://twenty.com/pricing (both read December 30, 2026)"
+    },
+    {
+      "id": "omniscient-totals",
+      "claim": "Four people: 4 x $59 = $236",
+      "status": "math",
+      "evidence": "seats x $59; https://tryomniscient.com/pricing/, read December 31, 2026"
     }
   ]
 }

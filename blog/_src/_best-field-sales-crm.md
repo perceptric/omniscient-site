@@ -48,7 +48,7 @@ Capsule | capsulecrm.com | One address at a time | Yes | [$108/month](https://ca
 HubSpot | hubspot.com | Not listed | Not listed | [$120/month](https://www.hubspot.com/products/sales)
 Salesforce | salesforce.com | Salesforce Maps, on Max | From Pro Suite | [$150/month](https://www.salesforce.com/sales/pricing/)
 Salesflare | salesflare.com | Not listed | Not listed | [$174/month](https://salesflare.com/pricing)
-Omniscient | tryomniscient.com | Not listed | Not listed | [$234/month](/pricing/)
+Omniscient | tryomniscient.com | Not listed | Not listed | [$354/month](/pricing/)
 ```
 
 "Not listed" means the vendor pages used for this guide don't mention it, so ask the company if it matters to you.
@@ -318,11 +318,11 @@ Salesflare is a good fit if about half of your selling happens by email. Reps wh
 ### 8. Omniscient
 
 - **Best for:** Finding new shops to visit and preparing for meetings
-- **Pricing:** Email is $39 per seat a month billed yearly, and Pro is $139
+- **Pricing:** $59 per seat a month billed yearly, with every feature
 
 [Omniscient](/) is an agentic CRM for the whole sales motion, and it's designed mainly for teams that sell by email and meetings. Its site doesn't list a map, route planning, a card scanner or offline use. If your reps rely on those every day, choose one of the first four tools.
 
-It's more useful for the office side of field sales. You can ask for new companies that resemble your best customers. On Pro, it also writes a one-page brief before a meeting in your calendar, covering what was said last time and what to ask:
+It's more useful for the office side of field sales. You can ask for new companies that resemble your best customers. It also writes a one-page brief before a meeting in your calendar, covering what was said last time and what to ask:
 
 ![A brief before a visit in Omniscient, with history and open questions](/assets/blog/product/meeting-prep.webp "Who's coming, what's still open, and what to ask")
 
@@ -332,7 +332,7 @@ When you're researching a shop, you can open its website and use the Chrome exte
 
 ![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "Pick a department and see who works there")
 
-Six reps pay $234 a month on Email, or $834 on Pro, which is the plan with the brief.
+Six reps pay $354 a month, with the briefs and 3,000 verified contacts a month included.
 
 Here are Omniscient's main features:
 
@@ -363,10 +363,10 @@ Here are Omniscient's main features:
 **Cons**
 
 - **No field tools listed:** There's no mention of a map, route planning, a card scanner or offline use.
-- **Briefs and call notes need Pro:** That's $100 more per seat than the Email plan.
+- **The highest price in the table:** Six reps pay $354 a month, while Nutshell Foundation costs them $78 and comes with the map and card scanner.
 - **In-person visits take an extra step:** Call notes come from Zoom, Google Meet, Teams or a recording you upload.
 
-Consider Omniscient if your team is running out of new shops to visit and spends part of the week at a desk. For day-to-day visit notes and routes, Nutshell is a better fit and costs less.
+Consider Omniscient if your team is running out of new shops to visit and spends part of the week at a desk. For day-to-day visit notes and routes, Nutshell is a better fit and costs far less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-field-sales-crm&start=crm

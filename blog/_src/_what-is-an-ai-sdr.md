@@ -138,9 +138,9 @@ Its agent, Otto, can write the emails and follow-ups for your team to review, or
 
 ![An Omniscient workflow that starts when a deal moves to Proposal, waits three days, then tells the owner if the buyer replied or sends a reply if they didn't](/assets/blog/product/workflow.webp "A follow-up in Omniscient that checks for a reply before it does anything")
 
-Plans start at $39 per seat a month, billed yearly, with 750 verified contacts a month. One LinkedIn account is included from the Multichannel plan at $79, and it's $25 a month per account on the Email plan.
+It costs $59 per seat a month, billed yearly. Each seat includes 500 verified contacts a month and one LinkedIn account, and extra LinkedIn accounts are $25 a month each.
 
-It's a sensible choice if you want prospecting and your CRM together. It doesn't make phone calls and has no built-in dialer, so a team that sells mainly by phone should look elsewhere. It's also a newer product with a shorter track record than most large CRMs.
+It's a sensible choice if you want prospecting and your CRM together. It doesn't make phone calls and has no built-in dialer, so a team that sells mainly by phone should look elsewhere. It's also a newer product with a shorter track record than most large CRMs, and there's no cheaper plan if you only want the lead lists.
 
 ## Conclusion
 

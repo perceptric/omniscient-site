@@ -284,7 +284,7 @@ Zapier is the right pick when your tools are fine but don't talk to each other. 
 ### 8. Omniscient
 
 - **Best for:** B2B teams that need to find and contact new companies
-- **Pricing:** [From $39 per seat a month](/pricing/), billed yearly, with 750 verified contacts. Multichannel is $79, Pro is $139 and Enterprise is a custom price
+- **Pricing:** [$59 per seat a month](/pricing/) billed yearly, or $71 billed monthly. There's one plan, with 500 verified contacts a month in each seat
 
 [Omniscient](/) is an agentic CRM for selling to other businesses. It handles the part of B2B marketing that's closest to sales: finding the right companies, writing to someone at each one and keeping track of the answers.
 
@@ -320,23 +320,23 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Starts without a list:** [Otto finds the companies](/product/find-leads/) and the right people to contact, on every plan.
+- **Starts without a list:** [Otto finds the companies](/product/find-leads/) and the right people to contact.
 - **Outreach from your own mailbox:** [Follow-ups](/product/outreach/) are sent in your name and stop when someone replies.
 - **Shared with sales:** Both teams see the same messages, meetings and deals.
-- **Contacts included:** Each seat comes with 750 to 1,500 verified contacts a month.
+- **Contacts included:** Each seat comes with 500 verified contacts a month, and unused ones stay with you.
 
 **Cons**
 
 - **No newsletters or ads:** It isn't made for bulk marketing email or paid campaigns.
 - **No content tools:** You'll need something else for blog posts and landing pages.
 - **B2B only in practice:** It's designed for selling to companies, so consumer brands should look at Klaviyo or Brevo.
-- **Meeting features cost more:** Call notes and asking Otto about customers start on Pro.
+- **No free or cheaper plan:** Every person needs a $59 seat, while most of the other tools here let you start for free.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-marketing-agents&start=crm
 ```
 
-Choose Omniscient if "marketing" at your company mostly means finding new business customers. One person pays $39 a month on Email, or $79 on Multichannel with 1,000 contacts and LinkedIn. You can try Pro, which has 1,500 contacts, for 14 days with 300 verified contacts and no card. If you have a large audience to write to every week, HubSpot or Brevo is the better fit.
+Choose Omniscient if "marketing" at your company mostly means finding new business customers. One person pays $59 a month, with 500 contacts and a LinkedIn account included. You can try every feature for 14 days with 300 verified contacts and no card. If you have a large audience to write to every week, HubSpot or Brevo is the better fit.
 
 ## The 8 tools side by side
 
@@ -349,7 +349,7 @@ ActiveCampaign | activecampaign.com | Automated follow-up | $15 for 1,000 contac
 Salesforce Agentforce | salesforce.com | Self-adjusting campaigns | $0 | Larger Salesforce teams
 Notion | notion.com | Planning and briefs | $0 | Team coordination
 Zapier | zapier.com | Connecting tools | $0 | Existing tool stacks
-Omniscient | tryomniscient.com | Finding and contacting companies | $39 | B2B teams without a list
+Omniscient | tryomniscient.com | Finding and contacting companies | $59 | B2B teams without a list
 ```
 
 ## What to give an agent, and what to keep

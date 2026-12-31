@@ -154,13 +154,13 @@ The prompts above need small changes from one assistant to another. Here's what 
 | HubSpot | [Breeze Assistant](https://knowledge.hubspot.com/ai/use-breeze-assistant) | Summarizes records and prepares you for meetings | All plans |
 | Close | [Chloe](https://help.close.com/feature-guide/chloe/chat) | Answers questions about your leads and drafts emails and texts | All plans |
 | Attio | Ask Attio | Answers questions about the records in your workspace | All plans, with monthly credits |
-| [Omniscient](/product/ask-ai/) | Otto | Answers from emails, calls and notes, with the quote and date | Pro, at $139 per seat a month billed yearly |
+| [Omniscient](/product/ask-ai/) | Otto | Answers from emails, calls and notes, with the quote and date | Its one plan, at $59 per seat a month billed yearly |
 
-Omniscient's assistant suits use cases 1, 2 and 6 particularly well. It shows the quote and date behind an answer, says when it doesn't know, and can make changes such as moving a deal to the next stage. Common jobs are also saved as skills, so you can type "/" and pick "Prep a meeting" without writing a prompt. The main drawback is the plan: these features start on Pro, while HubSpot, Close and Attio include an assistant on their lower plans.
+Omniscient's assistant suits use cases 1, 2 and 6 particularly well. It shows the quote and date behind an answer, says when it doesn't know, and can make changes such as moving a deal to the next stage. Common jobs are also saved as skills, so you can type "/" and pick "Prep a meeting" without writing a prompt. The main drawback is the starting price. There's no free or cheaper plan, while HubSpot and Attio include an assistant on their free plans. Heavy use may also need extra AI credits, at 1 cent each.
 
 If your CRM already has an assistant, try these twelve prompts there before you consider moving. If it can show you its sources, it may already cover what you need.
 
-If you use an AI app such as Claude or ChatGPT, check whether your CRM can connect to it. Omniscient can, on every plan, and you can then ask from there.
+If you use an AI app such as Claude or ChatGPT, check whether your CRM can connect to it. Omniscient can, and you can then ask from there.
 
 ## Conclusion
 

@@ -22,9 +22,9 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts a month; Multichannel $79 or $95 with 1,000 and LinkedIn sending from your own account; Pro $139 or $167 with 1,500; Enterprise custom price. Extra contacts $0.04 each, $0.03 on Pro. LinkedIn on Email $25 a month per account. 14-day trial of Pro with 300 verified contacts, no card. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Email, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. No free seats. Five seats: 5 x 39 = $195, 5 x 79 = $395, 5 x 139 = $695. No phone dialer, no Free plan",
+      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents, shared by the team; extra contacts are 4 cents each, AI credits 1 cent each and LinkedIn accounts $25 a month each; a mobile number counts as 10 contacts. Outreach emails and mailboxes are unlimited. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan, no phone dialer, no call recorder bot",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "salesforce-plans",
@@ -52,7 +52,7 @@
     },
     {
       "id": "sums",
-      "claim": "$3,000 / 12 = $250; 3 x $20 = $60; 3 x $15 = $45; 10 x $15 = $150; 3 x $25 = $75; 3 x $14 = $42; 1 x $39; 2,000 - 400 = 1,600",
+      "claim": "$3,000 / 12 = $250; 3 x $20 = $60; 3 x $15 = $45; 10 x $15 = $150; 3 x $25 = $75; 3 x $14 = $42; 2,000 - 400 = 1,600",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
@@ -64,9 +64,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: each Omniscient seat has 500 verified contacts a month, 2 AI agents that look for leads and 1 LinkedIn account; about 100 apps; every feature in the list, including call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors, is in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -151,6 +151,12 @@
       "claim": "Zoho CRM team totals on yearly billing",
       "status": "math",
       "evidence": "3 x $14 = $42"
+    },
+    {
+      "id": "omniscient-totals",
+      "claim": "Omniscient team totals and comparisons on yearly billing: 1 x $59 = $59; 3 x $59 = $177; HubSpot Starter 3 x $20 = $60",
+      "status": "math",
+      "evidence": "$59 a seat from https://tryomniscient.com/pricing/, read December 31, 2026; the other prices are in this log"
     }
   ]
 }

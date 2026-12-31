@@ -67,14 +67,14 @@ HighLevel | gohighlevel.com | Calls and texts | $97 plus phone use | Calling, th
 Pipedrive with Aircall | pipedrive.com | Power dialer, in Aircall | $150 plus Pipedrive | A full phone system
 HubSpot | hubspot.com | Click to call | $60 | Warmer calls
 Zoho CRM | zoho.com | Click to call | [$42](https://www.zoho.com/crm/zohocrm-pricing.html) | Phones you already have
-Omniscient | tryomniscient.com | None | $39 for one person | Finding people to call
+Omniscient | tryomniscient.com | None | $59 for one person | Finding people to call
 ```
 
 Here are the same prices side by side:
 
-![Monthly price for three callers before call charges: Freshsales $27, Omniscient for one $39, HubSpot $60, HighLevel $97, Aircall $150, Close $297](/assets/blog/best-crm-for-cold-calling/three-callers.svg)
+![Monthly price for three callers before call charges: Freshsales $27, Omniscient for one $59, HubSpot $60, HighLevel $97, Aircall $150, Close $297](/assets/blog/best-crm-for-cold-calling/three-callers.svg)
 
-Zoho CRM isn't in the chart. On Standard, it would sit between Omniscient and HubSpot.
+Zoho CRM isn't in the chart. On Standard, it would sit between Freshsales and Omniscient.
 
 ### 1. Close
 
@@ -321,11 +321,11 @@ Zoho CRM is a sensible choice if your phones are already paid for and you want s
 
 [Omniscient](/) is an agentic CRM that finds buyers, emails them and tracks the deals that follow. It has no dialer or phone line, so it isn't a replacement for Close. It's on this list because a poor list can cause problems before the first call, including wrong numbers and people who were never likely to buy.
 
-You [describe who you want to reach](/product/find-leads/) in a sentence, such as "operations managers at warehouses in Ohio with more than 50 people". You get a list with verified work emails, and mobile numbers if you want them. A mobile number uses 10 of your verified contacts, so one seat on the Email plan covers up to 75 numbers a month.
+You [describe who you want to reach](/product/find-leads/) in a sentence, such as "operations managers at warehouses in Ohio with more than 50 people". You get a list with verified work emails, and mobile numbers if you want them. A mobile number uses 10 of your verified contacts, so one seat covers up to 50 numbers a month. After that, each extra number costs 40 cents.
 
 You can also see which companies are hiring. A warehouse looking for 20 more packers may soon need more shelving, which gives you a relevant reason to call.
 
-For later calls that are booked in your calendar, Pro writes a short brief to read beforehand:
+For later calls that are booked in your calendar, Otto, its AI agent, writes a short brief to read beforehand:
 
 ![A meeting brief in Omniscient with the reason for the meeting, who's coming and questions to ask](/assets/blog/product/meeting-prep.webp "A brief to read before the second call")
 
@@ -357,18 +357,19 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Contacts and mobile numbers:** It finds the people as well as storing them, on every plan.
+- **Contacts and mobile numbers:** It finds the people as well as storing them, and both come with every seat.
 - **History before you dial:** The extension shows past conversations next to a LinkedIn profile.
 - **Email follow-up included:** It handles the "send me something" replies that cold calls often produce.
 
 **Cons**
 
 - **No calling at all:** You'll need a separate phone tool and a second subscription.
-- **Mobile numbers use more of your allowance:** Each counts as 10 contacts, so 75 a month is the limit on one Email seat before you buy extra.
-- **Call notes and briefs need Pro:** That's $139 a seat, billed yearly, and the notes cover Zoom, Google Meet and Teams.
+- **Mobile numbers use more of your allowance:** Each counts as 10 contacts, so one seat covers 50 a month before you buy extra. Your team would get through that in one morning.
+- **Call notes are for video meetings:** They cover Zoom, Google Meet and Teams, so your phone calls won't be written up.
+- **No cheaper plan for lists alone:** You pay $59 for the whole CRM, even if you only want names and numbers.
 - **No free plan:** There's a 14-day trial, then a paid seat.
 
-Omniscient fits teams whose calls are going well but whose lists are weak. One person can build lists for all three callers on a $39 seat. If you need one tool for calling, choose Close.
+Omniscient fits teams whose calls are going well but whose lists are weak. One person can build lists for all three callers on a $59 seat. If you need one tool for calling, choose Close.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-cold-calling&start=crm

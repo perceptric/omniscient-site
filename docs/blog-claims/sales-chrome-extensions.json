@@ -65,7 +65,7 @@
     },
     {
       "id": "omniscient",
-      "claim": "Extension saves people and companies from LinkedIn, Gmail and company websites, side panel with owner, deal stage and emails, LinkedIn steps by hand in the panel, or sent from your own account from Multichannel, Chrome, Edge, Arc, Brave, on every plan, not in the Chrome Web Store yet (docs/omniscient-description.md)",
+      "claim": "Extension saves people and companies from LinkedIn, Gmail and company websites, side panel with owner, deal stage and emails, LinkedIn steps by hand in the panel, or sent from your own account in a workflow, Chrome, Edge, Arc, Brave, included in the one plan, not in the Chrome Web Store yet (docs/omniscient-description.md)",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/chrome-extension/"
     },
@@ -77,9 +77,9 @@
     },
     {
       "id": "omni-price",
-      "claim": "Omniscient from $39 a seat a month billed yearly, 14-day trial",
+      "claim": "Omniscient has one plan at $59 a seat a month billed yearly, 14-day trial",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "apollo-price",

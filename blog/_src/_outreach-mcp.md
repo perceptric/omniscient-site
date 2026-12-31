@@ -154,9 +154,9 @@ Salesloft is a sales engagement platform for running outreach, analyzing calls a
 ### Omniscient
 
 - **Best for:** smaller B2B teams that want leads, outreach and the CRM together
-- **Pricing:** from $39 a seat a month, billed yearly
+- **Pricing:** $59 a seat a month, billed yearly, with every feature
 
-[Omniscient](/) is an agentic CRM that also [finds leads and runs the outreach](/product/outreach/), so replies, meetings and deals are kept on one record. Emails go out from your own mailbox and stop when someone answers. From the Multichannel plan, LinkedIn requests and messages can go out from your own account in the same workflow.
+[Omniscient](/) is an agentic CRM that also [finds leads and runs the outreach](/product/outreach/), so replies, meetings and deals are kept on one record. Emails go out from your own mailbox and stop when someone answers. LinkedIn requests and messages can go out from your own account in the same workflow.
 
 ![A follow-up workflow in Omniscient that sends an email, waits, then alerts the owner](/assets/blog/product/workflow.webp "A follow-up workflow that checks for a reply before the next step")
 
@@ -176,7 +176,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 
-**The drawback** is that its [MCP server](/product/mcp/) reads and updates records, but it can't build or start outreach from a chat. There's also no phone dialer and no rep scorecards. For a 60-person sales team that depends on calls and coaching, Outreach is the better choice.
+**The drawback** is that its [MCP server](/product/mcp/) reads and updates records, but it can't build or start outreach from a chat. There's also no phone dialer and no rep scorecards, and it costs more to start than Apollo, which has a free plan. For a 60-person sales team that depends on calls and coaching, Outreach is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=outreach-mcp&start=crm

@@ -55,7 +55,7 @@ Calendly | calendly.com | Book interviews | [$0](https://calendly.com/pricing) |
 Notion | notion.com | Interview fairly | [$0](https://www.notion.com/pricing) | Shared questions and notes
 Granola | granola.ai | Take notes | [$0](https://www.granola.ai/pricing) | Notes without a bot in the call
 folk | folk.app | Stay in touch | [$24 per user a month](https://www.folk.app/pricing) | People you'd like to hire later
-Omniscient | tryomniscient.com | Win clients | [$39 per seat a month](/pricing/) | Recruitment agencies
+Omniscient | tryomniscient.com | Win clients | [$59 per seat a month](/pricing/) | Recruitment agencies
 ```
 
 ### 1. LinkedIn Recruiter
@@ -345,7 +345,7 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Finds clients for you:** It [builds lists of companies and contacts](/product/find-leads/) from a plain description, on every plan.
+- **Finds clients for you:** It [builds lists of companies and contacts](/product/find-leads/) from a plain description.
 - **Follows up while you recruit:** [Outreach](/product/outreach/) continues from your own mailbox until someone answers.
 - **Shared client history:** Any recruiter can read what a client said last time before calling them.
 
@@ -353,9 +353,9 @@ Here are Omniscient's main features:
 
 - **No recruiting tools:** It has no CV parsing, job board posting or applicant stages, so you'll need an ATS as well.
 - **No free plan:** You get a 14-day trial, and then you'll need a paid seat.
-- **LinkedIn costs extra on Email:** It's $25 a month per account there, and included from Multichannel, at $79.
+- **No cheaper plan:** Every seat is $59 a month, so it's a lot to pay if you only want a list of clients to keep in touch with.
 
-Omniscient makes sense for an agency that has good candidates and needs more companies to place them with. A team of five pays $195 a month on Email, billed yearly. If you hire for your own company, or your agency has more clients than it can serve, put the money into one of the other tools here.
+Omniscient makes sense for an agency that has good candidates and needs more companies to place them with. A team of five pays $295 a month, billed yearly. If you hire for your own company, or your agency has more clients than it can serve, put the money into one of the other tools here.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-recruiting-tools&start=crm

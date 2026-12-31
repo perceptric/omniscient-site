@@ -49,7 +49,7 @@ Here are the best CRMs for tl;dv users. The last column shows the monthly cost f
 
 ```tools
 Tool | Domain | tl;dv connection | Starting price | Seven people a month
-Omniscient | tryomniscient.com | Direct, suggests deal changes | [$59/seat/month](/pricing/) | $973 on Pro
+Omniscient | tryomniscient.com | Direct, suggests deal changes | [$59/seat/month](/pricing/) | $413
 HubSpot | hubspot.com | Direct, on the timeline | [$0 for 2 users](https://www.hubspot.com/products/sales) | $140
 Pipedrive | pipedrive.com | Direct, as an activity or a note | [See Pipedrive](https://www.pipedrive.com/en/pricing) | See their site
 Salesforce | salesforce.com | Direct, with clips | [$25/user/month](https://www.salesforce.com/sales/pricing/) | $700 on Pro Suite
@@ -62,9 +62,9 @@ Close | close.com | Zapier, notes | [$9/month for one](https://www.close.com/pri
 ### 1. Omniscient
 
 - **Best for:** Teams that want deals updated from the conversation, along with help finding new customers
-- **Pricing:** Pro, the plan that works with tl;dv, is $139 per seat a month billed yearly
+- **Pricing:** $59 per seat a month billed yearly, with the tl;dv connection included
 
-[Omniscient](/) is an agentic CRM that covers the sale from finding leads to closing the deal. On Pro, it works with the recordings you already make in tl;dv, so your team can keep its current setup. Otto, its AI agent, reads what was said and picks out the facts that matter, along with the words behind each one:
+[Omniscient](/) is an agentic CRM that covers the sale from finding leads to closing the deal. It works with the recordings you already make in tl;dv, so your team can keep its current setup. Otto, its AI agent, reads what was said and picks out the facts that matter, along with the words behind each one:
 
 ![Facts Otto keeps on a company, each with the sentence it came from](/assets/blog/product/facts-with-quotes.webp "A next step, a date and an open question, with the customer's own words")
 
@@ -98,20 +98,20 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Your recording setup stays the same:** [Pro works with tl;dv](/pricing/), so nobody has to learn a new recorder.
+- **Your recording setup stays the same:** [Omniscient works with tl;dv](/pricing/), so nobody has to learn a new recorder.
 - **Deal changes come with a reason:** Each [suggested update](/product/meetings/) shows the sentence it's based on, which makes it quick to check.
 - **Colleagues can ask about any call:** They get an answer from the conversation without watching the recording.
 - **It can replace a separate notetaker:** Omniscient also writes its own notes from Google Meet, Zoom and Teams, if you'd like to have one tool fewer.
-- **Lead finding is included:** Each Pro seat has 1,500 verified contacts a month.
+- **Lead finding is included:** Each seat has 500 verified contacts a month.
 
 **Cons**
 
-- **tl;dv needs the Pro plan:** At $139 a seat, seven people pay $973 a month, the highest total listed in this guide.
+- **A higher bill than most:** Seven people pay $413 a month. Only Salesforce on Pro Suite costs more among the totals listed in this guide.
 - **No free seats:** Everyone who wants to look something up needs a paid one.
 - **No free plan:** After the 14-day trial, you'll need a subscription.
 - **No video clips:** Those stay in tl;dv, so you'll keep using it for sharing moments from a call.
 
-Choose Omniscient if your deals often fall behind your calls and you also need new customers. Seven seats on Pro cost $973 a month. If you only want the notes saved, HubSpot or Zoho CRM will do that for much less.
+Choose Omniscient if your deals often fall behind your calls and you also need new customers. Seven seats cost $413 a month. If you only want the notes saved, HubSpot or Zoho CRM will do that for much less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-tldv&start=crm
@@ -365,13 +365,13 @@ Close is the right pick if your team spends its day on the phone. If most of you
 
 This chart shows the cost of the CRM on its own, billed yearly where there's a choice:
 
-![Monthly CRM price for seven people: monday CRM $120, HubSpot $140, Close $245, Attio $250, Salesforce $700, Omniscient $973](/assets/blog/best-crm-for-tldv/seven-people.svg)
+![Monthly CRM price for seven people: monday CRM $120, HubSpot $140, Close $245, Attio $250, Omniscient $413, Salesforce $700](/assets/blog/best-crm-for-tldv/seven-people.svg)
 
 Zoho CRM on Standard isn't in the chart, but it costs less than all of these, at 7 × $14, or $98. Pipedrive is left out because its prices couldn't be read.
 
 tl;dv is a separate cost. If all seven people have Pro, that's 7 × $18, or $126 a month.
 
-Omniscient has the highest total in the chart. If only the four people who sell and manage accounts need one, it's $556 a month. Each of those seats includes 1,500 verified contacts a month, so it can be a fair price if you'd also be paying for a lead database. If you don't need new leads, one of the cheaper options is a better use of your budget.
+Omniscient has the second-highest total in the chart, after Salesforce. If only the four people who sell and manage accounts need a seat, it's $236 a month. Each of those seats includes 500 verified contacts a month, so it can be a fair price if you'd also be paying for a lead database. If you don't need new leads, one of the cheaper options is a better use of your budget.
 
 ## How to hand over a customer without another meeting
 
@@ -412,7 +412,7 @@ You might also find these useful:
 
 ```faq
 Q: Which CRMs does tl;dv integrate with?
-A: HubSpot, Salesforce, Pipedrive, Zoho CRM and monday.com are all listed on tl;dv's integrations page, and Omniscient works with it on Pro. Attio, Close and many others connect through Zapier.
+A: HubSpot, Salesforce, Pipedrive, Zoho CRM and monday.com are all listed on tl;dv's integrations page, and Omniscient works with it too. Attio, Close and many others connect through Zapier.
 Q: Can tl;dv update my deals?
 A: tl;dv says it can update deals in Zoho CRM, and it lists CRM field mapping from its Pro plan. Omniscient reads the notes and suggests changes to the deal. For other CRMs, check what tl;dv can change before you count on it.
 Q: Do you need a paid tl;dv plan to connect a CRM?

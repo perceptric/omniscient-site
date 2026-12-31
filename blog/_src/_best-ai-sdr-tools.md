@@ -55,7 +55,7 @@ Salesforge's Agent Frank | salesforge.ai | All of it, or with you | [$48/month](
 Instantly | instantly.ai | Finds people and drafts | [$47/month](https://instantly.ai/pricing) | Trying cold email
 Apollo | apollo.io | Shows you lists and drafts | [$0](https://www.apollo.io/pricing) | Checking each step
 lemlist | lemlist.com | Suggests who and when | [$55/month billed yearly](https://www.lemlist.com/pricing) | Well-timed messages
-Omniscient | tryomniscient.com | Finds, writes, and sorts replies | [$39/seat/month billed yearly](/pricing/) | Outreach and a CRM in one
+Omniscient | tryomniscient.com | Finds, writes, and sorts replies | [$59/seat/month billed yearly](/pricing/) | Outreach and a CRM in one
 Salesforce Agentforce | salesforce.com | You choose | [$0 to start](https://www.salesforce.com/agentforce/pricing/) | Teams on Salesforce
 Clay | clay.com | Whatever you build | [$0](https://www.clay.com/pricing) | Custom research
 ```
@@ -236,7 +236,7 @@ Choose lemlist if you'd rather write to 50 well-chosen companies than 1,000 rand
 ### 6. Omniscient
 
 - **Best for:** Small B2B teams that want outreach and a CRM in one place
-- **Pricing:** From $39 per seat a month, billed yearly, with 750 verified contacts
+- **Pricing:** $59 per seat a month, billed yearly, with every feature and 500 verified contacts a month
 
 [Omniscient](/) is an agentic CRM with outreach included. You describe who you want to reach, and Otto, its AI agent, finds them:
 
@@ -244,7 +244,7 @@ Choose lemlist if you'd rather write to 50 well-chosen companies than 1,000 rand
 
 You then [send emails](/product/outreach/) from your own mailbox, and follow-ups stop when someone answers. Each reply is saved with the rest of that customer's history.
 
-That matters most for people who aren't ready yet. If 1,000 emails bring 30 replies and 4 calls, the other 26 may include several who asked you to try again next year. On Pro, you can ask Otto which companies told you to come back in spring.
+That matters most for people who aren't ready yet. If 1,000 emails bring 30 replies and 4 calls, the other 26 may include several who asked you to try again next year. You can ask Otto which companies told you to come back in spring.
 
 When you find someone on LinkedIn, the Chrome extension gives them a fit score out of 100 with the reasons behind it:
 
@@ -279,10 +279,10 @@ Here are Omniscient's main features:
 **Cons**
 
 - **No phone calls:** It doesn't make calls or include a dialer.
-- **Questions about customers need Pro:** Asking Otto starts at $139 a seat a month, billed yearly.
+- **No low-cost plan:** One seat is $59 a month, while Apollo has a free plan and lemlist's Email plan is $55 for the whole team.
 - **Not for very high volume:** If you plan to send 100,000 emails a month, choose a dedicated sending tool.
 
-Omniscient fits a small team that writes to a focused list and wants to keep every conversation. Three seats on Email cost $117 a month. For volume, Instantly is the stronger tool, and Agent Frank is better if you want to hand over everything.
+Omniscient fits a small team that writes to a focused list and wants to keep every conversation. Three seats cost $177 a month, which is more than Apollo Basic at $147 and less than Apollo Professional at $237. For volume, Instantly is the stronger tool, and Agent Frank is better if you want to hand over everything.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-sdr-tools&start=crm
@@ -373,9 +373,9 @@ They show up | 3 | ...
 They buy | [+ 1] | ...
 ```
 
-On Omniscient's $39 plan, 750 verified contacts are included. The other 250 cost $0.04 each, which adds $10. That's $49 for three meetings, or about $16 each, before you count your own time.
+On Omniscient, a $59 seat includes 500 verified contacts a month. The other 500 cost $0.04 each, which adds $20. That's $79 for three meetings, or about $26 each, before you count your own time.
 
-Compare that with what a customer is worth. At a few thousand dollars, the return is strong. At $60, one sale barely covers the month, and you'd do better with a cheaper way to reach people.
+Compare that with what a customer is worth. At a few thousand dollars, the return is strong. At $60, one sale doesn't cover the month, and you'd do better with a cheaper way to reach people.
 
 There's another cost to keep in mind. In this example, 970 people got an email and didn't answer. A short, relevant message does no harm, but a careless one can affect how they see your company later.
 
@@ -435,7 +435,7 @@ Q: What is an AI SDR?
 A: It's software that does the first part of selling. It finds people, writes to them, follows up, and books meetings, so your team can start with the conversation.
 
 Q: How much does an AI SDR cost?
-A: Apollo and Clay have free plans, and the other tools you run yourself start at about $39 to $55 a month. Check how many contacts that includes. Agents that do more of the job, like Agent Frank and 11x, start at $499 a month or need a quote.
+A: Apollo and Clay have free plans, and the other tools you run yourself start at about $47 to $59 a month. Check how many contacts that includes. Agents that do more of the job, like Agent Frank and 11x, start at $499 a month or need a quote.
 
 Q: Will AI replace SDRs?
 A: It can take over research, first drafts, and follow-ups. People are still better at replies, phone calls, and noticing that the offer isn't working.
@@ -444,7 +444,7 @@ Q: Will an AI SDR get my emails marked as spam?
 A: It can, if it sends too many from a new address. Use a separate domain, start with about 20 emails a day, and write to people who have a reason to care.
 
 Q: Can an AI SDR send LinkedIn messages?
-A: Several tools offer it, including lemlist and Omniscient from its Multichannel plan. LinkedIn's rules don't allow unauthorized software that automates activity on its website, and it can restrict accounts, so read them before you decide.
+A: Several tools offer it, including lemlist on its Multichannel plan and Omniscient, where each seat comes with one LinkedIn account. LinkedIn's rules don't allow unauthorized software that automates activity on its website, and it can restrict accounts, so read them before you decide.
 ```
 
 ```cta

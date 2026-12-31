@@ -2,7 +2,7 @@
  {
   "file": "team-of-four.svg",
   "svgTitle": "What four users pay a month for automated follow-ups",
-  "desc": "Monthly cost for four users, billed yearly, on the plan where automated follow-ups start: Nimble $119.60, Omniscient Email $156, Freshsales Pro $156, Nutshell Pro $168, Salesflare Pro $196, Keap $249, Close Growth $396. Less Annoying CRM is $60 without automated emails.",
+  "desc": "Monthly cost for four users, billed yearly, on the plan where automated follow-ups start: Nimble $119.60, Freshsales Pro $156, Nutshell Pro $168, Salesflare Pro $196, Omniscient $236, Keap $249, Close Growth $396. Less Annoying CRM is $60 without automated emails.",
   "type": "bars",
   "label": "Four users, billed yearly",
   "title": "A month, with follow-ups that run by themselves",
@@ -18,13 +18,6 @@
     "logo": "nimble.com",
     "value": 119.6,
     "display": "$119.60"
-   },
-   {
-    "label": "Omniscient Email",
-    "logo": "tryomniscient.com",
-    "value": 156,
-    "display": "$156",
-    "hero": true
    },
    {
     "label": "Freshsales Pro",
@@ -43,6 +36,13 @@
     "logo": "salesflare.com",
     "value": 196,
     "display": "$196"
+   },
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 236,
+    "display": "$236",
+    "hero": true
    },
    {
     "label": "Keap",

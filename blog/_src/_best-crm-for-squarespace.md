@@ -64,12 +64,12 @@ HubSpot | hubspot.com | Its own form or Zapier | [$0](https://www.hubspot.com/pr
 Copper | copper.com | Its own form or Zapier | [$46](https://www.copper.com/pricing) | Gmail
 Pipedrive | pipedrive.com | Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Lots of open quotes
 Less Annoying CRM | lessannoyingcrm.com | Zapier | [$30](https://www.lessannoyingcrm.com/pricing) | People new to CRMs
-Omniscient | tryomniscient.com | Its own form | [$78](/pricing/) | Finding business customers
+Omniscient | tryomniscient.com | Its own form | [$118](/pricing/) | Finding business customers
 ```
 
 This chart shows what two people would pay each month, with yearly billing where a tool has it:
 
-![Monthly price for two people: HubSpot $0, Nutshell $26, Less Annoying CRM $30, Capsule $36, Copper $46, Omniscient $78](/assets/blog/best-crm-for-squarespace/two-people.svg)
+![Monthly price for two people: HubSpot $0, Nutshell $26, Less Annoying CRM $30, Capsule $36, Copper $46, Omniscient $118](/assets/blog/best-crm-for-squarespace/two-people.svg)
 
 ### 1. Capsule
 
@@ -342,15 +342,15 @@ Here are Omniscient's main features:
 
 - **Reaches people who aren't searching:** You can [find business customers](/product/find-leads/) who'd never land on your website by themselves.
 - **Writes the outreach:** Otto drafts the first email and the follow-ups, which helps if you're new to contacting companies.
-- **Recalls past conversations:** You can [ask Otto](/product/ask-ai/) what a customer said last time, on the Pro plan.
+- **Recalls past conversations:** You can [ask Otto](/product/ask-ai/) what a customer said last time, and it shows the email or call behind the answer.
 
 **Cons**
 
 - **Business contacts only:** It finds people at companies, so it can't help you reach homeowners.
 - **No link to Squarespace's forms:** You'd have to replace your form with Omniscient's.
-- **The highest price in the chart:** Two people pay $78 a month on Email.
+- **The highest price in the chart:** Two people pay $118 a month, and there's no cheaper plan if you only need a contact list.
 
-Omniscient makes sense if you want more business customers and you're ready to contact them first. One seat, at $39 a month, may be enough if only one of you does the outreach. If all your work comes from homeowners, Capsule or HubSpot is a better use of your budget.
+Omniscient makes sense if you want more business customers and you're ready to contact them first. One seat, at $59 a month, may be enough if only one of you does the outreach. If all your work comes from homeowners, Capsule or HubSpot is a better use of your budget.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-squarespace&start=crm

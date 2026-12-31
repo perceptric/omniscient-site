@@ -4,9 +4,9 @@
   "claims": [
     {
       "id": "omniscient",
-      "claim": "Omniscient: Email $39, Multichannel $79, Pro $139 a seat a month billed yearly ($47, $95, $167 monthly), Enterprise custom price, 750 verified contacts a month on Email, 14-day trial with 300 verified contacts and no card; pipeline board, outreach, past and new email sync, custom objects, workflows and MCP on every plan; call notes from Zoom, Meet and Teams transcripts, deal updates with quotes, forecast, and asking about deals on Pro; no free seats; roles and field permissions and SSO on Enterprise; 808M professionals; imports from HubSpot, Salesforce, Attio, Pipedrive or a file; LinkedIn steps wait in To do; no dialer, no bulk newsletters",
+      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents. Extra contacts are 4 cents, extra AI credits 1 cent, extra LinkedIn accounts $25 a month each. Outreach emails and mailboxes are unlimited. A quick question to Otto takes 1 AI credit, an AI step in a workflow 10, a deep answer 20; call notes and meeting briefs take none. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan and no phone dialer. Imports from HubSpot, Salesforce, Attio, Pipedrive or a file; no bulk newsletters",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and the product pages"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026 and docs/omniscient-description.md"
     },
     {
       "id": "pipedrive",
@@ -94,9 +94,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list, all in the one plan: lead lists, 2 prospecting agents a seat, 500 verified contacts a seat a month, Chrome extension, unlimited email outreach, sorted replies, LinkedIn automation with 1 account a seat, email and calendar sync up to a year back, pipeline board, custom objects, clean data, import, MCP, API and about 100 apps, call notes and briefs with no bot, Ask Otto, deal updates, forecast, deal reviews and website visitors",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -124,9 +124,15 @@
     },
     {
       "id": "math",
-      "claim": "Six seats: Zoho $84, $138 and $240; Omniscient $234 and $834; Nutshell Pro $252; HubSpot $120 and $540; Freshsales $54, $234, $354; Attio Plus $215 and Pro $495; Capsule $108 and $216; Close $210 and $594; monday ten seats $170 and $280; Salesforce $150, $600 and $1,170; Less Annoying CRM $90. Freshsales Pro is 4.3 times Growth",
+      "claim": "Six seats: Zoho $84, $138 and $240; Nutshell Pro $252; HubSpot $120 and $540; Freshsales $54, $234, $354; Attio Plus $215 and Pro $495; Capsule $108 and $216; Close $210 and $594; monday ten seats $170 and $280; Salesforce $150, $600 and $1,170; Less Annoying CRM $90. Freshsales Pro is 4.3 times Growth",
       "status": "math",
-      "evidence": "6x14, 6x23, 6x40, 6x39, 6x139, 6x42, 6x20, 6x90, 6x9, 6x39, 6x59, 40+5x35, 100+5x79, 6x18, 6x36, 6x35, 6x99, 10x17, 10x28, 6x25, 6x100, 6x195, 6x15"
+      "evidence": "6x14, 6x23, 6x40, 6x42, 6x20, 6x90, 6x9, 6x39, 6x59, 40+5x35, 100+5x79, 6x18, 6x36, 6x35, 6x99, 10x17, 10x28, 6x25, 6x100, 6x195, 6x15"
+    },
+    {
+      "id": "omniscient-totals",
+      "claim": "Six people: 6 x $59 = $354, compared with Zoho Professional $138 and Enterprise $240",
+      "status": "math",
+      "evidence": "seats x $59; https://tryomniscient.com/pricing/, read December 31, 2026"
     }
   ]
 }

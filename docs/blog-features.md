@@ -309,37 +309,38 @@ Source: https://www.nutshell.com/pricing
 
 Source: https://tryomniscient.com/pricing
 The full description, pros, cons, prices and extension guide: `docs/omniscient-description.md`
+There's one plan, at $59 a seat a month billed yearly, and it has every feature below.
 
-- **Lead lists from one sentence:** Describe your buyer in plain words, and Otto searches 808 million professionals and gives you a list. You can narrow it by job title, seniority, industry, company size, revenue and location. On every plan.
-- **AI agents that look for leads day and night:** Save a search as an agent, and new people who fit keep coming in until you reach your number for the month. You get 1 per seat, 2 on Pro and 5 on Enterprise.
-- **Verified emails and mobile numbers:** 750 to 1,500 verified contacts a month come with each seat. If an email is missing or can't be verified, you keep the person and it doesn't count. On every plan.
-- **Market Signals:** See which companies are hiring for the roles that match what you sell, so you have a good reason to reach out this week. On every plan.
-- **Chrome extension:** Save people and companies from LinkedIn, Sales Navigator, Gmail and any company website, and see their whole history beside the page. On every plan.
-- **Website visitors:** See which companies are looking at your site, and who to contact there. From Pro.
-- **Campaigns written for you:** Say who you want to reach, and Otto writes the emails and follow-ups. They go out from your own mailbox. On every plan.
-- **Unlimited outreach emails:** Connect as many mailboxes as you like. Each one gets a safe daily limit, domain checks and bounce protection, so more of your emails reach the inbox. On every plan.
-- **LinkedIn in the same workflow:** Send connection requests and messages from your own LinkedIn account, before or after an email. One account is included from Multichannel, and it's $25 a month per account on Email. You can also keep any LinkedIn step for yourself and send it by hand.
-- **Smart stop:** Follow-ups end as soon as someone replies, books a meeting or unsubscribes, so nobody gets a "just checking in" after they've said yes. On every plan.
-- **Sorted replies:** Interested, not interested and out of office are split for you, so you can start with the people who want to talk. On every plan.
-- **A/B/C testing, opens and clicks:** Try up to three versions of an email and keep the one that gets replies. From Multichannel.
-- **Email and calendar sync:** Connect Gmail or Outlook, and up to a year of past emails and meetings lands on the right people and companies. Each person picks how much of their email the team can see. On every plan.
-- **One timeline per customer:** Every email, meeting and note is in one place, so anyone can pick up where a teammate left off. On every plan.
-- **Pipeline board:** Drag deals from the first call to won, or look at the same records as a table, spreadsheet, calendar or list. On every plan.
-- **Custom objects and fields:** Track whatever your business runs on, such as projects, partners or properties, with formulas and links between records. On every plan.
-- **Lists and fit scores:** Omniscient scores each person against your best customers, so you know who to contact first. On every plan.
-- **Clean data:** Duplicates merge with their history, missing details fill in, and you can undo a change to any field. On every plan.
-- **Easy import:** Bring everything over from HubSpot, Salesforce, Attio, Pipedrive or a spreadsheet. On every plan.
-- **Meeting notes with no bot in the call:** Omniscient reads the transcripts that Google Meet, Zoom and Teams already make. It works with Fireflies, Fathom, Otter, tl;dv and Read.ai too. From Pro.
-- **A brief before every meeting:** One page on who you're meeting, what they said last time and what to ask. From Pro.
-- **Follow-up emails:** They're drafted in your tone right after the call. From Pro.
-- **Deal updates with proof:** Otto suggests a new amount, close date or next step, and shows you the sentence it came from. From Pro.
-- **Ask Otto anything:** Try "what did Brightline say about pricing?" and you'll get an answer with the email or call behind it. From Pro.
-- **Deal reviews and forecast:** See what each deal needs next, what's likely to close and how each rep is doing against their target. From Pro.
-- **Skills:** These are saved ways of doing a job, such as researching an account or getting ready for a meeting. You can use the ready ones or write your own. From Pro.
-- **Claude, ChatGPT and Cursor:** Connect Omniscient over MCP, a standard way for AI apps to use other tools, and you can read and update your CRM from the AI app you already have open. On every plan.
-- **About 100 apps:** Slack, Stripe, Notion, Zendesk and QuickBooks are a few of them. On every plan.
-- **API and webhooks:** Your developers can build whatever is missing. On every plan.
-- **Security for bigger teams:** Roles and field permissions, single sign-on, SCIM (people join and leave through your company login) and audit logs. On Enterprise.
+- **Lead lists from one sentence:** Describe your buyer in plain words, and Otto searches 808 million professionals and gives you a list. You can narrow it by job title, seniority, industry, company size, revenue and location.
+- **AI agents that look for leads day and night:** Save a search as an agent, and new people who fit keep coming in until you reach your number for the month. You get 2 per seat.
+- **Verified emails and mobile numbers:** 500 verified contacts a month come with each seat, and extra ones are 4 cents each. If an email is missing or can't be verified, you keep the person and it doesn't count.
+- **Market Signals:** See which companies are hiring for the roles that match what you sell, so you have a good reason to reach out this week.
+- **Chrome extension:** Save people and companies from LinkedIn, Sales Navigator, Gmail and any company website, and see their whole history beside the page.
+- **Website visitors:** See which companies are looking at your site, and who to contact there.
+- **Campaigns written for you:** Say who you want to reach, and Otto writes the emails and follow-ups. They go out from your own mailbox.
+- **Unlimited outreach emails:** Connect as many mailboxes as you like. Each one gets a safe daily limit, domain checks and bounce protection, so more of your emails reach the inbox.
+- **LinkedIn in the same workflow:** Send connection requests and messages from your own LinkedIn account, before or after an email. One account comes with each seat, and more are $25 a month each. You can also keep any LinkedIn step for yourself and send it by hand.
+- **Smart stop:** Follow-ups end as soon as someone replies, books a meeting or unsubscribes, so nobody gets a "just checking in" after they've said yes.
+- **Sorted replies:** Interested, not interested and out of office are split for you, so you can start with the people who want to talk.
+- **A/B/C testing, opens and clicks:** Try up to three versions of an email and keep the one that gets replies.
+- **Email and calendar sync:** Connect Gmail or Outlook, and up to a year of past emails and meetings lands on the right people and companies. Each person picks how much of their email the team can see.
+- **One timeline per customer:** Every email, meeting and note is in one place, so anyone can pick up where a teammate left off.
+- **Pipeline board:** Drag deals from the first call to won, or look at the same records as a table, spreadsheet, calendar or list.
+- **Custom objects and fields:** Track whatever your business runs on, such as projects, partners or properties, with formulas and links between records.
+- **Lists and fit scores:** Omniscient scores each person against your best customers, so you know who to contact first.
+- **Clean data:** Duplicates merge with their history, missing details fill in, and you can undo a change to any field.
+- **Easy import:** Bring everything over from HubSpot, Salesforce, Attio, Pipedrive or a spreadsheet.
+- **Meeting notes with no bot in the call:** Omniscient reads the transcripts that Google Meet, Zoom and Teams already make. It works with Fireflies, Fathom, Otter, tl;dv and Read.ai too.
+- **A brief before every meeting:** One page on who you're meeting, what they said last time and what to ask.
+- **Follow-up emails:** They're drafted in your tone right after the call.
+- **Deal updates with proof:** Otto suggests a new amount, close date or next step, and shows you the sentence it came from.
+- **Ask Otto anything:** Try "what did Brightline say about pricing?" and you'll get an answer with the email or call behind it.
+- **Deal reviews and forecast:** See what each deal needs next, what's likely to close and how each rep is doing against their target.
+- **Skills:** These are saved ways of doing a job, such as researching an account or getting ready for a meeting. You can use the ready ones or write your own.
+- **Claude, ChatGPT and Cursor:** Connect Omniscient over MCP, a standard way for AI apps to use other tools, and you can read and update your CRM from the AI app you already have open.
+- **About 100 apps:** Slack, Stripe, Notion, Zendesk and QuickBooks are a few of them.
+- **API and webhooks:** Your developers can build whatever is missing.
+- **Security for bigger teams:** Roles and field permissions, single sign-on, SCIM (people join and leave through your company login) and audit logs.
 
 ## Pipedrive
 

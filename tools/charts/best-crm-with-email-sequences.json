@@ -2,7 +2,7 @@
  {
   "file": "three.svg",
   "svgTitle": "Price for three people",
-  "desc": "monday CRM $84; Nimble $90; Omniscient $117; Freshsales $117; folk $144; Attio $258; Close $297; HubSpot $300.",
+  "desc": "monday CRM $84; Nimble $90; Freshsales $117; folk $144; Omniscient $177; Attio $258; Close $297; HubSpot $300.",
   "type": "bars",
   "label": "Three people, a plan with sequences",
   "title": "A plan with sequences costs three people $84 to $300 a month",
@@ -20,13 +20,6 @@
     "display": "$90"
    },
    {
-    "label": "Omniscient",
-    "logo": "tryomniscient.com",
-    "value": 117.0,
-    "display": "$117",
-    "hero": true
-   },
-   {
     "label": "Freshsales",
     "logo": "freshsales.io",
     "value": 117.0,
@@ -37,6 +30,13 @@
     "logo": "folk.app",
     "value": 144.0,
     "display": "$144"
+   },
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 177.0,
+    "display": "$177",
+    "hero": true
    },
    {
     "label": "Attio",

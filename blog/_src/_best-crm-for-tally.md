@@ -52,7 +52,7 @@ Tool | Domain | How Tally connects | Starting price | One person a month
 Attio | attio.com | Directly | [$0 for 3 seats](https://attio.com/pricing) | $0
 HubSpot | hubspot.com | Zapier, with templates | [$0 for 2 users](https://www.hubspot.com/products/sales) | $0
 Pipedrive | pipedrive.com | Zapier, with templates | [See Pipedrive](https://www.pipedrive.com/en/pricing) | See their site
-Omniscient | tryomniscient.com | Webhook and API | [$59/seat/month](/pricing/) | $39
+Omniscient | tryomniscient.com | Webhook and API | [$59/seat/month](/pricing/) | $59
 Zoho CRM | zoho.com | Zapier, with a template | [$0 for 3 users, then $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html) | $0
 Nimble | nimble.com | Zapier, you build it | [$29.90/seat/month](https://www.nimble.com/pricing/) | $29.90
 Streak | streak.com | Through your Gmail | [$49/user/month](https://www.streak.com/pricing) | $49
@@ -174,7 +174,7 @@ Pipedrive is worth paying for if you send quotes every week. If you get only one
 
 You describe who you'd like to work with, for example "owners of independent cafés in Portland that have more than one location". Otto, its AI agent, builds a list with verified work emails and writes the first messages, which go out from your own mailbox.
 
-On Pro, you can also see which companies looked at your website and left without filling in the form:
+You can also see which companies looked at your website and left without filling in the form:
 
 ![Companies that visited a website, shown in Omniscient](/assets/blog/product/website-visitors.webp "Companies that visited, with how many pages they looked at")
 
@@ -182,7 +182,7 @@ The Chrome extension saves people from LinkedIn and gives each one a fit score o
 
 ![A person saved from LinkedIn in the Omniscient side panel, with a fit score and the reasons behind it](/assets/blog/product/extension-fit-score.webp "A fit score, with the reasons listed right below it")
 
-There isn't a ready-made Tally connection. You'd need a Tally webhook and Omniscient's API, which takes some development work. Omniscient has its own website forms on every plan, so switching forms is the simpler route.
+There isn't a ready-made Tally connection. You'd need a Tally webhook and Omniscient's API, which takes some development work. Omniscient has its own website forms, so switching forms is the simpler route.
 
 Here are Omniscient's main features:
 
@@ -206,18 +206,18 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **It finds new customers:** [Lead lists](/product/find-leads/) with verified emails are included from the first plan.
+- **It finds new customers:** [Lead lists](/product/find-leads/) with verified emails are included, with 500 contacts a month.
 - **Outreach is handled too:** It [writes and follows up](/product/outreach/) until someone answers.
-- **You can see website visitors:** On Pro, it shows companies that came to your site without getting in touch.
+- **You can see website visitors:** It shows companies that came to your site without getting in touch.
 - **Forms are included:** You can replace Tally if you don't want to maintain a connection.
 
 **Cons**
 
 - **Tally takes technical help:** Connecting it means using a webhook and the API.
-- **No free plan:** It's $39 a month for one person, and three other tools here cost nothing.
+- **The highest price here for one person:** It's $59 a month with no cheaper plan, and three other tools here cost nothing.
 - **Built for business customers:** It won't help much if you sell to families or individuals.
 
-Choose Omniscient when you're ready to go out and find work as well as answer inquiries. One seat costs $39 a month on Email. If your form already brings in enough customers, Attio is the better choice.
+Choose Omniscient when you're ready to go out and find work as well as answer inquiries. One seat costs $59 a month. If your form already brings in enough customers, Attio is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-tally&start=crm
@@ -366,9 +366,9 @@ monday CRM works well for small teams that manage multi-step projects. If you're
 
 Here's the monthly price for one person, billed yearly:
 
-![Monthly price for one person: Attio, HubSpot and Zoho CRM $0, Nimble $29.90, monday CRM $36, Omniscient $39, Streak $49](/assets/blog/best-crm-for-tally/one-person.svg)
+![Monthly price for one person: Attio, HubSpot and Zoho CRM $0, Nimble $29.90, monday CRM $36, Streak $49, Omniscient $59](/assets/blog/best-crm-for-tally/one-person.svg)
 
-The Omniscient price is for Email, its first plan. Seeing your website visitors takes Pro, at $139.
+Omniscient costs the most for one person. The price includes 500 verified contacts a month, email outreach and website visitors, so it makes sense only if you plan to look for new customers.
 
 Starting with a free plan is sensible for most people. It's hard to know which features you need until you've used a CRM for a few weeks, and you can move your contacts later.
 

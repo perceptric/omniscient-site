@@ -124,9 +124,9 @@ The team also receives a digest each weekday morning, which suits updates that c
 
 ![A morning digest email from Omniscient with today's meetings, the emails to answer and the deals that need attention](/assets/blog/product/morning-digest.webp "The weekday digest, with meetings, emails to answer and deals that need attention")
 
-On the Pro plan, you can ask questions in the channel too. Type "@Omniscient who signs off on this one?" under an alert, and it answers with the email the name came from.
+You can ask questions in the channel too. Type "@Omniscient who signs off on this one?" under an alert, and it answers with the email the name came from.
 
-Plans start at $39 per seat a month, billed yearly, and Pro is $139. If you're happy with your current CRM, there's no need to switch for alerts alone, since the other tools here handle the basic ones well.
+There's one plan with every feature, at $59 per seat a month, billed yearly. That's a lot to pay if alerts are all you need. If you're happy with your current CRM, there's no need to switch for alerts alone, since the other tools here handle the basic ones well.
 
 ### Other CRMs
 

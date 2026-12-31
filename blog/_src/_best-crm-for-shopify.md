@@ -55,7 +55,7 @@ Here's how the nine compare:
 
 ```tools
 Tool | Domain | Link to Shopify | Three people a month | Best for
-Omniscient | tryomniscient.com | File import or API | [$39 for one seller](/pricing/) | Finding stores to stock you
+Omniscient | tryomniscient.com | File import or API | [$177, or $59 for one seller](/pricing/) | Finding stores to stock you
 HubSpot | hubspot.com | Direct sync, every plan | [$60](https://www.hubspot.com/products/sales) | Retail and wholesale together
 Klaviyo | klaviyo.com | Direct | [From $20](https://www.klaviyo.com/pricing) | Bringing shoppers back
 Capsule | capsulecrm.com | Zapier | [$54](https://capsulecrm.com/pricing/) | Small shops that want it simple
@@ -103,20 +103,20 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Finds new stockists:** You can [search for buyers](/product/find-leads/) by describing them, so your wholesale growth doesn't depend on stores contacting you first.
-- **Outreach is included:** Emails and follow-ups [go out from your own mailbox](/product/outreach/) on every plan.
+- **Outreach is included:** Emails and follow-ups [go out from your own mailbox](/product/outreach/), and you can send as many as you like.
 - **Ad leads can flow in:** People who fill in your Facebook and Instagram lead ads can be added automatically.
 
 **Cons**
 
 - **No ready-made Shopify connection:** Orders only arrive by file import or through the API.
 - **Not made for shoppers:** It won't send abandoned-cart emails or marketing campaigns to your retail customers.
-- **No free plan:** After the 14-day trial, prices start at $39 a seat, and call notes need Pro at $139.
+- **The highest price in the table for three:** A full team pays $177 a month, and there's no free or cheaper plan after the 14-day trial.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-shopify&start=crm
 ```
 
-Omniscient is worth considering if you have someone responsible for wholesale and want more stores to contact. That may be only one seat, at $39 a month. If all three people need a login, it's $117. If you only sell to shoppers, choose Klaviyo. If you need order history beside each contact, HubSpot is the better option.
+Omniscient is worth considering if you have someone responsible for wholesale and want more stores to contact. That may be only one seat, at $59 a month. If all three people need a login, it's $177, which is more than any other tool in the table. If you only sell to shoppers, choose Klaviyo. If you need order history beside each contact, HubSpot is the better option.
 
 ### 2. HubSpot
 
@@ -412,7 +412,9 @@ Salesforce makes sense once you have a sales team and someone to manage the syst
 
 Here's what a team of three would pay each month:
 
-![Monthly price for a team of three: Attio $0, Klaviyo from $20, Omniscient $39 for one seller, Nutshell $39, Capsule $54, HubSpot $60, Salesforce $75, Close $105](/assets/blog/best-crm-for-shopify/three-people.svg)
+![Monthly price for a team of three: Attio $0, Klaviyo from $20, Nutshell $39, Capsule $54, HubSpot $60, Salesforce $75, Close $105, Omniscient $177](/assets/blog/best-crm-for-shopify/three-people.svg)
+
+If only your wholesale seller needs Omniscient, one seat is $59.
 
 Two things can add to these figures. Zapier may need its own paid plan, depending on what you connect. Klaviyo's price also rises with your list, so work out the cost for the number of shoppers you expect next year.
 

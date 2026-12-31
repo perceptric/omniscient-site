@@ -59,13 +59,13 @@ Klaviyo by itself | klaviyo.com | Nothing to connect | [From $20, by list size](
 HubSpot | hubspot.com | Contacts, both ways | [$60](https://www.hubspot.com/products/sales) | A growing wholesale side
 Pipedrive | pipedrive.com | Trade sign-ups become deals | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Trade shows
 Nutshell | nutshell.com | New CRM contacts join a list | [$39](https://www.nutshell.com/pricing) | A trade newsletter
-Omniscient | tryomniscient.com | Nothing directly | [$117](/pricing/) | Finding new stockists
+Omniscient | tryomniscient.com | Nothing directly | [$177](/pricing/) | Finding new stockists
 Attio | attio.com | New profiles become records | [$0](https://attio.com/pricing) | Many kinds of contacts
 Capsule | capsulecrm.com | New profiles become contacts | [$54](https://capsulecrm.com/pricing/) | A simple setup
 Zoho CRM | zoho.com | Leads, both ways | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | A tight budget
 ```
 
-![Monthly CRM price for three people: Attio $0, Zoho CRM $0, Nutshell $39, Capsule $54, HubSpot $60, Omniscient $117](/assets/blog/best-crm-for-klaviyo/three-people.svg)
+![Monthly CRM price for three people: Attio $0, Zoho CRM $0, Nutshell $39, Capsule $54, HubSpot $60, Omniscient $177](/assets/blog/best-crm-for-klaviyo/three-people.svg)
 
 These prices are in addition to your Klaviyo bill, and most of them assume yearly billing.
 
@@ -258,16 +258,16 @@ Here are Omniscient's main features:
 
 - **Finds new stockists:** You can [search for businesses by description](/product/find-leads/) and get contacts with work emails.
 - **Outreach is included:** It [writes the emails and follow-ups](/product/outreach/), which stop when someone answers.
-- **One seat may be enough:** If a single person handles wholesale, you'd pay $39 a month.
+- **One seat may be enough:** If a single person handles wholesale, you'd pay $59 a month, with every feature included.
 
 **Cons**
 
 - **No Klaviyo connection:** Moving contacts between the two is manual or needs a developer.
 - **No newsletters or cart emails:** You'll still need Klaviyo for marketing.
 - **No free plan:** You get a 14-day trial, and then every user needs a paid seat.
-- **Customer answers need Pro:** Asking Otto about a customer starts at $139 a seat.
+- **The highest price in the chart:** Three people pay $177 a month, and there's no cheaper plan for a simple contact list.
 
-Choose Omniscient if your main need is more wholesale customers. Three people pay $117 a month on Email. If you already have enough stockists and only need to organize them, Nutshell and Attio cost less.
+Choose Omniscient if your main need is more wholesale customers. Three people pay $177 a month. If you already have enough stockists and only need to organize them, Nutshell at $39 or Attio's free plan makes more sense.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-klaviyo&start=crm
@@ -407,7 +407,7 @@ Say you have 500 active profiles in Klaviyo and three people who need the CRM. K
 | Nutshell | $39 | $59 |
 | Capsule | $54 | $74 |
 | HubSpot | $60 | $80 |
-| Omniscient | $117 | $137 |
+| Omniscient | $177 | $197 |
 
 Your Klaviyo price rises with your list, so check the slider on its pricing page. You may also need a paid Zapier plan if a lot of people sign up each month.
 

@@ -22,9 +22,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Answers from calls, emails and notes with quote and date, says when it doesn't know, can make changes, skills with a slash such as Prep a meeting; from Pro at $139 a seat a month billed yearly; connects to ChatGPT and Claude on every plan",
+      "claim": "Answers from calls, emails and notes with quote and date, says when it doesn't know, can make changes, skills with a slash such as Prep a meeting, and connects to ChatGPT and Claude, all in the one plan at $59 a seat a month billed yearly; 1,000 AI credits a seat a month, extra ones 1 cent each; no free plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/ask-ai/, https://tryomniscient.com/product/skills/, https://tryomniscient.com/product/mcp/, https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/product/ask-ai/, https://tryomniscient.com/product/skills/, https://tryomniscient.com/product/mcp/, https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "count",

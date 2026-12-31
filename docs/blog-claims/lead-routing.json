@@ -22,9 +22,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Owner set by round robin or territory, Slack alert, first email from the owner's mailbox, website forms, webhooks and Facebook and Instagram lead ads, duplicates merged; workflows and website forms from the Email plan at $39 per seat a month billed yearly",
+      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents, shared by the team; extra contacts are 4 cents each, AI credits 1 cent each and LinkedIn accounts $25 a month each; a mobile number counts as 10 contacts. Outreach emails and mailboxes are unlimited. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan, no phone dialer, no call recorder bot",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/workflows/ , https://tryomniscient.com/solutions/inbound/ and https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "example",
@@ -43,6 +43,12 @@
       "claim": "HubSpot Sales Hub Professional $90 to $100 per seat a month plus $1,500 one-time onboarding",
       "status": "supported",
       "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026)"
+    },
+    {
+      "id": "omniscient-totals",
+      "claim": "Omniscient team totals and comparisons on yearly billing: 7 x $59 = $413; HubSpot Professional 7 x $90 = $630; Calendly Teams 7 x $16 = $112",
+      "status": "math",
+      "evidence": "$59 a seat from https://tryomniscient.com/pricing/, read December 31, 2026; the other prices are in this log"
     }
   ],
   "prices": true

@@ -275,11 +275,11 @@ Streak is ideal for a small team that lives in Gmail. Five people pay $245 a mon
 ### 8. Omniscient
 
 - **Best for:** B2B teams whose pipeline is out of date because nobody has time to update it
-- **Pricing:** [From $39 per seat a month](/pricing/), billed yearly, with the pipeline board and 750 verified contacts. Multichannel is $79, Pro is $139 and Enterprise is a custom price
+- **Pricing:** [$59 per seat a month](/pricing/) billed yearly, or $71 billed monthly. There's one plan, with the pipeline board, suggested deal updates, the forecast and 500 verified contacts a month
 
 [Omniscient](/) is an agentic CRM that covers the sale from finding leads to closing deals. Its pipeline works like the others here: a board where you drag deals from one stage to the next.
 
-The difference is on Pro, where its agent, Otto, reads your emails and meeting notes and suggests updates. If a buyer asks for a quote for 40 people, Otto can suggest a new stage and amount and show you the sentence behind it. You can also ask which deals are stuck and what was last said in each one.
+The difference is that its agent, Otto, reads your emails and meeting notes and suggests updates. If a buyer asks for a quote for 40 people, Otto can suggest a new stage and amount and show you the sentence behind it. You can also ask which deals are stuck and what was last said in each one.
 
 ![The pipeline board in Omniscient](/assets/blog/product/pipeline-board.webp "Each deal, with a short summary underneath")
 
@@ -311,12 +311,11 @@ Here are Omniscient's main features:
 
 - **Updates from real conversations:** [Suggested changes](/product/calls-email-intelligence/) come from emails and calls, so the board relies less on memory.
 - **Questions in plain words:** You can [ask Otto](/product/ask-ai/) about any deal and get an answer with its source.
-- **Fills the pipeline as well:** Lead lists and outreach are included on every plan.
+- **Fills the pipeline as well:** Lead lists and outreach come with every seat.
 
 **Cons**
 
-- **Deal updates need Pro:** On Email and Multichannel, you move the cards yourself.
-- **A higher cost for five people:** Pro is more than twice the price of Copper Professional.
+- **No cheaper plan for a simple board:** Five people pay $295 a month, the same as Copper Professional and more than the other five totals in the table below.
 - **No phone dialer:** Teams that call all day should choose Close.
 - **More than a small pipeline needs:** With about ten deals a year, a simpler tool or a spreadsheet is enough.
 
@@ -324,7 +323,7 @@ Here are Omniscient's main features:
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-pipeline-management-software&start=crm
 ```
 
-Choose Omniscient if you want the CRM to help find deals and keep them current. Five people pay $695 a month on Pro, or $195 on Email for the board without suggested updates. Pro and its 1,500 contacts per seat are worth it if your team has many calls and emails to keep up with. The 14-day trial covers everything in Pro, with 300 verified contacts and no card, so you can try it on live deals.
+Choose Omniscient if you want the CRM to help find deals and keep them current. Five people pay $295 a month, with suggested updates, call notes and a forecast included. That's less than HubSpot Professional, where the forecast starts, at $450 or more for five. It's worth the price if your team has many calls and emails to keep up with. If you only want a board, monday CRM or HubSpot Starter costs much less. The 14-day trial covers every feature, with 300 verified contacts and no card, so you can try it on live deals.
 
 ## All 8 compared
 
@@ -336,11 +335,11 @@ Salesflare | salesflare.com | By you, with reminders | $145 | Less data entry
 Close | close.com | By you | $175 plus calls | Phone sales
 Streak | streak.com | By you, in Gmail | $245 | Gmail inboxes
 Copper | copper.com | By you, with AI flags | $295 | Google Workspace
-Omniscient | tryomniscient.com | Suggested from emails and calls | $695 on Pro | No time to update
+Omniscient | tryomniscient.com | Suggested from emails and calls | $295 | No time to update
 Pipedrive | pipedrive.com | By you, with stuck-deal alerts | See Pipedrive's site | A clear board
 ```
 
-![Five people a month: monday CRM $60, HubSpot $100, Salesflare $145, Close $175, Streak $245, Copper $295, Omniscient $695](/assets/blog/best-pipeline-management-software/five-people.svg)
+![Five people a month: monday CRM $60, HubSpot $100, Salesflare $145, Close $175, Streak $245, Copper $295, Omniscient $295](/assets/blog/best-pipeline-management-software/five-people.svg)
 
 ## How to name your pipeline stages
 

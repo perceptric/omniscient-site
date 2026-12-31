@@ -97,7 +97,7 @@ Your current CRM may already do this, though often on a middle or higher plan. T
 
 | Tool | How it routes | Price for routing |
 |---|---|---|
-| [Omniscient](/product/workflows/) | Sets the owner in turn or by territory, then alerts them and can send a first email | From $39 per seat a month, billed yearly |
+| [Omniscient](/product/workflows/) | Sets the owner in turn or by territory, then alerts them and can send a first email | $59 per seat a month, billed yearly |
 | [Pipedrive](https://support.pipedrive.com/en/article/automatic-assignment) | Rules send leads or deals to a person, a team in turn, or the existing owner | Professional and higher plans. [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing) |
 | [HubSpot](https://knowledge.hubspot.com/workflows/assign-and-rotate-record-owners-using-workflows) | A workflow action rotates records between people or a team | $90 to $100 per seat a month on Professional, plus $1,500 for onboarding |
 | [Calendly](https://calendly.com/pricing) | Qualifies people in a form, then shows the right person's calendar | $16 per seat a month on Teams, billed yearly |
@@ -118,11 +118,12 @@ You're also choosing a CRM | [= Omniscient] | {tryomniscient.com} Routing, outre
 **Pros**
 
 - **The first reply is included:** One workflow assigns the lead, alerts the owner and emails the buyer.
-- **Available on the lowest plan:** Workflows and website forms are included from the Email plan.
+- **No upgrade for routing:** Workflows and website forms come with every seat. Seven people pay $413 a month, compared with at least $630 on HubSpot Professional.
 
 **Cons**
 
 - **Made for simpler rules:** A large team with many product lines will need a more advanced routing engine.
+- **Expensive for routing alone:** Calendly's seven seats cost $112 a month, so Omniscient only makes sense if you'll use the CRM as well.
 - **Shorter track record:** It's newer than Pipedrive and HubSpot.
 
 Choose it if you're looking for a CRM and want inbound leads, outreach and deals together. If you're happy with your current CRM, routing alone isn't a good reason to switch.

@@ -88,15 +88,21 @@
     },
     {
       "id": "omni",
-      "claim": "Omniscient Email $39, Pro $139 a seat billed yearly; 750 verified contacts a seat a month on Email; call notes and suggestions on Pro; Chrome extension shows records beside Gmail on every plan; 14-day trial",
+      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents. Extra contacts are 4 cents, extra AI credits 1 cent, extra LinkedIn accounts $25 a month each. Outreach emails and mailboxes are unlimited. A quick question to Otto takes 1 AI credit, an AI step in a workflow 10, a deep answer 20; call notes and meeting briefs take none. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan and no phone dialer. Call notes and suggested deal changes are included; the Chrome extension shows records beside Gmail",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "example",
       "claim": "A speakers' bureau with four people; five live deals; four sell and ten only look, so fourteen seats",
       "status": "example",
       "evidence": "Sample business"
+    },
+    {
+      "id": "omniscient-totals",
+      "claim": "$59 is $10 more than Streak Pro at $49 and $10 less than Pro+ at $69",
+      "status": "math",
+      "evidence": "seats x $59; https://tryomniscient.com/pricing/, read December 31, 2026"
     }
   ]
 }

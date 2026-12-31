@@ -63,13 +63,13 @@ Tool | Domain | API starts on | Ten people a month | Best for
 HubSpot | hubspot.com | Free | [$200](https://www.hubspot.com/products/sales) | Trying things out
 Attio | attio.com | Free | [$355](https://attio.com/pricing) | Data with its own shape
 Twenty | twenty.com | Every plan | [$90](https://twenty.com/pricing) | Low-cost custom records
-Omniscient | tryomniscient.com | Every plan | [$390](/pricing/) | Apps that need full records
+Omniscient | tryomniscient.com | Its one plan | [$590](/pricing/) | Apps that need full records
 Zoho CRM | zoho.com | Free, with daily credits | [$140](https://www.zoho.com/crm/zohocrm-pricing.html) | Small budgets
 Close | close.com | Every plan | [$350](https://www.close.com/pricing) | Teams that call a lot
 Salesforce | salesforce.com | Pro Suite, for $25 extra | [$1,250](https://www.salesforce.com/sales/pricing/) | Companies that have it already
 ```
 
-![Monthly price for ten people with API access: Twenty $90, HubSpot $200, Close $350, Attio $355, Omniscient $390, Salesforce $1,250](/assets/blog/best-crm-for-replit/ten-reps.svg)
+![Monthly price for ten people with API access: Twenty $90, HubSpot $200, Close $350, Attio $355, Omniscient $590, Salesforce $1,250](/assets/blog/best-crm-for-replit/ten-reps.svg)
 
 Zoho CRM isn't in the chart. On its Standard plan, it would sit between Twenty and HubSpot.
 
@@ -193,15 +193,15 @@ Twenty is very good value for a team with a developer who'll be around to look a
 ### 4. Omniscient
 
 - **Best for:** Apps that need a lot of detail about each customer
-- **Pricing:** Email is $39 per seat a month, billed yearly, and Pro is $139
+- **Pricing:** $59 per seat a month, billed yearly, or $71 billed monthly. There's one plan, with every feature
 
 [Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps customer records up to date. That last part matters here, because a small sales app is only as useful as the data behind it. If a quote tool needs the number of people in an office and nobody has entered it, the rep has to guess.
 
-Omniscient fills in much of this itself. It looks up company details and adds emails and meetings from Gmail or Outlook to the right customer. On Pro, it also records what people said on calls and in emails, with the sentence each fact came from:
+Omniscient fills in much of this itself. It looks up company details and adds emails and meetings from Gmail or Outlook to the right customer. It also records what people said on calls and in emails, with the sentence each fact came from:
 
 ![Facts about a company in Omniscient, each with the quote it came from](/assets/blog/product/facts-with-quotes.webp "What the customer needs next, with their own words under each one")
 
-Your apps can use the [API and webhooks](/developers/) on every plan, and [Claude, ChatGPT, or Cursor can connect too](/product/mcp/). Custom records, such as coffee machines, are also included from the first plan.
+Your apps can use the [API and webhooks](/developers/), and [Claude, ChatGPT, or Cursor can connect too](/product/mcp/). Custom records, such as coffee machines, are included too.
 
 Omniscient can find new customers as well. A rep could ask its AI agent, Otto, for "office managers at companies with 50 to 300 people in Leeds" and get a list with work emails. That would be difficult to build in Replit, because you'd need a source for the contact data.
 
@@ -232,15 +232,14 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Fuller records for your apps:** Company details, emails and meetings are added without typing.
-- **Custom records on every plan:** You can [add your own objects and fields](/product/data-model/) without moving up.
-- **Lead finding included:** Reps can build lists and email people from the first plan.
-- **No charge for API access:** It's part of each seat, including Email.
+- **Custom records in the price:** You can [add your own objects and fields](/product/data-model/). Ten people pay $590 a month, compared with $811 on Attio Pro, where custom records start.
+- **Lead finding included:** Reps can build lists and email people from the same seat.
+- **No charge for API access:** It's part of each seat.
 
 **Cons**
 
 - **No free plan to practice on:** You have a 14-day trial, which is short for building and testing an app.
-- **Higher price than most here:** Ten people pay $390 a month on Email.
-- **Call details need Pro:** Facts from calls and emails cost $139 a seat, billed yearly.
+- **Higher price than most here:** Ten people pay $590 a month, compared with $200 on HubSpot Starter and $90 on Twenty. There's no cheaper plan if you only need contacts and an API.
 - **No phone dialer:** Close is a better fit for a calling team.
 
 ```try
@@ -411,5 +410,5 @@ A: It's included from the Core plan. Starter Suite doesn't have it, and on Pro S
 ```
 
 ```cta
-Give your apps customer records that fill themselves in. The API is on every plan.
+Give your apps customer records that fill themselves in. The API is included.
 ```

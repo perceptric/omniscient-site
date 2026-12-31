@@ -4,9 +4,9 @@
   "claims": [
     {
       "id": "omni-price",
-      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts; Multichannel $79 or $95 with 1,000 and one LinkedIn account; Pro $139 or $167 with 1,500; Enterprise custom price; call notes, suggested updates and asking about deals from Pro",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents; extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each; unlimited outreach emails and mailboxes; 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card; no free plan; call notes, suggested updates and asking about deals included",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omni",
@@ -64,9 +64,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: everything in the list is in the one plan, with 500 verified contacts a month, 2 lead-finding agents and 1 LinkedIn account per seat; about 100 apps",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -82,9 +82,9 @@
     },
     {
       "id": "eight",
-      "claim": "Eight people: Omniscient Pro $1,112 and Email $312, Attio Pro $653",
+      "claim": "Eight people: Omniscient $472, Attio Pro $653, a difference of $181",
       "status": "math",
-      "evidence": "8x139, 8x39, 100+7x79"
+      "evidence": "8x59, 100+7x79; 653-472=181"
     },
     {
       "id": "trial",

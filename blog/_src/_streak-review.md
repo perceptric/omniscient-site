@@ -178,11 +178,11 @@ Salesflare works in both Gmail and Outlook, and it fills in contact details auto
 
 ### Omniscient
 
-[Omniscient](/) [syncs with Gmail and Outlook](/product/email-sync/), finds leads with work emails, and sends the outreach from your own mailbox. Plans start at $39 a seat billed yearly, with 750 verified contacts a month for each seat. On Pro, at $139 a seat billed yearly, it also writes up your calls and suggests changes to the deal.
+[Omniscient](/) [syncs with Gmail and Outlook](/product/email-sync/), finds leads with work emails, and sends the outreach from your own mailbox. It also writes up your calls and suggests changes to the deal. There's one plan, at $59 a seat billed yearly, with 500 verified contacts a month for each seat.
 
 ![A deal in Omniscient with a short brief, the next meeting and the activity below](/assets/blog/product/deal-brief.webp "A deal in Omniscient, in its own app rather than in the inbox")
 
-It's a separate app, and that's the main trade-off. A Chrome extension shows a contact's record beside Gmail, but you manage the pipeline in Omniscient itself. If your team has given up on a CRM before because it meant opening another window, Streak is the safer choice. Pro also costs more than any Streak plan.
+It's a separate app, and that's the main trade-off. A Chrome extension shows a contact's record beside Gmail, but you manage the pipeline in Omniscient itself. If your team has given up on a CRM before because it meant opening another window, Streak is the safer choice. On price, a seat costs $10 more than Streak Pro and $10 less than Pro+.
 
 ## How to test Streak
 

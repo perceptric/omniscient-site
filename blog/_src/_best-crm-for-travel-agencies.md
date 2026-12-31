@@ -51,10 +51,10 @@ Kommo | kommo.com | Not listed | [$75](https://www.kommo.com/pricing/) | WhatsAp
 Pipedrive | pipedrive.com | Not listed | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Big trips with many versions
 HubSpot | hubspot.com | Not listed | [$60](https://www.hubspot.com/products/sales) | Getting inquiries online
 Zoho CRM | zoho.com | Not listed | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Starting for free
-Omniscient | tryomniscient.com | No | [$117](/pricing/) | Company retreats and groups
+Omniscient | tryomniscient.com | No | [$177](/pricing/) | Company retreats and groups
 ```
 
-![Monthly price for three travel advisors: Zoho CRM $0, Less Annoying CRM $45, HubSpot $60, Kommo $75, Travefy $79, Omniscient $117](/assets/blog/best-crm-for-travel-agencies/three-advisors.svg)
+![Monthly price for three travel advisors: Zoho CRM $0, Less Annoying CRM $45, HubSpot $60, Kommo $75, Travefy $79, Omniscient $177](/assets/blog/best-crm-for-travel-agencies/three-advisors.svg)
 
 ### 1. Travefy
 
@@ -283,7 +283,7 @@ Zoho CRM is a sensible start if you have more time than budget. Three advisors p
 
 The hard part is reaching the person who plans these trips, often an office manager or a head of people. You can ask for "heads of people at software companies in Denver with 50 to 200 employees", and Otto, the AI agent, [builds the list](/product/find-leads/) with verified work emails. It also writes the first email and the follow-ups, which go out from your own mailbox.
 
-On Pro, Otto takes notes from your calls and picks out what the customer needs, such as the group size, the month and the budget. Each fact is shown with the sentence it came from:
+Otto also takes notes from your calls and picks out what the customer needs, such as the group size, the month and the budget. Each fact is shown with the sentence it came from:
 
 ![Facts Otto collected about a customer, each with the sentence it came from](/assets/blog/product/facts-with-quotes.webp "What they need, by when, and what they said about it")
 
@@ -314,16 +314,16 @@ Here are Omniscient's main features:
 **Pros**
 
 - **A way to fill slower months:** You can contact companies about group trips yourself when fewer inquiries are coming in.
-- **Outreach is included:** Follow-ups go out from your mailbox and stop when someone replies, from the first plan.
-- **Remembers what companies said:** On Pro, you can [ask it](/product/ask-ai/) which ones wanted to travel in June.
+- **Outreach is included:** Follow-ups go out from your mailbox and stop when someone replies, and there's no extra charge for sending.
+- **Remembers what companies said:** You can [ask it](/product/ask-ai/) which ones wanted to travel in June.
 
 **Cons**
 
 - **Doesn't find leisure travelers:** It looks for people at companies, so it won't bring you honeymooners.
 - **No travel tools:** It doesn't make itineraries, take bookings or track commissions.
-- **Call notes cost more:** They're on Pro, along with asking Otto, at $139 a seat.
+- **The highest price in the chart:** Three advisors pay $177 a month, compared with $79 for Travefy, and there's no cheaper plan for simple client records.
 
-Omniscient is worth it if company travel is a real part of your business, or you'd like it to be. Three seats cost $117 a month on Email, though you may only need one, at $39, for the advisor who handles groups. For families and couples, Travefy is a much better choice.
+Omniscient is worth it if company travel is a real part of your business, or you'd like it to be. Three seats cost $177 a month, though you may only need one, at $59, for the advisor who handles groups. For families and couples, Travefy is a much better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-travel-agencies&start=crm

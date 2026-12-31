@@ -1,8 +1,8 @@
-[{"file":"email-sync.svg","svgTitle":"What five people pay for automatic email logging","desc":"Five people a month on the first plan with automatic email logging: Nutshell Foundation $65, Less Annoying CRM $75, monday CRM Standard $85, Salesflare Growth $145, Nimble $149.50, Capsule Growth $180, Omniscient Email $195.","type":"bars","label":"Team of 5","title":"Emails logged on their own, a month","rows":[
+[{"file":"email-sync.svg","svgTitle":"What five people pay for automatic email logging","desc":"Five people a month on the first plan with automatic email logging: Nutshell Foundation $65, Less Annoying CRM $75, monday CRM Standard $85, Salesflare Growth $145, Nimble $149.50, Capsule Growth $180, Omniscient $295.","type":"bars","label":"Team of 5","title":"Emails logged on their own, a month","rows":[
 {"label":"Nutshell Foundation","logo":"nutshell.com","value":65,"display":"$65","group":1},
 {"label":"Less Annoying CRM","logo":"lessannoyingcrm.com","value":75,"display":"$75","group":1},
 {"label":"monday CRM Standard","logo":"monday.com","value":85,"display":"$85","group":1},
 {"label":"Salesflare Growth","logo":"salesflare.com","value":145,"display":"$145","group":1},
 {"label":"Nimble","logo":"nimble.com","value":149.5,"display":"$149.50","group":1},
 {"label":"Capsule Growth","logo":"capsulecrm.com","value":180,"display":"$180","group":1},
-{"label":"Omniscient Email","logo":"tryomniscient.com","value":195,"display":"$195","hero":true,"group":1}],"foot":"Billed yearly"}]
+{"label":"Omniscient","logo":"tryomniscient.com","value":295,"display":"$295","hero":true,"group":1}],"foot":"Billed yearly"}]

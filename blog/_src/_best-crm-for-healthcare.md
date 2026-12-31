@@ -64,7 +64,7 @@ Less Annoying CRM | lessannoyingcrm.com | On every account | Small clinics | [$9
 Nutshell | nutshell.com | Not listed | Referrals | [$150/month](https://www.nutshell.com/pricing)
 HubSpot | hubspot.com | On Enterprise | Finding new patients | [$120/month](https://www.hubspot.com/products/sales)
 Salesforce Health Cloud | salesforce.com | Ask Salesforce | Hospitals | [$2,100/month](https://www.salesforce.com/healthcare/cloud/pricing/)
-Omniscient | tryomniscient.com | Not for patient information | Selling to clinics | [$234/month](/pricing/)
+Omniscient | tryomniscient.com | Not for patient information | Selling to clinics | [$354/month](/pricing/)
 Zoho CRM | zoho.com | On request | Handy teams | [$84/month](https://www.zoho.com/crm/zohocrm-pricing.html)
 monday CRM | monday.com | On Enterprise | Projects | [$120/month](https://mondaycrm.ai/pricing)
 HighLevel | gohighlevel.com | $297 a month extra | Texting | [$97/month](https://www.gohighlevel.com/pricing)
@@ -254,16 +254,17 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Finds the decision maker:** You can search for clinic managers and owners by role, region and type of clinic.
-- **Contact details included:** Verified work emails come with every plan, so you don't need a separate data tool.
+- **Contact details included:** Each seat comes with 500 verified contacts a month, so you don't need a separate data tool.
 - **One record per account:** Emails, meetings and deals for each clinic stay together, which helps when a purchase takes months.
 
 **Cons**
 
 - **Not for patient information:** It has no place in a clinic's patient workflow.
-- **No free plan:** You get a 14-day trial of Pro, and then need a paid seat.
+- **No free plan:** You get a 14-day trial of every feature, and then need a paid seat.
+- **A higher price than the small-team CRMs here:** Six people pay $354 a month, compared with $150 on Nutshell Growth, and there's no cheaper plan for a simple contact list.
 - **No phone dialer:** Teams that sell by phone will need another tool for calls.
 
-Omniscient suits medical suppliers and software companies that want to reach more clinics. Six people pay $234 a month on Email or $834 on Pro. If you run a clinic, look at the first three tools on this list instead.
+Omniscient suits medical suppliers and software companies that want to reach more clinics. Six people pay $354 a month, with lead finding, outreach and call notes included. If you run a clinic, look at the first three tools on this list instead.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-healthcare&start=crm
@@ -377,7 +378,7 @@ HighLevel is a good fit for a clinic that books most appointments by phone and t
 
 Here's what a team of six would pay each month:
 
-![Monthly price for six people in healthcare: Less Annoying CRM $90, HighLevel $97, monday CRM $120, Nutshell $150, Omniscient $234, HubSpot Enterprise $900, Salesforce Health Cloud $2,100](/assets/blog/best-crm-for-healthcare/six-people.svg)
+![Monthly price for six people in healthcare: Less Annoying CRM $90, HighLevel $97, monday CRM $120, Nutshell $150, Omniscient $354, HubSpot Enterprise $900, Salesforce Health Cloud $2,100](/assets/blog/best-crm-for-healthcare/six-people.svg)
 
 If you need a BAA, read the chart with care. The $97 for HighLevel and the $120 for monday CRM don't include HIPAA support, while the $90 for Less Annoying CRM does. Zoho CRM isn't in the chart. Its Standard plan lists HIPAA support and comes to $84.
 

@@ -46,9 +46,9 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts a seat a month; Multichannel $79 or $95 with 1,000 contacts and one LinkedIn account; Pro $139 or $167 with 1,500 contacts; Enterprise custom price. Extra contacts $0.04, or $0.03 on Pro; a mobile number uses 10. 14-day trial of Pro with 300 verified contacts, no card. No free teammate seats. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Email, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Five seats: 5 x 39 = $195, 5 x 139 = $695. No phone dialer, no Free plan",
+      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents, shared by the team; extra contacts are 4 cents each, AI credits 1 cent each and LinkedIn accounts $25 a month each; a mobile number counts as 10 contacts. Outreach emails and mailboxes are unlimited. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan, no phone dialer, no call recorder bot",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "ios-pd",
@@ -100,7 +100,7 @@
     },
     {
       "id": "four",
-      "claim": "4 x $20 = $80; 4 x $13 = $52; 4 x $25 = $100; 4 x $24 = $96; 4 x $48 = $192; 4 x $23 = $92; 4 x $59 = $236; $40 + 3 x $35 = $145; 4 x $39 = $156; 4 x $139 = $556; 4 x $14 = $56",
+      "claim": "4 x $20 = $80; 4 x $13 = $52; 4 x $25 = $100; 4 x $24 = $96; 4 x $48 = $192; 4 x $23 = $92; 4 x $59 = $236; $40 + 3 x $35 = $145; 4 x $14 = $56",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
@@ -111,16 +111,10 @@
       "evidence": "a team of four selling tiles, used as the example"
     },
     {
-      "id": "omniscient-new-plans",
-      "claim": "Omniscient plans: $139: Pro, billed yearly; 1,500: verified contacts a seat each month on Pro; 750: verified contacts a seat each month on Email",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
-    },
-    {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: each Omniscient seat has 500 verified contacts a month, 2 AI agents that look for leads and 1 LinkedIn account; about 100 apps; every feature in the list, including call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors, is in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -181,6 +175,12 @@
       "claim": "Feature list: Ask Attio: ask the AI about anything in your CRM, with 200 credits per user a month on Free; Automatic records: contacts and companies get created from your email and calendar; Automatic enrichment: company and contact details filled in, on every plan; Email and calendar sync: on every plan, though Free only shares subject lines with your team; Workflows: automations that run on monthly credits, on every plan; MCP: connect Claude or ChatGPT to your workspace, on every plan; Sequences: automated outreach, from Pro; Call intelligence: recording and notes for your calls, from Pro",
       "status": "supported",
       "evidence": "https://attio.com/pricing (and docs/blog-tool-facts.md, docs/blog-prices.md)"
+    },
+    {
+      "id": "omniscient-totals",
+      "claim": "Omniscient team totals and comparisons on yearly billing: 4 x $59 = $236",
+      "status": "math",
+      "evidence": "$59 a seat from https://tryomniscient.com/pricing/, read December 31, 2026; the other prices are in this log"
     }
   ]
 }

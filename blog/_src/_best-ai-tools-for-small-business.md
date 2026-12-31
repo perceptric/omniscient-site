@@ -55,7 +55,7 @@ Claude | claude.ai | Careful writing | [$0](https://claude.com/pricing) | Long d
 Notion | notion.com | Writing things down | [$0](https://www.notion.com/pricing) | Training new people
 Brevo | brevo.com | Newsletters | [$0](https://www.brevo.com/pricing/) | Local shops
 Klaviyo | klaviyo.com | Newsletters | [$0](https://www.klaviyo.com/pricing) | Online shops
-Omniscient | tryomniscient.com | Finding and following up | [$39/seat/month billed yearly](/pricing/) | Selling to other companies
+Omniscient | tryomniscient.com | Finding and following up | [$59/seat/month billed yearly](/pricing/) | Selling to other companies
 HubSpot | hubspot.com | Customers and deals | [$0](https://www.hubspot.com/products/sales) | Teams of two
 Calendly | calendly.com | Booking | [$0](https://calendly.com/pricing) | Appointments
 Otter | otter.ai | Notes in person | [$0](https://otter.ai/pricing) | Talking to customers
@@ -302,7 +302,7 @@ Choose Klaviyo if most of your sales happen online. You'd pay $20 a month for 50
 
 [Omniscient](/) is an agentic CRM, which means it keeps track of your customers and sales and has an AI agent, Otto, that does part of the work. It's for sales that take several conversations.
 
-Suppose a hotel asks you to supply 20 bikes for its guests and service them every month. That involves emails, a visit, a quote and a few weeks of waiting. Omniscient keeps the whole history in one place, and on the Pro plan, Otto can draft your next email:
+Suppose a hotel asks you to supply 20 bikes for its guests and service them every month. That involves emails, a visit, a quote and a few weeks of waiting. Omniscient keeps the whole history in one place, and Otto can draft your next email:
 
 ![A draft reply to a customer, ready to check](/assets/blog/product/otto-email-draft.webp "Ask for a reply, and get a draft that answers their questions")
 
@@ -339,10 +339,10 @@ Here are Omniscient's main features:
 **Cons**
 
 - **Not for walk-in trade:** It won't help a shop whose customers come through the door, and it doesn't send newsletters.
-- **No free plan:** There's a 14-day trial, then you pay from $39 a seat.
-- **Drafts, call notes and Ask Otto are on Pro:** That plan costs $139 a seat a month, billed yearly.
+- **No free plan:** There's a 14-day trial, and then every user needs a paid seat.
+- **The highest starting price in this guide:** It's $59 a seat a month, billed yearly, and there's no cheaper plan for a business that only needs a contact list.
 
-Omniscient is worth a look if a few business customers could make a real difference to your year. One seat is often enough at first, at $39 a month. If you want a free CRM to begin with, HubSpot is the better starting point.
+Omniscient is worth a look if a few business customers could make a real difference to your year. One seat is often enough at first, at $59 a month. If you want a free CRM to begin with, HubSpot is the better starting point.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-tools-for-small-business&start=crm

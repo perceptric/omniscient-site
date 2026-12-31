@@ -90,7 +90,7 @@ If you aren't a customer yet, judge Salesloft as a whole system first. The exten
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want email logged automatically, plus a side panel for looking people up
-- **Pricing:** From $39 per seat a month, billed yearly, with a 14-day free trial. The extension is on every plan
+- **Pricing:** $59 per seat a month, billed yearly, with a 14-day free trial. The extension is included
 
 [Omniscient](/) is an agentic CRM, which means it has an AI agent that does part of the work for you. You connect Gmail or Outlook once, and emails and meetings [go on the right record](/product/email-sync/) without a Log box to tick.
 
@@ -107,8 +107,8 @@ If you aren't a customer yet, judge Salesloft as a whole system first. The exten
 **Cons**
 
 - **Manual install:** The extension isn't in the Chrome Web Store yet, so you download it from Omniscient's settings and add it yourself.
-- **It comes with a CRM:** You'd be moving your records too, which is more than you need if you only want tracking in Gmail.
-- **LinkedIn's rules still apply:** From the Multichannel plan, a workflow can send LinkedIn requests and messages from your own account. Read number 4 in the checklist below before you switch that on.
+- **It comes with a CRM:** You'd be moving your records too and paying $59 a seat, which is more than you need if you only want tracking in Gmail.
+- **LinkedIn's rules still apply:** A workflow can send LinkedIn requests and messages from your own account. Read number 4 in the checklist below before you switch that on.
 
 Choose Omniscient if you want a CRM that keeps its own records up to date. If you're happy with HubSpot and only want tracking in Gmail, HubSpot's own extension is the better choice.
 

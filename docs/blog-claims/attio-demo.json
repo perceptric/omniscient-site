@@ -40,9 +40,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Files emails and meetings on the right record; suggests deal updates on Pro; no call recording, works from Zoom, Google Meet and Teams transcripts",
+      "claim": "Files emails and meetings on the right record; suggests deal updates; no call recording, works from Zoom, Google Meet and Teams transcripts",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/, https://tryomniscient.com/pricing/ and docs/omniscient-description.md"
+      "evidence": "https://tryomniscient.com/, docs/omniscient-description.md and https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "example",
@@ -52,9 +52,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list, all in the one plan: lead lists, 2 prospecting agents a seat, 500 verified contacts a seat a month, Chrome extension, unlimited email outreach, sorted replies, LinkedIn automation with 1 account a seat, email and calendar sync up to a year back, pipeline board, custom objects, clean data, import, MCP, API and about 100 apps, call notes and briefs with no bot, Ask Otto, deal updates, forecast, deal reviews and website visitors",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",

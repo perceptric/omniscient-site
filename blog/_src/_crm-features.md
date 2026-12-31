@@ -183,9 +183,9 @@ Then find the plan that includes all your 2-point features and compare those pri
 
 ### How Omniscient measures up
 
-**[Omniscient](/)** is an agentic CRM for B2B sales teams, and it's worth running through the same list. It covers finding new customers, email sync, a pipeline board, imports and custom record types on every plan.
+**[Omniscient](/)** is an agentic CRM for B2B sales teams, and it's worth running through the same list. It covers finding new customers, email sync, a pipeline board, imports and custom record types. There's one plan, at $59 a seat a month billed yearly, so AI notes, answers about deals, the forecast and permissions by role are included too. Each person can also choose what the team sees of their email.
 
-There are gaps to know about. It has no phone dialer, so a team that sells mainly by phone would do better with Close, which has built-in calling. AI notes, answers about deals and the forecast start on Pro, and permissions by role are only on Enterprise. Every plan does let each person choose what the team sees of their email. The [pricing page](/pricing/) shows which plan includes each feature.
+There are gaps to know about. It has no phone dialer, so a team that sells mainly by phone would do better with Close, which has built-in calling. There's no free or cheaper plan either, so it may be more than you need if you only want contacts and a simple pipeline. The [pricing page](/pricing/) lists what each seat includes.
 
 ## Conclusion
 

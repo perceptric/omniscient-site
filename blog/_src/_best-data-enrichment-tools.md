@@ -51,7 +51,7 @@ Cognism | cognism.com | Contacts, checked mobiles | By quote | Europe
 Lusha | lusha.com | Contacts | $0 | Small lists
 Attio | attio.com | Companies and people | $0 | Automatic enrichment
 Clarify | clarify.ai | Contacts and companies | $0 | Startups
-Omniscient | tryomniscient.com | Contacts, plus facts from your calls on Pro | $39/seat/month billed yearly | Your own conversations
+Omniscient | tryomniscient.com | Contacts, plus facts from your calls | $59/seat/month billed yearly | Your own conversations
 ```
 
 ### 1. Clay
@@ -287,11 +287,11 @@ Clarify is a sensible first CRM for a startup that wants complete records at $0 
 ### 8. Omniscient
 
 - **Best for:** Adding what customers told you in emails and calls
-- **Pricing:** Per seat and billed yearly, Email is [$39 a month](/pricing/) with 750 verified contacts, Multichannel is $79 with 1,000 and Pro is $139 with 1,500. Enterprise is a custom price
+- **Pricing:** [$59 per seat a month](/pricing/) billed yearly, or $71 billed monthly, with 500 verified contacts a month. Extra contacts are 4 cents each
 
 [Omniscient](/) is an agentic CRM that fills in the usual details, such as job titles, companies and verified work emails. It also notices when people change jobs and [merges duplicate records](/product/clean-data/).
 
-On Pro, it goes a step further. Its AI agent, Otto, reads your synced emails and call transcripts for facts a database can't have, such as a budget date or a problem with the current supplier. It suggests an update and shows the customer's own words:
+It also goes a step further. Its AI agent, Otto, reads your synced emails and call transcripts for facts a database can't have, such as a budget date or a problem with the current supplier. It suggests an update and shows the customer's own words:
 
 ![Records kept up to date in Omniscient](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
@@ -329,10 +329,10 @@ Here are Omniscient's main features:
 
 - **It's a CRM:** If you only want to complete a spreadsheet, choose Lusha or Clay.
 - **Mobile numbers use more:** Each one counts as ten of your verified contacts.
-- **No free plan:** There's a 14-day trial of Pro with 300 verified contacts, and no card is needed.
-- **Call facts need Pro:** On Email, you get contact and company details only.
+- **No free plan:** There's a 14-day trial with 300 verified contacts, and no card is needed.
+- **A higher price than data alone:** A seat is $59 a month, while Apollo Basic is $49 and Lusha Starter is $37.45.
 
-Omniscient fits a small B2B team that wants complete records and a CRM that keeps them current. Three seats cost $117 a month on Email or $417 on Pro. Teams that sell by phone and need many mobile numbers should look at Cognism.
+Omniscient fits a small B2B team that wants complete records and a CRM that keeps them current. Three seats cost $177 a month, with 1,500 verified contacts a month to share. Three on Apollo Basic pay $147, so Omniscient makes more sense if you'll use the CRM too. Teams that sell by phone and need many mobile numbers should look at Cognism.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-data-enrichment-tools&start=crm

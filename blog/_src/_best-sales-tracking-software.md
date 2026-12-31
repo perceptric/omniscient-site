@@ -304,11 +304,11 @@ monday CRM is a strong option if you need to track delivery as well as sales. A 
 ### 8. Omniscient
 
 - **Best for:** B2B teams that want forecasts based on what customers say
-- **Pricing:** [From $39 per seat a month](/pricing/), billed yearly. The forecast and deal reviews are on Pro, at $139
+- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, or $71 billed monthly. The forecast and deal reviews are included
 
 [Omniscient](/) is an agentic CRM that covers a B2B sale from finding leads to closing the deal. For tracking, its main difference is where the numbers come from. Most tools here add up what people enter. Omniscient also reads your team's emails and calls.
 
-Suppose a rep has marked a deal as 90 percent likely, but the customer's last email says they're still waiting for the owner's approval. On Pro, a deal review points that out and shows the sentence. It can also show you a deal that's further along than the board suggests, for example because the buyer has asked for payment details.
+Suppose a rep has marked a deal as 90 percent likely, but the customer's last email says they're still waiting for the owner's approval. A deal review points that out and shows the sentence. It can also show you a deal that's further along than the board suggests, for example because the buyer has asked for payment details.
 
 You can ask questions in plain words too, such as how the week is going. Otto, the built-in AI agent, answers with the reasons behind each deal:
 
@@ -350,21 +350,19 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Cons**
 
-- **A high price for six:** Tracking by conversation needs Pro, at $139 a seat, which costs far more than the simpler tools here.
+- **A high price for simple tracking:** Six people pay $354 a month, more than twice what Nutshell costs on Growth, and there's no cheaper plan.
 - **Not made for retail:** It doesn't track till sales or web shop orders.
 - **No phone dialer:** Teams that sell by phone all day should look at a CRM with calling built in.
 
 **Pricing (per seat, billed yearly):**
 
-- Email: $39/month, with 750 verified contacts a month
-- Multichannel: $79/month, with 1,000 contacts and automatic LinkedIn messages
-- Pro: $139/month, with 1,500 contacts, call notes and Ask Otto
-- Enterprise: custom price
-- The 14-day trial includes Pro, with 300 verified contacts and no card
+- One plan: $59/month, with every feature
+- Included each month: 500 verified contacts and 1,000 AI credits a seat
+- The 14-day trial has every feature, with 300 verified contacts and no card
 
-Omniscient is worth the higher price if you sell larger deals to businesses and your forecast is often wrong. For simple totals and targets, Nutshell or Less Annoying CRM costs much less.
+Omniscient is worth the higher price if you sell larger deals to businesses and your forecast is often wrong. It also costs less than HubSpot Professional, where HubSpot's forecast starts. For simple totals and targets, Nutshell or Less Annoying CRM costs much less.
 
-**Six people pay:** $834 a month on Pro
+**Six people pay:** $354 a month
 
 ## The 8 tools compared
 
@@ -376,13 +374,13 @@ Less Annoying CRM | lessannoyingcrm.com | Typing | $90 | Small, simple teams
 HubSpot | hubspot.com | Website activity and typing | $120 | Tracing lead sources
 monday CRM | monday.com | Typing | $120, ten seats | Sales plus delivery
 Nutshell | nutshell.com | Typing | $150 | Personal targets
-Omniscient | tryomniscient.com | Emails, calls and typing | $834 | Forecasts with evidence
+Omniscient | tryomniscient.com | Emails, calls and typing | $354 | Forecasts with evidence
 Pipedrive | pipedrive.com | Moving deal cards | See Pipedrive's site | Visual dashboards
 ```
 
 Each total is for the plan named in that tool's review. Here's how five of them compare side by side:
 
-![Six people a month: Less Annoying CRM $90, HubSpot $120, monday CRM $120, Nutshell $150, Omniscient $834](/assets/blog/best-sales-tracking-software/six-people.svg)
+![Six people a month: Less Annoying CRM $90, HubSpot $120, monday CRM $120, Nutshell $150, Omniscient $354](/assets/blog/best-sales-tracking-software/six-people.svg)
 
 ## How to forecast next month's sales
 

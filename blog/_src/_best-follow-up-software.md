@@ -265,11 +265,11 @@ Close is the best choice if a call is how you usually win the job. One person ca
 ### 8. Omniscient
 
 - **Best for:** B2B sellers who want follow-ups based on the real conversation
-- **Pricing:** [From $39 per seat a month](/pricing/), billed yearly, with 750 verified contacts. Multichannel is $79, Pro is $139 and Enterprise is a custom price
+- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with every feature and 500 verified contacts a month
 
-[Omniscient](/) is an agentic CRM for companies that sell to other businesses. On every plan, workflows send follow-ups from your own mailbox and stop when someone replies.
+[Omniscient](/) is an agentic CRM for companies that sell to other businesses. Its workflows send follow-ups from your own mailbox and stop when someone replies.
 
-On Pro, its agent, Otto, also reads your emails and call notes and drafts follow-ups from them. Say a facilities manager liked your proposal but was worried about noise during installation. Otto's draft can answer that concern, which gives them a real reason to write back.
+Its agent, Otto, also reads your emails and call notes and drafts follow-ups from them. Say a facilities manager liked your proposal but was worried about noise during installation. Otto's draft can answer that concern, which gives them a real reason to write back.
 
 ![Otto writes a follow-up in Omniscient](/assets/blog/product/otto-email-draft.webp "A follow-up based on what the customer asked")
 
@@ -299,23 +299,23 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Specific drafts:** [Otto works from past conversations](/product/ask-ai/), so a follow-up can mention what matters to that customer, on Pro.
-- **Automatic follow-ups on the first plan:** [Outreach](/product/outreach/) is included from $39 and ends when someone answers.
+- **Specific drafts:** [Otto works from past conversations](/product/ask-ai/), so a follow-up can mention what matters to that customer.
+- **Automatic follow-ups in every seat:** [Outreach](/product/outreach/) is included and ends when someone answers, so there's no higher plan to move to.
 - **Dates are kept:** If a customer asks you to return after Easter, it's on their record for the team to see.
-- **Finds new customers too:** Lead lists are part of every plan.
+- **Finds new customers too:** Lead lists are part of every seat.
 
 **Cons**
 
 - **Made for B2B:** If your customers are homeowners, a simpler tool is a better match.
-- **Drafts from call notes need Pro:** That's $139 a seat, with 1,500 contacts.
+- **The highest starting price here:** It's $59 a month for one person, and there's no smaller plan if follow-ups are all you need.
 - **No phone dialer:** Choose Close if you follow up by phone.
-- **No free plan:** There's a 14-day trial of Pro with 300 verified contacts and no card.
+- **No free plan:** There's a 14-day trial of every feature, with 300 verified contacts and no card.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-follow-up-software&start=crm
 ```
 
-Choose Omniscient if your deals involve several emails and meetings before a decision. One person pays $39 a month on Email, $79 on Multichannel with 1,000 contacts and LinkedIn, or $139 on Pro with call notes. For ten short quotes a week, Mixmax or Less Annoying CRM is enough.
+Choose Omniscient if your deals involve several emails and meetings before a decision. One person pays $59 a month. To send follow-ups automatically, that's less than HubSpot Professional or Close Growth, and more than Mixmax, Streak Pro or Salesflare Pro. For ten short quotes a week, Mixmax or Less Annoying CRM is enough.
 
 ## All 8 compared
 
@@ -328,7 +328,7 @@ Mixmax | mixmax.com | Sends | $0 | One-click answers
 Salesflare | salesflare.com | Reminds, and sends on Pro | $29 | Automatic reminders
 HubSpot | hubspot.com | Reminds, and sends on Professional | $0 | Growing companies
 Close | close.com | Lines up calls | $9 for one person | Phone follow-ups
-Omniscient | tryomniscient.com | Sends, with drafts from calls on Pro | $39 | B2B sales
+Omniscient | tryomniscient.com | Sends, with drafts from your calls | $59 | B2B sales
 ```
 
 ## When to follow up on a quote

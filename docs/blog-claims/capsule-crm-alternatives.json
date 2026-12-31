@@ -16,9 +16,9 @@
     },
     {
       "id": "five",
-      "claim": "Five people: Nutshell $65, LACRM $75, monday Standard $85, Salesflare $145, Nimble $149.50, Capsule Growth $180, Omniscient $195",
+      "claim": "Five people: Nutshell $65, LACRM $75, monday Standard $85, Salesflare $145, Nimble $149.50, Capsule Growth $180, Omniscient $295",
       "status": "math",
-      "evidence": "5x13, 5x15, 5x17, 5x29, 5x29.90, 5x36, 5x39"
+      "evidence": "5x13, 5x15, 5x17, 5x29, 5x29.90, 5x36, 5x59; $295 - $180 = $115"
     },
     {
       "id": "onboard",
@@ -28,9 +28,9 @@
     },
     {
       "id": "omni",
-      "claim": "Email $39 with 750 verified contacts, Multichannel $79 with 1,000 and LinkedIn, Pro $139 with 1,500, meeting briefs and call notes, Enterprise custom price; past emails up to a year; no project boards or newsletters; 14-day trial",
+      "claim": "One plan at $59 a seat a month billed yearly with 500 verified contacts, LinkedIn, meeting briefs and call notes; past emails up to a year; no project boards or newsletters; 14-day trial",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and /product/email-sync/"
+      "evidence": "https://tryomniscient.com/pricing/ and /product/email-sync/ (pricing read December 31, 2026)"
     },
     {
       "id": "nutshell",
@@ -106,9 +106,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: everything in the list is in the one plan, including call notes, briefs, Ask Otto, deal updates, forecast, deal reviews, website visitors, MCP and API, with 500 verified contacts a month, 2 lead-finding agents and 1 LinkedIn account per seat; about 100 apps",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",

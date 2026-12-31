@@ -38,7 +38,7 @@ Prices and features come from each company's website and Fireflies' own integrat
 
 ```tools
 Tool | Domain | Where the note goes | Starting price | Five people a month
-Omniscient | tryomniscient.com | The deal, with suggested changes | [$59/seat/month](/pricing/) | $695 on Pro
+Omniscient | tryomniscient.com | The deal, with suggested changes | [$59/seat/month](/pricing/) | $295
 HubSpot | hubspot.com | Contact, company, and deal | [$0 for 2 users](https://www.hubspot.com/products/sales) | $100
 Pipedrive | pipedrive.com | Contact, lead, or deal | [See Pipedrive](https://www.pipedrive.com/en/pricing) | See their site
 Attio | attio.com | Person and company | [$0 for 3 seats](https://attio.com/pricing) | $180
@@ -52,9 +52,9 @@ Affinity | affinity.co | Person and organization | [$2,000/user/year](https://ww
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want a call to update the deal
-- **Pricing:** Starts at $39 per seat a month, billed yearly. Pro, the plan that works with calls, is $139
+- **Pricing:** $59 per seat a month, billed yearly, or $71 billed monthly. There's one plan, and the call features are part of it
 
-[Omniscient](/) is an agentic CRM that finds leads, runs outreach and tracks deals in one place. On Pro, its AI agent, Otto, reads your meeting transcripts and suggests what should change on the deal.
+[Omniscient](/) is an agentic CRM that finds leads, runs outreach and tracks deals in one place. Its AI agent, Otto, reads your meeting transcripts and suggests what should change on the deal.
 
 Say you sell booking software to gyms. A customer with three locations tells you, "We'd love to start in March, but only with two gyms at first." Otto suggests a March close date, a smaller amount and a next step, each with the customer's words beside it.
 
@@ -90,15 +90,15 @@ Here are Omniscient's main features:
 
 - **Calls lead to deal changes:** You review a suggested amount or date, which is quicker than reading a full note and editing the fields yourself.
 - **Answers with sources:** Ask what a customer said about price, and you'll get their words with the call or email they came from.
-- **Covers the start of the sale too:** Lead finding and email outreach are on every plan, so you may need fewer separate tools.
+- **Covers the start of the sale too:** Lead finding and email outreach come with the same seat, so you may need fewer separate tools.
 
 **Cons**
 
-- **Call features are only on Pro:** At $139 a seat, it's one of the most expensive options here for meeting notes.
+- **More than you need for notes alone:** At $59 a seat, it costs more per person than every other plan in the price table below except Affinity's, and there's no cheaper plan if you only want call summaries saved.
 - **No free plan:** You get a 14-day trial, and then you'll need a paid seat.
 - **Shorter track record:** It's newer than HubSpot or Salesforce, so try it with real deals before you move everything.
 
-Choose Omniscient if updating deals after calls takes up too much of your week and you also need new leads. Five people pay $695 a month on Pro, billed yearly. If you only want notes saved to the right record, HubSpot does that for much less.
+Choose Omniscient if updating deals after calls takes up too much of your week and you also need new leads. Five people pay $295 a month, billed yearly. If you only want notes saved to the right record, HubSpot does that for much less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-fireflies&start=crm
@@ -401,10 +401,10 @@ These are the CRM costs on top. All of them are the price per month on yearly bi
 | Close | Essentials | $175, plus calls |
 | Attio | Plus | $180 |
 | folk | Premium | $240 |
-| Omniscient | Pro | $695 |
+| Omniscient | One plan | $295 |
 | Affinity | Essential | About $833 |
 
-The higher prices cover different things. Omniscient's Pro plan includes call notes, lead lists and email outreach, so it can replace other subscriptions. If you already have those tools and they work well, a cheaper CRM is the better buy.
+The higher prices cover different things. Omniscient includes call notes, lead lists and email outreach in its one plan, so it can replace other subscriptions. If you already have those tools and they work well, a cheaper CRM is the better buy.
 
 Check two of these prices before you sign up. HubSpot sometimes offers new customers a lower Starter price, and Close adds your phone minutes.
 
@@ -450,7 +450,7 @@ A: Yes, app and CRM connections come with the paid plans. Pro is $10 per seat a 
 Q: Can Fireflies send old meetings to a CRM?
 A: For some of them. Fireflies describes syncing past meetings for Salesforce, Close, Freshsales and Salesflare.
 Q: Do you still need Fireflies if your CRM takes notes?
-A: Maybe not. Close, Attio Pro and Omniscient Pro can all take notes on your calls. Fireflies is worth keeping if people outside sales use it too, such as recruiters.
+A: Maybe not. Close, Attio Pro and Omniscient can all take notes on your calls. Fireflies is worth keeping if people outside sales use it too, such as recruiters.
 ```
 
 ```cta

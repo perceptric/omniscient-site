@@ -62,7 +62,7 @@ These are the best CRMs for Airtable users. Prices and features come from each v
 
 ```tools
 Tool | Domain | Link to Airtable | Five people a month | Best for
-Omniscient | tryomniscient.com | File import, API, or webhooks | [$195](/pricing/) | Finding new buyers
+Omniscient | tryomniscient.com | File import, API, or webhooks | [$295](/pricing/) | Finding new buyers
 Attio | attio.com | Own app, reads only | [$180](https://attio.com/pricing) | A flexible structure
 Pipedrive | pipedrive.com | Zapier, both ways | [See Pipedrive](https://www.pipedrive.com/en/pricing) | A simple deal board
 HubSpot | hubspot.com | Zapier, both ways | [$100](https://www.hubspot.com/products/sales) | Marketing and sales together
@@ -75,12 +75,12 @@ Airtable | airtable.com | It's already there | [$100 on Team](https://www.airtab
 
 This chart puts the CRM prices side by side. They're for the lowest plan that suits this setup, billed yearly where that's offered:
 
-![Monthly price for five people: Nutshell $65, HubSpot $100, Salesforce $125, Close $175, Attio $180, Omniscient $195, folk $240](/assets/blog/best-crm-for-airtable/five-people.svg)
+![Monthly price for five people: Nutshell $65, HubSpot $100, Salesforce $125, Close $175, Attio $180, folk $240, Omniscient $295](/assets/blog/best-crm-for-airtable/five-people.svg)
 
 ### 1. Omniscient
 
 - **Best for:** B2B teams with a well-kept base that need more buyers in it
-- **Pricing:** From $39 per seat a month, billed yearly, with 750 verified contacts
+- **Pricing:** $59 per seat a month, billed yearly, with every feature and 500 verified contacts a month
 
 [Omniscient](/) is an agentic CRM that covers finding buyers, contacting them and managing the deals that follow. That first step is the biggest change from a base, which only holds the people you've already added.
 
@@ -88,7 +88,7 @@ You describe who you want to reach, such as "founders of skincare brands with 10
 
 Emails and meetings from Gmail or Outlook are then saved to the right customer, so nobody has to update a status by hand.
 
-If you like designing your own fields, you can still do that. Custom fields and record types are on every plan. A "Sample request", for example, can be its own type of record with its own stages:
+If you like designing your own fields, you can still do that. Custom fields and record types come with every seat. A "Sample request", for example, can be its own type of record with its own stages:
 
 ![The Companies object in Omniscient with a list of its fields and their types](/assets/blog/product/data-model.webp "Custom fields and their types on the Companies object")
 
@@ -120,17 +120,17 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Finding and contacting buyers together:** [Lead search](/product/find-leads/) and email outreach are included from the first plan.
-- **Custom record types on every plan:** [You can model your own process](/product/data-model/) without paying for a higher tier, which Attio and HubSpot require.
+- **Finding and contacting buyers together:** [Lead search](/product/find-leads/) and email outreach come with every seat.
+- **Custom record types included:** [You can model your own process](/product/data-model/) at the standard price, while Attio and HubSpot keep this for a higher plan.
 - **Emails log themselves:** Past conversations go back up to a year, so the CRM is useful from the first week.
 
 **Cons**
 
 - **No ready-made Airtable connection:** An ongoing link needs a developer.
 - **No free plan:** The trial lasts 14 days, so you can't keep a small list there at no cost as you can in Airtable.
-- **Call notes and Ask Otto cost more:** They start on Pro, at $139 a seat.
+- **The highest price in the chart above:** There's no cheaper plan, so a team that only wants to store contacts would pay for more than it needs.
 
-Omniscient is a good fit if your base is in good shape and your team needs more people to sell to. Five people pay $195 a month on Email, billed yearly. If you only have about 30 contacts to manage, stay in Airtable or choose something simpler.
+Omniscient is a good fit if your base is in good shape and your team needs more people to sell to. Five people pay $295 a month, billed yearly. If you only have about 30 contacts to manage, stay in Airtable or choose something simpler.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-airtable&start=crm

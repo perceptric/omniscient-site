@@ -182,7 +182,7 @@ A transcript and the sheet above are enough to begin. Zoom, Google Meet and Team
 kind: rows
 # What to use, by situation
 You review a few calls a week | [+ Transcript] | Your meeting app and the review sheet are enough
-You want notes and quotes on each deal | [= CRM with call notes] | {tryomniscient.com} Omniscient covers this on its Pro plan
+You want notes and quotes on each deal | [= CRM with call notes] | {tryomniscient.com} Omniscient includes this in every seat
 You coach a large team with several reviewers | [= Coaching tool] | Look for scorecards, talk-time reports and shared call libraries
 ```
 
@@ -201,7 +201,7 @@ You coach a large team with several reviewers | [= Coaching tool] | Look for sco
 
 - **No coaching features:** It doesn't have rep scorecards, talk-time charts or a manager's coaching view.
 - **No recording of its own:** It reads the transcripts your meeting app creates, so transcription has to be switched on there.
-- **Requires the Pro plan:** Call notes and questions about deals cost $139 per seat a month, billed yearly.
+- **No smaller plan for call notes alone:** A seat is $59 a month, billed yearly, and covers the whole CRM, which may be more than you need.
 
 It suits small teams that want call notes as part of their CRM. If you manage a large team and reviewing calls is a big part of your job, choose a tool made for call coaching.
 

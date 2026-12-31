@@ -54,7 +54,7 @@ HubSpot | hubspot.com | CRM with sequences and meeting links | $90 to $100 per s
 
 Here's what the four people in the example would pay each month:
 
-![Yearly billing for four people, per month: Calendly Standard $40, NetHunt Basic Plus $136, Omniscient Email $156, Streak Pro $196, Salesflare Pro $196, Apollo Basic $196, HubSpot Professional $400 plus onboarding, against Mixmax at $116 to $356](/assets/blog/mixmax-alternatives/four-agents.svg "Per month for four people. HubSpot also has a $1,500 onboarding fee")
+![Yearly billing for four people, per month: Calendly Standard $40, NetHunt Basic Plus $136, Streak Pro $196, Salesflare Pro $196, Apollo Basic $196, Omniscient $236, HubSpot Professional $400 plus onboarding, against Mixmax at $116 to $356](/assets/blog/mixmax-alternatives/four-agents.svg "Per month for four people. HubSpot also has a $1,500 onboarding fee")
 
 ## Tools that add to Gmail
 
@@ -194,7 +194,7 @@ NetHunt is worth trying if your team doesn't want to leave Gmail and has outgrow
 ### 5. Omniscient
 
 - **Best for:** B2B teams that want outreach, new leads and the CRM in one place
-- **Pricing:** Email is $39 a seat a month, Multichannel is $79 and Pro is $139, billed yearly. The trial is 14 days, with no card
+- **Pricing:** $59 a seat a month, billed yearly, with every feature. The trial is 14 days, with no card
 
 [Omniscient](/) is an agentic CRM that connects to Gmail and Outlook. It saves each email and meeting to the right person and company, so a message sent to one teammate is on the customer's record for everyone.
 
@@ -230,18 +230,18 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **No charge for each recipient:** Outreach emails are unlimited on every plan.
-- **New contacts are included:** Each Email seat has 750 verified contacts a month.
+- **No charge for each recipient:** Outreach emails are unlimited, so writing to more people doesn't raise the price.
+- **New contacts are included:** Each seat has 500 verified contacts a month.
+- **Tracking and meeting notes included:** Opens, clicks and call notes come with every seat.
 - **Gmail and Outlook:** Teams with a mix of both can share one CRM.
 
 **Cons**
 
-- **Tracking costs more:** Opens and clicks start on Multichannel, which is $316 a month for four people.
+- **More expensive for light outreach:** It's $59 a seat, while Mixmax is $29 a user for 100 recipients a month. There's no cheaper plan.
 - **No polls or widgets inside an email:** Mixmax is better for that.
 - **You leave Gmail for most of the work:** If your team won't, Streak or NetHunt will suit it better.
-- **Meeting notes need Pro:** Mixmax includes AI notes on every paid plan.
 
-Omniscient makes sense when the bureau's problem is finding new clients and keeping track of old conversations. Four people pay $156 a month on Email. If you only need small helpers in Gmail, it's more than you need.
+Omniscient makes sense when the bureau's problem is finding new clients and keeping track of old conversations. Four people pay $236 a month. That's about twice Mixmax's lowest price for the team, and $120 less than its price for 1,500 recipients each. If you only need small helpers in Gmail, it's more than you need.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=mixmax-alternatives&start=crm

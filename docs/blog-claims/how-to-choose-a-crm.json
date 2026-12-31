@@ -29,9 +29,15 @@
     },
     {
       "id": "omniscient-price",
-      "claim": "From $39 per seat a month billed yearly with lead finding, email outreach and the pipeline board; Pro $139 per seat a month billed yearly adds call notes, deal updates and asking about customers; 14-day free trial; no dialer, no bulk marketing email, newer product",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents; extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each; unlimited outreach emails and mailboxes; 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card; no free plan; lead finding, email outreach, pipeline board, call notes, deal updates and asking about customers all included; no dialer, no bulk marketing email, newer product",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026; docs/omniscient-description.md"
+    },
+    {
+      "id": "omniscient-six",
+      "claim": "Six people pay 6 x $59 = $354 a month",
+      "status": "math",
+      "evidence": "6 x 59 = 354. https://tryomniscient.com/pricing/, read December 31, 2026"
     }
   ]
 }

@@ -58,7 +58,7 @@ Jetpack CRM | jetpackcrm.com | It is a plugin | [$0 to start](https://jetpackcrm
 FluentCRM | fluentcrm.com | It is a plugin | [$0 to start](https://wordpress.org/plugins/fluent-crm/) | Newsletters
 Pipedrive | pipedrive.com | Form plugin or Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Following up on quotes
 Zoho CRM | zoho.com | Its own plugin | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | A tight budget
-Omniscient | tryomniscient.com | Webhook | [$117](/pricing/) | Finding business customers
+Omniscient | tryomniscient.com | Webhook | [$177](/pricing/) | Finding business customers
 Nutshell | nutshell.com | Zapier, included | [$39](https://www.nutshell.com/pricing) | Help with the setup
 Attio | attio.com | Zapier | [$0](https://attio.com/pricing) | Making it your own
 Salesforce | salesforce.com | Plugins by other makers | [$300 on Pro Suite](https://www.salesforce.com/sales/pricing/) | Larger companies
@@ -248,7 +248,7 @@ Zoho CRM gives a small team the most for $0. It suits you if someone is willing 
 
 You describe the customers you want, such as "owners of small hotels and campsites in Vermont". Otto, its AI agent, returns a list with verified work emails, and it can write the first email and the follow-ups.
 
-On Pro, you can also see which companies looked at your website without filling in the form:
+You can also see which companies looked at your website without filling in the form:
 
 ![A list of companies that visited a website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "Companies that visited, how many pages they saw, and how often they came back")
 
@@ -280,16 +280,16 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **It finds companies for you:** You get [people who match your description](/product/find-leads/), on every plan.
+- **It finds companies for you:** You get [people who match your description](/product/find-leads/), with 500 verified contacts per seat each month.
 - **Outreach is included:** It [writes to them and follows up](/product/outreach/) from your own mailbox.
 - **Inbound leads land in the same place:** Website forms and Facebook lead ads can both feed the CRM.
-- **You can see interested companies:** Pro lists the ones that visited your site.
+- **You can see interested companies:** It lists the ones that visited your site, even if nobody filled in the form.
 
 **Cons**
 
 - **No WordPress plugin:** Connecting your form means setting up a webhook.
 - **Not designed for private customers:** It finds people at companies, so it won't help you reach homeowners.
-- **Website visitors are on Pro:** That's $417 a month for three people, compared with $117 on Email.
+- **It costs more than most tools here:** Three people pay $177 a month, compared with $60 on HubSpot Starter, and there's no cheaper plan if you only need to collect form entries.
 
 Choose Omniscient if businesses are your best customers and you'd like more of them. If you sell mainly to homeowners, or your form already keeps you busy, HubSpot or Zoho CRM will serve you better for less.
 

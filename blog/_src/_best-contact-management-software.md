@@ -54,12 +54,12 @@ Capsule | capsulecrm.com | Yes | $54 | Contacts next to your accounting
 folk | folk.app | Yes | $72 | Big networks
 HubSpot | hubspot.com | Yes | $60 | Starting for free
 Nimble | nimble.com | Yes | $89.70 | Microsoft 365 offices
-Omniscient | tryomniscient.com | Yes | $117 | Teams that sell
+Omniscient | tryomniscient.com | Yes | $177 | Teams that sell
 ```
 
 And here are the paid ones next to each other:
 
-![Three people a month: Less Annoying CRM $45, Capsule $54, HubSpot $60, folk $72, Nimble $89.70, Dex $117, Omniscient $117](/assets/blog/best-contact-management-software/three-people.svg)
+![Three people a month: Less Annoying CRM $45, Capsule $54, HubSpot $60, folk $72, Nimble $89.70, Dex $117, Omniscient $177](/assets/blog/best-contact-management-software/three-people.svg)
 
 ### 1. Google Contacts
 
@@ -358,15 +358,16 @@ Here are Omniscient's main features:
 
 - **Contacts are added from your email:** You don't have to type in each new person.
 - **Conversation history on each record:** You can see what you last discussed next to the phone number.
-- **Finds new people too:** Lead lists and outreach are included from the first plan.
+- **Finds new people too:** Lead lists and outreach are included in every seat.
+- **Quick answers:** You can [ask Otto who you know](/product/ask-ai/) at a company, and it shows the email or call behind its answer.
 
 **Cons**
 
-- **Too much for an address book:** It's designed for selling, and the price reflects that.
-- **No free plan:** You can try it for 14 days, then it's $39 a seat.
-- **Questions about contacts need Pro:** To [ask Otto who you know](/product/ask-ai/) at a company, you'll need the $139 plan.
+- **Too much for an address book:** It's designed for selling, so you'd leave most of it unused if you only need phone numbers and notes.
+- **No free plan:** You can try it for 14 days, then it's $59 a seat.
+- **The highest price here for three people:** It comes to $177 a month, and there's no cheaper plan for a shared list.
 
-Omniscient fits a B2B team whose contacts are customers or future customers. Three people pay $117 a month on Email, the same as Dex's Team plan. If you don't sell to the people on your list, Less Annoying CRM, Capsule or folk will suit you better and cost less for a team of three.
+Omniscient fits a B2B team whose contacts are customers or future customers. Three people pay $177 a month, compared with $117 on Dex's Team plan. If you don't sell to the people on your list, Less Annoying CRM, Capsule or folk will suit you better and cost less than half as much for a team of three.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-contact-management-software&start=crm

@@ -60,7 +60,7 @@ Claude | claude.ai | Yes | [$68 a month](https://claude.com/pricing) | Writing, 
 Lovable | lovable.dev | Yes | [$25 a month](https://lovable.dev/pricing) | Your first version
 Granola | granola.ai | Yes | [$56 a month, or a free year](https://www.granola.ai/pricing) | Customer calls
 Calendly | calendly.com | Yes | [$40 a month](https://calendly.com/pricing) | Booking meetings
-Omniscient | tryomniscient.com | 14-day trial | [$156 a month](/pricing/) | Finding and keeping customers
+Omniscient | tryomniscient.com | 14-day trial | [$236 a month](/pricing/) | Finding and keeping customers
 Zapier | zapier.com | Yes | [$19.99 a month](https://zapier.com/pricing) | Connecting the others
 ```
 
@@ -355,12 +355,12 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **No free plan:** You get a 14-day trial, then pay from $39 a seat.
+- **No free plan:** You get a 14-day trial, then pay $59 a seat.
 - **Too early for some teams:** With three customers, a spreadsheet does the job.
-- **Call notes and Otto's answers need Pro:** That plan is $139 a seat a month, billed yearly.
+- **The most expensive tool on this list:** Four seats cost $236 a month, and there's no cheaper plan for a simple contact list.
 - **No phone dialer:** If you'll sell mainly by calling people, a CRM such as Close is a better fit.
 
-Omniscient makes sense once you need more customers or can't remember where every conversation stands. Four seats on Email cost $156 a month, but if only one or two of you sell, you only need one or two seats. Before that point, a spreadsheet will do.
+Omniscient makes sense once you need more customers or can't remember where every conversation stands. If only one or two of you sell, you only need one or two seats, which brings the cost down to $59 or $118 a month. Before that point, a spreadsheet will do.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-tools-for-startups&start=crm
@@ -405,9 +405,9 @@ Zapier becomes useful once you have a few customers and repeat the same copying 
 
 Here's what each one comes to per month once you start paying. Google Workspace is another $28 on top of these:
 
-![Monthly cost for four people once you pay: Zapier $19.99, Lovable $25, Slack $29, Notion $40, Calendly $40, Granola $56, Claude $68, Omniscient $156](/assets/blog/best-tools-for-startups/four-people.svg)
+![Monthly cost for four people once you pay: Zapier $19.99, Lovable $25, Slack $29, Notion $40, Calendly $40, Granola $56, Claude $68, Omniscient $236](/assets/blog/best-tools-for-startups/four-people.svg)
 
-Paying for all nine would cost about $462 a month, and you won't need that at the start. In the first few months, you could manage with Google Workspace and two seats of Claude Pro, which comes to $62.
+Paying for all nine would cost about $542 a month, and you won't need that at the start. In the first few months, you could manage with Google Workspace and two seats of Claude Pro, which comes to $62.
 
 ## Which tools can a startup wait on?
 
@@ -454,7 +454,7 @@ A: Start with email, chat, a place to write things down and an AI assistant. The
 Q: What free tools are best for startups?
 A: Slack, Notion, Claude, Lovable, Granola, Calendly and Zapier all have free plans. Granola also gives accepted startups 12 months of its Business plan for free.
 Q: How much should a startup spend on software?
-A: Spend as little as you can until a free plan gets in your way. If four people paid for every tool on this list, it would come to about $462 a month.
+A: Spend as little as you can until a free plan gets in your way. If four people paid for every tool on this list, it would come to about $542 a month.
 Q: When does a startup need a CRM?
 A: You need one when you can't say from memory where every customer conversation stands. A good rule of thumb is around ten customers, or when a second person starts selling.
 ```

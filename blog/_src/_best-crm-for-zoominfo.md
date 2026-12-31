@@ -57,7 +57,7 @@ These are the best CRMs to pair with ZoomInfo:
 Tool | Domain | ZoomInfo connection | Ten people a month | Best for
 Salesforce | salesforce.com | Full, with an app inside | [$1,000](https://www.salesforce.com/sales/pricing/) | Using all of ZoomInfo
 HubSpot | hubspot.com | Full, with an extension | [$200 or $1,000](https://www.hubspot.com/products/sales) | Sales and marketing
-Omniscient | tryomniscient.com | None, finds its own leads | [$390](/pricing/) | Light use of ZoomInfo
+Omniscient | tryomniscient.com | None, finds its own leads | [$590](/pricing/) | Light use of ZoomInfo
 Microsoft Dynamics 365 | microsoft.com | Full, with an app inside | [$650](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing) | Microsoft companies
 Pipedrive | pipedrive.com | Both ways, with an extension | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Teams without an admin
 Zoho CRM | zoho.com | Both ways, with an extension | [$140](https://www.zoho.com/crm/zohocrm-pricing.html) | Saving on software
@@ -184,19 +184,19 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Contacts come with the seat:** Ten seats on Email share 7,500 verified contacts a month, and extra ones are 4 cents each.
+- **Contacts come with the seat:** Ten seats share 5,000 verified contacts a month, and extra ones are 4 cents each.
 - **Duplicates are merged:** You can undo a merge if it was wrong.
 - **One tool from search to deal:** There's no connection to maintain between your data and your CRM.
-- **Deal updates from calls:** On Pro, it can suggest [changes after a meeting](/product/meetings/).
+- **Deal updates from calls:** It can suggest [changes after a meeting](/product/meetings/), such as a new close date or amount.
 
 **Cons**
 
 - **No ZoomInfo connection:** Moving contacts over means importing a file.
 - **It won't feed other systems:** If ZoomInfo supplies data to several tools, this can't replace it.
 - **No phone dialer:** Teams that call all day need another product.
-- **Meeting and forecast features cost more:** They're on Pro, which is $1,390 a month for ten.
+- **Not the cheapest route:** Ten seats cost $590 a month, while HubSpot Starter with ZoomInfo's smallest package comes to about $450.
 
-Choose Omniscient if you use a small share of ZoomInfo and would like leads and a CRM for $390 a month. If you have 30 people on the phones, or an operations team that sends ZoomInfo data into other systems, keep ZoomInfo and pair it with Salesforce or HubSpot.
+Choose Omniscient if you use a small share of ZoomInfo and would like leads, outreach and a CRM together. Ten people pay $590 a month. If you have 30 people on the phones, or an operations team that sends ZoomInfo data into other systems, keep ZoomInfo and pair it with Salesforce or HubSpot.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-zoominfo&start=crm
@@ -384,13 +384,13 @@ If your company already likes monday, keep it and use ZoomInfo to complete your 
 
 This is the CRM cost per month for a team of ten:
 
-![Monthly CRM price for ten people: monday CRM $120, HubSpot Starter $200, Attio $355, Omniscient $390, Dynamics 365 $650, Salesforce Pro Suite $1,000](/assets/blog/best-crm-for-zoominfo/ten-people.svg)
+![Monthly CRM price for ten people: monday CRM $120, HubSpot Starter $200, Attio $355, Omniscient $590, Dynamics 365 $650, Salesforce Pro Suite $1,000](/assets/blog/best-crm-for-zoominfo/ten-people.svg)
 
 Zoho CRM on Standard isn't in the chart. It costs $140 a month, just above monday CRM. Pipedrive is left out too, because its prices couldn't be read.
 
 ZoomInfo's Starter packages begin at $3,000 a year, which is $250 a month. Yours may cost more, depending on what you've added.
 
-HubSpot Starter with the smallest ZoomInfo package comes to about $450 a month, and Salesforce Pro Suite to about $1,250. If you need to justify the renewal, divide your total by the number of people who actually use the data. The cost per active user is an easy figure for a finance team to judge.
+HubSpot Starter with the smallest ZoomInfo package comes to about $450 a month, and Salesforce Pro Suite to about $1,250. Omniscient's $590 already includes contacts, so it sits between the two. If you need to justify the renewal, divide your total by the number of people who actually use the data. The cost per active user is an easy figure for a finance team to judge.
 
 ## How to clean your CRM before you connect ZoomInfo
 
@@ -433,7 +433,7 @@ A: Starter packages begin at $3,000 a year. You pay for a contact or company onc
 Q: Will ZoomInfo create duplicates in your CRM?
 A: With Salesforce, HubSpot and Dynamics 365, it offers tools to fill in records and handle duplicates. With other CRMs, search for the company before you send it over.
 Q: What is a good ZoomInfo alternative for a small team?
-A: If you only need a few hundred contacts a month, a CRM with lead finding built in can be enough. Omniscient's Email plan has 750 verified contacts a month for each seat, at $39 a seat billed yearly.
+A: If you only need a few hundred contacts a month, a CRM with lead finding built in can be enough. Omniscient includes 500 verified contacts a month with each seat, at $59 a seat a month billed yearly.
 ```
 
 ```cta

@@ -61,7 +61,7 @@ Notion | notion.com | Stores memos | [$0](https://www.notion.com/pricing) | Reme
 ChatGPT | chatgpt.com | Explains markets | [$0](https://chatgpt.com/pricing) | Research before a call
 folk | folk.app | Organizes people | [$24 per user a month](https://www.folk.app/pricing) | Investors with a wide network
 Dex | getdex.com | Reminds you to keep in touch | [$12 a month](https://getdex.com/pricing) | Angels
-Omniscient | tryomniscient.com | Finds startups to contact | [$39 per seat a month](/pricing/) | Teams with a clear investment focus
+Omniscient | tryomniscient.com | Finds startups to contact | [$59 per seat a month](/pricing/) | Teams with a clear investment focus
 ```
 
 ### 1. Attio
@@ -320,7 +320,7 @@ Dex is the best fit here for a solo angel, at $144 a year for Premium. Two or mo
 
 If your team invests in farm software, you could ask its agent, Otto, for "founders of agriculture software companies with fewer than 20 people". You get a list with work emails, choose who looks interesting, and Otto helps you write to them from your own mailbox. If a founder says she isn't raising until autumn, that email stays on her record for whoever follows up.
 
-On Pro, you can ask about anyone you've talked to. This example shows a question about what a customer agreed to on a call:
+You can also ask about anyone you've talked to. This example shows a question about what a customer agreed to on a call:
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "You can ask the same kind of question about a founder")
 
@@ -352,18 +352,18 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Finds founders for you:** It [builds a list from one sentence](/product/find-leads/), on every plan.
-- **Answers with sources:** [Ask Otto](/product/ask-ai/) shows the email or call behind each answer, on Pro.
+- **Finds founders for you:** It [builds a list from one sentence](/product/find-leads/), and each seat includes 500 verified contacts a month.
+- **Answers with sources:** [Ask Otto](/product/ask-ai/) shows the email or call behind each answer.
 - **Considerate follow-ups:** Messages stop as soon as a founder replies.
 
 **Cons**
 
 - **Built for sales:** You'd be adapting it to investing, without fund reporting or cap tables.
-- **Call notes need Pro:** Notes and Ask Otto cost $139 a seat a month, billed yearly.
+- **A higher starting price:** Three people pay $177 a month, compared with $72 on folk Standard or $110 on Attio Plus.
 - **No free plan:** There's a 14-day trial, while Attio is free for three people.
 - **Newer product:** It has less of a track record than Affinity, so test it on one sector first.
 
-Omniscient is a good match for a team that knows what it wants to back and isn't seeing enough of those companies. Three people pay $117 a month on Email, billed yearly. If you rely on introductions, or need software built for funds, Affinity is the better choice.
+Omniscient is a good match for a team that knows what it wants to back and isn't seeing enough of those companies. Three people pay $177 a month, billed yearly, with call notes and Ask Otto included. If you rely on introductions, or need software built for funds, Affinity is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-tools-for-investing&start=crm

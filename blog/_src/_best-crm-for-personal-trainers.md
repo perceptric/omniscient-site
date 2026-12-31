@@ -52,10 +52,10 @@ Less Annoying CRM | lessannoyingcrm.com | Notes and reminders | [$15](https://ww
 HubSpot | hubspot.com | Forms and booking links | [$0](https://www.hubspot.com/products/sales) | Starting free
 Mindbody | mindbodyonline.com | Classes and payments | [From $79](https://www.mindbodyonline.com/business/pricing) | Opening a studio
 HighLevel | gohighlevel.com | Ads, texts, and pages | [$97](https://www.gohighlevel.com/pricing) | Running ads
-Omniscient | tryomniscient.com | Finds companies | [$39](/pricing/) | Training company teams
+Omniscient | tryomniscient.com | Finds companies | [$59](/pricing/) | Training company teams
 ```
 
-![Monthly price for one trainer: HubSpot $0, Less Annoying CRM $15, Kommo $25, Omniscient $39, Mindbody $79, HighLevel $97, Trainerize up to $135](/assets/blog/best-crm-for-personal-trainers/one-trainer.svg)
+![Monthly price for one trainer: HubSpot $0, Less Annoying CRM $15, Kommo $25, Omniscient $59, Mindbody $79, HighLevel $97, Trainerize up to $135](/assets/blog/best-crm-for-personal-trainers/one-trainer.svg)
 
 In the chart, Trainerize is shown at its price for 50 clients. With 25 clients, you'd be on the 30-client size, at $79.
 
@@ -325,16 +325,17 @@ Here are Omniscient's main features:
 
 - **Finds companies and contacts:** You get the name and work email of the person who looks after staff, so you don't have to search for it.
 - **Follow-ups run by themselves:** They stop when someone replies, which helps when you're in sessions all day.
-- **Lead finding on the first plan:** Lists and outreach are part of Email, at $39.
-- **Answers about any company:** On Pro, you can [ask who hasn't answered yet](/product/ask-ai/).
+- **Lists and emails in one price:** Lead finding and outreach are both part of the $59 seat, so there's no separate database to buy.
+- **Answers about any company:** You can [ask who hasn't answered yet](/product/ask-ai/).
 
 **Cons**
 
 - **Not for private clients:** It finds people at companies through their work email, so it won't help you reach individuals.
 - **No gym tools:** There are no workouts, session bookings or client payments.
 - **No Instagram inbox:** Social inquiries would still need Kommo or your phone.
+- **No cheaper plan for light use:** You pay $59 a month even if you only write to a few companies, compared with $15 for Less Annoying CRM.
 
-Omniscient is worth trying if you want corporate clients and don't have contacts at local companies yet. One trainer pays $39 a month on Email with yearly billing, and that plan is enough for this kind of work. If you only train private clients, the first six tools are better choices.
+Omniscient is worth trying if you want corporate clients and don't have contacts at local companies yet. One trainer pays $59 a month with yearly billing, and the 500 verified contacts that come with it each month are plenty for this kind of work. If you only train private clients, the first six tools are better choices.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-personal-trainers&start=crm

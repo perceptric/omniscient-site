@@ -88,25 +88,25 @@ Zoho CRM | zoho.com | Portals for outside people | [Free, then $14/user/month bi
 ### 1. Omniscient
 
 - **Best for:** Small B2B teams whose shared records are often out of date
-- **Pricing:** From $39 per seat a month, billed yearly ($47 billed monthly), with a 14-day free trial
+- **Pricing:** $59 per seat a month, billed yearly ($71 billed monthly), with every feature and a 14-day free trial
 
 [Omniscient](/) is an agentic CRM for B2B teams, which means it includes an AI agent, called Otto, that helps with the work. A shared CRM only helps if people add to it, and that's difficult for teams such as operations that have other work to do. Omniscient reduces the effort by saving emails, meetings and WhatsApp Business chats on the right customer automatically. The result is one timeline per customer that anyone on the team can read before they call.
 
-On the Pro plan, you can ask Otto what a customer said and see the email or call behind the answer.
+You can also ask Otto what a customer said and see the email or call behind the answer.
 
 ![A company record in Omniscient with a short brief, facts quoted from emails, the next meeting and the activity timeline](/assets/blog/product/company-record.webp "A shared company record in Omniscient, with a brief and the emails each fact came from")
 
 **Pros**
 
-- **Less manual logging:** The timeline builds up from email and calendar sync on every plan.
+- **Less manual logging:** The timeline builds up from email and calendar sync.
 - **Privacy per person:** Each user decides whether the team sees everything in their mailbox or only who they wrote to and when.
 - **Covers sales as well:** Lead finding, outreach and the pipeline board are part of the same seat.
 
 **Cons**
 
-- **Every user needs a paid seat:** All 24 people at the freight company would cost $936 a month on Email, so decide who really needs to look things up.
+- **Every user needs a paid seat:** All 24 people at the freight company would cost $1,416 a month, so decide who really needs to look things up.
 - **It isn't a help desk:** Service teams that handle hundreds of tickets a day with response times will want a support tool beside it.
-- **Asking questions costs more:** Ask Otto and call notes start on Pro, at $139 per seat a month, billed yearly.
+- **The highest starting price of the five:** There's one plan, so a colleague who only checks a record now and then costs $59 a month too.
 
 **Verdict:** Choose it if your main problem is that nobody has time to update the record. If your service team is the largest user, HubSpot is a better match.
 

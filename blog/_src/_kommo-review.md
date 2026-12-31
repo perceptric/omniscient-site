@@ -171,7 +171,7 @@ Its Chrome extension also helps you find the right person when you're on a compa
 
 It supports [WhatsApp](/product/whatsapp/) with one WhatsApp Business number for the team, and each chat is saved next to that person's emails. It doesn't handle Instagram or TikTok messages, and it has no chatbot. If chat is your main sales channel, Kommo is the better choice.
 
-For five people, Omniscient costs $195 a month on [Email, billed yearly](/pricing/), or $695 on Pro, which adds deal updates from your emails and calls. Kommo costs the same team $125 on Base or $175 on Advanced.
+For five people, Omniscient costs $295 a month [billed yearly](/pricing/), with lead lists and deal updates from emails and calls included. You can also pay monthly, at $71 a seat. Kommo is cheaper, at $125 a month on Base or $175 on Advanced for the same team, and Omniscient has no lower-priced plan for a business that only needs an inbox.
 
 ```try
 Selling to businesses? Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=kommo-review&start=crm

@@ -103,7 +103,7 @@ Here are Apollo's main features:
 - **Credits expire:** What you don't use in a billing cycle is lost.
 - **More than some teams need:** If you already have enough leads, much of it will sit unused.
 
-Choose Apollo if finding people is the hard part. Three people pay $147 a month on Basic, which is the highest total in this comparison, so make sure you'll use the database.
+Choose Apollo if finding people is the hard part. Three people pay $147 a month on Basic, which is the second-highest total in this comparison, so make sure you'll use the database.
 
 ### 3. lemlist
 
@@ -268,7 +268,7 @@ Nutshell is a good fit for a small business that wants fewer tools and helpful s
 ### 8. Omniscient
 
 - **Best for:** Small businesses that sell to other businesses
-- **Pricing:** [From $39 per seat a month](/pricing/), billed yearly, with 750 verified contacts. Multichannel is $79, Pro is $139 and Enterprise is a custom price
+- **Pricing:** [$59 per seat a month](/pricing/) billed yearly, or $71 billed monthly. There's one plan, with 500 verified contacts a month and one LinkedIn account in each seat
 
 [Omniscient](/) is an agentic CRM for B2B sales. It suits companies such as a coffee machine supplier that sells to offices, or a cleaning firm that works for clinics.
 
@@ -304,22 +304,21 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Finds customers and follows up:** [Outreach](/product/outreach/) and lead lists are both on the first plan.
-- **Several channels in one workflow:** You can combine email, texts and LinkedIn, with automatic LinkedIn steps on Multichannel.
+- **Finds customers and follows up:** [Outreach](/product/outreach/) and lead lists both come with every seat.
+- **Several channels in one workflow:** You can combine email, texts and LinkedIn, and the LinkedIn steps can run automatically.
 - **Remembers the details:** [Past conversations](/product/omniscience/) stay on each customer's record.
 
 **Cons**
 
 - **No phone dialer:** Choose Close or Freshsales if you call customers all day.
 - **Not for consumer sales:** The lead lists cover people at companies.
-- **No free plan:** After the 14-day trial, you'll need a paid seat.
-- **Call notes need Pro:** They start at $139 a seat, with 1,500 contacts.
+- **The highest total in this comparison:** Three people pay $177 a month, and there's no free or cheaper plan after the 14-day trial.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-engagement-tools-for-small-business&start=crm
 ```
 
-Choose Omniscient if your customers are businesses and you want help reaching new ones. Three people pay $117 a month on Email, or $237 on Multichannel with LinkedIn and 1,000 contacts each. The trial includes everything in Pro and 300 verified contacts, with no card.
+Choose Omniscient if your customers are businesses and you want help reaching new ones. Three people pay $177 a month, with 1,500 verified contacts and three LinkedIn accounts between them. If you already have your contacts and only need follow-ups, Mixmax or Nutshell costs less. The trial includes every feature and 300 verified contacts, with no card.
 
 ## All 8 compared
 
@@ -330,12 +329,12 @@ lemlist | lemlist.com | Email | $55 | One person sending
 Mixmax | mixmax.com | Email | $87 | Gmail users
 JustCall | justcall.io | Texts and calls | $87 | Customers who text
 Close | close.com | Phone, texts, email | $105 plus calls | Phone sales
-Omniscient | tryomniscient.com | Email, texts, LinkedIn from $79 a seat | $117 | Selling to businesses
 Nutshell | nutshell.com | Email, chat | $126 | Several jobs in one tool
 Apollo | apollo.io | Email | $147 | Finding new contacts
+Omniscient | tryomniscient.com | Email, texts, LinkedIn | $177 | Selling to businesses
 ```
 
-![Three people a month: Freshsales $27, lemlist $55, Mixmax $87, JustCall $87, Close $105, Omniscient $117, Nutshell $126, Apollo $147](/assets/blog/best-sales-engagement-tools-for-small-business/three-people.svg)
+![Three people a month: Freshsales $27, lemlist $55, Mixmax $87, JustCall $87, Close $105, Nutshell $126, Apollo $147, Omniscient $177](/assets/blog/best-sales-engagement-tools-for-small-business/three-people.svg)
 
 These totals use the plan suggested in each review, billed yearly. Nutshell's includes automated follow-ups, while the Freshsales and Close totals don't.
 

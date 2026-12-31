@@ -50,7 +50,7 @@ lemlist | lemlist.com | Finding and sending | $55 a month billed yearly | Regula
 Cognism | cognism.com | Contact details | By quote | Europe
 Clay | clay.com | Research | $0 | Small, specific lists
 HubSpot | hubspot.com | Choosing from your own contacts | $0 | Lots of website visitors
-Omniscient | tryomniscient.com | Finding, checking, writing | $39/seat/month billed yearly | Small B2B teams
+Omniscient | tryomniscient.com | Finding, checking, writing | $59/seat/month billed yearly | Small B2B teams
 ```
 
 ### 1. LinkedIn Sales Navigator
@@ -287,7 +287,7 @@ HubSpot makes sense if you have website visitors, newsletter readers or old lead
 ### 8. Omniscient
 
 - **Best for:** Small B2B teams that want finding, writing and tracking in one tool
-- **Pricing:** Per seat and billed yearly, Email is [$39 a month](/pricing/) with 750 verified contacts, Multichannel is $79 with 1,000 and adds LinkedIn, and Pro is $139 with 1,500 and adds call notes and Ask Otto. Enterprise is a custom price
+- **Pricing:** One plan with every feature, at [$59 per seat a month](/pricing/) billed yearly or $71 billed monthly. Each seat includes 500 verified contacts a month and one LinkedIn account
 
 [Omniscient](/) is an agentic CRM for B2B teams that covers a sale from finding leads to closing deals. It starts with prospecting. You [describe your buyer in a sentence](/product/prospecting/), such as "dental practices in Texas with two or more locations", and Otto, its AI agent, returns a list of people with verified work emails:
 
@@ -322,17 +322,17 @@ Here are Omniscient's main features:
 **Pros**
 
 - **[A list from one sentence](/product/prospecting/):** You don't have to learn a set of filters.
-- **Verified emails included:** The first plan includes 750 people a month for each seat.
+- **Verified emails included:** Each seat includes 500 people a month, and unused contacts stay with you.
 - **[A shared memory of every conversation](/product/omniscience/):** You're less likely to contact the same person twice by mistake.
 
 **Cons**
 
-- **Extra contacts cost more:** After 750 in a month, they're 4 cents each on Email.
+- **Extra contacts cost more:** Once you've used the 500 that come with a seat each month, they're 4 cents each.
 - **No phone dialer:** Callers should compare Lusha or Cognism with a calling tool.
 - **More than a list:** You'd be paying for a CRM, so it's a poor fit if you're keeping the one you have.
-- **No free plan:** There's a 14-day trial of Pro with 300 verified contacts, and no card is needed.
+- **No free plan:** There's a 14-day trial with 300 verified contacts, and no card is needed.
 
-Omniscient is a good match for a founder or a small team that sells to companies by email. One seat costs $39 a month on Email. If you only need contact data for another CRM, Apollo's free plan is a better place to begin.
+Omniscient is a good match for a founder or a small team that sells to companies by email. One seat costs $59 a month, which is $10 more than Apollo Basic, and it includes the CRM. If you only need contact data for another CRM, Apollo's free plan is a better place to begin.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-prospecting-tools&start=crm
@@ -346,10 +346,12 @@ The answer depends on how each tool charges. In this example, you want 500 peopl
 kind: table
 # 500 people, one month
 Tool | You'd buy | It costs
-Omniscient | Email, with 750 contacts a month | [+ $39]
 Clay | Flex, or Launch if you need more credits | [~ $50 to $185]
+Omniscient | One seat, with 500 contacts a month | [~ $59]
 Sales Navigator | Core, and you find the emails yourself | [~ $119.99]
 ```
+
+Clay costs the least if Flex has enough credits for your list. One Omniscient seat covers exactly 500 people, and each one after that is 4 cents.
 
 Check that you can use that many before you buy them. If you contact eight people a day, 500 will last about three months, and some details will be out of date by then. Start with 100, see who answers, and use what you learn to choose the next group.
 

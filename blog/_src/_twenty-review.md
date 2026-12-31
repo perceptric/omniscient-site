@@ -192,9 +192,9 @@ Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motio
 
 ### Omniscient
 
-[Omniscient](/) is an agentic CRM for teams that also need to find their next customers. You describe the companies you want, and it [finds the people](/product/find-leads/) and emails them from your own mailbox. It has [custom records](/product/data-model/) on every plan. On Pro, it [suggests deal updates](/product/calls-email-intelligence/) and shows the sentence from the call or email behind each one.
+[Omniscient](/) is an agentic CRM for teams that also need to find their next customers. You describe the companies you want, and it [finds the people](/product/find-leads/) and emails them from your own mailbox. It has [custom records](/product/data-model/) too. After a call, it [suggests deal updates](/product/calls-email-intelligence/) and shows the sentence from the call or email behind each one.
 
-It isn't open source, and you can't host it yourself. Plans start at $39 a seat billed yearly, about four times the price of Twenty Pro, and the Pro plan with deal updates is $139. For a crane company that gets most of its work from the same thirty contractors, Twenty is the better buy.
+It isn't open source, and you can't host it yourself. There's one plan, at $59 a seat a month billed yearly, which is more than six times the price of Twenty Pro. Eight people would pay $472 a month, compared with $72. For a crane company that gets most of its work from the same thirty contractors, Twenty is the better buy.
 
 ## Final verdict
 

@@ -54,7 +54,7 @@ Prices and features come from each vendor's website, read in December 2026:
 
 ```tools
 Tool | Domain | Where it lives | Four people a month | Best for
-Omniscient | tryomniscient.com | Own tab, plus a panel in Chrome | [$156](/pricing/) | Finding new people
+Omniscient | tryomniscient.com | Own tab, plus a panel in Chrome | [$236](/pricing/) | Finding new people
 Copper | copper.com | Inside Gmail and Calendar | [$92](https://www.copper.com/pricing) | All-Google teams
 Streak | streak.com | Inside Gmail | [$196](https://www.streak.com/pricing) | Working from the inbox
 HubSpot | hubspot.com | Own tab, Gmail connected | [$80](https://www.hubspot.com/products/sales) | Marketing and sales together
@@ -76,7 +76,7 @@ Your emails and meetings are matched to the right person and company, going back
 
 It also helps with finding customers. You tell Otto, its AI agent, who you'd like to work with. The translation agency might ask for "heads of product at skincare brands that sell in Europe". It gets a list with work emails, and messages go out from your own Gmail address.
 
-If you hold meetings on Google Meet, Otto writes up the notes on Pro without a bot joining the call.
+If you hold meetings on Google Meet, Otto writes up the notes without a bot joining the call.
 
 Privacy is set per person. Each teammate can share everything, only who they spoke to and when, or nothing:
 
@@ -108,17 +108,17 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Automatic Google sync:** [Gmail and Calendar](/product/email-sync/) are connected on every plan, including past conversations.
+- **Automatic Google sync:** [Gmail and Calendar](/product/email-sync/) both connect with one sign-in, and past conversations come in too.
 - **New contacts as well as old ones:** You can [find buyers](/product/find-leads/) and email them from your own address.
 - **Personal control over sharing:** Each person decides how much of their inbox colleagues can see.
 
 **Cons**
 
 - **Not fully inside Gmail:** Pipelines and reports open in a separate tab.
-- **Meeting notes are on Pro:** That comes to $556 a month for four people, compared with $156 on Email.
+- **The highest entry price here:** Four people pay $236 a month, and there's no cheaper plan if you only need a shared client list.
 - **No free plan:** You can try it for 14 days, and then you'll need paid seats.
 
-Omniscient suits Google teams that want more conversations as well as better records. Four people pay $156 a month on Email, billed yearly. If you want to do everything without leaving the inbox, choose Streak or Copper.
+Omniscient suits Google teams that want more conversations as well as better records. Four people pay $236 a month, billed yearly. That's the same as Copper Professional, and less than the $337 they'd pay for Attio Pro, where call notes and sequences start. If you want to do everything without leaving the inbox, choose Streak or Copper.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-google-workspace&start=crm
@@ -188,11 +188,11 @@ Here are Streak's main features:
 
 **Cons**
 
-- **Highest total here:** Four people pay $196 a month on Pro.
+- **A high total for a small team:** Four people pay $196 a month on Pro, and only Omniscient has a higher entry price here.
 - **Automations need Pro+:** Zapier and workflow steps start at $69 a user.
 - **One plan for the whole team:** If one person needs Pro+, everyone has to move up.
 
-Streak is the best option if your team spends the whole day in Gmail and wants to stay there. It costs more than the alternatives, so compare it with NetHunt, which also runs inside Gmail, at about half the price per user.
+Streak is the best option if your team spends the whole day in Gmail and wants to stay there. It costs more than most of the alternatives, so compare it with NetHunt, which also runs inside Gmail, at about half the price per user.
 
 ### 4. HubSpot
 
@@ -410,7 +410,7 @@ Less Annoying CRM is a great pick for a team that's new to CRMs or wants to keep
 
 This chart shows what the four-person translation agency would pay each month:
 
-![Monthly price for four people: Less Annoying CRM $60, Capsule $72, HubSpot $80, Copper $92, NetHunt $96, Salesflare $116, Attio $145, Omniscient $156, Streak $196](/assets/blog/best-crm-for-google-workspace/four-people.svg)
+![Monthly price for four people: Less Annoying CRM $60, Capsule $72, HubSpot $80, Copper $92, NetHunt $96, Salesflare $116, Attio $145, Streak $196, Omniscient $236](/assets/blog/best-crm-for-google-workspace/four-people.svg)
 
 It uses each tool's lowest paid plan that fits four people and includes a pipeline, so check that the plan has what you need. Copper goes from $92 to $236 if you want to track won deals. Capsule doubles to $144 if you want emails saved automatically.
 

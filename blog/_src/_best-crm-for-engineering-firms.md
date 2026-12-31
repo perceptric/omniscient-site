@@ -64,7 +64,7 @@ Tool | Domain | After you win | Best for | Price for 4 people
 Unanet CRM | unanet.com | Links to Unanet's ERP and others | Lots of proposals | [Ask Unanet](https://unanet.com/crm-aec/crm-overview)
 Deltek Vantagepoint | deltek.com | Same system | Running the whole firm | [Ask Deltek](https://www.deltek.com/products/erp/vantagepoint/)
 Insightly | insightly.com | The deal becomes a project | The handover | [$116/month](https://www.insightly.com/pricing/)
-Omniscient | tryomniscient.com | Your project tool | Meeting clients early | [$156/month](/pricing/)
+Omniscient | tryomniscient.com | Your project tool | Meeting clients early | [$236/month](/pricing/)
 HubSpot | hubspot.com | Your project tool | Work from your website | [$80/month](https://www.hubspot.com/products/sales)
 Copper | copper.com | Copy the deal into a project | Small firms on Google | [$92/month](https://www.copper.com/pricing)
 Pipedrive | pipedrive.com | Your project tool | One clear board | [See Pipedrive](https://www.pipedrive.com/en/pricing)
@@ -197,7 +197,7 @@ A useful, specific message works better here than a sales pitch. For example:
 
 > Hi Dana, I read that you're adding a second line in Dayton. We did the floor loading for a plant about that size last year, and the drains needed the most attention. Happy to share what we learned, if it helps.
 
-Once you're in contact, your emails and meetings are saved to the right company automatically. On Pro, you also get a one-page brief before each meeting, which helps when you're coming straight from a site visit:
+Once you're in contact, your emails and meetings are saved to the right company automatically. You also get a one-page brief before each meeting, which helps when you're coming straight from a site visit:
 
 ![A brief for the next meeting in Omniscient, with who is coming, open items and questions to ask](/assets/blog/product/meeting-prep.webp "Who's coming, what's open and what to ask, on one page")
 
@@ -227,15 +227,15 @@ Here are Omniscient's main features:
 - **You can reach clients early:** Lead lists help you contact owners and facility managers before a tender is written.
 - **Little manual entry:** Emails and meetings are recorded for you.
 - **Fields you can define:** You can track service, region and expected bid date.
-- **Prepared for each meeting:** On Pro, the brief covers who's coming and what's still open.
+- **Prepared for each meeting:** The brief covers who's coming and what's still open.
 
 **Cons**
 
 - **No proposal tools:** It doesn't store resumes or build proposals.
 - **No project management:** Time and project tracking need another system.
-- **Meeting features cost more:** Briefs and call notes are on Pro, at $139.
+- **A higher starting price:** Four seats cost $236 a month, about twice as much as Insightly's Plus plan, and there's no cheaper plan for a simple contact list.
 
-Choose Omniscient if you often hear about jobs too late. Four sellers pay $156 a month on Email or $556 on Pro. If proposals are the harder problem, Unanet is the better choice.
+Choose Omniscient if you often hear about jobs too late. Four sellers pay $236 a month. If proposals are the harder problem, Unanet is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-engineering-firms&start=crm
@@ -417,9 +417,9 @@ Salesforce makes sense once you have several offices and a person to run the sys
 
 Here's what four sellers pay each month with some of the tools that publish their prices:
 
-![Monthly price for four sellers: monday CRM $60, HubSpot $80, Copper $92, Salesforce $400, Omniscient $556](/assets/blog/best-crm-for-engineering-firms/four-sellers.svg)
+![Monthly price for four sellers: monday CRM $60, HubSpot $80, Copper $92, Omniscient $236, Salesforce $400](/assets/blog/best-crm-for-engineering-firms/four-sellers.svg)
 
-The plans in the chart aren't equal, so compare them with care. monday CRM, HubSpot and Copper are shown on their first paid plans, and Salesforce is on Pro Suite. Omniscient is on Pro, with call notes and meeting briefs. It costs $156 if you only need the lead lists and outreach on Email.
+The plans in the chart aren't equal, so compare them with care. monday CRM, HubSpot and Copper are shown on their first paid plans, and Salesforce is on Pro Suite. Omniscient has one plan, so its $236 covers lead lists and outreach as well as call notes and meeting briefs. That's the same as four seats of Copper Professional.
 
 It's also worth comparing the price with the cost of your proposals. If an hour of an engineer's time is worth $120, a sixty-hour proposal costs $7,200. A CRM that helps you avoid one unlikely bid a year could pay for itself.
 

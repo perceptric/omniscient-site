@@ -395,7 +395,7 @@ A simple question works well: "Is it okay to record this, so the details are rig
 
 A transcript of a 40-minute call is long, and few people read one twice. What you usually need is much shorter: what was promised, by when, and what's still worrying the customer.
 
-A CRM can pull that out for you. Omniscient isn't in the list above because it has no phone line and doesn't record calls. It works with the text afterwards. You can bring in calls from Zoom, Google Meet or a notetaker, or upload a file, and Otto, its AI agent, picks out those points with the sentence behind each one. It then drafts the follow-up email. This is part of [the Pro plan](/product/calls-email-intelligence/), at $139 per seat a month billed yearly:
+A CRM can pull that out for you. Omniscient isn't in the list above because it has no phone line and doesn't record calls. It works with the text afterwards. You can bring in calls from Zoom, Google Meet or a notetaker, or upload a file, and Otto, its AI agent, picks out those points with the sentence behind each one. It then drafts the follow-up email. [Call notes](/product/calls-email-intelligence/) come with every Omniscient seat, at $59 a month billed yearly:
 
 ![Notes from a call in Omniscient](/assets/blog/product/call-notes.webp "What was promised and what's next, with the quotes")
 

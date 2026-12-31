@@ -35,9 +35,9 @@
     },
     {
       "id": "omniscient-limits",
-      "claim": "Call notes and the forecast start on Pro; field permissions are on Enterprise; newer product with a shorter track record",
+      "claim": "One plan with every feature at $59 a seat a month billed yearly, and no cheaper plan; a newer product with a shorter track record",
       "status": "supported",
-      "evidence": "docs/omniscient-description.md and https://tryomniscient.com/pricing/"
+      "evidence": "docs/omniscient-description.md and https://tryomniscient.com/pricing/, read December 31, 2026"
     }
   ]
 }

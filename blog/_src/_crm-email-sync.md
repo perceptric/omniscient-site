@@ -167,7 +167,7 @@ You can hand an account to a colleague with its full history, see which customer
 
 ### Omniscient
 
-In [Omniscient](/product/email-sync/), an agentic CRM for B2B teams, emails that need an answer move to the top, with the deal beside each one. On the Pro plan, its agent Otto can draft a follow-up from the history for you to send from Gmail or Outlook. You can also ask, "Which restaurants asked about installation dates this month?" and get a list with the email behind each name.
+In [Omniscient](/product/email-sync/), an agentic CRM for B2B teams, emails that need an answer move to the top, with the deal beside each one. Its agent Otto can draft a follow-up from the history for you to send from Gmail or Outlook. You can also ask, "Which restaurants asked about installation dates this month?" and get a list with the email behind each name.
 
 ![The emails page in Omniscient, with the company, people and date beside each email](/assets/blog/product/emails-list.webp "Customer emails in one list, each with its company")
 
@@ -187,7 +187,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 
-Email sync is included from the first plan, at $39 per seat a month, billed yearly. Pro costs $139. It's a good fit for B2B sales teams that want email, outreach and deals together. Teams that need more than a year of past email should look at Attio, and a support team of ten people answering one info@ address will be better served by a help desk.
+Omniscient costs $59 per seat a month, billed yearly, with email sync, Otto's drafts and every other feature included. There's no cheaper plan, so it may be more than you need if syncing email is all you're after. It's a good fit for B2B sales teams that want email, outreach and deals together. Teams that need more than a year of past email should look at Attio, and a support team of ten people answering one info@ address will be better served by a help desk.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-email-sync&start=crm

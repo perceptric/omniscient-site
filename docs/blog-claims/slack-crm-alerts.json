@@ -47,9 +47,9 @@
     },
     {
       "id": "omni-price",
-      "claim": "From $39 per seat a month billed yearly; asking Otto about customers starts on Pro at $139",
+      "claim": "One plan with every feature, asking Otto in Slack included, at $59 per seat a month billed yearly",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     }
   ]
 }

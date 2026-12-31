@@ -10,9 +10,9 @@
   },
   {
    "id": "omniscient",
-   "claim": "No dialer; meeting notes, answers about deals and forecast from Pro; roles and permissions on Enterprise; email privacy on every plan; lead lists, email sync, pipeline board, imports and custom objects on every plan",
+   "claim": "One Omniscient plan at $59 a seat a month billed yearly, with lead lists, email sync, pipeline board, imports, custom objects, meeting notes, answers about deals, forecast, roles and permissions, and email privacy settings; no dialer, no free plan",
    "status": "supported",
-   "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md"
+   "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026, and docs/omniscient-description.md"
   },
   {
    "id": "close",

@@ -2,7 +2,7 @@
  {
   "file": "six-people.svg",
   "svgTitle": "What six people pay for a CRM next to Grain",
-  "desc": "Monthly price for six people: monday CRM Basic $120, Less Annoying CRM $90, HubSpot Starter $120, Salesforce Starter Suite $150, Close Essentials $210, Attio Plus $215, Omniscient Pro $834. From the vendors' pricing pages, December 2026.",
+  "desc": "Monthly price for six people: monday CRM Basic $120, Less Annoying CRM $90, HubSpot Starter $120, Salesforce Starter Suite $150, Close Essentials $210, Attio Plus $215, Omniscient $354. From the vendors' pricing pages, December 2026.",
   "type": "bars",
   "label": "Six people, a month",
   "title": "The CRM on its own",
@@ -46,8 +46,8 @@
    {
     "label": "Omniscient",
     "logo": "tryomniscient.com",
-    "value": 834,
-    "display": "$834",
+    "value": 354,
+    "display": "$354",
     "hero": true
    }
   ],

@@ -52,7 +52,7 @@ Here are the best CRMs for PandaDoc users:
 Tool | Domain | PandaDoc connection | Four people a month | Best for
 HubSpot | hubspot.com | Inside HubSpot, syncs both ways | [$80](https://www.hubspot.com/products/sales) | Quotes with many products
 Pipedrive | pipedrive.com | Inside Pipedrive, with statuses | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Simple sales processes
-Omniscient | tryomniscient.com | None, you save the link | [$556](/pricing/) | The work around the quote
+Omniscient | tryomniscient.com | None, you save the link | [$236](/pricing/) | The work around the quote
 Attio | attio.com | Editor and status on the deal | [$145](https://attio.com/pricing) | Startups
 Nutshell | nutshell.com | Built in, signing updates the lead | [$52](https://www.nutshell.com/pricing) | Help with the setup
 Salesforce | salesforce.com | Inside Salesforce, paid add-on | [$400](https://www.salesforce.com/sales/pricing/) | Approvals
@@ -140,13 +140,13 @@ Pipedrive is a good fit if you want a clear sales board with quotes attached. Lo
 ### 3. Omniscient
 
 - **Best for:** B2B teams that send a few quotes a week and want help before and after each one
-- **Pricing:** Starts at $39 per seat a month, billed yearly. Call notes and deal updates are on Pro, at $139
+- **Pricing:** $59 per seat a month, billed yearly, with call notes and deal updates included
 
 [Omniscient](/) is an agentic CRM that covers the sale from finding a buyer to closing the deal. It has no PandaDoc connection. You'd create the document in PandaDoc and save its link on the deal, which is manageable for three quotes a week and impractical for 30.
 
 It's on this list for the work around the quote. Before you write one, you need to know the budget, what the client wants included and who has to approve it.
 
-On Pro, Otto, its AI agent, writes up your calls and suggests changes to the deal, with the client's own words beside each one. You can also ask what was agreed before you set a price:
+Otto, its AI agent, writes up your calls and suggests changes to the deal, with the client's own words beside each one. You can also ask what was agreed before you set a price:
 
 ![What the client agreed to in the call, found by Otto in Omniscient](/assets/blog/product/otto-what-they-agreed.webp "What the client agreed to, with the source for each point")
 
@@ -178,7 +178,7 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Quotes based on what was said:** [Call notes](/product/meetings/) include the client's own words, on Pro.
+- **Quotes based on what was said:** [Call notes](/product/meetings/) include the client's own words, so you can check a detail before you price it.
 - **Follow-up you don't have to remember:** A workflow sends the next email and stops when someone replies.
 - **Finds new clients:** You can [build a lead list](/product/find-leads/) and contact those people from the same tool.
 
@@ -186,10 +186,10 @@ Here are Omniscient's main features:
 
 - **No PandaDoc connection:** Names, products and prices have to be entered in the document by hand.
 - **No document status:** Opens and signatures won't appear on the deal.
-- **Highest price in this comparison:** Four people on Pro pay $556 a month.
+- **More expensive than most tools here:** Four people pay $236 a month. In the chart below, only Salesforce Pro Suite costs more.
 - **No free plan:** You get a 14-day trial, then need a paid seat for each person.
 
-Consider Omniscient if you need more clients to quote for and a better record of what they asked for. If most of your time goes into preparing documents, HubSpot or Pipedrive will help you far more.
+Consider Omniscient if you need more clients to quote for and a better record of what they asked for. It costs $44 a month more than folk Premium for four people, and $164 less than Salesforce Pro Suite. If most of your time goes into preparing documents, HubSpot or Pipedrive will help you far more.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-pandadoc&start=crm
@@ -414,9 +414,9 @@ folk is a good match for a small studio that depends on relationships. Four peop
 
 This is the monthly CRM cost for a company of four:
 
-![Monthly CRM price for four people: Freshsales $36, Nutshell $52, HubSpot $80, Attio $145, folk $192, Salesforce Pro Suite $400, Omniscient $556](/assets/blog/best-crm-for-pandadoc/four-people.svg)
+![Monthly CRM price for four people: Freshsales $36, Nutshell $52, HubSpot $80, Attio $145, folk $192, Omniscient $236, Salesforce Pro Suite $400](/assets/blog/best-crm-for-pandadoc/four-people.svg)
 
-The chart uses Growth for Freshsales, Foundation for Nutshell, Starter for HubSpot, Plus for Attio and Premium for folk. Omniscient is shown on Pro, because that plan includes call notes. Its Email plan would be $156. Zoho CRM isn't in the chart, and Standard would be $56.
+The chart uses Growth for Freshsales, Foundation for Nutshell, Starter for HubSpot, Plus for Attio and Premium for folk. Omniscient has one plan, which includes call notes. Zoho CRM isn't in the chart, and Standard would be $56.
 
 Then add PandaDoc Business, at $49 for each person who creates documents. For two people, that's $98.
 
@@ -459,5 +459,5 @@ A: There's no connection today. You can save the document's link on the deal, an
 ```
 
 ```cta
-Know what every client asked for before you write the quote. Try everything in Omniscient Pro free for 14 days.
+Know what every client asked for before you write the quote. Try everything in Omniscient free for 14 days.
 ```

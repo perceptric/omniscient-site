@@ -183,7 +183,7 @@ If you don't have a CRM yet, [the picks for small teams](/blog/best-crm-for-star
 
 [Omniscient](/) is an agentic CRM, and it covers part of the same work. It has [a database of people and companies](/product/find-leads/) that you search by describing your buyer in plain words. You get names with work emails, plus companies similar to your best customers. That makes it a good choice if you want a list you can **email** and a CRM to track the replies.
 
-On the Multichannel plan, at $79 a seat a month billed yearly, a workflow can also send connection requests and messages from your own LinkedIn account, and the replies come into the inbox.
+A workflow can also send connection requests and messages from your own LinkedIn account, and the replies come into the inbox. Omniscient costs $59 a seat a month billed yearly, with one LinkedIn account and 500 verified contacts a month included. Core works out at about $90 a month when you pay yearly.
 
 It isn't a full replacement for Sales Navigator, though. It won't show you **who's active on LinkedIn or who knows whom**, it doesn't send InMails, and it doesn't connect to Sales Navigator. If your approach depends on those, keep Sales Navigator. Some teams will want both, and many need only one.
 

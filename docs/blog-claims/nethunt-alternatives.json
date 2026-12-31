@@ -4,9 +4,9 @@
   "claims": [
     {
       "id": "four",
-      "claim": "Four people: Nimble $119.60, Freshsales Pro $156, Omniscient $156, folk Premium $192, Salesflare Pro $196, Streak Pro $196, NetHunt Business $240, Copper Business $396, Close Growth $396; 75% off $240 is $60",
+      "claim": "Four people: Nimble $119.60, Freshsales Pro $156, Omniscient $236, folk Premium $192, Salesflare Pro $196, Streak Pro $196, NetHunt Business $240, Copper Business $396, Close Growth $396; 75% off $240 is $60",
       "status": "math",
-      "evidence": "4x29.90, 4x39, 4x48, 4x49, 4x60, 4x99, 240x0.25"
+      "evidence": "4x29.90, 4x39, 4x59, 4x48, 4x49, 4x60, 4x99, 240x0.25"
     },
     {
       "id": "nimble",
@@ -57,16 +57,10 @@
       "evidence": "Numbered headings 1 to 9"
     },
     {
-      "id": "omniscient-new-plans",
-      "claim": "Omniscient plans: $139: Pro, billed yearly; $79: Multichannel, billed yearly; 1,000: verified contacts a seat each month on Multichannel; 1,500: verified contacts a seat each month on Pro; 750: verified contacts a seat each month on Email",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
-    },
-    {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list, all included in the one plan: lead lists, 2 AI agents for leads per seat, 500 verified contacts a seat a month, Chrome extension, email outreach, sorted replies, LinkedIn automation with one account per seat, Gmail and Outlook sync up to a year back, pipeline board, custom objects and fields, clean data, import, MCP, API and about 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks, call notes and briefs from Zoom, Google Meet and Teams with no bot, uploaded recordings, Ask Otto, deal updates, skills, forecast, deal reviews and website visitors",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -82,9 +76,9 @@
     },
     {
       "id": "omni",
-      "claim": "Email $39 with outreach and follow-ups, 14-day trial; WhatsApp Business number connects, personal number doesn't; follow-up drafts on Pro",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat adds 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents. Extra contacts $0.04 (4 cents), extra AI credits $0.01 (1 cent), extra LinkedIn accounts $25 a month; a mobile number counts as 10 contacts. The team shares contacts and credits, and unused ones stay. A deep answer from Otto takes 20 credits and an AI step in a workflow 10. Unlimited outreach emails and mailboxes. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan, no cheaper plan, no phone dialer, no bulk newsletters. Every person needs a seat. A WhatsApp Business number connects, a personal number doesn't (https://tryomniscient.com/product/whatsapp/)",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/whatsapp/"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "zoho",
@@ -121,6 +115,12 @@
       "claim": "Close Solo is $9 a month billed yearly, for 1 user; Essentials is $35 per user",
       "status": "supported",
       "evidence": "https://www.close.com/pricing and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "omniscient-sums",
+      "claim": "4 x $59 = $236; 4 x 500 = 2,000 verified contacts; five tools in the chart cost less: Nimble, Freshsales, folk, Salesflare, Streak",
+      "status": "math",
+      "evidence": "sums from the pricing pages"
     }
   ]
 }

@@ -56,14 +56,14 @@ Here's how each CRM connects to Zendesk and what five salespeople would pay, wit
 Tool | Domain | Zendesk connection | Five people a month | Best for
 Nutshell | nutshell.com | Its own, every plan | [$65](https://www.nutshell.com/pricing) | Tickets on the customer's timeline
 HubSpot | hubspot.com | Two apps, or Zapier | [$100](https://www.hubspot.com/products/sales) | Marketing and sales together
-Omniscient | tryomniscient.com | One of about 100 apps | [$695 on Pro](/pricing/) | Finding out who's ready for more
+Omniscient | tryomniscient.com | One of about 100 apps | [$295](/pricing/) | Finding out who's ready for more
 Capsule | capsulecrm.com | Its own, paid plans | [$90](https://capsulecrm.com/pricing/) | Small teams
 Copper | copper.com | Its own, from Professional | [$295](https://www.copper.com/pricing) | Teams in Gmail
 Salesforce | salesforce.com | Zapier | [$500](https://www.salesforce.com/sales/pricing/) | Big teams with approvals
 Zendesk Sell | zendesk.com | Same company | [From $19](https://www.zendesk.com/sell/) | Teams already on it, until August 2027
 ```
 
-![Monthly price for five people: Nutshell $65, Capsule $90, HubSpot $100, Copper $295, Salesforce $500, Omniscient $695](/assets/blog/best-crm-for-zendesk/five-in-sales.svg)
+![Monthly price for five people: Nutshell $65, Capsule $90, HubSpot $100, Copper $295, Omniscient $295, Salesforce $500](/assets/blog/best-crm-for-zendesk/five-in-sales.svg)
 
 ### 1. Nutshell
 
@@ -148,9 +148,9 @@ HubSpot suits teams that want marketing and sales on one database and only need 
 ### 3. Omniscient
 
 - **Best for:** Finding out which customers are ready to buy more
-- **Pricing:** Pro is $139 per seat a month billed yearly, and plans start at $39
+- **Pricing:** $59 per seat a month, billed yearly, with every feature
 
-[Omniscient](/) is an agentic CRM that manages the sale from first lead to closed deal. For teams with existing customers, its most useful feature is asking questions about them. On Pro, you could ask its AI agent, Otto, "Which gyms asked about adding locations this month?" It reads your team's emails and meeting notes and replies with names and the message behind each one.
+[Omniscient](/) is an agentic CRM that manages the sale from first lead to closed deal. For teams with existing customers, its most useful feature is asking questions about them. You could ask its AI agent, Otto, "Which gyms asked about adding locations this month?" It reads your team's emails and meeting notes and replies with names and the message behind each one.
 
 You can also check one customer before a call. Here, someone asked what a customer had agreed to:
 
@@ -158,7 +158,7 @@ You can also check one customer before a call. Here, someone asked what a custom
 
 The items they're still waiting for are worth settling before you mention an upgrade.
 
-Zendesk is one of about 100 apps you can connect, on every plan. Omniscient's site doesn't describe a ticket timeline the way Nutshell and Copper do, so connect your Zendesk account during the trial and check that it shows what you need.
+Zendesk is one of about 100 apps you can connect. Omniscient's site doesn't describe a ticket timeline the way Nutshell and Copper do, so connect your Zendesk account during the trial and check that it shows what you need.
 
 When a customer writes to you directly, the Chrome extension lists the people in the email beside it in Gmail:
 
@@ -192,7 +192,8 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **A high price for asking questions:** Otto needs Pro, which is $695 a month for five people.
+- **No cheaper plan:** Five people pay $295 a month, while Nutshell, Capsule and HubSpot start at $100 or less for the same team.
+- **Heavy use of Otto can cost extra:** Each seat includes 1,000 AI credits a month, and a deep answer takes 20. Extra credits are 1 cent each.
 - **Less detail about tickets:** Its Zendesk connection isn't documented as clearly as Nutshell's or Copper's.
 - **Doesn't replace a help desk:** Your support team will still need Zendesk.
 - **Shorter track record:** It's newer than most tools here.
@@ -201,7 +202,7 @@ Here are Omniscient's main features:
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-zendesk&start=crm
 ```
 
-Choose Omniscient if you want to grow existing accounts and find new ones in the same CRM. Five people pay $695 a month on Pro, or $195 on Email without the questions and call notes. If you only need to see open tickets, Nutshell costs about a tenth of the Pro price.
+Choose Omniscient if you want to grow existing accounts and find new ones in the same CRM. Five people pay $295 a month, the same as Copper Professional. If you only need to see open tickets, Nutshell costs less than a quarter of that.
 
 ### 4. Capsule
 

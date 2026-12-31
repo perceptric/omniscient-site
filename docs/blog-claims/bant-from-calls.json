@@ -11,9 +11,9 @@
     },
     {
       "id": "omni",
-      "claim": "Budget, decision maker and timing filled in on Pro with the quote; own fields filled by your rules on Pro; ask for lists of deals",
+      "claim": "Budget, decision maker and timing filled in with the quote; own fields filled by your rules; ask for lists of deals; all in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/meetings/ and https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/ask-ai/"
+      "evidence": "https://tryomniscient.com/product/meetings/, https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "math",
@@ -29,9 +29,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list, all in the one plan: lead lists, 2 prospecting agents a seat, 500 verified contacts a seat a month, Chrome extension, unlimited email outreach, sorted replies, LinkedIn automation with 1 account a seat, email and calendar sync up to a year back, pipeline board, custom objects, clean data, import, MCP, API and about 100 apps, call notes and briefs with no bot, Ask Otto, deal updates, forecast, deal reviews and website visitors",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -41,10 +41,15 @@
     },
     {
       "id": "omni-price",
-      "claim": "Pro is $139 per seat a month billed yearly; no built-in phone dialer",
+      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents. Extra contacts are 4 cents, extra AI credits 1 cent, extra LinkedIn accounts $25 a month each. Outreach emails and mailboxes are unlimited. A quick question to Otto takes 1 AI credit, an AI step in a workflow 10, a deep answer 20; call notes and meeting briefs take none. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan and no phone dialer. $59 is below HubSpot Sales Hub Professional at $90 to $100 a seat",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ (read December 29, 2026) and .claude/skills/omniscient-positioning/SKILL.md"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
-{"id":"hubspot-price","claim":"Sales Hub Professional $90 to $100 a seat a month depending on how you pay, plus $1,500 one-time onboarding","status":"supported","evidence":"https://www.hubspot.com/pricing/sales (read December 30, 2026)"}
-]
+    {
+      "id": "hubspot-price",
+      "claim": "Sales Hub Professional $90 to $100 a seat a month depending on how you pay, plus $1,500 one-time onboarding",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales (read December 30, 2026)"
+    }
+  ]
 }

@@ -28,9 +28,9 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts a seat a month; Multichannel $79 or $95 with 1,000 contacts and one LinkedIn account; Pro $139 or $167 with 1,500 contacts; Enterprise custom price. Extra contacts $0.04, or $0.03 on Pro; a mobile number uses 10. 14-day trial of Pro with 300 verified contacts, no card. No free teammate seats. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Email, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Five seats: 5 x 39 = $195, 5 x 139 = $695. No phone dialer, no Free plan",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents; extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each; unlimited outreach emails and mailboxes; 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card; no free plan; no applicant tracking, CV parsing or job posting",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026; docs/omniscient-description.md"
     },
     {
       "id": "lr",
@@ -64,9 +64,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: everything in the list is in the one plan, with 500 verified contacts a month, 2 lead-finding agents and 1 LinkedIn account per seat; about 100 apps",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -112,9 +112,9 @@
     },
     {
       "id": "omniscient-extra",
-      "claim": "Market Signals shows which companies are hiring for matching roles, on every plan; LinkedIn is $25 a month per account on Email; one timeline per customer with every email",
+      "claim": "Market Signals shows which companies are hiring for matching roles; one timeline per customer with every email; both in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing and docs/blog-features.md (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026; docs/omniscient-description.md"
     },
     {
       "id": "seats",
@@ -142,7 +142,7 @@
     },
     {
       "id": "team-math",
-      "claim": "Zoho Recruit Standard 2 x $25 = $50; Notion Business 5 x $20 = $100; Granola Business 3 x $14 = $42; folk Standard 2 x $24 = $48; Omniscient Email 5 x $39 = $195 a month",
+      "claim": "Zoho Recruit Standard 2 x $25 = $50; Notion Business 5 x $20 = $100; Granola Business 3 x $14 = $42; folk Standard 2 x $24 = $48; Omniscient 5 x $59 = $295 a month",
       "status": "math",
       "evidence": "the prices above"
     },

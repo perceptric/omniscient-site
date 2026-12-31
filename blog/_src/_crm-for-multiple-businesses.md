@@ -66,7 +66,7 @@ Prices and features come from each company's own website and help pages, read in
 Tool | Domain | How to split your businesses | Good for | Price for 7 people
 Attio | attio.com | A field, or a linked table on Pro | Shared customers | [$250/month](https://attio.com/pricing)
 Pipedrive | pipedrive.com | A pipeline each | Clear sales steps | [See Pipedrive](https://www.pipedrive.com/en/pricing)
-Omniscient | tryomniscient.com | A field and a pipeline | One view of a customer | [$273/month](/pricing/)
+Omniscient | tryomniscient.com | A field and a pipeline | One view of a customer | [$413/month](/pricing/)
 Clarify | clarify.ai | A workspace each | Larger teams on a small budget | [$40/month](https://www.clarify.ai/pricing)
 monday CRM | monday.com | A workspace each, from Standard | Sales plus projects | [$170/month for 10 seats](https://mondaycrm.ai/pricing)
 Capsule | capsulecrm.com | A pipeline each, from Growth | Small companies with simple sales | [$252/month](https://capsulecrm.com/pricing/)
@@ -158,9 +158,9 @@ Choose Pipedrive if your businesses sell in clear steps and you may need to keep
 
 For an owner with several companies, the main benefit is the shared history. Every inbox you connect feeds the same customer page. Before you call a packaging client, you might see that they emailed the print shop on Tuesday and are still waiting for a reply.
 
-You separate the companies with a field and a pipeline for each. You can also connect as many mailboxes as you need for sending, so each business writes from its own address. Extra mailboxes are $5 a month each.
+You separate the companies with a field and a pipeline for each. You can also connect as many mailboxes as you need for sending, so each business writes from its own address. There's no extra charge for them. Roles and field permissions are included too, which helps if staff in one company shouldn't see every detail.
 
-On Pro, you can ask questions across all of it, such as "Which print customers have never bought packaging?" You can also ask which deals need attention this week:
+You can also ask Otto questions across all of it, such as "Which print customers have never bought packaging?" It can tell you which deals need attention this week, too:
 
 ![Otto answering a question about deals across the pipeline](/assets/blog/product/otto-deals-this-week.webp "Three deals that close soon, and what each one is waiting on")
 
@@ -196,11 +196,11 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **Permissions are on Enterprise:** Roles and field permissions start there, so use separate accounts if partners shouldn't see everything.
-- **Questions need Pro:** Asking Otto about customers costs $973 a month for seven people, compared with $273 on Email.
+- **The highest price in the table:** Seven people pay $413 a month, compared with $250 on Attio Plus, and there's no cheaper plan if you only need contacts and pipelines.
+- **Every account needs its own seats:** If you give a partner's company a separate account, someone who works in both needs a paid seat in each.
 - **B2B only:** It's designed for selling to other businesses, so it won't suit a company that serves the public.
 
-Omniscient fits owners whose companies sell to other businesses, share customers and are run by the same people. Seven people pay $273 a month on Email, billed yearly. If you mainly need a few simple boards, Less Annoying CRM costs far less.
+Omniscient fits owners whose companies sell to other businesses, share customers and are run by the same people. Seven people pay $413 a month, billed yearly, with call notes, answers from Otto and 3,500 verified contacts a month included. If you mainly need a few simple boards, Less Annoying CRM costs far less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-for-multiple-businesses&start=crm
@@ -306,7 +306,7 @@ Here are Capsule's main features:
 
 **Pros**
 
-- **Permissions on a mid-priced plan:** Growth includes roles, which cost more or need a top plan in several other tools here.
+- **Permissions on a mid-priced plan:** Growth includes roles, while Pipedrive and Attio keep their team permissions for higher plans.
 - **Covers sales and delivery:** Five pipelines and five project boards come on the same plan.
 - **Accounting connections:** Xero and QuickBooks both link to your customer records.
 

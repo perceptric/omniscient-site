@@ -62,13 +62,13 @@ HubSpot | hubspot.com | Data in Sydney, Xero | [US$80](https://www.hubspot.com/p
 Zoho CRM | zoho.com | Sydney and Melbourne | [US$56](https://www.zoho.com/crm/zohocrm-pricing.html) | Small budgets
 Capsule | capsulecrm.com | Its own Xero link | [US$72](https://capsulecrm.com/pricing/) | Simple teams
 Salesforce | salesforce.com | Priced in A$ | [A$140](https://www.salesforce.com/au/sales/pricing/) | Growing fast
-Omniscient | tryomniscient.com | Finds companies here | [US$156](/pricing/) | Selling to businesses
+Omniscient | tryomniscient.com | Finds companies here | [US$236](/pricing/) | Selling to businesses
 Pipedrive | pipedrive.com | Phone app works offline | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Quotes on the road
 monday CRM | monday.com | Sydney data region | [US$60](https://mondaycrm.ai/pricing) | Running the job too
 Attio | attio.com | Free for three seats | [US$145](https://attio.com/pricing) | Startups
 ```
 
-![Monthly price in US dollars for a team of four: monday CRM $60, Capsule $72, HubSpot $80, Attio $145, Omniscient $156](/assets/blog/best-crm-australia/four-people.svg)
+![Monthly price in US dollars for a team of four: monday CRM $60, Capsule $72, HubSpot $80, Attio $145, Omniscient $236](/assets/blog/best-crm-australia/four-people.svg)
 
 The chart covers the tools with a US dollar price for this team, apart from Zoho CRM, which is US$56 on Standard.
 
@@ -223,7 +223,7 @@ Salesforce is worth considering if you expect to have around 50 people in a few 
 ### 5. Omniscient
 
 - **Best for:** Selling to other businesses around Australia
-- **Pricing:** Starts at US$39 per seat a month, billed yearly. Call notes and Ask Otto are on Pro, at US$139
+- **Pricing:** US$59 per seat a month, billed yearly, or US$71 billed monthly. There's one plan, with call notes and Ask Otto included
 
 [Omniscient](/) is an agentic CRM for businesses whose customers are other businesses. A pool builder might get family jobs from its website, while larger projects come from architects, retirement villages and body corporates that need to be approached directly.
 
@@ -261,16 +261,16 @@ Here are Omniscient's main features:
 
 - **Prospecting by area and type:** You can focus on the state or city you serve.
 - **Follow-ups that run on time:** They're sent automatically and stop when someone replies.
-- **Quick answers about customers:** On Pro, you can [ask about any customer](/product/ask-ai/) and see where the answer came from.
+- **Quick answers about customers:** You can [ask about any customer](/product/ask-ai/) and see where the answer came from.
 
 **Cons**
 
 - **Not for homeowners:** It finds people at companies, so it won't help you reach families.
 - **No Xero connection:** You'd check invoices separately.
 - **No Australian hosting listed:** Its pages don't mention local data storage.
-- **US dollar pricing:** The meeting features need Pro, so the full product costs US$556 a month for four.
+- **The highest price in the chart, in US dollars:** Four people pay US$236 a month, there's no cheaper plan, and your cost will move with the exchange rate.
 
-Omniscient fits a business that wants more commercial work. Four people pay US$156 a month on Email, or US$78 if only the two who quote need a seat. If all your work comes from homeowners, choose HubSpot or Capsule.
+Omniscient fits a business that wants more commercial work. Four people pay US$236 a month, or US$118 if only the two who quote need a seat. If all your work comes from homeowners, choose HubSpot or Capsule.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-australia&start=crm

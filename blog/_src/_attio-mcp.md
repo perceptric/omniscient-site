@@ -168,7 +168,7 @@ folk | folk.app | A light CRM for contacts and relationships | [From $24 per use
 
 ### Omniscient
 
-**[Omniscient](/)** is an agentic CRM for B2B teams, with lead finding, email outreach and deals in one product. It [connects to Claude, ChatGPT and Cursor](/product/mcp/) on every plan, as read only or as read and write, and an owner or admin approves the connection. From the chat, the AI can search and list records, open one, update it and add a note.
+**[Omniscient](/)** is an agentic CRM for B2B teams, with lead finding, email outreach and deals in one product. It [connects to Claude, ChatGPT and Cursor](/product/mcp/) as read only or as read and write, and an owner or admin approves the connection. From the chat, the AI can search and list records, open one, update it and add a note.
 
 ![Suggested updates on a deal in Omniscient: a new close date and next step, each with buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "Suggested deal updates in Omniscient after a call")
 
@@ -189,16 +189,16 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Choice of access:** You can start with a read-only connection and allow changes later.
-- **Covers the work before a deal:** Lead lists and outreach are on every plan, so you may not need a separate database or email tool.
+- **Covers the work before a deal:** Lead lists and outreach come with every seat, so you may not need a separate database or email tool.
 - **Deal updates come with evidence:** Each suggested change shows the customer's words from the call.
 
 **Cons**
 
 - **Fewer MCP tools than Attio:** The AI can't create fields, views or objects from a chat.
-- **Call features cost more:** Notes and suggested deal updates start on Pro, at $139 a seat, billed yearly.
-- **No free plan:** There's a 14-day trial, while Attio is free for up to three people.
+- **No free or cheaper plan:** There's a 14-day trial, then every seat is $59 a month, billed yearly. Attio is free for up to three people.
+- **Heavy use may need extra AI credits:** Each seat comes with 1,000 a month for questions to Otto, its AI agent, and extra ones are 1 cent each.
 
-Choose Omniscient if you want lead finding and your CRM in one place. Stay with Attio if you'd like the AI to help shape your data model, or if a free plan matters most.
+Choose Omniscient if you want lead finding, call notes and your CRM in one place. Stay with Attio if you'd like the AI to help shape your data model, or if a free plan matters most.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=attio-mcp&start=crm

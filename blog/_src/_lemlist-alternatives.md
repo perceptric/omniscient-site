@@ -50,9 +50,9 @@ Automated LinkedIn steps save time, and they carry a risk you should know about.
 
 To compare prices fairly, say you sell equipment to dental clinics. Two reps contact 150 new clinics a month, and each clinic gets three emails, one LinkedIn message and a call if they show interest. That's 450 emails a month, so sending limits won't be a problem on any of these tools.
 
-![Monthly price for two reps: Instantly Growth $47, Omniscient Email $94, Salesforge Growth $96, Apollo Basic $98, Mailshake Sales Engagement $99, NetHunt Business $120, Close Growth $218, lemlist Multichannel $218](/assets/blog/lemlist-alternatives/two-reps.svg "Billed monthly, except Apollo, which shows the yearly price. Call minutes come on top")
+![Monthly price for two reps: Instantly Growth $47, Salesforge Growth $96, Apollo Basic $98, Mailshake Sales Engagement $99, NetHunt Business $120, Omniscient $142, Close Growth $218, lemlist Multichannel $218](/assets/blog/lemlist-alternatives/two-reps.svg "Billed monthly, except Apollo, which shows the yearly price. Call minutes come on top")
 
-HubSpot isn't on the chart. Its sequences need Professional, which costs two reps $200 a month billed monthly, plus $1,500 for onboarding. Omniscient is shown on its Email plan. With LinkedIn messages sent for you, two reps on Multichannel pay $190.
+HubSpot isn't on the chart. Its sequences need Professional, which costs two reps $200 a month billed monthly, plus $1,500 for onboarding. Omniscient's $142 includes LinkedIn messages sent for you, along with the CRM and 1,000 verified contacts a month between the two reps.
 
 ## The 8 best lemlist alternatives
 
@@ -268,13 +268,13 @@ Choose Close if calls bring in your deals. Two reps on Growth pay $218 a month b
 ### 7. Omniscient
 
 - **Best for:** B2B teams that want to find leads, contact them and manage the deals in one place
-- **Pricing:** Email is $39 a seat a month billed yearly, or $47 monthly. Multichannel, with LinkedIn, is $79 or $95
+- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly. There's one plan, with one LinkedIn account in each seat
 
 [Omniscient](/) is an agentic CRM with outreach built in. You describe the buyer you want, and Otto, its AI agent, returns people who fit with their work emails. [A workflow](/product/outreach/) then writes to them from your own mailbox and stops when they answer.
 
 ![Otto in Omniscient returning people who match a description, with names, titles, companies and work emails](/assets/blog/product/otto-find-leads.webp "Describe the buyer, get names and work emails")
 
-LinkedIn can be a step in the same workflow. On Multichannel, Omniscient sends the connection request and message from your own LinkedIn account, starting slowly and keeping a steady daily pace. You can also keep that step in your To do list and send it yourself.
+LinkedIn can be a step in the same workflow. Omniscient sends the connection request and message from your own LinkedIn account, starting slowly and keeping a steady daily pace. You can also keep that step in your To do list and send it yourself.
 
 Where it differs most from lemlist is after the reply. If a clinic answers "we're renovating, try us in September", the message is saved on that clinic's record with the contact and the full thread. Whoever follows up later can see why.
 
@@ -304,18 +304,17 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Contacts are included:** Each Email seat has 750 verified contacts a month, which easily covers the 150 clinics.
+- **Contacts are included:** Each seat has 500 verified contacts a month, which easily covers the 150 clinics.
 - **Outreach and CRM together:** Replies and deals are kept on the same record, with nothing to sync.
-- **Lower price than lemlist with LinkedIn:** Two reps on Multichannel pay $190 a month, against $218, both billed monthly.
+- **Lower price than lemlist with LinkedIn:** Two reps pay $142 a month, against $218 on lemlist's Multichannel plan, both billed monthly.
 
 **Cons**
 
 - **No phone dialer:** Reps who call will need another tool, or a CRM such as Close.
-- **Costs more than a sender alone:** Salesforge covers email and LinkedIn for $96, without the CRM.
-- **Call notes and deal AI need Pro:** That plan is $139 a seat a month, billed yearly.
+- **Costs more than a sender alone:** Salesforge covers email and LinkedIn for $96, without the CRM, and lemlist's own Email plan is $69. Omniscient has no cheaper plan for email only.
 - **Shorter track record:** It's a newer product than most tools on this list.
 
-Omniscient suits a small B2B team that would otherwise buy a lead database, an outreach tool and a CRM. Two reps pay $94 a month on Email, billed monthly. If you're happy with your CRM and only need to send emails, Instantly is cheaper.
+Omniscient suits a small B2B team that would otherwise buy a lead database, an outreach tool and a CRM. Two reps pay $142 a month billed monthly, or $118 a month billed yearly. If you're happy with your CRM and only need to send emails, Instantly is cheaper.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=lemlist-alternatives&start=crm

@@ -50,7 +50,7 @@ Tool | Domain | Matching buyers to a listing | Best for | Price for 6 people
 Attio | attio.com | Linked records, on Pro | Your own setup | [$495/month](https://attio.com/pricing)
 Pipedrive | pipedrive.com | Labels and filters | Phone and car | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Affinity | affinity.co | By who knows whom | Selling companies | [$1,000/month](https://www.affinity.co/pricing)
-Omniscient | tryomniscient.com | Linked records, and it finds new buyers | The missing buyer | [$234/month](/pricing/)
+Omniscient | tryomniscient.com | Linked records, and it finds new buyers | The missing buyer | [$354/month](/pricing/)
 HubSpot | hubspot.com | Lists and emails | Lots of inquiries | [$120/month](https://www.hubspot.com/products/sales)
 Zoho CRM | zoho.com | Your own modules | Freight and loans | [$84/month](https://www.zoho.com/crm/zohocrm-pricing.html)
 Copper | copper.com | By hand, in Gmail | Small Gmail offices | [$138/month](https://www.copper.com/pricing)
@@ -184,7 +184,7 @@ Say you have a campground to sell. Likely buyers include companies that already 
 
 It works for finding sellers as well. You could look for owners of small manufacturers in Ohio and ask whether they've considered selling.
 
-You can create the four lists here too. Custom objects are on every plan, so a listing can have its own page with the seller and buyers linked to it.
+You can create the four lists here too. Custom objects are included, so a listing can have its own page with the seller and buyers linked to it.
 
 The Chrome extension shows a buyer's record next to their LinkedIn profile, so you can check past emails, meetings and notes before you write:
 
@@ -213,17 +213,18 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Reaches beyond your network:** You can find both buyers and owners from a description.
-- **Listing records on the first plan:** Custom objects are included at $39, while Attio starts them on Pro.
+- **Listing records are included:** Custom objects come with the $59 seat. For six people, that's $141 a month less than Attio Pro, where Attio starts them.
 - **Outreach is included:** Emails go out from your own mailbox, with automatic follow-ups.
-- **Buyer requests are written down:** On Pro, [call notes](/product/meetings/) capture details such as the size someone is waiting for.
+- **Buyer requests are written down:** [Call notes](/product/meetings/) capture details such as the size someone is waiting for.
 
 **Cons**
 
 - **No listing pages or data rooms:** You'll need other tools to publish listings and share documents.
 - **Business contacts only:** It won't help you find families who need a home loan.
 - **No phone dialer:** Calls are made outside the CRM.
+- **Costs more than a basic setup:** Zoho CRM Standard also lets you create your own record types, at $84 a month for six people.
 
-Choose Omniscient if you have good listings and not enough people to contact. Six people pay $234 a month on Email or $834 on Pro. If you already have plenty of buyers and only need to organize them, Attio or Pipedrive is the better option.
+Choose Omniscient if you have good listings and not enough people to contact. Six people pay $354 a month, billed yearly. If you already have plenty of buyers and only need to organize them, Attio or Pipedrive is the better option.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-brokers&start=crm
@@ -381,9 +382,9 @@ Salesforce makes the most sense once you have several offices. Six people on Pro
 
 Here's what an office of six pays each month:
 
-![Monthly price for six brokers: HubSpot $120, Copper $138, Omniscient $234, Attio $495, Salesforce $600, Affinity $1,000](/assets/blog/best-crm-for-brokers/six-brokers.svg)
+![Monthly price for six brokers: HubSpot $120, Copper $138, Omniscient $354, Attio $495, Salesforce $600, Affinity $1,000](/assets/blog/best-crm-for-brokers/six-brokers.svg)
 
-HubSpot, Copper, Omniscient and Affinity are shown on their first paid plans. Attio is on Pro, because that's where listing records start, and Salesforce is on Pro Suite. Zoho CRM isn't in the chart, and at $84 a month on Standard it costs less than any total shown.
+HubSpot, Copper and Affinity are shown on their first paid plans, and Omniscient has one plan. Attio is on Pro, because that's where listing records start, and Salesforce is on Pro Suite. Zoho CRM isn't in the chart, and at $84 a month on Standard it costs less than any total shown.
 
 It helps to compare the price with what one deal earns you. If your average fee is $20,000, a full year of Attio Pro costs $5,940. One extra match would more than cover it, so the lowest price isn't always the best value.
 

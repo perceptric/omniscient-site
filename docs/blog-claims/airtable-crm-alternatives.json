@@ -28,9 +28,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Email $39 with 750 verified contacts, Multichannel $79 and Pro $139 a seat a month billed yearly, 14-day trial, no free plan; table, board, calendar views, custom objects, formulas on every plan; call notes and deal updates on Pro; lead lists and outreach from Email; import from a file",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents; extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each; unlimited outreach emails and mailboxes; 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card; no free plan; table, board, calendar views, custom objects, formulas, call notes, deal updates, lead lists, outreach and import from a file included",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026; docs/omniscient-description.md"
     },
     {
       "id": "attio",
@@ -82,15 +82,15 @@
     },
     {
       "id": "three-math",
-      "claim": "Three sellers a month: Twenty $27, Notion $30, LACRM $45, monday Standard $51, HubSpot Starter $60, folk $72, Attio Plus $110, Omniscient Email $117, Streak $147",
+      "claim": "Three sellers a month: Twenty $27, Notion $30, LACRM $45, monday Standard $51, HubSpot Starter $60, folk $72, Attio Plus $110, Streak $147, Omniscient $177",
       "status": "math",
-      "evidence": "3x9, 3x10, 3x15, 3x17, 3x20, 3x24, 40+2x35, 3x39, 3x49"
+      "evidence": "3x9, 3x10, 3x15, 3x17, 3x20, 3x24, 40+2x35, 3x49, 3x59"
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: everything in the list is in the one plan, with 500 verified contacts a month, 2 lead-finding agents and 1 LinkedIn account per seat; about 100 apps",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -130,9 +130,9 @@
     },
     {
       "id": "three-more",
-      "claim": "Three people a month: Omniscient Pro $417, Attio Pro $258, folk Premium $144, Notion Business $60",
+      "claim": "Three people a month: Attio Pro $258, folk Premium $144, Notion Business $60",
       "status": "math",
-      "evidence": "3x139, 100+2x79, 3x48, 3x20"
+      "evidence": "100+2x79, 3x48, 3x20"
     },
     {
       "id": "features",

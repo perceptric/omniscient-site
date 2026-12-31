@@ -470,7 +470,7 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
-It does have limits to weigh up. There's no free plan, only a 14-day trial with no card, and it has no phone dialer. If you have 30 customers and plenty of work, one of the free plans above will serve you well.
+It does have limits to weigh up. There's no free plan, only a 14-day trial with no card, and it has no phone dialer. Four people pay $236 a month, which is more than any total in the chart above. If you have 30 customers and plenty of work, one of the free plans above will serve you well.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-free-crm&start=crm

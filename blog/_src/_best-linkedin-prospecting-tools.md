@@ -42,7 +42,7 @@ Here's what each tool adds to LinkedIn and what one person pays a month:
 Tool | Domain | What it adds | One person a month | Best for
 LinkedIn, the free one | linkedin.com | Search and job change news | $0 | Starting out
 LinkedIn Sales Navigator | sales.linkedin.com | Filters and alerts | $119.99 | Prospecting every week
-Omniscient | tryomniscient.com | Work emails and a CRM | $39, or $79 with LinkedIn sending | Leads and deals together
+Omniscient | tryomniscient.com | Work emails and a CRM | $59 | Leads and deals together
 folk | folk.app | Contact groups | $24 | Organizing a network
 Lusha | lusha.com | Phone numbers | $37.45 | Calling
 Apollo | apollo.io | Larger contact lists | $49 | Outreach in volume
@@ -52,7 +52,7 @@ Clarify | clarify.ai | LinkedIn chats beside email | $40 for the team | Startups
 
 This chart puts the same prices side by side:
 
-![Monthly price for one person: folk $24, Nimble $29.90, Lusha $37.45, Omniscient $39, Clarify $40, Apollo $49, Sales Navigator $119.99](/assets/blog/best-linkedin-prospecting-tools/one-person.svg)
+![Monthly price for one person: folk $24, Nimble $29.90, Lusha $37.45, Clarify $40, Apollo $49, Omniscient $59, Sales Navigator $119.99](/assets/blog/best-linkedin-prospecting-tools/one-person.svg)
 
 ### 1. LinkedIn, the free one
 
@@ -123,7 +123,7 @@ Sales Navigator is worth paying for if LinkedIn is your main source of leads and
 ### 3. Omniscient
 
 - **Best for:** B2B teams that want LinkedIn leads, email outreach and deals in one CRM
-- **Pricing:** Email is [$39 a seat a month](/pricing/) with 750 verified contacts. Multichannel is $79 with 1,000 contacts and LinkedIn steps, and Pro is $139 with 1,500 contacts and call notes, all billed yearly. Enterprise has a custom price
+- **Pricing:** [$59 a seat a month](/pricing/), billed yearly, or $71 billed monthly. There's one plan, with 500 verified contacts a month, LinkedIn steps and call notes included
 
 [Omniscient](/) is an agentic CRM with a Chrome extension for LinkedIn. When you're on someone's profile, you click once to save them, and it looks up their work email. If a colleague has already spoken to that person, the panel shows it, so you don't contact the same company twice by accident.
 
@@ -131,7 +131,7 @@ From a search, you can pick up to 10 people at a time. The panel marks the ones 
 
 ![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Search results, ready to save")
 
-You can then add people to a workflow that emails them from your own mailbox. LinkedIn can be one of the steps. If you do it by hand, the step waits in a list with your team's text filled in, and you send it yourself. Omniscient can also send connection requests and messages from your account. That option is included on Multichannel, or $25 a month per account on Email. LinkedIn's rules on automation apply to it, so read them before you turn it on.
+You can then add people to a workflow that emails them from your own mailbox. LinkedIn can be one of the steps. If you do it by hand, the step waits in a list with your team's text filled in, and you send it yourself. Omniscient can also send connection requests and messages from your account. Each seat includes one LinkedIn account for this, and extra accounts are $25 a month each. LinkedIn's rules on automation apply to it, so read them before you turn it on.
 
 It can also find buyers without LinkedIn. You describe who you want and get a list with verified emails:
 
@@ -159,18 +159,18 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Quick saving from LinkedIn:** The extension [saves up to 10 people in one click](/product/chrome-extension/), on every plan.
+- **Quick saving from LinkedIn:** The extension [saves up to 10 people in one click](/product/chrome-extension/), and it's included with every seat.
 - **Shows existing contact:** You can see whether your team already knows someone before you write.
 - **Other ways to find leads:** It can [build a list from a description](/product/find-leads/), so you don't depend on LinkedIn alone.
 
 **Cons**
 
-- **LinkedIn sending costs extra:** It takes Multichannel, or a $25 monthly add-on for each account on Email.
-- **A full CRM:** That's more than you need if you only want contact details.
-- **No free plan:** There's a 14-day trial of Pro with 300 verified contacts and no card.
+- **A higher price for one person:** At $59 a month, only Sales Navigator costs more in the table above, and there's no cheaper plan if you only want contact details.
+- **Automatic LinkedIn steps need care:** They fall under LinkedIn's rules on automation. You can keep those steps for yourself and send them by hand.
+- **No free plan:** There's a 14-day trial with 300 verified contacts and no card.
 - **Shorter track record:** It's a newer product, so test it on a real list during the trial.
 
-Omniscient suits a team that finds buyers on LinkedIn and wants the emails, replies and deals to stay together. Five people pay $195 a month on Email or $395 on Multichannel, billed yearly. If you're happy with your current CRM, a lookup tool such as Lusha will be cheaper and simpler.
+Omniscient suits a team that finds buyers on LinkedIn and wants the emails, replies and deals to stay together. Five people pay $295 a month, billed yearly, with LinkedIn sending included. If you're happy with your current CRM, a lookup tool such as Lusha will be cheaper and simpler.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-linkedin-prospecting-tools&start=crm

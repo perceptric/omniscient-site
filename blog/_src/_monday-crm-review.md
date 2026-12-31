@@ -170,7 +170,7 @@ Pipedrive has a similar drag-and-drop board and keeps the focus on sales. Email 
 
 [Omniscient](/) suits a different kind of sale. Think of a software company with an eight-month sales cycle, months of emails and six people involved on the customer's side. A row on a board can't show all of that.
 
-In Omniscient, each deal on Pro has a short brief built from its emails and calls, and you can ask what the customer said about any topic.
+In Omniscient, each deal has a short brief built from its emails and calls, and you can ask what the customer said about any topic.
 
 ![A deal brief in Omniscient with the current status, who is involved and what could go wrong](/assets/blog/product/deal-brief.webp "A deal in Omniscient, summed up from its emails and calls")
 
@@ -198,7 +198,7 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
-It starts at $39 a seat a month billed yearly, and call notes, briefs and the forecast need Pro, at $139. It has no project management, so the caterer above would be much better served by monday CRM. You could also use both, selling in Omniscient and delivering in monday.com.
+It costs $59 a seat a month billed yearly, with every feature included. That's about twice the $28 seat price of monday CRM's Pro plan, although seat packs narrow the gap: six people pay $354 a month for Omniscient and $280 for the ten Pro seats they'd have to buy from monday. Omniscient also has no project management, so the caterer above would be much better served by monday CRM. You could also use both, selling in Omniscient and delivering in monday.com.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=monday-crm-review&start=crm

@@ -475,7 +475,7 @@ Slack is worth adding if your team makes technical decisions in chat. When Claud
 ### 12. Omniscient
 
 - **Best for:** Developers at companies that sell to other businesses
-- **Pricing:** From $39 per seat a month billed yearly, with MCP on every plan
+- **Pricing:** $59 per seat a month billed yearly, with MCP included
 
 Omniscient is an agentic CRM for B2B sales teams that finds leads, runs outreach and keeps deals up to date. It's a different kind of tool from the others here. It won't help you write or test code. It can tell you who a feature is for and why they need it.
 
@@ -487,7 +487,7 @@ claude mcp add --transport http omniscient https://app.tryomniscient.com/api/mcp
 
 An owner or admin has to approve the connection. Ask for read-only access, since you only need to look things up.
 
-In the CRM itself, on Pro, your team can see facts from calls with the customer's own words. It's useful to read before you start a large feature:
+In the CRM itself, your team can see facts from calls with the customer's own words. It's useful to read before you start a large feature:
 
 ![Quotes from a customer's calls and emails in Omniscient](/assets/blog/product/facts-with-quotes.webp "What the customer said, in their own words")
 
@@ -508,13 +508,13 @@ Here are Omniscient's main features:
 
 - **Customer context in your terminal:** You can find out who asked for a feature without waiting for a meeting.
 - **Read-only access:** You can look up accounts with no risk of changing sales data.
-- **On every plan:** MCP and the API don't need an upgrade.
+- **No extra cost for MCP:** It comes with every seat, and so does the API.
 
 **Cons**
 
 - **Not a developer tool:** It has nothing to offer a side project or a consumer app.
 - **Your company has to use it:** It only works if sales keeps its customers there.
-- **Notes from calls need Pro:** That's $139 a seat, billed yearly.
+- **No cheaper seat for looking things up:** A developer who only reads accounts pays the same $59 a month as a salesperson.
 - **No free plan:** There's a 14-day trial, then a paid seat.
 
 ```try

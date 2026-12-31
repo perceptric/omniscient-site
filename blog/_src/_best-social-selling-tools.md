@@ -277,13 +277,13 @@ HighLevel is good value for a local business with several staff and channels. Fo
 ### 8. Omniscient
 
 - **Best for:** B2B sellers who want social contacts and sales history in one CRM
-- **Pricing:** [From $39 per seat a month](/pricing/), billed yearly, with 750 verified contacts a month. Multichannel is $79, Pro is $139 and Enterprise is a custom price
+- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with every feature, 500 verified contacts a month and one LinkedIn account
 
 [Omniscient](/) is an agentic CRM for the whole B2B sale. For social selling, the main part is its Chrome extension. When you're on a LinkedIn profile, you can save the person and their company, look up a work email and see whether a colleague already knows them.
 
 ![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "One click to save the person you're looking at")
 
-From then on, their emails and meetings are kept on the same record. On Pro, you can ask Otto, its AI agent, questions such as "What did we promise to send her?" and get an answer with the original quote.
+From then on, their emails and meetings are kept on the same record. You can ask Otto, its AI agent, questions such as "What did we promise to send her?" and get an answer with the original quote.
 
 ![A person in Omniscient, with everything that's been said](/assets/blog/product/facts-with-quotes.webp "What you know about someone, and when they said it")
 
@@ -311,23 +311,23 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Saves people where you find them:** [The extension](/product/chrome-extension/) works beside LinkedIn, Gmail and company websites, on every plan.
-- **Remembers what was agreed:** You can [ask about past promises](/product/ask-ai/) and see the source, on Pro.
+- **Saves people where you find them:** [The extension](/product/chrome-extension/) works beside LinkedIn, Gmail and company websites, and it's included in every seat.
+- **Remembers what was agreed:** You can [ask about past promises](/product/ask-ai/) and see the source.
 - **Shows team connections:** You'll know if a colleague has spoken with someone before you write.
 - **Continues into outreach and deals:** You don't need to move people to another tool when they're ready to buy.
 
 **Cons**
 
 - **No posting tools:** It doesn't publish, schedule, like or comment for you.
-- **Automatic LinkedIn steps cost extra on Email:** They're $25 a month per account, or included from Multichannel.
+- **A high price for light networking:** One person pays $59 a month, compared with $24 for folk and $12 for Dex, and there's no cheaper plan.
 - **Limited for Instagram:** It brings in leads from ads, but not direct messages.
-- **Asking questions needs Pro:** That's $100 more per seat than Email.
+- **Heavy use of Otto can cost extra:** Each seat has 1,000 AI credits a month, and more are 1 cent each.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-social-selling-tools&start=crm
 ```
 
-Choose Omniscient if social selling is one part of a longer B2B sale. One person pays $39 a month on Email, $79 on Multichannel with 1,000 contacts, or $139 on Pro with 1,500 contacts and call notes. The 14-day trial covers Pro, with 300 verified contacts and no card. If you only want reminders to stay in touch, Dex does that for much less.
+Choose Omniscient if social selling is one part of a longer B2B sale. One person pays $59 a month, with call notes and 500 verified contacts included. The 14-day trial has every feature, with 300 verified contacts and no card. If you only want reminders to stay in touch, Dex does that for much less.
 
 ## All 8 compared
 
@@ -340,7 +340,7 @@ Dex | getdex.com | Stay in touch | $12 | People working alone
 Salesflare | salesflare.com | Turn chats into deals | $29 | Small B2B teams
 Kommo | kommo.com | Answer messages and comments | $25 | Instagram sellers
 HighLevel | gohighlevel.com | Post and reply | $97 | Local businesses
-Omniscient | tryomniscient.com | Keep contacts and deals together | $39 | Longer B2B sales
+Omniscient | tryomniscient.com | Keep contacts and deals together | $59 | Longer B2B sales
 ```
 
 ## A 15-minute daily routine

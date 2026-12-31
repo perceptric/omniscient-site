@@ -65,7 +65,7 @@ AgencyBloc | agencybloc.com | Part of the system | Health and life | [From $109/
 HubSpot | hubspot.com | Automatic series, on Professional | Automation | [$80/month](https://www.hubspot.com/products/sales)
 Less Annoying CRM | lessannoyingcrm.com | A daily email with who to call | Simple offices | [$60/month](https://www.lessannoyingcrm.com/pricing)
 Pipedrive | pipedrive.com | Their own board | Lots of open quotes | [See Pipedrive](https://www.pipedrive.com/en/pricing)
-Omniscient | tryomniscient.com | Your own date fields | Insuring businesses | [$156/month](/pricing/)
+Omniscient | tryomniscient.com | Your own date fields | Insuring businesses | [$236/month](/pricing/)
 Zoho CRM | zoho.com | Policies as their own records | People who like to build | [$56/month](https://www.zoho.com/crm/zohocrm-pricing.html)
 Freshsales | freshsales.io | Your own fields | Calling leads | [$36/month](https://www.freshworks.com/crm/pricing/)
 Salesforce | salesforce.com | Made for brokerages, on Advanced | Many offices | [$400/month](https://www.salesforce.com/sales/pricing/)
@@ -223,7 +223,7 @@ Pipedrive is a good match for agents who quote every day and lose track of who's
 
 Otto, its AI agent, then writes the first email and the follow-ups, which are sent from your own mailbox. Many owners will reply that they're covered until a certain month. Put that date in a field and contact them about three months before.
 
-On Pro, you also get [notes from your calls](/product/meetings/). If an owner mentions two new trucks and a leaking warehouse roof, both are on the record when you write the quote:
+You also get [notes from your calls](/product/meetings/). If an owner mentions two new trucks and a leaking warehouse roof, both are on the record when you write the quote:
 
 ![Notes from a call in Omniscient, with what was learned and what to do next](/assets/blog/product/call-notes.webp "What was learned on the call, and the next steps")
 
@@ -253,7 +253,7 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Finds commercial prospects:** You can build a list of local businesses from one sentence, on every plan.
+- **Finds commercial prospects:** You can build a list of local businesses from one sentence.
 - **Outreach in the same tool:** Emails and follow-ups go out from your own address, and they stop when someone answers.
 - **Fields you define:** The carrier, premium and end date of a policy can all sit on the company's record.
 
@@ -261,10 +261,10 @@ Here are Omniscient's main features:
 
 - **Not suited to personal lines:** It finds people at companies, so it won't help you reach homeowners, drivers or families.
 - **No insurance records:** Carriers, policies and commissions aren't built in, so you'd still need an AMS.
-- **Call notes cost more:** They're on Pro, which is the most expensive option in the chart below.
+- **A higher price than the simple tools:** It's $59 a seat, compared with $15 for Less Annoying CRM, and there's no cheaper plan if you only need reminders.
 - **No phone dialer:** Freshsales is a better choice if you mostly call leads.
 
-Omniscient makes sense if you want to insure more businesses. Four people pay $156 a month on Email or $556 on Pro, and if only two agents need it, Pro is $278. For homes, cars and families, the other seven tools here will suit you better.
+Omniscient makes sense if you want to insure more businesses. Four people pay $236 a month, and if only two agents need it, that's $118. For homes, cars and families, the other seven tools here will suit you better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-insurance&start=crm
@@ -380,9 +380,9 @@ Salesforce is right for a large brokerage, for example one with a hundred people
 
 Here's what an office of four would pay each month with five of these tools:
 
-![Monthly price for an office of four: Freshsales $36, Less Annoying CRM $60, HubSpot $80, Salesforce Pro Suite $400, Omniscient $556](/assets/blog/best-crm-for-insurance/office-of-four.svg)
+![Monthly price for an office of four: Freshsales $36, Less Annoying CRM $60, HubSpot $80, Omniscient $236, Salesforce Pro Suite $400](/assets/blog/best-crm-for-insurance/office-of-four.svg)
 
-Freshsales and HubSpot are shown on their lowest paid plan, and Omniscient is on Pro. On Omniscient's Email plan, the figure is $156. Zoho CRM isn't in the chart, and Standard would be $56.
+Freshsales and HubSpot are shown on their lowest paid plan. Omniscient and Less Annoying CRM each have a single plan. Zoho CRM isn't in the chart, and Standard would be $56.
 
 To judge whether that's worthwhile, compare it with what a client brings in. Say a family is worth $300 a year in commission and stays for ten years. A CRM at $60 a month costs $720 a year, so keeping three families who would've left brings in $900 and covers it in the first year.
 

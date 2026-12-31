@@ -414,7 +414,7 @@ Tell your own team why you record as well. People are more open when they know r
 
 One job remains after the recording is saved. Suppose you agreed to send a safety sheet, a colleague named Martin needs a two-year price, and the customer decides in May. Someone has to put those details on the deal and act on them.
 
-Omniscient can handle that step. It isn't in the list above because it doesn't record calls, so you'd use it next to one of these tools. Connect Zoom, Google Meet or a notetaker, or upload a file. Otto, its AI agent, then adds those points to the deal with the customer's exact words and drafts the follow-up email. This is on the Pro plan, at $139 a seat a month billed yearly:
+Omniscient can handle that step. It isn't in the list above because it doesn't record calls, so you'd use it next to one of these tools. Connect Zoom, Google Meet or a notetaker, or upload a file. Otto, its AI agent, then adds those points to the deal with the customer's exact words and drafts the follow-up email. It costs $59 a seat a month billed yearly, so six people would pay $354 a month on top of the recording tool. That price also covers the CRM, lead finding and email outreach:
 
 ![Omniscient shows what a customer said and when](/assets/blog/product/facts-with-quotes.webp "What was said, next to what it means for the deal")
 

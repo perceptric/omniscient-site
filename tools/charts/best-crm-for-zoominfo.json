@@ -1,7 +1,7 @@
-[{"file":"ten-people.svg","svgTitle":"What ten people pay for a CRM next to ZoomInfo","desc":"Monthly price for ten people: monday CRM Basic $120, HubSpot Starter $200, Attio Plus $355, Omniscient Email $390, Dynamics 365 Sales Professional $650, Salesforce Pro Suite $1,000. From the vendors' prices, December 2026.","type":"bars","label":"Ten people, a month","title":"The CRM, before the data","rows":[
+[{"file":"ten-people.svg","svgTitle":"What ten people pay for a CRM next to ZoomInfo","desc":"Monthly price for ten people: monday CRM Basic $120, HubSpot Starter $200, Attio Plus $355, Omniscient $590, Dynamics 365 Sales Professional $650, Salesforce Pro Suite $1,000. From the vendors' prices, December 2026.","type":"bars","label":"Ten people, a month","title":"The CRM, before the data","rows":[
 {"label":"monday CRM","logo":"monday.com","value":120,"display":"$120"},
 {"label":"HubSpot","logo":"hubspot.com","value":200,"display":"$200"},
 {"label":"Attio","logo":"attio.com","value":355,"display":"$355"},
-{"label":"Omniscient Email","logo":"tryomniscient.com","value":390,"display":"$390","hero":true},
+{"label":"Omniscient","logo":"tryomniscient.com","value":590,"display":"$590","hero":true},
 {"label":"Dynamics 365","logo":"microsoft.com","value":650,"display":"$650"},
 {"label":"Salesforce","logo":"salesforce.com","value":1000,"display":"$1,000"}],"foot":"ZoomInfo starts at $3,000 a year on top. Omniscient has no ZoomInfo connection."}]

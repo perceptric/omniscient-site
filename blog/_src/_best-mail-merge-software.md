@@ -354,10 +354,10 @@ Here are Omniscient's main features:
 
 - **Not for newsletters:** It has no tools for designed campaigns to a marketing list.
 - **No free plan:** You get a 14-day trial, and then you need a paid seat.
-- **Tracking costs more:** Opens and clicks need Multichannel, at $79 a seat, while Streak includes them for free.
+- **A high price for email alone:** Three people pay $177 a month, compared with $147 for Streak Pro and $89.70 for Nimble.
 - **It's a full CRM:** That's a bigger change than adding a mail merge tool.
 
-Omniscient is worth it if your emails are meant to win new business customers and you want the replies and deals in the same place. Three people pay $117 a month on Email, billed yearly. Use Brevo for a newsletter, and Gmail for a single announcement.
+Omniscient is worth it if your emails are meant to win new business customers and you want the replies and deals in the same place. Three people pay $177 a month, billed yearly, with 1,500 verified contacts a month between them. Use Brevo for a newsletter, and Gmail for a single announcement.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-mail-merge-software&start=crm

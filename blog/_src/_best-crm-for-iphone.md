@@ -61,10 +61,10 @@ folk | folk.app | iPhone only | iOS 16.4 | [$96](https://www.folk.app/pricing) |
 Zoho CRM | zoho.com | Yes | iOS 16 | [$56 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Field teams on a budget
 Copper | copper.com | Yes | iOS 15 | [$92](https://www.copper.com/pricing) | Gmail teams
 Attio | attio.com | iPhone only | iOS 26 | [$145](https://attio.com/pricing) | Asking questions out loud
-Omniscient | tryomniscient.com | In the browser | A browser | [$156](/pricing/) | Finding people to meet
+Omniscient | tryomniscient.com | In the browser | A browser | [$236](/pricing/) | Finding people to meet
 ```
 
-![Monthly price for four people: Nutshell $52, HubSpot $80, Copper $92, folk $96, Attio $145, Omniscient $156](/assets/blog/best-crm-for-iphone/four-people.svg)
+![Monthly price for four people: Nutshell $52, HubSpot $80, Copper $92, folk $96, Attio $145, Omniscient $236](/assets/blog/best-crm-for-iphone/four-people.svg)
 
 The chart leaves out Pipedrive and Zoho CRM. Four people pay $56 a month for Zoho CRM's Standard plan.
 
@@ -326,13 +326,13 @@ Attio is a good choice if everyone has a recent iPhone and you'd like to design 
 ### 8. Omniscient
 
 - **Best for:** Finding new customers to visit
-- **Pricing:** Email is $39 per seat a month, billed yearly. Meeting briefs are on Pro, at $139
+- **Pricing:** $59 per seat a month, billed yearly, with every feature
 
 [Omniscient](/) is an agentic CRM for B2B sales, and it has no iPhone or iPad app. You can open it in Safari, but you can't scan a card or work offline. If a mobile app is your priority, one of the seven above will suit you better.
 
 It helps earlier in the process, when you need more meetings. You tell Otto, its AI agent, that you're looking for "interior design studios in Chicago that work on hotels". It returns a list of people with their work emails, writes to them and follows up if they don't answer.
 
-On Pro, you also get a one-page brief before each meeting, which you can read on your phone:
+You also get a one-page brief before each meeting, which you can read on your phone:
 
 ![A meeting brief in Omniscient with who you're meeting and what was said](/assets/blog/product/meeting-prep.webp "Who's coming, where things stand, and what to ask")
 
@@ -362,17 +362,17 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Finds people to meet:** You can build [a list of suitable customers](/product/find-leads/) from one sentence, on every plan.
-- **Answers about any customer:** On Pro, you can [ask in plain words](/product/ask-ai/) and see the source.
+- **Finds people to meet:** You can build [a list of suitable customers](/product/find-leads/) from one sentence.
+- **Answers about any customer:** You can [ask in plain words](/product/ask-ai/) and see the source.
 - **Automatic history:** Emails and meetings are saved to the right person without typing.
 
 **Cons**
 
 - **No mobile app:** There's no version for iPhone or iPad.
 - **No field tools:** It lacks offline use, a card scanner and a map.
-- **Briefs and answers need Pro:** At $139 a seat, that's $556 a month for four people.
+- **The highest price in the chart:** Four people pay $236 a month, and there's no cheaper plan if you only need contacts and deals.
 
-Omniscient is worth trying if your calendar has room for more meetings. Four people pay $156 a month on Email. If you already have plenty of visits and need to remember what was said, Pipedrive or folk is the better buy.
+Omniscient is worth trying if your calendar has room for more meetings. Four people pay $236 a month, billed yearly. If you already have plenty of visits and need to remember what was said, Pipedrive or folk is the better buy.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-iphone&start=crm

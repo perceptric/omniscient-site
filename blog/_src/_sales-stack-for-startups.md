@@ -21,7 +21,7 @@ This guide answers it by stage. You'll see which free plans are enough for your 
 kind: rows
 # The stack at three sizes
 0 to 10 customers | [+ $0 a month] | Free plans and plenty of direct conversations
-10 to 30 customers | [~ $186 to $298] | A full CRM, and one way to reach new people
+10 to 30 customers | [~ $138 to $186] | A full CRM, and one way to reach new people
 First sales hire | [= Per person] | Clear stages, reports and a shared way of working
 ```
 
@@ -49,7 +49,7 @@ Your first customers will probably come from personal contact: clinics you know,
 
 One habit is worth starting right away. After each decision, write down why the clinic said yes or no, in their own words. It takes two minutes, and by your tenth customer you'll have a reliable picture of what matters to buyers.
 
-## Stage 2: ten to thirty customers, $186 to $298 a month
+## Stage 2: ten to thirty customers, $138 to $186 a month
 
 You'll know you've reached this stage when follow-ups get missed. A promised call doesn't happen, or both founders email the same practice manager. That's a good time to pay for two things: a CRM that needs less manual work, and a steady way to reach new clinics.
 
@@ -68,9 +68,9 @@ There are two sensible ways to set this up.
 
 **Pros**
 
-- **Lower cost:** It's $112 a month less than option B.
+- **You choose each tool:** You can pick the CRM, the email tool and the notetaker you like best.
 - **Easy to change:** You can replace one tool without moving everything else.
-- **Shared email plan:** lemlist's Email plan covers unlimited users, so a third seller adds nothing there.
+- **Shared email plan:** lemlist's Email plan covers unlimited users, so a third seller adds nothing there. In total, that person adds $55 a month here and $69 with option B.
 - **Shared email history:** Attio shows full emails to the whole team from the Plus plan.
 
 **Cons**
@@ -79,16 +79,16 @@ There are two sensible ways to set this up.
 - **Fewer leads:** The lemlist credits cover about 400 email addresses a month.
 - **Several bills and logins:** Four vendors means four accounts to manage and renew.
 
-**Verdict:** Choose this if budget matters most, or if you already like one of these tools and want to keep it.
+**Verdict:** Choose this if you already like one of these tools and want to keep it, or if having your pick for each job is worth paying $48 a month more.
 
 ### Option B: one tool for most of the work
 
 | Tool | Plan | For two sellers |
 |---|---|---|
-| Omniscient | Pro, $139 per seat | $278 |
-| Leads | 3,000 verified contacts a month | Included |
+| Omniscient | $59 per seat | $118 |
+| Leads | 1,000 verified contacts a month | Included |
 | Calendly | Standard, $10 per seat | $20 |
-| Total | | $298 a month |
+| Total | | $138 a month |
 
 **[Omniscient](/)** is an agentic CRM for B2B teams. It finds clinics, emails them, keeps the pipeline and writes notes from Google Meet, Zoom and Teams calls. Because all of that happens in one place, each reply is saved on the right clinic without a connection to maintain.
 
@@ -96,27 +96,27 @@ There are two sensible ways to set this up.
 
 **Pros**
 
-- **More contacts included:** Two Pro seats come with 3,000 verified contacts a month, and unused ones stay with you.
+- **Lower cost:** It's $48 a month less than option A for two sellers.
+- **More contacts included:** Two seats come with 1,000 verified contacts a month, and unused ones stay with you.
 - **One shared history:** Emails, meetings and call notes are on the same record, so either founder can take over a conversation.
-- **A lower-priced plan if you write your own notes:** Email costs $78 a month for two sellers, or $98 with Calendly.
 
 **Cons**
 
-- **Higher price for the full set:** Call notes, deal reviews and the forecast start on Pro.
+- **It doesn't record calls:** Its notes come from the transcripts that Google Meet, Zoom or Teams make, or from a notetaker you already use.
 - **Less choice for each job:** If you prefer lemlist's way of running campaigns, you'd have to give it up or pay for both.
 - **No phone dialer:** If clinics mostly respond by phone, [Close](https://www.close.com/pricing) is a better center for your stack. Its Essentials plan, the first one for more than one user, is $35 per user a month, billed yearly, with calls charged on top.
 
 **Verdict:** Choose this if you need a steady supply of new contacts and don't want to spend time connecting tools.
 
-![Monthly cost for two sellers: separate tools come to $186 and the all-in-one option to $298](/assets/blog/sales-stack-for-startups/two-options.svg)
+![Monthly cost for two sellers: separate tools come to $186 and the all-in-one option to $138](/assets/blog/sales-stack-for-startups/two-options.svg)
 
 ### What monthly billing costs
 
-All the prices above are per month with yearly billing. If you pay month to month, option A comes to $243 and option B to $358. For a young company, that extra cost can be worthwhile, because your needs may change within a few months and you'd be free to switch.
+All the prices above are per month with yearly billing. If you pay month to month, option A comes to $243 and option B to $166. For a young company, that extra cost can be worthwhile, because your needs may change within a few months and you'd be free to switch.
 
 ### Is it worth the money?
 
-Over a year, option A costs a little over $2,200 and option B about $3,600. At $3,000 per customer, one or two extra clinics cover either of them. If the tools don't help you win even that many in twelve months, review your offer and your message before you add more software.
+Over a year, option A costs a little over $2,200 and option B a little over $1,650. At $3,000 per customer, one extra clinic covers either of them. If the tools don't help you win even one in twelve months, review your offer and your message before you add more software.
 
 ## Stage 3: your first sales hire
 
@@ -161,7 +161,7 @@ A: Nothing until you have around ten customers. After that, two sellers can get 
 Q: What sales tool should a startup buy first?
 A: A CRM that connects to your email. It's the one you'll keep the longest, and it stops you from forgetting people. Start with a free plan if you have only a few customers.
 Q: Should a startup use separate tools or one platform?
-A: Both work. In our example for two sellers, separate tools cost $186 a month and one platform costs $298, billed yearly. Separate tools give you more choice. One platform includes more contacts and means less time connecting things.
+A: Both work. In our example for two sellers, separate tools cost $186 a month and one platform costs $138, billed yearly. Separate tools give you more choice. One platform includes more contacts and means less time connecting things.
 Q: When does a startup need more sales tools?
 A: When you can name deals you lost for lack of one, or when you hire your first salesperson and what the founders know has to be written down.
 ```

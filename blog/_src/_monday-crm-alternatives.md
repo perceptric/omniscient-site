@@ -61,16 +61,16 @@ Say you run a translation agency with five people in sales and 2,300 contacts an
 
 This chart compares the plan on each tool where automated follow-ups begin:
 
-![Monthly cost for a team of five on the plan where email sequences or sales automation start: monday CRM Pro $140, Freshsales Pro $195, Omniscient Email $195, Nutshell Pro $210, Salesflare Pro $245, Attio Pro $416 and HubSpot Professional from $450](team-of-five.svg "Five seats on the plan where automated follow-ups start, billed yearly")
+![Monthly cost for a team of five on the plan where email sequences or sales automation start: monday CRM Pro $140, Freshsales Pro $195, Nutshell Pro $210, Salesflare Pro $245, Omniscient $295, Attio Pro $416 and HubSpot Professional from $450](team-of-five.svg "Five seats on the plan where automated follow-ups start, billed yearly")
 
 monday is the least expensive option in the chart. So price alone isn't a strong reason to leave. A better reason is that another tool would save your team real time, or do something monday doesn't.
 
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want records to stay current and need new customers too
-- **Pricing:** Per seat a month, billed yearly: Email $39, Multichannel $79 and Pro $139. You can start with one seat, and the 14-day trial doesn't need a card
+- **Pricing:** $59 per seat a month, billed yearly, with every feature. You can start with one seat, and the 14-day trial doesn't need a card
 
-[Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. On a monday board, a deal is only as current as the last person who edited its row. Omniscient works from the conversations instead. Emails, meetings and notes are matched to the right company, and on Pro its AI agent, Otto, suggests updates to the deal.
+[Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. On a monday board, a deal is only as current as the last person who edited its row. Omniscient works from the conversations instead. Emails, meetings and notes are matched to the right company, and its AI agent, Otto, suggests updates to the deal.
 
 You can also ask questions in plain words. If a rep needs to know what a client said about turnaround times in March, Otto answers with the quote and the date.
 
@@ -103,18 +103,18 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Less updating by hand:** Emails and meetings are logged automatically, so reps don't need a weekly reminder to fill in the board.
-- **Outreach on the first plan:** Follow-up emails cost $39 a seat, with no higher plan needed.
-- **Leads are included:** Each seat gets 750 verified contacts a month or more.
-- **Flexible records:** You can add custom objects and fields on every plan, which helps if you've built something unusual in monday.
+- **Outreach in every seat:** Follow-up emails are part of the $59 price, so there's no higher plan to move to.
+- **Leads are included:** Each seat gets 500 verified contacts a month.
+- **Flexible records:** You can add custom objects and fields, which helps if you've built something unusual in monday.
 
 **Cons**
 
 - **No project management:** You'd keep monday, or a similar tool, for the work after the sale.
-- **The AI for deals is on Pro:** Call notes, questions and the forecast start at $139 a seat.
+- **More than twice the price of monday Pro:** Five seats cost $295 a month, compared with $140, and there's no cheaper plan if you only want a board.
 - **No direct monday import:** You'd move your boards over with a CSV file.
 - **Shorter track record:** It's newer than most CRMs here, so try it with real deals first.
 
-Choose Omniscient if you sell by email and meetings and want help finding customers. If you mainly need a simpler board, Pipedrive will feel closer to monday. Five people pay $195 a month on Email or $695 on Pro.
+Choose Omniscient if you sell by email and meetings and want help finding customers. If you mainly need a simpler board, Pipedrive will feel closer to monday. Five people pay $295 a month, with call notes and lead finding included. That's more than monday Pro, and less than Attio Pro or HubSpot Professional.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=monday-crm-alternatives&start=crm

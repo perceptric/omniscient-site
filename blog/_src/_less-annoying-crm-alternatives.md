@@ -58,7 +58,7 @@ Keap | keap.com | Automation, email, texts and invoices together | [from $299 a 
 
 The lowest price on a pricing page often leaves out the feature you're moving for. Say you run a sign shop with four CRM users, so you pay $60 a month today. This chart compares the plan on each tool where automated follow-ups begin:
 
-![Monthly cost for four users on the plan with automated follow-ups: Less Annoying CRM $60 without them, Nimble $119.60, Omniscient $156, Freshsales $156, Nutshell $168, Salesflare $196, Keap $249 and Close $396](team-of-four.svg "Four users, billed yearly, December 2026. Keap's $249 includes two users, and two more bring it to about $327.")
+![Monthly cost for four users on the plan with automated follow-ups: Less Annoying CRM $60 without them, Nimble $119.60, Freshsales $156, Nutshell $168, Salesflare $196, Omniscient $236, Keap $249 and Close $396](team-of-four.svg "Four users, billed yearly, December 2026. Keap's $249 includes two users, and two more bring it to about $327.")
 
 The others in the chart cost more than your current bill, so weigh the price against the time you'd save. Zoho CRM isn't in the chart, but its follow-ups start on Standard, at $56 a month for four. If automated follow-ups would save each person less than an hour a month, staying is reasonable.
 
@@ -131,13 +131,13 @@ Choose Capsule if you deliver projects and want a forecast. If automated emails 
 ### 3. Omniscient
 
 - **Best for:** B2B teams that need new customers and want calls written up for them
-- **Pricing:** Per seat a month, billed yearly: Email $39, Multichannel $79 and Pro $139. There's a 14-day trial with 300 verified contacts and no card
+- **Pricing:** One plan at $59 a seat a month billed yearly, or $71 monthly. The 14-day trial has every feature, with 300 verified contacts and no card
 
 [Omniscient](/) is an agentic CRM, which means its AI agent, Otto, does part of the sales work. You describe a buyer, such as "facility managers at hospitals in Ohio with more than 200 staff", and get a list of people with work emails. Follow-ups go out from your own mailbox and stop when someone replies.
 
 ![A lead list in Omniscient built from one sentence, with names, titles and companies and a button to save them](/assets/blog/product/otto-find-leads.webp "One sentence in, a lead list out")
 
-It also reads past emails when you connect your inbox, so your clients start with up to a year of history. On Pro, it writes notes after a Zoom, Google Meet or Teams call and suggests what to change on the deal.
+It reads past emails when you connect your inbox, so your clients start with up to a year of history. It also writes notes after a Zoom, Google Meet or Teams call and suggests what to change on the deal.
 
 If you add contacts one by one today, the Chrome extension will save you time. It saves people from LinkedIn and looks up their work emails.
 
@@ -165,18 +165,17 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Finds customers for you:** Lead lists and outreach are included from $39, so you don't need a separate contact database.
+- **Finds customers for you:** Lead lists and outreach are included in every seat, so you don't need a separate contact database.
 - **History from day one:** Past and new emails are matched to the right person automatically.
-- **Updates you can check:** On Pro, each suggested change comes with the customer's own words.
+- **Updates you can check:** Each suggested change comes with the customer's own words.
 
 **Cons**
 
-- **Call notes cost more:** They start on Pro, with the forecast, at $139 a seat.
 - **No phone dialer or newsletters:** You'd need Close for calling or HubSpot for marketing email.
-- **A bigger jump in price:** Even the first plan is more than twice what you pay now.
+- **A big jump in price:** It's almost four times what you pay now, and there's no cheaper plan for a simple contact list.
 - **Shorter track record:** It's newer than most tools on this list.
 
-Choose Omniscient if you sell to other businesses and need a steady flow of leads. A shop that lives on walk-ins and repeat orders won't use most of it, and should look at Nutshell or Capsule. Four people pay $156 a month on Email or $556 on Pro. To move, export a spreadsheet from Less Annoying CRM and import it.
+Choose Omniscient if you sell to other businesses and need a steady flow of leads. A shop that lives on walk-ins and repeat orders won't use most of it, and should look at Nutshell or Capsule. Four people pay $236 a month. To move, export a spreadsheet from Less Annoying CRM and import it.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=less-annoying-crm-alternatives&start=crm

@@ -60,10 +60,10 @@ Capsule | capsulecrm.com | October | [$90](https://capsulecrm.com/pricing/) | Pl
 Freshsales | freshsales.io | July | [$45](https://www.freshworks.com/crm/pricing/) | Offline work for less
 HubSpot | hubspot.com | December | [$100](https://www.hubspot.com/products/sales) | Offices that already use it
 Salesflare | salesflare.com | October | [$145](https://salesflare.com/pricing) | Selling to companies
-Omniscient | tryomniscient.com | No app | [$195](/pricing/) | Finding people to visit
+Omniscient | tryomniscient.com | No app | [$295](/pricing/) | Finding people to visit
 ```
 
-![Monthly price for five people: Freshsales $45, Nutshell $65, Capsule $90, HubSpot $100, Salesflare $145, Omniscient $195](/assets/blog/best-crm-for-android/five-people.svg)
+![Monthly price for five people: Freshsales $45, Nutshell $65, Capsule $90, HubSpot $100, Salesflare $145, Omniscient $295](/assets/blog/best-crm-for-android/five-people.svg)
 
 Zoho CRM and Bigin aren't in the chart. Five people pay $70 a month on Zoho CRM Standard, or $35 on Bigin Express.
 
@@ -377,17 +377,17 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Finds new customers to visit:** [Lead lists](/product/find-leads/) with work emails are included from the first plan.
+- **Finds new customers to visit:** [Lead lists](/product/find-leads/) with work emails are included in every seat.
 - **Writes the introduction:** It drafts the emails and follow-ups that lead to a meeting.
-- **Prepares you for each visit:** On Pro, you get [a one-page brief](/product/meetings/) before a meeting.
+- **Prepares you for each visit:** You get [a one-page brief](/product/meetings/) before a meeting.
 
 **Cons**
 
 - **No Android app:** Field staff will need another tool for the day itself.
 - **Needs a connection:** It doesn't work offline.
-- **Meeting features are on Pro:** Briefs and notes start at $139 a seat.
+- **The highest price in the chart:** Five people pay $295 a month, about twice the cost of Salesflare, and they'd still need a phone app.
 
-Omniscient fits the person who plans the visits and looks for new business customers. One seat for them is $39 a month, and the rest of the team can keep a phone app from this list. If your calendar is already full, you don't need it.
+Omniscient fits the person who plans the visits and looks for new business customers. One seat for them is $59 a month, and the rest of the team can keep a phone app from this list. If your calendar is already full, you don't need it.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-android&start=crm

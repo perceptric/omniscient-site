@@ -54,7 +54,7 @@ Here are the best CRMs for Granola users. The last column is the cost for five p
 
 ```tools
 Tool | Domain | What happens to the note | Starting price | Five people a month
-Omniscient | tryomniscient.com | It writes its own | [$59/seat/month](/pricing/) | $695 on Pro
+Omniscient | tryomniscient.com | It writes its own | [$59/seat/month](/pricing/) | $295
 Attio | attio.com | Sent by click or from a folder | [$0 for 3 seats](https://attio.com/pricing) | $180
 HubSpot | hubspot.com | Sent by click or from a folder | [$0 for 2 users](https://www.hubspot.com/products/sales) | $100
 Salesforce | salesforce.com | Saved as an event, a note, and a record | [$25/user/month](https://www.salesforce.com/sales/pricing/) | $125
@@ -68,7 +68,7 @@ folk | folk.app | Copied by Zapier | [$24/user/month](https://www.folk.app/prici
 ### 1. Omniscient
 
 - **Best for:** B2B teams whose notes are nearly all from customer calls
-- **Pricing:** Starts at $39 per seat a month billed yearly. Meeting notes are on Pro, at $139
+- **Pricing:** $59 per seat a month billed yearly, with meeting notes included
 
 [Omniscient](/) is an agentic CRM for the whole sale, from finding leads to closing deals. With Granola and a CRM, you move a note from one app to the other. Here, the note is written inside the CRM, from your Google Meet, Zoom or Teams call, and no bot joins the meeting.
 
@@ -114,7 +114,7 @@ Here are Omniscient's main features:
 **Cons**
 
 - **No Granola connection:** Notes you've already taken in Granola won't sync across.
-- **Meeting notes need Pro:** At $695 a month for five, it costs more than most of these CRMs with Granola added.
+- **No cheaper plan:** At $295 a month for five, it costs more than most of these CRMs with Granola added.
 - **Only for sales conversations:** It doesn't replace Granola for internal meetings.
 - **Newer product:** It has a shorter track record than HubSpot or Salesforce.
 
@@ -418,11 +418,11 @@ folk is a good fit if your business depends on staying in touch. Five people on 
 
 Your budget has to cover both the CRM and Granola. Five people on Granola Business cost $70 a month (5 × $14). Here's the total with each CRM:
 
-![Monthly cost for five people with the CRM and Granola Business: Clarify $110, HubSpot $170, Salesforce $195, Attio $250, folk $310, and Omniscient $695 with its own notes](/assets/blog/best-crm-for-granola/with-granola.svg)
+![Monthly cost for five people with the CRM and Granola Business: Clarify $110, HubSpot $170, Salesforce $195, Attio $250, Omniscient $295 with its own notes, and folk $310](/assets/blog/best-crm-for-granola/with-granola.svg)
 
 Zoho CRM on Standard would be $140, made up of $70 for the CRM and $70 for Granola.
 
-Omniscient is the most expensive option in the chart. A Pro seat also includes 1,500 verified contacts a month and the email outreach to reach them. If you don't need new leads, one of the others will cost you less.
+Omniscient is near the top of the chart, a little below folk. Each seat also includes 500 verified contacts a month and the email outreach to reach them. If you don't need new leads, Attio, Salesforce, HubSpot or Clarify with Granola will cost you less.
 
 You may not need five Granola seats, either. If only three people talk to clients, start with three and add more when someone asks for it.
 

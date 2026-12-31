@@ -116,6 +116,7 @@ Here are Omniscient's main features:
 **Cons**
 
 - **Partial LinkedIn inbox:** It brings in replies and doesn't copy your whole message history.
+- **A higher starting price:** At $59 a seat, only HubSpot costs more on this list, and there's no cheaper plan for saving contacts alone.
 - **Extra LinkedIn accounts cost more:** Each one beyond the account in your seat is $25 a month.
 - **Manual extension install:** It isn't in the Chrome Web Store yet, so adding it takes a few extra steps.
 

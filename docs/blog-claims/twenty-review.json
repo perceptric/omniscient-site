@@ -70,27 +70,21 @@
     },
     {
       "id": "omni",
-      "claim": "Omniscient from $39 a seat, 14-day trial, custom records on every plan, find leads, outreach, deal suggestions with quotes",
+      "claim": "One Omniscient plan at $59 a seat a month billed yearly, 14-day trial; custom records, find leads, outreach, and deal suggestions with quotes are included",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026, and docs/omniscient-description.md"
     },
     {
       "id": "four",
-      "claim": "$39 is about four times $9",
+      "claim": "$59 is more than six times $9, and eight Omniscient seats cost $472 a month against $72 for Twenty Pro",
       "status": "math",
-      "evidence": "39/9=4.3"
+      "evidence": "59 / 9 = 6.6; 8 x $59 = $472; 8 x $9 = $72. Seat price from https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "example",
       "claim": "A crane hire company with eight office people and thirty contractors; a check in the third week of the trial",
       "status": "example",
       "evidence": "Sample business"
-    },
-    {
-      "id": "omniscient-new-plans",
-      "claim": "Omniscient plans: $139: Pro, billed yearly",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
     },
     {
       "id": "ai",

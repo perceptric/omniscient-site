@@ -300,7 +300,7 @@ Choose Kommo if most of your customers write to you on WhatsApp or Instagram. A 
 ### 8. Omniscient
 
 - **Best for:** B2B sales follow-up, from the first email to the signed deal
-- **Pricing:** [From $39 per seat a month](/pricing/), billed yearly. Deal updates from emails and calls are on Pro, at $139
+- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with workflows and deal updates included
 
 [Omniscient](/) is an agentic CRM for B2B sales, so its workflows are about finding, contacting and following up with customers. You tell Otto, its AI agent, what you'd like to happen, and it builds the workflow from your description. You can also edit the steps yourself.
 
@@ -308,7 +308,7 @@ A workflow can begin with a stage change, a new record, a booked meeting, an ema
 
 ![A workflow in Omniscient](/assets/blog/product/workflow.webp "A workflow with a trigger, a wait, a check and the next step")
 
-On Pro, Otto also reads what customers say. If a buyer writes "We've got the go-ahead", Otto suggests the new deal stage and the next step, along with the sentence it came from.
+Otto also reads what customers say. If a buyer writes "We've got the go-ahead", Otto suggests the new deal stage and the next step, along with the sentence it came from.
 
 You can start a workflow from LinkedIn too. The Chrome extension saves a person and adds them to one from the same page:
 
@@ -341,23 +341,23 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Pros**
 
 - **Workflows from a description:** [Tell Otto what should happen](/product/workflows/) and it sets up the steps, which saves learning a builder first.
-- **Reacts to conversations:** On Pro, deal updates come from emails and calls, so a deal can move forward even if nobody edits the board.
+- **Reacts to conversations:** Deal updates come from emails and calls, so a deal can move forward even if nobody edits the board.
 - **Works with your other tools:** It [connects to about 100 apps](/product/mcp/), including Slack and Notion.
 
 **Cons**
 
 - **Sales work only:** It has no use for holiday requests, purchasing or other internal processes.
 - **No project board:** Once a deal is won, you'd manage the delivery in a tool such as monday or Notion.
-- **No free plan:** You get a 14-day trial of Pro, with 300 verified contacts and no card, and then you'll need a paid seat.
+- **AI steps use credits:** Each one in a workflow takes 10 of the 1,000 AI credits that come with a seat each month. Extra credits are 1 cent each.
+- **No free plan:** You get a 14-day trial with 300 verified contacts and no card, and then you'll need a paid seat.
 
-**Pricing (per seat, billed yearly):**
+**Pricing (per seat, with every feature):**
 
-- Email: $39/month, with 750 verified contacts
-- Multichannel: $79/month, with 1,000 contacts and LinkedIn steps
-- Pro: $139/month, with 1,500 contacts and call notes
-- Enterprise: custom price
+- Billed yearly: $59/month
+- Billed monthly: $71/month
+- Included each month: 500 verified contacts, 1,000 AI credits and one LinkedIn account
 
-Choose Omniscient if your workflows are about winning business customers and you'd like the leads, the emails and the deals in one place. A team of 5 pays $195 a month on Email or $695 on Pro. For general office workflows, pick one of the first five tools here.
+Choose Omniscient if your workflows are about winning business customers and you'd like the leads, the emails and the deals in one place. A team of 5 pays $295 a month, which is more than Kommo Advanced and less than HubSpot Professional. For general office workflows, pick one of the first five tools here.
 
 ## The 8 tools compared
 
@@ -370,7 +370,7 @@ n8n | n8n.io | App connector | $0, on your server | Technical teams
 Slack | slack.com | App connector | $0, or $7.25 with workflows | Small requests
 HubSpot | hubspot.com | Customer follow-up | $90 to $100 with workflows | Website leads
 Kommo | kommo.com | Customer follow-up | $25, or $35 with bots | Chat sales
-Omniscient | tryomniscient.com | Customer follow-up | $39, or $139 with deal updates | B2B sales
+Omniscient | tryomniscient.com | Customer follow-up | $59, with deal updates | B2B sales
 ```
 
 ## How to plan your first workflow

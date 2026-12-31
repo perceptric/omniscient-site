@@ -55,14 +55,14 @@ Tool | Domain | DMs and comments | Ad forms | Three people a month | Best for
 Kommo | kommo.com | Both | Meta, TikTok, LinkedIn | [$75](https://www.kommo.com/pricing/) | Selling in DMs
 HubSpot | hubspot.com | With its marketing plan | Facebook | [$60](https://www.hubspot.com/products/sales) | Seeing which posts sell
 HighLevel | gohighlevel.com | Both | Facebook, Instagram | [$97](https://www.gohighlevel.com/pricing) | Local businesses
-Omniscient | tryomniscient.com | No | Facebook, Instagram | [$117](/pricing/) | Finding business buyers
+Omniscient | tryomniscient.com | No | Facebook, Instagram | [$177](/pricing/) | Finding business buyers
 Zoho CRM | zoho.com | Facebook and X | With its free add-on | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Ads on a small budget
 respond.io | respond.io | DMs | Meta and TikTok ads | [$79](https://respond.io/pricing) | Answering as a team
 folk | folk.app | Not listed | Through Zapier | [$72](https://www.folk.app/pricing) | Working with creators
 Pipedrive | pipedrive.com | Not listed | Facebook, Instagram | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Slow, bigger sales
 ```
 
-![Monthly price for a workshop of three: HubSpot $60, folk $72, Kommo $75, respond.io $79, HighLevel $97, Omniscient $117](/assets/blog/best-crm-for-social-media/three-people.svg)
+![Monthly price for a workshop of three: HubSpot $60, folk $72, Kommo $75, respond.io $79, HighLevel $97, Omniscient $177](/assets/blog/best-crm-for-social-media/three-people.svg)
 
 Zoho CRM isn't in the chart. It's free for three people, or $42 a month on Standard.
 
@@ -230,9 +230,10 @@ Here are Omniscient's main features:
 
 - **No social inbox:** You can't read or answer Instagram DMs and comments.
 - **No publishing:** You'll need another tool to plan and schedule posts.
+- **The highest price in the chart above:** Three seats cost $177 a month, and there's no cheaper plan for a small shop.
 - **Business sales only:** It won't help you sell one-off orders to individual consumers.
 
-Omniscient is a good choice if you want orders from bars, hotels and shops. Three people pay $117 a month on Email. If your customers are individuals who message you, choose Kommo. Some teams could use both, with Kommo for messages and one $39 seat here for larger accounts.
+Omniscient is a good choice if you want orders from bars, hotels and shops. Three people pay $177 a month. If your customers are individuals who message you, choose Kommo. Some teams could use both, with Kommo for messages and one $59 seat here for larger accounts.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-social-media&start=crm

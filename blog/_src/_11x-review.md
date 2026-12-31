@@ -174,7 +174,7 @@ A small team that needs more buyers | [= Omniscient] | Lead lists, outreach and 
 
 ![A list of buyers found from one sentence in Omniscient](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from a one-sentence description")
 
-Plans start at $39 per seat a month billed yearly, with 750 verified contacts a month and a 14-day free trial. Because it's also the CRM, replies and deals are kept in the same place.
+It costs $59 per seat a month billed yearly, with every feature and 500 verified contacts a month, and there's a 14-day free trial. Because it's also the CRM, replies and deals are kept in the same place.
 
 It doesn't make or answer phone calls, and it doesn't manage a set of separate sending domains for you. If you need either one, 11x is the better choice.
 

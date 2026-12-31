@@ -62,7 +62,7 @@ Clay | clay.com | Finding companies | [$0](https://www.clay.com/pricing) | Very 
 Fireflies | fireflies.ai | Calls | [$0](https://fireflies.ai/pricing) | Expert and management calls
 ChatGPT | chatgpt.com | Learning | [$0](https://chatgpt.com/pricing) | Getting to know an industry
 Zapier | zapier.com | Reporting | [$0](https://zapier.com/pricing) | Collecting portfolio numbers
-Omniscient | tryomniscient.com | Finding and following up | [$39 per seat a month](/pricing/) | Writing to owners directly
+Omniscient | tryomniscient.com | Finding and following up | [$59 per seat a month](/pricing/) | Writing to owners directly
 ```
 
 ### 1. Affinity
@@ -323,7 +323,7 @@ Zapier is a low-cost way to remove a monthly chore, starting at $19.99 for the f
 
 You describe who you're looking for, such as "owners of playground equipment makers in the Midwest", and get people with verified work emails. You can narrow the list by industry, location, company size and revenue. Otto, its built-in agent, helps you write to them, and the emails go out from your own mailbox.
 
-The record matters most over the long run. If an owner replies that she won't sell for at least two years, that email stays with her details. On Pro, facts from calls are saved with the person's own words next to them:
+The record matters most over the long run. If an owner replies that she won't sell for at least two years, that email stays with her details. Facts from calls are saved with the person's own words next to them:
 
 ![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact comes with what the person actually said")
 
@@ -357,12 +357,12 @@ Here are Omniscient's main features:
 
 - **Search and outreach together:** It [finds companies and writes to them](/product/prospecting/) from one place.
 - **A lasting record:** It [keeps every conversation](/product/omniscience/) with an owner, whoever had it.
-- **Lower price than a private equity CRM:** Five people pay $195 a month on Email, billed yearly.
+- **Lower price than a private equity CRM:** Five people pay $295 a month, billed yearly. That's $3,540 a year, compared with at least $10,000 for Affinity.
 
 **Cons**
 
 - **Made for sales:** There's no investor reporting and no data room.
-- **AI notes and answers need Pro:** Call notes and Ask Otto cost $139 a seat a month, billed yearly.
+- **Every person needs a paid seat:** If you only want to search for companies, the whole firm can share Clay's Flex plan for $50 a month.
 - **No relationship scores:** It doesn't rate who on your team knows whom, as Affinity does.
 - **Shorter track record:** It's a newer product, so use the 14-day trial to check that it fits your process.
 
@@ -412,7 +412,7 @@ These are the costs for five people on the lowest plan that suits each job:
 | Claude | Team | $100 a month, billed yearly |
 | Clay | Flex | $50 a month |
 | Fireflies | Business | $95 a month, billed yearly |
-| Omniscient | Email | $195 a month, billed yearly |
+| Omniscient | One plan | $295 a month, billed yearly |
 
 ## Which AI tool is best for private equity?
 

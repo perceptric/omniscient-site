@@ -4,9 +4,9 @@
   "claims": [
     {
       "id": "omniscient",
-      "claim": "From $39 per seat a month billed yearly with lead lists and email outreach; questions about deals, briefs, call notes and deal updates from Pro at $139; five Pro seats $695 a month; 14-day trial; answers with quote and date; transcripts from Zoom, Google Meet and Teams with no bot; no dialer",
+      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents. Extra contacts are 4 cents, extra AI credits 1 cent, extra LinkedIn accounts $25 a month each. Outreach emails and mailboxes are unlimited. A quick question to Otto takes 1 AI credit, an AI step in a workflow 10, a deep answer 20; call notes and meeting briefs take none. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan and no phone dialer. Lead lists, outreach, questions about deals, briefs, call notes and deal updates are all included; answers come with quote and date; transcripts from Zoom, Google Meet and Teams with no bot",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/, https://tryomniscient.com/product/ask-ai/, https://tryomniscient.com/product/meetings/, docs/omniscient-description.md"
+      "evidence": "https://tryomniscient.com/product/ask-ai/, https://tryomniscient.com/product/meetings/, docs/omniscient-description.md and https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "hubspot",
@@ -73,6 +73,12 @@
       "claim": "Claude is a general AI assistant",
       "status": "supported",
       "evidence": "https://claude.com/product/overview (read December 31, 2026)"
+    },
+    {
+      "id": "omniscient-totals",
+      "claim": "Five people: 5 x $59 = $295",
+      "status": "math",
+      "evidence": "seats x $59; https://tryomniscient.com/pricing/, read December 31, 2026"
     }
   ]
 }

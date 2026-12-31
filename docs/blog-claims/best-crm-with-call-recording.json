@@ -46,9 +46,9 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts a seat a month; Multichannel $79 or $95 with 1,000 contacts and one LinkedIn account; Pro $139 or $167 with 1,500 contacts; Enterprise custom price. Extra contacts $0.04, or $0.03 on Pro; a mobile number uses 10. 14-day trial of Pro with 300 verified contacts, no card. No free teammate seats. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Email, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. Five seats: 5 x 39 = $195, 5 x 139 = $695. No phone dialer, no Free plan",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each; unlimited outreach emails and mailboxes; contacts and credits shared by the team, unused ones stay; about 100 apps; MCP, API, call notes, meeting briefs, deal updates, forecast and website visitors included; 14-day trial of everything with 300 verified contacts and 1,000 AI credits, no card; no free plan; no phone dialer; no call recorder; no bulk newsletters",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "clo",
@@ -100,13 +100,13 @@
     },
     {
       "id": "own",
-      "claim": "Notetakers and uploads from Pro; facts with quotes; no recorder",
+      "claim": "Reads transcripts from Zoom, Meet, Teams and notetakers, and takes uploaded recordings; facts with quotes; no recorder; included in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/meetings/"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026, and https://tryomniscient.com/product/meetings/"
     },
     {
       "id": "five",
-      "claim": "5 x $35 = $175, and $175 + $50 = $225; $100 + 4 x $79 = $416; 5 x $24 = $120; 5 x $13 + 5 x $30 = $215; 5 x $19 = $95; 5 x $139 = $695; 5 x 10 = 50 hours; 1,000 credits / 30 = 33 summaries; 5 people x 2 meetings x 4 weeks = 40 meetings",
+      "claim": "5 x $35 = $175, and $175 + $50 = $225; $100 + 4 x $79 = $416; 5 x $24 = $120; 5 x $13 + 5 x $30 = $215; 5 x $19 = $95; 5 x $59 = $295; 5 x 10 = 50 hours; 1,000 credits / 30 = 33 summaries; 5 people x 2 meetings x 4 weeks = 40 meetings",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
@@ -118,9 +118,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: everything in the list is in the one plan, with 500 verified contacts a month, 2 lead-finding agents and 1 LinkedIn account per seat; about 100 apps",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -217,6 +217,12 @@
       "claim": "Zoho CRM Professional is $23 a user a month billed yearly ($35 monthly); 5 x $23 = $115",
       "status": "supported",
       "evidence": "docs/blog-prices.md (read in a browser December 2026)"
+    },
+    {
+      "id": "omniscient-sums",
+      "claim": "Five people on Omniscient: 5 x 59 = $295, above Close at $225 and below Attio at $416",
+      "status": "math",
+      "evidence": "Multiplication and sums. Omniscient prices from https://tryomniscient.com/pricing/, read December 31, 2026"
     }
   ]
 }

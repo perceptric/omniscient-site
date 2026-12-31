@@ -29,9 +29,9 @@
     },
     {
       "id": "omniscient-price",
-      "claim": "Call notes and asking about customers on Pro, $139 per seat a month billed yearly, which includes lead finding and email outreach; reads transcripts with no bot in the call; no rep scorecards or coaching view",
+      "claim": "One Omniscient plan at $59 per seat a month billed yearly, which includes call notes, asking about customers, the CRM, lead finding and email outreach; reads transcripts with no bot in the call; no rep scorecards or coaching view",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ (read December 29, 2026) and .claude/skills/omniscient-positioning/SKILL.md"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026, docs/blog-prices.md and docs/omniscient-description.md"
     },
     {
       "id": "gong",

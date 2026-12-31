@@ -50,7 +50,7 @@ Here are the best CRMs to use with Lusha:
 ```tools
 Tool | Domain | Lusha connection | Two people a month | Best for
 HubSpot | hubspot.com | Direct | [$0](https://www.hubspot.com/products/sales) | Buying signals on the contact
-Omniscient | tryomniscient.com | Finds people itself | [$78](/pricing/) | Leads, email and CRM in one
+Omniscient | tryomniscient.com | Finds people itself | [$118](/pricing/) | Leads, email and CRM in one
 Pipedrive | pipedrive.com | Direct, can update old records | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Refreshing old deals
 Salesforce | salesforce.com | Direct, updates in bulk | [$50](https://www.salesforce.com/sales/pricing/) | Large databases
 Zoho CRM | zoho.com | Direct, fills in new leads | [$0, or $28 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Website leads
@@ -113,7 +113,7 @@ There's a browser extension too, similar to Lusha's. When you save someone from 
 
 ![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "A contact saved from LinkedIn, with the details filled in")
 
-Whether it can replace Lusha depends on how you sell. For email, it may: two seats on the Email plan are $78 a month and include 1,500 verified contacts between them. For phone sales, Lusha is the better source. A mobile number uses 10 of your Omniscient contacts, and there's no dialer. An existing Lusha list can be imported as a file, though there's no direct connection.
+Whether it can replace Lusha depends on how you sell. For email, it may: two seats are $118 a month and include 1,000 verified contacts between them. For phone sales, Lusha is the better source. A mobile number uses 10 of your Omniscient contacts, and there's no dialer. An existing Lusha list can be imported as a file, though there's no direct connection.
 
 Here are Omniscient's main features:
 
@@ -138,7 +138,7 @@ Here are Omniscient's main features:
 **Pros**
 
 - **One tool for three jobs:** Finding people, emailing them and tracking the deal happen in the same place.
-- **Contacts included in the seat:** The first plan includes 750 verified contacts per seat each month.
+- **Contacts included in the seat:** You get 500 verified contacts per seat each month, and extra ones are 4 cents each.
 - **Unverified emails aren't charged:** If an address can't be verified, it doesn't count against your contacts.
 - **A reason for each match:** You can see why someone is on the list before you write to them.
 
@@ -147,9 +147,9 @@ Here are Omniscient's main features:
 - **No phone dialer:** You'd need another tool to make calls.
 - **No Lusha connection:** Contacts you've already bought have to come in as a file.
 - **Mobile numbers use more contacts:** At 10 contacts each, a call list would use up your allowance quickly.
-- **Meeting features cost more:** Call notes and meeting briefs need Pro, at $139 a seat.
+- **A higher price than a simple CRM:** Two people pay $118 a month, compared with $58 on Salesflare Growth or $36 on Capsule Starter. There's no cheaper plan if you'd rather keep finding people in Lusha.
 
-Omniscient is a good fit if you mostly start conversations by email. If your sales depend on phone calls, Lusha with Close is a stronger combination.
+Omniscient is a good fit if you mostly start conversations by email and want its contacts to take the place of a separate database. If your sales depend on phone calls, Lusha with Close is a stronger combination.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-lusha&start=crm

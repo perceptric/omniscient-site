@@ -265,11 +265,11 @@ The last three are for companies that sell to other businesses. They aren't buil
 ### 7. Omniscient
 
 - **Best for:** B2B teams that want agents to handle sales from the first lead to the closed deal
-- **Pricing:** Email is $39 a seat a month, with one prospecting agent and 750 verified contacts per seat. Pro is $139, with two agents. Both are billed yearly, and the trial is 14 days
+- **Pricing:** $59 a seat a month, billed yearly. Each seat has two prospecting agents, plus 500 verified contacts and 1,000 AI credits a month. The trial is 14 days
 
 [Omniscient](/) is an agentic CRM for B2B teams, which means AI agents do part of the sales work inside it. You describe a customer, such as "tour operators in Spain that run group trips", and a prospecting agent finds matching people, writes the emails and adds them to a workflow. When replies come in, they're sorted by interest.
 
-On Pro, Otto, its built-in agent, also keeps deals up to date. It reads your emails and call notes, suggests changes, and shows the sentence each one came from. If a buyer says they'd like to start after Easter, you'll see a suggested close date with that quote:
+Otto, its built-in agent, also keeps deals up to date. It reads your emails and call notes, suggests changes, and shows the sentence each one came from. If a buyer says they'd like to start after Easter, you'll see a suggested close date with that quote:
 
 ![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
@@ -306,11 +306,11 @@ Here are Omniscient's main features:
 **Cons**
 
 - **No customer support agent:** It won't answer questions on your website.
-- **Deal updates need Pro:** Call notes and suggested changes cost $100 more per seat than Email.
+- **Heavy use can cost extra:** Quick questions to Otto take 1 AI credit and deep answers take 20. Past the 1,000 in each seat, credits are 1 cent each.
 - **No phone dialer:** Teams that sell by phone will need another tool.
 - **Shorter track record:** It's much newer than Salesforce, HubSpot or Zoho.
 
-Omniscient suits a B2B team that wants Agentforce-style help with sales and doesn't have Salesforce. Five people pay $195 a month on Email or $695 on Pro. For support questions, choose from the first group.
+Omniscient suits a B2B team that wants Agentforce-style help with sales and doesn't have Salesforce. Five people pay $295 a month. For support questions, choose from the first group.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=agentforce-alternatives&start=crm

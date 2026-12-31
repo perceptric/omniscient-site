@@ -10,9 +10,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Omniscient: Email $39 (750 verified contacts a month), Multichannel $79 (1,000 and 1 LinkedIn account), Pro $139 (1,500 and 1 LinkedIn account) a seat a month billed yearly ($47, $95, $167 monthly), Enterprise custom; extra contacts from $0.03, LinkedIn $25 an account; 14-day trial of Pro with 300 verified contacts, no card. No free seats. Pipeline board, email outreach, custom objects, workflows and MCP on every plan; opens and clicks from Multichannel; call notes, deal updates, meeting briefs, forecast and Ask Otto on Pro; roles, SSO and audit logs on Enterprise",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat adds 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents; the team shares contacts and credits. Extra contacts $0.04 (4 cents) each, extra AI credits $0.01 (1 cent) each, extra LinkedIn accounts $25 a month each; a mobile number uses 10 contacts. Unlimited outreach emails and mailboxes. Included: lead lists, outreach, LinkedIn automation, opens and clicks, workflows, email sync, pipeline, custom objects, MCP and API, website forms, about 100 apps, call notes from Google Meet, Zoom and Teams with no bot in the call, Fireflies, Fathom, Otter, tl;dv and Read.ai, uploaded recordings, briefs, follow-up drafts, deal updates, forecast, Ask Otto, skills, roles, single sign-on and audit logs. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No Free plan, no phone dialer",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and the product pages"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "pipedrive",
@@ -87,16 +87,10 @@
       "evidence": "Sample team for the math"
     },
     {
-      "id": "omniscient-new-sums",
-      "claim": "Omniscient sums on the new plans: 5 x $139 = $695",
-      "status": "math",
-      "evidence": "5 x $139 = $695. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
-    },
-    {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: 500 verified contacts a month and 2 AI agents per seat, 4 cents for each extra contact; about 100 apps; LinkedIn automation with 1 account per seat; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors, all in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -118,9 +112,9 @@
     },
     {
       "id": "math",
-      "claim": "Five seats: monday Pro $140 a month, $1,680 a year; Freshsales Growth $45 and Pro $195; Omniscient Email $195; Nutshell Pro $210; Salesflare Growth $145 and Pro $245; Attio Plus $180 and Pro $416; Capsule Growth $180; HubSpot Professional $450; Twenty Pro $45; Zoho Standard $70, half of $140; two users of Less Annoying CRM $30; Freshsales $12 - $9 = $3 and $39 - $9 = $30; Salesflare $49 - $29 = $20",
+      "claim": "Five seats: monday Pro $140 a month, $1,680 a year; Freshsales Growth $45 and Pro $195; Omniscient $295, more than twice monday Pro ($295 / $140 = 2.1); Nutshell Pro $210; Salesflare Growth $145 and Pro $245; Attio Plus $180 and Pro $416; Capsule Growth $180; HubSpot Professional $450; Twenty Pro $45; Zoho Standard $70, half of $140; two users of Less Annoying CRM $30; Freshsales $12 - $9 = $3 and $39 - $9 = $30; Salesflare $49 - $29 = $20",
       "status": "math",
-      "evidence": "5x28=140, x12=1,680; 5x9; 5x39; 5x42; 5x29; 5x49; 40+4x35=180; 100+4x79=416; 5x36; 5x90=450; 5x9=45; 5x14=70; 2x15=30"
+      "evidence": "5x28=140, x12=1,680; 5x9; 5x39; 5x42; 5x29; 5x49; 40+4x35=180; 100+4x79=416; 5x36; 5x90=450; 5x9=45; 5x14=70; 2x15=30; Omniscient's price from https://tryomniscient.com/pricing/, read December 31, 2026"
     }
   ]
 }

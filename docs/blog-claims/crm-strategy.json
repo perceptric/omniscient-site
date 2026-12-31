@@ -29,13 +29,13 @@
     },
     {
       "id": "omni-price",
-      "claim": "From $39 per seat a month billed yearly; call notes and meeting briefs on Pro at $139; no bulk marketing email or phone dialer",
+      "claim": "One plan, $59 per seat a month billed yearly, call notes and meeting briefs included; no cheaper plan; no bulk marketing email or phone dialer",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ (read December 29, 2026) and .claude/skills/omniscient-positioning/SKILL.md"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026, and docs/omniscient-description.md"
     },
     {
       "id": "omni-total",
-      "claim": "7 x $39 = $273 a month",
+      "claim": "7 x $59 = $413 a month",
       "status": "math",
       "evidence": "Multiplication"
     }

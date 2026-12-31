@@ -52,9 +52,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "MCP on every plan, read only or read and write, owner or admin approves; five tools: search, get_record, list_records, update_record, add_note; Email plan from $39 a seat a month billed yearly; no Free plan; 14-day trial; call write-ups and suggestions from Zoom, Meet and Teams on Pro",
+      "claim": "MCP included, read only or read and write, owner or admin approves; five tools: search, get_record, list_records, update_record, add_note; one plan at $59 a seat a month billed yearly with every feature, including call write-ups and suggestions from Zoom, Meet and Teams; 1,000 AI credits a seat a month, extra ones 1 cent each; no Free plan; 14-day trial",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/product/mcp/ and https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/product/mcp/ and https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "example",
@@ -63,16 +63,10 @@
       "evidence": "Sample situation for the prompts"
     },
     {
-      "id": "omniscient-new-plans",
-      "claim": "Omniscient plans: $139: Pro, billed yearly",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
-    },
-    {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: 500 verified contacts a month and 2 AI agents per seat, 4 cents for each extra contact; about 100 apps; LinkedIn automation with 1 account per seat; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors, all in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",

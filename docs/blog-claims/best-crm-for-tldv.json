@@ -52,9 +52,9 @@
     },
     {
       "id": "omni-tldv",
-      "claim": "Pro works with notetakers including tl;dv; every person needs a seat",
+      "claim": "Works with notetakers including tl;dv, in the one plan; every person needs a seat",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "zap",
@@ -70,9 +70,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: everything in the list is in the one plan, with 500 verified contacts a month, 2 lead-finding agents and 1 LinkedIn account per seat; about 100 apps",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -82,9 +82,9 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Email $39 a seat a month billed yearly, Multichannel $79, Pro $139 with 1,500 verified contacts; Enterprise custom. 14-day trial of Pro, no card, no Free plan and no free seats. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes notes from Google Meet, Zoom and Teams with no bot in the call, suggests deal changes and answers questions about any customer",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents; extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each; unlimited outreach emails and mailboxes; 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card; no free plan; no free seats. Works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes notes from Google Meet, Zoom and Teams with no bot in the call, suggests deal changes and answers questions about any customer",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing, docs/omniscient-description.md and .claude/skills/omniscient-positioning/SKILL.md (read December 30, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026; docs/omniscient-description.md"
     },
     {
       "id": "tldv-plans",
@@ -181,6 +181,12 @@
       "claim": "Zoho CRM paid plans, a user a month billed yearly: Standard $14, Professional $23, Enterprise $40; free for three users",
       "status": "supported",
       "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
+    },
+    {
+      "id": "omniscient-sums",
+      "claim": "Omniscient: 7 x $59 = $413 a month for seven people, second-highest in the chart after Salesforce at $700; 4 x $59 = $236 for four",
+      "status": "math",
+      "evidence": "7 x 59 = 413; 4 x 59 = 236. https://tryomniscient.com/pricing/, read December 31, 2026"
     }
   ]
 }

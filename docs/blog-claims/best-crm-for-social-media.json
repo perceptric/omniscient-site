@@ -22,9 +22,9 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts a month; Multichannel $79 or $95 with 1,000 and LinkedIn sending from your own account; Pro $139 or $167 with 1,500; Enterprise custom price. Extra contacts $0.04 each, $0.03 on Pro. LinkedIn on Email $25 a month per account. 14-day trial of Pro with 300 verified contacts, no card. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Email, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. No free seats. Five seats: 5 x 39 = $195, 5 x 79 = $395, 5 x 139 = $695. No phone dialer, no Free plan",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly. Each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents. Extra contacts $0.04 each, extra AI credits $0.01 each, extra LinkedIn accounts $25 a month each; a mobile number takes 10 contacts. Contacts and credits are shared by the team and unused ones stay. Unlimited outreach emails and mailboxes. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan, no cheaper plan, no free seats, no phone dialer. About 100 apps, including Slack, Stripe, Notion, Zendesk and QuickBooks; website forms. Works with Fireflies, Fathom, Otter, tl;dv and Read.ai, and writes notes from Google Meet, Zoom and Teams with no bot in the call",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "zoho-plans",
@@ -88,7 +88,7 @@
     },
     {
       "id": "three",
-      "claim": "3 x $25 = $75; 3 x $150 = $450 for six months on Kommo Base; 3 x $20 = $60; 3 x $39 = $117; 3 x $24 = $72; 3 x $48 = $144; 3 x $14 = $42; HighLevel and respond.io are one price",
+      "claim": "3 x $25 = $75; 3 x $150 = $450 for six months on Kommo Base; 3 x $20 = $60; 3 x $59 = $177 (Omniscient); 3 x $24 = $72; 3 x $48 = $144; 3 x $14 = $42; HighLevel and respond.io are one price",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
@@ -100,9 +100,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: everything in the list is in the one plan, including call notes, briefs, Ask Otto, deal updates, forecast, deal reviews, website visitors, MCP and API, with 500 verified contacts a month, 2 lead-finding agents and 1 LinkedIn account per seat; about 100 apps",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",

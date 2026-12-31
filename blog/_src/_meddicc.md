@@ -192,7 +192,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 
-All of these come with its one plan, at $59 a seat a month billed yearly. Omniscient is a newer product with a shorter track record, so a large sales organization that needs a long-established platform should compare other options as well.
+All of these come with its one plan, at $59 a seat a month billed yearly. There's no cheaper plan if you only want a few of them. Omniscient is also a newer product with a shorter track record, so a large sales organization that needs a long-established platform should compare other options as well.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=meddicc&start=crm

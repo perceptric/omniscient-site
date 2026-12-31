@@ -56,7 +56,7 @@ Salesforce | salesforce.com | Sidebar, edits, and rules | [$300](https://www.sal
 Copper | copper.com | Sequences and logging, by Zapier | [$177](https://www.copper.com/pricing) | Google Workspace
 Pipedrive | pipedrive.com | Sequences and logging, by Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Watching deals
 Attio | attio.com | Deal changes start sequences | [$0](https://attio.com/pricing) | Startups
-Omniscient | tryomniscient.com | Does both jobs itself | [$117](/pricing/) | One tool for both
+Omniscient | tryomniscient.com | Does both jobs itself | [$177](/pricing/) | One tool for both
 monday CRM | monday.com | Sequences and logging, by Zapier | [$36](https://mondaycrm.ai/pricing) | Projects
 Insightly | insightly.com | Sequences and logging, by Zapier | [$87](https://www.insightly.com/pricing/) | Service companies
 ```
@@ -253,13 +253,13 @@ Attio is the best free choice for a team of three, particularly if you like to a
 ### 6. Omniscient
 
 - **Best for:** B2B teams that want sequences and a CRM in one tool
-- **Pricing:** Starts at $39 per seat a month, billed yearly. Opens and clicks start on Multichannel, at $79
+- **Pricing:** $59 per seat a month, billed yearly, with every feature. Opens and clicks are included
 
 [Omniscient](/) is an agentic CRM that combines customer records, email sequences and your inbox. You connect Gmail or Outlook, and each email is placed with the right company, so there's nothing to log:
 
 ![Emails in Omniscient, each next to the company it belongs to](/assets/blog/product/emails-list.webp "Every email is filed with its company")
 
-Otto, its AI agent, can write replies for you. On Pro, it also drafts a follow-up in your tone right after a call. If you're away, a colleague can read the full history and carry on the conversation.
+Otto, its AI agent, can write replies for you. It also drafts a follow-up in your tone right after a call. If you're away, a colleague can read the full history and carry on the conversation.
 
 The Chrome extension puts your team's templates inside Gmail while you write:
 
@@ -291,17 +291,17 @@ Here are Omniscient's main features:
 
 - **Nothing to connect:** [Sequences](/product/outreach/) and deals share the same records from the start.
 - **Supports Gmail and Outlook:** Teams that use both can work in one system.
-- **Finds leads as well:** Each seat on Email includes 750 verified contacts a month.
-- **Call notes on Pro:** [Meetings are written up](/product/meetings/) with suggested changes to the deal.
+- **Finds leads as well:** Each seat includes 500 verified contacts a month.
+- **Call notes in every seat:** [Meetings are written up](/product/meetings/) with suggested changes to the deal.
 
 **Cons**
 
 - **No interactive emails:** You can't add polls or buttons.
-- **Tracking costs more:** Opens and clicks start on Multichannel, at $237 a month for three.
+- **Costs more than Mixmax with a low-cost CRM:** Three people pay $177 a month, compared with $147 for Mixmax and HubSpot Starter, or $87 for Mixmax and Attio's free plan.
 - **Less work inside Gmail:** You'll switch to Omniscient for campaigns and pipeline.
 - **No free plan:** There's a 14-day trial, then a paid seat for each person.
 
-Omniscient makes sense if you'd like to replace two bills with one, at $117 a month for three on Email. If your team values how Mixmax works inside Gmail, keep it and add HubSpot.
+Omniscient makes sense if you'd like one tool in place of two, and you'd also use its lead finding and call notes. At $177 a month for three, it costs less than Mixmax with Copper Professional, at $264, and more than Mixmax with HubSpot Starter. If your team values how Mixmax works inside Gmail, keep it and add HubSpot.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-mixmax&start=crm
@@ -385,7 +385,7 @@ Mixmax's price depends on how many people you add to sequences each month. It's 
 
 This is the total for three people who each write to about 100 new people a month:
 
-![Mixmax and the CRM for three people: Attio $87, Omniscient alone $117, monday CRM $123, HubSpot $147, Copper $264, Salesforce $387](/assets/blog/best-crm-for-mixmax/with-mixmax.svg)
+![Mixmax and the CRM for three people: Attio $87, monday CRM $123, HubSpot $147, Omniscient alone $177, Copper $264, Salesforce $387](/assets/blog/best-crm-for-mixmax/with-mixmax.svg)
 
 Insightly on Plus would bring the total to $174. Pipedrive isn't in the chart, so check its site for the price.
 

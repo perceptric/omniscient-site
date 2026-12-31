@@ -58,9 +58,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Email $39 a seat a month billed yearly; 5 x $39 = $195; one WhatsApp Business number; no Instagram or TikTok messages; no chatbot",
+      "claim": "One plan with every feature at $59 a seat a month billed yearly or $71 billed monthly; 5 x $59 = $295; one WhatsApp Business number; no Instagram or TikTok messages; no chatbot",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/whatsapp/"
+      "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/whatsapp/ (pricing read December 31, 2026)"
     },
     {
       "id": "math",
@@ -73,12 +73,6 @@
       "claim": "Driving school with two branches, five office users, 60 chats a week, ten lessons, day 12, four numbers, ten chats a week",
       "status": "example",
       "evidence": "Sample business"
-    },
-    {
-      "id": "omniscient-new-sums",
-      "claim": "Omniscient sums on the new plans: 5 x $139 = $695",
-      "status": "math",
-      "evidence": "5 x $139 = $695. Plan prices from https://tryomniscient.com/pricing/ read December 28, 2026"
     },
     {
       "id": "omniscient-extension",

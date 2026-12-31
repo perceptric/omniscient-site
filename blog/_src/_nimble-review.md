@@ -183,9 +183,9 @@ Dex is a personal CRM for one person. It's $12 a month billed yearly, and it rem
 
 ### Omniscient
 
-Omniscient is an agentic CRM for B2B teams that need new buyers. You describe who you want to reach, and it [finds matching people](/product/find-leads/), emails them from your own mailbox and stops when they reply. Plans start at $39 a seat a month billed yearly, with 750 verified contacts included.
+Omniscient is an agentic CRM for B2B teams that need new buyers. You describe who you want to reach, and it [finds matching people](/product/find-leads/), emails them from your own mailbox and stops when they reply. It costs $59 a seat a month billed yearly, with 500 verified contacts a month included.
 
-It costs more than Nimble, and it doesn't send newsletters. For a literary agency with a limited number of editors to know, Nimble is the better choice.
+That's about twice the price of Nimble, and it doesn't send newsletters. For a literary agency with a limited number of editors to know, Nimble is the better choice.
 
 If you manage a team of salespeople, [Close](/blog/close-crm-review/) and [Pipedrive](/blog/pipedrive-review/) have more of the reports and tools you'd need.
 

@@ -46,9 +46,9 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "Email $39 a seat billed yearly or $47 monthly with 750 verified contacts a month; Multichannel $79 or $95 with 1,000 and LinkedIn sending from your own account; Pro $139 or $167 with 1,500; Enterprise custom price. Extra contacts $0.04 each, $0.03 on Pro. LinkedIn on Email $25 a month per account. 14-day trial of Pro with 300 verified contacts, no card. Call notes, deal updates, meeting briefs start on Pro; lead lists, outreach, email sync, workflows, pipeline, MCP and API on Email. About 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks on every plan. Website forms on every plan. Pro works with notetakers Fireflies, Fathom, Otter, tl;dv and Read.ai, writes AI meeting notes from Google Meet, Zoom and Teams with no bot in the call, and takes uploaded recordings. 100,000 records on Email, 500,000 on Pro. A lead is a person with a verified work email; a mobile number takes 10. No free seats. Five seats: 5 x 39 = $195, 5 x 79 = $395, 5 x 139 = $695. No phone dialer, no Free plan",
+      "claim": "One plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat adds 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents; the team shares contacts and credits. Extra contacts $0.04 (4 cents) each, extra AI credits $0.01 (1 cent) each, extra LinkedIn accounts $25 a month each; a mobile number uses 10 contacts. Unlimited outreach emails and mailboxes. Included: lead lists, outreach, LinkedIn automation, opens and clicks, workflows, email sync, pipeline, custom objects, MCP and API, website forms, about 100 apps, call notes from Google Meet, Zoom and Teams with no bot in the call, Fireflies, Fathom, Otter, tl;dv and Read.ai, uploaded recordings, briefs, follow-up drafts, deal updates, forecast, Ask Otto, skills, roles, single sign-on and audit logs. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No Free plan, no phone dialer",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing and .claude/skills/omniscient-positioning/SKILL.md"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "pip2",
@@ -82,9 +82,9 @@
     },
     {
       "id": "four",
-      "claim": "4 x $9 = $36; 4 x $13 = $52; 5 x $12 = $60 (seats in packs of 5); 4 x $20 = $80; 4 x $35 = $140; 4 x $39 = $156; 4 x $39 = $156 (Freshsales Pro); $39 - $9 = $30; 4 x $99 = $396 (Close Growth); 4 x $25 = $100 (Nutshell Growth); 5 x $17 = $85 (monday Standard)",
+      "claim": "4 x $9 = $36; 4 x $13 = $52; 5 x $12 = $60 (seats in packs of 5); 4 x $20 = $80; 4 x $35 = $140; Omniscient 4 x $59 = $236; 4 x $39 = $156 (Freshsales Pro); $39 - $9 = $30; 4 x $99 = $396 (Close Growth); 4 x $25 = $100 (Nutshell Growth); 5 x $17 = $85 (monday Standard)",
       "status": "math",
-      "evidence": "sums from the pricing pages"
+      "evidence": "sums from the pricing pages; Omniscient's price from https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "example",
@@ -93,16 +93,10 @@
       "evidence": "the example company"
     },
     {
-      "id": "omniscient-new-plans",
-      "claim": "Omniscient plans: 1,500: verified contacts a seat each month on Pro; 750: verified contacts a seat each month on Email",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ read December 28, 2026"
-    },
-    {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: 500 verified contacts a month and 2 AI agents per seat, 4 cents for each extra contact; about 100 apps; LinkedIn automation with 1 account per seat; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors, all in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",

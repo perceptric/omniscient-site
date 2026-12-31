@@ -22,9 +22,9 @@
     },
     {
       "id": "omniscient",
-      "claim": "Omniscient: Email $39 (750 verified contacts a month), Multichannel $79 (1,000 and 1 LinkedIn account), Pro $139 (1,500 and 1 LinkedIn account) a seat a month billed yearly ($47, $95, $167 monthly), Enterprise custom; extra contacts from $0.03, LinkedIn $25 an account; 14-day trial of Pro with 300 verified contacts, no card. No free seats. Pipeline board, email outreach, custom objects, workflows and MCP on every plan; opens and clicks from Multichannel; call notes, deal updates, meeting briefs, forecast and Ask Otto on Pro; roles, SSO and audit logs on Enterprise",
+      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents. Extra contacts are 4 cents each, AI credits 1 cent each and LinkedIn accounts $25 a month each. The team shares contacts and credits, and unused ones stay. Outreach emails and mailboxes are unlimited. Call notes, briefs, Ask Otto, deal updates, forecast, A/B/C testing, custom objects, MCP and API, roles, SSO, SCIM and audit logs are included. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan and no phone dialer",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and the product pages"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026, and docs/omniscient-description.md"
     },
     {
       "id": "seats",
@@ -40,9 +40,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plans: 750, 1,000 and 1,500 verified contacts a seat a month on Email, Multichannel and Pro; 1, 2 and 5 AI agents per seat; about 100 apps; LinkedIn automation from Multichannel; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors on Pro; everything else in the list on every plan",
+      "claim": "Feature list: each Omniscient seat has 500 verified contacts a month, 2 AI agents that look for leads and 1 LinkedIn account; extra contacts are 4 cents each; about 100 apps; every feature in the list, including call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors, is in the one plan",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing (read December 29, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -85,6 +85,12 @@
       "claim": "Sequences or workflows start on Attio Pro ($79 to $100 a seat), Close Growth ($99) and HubSpot Professional ($90 to $100), all above monday Pro's $28",
       "status": "supported",
       "evidence": "https://attio.com/pricing, https://www.close.com/pricing, https://www.hubspot.com/pricing/sales (docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "omniscient-six",
+      "claim": "Six Omniscient seats cost $354 a month billed yearly, against $280 for the ten-seat pack on monday CRM Pro; $59 is about twice $28",
+      "status": "math",
+      "evidence": "6 x $59 = $354; 10 x $28 = $280; 59 / 28 = 2.1. Seat price from https://tryomniscient.com/pricing/, read December 31, 2026"
     }
   ]
 }

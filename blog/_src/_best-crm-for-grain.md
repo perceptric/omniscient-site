@@ -55,7 +55,7 @@ Here are the best CRMs for Grain users. The last column shows the monthly cost f
 ```tools
 Tool | Domain | Where the recording goes | Starting price | Six people a month
 HubSpot | hubspot.com | Contact, company, and deal | [$0 for 2 users](https://www.hubspot.com/products/sales) | $120
-Omniscient | tryomniscient.com | It writes its own notes | [$59/seat/month](/pricing/) | $834 on Pro
+Omniscient | tryomniscient.com | It writes its own notes | [$59/seat/month](/pricing/) | $354
 Salesforce | salesforce.com | Lead, contact, account, and opportunity | [$25/user/month](https://www.salesforce.com/sales/pricing/) | $150
 Pipedrive | pipedrive.com | A note, with Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | See their site
 Attio | attio.com | Any record, with Zapier | [$0 for 3 seats](https://attio.com/pricing) | $215
@@ -104,7 +104,7 @@ HubSpot is the best starting point for most Grain users. Six people on Starter p
 ### 2. Omniscient
 
 - **Best for:** B2B teams that mainly use the written summary of a call and want it to update the deal
-- **Pricing:** Starts at $39 per seat a month billed yearly. Call notes are on Pro, at $139
+- **Pricing:** $59 per seat a month, billed yearly, with call notes and every other feature
 
 [Omniscient](/) is an agentic CRM that covers the whole sale, from finding buyers to closing the deal. It doesn't connect to Grain. It's on this list because it can replace the note-taking part of Grain for teams that rarely use video.
 
@@ -142,17 +142,17 @@ Here are Omniscient's main features:
 
 - **Deals updated from the call:** [Suggested changes](/product/meetings/) to dates, amounts and next steps come with the client's own words.
 - **Answers with a source:** You can ask what a client wanted for the lighting and see the call or email the answer came from.
-- **Finds new clients:** Each Pro seat includes 1,500 verified contacts a month for [building lead lists](/product/find-leads/).
+- **Finds new clients:** Each seat includes 500 verified contacts a month for [building lead lists](/product/find-leads/).
 - **Email outreach included:** Follow-ups go out from your own mailbox and stop when someone replies, so you may not need a separate tool.
 
 **Cons**
 
 - **No connection to Grain:** Your existing recordings won't appear on your deals.
 - **No clips:** You can't cut or share a video highlight.
-- **Highest price here:** Call notes are only on Pro, which costs six people $834 a month.
+- **Highest price here:** Six people pay $354 a month, while the other totals listed here run from $90 to $215.
 - **No free plan:** After the 14-day trial, everyone who needs access needs a paid seat.
 
-Choose Omniscient if you mostly read Grain's summaries and would also use the lead lists and outreach. If your team shares clips every week, HubSpot with Grain is the better choice and costs far less.
+Choose Omniscient if you mostly read Grain's summaries and would also use the lead lists and outreach. If your team shares clips every week, HubSpot with Grain is the better choice. It costs about half as much, at $178 a month for six people with two paid Grain seats.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-grain&start=crm
@@ -379,7 +379,7 @@ Less Annoying CRM is a sensible choice for a small team that values simplicity a
 
 This chart compares the monthly cost if all six people have a paid seat. Prices are for yearly billing where there's a choice:
 
-![Monthly CRM price for six people: Less Annoying CRM $90, HubSpot $120, monday CRM $120, Salesforce $150, Close $210, Attio $215, Omniscient $834](/assets/blog/best-crm-for-grain/six-people.svg)
+![Monthly CRM price for six people: Less Annoying CRM $90, HubSpot $120, monday CRM $120, Salesforce $150, Close $210, Attio $215, Omniscient $354](/assets/blog/best-crm-for-grain/six-people.svg)
 
 You may not need six, though. In the exhibit studio, only the two project leads and the founder change anything in the CRM. The designer, writer and bookkeeper just look things up.
 
@@ -389,11 +389,11 @@ HubSpot has free view-only seats on its paid plans, and monday CRM has free view
 |---|---|---|---|
 | HubSpot Starter | $120 | $60 | View-only seats, free |
 | monday CRM Basic | $120 (10 seats) | $36 (3 seats) | Viewers, free |
-| Omniscient Pro | $834 | $417 | No access, since each person needs a seat |
+| Omniscient | $354 | $177 | No access, since each person needs a seat |
 
 With HubSpot Starter and Grain Business, the studio would pay $60 + $58, or $118 a month in total.
 
-Omniscient is the most expensive option in this comparison. A Pro seat includes lead lists, email outreach and call notes, so the price is easier to justify if you'd otherwise pay for those separately.
+Omniscient is the most expensive option in this comparison. Each seat includes lead lists, email outreach and call notes, so the price is easier to justify if you'd otherwise pay for those separately. It also costs less than Attio Pro, the Attio plan with call recording and notes, which would be $495 a month for six.
 
 ## Which clips should you save?
 

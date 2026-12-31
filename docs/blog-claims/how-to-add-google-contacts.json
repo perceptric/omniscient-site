@@ -12,7 +12,7 @@
     {"id": "merge", "claim": "Merge & fix, Merge or Merge all", "status": "supported", "evidence": "https://support.google.com/contacts/answer/7078226"},
     {"id": "trash", "claim": "Trash keeps contacts 30 days; undo changes for the last 30 days", "status": "supported", "evidence": "https://support.google.com/contacts/answer/7280886"},
     {"id": "omniscient", "claim": "CSV import, Gmail and Outlook sync, details filled in, duplicates merged, replies on top", "status": "supported", "evidence": "https://tryomniscient.com/integrations/ and https://tryomniscient.com/product/clean-data/"},
-    {"id": "pricing", "claim": "Omniscient starts at $39 per seat a month billed yearly, 14-day free trial", "status": "supported", "evidence": "https://tryomniscient.com/pricing/"},
+    {"id": "pricing", "claim": "Omniscient has one plan at $59 per seat a month billed yearly, with a 14-day free trial", "status": "supported", "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"},
     {"id": "example", "claim": "A refrigerated trailer seller with 63 cards from a Munich fair in Sept 2026, 12 trailers, 20 seconds, half an hour, ten people, a three-row test with 60 left", "status": "example", "evidence": "Sample business"}
   ]
 }

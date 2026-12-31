@@ -151,7 +151,7 @@ Use Zapier to fill gaps between your other tools. If an app has its own official
 ### 3. Omniscient
 
 - **Best for:** Teams that want to find new customers and manage them in one CRM
-- **Pricing:** From $39 per seat a month billed yearly, with MCP on every plan
+- **Pricing:** $59 per seat a month, billed yearly, with MCP and every other feature
 
 [Omniscient](/) is an agentic CRM that finds new customers, emails them and keeps every conversation in one place. With its [MCP server](/product/mcp/), you can look up an account, add a note or move a deal from Claude, ChatGPT or Cursor.
 
@@ -165,7 +165,7 @@ https://app.tryomniscient.com/api/mcp
 
 Ask it: "Which of my deals have gone two weeks without a reply?"
 
-There's also an agent inside the CRM, called Otto. On Pro, you can ask what a customer agreed to on your last call and what's still open:
+There's also an agent inside the CRM, called Otto. You can ask it what a customer agreed to on your last call and what's still open:
 
 ![A question to Otto answered with a quote from a call](/assets/blog/product/otto-what-they-agreed.webp "What they agreed to, and what's still open")
 
@@ -187,7 +187,7 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **MCP on every plan:** You don't need to move up to use it.
+- **MCP comes with every seat:** There's one plan, so you don't need to move up to use it.
 - **Read only is an option:** You can let your AI look things up without letting it change anything.
 - **Easy to switch off:** You can end the connection at any time.
 - **Leads and outreach in the same CRM:** New contacts are there for your AI app to look up.
@@ -195,7 +195,7 @@ Here are Omniscient's main features:
 **Cons**
 
 - **Needs an owner or admin:** They have to approve the connection first.
-- **Call notes and Otto's answers need Pro:** That's $139 a seat, billed yearly.
+- **The highest starting price listed here:** It's $59 a seat a month, and there's no cheaper plan if you only want a simple CRM to connect.
 - **No free plan:** You get a 14-day trial, while HubSpot and Attio let small teams use MCP for free.
 - **No phone dialer:** Close is a better match for teams that sell by phone.
 
@@ -203,7 +203,7 @@ Here are Omniscient's main features:
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-mcp-servers&start=crm
 ```
 
-Choose Omniscient if you want leads, emails and deals in one CRM that your AI app can use. A team of five pays $195 a month on Email. If you're happy with your current CRM, there's no need to switch for this, so connect that one first.
+Choose Omniscient if you want leads, emails and deals in one CRM that your AI app can use. A team of five pays $295 a month. If you're happy with your current CRM, there's no need to switch for this, so connect that one first.
 
 ### 4. Attio
 
@@ -396,7 +396,7 @@ Here are the main features of Clay's MCP server:
 - **No phone numbers on Free:** You need a paid plan for those.
 - **Not a CRM:** You'll need somewhere else to track the people you find.
 
-Clay is an excellent choice when finding the right people is your main problem. If you'd like lead finding inside your CRM, Omniscient includes it on every plan.
+Clay is an excellent choice when finding the right people is your main problem. If you'd like lead finding inside your CRM, Omniscient includes it with every seat.
 
 ### 10. lemlist
 
@@ -542,7 +542,7 @@ At work, you may need an owner to add it first. On Claude's Team plan, for examp
 
 ## How much do MCP servers cost?
 
-Usually nothing extra. HubSpot, Attio, Close, folk, Pipedrive, lemlist, monday.com, and Omniscient include theirs on every plan.
+Usually nothing extra. HubSpot, Attio, Close, folk, Pipedrive, lemlist and monday.com include theirs on every plan, and Omniscient includes it with every seat.
 
 There are three costs to watch:
 
@@ -572,7 +572,7 @@ The last risk is called prompt injection. An email from a stranger might include
 
 Start with the server for the CRM you already use, because your customers and deals are there. Then add Granola or Slack, so your AI also knows what people have said.
 
-If you don't have a CRM yet, Attio is free for three people and HubSpot is free for two. If you also need help finding new customers and emailing them, [Omniscient](/) covers that with MCP on every plan.
+If you don't have a CRM yet, Attio is free for three people and HubSpot is free for two. If you also need help finding new customers and emailing them, [Omniscient](/) covers that for $59 a seat a month, with MCP included.
 
 You can learn more from these posts:
 
@@ -585,7 +585,7 @@ Connect one server this week and use it for the questions you'd normally look up
 Q: What is an MCP server?
 A: It's a standard way for AI apps such as Claude, ChatGPT and Cursor to use another tool. The server lists what the AI can look up or change, and you sign in to allow it. MCP stands for Model Context Protocol.
 Q: Are MCP servers free?
-A: They usually come with the tool you already pay for. HubSpot, Attio, Close, folk and Omniscient include theirs on every plan. Tools that use credits, such as Clay, still charge for those.
+A: They usually come with the tool you already pay for. HubSpot, Attio, Close, folk and Omniscient don't charge extra for theirs. Tools that use credits, such as Clay, still charge for those.
 Q: Do you need to know how to code to use an MCP server?
 A: No. You can connect most of them from the settings in Claude or ChatGPT. You search for the tool, sign in and approve.
 Q: Are MCP servers safe?

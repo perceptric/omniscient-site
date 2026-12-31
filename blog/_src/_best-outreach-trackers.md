@@ -265,7 +265,7 @@ HubSpot is the best next step if a sheet takes too much time and you have no bud
 ### 8. Omniscient
 
 - **Best for:** Outreach to businesses you want as customers
-- **Pricing:** [From $39 per seat a month](/pricing/), billed yearly, with 750 verified contacts. Multichannel is $79, Pro is $139 and Enterprise is a custom price
+- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, or $71 billed monthly. There's one plan, with 500 verified contacts a month
 
 [Omniscient](/) is an agentic CRM for B2B sales. It covers the steps around tracking as well: finding companies, writing to them and managing the deals that follow.
 
@@ -300,21 +300,21 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Updates itself:** [Email sync](/product/email-sync/) records messages and meetings, so there's no status column to maintain.
-- **Finds the next contacts:** [Lead lists](/product/find-leads/) are included on every plan.
-- **Answers questions:** On Pro, you can [ask Otto](/product/ask-ai/) who hasn't replied yet or what someone said about price.
+- **Finds the next contacts:** [Lead lists](/product/find-leads/) are included, with 500 verified contacts per seat each month.
+- **Answers questions:** You can [ask Otto](/product/ask-ai/) who hasn't replied yet or what someone said about price.
 
 **Cons**
 
 - **More than a short project needs:** For 60 podcasts, a sheet or Notion is a better choice.
-- **No free plan:** You can try Pro for 14 days with 300 verified contacts and no card.
-- **LinkedIn costs more:** Automatic steps are included from Multichannel, at $79, or cost $25 a month per account on Email.
+- **No free plan:** You can try every feature for 14 days with 300 verified contacts and no card.
+- **The highest starting price here:** It's $59 a seat, compared with $49 for Streak and $24 for folk, and there's no cheaper plan if you only want to track replies.
 - **Focused on businesses:** It won't help you find journalists or volunteers as easily as companies.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-outreach-trackers&start=crm
 ```
 
-Choose Omniscient if the people you contact could become long-term customers. One person pays $39 a month on Email. Multichannel includes 1,000 contacts and Pro 1,500, along with call notes. For press, events or partnerships, folk and Streak are a more natural fit.
+Choose Omniscient if the people you contact could become long-term customers. One person pays $59 a month, which covers the contacts, the sending, one LinkedIn account and call notes. For press, events or partnerships, folk and Streak are a more natural fit.
 
 ## All 8 compared
 
@@ -327,7 +327,7 @@ folk | folk.app | Your inbox | $24 | Shared networks
 Woodpecker | woodpecker.co | The tool, as it sends | $29 | Longer lists
 monday CRM | monday.com | You | $12, three seats | Projects and events
 HubSpot | hubspot.com | Your inbox | $0 | Two people, no budget
-Omniscient | tryomniscient.com | Your inbox | $39 | Winning business customers
+Omniscient | tryomniscient.com | Your inbox | $59 | Winning business customers
 ```
 
 ## A simple outreach tracker you can copy

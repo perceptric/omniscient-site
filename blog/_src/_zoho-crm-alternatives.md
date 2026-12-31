@@ -59,9 +59,9 @@ The cost examples below use a dental supplies distributor with six salespeople a
 ### 1. Omniscient
 
 - **Best for:** B2B teams that have nobody to look after the CRM
-- **Pricing:** Per seat a month, billed yearly: Email $39, Multichannel $79 and Pro $139. The 14-day trial doesn't need a card
+- **Pricing:** $59 per seat a month, billed yearly, with every feature. The 14-day trial doesn't need a card
 
-[Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. Many Zoho records go out of date because reps fill them in days later from memory. Here, much of the record comes from the work itself. Emails and meetings are matched to the right customer, and on Pro, call notes turn into suggested changes to the deal.
+[Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. Many Zoho records go out of date because reps fill them in days later from memory. Here, much of the record comes from the work itself. Emails and meetings are matched to the right customer, and call notes turn into suggested changes to the deal.
 
 Its AI agent, Otto, takes requests in plain words. After a visit, a rep can ask for a follow-up email based on the last conversation, then edit and send it.
 
@@ -94,18 +94,18 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Little to maintain:** Records are built from email and meetings, so there are fewer forms and rules to look after.
-- **New customers too:** Lead lists and outreach come with every plan, so you don't need a separate prospecting tool.
-- **Custom objects from the first plan:** You can track clinics, equipment or anything else without an upgrade.
-- **Checked updates:** Each suggested change on Pro shows the quote behind it.
+- **New customers too:** Lead lists and outreach come with every seat, so you don't need a separate prospecting tool.
+- **Custom objects included:** You can track clinics, equipment or anything else without an upgrade.
+- **Checked updates:** Each suggested change shows the quote behind it.
 
 **Cons**
 
 - **No inventory features:** Zoho's purchase orders and price books have no equivalent here.
 - **No strict process steps:** It doesn't force deals through required stages the way Blueprint does.
 - **No dialer:** Phone teams should look at Close.
-- **Costs more than Zoho:** Six people pay $234 on Email, close to Zoho's Enterprise price, and the call and deal AI needs Pro.
+- **Costs more than Zoho:** Six people pay $354 a month, compared with $138 on Zoho Professional and $240 on Enterprise.
 
-Choose Omniscient if you sell to businesses through email and meetings and nobody has time to run a CRM. If purchase orders or fixed approvals are part of your day, stay with Zoho or look at Salesforce. Six people pay $234 a month on Email or $834 on Pro.
+Choose Omniscient if you sell to businesses through email and meetings and nobody has time to run a CRM. If purchase orders or fixed approvals are part of your day, stay with Zoho or look at Salesforce. Six people pay $354 a month.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=zoho-crm-alternatives&start=crm
@@ -438,16 +438,16 @@ Choose Less Annoying CRM if you used only the basics in Zoho. If you relied on a
 
 The chart compares eight of these tools for a team of six, using the plan most teams would need:
 
-![Monthly cost for six people: Less Annoying CRM $90, Capsule Growth $216, Freshsales Pro $234, Omniscient Email $234, Nutshell Pro $252, monday CRM Pro $280 for ten seats, Attio Pro $495 and Close Growth $594](six-people.svg "Six people, billed yearly where the vendor offers it")
+![Monthly cost for six people: Less Annoying CRM $90, Capsule Growth $216, Freshsales Pro $234, Nutshell Pro $252, monday CRM Pro $280 for ten seats, Omniscient $354, Attio Pro $495 and Close Growth $594](six-people.svg "Six people, billed yearly where the vendor offers it")
 
 | Tool and plan | A month for six | Email sync | Automated follow-up emails |
 |---|---|---|---|
 | Less Annoying CRM | $90 | Yes | No |
 | Capsule Growth | $216 | Yes | No |
 | Freshsales Pro | $234 | Yes | Yes |
-| Omniscient Email | $234 | Yes | Yes |
 | Nutshell Pro | $252 | Yes | Yes |
 | monday CRM Pro | $280, for ten seats | Yes | Yes |
+| Omniscient | $354 | Yes | Yes |
 | Attio Pro | $495 | Yes | Yes |
 | Close Growth | $594, plus calls | Yes | Yes |
 

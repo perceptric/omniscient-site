@@ -58,7 +58,7 @@ Attio | attio.com | Needs an automation | [$0](https://attio.com/pricing) | List
 Salesforce | salesforce.com | Change the lead status | [$200](https://www.salesforce.com/sales/pricing/) | Teams that use lead statuses
 folk | folk.app | Needs a Zap | [$96](https://www.folk.app/pricing) | People you've met
 Pipedrive | pipedrive.com | Create a deal, by Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Reps who call
-Omniscient | tryomniscient.com | Not needed, same tool | [$78](/pricing/) | Smaller, targeted lists
+Omniscient | tryomniscient.com | Not needed, same tool | [$118](/pricing/) | Smaller, targeted lists
 Salesflare | salesflare.com | Add a contact, by Zapier | [$58](https://salesflare.com/pricing) | Less data entry
 Streak | streak.com | Add an entry, by Zapier | [$138](https://www.streak.com/pricing) | Gmail
 ```
@@ -261,7 +261,7 @@ Follow-ups can be built as a workflow. In this example, a deal moves to the prop
 
 ![A follow-up workflow in Omniscient: wait three days, check for a reply, then write again or tell the owner](/assets/blog/product/workflow.webp "A follow-up that only goes out if the customer hasn't replied")
 
-LinkedIn can be one of the steps. Connection requests and messages from your own account are included from the Multichannel plan, or cost $25 a month per account on Email.
+LinkedIn can be one of the steps. Connection requests and messages go out from your own account. One LinkedIn account comes with each seat, and extra ones are $25 a month each.
 
 If you prefer to choose people yourself, the Chrome extension saves up to 10 at a time from a LinkedIn or Sales Navigator search and looks up their work emails:
 
@@ -291,17 +291,17 @@ Here are Omniscient's main features:
 
 - **No handoff between tools:** An interested reply is already in the CRM when it arrives.
 - **Leads, outreach and deals in one seat:** You don't need a separate data provider or sending tool to get started.
-- **Notes from the first call:** Pro also writes up meetings and suggests changes to the deal.
+- **Notes from the first call:** Otto also writes up meetings and suggests changes to the deal.
 - **Easy to choose your own list:** The extension adds people directly from a LinkedIn search.
 
 **Cons**
 
 - **Not built for very high volume:** Salesforge is the better tool for tens of thousands of emails a month from many mailboxes.
 - **No Salesforge connection:** You'd be choosing one or the other.
-- **LinkedIn costs extra on Email:** It's $25 a month per account below Multichannel.
-- **Call notes need Pro:** They start at $139 a seat, along with the forecast.
+- **No phone dialer:** The person who calls the replies will need a separate phone tool.
+- **No free plan:** After the 14-day trial, both people need a paid seat, while HubSpot and Attio are free for two.
 
-Omniscient is worth considering if you plan to send fewer emails to better-matched people. Two people pay $78 a month on Email, with the sending included. If Salesforge already brings you regular meetings, keep it and connect HubSpot.
+Omniscient is worth considering if you plan to send fewer emails to better-matched people. Two people pay $118 a month, with the sending included. If Salesforge already brings you regular meetings, keep it and connect HubSpot.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-salesforge&start=crm
@@ -381,13 +381,13 @@ Streak is a reasonable choice if working in Gmail is a firm requirement and the 
 
 This is the monthly cost of each CRM for two people, on the plan you'd likely need next to Salesforge:
 
-![Monthly CRM price for two people: Attio $0, HubSpot $0, Salesflare $58, Omniscient $78, folk $96, Streak $138, Salesforce $200](/assets/blog/best-crm-for-salesforge/two-people.svg)
+![Monthly CRM price for two people: Attio $0, HubSpot $0, Salesflare $58, folk $96, Omniscient $118, Streak $138, Salesforce $200](/assets/blog/best-crm-for-salesforge/two-people.svg)
 
 Salesforce is shown on Pro Suite, because Starter Suite doesn't include API access. Pipedrive isn't in the chart, so check its site for the price.
 
 Salesforge is a separate cost. It starts at $48 a month, and the Growth plan with 50,000 emails is $96. Growth with HubSpot comes to $96 in total, and Growth with folk is $192.
 
-With Omniscient, the $78 includes the sending, along with 1,500 verified contacts a month between two people.
+With Omniscient, the $118 includes the sending, along with 1,000 verified contacts a month between two people. That's $22 more than Salesforge Growth with HubSpot, and $74 less than Growth with folk.
 
 ## What to do before your first big send
 
