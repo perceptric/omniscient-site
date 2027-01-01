@@ -46,7 +46,7 @@ The app itself lives at app.tryomniscient.com. This repo is only the marketing s
 ## Editing
 
 - **A landing page:** edit its file in `tools/site/pages/`, then run `python3 tools/site/build.py` and `node tools/layout.mjs`.
-- **After changing English text on a landing page:** `build.py` says how many texts have no translation yet; they show in English until then. List them with `python3 tools/site/i18n.py de`, add them to each file in `tools/site/i18n/` (keep the numbered tags such as `<1>`), and build again. Text written by `assets/web.js` or `assets/consent.js` also goes in `SCRIPT` in `i18n.py`.
+- **After changing English text on a landing page:** `build.py` says how many texts have no translation yet; they show in English until then. List them with `python3 tools/site/i18n.py de`, add them to each file in `tools/site/i18n/` (keep the numbered tags such as `<1>`), and build again. German speaks to the reader as "Sie", the same as the app. Text written by `assets/web.js` or `assets/consent.js` also goes in `SCRIPT` in `i18n.py`.
 - **A legal page:** edit its `index.html` between `<!-- header:end -->` and `<!-- footer:start -->`.
 - **Header, footer, icons or fonts:** edit the file in `partials/`, then run `node tools/layout.mjs`.
 - **CSS or JS:** edit the file in `assets/`, then run `node tools/layout.mjs`. It adds `?v=<hash>` to each CSS and JS
