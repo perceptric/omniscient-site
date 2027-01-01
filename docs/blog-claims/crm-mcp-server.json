@@ -15,12 +15,6 @@
       "evidence": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities"
     },
     {
-      "id": "omniscient",
-      "claim": "https://app.tryomniscient.com/api/mcp in the one plan, five tools, read only or read and write, owner or admin approves, API key option, API at 600 requests a minute per key, field history",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/product/mcp"
-    },
-    {
       "id": "attio",
       "claim": "https://mcp.attio.com/mcp on every plan; SQL through MCP on Ultra",
       "status": "supported",
@@ -88,7 +82,7 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list: everything in the list is in the one plan, with 500 verified contacts a month, 2 lead-finding agents and 1 LinkedIn account per seat; about 100 apps",
+      "claim": "Feature list: 2 lead-finding agents for each person with the AI add-on; about 100 apps on both plans",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
@@ -100,9 +94,27 @@
     },
     {
       "id": "omniscient-cost",
-      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each; unlimited outreach emails and mailboxes; contacts and credits shared by the team, unused ones stay; about 100 apps; MCP, API, call notes, meeting briefs, deal updates, forecast and website visitors included; 14-day trial of everything with 300 verified contacts and 1,000 AI credits, no card; no free plan; no phone dialer; no call recorder; no bulk newsletters; 5 seats: 5 x 59 = $295 a month",
+      "claim": "Prices are in omni-plans-2027; 2 lead-finding agents and 1,000 AI credits with the AI add-on; unlimited outreach emails; contacts shared by the team, unused ones stay; about 100 apps; MCP, API, call notes, meeting briefs, deal updates, forecast and website visitors included; free start with 25 contacts and no card, 14-day trial when a card is added; no phone dialer; no call recorder; no bulk newsletters; five people on Growth with AI: $69 + 5 x 20 = $169 a month",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    },
+    {
+      "id": "omni-api-limit",
+      "claim": "The API accepts 600 requests a minute per key",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/developers/"
     }
   ]
 }

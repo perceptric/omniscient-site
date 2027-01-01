@@ -1,11 +1,11 @@
 [
  {
   "file": "pricing.svg",
-  "svgTitle": "Attio and Omniscient prices a month, billed yearly",
-  "desc": "Prices a month, billed yearly. Attio: Free $0 for up to 3 users; Plus $40 for the workspace and first user, then $35 per user, up to 10 users; Pro $100 with the first user, then $79 per user; Ultra $1,000 with 5 users, then $189 per user. Omniscient: one plan at $59 per seat, with every feature, 500 verified contacts and 1,000 AI credits a month, or $71 billed monthly. From attio.com/pricing and tryomniscient.com, December 2026.",
+  "svgTitle": "Attio and Omniscient prices a month",
+  "desc": "Prices a month. Attio, billed yearly: Free $0 for up to 3 users; Plus $40 for the workspace and first user, then $35 per user, up to 10 users; Pro $100 with the first user, then $79 per user; Ultra $1,000 with 5 users, then $189 per user. Omniscient, billed monthly for the whole team: Starter $19 with the CRM, email from 1 inbox and 100 new contacts a month; Growth $69 with LinkedIn, 3 inboxes and 1,000 new contacts a month; AI add-on $20 for each person who uses it. From attio.com/pricing and tryomniscient.com, January 2027.",
   "type": "plans",
   "label": "Pricing",
-  "title": "A month, billed yearly",
+  "title": "Prices a month",
   "head": [
    "Plan",
    "Price",
@@ -37,13 +37,24 @@
     "note": "With 5 users, then $189 per user"
    },
    {
-    "name": "Omniscient",
+    "name": "Starter",
     "logo": "tryomniscient.com",
-    "price": "$59",
-    "unit": "/ seat",
-    "note": "Every feature, 500 verified contacts and 1,000 AI credits a month"
+    "price": "$19",
+    "note": "The whole team, with email from 1 inbox and 100 new contacts"
+   },
+   {
+    "name": "Growth",
+    "logo": "tryomniscient.com",
+    "price": "$69",
+    "note": "The whole team, with LinkedIn, 3 inboxes and 1,000 new contacts"
+   },
+   {
+    "name": "AI add-on",
+    "logo": "tryomniscient.com",
+    "price": "$20",
+    "note": "For each person who uses it, on either plan"
    }
   ],
-  "foot": "From attio.com/pricing and tryomniscient.com, December 2026."
+  "foot": "Attio is billed yearly and Omniscient monthly. From attio.com/pricing and tryomniscient.com, January 2027."
  }
 ]

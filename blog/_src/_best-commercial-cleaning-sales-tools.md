@@ -38,7 +38,7 @@ The price is the lowest published one, before any short-term discount.
 ```tools
 Tool | Domain | The job | Starting price | Best for
 CleanGuru | cleanguru.com | Bids and proposals | [$79 a month](https://www.cleanguru.com/plans-pricing/) | Pricing a walkthrough with confidence
-Omniscient | tryomniscient.com | Contacts, outreach and CRM | [$59 a seat a month](/pricing/) | Reaching property and office managers
+Omniscient | tryomniscient.com | Contacts, outreach and CRM | [From $19 a month for the whole team](/pricing/) | Reaching property and office managers
 Route Exchange | getroute.com | Subcontract work | [$0](https://exchange.getroute.com/pricing) | Filling evenings with work from larger cleaning firms
 Convex | convex.com | Property data | [Custom](https://www.convex.com/solutions-facilities-janitorial-industry) | Sales teams with a big territory
 Google Business Profile | google.com | Local search | [$0](https://business.google.com/us/business-profile/) | Being found by offices nearby
@@ -86,7 +86,7 @@ CleanGuru is the first tool to buy if you lose sleep over pricing. A company wit
 ### 2. Omniscient
 
 - **Best for:** Reaching the people who choose cleaners, and remembering when to go back
-- **Pricing:** $59 a seat a month billed yearly, or $71 month to month, with everything included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that builds a list of the right contacts, sends the first emails and follow-ups, and keeps track of every reply. Its AI agent, Otto, does the searching and the record keeping.
 
@@ -94,10 +94,10 @@ You could ask for "property managers and facilities managers at companies with o
 
 ![A list of people in Omniscient with their work email, job title and company](/assets/blog/product/people-list.webp "Each contact is linked to its company, so two people at one building stay together")
 
-Here are Omniscient's main features, all on its one plan:
+Here are Omniscient's main features:
 
 - **Lead finding:** describe the job title, city and company size
-- **Verified contacts:** 500 a month with each seat
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Email from your own mailbox:** with follow-ups that stop at the first reply
 - **LinkedIn steps:** automatic or by hand. LinkedIn's rules [don't allow unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so by hand is the careful choice
 - **Website visitors:** see which companies looked at your site
@@ -494,5 +494,5 @@ A: Up to about 20 open conversations, a spreadsheet is fine. Once you start miss
 ```
 
 ```cta
-Find the managers near the buildings you already clean. Try Omniscient free for 14 days.
+Find the managers near the buildings you already clean. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -48,7 +48,7 @@ Here are the best customer service CRMs, with the price for a team of five on th
 Tool | Domain | Tickets | Live chat | Price for 5 people
 HubSpot | hubspot.com | Yes | Yes | [$100/month](https://www.hubspot.com/products/service)
 Freshdesk | freshworks.com | Yes | Not on its pricing page | [$95/month](https://www.freshworks.com/freshdesk/pricing/)
-Omniscient | tryomniscient.com | No | No | [$295/month](/pricing/)
+Omniscient | tryomniscient.com | No | No | [$169/month](/pricing/)
 Zendesk | zendesk.com | Yes | From Suite Team | [$95/month](https://www.zendesk.com/pricing/)
 Zoho Desk | zoho.com | Yes | From Standard | [$0 for 3 users](https://www.zoho.com/desk/pricing.html)
 Help Scout | helpscout.com | Shared inbox | From Standard | [$0, or $125/month](https://www.helpscout.com/pricing/)
@@ -142,7 +142,7 @@ Choose Freshdesk if you want solid ticketing at a fair price and don't need sale
 ### 3. Omniscient
 
 - **Best for:** Account managers who look after a smaller number of large customers
-- **Pricing:** $59 per seat a month, billed yearly, so $295 for five people
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B teams. It isn't a help desk, and it has no tickets or live chat. It's here for a different kind of service: looking after perhaps 100 business customers who each expect you to know their account well.
 
@@ -161,12 +161,12 @@ If you work from Gmail, the Chrome extension shows who's in an email and opens t
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -183,12 +183,12 @@ Here are Omniscient's main features:
 - **Easy handovers:** Emails, meetings and notes are on one timeline, so a new account manager can take over with the full history.
 - **Less preparation:** Briefs and call notes are written for you.
 - **Answers with sources:** You can open the email or call behind each point before you repeat it to a customer.
-- **Finds new customers too:** Lead lists and outreach are part of every seat.
+- **Finds new customers too:** Lead lists and email outreach are on both plans.
 
 **Cons**
 
 - **No help desk tools:** There are no tickets, live chat or knowledge base.
-- **Higher price for a team:** At $295 a month for five, it's the highest price in the table above.
+- **Higher price for a team:** At $169 a month for five, on Growth with the AI agent for everyone, it's the highest price in the table above. Answers and briefs need that agent, so the $19 Starter plan alone won't cover this kind of work.
 
 Consider Omniscient if you manage long relationships with business customers and want new ones as well. For an online shop, or any team that handles a high number of short requests, choose one of the help desks here.
 
@@ -603,5 +603,5 @@ A: Yes, it works well for simple questions that come up often. Freshdesk include
 ```
 
 ```cta
-See every customer's full history before you reply. Try Omniscient free for 14 days.
+See every customer's full history before you reply. Start free in Omniscient with the CRM and 25 contacts.
 ```

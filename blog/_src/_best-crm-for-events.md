@@ -49,7 +49,7 @@ This table shows how each CRM helps before and after an event, with the starting
 
 ```tools
 Tool | Domain | Before the event | After the event | Starting price
-Omniscient | tryomniscient.com | Finds sponsors and clients | Drafts follow-ups from what was said | [$59/seat/month](/pricing/)
+Omniscient | tryomniscient.com | Finds sponsors and clients | Drafts follow-ups from what was said | [From $19 a month for the whole team](/pricing/)
 monday CRM | monday.com | Boards you shape yourself | Boards for follow-up tasks | [$36/month for 3 seats](https://monday.com/crm/pricing)
 Planning Pod | planningpod.com | Lead pipeline, holds and floor plans | Regular emails to past clients | [Custom](https://planningpod.com/event-crm)
 HubSpot | hubspot.com | Pages, forms, and chat | Email templates and tracking | [$0 for 2 users](https://www.hubspot.com/products/sales)
@@ -66,7 +66,7 @@ Zoho CRM | zoho.com | Its own event app | Its own survey app | [$0 for 3 users, 
 ### 1. Omniscient
 
 - **Best for:** Teams that depend on sponsors and repeat clients
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds potential buyers, contacts them and keeps the full history with each company. For event teams, that history is important, because sponsors agree to many small details by phone and email long before the day.
 
@@ -83,12 +83,12 @@ It also helps you find new sponsors. Describe who you'd like to reach, such as m
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -102,7 +102,7 @@ Here are Omniscient's main features:
 **Pros**
 
 - **One record per sponsor:** Emails and meetings are collected for you, so a colleague can take over a relationship without a long handover.
-- **Finds new sponsors:** Lead lists and email outreach are included in the $59 seat.
+- **Finds new sponsors:** Lead lists and email outreach come with both plans, starting at $19 a month.
 - **Promises are easy to check:** Answers point to the call or email where something was agreed.
 - **Follow-ups stop on a reply:** You can contact many sponsors at once without sending an awkward reminder.
 
@@ -110,9 +110,9 @@ Here are Omniscient's main features:
 
 - **No event planning tools:** Ticketing, floor plans and run sheets need separate software.
 - **No newsletters:** It doesn't send bulk marketing email to attendees.
-- **No free plan:** You can try every feature for 14 days before paying.
+- **The free plan is small:** It holds 25 contacts. Connecting an inbox needs a card, which starts a 14-day free trial.
 
-Omniscient is a strong choice if most of your income comes from companies that could book you again. Five people pay $295 a month. If organizing the event is the harder part of your work, look at monday CRM first.
+Omniscient is a strong choice if most of your income comes from companies that could book you again. On Growth, with the AI agent for everyone, five people pay $169 a month. If organizing the event is the harder part of your work, look at monday CRM first.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-events&start=crm
@@ -580,5 +580,5 @@ A: Try to write to your most important contacts within two days, while the conve
 ```
 
 ```cta
-Keep every promise to every sponsor in one place. Try Omniscient free for 14 days.
+Keep every promise to every sponsor in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

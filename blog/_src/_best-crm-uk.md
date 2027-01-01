@@ -56,7 +56,7 @@ These are the best CRMs for UK businesses:
 Tool | Domain | Why from the UK | Six people a month | Best for
 Capsule | capsulecrm.com | Based in Manchester | [£84](https://capsulecrm.com/pricing/) | Small firms that like it simple
 HubSpot | hubspot.com | EU data center | [$120](https://www.hubspot.com/products/sales) | Website inquiries
-Omniscient | tryomniscient.com | Finds UK companies | [$354](/pricing/) | Finding new customers
+Omniscient | tryomniscient.com | Finds UK companies | [$189](/pricing/) | Finding new customers
 OpenCRM | opencrm.co.uk | Data in London, priced in pounds | [£264](https://opencrm.co.uk/pricing/) | One British system for everything
 Zoho CRM | zoho.com | Data in London | [$84](https://www.zoho.com/crm/zohocrm-pricing.html) | Keeping data in the UK
 Salesforce | salesforce.com | Priced in pounds | [£120](https://www.salesforce.com/uk/sales/pricing/) | Bigger companies
@@ -67,9 +67,9 @@ Attio | attio.com | Began in London | [$215](https://attio.com/pricing) | Startu
 monday CRM | monday.com | Sale and job together | [$120](https://mondaycrm.ai/pricing) | Fitting and installs
 ```
 
-![Monthly price in US dollars for a UK team of six: Zoho CRM $84, HubSpot $120, monday CRM $120, Attio $215, Omniscient $354](/assets/blog/best-crm-uk/team-of-six.svg)
+![Monthly price in US dollars for a UK team of six: Zoho CRM $84, HubSpot $120, monday CRM $120, Omniscient $189, Attio $215](/assets/blog/best-crm-uk/team-of-six.svg)
 
-The chart covers the tools with prices in dollars. Capsule, OpenCRM, Salesforce and Workbooks publish prices in pounds, so you'll find their totals in the table.
+The chart covers the tools with prices in dollars, and Omniscient's is for Growth with the AI agent for everyone. Capsule, OpenCRM, Salesforce and Workbooks publish prices in pounds, so you'll find their totals in the table.
 
 ### 1. Capsule
 
@@ -149,7 +149,7 @@ HubSpot is worth choosing if people mostly find you online. Six people pay $120 
 ### 3. Omniscient
 
 - **Best for:** Finding new business customers
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for companies that sell to other businesses. It covers the sale from the first contact to the signed deal, and it's strongest where the other tools here stop: finding people to sell to.
 
@@ -166,12 +166,12 @@ If you prefer to research people yourself, you can search on LinkedIn and save u
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -186,17 +186,17 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Precise searches:** You can look for customers by region, company size and job title, which suits a move into a new area.
-- **Email sync in every seat:** Capsule and Pipedrive keep it for their Growth plans. Here it's included, along with outreach and follow-ups that stop when someone replies.
+- **Email sync on both plans:** Capsule and Pipedrive keep it for their Growth plans. Here even Starter has it, along with outreach and follow-ups that stop when someone replies.
 - **Quick answers about customers:** You can [ask it anything](/product/ask-ai/) about a customer's emails and calls.
 
 **Cons**
 
-- **The highest price in the chart:** Six people pay $354 a month, compared with $215 on Attio Plus. You also pay in dollars, so the cost in pounds will vary.
+- **Priced in dollars:** Six people pay $189 a month on Growth with the AI agent for everyone, so the cost in pounds will vary.
 - **Data location isn't listed:** If your customers ask where data is stored, get a written answer first.
 - **No phone dialer:** You'd make calls from your usual phone.
 - **Companies only:** It won't help you find homeowners.
 
-Omniscient is a good choice if you need more companies to quote for. Six seats are $354 a month, but the fitters don't need one. Two seats for the two people who sell are $118. If you already get plenty of inquiries and want to keep track of them, Capsule does that for less.
+Omniscient is a good choice if you need more companies to quote for. The fitters can log in at no extra cost, because Growth is $69 a month for the whole team. With the AI agent for the two people who sell, it comes to $109. If you already get plenty of inquiries and want to keep track of them, Capsule does that for less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-uk&start=crm
@@ -544,5 +544,5 @@ A: You need one that lets you find, export, and delete a person's data. Followin
 ```
 
 ```cta
-Find the pub groups, hotels and restaurants you'd like to work with. Your first 300 contacts are free.
+Find the pub groups, hotels and restaurants you'd like to work with. Your first 25 contacts are free.
 ```

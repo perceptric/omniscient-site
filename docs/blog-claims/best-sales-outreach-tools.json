@@ -15,12 +15,6 @@
       "evidence": "https://www.lemlist.com/pricing (read December 30 and 31, 2026, see docs/blog-tool-facts.md)"
     },
     {
-      "id": "omni",
-      "claim": "Omniscient: one plan, $59 a seat a month yearly or $71 monthly; 500 verified contacts a seat, extra 4 cents each, a mobile number counts as 10 contacts, unused contacts stay and are shared; 1,000 AI credits; 1 LinkedIn account and 2 prospecting agents a seat; 808 million professionals; unlimited emails and mailboxes with daily limits; replies stop follow-ups; LinkedIn automatic or by hand; sorted replies; A/B/C testing; pipeline, timeline; website visitors; hiring signals; notes from Google Meet, Zoom and Teams transcripts; about 100 apps; MCP; import from HubSpot, Salesforce, Attio, Pipedrive or a file; roles, field permissions, single sign-on, SCIM, audit logs; 14-day trial, no card, 300 verified contacts",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31, docs/omniscient-description.md)"
-    },
-    {
       "id": "omnilim",
       "claim": "Omniscient has no phone dialer, call recording bot or call coaching view, and is a newer product",
       "status": "supported",
@@ -81,12 +75,6 @@
       "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read 2026-12-31)"
     },
     {
-      "id": "four",
-      "claim": "Four reps a month: Salesforge $96, Klenty $100, Instantly $107, Apollo $196, Omniscient $236, lemlist $348, Reply.io $356, Close $396; La Growth Machine Pro €400; 2,000 contacts",
-      "status": "math",
-      "evidence": "flat; flat; flat; 4 x $49; 4 x $59; 4 x $87; 4 x $89; 4 x $99; 4 x €100; 4 x 500"
-    },
-    {
       "id": "sums",
       "claim": "Reply.io add-ons $98; ten Reply.io users $890; Klenty with dialer $200; 50 mobile numbers from 500 contacts; a list with phones uses nine times the credits",
       "status": "math",
@@ -145,6 +133,30 @@
       "claim": "The list covers 11 tools",
       "status": "math",
       "evidence": "11 rows in the post's tools table, one for each review"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    },
+    {
+      "id": "omni-find",
+      "claim": "Otto searches 808 million professionals",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md"
+    },
+    {
+      "id": "four-math",
+      "claim": "Four reps a month: Apollo Basic $196, lemlist Multichannel $348, Close Growth $396, La Growth Machine Pro €400",
+      "status": "math",
+      "evidence": "4 x $49, 4 x $87, 4 x $99, 4 x €100, from the prices in this log"
     }
   ]
 }

@@ -54,7 +54,7 @@ This table compares all 11 on sourcing and yearly cost:
 ```tools
 Tool | Domain | Best for | Finds companies for you | Price for 8 people
 Affinity | affinity.co | Firms that get deals through relationships | Suggestions, from Advanced | [$16,000/year](https://www.affinity.co/pricing)
-Omniscient | tryomniscient.com | Finding owners yourself | Yes | [$5,664/year](/pricing/)
+Omniscient | tryomniscient.com | Finding owners yourself | Yes | [$2,748/year](/pricing/)
 4Degrees | 4degrees.ai | Deals through bankers, on a smaller budget | Shows who can introduce you | [From $12,000/year](https://www.4degrees.ai/pricing)
 DealCloud | intapp.com | Large firms with strict controls | Company data to enrich records | [Custom, through sales](https://www.intapp.com/dealcloud/)
 Attio | attio.com | Firms that like to build | Not listed | [$7,836/year on Pro](https://attio.com/pricing)
@@ -107,7 +107,7 @@ Affinity is the first choice if bankers bring you most of your deals and the bud
 ### 2. Omniscient
 
 - **Best for:** Firms that want to reach owners directly
-- **Pricing:** [$59 per seat a month](/pricing/), billed yearly
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. In private equity, its main strength is sourcing. It helps you find and contact owners before a sale process starts, when there's less competition.
 
@@ -126,12 +126,12 @@ When you read about a company, the Chrome extension opens beside its website. It
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -146,17 +146,17 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Sourcing and tracking together:** You can find owners, write to them and manage the deal in one tool.
-- **Contacts included:** Each seat has 500 verified contacts a month.
+- **Contacts included:** Growth adds 1,000 new contacts a month, shared by the whole firm.
 - **Searchable deal history:** You can ask why you passed on a company and see the email behind the answer.
 
 **Cons**
 
 - **No fund tools:** It has no fund accounting and no investor portal, so you'd keep separate software for those.
-- **Limited deal privacy:** Roles and field permissions are included, but there's no formal wall between deal teams.
+- **Limited deal privacy:** You can set roles and field permissions, but there's no formal wall between deal teams.
 - **No SOC 2 report listed:** SOC 2 is an outside auditor's report on how a company protects customer data. Omniscient's [security page](/security/) doesn't mention one, so ask about it if your investors or compliance team expect to see one.
 - **Shorter track record:** It's newer than Affinity and Salesforce, and it isn't built only for private capital.
 
-Omniscient is a good choice if you want to generate your own deals. Eight people pay $5,664 a year, which covers finding and writing to owners as well as call notes and briefs. If all of your deals come from bankers, Affinity is designed more closely around that work.
+Omniscient is a good choice if you want to generate your own deals. Eight people pay $2,748 a year on Growth with the AI agent for everyone, billed at $229 a month. That covers finding and writing to owners as well as call notes and briefs. If all of your deals come from bankers, Affinity is designed more closely around that work.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-private-equity&start=crm
@@ -539,5 +539,5 @@ A: Usually not. Most firms use separate tools for accounting, reporting and inve
 ```
 
 ```cta
-Find owners, contact them and keep every conversation in one CRM. Try Omniscient free for 14 days.
+Find owners, contact them and keep every conversation in one CRM. Start free in Omniscient with the CRM and 25 contacts.
 ```

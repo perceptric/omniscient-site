@@ -3,19 +3,101 @@
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
-    {"id": "whatsapp-service-fees", "claim": "Since October 1, 2026 Meta charges per message for replies in the 24-hour window after the first 1,000 service messages a month for each business phone number", "status": "supported", "evidence": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing (read December 30, 2026)"},
-    {"id": "app", "claim": "Business app: profile, catalog, greeting and away messages, quick replies; own number; up to four linked devices; can write first freely", "status": "supported", "evidence": "https://respond.io/blog/whatsapp-business-app"},
-    {"id": "window", "claim": "24-hour window; template prices per delivered message by country and category; monthly free allowance per number for service messages; free entry point windows of 72 hours and up to 7 days", "status": "supported", "evidence": "https://respond.io/help/whatsapp/whatsapp-pricing"},
-    {"id": "templates", "claim": "Three categories; Meta can recategorize; per-user marketing limits; marketing templates not delivered to United States numbers", "status": "supported", "evidence": "https://respond.io/help/whatsapp/whatsapp-message-templates"},
-    {"id": "limits", "claim": "New businesses start at 250 business-started conversations in 24 hours; 2,000 after verification; customer-started not capped", "status": "supported", "evidence": "https://respond.io/help/whatsapp/whatsapp-messaging-limits"},
-    {"id": "eligibility", "claim": "Lending, crypto and trading prohibited; clinics, insurance and alcohol with conditions; Meta reviews the website", "status": "supported", "evidence": "https://respond.io/help/whatsapp/check-whatsapp-business-eligibility-and-policy-rules"},
-    {"id": "coexistence", "claim": "Same number in app and software; open the app every 14 days; broadcast lists read-only; disappearing messages off", "status": "supported", "evidence": "https://respond.io/help/whatsapp/whatsapp-coexistence"},
-    {"id": "entry", "claim": "WhatsApp links and buttons on website, Facebook, Instagram, QR codes", "status": "supported", "evidence": "https://respond.io/help/whatsapp/grow-your-whatsapp-audience-by-maximizing-entry-points"},
-    {"id": "hubspot", "claim": "HubSpot WhatsApp on higher plans; messages stop appearing in the app", "status": "supported", "evidence": "https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox"},
-    {"id": "pipedrive", "claim": "Pipedrive WhatsApp in beta; coexistence lets you switch between phone and Pipedrive", "status": "supported", "evidence": "https://support.pipedrive.com/en/article/whatsapp-integration-setup"},
-    {"id": "kommo", "claim": "Kommo brings messaging apps into one inbox", "status": "supported", "evidence": "https://www.kommo.com/whatsapp/"},
-    {"id": "omniscient", "claim": "Business number, chats on the record, team can see and reply, new number becomes a person, no calls, no personal numbers", "status": "supported", "evidence": "https://tryomniscient.com/product/whatsapp/"},
-    {"id": "math", "claim": "320 + 40 + 90 = 450", "status": "math", "evidence": "Sum"},
-    {"id": "example", "claim": "Driving school: nine answers a day, between 9 and 6, 4 pm, Reply 1, code 482 193, 10% off, 20 chats a day, 50 old chats", "status": "example", "evidence": "Sample business"}
+    {
+      "id": "whatsapp-service-fees",
+      "claim": "Since October 1, 2026 Meta charges per message for replies in the 24-hour window after the first 1,000 service messages a month for each business phone number",
+      "status": "supported",
+      "evidence": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "app",
+      "claim": "Business app: profile, catalog, greeting and away messages, quick replies; own number; up to four linked devices; can write first freely",
+      "status": "supported",
+      "evidence": "https://respond.io/blog/whatsapp-business-app"
+    },
+    {
+      "id": "window",
+      "claim": "24-hour window; template prices per delivered message by country and category; monthly free allowance per number for service messages; free entry point windows of 72 hours and up to 7 days",
+      "status": "supported",
+      "evidence": "https://respond.io/help/whatsapp/whatsapp-pricing"
+    },
+    {
+      "id": "templates",
+      "claim": "Three categories; Meta can recategorize; per-user marketing limits; marketing templates not delivered to United States numbers",
+      "status": "supported",
+      "evidence": "https://respond.io/help/whatsapp/whatsapp-message-templates"
+    },
+    {
+      "id": "limits",
+      "claim": "New businesses start at 250 business-started conversations in 24 hours; 2,000 after verification; customer-started not capped",
+      "status": "supported",
+      "evidence": "https://respond.io/help/whatsapp/whatsapp-messaging-limits"
+    },
+    {
+      "id": "eligibility",
+      "claim": "Lending, crypto and trading prohibited; clinics, insurance and alcohol with conditions; Meta reviews the website",
+      "status": "supported",
+      "evidence": "https://respond.io/help/whatsapp/check-whatsapp-business-eligibility-and-policy-rules"
+    },
+    {
+      "id": "coexistence",
+      "claim": "Same number in app and software; open the app every 14 days; broadcast lists read-only; disappearing messages off",
+      "status": "supported",
+      "evidence": "https://respond.io/help/whatsapp/whatsapp-coexistence"
+    },
+    {
+      "id": "entry",
+      "claim": "WhatsApp links and buttons on website, Facebook, Instagram, QR codes",
+      "status": "supported",
+      "evidence": "https://respond.io/help/whatsapp/grow-your-whatsapp-audience-by-maximizing-entry-points"
+    },
+    {
+      "id": "hubspot",
+      "claim": "HubSpot WhatsApp on higher plans; messages stop appearing in the app",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "Pipedrive WhatsApp in beta; coexistence lets you switch between phone and Pipedrive",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/whatsapp-integration-setup"
+    },
+    {
+      "id": "kommo",
+      "claim": "Kommo brings messaging apps into one inbox",
+      "status": "supported",
+      "evidence": "https://www.kommo.com/whatsapp/"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Business number, chats on the record, team can see and reply, new number becomes a person, no calls, no personal numbers",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/whatsapp/"
+    },
+    {
+      "id": "math",
+      "claim": "320 + 40 + 90 = 450",
+      "status": "math",
+      "evidence": "Sum"
+    },
+    {
+      "id": "example",
+      "claim": "Driving school: nine answers a day, between 9 and 6, 4 pm, Reply 1, code 482 193, 10% off, 20 chats a day, 50 old chats",
+      "status": "example",
+      "evidence": "Sample business"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    }
   ]
 }

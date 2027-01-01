@@ -50,7 +50,7 @@ These are the best AI SDR tools:
 
 ```tools
 Tool | Domain | How much it does alone | Starting price | Best for
-Omniscient | tryomniscient.com | Finds, writes, and sorts replies | [$59/seat/month billed yearly](/pricing/) | Outreach and a CRM in one
+Omniscient | tryomniscient.com | Finds, writes, and sorts replies | [From $19 a month for the whole team](/pricing/) | Outreach and a CRM in one
 Salesforge's Agent Frank | salesforge.ai | All of it, or with you | [$48/month](https://www.salesforge.ai/pricing), plus Frank from $499 | Handing over the whole job
 11x | 11x.ai | Research and writing. Your reps call | [Ask for a price](https://www.11x.ai/) | Larger teams
 AiSDR | aisdr.com | All of it, or drafts for you to approve | [$1.50 per person](https://aisdr.com/pricing/) | A small, low-risk test
@@ -67,7 +67,7 @@ Clay | clay.com | Whatever you build | [$0](https://www.clay.com/pricing) | Cust
 ### 1. Omniscient
 
 - **Best for:** Small B2B teams that want outreach and a CRM in one place
-- **Pricing:** $59 per seat a month, billed yearly, with every feature and 500 verified contacts a month
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM with outreach included. You describe who you want to reach, and Otto, its AI agent, finds them:
 
@@ -84,12 +84,12 @@ When you find someone on LinkedIn, the Chrome extension gives them a fit score o
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -109,10 +109,10 @@ Here are Omniscient's main features:
 **Cons**
 
 - **No phone calls:** It doesn't make calls or include a dialer.
-- **No low-cost plan:** One seat is $59 a month, while Apollo has a free plan and lemlist's Email plan is $55 for the whole team.
+- **The AI agent costs extra:** Otto is $20 a month for each person who uses it, on top of the $19 or $69 plan.
 - **Not for very high volume:** If you plan to send 100,000 emails a month, choose a dedicated sending tool.
 
-Omniscient fits a small team that writes to a focused list and wants to keep every conversation. Three seats cost $177 a month, which is more than Apollo Basic at $147 and less than Apollo Professional at $237. For volume, Instantly is the stronger tool, and Agent Frank is better if you want to hand over everything.
+Omniscient fits a small team that writes to a focused list and wants to keep every conversation. Three people pay $129 a month on Growth with the AI agent for everyone, which is less than Apollo Basic at $147 or Apollo Professional at $237. For volume, Instantly is the stronger tool, and Agent Frank is better if you want to hand over everything.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-sdr-tools&start=crm
@@ -508,7 +508,7 @@ They show up | 3 | ...
 They buy | [+ 1] | ...
 ```
 
-On Omniscient, a $59 seat includes 500 verified contacts a month. The other 500 cost $0.04 each, which adds $20. That's $79 for three meetings, or about $26 each, before you count your own time.
+On Omniscient, Growth is $69 a month and includes 1,000 new contacts, so it covers all of them. The AI agent adds $20 for the person running the campaign. That's $89 for three meetings, or about $30 each, before you count your own time.
 
 Compare that with what a customer is worth. At a few thousand dollars, the return is strong. At $60, one sale doesn't cover the month, and you'd do better with a cheaper way to reach people.
 
@@ -573,7 +573,7 @@ Q: What is an AI SDR?
 A: It's software that does the first part of selling. It finds people, writes to them, follows up, and books meetings, so your team can start with the conversation.
 
 Q: How much does an AI SDR cost?
-A: Apollo and Clay have free plans, and the other tools you run yourself start at about $47 to $59 a month. Check how many contacts that includes. Agents that do more of the job cost more: Floworks and Agent Frank are about $500 a month, and 11x, Artisan and Qualified need a quote. AiSDR charges $1.50 for each person it contacts, so a small test is affordable.
+A: Apollo and Clay have free plans, Omniscient is free to start with 25 contacts, and the other tools you run yourself start at about $47 to $55 a month. Check how many contacts that includes. Agents that do more of the job cost more: Floworks and Agent Frank are about $500 a month, and 11x, Artisan and Qualified need a quote. AiSDR charges $1.50 for each person it contacts, so a small test is affordable.
 
 Q: Will AI replace SDRs?
 A: It can take over research, first drafts, and follow-ups. People are still better at replies, phone calls, and noticing that the offer isn't working.
@@ -582,9 +582,9 @@ Q: Will an AI SDR get my emails marked as spam?
 A: It can, if it sends too many from a new address. Use a separate domain, start with about 20 emails a day, and write to people who have a reason to care.
 
 Q: Can an AI SDR send LinkedIn messages?
-A: Several tools offer it, including lemlist on its Multichannel plan and Omniscient, where each seat comes with one LinkedIn account. LinkedIn's rules don't allow unauthorized software that automates activity on its website, and it can restrict accounts, so read them before you decide.
+A: Several tools offer it, including lemlist on its Multichannel plan and Omniscient on Growth, which comes with one LinkedIn sender. LinkedIn's rules don't allow unauthorized software that automates activity on its website, and it can restrict accounts, so read them before you decide.
 ```
 
 ```cta
-Find your next buyers, write to them and keep every reply. Try Omniscient free for 14 days.
+Find your next buyers, write to them and keep every reply. Start free in Omniscient with the CRM and 25 contacts.
 ```

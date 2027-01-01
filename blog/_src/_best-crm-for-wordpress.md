@@ -55,7 +55,7 @@ Here's the list, with monthly prices for three people:
 Tool | Domain | How it connects | Three people a month | Best for
 HubSpot | hubspot.com | Its own plugin | [$60](https://www.hubspot.com/products/sales) | Forms and chat in one go
 Jetpack CRM | jetpackcrm.com | It is a plugin | [$0 to start](https://jetpackcrm.com/pricing/) | Quotes and invoices
-Omniscient | tryomniscient.com | Webhook | [$177](/pricing/) | Finding business customers
+Omniscient | tryomniscient.com | Webhook | [$129 on Growth, with the AI agent for everyone](/pricing/) | Finding business customers
 FluentCRM | fluentcrm.com | It is a plugin | [$0 to start](https://wordpress.org/plugins/fluent-crm/) | Newsletters
 Groundhogg | groundhogg.io | It is a plugin | [$0 to start](https://groundhogg.io/pricing/) | Automated journeys on your own server
 Pipedrive | pipedrive.com | Form plugin or Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Following up on quotes
@@ -146,7 +146,7 @@ Choose Jetpack CRM if quotes and invoices take up most of your admin time. If yo
 ### 3. Omniscient
 
 - **Best for:** Companies that sell to businesses and want to find new customers
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that covers the sale from finding buyers to closing the deal. Most tools here organize the people who write to you. This one also helps you reach companies that haven't, which is useful when website inquiries slow down.
 
@@ -165,12 +165,12 @@ There's no WordPress plugin. To bring in form entries, you'd use a webhook, a sm
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -184,8 +184,8 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **It finds companies for you:** You get [people who match your description](/product/find-leads/), with 500 verified contacts per seat each month.
-- **Outreach is included:** It [writes to them and follows up](/product/outreach/) from your own mailbox.
+- **It finds companies for you:** You get [people who match your description](/product/find-leads/), with 1,000 new contacts a month on Growth.
+- **Outreach comes with both plans:** It [sends your emails and follow-ups](/product/outreach/) from your own mailbox.
 - **Inbound leads land in the same place:** Website forms and Facebook lead ads can both feed the CRM.
 - **You can see interested companies:** It lists the ones that visited your site, even if nobody filled in the form.
 
@@ -193,9 +193,9 @@ Here are Omniscient's main features:
 
 - **No WordPress plugin:** Connecting your form means setting up a webhook.
 - **Not designed for private customers:** It finds people at companies, so it won't help you reach homeowners.
-- **It costs more than most tools here:** Three people pay $177 a month, compared with $60 on HubSpot Starter, and there's no cheaper plan if you only need to collect form entries.
+- **Visitors and the AI raise the price:** Seeing who visited your site needs Growth, and the AI agent is extra. Three people pay $129 a month for both, compared with $60 on HubSpot Starter.
 
-Choose Omniscient if businesses are your best customers and you'd like more of them. If you sell mainly to homeowners, or your form already keeps you busy, HubSpot or Zoho CRM will serve you better for less.
+Choose Omniscient if businesses are your best customers and you'd like more of them. If you sell mainly to homeowners, or your form already keeps you busy, HubSpot or Zoho CRM will serve you better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-wordpress&start=crm
@@ -496,7 +496,7 @@ HubSpot is the best first choice. Its plugin is easy to install, and two people 
 
 To keep everything inside WordPress, pick Jetpack CRM for quotes and invoices, FluentCRM for newsletters, or Groundhogg if you want detailed automations. Brevo is a good middle way for one person who mostly sends email. If you'd like help with the setup, Nutshell is the one to call.
 
-If you sell to businesses and want to reach more of them, [Omniscient can help you find companies to write to](/). The 14-day trial includes 300 verified contacts.
+If you sell to businesses and want to reach more of them, [Omniscient can help you find companies to write to](/). You can start free with 25 contacts and no card.
 
 Start with one tool and one form, and send yourself a test entry. Once that works, you can be confident that the next real customer will get an answer.
 
@@ -517,5 +517,5 @@ A: Yes. Zoho's plugin works with Contact Form 7, Brevo's works with both, and Je
 ```
 
 ```cta
-See which companies visited your website, then find more like them. Try Omniscient free for 14 days.
+See which companies visited your website, then find more like them. Start free in Omniscient with the CRM and 25 contacts.
 ```

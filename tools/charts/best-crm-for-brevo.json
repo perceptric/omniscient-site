@@ -2,7 +2,7 @@
  {
   "file": "with-brevo.svg",
   "svgTitle": "The CRM and Brevo together, three people",
-  "desc": "Monthly cost for three people, CRM plus the Brevo plan: Attio Free with Brevo Standard $18, Bigin Express $39, monday CRM Standard $69, Salesflare Growth $105, Omniscient $195, Salesforce Starter Suite with Brevo Professional $574. From the vendors' pricing pages, December 2026.",
+  "desc": "Monthly cost for three people, CRM plus the Brevo plan: Attio Free with Brevo Standard $18, Bigin Express $39, monday CRM Standard $69, Salesflare Growth $105, Omniscient Growth with the AI agent for everyone $147, Salesforce Starter Suite with Brevo Professional $574. From the vendors' pricing pages.",
   "type": "bars",
   "label": "Three people, a month",
   "title": "The CRM and Brevo together",
@@ -34,8 +34,8 @@
    {
     "label": "Omniscient",
     "logo": "tryomniscient.com",
-    "value": 195,
-    "display": "$195",
+    "value": 147,
+    "display": "$147",
     "hero": true
    },
    {
@@ -45,6 +45,6 @@
     "display": "$574"
    }
   ],
-  "foot": "Salesforce needs Brevo Professional. The others use Brevo Standard."
+  "foot": "Salesforce needs Brevo Professional. The others use Brevo Standard. Omniscient is Growth with the AI agent for all three."
  }
 ]

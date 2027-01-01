@@ -217,7 +217,7 @@ Your investment documents may also require certain reports, so check them, becau
 
 Step 2 tends to take the longest, because the month's events are spread across several tools. It helps to keep a note open all month and add a line whenever something happens. By the fifth, most of the update will be written.
 
-If much of your update is about customers, your CRM can supply the facts. **[Omniscient](/for/founders/)** is an agentic CRM where you can ask [in plain words](/product/ask-ai/) which deals moved this month, who's gone quiet or why a customer said no. The answers come with the emails and calls behind them, so you can check each one before you share it. This is included in its one plan, at $59 a seat a month, billed yearly.
+If much of your update is about customers, your CRM can supply the facts. **[Omniscient](/for/founders/)** is an agentic CRM where you can ask [in plain words](/product/ask-ai/) which deals moved this month, who's gone quiet or why a customer said no. The answers come with the emails and calls behind them, so you can check each one before you share it. Plans start at $19 a month for the whole team, and the AI agent that answers is $20 a month for each person who uses it.
 
 ![Asking about this week's deals in Omniscient](/assets/blog/product/otto-deals-this-week.webp "Asking Omniscient which deals moved, for step 2 of the routine")
 

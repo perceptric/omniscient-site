@@ -121,7 +121,7 @@
   "type": "bars",
   "label": "Team of 5",
   "title": "Monthly bill for 5 users",
-  "desc": "What a team of 5 users pays a month: Salesforce Starter Suite $125, Pro Suite $500, Core $975 and Advanced $1,975; Omniscient $295, billed yearly. From salesforce.com and tryomniscient.com, December 2026.",
+  "desc": "What a team of 5 users pays a month: Salesforce Starter Suite $125, Pro Suite $500, Core $975 and Advanced $1,975; Omniscient $169 on Growth with the AI agent for everyone, billed monthly. From salesforce.com and tryomniscient.com, December 2026.",
   "rows": [
    {
     "label": "Salesforce Starter Suite",
@@ -154,12 +154,12 @@
    {
     "label": "Omniscient",
     "logo": "tryomniscient.com",
-    "value": 295,
-    "display": "$295",
+    "value": 169,
+    "display": "$169",
     "group": 2
    }
   ],
-  "foot": "Starter Suite can be billed monthly or yearly; the other prices are billed yearly. Extra Agentforce use is billed on top."
+  "foot": "Starter Suite can be billed monthly or yearly; the other Salesforce prices are billed yearly. Extra Agentforce use is billed on top. Omniscient is Growth with the AI agent for everyone, billed monthly."
  },
  {
   "file": "agentforce.svg",

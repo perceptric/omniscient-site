@@ -61,7 +61,7 @@ Here are the best CRMs for LA businesses, with the monthly price for a team of f
 Tool | Domain | LA trade | Five people a month | Best for
 Copper | copper.com | Production, post | [$115](https://www.copper.com/pricing) | Teams on Gmail
 Kommo | kommo.com | Brands, shops | [$125](https://www.kommo.com/pricing/) | Selling in messages
-Omniscient | tryomniscient.com | Agencies, studios | [$295](/pricing/) | Finding new clients
+Omniscient | tryomniscient.com | Agencies, studios | [$169](/pricing/) | Finding new clients
 Attio | attio.com | Startups | [$180](https://attio.com/pricing) | Sales that keep changing
 Close | close.com | Solar, remodeling | [$175 plus calls](https://www.close.com/pricing) | Calling
 Follow Up Boss | followupboss.com | Real estate | [$290 plus tax](https://www.followupboss.com/pricing) | Sharing out home buyers
@@ -73,9 +73,9 @@ Less Annoying CRM | lessannoyingcrm.com | Family businesses | [$75](https://www.
 HubSpot | hubspot.com | Clinics, gyms | [$100](https://www.hubspot.com/products/sales) | Ads and forms
 ```
 
-![Monthly price for a team of five in Los Angeles: monday CRM $60, Less Annoying CRM $75, HubSpot $100, HoneyBook $109, Copper $115, Kommo $125, Jobber $145, Close $175, Attio $180, Follow Up Boss $290, Omniscient $295](/assets/blog/best-crm-los-angeles/team-of-five.svg)
+![Monthly price for a team of five in Los Angeles: monday CRM $60, Less Annoying CRM $75, HubSpot $100, HoneyBook $109, Copper $115, Kommo $125, Jobber $145, Omniscient $169, Close $175, Attio $180, Follow Up Boss $290](/assets/blog/best-crm-los-angeles/team-of-five.svg)
 
-These are the lowest plans that hold five people, billed yearly wherever that's an option. Several tools keep important features for a higher plan, and each review says where that applies.
+These are the lowest plans that hold five people, billed yearly wherever that's an option. Omniscient is the exception: it's shown on Growth with the AI agent for all five, and its Starter plan is $19 a month for the team. Several tools keep important features for a higher plan, and each review says where that applies.
 
 ### 1. Copper
 
@@ -157,7 +157,7 @@ Kommo is the best option here if most of your sales begin on Instagram or WhatsA
 ### 3. Omniscient
 
 - **Best for:** Agencies and studios that need a steady flow of clients
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for businesses that sell to other businesses. It addresses a common agency problem: when a big project takes everyone's time, nobody looks for the next one, and the following months are empty.
 
@@ -174,12 +174,12 @@ LinkedIn is another source of leads for creative work. When a post in your field
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -193,18 +193,18 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Search, outreach and deals in one seat:** You don't need a separate lead database or email tool.
-- **Contacts included:** Each seat comes with 500 verified contacts a month.
+- **Search, outreach and deals in one tool:** You don't need a separate lead database or email tool.
+- **New contacts every month:** Growth comes with 1,000 and Starter with 100, and unused ones stay.
 - **Answers with a source:** You can [ask Otto](/product/ask-ai/) what a client said and open the email or call it came from.
 
 **Cons**
 
 - **No Instagram inbox:** Kommo is better for shops that sell through messages.
 - **No phone dialer:** Close is better for calling homeowners.
-- **The highest price in the chart:** There's one plan at $59 a seat, which is a lot if you only need shared client records.
+- **AI is charged per person:** Otto adds $20 a month for each person who uses it, which is a lot if you only need shared client records.
 - **Business contacts only:** It finds people at companies, so it won't reach shoppers or homeowners.
 
-Omniscient is a good investment for an agency or studio with uneven months. Five people pay $295 a month, the same as Copper Professional. If your customers are consumers, one of the other tools here will serve you better.
+Omniscient is a good investment for an agency or studio with uneven months. Five people pay $169 a month on Growth with the AI agent, compared with $295 on Copper Professional. If your customers are consumers, one of the other tools here will serve you better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-los-angeles&start=crm
@@ -572,7 +572,7 @@ Family businesses will be comfortable with Less Annoying CRM, and startups shoul
 
 Some trades have a tool of their own. Real estate teams should try Follow Up Boss, photographers and planners should try HoneyBook, and crews that visit homes should try Jobber. For teams that plan events or design projects, monday CRM keeps the sale and the work together.
 
-For an agency or studio that needs more clients, [Omniscient](/) can build your first list during its free trial.
+For an agency or studio that needs more clients, [Omniscient](/) can build your first list, and you can start without a card.
 
 Try your top choice with this month's customers before you import the rest. If your team is still updating it after two weeks, you've found a good match.
 
@@ -593,5 +593,5 @@ A: Yes, it's called the California Consumer Privacy Act. Whether it covers your 
 ```
 
 ```cta
-Describe the clients you'd like and get a list of people to contact. Your first 300 contacts are free.
+Describe the clients you'd like and get a list of people to contact. Your first 25 contacts are free.
 ```

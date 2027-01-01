@@ -47,7 +47,7 @@ Prices are per user per month with yearly billing, unless noted.
 ```tools
 Tool | Domain | What it's for | Starting price | Best for
 Badger Maps | badgermapping.com | Maps and routes | [$58](https://www.badgermapping.com/pricing/) | Reps with many accounts to visit
-Omniscient | tryomniscient.com | Finding companies and follow-up | [$59](/pricing/) | B2B teams that book visits by email
+Omniscient | tryomniscient.com | Finding companies and follow-up | [From $19 a month for the whole team](/pricing/) | B2B teams that book visits by email
 SPOTIO | spotio.com | Field sales platform | [Custom, 5 users minimum](https://spotio.com/pricing/) | Teams that prospect in person
 Map My Customers | mapmycustomers.com | Territories and activity | [$99](https://www.mapmycustomers.com/pricing) | Medical and industrial sales
 SalesRabbit | salesrabbit.com | Door-to-door canvassing | [$49 on Pro](https://www.salesrabbit.com/pricing) | Solar, pest control and security
@@ -95,7 +95,7 @@ Badger Maps is a good first choice for reps with 100 accounts or more. Five user
 ### 2. Omniscient
 
 - **Best for:** B2B teams that need the right companies to visit, and a fast follow-up after
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds leads, writes outreach and keeps deals up to date. It covers the parts of field sales that happen before you leave and after you're back.
 
@@ -105,9 +105,9 @@ Afterward, tell Otto, its AI agent, what the customer asked for, and it drafts t
 
 ![A follow-up email drafted by Otto in Omniscient, answering a customer's question about pricing](/assets/blog/product/otto-email-draft.webp "The follow-up is drafted, and you check it before it goes")
 
-Here are Omniscient's main features, all included in the one plan:
+Here are Omniscient's main features:
 
-- **Lead lists:** describe a buyer in a sentence, with 500 verified contacts a seat each month
+- **Lead lists:** describe a buyer in a sentence, with 1,000 new contacts a month on Growth
 - **Email and LinkedIn outreach:** with follow-ups that stop on a reply
 - **Meeting briefs:** history, people and open questions
 - **Follow-up drafts:** written from the customer's own emails
@@ -116,7 +116,7 @@ Here are Omniscient's main features, all included in the one plan:
 **Pros**
 
 - **Fewer cold visits:** People expect you, since you wrote to them first.
-- **One price for the whole job:** Finding, emailing and tracking customers come together.
+- **The plan price covers every rep:** Finding, emailing and tracking customers cost the same as the team grows, and only the AI agent is charged per person.
 - **Follow-ups go out sooner:** You start from a draft when you're tired from driving.
 
 **Cons**
@@ -554,5 +554,5 @@ A: Start with the part that helps them, such as a shorter route or voice notes. 
 ```
 
 ```cta
-Find the right companies to visit, and send the follow-up the same day. Try Omniscient free for 14 days.
+Find the right companies to visit, and send the follow-up the same day. Start free in Omniscient with the CRM and 25 contacts.
 ```

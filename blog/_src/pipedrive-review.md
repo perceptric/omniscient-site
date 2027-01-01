@@ -32,7 +32,7 @@ This table shows Pipedrive next to Omniscient, a CRM that focuses on those two a
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Pipedrive | pipedrive.com | A sales CRM built around a visual pipeline | [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing) | Small sales teams that sell through clear stages
-Omniscient | tryomniscient.com | A CRM with an AI agent that finds leads and suggests deal updates | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want help finding customers too
+Omniscient | tryomniscient.com | A CRM with an AI agent that finds leads and suggests deal updates | [From $19 a month for the whole team](/pricing/) | B2B teams that want help finding customers too
 ```
 
 This review is based on Pipedrive's website and help center, read in December 2026.
@@ -235,12 +235,12 @@ You accept the changes you agree with, and the deal then matches what was said o
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -264,11 +264,11 @@ The pipeline board works much like Pipedrive's:
 
 ![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board")
 
-Pipedrive is ahead in some areas. Omniscient has no phone dialer or newsletter tool, and there's no smaller plan if a pipeline board is all you need. It's also a newer product.
+Pipedrive is ahead in some areas. Omniscient has no phone dialer or newsletter tool, and its call notes and deal suggestions cost extra for each person who uses them. It's also a newer product.
 
-[Omniscient's one plan](/pricing/) is $59 a seat a month billed yearly, or $71 billed monthly, with every feature. For four people, that's $236 a month on yearly billing.
+[Omniscient has two plans](/pricing/), and each is one price for the whole team. Starter is $19 a month and Growth is $69. For four people on Growth with the AI agent for everyone, that's $149 a month, with up to 3 inboxes connected.
 
-You can try it free for 14 days with no credit card. To bring your deals over from Pipedrive, go to Settings, then Imports:
+You can start free with 25 contacts and no credit card. To bring your deals over from Pipedrive, go to Settings, then Imports:
 
 ![Omniscient's Imports page with Pipedrive picked, a Connect Pipedrive button and two finished imports below it](/assets/blog/product/import-pipedrive.webp "One click to connect Pipedrive")
 
@@ -292,9 +292,9 @@ A: Yes, on every plan. The AI Sales Assistant answers questions about your data,
 Q: Is Pipedrive good for small businesses?
 A: Yes, if your sales go through clear stages. The board is easy to read, contacts are unlimited, and every plan has reports and mobile apps. Most small teams will want Growth, because Lite doesn't sync your email.
 Q: What should teams use if they need more than a pipeline?
-A: It depends on what's missing. Omniscient finds leads and has a pipeline board, call notes and suggested deal updates, for $59 a seat a month billed yearly. If you mainly want sales and marketing together, look at HubSpot.
+A: It depends on what's missing. Omniscient finds leads and has a pipeline board, call notes and suggested deal updates. Plans start at $19 a month for the whole team, and the AI agent is $20 for each person who uses it. If you mainly want sales and marketing together, look at HubSpot.
 ```
 
 ```cta
-Find new customers and manage every deal in one CRM. Try Omniscient free for 14 days.
+Find new customers and manage every deal in one CRM. Start free in Omniscient with the CRM and 25 contacts.
 ```

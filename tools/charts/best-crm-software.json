@@ -2,11 +2,18 @@
  {
   "file": "ten-people.svg",
   "svgTitle": "Monthly cost for ten people on the first plan with automated follow-up",
-  "desc": "monday CRM Pro $280, Freshsales Pro $390, Nutshell Pro $420, folk Premium $480, Omniscient $590, Attio Pro $811, Copper Business $990, Close Growth $990, HubSpot Professional $1,000 and Salesforce Pro Suite $1,000.",
+  "desc": "Omniscient $269, monday CRM Pro $280, Freshsales Pro $390, Nutshell Pro $420, folk Premium $480, Attio Pro $811, Copper Business $990, Close Growth $990, HubSpot Professional $1,000 and Salesforce Pro Suite $1,000.",
   "type": "bars",
   "label": "Ten people, billed yearly",
   "title": "First plan with automated follow-up",
   "rows": [
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 269,
+    "display": "$269",
+    "hero": true
+   },
    {
     "label": "monday CRM Pro",
     "logo": "monday.com",
@@ -30,13 +37,6 @@
     "logo": "folk.app",
     "value": 480,
     "display": "$480"
-   },
-   {
-    "label": "Omniscient",
-    "logo": "tryomniscient.com",
-    "value": 590,
-    "display": "$590",
-    "hero": true
    },
    {
     "label": "Attio Pro",
@@ -69,6 +69,6 @@
     "display": "$1,000"
    }
   ],
-  "foot": "Calls, onboarding and tax aren't included."
+  "foot": "Omniscient is Growth with the AI agent for everyone, billed monthly. Calls, onboarding and tax aren't included."
  }
 ]

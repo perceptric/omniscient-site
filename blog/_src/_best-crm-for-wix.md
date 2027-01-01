@@ -53,7 +53,7 @@ Here's the list, with the price for three people. Yearly billing is used where i
 Tool | Domain | How your form gets in | Three people a month | Best for
 Less Annoying CRM | lessannoyingcrm.com | Zapier | [$45](https://www.lessannoyingcrm.com/pricing) | Keeping it easy
 Freshsales | freshsales.io | Zapier | [$27](https://www.freshworks.com/crm/pricing/) | Calling people back
-Omniscient | tryomniscient.com | API | [$59 for one](/pricing/) | Finding schools and hotels
+Omniscient | tryomniscient.com | API | [From $19 a month for the whole team](/pricing/) | Finding schools and hotels
 Zoho CRM | zoho.com | Zapier | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | No budget
 ServiceM8 | servicem8.com | Zapier | [$29](https://www.servicem8.com/us/pricing) | Jobs, quotes, and invoices
 Bigin | bigin.com | Zapier | [$21](https://www.bigin.com/pricing.html) | A simple, low-cost board
@@ -67,9 +67,9 @@ Brevo | brevo.com | Zapier | [$0 for one login](https://www.brevo.com/pricing/) 
 Streak | streak.com | Gmail | [$147](https://www.streak.com/pricing) | Teams that work in Gmail
 ```
 
-![Monthly price for three people: Zoho CRM $0, Bigin $21, Freshsales $27, ServiceM8 $29, monday CRM $36, Less Annoying CRM $45, Capsule $54, Omniscient for one $59, HubSpot $60, Kommo $75, HoneyBook $109, Streak $147, Housecall Pro $149](/assets/blog/best-crm-for-wix/three-people.svg)
+![Monthly price for three people: Zoho CRM $0, Bigin $21, Freshsales $27, ServiceM8 $29, monday CRM $36, Less Annoying CRM $45, Capsule $54, HubSpot $60, Kommo $75, Omniscient $89, HoneyBook $109, Streak $147, Housecall Pro $149](/assets/blog/best-crm-for-wix/three-people.svg)
 
-Omniscient is counted with one seat, since only one person would need to look for new business. Brevo's free plan has one login, so it isn't in the chart.
+Omniscient is shown on Growth, billed monthly, with the AI agent for one person, since only one would need to look for new business. The other two can log in at no extra cost. Brevo's free plan has one login, so it isn't in the chart.
 
 ### 1. Less Annoying CRM
 
@@ -149,7 +149,7 @@ Freshsales is excellent value if you spend a lot of time calling customers. Thre
 ### 3. Omniscient
 
 - **Best for:** Getting more schools, hotels, and venues
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for selling to other businesses. For a local service, it's useful when you want larger, regular customers. A home has one piano to tune each year, while a music school might have fourteen.
 
@@ -163,17 +163,17 @@ When you come across a place yourself, open its website, and the Chrome extensio
 
 ![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "The people who work at a company, right next to its website")
 
-One seat is enough for this, and you can keep a cheaper CRM for home visits. There's no ready-made Wix connection. A developer could link your form to the API, or you can add business requests by hand.
+You'd only need the AI agent for one person, and you can keep a cheaper CRM for home visits. There's no ready-made Wix connection. A developer could link your form to the API, or you can add business requests by hand.
 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -189,19 +189,19 @@ Here are Omniscient's main features:
 
 - **You choose who to approach:** You can [search for the kind of customer you want](/product/find-leads/) by location, type and size.
 - **Help with the first email:** Otto writes a draft, which is useful if you've never contacted businesses before.
-- **One seat is enough:** One person can run it for the whole team, and that seat has every feature.
+- **One AI user is enough:** One person can look for customers with Otto, and the rest of the team can log in without raising the price.
 
 **Cons**
 
 - **It can't find private homes:** The search covers people at companies.
 - **No ready link to Wix forms:** You'd need a developer, or you'd type requests in.
-- **No free or cheaper plan:** There's a 14-day trial, and then one seat is $59 a month, more than three people pay for Less Annoying CRM.
+- **A higher price than a simple CRM:** Growth with the AI agent for one person is $89 a month, about twice what three people pay for Less Annoying CRM.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-wix&start=crm
 ```
 
-Omniscient is a good addition when you want steady work from schools, hotels or offices. One seat costs $59 a month. If home visits already keep your team busy, you don't need it, and Less Annoying CRM will serve you better.
+Omniscient is a good addition when you want steady work from schools, hotels or offices. It costs $89 a month on Growth with the AI agent for one person. If home visits already keep your team busy, you don't need it, and Less Annoying CRM will serve you better.
 
 ### 4. Zoho CRM
 
@@ -638,7 +638,7 @@ Some teams need something more specific:
 - **You look after a list of business clients:** Capsule links each person to their company.
 - **You'd like to email past customers every season:** Brevo can do that alongside any CRM here.
 
-When you'd like more business customers, [Omniscient can help you find them](/). The trial comes with 300 verified contacts, and you don't need a card.
+When you'd like more business customers, [Omniscient can help you find them](/). You can start with 25 contacts, and you don't need a card.
 
 Whichever you choose, start by adding the customers you've visited in the last year and setting a reminder for each one. That could fill a good part of next year's calendar, and we hope it does.
 
@@ -659,5 +659,5 @@ A: If you've lost a job because nobody called back, it's worth trying one. It al
 ```
 
 ```cta
-Find the schools, hotels, and venues near you. Your first 300 verified contacts are free.
+Find the schools, hotels, and venues near you. Start free with 25 contacts.
 ```

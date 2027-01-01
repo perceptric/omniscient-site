@@ -97,9 +97,9 @@ This is a customer who wants to go from 120 to 200 seats. The three things to kn
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-b2b-saas&start=crm
 ```
 
-**Watch out for:** call notes, asking about customers and the forecast start on Pro. There's no phone dialer, and it won't send your product newsletter.
+**Watch out for:** call notes and asking about customers are part of the AI add-on, at $20 a month for each person who uses it. There's no phone dialer, and it won't send your product newsletter.
 
-**Price:** [Email $39 a seat a month, Multichannel $79, Pro $139](/pricing/), billed yearly, and Enterprise at a custom price. Each seat comes with verified contacts every month, from 750 on Email to 1,500 on Pro. The trial is 14 days with 300 verified contacts and no card.
+**Price:** [Starter is $19 a month and Growth is $69](/pricing/), and each is one price for the whole team. Starter comes with 100 new contacts a month, and Growth has 1,000 and LinkedIn. It's free to start with 25 contacts and no card.
 
 ### 2. Attio
 
@@ -281,15 +281,15 @@ Without that, it's still a lot of CRM for the money.
 
 Seat prices are a bit of a trick, because the plan on the poster is rarely the plan a SaaS team ends up on. So this is the bill for our five people, on the plan that does the follow-up or usage work we described:
 
-![Monthly bill for five people, billed yearly: Clarify Starter $40, Twenty Pro $45, Day AI with one Professional agent $60, monday CRM Pro $140, Attio Plus $180, Freshsales Pro $195, Salesflare Pro $245, Attio Pro $416, Close Growth $495 before calls, HubSpot Professional $500, Salesforce Pro Suite $500 and Omniscient Pro $695](plans-2027.svg)
+![Monthly bill for five people, billed yearly: Clarify Starter $40, Twenty Pro $45, Day AI with one Professional agent $60, monday CRM Pro $140, Omniscient Growth with the AI agent for everyone $169 billed monthly, Attio Plus $180, Freshsales Pro $195, Salesflare Pro $245, Attio Pro $416, Close Growth $495 before calls, HubSpot Professional $500 and Salesforce Pro Suite $500](plans-2027.svg)
 
-Put that next to the $4,800 customer. The dearest bar is ours. Pro is where Otto reads the calls and answers questions about a customer, and it comes to $8,340 a year, so it pays for itself if it saves two customers. If email follow-ups are enough, our Email plan is $195 a month for the five. And the cheapest one is a waste of money if nobody opens it.
+Put that next to the $4,800 customer. Omniscient's bar is its Growth plan with the AI agent for all five people, so Otto reads the calls and answers questions about a customer. It comes to $2,028 a year, so it pays for itself if it saves one customer. If email follow-ups are enough, the Starter plan is $19 a month for the whole team. And the cheapest one is a waste of money if nobody opens it.
 
 ## All 13 side by side
 
 ```tools
 Tool | Domain | Where usage comes from | Best SaaS trick | Starting price
-Omniscient | tryomniscient.com | Your API calls | Spots customers who went quiet | [$59/seat/month](/pricing/)
+Omniscient | tryomniscient.com | Your API calls | Spots customers who went quiet | [From $19 a month for the whole team](/pricing/)
 Attio | attio.com | Segment, PostHog, sync tools, API | Records for users and workspaces | [Free for 3 people](https://attio.com/pricing)
 HubSpot | hubspot.com | Custom events, on Professional | Health scores | [Free for 2 people](https://www.hubspot.com/products/sales)
 Clarify | clarify.ai | PostHog, Amplitude, Segment | A login for everyone | [Free with 1,000 credits](https://www.clarify.ai/pricing)
@@ -346,5 +346,5 @@ A: When you can't name every trial from memory. For most founders, that's somewh
 ```
 
 ```cta
-See which customers have gone quiet, and why. Try Omniscient free for 14 days.
+See which customers have gone quiet, and why. Start free in Omniscient with the CRM and 25 contacts.
 ```

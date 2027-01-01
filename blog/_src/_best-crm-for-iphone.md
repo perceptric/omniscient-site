@@ -56,7 +56,7 @@ This table compares the iPad support, iOS version and price of each one:
 Tool | Domain | iPad app | Needs | Four people a month | Best for
 Pipedrive | pipedrive.com | Yes | iOS 18.6 | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Days full of visits
 HubSpot | hubspot.com | Yes | iOS 17 | [$80](https://www.hubspot.com/products/sales) | An app people already like
-Omniscient | tryomniscient.com | In the browser | A browser | [$236](/pricing/) | Finding people to meet
+Omniscient | tryomniscient.com | In the browser | A browser | [$19 on Starter](/pricing/) | Finding people to meet
 Nutshell | nutshell.com | Yes | iOS 16.4 | [$52](https://www.nutshell.com/pricing) | Selling with an iPad
 folk | folk.app | iPhone only | iOS 16.4 | [$96](https://www.folk.app/pricing) | Events and new faces
 Zoho CRM | zoho.com | Yes | iOS 16 | [$56 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Field teams on a budget
@@ -67,9 +67,9 @@ Salesforce | salesforce.com | Yes | iOS 18 | [$100](https://www.salesforce.com/s
 Attio | attio.com | iPhone only | iOS 26 | [$145](https://attio.com/pricing) | Asking questions out loud
 ```
 
-![Monthly price for four people: Bigin $28, Nutshell $52, Capsule $72, HubSpot $80, Copper $92, folk $96, Salesforce $100, Attio $145, Omniscient $236](/assets/blog/best-crm-for-iphone/four-people.svg)
+![Monthly price for four people: Omniscient Starter $19 for the whole team, Bigin $28, Nutshell $52, Capsule $72, HubSpot $80, Copper $92, folk $96, Salesforce $100, Attio $145](/assets/blog/best-crm-for-iphone/four-people.svg)
 
-The chart leaves out Pipedrive and Zoho CRM. Four people pay $56 a month for Zoho CRM's Standard plan.
+Omniscient's bar is the Starter plan, which doesn't include its AI agent. The chart leaves out Pipedrive and Zoho CRM. Four people pay $56 a month for Zoho CRM's Standard plan.
 
 ### 1. Pipedrive
 
@@ -149,7 +149,7 @@ HubSpot is a safe choice for a team that wants a proven app and may use its mark
 ### 3. Omniscient
 
 - **Best for:** Finding new customers to visit
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B sales, and it has no iPhone or iPad app. You can open it in Safari, but you can't scan a card or work offline. If a mobile app is your priority, one of the other ten will suit you better.
 
@@ -166,12 +166,12 @@ At your computer, the Chrome extension shows what you already know about a studi
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -193,9 +193,9 @@ Here are Omniscient's main features:
 
 - **No mobile app:** There's no version for iPhone or iPad.
 - **No field tools:** It lacks offline use, a card scanner and a map.
-- **The highest price in the chart:** Four people pay $236 a month, and there's no cheaper plan if you only need contacts and deals.
+- **Briefs and Otto cost extra:** They're part of the AI add-on, at $20 a month for each person who uses it. Four people on Growth with the add-on pay $149.
 
-Omniscient is worth trying if your calendar has room for more meetings. Four people pay $236 a month, billed yearly. If you already have plenty of visits and need to remember what was said, Pipedrive or folk is the better buy.
+Omniscient is worth trying if your calendar has room for more meetings. You can begin on Starter at $19 a month for the whole team, then add Otto for the people who'd use it. If you already have plenty of visits and need to remember what was said, Pipedrive or folk is the better buy.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-iphone&start=crm
@@ -332,7 +332,7 @@ Here are Bigin's main features:
 
 **Pros**
 
-- **The lowest price in the chart:** Four people pay $28 a month.
+- **The lowest price for an iPhone app here:** Four people pay $28 a month.
 - **iPhone and iPad:** The same app works on both, and there's one for Mac too.
 - **Quick access:** Widgets save a few taps every time you add something.
 
@@ -537,5 +537,5 @@ A: It's fine for a handful of customers. You can add notes to a person, but you 
 ```
 
 ```cta
-Find more customers to visit, with 300 verified contacts in your free trial.
+Find more customers to visit, and start free with the CRM and 25 contacts.
 ```

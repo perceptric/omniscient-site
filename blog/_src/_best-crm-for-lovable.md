@@ -53,7 +53,7 @@ You don't have to write code for either one. A connector is the safer choice if 
 
 ## What to look for in a CRM for Lovable
 
-- **API access on a plan you can afford:** Some CRMs include it for free. With folk and Omniscient, your app needs a plan that costs $48 a month or more.
+- **API access on a plan you can afford:** Some CRMs include it for free. With folk, your app needs a plan that costs $48 a month, and Omniscient includes the API from $19.
 - **It handles someone who signs up twice:** You want one page for each person, however many times they register.
 - **It tells you who they are:** A CRM that looks up someone's company saves you from researching each signup by hand.
 - **It's simple for one person:** Approval steps and team permissions only slow you down when you work alone.
@@ -65,7 +65,7 @@ Here they are:
 ```tools
 Tool | Domain | How your app connects | One founder a month | Best for
 Attio | attio.com | Lovable connector or API | [$0](https://attio.com/pricing) | Most new apps
-Omniscient | tryomniscient.com | API, included | [$59](/pricing/) | Getting more users
+Omniscient | tryomniscient.com | API, included | [From $19 a month for the whole team](/pricing/) | Getting more users
 HubSpot | hubspot.com | Lovable connector or API | [$0](https://www.hubspot.com/products/sales) | Forms and email tools
 Twenty | twenty.com | Lovable connector or API | [$9](https://twenty.com/pricing) | Owning the code
 Zoho CRM | zoho.com | Lovable connector or API | [$0](https://www.zoho.com/crm/zohocrm-pricing.html) | A full sales process
@@ -82,7 +82,7 @@ ActiveCampaign | activecampaign.com | Lovable connector or API | [$15](https://w
 
 Several of these cost nothing to start. This chart compares six of them on a plan that your app can write to:
 
-![Monthly price for one founder with API access: Attio $0, HubSpot $0, Twenty $9, Close $9, folk $48, Omniscient $59](/assets/blog/best-crm-for-lovable/one-founder.svg)
+![Monthly price for one founder with API access: Attio $0, HubSpot $0, Twenty $9, Close $9, Omniscient Starter $19, folk $48](/assets/blog/best-crm-for-lovable/one-founder.svg)
 
 ### 1. Attio
 
@@ -124,13 +124,13 @@ Attio is the best starting point for most new apps. A founder pays $0, and your 
 ### 2. Omniscient
 
 - **Best for:** Finding your next users at companies
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for selling to other businesses. Most of a CRM's work is organizing the people who've already signed up. Omniscient also looks for new ones, which helps when the first wave from a launch post slows down.
 
 You describe who the app is for, like "owners and managers of escape rooms with more than one location." Otto, its AI agent, finds matching people with their work emails. It writes to them, follows up, and sorts the replies, so you can start with the ones who are interested.
 
-Your app can send its signups through the [API](/developers/), which comes with every seat. Each one gets a page, and missing details about the person and their company are filled in. This is a company page for a customer who's been talking to the team for a while:
+Your app can send its signups through the [API](/developers/), which is on both plans. Each one gets a page, and missing details about the person and their company are filled in. This is a company page for a customer who's been talking to the team for a while:
 
 ![A person's company page in Omniscient with facts filled in](/assets/blog/product/company-record.webp "The company, the open deal, and what they've said, on one page")
 
@@ -141,12 +141,12 @@ If you post about your app on LinkedIn, the people who comment may be good leads
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -167,7 +167,7 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **The highest price in the chart:** You pay $59 a month after the 14-day trial, and there's no free or smaller plan.
+- **Otto costs extra:** The AI agent that writes to new users and sorts their replies adds $20 a month, so a founder on Starter pays $39 in total.
 - **No ready connector in Lovable:** You connect through the API, which takes a little more setup than Attio or HubSpot.
 - **Only for apps you sell to companies:** It finds work contacts, so it won't help with a game or a recipe app.
 - **No app emails:** You'll need another service for password resets and receipts.
@@ -176,7 +176,7 @@ Here are Omniscient's main features:
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-lovable&start=crm
 ```
 
-Omniscient is worth the $59 a month once your app works and you need more companies to use it. If you're still changing the basics every week, stay on a free CRM for now and learn from the users you already have.
+Omniscient is worth paying for once your app works and you need more companies to use it. If you're still changing the basics every week, stay on a free CRM for now and learn from the users you already have.
 
 ### 3. HubSpot
 
@@ -652,7 +652,7 @@ Choose HubSpot if you want forms and a booking link in the same place, and Twent
 
 Zoho CRM and Pipedrive suit apps with a longer sales process. Notion, Airtable and Capsule are good for a short list you manage by hand. If your main job is emailing your users, start with Brevo and move to ActiveCampaign when you need longer automations.
 
-When you're ready to look for more users, [Omniscient can find them](/). You can try it for 14 days without a card.
+When you're ready to look for more users, [Omniscient can find them](/). It's free to start with 25 contacts and no card.
 
 Whichever you pick, connect it before your next launch, so nobody who signs up gets missed. Good luck with your app!
 
@@ -673,5 +673,5 @@ A: Yes, as long as the API key stays on the server and never shows up in the pag
 ```
 
 ```cta
-Your app is ready for more users. Omniscient finds the companies that need it and writes the first email. Try it free for 14 days.
+Your app is ready for more users. Omniscient finds the companies that need it and writes the first email. Start free with 25 contacts.
 ```

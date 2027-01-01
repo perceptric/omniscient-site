@@ -64,7 +64,7 @@ This table compares what each CRM records and what five people would pay, using 
 Tool | Domain | What it records | Five people a month | Best for
 Close | close.com | Phone calls | $225 plus minutes | Phone teams
 Clarify | clarify.ai | Meetings and phone calls | $0 | Starting for free
-Omniscient | tryomniscient.com | Nothing, it reads your transcripts | [$295](/pricing/) | Using what was said
+Omniscient | tryomniscient.com | Nothing, it reads your transcripts | [$169](/pricing/) | Using what was said
 Attio | attio.com | Meetings | $416 | Startups with a sales method
 HubSpot | hubspot.com | Phone calls and meetings | From $100, or $450 with transcripts | Sharing calls across teams
 folk | folk.app | Calls from its mobile app | $120 | Calls on the go
@@ -78,9 +78,9 @@ Zoho CRM | zoho.com | Through your phone provider | [$115](https://www.zoho.com/
 
 Here are seven of those prices side by side:
 
-![Monthly price for five people: Clarify $0, Twenty $95, folk $120, Nutshell with Aircall $215, Close $225, Omniscient $295, Attio $416](/assets/blog/best-crm-with-call-recording/five-people.svg)
+![Monthly price for five people: Clarify $0, Twenty $95, folk $120, Omniscient $169, Nutshell with Aircall $215, Close $225, Attio $416](/assets/blog/best-crm-with-call-recording/five-people.svg)
 
-The other five are only in the table. Freshsales, Bigin and HighLevel charge for calls by use, HubSpot has one price for recordings and another for transcripts, and Zoho CRM depends on a phone provider you'd pay separately.
+Omniscient is shown on Growth, with the AI agent for all five people. The other five are only in the table. Freshsales, Bigin and HighLevel charge for calls by use, HubSpot has one price for recordings and another for transcripts, and Zoho CRM depends on a phone provider you'd pay separately.
 
 ### 1. Close
 
@@ -165,7 +165,7 @@ Clarify is the easiest way to find out whether recording helps your team, becaus
 ### 3. Omniscient
 
 - **Best for:** Teams that already record calls and want to use what's in them
-- **Pricing:** $59 per seat a month, billed yearly, with call notes and every other feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. It reads call transcripts, but it doesn't record calls. There's also no bot for your meetings and no phone line. If you need a recorder, choose one of the other eleven tools.
 
@@ -187,12 +187,12 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
@@ -210,7 +210,7 @@ Here are Omniscient's main features:
 **Cons**
 
 - **No recorder:** You'll need Zoom, Google Meet, Teams or a notetaker to create the transcript.
-- **Costs more than most of the recorders here:** Five people pay $295 a month. Only Attio and HubSpot's Professional plan cost more, and both do the recording too.
+- **Costs more than the simplest recorders here:** Five people pay $169 a month, while Clarify is free, Twenty is $95 and folk is $120. All three do the recording too.
 - **No phone line or dialer:** Phone calls have to come from another tool.
 
 ```try

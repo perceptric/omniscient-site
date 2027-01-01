@@ -116,7 +116,7 @@ Klaviyo is the first choice for an online store. A shop with 500 profiles can st
 ### 3. Omniscient
 
 - **Best for:** B2B teams that need to find and contact new companies
-- **Pricing:** [$59 per seat a month](/pricing/) billed yearly, or $71 billed monthly. There's one plan, with 500 verified contacts a month in each seat
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for selling to other businesses. It handles the part of B2B marketing that's closest to sales: finding the right companies, writing to someone at each one and keeping track of the answers.
 
@@ -133,12 +133,12 @@ The Chrome extension connects your posts to your list. It can save the people wh
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -155,20 +155,20 @@ Here are Omniscient's main features:
 - **Starts without a list:** [Otto finds the companies](/product/find-leads/) and the right people to contact.
 - **Outreach from your own mailbox:** [Follow-ups](/product/outreach/) are sent in your name and stop when someone replies.
 - **Shared with sales:** Both teams see the same messages, meetings and deals.
-- **Contacts included:** Each seat comes with 500 verified contacts a month, and unused ones stay with you.
+- **Contacts included:** Growth brings 1,000 new contacts a month and Starter 100, and unused ones stay with you.
 
 **Cons**
 
 - **No newsletters or ads:** It isn't made for bulk marketing email or paid campaigns.
 - **No content tools:** You'll need something else for blog posts and landing pages.
 - **B2B only in practice:** It's designed for selling to companies, so consumer brands should look at Klaviyo or Brevo.
-- **No free or cheaper plan:** Every person needs a $59 seat, while most of the other tools here let you start for free.
+- **The AI agent is a paid extra:** Otto costs $20 a month for each person who uses it, and LinkedIn automation needs the $69 Growth plan.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-marketing-agents&start=crm
 ```
 
-Choose Omniscient if "marketing" at your company mostly means finding new business customers. One person pays $59 a month, with 500 contacts and a LinkedIn account included. You can try every feature for 14 days with 300 verified contacts and no card. If you have a large audience to write to every week, HubSpot or Brevo is the better fit.
+Choose Omniscient if "marketing" at your company mostly means finding new business customers. One person pays $89 a month on Growth with the AI agent, with 1,000 new contacts and a LinkedIn sender included. You can start free with the CRM and 25 contacts, with no card. If you have a large audience to write to every week, HubSpot or Brevo is the better fit.
 
 ### 4. Brevo
 
@@ -486,7 +486,7 @@ Zapier is the right pick when your tools are fine but don't talk to each other. 
 Tool | Domain | Main job | Starts at | Best for
 HubSpot | hubspot.com | Campaigns and content | $0 | Website leads
 Klaviyo | klaviyo.com | Email and texts | $0 | Online shops
-Omniscient | tryomniscient.com | Finding and contacting companies | $59 | B2B teams without a list
+Omniscient | tryomniscient.com | Finding and contacting companies | [From $19 a month for the whole team](/pricing/) | B2B teams without a list
 Brevo | brevo.com | Newsletters | $0 | Local businesses
 Jasper | jasper.ai | On-brand content | $59 | Content teams
 ActiveCampaign | activecampaign.com | Automated follow-up | $15 for 1,000 contacts | Long buying decisions

@@ -56,15 +56,15 @@ The awkward spot is the middle. Quotes and a forecast start at Pro Suite, for $1
 
 ## What a year costs while you're hiring
 
-Most comparisons price a team that stands still. Yours won't. Let's say those four sellers become ten in July. Here's twelve months on the first plan with a forecast, six months at each size:
+Most comparisons price a team that stands still. Yours won't. Let's say those four sellers become ten in July. Here's twelve months on a plan with a forecast, six months at each size:
 
-![Cost of a year with four people for six months and ten for six: Freshsales Enterprise $4,956, Attio Pro $6,888, Salesforce Pro Suite $8,400, HubSpot Professional $9,900 with onboarding and Omniscient Pro $11,676](hiring-year-2027.svg "Four people until July, then ten. At yearly billing rates, except HubSpot's monthly one")
+![Cost of a year with four people for six months and ten for six: Omniscient Growth with the AI agent $2,508, Freshsales Enterprise $4,956, Attio Pro $6,888, Salesforce Pro Suite $8,400 and HubSpot Professional $9,900 with onboarding](hiring-year-2027.svg "Four people until July, then ten. At yearly billing rates, except for HubSpot and Omniscient, which are monthly")
 
 Zoho CRM and Pipedrive also have a forecast on their cheaper plans. We left them off the chart because we couldn't confirm their US prices.
 
-Our own Pro plan costs the most here. Every seat comes with call notes and 1,500 verified contacts a month, so there's no lead database to buy next to it. If the forecast can wait, our Email plan would be $3,276 for the same year.
+Omniscient costs the least here, because one price covers the whole team and only the AI agent is charged per person. That's the Growth plan with call notes for everyone and 1,000 new contacts a month. Without the AI agent, a year on Starter is $228, and the forecast is still included.
 
-Among the others, notice how close it is. Between the cheapest and Salesforce there's $3,444 over the whole year. If you're leaving *only* to save money, look at the hours too.
+Among the others, notice how close it is. Between Freshsales and Salesforce there's $3,444 over the whole year. If you're leaving *only* to save money, look at the hours too.
 
 ### Ask for the startup price
 
@@ -77,7 +77,7 @@ This is where a startup really saves:
 ## The 13 tools
 
 ```tools
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | Founders with no admin
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | Founders with no admin
 Clarify | clarify.ai | An AI CRM with unlimited seats | [$0, then from $40 a month for everyone](https://www.clarify.ai/pricing) | Hiring quickly
 Salesflare | salesflare.com | A B2B CRM that fills itself in | [$29 per user a month, billed yearly](https://salesflare.com/pricing) | Tidy records from email
 Attio | attio.com | A CRM you shape yourself | [Free for 3, then from $40 a month](https://attio.com/pricing) | Unusual products
@@ -122,17 +122,16 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 #### Cons
 
-- The forecast, call notes, suggested updates and questions to Otto are on Pro, a big step up at $139
-- Contacts beyond your monthly number cost extra
-- Single sign-on needs Enterprise, which has a custom price
+- Call notes, suggested updates and questions to Otto are an add-on, at $20 a month for each person who uses them
+- Contacts beyond your monthly number cost extra, at $30 for 1,000
+- LinkedIn automation needs the Growth plan
 
 #### Price and plans
 
-- **Email:** $39 per seat a month billed yearly, with 750 verified contacts
-- **Multichannel:** $79, with 1,000 contacts and LinkedIn
-- **Pro:** $139, with 1,500 contacts
-- **Enterprise:** custom price
-- 14 days free with 300 verified contacts, no card
+- **Starter:** $19 a month for the whole team, with 1 inbox and 100 new contacts a month
+- **Growth:** $69 a month for the whole team, with 3 inboxes, 1,000 new contacts and 1 LinkedIn sender
+- **AI agent:** $20 a month for each person who uses it, on either plan
+- Free to start with the CRM and 25 contacts, no card. A 14-day trial begins when you add one to connect an inbox
 
 ### 2. Clarify
 
@@ -336,7 +335,7 @@ It's a plain, friendly sales CRM. Nobody will put it in a pitch deck. Website fo
 
 Ten people for $90 a month, with a board, email, chat and a phone. If your runway is measured in weeks, start with [Freshsales](https://www.freshworks.com/crm/).
 
-It has the lowest bar on the chart above as well. Even its top plan, with forecasting insights and custom modules, is $59. You climb from basic to serious without changing tools, though the climb is steep: $9, then $39, then $59.
+Among the tools on the chart above that charge per seat, it has the lowest bar. Even its top plan, with forecasting insights and custom modules, is $59. You climb from basic to serious without changing tools, though the climb is steep: $9, then $39, then $59.
 
 #### Pros
 
@@ -362,7 +361,7 @@ Once a marketer joins, somebody will ask which webinar brought in the power comp
 
 ![HubSpot's forecast page with a team goal, deals won, the gap, and a panel where a rep submits a number for the quarter](/assets/blog/hubspot-crm-review/hubspot-forecast.webp "The forecast in HubSpot. Image: HubSpot")
 
-At full price it's the most expensive bar on the chart after ours. With 90% off, it's a bargain for a year. Then it isn't, and by then your website, emails and sales all depend on it. Go in with the year-two number written down.
+At full price it's the most expensive bar on the chart. With 90% off, it's a bargain for a year. Then it isn't, and by then your website, emails and sales all depend on it. Go in with the year-two number written down.
 
 #### Pros
 
@@ -458,5 +457,5 @@ A: Both do. Attio takes 80% off the first year of Pro for venture-backed startup
 ```
 
 ```cta
-Your next board meeting, with the forecast already done. Try Omniscient free for 14 days.
+Your next board meeting, with the forecast already done. Start free in Omniscient with the CRM and 25 contacts.
 ```

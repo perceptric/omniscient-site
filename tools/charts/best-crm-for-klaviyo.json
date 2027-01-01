@@ -2,7 +2,7 @@
  {
   "file": "three-people.svg",
   "svgTitle": "What three people pay for a CRM next to Klaviyo",
-  "desc": "Monthly price for three people: Attio Free $0, Zoho CRM Free $0, monday CRM Basic $36, Nutshell Foundation $39, Capsule Starter $54, HubSpot Starter $60, Close Essentials $105 plus calls, Omniscient $177, Streak Pro+ $207, Salesforce Pro Suite with API access $375. From the vendors' pricing pages, December 2026.",
+  "desc": "Monthly price for three people: Attio Free $0, Zoho CRM Free $0, monday CRM Basic $36, Nutshell Foundation $39, Capsule Starter $54, HubSpot Starter $60, Close Essentials $105 plus calls, Omniscient Growth with the AI agent for everyone $129, Streak Pro+ $207, Salesforce Pro Suite with API access $375. From the vendors' pricing pages.",
   "type": "bars",
   "label": "Three people, a month",
   "title": "The CRM, without Klaviyo",
@@ -52,8 +52,8 @@
    {
     "label": "Omniscient",
     "logo": "tryomniscient.com",
-    "value": 177,
-    "display": "$177",
+    "value": 129,
+    "display": "$129",
     "hero": true
    },
    {
@@ -69,6 +69,6 @@
     "display": "$375"
    }
   ],
-  "foot": "Klaviyo is extra and priced by list size."
+  "foot": "Klaviyo is extra and priced by list size. Omniscient is Growth with the AI agent for all three."
  }
 ]

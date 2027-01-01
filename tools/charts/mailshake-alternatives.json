@@ -2,7 +2,7 @@
  {
   "file": "three-reps.svg",
   "svgTitle": "What three reps pay a month for outreach",
-  "desc": "Monthly bill for three reps and 600 new prospects: Woodpecker Email $39, Instantly Growth $47, QuickMail Starter $49, Mailshake $61, lemlist Email $69, Salesforge Growth $96, Klenty $100, Apollo Basic $147, Omniscient $213, HubSpot Professional $300 plus onboarding, Close Growth $327.",
+  "desc": "Monthly bill for three reps and 600 new prospects: Woodpecker Email $39, Instantly Growth $47, QuickMail Starter $49, Mailshake $61, lemlist Email $69, Salesforge Growth $96, Klenty $100, Omniscient $129, Apollo Basic $147, HubSpot Professional $300 plus onboarding, Close Growth $327.",
   "type": "bars",
   "label": "3 reps, 600 new prospects, per month",
   "title": "Team plans stay flat, seat plans multiply",
@@ -50,17 +50,17 @@
     "display": "$100"
    },
    {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 129,
+    "display": "$129",
+    "hero": true
+   },
+   {
     "label": "Apollo Basic",
     "logo": "apollo.io",
     "value": 147,
     "display": "$147"
-   },
-   {
-    "label": "Omniscient",
-    "logo": "tryomniscient.com",
-    "value": 213,
-    "display": "$213",
-    "hero": true
    },
    {
     "label": "HubSpot Professional",
@@ -74,6 +74,7 @@
     "value": 327,
     "display": "$327+"
    }
-  ]
+  ],
+  "foot": "Omniscient is Growth with the AI agent for everyone."
  }
 ]

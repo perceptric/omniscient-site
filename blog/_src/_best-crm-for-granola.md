@@ -55,7 +55,7 @@ Here are the best CRMs for Granola users. The last column is the cost for five p
 
 ```tools
 Tool | Domain | What happens to the note | Starting price | Five people a month
-Omniscient | tryomniscient.com | It writes its own | [$59/seat/month](/pricing/) | $295
+Omniscient | tryomniscient.com | It writes its own | [From $19 a month for the whole team](/pricing/) | $169 on Growth, with the AI agent for everyone
 Attio | attio.com | Sent by click or from a folder | [$0 for 3 seats](https://attio.com/pricing) | $180
 HubSpot | hubspot.com | Sent by click or from a folder | [$0 for 2 users](https://www.hubspot.com/products/sales) | $100
 Salesforce | salesforce.com | Saved as an event, a note, and a record | [$25/user/month](https://www.salesforce.com/sales/pricing/) | $125
@@ -72,7 +72,7 @@ folk | folk.app | Copied by Zapier | [$24/user/month](https://www.folk.app/prici
 ### 1. Omniscient
 
 - **Best for:** B2B teams whose notes are nearly all from customer calls
-- **Pricing:** $59 per seat a month billed yearly, with meeting notes included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for the whole sale, from finding leads to closing deals. With Granola and a CRM, you move a note from one app to the other. Here, the note is written inside the CRM, from your Google Meet, Zoom or Teams call, and no bot joins the meeting.
 
@@ -94,12 +94,12 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
@@ -118,7 +118,7 @@ Here are Omniscient's main features:
 **Cons**
 
 - **No Granola connection:** Notes you've already taken in Granola won't sync across.
-- **No cheaper plan:** At $295 a month for five, it costs more than most of these CRMs with Granola added.
+- **The note-taking is an add-on:** Call notes and deal updates come with the AI agent, at $20 a month for each person who uses it.
 - **Only for sales conversations:** It doesn't replace Granola for internal meetings.
 - **Newer product:** It has a shorter track record than HubSpot or Salesforce.
 
@@ -529,11 +529,11 @@ folk is a good fit if your business depends on staying in touch. Five people on 
 
 Your budget has to cover both the CRM and Granola. Five people on Granola Business cost $70 a month (5 × $14). Here's the total with each CRM:
 
-![Monthly cost for five people with the CRM and Granola Business: Clarify $110, HubSpot $170, Salesforce $195, Attio $250, Omniscient $295 with its own notes, and folk $310](/assets/blog/best-crm-for-granola/with-granola.svg)
+![Monthly cost for five people with the CRM and Granola Business: Clarify $110, Omniscient $169 with its own notes, HubSpot $170, Salesforce $195, Attio $250, and folk $310](/assets/blog/best-crm-for-granola/with-granola.svg)
 
 Zoho CRM on Standard would be $140, made up of $70 for the CRM and $70 for Granola.
 
-Omniscient is near the top of the chart, a little below folk. Each seat also includes 500 verified contacts a month and the email outreach to reach them. If you don't need new leads, Attio, Salesforce, HubSpot or Clarify with Granola will cost you less.
+Omniscient has the second-lowest total, $1 below HubSpot. That's Growth with the AI agent for everyone, and it comes with 1,000 new contacts a month and the email outreach to reach them. If you don't need new leads, Clarify with Granola costs less, and the other CRMs let you keep writing your notes the way you do now.
 
 You may not need five Granola seats, either. If only three people talk to clients, start with three and add more when someone asks for it.
 
@@ -584,5 +584,5 @@ A: No. It matches people by email address, and if there's no matching contact or
 ```
 
 ```cta
-Get notes and suggested deal updates from your next sales call. Try Omniscient free for 14 days, no card needed.
+Get notes and suggested deal updates from your next sales call. Start free in Omniscient with the CRM and 25 contacts.
 ```

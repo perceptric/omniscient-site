@@ -47,7 +47,7 @@ Prices were read on each company's own site in December 2026:
 ```tools
 Tool | Domain | The job | Starting price | Best for
 FINNY | finny.com | AI prospecting | [$50 an advisor a month, plus a fee on new assets](https://finny.com/pricing/) | Advisors who want most of the outreach done for them
-Omniscient | tryomniscient.com | Business contacts, outreach and CRM | [$59 a seat a month](/pricing/) | Meeting CPAs, attorneys and business owners
+Omniscient | tryomniscient.com | Business contacts, outreach and CRM | [From $19 a month for the whole team](/pricing/) | Meeting CPAs, attorneys and business owners
 WealthFeed | wealthfeed.com | Life-event data | [$2,399 a year](https://www.wealthfeed.com/pricing) | Contacting people soon after a money event
 Aidentified | aidentified.com | Relationship data | [$49 a user a month](https://www.aidentified.com/pricing) | Finding who can introduce you
 SmartAsset AMP | smartasset.com | Investor referrals | [Custom](https://getamp.smartasset.com/) | Talking to people who asked for an advisor
@@ -94,7 +94,7 @@ FINNY is worth trying if prospecting keeps falling off your list. If you expect 
 ### 2. Omniscient
 
 - **Best for:** Advisors who grow through business owners, accountants, attorneys and company retirement plans
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly. There's one plan, and a 14-day trial without a card
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds people by their job and company, contacts them by email and LinkedIn, and remembers every conversation. An AI agent called Otto handles much of the searching and drafting.
 
@@ -104,9 +104,9 @@ Referral partners need regular contact over years, and that's where a CRM helps.
 
 ![A meeting brief in Omniscient showing who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A brief like this helps before a second meeting with a partner")
 
-Here are Omniscient's main features, all included in the plan:
+Here are Omniscient's main features:
 
-- **Lead search:** by title, company, size and place, with 500 verified contacts a month per seat
+- **Lead search:** by title, company, size and place, with 1,000 new contacts a month on Growth
 - **Email and LinkedIn follow-up:** you can send LinkedIn steps by hand, which is the safer way, since LinkedIn [restricts unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387)
 - **One timeline per person:** emails, meetings and notes together
 - **Custom fields:** specialty, clients referred, last lunch or review date
@@ -117,7 +117,7 @@ Here are Omniscient's main features, all included in the plan:
 
 - **It reaches the people who refer:** COI contacts are in business data, which wealth databases aren't built around.
 - **Nobody is forgotten:** You can see which partners haven't heard from you in 60 days.
-- **A flat price:** One seat is $708 a year, however many clients you win.
+- **A flat price:** One person pays $1,068 a year on Growth with the AI agent, however many clients you win.
 
 **Cons**
 
@@ -402,7 +402,7 @@ AdvizorPro suits a sales team that covers hundreds of firms. To check just a few
 
 Prospecting tools for financial advisors charge in different ways, so compare them on the clients you hope to win. Here's the yearly cost for one advisor who brings in $5 million of new assets, enough for five clients with $1 million each:
 
-![Yearly cost for one advisor who wins $5 million in new assets: Omniscient $708, Aidentified Premium $2,388, WealthFeed $2,399 and FINNY $10,600](/assets/blog/best-financial-services-sales-tools/yearly-cost.svg)
+![Yearly cost for one advisor who wins $5 million in new assets: Omniscient Growth with the AI agent $1,068, Aidentified Premium $2,388, WealthFeed $2,399 and FINNY $10,600](/assets/blog/best-financial-services-sales-tools/yearly-cost.svg)
 
 FINNY's figure is $600 for the seat and $10,000 for the assets. At a 1% advisory fee, those five clients bring in $50,000 a year, so it can still be money well spent, especially if you wouldn't have done the outreach yourself. If you win no one, FINNY costs you $600, and that's the lowest price of the four.
 
@@ -460,5 +460,5 @@ A: Usually, yes. A prospecting tool finds people, and a CRM such as Wealthbox ke
 ```
 
 ```cta
-Find the accountants, attorneys and business owners you'd like to work with. Try Omniscient free for 14 days.
+Find the accountants, attorneys and business owners you'd like to work with. Start free in Omniscient with the CRM and 25 contacts.
 ```

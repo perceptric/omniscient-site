@@ -34,7 +34,7 @@ This table shows what one person pays each month, on yearly billing where it's o
 
 ```tools
 Tool | Domain | Best for | One person pays | Watch out for
-Omniscient | tryomniscient.com | Finding new clients | [$59/month](/pricing/) | No free plan
+Omniscient | tryomniscient.com | Finding new clients | [From $19 a month for the whole team](/pricing/) | Otto costs extra
 folk | folk.app | Consultants with a big network | [$24/month](https://www.folk.app/pricing) | Deals need Premium
 HubSpot | hubspot.com | Consultants who publish content | [$0](https://www.hubspot.com/products/sales) | Many features to navigate
 Less Annoying CRM | lessannoyingcrm.com | Keeping it simple | [$15/month](https://www.lessannoyingcrm.com/pricing) | No lead finding
@@ -51,7 +51,7 @@ Clarify | clarify.ai | Meeting notes | [$0](https://www.clarify.ai/pricing) | 1,
 ### 1. Omniscient
 
 - **Best for:** Consultants who need a steady flow of new clients
-- **Pricing:** $59 a month for one person, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that helps you find clients as well as keep track of them. Say you're a supply chain consultant. You could type "operations directors at food manufacturers with 100 to 500 people in the Midwest" and get a list of people with their work emails.
 
@@ -70,12 +70,12 @@ If you post on LinkedIn, the Chrome extension can turn that attention into conve
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -91,16 +91,16 @@ Here are Omniscient's main features:
 
 - **Finds people who match your ideal client:** You describe them in a sentence, and there's no separate database to buy.
 - **A head start on outreach:** The first email is drafted for you, which helps if you find prospecting hard to begin.
-- **Enough contacts for one person:** The price includes 500 verified ones a month.
+- **Enough contacts for one person:** Starter includes 100 new ones a month, and Growth has 1,000.
 - **A record of what clients said:** You can check the quote behind a date or a request.
 
 **Cons**
 
-- **No free plan:** After the 14-day trial, you pay $59 a month.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 - **No invoicing or time tracking:** You'll still need another tool for billing.
-- **The highest starting price here:** Every other tool in the table costs less for one person.
+- **Drafts cost extra:** Starter is $19 a month, and adding Otto to write for you brings it to $39 for one person.
 
-Omniscient is worth paying for when you need more clients than your network brings in. If your work comes from past clients and referrals, and you're happy with that, folk or Dex will cost less and suit you better. You can see [what's included here](/pricing/).
+Omniscient is worth paying for when you need more clients than your network brings in. If your work comes from past clients and referrals, and you're happy with that, Dex will cost less, and folk may suit you better. You can see [what's included here](/pricing/).
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-consultants&start=crm
@@ -550,5 +550,5 @@ A: Most CRMs only store the people you already know. Omniscient also finds peopl
 ```
 
 ```cta
-Find your next consulting client in Omniscient. Try it free for 14 days.
+Find your next consulting client in Omniscient. Start free with the CRM and 25 contacts.
 ```

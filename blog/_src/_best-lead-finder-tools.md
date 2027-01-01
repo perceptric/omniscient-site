@@ -39,7 +39,7 @@ An AI lead finder adds another way to search. You type a sentence such as "pract
 
 ```tools
 Tool | Domain | You start from | Starting price | Best for
-Omniscient | tryomniscient.com | A sentence about your buyer | [$59/seat a month, billed yearly](/pricing/) | Finding people and writing to them
+Omniscient | tryomniscient.com | A sentence about your buyer | [From $19 a month for the whole team](/pricing/) | Finding people and writing to them
 Apollo | apollo.io | Filters | [$0](https://www.apollo.io/pricing) | A large free search
 Hunter | hunter.io | A company or website | [$0](https://hunter.io/pricing) | Work emails at known companies
 Lusha | lusha.com | A profile or filters | [$0](https://www.lusha.com/pricing/) | Quick lookups
@@ -55,7 +55,7 @@ Cognism | cognism.com | Filters | [Custom](https://www.cognism.com/pricing) | Ca
 ### 1. Omniscient
 
 - **Best for:** Small B2B teams that want to find people and start a conversation in the same tool
-- **Pricing:** $59 per seat a month billed yearly, or $71 billed monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that includes a lead finder, email and LinkedIn outreach, and a record of every customer. You can type who you're looking for in a sentence, and Otto, its AI agent, searches 808 million professionals for matches.
 
@@ -70,9 +70,9 @@ If you'd rather search on LinkedIn, the panel can save up to 10 people from the 
 Here are Omniscient's main features for finding leads:
 
 - **Search:** by title, seniority, industry, company size, revenue and location
-- **Verified contacts:** 500 a month with each seat, then 4 cents each
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Mobile numbers:** each one counts as 10 contacts
-- **Saved searches:** 2 agents per seat that keep adding new matches
+- **Saved searches:** 2 agents that keep adding new matches, part of the AI add-on
 - **Chrome extension:** for LinkedIn, Sales Navigator, Gmail and company websites
 - **Outreach and CRM:** write to the people you find, and keep their replies
 
@@ -80,12 +80,12 @@ Here are Omniscient's main features for finding leads:
 
 - **You only pay for a verified email:** If one is missing or can't be verified, you keep the person and it doesn't count.
 - **Contacts carry over:** Any you don't use this month are still there next month.
-- **The next step is included:** You don't have to export a file before you can write to anybody.
+- **The next step is in the same plan:** You don't have to export a file before you can write to anybody.
 
 **Cons**
 
 - **More than a lead finder:** If a simple list is all you need, Hunter costs less.
-- **No free plan:** You get 300 verified contacts during the 14-day trial, and then every seat is paid.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 - **The extension takes extra steps to install:** You download it from Omniscient's settings, because it isn't in the Chrome Web Store yet.
 
 Choose Omniscient if finding people is the first step and you'd also like help with the rest. If you already have a CRM and an email tool you enjoy, one of the focused finders below will be enough.
@@ -413,13 +413,13 @@ Cognism is a sensible shortlist entry for a team that spends its days calling Eu
 
 Prices are hard to compare when every tool counts in a different way. So let's use one job: one person who needs 300 work emails a month, on yearly billing.
 
-![Monthly price for 300 work emails: RocketReach $33.25, Hunter $34, Prospeo $37, Lusha $37.45, Apollo $49, Omniscient $59, Wiza $83 and UpLead $149](/assets/blog/best-lead-finder-tools/three-hundred.svg "The lowest plan at each company that covers 300 emails a month for one person")
+![Monthly price for 300 work emails: RocketReach $33.25, Hunter $34, Prospeo $37, Lusha $37.45, Apollo $49, Omniscient Growth $69, Wiza $83 and UpLead $149](/assets/blog/best-lead-finder-tools/three-hundred.svg "The lowest plan at each company that covers 300 emails a month for one person")
 
 Here's why the order looks that way:
 
 - **RocketReach** is the lowest because yearly plans have unlimited lookups. You can export only 1,200 contacts a year, though, so most of the 300 would stay inside RocketReach.
 - **Hunter, Prospeo, Lusha and Apollo** charge 1 credit for an email, and their first paid plan covers 300.
-- **Omniscient** includes 500 contacts, along with the outreach and the CRM.
+- **Omniscient** has 1,000 new contacts a month on Growth, along with the outreach and the CRM. That plan is billed monthly.
 - **Wiza** has no email limit on this plan, so its price stays the same at 2,000.
 - **UpLead** needs its Plus plan, because Essentials has 170 credits. Each contact comes with a mobile number where one is available.
 
@@ -493,5 +493,5 @@ A: Sources differ. Hunter uses public web pages, for example, while others combi
 ```
 
 ```cta
-Find the people you want to sell to, with verified work emails. Try Omniscient free for 14 days.
+Find the people you want to sell to, with verified work emails. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -55,48 +55,48 @@
  },
  {
   "file": "plans.svg",
-  "svgTitle": "Omniscient's one plan and its extras",
-  "desc": "Omniscient has one plan with every feature: $59 per seat a month billed yearly, or $71 billed monthly. Extra verified contacts are 4 cents each after 500 a seat each month; extra AI credits are 1 cent each after 1,000 a seat each month; extra LinkedIn accounts are $25 a month each after the one in each seat. The 14-day free trial has every feature, no card needed. From tryomniscient.com, December 2026.",
+  "svgTitle": "Omniscient's two plans and the add-on",
+  "desc": "Omniscient's prices, billed monthly. Starter is $19 for the whole team, with the CRM, 1 inbox and 100 new contacts a month. Growth is $69 for the whole team, with 3 inboxes, 1,000 new contacts a month and LinkedIn automation. The AI agent is $20 a month for each person who uses it, with 1,000 AI credits. Another 1,000 contacts cost $30 a month. It's free to start with 25 contacts and no card. From tryomniscient.com, January 2027.",
   "type": "plans",
   "label": "Omniscient pricing",
-  "title": "One plan and its extras",
+  "title": "Two plans and the add-on",
   "head": [
    "Item",
    "Price",
    "Details"
   ],
-  "hero": 0,
+  "hero": 1,
   "rows": [
    {
-    "name": "Omniscient",
     "logo": "tryomniscient.com",
-    "price": "$59",
-    "unit": "/ seat a month",
-    "note": "Every feature, billed yearly, or $71 billed monthly"
-   },
-   {
-    "name": "Extra contacts",
-    "logo": "tryomniscient.com",
-    "price": "$0.04",
-    "unit": "each",
-    "note": "After the 500 a month in each seat"
-   },
-   {
-    "name": "Extra AI credits",
-    "logo": "tryomniscient.com",
-    "price": "$0.01",
-    "unit": "each",
-    "note": "After the 1,000 a month in each seat"
-   },
-   {
-    "name": "Extra LinkedIn",
-    "logo": "tryomniscient.com",
-    "price": "$25",
+    "name": "Starter",
+    "price": "$19",
     "unit": "/ month",
-    "note": "For each account after the one in each seat"
+    "note": "Whole team, 1 inbox and 100 new contacts a month"
+   },
+   {
+    "logo": "tryomniscient.com",
+    "name": "Growth",
+    "price": "$69",
+    "unit": "/ month",
+    "note": "Whole team, 3 inboxes, LinkedIn and 1,000 new contacts"
+   },
+   {
+    "logo": "tryomniscient.com",
+    "name": "AI agent",
+    "price": "$20",
+    "unit": "/ AI user",
+    "note": "A month for each person who uses Otto"
+   },
+   {
+    "logo": "tryomniscient.com",
+    "name": "Extra contacts",
+    "price": "$30",
+    "unit": "/ month",
+    "note": "For another 1,000, on either plan"
    }
   ],
-  "foot": "14-day free trial with every feature, no card needed."
+  "foot": "Free to start with 25 contacts and no card. The 14-day trial starts when you add one."
  },
  {
   "file": "switch.svg",

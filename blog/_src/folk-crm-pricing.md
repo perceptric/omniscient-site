@@ -29,12 +29,12 @@ It helps to put the end date in your calendar, because folk blocks your account 
 Prices are from folk's site in December 2026.
 ```
 
-The table below shows folk beside Omniscient, which costs more per person but also finds new leads. There's a fuller comparison further down.
+The table below shows folk beside Omniscient, which has one price for the whole team and also finds new leads. There's a fuller comparison further down.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
 folk | folk.app | A CRM for relationship-driven sales, with LinkedIn and WhatsApp capture and AI assistants | [$24 per user a month, billed yearly](https://www.folk.app/pricing) | Teams whose deals start from their network
-Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that need to find new customers too
+Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [From $19 a month for the whole team](/pricing/) | B2B teams that need to find new customers too
 ```
 
 ## folk's main features
@@ -231,14 +231,14 @@ The trial includes Premium features, so it's easy to rely on them before you kno
 
 ## How does folk compare with other CRMs on price?
 
-For five people, folk Premium is $240 a month. That's less than Attio Pro, Copper Professional and Close Growth. It's also $55 less than Omniscient, which adds lead finding to deals and automated follow-up emails.
+For five people, folk Premium is $240 a month. That's less than Attio Pro, Copper Professional and Close Growth. It's $71 more than Omniscient, which comes to $169 on its Growth plan with the AI agent for everyone. That covers lead finding, deals and automated follow-up emails.
 
-![What a team of 5 users pays a month on yearly billing: folk Standard $120 and Premium $240; Omniscient $295; Attio Plus $180 and Pro $416; Copper Basic $115 and Professional $295; Close Essentials $175 and Growth $495, plus calling and SMS usage](compare.svg "A team of 5 users, billed yearly")
+![What a team of 5 users pays a month on yearly billing: folk Standard $120 and Premium $240; Omniscient Growth with the AI agent $169, billed monthly; Attio Plus $180 and Pro $416; Copper Basic $115 and Professional $295; Close Essentials $175 and Growth $495, plus calling and SMS usage](compare.svg "A team of 5 users, billed yearly")
 
-Here's what each one costs per person a month, billed yearly:
+Here's what each one costs a month. Omniscient has a team price and bills monthly, and the others are per person, billed yearly:
 
 - **folk:** [$24 on Standard and $48 on Premium](https://www.folk.app/pricing). A good match if your deals start with people you know.
-- **Omniscient:** [$59 for its one plan](/pricing/). Suited to teams that also need to find new people.
+- **Omniscient:** [$19 on Starter and $69 on Growth](/pricing/) for the whole team, plus $20 for each person who uses the AI agent. Suited to teams that also need to find new people.
 - **Attio:** [$40 on Plus and $100 on Pro](https://attio.com/pricing) for the first user, then $35 and $79 for each extra one. It works well if you like designing your own setup, and it's free for up to three people.
 - **Copper:** [$23 on Basic and $59 on Professional](https://www.copper.com/pricing). The natural option for teams on Google Workspace.
 - **Close:** [$35 on Essentials and $99 on Growth](https://www.close.com/pricing), plus calling and texting. Best if you sell by phone.
@@ -260,12 +260,12 @@ Otto also writes your call notes and suggests the next step. Everything is kept 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -281,15 +281,15 @@ Like folkX, Omniscient's Chrome extension saves people from LinkedIn. It can sav
 
 ![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "A LinkedIn search, saved to your CRM")
 
-[Omniscient has one plan](/pricing/), with every feature:
+[Omniscient has two plans](/pricing/), and both have unlimited teammates:
 
-- **Price:** $59 per seat a month billed yearly, or $71 billed monthly. That's $177 a month for three people on yearly billing.
-- **With each seat:** 500 verified contacts and 1,000 AI credits a month, one LinkedIn account, and unlimited outreach emails.
-- **Extras:** 4 cents for each extra verified contact, 1 cent for each extra AI credit, and $25 a month for each extra LinkedIn account.
+- **Price:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Each month:** 1,000 new contacts on Growth or 100 on Starter, with unlimited outreach emails. Growth also has one LinkedIn sender.
+- **Extras:** $30 for 1,000 more contacts, and $50 a month for each extra LinkedIn sender on Growth.
 
-You can try everything free for 14 days without a card.
+It's free to start with the CRM and 25 contacts, and you don't need a card. A 14-day trial begins when you add one to connect your inbox.
 
-There are trade-offs. Omniscient has no phone dialer, bulk marketing email or WhatsApp sync. It costs $11 a seat more than folk Premium, and there's no cheaper plan. It's also a newer product with a shorter track record.
+There are trade-offs. Omniscient has no phone dialer, bulk marketing email or WhatsApp sync. For one person, Growth with the AI agent is $89 a month, so folk Premium costs less at $48. It's also a newer product with a shorter track record.
 
 If your network already brings in enough work and you don't need deals, folk Standard is the better value.
 
@@ -313,9 +313,9 @@ A: You save 20%. Standard drops from $30 to $24 and Premium drops from $60 to $4
 Q: What limits does folk have on each plan?
 A: Standard has 500 email finds, 2,000 AI fields, 1,500 Workflow Assistant runs and 2,000 messages per person a month. It also only shows the last 30 interactions per contact. Premium has 1,000, 5,000, 10,000 and 5,000, and shows the full history.
 Q: What should you use if you need more than folk offers?
-A: If you need to find new customers, consider Omniscient. It builds lead lists and sends follow-ups for $59 a seat a month, billed yearly. If you want to design your own CRM, look at Attio.
+A: If you need to find new customers, consider Omniscient. It builds lead lists and sends follow-ups, from $19 a month for the whole team. If you want to design your own CRM, look at Attio.
 ```
 
 ```cta
-Add new buyers to the network you already have. Try Omniscient free for 14 days.
+Add new buyers to the network you already have. Start free in Omniscient with the CRM and 25 contacts.
 ```

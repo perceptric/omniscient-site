@@ -10,15 +10,9 @@
     },
     {
       "id": "six",
-      "claim": "Six people: Streak Pro $294, Pro+ $414; LACRM $90; NetHunt $144; Salesflare $174; Attio Plus $215; Omniscient $354; Copper Professional $354; folk $144 and $288; Nutshell $78, $150 and $252; Close $210 and $594; four HubSpot seats $80 and $360",
+      "claim": "Six people: Streak Pro $294, Pro+ $414; LACRM $90; NetHunt $144; Salesflare $174; Attio Plus $215; Omniscient Growth with the AI agent $189; Copper Professional $354; folk $144 and $288; Nutshell $78, $150 and $252; Close $210 and $594; four HubSpot seats $80 and $360",
       "status": "math",
-      "evidence": "6x49, 6x69, 6x15, 6x24, 6x29, 40+5x35, 6x59 (Omniscient and Copper); 6x24, 6x48; 6x13, 6x25, 6x42; 6x35, 6x99; 4x20, 4x90"
-    },
-    {
-      "id": "omni",
-      "claim": "Omniscient $59 a seat a month billed yearly, one plan with every feature; every user is a paid seat; workflows included; 14-day trial without a card; Gmail and Outlook, leads and outreach from own mailbox; no dialer",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/, /product/email-sync/, /product/outreach/ (pricing read December 31, 2026)"
+      "evidence": "6x49, 6x69, 6x15, 6x24, 6x29, 40+5x35, 69+6x20 (Omniscient), 6x59 (Copper); 6x24, 6x48; 6x13, 6x25, 6x42; 6x35, 6x99; 4x20, 4x90"
     },
     {
       "id": "nethunt",
@@ -100,19 +94,7 @@
     },
     {
       "id": "omniscient-new-plans",
-      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly. Each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents. Extra contacts $0.04 each, extra AI credits $0.01 each, extra LinkedIn accounts $25 a month each; a mobile number takes 10 contacts. Contacts and credits are shared by the team and unused ones stay. Unlimited outreach emails and mailboxes. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan, no cheaper plan, no free seats, no phone dialer. About 100 apps, including Slack, Stripe, Notion, Zendesk and QuickBooks; website forms. Works with Fireflies, Fathom, Otter, tl;dv and Read.ai, and writes notes from Google Meet, Zoom and Teams with no bot in the call",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
-    },
-    {
-      "id": "omniscient-new-sums",
-      "claim": "6 x $59 = $354; $354 - $294 (Streak Pro) = $60; $414 (Streak Pro+) - $354 = $60",
-      "status": "math",
-      "evidence": "Plan price from https://tryomniscient.com/pricing/, read December 31, 2026; Streak totals from this log"
-    },
-    {
-      "id": "omniscient-full",
-      "claim": "Feature list: everything in the list is in the one plan, including call notes, briefs, Ask Otto, deal updates, forecast, deal reviews, website visitors, MCP and API, with 500 verified contacts a month, 2 lead-finding agents and 1 LinkedIn account per seat; about 100 apps",
+      "claim": "a mobile number takes 10 contacts. Unlimited outreach emails. About 100 apps, including Slack, Stripe, Notion, Zendesk and QuickBooks; website forms. Works with Fireflies, Fathom, Otter, tl;dv and Read.ai, and writes notes from Google Meet, Zoom and Teams with no bot in the call",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
@@ -127,6 +109,24 @@
       "claim": "Pipedrive: 50 automations and 5 sequences a company on Growth, 150 and 25 on Premium, Outlook and Google sync; Attio 200 Ask Attio credits per user on Free, workflows on every plan; Close Call Assistant $50 a month plus $0.02 a recorded minute; Nutshell email marketing $25 a month for 1,000 contacts; Less Annoying CRM 25GB of files per user; HubSpot over 2,000 apps; folk syncs 1 account per member on Standard",
       "status": "supported",
       "evidence": "docs/blog-features.md and docs/blog-tool-facts.md (vendor pages read December 26 to 29, 2026)"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    },
+    {
+      "id": "omni-vs-streak",
+      "claim": "For six people, Omniscient Growth with the AI agent is $189 a month, $105 less than Streak Pro; with the agent for four of them it is $149",
+      "status": "math",
+      "evidence": "$294 - $189 = $105; $69 + 4 x $20 = $149"
     }
   ]
 }

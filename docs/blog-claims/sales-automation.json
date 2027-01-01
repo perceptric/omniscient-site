@@ -1,10 +1,72 @@
-{"evidence_scope":"HubSpot, Pipedrive, Close, Zapier and Calendly pages, tryomniscient.com/product/workflows, /outreach and /meetings, and a sample pest control company","checked":"2026-12-27","claims":[
-{"id":"hubspot","claim":"HubSpot sequences send timed emails with call and task steps, Professional and Enterprise; workflows exist","status":"supported","evidence":"https://knowledge.hubspot.com/sequences/create-and-edit-sequences"},
-{"id":"pipedrive","claim":"Pipedrive automations are if-then rules on deals, people and activities or a date, on Growth and higher","status":"supported","evidence":"https://support.pipedrive.com/en/article/workflow-automation"},
-{"id":"close","claim":"Close workflows automate emails, SMS and next steps, from Growth; calling built in","status":"supported","evidence":"https://www.close.com/pricing"},
-{"id":"zapier","claim":"Zapier connects apps and runs workflows between them","status":"supported","evidence":"https://zapier.com/"},
-{"id":"calendly","claim":"Calendly does booking, reminders and round robin team scheduling","status":"supported","evidence":"https://calendly.com/pricing"},
-{"id":"omniscient","claim":"Workflow triggers and steps, templates from the rep's mailbox, stops on reply, call notes and suggested updates included; no dialer and no bulk newsletters","status":"supported","evidence":"https://tryomniscient.com/product/workflows/, https://tryomniscient.com/product/outreach/, https://tryomniscient.com/product/meetings/, https://tryomniscient.com/pricing/ (pricing read December 31, 2026)"},
-{"id":"example","claim":"Pest control company, three salespeople; 22, 45, 30, 12, 9 and 1 tasks a week at 8, 4, 6, 10, 25 and 60 minutes; after: 3, 1, 2, 2, 15 and 10 minutes each; waits of 3, 5 and 14 days; 15-minute gap; Monday 7 AM; five lines; ten runs; two weeks between automations; 100 calls a day","status":"example","evidence":"Sample workload worded as 'say you run a pest control company'"},
-{"id":"math","claim":"Hours: 2.9, 3.0, 3.0, 2.0, 3.8, 1.0 = 15.7 before; 1.1, 0.8, 1.0, 0.4, 2.3, 0.2 = 5.7 after (rounded); 10 hours saved; by task 2.3, 2.0, 1.8, 1.6, 1.5 and 0.8","status":"math","evidence":"941 minutes = 15.7 h; 340 minutes = 5.7 h; difference 601 minutes"},
-{"id":"count","claim":"7 automations","status":"math","evidence":"Seven numbered sections"}]}
+{
+  "evidence_scope": "HubSpot, Pipedrive, Close, Zapier and Calendly pages, tryomniscient.com/product/workflows, /outreach and /meetings, and a sample pest control company",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "hubspot",
+      "claim": "HubSpot sequences send timed emails with call and task steps, Professional and Enterprise; workflows exist",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "Pipedrive automations are if-then rules on deals, people and activities or a date, on Growth and higher",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/workflow-automation"
+    },
+    {
+      "id": "close",
+      "claim": "Close workflows automate emails, SMS and next steps, from Growth; calling built in",
+      "status": "supported",
+      "evidence": "https://www.close.com/pricing"
+    },
+    {
+      "id": "zapier",
+      "claim": "Zapier connects apps and runs workflows between them",
+      "status": "supported",
+      "evidence": "https://zapier.com/"
+    },
+    {
+      "id": "calendly",
+      "claim": "Calendly does booking, reminders and round robin team scheduling",
+      "status": "supported",
+      "evidence": "https://calendly.com/pricing"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Workflow triggers and steps, templates from the rep's mailbox, stops on reply, call notes and suggested updates included; no dialer and no bulk newsletters",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/workflows/, https://tryomniscient.com/product/outreach/, https://tryomniscient.com/product/meetings/, https://tryomniscient.com/pricing/ (pricing read December 31, 2026)"
+    },
+    {
+      "id": "example",
+      "claim": "Pest control company, three salespeople; 22, 45, 30, 12, 9 and 1 tasks a week at 8, 4, 6, 10, 25 and 60 minutes; after: 3, 1, 2, 2, 15 and 10 minutes each; waits of 3, 5 and 14 days; 15-minute gap; Monday 7 AM; five lines; ten runs; two weeks between automations; 100 calls a day",
+      "status": "example",
+      "evidence": "Sample workload worded as 'say you run a pest control company'"
+    },
+    {
+      "id": "math",
+      "claim": "Hours: 2.9, 3.0, 3.0, 2.0, 3.8, 1.0 = 15.7 before; 1.1, 0.8, 1.0, 0.4, 2.3, 0.2 = 5.7 after (rounded); 10 hours saved; by task 2.3, 2.0, 1.8, 1.6, 1.5 and 0.8",
+      "status": "math",
+      "evidence": "941 minutes = 15.7 h; 340 minutes = 5.7 h; difference 601 minutes"
+    },
+    {
+      "id": "count",
+      "claim": "7 automations",
+      "status": "math",
+      "evidence": "Seven numbered sections"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    }
+  ]
+}

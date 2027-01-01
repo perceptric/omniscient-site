@@ -44,7 +44,7 @@ You only tried once | [- Chase] | They may have been busy at that moment
 
 ```tools
 Tool | Domain | Best at | Four people a month | Best for
-Omniscient | tryomniscient.com | Keeping | $236 | Selling to companies
+Omniscient | tryomniscient.com | Keeping | $19 on Starter | Selling to companies
 HubSpot | hubspot.com | Catching | $80 | Lots of website leads
 Pipedrive | pipedrive.com | Chasing | See Pipedrive's site | Clear next steps
 Zoho CRM | zoho.com | Sharing | $56 | Detailed rules
@@ -60,14 +60,14 @@ Salesforce | salesforce.com | Keeping | $100 | Growing companies
 Keap | keap.com | Chasing | About $327 plus setup | Quotes and invoices
 ```
 
-![Four people a month: Freshsales $36, Nutshell $52, monday CRM $60, HubSpot $80, Close $140, Omniscient $236](/assets/blog/best-lead-management-software/four-people.svg)
+![Four people a month: Omniscient Starter $19 for the whole team, Freshsales $36, Nutshell $52, monday CRM $60, HubSpot $80, Close $140](/assets/blog/best-lead-management-software/four-people.svg)
 
 The chart shows six of the 14 tools, and the table above has the rest. Each figure is for the entry plan that covers four people, so check whether that plan has the follow-up tools you need.
 
 ### 1. Omniscient
 
 - **Best for:** Small teams that sell to other companies
-- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with every feature and 500 verified contacts a month for each seat
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B sales. Leads from your website forms arrive with an alert for their owner, and a [workflow](/product/workflows/) can send the first email and follow up until they reply.
 
@@ -82,12 +82,12 @@ It can also bring in new leads. You describe the buyers you want and get a list 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -109,10 +109,10 @@ Here are Omniscient's main features:
 
 - **Made for selling to companies:** Its lead lists won't help you reach homeowners.
 - **No phone dialer:** Reps call from their own phones.
-- **No free plan:** You get a 14-day trial of every feature with 300 verified contacts, and no card is needed.
-- **A high entry price:** Four people pay $236 a month, compared with $28 on Bigin Express, and there's no cheaper plan if you only need lead management.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **AI help is priced by person:** Starter has no call notes or suggested next steps. Those come with Otto, at $20 a month for each person who uses it.
 
-Omniscient fits a B2B team that sells by email and meetings and wants more leads as well as better follow-up. Four people pay $236 a month, with call notes and automatic follow-ups included. That's less than Close Growth, at $396, where Close's workflows start. If your customers are homeowners, choose Close or Freshsales.
+Omniscient fits a B2B team that sells by email and meetings and wants more leads as well as better follow-up. Four people pay $149 a month on Growth with the AI agent for everyone, which covers call notes and automatic follow-ups. That's less than Close Growth, at $396, where Close's workflows start. If your customers are homeowners, choose Close or Freshsales.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-lead-management-software&start=crm
@@ -418,7 +418,7 @@ Here are Bigin's main features:
 
 **Pros**
 
-- **The lowest price here for a team:** Four people pay $28 a month on Express.
+- **One of the lowest prices here for a team:** Four people pay $28 a month on Express.
 - **Forms and calls from the start:** You don't need a higher plan to catch and phone a lead.
 - **Sequences at $12:** Automatic follow-ups cost less than on Freshsales Pro.
 
@@ -646,5 +646,5 @@ A: Answer the same day, and within the hour if you can. People often ask several
 ```
 
 ```cta
-Answer every lead, follow up on time and find new ones. Try Omniscient free for 14 days.
+Answer every lead, follow up on time and find new ones. Start free in Omniscient with the CRM and 25 contacts.
 ```

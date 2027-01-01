@@ -40,7 +40,7 @@ When you compare tools, ask about these five things:
 
 ```tools
 Tool | Domain | The job | Starting price | Best for
-Omniscient | tryomniscient.com | Finding and contacting buyers | [$59/seat/month](/pricing/) | Opening new accounts
+Omniscient | tryomniscient.com | Finding and contacting buyers | [From $19 a month for the whole team](/pricing/) | Opening new accounts
 RangeMe | rangeme.com | Pitching retail buyers | [$99/year for open campaigns](https://www.rangeme.com/immediate-opportunities) | Packaged products
 Outscraper | outscraper.com | Lists of local businesses | [Free for 500, then $3 per 1,000](https://outscraper.com/pricing/) | Finding every shop in a town
 Brandboom | brandboom.com | Digital line sheets | [$50/user/month, billed yearly](https://www.brandboom.com/pricing) | Fashion and gift brands
@@ -56,7 +56,7 @@ White Cup | whitecupsolutions.com | CRM and reporting | [Based on your revenue](
 ### 1. Omniscient
 
 - **Best for:** Finding new buyers and staying in touch until they order
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly, with everything included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM, which means a CRM with AI agents that look for new customers with you. You describe who you'd like to sell to, such as "owners of independent kitchen stores in Oregon and Washington" or "purchasing managers at HVAC contractors near Tampa." It comes back with companies and the person to contact at each.
 
@@ -68,10 +68,10 @@ Omniscient also shows which companies have been looking at your website. If a st
 
 ![Omniscient's visitor list with the companies on a website, the pages viewed and the number of visits](/assets/blog/product/website-visitors.webp "Companies that have been reading your site")
 
-Here are Omniscient's main features, all on the one plan:
+Here are Omniscient's main features:
 
 - **Lead search in plain words:** by business type, role, size and place
-- **Verified contacts:** 500 a month with each seat
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Email sequences:** sent from Gmail or Outlook
 - **Website visitors:** the companies on your site, and who to contact there
 - **Pipelines you can rename:** one for new accounts and another for larger tenders
@@ -82,7 +82,7 @@ Here are Omniscient's main features, all on the one plan:
 
 - **New accounts get real attention:** Finding, writing and following up happen in one place.
 - **Suits both kinds of company:** You can look for shops, restaurants, contractors or plant managers.
-- **An easy price to plan for:** Three reps cost $177 a month.
+- **An easy price to plan for:** Three reps cost $129 a month on Growth, with the AI agent for all of them.
 
 **Cons**
 
@@ -442,9 +442,9 @@ Keep it about their shop, and make the next step small:
 
 The offer to swap slow sellers takes away the biggest worry for a small store. Offer it only if your margins allow it.
 
-![Bar chart of monthly prices for one user: SparkLayer Starter $49, Brandboom Basic $50, Omniscient $59, Map My Customers $99](/assets/blog/best-wholesale-and-distribution-sales-tools/one-user.svg)
+![Bar chart of monthly prices for one user: Omniscient Starter $19, SparkLayer Starter $49, Brandboom Basic $50, Map My Customers $99](/assets/blog/best-wholesale-and-distribution-sales-tools/one-user.svg)
 
-A small brand could use Omniscient to find shops and SparkLayer Starter to take their orders for $108 a month. A distributor may pay more, but it often has a larger account base to grow.
+A small brand could use Omniscient to find shops and SparkLayer Starter to take their orders for $68 a month, with both on their Starter plans. Omniscient's AI agent would add $20. A distributor may pay more, but it often has a larger account base to grow.
 
 ## Which tools should you start with?
 
@@ -470,7 +470,7 @@ A: Start by describing your best current accounts, then search for similar busin
 Q: What are the best sales tools for distributors?
 A: Proton and White Cup are made for distributors and use your order history. Map My Customers helps outside reps plan visits, and Omniscient helps you find and contact new accounts.
 Q: How much does wholesale sales software cost?
-A: SparkLayer has a free plan on Shopify and paid plans from $49 a month. Brandboom starts at $50 a user, Omniscient at $59 a seat and Map My Customers at $99 a user. Most tools for larger distributors are priced by quote.
+A: SparkLayer has a free plan on Shopify and paid plans from $49 a month. Omniscient starts at $19 a month for the whole team, Brandboom at $50 a user and Map My Customers at $99 a user. Most tools for larger distributors are priced by quote.
 Q: Is it worth buying a list of wholesale leads?
 A: A ready-made list is often old and sold to many companies. Building your own for one product and one area usually gives you better replies, and you can start with 50 names.
 Q: Does a distributor need both an ERP and a CRM?
@@ -478,5 +478,5 @@ A: Often, yes. The ERP looks after stock, prices and orders, while the CRM keeps
 ```
 
 ```cta
-Ready to open more accounts? Tell Omniscient which shops or businesses you'd like to supply, and start the conversation today. Try it free for 14 days.
+Ready to open more accounts? Tell Omniscient which shops or businesses you'd like to supply, and start the conversation today. You can start free, with no card.
 ```

@@ -40,13 +40,13 @@ Check these five things before you compare prices:
 
 ## 11 best CRMs for nonprofits in 2027
 
-Here's a side-by-side look. The last column shows the monthly price for four people, on the plan named or the lowest paid one. Three of them don't charge by the person. Brevo goes by emails sent, Little Green Light goes by supporters stored, and Bloomerang gives you unlimited users:
+Here's a side-by-side look. The last column shows the monthly price for four people, on the plan named or the lowest paid one. Four of them don't charge by the person. Brevo goes by emails sent, Little Green Light goes by supporters stored, Bloomerang gives you unlimited users, and Omniscient has one price for the whole team:
 
 ```tools
 Tool | Domain | Best for | Nonprofit offer | Price for 4 people
 Salesforce | salesforce.com | Nonprofits with someone technical | 10 free licenses | [$0, plus setup](https://www.salesforce.com/nonprofit/)
 HubSpot | hubspot.com | Stories and newsletters | 40% off the bigger plans | [$80/month on Starter](https://www.hubspot.com/nonprofits)
-Omniscient | tryomniscient.com | Partners and major donors | Not listed | [$236/month](/pricing/)
+Omniscient | tryomniscient.com | Partners and major donors | Not listed | [$19/month on Starter](/pricing/)
 Little Green Light | littlegreenlight.com | Gifts, receipts and grants | Made for nonprofits | [$45/month for 2,500 supporters](https://www.littlegreenlight.com/pricing/)
 Bloomerang | bloomerang.com | Keeping donors | Made for nonprofits | [From $125/month](https://bloomerang.com/pricing)
 Zoho CRM | zoho.com | Doing everything in one place | $5,000 in credits | [$56/month on Standard](https://www.zoho.com/crm/zohocrm-pricing.html)
@@ -135,7 +135,7 @@ HubSpot fits nonprofits that grow through content and email. Four people on Star
 ### 3. Omniscient
 
 - **Best for:** Nonprofits that depend on partners and a few major donors
-- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with meeting briefs and call notes included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM built for B2B sales teams. In a nonprofit, it fits one part of the work: looking after companies and foundations through email and meetings. It doesn't take donations, produce receipts or send newsletters, and its pricing page doesn't list a nonprofit discount.
 
@@ -152,8 +152,8 @@ When you're reading about a possible sponsor, the Chrome extension shows whether
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
@@ -167,20 +167,20 @@ Here are Omniscient's main features:
 
 - **Less typing:** Emails and meetings are saved to the right person automatically.
 - **Finds similar supporters:** You can search for companies like the ones that already fund you.
-- **You can start with one seat:** If one person looks after partners, only that person needs a license.
+- **Everyone can have a login:** Each plan is one price for the whole team, so board members and volunteers don't add to the bill.
 
 **Cons**
 
 - **No donation tools:** You'll need separate software for gifts and receipts.
-- **Highest price in the table:** Four people pay $236 a month, and there's no cheaper plan for a simple contact list.
-- **No free plan or listed nonprofit discount:** Salesforce, HubSpot, Zoho and Capsule all offer one or the other.
+- **Briefs and answers cost extra:** Otto is $20 a month for each person who uses it. Four people on Growth with the AI agent for everyone pay $149 a month.
+- **No listed nonprofit discount:** Salesforce, HubSpot, Zoho and Capsule all offer free licenses, credits or money off.
 - **Shorter track record:** It's a newer product, so try it with a few real partners first.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-nonprofits&start=crm
 ```
 
-Omniscient is worth considering for corporate partnerships and major donors, next to the tool that handles your gifts. One seat costs $59 a month, and four cost $236. If most of your income is small donations, another option on this list will serve you better.
+Omniscient is worth considering for corporate partnerships and major donors, next to the tool that handles your gifts. Starter is $19 a month for the whole team, and one person using Otto on top of that makes it $39. If most of your income is small donations, another option on this list will serve you better.
 
 ### 4. Little Green Light
 
@@ -526,5 +526,5 @@ A: Less Annoying CRM is the easiest to learn. If you need something free, HubSpo
 ```
 
 ```cta
-Keep every promise to your partners in one place. Try Omniscient free for 14 days.
+Keep every promise to your partners in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

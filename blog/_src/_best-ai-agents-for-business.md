@@ -49,7 +49,7 @@ The extra freedom is what makes agents useful, and it's also why they need limit
 Tool | Domain | Department | Starting price | Best for
 ChatGPT | chatgpt.com | Any team | [$20/seat a month, billed yearly](https://openai.com/business/pricing/) | Everyday office work
 Claude | claude.ai | Any team | [$20/seat a month, billed yearly](https://claude.com/pricing) | Longer projects with files
-Omniscient | tryomniscient.com | Sales | [$59/seat a month, billed yearly](/pricing/) | Finding and following up with buyers
+Omniscient | tryomniscient.com | Sales | [From $19 a month for the whole team](/pricing/) | Finding and following up with buyers
 Fin | fin.ai | Customer support | [$0.99 per outcome](https://fin.ai/pricing) | Answering customers
 Devin | devin.ai | Software | [$20 a month](https://devin.ai/pricing) | Coding tasks
 Microsoft Copilot Studio | microsoft.com | IT and operations | [$200 per 25,000 credits a month](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/copilot-studio) | Companies on Microsoft 365
@@ -125,7 +125,7 @@ Claude and ChatGPT cost the same for a standard business seat, so the best test 
 ### 3. Omniscient
 
 - **Best for:** B2B sales teams that want an agent to find buyers and keep deals moving
-- **Pricing:** $59 per seat a month billed yearly, or $71 billed monthly
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM, which means the customer database has an AI agent working inside it. The agent is called Otto. It finds people who fit your description, writes the campaign, sorts the replies and prepares you before each meeting.
 
@@ -140,7 +140,7 @@ Your sales team can also teach it repeatable jobs, called skills. A few come rea
 Here are Omniscient's main features:
 
 - **Lead finding:** from a database of 808 million professionals
-- **Two prospecting agents per seat:** they keep looking for new matches
+- **Two prospecting agents:** they keep looking for new matches, and come with the AI add-on
 - **Outreach:** email, text and LinkedIn steps that stop when someone replies
 - **Meeting notes:** from Google Meet, Zoom or Teams transcripts
 - **Suggested deal updates:** with the customer's own words beside them
@@ -156,9 +156,9 @@ Here are Omniscient's main features:
 
 - **It's made for sales:** For support tickets or code, choose another agent on this list.
 - **No phone dialer:** Teams that call all day will want one elsewhere.
-- **No free plan:** You get a 14-day trial, without a card.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-Omniscient is the sales pick here because it does the whole chain, from finding a buyer to updating the deal, for one published price. If you don't sell to other businesses, you can skip it.
+Omniscient is the sales pick here because it does the whole chain, from finding a buyer to updating the deal, at a published price. If you don't sell to other businesses, you can skip it.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-agents-for-business&start=crm
@@ -456,5 +456,5 @@ A: In most small companies, it takes over tasks and leaves the jobs in place. So
 ```
 
 ```cta
-If finding buyers takes up your week, let Otto do the looking. Try Omniscient free for 14 days.
+If finding buyers takes up your week, let Otto do the looking. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -42,7 +42,7 @@ Here's the full list. Prices are for one person per month with yearly billing, u
 
 ```tools
 Tool | Domain | The job it does | Starting price | Best for
-Omniscient | tryomniscient.com | Contacts, outreach and CRM | [$59](/pricing/) | Reaching shippers by email and LinkedIn
+Omniscient | tryomniscient.com | Contacts, outreach and CRM | [From $19 a month for the whole team](/pricing/) | Reaching shippers by email and LinkedIn
 ShipperCRM | shippercrm.com | US shipper directory | [$100, billed monthly](https://www.shippercrm.com/pricing) | Freight brokers and carriers
 Salesdash CRM | salesdashcrm.com | CRM with lanes and quotes | [$59](https://salesdashcrm.com/pricing) | Brokerage sales teams
 Panjiva | panjiva.com | Import and export records | [Through sales](https://panjiva.com/) | Researching importers
@@ -59,7 +59,7 @@ Aircall | aircall.io | Phone system | [$30, 3 licenses minimum](https://aircall.
 ### 1. Omniscient
 
 - **Best for:** Freight and 3PL teams that need more shipper conversations and steady follow-up
-- **Pricing:** $59 a seat a month with yearly billing, or $71 month to month
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that builds lists of buyers, contacts them, and keeps track of every deal that follows. Its AI agent, Otto, takes requests in everyday language, so you don't need to learn a filter panel first.
 
@@ -69,10 +69,10 @@ It also shows which companies visit your website. If a shipper you emailed on Mo
 
 ![The Visitors page in Omniscient listing five companies that came to the website, with pages viewed and number of visits for each](/assets/blog/product/website-visitors.webp "Companies that visited your site, with the number of pages they looked at")
 
-Here are Omniscient's main features, which all come with its single plan:
+Here are Omniscient's main features:
 
 - **People search:** by title, industry, place, company size and revenue
-- **Verified contacts:** 500 per seat each month, and a mobile number uses 10 of them
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Outreach by email and LinkedIn:** follow-ups end when the shipper replies
 - **Website visitors:** the companies looking at your pages
 - **Custom fields:** add lanes, equipment type, bid month or commodity to each shipper
@@ -83,7 +83,7 @@ Here are Omniscient's main features, which all come with its single plan:
 
 - **Research and follow-up share a record:** The note about March bids stays next to the person who said it.
 - **You can shape it around lanes:** Custom fields let you filter shippers by route or trailer type once your team fills them in.
-- **Email volume isn't metered:** Outreach emails and mailboxes are unlimited, with safe daily limits for each address.
+- **Email volume isn't metered:** Outreach emails are unlimited, with safe daily limits for each address. Growth sends from up to 3 inboxes.
 
 **Cons**
 
@@ -91,7 +91,7 @@ Here are Omniscient's main features, which all come with its single plan:
 - **No lane rates or load management:** You'd price in DAT and run the load in a TMS.
 - **No phone dialer:** Brokers who make 80 calls a day will need a phone system beside it.
 
-Omniscient fits a team that knows its niche and wants to reach more of the right companies. If you're still working out who ships what, begin with a shipper directory and bring the best names here. Three reps pay $177 a month.
+Omniscient fits a team that knows its niche and wants to reach more of the right companies. If you're still working out who ships what, begin with a shipper directory and bring the best names here. Three reps pay $129 a month on Growth with the AI agent for everyone.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-logistics-and-freight-sales-tools&start=crm
@@ -476,12 +476,12 @@ It can take months to reach that point, and hearing "we're all set" many times i
 
 ## What does a logistics sales stack cost?
 
-These examples use the prices above, and they leave out your TMS:
+These examples use the prices above, with Omniscient on Growth and the AI agent for everyone. They leave out your TMS:
 
 | Team | Tools | Per month |
 |---|---|---|
-| New broker, one person | Omniscient $59, DAT One Express $159 | $218 |
-| Three reps with a clear niche | Omniscient for 3 at $177, DAT One Select Broker $319 | $496 |
+| New broker, one person | Omniscient $89, DAT One Express $159 | $248 |
+| Three reps with a clear niche | Omniscient for 3 at $129, DAT One Select Broker $319 | $448 |
 | Three reps who need shipper research | Salesdash for 3 at $177, ShipperCRM $550, DAT One Select Broker $319 | $1,046 |
 
 With the example margin of $266 a load, the largest stack pays for itself with four loads a month. Forwarders should ask Panjiva and Datamyne for quotes, and then do the same sum with their profit per container.
@@ -520,5 +520,5 @@ A: Do both. A call reaches people in shipping and dispatch who don't spend the d
 ```
 
 ```cta
-Find shippers, send follow-ups that stop when they reply, and keep every lane and bid date in Omniscient. Try it free for 14 days.
+Find shippers, send follow-ups that stop when they reply, and keep every lane and bid date in Omniscient. It's free to start, with the CRM and 25 contacts.
 ```

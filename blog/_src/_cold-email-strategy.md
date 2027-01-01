@@ -173,7 +173,7 @@ For the other 440, use a tool that sends follow-ups and stops when someone repli
 
 ![Otto in Omniscient finding companies that match a description](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from a one-sentence description")
 
-These features are all included at $59 per seat a month, billed yearly, with 500 verified contacts a month. That's more than the 480 roasters in this example need. You can also test up to three versions of an email against each other.
+Starter is $19 a month for the whole team and sends from one inbox. Growth is $69, with 3 inboxes and 1,000 new contacts a month, which is more than the 480 roasters in this example need. Otto adds $20 a month for each person who uses it. You can also test up to three versions of an email against each other on either plan.
 
 It suits a small team that wants leads, outreach and deals in one system. It has no phone dialer, so if your plan depends on 80 calls a day, [Close](/blog/close-crm-review/) is a better fit.
 

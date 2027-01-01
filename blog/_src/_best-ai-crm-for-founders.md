@@ -51,7 +51,7 @@ This table shows each tool with its price for one person. Yearly plans are shown
 
 ```tools
 Tool | Domain | Most useful for | Writes up your calls | Price for one person
-Omniscient | tryomniscient.com | Finding customers and following up | Yes | [$59/month](/pricing/)
+Omniscient | tryomniscient.com | Finding customers and following up | Yes | [From $19 a month for the whole team](/pricing/)
 Clarify | clarify.ai | Call notes on a free plan | Yes | [$0 or $40/month](https://www.clarify.ai/pricing)
 Day AI | day.ai | Working through an AI assistant | Yes | [$60/month](https://day.ai/pricing)
 Lightfield | lightfield.com | Saving email, calls and Slack | Yes | [Ask for a price](https://lightfield.com/pricing)
@@ -68,7 +68,7 @@ Twenty | twenty.com | Technical founders | From Organization | [$9 or $19/month]
 ### 1. Omniscient
 
 - **Best for:** Founders who need to find customers and follow up with them
-- **Pricing:** $59 a month for one person, billed yearly, or $71 billed monthly
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that covers the whole sale, from finding a buyer to closing the deal. "Agentic" means it has an AI agent, called Otto, that does work for you as well as storing records.
 
@@ -89,12 +89,12 @@ It then drafts the follow-up email from what was said, in your tone. You can edi
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -107,19 +107,19 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Lead finding included:** The $59 price covers lead lists, 500 verified contacts a month and outreach, so you can use it before you have a pipeline.
+- **Lead finding included:** Both plans cover lead lists and email outreach, and Growth adds 1,000 new contacts a month, so you can use it before you have a pipeline.
 - **Follow-ups that stop on time:** Automatic emails end when someone replies, so buyers don't get a reminder after they've answered.
 - **One place for the whole sale:** Leads, emails and deals share the same records, which means you don't have to connect three tools.
-- **A full trial:** You can try every feature for 14 days without a card.
+- **Hiring doesn't change the plan price:** A salesperson can join at no charge, and adds $20 a month only if they use the AI agent.
 
 **Cons**
 
-- **One price only:** There's no cheaper plan, so you pay $59 a month even if you only want call notes or a contact list.
+- **The AI costs extra:** Call notes, drafts and Otto's answers are $20 a month for each person, on top of Starter or Growth.
 - **No phone dialer:** If you sell by cold calling, you'll need a separate calling tool.
-- **No free plan:** After the trial, you need a paid seat to keep using it.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 - **Newer product:** It has a shorter track record than HubSpot, so use the trial on real deals.
 
-Choose Omniscient if a shortage of customers is what's holding the company back. One founder pays $59 a month, and a founder with one salesperson pays $118. If you have a handful of customers and no budget yet, the free plans from Clarify and Attio are a better place to begin.
+Choose Omniscient if a shortage of customers is what's holding the company back. On Growth with the AI agent, one founder pays $89 a month, and a founder with one salesperson pays $109. If you have a handful of customers and no budget yet, the free plans from Clarify and Attio are a better place to begin.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-crm-for-founders&start=crm
@@ -269,7 +269,7 @@ Here are Coffee's main features:
 - **Yearly billing for the $50 price:** That's $600 for the first year.
 - **No free plan:** You have a 14-day trial to decide.
 
-Coffee fits a founder who already has plenty of meetings and dreads the admin after them. If you're still looking for people to meet, Omniscient covers that part for $59 a month.
+Coffee fits a founder who already has plenty of meetings and dreads the admin after them. If you're still looking for people to meet, Omniscient covers that part from $19 a month.
 
 ### 6. Attio
 
@@ -563,7 +563,7 @@ The time you save on typing makes these easier to fit in.
 
 If you have no budget, start with Clarify if you take many calls, or Attio if most of your selling is by email. Both have free plans that are good enough for real work. If you sell by phone, Close is $9 a month before the cost of your calls.
 
-If you need more customers and can spend a little on getting them, look at [Omniscient](/). For $59 a month, it finds people and emails them for you, and it also covers call notes, follow-up drafts and deal updates.
+If you need more customers and can spend a little on getting them, look at [Omniscient](/). For $89 a month, Growth with the AI agent finds people and emails them for you, and it also covers call notes, follow-up drafts and deal updates.
 
 Whichever you choose, connect it to your inbox this week and test it on your current deals. You'll soon see how much time it gives back to you. Best of luck with your next few customers!
 
@@ -585,5 +585,5 @@ A: Usually when you start forgetting what you promised to people who want to buy
 ```
 
 ```cta
-Find your next customers and keep every conversation in one place. Try Omniscient free for 14 days, no card needed.
+Find your next customers and keep every conversation in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

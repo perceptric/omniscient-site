@@ -182,7 +182,7 @@ Compare subject lines by replies. Open rates are less reliable, because some ema
 
 For a fair test, send each subject to a similar group and keep the rest of the email the same. For a list of 60, a spreadsheet with two columns is enough to track it. Treat a result from a list that small as a hint, and repeat the test before you rely on it.
 
-For regular outreach, look for an email tool that tracks replies by version. [Omniscient](/product/outreach/), an agentic CRM with email outreach, lets you run up to three versions of an email in a workflow and shows which one gets replies. It costs $59 a seat a month, billed yearly, so it makes most sense if you also want your leads and deals in the same place.
+For regular outreach, look for an email tool that tracks replies by version. [Omniscient](/product/outreach/), an agentic CRM with email outreach, lets you run up to three versions of an email in a workflow and shows which one gets replies. It starts at $19 a month for the whole team, and it makes most sense if you also want your leads and deals in the same place.
 
 ## Conclusion
 

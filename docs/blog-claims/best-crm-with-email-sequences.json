@@ -3,12 +3,6 @@
   "checked": "2026-12-30",
   "claims": [
     {
-      "id": "omniscient",
-      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents. Extra contacts are 4 cents each, AI credits 1 cent each and LinkedIn accounts $25 a month each. The team shares contacts and credits, and unused ones stay. Outreach emails and mailboxes are unlimited. Call notes, briefs, Ask Otto, deal updates, forecast, A/B/C testing, custom objects, MCP and API, roles, SSO, SCIM and audit logs are included. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan and no phone dialer. Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot; follow-ups stop on a reply, a booked meeting or an unsubscribe",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026, and docs/omniscient-description.md"
-    },
-    {
       "id": "close",
       "claim": "Solo $9 for one user with 10,000 leads; Essentials $35; Growth $99 with Workflows and Power Dialer; Scale $139 with Predictive Dialer; calls and texts billed on top; Call Assistant $50 a month plus $0.02 a minute; one plan per organization; MCP on every plan; 14-day trial",
       "status": "supported",
@@ -58,7 +52,7 @@
     },
     {
       "id": "math",
-      "claim": "Three people: Omniscient 3 x 59 = $177; Close 3 x 99 = $297; HubSpot 3 x 100 = $300; Attio Pro 100 + 2 x 79 = $258; folk 3 x 48 = $144; monday 3 x 28 = $84; Freshsales 3 x 39 = $117; Nimble 3 x 29.90 = $89.70, about $90",
+      "claim": "Three people: Omniscient Growth $69 for the team; Close 3 x 99 = $297; HubSpot 3 x 100 = $300; Attio Pro 100 + 2 x 79 = $258; folk 3 x 48 = $144; monday 3 x 28 = $84; Freshsales 3 x 39 = $117; Nimble 3 x 29.90 = $89.70, about $90",
       "status": "math",
       "evidence": "docs/blog-prices.md; Omniscient from https://tryomniscient.com/pricing/, read December 31, 2026"
     },
@@ -76,15 +70,9 @@
     },
     {
       "id": "omniscient-new-sums",
-      "claim": "Three Omniscient seats share 1,500 verified contacts a month and cost $60 a month more than Freshsales Pro",
+      "claim": "Three people on Growth without the AI agent pay $69 and share 1,000 new contacts a month; $117 - $69 = $48; with the agent for all three it's $129, and $129 - $117 = $12",
       "status": "math",
-      "evidence": "3 x 500 = 1,500; $177 - $117 = $60. Seat price from https://tryomniscient.com/pricing/, read December 31, 2026"
-    },
-    {
-      "id": "omniscient-full",
-      "claim": "Feature list: each Omniscient seat has 500 verified contacts a month, 2 AI agents that look for leads and 1 LinkedIn account; extra contacts are 4 cents each; about 100 apps; every feature in the list, including call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors, is in the one plan",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
+      "evidence": "$69 + $20 x 3, and Freshsales Pro 3 x $39 = $117"
     },
     {
       "id": "omniscient-extension",
@@ -241,6 +229,18 @@
       "claim": "Three people: Salesflare Pro 3 x 49 = $147; Nutshell Pro 3 x 42 = $126; Salesflare Pro costs 49 - 29 = $20 more than Growth; 9 of 11 tools start sequences above their cheapest plan (all but Omniscient and Nimble)",
       "status": "math",
       "evidence": "https://salesflare.com/pricing and https://www.nutshell.com/pricing"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
     }
   ]
 }

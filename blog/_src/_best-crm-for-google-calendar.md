@@ -33,7 +33,7 @@ Here's how they compare, including whether each one writes notes after a Google 
 
 ```tools
 Tool | Domain | Best for | Starting price | Notes after a Meet call
-Omniscient | tryomniscient.com | Meeting briefs and follow-ups | [$59/seat/month](/pricing/) | Yes, no bot
+Omniscient | tryomniscient.com | Meeting briefs and follow-ups | [From $19 a month for the whole team](/pricing/) | Yes, no bot
 Attio | attio.com | Importing your past meetings | [$0 for 3 seats](https://attio.com/pricing) | Yes, on Pro
 HubSpot | hubspot.com | Free booking links | [$0 for 2 users](https://www.hubspot.com/products/sales) | Yes, from Starter
 Copper | copper.com | Working inside Google Calendar | [$23/seat/month](https://www.copper.com/pricing) | Not listed
@@ -50,7 +50,7 @@ Pipedrive | pipedrive.com | Meetings and deals on one board | [See Pipedrive](ht
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want help before and after every customer meeting
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that connects your calendar, emails and calls. Calendar sync goes back up to a year. You also get a one-page brief before each call, with who's coming, what they said last time and what's still open.
 
@@ -70,12 +70,12 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
@@ -93,11 +93,11 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **No cheaper plan:** If you only need calendar sync, $59 a seat is a lot to pay.
+- **Briefs and notes are an add-on:** They come with the AI agent, at $20 a month for each person who uses it, on top of a plan.
 - **Depends on Meet transcripts:** Your Google Workspace plan has to include them.
-- **No free plan:** There's a 14-day trial with no card.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-Omniscient suits teams with several customer calls a day, where writing notes and follow-ups takes up real time. Two people would pay $118 a month, and you can see [what's included here](/pricing/). If you only want your events copied to a contact, Less Annoying CRM does that for far less.
+Omniscient suits teams with several customer calls a day, where writing notes and follow-ups takes up real time. Two people would pay $109 a month on Growth with the AI agent for both, and you can see [what each plan covers here](/pricing/). If you only want your events copied to a contact, Less Annoying CRM does that for far less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-google-calendar&start=crm
@@ -553,5 +553,5 @@ A: Usually because the event has no guest email, it's on a second calendar, it's
 ```
 
 ```cta
-Get a brief before every call and a follow-up draft after it. Try Omniscient free for 14 days.
+Get a brief before every call and a follow-up draft after it. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -40,7 +40,7 @@ Many companies in this market quote each customer separately. Where a price is p
 Tool | Domain | Where the signal comes from | Starting price | Best for
 Bombora | bombora.com | A network of B2B websites | [Quoted by sales](https://bombora.com/intent/) | Wide topic coverage in tools you already use
 G2 Buyer Intent | g2.com | Software review sites | [Add-on to a paid plan, from $250 a month](https://sell.g2.com/plans) | B2B software companies
-Omniscient | tryomniscient.com | Your website and job ads | [$59 a seat a month](/pricing/) | Acting on signals from your own market
+Omniscient | tryomniscient.com | Your website and job ads | [From $19 a month for the whole team](/pricing/) | Acting on signals from your own market
 ZoomInfo | zoominfo.com | The wider web | [$3,000 a year](https://www.zoominfo.com/pricing) | Intent and contact details together
 Cognism | cognism.com | Bombora | [Custom, through sales](https://www.cognism.com/pricing) | Teams that call prospects, especially in Europe
 6sense | 6sense.com | Keywords, your site and partners | [See pricing](https://6sense.com/pricing/) | Larger teams that want scores and buying stages
@@ -121,7 +121,7 @@ G2 is a very good choice if buyers in your category read reviews before they tal
 ### 3. Omniscient
 
 - **Best for:** Small B2B teams that want to act on their own signals
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds potential customers, reaches out to them by email and LinkedIn, and keeps each conversation and deal together. There's one limit to know about first. It has no third-party intent feed, so it can't tell you what a company reads on other websites.
 
@@ -131,19 +131,19 @@ It does show you two signals of a different kind. The first is your own website:
 
 From there, Otto, its AI agent, can find the right people at that company, get their verified work email and draft the first message for you to check.
 
-Here are Omniscient's main features, all on its one plan:
+Here are Omniscient's main features:
 
 - **Website visitors:** the companies on your site, and who to contact
 - **Market Signals:** companies hiring for relevant roles
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Email and LinkedIn outreach:** follow-ups stop when someone replies
 - **CRM:** a pipeline, with emails and meetings saved to the right customer
 
 **Pros**
 
 - **The signal leads to a conversation:** The company, the contact, the message and the deal stay on one record.
-- **A clear price:** Five people pay $295 a month with yearly billing.
-- **Easy to try:** There's a 14-day trial, and you don't need a card.
+- **One price for the team:** Growth has both signals, and it's $69 a month however many people use it.
+- **Free to start:** You can use the CRM and 25 contacts without a card.
 
 **Cons**
 
@@ -499,5 +499,5 @@ A: It's an estimate. Matching a visit to a company can go wrong, and a reader ma
 ```
 
 ```cta
-See which companies visit your website, and who to contact there. Try Omniscient free for 14 days.
+See which companies visit your website, and who to contact there. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -59,7 +59,7 @@ Tool | Ava's job: outbound | Aaron's job: website chat | CRM included
 
 ```tools
 Tool | Domain | What it replaces | Starting price | Best for
-Omniscient | tryomniscient.com | Ava, plus your CRM | [$59/seat a month, billed yearly](/pricing/) | Outreach and deals in one place
+Omniscient | tryomniscient.com | Ava, plus your CRM | [From $19 a month for the whole team](/pricing/) | Outreach and deals in one place
 AiSDR | aisdr.com | Ava | [$1.50 per person contacted](https://aisdr.com/pricing/) | The closest match without a contract
 11x | 11x.ai | Ava and Aaron | [Custom](https://www.11x.ai/demo) | Phone calls from new leads
 Alta | altahq.com | Ava and Aaron | [From $1,400 a month, by quote](https://www.altahq.com/plans) | Agents that share what they learn
@@ -78,7 +78,7 @@ Warmly | warmly.ai | Aaron | [From $20,000 a year with chat](https://www.warmly.
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want AI outreach without paying for a separate CRM
-- **Pricing:** $59 per seat a month billed yearly, or $71 billed monthly
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM whose AI agent, Otto, finds leads, writes campaigns and follows up by email, text and LinkedIn. It replaces the outbound work you'd give Ava, and it also holds the contacts, meetings and deals that come after.
 
@@ -94,17 +94,17 @@ When an outreach lead turns into a deal, Otto writes a short brief of what matte
 
 Here are Omniscient's main features:
 
-- **Lead search and two agents per seat:** from 808 million professionals
-- **500 verified contacts a month:** for each seat
+- **Lead search:** from 808 million professionals, with 2 agents that keep looking if you add the AI
+- **New contacts:** 1,000 a month for the team on Growth, or 100 on Starter
 - **Workflows:** outreach steps, waiting times and alerts for your team
 - **Sorted replies:** interested, not interested and out of office
 - **Website visitors:** see which companies came by
-- **Pipeline and meeting notes:** included, with no bot joining your calls
+- **Pipeline and meeting notes:** the notes come with the AI add-on, and no bot joins your calls
 - **Import:** from HubSpot, Salesforce, Attio, Pipedrive or a file
 
 **Pros**
 
-- **You can see the price:** Two seats are $1,416 a year, and nobody needs to call you.
+- **You can see the price:** Two people on Growth, both with the AI agent, pay $1,308 a year, and nobody needs to call you.
 - **One history for each customer:** The first cold email and the signed deal are on the same page.
 - **People handle the conversations:** Buyers hear from your team as soon as they answer.
 
@@ -507,7 +507,7 @@ Choose Warmly over Qualified if you don't use Salesforce or want a public price 
 
 Say you sell packaging to food brands. You have two reps, and you'd like to contact 500 new people every month. Here's a year on six of the tools that publish a price:
 
-![A year of contacting 500 people a month: Instantly Starter bundle $1,128, Omniscient two seats $1,416, Unify Pro two seats $1,440, Agent Frank $5,988, Jason AI $6,000 and AiSDR $9,000](/assets/blog/artisan-alternatives/one-year.svg "The first three need a person to answer replies. The other three can answer for you")
+![A year of contacting 500 people a month: Instantly Starter bundle $1,128, Omniscient for two people $1,308, Unify Pro two seats $1,440, Agent Frank $5,988, Jason AI $6,000 and AiSDR $9,000](/assets/blog/artisan-alternatives/one-year.svg "The first three need a person to answer replies. The other three can answer for you. Omniscient is Growth with the AI agent for both reps")
 
 The gap in the middle of the chart is the price of having an agent answer replies. To see if that's worth it, count your replies. If 500 emails bring 20 answers a month and each takes 10 minutes, that's a little over three hours of work. Many teams would rather do that themselves, since those 20 people are the whole point of the campaign.
 
@@ -568,9 +568,9 @@ For the campaign itself, these can help:
 Q: What is Artisan AI?
 A: Artisan is a sales platform with AI agents. Ava finds prospects, writes to them and books meetings, and Aaron talks to visitors on your website. Prices come from the sales team.
 Q: What's the best Artisan alternative?
-A: Omniscient is a strong choice for B2B teams that want outreach and a CRM together, from $59 a seat a month billed yearly. If you want an agent that also answers replies, AiSDR is the closest match to Ava.
+A: Omniscient is a strong choice for B2B teams that want outreach and a CRM together, from $19 a month for the whole team, plus $20 a month for each person who uses its AI agent. If you want an agent that also answers replies, AiSDR is the closest match to Ava.
 Q: Is there a cheaper alternative to Artisan?
-A: Several have low public prices. Unify is free for up to 3 seats, Apollo and RegieGO have free plans, Instantly starts at $47 a month and Omniscient at $59 a seat. AiSDR charges $1.50 for each person contacted, so a small test costs very little.
+A: Several have low public prices. Unify is free for up to 3 seats, Apollo and RegieGO have free plans, Omniscient starts at $19 a month for the whole team, and Instantly at $47. AiSDR charges $1.50 for each person contacted, so a small test costs very little.
 Q: Can an AI agent make cold calls?
 A: Artisan says Ava can't legally make calls, and 11x keeps its voice agent for people who asked for contact or agreed to it. For cold calls, both give your own reps a dialer.
 Q: What should you export before leaving Artisan?
@@ -578,5 +578,5 @@ A: Start with everyone who asked you to stop, then people who replied, people in
 ```
 
 ```cta
-Bring your list to Omniscient and send your first campaign from your own mailbox. It's free for 14 days.
+Bring your list to Omniscient and send your first campaign from your own mailbox. Your first 14 days are free once you connect it with a card.
 ```

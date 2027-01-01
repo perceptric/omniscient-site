@@ -2,7 +2,7 @@
  {
   "file": "twelve.svg",
   "svgTitle": "Price for 12 people",
-  "desc": "Zoho CRM $276; monday CRM $420; Freshsales $468; Nutshell $504; Salesflare $588; Omniscient $708; Attio $969; SugarAI $1,176; Close $1,188; Copper $1,188; HubSpot $1,200; Salesforce $1,200; Dynamics 365 $1,260.",
+  "desc": "Zoho CRM $276; Omniscient $309; monday CRM $420; Freshsales $468; Nutshell $504; Salesflare $588; Attio $969; SugarAI $1,176; Close $1,188; Copper $1,188; HubSpot $1,200; Salesforce $1,200; Dynamics 365 $1,260.",
   "type": "bars",
   "label": "Price a month for a team of 12",
   "title": "12 people pay between $276 and $1,260 a month",
@@ -12,6 +12,13 @@
     "logo": "zoho.com",
     "value": 276,
     "display": "$276"
+   },
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 309,
+    "display": "$309",
+    "hero": true
    },
    {
     "label": "monday CRM",
@@ -36,13 +43,6 @@
     "logo": "salesflare.com",
     "value": 588,
     "display": "$588"
-   },
-   {
-    "label": "Omniscient",
-    "logo": "tryomniscient.com",
-    "value": 708,
-    "display": "$708",
-    "hero": true
    },
    {
     "label": "Attio",
@@ -87,6 +87,6 @@
     "display": "$1,260"
    }
   ],
-  "foot": "Vendors' pricing pages, December 2026. Yearly billing, plans named in the text. monday CRM is priced for its next pack of seats."
+  "foot": "Vendors' pricing pages, December 2026. Yearly billing, plans named in the text. Omniscient is Growth with the AI agent for everyone, billed monthly. monday CRM is priced for its next pack of seats."
  }
 ]

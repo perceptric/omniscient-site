@@ -3,12 +3,6 @@
   "checked": "2026-12-27",
   "claims": [
     {
-      "id": "omniscient",
-      "claim": "One plan, Omniscient: $59 a seat a month billed yearly or $71 billed monthly, with every feature; per seat 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; extra contacts $0.04, AI credits $0.01, LinkedIn accounts $25 a month each; contacts and credits shared by the team, unused ones stay; unlimited outreach emails and mailboxes; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API, call notes, briefs, follow-up drafts, deal updates, Ask Otto, forecast, deal reviews, skills and website visitors all included; every person needs a seat; roles, SSO, SCIM and audit logs included; about 100 apps; 14-day trial of everything with 300 verified contacts and 1,000 AI credits, no card, no free plan; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md, as of 2026-12-31"
-    },
-    {
       "id": "attio",
       "claim": "Free at $0 for 3 seats and 50,000 records with email and calendar sync, subject lines and metadata shared; Plus $40 with one seat then $35, up to 10 seats; Pro $100 with one seat then $79, with sequences, call intelligence and custom objects; Ultra $1,000; MCP on every plan; 80% off annual Pro in year one for qualifying startups; 14-day trial of Pro",
       "status": "supported",
@@ -70,13 +64,13 @@
     },
     {
       "id": "math4",
-      "claim": "Four seats: Omniscient 4 x 59 = $236, two sellers 2 x 59 = $118; Attio Plus 40 + 3 x 35 = $145; HubSpot 4 x 20 = $80; Close 4 x 35 = $140; folk 4 x 48 = $192; Salesflare 4 x 29 = $116; Twenty 4 x 9 = $36",
+      "claim": "Four seats: Omniscient Growth with the AI agent 69 + 4 x 20 = $149, with the agent for two 69 + 2 x 20 = $109; Attio Plus 40 + 3 x 35 = $145; HubSpot 4 x 20 = $80; Close 4 x 35 = $140; folk 4 x 48 = $192; Salesflare 4 x 29 = $116; Twenty 4 x 9 = $36",
       "status": "math",
       "evidence": "docs/blog-prices.md"
     },
     {
       "id": "math12",
-      "claim": "Twelve seats: Twenty $108; HubSpot Starter $240; Salesflare $348; Close $420; folk Premium $576; Omniscient 12 x 59 = $708; Attio Pro 100 + 11 x 79 = $969; HubSpot Professional $1,200",
+      "claim": "Twelve seats: Twenty $108; HubSpot Starter $240; Salesflare $348; Close $420; folk Premium $576; Omniscient Growth with the AI agent 69 + 12 x 20 = $309; Attio Pro 100 + 11 x 79 = $969; HubSpot Professional $1,200",
       "status": "math",
       "evidence": "docs/blog-prices.md"
     },
@@ -103,12 +97,6 @@
       "claim": "HubSpot for Startups gives Seed and Series A founders 90% off Year 1",
       "status": "supported",
       "evidence": "https://www.hubspot.com/startups"
-    },
-    {
-      "id": "omniscient-full",
-      "claim": "One plan, Omniscient: $59 a seat a month billed yearly or $71 billed monthly, with every feature; per seat 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; extra contacts $0.04, AI credits $0.01, LinkedIn accounts $25 a month each; contacts and credits shared by the team, unused ones stay; unlimited outreach emails and mailboxes; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API, call notes, briefs, follow-up drafts, deal updates, Ask Otto, forecast, deal reviews, skills and website visitors all included; every person needs a seat; roles, SSO, SCIM and audit logs included; about 100 apps; 14-day trial of everything with 300 verified contacts and 1,000 AI credits, no card, no free plan; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md, as of 2026-12-31"
     },
     {
       "id": "omniscient-extension",
@@ -235,6 +223,18 @@
       "claim": "HubSpot Professional totals at the $90 and $100 rates",
       "status": "math",
       "evidence": "12 x $90 = $1,080"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
     }
   ]
 }

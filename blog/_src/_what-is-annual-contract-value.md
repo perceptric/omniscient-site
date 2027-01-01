@@ -173,5 +173,5 @@ A: One that leaves you enough money to win the customer and look after them. A l
 ```
 
 ```cta
-Add yearly value to every deal and see which customers are worth the most. Try Omniscient free for 14 days.
+Add yearly value to every deal and see which customers are worth the most. Start free in Omniscient with the CRM and 25 contacts.
 ```

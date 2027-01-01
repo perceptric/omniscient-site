@@ -44,7 +44,7 @@ You have everything but rarely send | [+ lemlist] | Set up the sequence once
 
 ```tools
 Tool | Domain | What it handles | Starts at | Best for
-Omniscient | tryomniscient.com | Finding, checking, writing | $59/seat/month billed yearly | Small B2B teams
+Omniscient | tryomniscient.com | Finding, checking, writing | [From $19 a month for the whole team](/pricing/) | Small B2B teams
 LinkedIn Sales Navigator | sales.linkedin.com | Finding the person | $119.99 a month | Current job titles
 Apollo | apollo.io | Finding, contact details and email | $0 | Your first tool
 Lusha | lusha.com | Contact details | $0 | Callers
@@ -61,7 +61,7 @@ HubSpot | hubspot.com | Choosing from your own contacts | $0 | Lots of website v
 ### 1. Omniscient
 
 - **Best for:** Small B2B teams that want finding, writing and tracking in one tool
-- **Pricing:** One plan with every feature, at [$59 per seat a month](/pricing/) billed yearly or $71 billed monthly. Each seat includes 500 verified contacts a month and one LinkedIn account
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B teams that covers a sale from finding leads to closing deals. It starts with prospecting. You [describe your buyer in a sentence](/product/prospecting/), such as "dental practices in Texas with two or more locations", and Otto, its AI agent, returns a list of people with verified work emails:
 
@@ -76,12 +76,12 @@ If you prefer to search LinkedIn or Sales Navigator yourself, the Chrome extensi
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -95,17 +95,17 @@ Here are Omniscient's main features:
 **Pros**
 
 - **[A list from one sentence](/product/prospecting/):** You don't have to learn a set of filters.
-- **Verified emails included:** Each seat includes 500 people a month, and unused contacts stay with you.
+- **Verified emails included:** Growth includes 1,000 new people a month, and unused contacts stay with you.
 - **[A shared memory of every conversation](/product/omniscience/):** You're less likely to contact the same person twice by mistake.
 
 **Cons**
 
-- **Extra contacts cost more:** Once you've used the 500 that come with a seat each month, they're 4 cents each.
+- **Extra contacts cost more:** Once you've used the ones in your plan each month, another 1,000 are $30.
 - **No phone dialer:** Callers should compare Lusha or Cognism with a calling tool.
 - **More than a list:** You'd be paying for a CRM, so it's a poor fit if you're keeping the one you have.
-- **No free plan:** There's a 14-day trial with 300 verified contacts, and no card is needed.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-Omniscient is a good match for a founder or a small team that sells to companies by email. One seat costs $59 a month, which is $10 more than Apollo Basic, and it includes the CRM. If you only need contact data for another CRM, Apollo's free plan is a better place to begin.
+Omniscient is a good match for a founder or a small team that sells to companies by email. Growth costs $69 a month for the whole team, which is $20 more than one seat on Apollo Basic, and it includes the CRM. The AI agent adds $20 for each person who uses it. If you only need contact data for another CRM, Apollo's free plan is a better place to begin.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-prospecting-tools&start=crm
@@ -483,11 +483,11 @@ kind: table
 Tool | You'd buy | It costs
 LeadIQ | Pro with 500 credits, for emails only | [~ $30]
 Clay | Flex, or Launch if you need more credits | [~ $50 to $185]
-Omniscient | One seat, with 500 contacts a month | [~ $59]
+Omniscient | Growth, with 1,000 contacts a month | [~ $69]
 Sales Navigator | Core, and you find the emails yourself | [~ $119.99]
 ```
 
-LeadIQ costs the least, since one email uses one credit, but you'll need another tool to write to people. Clay is next if Flex has enough credits for your list. One Omniscient seat covers exactly 500 people, and each one after that is 4 cents.
+LeadIQ costs the least, since one email uses one credit, but you'll need another tool to write to people. Clay is next if Flex has enough credits for your list. Omniscient's Growth plan covers the 500 people with another 500 to spare, and it sends the emails too.
 
 Check that you can use that many before you buy them. If you contact eight people a day, 500 will last about three months, and some details will be out of date by then. Start with 100, see who answers, and use what you learn to choose the next group.
 
@@ -552,5 +552,5 @@ A: Contact as many as you can write to properly. For one person who also has oth
 ```
 
 ```cta
-Describe your buyer in a sentence and get a list you can email today. Try Omniscient free for 14 days.
+Describe your buyer in a sentence and get a list you can email today. Start free in Omniscient with the CRM and 25 contacts.
 ```

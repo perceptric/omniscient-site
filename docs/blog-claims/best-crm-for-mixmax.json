@@ -57,12 +57,6 @@
       "evidence": "https://attio.com/apps/mixmax"
     },
     {
-      "id": "three",
-      "claim": "3 x $20 = $60; 3 x $100 = $300; 3 x $59 = $177 (Copper Professional, and Omniscient); 3 x $12 = $36",
-      "status": "math",
-      "evidence": "sums from the pricing pages; Omniscient's price from https://tryomniscient.com/pricing/, read December 31, 2026"
-    },
-    {
       "id": "chart",
       "claim": "Mixmax 3 x $29 = $87; $87 + $36 = $123; $87 + $60 = $147; $87 + $177 = $264; $87 + $300 = $387",
       "status": "math",
@@ -70,7 +64,7 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list: 500 verified contacts a month and 2 AI agents per seat, 4 cents for each extra contact; about 100 apps; LinkedIn automation with 1 account per seat; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors, all in the one plan",
+      "claim": "about 100 apps; call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
@@ -82,7 +76,7 @@
     },
     {
       "id": "omniscient-plans",
-      "claim": "One plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat adds 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents; the team shares contacts and credits. Extra contacts $0.04 (4 cents) each, extra AI credits $0.01 (1 cent) each, extra LinkedIn accounts $25 a month each; a mobile number uses 10 contacts. Unlimited outreach emails and mailboxes. Included: lead lists, outreach, LinkedIn automation, opens and clicks, workflows, email sync, pipeline, custom objects, MCP and API, website forms, about 100 apps, call notes from Google Meet, Zoom and Teams with no bot in the call, Fireflies, Fathom, Otter, tl;dv and Read.ai, uploaded recordings, briefs, follow-up drafts, deal updates, forecast, Ask Otto, skills, roles, single sign-on and audit logs. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No Free plan, no phone dialer",
+      "claim": "the team shares contacts and credits. a mobile number uses 10 contacts. Unlimited outreach emails and mailboxes. Included: lead lists, outreach, LinkedIn automation, opens and clicks, workflows, email sync, pipeline, custom objects, MCP and API, website forms, about 100 apps, call notes from Google Meet, Zoom and Teams with no bot in the call, Fireflies, Fathom, Otter, tl;dv and Read.ai, uploaded recordings, briefs, follow-up drafts, deal updates, forecast, Ask Otto, skills, roles, single sign-on and audit logs. no phone dialer",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
@@ -172,7 +166,7 @@
     },
     {
       "id": "pros-cons",
-      "claim": "Copper: task automation, Drive and contacts sync and LinkedIn on every plan; Attio Free shares only subject lines; monday CRM free viewers on every plan; Omniscient opens and clicks included at $59",
+      "claim": "Copper: task automation, Drive and contacts sync and LinkedIn on every plan; Attio Free shares only subject lines; monday CRM free viewers on every plan",
       "status": "supported",
       "evidence": "docs/blog-tool-facts.md, docs/blog-features.md and https://tryomniscient.com/pricing; Omniscient's price from https://tryomniscient.com/pricing/, read December 31, 2026"
     },
@@ -223,6 +217,30 @@
       "claim": "Three people: Zoho Standard 3 x $14 = $42, with Mixmax $87 = $129; HubSpot $60 - $42 = $18; Streak 3 x $49 = $147, with Mixmax $234; Dynamics 3 x $65 = $195, with Mixmax $282; 11 tools reviewed",
       "status": "math",
       "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    },
+    {
+      "id": "omni-mixmax",
+      "claim": "Omniscient for three $129 against Mixmax with HubSpot Starter $147 is $18 less; $129 / $264 is under half",
+      "status": "math",
+      "evidence": "$147 - $129 = $18"
+    },
+    {
+      "id": "three",
+      "claim": "3 x $20 = $60; 3 x $100 = $300; 3 x $59 = $177 (Copper Professional); 3 x $12 = $36",
+      "status": "math",
+      "evidence": "sums from the pricing pages; Omniscient's price from https://tryomniscient.com/pricing/, read December 31, 2026"
     }
   ]
 }

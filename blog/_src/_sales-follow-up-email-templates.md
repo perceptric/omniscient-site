@@ -248,7 +248,7 @@ A template helps you write the email. You also need a way to remember in January
 
 A calendar or a spreadsheet can do this well. Before you finish work on any open deal, give it a next date and a short note on what to say.
 
-If you'd like software to help, [Omniscient](/product/email-sync/) is an agentic CRM that brings the emails waiting for your answer to the top. Its agent, Otto, drafts a follow-up from the history you have with that customer, and you edit it and send it from your own inbox. Your team can also save its [own templates](/product/workflows/) and set a follow-up to go out if a quote gets no reply in, say, three days. Omniscient costs [$59 per seat a month](/pricing/), billed yearly, so a calendar reminder may be all you need if you only have a few open deals.
+If you'd like software to help, [Omniscient](/product/email-sync/) is an agentic CRM that brings the emails waiting for your answer to the top. Its agent, Otto, drafts a follow-up from the history you have with that customer, and you edit it and send it from your own inbox. Your team can also save its [own templates](/product/workflows/) and set a follow-up to go out if a quote gets no reply in, say, three days. Omniscient starts at [$19 a month for the whole team](/pricing/), and Otto is $20 more for each person who uses it, so a calendar reminder may be all you need if you only have a few open deals.
 
 ![An Omniscient workflow that starts when a deal moves to Proposal, waits three days, then alerts the owner if they replied or sends a reply in the same thread if they did not](/assets/blog/product/workflow.webp "A workflow that follows up on a proposal after three days without a reply")
 

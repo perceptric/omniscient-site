@@ -2,7 +2,7 @@
  {
   "file": "five-people.svg",
   "svgTitle": "What five people pay for a CRM with an Android app",
-  "desc": "Monthly price for five people: Freshsales Growth $45, OnePageCRM Professional $50, Nutshell Foundation $65, Less Annoying CRM $75, Capsule Starter $90, HubSpot Starter $100, Copper Basic $115, Kommo Base $125, Salesflare Growth $145, Omniscient $295. From the vendors' pricing pages, December 2026.",
+  "desc": "Monthly price for five people: Freshsales Growth $45, OnePageCRM Professional $50, Nutshell Foundation $65, Less Annoying CRM $75, Capsule Starter $90, HubSpot Starter $100, Copper Basic $115, Kommo Base $125, Salesflare Growth $145, Omniscient Growth with the AI agent $169. From the vendors' pricing pages, December 2026.",
   "type": "bars",
   "label": "Five people, a month",
   "title": "The first paid plan",
@@ -64,11 +64,11 @@
    {
     "label": "Omniscient",
     "logo": "tryomniscient.com",
-    "value": 295,
-    "display": "$295",
+    "value": 169,
+    "display": "$169",
     "hero": true
    }
   ],
-  "foot": "Omniscient has no Android app. Yearly billing, except HubSpot, Kommo and Less Annoying CRM."
+  "foot": "Omniscient has no Android app, and its price includes the AI agent for all five. Yearly billing, except Omniscient, HubSpot, Kommo and Less Annoying CRM."
  }
 ]

@@ -64,7 +64,7 @@ The table shows what three people would pay for the plan that suits cold calling
 Tool | Domain | Dialer | Three callers a month | Best for
 Close | close.com | Power dialer, built in | $297 plus calls | Calling all day
 Freshsales | freshsales.io | Click to call | $27, and ask about call costs | Starting small
-Omniscient | tryomniscient.com | None | $59 for one person | Finding people to call
+Omniscient | tryomniscient.com | None | $89 with AI for one person | Finding people to call
 Myphoner | myphoner.com | Power dialer, built in | [$81 plus calls](https://www.myphoner.com/pricing/) | One shared call list
 PhoneBurner | phoneburner.com | Power dialer, built in | [$420, calls included](https://www.phoneburner.com/pricing) | Unlimited calling
 HighLevel | gohighlevel.com | Calls and texts | $97 plus phone use | Calling, then texting
@@ -78,7 +78,7 @@ Vanillasoft | vanillasoft.com | Preview and progressive | [Through sales](https:
 
 Here are the same prices side by side:
 
-![Monthly price for three callers before call charges: Freshsales $27, Zoho CRM $42, Omniscient for one $59, HubSpot $60, Myphoner $81, HighLevel $97, Aircall $150, Salesmate $189, Close $297, PhoneBurner $420](/assets/blog/best-crm-for-cold-calling/three-callers.svg)
+![Monthly price for three callers before call charges: Freshsales $27, Zoho CRM $42, HubSpot $60, Myphoner $81, Omniscient with AI for one $89, HighLevel $97, Aircall $150, Salesmate $189, Close $297, PhoneBurner $420](/assets/blog/best-crm-for-cold-calling/three-callers.svg)
 
 Two tools aren't in the chart. Vanillasoft gives prices through its sales team, and Ringy's page doesn't say how many people its $119 plan covers.
 
@@ -165,11 +165,11 @@ Freshsales is a good way to find out whether cold calling works for your busines
 ### 3. Omniscient
 
 - **Best for:** Building a call list and researching the people on it
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds buyers, emails them and tracks the deals that follow. It has no dialer or phone line, so it isn't a replacement for Close. It's on this list because a poor list can cause problems before the first call, including wrong numbers and people who were never likely to buy.
 
-You [describe who you want to reach](/product/find-leads/) in a sentence, such as "operations managers at warehouses in Ohio with more than 50 people". You get a list with verified work emails, and mobile numbers if you want them. A mobile number uses 10 of your verified contacts, so one seat covers up to 50 numbers a month. After that, each extra number costs 40 cents.
+You [describe who you want to reach](/product/find-leads/) in a sentence, such as "operations managers at warehouses in Ohio with more than 50 people". You get a list with verified work emails, and mobile numbers if you want them. A mobile number uses 10 of your verified contacts, so the 1,000 that come with Growth cover up to 100 numbers a month. After that, $30 buys enough contacts for 100 more.
 
 You can also see which companies are hiring. A warehouse looking for 20 more packers may soon need more shelving, which gives you a relevant reason to call.
 
@@ -189,12 +189,12 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
@@ -205,19 +205,19 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Contacts and mobile numbers:** It finds the people as well as storing them, and both come with every seat.
+- **Contacts and mobile numbers:** It finds the people as well as storing them, and both come out of the same monthly allowance.
 - **History before you dial:** The extension shows past conversations next to a LinkedIn profile.
 - **Email follow-up included:** It handles the "send me something" replies that cold calls often produce.
 
 **Cons**
 
 - **No calling at all:** You'll need a separate phone tool and a second subscription.
-- **Mobile numbers use more of your allowance:** Each counts as 10 contacts, so one seat covers 50 a month before you buy extra. Your team would get through that in one morning.
+- **Mobile numbers use more of your allowance:** Each counts as 10 contacts, so Growth covers 100 a month before you buy extra. Three callers could get through that in a day.
 - **Call notes are for video meetings:** They cover Zoom, Google Meet and Teams, so your phone calls won't be written up.
-- **No cheaper plan for lists alone:** You pay $59 for the whole CRM, even if you only want names and numbers.
-- **No free plan:** There's a 14-day trial, then a paid seat.
+- **Starter is small for call lists:** Its 100 contacts a month are enough for 10 mobile numbers, so you'd want Growth at $69.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-Omniscient fits teams whose calls are going well but whose lists are weak. One person can build lists for all three callers on a $59 seat. If you need one tool for calling, choose Close.
+Omniscient fits teams whose calls are going well but whose lists are weak. One person can build lists for all three callers for $89 a month, which is Growth with the AI agent for the person doing the research. The callers can open the records at no extra cost. If you need one tool for calling, choose Close.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-cold-calling&start=crm

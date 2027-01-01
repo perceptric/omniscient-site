@@ -66,7 +66,7 @@ Here are the best CRMs for small businesses in Australia:
 Tool | Domain | For Australians | Four people a month | Best for
 HubSpot | hubspot.com | Data in Sydney, Xero | [US$80](https://www.hubspot.com/products/sales) | Online inquiries
 Zoho CRM | zoho.com | Sydney and Melbourne | [US$56](https://www.zoho.com/crm/zohocrm-pricing.html) | Small budgets
-Omniscient | tryomniscient.com | Finds companies here | [US$236](/pricing/) | Selling to businesses
+Omniscient | tryomniscient.com | Finds companies here | [US$149](/pricing/) | Selling to businesses
 Capsule | capsulecrm.com | Its own Xero link | [US$72](https://capsulecrm.com/pricing/) | Simple teams
 ServiceM8 | servicem8.com | Prices in A$ with GST | [A$29](https://www.servicem8.com/au/pricing) | Trades and home services
 Salesforce | salesforce.com | Priced in A$ | [A$140](https://www.salesforce.com/au/sales/pricing/) | Growing fast
@@ -78,9 +78,9 @@ Nutshell | nutshell.com | Its own Xero link | [US$52](https://www.nutshell.com/p
 Attio | attio.com | Free for three seats | [US$145](https://attio.com/pricing) | Startups
 ```
 
-![Monthly price in US dollars for a team of four: OnePageCRM $40, Nutshell $52, monday CRM $60, Capsule $72, HubSpot $80, Attio $145, Omniscient $236](/assets/blog/best-crm-australia/four-people.svg)
+![Monthly price in US dollars for a team of four: OnePageCRM $40, Nutshell $52, monday CRM $60, Capsule $72, HubSpot $80, Attio $145, Omniscient $149](/assets/blog/best-crm-australia/four-people.svg)
 
-The chart covers the tools with a US dollar price for this team, apart from Zoho CRM, which is US$56 on Standard. ServiceM8, Tradify and Salesforce charge in Australian dollars, so they're in the table only.
+The chart covers the tools with a US dollar price for this team, apart from Zoho CRM, which is US$56 on Standard. ServiceM8, Tradify and Salesforce charge in Australian dollars, so they're in the table only. Omniscient is shown on Growth, with the AI agent for all four people.
 
 ### 1. HubSpot
 
@@ -159,7 +159,7 @@ Zoho CRM is a great deal if someone on the team is happy to configure it. Four p
 ### 3. Omniscient
 
 - **Best for:** Selling to other businesses around Australia
-- **Pricing:** US$59 per seat a month, billed yearly, or US$71 billed monthly. There's one plan, with call notes and Ask Otto included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for businesses whose customers are other businesses. A pool builder might get family jobs from its website, while larger projects come from architects, retirement villages and body corporates that need to be approached directly.
 
@@ -176,12 +176,12 @@ If you find an architect on LinkedIn, the Chrome extension can save them and loo
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -204,9 +204,9 @@ Here are Omniscient's main features:
 - **Not for homeowners:** It finds people at companies, so it won't help you reach families.
 - **No Xero connection:** You'd check invoices separately.
 - **No Australian hosting listed:** Its pages don't mention local data storage.
-- **The highest price in the chart, in US dollars:** Four people pay US$236 a month, there's no cheaper plan, and your cost will move with the exchange rate.
+- **The highest price in the chart, in US dollars:** With the AI agent for everyone, four people pay US$149 a month on Growth, slightly more than on Attio. Your cost will also move with the exchange rate.
 
-Omniscient fits a business that wants more commercial work. Four people pay US$236 a month, or US$118 if only the two who quote need a seat. If all your work comes from homeowners, choose HubSpot or Capsule.
+Omniscient fits a business that wants more commercial work. The team of four pays US$149 a month, or US$109 if only the two who quote use the AI agent. Without the AI, Starter is US$19 for everyone. If all your work comes from homeowners, choose HubSpot or Capsule.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-australia&start=crm
@@ -599,5 +599,5 @@ A: Some overseas companies add it at the end, and Zoho's pricing page says local
 ```
 
 ```cta
-Find the architects, villages and builders near you. Your first 300 contacts are free.
+Find the architects, villages and builders near you. Your first 25 contacts are free.
 ```

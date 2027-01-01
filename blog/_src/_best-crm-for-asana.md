@@ -49,7 +49,7 @@ Here are the best CRMs for teams that use Asana:
 Tool | Domain | How it connects | Uses your project template | Starting price
 Pipedrive | pipedrive.com | Own integration | Not listed | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Attio | attio.com | Own integration | Yes | [$0 for 3 seats](https://attio.com/pricing)
-Omniscient | tryomniscient.com | API and webhooks | If you build it | [$59/seat/month](/pricing/)
+Omniscient | tryomniscient.com | API and webhooks | If you build it | [From $19 a month for the whole team](/pricing/)
 HubSpot | hubspot.com | Asana's own app | Not listed | [$0 for 2 users](https://www.hubspot.com/products/sales)
 Close | close.com | Zapier | With Zapier | [$35/user/month](https://www.close.com/pricing)
 Nutshell | nutshell.com | Zapier | With Zapier | [$13/user/month](https://www.nutshell.com/pricing)
@@ -147,7 +147,7 @@ Attio is the strongest option if your Asana templates are central to how you wor
 ### 3. Omniscient
 
 - **Best for:** Teams that lose details between sales and delivery
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that covers the sale from finding a buyer to closing the deal, and keeps the emails and meetings from it on one record. It can't open an Asana project by itself. You'd need a developer to connect the two with [webhooks](/developers/), or you'd copy the brief over by hand.
 
@@ -164,12 +164,12 @@ Before the kickoff, the Chrome extension helps you see who's involved. It shows 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -184,15 +184,15 @@ Here are Omniscient's main features:
 
 - **Sourced answers:** You can open the email or call behind each promise.
 - **Call notes written for you:** Details from sales calls are recorded without extra typing.
-- **Finds new customers:** Lead lists and email outreach are included with every seat.
+- **Finds new customers:** You can build lead lists and send email outreach from Starter, at $19 a month for the whole team.
 
 **Cons**
 
 - **No ready-made Asana connection:** You need a developer, or a manual copy for each project.
-- **A paid seat for each user:** There are no free viewers for the delivery team.
-- **Heavy use can cost extra:** Questions to Otto use AI credits. Each seat has 1,000 a month, and extra ones are 1 cent each.
+- **Asking Otto costs extra:** The AI agent is $20 a month for each person who uses it, including a project manager who wants to ask questions.
+- **Questions use AI credits:** The add-on has 1,000 a month for each person. A quick answer takes 1 credit and a deep one takes 20.
 
-Omniscient is worth considering if your projects start on time but with missing or wrong information. Three sales seats cost $177 a month, and installers don't need a seat if the brief goes into Asana. If you mainly want won deals to become projects, choose Pipedrive or Attio.
+Omniscient is worth considering if your projects start on time but with missing or wrong information. Three salespeople pay $129 a month on Growth, with the AI agent for each of them. Installers can have their own logins at no extra charge. If you mainly want won deals to become projects, choose Pipedrive or Attio.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-asana&start=crm
@@ -582,5 +582,5 @@ A: When you have more than about 30 open deals, or when you find yourself pastin
 ```
 
 ```cta
-Know what was promised before the project starts. Try Omniscient free for 14 days.
+Know what was promised before the project starts. Start free in Omniscient with the CRM and 25 contacts.
 ```

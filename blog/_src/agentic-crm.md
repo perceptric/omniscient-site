@@ -149,13 +149,13 @@ The two groups are moving closer together, since HubSpot and Salesforce now sell
 
 ## How much does an agentic CRM cost?
 
-A team of five might pay anywhere from $60 to $1,725 a month on yearly billing. The low end is Day AI, with one agent and four free teammates. The high end is Salesforce Core with its sales agents. Omniscient sits between them, at $295 a month.
+A team of five might pay anywhere from $60 to $1,725 a month on yearly billing. The low end is Day AI, with one agent and four free teammates. The high end is Salesforce Core with its sales agents. Omniscient sits between them, at $169 a month for its Growth plan with the AI agent for all five. That price is billed monthly.
 
 The gap is wide because vendors charge for different things:
 
-![Four ways agentic CRMs charge: Omniscient puts AI in the seat, at $59 per seat a month billed yearly with 1,000 AI credits a month; Day AI charges per agent, at $60 a month for the first agent and from $24 for more, with teammates free; Lightfield sells yearly plans through its sales team, with $200 a month for each extra capture seat; HubSpot, Attio and Salesforce run agents and AI features on credits](pricing-models.svg "Four ways to pay for agents")
+![Four ways agentic CRMs charge: Omniscient charges $20 a month for each person who uses the agent, with 1,000 AI credits, on top of a team plan from $19; Day AI charges per agent, at $60 a month for the first agent and from $24 for more, with teammates free; Lightfield sells yearly plans through its sales team, with $200 a month for each extra capture seat; HubSpot, Attio and Salesforce run agents and AI features on credits](pricing-models.svg "Four ways to pay for agents")
 
-- **In the seat:** The agent comes with each seat, so your bill grows mainly as your team does. Ask how much AI use each seat includes.
+- **Per person who uses it:** You pay for each teammate who works with the agent, so the bill grows with the number of users. Ask how much AI use is included for each one.
 - **Per agent:** You pay for the agents, and teammates may be free. This suits a team with a few clear jobs to hand over.
 - **A yearly plan through sales:** You get the price on a call, which makes it harder to compare early on.
 - **Credits:** Agents draw from a monthly pool, so a busy month can cost more.
@@ -168,7 +168,7 @@ Each of these tools has a different strength. Here's how they compare at a glanc
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | Helps from the first lead to the closed deal | [$59/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | Helps from the first lead to the closed deal | [From $19 a month for the whole team](/pricing/)
 Attio | attio.com | Not rated | Custom agents from plain words | [$40/month with the first user, billed annually](https://attio.com/pricing)
 Day AI | day.ai | Not rated | Named agents with set roles | [$60/month for the first agent, billed annually](https://day.ai/pricing)
 Lightfield | lightfield.com | Not rated | Agents for outbound and deal risk | [Custom pricing, billed annually](https://lightfield.com/pricing)
@@ -183,7 +183,7 @@ Prices were read on each vendor's own site in December 2026.
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want one agent to help from the first lead to the closed deal
-- **Pricing:** $59 per seat a month, billed yearly, or $71 billed monthly. There's one plan, and it has every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 Omniscient is an agentic CRM that combines lead finding, email outreach and deal management. Its built-in agent, Otto, can help before you have any deals. You describe your buyer in a sentence, and Otto searches 808M professionals for people who match. You can also [keep that search running](/product/prospecting/) so new leads arrive as they're found.
 
@@ -202,12 +202,12 @@ For people you find yourself, there's a Chrome extension. It saves contacts from
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -225,12 +225,12 @@ Here are Omniscient's main features:
 - **Covers the start of the sale too:** It [finds leads](/product/find-leads/) and [follows up with them](/product/workflows/) until they reply.
 - **Changes come with a source:** [Suggested deal updates](/product/agentic-crm/) and [answers](/product/ask-ai/) show the customer's own words.
 - **Uses the meeting tools you have:** [Call notes](/product/meetings/) work with Zoom, Google Meet and Teams, so you don't need a separate recorder.
-- **Open to other AI apps:** You can [work with your CRM from Claude or ChatGPT](/product/mcp/) with every seat.
-- **The agent isn't a separate purchase:** Otto comes [with each seat](/pricing/), along with 1,000 AI credits a month that your team can share.
+- **Open to other AI apps:** You can [work with your CRM from Claude or ChatGPT](/product/mcp/) on either plan.
+- **You choose who gets the agent:** Otto is [$20 a month for each person who uses it](/pricing/), with 1,000 AI credits. Teammates who only need the CRM don't add to the bill.
 
 **Cons**
 
-- **No smaller plan:** Five people pay $295 a month, even if they only need part of it, while Day AI starts at $60 for one shared agent.
+- **The agent costs extra:** Five people who all use Otto pay $169 a month on Growth, while Day AI starts at $60 for one shared agent.
 - **No phone dialer:** It's built around email and meetings, so a team that calls all day should look at Close.
 - **Newer product:** It has a shorter track record than HubSpot or Salesforce, so use the 14-day trial on real deals.
 
@@ -469,7 +469,7 @@ A: It has AI agents that do sales work for you, like finding leads, logging call
 Q: What is the difference between an agentic CRM and a CRM with AI?
 A: A CRM with AI mostly answers questions and writes summaries when you ask. An agentic CRM finishes the job, like bringing you the call notes and a new close date to approve. A lot of classic CRMs sell agents now too, so check what they can do on your plan.
 Q: How do vendors price an agentic CRM?
-A: It depends on the vendor. Omniscient includes the agent in the seat, at $59 a month billed yearly, with 1,000 AI credits a month. Day AI charges per agent, from $60 a month. HubSpot and Attio use credits, Lightfield sells yearly plans through sales, and Salesforce's sales agents start at $150 a user on top of the plan.
+A: It depends on the vendor. Omniscient charges $20 a month for each person who uses the agent, with 1,000 AI credits, on top of a team plan that starts at $19. Day AI charges per agent, from $60 a month. HubSpot and Attio use credits, Lightfield sells yearly plans through sales, and Salesforce's sales agents start at $150 a user on top of the plan.
 Q: What features should an agentic CRM have?
 A: It should save your emails, meetings and calls to the right records, and have agents that find leads, prep meetings and suggest updates. Each change should show its source, be easy to review and be easy to undo.
 Q: Which agentic CRM is best for teams that need more than AI features?
@@ -477,5 +477,5 @@ A: Omniscient is a good match for B2B teams that want help across the whole sale
 ```
 
 ```cta
-Let Otto write up your next call. Try Omniscient free for 14 days.
+Let Otto write up your next call. Start free in Omniscient with the CRM and 25 contacts.
 ```

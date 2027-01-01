@@ -37,7 +37,7 @@ Prices come from each company's own site, read in December 2026:
 
 ```tools
 Tool | Domain | The job | Starting price | Best for
-Omniscient | tryomniscient.com | Leads, outreach and CRM | [$59 a seat a month](/pricing/) | Small SaaS teams that want one tool from first email to signed deal
+Omniscient | tryomniscient.com | Leads, outreach and CRM | [From $19 a month for the whole team](/pricing/) | Small SaaS teams that want one tool from first email to signed deal
 BuiltWith | builtwith.com | Tech stack data | [$295 a month](https://builtwith.com/plans) | Finding companies that use a certain tool
 Crunchbase | crunchbase.com | Funding data | [$49 a month](https://www.crunchbase.com/buy/select-product) | Reaching companies that just raised money
 Apollo | apollo.io | Contacts and sequences | [$0, or $49 a seat](https://www.apollo.io/pricing) | Sales development reps who email and call
@@ -54,7 +54,7 @@ HubSpot | hubspot.com | CRM and marketing | [$0, or $20 a seat](https://www.hubs
 ### 1. Omniscient
 
 - **Best for:** SaaS teams of 1 to 20 people who'd rather not connect a database, an email tool and a CRM themselves
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly. Every feature is included, and the 14-day trial doesn't need a card
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds business buyers, contacts them by email and LinkedIn, and keeps each deal up to date. The word "agentic" means an AI agent does some of the work. Here, that agent is called Otto.
 
@@ -66,10 +66,10 @@ Two of its signals are helpful for SaaS prospecting. Market Signals shows compan
 
 After a demo on Google Meet, Zoom or Teams, Omniscient reads the transcript, writes the notes and suggests changes to the deal. You approve each one.
 
-Here are Omniscient's main features, all on its one plan:
+Here are Omniscient's main features:
 
-- **Lead search:** 500 verified contacts a month with each seat
-- **Prospecting agents:** two per seat, which keep looking for people who fit
+- **Lead search:** 1,000 new contacts a month on Growth, or 100 on Starter
+- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
 - **Email and LinkedIn sequences:** LinkedIn steps can be automatic or done by hand. LinkedIn [doesn't allow unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so doing them yourself is the careful choice
 - **Website visitors and hiring signals:** two reasons to get in touch
 - **Pipeline and custom fields:** track seats, plan, trial end date or renewal date
@@ -77,7 +77,7 @@ Here are Omniscient's main features, all on its one plan:
 
 **Pros**
 
-- **One subscription for a small team:** Three people pay $177 a month for leads, outreach and the CRM together.
+- **One subscription for a small team:** Three people pay $129 a month on Growth with the AI agent, and that covers leads, outreach and the CRM.
 - **Demos turn into records:** The notes, next step and buyer's words are on the deal soon after the call.
 
 **Cons**
@@ -441,7 +441,7 @@ A visitors list shows whether the emails brought people to your site. A company 
 
 ## Which SaaS sales software should you choose?
 
-- **You're a founder with your first few customers:** Use Omniscient for finding and contacting people, Fathom's free plan for demos and one free Storylane tour. For one seat, that's $59 a month.
+- **You're a founder with your first few customers:** Use Omniscient for finding and contacting people, Fathom's free plan for demos and one free Storylane tour. That's $19 a month on Omniscient's Starter plan, or $39 with its AI agent.
 - **Your product works with another tool:** BuiltWith for the list, then Omniscient or Apollo for the people.
 - **You sell to startups:** Crunchbase Pro, and write a few weeks after the funding news.
 - **You have thousands of free users:** Common Room, with product signals in the quote.
@@ -461,7 +461,7 @@ These guides may help next:
 
 ```faq
 Q: What is the best lead generation tool for SaaS?
-A: For a small team, Omniscient covers the list, the outreach and the CRM in one seat. BuiltWith is better if your customers share a certain technology, Crunchbase if they've recently raised money, and Common Room if they already use your free plan.
+A: For a small team, Omniscient covers the list, the outreach and the CRM in one plan. BuiltWith is better if your customers share a certain technology, Crunchbase if they've recently raised money, and Common Room if they already use your free plan.
 Q: How do you generate B2B SaaS leads with a small budget?
 A: Start with the free plans. BuiltWith looks up one site at a time, Apollo gives you 75 credits a month, Storylane hosts one demo and Fathom records your calls.
 Q: How can AI agents help a SaaS sales team?
@@ -471,5 +471,5 @@ A: Work backwards. If you want five new customers a quarter, close one in five d
 ```
 
 ```cta
-Find the companies that need your software, and start the conversation. Try Omniscient free for 14 days.
+Find the companies that need your software, and start the conversation. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -178,7 +178,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 
-Omniscient costs $59 a seat a month, billed yearly, with every feature.
+The clean-up tools are in both of Omniscient's plans, which start at $19 a month for the whole team. Otto's suggestions come with the AI add-on, at $20 a month for each person who uses it.
 
 It's a good fit for B2B teams that want one system for finding leads and managing deals. It's a newer product with a shorter track record, and it has no phone dialer. If you like your current CRM and only need cleaner records, its own data tools or a separate enrichment tool will take less effort than switching. You'll also still need someone to decide which old deals to close.
 

@@ -1,7 +1,113 @@
 [
- {"file":"ai-or-you.svg","type":"matrix","svgTitle":"Which sales jobs to give to AI and which to keep","desc":"Finding people who fit, booking meetings and call notes: AI can do most of it. First emails and follow-ups: AI drafts and you check. Setting your price and talking to customers: you.","label":"Six jobs in a one-person sales team","title":"What to give AI, and what to keep",
- "head":[{"name":"AI does most"},{"name":"AI drafts, you check"},{"name":"You"}],
- "rows":[{"name":"Finding people who fit","cells":[true,false,false]},{"name":"Booking meetings","cells":[true,false,false]},{"name":"Call notes","cells":[true,false,false]},{"name":"Emails and follow-ups","cells":[false,true,false]},{"name":"Setting your price","cells":[false,false,true]},{"name":"Talking to customers","cells":[false,false,true]}]},
- {"file":"minutes-to-save.svg","type":"bars","svgTitle":"Minutes a month each tool has to save","desc":"At $75 an hour: Buffer for one channel 4 minutes, folk 19, Hunter Starter 27, Lindy 40 and Omniscient 47.","label":"If your time is worth $75 an hour","title":"Minutes a month a tool has to save you",
- "rows":[{"label":"Buffer, $5","logo":"buffer.com","value":4,"display":"4"},{"label":"folk, $24","logo":"folk.app","value":19,"display":"19"},{"label":"Hunter, $34","logo":"hunter.io","value":27,"display":"27"},{"label":"Lindy, $49.99","logo":"lindy.ai","value":40,"display":"40"},{"label":"Omniscient, $59","logo":"tryomniscient.com","value":47,"display":"47","hero":true}],"foot":"Monthly price divided by $75, times 60. Yearly billing, except Lindy."}
+ {
+  "file": "ai-or-you.svg",
+  "type": "matrix",
+  "svgTitle": "Which sales jobs to give to AI and which to keep",
+  "desc": "Finding people who fit, booking meetings and call notes: AI can do most of it. First emails and follow-ups: AI drafts and you check. Setting your price and talking to customers: you.",
+  "label": "Six jobs in a one-person sales team",
+  "title": "What to give AI, and what to keep",
+  "head": [
+   {
+    "name": "AI does most"
+   },
+   {
+    "name": "AI drafts, you check"
+   },
+   {
+    "name": "You"
+   }
+  ],
+  "rows": [
+   {
+    "name": "Finding people who fit",
+    "cells": [
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "name": "Booking meetings",
+    "cells": [
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "name": "Call notes",
+    "cells": [
+     true,
+     false,
+     false
+    ]
+   },
+   {
+    "name": "Emails and follow-ups",
+    "cells": [
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "name": "Setting your price",
+    "cells": [
+     false,
+     false,
+     true
+    ]
+   },
+   {
+    "name": "Talking to customers",
+    "cells": [
+     false,
+     false,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "file": "minutes-to-save.svg",
+  "type": "bars",
+  "svgTitle": "Minutes a month each tool has to save",
+  "desc": "At $75 an hour: Buffer for one channel 4 minutes, folk 19, Hunter Starter 27, Lindy 40 and Omniscient 71.",
+  "label": "If your time is worth $75 an hour",
+  "title": "Minutes a month a tool has to save you",
+  "rows": [
+   {
+    "label": "Buffer, $5",
+    "logo": "buffer.com",
+    "value": 4,
+    "display": "4"
+   },
+   {
+    "label": "folk, $24",
+    "logo": "folk.app",
+    "value": 19,
+    "display": "19"
+   },
+   {
+    "label": "Hunter, $34",
+    "logo": "hunter.io",
+    "value": 27,
+    "display": "27"
+   },
+   {
+    "label": "Lindy, $49.99",
+    "logo": "lindy.ai",
+    "value": 40,
+    "display": "40"
+   },
+   {
+    "label": "Omniscient, $89",
+    "logo": "tryomniscient.com",
+    "value": 71,
+    "display": "71",
+    "hero": true
+   }
+  ],
+  "foot": "Monthly price divided by $75, times 60. Yearly billing, except Lindy and Omniscient, which is Growth with the AI agent."
+ }
 ]

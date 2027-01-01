@@ -39,14 +39,14 @@ Two other names belong in your research: 4Degrees and DealCloud. Both are made f
 
 ## What eight people would pay
 
-![Yearly cost for eight people: Affinity Advanced $21,600, Salesforce Pro Suite $9,600, Attio Pro $7,836, Streak Pro+ $6,624, Omniscient $5,664, Copper Professional $5,664, folk Premium $4,608, Dex Team $3,744 and Clarify Starter $480](eight-people.svg "Eight people for a year, at each vendor's yearly price")
+![Yearly cost for eight people: Affinity Advanced $21,600, Salesforce Pro Suite $9,600, Attio Pro $7,836, Streak Pro+ $6,624, Copper Professional $5,664, folk Premium $4,608, Dex Team $3,744, Omniscient $2,748 and Clarify Starter $480](eight-people.svg "Eight people for a year, at each vendor's yearly price. Omniscient is 12 monthly bills on Growth, with the AI agent for everyone")
 
 Clarify is so much lower because it charges for the whole workspace, with AI work paid for in credits. Its section below explains the limits.
 
 ```tools
 Attio | attio.com | A flexible CRM built from email and calendar | [Free for 3, then from $40 a month with 1 seat, billed yearly](https://attio.com/pricing) | Funds who want to design their own
 Dex | getdex.com | A shared view of who knows whom | [Team $39 a seat a month, billed yearly](https://getdex.com/pricing) | Warm introductions
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B companies who bought Affinity
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B companies who bought Affinity
 Clarify | clarify.ai | An AI CRM with free seats | [Free, then $40 a month for the workspace, billed yearly](https://www.clarify.ai/pricing) | Partners who don't update a CRM by hand
 folk | folk.app | A contact CRM for networks | [from $24 a user a month, billed yearly](https://www.folk.app/pricing) | Small funds and search firms
 Salesforce | salesforce.com | A CRM you can build anything on | [from $25 a user a month](https://www.salesforce.com/sales/pricing/) | Big firms with an admin
@@ -127,7 +127,7 @@ Here are Dex for Teams' main features:
 ### 3. Omniscient
 
 - **Best for:** B2B companies that sell products or services and don't need fund features
-- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly. There's one plan, with every feature.
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B sales teams, which means an AI agent does part of the work. It doesn't have fund features. Some companies choose Affinity because it fills itself in, then find they're paying for LP and fund tools they never open. If you're a consultancy, a software firm or a data provider, a sales CRM is likely to be a better match.
 
@@ -142,12 +142,12 @@ The Chrome extension also works on company websites, where it shows your history
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -161,18 +161,18 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Finds new customers too:** Lead lists with verified work emails come with every seat, so you may not need a separate contact database.
+- **Finds new customers too:** Lead lists with verified work emails come with both plans, so you may not need a separate contact database.
 - **Outreach and pipeline together:** Emails, replies and deals stay on one record from the first message.
-- **Call notes and forecasting in the price:** Eight people pay $5,664 a year for everything, compared with $7,836 on Attio Pro and $9,600 on Salesforce Pro Suite.
+- **A low total for eight people:** A year of Growth with the AI agent for everyone costs $2,748, call notes included, compared with $7,836 on Attio Pro and $9,600 on Salesforce Pro Suite.
 
 **Cons**
 
 - **No investor features:** It doesn't have relationship scores, LP or fund tracking, or a PitchBook link.
-- **No cheaper plan for a contact list:** If you mostly need to keep in touch with people, folk starts at $24 a user a month and Nimble costs $29.90.
+- **The AI is charged by person:** Otto adds $20 a month for each person who uses it, and that covers call notes, deal updates and the two agents that find leads.
 - **No phone dialer:** Teams that sell by phone will need another tool for calls.
 - **A newer product:** It has a shorter track record than most of the CRMs here.
 
-**The verdict:** Consider Omniscient if you sell to other businesses and want lead finding, outreach and the CRM in one place. If you invest for a living, one of the CRMs made for investors will suit you better. Eight people pay $5,664 a year.
+**The verdict:** Consider Omniscient if you sell to other businesses and want lead finding, outreach and the CRM in one place. If you invest for a living, one of the CRMs made for investors will suit you better. Eight people pay $2,748 a year on Growth with the AI agent, billed monthly.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=affinity-alternatives&start=crm
@@ -475,5 +475,5 @@ A: For a B2B sales team, yes. For an investment fund, no. It doesn't have relati
 ```
 
 ```cta
-Do you sell to other businesses? Find leads, send outreach and track deals in one CRM. Try Omniscient free for 14 days.
+Do you sell to other businesses? Find leads, send outreach and track deals in one CRM. Start free in Omniscient with the CRM and 25 contacts.
 ```

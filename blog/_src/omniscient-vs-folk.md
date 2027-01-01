@@ -24,7 +24,7 @@ Choose **Omniscient** if you need to reach new companies where you don't know an
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that finds leads, sends your outreach, and helps keep your deals up to date | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that need to find new customers
+Omniscient | tryomniscient.com | An agentic CRM that finds leads, sends your outreach, and helps keep your deals up to date | [From $19 a month for the whole team](/pricing/) | B2B teams that need to find new customers
 folk | folk.app | A CRM for relationship-driven sales, with LinkedIn and WhatsApp capture and AI assistants | [Paid from $24 per user a month, billed yearly](https://www.folk.app/pricing) | Agencies, founders and small teams that sell through their network
 ```
 
@@ -103,12 +103,12 @@ Otto then writes your outreach emails and follow-ups, which go out from your own
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -126,16 +126,16 @@ If folkX is part of your routine, Omniscient's Chrome extension covers similar g
 
 ### Pros
 
-- **Finds new buyers for you:** Lead lists and verified work emails are part of every seat, so you don't need a separate database.
-- **Deals in every seat:** The pipeline board, custom objects and automatic follow-ups are all included.
-- **AI help in every seat:** Otto builds lead lists, writes outreach emails and answers questions about your customers.
+- **Finds new buyers for you:** Lead lists and verified work emails are on both plans, so you don't need a separate database.
+- **Deals from the first plan:** The pipeline board, custom objects and automatic follow-ups all come with Starter, at $19 a month for the whole team.
+- **An agent that does the work:** With the AI add-on, Otto looks for leads, writes outreach emails and answers questions about your customers.
 - **Works from your calls:** Otto suggests deal updates and shows the sentence each one came from.
 
 ### Cons
 
 - **No group emails:** It isn't built for sending one update or invitation to a whole list.
 - **WhatsApp Business only:** You can connect a [WhatsApp Business number](/product/whatsapp/), but not a personal one.
-- **A higher price than folk:** Every seat is $59, against $24 on folk Standard and $48 on Premium, all billed yearly.
+- **The AI costs extra:** Otto is $20 a month for each person who uses it, while folk has AI assistants on every plan.
 - **Newer product:** It has a shorter track record than most CRMs, so it's worth testing on real deals during the trial.
 
 ## Omniscient vs folk: side by side
@@ -145,13 +145,13 @@ The deals row matters most here, because it often decides which folk plan you ne
 | | folk | Omniscient |
 |---|---|---|
 | Syncs with | Gmail, Outlook, and WhatsApp. 1 account per person on Standard, 5 on Premium | Gmail, Outlook, your calendar, and WhatsApp Business |
-| LinkedIn | Saves profiles in one click | Saves profiles in one click, plus automated requests and messages, with one account included per seat |
-| Finding new people | You find them, folk saves them | Lead lists with 500 verified contacts a month per seat |
+| LinkedIn | Saves profiles in one click | Saves profiles in one click, plus automated requests and messages, with 1 sender included on Growth |
+| Finding new people | You find them, folk saves them | Lead lists, with 100 new contacts a month on Starter and 1,000 on Growth |
 | Calls | Phone call recording from the mobile app, on every plan | Notes, action items, and key quotes from Meet, Zoom, and Teams |
-| Email | Group emails on every plan, sequences from Premium | Outreach and automated follow-ups in every seat |
-| Deals and custom objects | From Premium | In every seat |
-| Reports | Dashboards from Premium | Reports and a forecast in every seat |
-| AI | Assistants and AI fields, with monthly limits | Otto finds leads, writes emails and answers questions, with 1,000 AI credits a seat each month |
+| Email | Group emails on every plan, sequences from Premium | Outreach and automated follow-ups, from 1 inbox on Starter and 3 on Growth |
+| Deals and custom objects | From Premium | On both plans |
+| Reports | Dashboards from Premium | Reports and a forecast on both plans |
+| AI | Assistants and AI fields, with monthly limits | Otto finds leads, writes emails and answers questions, as an add-on with 1,000 AI credits a person each month |
 | Connects to AI tools | MCP on every plan, API from Premium | MCP and a REST API with webhooks |
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=omniscient-vs-folk&start=crm)**
@@ -223,50 +223,50 @@ Omniscient is stronger at outreach and at the emails around an open deal. Messag
 
 ## How much do folk and Omniscient cost?
 
-folk has the lower starting price, at $24 a user against $59 a seat. The gap is smaller once you need deals or sequences, because folk includes those from Premium, at $48. The other $11 on Omniscient goes toward lead lists with verified contacts, automated LinkedIn messages and notes from your video calls.
+folk charges per user, from $24 a month billed yearly. Omniscient has one price for the whole team, at $19 on Starter or $69 on Growth, billed monthly, and the AI agent is $20 for each person who uses it. folk Premium is the first folk plan with deals and sequences. For one or two people, it costs less than Growth with the agent for everyone, and from three people up, Omniscient costs less. folk Standard is still cheaper for a small team that doesn't need deals, though Omniscient's Starter plan is the lowest price of all if you can do without the AI.
 
 ```callout
-Prices are from each vendor's site in December 2026.
+Prices are from each vendor's site, read in December 2026 and January 2027.
 ```
 
 | | folk | Omniscient |
 |---|---|---|
-| Free | A 14-day trial instead | A 14-day trial instead |
-| First paid plan | Standard, $24 per user a month billed yearly | One plan with every feature, $59 per seat a month billed yearly |
-| Second paid plan | Premium, $48 per user a month billed yearly | None |
+| Free | A 14-day trial instead | The CRM, the Chrome extension and 25 contacts |
+| First paid plan | Standard, $24 per user a month billed yearly | Starter, $19 a month for the whole team |
+| Second paid plan | Premium, $48 per user a month billed yearly | Growth, $69 a month for the whole team, with LinkedIn automation |
 | Third paid plan | Enterprise, from $80 per user a month, yearly billing only | None |
-| Extras | Enrichment, AI fields and messages have monthly limits by plan | Extra verified contacts are 4 cents each, AI credits 1 cent each, and LinkedIn accounts $25 a month each |
-| Trial | 14 days, no credit card | 14 days of every feature, no credit card |
+| Extras | Enrichment, AI fields and messages have monthly limits by plan | The AI agent is $20 a month for each person who uses it, 1,000 more contacts are $30, and another LinkedIn sender is $50 |
+| Trial | 14 days, no credit card | 14 days, starting when you add a card to connect an inbox |
 
-If you pay monthly, folk is $30 on Standard and $60 on Premium. Omniscient is $71.
+If you pay monthly, folk is $30 on Standard and $60 on Premium. Omniscient has one monthly price and no yearly plan.
 
-![folk and Omniscient prices a month, billed yearly. folk, per user: Standard $24, Premium $48 and Enterprise from $80. Omniscient, per seat: $59 for one plan with every feature](pricing.svg)
+![folk and Omniscient prices a month. folk, per user and billed yearly: Standard $24, Premium $48 and Enterprise from $80. Omniscient, for the whole team and billed monthly: Starter $19 and Growth $69, plus $20 for each person who uses the AI agent](pricing.svg)
 
 ### What a team of six pays
 
-This is the monthly bill on yearly billing:
+This is the monthly bill, with folk on yearly billing:
 
 - **folk:** $144 on Standard or $288 on Premium
-- **Omniscient:** $354
+- **Omniscient:** $189 on Growth with the AI agent for everyone
 
-So for six people, folk Premium costs $66 a month less than Omniscient. Here's what each budget covers:
+So for six people, Omniscient costs $99 a month less than folk Premium and $45 more than folk Standard. Here's what each budget covers:
 
 ```graphic
 kind: table
 # What six people get for the money
-> Yearly billing, a month
-You need | folk Standard, $144 | folk Premium, $288 | Omniscient, $354
+> A month, with folk billed yearly
+You need | folk Standard, $144 | folk Premium, $288 | Omniscient, $189
 Deals | [- No] | [+ Yes] | [+ Yes]
 Email and WhatsApp for one rep | [- Pick one] | [+ Both] | [~ Business number only]
 Follow-ups that send themselves | [- No] | [+ Yes] | [+ Yes]
-New people to sell to | [~ You find them] | [~ You find them] | [+ 3,000 verified contacts a month]
+New people to sell to | [~ You find them] | [~ You find them] | [+ 1,000 new contacts a month]
 ```
 
-Both products also cover reports and calls. folk has dashboards on Premium and records phone calls on every plan, while Omniscient has reports and writes notes from your video calls. If you already know enough people to sell to, folk Premium is the cheaper way to get deals and sequences.
+Both products also cover reports and calls. folk has dashboards on Premium and records phone calls on every plan, while Omniscient has reports and writes notes from your video calls. If you already know enough people to sell to, folk Premium's group emails and WhatsApp sync may be worth the higher price.
 
 The picture is similar for a team of five:
 
-![What a team of 5 pays a month, billed yearly: folk Standard $120 and Premium $240; Omniscient $295](team-cost.svg)
+![What a team of 5 pays a month: folk Standard $120 and Premium $240, billed yearly; Omniscient $169 on Growth with the AI agent for everyone, billed monthly](team-cost.svg)
 
 You'll find more detail in the [folk pricing guide](/blog/folk-crm-pricing/) and on [Omniscient's pricing page](/pricing/).
 
@@ -316,25 +316,25 @@ Plan on Premium if you need deals, sequences or your full history with each pers
 - Several people on your team work with the same client
 - You want emails to follow up on their own until someone answers
 
-The one plan, at $59 a seat, covers all of that, along with call notes and suggested deal updates.
+Growth covers all of that at $69 a month for the whole team. Call notes and suggested deal updates come with the AI agent, at $20 a month for each person who uses it.
 
 If you're still unsure, write down your ten best clients and how you met each one. If most came through introductions, start with folk. If most came from outreach, try Omniscient and ask Otto to find ten similar companies.
 
-You can also compare 13 other options in this list of [folk alternatives](/blog/folk-crm-alternatives/). Both products have a 14-day trial with no credit card, so you can take your time and see which one your team enjoys using.
+You can also compare 13 other options in this list of [folk alternatives](/blog/folk-crm-alternatives/). Both products have a 14-day trial, so you can see which one your team enjoys using. folk's doesn't ask for a credit card, and Omniscient's starts when you add one.
 
 ```faq
 Q: What is the main difference between Omniscient and folk?
 A: The main difference is who you sell to. folk is for people you already know. It saves them from LinkedIn, email and WhatsApp and helps you keep in touch. Omniscient is for people you haven't met yet. Its AI agent, Otto, finds new buyers and writes your outreach, and it suggests deal updates from your calls.
 Q: Is Omniscient cheaper than folk?
-A: No, unless you'd otherwise need folk Enterprise. For five people paying yearly, folk Standard is $120 a month, but it has no deals or email sequences. folk Premium has both for $240. Omniscient is $295, and it adds lead lists with verified contacts and automated LinkedIn messages.
+A: For most teams that need deals, yes. For five people paying yearly, folk Standard is $120 a month, but it has no deals or email sequences. folk Premium has both for $240. Omniscient is $169 on Growth with the AI agent for everyone, and it adds lead lists and automated LinkedIn messages. For one or two people, folk Premium costs less than that.
 Q: Does folk have a free plan?
-A: No, it has a 14-day trial with the premium features and no credit card. You can ask for one more week. After that, folk blocks your account unless you upgrade, so export your contacts before then. Omniscient has a 14-day trial and no free plan either.
+A: No, it has a 14-day trial with the premium features and no credit card. You can ask for one more week. After that, folk blocks your account unless you upgrade, so export your contacts before then. Omniscient has a small free plan with the CRM and 25 contacts.
 Q: Can you move your data from folk to Omniscient?
 A: Yes, with a CSV file. Export a view from folk, attach it to a chat with Otto, and check that the columns were matched correctly. People are matched by email address, so fill in any missing ones first.
 Q: Which one is better if you sell through LinkedIn?
-A: It depends on how you use it. folk is great for saving people you come across and keeping in touch on WhatsApp too. If you want connection requests and messages to go out automatically, Omniscient includes that for one LinkedIn account per seat, at $59 a seat a month, billed yearly.
+A: It depends on how you use it. folk is great for saving people you come across and keeping in touch on WhatsApp too. If you want connection requests and messages to go out automatically, Omniscient does that on Growth, at $69 a month for the whole team with 1 LinkedIn sender.
 ```
 
 ```cta
-Find new buyers and follow up from your own mailbox. Try Omniscient free for 14 days.
+Find new buyers and follow up from your own mailbox. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -150,7 +150,7 @@ For a few dozen people, a phone, an inbox and a shared spreadsheet will do. Once
 
 [Omniscient](/product/outreach/) is an agentic CRM with outreach built in. A workflow can send emails and texts, wait a few days, and place a LinkedIn step in your To do so you can send it by hand. When the person replies, the workflow stops for them. Emails and [WhatsApp chats](/product/whatsapp/) are saved to the same record, so your team can see who's already answered.
 
-It can also send LinkedIn requests and messages from your own account at a steady daily pace. Each seat is [$59 a month](/pricing/), billed yearly, and includes one LinkedIn account. There's no cheaper plan if you only want to send email. LinkedIn's rules on automation still apply, so sending by hand remains the cautious option for short lists.
+It can also send LinkedIn requests and messages from your own account at a steady daily pace. That needs [Growth, at $69 a month](/pricing/) for the whole team, with one LinkedIn sender. If you only want to send email, Starter is $19. LinkedIn's rules on automation still apply, so sending by hand remains the cautious option for short lists.
 
 ![A deal timeline in Omniscient where emails, meetings and call notes appear in one history](/assets/blog/product/deal-timeline.webp "A deal timeline in Omniscient, with emails, meetings and call notes together")
 

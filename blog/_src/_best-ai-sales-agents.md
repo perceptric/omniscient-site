@@ -50,7 +50,7 @@ Here are the 14 agents, with the job each one is best at:
 Tool | Domain | The job | Starting price | Best for
 Apollo | apollo.io | Finding people and writing to them | [$0](https://www.apollo.io/pricing) | Small outbound teams
 HubSpot's prospecting agent | hubspot.com | Watching companies for buying signals | [$20 a seat](https://www.hubspot.com/products/sales), plus $1 per lead | Teams on HubSpot
-Omniscient | tryomniscient.com | Finding leads, then helping with the deal | [$59/seat/month](/pricing/) | Small teams that want an agent and a CRM together
+Omniscient | tryomniscient.com | Finding leads, then helping with the deal | [From $19 a month for the whole team](/pricing/) | Small teams that want an agent and a CRM together
 AiSDR | aisdr.com | Outreach by email and LinkedIn | [$1.50 per person contacted](https://aisdr.com/pricing/) | A small first test
 11x | 11x.ai | Answering new leads by voice or chat | [Ask for a price](https://www.11x.ai/) | Lots of inbound leads
 Artisan | artisan.co | Running outbound campaigns | [Ask for a price](https://www.artisan.co/pricing) | A proven pitch and a large market
@@ -143,7 +143,7 @@ If your team is on HubSpot, try this agent before you buy a separate tool. Three
 ### 3. Omniscient
 
 - **Best for:** Small B2B teams that want help from the first email to the signed deal
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM. Its built-in agent, Otto, works on the same records your team uses, so it can help at every stage of a sale.
 
@@ -162,12 +162,12 @@ You can add people from LinkedIn too. Open a profile and choose a workflow in th
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -181,18 +181,18 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Agent and CRM in one price:** You don't pay separately for each, and there's no sync to maintain between them.
-- **Covers both ends of the sale:** It finds new people and helps with open deals, in the same seat.
+- **Agent and CRM in one product:** They share the same records, so there's no sync to maintain between them.
+- **Covers both ends of the sale:** It finds new people and helps with open deals, for the same $20 a person.
 - **Facts come with a source:** You can check an answer against the customer's own words.
 
 **Cons**
 
 - **No phone calls:** It doesn't make or answer them, so phone teams need another tool.
 - **Replaces your CRM:** It isn't an add-on for the one you already use.
-- **Heavy use can cost extra:** Each seat has 1,000 AI credits a month. A team that asks Otto questions all day may need more, at 1 cent each.
+- **The agent is an add-on:** Otto costs $20 a month for each person who uses it, with 1,000 AI credits. A team that asks questions all day may need more.
 - **Newer product:** It has a shorter track record than Salesforce or HubSpot, so try it on live deals during the trial.
 
-Choose Omniscient if you sell mostly by email and video calls and you're ready to pick a new CRM. Five people pay $295 a month, billed yearly, which is $50 more than Apollo Basic and includes the CRM and deal help. If you need leads answered by phone at night, 11x is built for that. Teams that are settled on Salesforce or HubSpot should start with the agents those products offer.
+Choose Omniscient if you sell mostly by email and video calls and you're ready to pick a new CRM. On Growth, with the AI agent for everyone, five people pay $169 a month. That's $76 less than five seats of Apollo Basic, and it includes the CRM and deal help. If you need leads answered by phone at night, 11x is built for that. Teams that are settled on Salesforce or HubSpot should start with the agents those products offer.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-sales-agents&start=crm
@@ -656,7 +656,7 @@ Q: What is an AI sales agent?
 A: It's software that you give a goal, like "find offices that need a cleaner". It works out the steps, does the work, and comes back with results or questions. A normal automation only follows fixed rules.
 
 Q: How much does an AI sales agent cost?
-A: You can start for $0 with Apollo, Clay, RegieGO, or Agentforce. AiSDR charges $1.50 per person contacted, Jason AI starts at $500 a month and Amplemarket at $600. HubSpot's prospecting agent costs $1 per lead it recommends, on top of a paid seat. Omniscient is $59 a seat a month, billed yearly. 11x, Artisan, Qualified, Outreach, and Gong give you a quote.
+A: You can start for $0 with Apollo, Clay, RegieGO, or Agentforce. AiSDR charges $1.50 per person contacted, Jason AI starts at $500 a month and Amplemarket at $600. HubSpot's prospecting agent costs $1 per lead it recommends, on top of a paid seat. Omniscient starts at $19 a month for the whole team, and its AI agent is $20 more for each person who uses it. 11x, Artisan, Qualified, Outreach, and Gong give you a quote.
 
 Q: Can an AI sales agent make phone calls?
 A: Some can. 11x answers new leads by voice and can call them back. RegieGO and Amplemarket have dialers, but your reps do the talking. Omniscient doesn't make or answer calls, and works with your emails, meetings, and CRM.
@@ -669,5 +669,5 @@ A: An SDR is a salesperson who finds new leads and books meetings. An AI SDR doe
 ```
 
 ```cta
-Find new leads and keep every deal moving with Otto. Try Omniscient free for 14 days.
+Find new leads and keep every deal moving with Otto. Start free in Omniscient with the CRM and 25 contacts.
 ```

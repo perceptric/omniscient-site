@@ -2,7 +2,7 @@
  {
   "file": "six-people.svg",
   "svgTitle": "What six people pay for a healthcare CRM",
-  "desc": "Monthly price for six people: Less Annoying CRM $90, HighLevel Starter $97, monday CRM Basic $120 for ten seats, Nutshell Growth $150, Weave from $199 for a practice, Omniscient $354, LeadSquared Sales Pro $360, Dynamics 365 Sales Professional $390, HubSpot Enterprise $900, Salesforce Health Cloud Core $2,100. From the vendors' pricing pages, December 2026.",
+  "desc": "Monthly price for six people: Less Annoying CRM $90, HighLevel Starter $97, monday CRM Basic $120 for ten seats, Nutshell Growth $150, Omniscient Growth with the AI agent for everyone $189, Weave from $199 for a practice, LeadSquared Sales Pro $360, Dynamics 365 Sales Professional $390, HubSpot Enterprise $900, Salesforce Health Cloud Core $2,100. From the vendors' pricing pages, December 2026.",
   "type": "bars",
   "label": "Six people, a month",
   "title": "From $90 to $2,100",
@@ -32,17 +32,17 @@
     "display": "$150"
    },
    {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 189,
+    "display": "$189",
+    "hero": true
+   },
+   {
     "label": "Weave",
     "logo": "getweave.com",
     "value": 199,
     "display": "$199"
-   },
-   {
-    "label": "Omniscient",
-    "logo": "tryomniscient.com",
-    "value": 354,
-    "display": "$354",
-    "hero": true
    },
    {
     "label": "LeadSquared",
@@ -69,6 +69,6 @@
     "display": "$2,100"
    }
   ],
-  "foot": "HubSpot is Enterprise. HighLevel is without its HIPAA module. Weave is its starting price."
+  "foot": "Omniscient is Growth with AI for all six. HubSpot is Enterprise. HighLevel is without its HIPAA module."
  }
 ]

@@ -60,13 +60,13 @@ These points matter more for you than for a single-company buyer:
 
 ## 12 best CRMs for multiple businesses in 2027
 
-Prices and features come from each company's own website and help pages, read in December 2026. The last column is for seven people sharing one account:
+Prices and features come from each company's own website and help pages, read in December 2026. The last column is for seven people sharing one account, and Omniscient's is for Growth with the AI agent for everyone:
 
 ```tools
 Tool | Domain | How to split your businesses | Good for | Price for 7 people
 Attio | attio.com | A field, or a linked table on Pro | Shared customers | [$250/month](https://attio.com/pricing)
 Pipedrive | pipedrive.com | A pipeline each | Clear sales steps | [See Pipedrive](https://www.pipedrive.com/en/pricing)
-Omniscient | tryomniscient.com | A field and a pipeline | One view of a customer | [$413/month](/pricing/)
+Omniscient | tryomniscient.com | A field and a pipeline | One view of a customer | [$209/month](/pricing/)
 Clarify | clarify.ai | A workspace each | Larger teams on a small budget | [$40/month](https://www.clarify.ai/pricing)
 Odoo | odoo.com | A company each, on Custom | CRM plus accounting and stock | [$427/month](https://www.odoo.com/pricing)
 monday CRM | monday.com | A workspace each, from Standard | Sales plus projects | [$170/month for 10 seats](https://mondaycrm.ai/pricing)
@@ -156,13 +156,13 @@ Choose Pipedrive if your businesses sell in clear steps and you may need to keep
 ### 3. Omniscient
 
 - **Best for:** B2B owners who want to sell more to the customers they already have
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B teams. It covers the sale from finding leads to closing deals, and its AI agent, Otto, does much of the routine work.
 
 For an owner with several companies, the main benefit is the shared history. Every inbox you connect feeds the same customer page. Before you call a packaging client, you might see that they emailed the print shop on Tuesday and are still waiting for a reply.
 
-You separate the companies with a field and a pipeline for each. You can also connect as many mailboxes as you need for sending, so each business writes from its own address. There's no extra charge for them. Roles and field permissions are included too, which helps if staff in one company shouldn't see every detail.
+You separate the companies with a field and a pipeline for each. On Growth, you can send from up to 3 inboxes, so three businesses can each write from their own address. Roles and field permissions come with both plans, which helps if staff in one company shouldn't see every detail.
 
 You can also ask Otto questions across all of it, such as "Which print customers have never bought packaging?" It can tell you which deals need attention this week, too:
 
@@ -175,12 +175,12 @@ The Chrome extension is useful when you can't place someone. Open their LinkedIn
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -199,11 +199,11 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **One of the higher prices in the table:** Seven people pay $413 a month, compared with $250 on Attio Plus, and there's no cheaper plan if you only need contacts and pipelines.
-- **Every account needs its own seats:** If you give a partner's company a separate account, someone who works in both needs a paid seat in each.
+- **The AI agent is charged per person:** If everyone uses Otto, seven people pay $209 a month on Growth, which is twice the price of Less Annoying CRM.
+- **Every account needs its own plan:** If you give a partner's company a separate account, it pays for a plan of its own.
 - **B2B only:** It's designed for selling to other businesses, so it won't suit a company that serves the public.
 
-Omniscient fits owners whose companies sell to other businesses, share customers and are run by the same people. Seven people pay $413 a month, billed yearly, with call notes, answers from Otto and 3,500 verified contacts a month included. If you mainly need a few simple boards, Less Annoying CRM costs far less.
+Omniscient fits owners whose companies sell to other businesses, share customers and are run by the same people. The $209 for seven people covers call notes, answers from Otto and 1,000 new contacts a month, and it's $41 less than Attio Plus. If you mainly need a few simple boards, Less Annoying CRM costs far less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-for-multiple-businesses&start=crm
@@ -605,5 +605,5 @@ A: Your CRM can do it, but check the law first. A customer who gave their detail
 ```
 
 ```cta
-See everything a customer has said to any of your businesses. Try Omniscient free for 14 days.
+See everything a customer has said to any of your businesses. Start free in Omniscient with the CRM and 25 contacts.
 ```

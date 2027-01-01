@@ -79,11 +79,11 @@
  },
  {
   "file": "team-cost.svg",
-  "svgTitle": "What a team of 5 pays a month, billed yearly",
-  "desc": "A team of 5 users a month on yearly billing: Copper Basic $115, Professional $295 and Business $495; Omniscient $295. From copper.com/pricing and tryomniscient.com, December 2026.",
+  "svgTitle": "What a team of 5 pays a month",
+  "desc": "A team of 5 users a month: Copper Basic $115, Professional $295 and Business $495 on yearly billing; Omniscient $169 on Growth with the AI agent for everyone, billed monthly. From copper.com/pricing and tryomniscient.com, December 2026.",
   "type": "bars",
   "label": "Team of 5",
-  "title": "Monthly bill, billed yearly",
+  "title": "What a team of 5 pays a month",
   "rows": [
    {
     "label": "Copper Basic",
@@ -109,11 +109,11 @@
    {
     "label": "Omniscient",
     "logo": "tryomniscient.com",
-    "value": 295,
-    "display": "$295",
+    "value": 169,
+    "display": "$169",
     "group": 2
    }
   ],
-  "foot": "From copper.com/pricing and tryomniscient.com, December 2026."
+  "foot": "Copper is billed yearly. Omniscient is Growth with the AI agent for everyone, billed monthly. From copper.com/pricing and tryomniscient.com, December 2026."
  }
 ]

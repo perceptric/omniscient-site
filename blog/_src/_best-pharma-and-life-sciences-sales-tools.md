@@ -35,7 +35,7 @@ Tools 1 to 6 help you sell to life science companies. Tools 7 to 12 are for team
 ```tools
 Tool | Domain | The job | Starting price | Best for
 Zymewire | zymewire.com | Biotech sales signals | [Custom](https://welcome.zymewire.com/) | CROs and CDMOs that need to hear early
-Omniscient | tryomniscient.com | Contacts, outreach and CRM | [$59 a seat a month](/pricing/) | Small teams selling services or tools to biotechs
+Omniscient | tryomniscient.com | Contacts, outreach and CRM | [From $19 a month for the whole team](/pricing/) | Small teams selling services or tools to biotechs
 BioPharmGuy | biopharmguy.com | Company directory and data | [$0, or $249 for data](https://biopharmguy.com/database.php) | A biotech list you buy once
 NIH RePORTER | reporter.nih.gov | Grant search | [$0](https://reporter.nih.gov/) | Finding funded labs and startups
 Scientist.com | scientist.com | Research marketplace | [$0 to list](https://www.scientist.com/suppliers) | Labs that want requests from big pharma
@@ -82,7 +82,7 @@ Zymewire belongs at the top if business development is someone's full-time job. 
 ### 2. Omniscient
 
 - **Best for:** Small CROs, lab suppliers and software companies that need contacts, outreach and a CRM together
-- **Pricing:** One plan, at $59 a seat a month billed yearly or $71 billed monthly
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for business sales. It finds people who match your description, helps you write to them, and keeps every reply, meeting and quote on one record.
 
@@ -92,10 +92,10 @@ Science sales are slow, and that's where the CRM side helps. A director may say,
 
 ![A request in Omniscient for heads of operations at companies of a certain size, with a list of matching leads below](/assets/blog/product/otto-find-leads.webp "Describe the role, the company size and the place, then choose who to keep")
 
-Here are Omniscient's main features, all in the plan:
+Here are Omniscient's main features:
 
 - **Lead search in plain words:** by title, industry, headcount, revenue and location
-- **500 verified contacts a month per seat:** extra ones are 4 cents each
+- **New contacts every month:** 1,000 on Growth or 100 on Starter, and another 1,000 for $30
 - **Email sequences from your own mailbox:** with LinkedIn steps if you'd like them, keeping in mind that LinkedIn [forbids unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387)
 - **Custom objects:** track programs, studies or quotes beside each company
 - **Call notes and meeting briefs:** from Google Meet, Zoom or Teams transcripts
@@ -103,9 +103,9 @@ Here are Omniscient's main features, all in the plan:
 
 **Pros**
 
-- **Three jobs in one seat:** You won't need a separate database, email tool and CRM.
+- **Three jobs in one plan:** You won't need a separate database, email tool and CRM.
 - **It suits careful outreach:** Small lists and personal notes work well with scientists.
-- **The price is on the page:** A team of 5 pays $295 a month, billed yearly.
+- **The price is on the page:** A team of 5 pays $169 a month on Growth, with the AI agent for everyone.
 
 **Cons**
 
@@ -426,7 +426,7 @@ Let's say you run a small lab near Boston that does bioanalysis.
 ```steps
 1. Search for the grants: In RePORTER, choose Massachusetts, fiscal year 2026 and the SBIR codes R43 and R44. That gives 124 projects at 99 organizations.
 2. Read the aims: Keep the ones that will need your kind of work in the next year. Perhaps 40 of the 99 do.
-3. Find two people at each: The project lead is named. Look for whoever runs preclinical or clinical operations too. That's 80 people, well inside one Omniscient seat's 500 contacts a month.
+3. Find two people at each: The project lead is named. Look for whoever runs preclinical or clinical operations too. That's 80 people, well inside the 1,000 new contacts a month on Omniscient's Growth plan.
 4. Write about their project: Mention the aim you can help with, one example of similar work and a simple question.
 5. Follow the milestones: Note when the next phase could start, and check in a month before it.
 ```
@@ -481,5 +481,5 @@ A: Two or three is plenty at a small company. Choose the scientist who runs the 
 ```
 
 ```cta
-Find the scientists and directors who need what you do. Try Omniscient free for 14 days.
+Find the scientists and directors who need what you do. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -71,11 +71,11 @@
  },
  {
   "file": "plans.svg",
-  "svgTitle": "Omniscient pricing, billed yearly",
-  "desc": "Omniscient pricing, billed yearly: one plan at $59 per seat a month with every feature, including 500 verified contacts, 1,000 AI credits and 1 LinkedIn account; extra contacts are $0.04 each, extra AI credits $0.01 each and extra LinkedIn accounts $25 a month each. The 14-day free trial has every feature, no card needed. Billed monthly, a seat is $71. From tryomniscient.com, December 2026.",
+  "svgTitle": "Omniscient pricing, billed monthly",
+  "desc": "Omniscient pricing, billed monthly: Starter is $19 a month for the whole team, with 100 new contacts a month and 1 inbox for outreach. Growth is $69 for the whole team, with 1,000 new contacts, 3 inboxes and 1 LinkedIn sender. The AI agent is $20 a month for each person who uses it, with 1,000 AI credits. Another 1,000 contacts cost $30 a month, and another LinkedIn sender $50. From tryomniscient.com, January 2027.",
   "type": "plans",
   "label": "Omniscient pricing",
-  "title": "One plan, with every feature",
+  "title": "Two plans, and one price for the whole team",
   "head": [
    "Item",
    "Price",
@@ -83,44 +83,51 @@
   ],
   "rows": [
    {
-    "name": "Omniscient",
+    "name": "Starter",
     "logo": "tryomniscient.com",
-    "price": "$59",
-    "unit": "/ seat",
-    "note": "A month, billed yearly. 500 verified contacts, 1,000 AI credits, 1 LinkedIn account"
+    "price": "$19",
+    "unit": "/ team",
+    "note": "100 new contacts a month, and email outreach from 1 inbox"
+   },
+   {
+    "name": "Growth",
+    "logo": "tryomniscient.com",
+    "price": "$69",
+    "unit": "/ team",
+    "note": "1,000 new contacts a month, 3 inboxes and 1 LinkedIn sender"
+   },
+   {
+    "name": "AI agent",
+    "logo": "tryomniscient.com",
+    "price": "$20",
+    "unit": "/ person",
+    "note": "For each person who uses it, with 1,000 AI credits a month"
    },
    {
     "name": "Extra contacts",
     "logo": "tryomniscient.com",
-    "price": "$0.04",
-    "unit": "each",
-    "note": "Once your team has used the verified contacts included"
-   },
-   {
-    "name": "Extra AI credits",
-    "logo": "tryomniscient.com",
-    "price": "$0.01",
-    "unit": "each",
-    "note": "A quick question to Otto takes 1, and a deep answer takes 20"
+    "price": "$30",
+    "unit": "/ 1,000",
+    "note": "A month, on either plan. Unused ones stay"
    },
    {
     "name": "Extra LinkedIn",
     "logo": "tryomniscient.com",
-    "price": "$25",
+    "price": "$50",
     "unit": "/ month",
-    "note": "For each account beyond the one in every seat"
+    "note": "For another sender, on Growth"
    }
   ],
-  "foot": "14-day free trial with every feature, no card needed. Billed monthly, a seat is $71.",
-  "hero": 0
+  "foot": "Free to start with 25 contacts and no card. Adding a card starts a 14-day trial.",
+  "hero": 1
  },
  {
   "file": "team-cost.svg",
-  "svgTitle": "What a team of 5 pays a month, billed yearly",
-  "desc": "What a team of 5 users pays a month on yearly billing: Salesforce Starter Suite $125, Pro Suite $500 and Core $975; Omniscient $295. From salesforce.com and tryomniscient.com, December 2026.",
+  "svgTitle": "What a team of 5 pays a month",
+  "desc": "What a team of 5 users pays a month: Salesforce, billed yearly, Starter Suite $125, Pro Suite $500 and Core $975; Omniscient, billed monthly, Growth with the AI agent for everyone $169. From salesforce.com and tryomniscient.com.",
   "type": "bars",
   "label": "Team of 5",
-  "title": "Monthly bill, billed yearly",
+  "title": "Monthly bill for five people",
   "rows": [
    {
     "label": "Salesforce Starter Suite",
@@ -146,12 +153,12 @@
    {
     "label": "Omniscient",
     "logo": "tryomniscient.com",
-    "value": 295,
-    "display": "$295",
+    "value": 169,
+    "display": "$169",
     "group": 2
    }
   ],
-  "foot": "Salesforce Flex Credits beyond those included, add-ons and setup help are billed on top."
+  "foot": "Salesforce is billed yearly, before extra Flex Credits and add-ons. Omniscient is Growth with the AI agent for all five, billed monthly."
  },
  {
   "file": "switch.svg",

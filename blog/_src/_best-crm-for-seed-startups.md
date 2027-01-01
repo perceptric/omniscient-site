@@ -50,7 +50,7 @@ Here are the best CRMs for seed-stage startups, with prices billed yearly:
 
 ```tools
 Tool | Domain | Best at | Free option | Price for 4 people
-Omniscient | tryomniscient.com | Handing over the founder's knowledge | 14-day trial | [$236/month, or $118 for 2 sellers](/pricing/)
+Omniscient | tryomniscient.com | Handing over the founder's knowledge | CRM and 25 contacts | [$149/month on Growth with AI, or $109 with AI for 2](/pricing/)
 Attio | attio.com | Your own data model | 3 seats | [$145/month](https://attio.com/pricing)
 HubSpot | hubspot.com | Familiar to every hire | 2 users | [About $80/month](https://www.hubspot.com/products/sales)
 Clarify | clarify.ai | One price for everyone | 1,000 credits | [$40/month](https://www.clarify.ai/pricing)
@@ -66,7 +66,7 @@ Twenty | twenty.com | Open source | Self-hosted | [$36/month](https://twenty.com
 ### 1. Omniscient
 
 - **Best for:** Founders who are handing sales over to a first hire
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that covers the whole sale, from finding customers to closing deals. When you connect your inbox, up to a year of emails and meetings is sorted onto the right people and companies. Your calls are written up there too, with quotes from the customer.
 
@@ -83,12 +83,12 @@ If you post on LinkedIn, the Chrome extension can save the people who commented,
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -103,16 +103,16 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Your inbox becomes shared history:** Up to a year of past email is organized for you.
-- **Prospecting is included:** Finding leads, emailing them and tracking the deals happen in the same tool.
+- **Prospecting is part of the plan:** Finding leads, emailing them and tracking the deals happen in the same tool.
 - **Questions about past deals:** A new hire can ask "why did our first customers buy?" and read the sources.
 
 **Cons**
 
-- **No free plan:** You need a paid seat after the 14-day trial.
-- **Higher price for a team of four:** Four seats cost $236 a month, the highest of the prices shown in the table above.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **The AI agent is priced per person:** Call notes and answers from Otto add $20 a month for each teammate who wants them. All four of you would pay $149 on Growth.
 - **No phone dialer:** Startups that sell by phone should look at Close.
 
-Omniscient is a strong fit if your customer knowledge is stuck in your inbox and you need more customers soon. To control the cost, buy seats only for the people who sell. Two of those are $118 a month.
+Omniscient is a strong fit if your customer knowledge is stuck in your inbox and you need more customers soon. To control the cost, give the AI agent only to the people who sell. With two sellers on it, Growth is $109 a month, and everyone else can still use the CRM.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-seed-startups&start=crm
@@ -499,15 +499,15 @@ Twenty is a great match for a technical team that wants control at a low cost. S
 
 ## What does a CRM cost as your startup grows?
 
-Prices change a lot between 4 people and 12. Here's what a seat for everyone would cost a year from now:
+Prices change a lot between 4 people and 12. Here's what it would cost to have everyone on the CRM a year from now:
 
-![Monthly cost for 12 people: Clarify $40, Twenty $108, HubSpot Starter $240, Salesflare $348, Close $420, folk Premium $576, Omniscient $708, Attio Pro $969 and HubSpot Professional $1,200](/assets/blog/best-crm-for-seed-startups/cost.svg)
+![Monthly cost for 12 people: Clarify $40, Twenty $108, HubSpot Starter $240, Omniscient $309, Salesflare $348, Close $420, folk Premium $576, Attio Pro $969 and HubSpot Professional $1,200](/assets/blog/best-crm-for-seed-startups/cost.svg)
 
 HubSpot Professional is shown at $100 a seat. On its $90 rate, 12 people pay $1,080. Onboarding is extra.
 
-Omniscient falls between folk Premium and Attio Pro, at $708 a month for 12 seats. You may not need that many, because engineers and designers can often do without a sales seat.
+Omniscient falls between HubSpot Starter and Salesflare, at $309 a month for Growth with the AI agent for all 12. You may not need it for that many, because engineers and designers can often do without an AI sales agent.
 
-Two sellers on Omniscient pay $118 a month.
+With the agent for two sellers only, Omniscient is $109 a month, and the other ten can still open the CRM.
 
 The same approach works for every tool here. Count the people who talk to customers first, then compare plans for that number.
 
@@ -546,7 +546,7 @@ Check that your CRM can answer all four. If you have to put them together by han
 
 Match the tool to how you sell. Close is best for phone sales, and folk suits introductions. Attio is a good choice for unusual data, especially with its startup discount. HubSpot makes sense if you plan to stay on it after the first year, while Clarify and Twenty have the lowest prices for four people among the ones listed here.
 
-If you're handing sales over and want your inbox and calls to become history the whole team can read, consider [Omniscient](/). Begin with seats for the people who sell, and add more as you need them.
+If you're handing sales over and want your inbox and calls to become history the whole team can read, consider [Omniscient](/). Begin with the AI agent for the people who sell, and add it for others as you need it.
 
 Whichever you choose, connect your own inbox before the new hire's first day. They'll have real customer stories to learn from, and you'll have more time for the rest of the company. Good luck with the next hundred customers.
 
@@ -568,5 +568,5 @@ A: With most of the tools here, a team of four pays between $40 and $300 a month
 ```
 
 ```cta
-Turn your first year of customer emails into history your new hire can read. Try Omniscient free for 14 days.
+Turn your first year of customer emails into history your new hire can read. Start free in Omniscient with the CRM and 25 contacts.
 ```

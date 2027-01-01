@@ -58,7 +58,7 @@ Here's how the twelve compare:
 
 ```tools
 Tool | Domain | Link to Shopify | Three people a month | Best for
-Omniscient | tryomniscient.com | File import or API | [$177, or $59 for one seller](/pricing/) | Finding stores to stock you
+Omniscient | tryomniscient.com | File import or API | [$129 on Growth with AI, or $89 for one seller](/pricing/) | Finding stores to stock you
 HubSpot | hubspot.com | Direct sync, every plan | [$60](https://www.hubspot.com/products/sales) | Retail and wholesale together
 Klaviyo | klaviyo.com | Direct | [From $20](https://www.klaviyo.com/pricing) | Bringing shoppers back
 SimplyDepo | simplydepo.com | Direct, two-way stock sync | [$207, or $69 for one rep](https://simplydepo.com/pricing/) | Reps who visit stores
@@ -75,7 +75,7 @@ Salesforce | salesforce.com | Zapier | [$75](https://www.salesforce.com/sales/pr
 ### 1. Omniscient
 
 - **Best for:** Finding shops, restaurants and distributors to stock your products
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for selling to other businesses, from finding a buyer to closing the deal and keeping the account. For a Shopify brand, its main use is reaching stores that haven't heard of you yet.
 
@@ -94,8 +94,8 @@ The Shopify side is limited. There's no ready-made connection, so you'd import w
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
@@ -109,20 +109,20 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Finds new stockists:** You can [search for buyers](/product/find-leads/) by describing them, so your wholesale growth doesn't depend on stores contacting you first.
-- **Outreach is included:** Emails and follow-ups [go out from your own mailbox](/product/outreach/), and you can send as many as you like.
+- **Outreach is in both plans:** Emails and follow-ups [go out from your own mailbox](/product/outreach/), and you can send as many as you like.
 - **Ad leads can flow in:** People who fill in your Facebook and Instagram lead ads can be added automatically.
 
 **Cons**
 
 - **No ready-made Shopify connection:** Orders only arrive by file import or through the API.
 - **Not made for shoppers:** It won't send abandoned-cart emails or marketing campaigns to your retail customers.
-- **One of the higher prices for three:** A full team pays $177 a month, and there's no free or cheaper plan after the 14-day trial.
+- **One of the higher prices for three:** Growth with the AI agent for all three people is $129 a month, and only SimplyDepo costs more in the table.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-shopify&start=crm
 ```
 
-Omniscient is worth considering if you have someone responsible for wholesale and want more stores to contact. That may be only one seat, at $59 a month. If all three people need a login, it's $177, which is more than every other tool in the table except SimplyDepo. If you only sell to shoppers, choose Klaviyo. If you need order history beside each contact, HubSpot is the better option.
+Omniscient is worth considering if you have someone responsible for wholesale and want more stores to contact. If only that person uses the AI agent, Growth comes to $89 a month, and the other two can still log in. With the agent for all three, it's $129. If you only sell to shoppers, choose Klaviyo. If you need order history beside each contact, HubSpot is the better option.
 
 ### 2. HubSpot
 
@@ -524,9 +524,9 @@ Salesforce makes sense once you have a sales team and someone to manage the syst
 
 Here's what a team of three would pay each month:
 
-![Monthly price for a team of three: Attio $0, Zoho CRM $0, Klaviyo from $20, Nutshell $39, Capsule $54, HubSpot $60, Salesforce $75, ActiveCampaign $79, Close $105, Omniscient $177, SimplyDepo $207](/assets/blog/best-crm-for-shopify/three-people.svg)
+![Monthly price for a team of three: Attio $0, Zoho CRM $0, Klaviyo from $20, Nutshell $39, Capsule $54, HubSpot $60, Salesforce $75, ActiveCampaign $79, Close $105, Omniscient $129, SimplyDepo $207](/assets/blog/best-crm-for-shopify/three-people.svg)
 
-If only your wholesale seller needs a login, one seat is $59 for Omniscient or $69 for SimplyDepo.
+If only your wholesale seller needs a login, SimplyDepo is the cheaper of the two at $69. Omniscient is $89 on Growth with the AI agent for that seller, or $19 on Starter without it.
 
 Two things can add to these figures. Zapier may need its own paid plan, depending on what you connect. Klaviyo's and ActiveCampaign's prices also rise with your list, so work out the cost for the number of shoppers you expect next year.
 
@@ -575,5 +575,5 @@ A: Yes, and it can work well. Klaviyo writes to your shoppers, and the CRM keeps
 ```
 
 ```cta
-Tell Otto which stores you'd like to sell to, and get a list of buyers to contact. Try Omniscient free for 14 days.
+Tell Otto which stores you'd like to sell to, and get a list of buyers to contact. Start free in Omniscient with the CRM and 25 contacts.
 ```

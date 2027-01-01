@@ -37,7 +37,7 @@ Prices are per person a month with yearly billing, unless the table says otherwi
 
 ```tools
 Tool | Domain | What it helps with | Starting price | Best for
-Omniscient | tryomniscient.com | Leads, outreach and CRM | [$59](/pricing/) | Doing the whole job in one place
+Omniscient | tryomniscient.com | Leads, outreach and CRM | [From $19 a month for the whole team](/pricing/) | Doing the whole job in one place
 Claude | claude.com | Research and writing | [$0](https://claude.com/pricing) | Preparing for almost anything
 LinkedIn Sales Navigator | linkedin.com | Finding buyers | [About $90](https://business.linkedin.com/sell/sales-navigator/compare-plans) | Mapping who's who at an account
 Granola | granola.ai | Call notes | [$0](https://www.granola.ai/pricing) | Private notes without a bot
@@ -53,7 +53,7 @@ Calendly | calendly.com | Booking | [$0](https://calendly.com/pricing) | Ending 
 ### 1. Omniscient
 
 - **Best for:** Reps who find their own buyers and hate updating the CRM
-- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly, with one plan that has everything
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds people to sell to, writes to them from your own mailbox and records what happens. Its AI agent is called Otto, and you talk to it in plain sentences.
 
@@ -63,7 +63,7 @@ A morning might go like this. An email tells you who you're meeting and which re
 
 Here are Omniscient's main features for a rep:
 
-- **Lead search in plain words:** with 500 verified contacts a month
+- **Lead search in plain words:** with 1,000 new contacts a month on Growth, or 100 on Starter
 - **Email sequences:** that stop when someone replies
 - **LinkedIn steps:** the message is prepared and you press send, which is wise because LinkedIn [doesn't allow unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387)
 - **Meeting briefs and notes:** before and after each call
@@ -82,7 +82,7 @@ Here are Omniscient's main features for a rep:
 - **Your company may already have a CRM:** Moving is a team decision, and one rep on a separate system can cause confusion.
 - **No dialer:** If you make 60 calls a day, you'll want a calling tool too.
 - **It needs a transcript for call notes:** Your meeting tool or a notetaker has to provide one.
-- **No free plan:** There's a 14-day trial without a card.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
 Omniscient is a great fit for a rep at a small company, where you can help choose the CRM. If your company runs on Salesforce or HubSpot and won't change, build your own set from the tools below.
 
@@ -459,5 +459,5 @@ A: Three or four is plenty for most people: one for finding buyers, one for foll
 ```
 
 ```cta
-Find your buyers, write to them and keep your deals up to date in one place. Try Omniscient free for 14 days.
+Find your buyers, write to them and keep your deals up to date in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

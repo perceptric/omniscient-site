@@ -150,9 +150,9 @@ Each person comes with a reason they match, and each work email gets a grade bef
 
 ![A lead list in Omniscient built from one sentence, with names, titles and companies and a button to save them](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from a one-sentence description")
 
-It costs $59 per seat a month, billed yearly, with 500 verified contacts a month. Extra contacts are 4 cents each. LinkedIn steps can go out from your own account or wait for you to send by hand. One LinkedIn account comes with each seat, and more are $25 a month each.
+Starter costs $19 a month for the whole team, with 100 new contacts a month. Growth is $69, with 1,000 contacts and one LinkedIn sender. Another 1,000 contacts are $30 a month on either plan, and another LinkedIn sender is $50 on Growth. LinkedIn steps can go out from your own account or wait for you to send by hand. The agents that search every day come with the AI add-on, which is $20 a month for each person who uses it.
 
-It's a good fit if you want new leads and your pipeline in one system. A very specific search, such as "companies with a news page that mentions Japan", still needs the website-reading step above. There's also no cheaper plan for contact data alone. If you're happy with your current CRM, a separate database is a simpler choice, and Apollo's free plan is a good place to begin.
+It's a good fit if you want new leads and your pipeline in one system. A very specific search, such as "companies with a news page that mentions Japan", still needs the website-reading step above. There's also no plan for contact data alone. If you're happy with your current CRM, a separate database is a simpler choice, and Apollo's free plan is a good place to begin.
 
 ## Three habits that keep your results accurate
 

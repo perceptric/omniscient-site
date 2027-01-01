@@ -50,7 +50,7 @@ All six CRMs in this guide have an official connection, and it's included on eve
 | Pipedrive | Plugin directory or server address | Create and update records | Any plan |
 | Close | Plugin directory | You choose: read, write or delete | Any plan |
 | folk | Server address | Create and update records | Any plan |
-| Omniscient | Server address | You choose: read only, or read and write | Included with every seat |
+| Omniscient | Server address | You choose: read only, or read and write | Included with both plans |
 
 If you use a different CRM, search for it in ChatGPT's plugin directory first. If it isn't there, look for "MCP" in your CRM's help center, since some CRMs offer a server address without a plugin.
 
@@ -125,7 +125,7 @@ The connection is included in [every folk plan](https://www.folk.app/pricing), s
 
 ### Omniscient
 
-Omniscient is an agentic CRM for B2B sales teams, which means it has a built-in AI agent that helps with the work. It connects to ChatGPT through one address, and the connection comes with every seat:
+Omniscient is an agentic CRM for B2B sales teams, which means it has a built-in AI agent that helps with the work. It connects to ChatGPT through one address, and the connection comes with both plans:
 
 ```steps
 1. Turn on developer mode: It's the same ChatGPT setting as for Pipedrive and folk.
@@ -156,7 +156,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 
-There are two limits to plan for. It isn't in ChatGPT's plugin directory, so setup takes a few more steps than HubSpot or Attio, and there's no free plan, so you'd pay $59 a seat a month, billed yearly, after the trial. If you already have a CRM your team likes, connecting that one is usually simpler than moving.
+There are two limits to plan for. It isn't in ChatGPT's plugin directory, so setup takes a few more steps than HubSpot or Attio, and the free version only holds 25 contacts, so most teams will need a paid plan. Starter is $19 a month for the whole team. If you already have a CRM your team likes, connecting that one is usually simpler than moving.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=chatgpt-crm&start=crm
@@ -264,7 +264,7 @@ If something isn't working, one of these is a likely cause:
 
 For most teams, yes. Setup is short, it's included on every plan of these six CRMs, and asking questions in plain words makes your records easier to use. Try read-only questions for the first week. Once you trust the answers, let ChatGPT start adding notes.
 
-If the answers come back thin, the CRM may not have enough information in it. In that case, look for one that saves emails and meetings automatically. [Omniscient](/) does that, and it [works with ChatGPT, Claude and Cursor](/product/mcp/) too. It [costs $59 a seat a month](/pricing/), billed yearly, with 500 verified contacts a month.
+If the answers come back thin, the CRM may not have enough information in it. In that case, look for one that saves emails and meetings automatically. [Omniscient](/) does that, and it [works with ChatGPT, Claude and Cursor](/product/mcp/) too. It [starts at $19 a month](/pricing/) for the whole team, with 100 new contacts a month.
 
 Your next step can be as small as the first prompt on the list. Connect your CRM, ask it about one customer you know well, and compare the answer with what you remember. Enjoy trying it out.
 
@@ -282,5 +282,5 @@ A: HubSpot says connector data isn't used for training on ChatGPT Business, Ente
 ```
 
 ```cta
-Use your CRM from ChatGPT, with emails and meetings already saved. Try Omniscient free for 14 days.
+Use your CRM from ChatGPT, with emails and meetings already saved. Start free in Omniscient with the CRM and 25 contacts.
 ```

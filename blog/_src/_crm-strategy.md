@@ -132,7 +132,7 @@ Two requirements are worth adding to any list:
 
 ![A meeting brief in Omniscient with why you're meeting, who's coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A brief to read before a customer meeting")
 
-It costs $59 per seat a month, billed yearly, which would be $413 for a team of seven. Meeting notes and briefs are included. It's a good match for teams that also want to find new customers and contact them from the same system. There are three limits to know about: it doesn't send bulk marketing email, it has no built-in phone dialer, and there's no cheaper plan if you only need a simple customer list.
+For a team of seven, it costs $209 a month on Growth with the AI agent for everyone, which covers meeting notes and briefs. If you only need the customer records, email sync and a pipeline, Starter is $19 for the whole team. It's a good match for teams that also want to find new customers and contact them from the same system. There are four limits to know about: Growth connects up to 3 inboxes, it doesn't send bulk marketing email, it has no built-in phone dialer, and it's newer than most big CRMs.
 
 ## Common CRM strategy mistakes
 

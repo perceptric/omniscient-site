@@ -24,7 +24,7 @@ This comparison will help you decide which one fits your team. It covers the mai
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | A CRM with an AI agent that finds leads and suggests deal updates | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that need more customers and less typing
+Omniscient | tryomniscient.com | A CRM with an AI agent that finds leads and suggests deal updates | [From $19 a month for the whole team](/pricing/) | B2B teams that need more customers and less typing
 Attio | attio.com | A flexible CRM you can design yourself, with AI on credits | [Paid from $40 a month for the workspace and first user, billed yearly](https://attio.com/pricing) | Teams that want their own data model
 ```
 
@@ -91,12 +91,12 @@ An AI agent called Otto does much of that work. You describe who you want to sel
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -119,17 +119,17 @@ You also get a one-page brief before each meeting, with who's coming, what's sti
 ### Pros
 
 - **Lead finding included:** You can search for new buyers without paying for a separate database.
-- **Every feature in one plan:** Custom objects, automatic follow-ups and call notes are included at $59 a seat, while Attio puts them on Pro.
+- **Custom objects and follow-ups on the first plan:** Starter has both at $19 a month for the whole team, while Attio puts them on Pro.
 - **Updates with evidence:** Each suggested deal change shows what the customer said.
 
 ### Cons
 
-- **No free plan:** There's a 14-day trial, and then every user needs a paid seat.
-- **No cheaper plan:** If you only need synced contacts and a deal board, Attio Plus costs less per person.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **AI adds to the bill:** Otto, call notes and deal updates cost $20 a month for each person who uses them. Ask Attio comes with every Attio plan.
 - **No bulk marketing email or phone dialer:** Teams that depend on either will need another tool.
 - **Shorter track record:** It's a newer product, so use the trial to test it on real deals.
 
-Omniscient suits B2B teams that need more customers and have little time to look for them. If your leads already come to you and standard records are enough, Attio Plus costs less.
+Omniscient suits B2B teams that need more customers and have little time to look for them. If your leads already come to you and you'd enjoy designing the CRM yourself, Attio is a better match.
 
 ## Omniscient vs Attio side by side
 
@@ -137,11 +137,11 @@ Omniscient suits B2B teams that need more customers and have little time to look
 |---|---|---|
 | Email and calendar sync | Every plan, 1 account per user on Free and Plus, 2 on Pro | Gmail, Outlook, and your calendar |
 | Finding new people | Enriches the records you have | Lead lists with work emails |
-| Sending email | One at a time or in bulk, with sequences from Pro | Sequences from your own mailbox, plus LinkedIn, with one account per seat |
-| Call notes | Records and transcribes calls, from Pro | Notes and action items from Meet, Zoom, and Teams transcripts |
-| Custom objects | From Pro, with up to 12 objects in all | Included |
-| Reports | Up to 3, 15, or 100 on Free, Plus, and Pro | Forecast and reports from a question |
-| AI answers | Ask Attio, on monthly credits | Ask Otto, with 1,000 AI credits a seat each month |
+| Sending email | One at a time or in bulk, with sequences from Pro | Sequences from your own mailbox, plus LinkedIn with one sender on Growth |
+| Call notes | Records and transcribes calls, from Pro | Notes and action items from Meet, Zoom, and Teams transcripts, with the AI add-on |
+| Custom objects | From Pro, with up to 12 objects in all | On both plans |
+| Reports | Up to 3, 15, or 100 on Free, Plus, and Pro | Forecast on both plans, and reports from a question with the AI add-on |
+| AI answers | Ask Attio, on monthly credits | Ask Otto, an add-on with 1,000 AI credits a month for each person |
 | For developers | API, webhooks, an MCP server, and an App SDK on every plan | API, webhooks, and an MCP server |
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=omniscient-vs-attio&start=crm)**
@@ -200,7 +200,7 @@ Omniscient is stronger for emails that follow up on a deal until someone answers
 
 ![An Omniscient workflow that starts when an opportunity moves to Proposal, waits three days, then tells the owner if the buyer replied or sends a reply in the same thread if they didn't](/assets/blog/product/workflow.webp "A three-day check on every proposal")
 
-Outreach emails are unlimited, and follow-ups are included in every seat.
+Outreach emails are unlimited, and follow-ups are on both plans. Starter sends from 1 inbox and Growth from 3.
 
 ## How each one charges for usage
 
@@ -212,13 +212,13 @@ If you run out of the shared ones, 5,000 more cost $70 a month, billed yearly. Y
 
 ![The Attio Credits settings page showing 8,241 of 10,000 credits consumed in the current billing period, a daily bar chart, and usage split into Ask Attio 421, Workflows 4,897 and AI Autofill 2,923](/assets/blog/attio-pricing/attio-credits-page.webp "Workspace credit usage in settings. Image: Attio help center")
 
-Omniscient also comes with AI credits, which your team shares. You get 1,000 a month per seat, and extra ones are 1 cent each. A quick question to Otto takes 1 and a deep answer takes 20, while call notes and meeting briefs take none. The main thing to plan for is verified contacts, meaning new people it finds for you. You get 500 a month per seat, and extra ones are 4 cents each.
+Omniscient also comes with AI credits, which your team shares. Each person on the AI add-on brings 1,000 a month. A quick question to Otto takes 1 and a deep answer takes 20, while call notes and meeting briefs take none. The main thing to plan for is verified contacts, meaning new people it finds for you. Starter has 100 a month and Growth has 1,000, and another 1,000 cost $30.
 
 If you expect to use a lot of AI in Attio, estimate your credits first. If you plan to find a lot of new people in Omniscient, estimate your contacts per month before you sign up.
 
 ## Omniscient vs Attio pricing
 
-Attio charges for the workspace with your first user, then slightly less for each extra person. Omniscient charges the same for every seat.
+Attio charges for the workspace with your first user, then slightly less for each extra person. Omniscient has one price for the whole team, and the AI agent is $20 a month for each person who uses it.
 
 ```callout
 Prices are from each vendor's site in December 2026.
@@ -226,37 +226,37 @@ Prices are from each vendor's site in December 2026.
 
 | | Attio | Omniscient |
 |---|---|---|
-| Free | $0, up to 3 users | No free plan |
-| First paid plan | Plus, $40 a month with the first user, then $35 per user, up to 10 users | One plan with every feature, $59 per seat a month |
-| Second paid plan | Pro, $100 a month with the first user, then $79 per user | None |
-| Third paid plan | Ultra, $1,000 a month with 5 users, then $189 per user | None |
-| If you pay monthly | Plus is $50, then $44 per user. Pro is $125, then $99 per user | $71 per seat |
-| Trial | 14 days of Pro | 14 days of every feature, no credit card |
+| Free | $0, up to 3 users | $0, with the CRM and 25 contacts |
+| First paid plan | Plus, $40 a month with the first user, then $35 per user, up to 10 users | Starter, $19 a month for the whole team |
+| Second paid plan | Pro, $100 a month with the first user, then $79 per user | Growth, $69 a month for the whole team |
+| Third paid plan | Ultra, $1,000 a month with 5 users, then $189 per user | None. The AI add-on is $20 a month per person on either plan |
+| If you pay monthly | Plus is $50, then $44 per user. Pro is $125, then $99 per user | The same prices, since billing is always monthly |
+| Trial | 14 days of Pro | Free to start with no card, then 14 days free when you connect an inbox and add one |
 
-Prices are with yearly billing, except in the monthly row.
+Attio's prices are with yearly billing, except in the monthly row. Omniscient bills monthly.
 
-![Attio and Omniscient prices a month, billed yearly. Attio: Free $0 for up to 3 users; Plus $40 with the first user, then $35 per user, up to 10 users; Pro $100 with the first user, then $79 per user; Ultra $1,000 with 5 users, then $189 per user. Omniscient: one plan at $59 per seat, with every feature](pricing.svg)
+![Attio and Omniscient prices a month. Attio, billed yearly: Free $0 for up to 3 users; Plus $40 with the first user, then $35 per user, up to 10 users; Pro $100 with the first user, then $79 per user; Ultra $1,000 with 5 users, then $189 per user. Omniscient, billed monthly for the whole team: Starter $19; Growth $69; AI add-on $20 for each person who uses it](pricing.svg)
 
 ### What would your team pay?
 
-The answer depends on which features you need. These are some common situations:
+The answer depends on which features you need. These are some common situations, with Omniscient on Growth and the AI agent for everyone:
 
 ```graphic
 kind: table
 # Attio or Omniscient: the monthly bill
-> Yearly billing, a month
+> A month, with Attio billed yearly and Omniscient billed monthly
 The team | Attio | Omniscient | Cheaper
-8 people, standard records only | $285 on Plus | $472 | [~ Attio by $187]
-8 people, custom objects and follow-ups | $653 on Pro | $472 | [+ Omniscient by $181]
-8 people, call notes | $653 on Pro | $472 | [+ Omniscient by $181]
-8 people with the startup discount | About $131 on Pro | $472 | [~ Attio by $341]
-11 people | $890 on Pro | $649 | [+ Omniscient by $241]
-8 people with single sign-on | $893 on Pro | $472 | [+ Omniscient by $421]
+8 people, standard records only | $285 on Plus | $229 | [+ Omniscient by $56]
+8 people, custom objects and follow-ups | $653 on Pro | $229 | [+ Omniscient by $424]
+8 people, call notes | $653 on Pro | $229 | [+ Omniscient by $424]
+8 people with the startup discount | About $131 on Pro | $229 | [~ Attio by $98]
+11 people | $890 on Pro | $289 | [+ Omniscient by $601]
+8 people with single sign-on | $893 on Pro | $229 | [+ Omniscient by $664]
 ```
 
-If Attio Plus covers what you need, Attio is cheaper, and it costs far less with the startup discount. If you need custom objects, automatic follow-ups or call notes, Omniscient costs less, because Attio puts those on Pro.
+Team size decides the comparison with Attio Plus. Up to four people, Plus costs a little less than Growth with the AI agent for everyone, and from five people on, Omniscient does. Attio is also cheaper if you qualify for the startup discount. If you need custom objects, automatic follow-ups or call notes, Omniscient costs less at any size, because Attio puts those on Pro. Teams that don't need the AI or LinkedIn can use Starter for $19.
 
-Two limits can change the comparison as you grow. Attio Plus stops at 10 people, so when you hire the eleventh, everyone moves to Pro. Single sign-on is a $30 add-on per seat on Attio Pro, and Omniscient includes it in the price.
+Two limits can change the comparison as you grow. Attio Plus stops at 10 people, so when you hire the eleventh, everyone moves to Pro. Single sign-on is a $30 add-on per seat on Attio Pro, and both Omniscient plans include it.
 
 ## How to move from Attio to Omniscient
 
@@ -292,9 +292,9 @@ Following this order keeps your current system available until the new one is re
 
 - You need more leads, with their work emails
 - You want custom objects and follow-ups without paying for a bigger plan
-- You'd like the same price for every seat
+- You'd like one price for the team, so adding a colleague doesn't change the plan you pay for
 
-If you choose [Omniscient](/), the 14-day trial has every feature, including call notes and deal updates. If neither one feels right, our list of [Attio alternatives](/blog/attio-alternatives/) covers 13 more.
+If you choose [Omniscient](/), you can start free with the CRM and 25 contacts. The 14-day trial begins when you connect your inbox and add a card. If neither one feels right, our list of [Attio alternatives](/blog/attio-alternatives/) covers 13 more.
 
 Still undecided? Take three open deals and one real call, and put them through both trials. Seeing your own customers in each CRM will tell you more than any comparison can, and either one is a solid place to land.
 
@@ -302,9 +302,9 @@ Still undecided? Take three open deals and one real call, and put them through b
 Q: What is the main difference between Omniscient and Attio?
 A: Attio lets you design your own CRM. Omniscient does more of the selling work for you, like finding leads, writing up calls and suggesting deal updates. If you care most about structure, go with Attio. If you need more customers, go with Omniscient.
 Q: Is Omniscient cheaper than Attio?
-A: It depends on the features you need. For a team of 5 billed yearly, Attio Plus is $180 a month and Omniscient is $295, so Attio is cheaper if Plus is enough. If you need custom objects, automatic follow-ups or call notes, it's $416 on Attio Pro and still $295 on Omniscient.
+A: It depends on your team and the features you need. For five people, Omniscient is $169 a month on Growth with the AI agent for everyone, and Attio Plus is $180 billed yearly. Below five people, Plus costs a little less. If you need custom objects, automatic follow-ups or call notes, Attio Pro is $416 for the same five people.
 Q: How is Ask Otto different from Ask Attio?
-A: The credits are one difference. Ask Attio is on every plan, with monthly credits from 200 per user on Free to 5,000 on Ultra. Ask Otto comes with every Omniscient seat, and each seat adds 1,000 AI credits a month that your team shares. Otto also shows you the quote and date behind each fact.
+A: The credits are one difference. Ask Attio is on every plan, with monthly credits from 200 per user on Free to 5,000 on Ultra. Ask Otto is a $20 add-on for each person who uses it, and each one adds 1,000 AI credits a month that your team shares. Otto also shows you the quote and date behind each fact.
 Q: Can you move your data from Attio to Omniscient?
 A: Yes. The importer brings over companies, people, deals with their stages, and notes. You'll have to set up your custom objects and fields again, and you can keep Attio running while you do.
 Q: Which CRM should teams use if they need more than a flexible data model?
@@ -312,5 +312,5 @@ A: Omniscient is a good fit if you also want help with selling. It finds leads f
 ```
 
 ```cta
-Need more customers in your CRM? Try Omniscient free for 14 days.
+Need more customers in your CRM? Start free in Omniscient with the CRM and 25 contacts.
 ```

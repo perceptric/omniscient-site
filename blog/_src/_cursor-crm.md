@@ -175,17 +175,17 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Conversations are saved for you:** Email sync comes with every seat, so two busy founders don't need to log messages by hand.
+- **Conversations are saved for you:** Email sync comes with both plans, so two busy founders don't need to log messages by hand.
 - **Read-only connection:** You can let the agent search without letting it change anything.
 - **Sign in with a login or a key:** Both work in Cursor.
 
 **Cons**
 
 - **Closed source:** You can use the API and webhooks, but you can't change the CRM's code or host it yourself.
-- **A higher price than Twenty:** Each seat is $59 a month, billed yearly, while Twenty's cloud version starts at $9. There's no cheaper plan if you only want a contact list your agent can search.
-- **No free plan:** There's a 14-day trial of every feature, and then each person needs a paid seat.
+- **Call notes cost extra:** They need the AI add-on, at $20 a month for each person. Starter is $19 a month for the whole team, while Twenty's cloud version starts at $9 a seat.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-It's a good fit for founders who want customer history to collect itself and who also need to find new leads. Two people pay $118 a month, billed yearly, with call notes and 1,000 verified contacts a month included.
+It's a good fit for founders who want customer history to collect itself and who also need to find new leads. Two people pay $109 a month on Growth with the AI agent for both, which covers call notes and 1,000 new contacts a month.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=cursor-crm&start=crm

@@ -56,7 +56,7 @@ These are the best CRMs that work with Slack:
 
 ```tools
 Tool | Domain | Ask it a question | Change a deal from Slack | Starting price
-Omniscient | tryomniscient.com | Yes, in any channel | In the app | [$59/seat/month](/pricing/)
+Omniscient | tryomniscient.com | Yes, in any channel | In the app | [From $19 a month for the whole team](/pricing/)
 Attio | attio.com | Yes | Yes | [$0 for 3 seats](https://attio.com/pricing)
 HubSpot | hubspot.com | Thread summaries | Yes | [$0 for 2 users](https://www.hubspot.com/products/sales)
 Nutshell | nutshell.com | Not listed | Yes | [$13/user/month](https://www.nutshell.com/pricing)
@@ -74,7 +74,7 @@ Capsule | capsulecrm.com | Not listed | Not listed | [$0 for 2 users](https://ca
 ### 1. Omniscient
 
 - **Best for:** Teams that keep asking each other for updates in Slack
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that covers the whole sale, from finding leads to closing deals. In Slack, you can type "@Omniscient where are we with Harborview?" and get the deal's stage, the last thing the customer said and what's still open.
 
@@ -95,12 +95,12 @@ Omniscient can also post when a deal moves to a new stage. In Gmail, its Chrome 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -120,11 +120,11 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **High starting price:** At $59 a seat, it shares the highest price in the table above with Copper Professional.
+- **Answers need the AI add-on:** Otto is $20 a month for each person who uses it, on top of a plan.
 - **No deal changes from Slack:** You update the deal in the app.
 - **Answers are visible to the channel:** Think about who's in it before you ask about price or terms.
 
-Choose Omniscient if "where are we with them?" is a daily question for your team. Five people pay $295 a month. If you only want won-deal alerts, Nutshell costs less, from $13 a user. To move deals from Slack itself, choose Attio or Nutshell.
+Choose Omniscient if "where are we with them?" is a daily question for your team. On Growth, with the AI agent for everyone, five people pay $169 a month. If you only want won-deal alerts, Nutshell costs less, at $13 a user. To move deals from Slack itself, choose Attio or Nutshell.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-slack&start=crm
@@ -550,5 +550,5 @@ A: Look at who's in each channel first, because everyone in it can see the answe
 ```
 
 ```cta
-Ask "where are we with them?" in Slack and get an answer with its sources. Try Omniscient free for 14 days.
+Ask "where are we with them?" in Slack and get an answer with its sources. Start free in Omniscient with the CRM and 25 contacts.
 ```

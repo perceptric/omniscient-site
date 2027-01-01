@@ -45,7 +45,7 @@ Here are the best CRMs that work with Zoom:
 
 ```tools
 Tool | Domain | After the call you get | Extra guest in the call? | Plan you need
-Omniscient | tryomniscient.com | Notes, quotes, deal updates | No | [One plan, $59/seat](/pricing/)
+Omniscient | tryomniscient.com | Notes, quotes, deal updates | No | [Any plan from $19, plus the AI add-on at $20/person](/pricing/)
 Attio | attio.com | Recording and transcript | Yes | [Pro, from $100/month](https://attio.com/pricing)
 Clarify | clarify.ai | Summary and tasks | Yes | [Free, 1,000 credits](https://www.clarify.ai/pricing)
 Coffee | coffee.ai | Notes and a drafted email | Yes | [Grande, $50/user](https://www.coffee.ai/pricing)
@@ -61,7 +61,7 @@ Day AI | day.ai | Summary and action items | Yes | [Professional, $60/agent](htt
 ### 1. Omniscient
 
 - **Best for:** Teams whose deals move forward on Zoom calls
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that covers the whole sale, from finding leads to closing deals. For Zoom calls, it reads the transcript Zoom already makes, so no extra guest joins. Otto, its AI agent, then turns that transcript into a summary, action items and key quotes, all saved on the deal:
 
@@ -83,12 +83,12 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
@@ -101,15 +101,15 @@ Here are Omniscient's main features:
 
 - **No extra guest:** Notes come from Zoom's own transcript, so customers only see your team in the call.
 - **Suggestions you can check:** Each proposed deal change comes with the customer's words, which makes a wrong one easy to spot.
-- **Covers more than calls:** Lead lists and email outreach are included, so it can also help you book the demos.
+- **Covers more than calls:** Lead lists and email outreach come with both plans, so it can also help you book the demos.
 
 **Cons**
 
-- **A high price for call notes alone:** Three people pay $177 a month, compared with $40 for Clarify and $60 for Day AI.
+- **A high price for call notes alone:** Three people pay $129 a month on Growth with the AI agent, compared with $40 for Clarify and $60 for Day AI.
 - **Depends on a Zoom setting:** Transcripts must be turned on in Zoom before any notes can be written.
 - **No phone dialer:** If your reps also call all day, Close is a better fit.
 
-Omniscient makes sense when demos turn into deals and someone has to keep those deals current. The payroll team would pay $177 a month for three seats. If you only want a written summary of each call, Clarify costs much less, and Capsule is worth a look too.
+Omniscient makes sense when demos turn into deals and someone has to keep those deals current. The payroll team would pay $129 a month on Growth, with the AI agent for all three people. If you only want a written summary of each call, Clarify costs much less, and Capsule is worth a look too.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-zoom&start=crm
@@ -508,14 +508,14 @@ Because call notes often sit on a higher plan, starting prices are a poor guide.
 | Clarify | Starter, for the extra credits | $40 |
 | Capsule | Starter, using Zoom's notes | $54 |
 | Day AI | Professional, one agent | $60 |
+| Omniscient | Growth, with the AI agent | $129 |
 | Coffee | Grande | $150 |
 | Nutshell | Business | $177 |
-| Omniscient | The only plan | $177 |
 | Attio | Pro | $258 |
 
 monday CRM isn't in the table, because its notetaker uses AI credits on top of the seats.
 
-Omniscient costs the same as Nutshell and much more than Clarify, Capsule or Day AI. Its price also covers deal updates, follow-up drafts, lead lists, email outreach and 500 verified contacts per seat each month. If you already pay for some of those separately, add them up before you compare. If you don't need them, a cheaper tool is the better buy.
+Omniscient costs less than Nutshell or Coffee and more than Clarify, Capsule or Day AI. Its price, billed monthly, also covers deal updates, follow-up drafts, lead lists, email outreach and 1,000 new contacts a month for the team. If you already pay for some of those separately, add them up before you compare. If you don't need them, a cheaper tool is the better buy.
 
 Remember to include Zoom in your budget. A CRM that uses cloud recording means you'll need a paid Zoom plan too.
 
@@ -570,5 +570,5 @@ A: Clarify. The free plan includes the call recorder and 1,000 credits a month, 
 ```
 
 ```cta
-Get the notes, the deal updates and a drafted follow-up after every Zoom call. Try Omniscient free for 14 days.
+Get the notes, the deal updates and a drafted follow-up after every Zoom call. Start free in Omniscient with the CRM and 25 contacts.
 ```

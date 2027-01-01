@@ -171,7 +171,7 @@ With five deals, a spreadsheet is fine for this. With fifty, a CRM will save you
 
 ![The pipeline board in Omniscient with deals in columns and the value of each](/assets/blog/product/pipeline-board.webp "Add up the column totals in the pipeline board, and you have the top half of the formula")
 
-The board is included with every Omniscient seat. Omniscient can also suggest a new stage or amount after a call, and you can ask questions such as "Which deals should close this month?" If you only need a simple board and don't want those extras, a more basic CRM will be enough.
+The board and a forecast come with both Omniscient plans, which start at $19 a month for the whole team. With the AI add-on, it can also suggest a new stage or amount after a call, and answer questions such as "Which deals should close this month?" If you only need a simple board and don't want those extras, a more basic CRM will be enough.
 
 ## Final thoughts
 
@@ -195,5 +195,5 @@ A: Yes. It often means there are old deals in your pipeline, or that you're quot
 ```
 
 ```cta
-Find more of the right customers and see every deal on one board. Free for 14 days.
+Find more of the right customers and see every deal on one board. Start free with the CRM and 25 contacts.
 ```

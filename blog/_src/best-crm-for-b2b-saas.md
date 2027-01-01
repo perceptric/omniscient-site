@@ -60,7 +60,7 @@ Prices come from each company's own site, read in November and December 2026, an
 
 ```tools
 Tool | Domain | Rating | Best for | Starting price
-Omniscient | tryomniscient.com | Not rated | Finding customers and keeping their full history | [$59/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | Finding customers and keeping their full history | [From $19 a month for the whole team](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Inbound marketing and sales together | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Salesforce | salesforce.com | 4.4/5 | Large, complex deals | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 Attio | attio.com | Not rated | Seeing product usage next to emails | [$40/month for the workspace and first user](https://attio.com/pricing)
@@ -91,7 +91,7 @@ Where do most of your deals start?
 ### 1. Omniscient
 
 - **Best for:** SaaS teams that sell through demos and email and want one history per customer
-- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, or $71 billed monthly. There's one plan, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 Omniscient is an agentic CRM that covers the sale from the first lead to the renewal. You describe your buyer and get a list of people with verified work emails, and a workflow writes to them from your mailbox until they reply.
 
@@ -110,12 +110,12 @@ Your engineers can send plan and seat counts through the API. The Chrome extensi
 Here are Omniscient's main features:
 
 - **[Lead lists](/product/find-leads/):** describe your buyer in a sentence and get people with verified work emails
-- **[AI agents for leads](/product/prospecting/):** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **[AI agents for leads](/product/prospecting/):** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **[Email outreach](/product/workflows/):** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **[Custom objects and fields](/product/data-model/):** track whatever your business needs
@@ -133,17 +133,17 @@ Here are Omniscient's main features:
 
 - **One tool from lead to renewal:** New buyers, open deals and existing customers share the same records.
 - **Promises are easy to check:** Each fact comes with the customer's own words.
-- **Contacts included:** Each seat comes with 500 verified contacts a month.
-- **Open to your product data:** Custom fields and the API are included.
+- **The price stays flat as you hire:** Starter is $19 a month and Growth is $69, however many teammates you add.
+- **Open to your product data:** Custom fields and the API are on both plans.
 
 **Cons**
 
-- **No cheaper plan:** If you only want follow-ups or a simple contact list, $59 a seat may be more than you need.
+- **Otto is an add-on:** Call notes, briefs and answers from Otto cost $20 a month for each person who uses them.
 - **No built-in usage tracking:** Someone has to send the numbers in through the API.
 - **No bulk marketing email:** You'll need another tool for a product newsletter.
 - **No phone dialer:** Teams that call trials all day should compare Close.
 
-Choose Omniscient if most deals start with a demo or an email. Four people pay $236 a month. If most customers sign up without speaking to anyone, Attio is a better match.
+Choose Omniscient if most deals start with a demo or an email. Four people pay $149 a month on Growth with the AI agent for everyone and 3 inboxes connected. If most customers sign up without speaking to anyone, Attio is a better match.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-b2b-saas&start=crm
@@ -644,24 +644,24 @@ Twenty is an excellent choice if engineering time is easier to find than budget.
 
 ## How much does a B2B SaaS CRM cost?
 
-Here's the first paid plan of each tool, per seat:
+Here's the first paid plan of each tool. Most are priced per seat, and Omniscient's is for the whole team:
 
-![First paid plan per seat a month: Freshsales Growth $9 billed yearly, Twenty Pro $9 billed yearly, monday CRM Basic $12 billed yearly for 3 seats or more, HubSpot Sales Hub Starter from $20, Day AI Professional $60 for the first agent billed yearly, Salesforce Starter Suite $25 monthly or yearly, Salesflare Growth $29 billed yearly, Attio Plus $35 for each user after the first, Close Essentials $35 billed yearly and Omniscient $59 billed yearly. Close Solo is $9 for one user, Clarify charges for AI work with unlimited seats, free and then $40 a month billed yearly, and Pipedrive and Zoho CRM are not shown](entry-prices.svg)
+![First paid plan per seat a month, unless marked: Freshsales Growth $9 billed yearly, Twenty Pro $9 billed yearly, monday CRM Basic $12 billed yearly for 3 seats or more, HubSpot Sales Hub Starter from $20, Day AI Professional $60 for the first agent billed yearly, Salesforce Starter Suite $25 monthly or yearly, Salesflare Growth $29 billed yearly, Attio Plus $35 for each user after the first, and Close Essentials $35 billed yearly. Omniscient Starter is $19 billed monthly for the whole team. Close Solo is $9 for one user, Clarify charges for AI work with unlimited seats, free and then $40 a month billed yearly, and Pipedrive and Zoho CRM are not shown](entry-prices.svg)
 
 A more useful comparison is the price once follow-ups are automated, because most SaaS teams need them for trials and demos. This is what four people would pay:
 
 ```graphic
 kind: table
 # What automatic follow-ups cost four people
-> A month, on yearly billing
+> A month, on yearly billing. Omniscient bills monthly
 Plan | Four people | What else it adds
+{tryomniscient.com} Omniscient Growth with AI | $149 | Lead lists, LinkedIn, call notes and a forecast
 {freshsales.io} Freshsales Pro | $156 | Territories and contact scoring
 {salesflare.com} Salesflare Pro | $196 | User permissions
-{tryomniscient.com} Omniscient | $236 | Lead lists, LinkedIn, call notes and a forecast
 {attio.com} Attio Pro | $337 | Custom objects and call intelligence
 ```
 
-Look at what else you'd use before you choose on price. If you only need follow-ups, Freshsales Pro costs the least in this table. If you'd also pay for a lead database or call notes, Omniscient includes both.
+Look at what else you'd use before you choose on price. Omniscient Growth with the AI agent for all four people costs the least in this table, and it covers a lead database and call notes too. Freshsales Pro is $7 more and adds territories, which suits a team that splits its market by region.
 
 ## What to look for in a SaaS CRM
 
@@ -697,7 +697,7 @@ The second step often teaches you the most. It shows how your current process fe
 
 ## Which CRM should you choose?
 
-If your deals start with a demo or an email, [Omniscient](/) is a strong fit. You can [try it free for 14 days](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-b2b-saas&start=crm) with every feature included.
+If your deals start with a demo or an email, [Omniscient](/) is a strong fit. You can [start free with 25 contacts](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-b2b-saas&start=crm), and you don't need a card.
 
 If content brings in your customers, choose HubSpot. If they sign up on their own, choose Attio, or Twenty if you have engineers available. For a team that sells by phone, Close is the best match, and Salesforce suits large deals with an administrator to support them.
 
@@ -719,5 +719,5 @@ A: Omniscient suits teams that sell by demo and email, since it also finds leads
 ```
 
 ```cta
-Connect your inbox and see every customer's history on one page. Try Omniscient free for 14 days.
+Connect your inbox and see every customer's history on one page. Start free in Omniscient with the CRM and 25 contacts.
 ```

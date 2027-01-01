@@ -42,7 +42,7 @@ If messy boards are the only problem, try cleaning them up first. Remove the col
 
 ```tools
 Tool | Domain | What it is | Price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that want one CRM for the whole sales motion
 Pipedrive | pipedrive.com | A pipeline board made for salespeople | [See pricing](https://www.pipedrive.com/en/pricing) | Teams that like boards and want more sales tools
 Attio | attio.com | A CRM you shape yourself, with email built into every record | [Free for 3, then from $40 a month with 1 seat, billed yearly](https://attio.com/pricing) | Teams that enjoy building their own setup
 Capsule | capsulecrm.com | A CRM with project boards | [Free for 2, then from $18 a user a month, billed yearly](https://capsulecrm.com/pricing/) | Replacing monday for sales and projects
@@ -61,14 +61,14 @@ Say you run a translation agency with five people in sales and 2,300 contacts an
 
 This chart compares the plan on each tool where automated follow-ups begin:
 
-![Monthly cost for a team of five on the plan where email sequences or sales automation start: monday CRM Pro $140, Freshsales Pro $195, Nutshell Pro $210, Salesflare Pro $245, Omniscient $295, Attio Pro $416 and HubSpot Professional from $450](team-of-five.svg "Five seats on the plan where automated follow-ups start, billed yearly")
+![Monthly cost for a team of five on the plan where email sequences or sales automation start: monday CRM Pro $140, Omniscient Growth with the AI agent for everyone $169, Freshsales Pro $195, Nutshell Pro $210, Salesflare Pro $245, Attio Pro $416 and HubSpot Professional from $450](team-of-five.svg "Five people on a plan with automated follow-ups. Omniscient is billed monthly and the others yearly")
 
 monday is the least expensive option in the chart. So price alone isn't a strong reason to leave. A better reason is that another tool would save your team real time, or do something monday doesn't.
 
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want records to stay current and need new customers too
-- **Pricing:** $59 per seat a month, billed yearly, with every feature. You can start with one seat, and the 14-day trial doesn't need a card
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. On a monday board, a deal is only as current as the last person who edited its row. Omniscient works from the conversations instead. Emails, meetings and notes are matched to the right company, and its AI agent, Otto, suggests updates to the deal.
 
@@ -83,12 +83,12 @@ It covers the start of the sale as well. You describe a buyer in a sentence, get
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -103,18 +103,18 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Less updating by hand:** Emails and meetings are logged automatically, so reps don't need a weekly reminder to fill in the board.
-- **Outreach in every seat:** Follow-up emails are part of the $59 price, so there's no higher plan to move to.
-- **Leads are included:** Each seat gets 500 verified contacts a month.
+- **Follow-up emails on both plans:** They start with Starter, at $19 a month for the whole team, so you don't need the higher plan to send them.
+- **Leads are built in:** Growth comes with 1,000 new contacts a month, and Starter with 100.
 - **Flexible records:** You can add custom objects and fields, which helps if you've built something unusual in monday.
 
 **Cons**
 
 - **No project management:** You'd keep monday, or a similar tool, for the work after the sale.
-- **More than twice the price of monday Pro:** Five seats cost $295 a month, compared with $140, and there's no cheaper plan if you only want a board.
+- **More than monday Pro once everyone uses the AI:** Five people pay $169 a month on Growth with the AI agent, compared with $140.
 - **No direct monday import:** You'd move your boards over with a CSV file.
 - **Shorter track record:** It's newer than most CRMs here, so try it with real deals first.
 
-Choose Omniscient if you sell by email and meetings and want help finding customers. If you mainly need a simpler board, Pipedrive will feel closer to monday. Five people pay $295 a month, with call notes and lead finding included. That's more than monday Pro, and less than Attio Pro or HubSpot Professional.
+Choose Omniscient if you sell by email and meetings and want help finding customers. If you mainly need a simpler board, Pipedrive will feel closer to monday. At $169 a month for five people, with call notes and lead finding, it costs $29 more than monday Pro and less than every other tool in the chart. Without the AI agent, Growth is $69.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=monday-crm-alternatives&start=crm
@@ -479,5 +479,5 @@ A: Yes. You can run projects in monday.com and sales somewhere else. Agree on wh
 ```
 
 ```cta
-Keep every deal up to date from your emails and calls. Try Omniscient free for 14 days.
+Keep every deal up to date from your emails and calls. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -126,7 +126,7 @@ Close is a strong CRM for teams that sell by phone, and it costs $35 per user a 
 
 ```tools
 Tool | Domain | What it is | Plans with MCP | Best for
-Omniscient | tryomniscient.com | An agentic CRM for the whole sales motion | Its one plan | Teams that sell by email and meetings
+Omniscient | tryomniscient.com | An agentic CRM for the whole sales motion | Both plans | Teams that sell by email and meetings
 Close | close.com | A CRM with a phone inside | Every plan | Teams on the phone all day
 Pipedrive | pipedrive.com | A visual sales pipeline | Every plan | A clear board and a record of every change
 HubSpot | hubspot.com | Sales, marketing and service | Every plan | One system for the whole company
@@ -153,7 +153,7 @@ HubSpot is a CRM platform with tools for sales, marketing and customer service. 
 ### Omniscient
 
 - **Best for:** B2B teams that sell mainly by email and meetings
-- **Pricing:** $59 a seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that covers lead lists, outreach and deals. Emails and meetings are filed on the right customer, and it suggests updates to your deals after a call. Its [MCP server](/product/mcp/) has two levels, read only or read and write, and there's no delete tool.
 
@@ -175,7 +175,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 
-**The drawback** is that Omniscient has no phone dialer. It also costs more to start than Close, at $59 a seat compared with $35 on Essentials. If your team makes 80 calls a day, stay with Close. If a typical day is closer to 8 meetings and 60 emails, Omniscient is worth a look.
+**The drawback** is that Omniscient has no phone dialer. The AI agent is also a separate cost, at $20 a month for each person who uses it, on top of a plan from $19 for the whole team. If your team makes 80 calls a day, stay with Close. If a typical day is closer to 8 meetings and 60 emails, Omniscient is worth a look.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=close-mcp&start=crm

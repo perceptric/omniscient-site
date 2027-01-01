@@ -38,7 +38,7 @@ Prices are for the first paid plan with yearly billing, unless we say otherwise.
 
 ```tools
 Tool | Domain | The job | Starting price | Best for
-Omniscient | tryomniscient.com | Finding customers and running deals | [$59 a seat a month](/pricing/) | Startups that need more first meetings
+Omniscient | tryomniscient.com | Finding customers and running deals | [From $19 a month for the whole team](/pricing/) | Startups that need more first meetings
 Attio | attio.com | Flexible CRM | [$0, or $40 a month](https://attio.com/pricing) | Startups with an unusual sales process
 HubSpot | hubspot.com | CRM with marketing tools | [$0, or $20 a seat a month](https://www.hubspot.com/pricing/sales) | Startups that get leads from content
 Notion | notion.com | Sales playbook | [$0, or $10 a seat a month](https://www.notion.com/pricing) | Writing down what works
@@ -54,7 +54,7 @@ n8n | n8n.io | Automations and AI agents | [€20 a month](https://n8n.io/pricin
 ### 1. Omniscient
 
 - **Best for:** Small teams that have a good product and want more people to show it to
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly. Each seat has all the features
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for small sales teams. An AI agent named Otto works inside it. You ask Otto for things in a chat, such as a list of possible customers, a reply to an email or a plan for tomorrow's call.
 
@@ -64,24 +64,24 @@ Setup is short enough for a busy week. You enter your website address, and Otto 
 
 For a first sales hire, the history is the helpful part. When a founder's emails and call notes are already on each company's page, the new person can read how a customer was won. They can also ask Otto what was agreed and see the email it came from.
 
-Here are Omniscient's main features, included in every seat:
+Here are Omniscient's main features:
 
-- **Two AI agents:** that keep looking for people who fit your product
-- **Lead search:** more than 800 million professionals, and 500 verified contacts a month
+- **Two AI agents:** that keep looking for people who fit your product, with the AI add-on
+- **Lead search:** more than 800 million professionals, and 1,000 new contacts a month on Growth or 100 on Starter
 - **Email sequences:** sent from your own address, stopping when someone replies
 - **Call notes:** from Google Meet, Zoom and Teams transcripts
-- **1,000 AI credits a month:** for Otto's research and drafts
+- **AI credits:** 1,000 a month for each person with the add-on, for Otto's research and drafts
 - **Imports:** from HubSpot, Attio, Pipedrive, Salesforce or a CSV file
 
 **Pros**
 
 - **Fewer tools to buy:** Contact data, sending, notes and the CRM come together.
 - **Useful for one person:** A founder can have a first list and a first draft on the same day.
-- **An easy way to try it:** The trial lasts 14 days and doesn't need a card.
+- **Free to start:** You can set up the CRM and save 25 contacts without a card.
 
 **Cons**
 
-- **There's no free plan:** Attio and HubSpot both have one, which is kinder to a team with no income yet.
+- **The AI is an extra cost:** Each person who uses Otto adds $20 a month. Attio and HubSpot have roomier free plans, which are kinder to a team with no income yet.
 - **No practice calls or course builder:** Hyperbound and Notion on this list cover those.
 - **No ads or landing pages:** HubSpot is the better home if marketing brings your leads.
 
@@ -409,12 +409,12 @@ Here's a set for two founders and a first rep, using the prices above:
 
 | Tool | Plan | Per month |
 |---|---|---|
-| Omniscient | 3 seats | $177 |
+| Omniscient | Growth, with the AI agent for 3 people | $129 |
 | Notion | Plus, 3 seats | $30 |
 | Fathom | Team, 3 users | $45 |
 | Storylane | Starter | $40 |
 | Loom, Cal.com and Hyperbound | Free | $0 |
-| **Total** | | **$292** |
+| **Total** | | **$244** |
 
 If money is very tight, you can start for nothing with Attio Free, Notion Free, Fathom Free and Cal.com. Pay for the first thing that slows you down.
 
@@ -442,7 +442,7 @@ Here's more help for the next steps:
 Q: What is sales enablement for startups?
 A: It's everything that helps a person on your team sell well: a short playbook, real call recordings, a good demo and time to practice. In a startup, a founder usually puts it together in a few afternoons.
 Q: What is the best sales CRM for startups?
-A: Omniscient suits startups that need to find customers, Attio suits those with an unusual process, and HubSpot suits those with plenty of website leads. Attio and HubSpot have free plans, and Omniscient has a 14-day trial.
+A: Omniscient suits startups that need to find customers, Attio suits those with an unusual process, and HubSpot suits those with plenty of website leads. All three are free to start. Omniscient's free version holds 25 contacts, and connecting an inbox starts a 14-day trial.
 Q: Which AI agents are useful for startups?
 A: Agents that find possible customers, prepare you for calls and draft replies save the most time early on. Omniscient has these built in, and n8n lets a technical founder build others. Read what an agent writes before it goes out.
 Q: When should a startup hire its first salesperson?
@@ -452,5 +452,5 @@ A: You can begin with free plans. For three people, around $300 a month covers a
 ```
 
 ```cta
-Meet more of the people your product was made for, and give your first rep a history to learn from. Try Omniscient free for 14 days.
+Meet more of the people your product was made for, and give your first rep a history to learn from. Start free in Omniscient with the CRM and 25 contacts.
 ```

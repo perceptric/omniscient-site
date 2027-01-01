@@ -51,7 +51,7 @@ Here are the best CRMs for Tally users. The last column shows what one person wo
 Tool | Domain | How Tally connects | Starting price | One person a month
 Attio | attio.com | Directly | [$0 for 3 seats](https://attio.com/pricing) | $0
 HubSpot | hubspot.com | Zapier, with templates | [$0 for 2 users](https://www.hubspot.com/products/sales) | $0
-Omniscient | tryomniscient.com | Webhook and API | [$59/seat/month](/pricing/) | $59
+Omniscient | tryomniscient.com | Webhook and API | [From $19 a month for the whole team](/pricing/) | $19 on Starter
 Pipedrive | pipedrive.com | Zapier, with templates | [See Pipedrive](https://www.pipedrive.com/en/pricing) | See their site
 Zoho CRM | zoho.com | Zapier, with a template | [$0 for 3 users, then $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html) | $0
 Bigin | bigin.com | Zapier, with a template | [$0 for one user](https://www.bigin.com/pricing.html) | $0
@@ -139,7 +139,7 @@ HubSpot is a strong second choice, and it moves to first place if a newsletter i
 ### 3. Omniscient
 
 - **Best for:** People who sell to businesses and want more customers than their form brings in
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that covers the sale from finding buyers to closing the deal. A form only reaches people who already know about you, so Omniscient also looks for new ones.
 
@@ -158,12 +158,12 @@ There isn't a ready-made Tally connection. You'd need a Tally webhook and Omnisc
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -177,18 +177,18 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **It finds new customers:** [Lead lists](/product/find-leads/) with verified emails are included, with 500 contacts a month.
+- **It finds new customers:** [Lead lists](/product/find-leads/) with verified emails are on both plans. Starter has 100 new contacts a month, and Growth has 1,000.
 - **Outreach is handled too:** It [writes and follows up](/product/outreach/) until someone answers.
-- **You can see website visitors:** It shows companies that came to your site without getting in touch.
+- **You can see website visitors:** Growth shows companies that came to your site without getting in touch.
 - **Forms are included:** You can replace Tally if you don't want to maintain a connection.
 
 **Cons**
 
 - **Tally takes technical help:** Connecting it means using a webhook and the API.
-- **The highest price here for one person:** It's $59 a month with no cheaper plan, and six other tools here have a free plan.
+- **Otto costs extra:** Starter is $19 a month, and adding the AI agent for one person makes it $39, while six other tools here cost nothing for one person.
 - **Built for business customers:** It won't help much if you sell to families or individuals.
 
-Choose Omniscient when you're ready to go out and find work as well as answer inquiries. One seat costs $59 a month. If your form already brings in enough customers, Attio is the better choice.
+Choose Omniscient when you're ready to go out and find work as well as answer inquiries. On your own, Growth with the AI agent is $89 a month. If your form already brings in enough customers, Attio is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-tally&start=crm
@@ -502,9 +502,9 @@ monday CRM works well for small teams that manage multi-step projects. If you're
 
 Here's the monthly price for one person, billed yearly:
 
-![Monthly price for one person: Attio, HubSpot, Zoho CRM, Bigin, Capsule and Brevo $0, Less Annoying CRM $15, Nimble $29.90, monday CRM $36, Streak $49, Omniscient $59](/assets/blog/best-crm-for-tally/one-person.svg)
+![Monthly price for one person: Attio, HubSpot, Zoho CRM, Bigin, Capsule and Brevo $0, Less Annoying CRM $15, Omniscient Starter $19, Nimble $29.90, monday CRM $36, Streak $49](/assets/blog/best-crm-for-tally/one-person.svg)
 
-Omniscient costs the most for one person. The price includes 500 verified contacts a month, email outreach and website visitors, so it makes sense only if you plan to look for new customers.
+Omniscient's $19 is its Starter plan, with the CRM, lead lists, 100 new contacts a month and email automation from one inbox. It's billed monthly. Website visitors and LinkedIn need Growth, at $69, so the bigger plan makes sense only if you plan to look for new customers.
 
 Starting with a free plan is sensible for most people. It's hard to know which features you need until you've used a CRM for a few weeks, and you can move your contacts later.
 
@@ -552,7 +552,7 @@ Attio is the best place to start. It connects directly, stores each answer in it
 
 For a very small business, Bigin and Capsule are free and easy to learn. Less Annoying CRM is worth $15 a month if you want help by phone, and Brevo suits a form that collects newsletter subscribers.
 
-If you sell to other businesses and want to find customers yourself, take a look at [Omniscient](/). The trial includes 300 verified contacts, which is enough to see whether there are good matches in your area.
+If you sell to other businesses and want to find customers yourself, take a look at [Omniscient](/). You can start free with 25 contacts and no card, which is enough to see whether there are good matches in your area.
 
 Pick one, connect your form and send a test answer today. Once the first real inquiry shows up with a reminder next to it, you'll know the setup works.
 
@@ -576,5 +576,5 @@ A: Not right away. If you can remember everyone who's waiting for a reply, a sim
 ```
 
 ```cta
-Find customers who haven't seen your form yet. Try Omniscient free for 14 days, with 300 verified contacts.
+Find customers who haven't seen your form yet. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -35,7 +35,7 @@ It's a weaker choice if you manage a larger sales team and need targets and deta
 Tool | Domain | What it is | Starting price | Best for
 Nimble | nimble.com | A contact manager for Google and Microsoft | [$29.90 per seat a month, billed yearly](https://www.nimble.com/pricing/) | Work that comes through relationships
 folk | folk.app | A light CRM for contacts and groups | [$24 per user a month, billed yearly](https://www.folk.app/pricing) | Relationship work with WhatsApp
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | Finding new buyers
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | Finding new buyers
 Dex | getdex.com | A personal CRM for your network | [$12 a month, billed yearly](https://getdex.com/pricing) | One person keeping in touch
 ```
 
@@ -183,9 +183,9 @@ Dex is a personal CRM for one person. It's $12 a month billed yearly, and it rem
 
 ### Omniscient
 
-Omniscient is an agentic CRM for B2B teams that need new buyers. You describe who you want to reach, and it [finds matching people](/product/find-leads/), emails them from your own mailbox and stops when they reply. It costs $59 a seat a month billed yearly, with 500 verified contacts a month included.
+Omniscient is an agentic CRM for B2B teams that need new buyers. You describe who you want to reach, and it [finds matching people](/product/find-leads/), emails them from your own mailbox and stops when they reply. The Growth plan is $69 a month for the whole team with 1,000 new contacts, and its AI agent is another $20 for each person who uses it.
 
-That's about twice the price of Nimble, and it doesn't send newsletters. For a literary agency with a limited number of editors to know, Nimble is the better choice.
+For one person, Growth costs more than twice as much as Nimble, and it doesn't send newsletters. For a literary agency with a limited number of editors to know, Nimble is the better choice.
 
 If you manage a team of salespeople, [Close](/blog/close-crm-review/) and [Pipedrive](/blog/pipedrive-review/) have more of the reports and tools you'd need.
 
@@ -222,5 +222,5 @@ A: Larger sales teams that need manager reports and calling, and teams that need
 ```
 
 ```cta
-Reach buyers you haven't met yet, and follow up from one CRM. Try Omniscient free for 14 days.
+Reach buyers you haven't met yet, and follow up from one CRM. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -110,7 +110,7 @@ Choose Notion if people often ask how a job should be done. Five people pay $50 
 ### 3. Omniscient
 
 - **Best for:** B2B sales follow-up, from the first email to the signed deal
-- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with workflows and deal updates included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B sales, so its workflows are about finding, contacting and following up with customers. You tell Otto, its AI agent, what you'd like to happen, and it builds the workflow from your description. You can also edit the steps yourself.
 
@@ -127,12 +127,12 @@ You can start a workflow from LinkedIn too. The Chrome extension saves a person 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -158,16 +158,16 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - **Sales work only:** It has no use for holiday requests, purchasing or other internal processes.
 - **No project board:** Once a deal is won, you'd manage the delivery in a tool such as monday or Notion.
-- **AI steps use credits:** Each one in a workflow takes 10 of the 1,000 AI credits that come with a seat each month. Extra credits are 1 cent each.
-- **No free plan:** You get a 14-day trial with 300 verified contacts and no card, and then you'll need a paid seat.
+- **AI steps use credits:** Each one in a workflow takes 10 of the 1,000 credits a person gets each month with the AI agent.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-**Pricing (per seat, with every feature):**
+**Pricing (billed monthly):**
 
-- Billed yearly: $59/month
-- Billed monthly: $71/month
-- Included each month: 500 verified contacts, 1,000 AI credits and one LinkedIn account
+- Starter: $19/month for the whole team, with 100 new contacts a month
+- Growth: $69/month for the whole team, with 1,000 new contacts a month and LinkedIn steps
+- AI agent: $20/month for each person who uses it
 
-Choose Omniscient if your workflows are about winning business customers and you'd like the leads, the emails and the deals in one place. A team of 5 pays $295 a month, which is more than Kommo Advanced and less than HubSpot Professional. For general office workflows, pick one of the project tools here.
+Choose Omniscient if your workflows are about winning business customers and you'd like the leads, the emails and the deals in one place. A team of 5 pays $169 a month on Growth with the AI agent for everyone, which is $6 less than Kommo Advanced and well below HubSpot Professional. For general office workflows, pick one of the project tools here.
 
 ### 4. Asana
 
@@ -527,7 +527,7 @@ Choose Kommo if most of your customers write to you on WhatsApp or Instagram. A 
 Tool | Domain | Type | Starts at | Best for
 monday CRM | monday.com | Board | $12 | Work with several owners
 Notion | notion.com | Board | $0 | Steps that need instructions
-Omniscient | tryomniscient.com | Customer follow-up | $59, with deal updates | B2B sales
+Omniscient | tryomniscient.com | Customer follow-up | $19 for the whole team | B2B sales
 Asana | asana.com | Board | $0, or $10.99 with rules | Projects with deadlines
 Zapier | zapier.com | App connector | $0 | Joining apps
 n8n | n8n.io | App connector | $0, on your server | Technical teams
@@ -604,5 +604,5 @@ A: Start with the step where work most often waits between two people. Automate 
 ```
 
 ```cta
-Describe the follow-up you want, and Otto builds the workflow. Try Omniscient free for 14 days.
+Describe the follow-up you want, and Otto builds the workflow. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -53,7 +53,7 @@ Compare the two Agentforce rows. The same chats cost nearly seven times as much 
 ```tools
 Zendesk | zendesk.com | Support desk with AI agents | $55 per seat a month for Suite Team, billed yearly | Support teams with lots of tickets
 Freshdesk | freshworks.com | Support desk with an AI agent add-on | $19 per seat a month billed yearly | Small support teams
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want sales handled end to end
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that want sales handled end to end
 Agent Frank | salesforge.ai | An AI sales rep for cold outreach | From $499 a month, billed quarterly | Outbound at volume
 11x | 11x.ai | AI agents for outbound and inbound calls | By quote | Larger sales teams
 Fin | fin.ai | AI support agent that works with your current help desk | $0.99 per outcome, $49 a month at least | Keeping your support tool
@@ -137,7 +137,7 @@ These three are for companies that sell to other businesses. They aren't built f
 ### 3. Omniscient
 
 - **Best for:** B2B teams that want agents to handle sales from the first lead to the closed deal
-- **Pricing:** $59 a seat a month, billed yearly. Each seat has two prospecting agents, plus 500 verified contacts and 1,000 AI credits a month. The trial is 14 days
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B teams, which means AI agents do part of the sales work inside it. You describe a customer, such as "tour operators in Spain that run group trips", and a prospecting agent finds matching people, writes the emails and adds them to a workflow. When replies come in, they're sorted by interest.
 
@@ -152,12 +152,12 @@ The Chrome extension shows a customer's record beside LinkedIn and Gmail, so the
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -171,18 +171,18 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **AI comes with the seat:** Every agent is part of the plan, so you don't buy them one by one.
+- **One add-on for all the AI:** The $20 a person covers every agent, so you don't buy them one by one.
 - **Nothing to build:** The agents already know their jobs, and you describe the buyer in plain words.
 - **CRM included:** Leads, replies and deals are kept on the same records.
 
 **Cons**
 
 - **No customer support agent:** It won't answer questions on your website.
-- **Heavy use can cost extra:** Quick questions to Otto take 1 AI credit and deep answers take 20. Past the 1,000 in each seat, credits are 1 cent each.
+- **The agents aren't in the base plan:** Each teammate who uses them adds $20 a month and gets 1,000 AI credits. Quick questions to Otto take 1 credit and deep answers take 20.
 - **No phone dialer:** Teams that sell by phone will need another tool.
 - **Shorter track record:** It's much newer than Salesforce, HubSpot or Zoho.
 
-Omniscient suits a B2B team that wants Agentforce-style help with sales and doesn't have Salesforce. Five people pay $295 a month. For support questions, choose Zendesk or Freshdesk.
+Omniscient suits a B2B team that wants Agentforce-style help with sales and doesn't have Salesforce. Five people pay $169 a month on Growth, with the AI agent for everyone. For support questions, choose Zendesk or Freshdesk.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=agentforce-alternatives&start=crm

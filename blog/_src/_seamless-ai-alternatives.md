@@ -57,9 +57,9 @@ Terms like these are common in business software, and many teams are happy with 
 
 ## What three reps would pay in the first year
 
-![First-year cost for three reps: LeadIQ $180, Hunter $408, Snov.io $441, Adapt $990, Lusha $1,078, Apollo $1,764, Kaspr $1,764, Clay $2,004, Omniscient $2,124, UpLead $2,664, ZoomInfo from $3,000](/assets/blog/seamless-ai-alternatives/first-year-cost.svg "Entry plans that suit three people, billed yearly")
+![First-year cost for three reps: LeadIQ $180, Hunter $408, Snov.io $441, Adapt $990, Lusha $1,078, Omniscient $1,548, Apollo $1,764, Kaspr $1,764, Clay $2,004, UpLead $2,664, ZoomInfo from $3,000](/assets/blog/seamless-ai-alternatives/first-year-cost.svg "Plans that suit three people, billed yearly. Omniscient is twelve monthly payments")
 
-These plans don't include the same things, so read the chart with the reviews. LeadIQ's price covers 200 credits a month for the team, and Hunter's covers emails with very few phone numbers. Snov.io's price covers 1,500 credits a month for the whole team, for example, while Apollo's covers 2,500 for each person. Omniscient's includes a CRM and unlimited outreach emails. Lusha's total is Pro plus one extra user, and UpLead's is three single-user accounts, because its team plan is sold by quote. Adapt charges by credits, so ask how many people can log in.
+These plans don't include the same things, so read the chart with the reviews. LeadIQ's price covers 200 credits a month for the team, and Hunter's covers emails with very few phone numbers. Snov.io's price covers 1,500 credits a month for the whole team, for example, while Apollo's covers 2,500 for each person. Omniscient's is Growth with the AI agent for all three, and includes a CRM and unlimited outreach emails. Lusha's total is Pro plus one extra user, and UpLead's is three single-user accounts, because its team plan is sold by quote. Adapt charges by credits, so ask how many people can log in.
 
 If you have a Seamless.AI quote, write it next to these numbers. Add any setup fees and extra credits, so you're comparing full years.
 
@@ -67,7 +67,7 @@ If you have a Seamless.AI quote, write it next to these numbers. Add any setup f
 
 ```tools
 Apollo | apollo.io | Contact database with sequences and a dialer | $0, or $49 per seat a month billed yearly | Replacing contacts, email and calls together
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | Teams that want leads and a CRM together
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | Teams that want leads and a CRM together
 UpLead | uplead.com | Contact database that verifies at download | $99 a month, or $74 billed yearly | Accurate lists for one person
 ZoomInfo | zoominfo.com | Business data platform with buying signals | From $3,000 a year | Larger teams that need deep company data
 Snov.io | snov.io | Email finder with cold outreach and a light CRM | $36.75 a month billed yearly | Email-first teams on a small budget
@@ -114,11 +114,11 @@ Apollo is the first one to test if you want to keep working in a similar way. If
 ### 2. Omniscient
 
 - **Best for:** B2B teams that want finding leads, outreach and deals on the same records
-- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly, on [one plan](/pricing/). The 14-day trial doesn't ask for a card and includes 300 verified contacts
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM. It keeps your companies, people and deals, and its AI agent, Otto, does a good share of the work: finding leads, writing campaigns and keeping records current.
 
-You ask for the kind of buyer you want in a normal sentence. Otto searches 808 million professionals, checks their emails and saves the ones you approve. If you'd like that to continue on its own, each seat includes 2 prospecting agents that keep looking for new people.
+You ask for the kind of buyer you want in a normal sentence. Otto searches 808 million professionals, checks their emails and saves the ones you approve. If you'd like that to continue on its own, the AI add-on has 2 prospecting agents that keep looking for new people.
 
 It also shows which companies have visited your website and which pages they read. A company that has looked at your pricing page twice this week is a helpful place to start on Monday morning.
 
@@ -126,18 +126,18 @@ It also shows which companies have visited your website and which pages they rea
 
 Here are Omniscient's main features:
 
-- **Lead finder:** 500 verified contacts per seat each month, shared across the team
+- **Lead finder:** 1,000 new contacts a month on Growth or 100 on Starter, shared across the team
 - **Campaigns:** unlimited outreach emails from the mailboxes you connect
-- **LinkedIn steps:** one account per seat, with steps sent for you or left for you to do
-- **Hiring and news signals:** reasons to get in touch with a company now
+- **LinkedIn steps:** one sender on Growth, with steps sent for you or left for you to do
+- **Hiring and news signals on Growth:** reasons to get in touch with a company now
 - **Workflows:** follow-ups and tasks that start when something changes
 - **Meeting notes:** made from Google Meet, Zoom or Teams transcripts
 - **MCP:** ask about your CRM from Claude, ChatGPT or Cursor
 
 **Pros**
 
-- **One plan and one price:** You don't need a demo to find out what a feature costs.
-- **A trial big enough to judge:** 300 contacts is plenty for a first campaign.
+- **Public prices:** Both plans and the AI add-on are listed, so you don't need a demo to find out what a feature costs.
+- **Free to start:** You can look around the CRM and find 25 contacts without a card.
 - **Contacts you don't use are kept:** They stay available after the month ends.
 - **Your CRM is included:** Leads don't have to be copied anywhere.
 
@@ -148,7 +148,7 @@ Here are Omniscient's main features:
 - **Newer than most tools here:** ZoomInfo and Apollo have been around for longer.
 - **A bigger switch:** You'd be moving your CRM as well, though it can import from HubSpot, Salesforce, Pipedrive and Attio.
 
-Choose Omniscient if you're replacing more than a contact list. Three seats cost $2,124 for the year and cover leads, outreach and deals. If your CRM is staying where it is, one of the data-only tools below will be a lighter change.
+Choose Omniscient if you're replacing more than a contact list. Three people pay $1,548 for the year on Growth with the AI agent for everyone, which covers leads, outreach and deals. If your CRM is staying where it is, one of the data-only tools below will be a lighter change.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=seamless-ai-alternatives&start=crm
@@ -493,7 +493,7 @@ A: Apollo is the closest match if you use contacts, email and calling together. 
 Q: How much does Seamless.AI cost?
 A: Its pricing page doesn't show any figures. You can start free without a card, and paid plans are based on credits, so you'll need a demo to get a price for your team.
 Q: Is there a free alternative to Seamless.AI?
-A: Apollo, Lusha, LeadIQ, Clay, Hunter, Adapt and Kaspr all have free plans with a small number of credits. Omniscient has a 14-day trial with 300 verified contacts, and Snov.io's trial has 50 credits.
+A: Apollo, Lusha, LeadIQ, Clay, Hunter, Adapt and Kaspr all have free plans with a small number of credits. Omniscient is free to start with 25 contacts, and Snov.io's trial has 50 credits.
 Q: How do you cancel Seamless.AI?
 A: The terms say you can turn off automatic renewal in your account at any time, and your plan then ends with the current term. If you signed an order form with a notice period, follow that instead.
 Q: Do unused Seamless.AI credits roll over?
@@ -501,5 +501,5 @@ A: No. The terms say unused credits expire at the end of the subscription term, 
 ```
 
 ```cta
-Try your next lead list with 300 verified contacts included. Omniscient is free for 14 days, and you don't need a card.
+Try your next lead list with 25 free contacts in Omniscient. You don't need a card.
 ```

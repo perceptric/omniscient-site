@@ -1,6 +1,48 @@
-{"evidence_scope":"Salesforce PRM page, Zoho CRM portals page, tryomniscient.com/product/data-model, and a sample gym software company","checked":"2026-12-27","claims":[
-{"id":"salesforce","claim":"Salesforce PRM is part of its CRM with deal registration, lead routing automation and Partner Connect for co-selling deals across CRMs","status":"supported","evidence":"https://www.salesforce.com/sales/partner-relationship-management/"},
-{"id":"zoho","claim":"Zoho CRM portals let partners log in, access their leads and keep accounts up to date","status":"supported","evidence":"https://www.zoho.com/crm/customization/portals.html"},
-{"id":"omniscient","claim":"Partners can be their own record type linked to an account; no partner portal or commission calculator","status":"supported","evidence":"https://tryomniscient.com/product/data-model/"},
-{"id":"example","claim":"Gym booking software at $4,000 a year and gates at $9,000, against a $900,000 sale; ten gyms, 7 meetings, 4 offers, 3 customers; 20-minute call every two weeks; 30 days' notice; booking at 7, gate at 8","status":"example","evidence":"Sample partnership worded as 'say you sell booking software for gyms'"},
-{"id":"math","claim":"$12,000 and $27,000","status":"math","evidence":"3 x $4,000 and 3 x $9,000"}]}
+{
+  "evidence_scope": "Salesforce PRM page, Zoho CRM portals page, tryomniscient.com/product/data-model, and a sample gym software company",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "salesforce",
+      "claim": "Salesforce PRM is part of its CRM with deal registration, lead routing automation and Partner Connect for co-selling deals across CRMs",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/partner-relationship-management/"
+    },
+    {
+      "id": "zoho",
+      "claim": "Zoho CRM portals let partners log in, access their leads and keep accounts up to date",
+      "status": "supported",
+      "evidence": "https://www.zoho.com/crm/customization/portals.html"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Partners can be their own record type linked to an account; no partner portal or commission calculator",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/data-model/"
+    },
+    {
+      "id": "example",
+      "claim": "Gym booking software at $4,000 a year and gates at $9,000, against a $900,000 sale; ten gyms, 7 meetings, 4 offers, 3 customers; 20-minute call every two weeks; 30 days' notice; booking at 7, gate at 8",
+      "status": "example",
+      "evidence": "Sample partnership worded as 'say you sell booking software for gyms'"
+    },
+    {
+      "id": "math",
+      "claim": "$12,000 and $27,000",
+      "status": "math",
+      "evidence": "3 x $4,000 and 3 x $9,000"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    }
+  ]
+}

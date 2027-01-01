@@ -4,7 +4,7 @@
   "claims": [
     {
       "id": "omniscient-plans",
-      "claim": "One plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat adds 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents. Extra contacts $0.04 (4 cents), extra AI credits $0.01 (1 cent), extra LinkedIn accounts $25 a month; a mobile number counts as 10 contacts. The team shares contacts and credits, and unused ones stay. A deep answer from Otto takes 20 credits and an AI step in a workflow 10. Unlimited outreach emails and mailboxes. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan, no cheaper plan, no phone dialer, no bulk newsletters. Every person needs a seat",
+      "claim": "A mobile number counts as 10 contacts. The team shares contacts and credits, and unused ones stay. A deep answer from Otto takes 20 credits and an AI step in a workflow 10. Unlimited outreach emails. No phone dialer, no bulk newsletters.",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
@@ -112,7 +112,7 @@
     },
     {
       "id": "three",
-      "claim": "3 x $59 = $177; 3 x $35 = $105; 3 x $20 = $60; 3 x $48 = $144; 3 x $13 = $39; 3 x $49 = $147; Attio Plus for four 40 + 3 x 35 = $145; Instantly Hypergrowth $107 - Growth $47 = $60 more",
+      "claim": "3 x $35 = $105; 3 x $20 = $60; 3 x $48 = $144; 3 x $13 = $39; 3 x $49 = $147; Attio Plus for four 40 + 3 x 35 = $145; Instantly Hypergrowth $107 - Growth $47 = $60 more",
       "status": "math",
       "evidence": "sums from the pricing pages"
     },
@@ -121,12 +121,6 @@
       "claim": "5,000 emails in a month with forty replies, of which three are interested, are a sample month",
       "status": "example",
       "evidence": "a sample month"
-    },
-    {
-      "id": "omniscient-full",
-      "claim": "Feature list, all included in the one plan: lead lists, 2 AI agents for leads per seat, 500 verified contacts a seat a month, Chrome extension, email outreach, sorted replies, LinkedIn automation with one account per seat, Gmail and Outlook sync up to a year back, pipeline board, custom objects and fields, clean data, import, MCP, API and about 100 apps including Slack, Stripe, Notion, Zendesk and QuickBooks, call notes and briefs from Zoom, Google Meet and Teams with no bot, uploaded recordings, Ask Otto, deal updates, skills, forecast, deal reviews and website visitors",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -289,6 +283,24 @@
       "claim": "The list has 14 tools",
       "status": "math",
       "evidence": "count of the numbered reviews in this post"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    },
+    {
+      "id": "omni-math-2027",
+      "claim": "With Instantly Growth at $47 on top: Nutshell $86, HubSpot $107, Close $152, folk $191, Streak $194, Copper $224; Omniscient Growth with the AI agent for three $129",
+      "status": "math",
+      "evidence": "39 + 47 = 86; 60 + 47 = 107; 105 + 47 = 152; 144 + 47 = 191; 147 + 47 = 194; 177 + 47 = 224; 69 + 3 x 20 = 129"
     }
   ]
 }

@@ -148,11 +148,11 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **No smaller plan for notes alone:** Each seat is $59 a month, billed yearly, and includes the whole CRM, so it's more than you need if you only want notes.
+- **Notes don't come on their own:** They need the AI add-on, at $20 a month for each person, on top of a plan for the whole CRM. That's more than you need if you only want notes.
 - **It relies on a transcript:** Someone still has to turn on transcription in the meeting app or upload a recording.
 - **No phone dialer:** If your team mostly makes cold calls by phone, a calling CRM such as Close is a better match.
 
-Choose Omniscient if you hold your sales calls on Zoom, Google Meet or Teams and want the notes, deal updates and outreach in one CRM. If you like the CRM you have, a separate notetaker costs less effort than moving. For two salespeople, it comes to $118 a month, billed yearly.
+Choose Omniscient if you hold your sales calls on Zoom, Google Meet or Teams and want the notes, deal updates and outreach in one CRM. If you like the CRM you have, a separate notetaker costs less effort than moving. For two salespeople, it comes to $109 a month on Growth with the AI agent for both.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=call-notes-to-crm&start=crm

@@ -54,7 +54,7 @@ Here's how the 14 compare. Prices are per month unless the table says otherwise:
 
 ```tools
 Tool | Domain | Main job | Starting price | Best for
-Omniscient | tryomniscient.com | AI agents, outbound and CRM | [$59/seat, billed yearly](/pricing/) | Small B2B teams that want one tool
+Omniscient | tryomniscient.com | AI agents, outbound and CRM | [From $19 a month for the whole team](/pricing/) | Small B2B teams that want one tool
 Clay | clay.com | Data and enrichment | [$0](https://www.clay.com/pricing) | GTM engineers
 Apollo | apollo.io | Contact data and outbound | [$0](https://www.apollo.io/pricing) | Starting outbound on a budget
 Common Room | commonroom.io | Signals | [$2,500, billed yearly](https://www.commonroom.io/pricing/) | Companies with users and a community
@@ -73,7 +73,7 @@ n8n | n8n.io | Automation | [€20, billed yearly](https://n8n.io/pricing/) | Te
 ### 1. Omniscient
 
 - **Best for:** Small B2B teams that want prospecting, outreach and a CRM together
-- **Pricing:** $59 per seat a month billed yearly, or $71 billed monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is a platform of AI agents for go-to-market (GTM) teams, with a CRM built in. You tell Otto, its main agent, who you sell to in one sentence. It comes back with a list of people and their verified work emails, then drafts a campaign for them.
 
@@ -85,33 +85,33 @@ For signals, Omniscient shows which companies are hiring for roles related to wh
 
 ![Five companies in Omniscient's website visitors list, with pages viewed and number of visits for each](/assets/blog/product/website-visitors.webp "Companies that came back several times are a good place to start")
 
-Here are Omniscient's main features, all on the one plan:
+Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer and search 808 million professionals
-- **Prospecting agents:** saved searches that keep looking for new people, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Market Signals:** companies hiring for roles that match what you sell
 - **Website visitors:** see which companies are looking at your site
 - **Email outreach:** unlimited emails, with follow-ups that stop when someone replies
-- **LinkedIn automation:** connection requests and messages, with one account per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **CRM:** a pipeline board, custom objects, and email and calendar sync
 - **Call notes:** from Zoom, Google Meet and Teams transcripts, with no bot in the call
 - **MCP, API and about 100 apps:** use your data from Claude, ChatGPT or Cursor (MCP is a standard way for AI apps to connect to other tools)
 
 **Pros**
 
-- **One seat covers several jobs:** Lead data, outreach and the CRM come together, so there's no sync to build between them.
+- **One tool covers several jobs:** Lead data, outreach and the CRM come together, so there's no sync to build between them.
 - **Little setup knowledge needed:** You describe what you want in plain words, which suits a founder without a GTM engineer.
-- **Every feature on one plan:** You won't have to move up a tier to get sequences or signals.
+- **Adding people is cheap:** Growth is $69 for the whole team, and only those who use the AI agent add to the bill.
 
 **Cons**
 
-- **No free plan:** After the 14-day trial, you pay for every seat.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 - **No phone dialer:** Teams that sell mainly by phone will need another tool.
-- **Heavy AI use can cost extra:** Each seat includes 1,000 AI credits a month, and more are 1 cent each.
+- **Signals and LinkedIn need Growth:** Starter, at $19, covers email from one inbox and has no market signals, website visitors or LinkedIn automation.
 - **A newer product:** HubSpot has been around much longer, so use the trial on real prospects.
 
-Choose Omniscient if you're a small team selling to businesses by email, LinkedIn and video calls. Five seats cost $295 a month, billed yearly. If you want deep custom research, Clay gives you more control, and if most of your buyers arrive through a demo form, Default is built for that. You can read more about [the CRM side here](/product/agentic-crm/).
+Choose Omniscient if you're a small team selling to businesses by email, LinkedIn and video calls. Five people pay $169 a month on Growth with the AI agent for everyone. If you want deep custom research, Clay gives you more control, and if most of your buyers arrive through a demo form, Default is built for that. You can read more about [the CRM side here](/product/agentic-crm/).
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-gtm-tools&start=crm
@@ -579,7 +579,7 @@ Suppose 150 companies show your signal in a month, and 60 of them fit your size 
 
 ![An example month: 150 companies with the signal, 60 that fit, 120 people, 100 verified emails, 6 replies and 3 meetings](/assets/blog/best-gtm-tools/first-month.svg "Sample numbers to replace with your own")
 
-If 6 people reply and 3 book a meeting, one $59 seat works out to about $20 in software for each meeting. Your time costs more than that. At 10 minutes a person, those 100 people take almost 17 hours over the month, so better research and drafts are where a tool can help most.
+If 6 people reply and 3 book a meeting, Growth with the AI agent for one person, at $89, works out to about $30 in software for each meeting. Your time costs more than that. At 10 minutes a person, those 100 people take almost 17 hours over the month, so better research and drafts are where a tool can help most.
 
 Your numbers will be different, and a small first month is normal. What helps is finding the step where most people drop out:
 
@@ -628,5 +628,5 @@ A: One or two is enough to begin. You need a way to find and contact people, and
 ```
 
 ```cta
-Find your next customers and keep every conversation in Omniscient. Try it free for 14 days.
+Find your next customers and keep every conversation in Omniscient. Start free with the CRM and 25 contacts.
 ```

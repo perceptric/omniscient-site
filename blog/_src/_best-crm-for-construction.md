@@ -46,7 +46,7 @@ The prices below are the first paid plan, or the free plan where there is one:
 
 ```tools
 Tool | Domain | Best for | Starting price | Watch out for
-Omniscient | tryomniscient.com | Finding new GCs and owners to work with | [$59/seat/month](/pricing/) | No estimating or job management
+Omniscient | tryomniscient.com | Finding new GCs and owners to work with | [From $19 a month for the whole team](/pricing/) | No estimating or job management
 Followup CRM | followupcrm.com | Subcontractors tracking lots of bids | [$0 for up to 3 users](https://www.followupcrm.com/pricing) | $3,000 training fee on Professional
 ProjectMark | projectmark.com | Commercial teams that win work through relationships | [Custom](https://www.projectmark.com/plans) | Key connections are add-ons
 Unanet CRM | unanet.com | Larger firms that write long proposals | [Custom](https://unanet.com/crm-aec/crm-overview) | No public price
@@ -63,7 +63,7 @@ monday CRM | monday.com | Building your own bid board | [$12/seat/month](https:/
 ### 1. Omniscient
 
 - **Best for:** Commercial contractors and suppliers who want to work with more GCs, owners and developers
-- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds potential customers, contacts them by email and LinkedIn, and keeps each conversation and deal in one place. "Agentic" means it has an AI agent, called Otto, that carries out sales tasks when you ask.
 
@@ -82,10 +82,10 @@ Once they reply, the conversation is saved to that person and company. You can a
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence, or filter by job title, company size and location
-- **Prospecting agents:** they keep looking for people who fit, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **LinkedIn outreach:** connection requests and messages, with one account per seat
+- **LinkedIn outreach:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** Gmail or Outlook, going back up to a year
 - **Custom objects and fields:** set up projects, bids and suppliers, and link them together
 - **Meeting notes:** from the transcripts Google Meet, Zoom and Teams make
@@ -95,14 +95,14 @@ Here are Omniscient's main features:
 - **Finds companies you don't know yet:** You can build a list of GCs, developers or facility owners without buying a separate database.
 - **First emails are drafted for you:** This helps when the person who does business development also runs jobs.
 - **Projects can have their own record:** Custom objects let you link several GCs to one project.
-- **One price for everything:** A team of five pays $295 a month billed yearly, and contacts are shared.
+- **A price for the whole company:** Estimators, project managers and owners can all log in for $69 a month on Growth. Adding the AI agent for five of them makes it $169.
 
 **Cons**
 
 - **Bid tracking needs setting up:** Fields like bid due date don't come ready-made, so set aside time to add them.
 - **No estimating, takeoffs or job management:** You'll need another tool once you're pricing and running the work.
 - **It isn't a source of bid invitations:** It finds people and companies, so you'd still use a plan room or bid network to see open projects.
-- **No free plan:** You get a 14-day trial without a card, then it's $59 a seat.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
 Omniscient is a good choice if your next step is to get on more GCs' bid lists, or to sell materials to contractors who don't know you yet. If you already receive more invitations than you can price, start with Followup CRM or Buildr, since your problem is choosing and tracking bids.
 
@@ -545,5 +545,5 @@ A: A CRM helps you win the job, and project management software helps you build 
 ```
 
 ```cta
-Find the general contractors you'd like to work with. Try Omniscient free for 14 days.
+Find the general contractors you'd like to work with. Start free in Omniscient with the CRM and 25 contacts.
 ```

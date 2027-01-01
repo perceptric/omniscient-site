@@ -38,7 +38,7 @@
  {
   "file": "yearly-cost.svg",
   "svgTitle": "Yearly cost of four prospecting tools",
-  "desc": "For one advisor who wins $5 million in new assets: Omniscient $708, Aidentified Premium $2,388, WealthFeed $2,399, FINNY $10,600.",
+  "desc": "For one advisor who wins $5 million in new assets: Omniscient Growth with the AI agent $1,068, Aidentified Premium $2,388, WealthFeed $2,399, FINNY $10,600.",
   "type": "bars",
   "label": "One advisor, $5 million of new assets",
   "title": "What each tool costs in a year",
@@ -46,8 +46,8 @@
    {
     "label": "Omniscient",
     "logo": "tryomniscient.com",
-    "value": 708,
-    "display": "$708",
+    "value": 1068,
+    "display": "$1,068",
     "hero": true
    },
    {
@@ -69,6 +69,6 @@
     "logo": "finny.com"
    }
   ],
-  "foot": "The tools find different people. With no new clients, FINNY costs $600."
+  "foot": "Omniscient is Growth with the AI agent. The tools find different people. With no new clients, FINNY costs $600."
  }
 ]

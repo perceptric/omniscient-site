@@ -44,7 +44,7 @@ Prices are per person per month with yearly billing, unless the table says other
 ```tools
 Tool | Domain | The manager's job | Starting price | Best for
 Avoma | avoma.com | Call coaching | [$48 with coaching](https://www.avoma.com/pricing) | A first coaching tool
-Omniscient | tryomniscient.com | Deals and outreach activity | [$59](/pricing/) | Small teams where the manager also sells
+Omniscient | tryomniscient.com | Deals and outreach activity | [From $19 a month for the whole team](/pricing/) | Small teams where the manager also sells
 Ambition | ambition.com | Scorecards and one-on-ones | [$40](https://ambition.com/pricing) | Making coaching a habit
 HubSpot Sales Hub | hubspot.com | Deals, calls and reports | [$90 on Professional](https://www.hubspot.com/pricing/sales) | Managing from inside the CRM
 Gong | gong.io | Call analysis | [Custom, through sales](https://www.gong.io/pricing) | Larger teams with many calls
@@ -89,7 +89,7 @@ Avoma is a good first coaching tool for a team of 3 to 25. Eight reps with call 
 ### 2. Omniscient
 
 - **Best for:** Managers of small B2B teams who also sell, and who need the CRM kept up to date
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds leads, sends outreach and keeps deals current with the help of an AI agent called Otto. For a manager, the useful part is that you can ask it questions about the team's deals in plain words.
 
@@ -99,7 +99,7 @@ Type "Which deals need my attention this week?" and Otto answers with the deals,
 
 It also takes some typing away from your reps. After a call, it writes notes from the transcript and suggests a new amount, date or next step, with the buyer's words beside it. The rep accepts or skips each one. For outreach, you can see what was sent, answered and bounced for each rep.
 
-Here are Omniscient's main features, all on its one plan:
+Here are Omniscient's main features:
 
 - **Ask Otto:** questions about any customer or deal, with the source shown
 - **Suggested deal updates:** from calls and emails
@@ -112,16 +112,16 @@ Here are Omniscient's main features, all on its one plan:
 
 - **Fewer update meetings:** You can read where a deal stands before you talk to the rep.
 - **Records stay fuller:** Emails and meetings are saved without anyone logging them.
-- **It helps with new business too:** The same seat gives each rep 500 verified contacts a month.
+- **It helps with new business too:** On Growth, your reps share 1,000 new contacts a month.
 
 **Cons**
 
 - **No call scoring or coaching view:** You'd use Avoma, Gong or Ambition for that.
 - **No call recorder or dialer:** It reads transcripts from Google Meet, Zoom, Teams or a notetaker you connect.
 - **No commissions or contests:** QuotaPath and Spinify cover those.
-- **Every rep needs a seat:** A manager who only wants a dashboard will find Databox a closer match.
+- **The AI agent is priced per person:** Each rep who wants call notes and deal updates adds $20 a month. A manager who only wants a dashboard will find Databox a closer match.
 
-Choose Omniscient if you lead 2 to 10 people and your real problem is out-of-date records and too few new conversations. Eight reps and you cost $531 a month. If you have a CRM you're happy with and want to coach better calls, begin with Avoma.
+Choose Omniscient if you lead 2 to 10 people and your real problem is out-of-date records and too few new conversations. Eight reps and you cost $249 a month on Growth, with the AI agent for all nine. If you have a CRM you're happy with and want to coach better calls, begin with Avoma.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-tools-for-sales-managers&start=crm
@@ -464,5 +464,5 @@ A: Start by asking them to choose the call. Listen together, let them speak firs
 ```
 
 ```cta
-Know what every buyer is waiting for before your Monday meeting. Try Omniscient free for 14 days.
+Know what every buyer is waiting for before your Monday meeting. Start free in Omniscient with the CRM and 25 contacts.
 ```

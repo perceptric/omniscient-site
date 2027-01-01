@@ -1,11 +1,11 @@
 [
  {
   "file": "pricing.svg",
-  "svgTitle": "HubSpot Sales Hub and Omniscient starting prices per seat a month",
-  "desc": "HubSpot Sales Hub: Free $0 for up to 2 users and 1,000 contacts; Starter from $20 per seat a month, with lower prices for new customers; Professional $90 to $100 per seat a month by how you pay, plus a $1,500 onboarding fee paid once; Enterprise from $150 per seat a month, plus a $3,500 onboarding fee paid once. Omniscient: one plan at $59 per seat a month billed yearly, or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, unlimited outreach emails and one LinkedIn account, and the plan includes call notes, Ask Otto, the forecast, SSO, SCIM and audit logs. HubSpot plans as of November 2026, Omniscient plans as of December 2026.",
+  "svgTitle": "HubSpot Sales Hub and Omniscient starting prices a month",
+  "desc": "HubSpot Sales Hub: Free $0 for up to 2 users and 1,000 contacts; Starter from $20 per seat a month, with lower prices for new customers; Professional $90 to $100 per seat a month by how you pay, plus a $1,500 onboarding fee paid once; Enterprise from $150 per seat a month, plus a $3,500 onboarding fee paid once. Omniscient, for the whole team: Free $0 for the CRM, the Chrome extension and 25 contacts; Starter $19 a month with email outreach from 1 inbox, the forecast and 100 new contacts a month; Growth $69 a month with LinkedIn, 3 inboxes and 1,000 new contacts a month; the AI agent $20 a month for each person who uses it, with call notes and Ask Otto. HubSpot plans as of November 2026, Omniscient plans as of January 2027.",
   "type": "compare",
   "label": "Pricing",
-  "title": "Starting prices per seat a month",
+  "title": "Per seat on HubSpot, per team on Omniscient",
   "cols": [
    {
     "name": "HubSpot Sales Hub",
@@ -35,30 +35,30 @@
     "hero": true,
     "items": [
      {
-      "name": "One plan: $59",
-      "text": "Billed yearly, or $71 billed monthly"
+      "name": "Free: $0",
+      "text": "The CRM and 25 contacts"
      },
      {
-      "name": "In each seat, every month",
-      "text": "500 verified contacts and 1,000 AI credits"
+      "name": "Starter: $19 for the team",
+      "text": "Email outreach, the forecast and 100 contacts"
      },
      {
-      "name": "Outreach",
-      "text": "Unlimited emails and one LinkedIn account"
+      "name": "Growth: $69 for the team",
+      "text": "LinkedIn and 1,000 new contacts a month"
      },
      {
-      "name": "Also included",
-      "text": "Call notes, Ask Otto, the forecast and SSO"
+      "name": "AI agent: $20 a person",
+      "text": "Call notes, deal updates and Ask Otto"
      }
     ]
    }
   ],
-  "foot": "HubSpot plans as of November 2026, Omniscient plans as of December 2026."
+  "foot": "HubSpot plans as of November 2026, Omniscient plans as of January 2027."
  },
  {
   "file": "setup.svg",
   "svgTitle": "What HubSpot and Omniscient need before the forecast works",
-  "desc": "What each tool needs before the forecast works. HubSpot Professional: a Sales Hub Professional or Enterprise seat, $90 to $100 a seat a month by how you pay, the required onboarding at $1,500 paid once, and your pipelines set up or imported; then sequences and the forecast are on. Omniscient: a seat at $59 a month billed yearly, with no onboarding fee, Gmail or Outlook and your calendar connected, your HubSpot data imported read-only, and pipelines that keep their stages from HubSpot; then the forecast reads from your deals. Setup steps as of November 2026.",
+  "desc": "What each tool needs before the forecast works. HubSpot Professional: a Sales Hub Professional or Enterprise seat, $90 to $100 a seat a month by how you pay, the required onboarding at $1,500 paid once, and your pipelines set up or imported; then sequences and the forecast are on. Omniscient: a plan from $19 a month for the whole team, with no onboarding fee, Gmail or Outlook and your calendar connected, your HubSpot data imported read-only, and pipelines that keep their stages from HubSpot; then the forecast reads from your deals. Setup steps as of November 2026.",
   "type": "compare",
   "label": "Setup",
   "title": "Before the forecast works",
@@ -80,7 +80,7 @@
     "logo": "tryomniscient.com",
     "hero": true,
     "items": [
-     "A seat, $59 a month billed yearly",
+     "A plan, from $19 a month for the team",
      "No onboarding fee",
      "Gmail or Outlook and your calendar, connected",
      "Your HubSpot data, imported read-only",

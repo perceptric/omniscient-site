@@ -165,7 +165,7 @@ If the setup looks like more than your team can take on, these are worth compari
 Tool | Domain | What it is | Price | Best for
 Zoho CRM | zoho.com | A wide CRM in a large family of business apps | [From $14 a user a month, billed yearly](https://www.zoho.com/crm/zohocrm-pricing.html) | Teams with someone to run it
 Pipedrive | pipedrive.com | A pipeline board with a forecast | [See pricing](https://www.pipedrive.com/en/pricing) | Reps who want a simple tool
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams without an admin
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams without an admin
 Less Annoying CRM | lessannoyingcrm.com | Contacts, tasks and pipelines at one price | [$15 a user a month](https://www.lessannoyingcrm.com/pricing) | Very small teams
 ```
 
@@ -190,12 +190,12 @@ A Chrome extension saves people from LinkedIn and fills in their title, company 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -207,7 +207,7 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
-It costs more than Zoho, and there's no free plan. Nine people would pay $531 a month billed yearly, compared with $207 on Zoho Professional or $360 on Enterprise. It also doesn't handle purchase orders or enforce required steps the way Blueprint does.
+On price, it falls between two Zoho editions. Nine people would pay $249 a month on Growth with the AI agent for everyone, compared with $207 on Zoho Professional or $360 on Enterprise. Zoho's free edition also goes further than Omniscient's, which has 25 contacts. Growth connects up to 3 inboxes, which is a real limit for nine people. Omniscient also doesn't handle purchase orders or enforce required steps the way Blueprint does.
 
 For the wine importer, Zoho CRM is the better choice, because it needs a fixed credit check, purchase orders and regions. A nine-person software team with thirty demos a week would get more from Omniscient, since call notes and deal updates take up most of its admin time.
 
@@ -251,5 +251,5 @@ A: It has a lot of settings, so the setup takes more thought than in a simple CR
 ```
 
 ```cta
-Want a CRM that needs less setup? Connect your email and try Omniscient free for 14 days.
+Want a CRM that needs less setup? Start free in Omniscient with 25 contacts, then connect your email when you're ready.
 ```

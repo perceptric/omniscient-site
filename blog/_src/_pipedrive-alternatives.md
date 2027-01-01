@@ -50,12 +50,12 @@ If you've tried those and you're still here, fair enough. You might need more th
 
 I'd compare one specific thing: follow-up emails that go out without anybody remembering. It's a common reason to move up a plan, and it's rarely in the lowest price on the page.
 
-![Monthly cost for eight people with automatic follow-up emails: Clarify Starter $40, monday CRM Pro $280, Freshsales Pro $312, Omniscient Email $312, Nutshell Pro $336, Salesflare Pro $392, Streak Pro $392, Attio Pro $653, Close Growth $792 and HubSpot Professional $800](eight-people-2027.svg "Eight people on the first plan that sends follow-ups. Billed yearly, except HubSpot's monthly price")
+![Monthly cost for eight people with automatic follow-up emails: Omniscient Starter $19 for the whole team, Clarify Starter $40, monday CRM Pro $280, Freshsales Pro $312, Nutshell Pro $336, Salesflare Pro $392, Streak Pro $392, Attio Pro $653, Close Growth $792 and HubSpot Professional $800](eight-people-2027.svg "Eight people on the first plan that sends follow-ups. Billed yearly, except HubSpot's and Omniscient's monthly prices")
 
-Two small print notes. monday CRM sells seats in steps, so eight people buy ten. And we left Pipedrive and Zoho off the chart, because we couldn't confirm their US prices. Put your last Pipedrive invoice next to it.
+Three small print notes. Omniscient Starter sends from one inbox, and Growth, at $69, sends from three. monday CRM sells seats in steps, so eight people buy ten. And we left Pipedrive and Zoho off the chart, because we couldn't confirm their US prices. Put your last Pipedrive invoice next to it.
 
 ```tools
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | Boards that need new deals
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | Boards that need new deals
 Salesflare | salesflare.com | A B2B CRM that fills itself in | [$29 per user a month, billed yearly](https://salesflare.com/pricing) | Reps who won't type
 Clarify | clarify.ai | An AI CRM priced for the workspace | [$0, unlimited seats](https://www.clarify.ai/pricing) | Growing teams with lots of meetings
 Close | close.com | A CRM with the phone built in | [$35 per user a month, billed yearly](https://www.close.com/pricing) | Selling by phone
@@ -100,17 +100,17 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 #### Cons
 
-- Suggested updates, call notes and the forecast need Pro
-- Contacts beyond the 750 a seat on Email cost 4 cents each
+- Suggested updates and call notes need the AI add-on
+- Starter has 100 new contacts a month, and another 1,000 cost $30
 - No dialer and no newsletters
 
 #### Price and plans
 
-- **Email:** $39 per seat a month billed yearly, with 750 verified contacts
-- **Multichannel:** $79, with 1,000 contacts and LinkedIn steps
-- **Pro:** $139, with 1,500 contacts and call notes
-- **Enterprise:** custom price
-- 14 days of Pro free with 300 verified contacts, no card
+- **Starter:** $19 a month for the whole team, with 100 new contacts a month
+- **Growth:** $69, with 1,000 new contacts a month and LinkedIn steps
+- **AI add-on:** $20 for each person who uses it, with call notes and suggested updates
+- **Teammates:** unlimited on both plans
+- Free to start with 25 contacts, no card
 
 ### 2. Salesflare
 
@@ -439,5 +439,5 @@ A: Yes, but as separate files from your deals. A global admin finds them under T
 ```
 
 ```cta
-More cards in the first column. Try Omniscient free for 14 days.
+More cards in the first column. Start free in Omniscient with the CRM and 25 contacts.
 ```

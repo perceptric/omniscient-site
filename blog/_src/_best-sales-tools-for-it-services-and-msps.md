@@ -37,7 +37,7 @@ Prices are the first paid plan with yearly billing, unless the table says otherw
 
 ```tools
 Tool | Domain | The job | Starting price | Best for
-Omniscient | tryomniscient.com | Leads, outreach and deals | [$59 a seat a month](/pricing/) | Small MSPs that want new clients without three separate tools
+Omniscient | tryomniscient.com | Leads, outreach and deals | [From $19 a month for the whole team](/pricing/) | Small MSPs that want new clients without three separate tools
 ConnectSecure | connectsecure.com | Security assessment | [From $300 a month](https://connectsecure.com/pricing) | Opening the conversation with real findings
 Quoter | scalepad.com | Quoting | [$299 a month, any number of users](https://www.scalepad.com/quoter/pricing) | Teams where several people send quotes
 Zomentum | zomentum.com | Proposals and payment | [$199 a month for 3 users](https://www.zomentum.com/pricing) | Longer proposals with a contract inside
@@ -54,7 +54,7 @@ HubSpot | hubspot.com | CRM and marketing | [$0 for up to 2 users](https://www.h
 ### 1. Omniscient
 
 - **Best for:** Small MSPs and IT consultancies that want to find, contact and follow new companies from one place
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B sales teams, which means it has an AI agent inside that does part of the selling work. The agent is called Otto. For an IT services firm, it covers the front half of the sale: finding companies, writing to them, and remembering what was said.
 
@@ -64,11 +64,11 @@ Otto then drafts the emails and follow-ups, and they go out from your own mailbo
 
 ![A workflow in Omniscient that waits three days after a deal reaches Proposal, then alerts the owner if the buyer replied or sends a follow-up in the same thread](/assets/blog/product/workflow.webp "A follow-up that checks for a reply first")
 
-Here are Omniscient's main features, all on its one plan:
+Here are Omniscient's main features:
 
 - **Lead lists:** search more than 800 million professionals by role, company size, industry and place
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
-- **Hiring signals:** companies advertising for roles that relate to your service
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
+- **Hiring signals on Growth:** companies advertising for roles that relate to your service
 - **Email outreach:** unlimited emails, with follow-ups that stop when someone replies
 - **Pipeline and custom fields:** add your own, such as contract end date, user count or current provider
 - **Meeting notes:** written from Google Meet, Zoom and Teams transcripts
@@ -77,7 +77,7 @@ Here are Omniscient's main features, all on its one plan:
 
 - **Hiring news gives you an opening line:** You can write about a job ad the company has just posted.
 - **Renewal dates have a home:** A custom field for the current provider's contract end tells you when to write again.
-- **One bill for three jobs:** Contact data, outreach and the CRM come with the same seat.
+- **One bill for three jobs:** Contact data, outreach and the CRM come with the same plan.
 
 **Cons**
 
@@ -86,7 +86,7 @@ Here are Omniscient's main features, all on its one plan:
 - **No security scanning:** Assessments need a tool such as ConnectSecure.
 - **No phone dialer:** If most of your first conversations happen by phone, pair it with a dialer.
 
-Omniscient suits an MSP that has a good service and too few first meetings. If you get plenty of leads and lose time on quotes, start with a quoting tool. Two seats cost $118 a month.
+Omniscient suits an MSP that has a good service and too few first meetings. If you get plenty of leads and lose time on quotes, start with a quoting tool. Two people pay $109 a month on Growth, with the AI agent for both.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-tools-for-it-services-and-msps&start=crm
@@ -430,7 +430,7 @@ Add a phone call for the best 30. If replies are slow, change the first line bef
 
 **Weeks 6 to 8: send one clear quote.** Give two options at most, with the price per user and the first 30 days written out. If they're locked into an agreement, ask for the end date and set a reminder for 90 days before it.
 
-If one of the four signs for 25 users at $125, that's $3,125 a month. Two Omniscient seats, ConnectSecure's starting price and two QuoteWerks Balanced licenses come to $118 + $300 + $158, or $576 a month. These are planning numbers, so replace them with your own after the first round. The first list often does worse than the second, so don't be discouraged.
+If one of the four signs for 25 users at $125, that's $3,125 a month. Omniscient for two people, ConnectSecure's starting price and two QuoteWerks Balanced licenses come to $109 + $300 + $158, or $567 a month. These are planning numbers, so replace them with your own after the first round. The first list often does worse than the second, so don't be discouraged.
 
 ## Which tools should your IT services company choose?
 
@@ -458,9 +458,9 @@ A: Omniscient uses an AI agent to find companies, draft outreach and write meeti
 Q: Do IT services companies need a CRM if they have a PSA?
 A: Often, yes. A PSA is built around tickets, agreements and billing for current clients. A CRM keeps track of people who haven't bought yet, including when to contact them again. If your PSA has a sales pipeline that your team really uses, you may not need another tool.
 Q: How much should an MSP spend on sales tools?
-A: In the example above, two people pay $576 a month for leads, assessments and quotes. One 25-user client at $125 a user brings in $3,125 a month. You can start lower with Apollo's free plan, HubSpot's free plan and QuoteWerks Essential at $49.
+A: In the example above, two people pay $567 a month for leads, assessments and quotes. One 25-user client at $125 a user brings in $3,125 a month. You can start lower with Apollo's free plan, HubSpot's free plan and QuoteWerks Essential at $49.
 ```
 
 ```cta
-Find companies that need better IT, and follow up until they're ready. Try Omniscient free for 14 days.
+Find companies that need better IT, and follow up until they're ready. Start free in Omniscient with the CRM and 25 contacts.
 ```

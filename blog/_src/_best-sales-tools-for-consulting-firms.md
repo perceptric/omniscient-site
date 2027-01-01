@@ -43,7 +43,7 @@ Prices are for the first paid plan with yearly billing, unless noted. They come 
 
 ```tools
 Tool | Domain | The job | Starting price | Best for
-Omniscient | tryomniscient.com | Finding clients, outreach and deals | [$59 a seat a month](/pricing/) | Firms that depend on referrals and want a second source
+Omniscient | tryomniscient.com | Finding clients, outreach and deals | [From $19 a month for the whole team](/pricing/) | Firms that depend on referrals and want a second source
 folk | folk.app | Keeping up with your network | [$24 a user a month](https://www.folk.app/pricing) | Partners with hundreds of contacts
 LinkedIn Sales Navigator | sales.linkedin.com | Finding people | [$89.99 a month](https://business.linkedin.com/sell/sales-navigator/compare-plans) | Selling to large companies
 Crunchbase | crunchbase.com | Company research | [$99 a month, billed monthly](https://www.crunchbase.com/buy/select-product) | Firms that work with funded companies
@@ -62,7 +62,7 @@ Loopio | loopio.com | RFP answers | [Custom, through sales](https://loopio.com/p
 ### 1. Omniscient
 
 - **Best for:** Firms that want new clients from outside their own network
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM, which means it's a customer database with an AI agent that does part of the business development for you. The agent is called Otto, and you give it work in ordinary sentences.
 
@@ -72,10 +72,10 @@ Otto drafts the emails, you edit them so they sound like you, and they go out fr
 
 ![A prep brief in Omniscient with the reason for the meeting, notes on two attendees, open items and three questions to ask](/assets/blog/product/meeting-prep.webp "What to read in the five minutes before a client call")
 
-Here are Omniscient's main features, all on its one plan:
+Here are Omniscient's main features:
 
 - **Lead lists:** more than 800 million professionals, searched in plain words
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Email and LinkedIn steps:** in one sequence, with LinkedIn done for you or by hand
 - **Meeting notes:** written from Google Meet, Zoom and Teams transcripts
 - **Pipeline and custom fields:** such as practice area, day rate or contract end
@@ -83,16 +83,16 @@ Here are Omniscient's main features, all on its one plan:
 
 **Pros**
 
-- **It keeps going when you're busy:** Two AI agents per seat go on looking for people who fit while you're with a client.
+- **It keeps going when you're busy:** With the AI add-on, two agents go on looking for people who fit while you're with a client.
 - **Everyone sees the relationship:** A partner can read what a colleague discussed last spring before calling the same company.
-- **One price for the lot:** Contact data, outreach and the CRM are included.
+- **Partners don't add to the plan price:** Starter is $19 and Growth is $69 a month for the whole firm, including people who log in twice a month.
 
 **Cons**
 
 - **No proposals or e-signatures:** You'd use Qwilr from this list for that.
 - **No project or time tracking:** Once the work is won, delivery needs its own tool.
 - **No newsletters:** beehiiv is the better place to publish.
-- **$59 is a lot for a contact list:** If referrals keep you fully booked, folk is cheaper.
+- **The AI is charged per person:** Otto is $20 a month for each user. If referrals keep you fully booked, folk is a simpler way to stay in touch.
 
 Omniscient fits a firm that can handle more clients and doesn't know where to find them. LinkedIn [doesn't permit unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), and your profile is part of your reputation, so sending those messages by hand is the safer choice.
 
@@ -496,14 +496,14 @@ Here's an example for someone who works alone and wants new clients, good notes 
 
 | Tool | Per month |
 |---|---|
-| Omniscient | $59 |
+| Omniscient Growth with the AI agent | $89 |
 | Claude Pro, billed yearly | $17 |
 | Granola Business | $14 |
 | Qwilr Starter | $35 |
 | Calendly Free | $0 |
-| **Total** | **$125** |
+| **Total** | **$155** |
 
-That's $1,500 a year. At $2,000 a day, it costs less than one billed day. You can begin with less: Claude, Granola and Calendly all have free plans, and Omniscient's trial lasts 14 days.
+That's $1,860 a year. At $2,000 a day, it costs less than one billed day. You can begin with less: Claude, Granola and Calendly all have free plans, and Omniscient is free to start.
 
 ## Which sales tools should your consulting firm choose?
 
@@ -537,5 +537,5 @@ A: Half a day a week, every week, is a realistic goal for many people. Keeping i
 ```
 
 ```cta
-Find clients who need what your firm knows, and follow up even in a busy month. Try Omniscient free for 14 days.
+Find clients who need what your firm knows, and follow up even in a busy month. Start free in Omniscient with the CRM and 25 contacts.
 ```

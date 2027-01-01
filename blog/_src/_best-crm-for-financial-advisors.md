@@ -62,7 +62,7 @@ Here are the best CRMs for financial advisors, both specialist and general:
 ```tools
 Tool | Domain | Households | Good at | Price for 5 people
 Salesforce | salesforce.com | With setup | Large, regulated firms | [$125/month on Starter](https://www.salesforce.com/sales/pricing/)
-Omniscient | tryomniscient.com | You add a field | Client memory and briefs | [$295/month](/pricing/)
+Omniscient | tryomniscient.com | You add a field | Client memory and briefs | [$169/month on Growth with AI](/pricing/)
 Wealthbox | wealthbox.com | Built in | Advisor workflows | [$325/month on Basic](https://www.wealthbox.com/pricing/)
 Redtail | redtailtechnology.com | Check in the trial | Record keeping | [$195/month on Launch](https://redtailtechnology.com/pricing)
 HubSpot | hubspot.com | You add a field | Talks, letters, sign-ups | [$100/month](https://www.hubspot.com/products/sales)
@@ -118,7 +118,7 @@ Salesforce is a strong option for a large firm with a compliance team and an IT 
 ### 2. Omniscient
 
 - **Best for:** Advisors whose business depends on personal relationships
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that reads your email and calendar and files each conversation under the right client. It also writes the notes from your Zoom, Google Meet and Teams calls, and keeps key points in the client's own words.
 
@@ -137,12 +137,12 @@ It has no ready-made custodian connection, and it isn't an archive for regulator
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -158,15 +158,15 @@ Here are Omniscient's main features:
 - **Automatic client history:** Email and meetings are recorded without manual entry.
 - **Review preparation:** You get a brief before every meeting, which saves reading through old messages.
 - **Clear data policy:** Your emails and calls are never used to train AI models.
-- **Helps you find new clients:** Lead lists and email outreach come with every seat.
+- **Helps you find new clients:** Lead lists and email outreach are on both plans.
 
 **Cons**
 
 - **No built-in households:** You have to add the field and link family members yourself.
 - **No SOC 2 report listed:** Its security page doesn't mention one, so ask if your compliance team requires it.
-- **Higher price than most:** Five people pay $295 a month. Of the prices in the table above, that's the same as Copper, and only Wealthbox, Dynamics 365 and Maximizer are higher.
+- **Costs more than a simple client list:** Five people pay $169 a month on Growth with the AI agent for everyone. HubSpot, Zoho CRM, Less Annoying CRM and Capsule are all $100 or less in the table above.
 
-Omniscient suits advisors who win and keep clients by knowing them well. If only three advisors use it, it comes to $177 a month. If you need portfolio data next to the client, a specialist CRM such as Wealthbox is the better choice.
+Omniscient suits advisors who win and keep clients by knowing them well. For three advisors, it comes to $129 a month. If you need portfolio data next to the client, a specialist CRM such as Wealthbox is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-financial-advisors&start=crm
@@ -609,5 +609,5 @@ A: One proper review a year is a common starting point. A short, personal messag
 ```
 
 ```cta
-Go into every client review with the full history in front of you. Try Omniscient free for 14 days.
+Go into every client review with the full history in front of you. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -64,7 +64,7 @@ This table shows how each CRM handles renewals and what four people would pay on
 Tool | Domain | Renewals | Best for | Price for 4 people
 AgencyBloc | agencybloc.com | Part of the system | Health and life | [From $109/month](https://www.agencybloc.com/pricing/)
 AgencyZoom | agencyzoom.com | Automatic, from Growth | Home and auto | [$159.20/month](https://www.agencyzoom.com/pricing)
-Omniscient | tryomniscient.com | Your own date fields | Insuring businesses | [$236/month](/pricing/)
+Omniscient | tryomniscient.com | Your own date fields | Insuring businesses | [$149/month](/pricing/)
 HubSpot | hubspot.com | Automatic series, on Professional | Automation | [$80/month](https://www.hubspot.com/products/sales)
 Momentum AMP | momentumamp.com | Part of the system | A new AMS | [$276/month](https://momentumamp.com/pricing)
 Better Agency | betteragency.io | Campaigns already written | Ready-made messages | [$277/month](https://www.betteragency.io/pricing)
@@ -151,7 +151,7 @@ AgencyZoom is a strong choice for a home and auto agency that likes its AMS and 
 ### 3. Omniscient
 
 - **Best for:** Agents who insure businesses
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for selling to companies, which makes it relevant to agents who offer commercial cover or group benefits. You describe the clients you want, such as "owners of trucking companies in Tennessee with 10 to 50 people", and get [a list](/product/find-leads/) with verified work emails.
 
@@ -168,12 +168,12 @@ The Chrome extension helps when you find a business owner on LinkedIn. It saves 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -195,10 +195,10 @@ Here are Omniscient's main features:
 
 - **Not suited to personal lines:** It finds people at companies, so it won't help you reach homeowners, drivers or families.
 - **No insurance records:** Carriers, policies and commissions aren't built in, so you'd still need an AMS.
-- **A higher price than the simple tools:** It's $59 a seat, compared with $15 for Less Annoying CRM, and there's no cheaper plan if you only need reminders.
+- **More than a simple tool costs:** Four people pay $149 a month on Growth with the AI agent for everyone, compared with $60 for Less Annoying CRM, which is enough if you only need reminders.
 - **No phone dialer:** Freshsales is a better choice if you mostly call leads.
 
-Omniscient makes sense if you want to insure more businesses. Four people pay $236 a month, and if only two agents need it, that's $118. For homes, cars and families, choose one of the other tools here.
+Omniscient makes sense if you want to insure more businesses. If only two of the four agents use the AI, the whole office pays $109 a month. For homes, cars and families, choose one of the other tools here.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-insurance&start=crm
@@ -590,9 +590,9 @@ Salesforce is right for a large brokerage, for example one with a hundred people
 
 Here's what an office of four would pay each month with five of these tools:
 
-![Monthly price for an office of four: Freshsales $36, Less Annoying CRM $60, HubSpot $80, Omniscient $236, Salesforce Pro Suite $400](/assets/blog/best-crm-for-insurance/office-of-four.svg)
+![Monthly price for an office of four: Freshsales $36, Less Annoying CRM $60, HubSpot $80, Omniscient $149, Salesforce Pro Suite $400](/assets/blog/best-crm-for-insurance/office-of-four.svg)
 
-Freshsales and HubSpot are shown on their lowest paid plan. Omniscient and Less Annoying CRM each have a single plan. Zoho CRM isn't in the chart, and Standard would be $56.
+Freshsales and HubSpot are shown on their lowest paid plan. Omniscient is on Growth with the AI agent for all four people, and Less Annoying CRM has a single plan. Zoho CRM isn't in the chart, and Standard would be $56.
 
 To judge whether that's worthwhile, compare it with what a client brings in. Say a family is worth $300 a year in commission and stays for ten years. A CRM at $60 a month costs $720 a year, so keeping three families who would've left brings in $900 and covers it in the first year.
 
@@ -643,5 +643,5 @@ A: Only if the vendor supports it and signs the right agreement with you. Less A
 ```
 
 ```cta
-Find local businesses to insure and the person who decides. Try Omniscient free for 14 days.
+Find local businesses to insure and the person who decides. Start free in Omniscient with the CRM and 25 contacts.
 ```

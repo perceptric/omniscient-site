@@ -48,7 +48,7 @@ Here are the best CRMs for personal trainers:
 Tool | Domain | What it does | One trainer a month | Best for
 ABC Trainerize | trainerize.com | Programs, meals, chat | [$79](https://www.trainerize.com/pricing/) | Coaching between sessions
 Kommo | kommo.com | Instagram and WhatsApp messages | [$25](https://www.kommo.com/pricing/) | Clients from Instagram
-Omniscient | tryomniscient.com | Finds companies | [$59](/pricing/) | Training company teams
+Omniscient | tryomniscient.com | Finds companies | [$89, or $19 without AI and LinkedIn](/pricing/) | Training company teams
 My PT Hub | mypthub.net | Coaching, bookings, payments | [$59](https://www.mypthub.net/pricing/) | Unlimited clients
 Everfit | everfit.io | Workouts, habits, forums | [$75](https://everfit.io/pricing/) | Your first five clients
 PT Distinction | ptdistinction.com | Programs in your own app | [$59.90](https://www.ptdistinction.com/pricing) | A branded app
@@ -60,9 +60,9 @@ Mindbody | mindbodyonline.com | Classes and payments | [From $79](https://www.mi
 HighLevel | gohighlevel.com | Ads, texts, and pages | [$97](https://www.gohighlevel.com/pricing) | Running ads
 ```
 
-![Monthly price for one trainer with 25 clients: HubSpot $0, Less Annoying CRM $15, Acuity $20, Kommo $25, Omniscient $59, My PT Hub $59, PT Distinction $59.90, Everfit $75, Trainerize $79, Mindbody from $79, HighLevel $97, TrueCoach $164.98](/assets/blog/best-crm-for-personal-trainers/one-trainer.svg)
+![Monthly price for one trainer with 25 clients: HubSpot $0, Less Annoying CRM $15, Acuity $20, Kommo $25, My PT Hub $59, PT Distinction $59.90, Everfit $75, Trainerize $79, Mindbody from $79, Omniscient $89, HighLevel $97, TrueCoach $164.98](/assets/blog/best-crm-for-personal-trainers/one-trainer.svg)
 
-These are the prices with 25 clients. Trainerize, Everfit, PT Distinction and TrueCoach charge by the number of clients, so check the next size up if your list is growing. Omniscient's price is with yearly billing, and the coaching apps are shown with monthly billing.
+These are the prices with 25 clients. Trainerize, Everfit, PT Distinction and TrueCoach charge by the number of clients, so check the next size up if your list is growing. Omniscient is shown on Growth with the AI agent. Its price and the coaching apps' prices are for monthly billing.
 
 ### 1. ABC Trainerize
 
@@ -144,7 +144,7 @@ Kommo is a good fit if Instagram brings in most of your new clients and you're s
 ### 3. Omniscient
 
 - **Best for:** Training whole companies
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for businesses that sell to other businesses. For a trainer, that means corporate wellness: weekly classes, workshops or mobility sessions for a company's staff. One contract with an office of 90 people can fill the same slot every week.
 
@@ -163,12 +163,12 @@ If nobody answers, a follow-up goes out by itself.
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -184,7 +184,7 @@ Here are Omniscient's main features:
 
 - **Finds companies and contacts:** You get the name and work email of the person who looks after staff, so you don't have to search for it.
 - **Follow-ups run by themselves:** They stop when someone replies, which helps when you're in sessions all day.
-- **Lists and emails in one price:** Lead finding and outreach are both part of the $59 seat, so there's no separate database to buy.
+- **Lists and emails in one price:** Lead finding and outreach come with both plans, so there's no separate database to buy.
 - **Answers about any company:** You can [ask who hasn't answered yet](/product/ask-ai/).
 
 **Cons**
@@ -192,9 +192,9 @@ Here are Omniscient's main features:
 - **Not for private clients:** It finds people at companies through their work email, so it won't help you reach individuals.
 - **No gym tools:** There are no workouts, session bookings or client payments.
 - **No Instagram inbox:** Social inquiries would still need Kommo or your phone.
-- **No cheaper plan for light use:** You pay $59 a month even if you only write to a few companies, compared with $15 for Less Annoying CRM.
+- **Otto costs extra:** The AI agent's drafts and answers add $20 a month to the plan. If you only need a client list, Less Annoying CRM is $15 in total.
 
-Omniscient is worth trying if you want corporate clients and don't have contacts at local companies yet. One trainer pays $59 a month with yearly billing, and the 500 verified contacts that come with it each month are plenty for this kind of work. If you only train private clients, the other tools here are better choices.
+Omniscient is worth trying if you want corporate clients and don't have contacts at local companies yet. One trainer pays $89 a month on Growth with the AI agent. If you're happy to write the emails yourself, Starter is $19 and its 100 new contacts a month are enough to reach a good number of local offices. If you only train private clients, the other tools here are better choices.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-personal-trainers&start=crm
@@ -587,5 +587,5 @@ A: Make a list of offices within 15 minutes of you, find out who looks after the
 ```
 
 ```cta
-Find companies near you that could use a trainer, and the right person to email. Your trial includes 300 contacts free.
+Find companies near you that could use a trainer, and the right person to email. You can start free with 25 contacts.
 ```

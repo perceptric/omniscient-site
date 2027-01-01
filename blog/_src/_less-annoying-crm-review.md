@@ -162,7 +162,7 @@ If one of those cons is a problem for you, these CRMs cover the gap:
 Tool | Domain | What it is | Price | Best for
 Less Annoying CRM | lessannoyingcrm.com | Contacts, tasks and pipelines for small businesses, at one price | [$15 a user a month](https://www.lessannoyingcrm.com/pricing) | Leaving a spreadsheet
 Close | close.com | A sales CRM with calling on every plan | [From $35 a user a month for teams, billed yearly](https://www.close.com/pricing) | Selling by phone
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals | [$59 per seat a month, billed yearly](/pricing/) | Finding customers and selling in meetings
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals | [From $19 a month for the whole team](/pricing/) | Finding customers and selling in meetings
 HubSpot | hubspot.com | Sales and marketing on one database | [From $20 a seat a month](https://www.hubspot.com/pricing/sales) | Newsletters and sales together
 Pipedrive | pipedrive.com | Drag-and-drop pipelines with a forecast view | [See pricing](https://www.pipedrive.com/en/pricing) | A small team with a sales manager
 ```
@@ -182,12 +182,12 @@ It also has a Chrome extension that saves people from LinkedIn and looks up thei
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -199,9 +199,9 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
-It costs about four times as much, at [$59 a seat a month](/pricing/) billed yearly, with call notes and every other feature included. For three people that's $177 a month, compared with $45 for Less Annoying CRM. There's no cheaper plan if you only need contacts and reminders, and it has no phone dialer.
+Three people pay $129 a month on [Growth](/pricing/) with the AI agent for everyone, which writes the call notes and suggests the deal changes. Less Annoying CRM costs them $45. If you only need contacts, email history and a deal board, Omniscient's Starter plan is $19 a month for the whole team. It has no phone dialer.
 
-For the cleaning company above, Less Annoying CRM is the better choice. The higher price makes more sense for a B2B team that needs new leads each week or spends its days on video calls.
+For the cleaning company above, Less Annoying CRM is the better choice, because it's simpler to learn and you can call for help. Omniscient makes more sense for a B2B team that needs new leads each week or spends its days on video calls.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=less-annoying-crm-review&start=crm
@@ -250,5 +250,5 @@ A: Not from the CRM itself. It connects to Mailchimp and Tarvent, or you can exp
 ```
 
 ```cta
-Find new customers and keep every call written up. Try Omniscient free for 14 days.
+Find new customers and keep every call written up. Start free in Omniscient with the CRM and 25 contacts.
 ```

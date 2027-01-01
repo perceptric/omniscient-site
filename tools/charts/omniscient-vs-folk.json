@@ -1,11 +1,11 @@
 [
  {
   "file": "pricing.svg",
-  "svgTitle": "folk and Omniscient prices a month, billed yearly",
-  "desc": "Prices a month, billed yearly. folk, per user: Standard $24; Premium $48; Enterprise from $80, on yearly billing only; every workspace starts with a 14-day free trial. Omniscient, per seat: one plan at $59 with every feature, or $71 billed monthly. From folk.app/pricing and tryomniscient.com, December 2026.",
+  "svgTitle": "folk and Omniscient prices a month",
+  "desc": "Prices a month. folk, per user and billed yearly: Standard $24; Premium $48; Enterprise from $80; every workspace starts with a 14-day free trial. Omniscient, for the whole team and billed monthly: Starter $19, Growth $69, and the AI agent at $20 for each person who uses it. From folk.app/pricing and tryomniscient.com, December 2026 and January 2027.",
   "type": "plans",
   "label": "Pricing",
-  "title": "A month, billed yearly",
+  "title": "What each plan costs a month",
   "head": [
    "Plan",
    "Price",
@@ -13,43 +13,57 @@
   ],
   "rows": [
    {
-    "name": "Standard",
+    "name": "folk Standard",
     "logo": "folk.app",
     "price": "$24",
     "unit": "/ user",
     "note": "Campaigns, enrichment, AI assistants, WhatsApp and call recording"
    },
    {
-    "name": "Premium",
+    "name": "folk Premium",
     "logo": "folk.app",
     "price": "$48",
     "unit": "/ user",
     "note": "Adds deals and custom objects, sequences, dashboards and the API"
    },
    {
-    "name": "Enterprise",
+    "name": "folk Enterprise",
     "logo": "folk.app",
     "price": "From $80",
     "unit": "/ user",
     "note": "Yearly billing only"
    },
    {
-    "name": "Omniscient",
     "logo": "tryomniscient.com",
-    "price": "$59",
-    "unit": "/ seat",
-    "note": "Every feature, 500 verified contacts and 1,000 AI credits a month"
+    "name": "Omniscient Starter",
+    "price": "$19",
+    "unit": "/ team",
+    "note": "The CRM, emails from 1 inbox and 100 new contacts a month"
+   },
+   {
+    "logo": "tryomniscient.com",
+    "name": "Omniscient Growth",
+    "price": "$69",
+    "unit": "/ team",
+    "note": "Adds LinkedIn, 3 inboxes and 1,000 new contacts a month"
+   },
+   {
+    "logo": "tryomniscient.com",
+    "name": "AI agent add-on",
+    "price": "$20",
+    "unit": "/ AI user",
+    "note": "Otto, with 1,000 AI credits a month"
    }
   ],
-  "foot": "Both start with a 14-day free trial and no credit card."
+  "foot": "folk is billed yearly and Omniscient monthly. Both have a 14-day free trial."
  },
  {
   "file": "team-cost.svg",
-  "svgTitle": "What a team of 5 pays a month, billed yearly",
-  "desc": "A team of 5 a month on yearly billing: folk Standard $120 and folk Premium $240; Omniscient $295. From folk.app/pricing and tryomniscient.com, December 2026.",
+  "svgTitle": "What a team of 5 pays a month",
+  "desc": "A team of 5 a month: folk Standard $120 and folk Premium $240; Omniscient $169 on Growth with the AI agent for everyone, billed monthly. From folk.app/pricing and tryomniscient.com, December 2026 and January 2027.",
   "type": "bars",
   "label": "Team of 5",
-  "title": "Monthly bill, billed yearly",
+  "title": "Monthly bill for a team of 5",
   "rows": [
    {
     "label": "folk Standard",
@@ -59,19 +73,20 @@
     "group": 1
    },
    {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 169,
+    "display": "$169",
+    "group": 2
+   },
+   {
     "label": "folk Premium",
     "logo": "folk.app",
     "value": 240,
     "display": "$240",
     "group": 1
-   },
-   {
-    "label": "Omniscient",
-    "logo": "tryomniscient.com",
-    "value": 295,
-    "display": "$295",
-    "group": 2
    }
-  ]
+  ],
+  "foot": "folk is billed yearly. Omniscient is Growth with the AI agent for everyone, billed monthly."
  }
 ]

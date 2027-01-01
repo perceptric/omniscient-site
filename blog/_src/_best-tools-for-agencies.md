@@ -36,7 +36,7 @@ spark | Repeated writing and admin | Claude, ChatGPT, Zapier | [= Routine work]
 ### 1. Omniscient
 
 - **Best for:** Agencies that need a steady flow of new business clients
-- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with every feature and 500 verified contacts a month
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. For agencies, it helps with a common cycle. When projects are busy, nobody has time to look for clients, and when a big project ends, there's a gap. Omniscient keeps the search going while the team is working.
 
@@ -51,12 +51,12 @@ If you come across a good prospect yourself, the Chrome extension helps you find
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -72,20 +72,20 @@ Here are Omniscient's main features:
 
 - **Finds clients during busy months:** [Prospecting](/product/prospecting/) continues in the background, so your pipeline doesn't depend on spare time.
 - **Keeps every conversation:** [Past emails and meetings](/product/omniscience/) stay with the client, which helps when someone returns months later.
-- **Contacts are included:** Each seat has 500 verified contacts a month, and the team shares them.
+- **Contacts are included:** The whole team shares 1,000 new ones a month on Growth, or 100 on Starter.
 
 **Cons**
 
 - **No project management:** You'll need another tool to plan and deliver the work.
-- **No free plan:** You can try every feature for 14 days with 300 verified contacts and no card, then you'll need a paid seat.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 - **For business clients:** If your clients are consumers, the lead lists won't help.
-- **A higher price than Apollo Basic:** A seat costs $59, compared with $49, and there's no cheaper plan if you only want a list of prospects.
+- **Costs more than Apollo Basic for one person:** Growth with the AI agent is $89 a month, compared with $49. From three people on, Omniscient is the cheaper of the two.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-tools-for-agencies&start=crm
 ```
 
-Choose Omniscient if winning clients is what holds your agency back. Two people pay $118 a month, with 1,000 contacts between them, LinkedIn steps and call notes included. If most of your work comes from referrals and you only need to organize it, Copper is simpler.
+Choose Omniscient if winning clients is what holds your agency back. Two people pay $109 a month on Growth with the AI agent, which covers 1,000 new contacts between them, LinkedIn steps and call notes. If most of your work comes from referrals and you only need to organize it, Copper is simpler.
 
 ### 2. Apollo
 
@@ -516,7 +516,7 @@ Zapier is worth adding once your main tools are settled. Client setup needs seve
 
 ```tools
 Tool | Domain | Main job | Starts at | Best for
-Omniscient | tryomniscient.com | Finding clients | $59 | A steady pipeline
+Omniscient | tryomniscient.com | Finding clients | [From $19 a month for the whole team](/pricing/) | A steady pipeline
 Apollo | apollo.io | Prospect lists | $0 | Wide markets
 Calendly | calendly.com | Booking calls | $0 | First meetings
 Copper | copper.com | Client contacts | $23 | Google Workspace agencies
@@ -540,15 +540,15 @@ Say your agency has eight people: two who sell and six who deliver the work. The
 kind: table
 # An example setup for eight people
 Tool | Who uses it | A month
-Omniscient | Two people who sell | $118
+Omniscient | Two people who sell | $109
 Slack Pro | All eight | $58
 Notion Plus | All eight | $80
 Calendly | One person, on Free | $0
 Claude Pro | Three people who write | $60
-Total | | [= $316]
+Total | | [= $307]
 ```
 
-That's about $40 per person a month. Omniscient, Slack and Notion are priced with yearly billing, and Claude is billed monthly.
+That's about $38 per person a month. Omniscient is on Growth with the AI agent for both sellers, billed monthly like Claude. Slack and Notion are priced with yearly billing.
 
 Projects can live in Notion at first. When deadlines start to clash, add a dedicated board such as monday or Teamwork.com, and you'll know exactly what you need from it.
 
@@ -584,12 +584,12 @@ Q: What is the best CRM for an agency?
 A: Omniscient is a good choice if you need new business clients. Copper suits agencies that want their contacts inside Gmail, and HighLevel is better if you want to resell software to your own clients.
 
 Q: How much should an agency spend on software?
-A: The example setup for eight people comes to about $316 a month, or roughly $40 each. If you pay far more, look for tools that do the same job.
+A: The example setup for eight people comes to about $307 a month, or roughly $38 each. If you pay far more, look for tools that do the same job.
 
 Q: Do agencies need separate tools for sales and projects?
 A: Often, yes. Sales tools keep track of people and conversations, and project tools keep track of tasks and dates. monday CRM covers both if you'd rather have one place.
 ```
 
 ```cta
-Keep new clients coming while your team delivers. Try Omniscient free for 14 days.
+Keep new clients coming while your team delivers. Start free in Omniscient with the CRM and 25 contacts.
 ```

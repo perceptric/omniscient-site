@@ -164,7 +164,7 @@ col: Consider another tool if
 Name | Domain | What it is | Starting price | Best for
 Streak | streak.com | A CRM inside Gmail | [$49 per user a month, billed yearly](https://www.streak.com/pricing) | Gmail teams whose deals happen by email
 Copper | copper.com | A CRM for Google Workspace with a Gmail sidebar | [$23 per seat a month, billed yearly](https://www.copper.com/pricing) | Google teams that want the CRM in its own window too
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that also need to find buyers
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that also need to find buyers
 Salesflare | salesflare.com | A sales CRM that fills itself in from your inbox | [$29 per user a month, billed yearly](https://salesflare.com/pricing) | Small teams with both Gmail and Outlook
 ```
 
@@ -178,11 +178,11 @@ Salesflare works in both Gmail and Outlook, and it fills in contact details auto
 
 ### Omniscient
 
-[Omniscient](/) [syncs with Gmail and Outlook](/product/email-sync/), finds leads with work emails, and sends the outreach from your own mailbox. It also writes up your calls and suggests changes to the deal. There's one plan, at $59 a seat billed yearly, with 500 verified contacts a month for each seat.
+[Omniscient](/) [syncs with Gmail and Outlook](/product/email-sync/), finds leads with work emails, and sends the outreach from your own mailbox. It also writes up your calls and suggests changes to the deal. Call notes and deal updates are part of an AI add-on, at $20 a month for each person who uses it.
 
 ![A deal in Omniscient with a short brief, the next meeting and the activity below](/assets/blog/product/deal-brief.webp "A deal in Omniscient, in its own app rather than in the inbox")
 
-It's a separate app, and that's the main trade-off. A Chrome extension shows a contact's record beside Gmail, but you manage the pipeline in Omniscient itself. If your team has given up on a CRM before because it meant opening another window, Streak is the safer choice. On price, a seat costs $10 more than Streak Pro and $10 less than Pro+.
+It's a separate app, and that's the main trade-off. A Chrome extension shows a contact's record beside Gmail, but you manage the pipeline in Omniscient itself. If your team has given up on a CRM before because it meant opening another window, Streak is the safer choice. On price, Streak Pro costs less for one or two people. From three people, Omniscient is the cheaper one, at $129 a month on Growth with the AI agent for everyone, compared with $147 for three seats of Streak Pro.
 
 ## How to test Streak
 
@@ -216,5 +216,5 @@ A: Yes. It can summarize a deal, answer questions with sources, fill in fields a
 ```
 
 ```cta
-Find new buyers and keep every email with the right deal. Try Omniscient free for 14 days.
+Find new buyers and keep every email with the right deal. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -43,7 +43,7 @@ This list leaves out tools whose main purpose is sending automated messages. A f
 ### 1. Omniscient
 
 - **Best for:** B2B teams whose members often contact the same people
-- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with one plan for everyone. The extension is included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for the whole sale, from finding leads to closing the deal. Its extension opens in a side panel. Before you save someone, it shows whether a colleague has already been in touch, for example by email in March, along with any open deal.
 
@@ -60,12 +60,12 @@ For LinkedIn messages, there are two options. You can keep them in a list and se
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -84,23 +84,23 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Pros**
 
 - **Shows existing relationships:** [The panel tells you](/product/chrome-extension/) who on your team knows the person and what was said.
-- **Work emails included:** Every seat comes with 500 verified contacts a month.
+- **Work emails come with the plan:** Starter has 100 new contacts a month and Growth has 1,000, each with a verified work email.
 - **The record keeps growing:** [Email sync](/product/email-sync/) adds later conversations, so the context is there months later.
 
 **Cons**
 
-- **The highest starting price here:** At $59 a seat, it costs more than four times as much as Nutshell, and there's no cheaper plan.
-- **One LinkedIn account per seat:** If you want to send from more, each extra account is $25 a month.
+- **Briefs and call notes cost extra:** They're part of the AI add-on, at $20 a month for each person who uses it.
+- **Sending on LinkedIn needs Growth:** That plan is $69 a month with one LinkedIn sender. Each extra sender is $50.
 - **Needs the full CRM:** The extension isn't available as a separate tool.
-- **No free plan:** The trial lasts 14 days.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-**Pricing (per seat, billed yearly):**
+**Pricing (for the whole team, billed monthly):**
 
-- One plan: $59/month, or $71 billed monthly
-- 500 verified contacts and 1,000 AI credits a month with each seat
-- 14-day trial of every feature, with 300 verified contacts and no card
+- Starter: $19/month, with 100 new contacts a month
+- Growth: $69/month, with 1,000 new contacts a month and LinkedIn automation
+- AI add-on: $20/month for each person who uses it, on either plan
 
-Omniscient fits a B2B team that wants lead finding, outreach and a CRM together. If all you need is a place to save profiles, Nutshell or folk costs less than half as much.
+Omniscient fits a B2B team that wants lead finding, outreach and a CRM together. If you work alone and only need a place to save profiles, Dex or Nutshell costs less.
 
 ### 2. folk (folkX)
 
@@ -604,7 +604,7 @@ Nutshell is a good value first CRM. If you save lots of new people, you'll reach
 
 ```tools
 Tool | Domain | How it works | Starts at | Best for
-Omniscient | tryomniscient.com | When you click | $59 | Teams that share contacts
+Omniscient | tryomniscient.com | When you click | [From $19 a month for the whole team](/pricing/) | Teams that share contacts
 folk (folkX) | folk.app | When you click | $24 | Groups of contacts
 Hublead | hublead.io | When you click | $32 | Logging LinkedIn messages
 Surfe | surfe.com | When you click | $39, or free | Emails and mobile numbers
@@ -620,9 +620,9 @@ Close | close.com | When you click, via a partner | $9 for one, $35 for teams | 
 Nutshell | nutshell.com | When you click | $13 | Small budgets
 ```
 
-With the eight CRMs, you're paying mainly for the system behind the extension. This chart compares only those eight, because an add-on's price comes on top of the CRM you already pay for. Close is shown at its team price, because its $9 plan covers one person only:
+With the eight CRMs, you're paying mainly for the system behind the extension. This chart compares only those eight, because an add-on's price comes on top of the CRM you already pay for. Omniscient's $19 is for the whole team, and the others charge for each person. Close is shown at its team price, because its $9 plan covers one person only:
 
-![Starting price per person: Dex $12, Nutshell $13, Copper $23, folk $24, Salesflare $29, Nimble $29.90, Close $35, Omniscient $59](/assets/blog/best-linkedin-chrome-extensions/start.svg)
+![Starting price a month: Dex $12, Nutshell $13, Omniscient $19 for the whole team, Copper $23, folk $24, Salesflare $29, Nimble $29.90, Close $35. All but Omniscient are per person](/assets/blog/best-linkedin-chrome-extensions/start.svg)
 
 ## What to note when you save someone
 
@@ -682,5 +682,5 @@ A: Yes, you can download your own connections from LinkedIn's settings. The file
 ```
 
 ```cta
-See who on your team already knows someone before you write. Try Omniscient free for 14 days.
+See who on your team already knows someone before you write. Start free in Omniscient with the CRM and 25 contacts.
 ```

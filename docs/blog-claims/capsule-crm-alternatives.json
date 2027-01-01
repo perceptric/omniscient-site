@@ -16,9 +16,9 @@
     },
     {
       "id": "five",
-      "claim": "Five people: Nutshell $65, LACRM $75, monday Standard $85, Salesflare $145, Nimble $149.50, Capsule Growth $180, Omniscient $295",
+      "claim": "Five people: Omniscient Starter $19, Nutshell $65, LACRM $75, monday Standard $85, Salesflare $145, Nimble $149.50, Capsule Growth $180; Omniscient Growth with the AI agent for five is $169",
       "status": "math",
-      "evidence": "5x13, 5x15, 5x17, 5x29, 5x29.90, 5x36, 5x59; $295 - $180 = $115"
+      "evidence": "flat; 5x13, 5x15, 5x17, 5x29, 5x29.90, 5x36; 69 + 5x20"
     },
     {
       "id": "onboard",
@@ -28,9 +28,9 @@
     },
     {
       "id": "omni",
-      "claim": "One plan at $59 a seat a month billed yearly with 500 verified contacts, LinkedIn, meeting briefs and call notes; past emails up to a year; no project boards or newsletters; 14-day trial",
+      "claim": "Meeting briefs and call notes with the AI add-on; past emails up to a year; email sync on both plans; no project boards or newsletters",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and /product/email-sync/ (pricing read December 31, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/ and /product/email-sync/"
     },
     {
       "id": "nutshell",
@@ -106,9 +106,9 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list: everything in the list is in the one plan, including call notes, briefs, Ask Otto, deal updates, forecast, deal reviews, website visitors, MCP and API, with 500 verified contacts a month, 2 lead-finding agents and 1 LinkedIn account per seat; about 100 apps",
+      "claim": "Feature list. On both plans: lead lists, Chrome extension, unlimited outreach emails, email and calendar sync up to a year back, pipeline board, forecast, custom objects and fields, clean data, import, MCP, API and about 100 apps. On Growth: LinkedIn automation with 1 sender and website visitors. With the AI add-on: 2 agents that find leads, sorted replies, call notes and briefs with no bot, Ask Otto, deal updates and deal reviews",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
+      "evidence": "https://tryomniscient.com/pricing/, read January 1, 2027"
     },
     {
       "id": "omniscient-extension",
@@ -139,6 +139,18 @@
       "claim": "Zoho CRM Standard $14, Professional $23, Enterprise $40 a user a month billed yearly; team on Standard $70 a month",
       "status": "supported",
       "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html (read in a browser in December 2026, docs/blog-prices.md); 5x14=70"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
     }
   ]
 }

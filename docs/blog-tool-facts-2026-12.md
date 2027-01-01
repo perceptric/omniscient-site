@@ -112,7 +112,7 @@ One section per article, with the source page for each fact. Prices were read on
 
 ## best-ai-note-takers-for-sales
 
-- **omni-price**: Omniscient has one plan with every feature: $59 a seat a month billed yearly, or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month. 14-day trial with 300 verified contacts and 1,000 AI credits, no card. Extra LinkedIn accounts $25 a month. A mobile number uses 10 contacts.
+- **omni-price**: Two plans, one price for the whole team, billed monthly: Starter $19 (1 inbox, 100 new contacts a month) and Growth $69 (3 inboxes, 1,000 new contacts, LinkedIn automation with 1 sender, website visitors, market signals). Otto, the AI agent, is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts $30, another LinkedIn sender $50. Free to start with the CRM and 25 contacts, no card; a card starts a 14-day trial. Source: https://tryomniscient.com/pricing/
   Source: https://tryomniscient.com/pricing/
 - **omni-notes**: Omniscient reads the transcripts Google Meet, Zoom and Teams create, with no bot; writes a summary, action items and buyer quotes, saved on the deal; suggests stage, amount and next step with the quote; one-page brief before meetings; works with Fireflies, Fathom, Otter, tl;dv and Read.ai; an uploaded recording becomes notes and next steps
   Source: https://tryomniscient.com/product/meetings/ , https://tryomniscient.com/product/calls-email-intelligence/ and https://tryomniscient.com/pricing/
@@ -322,7 +322,7 @@ One section per article, with the source page for each fact. Prices were read on
 
 ## best-conversation-intelligence-software
 
-- **omni-price**: Omniscient has one plan with every feature: $59 a seat a month billed yearly, or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month. 14-day trial with 300 verified contacts and 1,000 AI credits, no card. Extra LinkedIn accounts $25 a month. A mobile number uses 10 contacts.
+- **omni-price**: Two plans, one price for the whole team, billed monthly: Starter $19 (1 inbox, 100 new contacts a month) and Growth $69 (3 inboxes, 1,000 new contacts, LinkedIn automation with 1 sender, website visitors, market signals). Otto, the AI agent, is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts $30, another LinkedIn sender $50. Free to start with the CRM and 25 contacts, no card; a card starts a 14-day trial. Source: https://tryomniscient.com/pricing/
   Source: https://tryomniscient.com/pricing/
 - **omni-notes**: Omniscient reads the transcripts Google Meet, Zoom and Teams create, with no bot; writes a summary, action items and buyer quotes, saved on the deal; suggests stage, amount and next step with the quote; one-page brief before meetings; works with Fireflies, Fathom, Otter, tl;dv and Read.ai; an uploaded recording becomes notes and next steps
   Source: https://tryomniscient.com/product/meetings/ , https://tryomniscient.com/product/calls-email-intelligence/ and https://tryomniscient.com/pricing/
@@ -388,7 +388,7 @@ Backstop (https://ionanalytics.com/backstop/): owned by ION Analytics; investor 
 - Dynamics 365 Sales Professional $65, Enterprise $105, Premium $150 per user a month, paid yearly; Microsoft 365 connection and dashboards; Copilot from Enterprise; Power Automate and Power Apps need additional licenses; enrichment on Premium. Source: https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing
 - Limited sales engagement and conversation intelligence, who knows whom and custom apps from Enterprise. Source: https://learn.microsoft.com/en-us/dynamics365/sales/overview (plan split from docs/blog-features.md)
 - Microsoft's banking page lists VeriPark, which consolidates customer data and banking processes into one front end. Source: https://www.microsoft.com/en-us/ai/financial-services/banking
-- One plan with every feature: $59 a seat a month billed yearly, $71 monthly; 500 verified contacts a seat, extra 4 cents each; 2 prospecting agents and 1 LinkedIn account per seat; unlimited outreach emails; roles, field permissions, single sign-on and audit logs; 14-day trial with no card. Source: https://tryomniscient.com/pricing/
+- Two plans, one price for the whole team, billed monthly: Starter $19 (1 inbox, 100 new contacts a month) and Growth $69 (3 inboxes, 1,000 new contacts, LinkedIn automation with 1 sender, website visitors, market signals). Otto, the AI agent, is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts $30, another LinkedIn sender $50. Free to start with the CRM and 25 contacts, no card; a card starts a 14-day trial. Source: https://tryomniscient.com/pricing/
 - Email sharing is set per inbox: everything, only that it happened, or nothing; the page doesn't mention a SOC 2 report, a core banking connection or bank rules. Source: https://tryomniscient.com/security/
 - HubSpot free at $0 for two users; Starter from $20 a seat with lower prices for new customers; Professional $90 to $100 plus $1,500 onboarding, with sequences. Source: https://www.hubspot.com/products/sales (today: $20 list, $100 Professional); $90 and the $1,500 fee from docs/blog-prices.md, read 2026-12-30
 - Free CRM: up to two users and 1,000 contacts; over 2,000 apps; user permissions. Source: https://www.hubspot.com/products/crm
@@ -1429,7 +1429,7 @@ Definition: a commercial real estate platform with a CRM (KRM), financial analys
 
 ## best-revenue-intelligence-platforms
 
-- **omni-price**: Omniscient has one plan with every feature: $59 a seat a month billed yearly, or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month. 14-day trial with 300 verified contacts and 1,000 AI credits, no card. Extra LinkedIn accounts $25 a month. A mobile number uses 10 contacts.
+- **omni-price**: Two plans, one price for the whole team, billed monthly: Starter $19 (1 inbox, 100 new contacts a month) and Growth $69 (3 inboxes, 1,000 new contacts, LinkedIn automation with 1 sender, website visitors, market signals). Otto, the AI agent, is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts $30, another LinkedIn sender $50. Free to start with the CRM and 25 contacts, no card; a card starts a 14-day trial. Source: https://tryomniscient.com/pricing/
   Source: https://tryomniscient.com/pricing/
 - **omni-notes**: Omniscient reads the transcripts Google Meet, Zoom and Teams create, with no bot; writes a summary, action items and buyer quotes, saved on the deal; suggests stage, amount and next step with the quote; one-page brief before meetings; works with Fireflies, Fathom, Otter, tl;dv and Read.ai; an uploaded recording becomes notes and next steps
   Source: https://tryomniscient.com/product/meetings/ , https://tryomniscient.com/product/calls-email-intelligence/ and https://tryomniscient.com/pricing/
@@ -2023,7 +2023,7 @@ Other LinkedIn tools and LinkedIn's rules: facts-best-linkedin-automation-tools.
 
 ## fathom-alternatives
 
-- **omni-price**: Omniscient has one plan with every feature: $59 a seat a month billed yearly, or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month. 14-day trial with 300 verified contacts and 1,000 AI credits, no card. Extra LinkedIn accounts $25 a month. A mobile number uses 10 contacts.
+- **omni-price**: Two plans, one price for the whole team, billed monthly: Starter $19 (1 inbox, 100 new contacts a month) and Growth $69 (3 inboxes, 1,000 new contacts, LinkedIn automation with 1 sender, website visitors, market signals). Otto, the AI agent, is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts $30, another LinkedIn sender $50. Free to start with the CRM and 25 contacts, no card; a card starts a 14-day trial. Source: https://tryomniscient.com/pricing/
   Source: https://tryomniscient.com/pricing/
 - **omni-notes**: Omniscient reads the transcripts Google Meet, Zoom and Teams create, with no bot; writes a summary, action items and buyer quotes, saved on the deal; suggests stage, amount and next step with the quote; one-page brief before meetings; works with Fireflies, Fathom, Otter, tl;dv and Read.ai; an uploaded recording becomes notes and next steps
   Source: https://tryomniscient.com/product/meetings/ , https://tryomniscient.com/product/calls-email-intelligence/ and https://tryomniscient.com/pricing/
@@ -2058,7 +2058,7 @@ Other LinkedIn tools and LinkedIn's rules: facts-best-linkedin-automation-tools.
 
 ## fireflies-alternatives
 
-- **omni-price**: Omniscient has one plan with every feature: $59 a seat a month billed yearly, or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month. 14-day trial with 300 verified contacts and 1,000 AI credits, no card. Extra LinkedIn accounts $25 a month. A mobile number uses 10 contacts.
+- **omni-price**: Two plans, one price for the whole team, billed monthly: Starter $19 (1 inbox, 100 new contacts a month) and Growth $69 (3 inboxes, 1,000 new contacts, LinkedIn automation with 1 sender, website visitors, market signals). Otto, the AI agent, is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts $30, another LinkedIn sender $50. Free to start with the CRM and 25 contacts, no card; a card starts a 14-day trial. Source: https://tryomniscient.com/pricing/
   Source: https://tryomniscient.com/pricing/
 - **omni-notes**: Omniscient reads the transcripts Google Meet, Zoom and Teams create, with no bot; writes a summary, action items and buyer quotes, saved on the deal; suggests stage, amount and next step with the quote; one-page brief before meetings; works with Fireflies, Fathom, Otter, tl;dv and Read.ai; an uploaded recording becomes notes and next steps
   Source: https://tryomniscient.com/product/meetings/ , https://tryomniscient.com/product/calls-email-intelligence/ and https://tryomniscient.com/pricing/
@@ -2093,7 +2093,7 @@ Other LinkedIn tools and LinkedIn's rules: facts-best-linkedin-automation-tools.
 
 ## gong-alternatives
 
-- **omni-price**: Omniscient has one plan with every feature: $59 a seat a month billed yearly, or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month. 14-day trial with 300 verified contacts and 1,000 AI credits, no card. Extra LinkedIn accounts $25 a month. A mobile number uses 10 contacts.
+- **omni-price**: Two plans, one price for the whole team, billed monthly: Starter $19 (1 inbox, 100 new contacts a month) and Growth $69 (3 inboxes, 1,000 new contacts, LinkedIn automation with 1 sender, website visitors, market signals). Otto, the AI agent, is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts $30, another LinkedIn sender $50. Free to start with the CRM and 25 contacts, no card; a card starts a 14-day trial. Source: https://tryomniscient.com/pricing/
   Source: https://tryomniscient.com/pricing/
 - **omni-notes**: Omniscient reads the transcripts Google Meet, Zoom and Teams create, with no bot; writes a summary, action items and buyer quotes, saved on the deal; suggests stage, amount and next step with the quote; one-page brief before meetings; works with Fireflies, Fathom, Otter, tl;dv and Read.ai; an uploaded recording becomes notes and next steps
   Source: https://tryomniscient.com/product/meetings/ , https://tryomniscient.com/product/calls-email-intelligence/ and https://tryomniscient.com/pricing/

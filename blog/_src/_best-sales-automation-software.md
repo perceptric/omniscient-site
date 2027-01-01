@@ -46,11 +46,11 @@ If you'd like the basics first, [what is a sales process?](/blog/what-is-a-sales
 
 ## The 14 best sales automation software tools
 
-The price here is for the first plan with useful automation. It's per user a month, billed yearly, unless the table says otherwise:
+The price here is for the first plan with useful automation. It's per user a month, billed yearly, unless the table says otherwise. Omniscient's price is billed monthly:
 
 ```tools
 Tool | Domain | What it takes over | Automation starts at | Best for
-Omniscient | tryomniscient.com | Follow-ups, lead assignment, data entry and call notes | [$59/seat](/pricing/) | B2B teams that want selling and admin in one tool
+Omniscient | tryomniscient.com | Follow-ups, lead assignment, data entry and call notes | [From $19 a month for the whole team](/pricing/) | B2B teams that want selling and admin in one tool
 HubSpot | hubspot.com | Tasks, routing, sequences and marketing steps | [$20/seat, limited](https://www.hubspot.com/pricing/sales) | Sales and marketing together
 Pipedrive | pipedrive.com | Tasks and emails as deals move | [See pricing](https://www.pipedrive.com/en/pricing) | Teams that think in stages
 Close | close.com | Emails, texts and call lists | [$99](https://www.close.com/pricing) | Phone-first teams
@@ -69,7 +69,7 @@ PandaDoc | pandadoc.com | Quotes, approvals and signatures | [$49](https://www.p
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want prospecting, follow-ups and CRM updates automated in one place
-- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly. Every automation feature is included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B teams, with outreach, workflows and an AI agent called Otto built in. It covers both kinds of automation from the table above. Rules handle the timing, and Otto handles the reading and writing.
 
@@ -81,7 +81,7 @@ On the AI side, emails and meetings from Gmail or Outlook are saved to the right
 
 ![A deal in Omniscient with two suggested changes highlighted, a new close date and a next step, each with a check mark and a cross](/assets/blog/product/suggested-updates.webp "Suggestions wait for your yes or no")
 
-Here are Omniscient's main features, all on the one plan:
+Here are Omniscient's main features:
 
 - **Workflows:** start from a new lead, a stage change, an email, a booked meeting, a schedule or a webhook
 - **Email, text and LinkedIn steps:** in one sequence that stops on a reply
@@ -89,22 +89,22 @@ Here are Omniscient's main features, all on the one plan:
 - **Sorted replies:** interested, not interested and out of office
 - **Automatic data entry:** email and calendar sync, with details filled in
 - **Call notes and follow-up drafts:** from Google Meet, Zoom and Teams transcripts
-- **Lead lists:** search 808 million professionals, with 500 verified contacts a month per seat
+- **Lead lists:** search 808 million professionals, with 1,000 new contacts a month on Growth
 - **MCP, API and webhooks:** connect Claude, ChatGPT or your own tools
 
 **Pros**
 
 - **Follow-ups and record keeping are both covered:** You aren't left updating the CRM after the emails have gone out.
-- **Nothing is held back for a higher plan:** Workflows and call notes come with the first seat.
+- **Workflows start on the first plan:** Starter runs them for the whole team, with email from 1 inbox, for $19 a month.
 - **You approve AI changes:** Suggested deal updates show the buyer's words beside them.
 
 **Cons**
 
 - **No phone dialer:** If reps work through long call lists, Close is stronger there.
 - **No quote builder:** Pair it with PandaDoc if proposals are your slowest step.
-- **AI credits are shared:** Each seat adds 1,000 a month, and heavy use can mean buying more at 1 cent each.
+- **The AI half costs extra:** Call notes, drafts and suggested updates add $20 a month for each person who uses them, with 1,000 AI credits each.
 
-Omniscient is a strong choice for a small team that wants less admin and more outreach without joining several tools together. Five seats cost $295 a month, billed yearly. If your automation is mostly marketing emails and landing pages, HubSpot is the better match.
+Omniscient is a strong choice for a small team that wants less admin and more outreach without joining several tools together. Five people pay $169 a month on Growth, with the AI agent for everyone. If your automation is mostly marketing emails and landing pages, HubSpot is the better match.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-automation-software&start=crm
@@ -511,7 +511,7 @@ PandaDoc earns its place if you send ten or more proposals a month. If yours is 
 
 Automation is often the reason to move up a plan. This is where each CRM on the list begins:
 
-![First plan with automation: Omniscient one plan $59, Zoho CRM Free $0, Freshsales Growth $9, monday CRM Standard $17, HubSpot Starter $20, Close Growth $99, Salesforce Pro Suite $100](/assets/blog/best-sales-automation-software/first-plan.svg "Per user a month, billed yearly. HubSpot's Starter price can be lower for new customers")
+![First plan with automation: Omniscient Starter $19 for the whole team, Zoho CRM Free $0, Freshsales Growth $9, monday CRM Standard $17, HubSpot Starter $20, Close Growth $99, Salesforce Pro Suite $100](/assets/blog/best-sales-automation-software/first-plan.svg "Per user a month, billed yearly, except Omniscient, which is one monthly price for the team. HubSpot's Starter price can be lower for new customers")
 
 The figures aren't like for like, so read the last column. A $9 plan that updates a field and a $99 plan that emails, texts and calls are doing different amounts of work.
 
@@ -575,7 +575,7 @@ A: It's software that does repeated sales tasks for you, such as assigning leads
 Q: What is sales force automation?
 A: Sales force automation, or SFA, is an older name for the same idea. It usually describes a CRM that manages contacts, tasks, pipelines and lead assignment for a sales team.
 Q: What is the best sales automation tool for a small business?
-A: Omniscient suits a small B2B team that wants outreach and CRM updates handled together. Zoho CRM and Freshsales cost less if you only need simple rules.
+A: Omniscient suits a small B2B team that wants outreach and CRM updates handled together. Zoho CRM's free plan can be enough for up to 3 people who only need simple rules.
 Q: Can you automate sales for free?
 A: Yes, in a small way. Zoho CRM's free plan has workflow automation for up to 3 users, and Zapier's free plan runs 100 tasks a month.
 Q: What shouldn't be automated?
@@ -583,5 +583,5 @@ A: Keep a person on pricing exceptions, complaints and your largest deals. Those
 ```
 
 ```cta
-Let your follow-ups run and your records fill in, so you can get back to customers. Try Omniscient free for 14 days.
+Let your follow-ups run and your records fill in, so you can get back to customers. Start free in Omniscient with the CRM and 25 contacts.
 ```

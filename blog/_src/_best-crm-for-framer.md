@@ -57,7 +57,7 @@ This table shows how each CRM connects to Framer and what two founders would pay
 Tool | Domain | How it connects to Framer | Two people a month | Best for
 Attio | attio.com | Webhook | [$0](https://attio.com/pricing) | Most startups
 HubSpot | hubspot.com | Plugin by Framer | [$0](https://www.hubspot.com/products/sales) | The quickest setup
-Omniscient | tryomniscient.com | Webhook to its API | [$118](/pricing/) | Finding the right customers
+Omniscient | tryomniscient.com | Webhook to its API | [$109](/pricing/) | Finding the right customers
 folk | folk.app | Webhook, on Premium | [$96](https://www.folk.app/pricing) | Personal emails
 Clarify | clarify.ai | Webhook, through Zapier | [$0](https://www.clarify.ai/pricing) | Learning from calls
 Brevo | brevo.com | Zapier or a paid plugin | [$0 for one login](https://www.brevo.com/pricing/) | Updates to the whole list
@@ -71,7 +71,9 @@ Zoho CRM | zoho.com | Zapier or its own form | [$0](https://www.zoho.com/crm/zoh
 Close | close.com | Its own form | [$70](https://www.close.com/pricing) | Phoning your waitlist
 ```
 
-![Monthly price for two people: Attio $0, HubSpot $0, Clarify $0, Zoho CRM $0, Bigin $14, Twenty $18, Notion $20, Nutshell $26, Capsule $36, Salesflare $58, Close $70, folk $96, Omniscient $118](/assets/blog/best-crm-for-framer/two-founders.svg)
+![Monthly price for two people: Attio $0, HubSpot $0, Clarify $0, Zoho CRM $0, Bigin $14, Twenty $18, Notion $20, Nutshell $26, Capsule $36, Salesflare $58, Close $70, folk $96, Omniscient $109](/assets/blog/best-crm-for-framer/two-founders.svg)
+
+Omniscient is shown on Growth, with the AI agent for both founders. Its Starter plan can take your form too, at $19 a month for the whole team.
 
 ### 1. Attio
 
@@ -155,7 +157,7 @@ HubSpot suits founders whose page is going live soon and who don't have a form y
 ### 3. Omniscient
 
 - **Best for:** B2B startups whose waitlist is mostly people who won't buy
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that can find buyers for you and manage the sale once they reply. That can help after a launch, which often attracts other founders and designers before it reaches customers. In our example, only six of the 400 signups might be florists. That doesn't mean there's no demand, only that the launch hasn't reached the right people yet.
 
@@ -167,17 +169,17 @@ You can also check people one at a time. When you save someone from LinkedIn wit
 
 ![A person saved from LinkedIn in the Omniscient side panel, with a fit score and the reasons behind it](/assets/blog/product/extension-fit-score.webp "How well this person fits, and what the score is based on")
 
-There's no Framer plugin. Your form's webhook can reach Omniscient's [API](/developers/), which comes with every seat, but you may need a developer or a tool like Make to connect the two.
+There's no Framer plugin. Your form's webhook can reach Omniscient's [API](/developers/), which comes with both plans, but you may need a developer or a tool like Make to connect the two.
 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -200,8 +202,8 @@ Here are Omniscient's main features:
 
 - **No Framer plugin:** Connecting your form takes more work than it does with HubSpot.
 - **No newsletters:** You'll need another tool to send updates to your whole waitlist.
-- **The highest price in the table for two people:** There's a 14-day trial, and then two founders pay $118 a month.
-- **No free or cheaper plan:** If you only need a place to keep your signups, Attio or HubSpot does that for free.
+- **The highest price in the table for two people:** Two founders pay $109 a month on Growth, once each of them has the AI agent.
+- **The free plan stops at 25 contacts:** If you only need a place to keep your signups, Attio or HubSpot does that for free.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-framer&start=crm
@@ -664,7 +666,7 @@ The other choices depend on how you work:
 - **Each customer needs setting up:** Capsule tracks the work after the sale.
 - **Your buyers prefer the phone:** Close lets you call them from the CRM.
 
-If your waitlist is long but short on buyers, [Omniscient can help you find them](/). The trial includes 300 verified contacts, which is enough to see how the right people respond to your idea.
+If your waitlist is long but short on buyers, [Omniscient can help you find them](/). You can start free with 25 contacts, which is enough to see whether it finds the right people for your idea.
 
 These guides may also help:
 
@@ -685,5 +687,5 @@ A: Yes, for the first few weeks. Move to a CRM when you start having conversatio
 ```
 
 ```cta
-Find the customers your launch hasn't reached yet, with 300 verified contacts in the free trial.
+Find the customers your launch hasn't reached yet. Start with 25 contacts, free.
 ```

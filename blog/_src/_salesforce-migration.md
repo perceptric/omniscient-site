@@ -160,7 +160,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 
-Omniscient is a good match for a team of five to fifty that uses Salesforce mainly for contacts and a pipeline, and would like lead lists, call notes and deal updates without a dedicated admin.
+Omniscient is a good match for a team of five to fifty that uses Salesforce mainly for contacts and a pipeline, and would like lead lists, call notes and deal updates without a dedicated admin. Starter is $19 a month and Growth is $69, for the whole team. Call notes and deal updates come with the AI add-on, at $20 a month for each person who uses it.
 
 Salesforce remains the better choice if you have several divisions, partner portals or complex approval chains, because Omniscient doesn't offer those. You can compare more options in this guide to [Salesforce alternatives for startups](/blog/salesforce-alternatives-for-startups/).
 

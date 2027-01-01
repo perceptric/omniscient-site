@@ -40,7 +40,7 @@ All prices come from the companies' own pages, read in December 2026:
 ```tools
 Tool | Domain | The job | Starting price | Best for
 Reonomy | reonomy.com | Property and owner data | [$400 a month](https://www.reonomy.com/) | Finding who really owns a building
-Omniscient | tryomniscient.com | Contacts, outreach and CRM | [$59 a seat a month](/pricing/) | Reaching tenants and business owners
+Omniscient | tryomniscient.com | Contacts, outreach and CRM | [From $19 a month for the whole team](/pricing/) | Reaching tenants and business owners
 Prospect by Buildout | prospect-by-buildout.com | Likely sellers | [$199 a month](https://www.prospect-by-buildout.com/pricing) | Brokers who work a few counties
 Terrakotta | terrakotta.ai | Owner research and calling | [See pricing](https://www.terrakotta.ai/pricing) | Brokers who cold call every day
 TenantBase | tenantbase.com | Tenant leads | [Ask TenantBase](https://www.tenantbase.com/broker/) | Tenant reps who want inbound leads
@@ -89,7 +89,7 @@ Choose Reonomy if finding owners is your main bottleneck. If you only work two o
 ### 2. Omniscient
 
 - **Best for:** Tenant reps, leasing brokers and anyone whose prospects are companies
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly, with a 14-day trial and no card
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds people at companies, reaches out by email and LinkedIn, and keeps track of every reply. Its AI agent, Otto, does the searching and drafting, and you decide what goes out.
 
@@ -99,10 +99,10 @@ It also suits owners who are businesses themselves, such as a manufacturer that 
 
 ![A workflow in Omniscient: when an opportunity moves to Proposal, wait 3 days, then notify the owner if they replied or send an email in the same thread if they didn't](/assets/blog/product/workflow.webp "A follow-up like this can run after you send a pricing opinion")
 
-Here are Omniscient's main features, all on its one plan:
+Here are Omniscient's main features:
 
-- **Contact search:** 500 verified contacts a month with each seat
-- **Prospecting agents:** two per seat, adding new matches as they appear
+- **Contact search:** 1,000 new contacts a month on Growth or 100 on Starter, with verified work emails
+- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
 - **Email sequences:** from your own mailbox, stopping when someone replies
 - **LinkedIn steps:** sent by hand or automatically. LinkedIn [prohibits unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so sending them yourself is wiser
 - **Custom records:** add buildings, suites and leases, then link them to people
@@ -112,7 +112,7 @@ Here are Omniscient's main features, all on its one plan:
 
 - **It covers the tenant side:** You can build a list by industry, job title and size.
 - **Follow-up runs for months:** Leasing decisions take time, and a sequence remembers.
-- **A modest price:** You could pair it with a property database and stay under $300 a month.
+- **A modest price:** One broker on Growth with the AI agent pays $89 a month, which leaves room in the budget for a property database.
 
 **Cons**
 
@@ -427,7 +427,7 @@ Commercial real estate prospecting works better with a small list you keep for y
 
 Two listings can sound small, so here's the money. If a building sells for $3 million at a 4% fee, that's $120,000. Half may go to the buyer's broker, which leaves $60,000. If you keep 60% after your firm's share, one sale pays you $36,000.
 
-Prospect's Regional plan and one Omniscient seat cost $258 a month together, or $3,096 a year. One closing covers them many times over, so your time is the thing to protect. This plan takes about five hours a week:
+Prospect's Regional plan and Omniscient for one person, on Growth with the AI agent, cost $288 a month together, or $3,456 a year. One closing covers them many times over, so your time is the thing to protect. This plan takes about five hours a week:
 
 ```steps
 1. Days 1 to 10, build the list: Choose one property type and one area. Record the owner, the person behind the LLC, the purchase date and the loan date for each building.
@@ -481,5 +481,5 @@ A: Yes, once you're speaking to more than about 50 owners. The database tells yo
 ```
 
 ```cta
-Reach the companies that need space, and stay in touch until they move. Try Omniscient free for 14 days.
+Reach the companies that need space, and stay in touch until they move. Start free in Omniscient with the CRM and 25 contacts.
 ```

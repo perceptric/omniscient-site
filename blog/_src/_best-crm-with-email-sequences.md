@@ -32,9 +32,9 @@ Whose address is it from? | [+ Yours] | It should come from you and land in your
 
 The third question matters most. If you've just agreed on a price with a buyer and your CRM then asks whether they saw your last email, it suggests that you aren't paying attention.
 
-The prices below are for a team of three that sells acoustic panels to restaurants and wants one sequence with three emails. They use yearly billing, except for HubSpot, which is shown at its $100 rate. Paid for the full year, HubSpot is $90 a seat, or $270 a month for three.
+The prices below are for a team of three that sells acoustic panels to restaurants and wants one sequence with three emails. They use yearly billing, except for Omniscient, which bills monthly, and HubSpot, which is shown at its $100 rate. Omniscient is on Growth without the AI agent, because Growth connects three inboxes. Paid for the full year, HubSpot is $90 a seat, or $270 a month for three.
 
-![Bar chart of what three people pay each month for a plan with sequences: monday CRM $84, Nimble $90, Freshsales $117, Nutshell $126, folk $144, Salesflare $147, Omniscient $177, Attio $258, Close $297 and HubSpot $300](/assets/blog/best-crm-with-email-sequences/three.svg "What three people pay for the first plan with full sequences")
+![Bar chart of what three people pay each month for a plan with sequences: Omniscient $69, monday CRM $84, Nimble $90, Freshsales $117, Nutshell $126, folk $144, Salesflare $147, Attio $258, Close $297 and HubSpot $300](/assets/blog/best-crm-with-email-sequences/three.svg "What three people pay for the first plan with full sequences")
 
 ## 11 best CRMs with email sequences in 2027
 
@@ -42,7 +42,7 @@ Here are the best CRMs that can send your follow-ups for you:
 
 ```tools
 Tool | Domain | Plan you need | Stops on a reply | Price for 3 people
-Omniscient | tryomniscient.com | The only plan | Yes | [$177/month](/pricing/)
+Omniscient | tryomniscient.com | Growth, or Starter with 1 inbox | Yes | [$69/month](/pricing/)
 Close | close.com | Growth | Yes | [$297/month plus calls](https://www.close.com/pricing)
 HubSpot | hubspot.com | Professional | Yes | [$270 to $300/month](https://www.hubspot.com/products/sales)
 Pipedrive | pipedrive.com | Growth | Not listed | [See Pipedrive](https://www.pipedrive.com/en/pricing)
@@ -60,9 +60,9 @@ Nimble | nimble.com | The only plan | Not listed | [$89.70/month](https://www.ni
 ### 1. Omniscient
 
 - **Best for:** B2B teams that need to find people to contact as well as follow up with them
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
-[Omniscient](/) is an agentic CRM that covers the whole sale, and sequences come with every seat. It can also build the list. If you type "owners of restaurants with 50 to 200 staff in Chicago", you get people with verified work emails. Tell it what you're selling, and Otto, its AI agent, writes the first email and the follow-ups.
+[Omniscient](/) is an agentic CRM that covers the whole sale, and sequences come with both plans. It can also build the list. If you type "owners of restaurants with 50 to 200 staff in Chicago", you get people with verified work emails. Tell it what you're selling, and Otto, its AI agent, writes the first email and the follow-ups.
 
 You arrange the steps in a workflow. The one below waits three days after a quote goes out. If the buyer has replied, it tells the owner, and if they haven't, it sends the next email:
 
@@ -79,10 +79,10 @@ Here are Omniscient's main features:
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
@@ -92,17 +92,17 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **No upgrade for sequences:** They're part of the one plan, along with LinkedIn steps and testing up to three versions of an email. Nine of the 11 tools here start sequences on a higher plan.
-- **Contacts are included:** Each seat comes with 500 verified contacts a month, so you may not need a separate database.
-- **Email and LinkedIn in one workflow:** You can alternate between them for people who rarely answer email.
+- **No upgrade for sequences:** Starter sends them from 1 inbox and Growth from 3, and both let you test up to three versions of an email. Nine of the 11 tools here start sequences on a higher plan.
+- **Contacts are included:** Growth has 1,000 new ones a month for the team, so you may not need a separate database.
+- **Email and LinkedIn in one workflow:** On Growth, you can alternate between them for people who rarely answer email.
 
 **Cons**
 
 - **Not made for newsletters:** You'll need another tool to email a large subscriber list.
-- **Not the cheapest way to send sequences:** Three people pay $177 a month, compared with $84 on monday CRM and about $90 on Nimble.
+- **Having Otto write costs extra:** With the AI agent for all three people, the bill goes from $69 to $129 a month, which is more than monday CRM, Nimble, Freshsales or Nutshell.
 - **No built-in dialer:** Reps who follow up by phone will need a separate calling tool.
 
-Omniscient suits teams that want to find new customers and follow up with them in one place. Three people pay $177 a month, with 1,500 verified contacts between them. If you already have your list and only need the follow-ups, monday CRM, Nimble, Freshsales and Nutshell are among those that cost less. If your team makes more calls than it sends emails, choose Close.
+Omniscient suits teams that want to find new customers and follow up with them in one place. Three people pay $69 a month on Growth, with 1,000 new contacts between them, or $129 with the AI agent for everyone. If you already have your list and sell to people in your pipeline, compare it with Nutshell and Freshsales. If your team makes more calls than it sends emails, choose Close.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-with-email-sequences&start=crm
@@ -336,7 +336,7 @@ Here are monday CRM's main features:
 
 **Pros**
 
-- **The lowest listed price for three people:** Pro comes to $84 a month.
+- **A low price for three people:** Pro comes to $84 a month.
 - **Sales and project work together:** Both teams can follow a customer on the same boards.
 - **Sequences and mass email on one plan:** You can also send an announcement to a whole list.
 
@@ -379,7 +379,7 @@ Here are Freshsales' main features:
 - **The chatbot is billed by use:** After your first 500 sessions, each 100 costs $49.
 - **Forecasting insights are on Enterprise:** That raises the price to $59 per user.
 
-Freshsales is a solid mid-priced option for a team that calls, chats and emails. Three people pay $117 a month, which is $60 less than they'd pay for Omniscient. Choose Freshsales for the phone and chat, and Omniscient if you need new contacts.
+Freshsales is a solid mid-priced option for a team that calls, chats and emails. Three people pay $117 a month, which is $48 more than Omniscient on Growth and $12 less than Growth with the AI agent for everyone. Choose Freshsales for the phone and chat, and Omniscient if you need new contacts.
 
 ### 10. Nutshell
 
@@ -519,9 +519,9 @@ When someone answers, reply the same day while they're still interested. In Omni
 
 ## Which CRM is best for email sequences?
 
-Close is the best choice if your team also sells by phone. On a tight budget, monday CRM has the lowest listed price for a team of three, and Nimble does for one person. If your company already runs on HubSpot, sequences are a good reason to consider Professional. Nutshell is worth a look if you want each stage of a deal to have its own emails.
+Close is the best choice if your team also sells by phone. On a tight budget, Omniscient's Growth plan is the lowest here for a team of three at $69, followed by monday CRM at $84. For one person, Omniscient's Starter is $19 and Nimble is $29.90. If your company already runs on HubSpot, sequences are a good reason to consider Professional. Nutshell is worth a look if you want each stage of a deal to have its own emails.
 
-If you'd like help finding people and writing the emails, try [Omniscient](/), which includes both in every seat.
+If you'd like help finding people and writing the emails, try [Omniscient](/). Both plans find people, and the AI agent can write to them.
 
 Whichever you choose, start with one short sequence to 20 people you know something about. You'll learn from their replies, and your next one will be easier to write. Good luck with it!
 
@@ -535,7 +535,7 @@ Here are a few more posts you might like:
 Q: What is an email sequence in a CRM?
 A: It's a set of emails that goes to one person over days or weeks. You write them once, choose the waiting time, and the CRM sends them. A good one stops when the person replies.
 Q: Which CRM includes sequences on its cheapest plan?
-A: Nimble and Omniscient each have a single plan, and both include sequences. Nimble is $29.90 a seat a month and Omniscient is $59, billed yearly. The other nine on this list start them on a higher plan.
+A: Nimble and Omniscient do. Nimble has a single plan at $29.90 a seat a month. Omniscient includes them on Starter, which is $19 a month for the whole team and sends from 1 inbox. The other nine on this list start them on a higher plan.
 Q: How many emails should a sequence have?
 A: Three is a good start for people who don't know you yet. Add another one only if you have something new to say.
 Q: Are email sequences legal?
@@ -543,5 +543,5 @@ A: It depends on the country and on who you're writing to. Many places allow bus
 ```
 
 ```cta
-Write your follow-ups once, and let them go out on time. Try Omniscient free for 14 days.
+Write your follow-ups once, and let them go out on time. Start free in Omniscient with the CRM and 25 contacts.
 ```

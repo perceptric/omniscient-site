@@ -185,5 +185,5 @@ A: Look at them briefly every week and discuss them properly every month. Small 
 ```
 
 ```cta
-See your pipeline and your sales numbers in one place. Try Omniscient free for 14 days.
+See your pipeline and your sales numbers in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

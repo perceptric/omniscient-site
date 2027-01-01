@@ -135,11 +135,11 @@ From there, handle it like any other lead: arrange the call, send the quote and 
 
 [Omniscient](/) is an agentic CRM for B2B teams. It can help with the steps before and after LinkedIn.
 
-You can [describe your buyer in a sentence](/product/find-leads/) and get a list of people with work emails from a global contact database. That helps you reach good prospects who are rarely active on LinkedIn. LinkedIn can also be one step in a [workflow](/product/outreach/) next to your emails. The message your team wrote waits in your To do list, and you send it yourself. It can also go out automatically from your own LinkedIn account, and one account is included with each seat. Given LinkedIn's rules on automated activity, sending by hand is the lower-risk choice, and it's manageable for a small team.
+You can [describe your buyer in a sentence](/product/find-leads/) and get a list of people with work emails from a global contact database. That helps you reach good prospects who are rarely active on LinkedIn. LinkedIn can also be one step in a [workflow](/product/outreach/) next to your emails. The message your team wrote waits in your To do list, and you send it yourself. It can also go out automatically from your own LinkedIn account, and one sender comes with the Growth plan. Given LinkedIn's rules on automated activity, sending by hand is the lower-risk choice, and it's manageable for a small team.
 
 ![A list of 48 operations leaders at logistics companies in Omniscient, found from one sentence](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from one sentence")
 
-Omniscient costs $59 per seat a month, billed yearly. If you get three leads a month and can remember each one, a spreadsheet will do. A CRM starts to pay off when follow-ups are being missed.
+Omniscient's Growth plan, the one with LinkedIn automation, is $69 a month for the whole team. Starter is $19 and covers email. If you get three leads a month and can remember each one, a spreadsheet will do. A CRM starts to pay off when follow-ups are being missed.
 
 ## What to avoid
 
@@ -164,5 +164,5 @@ A: LinkedIn doesn't permit unauthorized software that copies data or automates a
 ```
 
 ```cta
-Bring every lead into one place, and always know who to write to next. Try Omniscient free.
+Bring every lead into one place, and always know who to write to next. Start free in Omniscient with 25 contacts.
 ```

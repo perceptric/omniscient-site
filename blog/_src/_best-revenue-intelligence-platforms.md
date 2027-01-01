@@ -31,7 +31,7 @@ The products differ a lot. These four questions will save you some demos:
 ```tools
 Gong | gong.io | Revenue AI platform built on recorded conversations | Custom pricing, through sales | Teams that sell through many calls
 Salesloft with Clari | salesloft.com | Forecasting and sales execution platform | Custom pricing, through sales | Companies with a formal forecast process
-Omniscient | tryomniscient.com | CRM that keeps deals current from calls and email | $59 a seat/mo billed yearly | Small teams without revenue operations staff
+Omniscient | tryomniscient.com | CRM that keeps deals current from calls and email | From $19/mo for the whole team, plus $20 for each person who uses the AI | Small teams without revenue operations staff
 Weflow | weflow.ai | Revenue AI for Salesforce teams | $49 a user/mo billed yearly, 10 users or more | Salesforce teams that want clear prices
 Avoma | avoma.com | Meeting assistant with a deal intelligence add-on | $48 a seat/mo billed yearly with the add-on | Smaller teams that also need a recorder
 Forecastio | forecastio.ai | Forecasting and deal insight for HubSpot | $369/mo billed yearly, 2 seats included | HubSpot teams with a monthly target
@@ -108,7 +108,7 @@ This is a dependable shortlist entry for a company with regional managers and a 
 ### 3. Omniscient
 
 - **Best for:** founders and small teams who want deals to stay accurate without a revenue operations person.
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly, for every feature. The 14-day trial needs no card.
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that reads your team's emails, meetings and calls, and keeps every deal up to date from them. The other platforms here sit on top of a CRM. Omniscient is the CRM, so there's no second system to feed.
 
@@ -116,9 +116,9 @@ When a buyer writes that the start date has moved, a new close date is suggested
 
 ![Otto in Omniscient listing three deals that need attention this week, what each one is waiting on, and a suggested new amount to confirm](/assets/blog/product/otto-deals-this-week.webp "The answer to a Monday question, with a change ready to confirm")
 
-It can act on what it finds too. A workflow can wait a few days after a proposal, tell the owner if the buyer replied, and send a follow-up from their own mailbox if not. Finding new buyers, email, text and LinkedIn steps are included, so the pipeline gets filled as well as watched.
+It can act on what it finds too. A workflow can wait a few days after a proposal, tell the owner if the buyer replied, and send a follow-up from their own mailbox if not. It can also find new buyers and reach them by email and text, or by LinkedIn on Growth, so the pipeline gets filled as well as watched.
 
-Here are Omniscient's main features, all in the one plan:
+Here are Omniscient's main features:
 
 - **Suggested changes** to stage, amount, close date and next step, with quotes
 - **Email, calendar and meeting history** saved on each customer
@@ -133,7 +133,7 @@ Here are Omniscient's main features, all in the one plan:
 
 - **You can start this week:** no separate CRM or data project is required first.
 - **Reasons come with the changes:** you see what the buyer said before you agree.
-- **A public price:** five people cost $295 a month on the yearly plan.
+- **A public price:** five people pay $169 a month on Growth with the AI agent for everyone.
 
 **Cons**
 
@@ -473,9 +473,9 @@ A: Small teams need the same clear view, and a CRM that keeps itself current can
 Q: Which revenue intelligence tools work without Salesforce?
 A: Omniscient is a CRM itself, so nothing else is needed. Gong connects to HubSpot and Dynamics 365 as well as Salesforce, and Terret works with HubSpot too. Avoma also connects to Zoho CRM, Pipedrive and Copper, and Forecastio is made for HubSpot alone. Weflow and Salesforce Revenue Intelligence do need Salesforce.
 Q: How much do revenue intelligence platforms cost?
-A: Avoma is $48 a seat a month with its revenue add-on, and Weflow starts at $49 a user with 10 users or more. Forecastio starts at $249 a month for two seats, and Salesforce's add-on is $220 a user. Omniscient is $59 a seat with the CRM included. The rest give you a quote based on your team and the parts you choose.
+A: Avoma is $48 a seat a month with its revenue add-on, and Weflow starts at $49 a user with 10 users or more. Forecastio starts at $249 a month for two seats, and Salesforce's add-on is $220 a user. Omniscient starts at $19 a month for the whole team with the CRM included, plus $20 for each person who uses its AI. The rest give you a quote based on your team and the parts you choose.
 ```
 
 ```cta
-See which deals need you this week, with the reason beside each one. Try Omniscient free for 14 days.
+See which deals need you this week, with the reason beside each one. Start free in Omniscient with the CRM and 25 contacts.
 ```

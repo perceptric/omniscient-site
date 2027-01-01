@@ -23,7 +23,7 @@
     },
     {
       "id": "omni",
-      "claim": "Lists by asking, save as a view, export; charts and spreadsheets by asking and sales forecast included with every seat; answers use emails and calls",
+      "claim": "Lists by asking, save as a view, export; answers use emails and calls",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/ask-ai/ and https://tryomniscient.com/pricing/ (pricing read December 31, 2026)"
     },
@@ -40,12 +40,6 @@
       "evidence": "Sample company and prompts"
     },
     {
-      "id": "omniscient-full",
-      "claim": "Feature list: everything in the list is in the one plan, including call notes, briefs, Ask Otto, deal updates, forecast, deal reviews, website visitors, MCP and API, with 500 verified contacts a month, 2 lead-finding agents and 1 LinkedIn account per seat; about 100 apps",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
-    },
-    {
       "id": "omniscient-extension",
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
@@ -53,9 +47,21 @@
     },
     {
       "id": "omniscient-pro-limits",
-      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly. Each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents. Extra contacts $0.04 each, extra AI credits $0.01 each, extra LinkedIn accounts $25 a month each; a mobile number takes 10 contacts. Contacts and credits are shared by the team and unused ones stay. Unlimited outreach emails and mailboxes. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan, no cheaper plan, no free seats, no phone dialer. About 100 apps, including Slack, Stripe, Notion, Zendesk and QuickBooks; website forms. Works with Fireflies, Fathom, Otter, tl;dv and Read.ai, and writes notes from Google Meet, Zoom and Teams with no bot in the call",
+      "claim": "a mobile number takes 10 contacts. Unlimited outreach emails. About 100 apps, including Slack, Stripe, Notion, Zendesk and QuickBooks; website forms. Works with Fireflies, Fathom, Otter, tl;dv and Read.ai, and writes notes from Google Meet, Zoom and Teams with no bot in the call",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
     }
   ]
 }

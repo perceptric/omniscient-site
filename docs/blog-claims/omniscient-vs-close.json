@@ -195,18 +195,6 @@
       "evidence": "https://www.folk.app/pricing"
     },
     {
-      "id": "omni-plans",
-      "claim": "Omniscient has one plan: $59 a seat a month billed yearly or $71 billed monthly, with every feature. Each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents, with unlimited outreach emails and mailboxes. Extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each. Roles, SSO, SCIM and audit logs are included. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
-    },
-    {
-      "id": "omni-team",
-      "claim": "Five Omniscient seats cost $295 a month billed yearly",
-      "status": "math",
-      "evidence": "5 x $59; $59 a seat from https://tryomniscient.com/pricing/ (read December 31, 2026)"
-    },
-    {
       "id": "example-buyer-quote",
       "claim": "A buyer mentions $30,000 on a call and Otto suggests that amount",
       "status": "example",
@@ -235,18 +223,6 @@
       "claim": "Six people on Close cost $210 a month on Essentials or $594 on Growth, billed yearly",
       "status": "math",
       "evidence": "6 x $35, 6 x $99"
-    },
-    {
-      "id": "omni-team-of-6",
-      "claim": "Six Omniscient seats cost $354 a month, billed yearly",
-      "status": "math",
-      "evidence": "6 x $59; $59 a seat from https://tryomniscient.com/pricing/ (read December 31, 2026)"
-    },
-    {
-      "id": "close-gap-6",
-      "claim": "For six people, Omniscient costs $240 a month less than Close Growth and $144 more than Close Essentials",
-      "status": "math",
-      "evidence": "$594 - $354; $354 - $210; $59 a seat from https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "close-minutes",
@@ -297,12 +273,6 @@
       "evidence": "https://www.close.com/pricing (and docs/blog-tool-facts.md)"
     },
     {
-      "id": "omniscient-full",
-      "claim": "Feature list: every feature is in the one plan. 500 verified contacts and 2 AI agents per seat, about 100 apps, LinkedIn automation with one account per seat, call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
-    },
-    {
       "id": "omniscient-extension",
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
@@ -319,6 +289,18 @@
       "id": "close-reread",
       "claim": "Voicemail Drop leaves a prerecorded voicemail in one click and text scheduling is on Growth and Scale; AI Notetaker doesn't use AI credits; managers can listen, coach and join calls on Scale; the 30-day refund excludes calling, SMS and AI usage; extra AI credits can be bought",
       "evidence": "https://www.close.com/pricing (read December 30, 2026)"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
     }
   ]
 }

@@ -2,7 +2,7 @@
  {
   "file": "six-brokers.svg",
   "svgTitle": "What six brokers pay for a CRM",
-  "desc": "Monthly price for six people: HubSpot Starter $120, Copper Basic $138, Follow Up Boss Grow $348, Omniscient $354, Salesdash Pro $354, AscendixRE Foundations $474, Attio Pro $495, ClientLook $534, BNTouch $570, DealRelations $594 before its team discount, Salesforce Pro Suite $600, Affinity Essential $1,000. From the vendors' pricing pages, December 2026.",
+  "desc": "Monthly price for six people: HubSpot Starter $120, Copper Basic $138, Omniscient Growth with the AI agent for everyone $189, Follow Up Boss Grow $348, Salesdash Pro $354, AscendixRE Foundations $474, Attio Pro $495, ClientLook $534, BNTouch $570, DealRelations $594 before its team discount, Salesforce Pro Suite $600, Affinity Essential $1,000. From the vendors' pricing pages, December 2026 and January 2027.",
   "type": "bars",
   "label": "Six people, a month",
   "title": "From $120 to $1,000",
@@ -20,17 +20,17 @@
     "display": "$138"
    },
    {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 189,
+    "display": "$189",
+    "hero": true
+   },
+   {
     "label": "Follow Up Boss",
     "logo": "followupboss.com",
     "value": 348,
     "display": "$348"
-   },
-   {
-    "label": "Omniscient",
-    "logo": "tryomniscient.com",
-    "value": 354,
-    "display": "$354",
-    "hero": true
    },
    {
     "label": "Salesdash",
@@ -81,6 +81,6 @@
     "display": "$1,000"
    }
   ],
-  "foot": "Omniscient has one plan. Affinity is billed once a year. DealRelations is shown before its team discount."
+  "foot": "Omniscient is Growth with the AI agent for everyone. Affinity is billed once a year. DealRelations is shown before its team discount."
  }
 ]

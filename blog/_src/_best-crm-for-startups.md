@@ -48,21 +48,21 @@ Three things in the small print matter more than the percentages.
 
 ### What the discount turns into
 
-Here are eight people on the two programs with public numbers, plus us at list price. We don't have a startup program on our pricing page, so ours is flat.
+Here are eight people on the two programs with public numbers, plus Omniscient at list price. It doesn't have a startup program on its pricing page, so its price is flat.
 
 ```graphic
 kind: table
 # Eight people, year by year
 > Per month
-Year | {hubspot.com} HubSpot Professional | {attio.com} Attio Pro | {tryomniscient.com} Omniscient Pro
-Year one | $80 | $131 | $1,112
-Year two | $400 | $457 | $1,112
-Year three | $600 | $653 | $1,112
-Year four | $800 | $653 | $1,112
-note: Attio's discount is for workspaces of up to 10 seats. HubSpot's $1,500 onboarding fee is not included. Omniscient Pro includes 1,500 verified contacts a seat each month.
+Year | {hubspot.com} HubSpot Professional | {attio.com} Attio Pro | {tryomniscient.com} Omniscient Growth
+Year one | $80 | $131 | $229
+Year two | $400 | $457 | $229
+Year three | $600 | $653 | $229
+Year four | $800 | $653 | $229
+note: Attio's discount is for workspaces of up to 10 seats. HubSpot's $1,500 onboarding fee is not included. Omniscient is Growth with the AI agent for everyone, with 1,000 new contacts a month.
 ```
 
-On this plan we're the dearest column every year, even after the discounts end. What the price covers is call notes, a forecast and new people to write to each month. If you only need the CRM and email outreach, our Email plan is $312 for the same eight people.
+Omniscient costs the most in year one and the least from year two, when the discounts shrink. Its price covers call notes, a forecast and new people to write to each month. If you only need the CRM and email outreach, Starter is $19 for the same eight people.
 
 If you qualify, the first two years of HubSpot are very cheap, and there's no point pretending otherwise. Take it if HubSpot suits you. Just put the year three and four numbers in your model today, because by then you'll have three years of data in there and moving will feel like a renovation.
 
@@ -97,7 +97,7 @@ The remembering is the part that pays off when you hire. Your first rep starts o
 
 You can also write down how you do things, such as how to qualify a school or prepare a demo, as a [skill](/product/skills/). Otto then follows the same steps for everybody, including the person you hire next year.
 
-**As you grow:** you can start on Email at $39 and move up when you need more. Asking Otto about a customer, call notes and skills are on Pro, at $139. Everyone who logs in needs a seat, so eight people on Pro pay for eight. The step to watch is Enterprise. Roles, single sign-on and audit logs start there, at a custom price. If a big customer will demand single sign-on soon, ask us for a quote early, or look at Attio.
+**As you grow:** you can start on Starter at $19 a month for the whole team and move to Growth, at $69, when you need more contacts or LinkedIn. Asking Otto about a customer, call notes and skills come with the AI add-on, at $20 a month for each person who uses it. People who only look don't add to the bill. Roles, single sign-on and audit logs are on both plans, which helps when a big customer asks for them.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-startups&start=crm
@@ -106,23 +106,23 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 **Pros:**
 
 - [Lead lists and outreach](/product/find-leads/) in the same tool as the pipeline
-- [Call notes](/product/meetings/) from Zoom, Google Meet and Teams without a bot, on Pro
-- Verified contacts to write to come with every seat
+- [Call notes](/product/meetings/) from Zoom, Google Meet and Teams without a bot, with the AI add-on
+- New contacts to write to every month, 100 on Starter and 1,000 on Growth
 - Imports from HubSpot, Salesforce, Attio and Pipedrive
 
 **Cons:**
 
-- No free plan and no published startup discount
+- The free plan stops at 25 contacts, and there's no published startup discount
 - No phone dialer
-- Single sign-on needs Enterprise, and people who only look need a seat too
+- The AI agent is charged for each person who uses it
 
 **Pricing:**
 
-- Email: [$39/seat](/pricing/) with 750 verified contacts a month
-- Multichannel: $79/seat with 1,000, adds LinkedIn
-- Pro: $139/seat with 1,500, adds call notes and Ask Otto
-- Enterprise: custom price, talk to us
-- 14-day trial, no card
+- Starter: [$19 a month](/pricing/) for the whole team, with 100 new contacts a month
+- Growth: $69 a month for the whole team with 1,000 and 3 inboxes, adds LinkedIn
+- AI add-on: $20 a month for each person, adds call notes and Ask Otto
+- Extra contacts: $30 a month for 1,000
+- Free to start with 25 contacts and no card
 
 ### 2. HubSpot
 
@@ -354,7 +354,7 @@ It isn't the prettiest thing you'll look at all day, and there are a great many 
 
 Freshsales gives you a board, email, chat and phone for $9 a user, so three people cost $27. For a first rep with a list and a headset, that's a sensible place to begin.
 
-**As you grow:** the good parts are spread over three plans. Sequences are on Pro at $39. Forecasting insights, custom record types and audit logs are on Enterprise at $59. By 20 people you'd probably want Enterprise, and then it's $1,180 a month, less than half of what 20 people pay on Omniscient Pro.
+**As you grow:** the good parts are spread over three plans. Sequences are on Pro at $39. Forecasting insights, custom record types and audit logs are on Enterprise at $59. By 20 people you'd probably want Enterprise, and then it's $1,180 a month, more than twice what 20 people pay on Omniscient Growth with the AI agent.
 
 **Pros:**
 
@@ -459,7 +459,7 @@ This is the table I'd put in front of a cofounder. Each column uses the plan you
 
 | CRM | 3 people | 8 people | 20 people |
 |---|---|---|---|
-| Omniscient | $117 (Email) | $1,112 (Pro) | $2,780 (Pro) |
+| Omniscient | $129 (Growth and AI) | $229 (Growth and AI) | $469 (Growth and AI) |
 | HubSpot | $60 (Starter) | $800 (Professional) | $2,000 (Professional) |
 | Attio | $0 (Free) | $285 (Plus) | $1,601 (Pro) |
 | Salesforce | $75 (Starter Suite) | $800 (Pro Suite) | $2,000 (Pro Suite) |
@@ -471,11 +471,11 @@ This is the table I'd put in front of a cofounder. Each column uses the plan you
 | Salesflare | $87 (Growth) | $392 (Pro) | $980 (Pro) |
 | Twenty | $27 (Pro) | $152 (Organization) | $380 (Organization) |
 
-That's list price with everybody on a paid seat. Pipedrive and Lightfield aren't in it: check [Pipedrive's pricing](https://www.pipedrive.com/en/pricing) yourself, and Lightfield doesn't publish one. Clarify's $40 assumes 5,000 credits are enough. Calls on Close come on top. We're the highest at eight and 20 people, because those are on Pro. On Email, the same teams pay $312 and $780.
+That's list price with everybody on a paid seat. Pipedrive and Lightfield aren't in it: check [Pipedrive's pricing](https://www.pipedrive.com/en/pricing) yourself, and Lightfield doesn't publish one. Clarify's $40 assumes 5,000 credits are enough. Calls on Close come on top. Omniscient is Growth with the AI agent for everyone. It's the highest price here for three people. At 20, only Twenty costs less, at $380.
 
-Now take out the people who only look. HubSpot and monday CRM let them in for free, and it changes the bill a lot. We don't have free seats, so ours stays the same:
+Now take out the people who only look. HubSpot and monday CRM let them in for free, and it changes the bill a lot. Omniscient lets them in too, because only the people who use the AI agent are counted:
 
-![Monthly bill at 20 people when only the 12 sellers have paid seats: monday CRM Pro $420 for its pack of 15 seats and HubSpot Professional $1,200, against $560 and $2,000 with everyone paid. Omniscient Pro is $2,780, because all 20 need a seat](sellers-2027.svg)
+![Monthly bill at 20 people when only the 12 sellers have paid seats: Omniscient Growth $309 with the AI agent for the 12 sellers, monday CRM Pro $420 for its pack of 15 seats and HubSpot Professional $1,200, against $469, $560 and $2,000 with everyone paid](sellers-2027.svg)
 
 So before you compare anything, count your sellers. It's a smaller number than your headcount, and with some tools it's the only one you pay for.
 
@@ -487,16 +487,16 @@ Somewhere around your first big customer, a security questionnaire arrives. It h
 |---|---|---|
 | Twenty (cloud) | Enterprise, $39/user | $780 |
 | Attio | Pro plus the $30/seat Governance add-on | $2,201 |
-| Omniscient | Enterprise | Ask for a price |
+| Omniscient | Starter, $19 for the team | $19 |
 | Clarify | Enterprise | Ask for a price |
 
-Our price isn't on the page either, and Twenty and Attio are easier to plan for. If you sell to banks or hospitals and you'll need this within a year, ask us and Attio for a quote before you choose, and compare both.
+Omniscient has it on both plans, and Twenty and Attio publish their prices too. If you sell to banks or hospitals and you'll need this within a year, ask Attio for a quote before you choose, and compare.
 
 ## All 13 compared
 
 ```tools
 Tool | Domain | Best for | Startup discount | First paid plan
-Omniscient | tryomniscient.com | New reps up to speed fast | None published | [$39/seat](/pricing/)
+Omniscient | tryomniscient.com | New reps up to speed fast | None published | [$19 for the whole team](/pricing/)
 HubSpot | hubspot.com | Marketing and sales together | 90% off in year one | [From $20/seat](https://www.hubspot.com/products/sales)
 Attio | attio.com | Unusual data | 80% off in year one | [$40, then $35/seat](https://attio.com/pricing)
 Salesforce | salesforce.com | Long, complex sales | Launchpad offers | [$25/user](https://www.salesforce.com/sales/pricing/)

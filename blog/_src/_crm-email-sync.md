@@ -78,7 +78,7 @@ Read Attio's own warning before you choose full access. It includes past emails,
 
 ### Omniscient
 
-Omniscient offers the three levels from the table: everything, only that an email happened, or nothing. Each person connects their own inbox and chooses for themselves, so one colleague can share more than another.
+Omniscient offers the three levels from the table: everything, only that an email happened, or nothing. Each person connects their own inbox and chooses for themselves, so one colleague can share more than another. Starter connects 1 inbox and Growth connects 3.
 
 ![Inbox sharing in Omniscient: a person chooses between sharing everything, only who and when, or nothing](/assets/blog/product/inbox-sharing.webp "The inbox sharing setting in Omniscient")
 
@@ -187,7 +187,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 
-Omniscient costs $59 per seat a month, billed yearly, with email sync, Otto's drafts and every other feature included. There's no cheaper plan, so it may be more than you need if syncing email is all you're after. It's a good fit for B2B sales teams that want email, outreach and deals together. Teams that need more than a year of past email should look at Attio, and a support team of ten people answering one info@ address will be better served by a help desk.
+Omniscient starts at $19 a month for the whole team, and email sync is on that plan. Otto's drafts and answers are an add-on, at $20 a month for each person who uses them. It's a good fit for B2B sales teams that want email, outreach and deals together. Teams that need more than a year of past email should look at Attio, and a support team of ten people answering one info@ address will be better served by a help desk.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-email-sync&start=crm

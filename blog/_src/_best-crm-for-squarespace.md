@@ -60,7 +60,7 @@ Here they are next to each other:
 Tool | Domain | How it gets your form | Two people a month | Best for
 Capsule | capsulecrm.com | Squarespace link, using Zapier | [$36](https://capsulecrm.com/pricing/) | Keeping things easy
 Nutshell | nutshell.com | Squarespace link, on every plan | [$26](https://www.nutshell.com/pricing) | Help with the setup
-Omniscient | tryomniscient.com | Its own form | [$118](/pricing/) | Finding business customers
+Omniscient | tryomniscient.com | Its own form | [$109](/pricing/) | Finding business customers
 HubSpot | hubspot.com | Its own form or Zapier | [$0](https://www.hubspot.com/products/sales) | Starting for free
 HoneyBook | honeybook.com | Its own form, with a Squarespace guide | [$49](https://www.honeybook.com/pricing) | Contracts and deposits
 Dubsado | dubsado.com | Its own form | [$28](https://www.dubsado.com/pricing) | Branded paperwork
@@ -73,7 +73,7 @@ Less Annoying CRM | lessannoyingcrm.com | Zapier | [$30](https://www.lessannoyin
 
 This chart shows what two people would pay each month, with yearly billing where a tool has it:
 
-![Monthly price for two people: HubSpot $0, Bigin $14, Nutshell $26, Dubsado $28, Less Annoying CRM $30, Capsule $36, monday CRM $36, Copper $46, HoneyBook $49, Omniscient $118](/assets/blog/best-crm-for-squarespace/two-people.svg)
+![Monthly price for two people: HubSpot $0, Bigin $14, Nutshell $26, Dubsado $28, Less Annoying CRM $30, Capsule $36, monday CRM $36, Copper $46, HoneyBook $49, Omniscient Growth with the AI agent for both $109](/assets/blog/best-crm-for-squarespace/two-people.svg "Omniscient is the Growth plan with the AI agent for both people")
 
 ### 1. Capsule
 
@@ -156,7 +156,7 @@ Choose Nutshell if you'd like the connection to work without having to learn how
 ### 3. Omniscient
 
 - **Best for:** Finding restaurants, hotels, and architects to work with
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for selling to other businesses. Your website reaches people who are already searching for what you make. A restaurant owner who's renovating may be a great customer too, but they won't find you if they've never considered a stained glass panel.
 
@@ -175,12 +175,12 @@ There's no ready-made connection to Squarespace's own forms. Omniscient has a we
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -202,9 +202,9 @@ Here are Omniscient's main features:
 
 - **Business contacts only:** It finds people at companies, so it can't help you reach homeowners.
 - **No link to Squarespace's forms:** You'd have to replace your form with Omniscient's.
-- **The highest price in the chart:** Two people pay $118 a month, and there's no cheaper plan if you only need a contact list.
+- **The highest price in the chart:** Two people pay $109 a month on Growth with the AI agent for both. Starter without it is $19, though you'd write the emails yourself.
 
-Omniscient makes sense if you want more business customers and you're ready to contact them first. One seat, at $59 a month, may be enough if only one of you does the outreach. If all your work comes from homeowners, Capsule or HubSpot is a better use of your budget.
+Omniscient makes sense if you want more business customers and you're ready to contact them first. If only one of you does the outreach, Starter with the AI agent for that person is $39 a month. If all your work comes from homeowners, Capsule or HubSpot is a better use of your budget.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-squarespace&start=crm
@@ -547,7 +547,7 @@ If you don't want to pay yet, start with HubSpot. If you'd like someone to set u
 
 Studios that send a contract and take a deposit should look at HoneyBook or Dubsado, since the paperwork is part of the tool. Bigin costs the least once two of you need a login.
 
-When you'd like to work with more restaurants and hotels, [Omniscient can find them for you](/). The trial is 14 days with 300 verified contacts, and it doesn't ask for a card.
+When you'd like to work with more restaurants and hotels, [Omniscient can find them for you](/). You can start free with 25 contacts, and it doesn't ask for a card.
 
 Once you've picked one, send a test inquiry through your form and follow it all the way to a reply. If that works smoothly, you're ready for the real ones. We hope there are plenty of them!
 
@@ -568,5 +568,5 @@ A: A Zapier connection works after the form is sent, so your page stays the same
 ```
 
 ```cta
-Find restaurants, hotels and other businesses that could use your work. Try Omniscient free with 300 verified contacts.
+Find restaurants, hotels and other businesses that could use your work. Start free in Omniscient with 25 contacts.
 ```

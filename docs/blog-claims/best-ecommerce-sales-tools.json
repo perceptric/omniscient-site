@@ -4,15 +4,15 @@
   "claims": [
     {
       "id": "om-price",
-      "claim": "Omniscient costs $59 a seat a month billed yearly, or $71 monthly, one plan with every feature; 14-day trial without a card",
+      "claim": "Omniscient is billed monthly, with one price for the whole team, and is free to start without a card",
       "status": "supported",
-      "evidence": "https://www.tryomniscient.com/pricing/ (docs/blog-prices.md, re-read December 31, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read January 1, 2027 and docs/omniscient-description.md"
     },
     {
       "id": "om-contacts",
-      "claim": "500 verified contacts a month with each seat, 4 cents for each extra one, 1,000 AI credits, one LinkedIn account and 2 prospecting agents per seat",
+      "claim": "1,000 new contacts a month on Growth, 100 on Starter, and 2 prospecting agents with the AI add-on",
       "status": "supported",
-      "evidence": "docs/omniscient-description.md, from tryomniscient.com/pricing read December 30, 2026"
+      "evidence": "https://tryomniscient.com/pricing/, read January 1, 2027 and docs/omniscient-description.md"
     },
     {
       "id": "om-features",
@@ -111,12 +111,6 @@
       "evidence": "https://www.sparklayer.io/pricing/"
     },
     {
-      "id": "stack-b2b",
-      "claim": "Store Leads Pro and one Omniscient seat are $309 a month",
-      "status": "math",
-      "evidence": "$250 + $59 = $309"
-    },
-    {
       "id": "stack-store",
       "claim": "Shopify Basic, Klaviyo Free and Tidio Free are $29 a month",
       "status": "math",
@@ -139,6 +133,24 @@
       "claim": "The sample search, and 48 leads in the Omniscient screenshot: 9,000, 1,200, 300, 60; 6 replies, 2 customers; 20 to 200 people; 15 or more products",
       "status": "example",
       "evidence": "Examples only"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    },
+    {
+      "id": "omni-sums-2027",
+      "claim": "$250 + $89 = $339",
+      "status": "math",
+      "evidence": "Omniscient for one person on Growth with the AI agent is $69 + $20 = $89"
     }
   ]
 }

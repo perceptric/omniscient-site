@@ -1,11 +1,11 @@
 [
  {
   "file": "pricing.svg",
-  "svgTitle": "Copper and Omniscient prices a month, billed yearly",
-  "desc": "Prices per seat a month, billed yearly. Copper: Basic $23 with up to 2,500 contacts and no sales tracking; Professional $59 with up to 15,000 contacts, sales tracking and bulk email; Business $99 with unlimited contacts, email series and custom reports. Omniscient: one plan at $59 with every feature, including 500 verified contacts and 1,000 AI credits a month, unlimited emails, the pipeline board, call notes and the forecast. From copper.com/pricing and tryomniscient.com/pricing, December 2026.",
+  "svgTitle": "Copper and Omniscient prices a month",
+  "desc": "Prices a month. Copper, per seat and billed yearly: Basic $23 with up to 2,500 contacts and no sales tracking; Professional $59 with up to 15,000 contacts, sales tracking and bulk email; Business $99 with unlimited contacts, email series and custom reports. Omniscient, for the whole team and billed monthly: Starter $19 with 100 new contacts a month and email from 1 inbox; Growth $69 with 1,000 new contacts a month, 3 inboxes and LinkedIn. The AI agent is $20 for each person who uses it. From copper.com/pricing and tryomniscient.com/pricing.",
   "type": "plans",
   "label": "Pricing",
-  "title": "A month, billed yearly",
+  "title": "Prices a month",
   "head": [
    "Plan",
    "Price",
@@ -34,22 +34,29 @@
     "note": "Unlimited contacts, email series and custom reports"
    },
    {
-    "name": "Omniscient",
+    "name": "Omniscient Starter",
     "logo": "tryomniscient.com",
-    "price": "$59",
-    "unit": "/ seat",
-    "note": "Every feature, with 500 verified contacts a month and unlimited emails"
+    "price": "$19",
+    "unit": "/ team",
+    "note": "100 new contacts a month, email from 1 inbox"
+   },
+   {
+    "name": "Omniscient Growth",
+    "logo": "tryomniscient.com",
+    "price": "$69",
+    "unit": "/ team",
+    "note": "1,000 new contacts a month, 3 inboxes and LinkedIn"
    }
   ],
-  "foot": "From copper.com/pricing and tryomniscient.com/pricing, December 2026."
+  "foot": "Copper is billed yearly, per seat. Omniscient is billed monthly for the whole team, and its AI agent is $20 a person."
  },
  {
   "file": "team-cost.svg",
   "type": "bars",
   "label": "Team of 5",
   "title": "What a team of 5 pays a month",
-  "svgTitle": "What a team of 5 pays a month on yearly billing",
-  "desc": "What a team of 5 users pays a month on yearly billing: Copper Basic $115, Professional $295 and Business $495; Omniscient $295. From copper.com/pricing and tryomniscient.com/pricing, December 2026.",
+  "svgTitle": "What a team of 5 pays a month",
+  "desc": "What a team of 5 users pays a month: Copper Basic $115, Professional $295 and Business $495, billed yearly; Omniscient Growth with the AI agent for everyone $169, billed monthly. From copper.com/pricing and tryomniscient.com/pricing, December 2026.",
   "rows": [
    {
     "label": "Copper Basic",
@@ -73,13 +80,13 @@
     "group": 1
    },
    {
-    "label": "Omniscient",
+    "label": "Omniscient Growth + AI",
     "logo": "tryomniscient.com",
-    "value": 295,
-    "display": "$295",
+    "value": 169,
+    "display": "$169",
     "group": 2
    }
   ],
-  "foot": "Per seat prices times 5, billed yearly."
+  "foot": "Copper: per seat prices times 5, billed yearly. Omniscient: Growth with the AI agent for all five, billed monthly."
  }
 ]

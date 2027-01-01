@@ -525,7 +525,7 @@ A simple question works well: "Is it okay to record this, so the details are rig
 
 A transcript of a 40-minute call is long, and few people read one twice. What you usually need is much shorter: what was promised, by when, and what's still worrying the customer.
 
-A CRM can pull that out for you. Omniscient isn't in the list above because it has no phone line and doesn't record calls. It works with the text afterwards. You can bring in calls from Zoom, Google Meet or a notetaker, or upload a file, and Otto, its AI agent, picks out those points with the sentence behind each one. It then drafts the follow-up email. [Call notes](/product/calls-email-intelligence/) come with every Omniscient seat, at $59 a month billed yearly:
+A CRM can pull that out for you. Omniscient isn't in the list above because it has no phone line and doesn't record calls. It works with the text afterwards. You can bring in calls from Zoom, Google Meet or a notetaker, or upload a file, and Otto, its AI agent, picks out those points with the sentence behind each one. It then drafts the follow-up email. [Call notes](/product/calls-email-intelligence/) come with Omniscient's AI add-on, at $20 a month for each person who uses it. The CRM starts at $19 a month for the whole team:
 
 ![Notes from a call in Omniscient](/assets/blog/product/call-notes.webp "What was promised and what's next, with the quotes")
 
@@ -539,12 +539,12 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
@@ -582,5 +582,5 @@ A: It depends on where you and the other person are. Some places need everyone's
 ```
 
 ```cta
-Bring in your call transcripts, and Otto drafts the follow-up. Try Omniscient free for 14 days.
+Bring in your call transcripts, and Otto drafts the follow-up. Start free in Omniscient with the CRM and 25 contacts.
 ```

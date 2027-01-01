@@ -64,7 +64,7 @@ Prices are for one LinkedIn account with monthly billing, so you can compare the
 
 ```tools
 Tool | Domain | Who sends | One account, monthly | Best for
-Omniscient | tryomniscient.com | The tool or you | [$71](/pricing/) | LinkedIn, email and a CRM together
+Omniscient | tryomniscient.com | The tool or you | [$69 on Growth](/pricing/) | LinkedIn, email and a CRM together
 Waalaxy | waalaxy.com | The tool | [$19](https://www.waalaxy.com/pricing) | A first campaign on a small budget
 HeyReach | heyreach.io | The tool | [$79](https://www.heyreach.io/pricing) | Agencies with many accounts
 Expandi | expandi.io | The tool | [$99](https://expandi.io/pricing/) | Teams that want fine control
@@ -78,12 +78,12 @@ LinkedIn Sales Navigator | sales.linkedin.com | You | [$119.99](https://business
 Apollo | apollo.io | You | [$0](https://www.apollo.io/pricing) | Manual steps in an email sequence
 ```
 
-![Monthly price for one LinkedIn account, billed monthly: Linked Helper Standard $15, Waalaxy Pro $19, Meet Alfred LinkedIn Only $59, La Growth Machine Basic $69, Omniscient $71, HeyReach Growth $79, Dripify Pro $79, Expandi Solo $99, Skylead $100, lemlist Multichannel $109](one-account.svg "The ten tools that can send for you, on the first plan with LinkedIn steps")
+![Monthly price for one LinkedIn account, billed monthly: Linked Helper Standard $15, Waalaxy Pro $19, Meet Alfred LinkedIn Only $59, La Growth Machine Basic and Omniscient Growth $69 each, HeyReach Growth $79, Dripify Pro $79, Expandi Solo $99, Skylead $100, lemlist Multichannel $109](one-account.svg "The ten tools that can send for you, on the first plan with LinkedIn steps")
 
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want LinkedIn steps, email and a CRM in one place
-- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly. One LinkedIn account comes with each seat, and more are $25 a month each
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds customers, contacts them by email and LinkedIn, and keeps every conversation with the deal. "Agentic" means it has an AI agent, called Otto, that does some of the work.
 
@@ -97,12 +97,12 @@ The panel in this picture is the browser extension. It puts your prepared messag
 
 ![A prepared LinkedIn message in the Omniscient panel and in the open chat, with the note Now press Send on LinkedIn](/assets/blog/product/extension-insert.webp "The message is ready, and you press Send")
 
-Here are Omniscient's main features, all on its one plan:
+Here are Omniscient's main features:
 
 - **LinkedIn requests and messages:** automatic, or kept in your To do list
 - **Email in the same workflow:** unlimited emails from your own mailboxes
 - **Lead lists:** describe your buyer and search more than 800 million professionals
-- **Verified contacts:** 500 a month with each seat
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Smart stop and sorted replies:** interested, not interested and out of office
 - **CRM:** pipeline board, custom fields and one timeline for each customer
 - **Chrome extension:** save people from LinkedIn and Sales Navigator, up to 10 at a time
@@ -110,13 +110,13 @@ Here are Omniscient's main features, all on its one plan:
 **Pros**
 
 - **You can keep LinkedIn manual:** The rest of the workflow still runs, and only the LinkedIn step waits for you.
-- **Contacts are included:** Each seat has 500 verified contacts a month, so you don't need a separate database.
+- **Contacts come with the plan:** Growth has 1,000 new contacts a month, so you don't need a separate database.
 - **The reply has somewhere to go:** It's saved on the person's record next to emails, meetings and the deal.
 
 **Cons**
 
 - **Fewer LinkedIn actions:** InMail, voice notes and automatic post likes aren't on its feature list.
-- **More than you need for LinkedIn alone:** At $71 a month, it costs far more than Waalaxy or Linked Helper.
+- **More than you need for LinkedIn alone:** LinkedIn automation starts on Growth, at $69 a month for the whole team. Waalaxy and Linked Helper cost far less for one account.
 - **Less suited to client accounts:** HeyReach has whitelabel and free seats, which Omniscient doesn't list.
 - **A newer product:** Its track record is shorter than most names here.
 
@@ -538,5 +538,5 @@ A: Most paid tools have a free trial of 7 or 14 days. Apollo's free plan gives y
 ```
 
 ```cta
-Find your next customers, reach them by email and LinkedIn, and keep every reply with the deal. Try Omniscient free for 14 days.
+Find your next customers, reach them by email and LinkedIn, and keep every reply with the deal. Start free in Omniscient with the CRM and 25 contacts.
 ```

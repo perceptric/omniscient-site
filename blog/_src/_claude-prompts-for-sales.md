@@ -253,11 +253,11 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **No free plan:** After the 14-day trial, it's $59 per seat a month, billed yearly.
+- **Briefs and drafts are an add-on:** Plans start at $19 a month for the whole team, and the AI agent is $20 more for each person who uses it.
 - **Less suited to open-ended work:** Claude is a better choice for practicing objections or writing a proposal from scratch.
 - **You'd be moving your CRM:** If yours already connects to Claude, that's the simpler first step.
 
-Choose Omniscient if you repeat prompts 4, 5 and 6 every day and want them handled inside your CRM. If you only use a few prompts a week, Claude by itself is enough. Two salespeople pay $118 a month, billed yearly.
+Choose Omniscient if you repeat prompts 4, 5 and 6 every day and want them handled inside your CRM. If you only use a few prompts a week, Claude by itself is enough. Two salespeople pay $109 a month on Growth, with the AI agent for both.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=claude-prompts-for-sales&start=crm

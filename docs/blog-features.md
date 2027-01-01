@@ -309,17 +309,17 @@ Source: https://www.nutshell.com/pricing
 
 Source: https://tryomniscient.com/pricing
 The full description, pros, cons, prices and extension guide: `docs/omniscient-description.md`
-There's one plan, at $59 a seat a month billed yearly, and it has every feature below.
+Two plans, one price for the whole team, billed monthly: Starter $19 (1 inbox, 100 new contacts a month) and Growth $69 (3 inboxes, 1,000 new contacts, LinkedIn automation with 1 sender, website visitors, market signals). Otto, the AI agent, is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts $30, another LinkedIn sender $50. Free to start with the CRM and 25 contacts, no card; a card starts a 14-day trial. Everything Otto does below is part of that add-on.
 
 - **Lead lists from one sentence:** Describe your buyer in plain words, and Otto searches 808 million professionals and gives you a list. You can narrow it by job title, seniority, industry, company size, revenue and location.
-- **AI agents that look for leads day and night:** Save a search as an agent, and new people who fit keep coming in until you reach your number for the month. You get 2 per seat.
-- **Verified emails and mobile numbers:** 500 verified contacts a month come with each seat, and extra ones are 4 cents each. If an email is missing or can't be verified, you keep the person and it doesn't count.
+- **AI agents that look for leads day and night:** Save a search as an agent, and new people who fit keep coming in until you reach your number for the month. You get 2, as part of the AI add-on.
+- **Verified emails and mobile numbers:** Growth comes with 1,000 new contacts a month and Starter with 100. Another 1,000 is $30 a month. If an email is missing or can't be verified, you keep the person and it doesn't count.
 - **Market Signals:** See which companies are hiring for the roles that match what you sell, so you have a good reason to reach out this week.
 - **Chrome extension:** Save people and companies from LinkedIn, Sales Navigator, Gmail and any company website, and see their whole history beside the page.
 - **Website visitors:** See which companies are looking at your site, and who to contact there.
 - **Campaigns written for you:** Say who you want to reach, and Otto writes the emails and follow-ups. They go out from your own mailbox.
-- **Unlimited outreach emails:** Connect as many mailboxes as you like. Each one gets a safe daily limit, domain checks and bounce protection, so more of your emails reach the inbox.
-- **LinkedIn in the same workflow:** Send connection requests and messages from your own LinkedIn account, before or after an email. One account comes with each seat, and more are $25 a month each. You can also keep any LinkedIn step for yourself and send it by hand.
+- **Unlimited outreach emails:** Starter sends from 1 inbox and Growth from 3. Each one gets a safe daily limit, domain checks and bounce protection, so more of your emails reach the inbox.
+- **LinkedIn in the same workflow:** Send connection requests and messages from your own LinkedIn account, before or after an email. It comes with Growth, with one sender included, and more are $50 a month each. You can also keep any LinkedIn step for yourself and send it by hand.
 - **Smart stop:** Follow-ups end as soon as someone replies, books a meeting or unsubscribes, so nobody gets a "just checking in" after they've said yes.
 - **Sorted replies:** Interested, not interested and out of office are split for you, so you can start with the people who want to talk.
 - **A/B/C testing, opens and clicks:** Try up to three versions of an email and keep the one that gets replies.

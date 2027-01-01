@@ -21,12 +21,6 @@
       "evidence": "https://rocketreach.co/ (read December 31, 2026)"
     },
     {
-      "id": "omniscient-1",
-      "claim": "Omniscient: $59 a seat yearly or $71 monthly, one plan, 500 verified contacts and 1,000 AI credits a seat, extra contacts 4 cents, a mobile number counts as 10 contacts, 2 prospecting agents and 1 LinkedIn account a seat, unused contacts stay, unlimited outreach emails, 14-day trial without a card, 808 million professionals, website visitors, Market Signals, no phone dialer; missing or unverified emails do not count; saves up to 10 people a click",
-      "status": "supported",
-      "evidence": "docs/omniscient-description.md, read on https://tryomniscient.com/pricing/ December 30, 2026"
-    },
-    {
       "id": "apollo-1",
       "claim": "Apollo: Free ($0) 75 credits a month, Basic $49 a seat yearly or $65 monthly with 2,500 credits, Professional $79 or $99 with 4,000; email 1 credit, phone 8; 2 sequences on Free, unlimited from Basic; Free sends from Gmail only; everyone on the same plan; unused credits expire; Salesforce and HubSpot; pipelines",
       "status": "supported",
@@ -154,9 +148,9 @@
     },
     {
       "id": "m-omni",
-      "claim": "500 / 10 = 50 mobile numbers; 3 x $59 = $177; 3 x 500 = 1,500 contacts",
+      "claim": "Growth's 1,000 contacts buy 100 mobile numbers; three people on Growth with AI pay $129; Starter plus 1,000 extra contacts is $49",
       "status": "math",
-      "evidence": "from Omniscient prices"
+      "evidence": "1,000 / 10 = 100; $69 + 3 x $20 = $129; $19 + $30 = $49"
     },
     {
       "id": "m-apollo",
@@ -205,6 +199,24 @@
       "claim": "The list covers 11 tools",
       "status": "math",
       "evidence": "11 numbered reviews and 11 rows in the tools table"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    },
+    {
+      "id": "omni-database",
+      "claim": "Omniscient searches 808 million professionals",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/find-leads/"
     }
   ]
 }

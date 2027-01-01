@@ -35,7 +35,7 @@ Then check these five points on a demo:
 
 ```tools
 Tool | Domain | The job | Starting price | Best for
-Omniscient | tryomniscient.com | Find sponsors and reach out | [$59/seat/month](/pricing/) | Selling to B2B sponsors
+Omniscient | tryomniscient.com | Find sponsors and reach out | [From $19 a month for the whole team](/pricing/) | Selling to B2B sponsors
 Winmo | winmo.com | Advertiser database | [Custom quote](https://www.winmo.com/packages/) | National brands and agencies
 MediaRadar | mediaradar.com | Ad spend data | [Ask MediaRadar](https://www.mediaradar.com/publishers) | Seeing who buys from rivals
 AdMall | salesfuel.com | Local research | [Free 2-week trial](https://salesfuel.com/admall/) | Local radio, TV and newspapers
@@ -52,7 +52,7 @@ Marketron NXT | marketron.com | Digital proposals | [Ask Marketron](https://www.
 ### 1. Omniscient
 
 - **Best for:** Trade publications, B2B newsletters, podcasts and events that need new sponsors
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds companies and people to sell to, sends the outreach, and keeps the deals that follow. An agentic CRM has AI agents in it, so part of the prospecting gets done for you.
 
@@ -64,10 +64,10 @@ LinkedIn is useful here too. If a rival's event page lists its exhibitors, those
 
 ![A LinkedIn people search with Omniscient's side panel open, with nine of ten people ticked and one marked as already saved](/assets/blog/product/extension-search-list.webp "Anyone already in your CRM is marked, so two reps don't pitch the same sponsor")
 
-Here are Omniscient's main features, all on its one plan:
+Here are Omniscient's main features:
 
 - **Lead lists from a sentence:** by job title, industry, company size and location
-- **Verified contacts:** 500 a month with each seat
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Email and LinkedIn outreach:** in one sequence, with LinkedIn steps sent for you or by hand
 - **Website visitors:** see which companies looked at your media kit page
 - **Pipeline and custom objects:** for example, a record for each issue or event
@@ -87,7 +87,7 @@ Here are Omniscient's main features, all on its one plan:
 - **No invoicing:** Billing stays in your accounting tool.
 - **Less help with local shops:** For restaurants and car dealers in one town, AdMall is a better match.
 
-Omniscient fits a media business whose sponsors are companies that sell to other companies. If you sell to big consumer brands through agencies, look at Winmo first. A two-person team pays $118 a month.
+Omniscient fits a media business whose sponsors are companies that sell to other companies. If you sell to big consumer brands through agencies, look at Winmo first. A two-person team pays $109 a month on Growth with the AI agent for both.
 
 ```try
 Find your next sponsors | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-media-and-advertising-sales-tools&start=crm
@@ -444,7 +444,7 @@ Here's a small example of the math, using a weekly trade newsletter with two spo
 
 ![Bar chart of 104 newsletter slots in a year: 60 from sponsors who renew and 44 to sell to new sponsors](/assets/blog/best-media-and-advertising-sales-tools/slots.svg)
 
-At $900 a slot, those 44 slots are worth $39,600. That figure helps you decide what a tool is worth to you. One seat of Omniscient costs $708 a year, for instance, which is less than one slot.
+At $900 a slot, those 44 slots are worth $39,600. That figure helps you decide what a tool is worth to you. Omniscient's Growth plan costs $828 a year for the whole team, for instance, which is less than one slot.
 
 Five proposals a month is a calm pace, and it works best if the names are good. Build your list in this order:
 
@@ -495,5 +495,5 @@ A: A CRM looks after people and deals before the sale. An order management syste
 ```
 
 ```cta
-Find companies that want to reach your audience, and pitch them from one place. Try Omniscient free for 14 days.
+Find companies that want to reach your audience, and pitch them from one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

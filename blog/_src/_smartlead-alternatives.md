@@ -70,7 +70,7 @@ Prices are per month without a yearly contract, unless the table says otherwise:
 Tool | Domain | What it is | Starting price for client work | Best for
 QuickMail | quickmail.com | Email and LinkedIn outreach | [$299/month](https://quickmail.com/pricing) | Agencies that want one overview
 Manyreach | manyreach.com | Cold email platform | [$79/month](https://www.manyreach.com/pricing) | Adding clients at a low cost
-Omniscient | tryomniscient.com | Agentic CRM with outreach | [$59/seat, billed yearly](/pricing/) | Winning clients for the agency itself
+Omniscient | tryomniscient.com | Agentic CRM with outreach | [From $19 a month for the whole team](/pricing/) | Winning clients for the agency itself
 SmartReach | smartreach.io | Email, LinkedIn and calling | [$249/month](https://smartreach.io/pricing/) | One login for every client
 Woodpecker | woodpecker.co | Cold email and LinkedIn | [$39, plus $27 per client](https://woodpecker.co/pricing/) | Smaller, careful campaigns
 EmailBison | emailbison.com | Cold email platform | [$599/month](https://emailbison.com/pricing) | Very high volume
@@ -149,7 +149,7 @@ Manyreach gives a growing agency the most freedom to add clients. With 10 client
 ### 3. Omniscient
 
 - **Best for:** Finding and signing clients for the agency itself
-- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly, with all features included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM, a place to keep your customers and deals where AI agents help with the work. It finds prospects, sends email sequences, and keeps a record of every conversation. It's made for one company's sales, so it does a different job from the other tools here.
 
@@ -157,10 +157,10 @@ It doesn't list client workspaces or a white-label login, so it's not the tool t
 
 ![A company record in Omniscient for Lumen Health, with an open $36,000 deal, a short brief, and facts such as a deadline, each with the email it came from](/assets/blog/product/company-record.webp "Open a client's record and you can see what they've asked for")
 
-Here are Omniscient's main features, all on the one plan:
+Here are Omniscient's main features:
 
 - **Prospect search:** describe your ideal client and get matching people
-- **Verified contacts:** 500 a month for each seat
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Outreach:** email sequences that stop when someone answers or books
 - **Company records:** emails, meetings and open questions together
 - **Otto:** an AI agent you can ask about a deal or for a draft reply
@@ -175,10 +175,10 @@ Here are Omniscient's main features, all on the one plan:
 **Cons**
 
 - **Not for running client campaigns:** Keep one of the sending tools here for that.
-- **Priced by seat:** Only the people who sell or manage accounts should need one.
+- **The AI is charged by the person:** Otto is $20 a month for each one, so add only the people who sell or manage accounts.
 - **No phone dialer:** Calls happen in another tool.
 
-Two agency owners would pay $142 a month, billed monthly. Choose it next to your sending tool if winning new clients is the harder part of your business. For client delivery, start with one of the agency tools here.
+Two agency owners would pay $109 a month on Growth, with the AI agent for both. Choose it next to your sending tool if winning new clients is the harder part of your business. For client delivery, start with one of the agency tools here.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=smartlead-alternatives&start=crm
@@ -555,5 +555,5 @@ A: Yes. Warm-up builds trust in the mailbox and domain, so it stays with them. C
 ```
 
 ```cta
-Your clients' pipelines are in good hands. Give your agency's own the same care, and try Omniscient free for 14 days.
+Your clients' pipelines are in good hands. Give your agency's own the same care, and start free in Omniscient with 25 contacts.
 ```

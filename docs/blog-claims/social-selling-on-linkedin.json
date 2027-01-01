@@ -3,14 +3,59 @@
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
-    {"id": "ssi", "claim": "SSI is a 0 to 100 score on four areas; LinkedIn says a high score doesn't always correlate with sales outcomes and can distract from closing deals", "status": "supported", "evidence": "https://business.linkedin.com/sell/resources/SSI"},
-    {"id": "posting", "claim": "Members who post twice a week see up to five times more profile views on average", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a7134086"},
-    {"id": "comments", "claim": "Generic or repetitive comments may get limited visibility", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a524166"},
-    {"id": "catchup", "claim": "My Network, Catch up shows job changes and hiring", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a794280"},
-    {"id": "keywords", "claim": "LinkedIn suggests keywords in the headline and summary, and warns against keyword stuffing", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a1588796 and https://www.linkedin.com/help/linkedin/answer/a524188"},
-    {"id": "omniscient", "claim": "Never writes LinkedIn text; emails and calls from Zoom, Google Meet and Teams land on the record; brief before meetings; LinkedIn steps wait in To do, or are sent from your own account", "status": "supported", "evidence": "https://tryomniscient.com/product/meetings/ , https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/product/email-sync/"},
-    {"id": "example", "claim": "A broker with about 300 breweries in reach and a list of 30; 25 minutes a day (5+10+4+5+1); one customer over 13 weeks with the phone call in week 11; 29 others on the list (30 minus 1); form of 14 pages; pages 6 to 9; monthly counts of 8, 4, 1 or 2; 20 minutes; two to three months", "status": "example", "evidence": "Sample plan and rough guidance, worded as such"},
-    {"id": "omniscient-price", "claim": "$59 a seat a month billed yearly, with call notes and meeting briefs included", "status": "supported", "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md, as of 2026-12-31"},
-    {"id": "omniscient-linkedin-price", "claim": "One LinkedIn account is included with each seat; extra ones are $25 a month each", "status": "supported", "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md, as of 2026-12-31"}
+    {
+      "id": "ssi",
+      "claim": "SSI is a 0 to 100 score on four areas; LinkedIn says a high score doesn't always correlate with sales outcomes and can distract from closing deals",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/resources/SSI"
+    },
+    {
+      "id": "posting",
+      "claim": "Members who post twice a week see up to five times more profile views on average",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a7134086"
+    },
+    {
+      "id": "comments",
+      "claim": "Generic or repetitive comments may get limited visibility",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a524166"
+    },
+    {
+      "id": "catchup",
+      "claim": "My Network, Catch up shows job changes and hiring",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a794280"
+    },
+    {
+      "id": "keywords",
+      "claim": "LinkedIn suggests keywords in the headline and summary, and warns against keyword stuffing",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1588796 and https://www.linkedin.com/help/linkedin/answer/a524188"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Never writes LinkedIn text; emails and calls from Zoom, Google Meet and Teams land on the record; brief before meetings; LinkedIn steps wait in To do, or are sent from your own account",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/ , https://tryomniscient.com/product/outreach/ and https://tryomniscient.com/product/email-sync/"
+    },
+    {
+      "id": "example",
+      "claim": "A broker with about 300 breweries in reach and a list of 30; 25 minutes a day (5+10+4+5+1); one customer over 13 weeks with the phone call in week 11; 29 others on the list (30 minus 1); form of 14 pages; pages 6 to 9; monthly counts of 8, 4, 1 or 2; 20 minutes; two to three months",
+      "status": "example",
+      "evidence": "Sample plan and rough guidance, worded as such"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    }
   ]
 }

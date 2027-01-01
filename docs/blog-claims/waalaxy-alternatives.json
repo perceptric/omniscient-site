@@ -21,12 +21,6 @@
       "evidence": "https://www.linkedin.com/help/linkedin/answer/a551012"
     },
     {
-      "id": "omni",
-      "claim": "Omniscient $71 monthly or $59 yearly; 500 verified contacts, unused stay; 2 agents; unlimited outreach emails; A/B/C tests; LinkedIn requests and messages automatic or by hand; starts slowly; sorted replies; 14-day trial",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ https://tryomniscient.com/product/outreach/ docs/omniscient-description.md"
-    },
-    {
       "id": "kanbox",
       "claim": "Starter $20 or $12, 1 campaign, 300 imports; Essential $45 or $30, 3 campaigns, 600; Pro $80 or $50; inbox and pipelines on every plan; up to 6 follow-ups; cloud; email packs from $15 for 1,000 credits; no email steps listed",
       "status": "supported",
@@ -76,7 +70,7 @@
     },
     {
       "id": "math",
-      "claim": "2 x 4 = 8 calls; 8 x 10 = 80 connections; 80 x 3 = 240 invitations; 240 / 20 = 12 a day; with 1 in 5, 8 x 5 = 40 x 3 = 120; 240 / 2 = 120; 240 - 80 = 160; $71 - $19 = $52; $109 - $69 = $40; $59 - $19 = $40; $55 - $19 = $36; $55 - $49 = $6; $79 - $69 = $10; $99 - $79 = $20; $99 / 12 = about $8; $79 / $19 = about 4",
+      "claim": "2 x 4 = 8 calls; 8 x 10 = 80 connections; 80 x 3 = 240 invitations; 240 / 20 = 12 a day; with 1 in 5, 8 x 5 = 40 x 3 = 120; 240 / 2 = 120; 240 - 80 = 160; $109 - $69 = $40; $59 - $19 = $40; $55 - $19 = $36; $55 - $49 = $6; $79 - $69 = $10; $99 - $79 = $20; $99 / 12 = about $8; $79 / $19 = about 4",
       "status": "math",
       "evidence": "sums from the prices above"
     },
@@ -117,16 +111,34 @@
       "evidence": "https://www.botdog.co/pricing and https://www.botdog.co/, read December 31, 2026"
     },
     {
-      "id": "five-new",
-      "claim": "$69 - $49 = $20; $59 + $15 = $74; $59 - $19 = $40; $99 - $69 = $30; $79 - $20 = $59; $79 / $19 = about 4; within $10 of $69: Omniscient $71, La Growth Machine $69, SalesRobot $74, Dripify $79, Meet Alfred $69; 14 reviews in the guide",
-      "status": "math",
-      "evidence": "sums from the prices above"
-    },
-    {
       "id": "five-examples",
       "claim": "Wait five days before the next step; a range of 8 to 12 invitations; a few dozen emails a week",
       "status": "example",
       "evidence": "advice and examples"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    },
+    {
+      "id": "omni-gap",
+      "claim": "Waalaxy Pro costs $50 a month less than Omniscient Growth",
+      "status": "math",
+      "evidence": "$69 - $19 = $50"
+    },
+    {
+      "id": "salesrobot-email",
+      "claim": "SalesRobot Basic with one email account is $74 a month",
+      "status": "math",
+      "evidence": "$59 + $15 = $74"
     }
   ]
 }

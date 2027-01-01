@@ -56,7 +56,7 @@ Here's what each of the 14 tools does and where its price starts:
 Tool | Domain | The job it does | Starts at | Best for
 Attio | attio.com | Tracks your deals | [$0](https://attio.com/pricing) | Funds that like to build their own system
 Affinity | affinity.co | Finds introductions | [$2,000 per user a year](https://www.affinity.co/pricing) | Established funds
-Omniscient | tryomniscient.com | Finds startups to contact | [$59 per seat a month](/pricing/) | Teams with a clear investment focus
+Omniscient | tryomniscient.com | Finds startups to contact | [From $19 a month for the whole team](/pricing/) | Teams with a clear investment focus
 4Degrees | 4degrees.ai | Tracks deals and introductions | [$1,500 per user a year](https://www.4degrees.ai/pricing) | Funds with a formal pipeline
 Harmonic | harmonic.ai | Finds startups early | [Custom, through sales](https://harmonic.ai/pricing) | Teams that source every week
 Granola | granola.ai | Takes notes | [$0](https://www.granola.ai/pricing) | Founder calls
@@ -145,7 +145,7 @@ Affinity is the most complete option here for a fund with partners, a network an
 ### 3. Omniscient
 
 - **Best for:** Teams that actively search for startups in a specific area
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B sales. Investors can use it for outbound sourcing, which means finding founders who haven't contacted you yet and starting the conversation.
 
@@ -164,12 +164,12 @@ It was designed for sales teams, so some labels will say "customer" where you'd 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -183,18 +183,18 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Finds founders for you:** It [builds a list from one sentence](/product/find-leads/), and each seat includes 500 verified contacts a month.
+- **Finds founders for you:** It [builds a list from one sentence](/product/find-leads/), and the Growth plan comes with 1,000 new contacts a month.
 - **Answers with sources:** [Ask Otto](/product/ask-ai/) shows the email or call behind each answer.
 - **Considerate follow-ups:** Messages stop as soon as a founder replies.
 
 **Cons**
 
 - **Built for sales:** You'd be adapting it to investing, without fund reporting or cap tables.
-- **A higher starting price:** Three people pay $177 a month, compared with $72 on folk Standard or $110 on Attio Plus.
-- **No free plan:** There's a 14-day trial, while Attio is free for three people.
+- **Costs more for a small team:** Three people pay $129 a month on Growth with the AI agent for everyone, compared with $72 on folk Standard or $110 on Attio Plus.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 - **Newer product:** It has less of a track record than Affinity, so test it on one sector first.
 
-Omniscient is a good match for a team that knows what it wants to back and isn't seeing enough of those companies. Three people pay $177 a month, billed yearly, with call notes and Ask Otto included. If you rely on introductions, or need software built for funds, Affinity is the better choice.
+Omniscient is a good match for a team that knows what it wants to back and isn't seeing enough of those companies. At $129 a month for three people, each of you gets call notes and can ask Otto about any founder. If you rely on introductions, or need software built for funds, Affinity is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-tools-for-investing&start=crm
@@ -649,7 +649,7 @@ Dex is the best choice for an angel who invests alone. If your network brings in
 
 For finding startups, Harmonic suits teams that search every week, and Evertrace suits pre-seed funds. Add Crunchbase or Dealroom when you need funding history and market data.
 
-If you know exactly what kind of startup you want to meet, [Otto can help you find them](/product/prospecting/). Omniscient is free to try for 14 days without a card.
+If you know exactly what kind of startup you want to meet, [Otto can help you find them](/product/prospecting/). You can start free with 25 contacts, and you don't need a card.
 
 Whichever you choose, begin with the three lines above for the next founder you turn down. These guides may help as well:
 
@@ -671,5 +671,5 @@ A: Founders share decks in confidence, so use a business account whose terms you
 ```
 
 ```cta
-Find the founders you'd like to back and keep every conversation in one place. Try Omniscient free for 14 days.
+Find the founders you'd like to back and keep every conversation in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

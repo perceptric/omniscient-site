@@ -166,7 +166,7 @@ HubSpot has dedicated ABM tools. You can mark target accounts, sort them into th
 
 [Omniscient](/) is an agentic CRM that suits the research and conversation side of ABM. You can ask for [companies that look like your best customers](/product/find-leads/) and then find the right people at each one. Emails and calls are filed under the right company. [Omniscience](/product/omniscience/), its shared memory of customer conversations, shows who supports you, who signs off and whether anyone from finance has been involved yet.
 
-**The drawback** is that Omniscient doesn't run ads. If ads are a big part of your plan, HubSpot is the better choice. There's also just one plan, at $59 a seat a month billed yearly, so it may be more than you need if you only want to track a list of accounts.
+**The drawback** is that Omniscient doesn't run ads. If ads are a big part of your plan, HubSpot is the better choice. Otto, the AI agent that answers questions about your accounts, also costs extra. Plans start at $19 a month for the whole team, and the agent adds $20 a month for each person who uses it.
 
 ![A company page in Omniscient with a short brief at the top and facts from past conversations, each with the quote it came from](/assets/blog/product/company-record.webp "One page per account, with what each person said")
 

@@ -2,9 +2,9 @@
  {
   "file": "six-people.svg",
   "svgTitle": "What six people cost a month in eight CRMs",
-  "desc": "Less Annoying CRM $90; Capsule Growth $216; Freshsales Pro $234; Nutshell Pro $252; monday CRM Pro $280; Omniscient $354; Attio Pro $495; Close Growth $594",
+  "desc": "Less Annoying CRM $90; Omniscient Growth with the AI agent for everyone $189; Capsule Growth $216; Freshsales Pro $234; Nutshell Pro $252; monday CRM Pro $280; Attio Pro $495; Close Growth $594",
   "type": "bars",
-  "label": "Six people, billed yearly",
+  "label": "Six people",
   "title": "A month for the whole team",
   "rows": [
    {
@@ -12,6 +12,13 @@
     "logo": "lessannoyingcrm.com",
     "value": 90,
     "display": "$90"
+   },
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 189,
+    "display": "$189",
+    "hero": true
    },
    {
     "label": "Capsule Growth",
@@ -38,13 +45,6 @@
     "display": "$280"
    },
    {
-    "label": "Omniscient",
-    "logo": "tryomniscient.com",
-    "value": 354,
-    "display": "$354",
-    "hero": true
-   },
-   {
     "label": "Attio Pro",
     "logo": "attio.com",
     "value": 495,
@@ -57,6 +57,6 @@
     "display": "$594"
    }
   ],
-  "foot": "monday CRM is priced for ten seats. Close's calls are extra."
+  "foot": "Billed yearly where offered. Omniscient is Growth with AI for all six, billed monthly. monday CRM is priced for ten seats. Close's calls are extra."
  }
 ]

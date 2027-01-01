@@ -1,10 +1,10 @@
 [
  {
   "file": "ten-people.svg",
-  "svgTitle": "What ten people pay each month on yearly billing",
-  "desc": "Fireflies Business $190. Fathom Business $250. Grain Business $290. tl;dv Business $290. Avoma Startup with Conversation Intelligence $480. Weflow Business $590. Omniscient $590, CRM included. Claap Business $600. Sybill Business $900.",
+  "svgTitle": "What ten people pay each month",
+  "desc": "Fireflies Business $190. Fathom Business $250. Grain Business $290. tl;dv Business $290. Avoma Startup with Conversation Intelligence $480. Weflow Business $590. Omniscient Growth with the AI agent for everyone $269, CRM included, billed monthly. Claap Business $600. Sybill Business $900.",
   "type": "bars",
-  "label": "Ten people, billed yearly",
+  "label": "Ten people",
   "title": "Monthly cost with CRM sync",
   "rows": [
    {
@@ -18,6 +18,13 @@
     "value": 250,
     "display": "$250",
     "logo": "fathom.ai"
+   },
+   {
+    "label": "Omniscient, CRM included",
+    "logo": "tryomniscient.com",
+    "value": 269,
+    "display": "$269",
+    "hero": true
    },
    {
     "label": "Grain Business",
@@ -38,13 +45,6 @@
     "logo": "avoma.com"
    },
    {
-    "label": "Omniscient, CRM included",
-    "logo": "tryomniscient.com",
-    "value": 590,
-    "display": "$590",
-    "hero": true
-   },
-   {
     "label": "Weflow Business",
     "value": 590,
     "display": "$590",
@@ -63,7 +63,7 @@
     "logo": "sybill.ai"
    }
   ],
-  "foot": "Prices on each vendor's site, December 31, 2026. Jiminny, Modjo, Outreach and Salesloft give a quote."
+  "foot": "Omniscient is Growth with AI for all ten, billed monthly. The others are billed yearly. Jiminny, Modjo, Outreach and Salesloft give a quote."
  },
  {
   "file": "leaving-plan.svg",

@@ -39,7 +39,7 @@ If your company is less than three years old, check the startup plan before you 
 
 Say you have four people in sales, and you want a second email to go out when a lead doesn't reply. This is what four people pay each month for the first plan that can do it:
 
-![Monthly cost for four people with automatic follow-ups: Nimble $119.60, Freshsales Pro $156, folk Premium $192, Salesflare Pro $196, Streak Pro $196, Omniscient $236, NetHunt Business $240, Copper Business $396, Close Growth $396](follow-ups.svg "Billed yearly, except NetHunt Business, which shows a monthly price only")
+![Monthly cost for four people with automatic follow-ups: Nimble $119.60, Omniscient $149, Freshsales Pro $156, folk Premium $192, Salesflare Pro $196, Streak Pro $196, NetHunt Business $240, Copper Business $396, Close Growth $396](follow-ups.svg "Billed yearly, except NetHunt Business, which shows a monthly price only, and Omniscient, which bills monthly")
 
 Six more tools aren't in the chart:
 
@@ -58,7 +58,7 @@ Prices are from each company's own site in December 2026.
 
 ```tools
 Tool | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | Finding buyers, with follow-ups included
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | Finding buyers, with follow-ups included
 Nimble | nimble.com | A contact manager for Google and Microsoft | [$29.90 per seat a month, billed yearly](https://www.nimble.com/pricing/) | One plan with everything in it
 Streak | streak.com | A CRM inside Gmail | [$49 per user a month, billed yearly](https://www.streak.com/pricing) | Never leaving the inbox
 folk | folk.app | A light CRM for relationships | [$24 per user a month, billed yearly](https://www.folk.app/pricing) | WhatsApp and LinkedIn contacts
@@ -95,7 +95,7 @@ What do you need most?
 ### 1. Omniscient
 
 - **Best for:** B2B teams that need new buyers as well as follow-ups
-- **Pricing:** $59 per seat a month, billed yearly, or $71 billed monthly. Follow-ups and every other feature are included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that starts with finding the people you want to sell to. You describe them, for example "owners of Italian restaurants in Chicago with more than one location", and it [brings back people](/product/find-leads/) with work emails. The [outreach](/product/outreach/) and follow-ups then go out from your own mailbox.
 
@@ -114,11 +114,11 @@ Here are Omniscient's main features:
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
@@ -131,8 +131,8 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Follow-ups in every seat:** There's one plan, so you don't have to move to a higher one when you want a second email to go out.
-- **Lead finding included:** Each seat comes with 500 verified contacts a month, so you may not need a separate data tool.
+- **Follow-ups on the first plan:** Starter sends them from one inbox, so you don't have to move up when you want a second email to go out.
+- **Lead finding included:** Growth comes with 1,000 new contacts a month, so you may not need a separate data tool.
 - **Two email systems:** It syncs with Gmail and Outlook.
 - **Business chats on the record:** WhatsApp Business conversations sit next to emails and meetings.
 
@@ -141,9 +141,9 @@ Here are Omniscient's main features:
 - **The pipeline isn't inside Gmail:** Only the people panel is, so you'll work in a second tab.
 - **Fewer messaging apps than NetHunt:** WhatsApp Business is the only one that connects.
 - **No phone dialer or newsletters:** You'd need another tool for either one.
-- **Little or no saving:** Four people pay $236 a month billed yearly, close to the $240 for NetHunt Business. Five tools in the chart above cost less.
+- **Drafts and call notes cost extra:** They come with Otto, at $20 a month for each person who uses it.
 
-Choose Omniscient if your follow-ups work but you're running short of new people to write to. The $236 for four people covers 2,000 verified contacts a month, LinkedIn messages and call notes, and there's a 14-day trial with no card. If working inside Gmail is what you like most about NetHunt, Streak will feel more familiar.
+Choose Omniscient if your follow-ups work but you're running short of new people to write to. Four people pay $149 a month on Growth with the AI agent for everyone, $91 less than NetHunt Business. That covers 1,000 new contacts a month, LinkedIn messages and call notes, and you can start free without a card. If working inside Gmail is what you like most about NetHunt, Streak will feel more familiar.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=nethunt-alternatives&start=crm
@@ -660,5 +660,5 @@ A: Not at the start, at $49 against $24. With automatic email follow-ups, Streak
 ```
 
 ```cta
-Looking for new people to follow up with? Try Omniscient free for 14 days.
+Looking for new people to follow up with? Start free in Omniscient with the CRM and 25 contacts.
 ```

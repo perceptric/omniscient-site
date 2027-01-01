@@ -66,7 +66,7 @@ Automatic LinkedIn steps carry a risk with any tool. LinkedIn [doesn't permit un
 
 ```tools
 Tool | Domain | What it is | Starting price for several channels | Best for
-Omniscient | tryomniscient.com | Agentic CRM with outreach | [$59/seat, billed yearly](/pricing/) | Outreach tied to deals
+Omniscient | tryomniscient.com | Agentic CRM with outreach | [From $19 a month for the whole team](/pricing/) | Outreach tied to deals
 lemlist | lemlist.com | Multichannel outreach | [$109/user a month](https://www.lemlist.com/pricing) | The closest match
 La Growth Machine | lagrowthmachine.com | LinkedIn-first outreach | [€60 a month per sender](https://lagrowthmachine.com/pricing/) | Selling mainly through LinkedIn
 Klenty | klenty.com | Sales engagement platform | [$100 a month, billed yearly](https://www.klenty.com/sales-engagement-platform/pricing/) | Teams that call a lot
@@ -83,7 +83,7 @@ Salesloft | salesloft.com | Sales engagement platform | [Custom](https://www.sal
 ### 1. Omniscient
 
 - **Best for:** Small B2B teams that want their messages, meetings and deals together
-- **Pricing:** $59 a seat each month billed yearly, or $71 billed monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds prospects, runs outreach and keeps track of deals. Its AI agent, Otto, can build a list from a plain description and draft the first message. Then a workflow sends the emails and texts and waits between steps.
 
@@ -91,12 +91,12 @@ For LinkedIn, you can let the steps run by themselves or do them by hand. By han
 
 ![The Omniscient browser extension open beside a LinkedIn feed, with three people listed under 3 to send and a Start button](/assets/blog/product/extension-to-send.webp "Today's LinkedIn messages are lined up, and you send each one yourself")
 
-Here are Omniscient's main features, all on the one plan:
+Here are Omniscient's main features:
 
 - **Workflows:** emails, texts, LinkedIn steps and waits
 - **Prospect search:** 808 million professionals
-- **Verified contacts:** 500 a month with each seat, then 4 cents each
-- **LinkedIn accounts:** one for each seat, and $25 a month for another
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
+- **LinkedIn accounts:** one sender on Growth, and $50 a month for another
 - **Sorted replies:** each with an owner and a label
 - **Notes from meetings:** written from Zoom, Google Meet and Teams transcripts
 
@@ -104,15 +104,15 @@ Here are Omniscient's main features, all on the one plan:
 
 - **You choose how careful to be on LinkedIn:** One rep can automate while another sends by hand.
 - **The CRM is included:** A reply, a meeting and a deal end up on one record.
-- **All features for everyone:** A new rep gets the same tools as the rest.
+- **A new rep doesn't raise the plan price:** Teammates are unlimited on both plans, and you only add $20 if they want the AI agent.
 
 **Cons**
 
 - **No phone dialer:** This matters if calling is a main channel. Klenty and Close are better for that.
-- **Priced by seat:** Salesforge and Klenty cost less for a big group.
+- **Extra LinkedIn accounts add up:** Growth includes one sender, so three reps with their own accounts would pay $229 a month with the AI agent.
 - **A newer name:** Outreach and Salesloft have a much longer record with large companies.
 
-Three seats cost $213 a month, billed monthly. Omniscient fits teams that sell with email, LinkedIn and video calls. If your reps make 50 calls a day, choose another tool from this list.
+Three people pay $129 a month on Growth, with the AI agent for each and one LinkedIn sender. Omniscient fits teams that sell with email, LinkedIn and video calls. If your reps make 50 calls a day, choose another tool from this list.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=reply-io-alternatives&start=crm
@@ -480,9 +480,9 @@ Compare Salesloft and Outreach side by side if you're a larger company. A team u
 
 Suppose three reps sell cleaning services to delivery and bus companies. Together, they contact 600 new people a month:
 
-![Monthly price for three reps: QuickMail $49, Salesforge $96, Saleshandy $99, Mailshake $99, Apollo $195, Klenty with dialers $200, Omniscient $213, Reply.io $297, Close $327, lemlist $327](/assets/blog/reply-io-alternatives/three-reps.svg "Billed monthly, except Klenty, which is billed yearly")
+![Monthly price for three reps: QuickMail $49, Salesforge $96, Saleshandy $99, Mailshake $99, Omniscient $129, Apollo $195, Klenty with dialers $200, Reply.io $297, Close $327, lemlist $327](/assets/blog/reply-io-alternatives/three-reps.svg "Billed monthly, except Klenty, which is billed yearly")
 
-La Growth Machine would be €360 on Pro, or €180 on Basic without call steps. Outreach and Salesloft only give quotes.
+Omniscient's price is the Growth plan with the AI agent for all three, and it includes one LinkedIn sender. La Growth Machine would be €360 on Pro, or €180 on Basic without call steps. Outreach and Salesloft only give quotes.
 
 The cheapest option isn't always the right one, because the channels differ. QuickMail and Salesforge have no calls, and Close has no LinkedIn. QuickMail's $49 also covers 1,000 contacts, so these reps would need Growth at $99 once their list passes that. So the next question is which channels these reps really need.
 
@@ -550,5 +550,5 @@ A: For three reps, plan on about five weeks. That covers a 10-day test, then one
 ```
 
 ```cta
-Bring your emails, LinkedIn messages and deals together in one place. Try Omniscient free for 14 days.
+Bring your emails, LinkedIn messages and deals together in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

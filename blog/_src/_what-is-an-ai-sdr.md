@@ -138,9 +138,9 @@ Its agent, Otto, can write the emails and follow-ups for your team to review, or
 
 ![An Omniscient workflow that starts when a deal moves to Proposal, waits three days, then tells the owner if the buyer replied or sends a reply if they didn't](/assets/blog/product/workflow.webp "A follow-up in Omniscient that checks for a reply before it does anything")
 
-It costs $59 per seat a month, billed yearly. Each seat includes 500 verified contacts a month and one LinkedIn account, and extra LinkedIn accounts are $25 a month each.
+The Growth plan is $69 a month for the whole team, with 1,000 new contacts a month and one LinkedIn sender. Each extra sender is $50 a month. Otto is an add-on, at $20 a month for each person who uses it.
 
-It's a sensible choice if you want prospecting and your CRM together. It doesn't make phone calls and has no built-in dialer, so a team that sells mainly by phone should look elsewhere. It's also a newer product with a shorter track record than most large CRMs, and there's no cheaper plan if you only want the lead lists.
+It's a sensible choice if you want prospecting and your CRM together. It doesn't make phone calls and has no built-in dialer, so a team that sells mainly by phone should look elsewhere. It's also a newer product with a shorter track record than most large CRMs, and its AI agent is charged on top of the plan.
 
 ## Conclusion
 

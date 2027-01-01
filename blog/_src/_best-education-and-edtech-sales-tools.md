@@ -36,7 +36,7 @@ Good edtech sales tools help you find all five early. When you compare them, ask
 
 ```tools
 Tool | Domain | The job | Starting price | Best for
-Omniscient | tryomniscient.com | Contacts, outreach and CRM | [$59 a seat a month](/pricing/) | Edtech teams running long deals
+Omniscient | tryomniscient.com | Contacts, outreach and CRM | [From $19 a month for the whole team](/pricing/) | Edtech teams running long deals
 HigherEd Direct | hepinc.com | College contacts | [$0 for 20 contacts](https://hepinc.com/pricing) | Reaching deans, provosts and registrars
 Starbridge | starbridge.ai | Buying signals | [Custom](https://starbridge.ai/) | Teams selling to districts and campuses
 Burbio | burbio.com | School board data | [Custom](https://about.burbio.com/) | K-12 sellers who want a reason to call
@@ -52,7 +52,7 @@ Keystone Education Group | keg.com | Student leads | [Custom](https://www.keg.co
 ### 1. Omniscient
 
 - **Best for:** Edtech companies that need to find campus and district leaders, then stay in touch for months
-- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly. There's one plan, with everything in it
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds the people you sell to, writes to them by email and LinkedIn, and keeps each conversation on the right account. The agent inside is called Otto, and it does much of the research and note-taking.
 
@@ -62,10 +62,10 @@ The part that matters most in education comes later. A deal that starts in Septe
 
 ![A deal timeline in Omniscient showing an upcoming security review meeting, an email with questions and call notes written by Otto](/assets/blog/product/deal-timeline.webp "One deal's history, with the security questions and call notes together. The sample account is a freight company")
 
-Here are Omniscient's main features, all on the one plan:
+Here are Omniscient's main features:
 
 - **People search:** more than 800 million professionals, filtered by title, place and size
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Email campaigns:** drafts and follow-ups, sent from your own mailbox
 - **LinkedIn steps:** sent for you or left for you to do by hand. LinkedIn [doesn't allow unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so by hand is the safer choice for an account you care about
 - **Meeting notes:** from the transcripts Google Meet, Zoom and Teams make
@@ -75,7 +75,7 @@ Here are Omniscient's main features, all on the one plan:
 
 - **The list and the follow-up are together:** You can go from a name to a conversation without exporting a file.
 - **It remembers slow deals:** Someone new on your team can read the whole story in a few minutes.
-- **The price is easy to plan:** Three people cost $177 a month.
+- **The price is easy to plan:** Three people pay $129 a month on Growth, with the AI agent for everyone.
 
 **Cons**
 
@@ -462,5 +462,5 @@ A: In the US, business email is generally allowed when it follows the CAN-SPAM r
 ```
 
 ```cta
-Keep every campus conversation in one place. Try Omniscient free for 14 days.
+Keep every campus conversation in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

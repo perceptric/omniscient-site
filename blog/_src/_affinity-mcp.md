@@ -130,7 +130,7 @@ Affinity is a strong choice for private capital firms, and its relationship scor
 
 ```tools
 Tool | Domain | What it is | Plans with MCP | Best for
-Omniscient | tryomniscient.com | An agentic CRM for the whole sales motion | Included with every seat | A company that sells to customers
+Omniscient | tryomniscient.com | An agentic CRM for the whole sales motion | Both plans | A company that sells to customers
 Affinity | affinity.co | A CRM for private capital | Scale and up | A fund that relies on introductions
 folk | folk.app | A light CRM built around people | Every plan | A small fund or studio
 Attio | attio.com | A CRM you shape yourself | Every plan | A fund that wants its own data model
@@ -157,7 +157,7 @@ Attio is a customizable CRM that pulls in contacts from your email and calendar.
 ### Omniscient
 
 - **Best for:** B2B companies that want one CRM for finding leads, outreach and deals
-- **Pricing:** $59 a seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for sales teams. It finds leads from a description, sends outreach from your own mailbox, and keeps each email and meeting on the right account. Its [MCP server](/product/mcp/) connects to Claude, ChatGPT and Cursor at no extra cost, and you can choose read-only access.
 
@@ -179,7 +179,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 
-**The drawback** for investors is that Omniscient isn't made for investing. It has no relationship score and no fund setup, so a fund is better served by Affinity, folk or Attio. A seat comes to $708 a year, which is less than Affinity Scale but more than folk, and there's no cheaper plan. It fits portfolio companies and other teams that sell to customers.
+**The drawback** for investors is that Omniscient isn't made for investing. It has no relationship score and no fund setup, so a fund is better served by Affinity, folk or Attio. Starter comes to $228 a year for a whole team, well below $288 a person on folk Standard or $2,300 a person on Affinity Scale, but a fund would be paying for sales tools it may never open. It fits portfolio companies and other teams that sell to customers.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=affinity-mcp&start=crm

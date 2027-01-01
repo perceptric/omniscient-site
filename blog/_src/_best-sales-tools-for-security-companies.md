@@ -35,7 +35,7 @@ Two habits matter for both:
 ```tools
 Tool | Domain | Made for | Starting price | Best for
 Convex | convex.com | Guards and equipment | [Custom](https://www.convex.com/solutions-security-access-control-industry) | Choosing buildings on a map
-Omniscient | tryomniscient.com | Guards and equipment | [$59 a seat a month](/pricing/) | Reaching property and facilities managers
+Omniscient | tryomniscient.com | Guards and equipment | [From $19 a month for the whole team](/pricing/) | Reaching property and facilities managers
 WeSuite QuoteAnywhere | wesuite.com | Equipment | [Custom](https://www.wesuite.com/packages/) | Quotes with monthly monitoring fees
 System Surveyor | systemsurveyor.com | Equipment | [$0 for 10 surveys](https://systemsurveyor.com/customize-your-plan/system-integrators) | Drawing cameras on a floor plan
 THERMS | therms.io | Guards | [$45 a month](https://www.therms.io/pricing/) | Showing clients proof of patrols
@@ -82,7 +82,7 @@ Convex is a strong choice for integrators and guard companies with a few full-ti
 ### 2. Omniscient
 
 - **Best for:** Lead generation, outreach and follow-up in one place
-- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds the right people, contacts them by email and LinkedIn, and keeps the whole history in one record. "Agentic" means an AI agent does part of the work. Here it's called Otto.
 
@@ -92,10 +92,10 @@ Most managers will say they already have a provider. That's normal, and it's sti
 
 ![Omniscient answering a request for heads of operations at logistics companies with 48 leads, six of them listed by name, title and company](/assets/blog/product/otto-find-leads.webp "Operations leaders at logistics companies, who often look after warehouse security too")
 
-Here are Omniscient's main features, all on its one plan:
+Here are Omniscient's main features:
 
 - **Lead search:** by job title, industry, company size and location
-- **Verified contacts:** 500 a month with each seat
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Hiring signals:** a company advertising for a security manager may be rethinking its cover
 - **Emails from your own mailbox:** with follow-ups and sorted replies
 - **LinkedIn steps:** send them by hand to be safe, since LinkedIn [doesn't permit unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387)
@@ -105,7 +105,7 @@ Here are Omniscient's main features, all on its one plan:
 **Pros**
 
 - **You pick who hears from you:** Nobody else is being sold the same lead.
-- **It covers three jobs:** The list, the outreach and the CRM come in one seat.
+- **It covers three jobs:** The list, the outreach and the CRM are in one tool, at one price for the team.
 - **Old conversations stay warm:** A "not this year" gets a date and a reminder.
 
 **Cons**
@@ -459,5 +459,5 @@ A: Start with the guard's hourly pay. Then add payroll taxes, insurance, trainin
 ```
 
 ```cta
-Find the managers who look after the sites near you. Try Omniscient free for 14 days.
+Find the managers who look after the sites near you. Start free in Omniscient with the CRM and 25 contacts.
 ```

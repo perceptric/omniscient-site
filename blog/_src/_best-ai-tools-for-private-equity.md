@@ -57,7 +57,7 @@ Here are the 11 tools, with the part of the job each one helps with:
 Tool | Domain | Helps with | Starts at | Best for
 Affinity | affinity.co | Relationships | [$2,000 per user a year](https://www.affinity.co/pricing) | Deals that come through people you know
 Claude | claude.ai | Reading and models | [$0](https://claude.com/pricing) | The data room
-Omniscient | tryomniscient.com | Finding and following up | [$59 per seat a month](/pricing/) | Writing to owners directly
+Omniscient | tryomniscient.com | Finding and following up | [From $19 a month for the whole team](/pricing/) | Writing to owners directly
 Grata | grata.com | Finding companies | [Custom](https://grata.com/pricing) | Founder-owned companies
 Hebbia | hebbia.com | Reading and models | [Custom](https://www.hebbia.com/) | Comparing many documents
 ZoomInfo | zoominfo.com | Finding companies | [$3,000 a year](https://www.zoominfo.com/pricing) | Targets with a management team
@@ -145,7 +145,7 @@ Claude is the strongest choice here for the reading part of a deal at a small fi
 ### 3. Omniscient
 
 - **Best for:** Firms that write to owners before there's a banker involved
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM. It's built for B2B sales, and direct deal sourcing works in a similar way: you find the right owner, start a conversation and stay in touch until the timing is right.
 
@@ -164,12 +164,12 @@ The Chrome extension helps during research. On a company's website, it shows whe
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -185,14 +185,14 @@ Here are Omniscient's main features:
 
 - **Search and outreach together:** It [finds companies and writes to them](/product/prospecting/) from one place.
 - **A lasting record:** It [keeps every conversation](/product/omniscience/) with an owner, whoever had it.
-- **Lower price than a private equity CRM:** Five people pay $295 a month, billed yearly. That's $3,540 a year, compared with at least $10,000 for Affinity.
+- **Lower price than a private equity CRM:** Five people pay $169 a month on Growth, with the AI agent for everyone. That's $2,028 a year, compared with at least $10,000 for Affinity.
 
 **Cons**
 
 - **Made for sales:** There's no investor reporting and no data room.
-- **Every person needs a paid seat:** If you only want to search for companies, the whole firm can share Clay's Flex plan for $50 a month.
+- **The AI agent is charged per person:** It's $20 a month for each user. If you only want to search for companies, the whole firm can share Clay's Flex plan for $50 a month.
 - **No relationship scores:** It doesn't rate who on your team knows whom, as Affinity does.
-- **Shorter track record:** It's a newer product, so use the 14-day trial to check that it fits your process.
+- **Shorter track record:** It's a newer product, so use the free start to check that it fits your process.
 
 Omniscient fits firms that source their own deals and build relationships over years. If most of your deals come from bankers, or you need fund-level reporting, Affinity is the better choice.
 
@@ -519,7 +519,7 @@ These are the costs for five people on the lowest plan that suits each job. Grat
 | Claude | Team | $100 a month, billed yearly |
 | Clay | Flex | $50 a month |
 | Fireflies | Business | $95 a month, billed yearly |
-| Omniscient | One plan | $295 a month, billed yearly |
+| Omniscient | Growth, with the AI agent | $169 a month, billed monthly |
 
 ## Which AI tool is best for private equity?
 
@@ -527,7 +527,7 @@ Choose Affinity if deals come to you through your network. For due diligence, a 
 
 For finding companies, Grata is made for buyers and covers small, founder-owned businesses. ZoomInfo suits larger targets, while Clay is better when you're looking for a very particular kind of company.
 
-If you contact owners directly and follow up over years, [Omniscient](/product/outreach/) can help you find them and keep track of what they said. It's free to try for 14 days without a card.
+If you contact owners directly and follow up over years, [Omniscient](/product/outreach/) can help you find them and keep track of what they said. It's free to start with 25 contacts, and you don't need a card.
 
 Start with the stage that costs your team the most time, and test one tool there on a past deal. These guides go further:
 
@@ -549,5 +549,5 @@ A: Affinity is one that's built for private capital. Smaller firms that write to
 ```
 
 ```cta
-Find the owners you'd like to meet, and keep every conversation on record. Try Omniscient free for 14 days.
+Find the owners you'd like to meet, and keep every conversation on record. Start free in Omniscient with the CRM and 25 contacts.
 ```

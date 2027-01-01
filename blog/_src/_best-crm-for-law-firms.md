@@ -41,7 +41,7 @@ Here's the short version. Prices are for one person each month on yearly billing
 ```tools
 Tool | Domain | Best for | Type of firm | Price | Watch out for
 Lawmatics | lawmatics.com | Client intake and follow-up | Consumer | [Custom](https://www.lawmatics.com/pricing) | Three-user minimum
-Omniscient | tryomniscient.com | Winning corporate clients | Business | [$59](/pricing/) | No legal intake tools
+Omniscient | tryomniscient.com | Winning corporate clients | Business | [From $19 a month for the whole team](/pricing/) | No legal intake tools
 MyCase | mycase.com | Intake and cases together | Consumer | [$100 with CRM](https://www.mycase.com/pricing/) | No CRM on Basic
 Law Ruler | lawruler.com | Firms that call and text leads | Consumer | [Custom](https://www.lawruler.com/pricing/) | Setup fee
 Lead Docket | filevine.com | Injury firms with many leads | Consumer | [Custom](https://www.filevine.com/pricing/) | Part of a larger platform
@@ -58,7 +58,7 @@ Capsule | capsulecrm.com | A simple contact list | Business | [$18](https://caps
 
 Six of the legal tools don't publish prices, and InterAction+ asks you to request a demo. For the other seven, here's what a team of five would pay on the plan with the features most firms want:
 
-![Monthly price for five people: HubSpot from $100, Capsule $180, Omniscient $295, Lawcus $395, PracticePanther $445, CosmoLex $495 and MyCase $500](/assets/blog/best-crm-for-law-firms/price-for-five.svg "MyCase, CosmoLex, PracticePanther and Lawcus also run your cases and billing, so they can replace another subscription")
+![Monthly price for five people: HubSpot from $100, Omniscient $169, Capsule $180, Lawcus $395, PracticePanther $445, CosmoLex $495 and MyCase $500](/assets/blog/best-crm-for-law-firms/price-for-five.svg "MyCase, CosmoLex, PracticePanther and Lawcus also run your cases and billing, so they can replace another subscription")
 
 ### 1. Lawmatics
 
@@ -100,7 +100,7 @@ Lawmatics is the first one to look at if you get a steady number of calls and fo
 ### 2. Omniscient
 
 - **Best for:** Business law firms that want to win corporate clients
-- **Pricing:** $59 a month per person, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds companies you'd like to work with, helps you write to them, and keeps a record of every conversation. "Agentic" means it includes an AI agent, called Otto, that does some of the work when you ask.
 
@@ -119,8 +119,8 @@ A law firm's inbox holds privileged conversations, so take care with email sync.
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your ideal client in a sentence and get people with verified work emails
-- **AI agents for leads:** they keep looking for new people who fit, with 2 per seat
-- **Verified contacts:** 500 a month with each seat
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Chrome extension:** save people from LinkedIn, Gmail and company websites
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
@@ -133,7 +133,7 @@ Here are Omniscient's main features:
 
 - **Reaches companies you don't know yet:** Most CRMs here only work with the people you add.
 - **Partners do less typing:** Emails and meetings are logged for them, which is often the reason a CRM gets used or abandoned.
-- **One price:** Every feature is included, so five people cost $295 a month.
+- **One price for the whole firm:** Partners, associates and assistants can all have a login. With the AI agent for five of them, Growth comes to $169 a month.
 - **A record you can check:** When Otto notes a date or a request, you can see the email it came from.
 
 **Cons**
@@ -141,7 +141,7 @@ Here are Omniscient's main features:
 - **No conflict check:** You'll run that in your firm's own system before you take on a matter.
 - **No matters, trust accounting or invoices:** You'll keep your practice management system alongside it.
 - **Not made for consumer intake:** A firm that gets calls from individuals should choose a legal intake tool from this list.
-- **No free plan:** You can try it for 14 days without a card, and then it's $59 a seat.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
 Omniscient makes sense when you know which companies you'd like as clients and need a steady way to reach them. If you practice family, criminal or injury law, Lawmatics, Law Ruler or Lead Docket will suit you much better. Please also read the short section on [outreach rules](#check-the-bar-rules-before-you-contact-people) before your first campaign. You can see [what the price includes here](/pricing/).
 
@@ -649,5 +649,5 @@ A: Yes, in many forms, including websites, articles and advertising. Direct cont
 ```
 
 ```cta
-Find your next corporate client in Omniscient. Try it free for 14 days.
+Find your next corporate client in Omniscient. Start free with 25 contacts and no card.
 ```

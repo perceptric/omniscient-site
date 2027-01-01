@@ -43,7 +43,7 @@ Say you have six reps who sell garden tools to 900 shops and spend four days a w
 Tool | Domain | Map | Works offline | Price for 6 reps
 Nutshell | nutshell.com | Yes | Not listed | [$78/month](https://www.nutshell.com/pricing)
 Pipedrive | pipedrive.com | Yes, contacts near you | Yes | [See Pipedrive](https://www.pipedrive.com/en/pricing)
-Omniscient | tryomniscient.com | Not listed | Not listed | [$354/month](/pricing/)
+Omniscient | tryomniscient.com | Not listed | Not listed | [$189/month](/pricing/)
 Badger Maps | badgermapping.com | Yes, with routes | Not listed | [$348/month](https://www.badgermapping.com/pricing/)
 SPOTIO | spotio.com | Yes, with territories | Yes, download your day | [Custom](https://spotio.com/plans/)
 SimplyDepo | simplydepo.com | Yes, with routes | Yes | [$354/month](https://simplydepo.com/pricing/)
@@ -140,7 +140,7 @@ Pipedrive is the safest choice for a team that covers a large area with patchy s
 ### 3. Omniscient
 
 - **Best for:** Finding new shops to visit and preparing for meetings
-- **Pricing:** $59 per seat a month billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for the whole sales motion, and it's designed mainly for teams that sell by email and meetings. Its site doesn't list a map, route planning, a card scanner or offline use. If your reps rely on those every day, choose one of the field sales apps here.
 
@@ -154,17 +154,17 @@ When you're researching a shop, you can open its website and use the Chrome exte
 
 ![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "Pick a department and see who works there")
 
-Six reps pay $354 a month, with the briefs and 3,000 verified contacts a month included.
+Six reps pay $189 a month on Growth with the AI agent for everyone, which covers the briefs and 1,000 new contacts a month for the team.
 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -185,7 +185,7 @@ Here are Omniscient's main features:
 **Cons**
 
 - **No field tools listed:** There's no mention of a map, route planning, a card scanner or offline use.
-- **A high price for visits alone:** Six reps pay $354 a month, while Nutshell Foundation costs them $78 and comes with the map and card scanner.
+- **More than you need for visits alone:** Six reps pay $189 a month, while Nutshell Foundation costs them $78 and comes with the map and card scanner.
 - **In-person visits take an extra step:** Call notes come from Zoom, Google Meet, Teams or a recording you upload.
 
 Consider Omniscient if your team is running out of new shops to visit and spends part of the week at a desk. For day-to-day visit notes and routes, Nutshell is a better fit and costs far less.
@@ -664,5 +664,5 @@ A: Check-ins at a customer can help with planning. Tracking people all day can d
 ```
 
 ```cta
-Find the next shops worth a visit. Try Omniscient free for 14 days.
+Find the next shops worth a visit. Start free in Omniscient with the CRM and 25 contacts.
 ```

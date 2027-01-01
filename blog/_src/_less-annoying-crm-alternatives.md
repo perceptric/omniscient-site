@@ -43,7 +43,7 @@ What's missing?
 Tool | Domain | What it is | Price | Best for
 Nutshell | nutshell.com | A small-business CRM with email marketing and live support | [from $13 a user a month, billed yearly](https://www.nutshell.com/pricing) | Keeping friendly support and adding automation
 Capsule | capsulecrm.com | A simple CRM with project boards | [Free for 2, then from $18 a user a month, billed yearly](https://capsulecrm.com/pricing/) | Firms that deliver projects after the sale
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that need new customers and call notes
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that need new customers and call notes
 Pipedrive | pipedrive.com | A sales CRM built around a pipeline board | [See pricing](https://www.pipedrive.com/en/pricing) | A growing team with a sales manager
 HubSpot | hubspot.com | Sales and marketing on one database | [Free for 2, then from $20 a seat a month](https://www.hubspot.com/pricing/sales) | Teams that market as much as they sell
 Nimble | nimble.com | A contact-first CRM that works in your inbox | [$29.90 a seat a month, billed yearly](https://www.nimble.com/pricing/) | One plan with everything important in it
@@ -58,9 +58,9 @@ Keap | keap.com | Automation, email, texts and invoices together | [from $299 a 
 
 The lowest price on a pricing page often leaves out the feature you're moving for. Say you run a sign shop with four CRM users, so you pay $60 a month today. This chart compares the plan on each tool where automated follow-ups begin:
 
-![Monthly cost for four users on the plan with automated follow-ups: Less Annoying CRM $60 without them, Nimble $119.60, Freshsales $156, Nutshell $168, Salesflare $196, Omniscient $236, Keap $249 and Close $396](team-of-four.svg "Four users, billed yearly, December 2026. Keap's $249 includes two users, and two more bring it to about $327.")
+![Monthly cost for four users on the plan with automated follow-ups: Omniscient Starter $19 for the whole team, Less Annoying CRM $60 without them, Nimble $119.60, Freshsales $156, Nutshell $168, Salesflare $196, Keap $249 and Close $396](team-of-four.svg "Four users, billed yearly, December 2026. Omniscient bills monthly. Keap's $249 includes two users, and two more bring it to about $327.")
 
-The others in the chart cost more than your current bill, so weigh the price against the time you'd save. Zoho CRM isn't in the chart, but its follow-ups start on Standard, at $56 a month for four. If automated follow-ups would save each person less than an hour a month, staying is reasonable.
+Omniscient's Starter plan is the one tool in the chart that costs less than your current bill. It sends follow-ups from one inbox, and the AI agent is extra. The others cost more than you pay now, so weigh the price against the time you'd save. Zoho CRM isn't in the chart, but its follow-ups start on Standard, at $56 a month for four. If automated follow-ups would save each person less than an hour a month, staying is reasonable.
 
 ### 1. Nutshell
 
@@ -131,7 +131,7 @@ Choose Capsule if you deliver projects and want a forecast. If automated emails 
 ### 3. Omniscient
 
 - **Best for:** B2B teams that need new customers and want calls written up for them
-- **Pricing:** One plan at $59 a seat a month billed yearly, or $71 monthly. The 14-day trial has every feature, with 300 verified contacts and no card
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM, which means its AI agent, Otto, does part of the sales work. You describe a buyer, such as "facility managers at hospitals in Ohio with more than 200 staff", and get a list of people with work emails. Follow-ups go out from your own mailbox and stop when someone replies.
 
@@ -146,12 +146,12 @@ If you add contacts one by one today, the Chrome extension will save you time. I
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -165,17 +165,17 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Finds customers for you:** Lead lists and outreach are included in every seat, so you don't need a separate contact database.
+- **Finds customers for you:** Lead lists and outreach are on both plans, so you don't need a separate contact database.
 - **History from day one:** Past and new emails are matched to the right person automatically.
 - **Updates you can check:** Each suggested change comes with the customer's own words.
 
 **Cons**
 
 - **No phone dialer or newsletters:** You'd need Close for calling or HubSpot for marketing email.
-- **A big jump in price:** It's almost four times what you pay now, and there's no cheaper plan for a simple contact list.
+- **Call notes raise the price:** They're part of the AI add-on, at $20 a month for each user. Four people on Growth with the add-on pay $149, more than twice what you pay now.
 - **Shorter track record:** It's newer than most tools on this list.
 
-Choose Omniscient if you sell to other businesses and need a steady flow of leads. A shop that lives on walk-ins and repeat orders won't use most of it, and should look at Nutshell or Capsule. Four people pay $236 a month. To move, export a spreadsheet from Less Annoying CRM and import it.
+Choose Omniscient if you sell to other businesses and need a steady flow of leads. A shop that lives on walk-ins and repeat orders won't use most of it, and should look at Nutshell or Capsule. The whole shop can use Starter for $19 a month. To move, export a spreadsheet from Less Annoying CRM and import it.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=less-annoying-crm-alternatives&start=crm
@@ -469,11 +469,11 @@ A: For most small businesses it's Nutshell, because it keeps the free live suppo
 Q: Is there a free alternative to Less Annoying CRM?
 A: Yes. Zoho CRM is free for 3 users, and HubSpot and Capsule are free for 2. Capsule's free plan stops at 250 contacts.
 Q: What's cheaper than Less Annoying CRM?
-A: Freshsales Growth is $9 a user a month, Nutshell Foundation is $13 and Zoho CRM Standard is $14, all billed yearly. Check what's missing on those plans first, such as email sequences.
+A: Freshsales Growth is $9 a user a month, Nutshell Foundation is $13 and Zoho CRM Standard is $14, all billed yearly. Omniscient Starter is $19 a month for the whole team, so it costs less once two people need a login. Check what's missing on those plans first, such as email sequences.
 Q: Can you export your data from Less Annoying CRM?
 A: Yes, at any time. It comes out as spreadsheets, which is the format most CRMs ask for when you import.
 ```
 
 ```cta
-Describe your ideal buyer and get a list to contact this week. Try Omniscient free for 14 days.
+Describe your ideal buyer and get a list to contact this week. Start free in Omniscient with the CRM and 25 contacts.
 ```

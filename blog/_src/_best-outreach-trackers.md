@@ -39,7 +39,7 @@ How many people will you contact?
 ### 1. Omniscient
 
 - **Best for:** Outreach to businesses you want as customers
-- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, or $71 billed monthly. There's one plan, with 500 verified contacts a month
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B sales. It covers the steps around tracking as well: finding companies, writing to them and managing the deals that follow.
 
@@ -54,12 +54,12 @@ You can check from LinkedIn, too. The Chrome extension shows your past emails wi
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -74,21 +74,21 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Updates itself:** [Email sync](/product/email-sync/) records messages and meetings, so there's no status column to maintain.
-- **Finds the next contacts:** [Lead lists](/product/find-leads/) are included, with 500 verified contacts per seat each month.
+- **Finds the next contacts:** [Lead lists](/product/find-leads/) come with 100 new contacts a month on Starter and 1,000 on Growth.
 - **Answers questions:** You can [ask Otto](/product/ask-ai/) who hasn't replied yet or what someone said about price.
 
 **Cons**
 
 - **More than a short project needs:** For 60 podcasts, a sheet or Notion is a better choice.
-- **No free plan:** You can try every feature for 14 days with 300 verified contacts and no card.
-- **The highest starting price here:** It's $59 a seat, compared with $49 for Streak and $24 for folk, and there's no cheaper plan if you only want to track replies.
+- **A small free plan:** You get the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a card, which starts a 14-day free trial.
+- **The AI is a separate charge:** Starter is $19 a month for the whole team, and asking Otto adds $20 for each person who uses it.
 - **Focused on businesses:** It won't help you find journalists or volunteers as easily as companies.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-outreach-trackers&start=crm
 ```
 
-Choose Omniscient if the people you contact could become long-term customers. One person pays $59 a month, which covers the contacts, the sending, one LinkedIn account and call notes. For press, events or partnerships, folk and Streak are a more natural fit.
+Choose Omniscient if the people you contact could become long-term customers. One person pays $89 a month on Growth with the AI agent, which covers the contacts, the sending, one LinkedIn sender and call notes. For press, events or partnerships, folk and Streak are a more natural fit.
 
 ### 2. Google Sheets
 
@@ -424,7 +424,7 @@ HubSpot is the best next step if a sheet takes too much time and you have no bud
 
 ```tools
 Tool | Domain | Who updates it? | Starts at | Best for
-Omniscient | tryomniscient.com | Your inbox | $59 | Winning business customers
+Omniscient | tryomniscient.com | Your inbox | [From $19 a month for the whole team](/pricing/) | Winning business customers
 Google Sheets | workspace.google.com | You | $0 | Your first 100 contacts
 Notion | notion.com | You | $0 | Detailed pitches
 Airtable | airtable.com | You | $0 | Linked lists and projects
@@ -496,5 +496,5 @@ A: Consider switching when you've contacted more than about 100 people, when two
 ```
 
 ```cta
-Find your next customers and keep every reply in one place. Try Omniscient free for 14 days.
+Find your next customers and keep every reply in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

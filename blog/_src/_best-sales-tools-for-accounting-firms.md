@@ -40,7 +40,7 @@ So look for a tool that fits one of those four routes. Then check how much time 
 
 ```tools
 Tool | Domain | The job | Starting price | Best for
-Omniscient | tryomniscient.com | Contacts, outreach and CRM | [$59 a seat a month](/pricing/) | Choosing the businesses you want to serve
+Omniscient | tryomniscient.com | Contacts, outreach and CRM | [From $19 a month for the whole team](/pricing/) | Choosing the businesses you want to serve
 Ignition | ignitionapp.com | Proposals and billing | [$39 a month](https://www.ignitionapp.com/pricing) | Getting a yes, a signature and a payment together
 Alignable | alignable.com | Local referrals | [$0](https://www.alignable.com/pricing) | Meeting nearby owners and referral partners
 TaxPlanIQ | taxplaniq.com | Selling tax planning | [$337 a month](https://www.taxplaniq.com/pricing) | Firms moving from returns to advice
@@ -57,7 +57,7 @@ Crunchbase | crunchbase.com | Startup data | [$49 a month](https://www.crunchbas
 ### 1. Omniscient
 
 - **Best for:** Firms that want to pick their next clients and follow up without a sales hire
-- **Pricing:** $71 a seat a month, or $59 when you pay for the year. Every feature is included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM with a lead finder and email outreach in the same place. You describe the business you'd like to serve, and its AI agent, Otto, looks for the owners and finance leaders who match.
 
@@ -67,11 +67,11 @@ It's also good at the part accountants tell themselves they'll do later. A propo
 
 ![A workflow in Omniscient that waits three days after a proposal, checks for a reply, then notifies the owner or sends an email](/assets/blog/product/workflow.webp "A follow-up that starts when a deal moves to Proposal")
 
-Here are Omniscient's main features, with no higher plan to buy:
+Here are Omniscient's main features:
 
 - **Find businesses by description:** industry, size, place and job title
-- **Verified emails:** 500 contacts a month for each seat
-- **Hiring signals:** see companies advertising for a bookkeeper or controller
+- **Verified work emails:** 100 new contacts a month on Starter or 1,000 on Growth
+- **Hiring signals on Growth:** see companies advertising for a bookkeeper or controller
 - **Outreach by email and LinkedIn:** LinkedIn [restricts automation tools](https://www.linkedin.com/help/linkedin/answer/a1341387), so you can choose to send those steps yourself
 - **Gmail and Outlook sync:** past emails and meetings land on the right person
 - **Workflows:** reminders and messages based on a stage or date
@@ -485,9 +485,9 @@ A: Generally yes in the US, as long as the message is truthful, follows email la
 Q: When should an accounting firm look for new clients?
 A: Late spring to fall works best. You have time for proper conversations, and new clients can be set up before tax season begins.
 Q: How much should a small firm spend on sales tools?
-A: You can start free with Alignable and Calendly. One Omniscient seat is $59 a month billed yearly, and Ignition's Solo plan is $39, so $98 a month covers finding clients and signing them.
+A: You can start free with Alignable and Calendly. Omniscient's Starter plan is $19 a month for the whole firm, and Ignition's Solo plan is $39, so $58 a month covers finding clients and signing them.
 ```
 
 ```cta
-Choose the clients you'd like to work with next. Try Omniscient free for 14 days.
+Choose the clients you'd like to work with next. Start free in Omniscient with the CRM and 25 contacts.
 ```

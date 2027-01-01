@@ -110,7 +110,7 @@ Here are six CRMs with agents, and the kind of team each one suits. Prices are f
 
 ```tools
 Tool | Domain | What it is | Price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that want one CRM for the whole sales motion
 HubSpot | hubspot.com | A CRM and marketing platform with agents for prospecting, data and customer questions | [from $20 per seat a month](https://www.hubspot.com/pricing/sales) | Teams already running marketing on HubSpot
 Attio | attio.com | A flexible CRM where you build custom agents in plain words | [from $40 a month with one seat, billed yearly](https://attio.com/pricing) | Teams that like designing their own
 Day AI | day.ai | A CRM sold by the agent instead of by the seat | [from $60 a month for the first agent, billed yearly](https://day.ai/pricing) | A few clear jobs and many people who need the results
@@ -121,7 +121,7 @@ Salesforce | salesforce.com | A large CRM with Agentforce agents for every depar
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want one agent to help at every step of the sale
-- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with every feature, or $71 billed monthly
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM with one built-in agent, Otto. Instead of buying a separate agent for each job, you choose a skill: find leads, research an account, prep a meeting, wrap up a call or review the pipeline.
 
@@ -129,7 +129,7 @@ You can also [write your own skill](/product/skills/) in plain words, much like 
 
 ![The skills library in Omniscient, with cards for finding leads, researching an account and drafting an email](/assets/blog/product/skills.webp "Each skill is one job with fixed steps")
 
-Prospecting agents work separately, looking for new leads that match your description. You get two with each seat. Workflows can then send emails and follow-ups on their own.
+Prospecting agents work separately, looking for new leads that match your description. You get two with the AI add-on. Workflows can then send emails and follow-ups on their own.
 
 Otto also reads your calls and emails and suggests changes to a deal. Each suggestion shows the sentence it came from, so a rep can check it quickly.
 
@@ -140,12 +140,12 @@ You can add people from LinkedIn as well. The Chrome extension saves someone, lo
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -161,18 +161,18 @@ Here are Omniscient's main features:
 
 - **One agent for many jobs:** Skills, answers and deal updates all come from Otto, so there's one place to set the rules.
 - **Suggestions show their source:** You see the quote behind a new amount or date, which makes a wrong one easy to spot.
-- **Prospecting in every seat:** Lead lists and two agents that keep looking for new people are included. On Day AI, finding new companies takes the $800 Super agent.
+- **Prospecting agents at a lower price:** Two agents that keep looking for new people come with the $20 AI add-on. On Day AI, finding new companies takes the $800 Super agent.
 - **Your own skills:** You can write down how your best rep does a job, and the whole team can use it.
 
 **Cons**
 
-- **A higher price to start:** Five people pay $295 a month, compared with $100 on HubSpot Starter or $180 on Attio Plus, and there's no cheaper plan.
-- **Heavy use can cost extra:** Each seat includes 1,000 AI credits a month. A deep answer from Otto takes 20 and an AI step in a workflow takes 10, and extra credits are 1 cent each.
+- **The agent isn't in the plan price:** Five people who all use Otto on Growth pay $169 a month. That's more than the $100 on HubSpot Starter, and a little less than the $180 on Attio Plus.
+- **Deep answers use up credits:** Each person who uses Otto has 1,000 AI credits a month. A deep answer takes 20 and an AI step in a workflow takes 10.
 - **No phone calls:** It doesn't dial or answer, so phone teams will want Close.
 - **No website support agent:** For chat with visitors and support questions, HubSpot is the better choice.
 - **Shorter track record:** It's newer than HubSpot and Salesforce, so use the 14-day trial on real deals.
 
-Choose Omniscient if you sell to other businesses by email and meetings, and you want agents for both prospecting and deals. Five people pay $295 a month, with call notes included. That's less than the $416 they'd pay for Attio Pro, the plan where Attio adds call recording.
+Choose Omniscient if you sell to other businesses by email and meetings, and you want agents for both prospecting and deals. Call notes for five people come to $169 a month on Growth, compared with the $416 they'd pay for Attio Pro, the plan where Attio adds call recording.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-ai-agents&start=crm
@@ -376,5 +376,5 @@ A: They can be, with limits. Give an agent access only to what its job needs, as
 ```
 
 ```cta
-Find leads, prepare meetings and keep deals up to date with one agent. Try Omniscient free for 14 days.
+Find leads, prepare meetings and keep deals up to date with one agent. Start free in Omniscient with the CRM and 25 contacts.
 ```

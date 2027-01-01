@@ -2,7 +2,7 @@
  {
   "file": "pricing.svg",
   "svgTitle": "How Day AI and Omniscient charge",
-  "desc": "How Day AI and Omniscient charge. Day AI prices each agent a month, billed annually: Free $0 for teammates who capture meetings and email, Turbo $24 for task help and email drafts, Professional $60 for pipeline and campaign sequences, Executive $200 for campaigns from lists or customer memory and contact identification, and Super $800 on annual plans only for prospecting net-new accounts. Every workspace needs at least one Professional or Executive agent. Omniscient prices each seat a month, billed yearly: one plan at $59 with every feature, including 500 verified contacts and 1,000 AI credits a month, unlimited outreach emails, one LinkedIn account, call notes, deal updates and the forecast. From day.ai/pricing and tryomniscient.com/pricing, December 2026.",
+  "desc": "How Day AI and Omniscient charge. Day AI prices each agent a month, billed annually: Free $0 for teammates who capture meetings and email, Turbo $24 for task help and email drafts, Professional $60 for pipeline and campaign sequences, Executive $200 for campaigns from lists or customer memory and contact identification, and Super $800 on annual plans only for prospecting net-new accounts. Every workspace needs at least one Professional or Executive agent. Omniscient has one price for the whole team, billed monthly: Starter $19 with 100 new contacts a month and email from 1 inbox, and Growth $69 with 1,000 new contacts, 3 inboxes and LinkedIn with 1 sender. The AI agent is $20 a month for each person who uses it, with 1,000 AI credits. From day.ai/pricing in December 2026 and tryomniscient.com/pricing in January 2027.",
   "type": "plans",
   "label": "Pricing",
   "title": "How each one charges",
@@ -47,14 +47,28 @@
     "note": "Prospecting net-new accounts, annual plans only"
    },
    {
-    "name": "Omniscient",
+    "name": "Omniscient Starter",
     "logo": "tryomniscient.com",
-    "price": "$59",
-    "unit": "/ seat",
-    "note": "Every feature, 500 verified contacts and 1,000 AI credits a month"
+    "price": "$19",
+    "unit": "/ team",
+    "note": "CRM, lead lists, email from 1 inbox, 100 new contacts"
+   },
+   {
+    "name": "Omniscient Growth",
+    "logo": "tryomniscient.com",
+    "price": "$69",
+    "unit": "/ team",
+    "note": "Adds LinkedIn, 3 inboxes and 1,000 new contacts"
+   },
+   {
+    "name": "Omniscient AI agent",
+    "logo": "tryomniscient.com",
+    "price": "$20",
+    "unit": "/ person",
+    "note": "Call notes, deal updates and answers, on either plan"
    }
   ],
-  "foot": "Day AI prices are per agent, billed annually. Omniscient prices are per seat, billed yearly. December 2026."
+  "foot": "Day AI prices are per agent, billed annually. Omniscient's plans cover the whole team and are billed monthly."
  },
  {
   "file": "team-cost.svg",
@@ -62,7 +76,7 @@
   "label": "Team of 5",
   "title": "Monthly bill for five people",
   "svgTitle": "What a team of 5 pays a month on Day AI and Omniscient",
-  "desc": "What a team of 5 pays a month. On Day AI, billed annually: one Professional agent with four free teammates costs $60, one Professional and four Turbo agents cost $156, and five Professional agents cost $300. On Omniscient, billed yearly: five seats cost $295. From day.ai/pricing and tryomniscient.com/pricing, December 2026.",
+  "desc": "What a team of 5 pays a month. On Day AI, billed annually: one Professional agent with four free teammates costs $60, one Professional and four Turbo agents cost $156, and five Professional agents cost $300. On Omniscient, billed monthly: Growth with the AI agent for all five costs $169. From day.ai/pricing in December 2026 and tryomniscient.com/pricing in January 2027.",
   "rows": [
    {
     "label": "Day AI, 1 Professional agent and 4 free teammates",
@@ -86,13 +100,13 @@
     "group": 1
    },
    {
-    "label": "Omniscient, 5 seats",
+    "label": "Omniscient Growth, AI agent for all 5",
     "logo": "tryomniscient.com",
-    "value": 295,
-    "display": "$295",
+    "value": 169,
+    "display": "$169",
     "group": 2
    }
   ],
-  "foot": "Day AI prices are per agent, billed annually. Omniscient prices are per seat, billed yearly."
+  "foot": "Day AI prices are per agent, billed annually. Omniscient is billed monthly."
  }
 ]

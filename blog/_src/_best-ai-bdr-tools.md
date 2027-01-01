@@ -52,7 +52,7 @@ Outbound business development has its own needs, so these are the questions to b
 
 ```tools
 Tool | Domain | How much it does alone | Starting price | Best for
-Omniscient | tryomniscient.com | Lists, outreach, follow-ups and sorted replies | [$59/seat a month, billed yearly](/pricing/) | Outbound with a CRM included
+Omniscient | tryomniscient.com | Lists, outreach, follow-ups and sorted replies | [From $19 a month for the whole team](/pricing/) | Outbound with a CRM included
 Artisan | artisan.co | Search to booked meeting | [Custom](https://www.artisan.co/pricing) | Handing over outbound
 AiSDR | aisdr.com | Search to booked meeting | [$1.50 per person contacted](https://aisdr.com/pricing/) | Trying it without a contract
 Unify | unifygtm.com | Lists, research and drafts in a chat | [$0](https://www.unifygtm.com/pricing) | BDRs who like to steer
@@ -71,7 +71,7 @@ Alta | altahq.com | Search to booked meeting, with calls | [From $1,400 a month]
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want the whole outbound job and a CRM in the same place
-- **Pricing:** $59 per seat a month billed yearly, or $71 billed monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM with an AI agent, Otto, that finds buyers, writes the outreach and follows up until they answer. You describe the buyer in a sentence, and Otto returns people with verified work emails. A saved search can keep running as an agent, adding new matches until it reaches your monthly number.
 
@@ -88,8 +88,8 @@ For accounts that have looked at your site, the website visitors view shows whic
 Here are Omniscient's main features:
 
 - **Lead search:** 808 million professionals, with filters for title, industry, size and location
-- **Verified contacts:** 500 a month with each seat, then 4 cents each
-- **Prospecting agents:** 2 with each seat
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
+- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
 - **Market Signals:** companies hiring for roles that match what you sell
 - **Outreach workflows:** email, text and LinkedIn steps, with unlimited emails and three versions to test
 - **Mailbox protection:** domain checks, daily limits and a pause when too many emails bounce
@@ -99,15 +99,15 @@ Here are Omniscient's main features:
 
 - **Nothing to move later:** When an account becomes a deal, its history is already there.
 - **It keeps following up for you:** Nobody has to remember the third email.
-- **One clear price:** The data, sending and CRM are in the same seat.
+- **The price is easy to find:** One person pays $89 a month on Growth with the AI agent, and the data, sending and CRM are all in that.
 
 **Cons**
 
 - **You write back yourself:** Otto sorts the replies, and a person answers them.
 - **No phone dialer:** A BDR team that calls all day should look at RegieGO or Nooks.
-- **No free plan:** There's a 14-day trial, with no card.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-Omniscient is first on this list because it takes a new account from the first search to a deal in your pipeline, at a price that's published and the same for everyone. It's a good match for a founder or a small team who want to hold the conversations themselves. If you'd like an agent to answer replies too, look at AiSDR or Artisan.
+Omniscient is first on this list because it takes a new account from the first search to a deal in your pipeline, at a price that's published on its website. It's a good match for a founder or a small team who want to hold the conversations themselves. If you'd like an agent to answer replies too, look at AiSDR or Artisan.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-bdr-tools&start=crm
@@ -555,13 +555,13 @@ In this example, 15 accounts had no good reason to write, and 36 didn't answer. 
 
 ### What that first month could cost
 
-Here's the first month for those 180 people, using the lowest paid plan on each tool's pricing page. Some prices need a longer commitment, and the chart marks those:
+Here's the first month for those 180 people, using the lowest paid plan that fits on each tool's pricing page. For Omniscient, that's Growth with the AI agent, because 180 people are more than Starter's 100 contacts a month. Some prices need a longer commitment, and the chart marks those:
 
-![First month for 180 people: Unify Base 20 dollars, RegieGO Pro 49, Omniscient 71, Valley 149, AiSDR 270, Topo 387, Jason AI 500, Amplemarket 600 and Coldreach 899](/assets/blog/best-ai-bdr-tools/first-month.svg "The lower prices need more of your own time")
+![First month for 180 people: Unify Base 20 dollars, RegieGO Pro 49, Omniscient 89, Valley 149, AiSDR 270, Topo 387, Jason AI 500, Amplemarket 600 and Coldreach 899](/assets/blog/best-ai-bdr-tools/first-month.svg "The lower prices need more of your own time")
 
 The three cheapest options expect a person to run the campaign and answer replies. AiSDR and Jason AI do more by themselves. HubSpot's agent would add $180 for 180 leads, on top of your HubSpot plan. Artisan, 11x, Nooks and Alta aren't on the chart, because you get their prices from sales.
 
-So the fair comparison includes your hours. If a $71 tool takes you six hours a month and a $270 agent takes two, you save $199 in return for four hours of your time. For some founders that's a bargain. Others learn a lot about a market from answering those first replies.
+So the fair comparison includes your hours. If an $89 tool takes you six hours a month and a $270 agent takes two, you save $181 in return for four hours of your time. For some founders that's a bargain. Others learn a lot about a market from answering those first replies.
 
 ## Which AI BDR tool should you choose?
 
@@ -594,11 +594,11 @@ A: Often there's none, because vendors use both names. Where companies do separa
 Q: Can an AI BDR agent make phone calls?
 A: With most tools on this list, the agent prepares the list and the script, and a person makes the call. Alta has an agent that can call people itself. Rules on automated calls to people who haven't agreed to them are strict in many places, so get advice before you try it.
 Q: How much does AI BDR software cost?
-A: Unify and RegieGO have free plans, and paid plans you run yourself start at $20 to $59 a month. AiSDR charges $1.50 for each person contacted, and Jason AI starts at $500 a month. Coldreach starts at $899 and Alta at $1,400 a month. Artisan, 11x and Nooks give a price after a call.
+A: Unify and RegieGO have free plans, and paid plans you run yourself start at $20 to $49 a month. Omniscient is $89 for one person on Growth with the AI agent. AiSDR charges $1.50 for each person contacted, and Jason AI starts at $500 a month. Coldreach starts at $899 and Alta at $1,400 a month. Artisan, 11x and Nooks give a price after a call.
 Q: Should a new company start with an AI BDR?
 A: It's usually better to contact the first 20 or 30 companies yourself. You'll hear which words people use and what worries them, and that makes the instructions you give an agent much better.
 ```
 
 ```cta
-Tell Omniscient which companies you want to meet, and it will find the right people there. Try it free for 14 days.
+Tell Omniscient which companies you want to meet, and it will find the right people there. You can start free with 25 contacts and no card.
 ```

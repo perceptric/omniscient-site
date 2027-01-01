@@ -2,7 +2,7 @@
  {
   "file": "three-people.svg",
   "svgTitle": "What three people pay a month for cold email",
-  "desc": "Monthly price for three people: Snov.io $36.75, Woodpecker $39, Smartlead $39, Instantly $47, Mailshake $49, QuickMail $49, lemlist $55, Saleshandy $76, Mixmax $87, Salesforge $96, GMass $119.85, Apollo $147, Omniscient $177, Reply.io $267. From the vendors' pricing pages, December 2026.",
+  "desc": "Monthly price for three people: Snov.io $36.75, Woodpecker $39, Smartlead $39, Instantly $47, Mailshake $49, QuickMail $49, lemlist $55, Saleshandy $76, Mixmax $87, Salesforge $96, GMass $119.85, Omniscient $129, Apollo $147, Reply.io $267. From the vendors' pricing pages, December 2026.",
   "type": "bars",
   "label": "Three people, a month",
   "title": "Per email, or per person?",
@@ -74,17 +74,17 @@
     "display": "$119.85"
    },
    {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 129,
+    "display": "$129",
+    "hero": true
+   },
+   {
     "label": "Apollo",
     "logo": "apollo.io",
     "value": 147,
     "display": "$147"
-   },
-   {
-    "label": "Omniscient",
-    "logo": "tryomniscient.com",
-    "value": 177,
-    "display": "$177",
-    "hero": true
    },
    {
     "label": "Reply.io",
@@ -93,6 +93,6 @@
     "display": "$267"
    }
   ],
-  "foot": "Entry plans that cover three people. Apollo, lemlist, Mixmax, Omniscient, Reply.io, Saleshandy and Snov.io are billed yearly."
+  "foot": "Entry plans that cover three people. Apollo, lemlist, Mixmax, Reply.io, Saleshandy and Snov.io are billed yearly. Omniscient is Growth with the AI agent for everyone, billed monthly."
  }
 ]

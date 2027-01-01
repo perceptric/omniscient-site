@@ -38,7 +38,7 @@ It also helps to know what each tool can't see. General liability and property p
 ```tools
 Tool | Domain | The job | Starting price | Best for
 Insurance Xdate | insurancexdate.com | Renewal data | [Custom](https://www.insurancexdate.com/solutions/) | Workers' comp and commercial producers
-Omniscient | tryomniscient.com | Contacts, outreach and CRM | [$59 a seat a month](/pricing/) | Reaching owners and CFOs before renewal
+Omniscient | tryomniscient.com | Contacts, outreach and CRM | [From $19 a month for the whole team](/pricing/) | Reaching owners and CFOs before renewal
 miEdge | zywave.com | Prospect data | [Custom](https://www.zywave.com/products/miedge/) | Agencies that also sell employee benefits
 AgencyZoom | agencyzoom.com | Sales pipeline | [$119.20 a month](https://www.agencyzoom.com/pricing) | Moving leads from quote to bound policy
 Canopy Connect | usecanopy.com | Intake | [$100 a month](https://www.usecanopy.com/agencies/agency-pricing) | Getting current policies from a prospect
@@ -88,7 +88,7 @@ Insurance Xdate is a strong choice if workers' comp is your way into an account.
 ### 2. Omniscient
 
 - **Best for:** Getting to the owner, CFO or operations lead, and staying in touch until renewal
-- **Pricing:** $59 a seat a month on a yearly plan or $71 month to month, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for business sales that finds people, writes to them and remembers the whole relationship. Its agent, Otto, prepares most of that work for you.
 
@@ -98,10 +98,10 @@ Before a meeting, you get a page with who's coming, what was said last time and 
 
 ![A meeting prep page in Omniscient with who is coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A prep brief written before the meeting. The sample is a software sale")
 
-Here are Omniscient's main features, all on its one plan:
+Here are Omniscient's main features:
 
 - **Prospect search:** more than 800 million professionals
-- **Verified contacts:** 500 a month with each seat
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Email outreach:** drafts, follow-ups and replies in one place
 - **LinkedIn steps:** done for you or by hand. LinkedIn [forbids unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so many agents prefer to do them themselves
 - **Custom fields:** x-date, current carrier, lines of business
@@ -112,7 +112,7 @@ Here are Omniscient's main features, all on its one plan:
 
 - **Research and follow-up share a home:** You don't export a list from one tool to email from another.
 - **It suits a long wait:** A prospect you met in January is still there in September.
-- **One clear price:** Two producers cost $118 a month.
+- **Support staff are free to add:** Two producers with the AI agent cost $109 a month on Growth, and an account manager can share the CRM at no extra cost.
 
 **Cons**
 
@@ -499,5 +499,5 @@ A: No. It can research, draft, answer routine calls and remind you, which gives 
 ```
 
 ```cta
-Reach the owner before the renewal does. Try Omniscient free for 14 days.
+Reach the owner before the renewal does. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -54,7 +54,7 @@ Prices and features come from each vendor's website, read in December 2026:
 
 ```tools
 Tool | Domain | Where it lives | Four people a month | Best for
-Omniscient | tryomniscient.com | Own tab, plus a panel in Chrome | [$236](/pricing/) | Finding new people
+Omniscient | tryomniscient.com | Own tab, plus a panel in Chrome | [$19 on Starter](/pricing/) | Finding new people
 Copper | copper.com | Inside Gmail and Calendar | [$92](https://www.copper.com/pricing) | All-Google teams
 Streak | streak.com | Inside Gmail | [$196](https://www.streak.com/pricing) | Working from the inbox
 HubSpot | hubspot.com | Own tab, Gmail connected | [$80](https://www.hubspot.com/products/sales) | Marketing and sales together
@@ -71,7 +71,7 @@ Less Annoying CRM | lessannoyingcrm.com | Own tab, Google connected | [$60](http
 ### 1. Omniscient
 
 - **Best for:** B2B teams on Gmail that need more people to write to
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that covers a sale from finding the buyer to closing the deal. You sign in with Google once, and that connects both Gmail and Google Calendar.
 
@@ -94,11 +94,11 @@ Here are Omniscient's main features:
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
@@ -118,10 +118,10 @@ Here are Omniscient's main features:
 **Cons**
 
 - **Not fully inside Gmail:** Pipelines and reports open in a separate tab.
-- **The highest entry price here:** Four people pay $236 a month, and there's no cheaper plan if you only need a shared client list.
-- **No free plan:** You can try it for 14 days, and then you'll need paid seats.
+- **The bill grows with the AI:** Starter is $19 a month for the whole team, and it has no call notes. Four people on Growth with the AI agent for everyone pay $149.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-Omniscient suits Google teams that want more conversations as well as better records. Four people pay $236 a month, billed yearly. That's the same as Copper Professional, and less than the $337 they'd pay for Attio Pro, where call notes and sequences start. If you want to do everything without leaving the inbox, choose Streak or Copper.
+Omniscient suits Google teams that want more conversations as well as better records. At $149 a month, Growth with the AI agent for four people costs less than Copper Professional at $236 or Attio Pro at $337, which is where Attio's call notes and sequences start. If you want to do everything without leaving the inbox, choose Streak or Copper.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-google-workspace&start=crm
@@ -191,7 +191,7 @@ Here are Streak's main features:
 
 **Cons**
 
-- **A high total for a small team:** Four people pay $196 a month on Pro, and only Omniscient has a higher entry price here.
+- **A high total for a small team:** Four people pay $196 a month on Pro, the highest entry price listed here.
 - **Automations need Pro+:** Zapier and workflow steps start at $69 a user.
 - **One plan for the whole team:** If one person needs Pro+, everyone has to move up.
 
@@ -502,7 +502,7 @@ Here are Less Annoying CRM's main features:
 
 **Pros**
 
-- **Lowest price here:** Four people pay $60 a month plus tax, with nothing held back for a higher plan.
+- **One of the lowest prices here:** Four people pay $60 a month plus tax, with nothing held back for a higher plan.
 - **Automatic logging included:** Emails and events are saved without an upgrade, unlike on Capsule Starter.
 - **Free phone support:** You can call someone when you get stuck.
 
@@ -518,9 +518,9 @@ Less Annoying CRM is a great pick for a team that's new to CRMs or wants to keep
 
 This chart shows what the four-person translation agency would pay each month:
 
-![Monthly price for four people: Less Annoying CRM $60, Capsule $72, HubSpot $80, Copper $92, folk $96, NetHunt $96, Salesflare $116, Nimble $119.60, Attio $145, Streak $196, Omniscient $236](/assets/blog/best-crm-for-google-workspace/four-people.svg)
+![Monthly price for four people: Omniscient Starter $19 for the whole team, Less Annoying CRM $60, Capsule $72, HubSpot $80, Copper $92, folk $96, NetHunt $96, Salesflare $116, Nimble $119.60, Attio $145, Streak $196](/assets/blog/best-crm-for-google-workspace/four-people.svg)
 
-It uses each tool's lowest paid plan that fits four people and includes a pipeline, so check that the plan has what you need. Pipedrive isn't in the chart, so check its pricing page for a current quote. Copper goes from $92 to $236 if you want to track won deals. Capsule doubles to $144 if you want emails saved automatically.
+It uses each tool's lowest paid plan that fits four people and includes a pipeline, so check that the plan has what you need. Omniscient's is Starter, which has one price for the whole team, 1 connected inbox and no AI agent. Growth connects 3, at $69. Pipedrive isn't in the chart, so check its pricing page for a current quote. Copper goes from $92 to $236 if you want to track won deals. Capsule doubles to $144 if you want emails saved automatically.
 
 ## How to get Google Workspace ready for a CRM
 
@@ -563,5 +563,5 @@ A: Check two things first: which emails it reads, and who on your team can see t
 ```
 
 ```cta
-Connect your Gmail, tell Otto who you'd like to meet, and write to your first 300 contacts free.
+Connect your Gmail, tell Otto who you'd like to meet, and start free with 25 contacts.
 ```

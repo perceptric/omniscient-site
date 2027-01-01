@@ -46,7 +46,7 @@ If an account restriction is the reason you're leaving, a different automation t
 
 Say three of you sell leadership training to HR managers. Each rep sends about 150 connection requests a month and emails the people who don't accept. So you need three LinkedIn accounts, plus email steps in the same sequence.
 
-![Monthly cost for three reps with LinkedIn and email, billed monthly: Salesforge Growth $96, Closely Growth $119, SalesRobot Basic $177, Waalaxy Business $207, La Growth Machine Basic $207, Meet Alfred Multi-Channel $207, Omniscient $213, Dripify Pro $237, We-Connect Professional $237, Dripify Advanced $297, Skylead $300, lemlist Multichannel $327](three-reps.svg "Three LinkedIn accounts with email steps, billed monthly")
+![Monthly cost for three reps with LinkedIn and email, billed monthly: Salesforge Growth $96, Closely Growth $119, Omniscient Growth with two extra senders $169, SalesRobot Basic $177, Waalaxy Business $207, La Growth Machine Basic $207, Meet Alfred Multi-Channel $207, Dripify Pro $237, We-Connect Professional $237, Dripify Advanced $297, Skylead $300, lemlist Multichannel $327](three-reps.svg "Three LinkedIn accounts with email steps, billed monthly")
 
 Four tools from this list aren't on the chart, because their email works differently. HeyReach sends email through Instantly or Smartlead, which you'd buy separately. Expandi lists email steps on its price page, while its site still invites early access requests for email. Kanbox and Linked Helper can find email addresses, and you'd write to them from other software.
 
@@ -58,7 +58,7 @@ So a move saves the most when you pick a tool that doesn't charge per person, or
 Tool | Domain | What it is | Price for one, monthly | Best for
 La Growth Machine | lagrowthmachine.com | LinkedIn, email and call sequences | [$69](https://lagrowthmachine.com/pricing/) | The closest match, with free teammates
 Waalaxy | waalaxy.com | LinkedIn campaigns from templates | [$19, or $69 with email](https://www.waalaxy.com/pricing) | Paying less for LinkedIn only
-Omniscient | tryomniscient.com | An agentic CRM with outreach | [$71](/pricing/) | Outreach and deals in one place
+Omniscient | tryomniscient.com | An agentic CRM with outreach | [$69 on Growth](/pricing/) | Outreach and deals in one place
 Closely | closelyhq.com | LinkedIn and email from the cloud | [$49](https://closelyhq.com/pricing) | Three to five reps on a budget
 lemlist | lemlist.com | Email, LinkedIn and calls | [$109](https://www.lemlist.com/pricing) | Teams that start with email
 Expandi | expandi.io | LinkedIn automation for teams | [$99](https://expandi.io/pricing/) | Shared campaigns and finer limits
@@ -138,7 +138,7 @@ Waalaxy is the easy choice when LinkedIn does nearly all the work. With email in
 ### 3. Omniscient
 
 - **Best for:** B2B teams that want to find people, contact them and track the deals in the same tool
-- **Pricing:** $71 a seat a month, or $59 billed yearly. Every feature is on the one plan, with one LinkedIn account in each seat
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM with outreach built in. It holds your contacts and deals, and an AI agent called Otto helps you find buyers and write to them.
 
@@ -153,17 +153,17 @@ Each LinkedIn step can go out from your connected account or wait for you to sen
 Here are Omniscient's main features:
 
 - **LinkedIn requests and messages:** automatic or by hand
-- **Unlimited outreach emails:** from as many mailboxes as you connect
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
-- **Lead-finding agents:** two per seat, which keep looking for people who match
+- **Unlimited outreach emails:** from 1 inbox on Starter or 3 on Growth
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
+- **Lead-finding agents:** 2 agents that look for new people around the clock, part of the AI add-on
 - **Email and calendar sync:** Gmail and Outlook, with past emails on each record
 - **Pipeline board and custom fields:** for tracking deals
 - **MCP, API and about 100 apps:** including Slack
 
 **Pros**
 
-- **The CRM is included:** Three people pay $213, less than Dripify Pro at $237, and don't need a separate system for deals.
-- **More contact data:** 500 verified contacts a seat, compared with 100 email credits.
+- **You get a CRM as well:** Three people pay $169 on Growth with two extra LinkedIn senders, less than Dripify Pro at $237, and don't need a separate system for deals.
+- **More contact data:** Growth has 1,000 new contacts a month for the team, compared with 100 email credits.
 - **Unused contacts stay:** They're shared by the team and don't expire at the end of the month.
 
 **Cons**
@@ -575,7 +575,7 @@ What would you like to change?
   Send much more email: Skylead, Salesforge, lemlist
 ```
 
-For the three people selling leadership training, the answer depends on what they have already. With a CRM in place, Closely Growth, La Growth Machine Basic or Salesforge Growth would do the same work for less. Without one, Omniscient covers the outreach and the deals for $213.
+For the three people selling leadership training, the answer depends on what they have already. With a CRM in place, Closely Growth or Salesforge Growth would do the same work for less. Without one, Omniscient covers the outreach and the deals for $169.
 
 Try your first choice with one campaign and a small list. Two weeks is usually enough to see whether you enjoy working in it. If you're still building your process, [how to build a sales cadence](/blog/how-to-build-a-sales-cadence/) and [the best sales tools](/blog/best-sales-tools/) are good next reads, and [the folk CRM alternatives guide](/blog/folk-crm-alternatives/) covers the CRM side.
 
@@ -593,5 +593,5 @@ A: Its terms say monthly purchases are non-refundable. A yearly plan can be refu
 ```
 
 ```cta
-Find people who fit, write to them, and see every reply next to the deal. Try Omniscient free for 14 days.
+Find people who fit, write to them, and see every reply next to the deal. Start free in Omniscient with the CRM and 25 contacts.
 ```

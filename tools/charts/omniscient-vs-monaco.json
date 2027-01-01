@@ -2,7 +2,7 @@
  {
   "file": "pricing.svg",
   "svgTitle": "How Monaco and Omniscient charge",
-  "desc": "How Monaco and Omniscient charge. Monaco: a $10,000 upfront commit buys 1,000,000 credits at one cent each, then monthly billing for what you use, with unlimited users and agents and no platform fee. Omniscient: one plan at $59 per seat a month billed yearly, or $71 billed monthly, with every feature, unlimited outreach emails, 500 verified contacts and 1,000 AI credits a month. From monaco.com/pricing and tryomniscient.com/pricing, December 2026.",
+  "desc": "How Monaco and Omniscient charge. Monaco: a $10,000 upfront commit buys 1,000,000 credits at one cent each, then monthly billing for what you use, with unlimited users and agents and no platform fee. Omniscient: $19 a month on Starter or $69 on Growth for the whole team, plus $20 for each person who uses the AI agent, with unlimited outreach emails and 1,000 new contacts a month on Growth. From monaco.com/pricing and tryomniscient.com/pricing.",
   "type": "plans",
   "label": "Pricing",
   "title": "How each one charges",
@@ -25,19 +25,19 @@
     "note": "Billed monthly for what you use, no lock-in"
    },
    {
-    "name": "Omniscient",
+    "name": "Omniscient Growth",
     "logo": "tryomniscient.com",
-    "price": "$59",
-    "unit": "/ seat",
-    "note": "Every feature, 500 verified contacts and 1,000 AI credits a month"
+    "price": "$69",
+    "unit": "/ month",
+    "note": "The whole team, 1,000 new contacts a month. The AI agent is $20 a person"
    }
   ],
-  "foot": "From monaco.com/pricing and tryomniscient.com/pricing, December 2026. Omniscient's price is billed yearly."
+  "foot": "From monaco.com/pricing in December 2026 and tryomniscient.com/pricing in January 2027. Omniscient is billed monthly."
  },
  {
   "file": "start-cost.svg",
   "svgTitle": "What it takes to start",
-  "desc": "What it takes to start: Monaco begins with a $10,000 upfront commit in credits, which it says covers roughly the first three months for most customers; a team of 5 pays $3,540 for a full year on Omniscient, billed yearly. From monaco.com/pricing and tryomniscient.com/pricing, December 2026.",
+  "desc": "What it takes to start: Monaco begins with a $10,000 upfront commit in credits, which it says covers roughly the first three months for most customers; a team of 5 pays $2,028 for a full year on Omniscient Growth with the AI agent for everyone. From monaco.com/pricing and tryomniscient.com/pricing.",
   "type": "bars",
   "label": "Getting started",
   "title": "What you pay to begin",
@@ -52,11 +52,11 @@
    {
     "label": "Omniscient, team of 5",
     "logo": "tryomniscient.com",
-    "value": 3540,
-    "display": "$3,540",
+    "value": 2028,
+    "display": "$2,028",
     "group": 1
    }
   ],
-  "foot": "Monaco: upfront commit in credits, then usage billed monthly once they run out. Omniscient: a full year, billed yearly."
+  "foot": "Monaco: upfront commit in credits, then usage billed monthly once they run out. Omniscient: twelve monthly payments on Growth with the AI agent for everyone."
  }
 ]

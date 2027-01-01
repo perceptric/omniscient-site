@@ -197,7 +197,7 @@ If your steps run across separate apps, such as a form, a spreadsheet and your a
 
 ![A workflow in Omniscient: when a deal moves to proposal, wait three days, then notify the owner if they replied or send an email in the same thread](/assets/blog/product/workflow.webp "A quote follow-up workflow in Omniscient")
 
-It's a good match for B2B teams that want workflows, email and deals in the same system. It has one plan, at $59 per seat a month billed yearly, with workflows included. It doesn't have a phone dialer, so calls happen outside it, and it isn't designed for newsletters or mailings to thousands of subscribers. Choose a dedicated tool if either of those is central to your work.
+It's a good match for B2B teams that want workflows, email and deals in the same system. Workflows are on both plans, which start at $19 a month for the whole team. Starter sends from one inbox, and Growth, at $69, sends from three. It doesn't have a phone dialer, so calls happen outside it, and it isn't designed for newsletters or mailings to thousands of subscribers. Choose a dedicated tool if either of those is central to your work.
 
 If you're not ready for new software, an inbox rule and a calendar reminder can close the two gaps in this example. That's a sensible way to test the idea before you spend anything.
 

@@ -18,7 +18,7 @@ This guide compares 14 Gong alternatives by the job you'd want them to do. You'l
 Here are three quick answers:
 
 - **Avoma** if you want notes and coaching with a price you can see
-- **Omniscient** if a small team wants deal updates, follow-up, outreach and a CRM in one plan
+- **Omniscient** if a small team wants deal updates, follow-up, outreach and a CRM in one place
 - **Claap** if you'd like to bring your old Gong calls with you
 
 ## What does Gong do well?
@@ -56,7 +56,7 @@ Prepared the forecast | Roll-ups and deal warnings | Weflow, Salesloft
 
 ```tools
 Avoma | avoma.com | Meeting assistant with coaching and deal add-ons | $19 a seat/mo billed yearly, coaching +$29 | Teams that want a similar job at a public price
-Omniscient | tryomniscient.com | CRM with call notes, deal updates and outreach | $59 a seat/mo billed yearly | Small teams that want one product
+Omniscient | tryomniscient.com | CRM with call notes, deal updates and outreach | From $19 a month for the whole team, AI agent +$20 a person | Small teams that want one product
 Claap | claap.io | Call recorder with coaching and CRM filling | Free, then $32 a seat/mo billed yearly | Teams bringing old calls along
 Jiminny | jiminny.com | Conversation intelligence with coaching first | Custom pricing, through sales | Managers who coach
 Sybill | sybill.ai | AI assistant for sellers | Free, then $30 a seat/mo billed yearly | Sellers who dislike admin
@@ -106,9 +106,9 @@ Start here if your managers would miss Gong's coaching. If nobody has scored a c
 ### 2. Omniscient
 
 - **Best for:** founders and small sales teams who used Gong for notes, deal updates and follow-up.
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly, with everything included. You can try it for 14 days without a card.
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
-[Omniscient](/) is an agentic CRM with call notes, deal updates and outreach in one plan. Think of the work that follows a sales call: writing it up, changing the deal, sending the recap, chasing the next step. Omniscient prepares all of it.
+[Omniscient](/) is an agentic CRM with call notes, deal updates and outreach in one product. Think of the work that follows a sales call: writing it up, changing the deal, sending the recap, chasing the next step. Omniscient prepares all of it.
 
 It reads the transcript from Google Meet, Zoom or Teams, saves a summary with the buyer's own words, and suggests a new stage, amount or next step. You approve with a click. If the deal goes quiet after a proposal, a workflow can send the follow-up from the seller's own mailbox and stop as soon as the buyer answers.
 
@@ -122,16 +122,16 @@ Here are Omniscient's main features:
 - **Suggested deal updates** from calls and emails
 - **Ask Otto**, for questions such as "what did they say about price?"
 - **Outreach** by email, text and LinkedIn
-- **Lead lists** with 500 verified contacts a seat each month
+- **Lead lists** with 1,000 new contacts a month on Growth
 - **A full CRM** with a pipeline board, email sync and imports
 
 ![Pipeline board in Omniscient with deals in the Lead, Discovery, Demo and Proposal stages, each showing its company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "Every deal, with its amount, close date and owner")
 
 **Pros**
 
-- **One price for several jobs:** the CRM, notes, leads and outreach are all in the seat.
+- **Several jobs in one product:** the CRM, notes, leads and outreach all work from the same record.
 - **Fewer fields to fill in:** sellers approve changes in place of typing them.
-- **No platform fee:** the cost is the number of seats times the price.
+- **No platform fee on top:** Growth is $69 a month for the whole team, plus $20 for each person who uses the AI.
 
 **Cons**
 
@@ -511,9 +511,9 @@ Chorus is worth a quote if ZoomInfo is already on your list, or already in your 
 
 ## What would ten people pay?
 
-This compares the tools with public prices, for ten people on yearly billing. Each figure is for a plan with CRM sync, since most teams leaving Gong need it:
+This compares the tools with public prices, for ten people. All are on yearly billing except Omniscient, which bills monthly. Each figure is for a plan with CRM sync, since most teams leaving Gong need it:
 
-![Monthly cost for ten people on yearly billing: Fireflies Business $190, Fathom Business $250, Grain Business $290, tl;dv Business $290, Avoma with coaching $480, Weflow Business $590, Omniscient $590 including the CRM, Claap Business $600 and Sybill Business $900](/assets/blog/gong-alternatives/ten-people.svg "Omniscient's price includes the CRM itself. The others connect to one you already pay for")
+![Monthly cost for ten people: Fireflies Business $190, Fathom Business $250, Omniscient Growth with the AI agent for everyone $269 including the CRM, Grain Business $290, tl;dv Business $290, Avoma with coaching $480, Weflow Business $590, Claap Business $600 and Sybill Business $900](/assets/blog/gong-alternatives/ten-people.svg "Omniscient's price is Growth with the AI agent for everyone, and it includes the CRM itself. The others connect to one you already pay for")
 
 Avoma's figure is Startup with Conversation Intelligence for everyone. It would be less if only some people need coaching. Jiminny, Modjo, Outreach and Salesloft give a quote, and ZoomInfo only shows a starting price for the packages that include Chorus.
 
@@ -560,15 +560,15 @@ Related guides:
 Q: What is the best alternative to Gong?
 A: Avoma is the closest match for recording and coaching at a public price. Omniscient is the better choice for a small team that wants notes, deal updates, outreach and a CRM together. Large outbound teams should look at Outreach or Salesloft.
 Q: Is there a free alternative to Gong?
-A: Grain, Claap, Sybill, Fathom, Fireflies.ai and tl;dv all have free plans for trying them with a few calls. Coaching features are on paid plans in each case. Omniscient has a 14-day free trial.
+A: Grain, Claap, Sybill, Fathom, Fireflies.ai and tl;dv all have free plans for trying them with a few calls. Coaching features are on paid plans in each case. Omniscient is free to start with 25 contacts, and call notes come with its paid AI add-on.
 Q: How much does Gong cost?
 A: Gong doesn't publish amounts. It charges for each user, plus a platform fee that depends on how many users you have, and you get the figures in a proposal.
 Q: Can you move your recordings out of Gong?
 A: You can export call details as a spreadsheet if you have the right permission. Claap and Grain both say they can bring over your Gong recordings, and Fathom offers data migration, so ask for a small test first.
 Q: What's a good Gong alternative for a small business?
-A: Omniscient covers the CRM, call notes and outreach for $59 a seat a month billed yearly. If you already have a CRM and only want recordings and simple coaching, Fathom Business is $25 a user and Grain Business is $29 a seat.
+A: Omniscient covers the CRM, call notes and outreach. Growth is $69 a month for the whole team, plus $20 for each person who uses the AI agent. If you already have a CRM and only want recordings and simple coaching, Fathom Business is $25 a user and Grain Business is $29 a seat.
 ```
 
 ```cta
-Keep every deal up to date after the call, and find your next ones too. Try Omniscient free for 14 days.
+Keep every deal up to date after the call, and find your next ones too. Start free in Omniscient with the CRM and 25 contacts.
 ```

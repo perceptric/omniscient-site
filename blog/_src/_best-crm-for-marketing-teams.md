@@ -61,7 +61,7 @@ Here are the best marketing CRMs:
 ```tools
 Tool | Domain | Sends campaigns | Shows what they earned | Starting price
 HubSpot | hubspot.com | Yes | Yes | [$20/seat/month](https://www.hubspot.com/products/marketing)
-Omniscient | tryomniscient.com | No | Yes, from email and calls | [$59/seat/month](/pricing/)
+Omniscient | tryomniscient.com | No | Yes, from email and calls | [From $19 a month for the whole team](/pricing/)
 ActiveCampaign | activecampaign.com | Yes | With the pipeline add-on | [$15/month for 1,000 contacts](https://www.activecampaign.com/pricing)
 Brevo | brevo.com | Yes | Simple pipeline | [$0 for 300 emails a day](https://www.brevo.com/pricing/)
 Nutshell | nutshell.com | As an extra | Yes | [$13/user/month](https://www.nutshell.com/pricing)
@@ -115,7 +115,7 @@ HubSpot is the best all-in-one choice for marketing if you'll use most of it. Bu
 ### 2. Omniscient
 
 - **Best for:** Teams that already send campaigns and want to see which ones bring in customers
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/for/marketing/) is an agentic CRM that covers the whole sale, from finding leads to closing deals. For marketing, it takes over when a lead arrives. Someone fills in a form or responds to a lead ad, they're given an owner, and that person gets a Slack alert. The first email can go out right away.
 
@@ -137,12 +137,12 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
@@ -160,9 +160,9 @@ Here are Omniscient's main features:
 **Cons**
 
 - **No newsletters or bulk campaigns:** You'll need to keep a separate email tool.
-- **Every user needs a paid seat:** That adds up if the whole marketing team wants access.
+- **Questions about your data cost extra:** Asking Otto which sources became deals needs the AI add-on, at $20 a month for each person who uses it.
 
-Omniscient suits teams whose campaigns already run well but whose results are unclear. Three seats cost $177 a month. If you need a tool to send your newsletter, choose Brevo or ActiveCampaign.
+Omniscient suits teams whose campaigns already run well but whose results are unclear. Three people pay $129 a month on Growth, with the AI agent for everyone. If you need a tool to send your newsletter, choose Brevo or ActiveCampaign.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-marketing-teams&start=crm
@@ -548,5 +548,5 @@ A: Yes, for newsletters and bulk campaigns. Omniscient sends sales emails and fo
 ```
 
 ```cta
-See which campaigns turned into customers. Try Omniscient free for 14 days.
+See which campaigns turned into customers. Start free in Omniscient with the CRM and 25 contacts.
 ```

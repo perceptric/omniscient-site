@@ -194,16 +194,16 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Quick to connect:** One address and one approval are enough, with no consumer keys to share.
-- **MCP in every seat:** It's part of the one plan, at $59 per seat a month billed yearly, along with call notes and deal updates.
+- **MCP on both plans:** It comes with Starter, at $19 a month for the whole team, as well as with Growth.
 - **Less logging by hand:** Emails and meetings reach the record without a rep entering them.
 
 **Cons**
 
 - **Less depth than Salesforce:** It has no quoting, order management or B2B store.
-- **No free or cheaper plan:** HubSpot and Attio let a very small team connect an AI app for free, while Omniscient has a 14-day trial and then a paid seat for each person.
+- **Limits on the free start:** You can begin with the CRM and 25 contacts, but connecting an inbox needs a card. The built-in AI agent, which writes call notes and suggests deal updates, is $20 a month for each person.
 - **A shorter track record:** It's a newer product, which may matter if your company has strict buying rules.
 
-Choose Omniscient if you're a smaller B2B team that wants one CRM for finding leads and closing deals. Stay with Salesforce if you rely on complex quoting or many departments share the system. For eight people, seats cost $472 a month, billed yearly.
+Choose Omniscient if you're a smaller B2B team that wants one CRM for finding leads and closing deals. Stay with Salesforce if you rely on complex quoting or many departments share the system. Eight people pay $229 a month on Growth with the AI agent for everyone, with up to 3 inboxes connected.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=salesforce-mcp&start=crm

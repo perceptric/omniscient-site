@@ -43,7 +43,7 @@ The prices are the lowest paid or free starting point on each company's site:
 ```tools
 Tool | Domain | Kind of leads | Starting price | Best for
 HubSpot | hubspot.com | Inbound | [$0](https://www.hubspot.com/pricing/sales) | Forms, chat and a CRM together
-Omniscient | tryomniscient.com | Outbound | [$59/seat a month, billed yearly](/pricing/) | Small B2B teams that go and find buyers
+Omniscient | tryomniscient.com | Outbound | [From $19 a month for the whole team](/pricing/) | Small B2B teams that go and find buyers
 Apollo | apollo.io | Outbound | [$0](https://www.apollo.io/pricing) | Trying outbound for free
 Leadfeeder | leadfeeder.com | Website visitors | [€0](https://www.leadfeeder.com/pricing/) | B2B sites with steady traffic
 Leadpages | leadpages.com | Inbound | [$29 a month](https://www.leadpages.com/pricing) | Landing pages for ads
@@ -91,13 +91,13 @@ HubSpot is the best first choice if visitors already come to your site. If your 
 ### 2. Omniscient
 
 - **Best for:** Small B2B teams that want to choose their customers and write to them
-- **Pricing:** $59 per seat a month billed yearly, or $71 billed monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds potential business customers, contacts them and keeps the conversations in one place. "Agentic" means an AI agent does part of the work. You tell the agent, Otto, who you sell to, and it returns people who match along with their verified work emails.
 
 ![Otto in Omniscient finding 48 heads of operations at Midwest logistics companies, with six people listed and a button to save them](/assets/blog/product/otto-find-leads.webp "One sentence about the buyer, and a list to review")
 
-Otto can also write the emails and follow-ups, which are sent from your own mailbox. When somebody answers, the follow-ups stop. You can add LinkedIn messages to the same plan and choose whether to send those by hand. LinkedIn's rules don't allow unauthorized automation, so doing that step yourself is the careful option.
+Otto can also write the emails and follow-ups, which are sent from your own mailbox. When somebody answers, the follow-ups stop. On the Growth plan, you can add LinkedIn messages to the same workflow and choose whether to send those by hand. LinkedIn's rules don't allow unauthorized automation, so doing that step yourself is the careful option.
 
 Omniscient can show you companies that visit your website as well, which gives you a warmer group to write to first:
 
@@ -106,8 +106,8 @@ Omniscient can show you companies that visit your website as well, which gives y
 Here are Omniscient's main features for lead generation:
 
 - **Lead search:** 808 million professionals, by title, industry, company size and place
-- **Prospecting agents:** 2 per seat, which keep looking for new matches
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Campaigns:** unlimited emails, with replies sorted by interest
 - **Market Signals:** companies hiring for roles related to what you sell
 - **Website visitors:** which companies are looking at your site
@@ -122,10 +122,10 @@ Here are Omniscient's main features for lead generation:
 **Cons**
 
 - **It covers one side of lead generation:** Landing pages, popups and live chat aren't among its features, so you'd use another tool for those.
-- **No free plan:** There's a 14-day trial without a card, and after that every seat is paid.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 - **No marketing newsletters:** A company that depends on a large email list will want HubSpot or an email marketing tool.
 
-Choose Omniscient if you sell to businesses and can describe the ones you want. Three seats cost $177 a month, billed yearly. If you sell to consumers, or your main problem is a website that doesn't convert, one of the inbound tools will help you more.
+Choose Omniscient if you sell to businesses and can describe the ones you want. Three people pay $129 a month on Growth, with the AI agent for everyone. If you sell to consumers, or your main problem is a website that doesn't convert, one of the inbound tools will help you more.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-lead-generation-tools&start=crm
@@ -431,7 +431,7 @@ Let's compare one inbound route and one outbound route for the same company. Say
 
 The two routes end up close, but they depend on different things. Inbound needed 1,500 people to find the site first. Outbound needed a good list and a few hours of writing.
 
-Now look at the cost. A Leadpages Pro plan is $29 a month, and HubSpot's free CRM can hold the leads. One Omniscient seat is $59 with yearly billing and includes enough contacts for the 200 people. Either is small beside an $18,000 project, so your time is the bigger expense.
+Now look at the cost. A Leadpages Pro plan is $29 a month, and HubSpot's free CRM can hold the leads. Omniscient is $89 for one person on Growth with the AI agent, and its 1,000 contacts a month easily cover the 200 people. Either is small beside an $18,000 project, so your time is the bigger expense.
 
 Here's how to use this for your own business:
 
@@ -479,5 +479,5 @@ A: It depends on the country and on whether you're writing to a business or a pr
 ```
 
 ```cta
-Tell Omniscient who you sell to and get your first list of buyers. Try it free for 14 days.
+Tell Omniscient who you sell to and get your first list of buyers. It's free to start, and you don't need a card.
 ```

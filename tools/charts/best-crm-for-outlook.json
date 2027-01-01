@@ -2,7 +2,7 @@
  {
   "file": "six-people.svg",
   "svgTitle": "Monthly price for six Outlook users",
-  "desc": "Freshsales Growth $54; Less Annoying CRM $90; HubSpot Starter $120; Nutshell Growth $150; Salesflare Growth $174; Nimble $179; Attio Plus $215; folk Premium $288; Omniscient $354; Dynamics 365 Pro $390.",
+  "desc": "Freshsales Growth $54; Less Annoying CRM $90; HubSpot Starter $120; Nutshell Growth $150; Salesflare Growth $174; Nimble $179; Omniscient Growth with the AI agent $189; Attio Plus $215; folk Premium $288; Dynamics 365 Pro $390.",
   "type": "bars",
   "label": "Six people, billed yearly",
   "title": "What six Outlook users pay a month",
@@ -44,6 +44,13 @@
     "display": "$179"
    },
    {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 189,
+    "display": "$189",
+    "hero": true
+   },
+   {
     "label": "Attio Plus",
     "logo": "attio.com",
     "value": 215.0,
@@ -56,19 +63,12 @@
     "display": "$288"
    },
    {
-    "label": "Omniscient",
-    "logo": "tryomniscient.com",
-    "value": 354,
-    "display": "$354",
-    "hero": true
-   },
-   {
     "label": "Dynamics 365 Pro",
     "logo": "microsoft.com",
     "value": 390.0,
     "display": "$390"
    }
   ],
-  "foot": "Pipedrive isn't shown because its price page didn't load."
+  "foot": "Omniscient is Growth with the AI agent, billed monthly. Pipedrive isn't shown because its price page didn't load."
  }
 ]

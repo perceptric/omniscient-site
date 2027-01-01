@@ -48,7 +48,7 @@ Your own state's wording may be different. Before you sign up for a lead service
 ```tools
 Tool | Domain | What it does | Starting price | Best for
 CallRail | callrail.com | Call tracking | [$50/month](https://www.callrail.com/pricing) | Seeing which ads bring clients
-Omniscient | tryomniscient.com | Finding companies and outreach | [$59/seat/month](/pricing/) | Firms that serve businesses
+Omniscient | tryomniscient.com | Finding companies and outreach | [From $19 a month for the whole team](/pricing/) | Firms that serve businesses
 Lawmatics | lawmatics.com | Intake and follow-up | [Custom, 3 users minimum](https://www.lawmatics.com/pricing) | Consumer firms with many inquiries
 Google Local Services Ads | ads.google.com | Ads you pay for by the lead | [Pay per lead](https://business.google.com/us/ad-solutions/local-service-ads/) | Local searches
 Smith.ai | smith.ai | Phone answering | [$300/month for 30 calls](https://smith.ai/pricing) | Lawyers who are often in court
@@ -95,7 +95,7 @@ CallRail is one of the first tools to buy if you pay for any advertising. If nea
 ### 2. Omniscient
 
 - **Best for:** Employment, commercial, tax and other firms that serve companies
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds companies and contacts, helps you write to them, and keeps track of every conversation. For a firm that serves businesses, it covers the slow part of winning work: knowing whom to meet, and staying in touch.
 
@@ -103,9 +103,9 @@ You describe the client you'd like in a sentence, such as "HR directors at manuf
 
 ![Companies that visited a website in Omniscient, with pages viewed and number of visits](/assets/blog/product/website-visitors.webp "Which companies are reading your pages, and how often")
 
-Here are Omniscient's main features, all on its one plan:
+Here are Omniscient's main features:
 
-- **Lead lists:** 500 verified contacts a seat each month
+- **Lead lists:** 1,000 new contacts a month on Growth, or 100 on Starter
 - **Email outreach:** from your own mailbox, with follow-ups that stop on a reply
 - **Website visitors:** company names, pages and visits
 - **Meeting briefs:** who's coming and what's still open
@@ -115,7 +115,7 @@ Here are Omniscient's main features, all on its one plan:
 
 - **It finds clients who aren't searching:** Companies often need help before they look for it.
 - **Partners don't have to log anything:** Emails and meetings are recorded for them.
-- **One bill for finding and following up:** Two seats cost $118 a month.
+- **One bill for finding and following up:** Two people pay $109 a month on Growth, with the AI agent for both.
 
 **Cons**
 
@@ -426,9 +426,9 @@ Try it with your own numbers:
 
 Here are two examples, using yearly billing where it's offered:
 
-![Two starting sets for law firms: a consumer firm with CallRail, Smith.ai and LegalMatch at $805 a month, and a business firm with Omniscient, Sales Navigator and UniCourt at $374 a month](/assets/blog/best-sales-tools-for-law-firms/two-sets.svg)
+![Two starting sets for law firms: a consumer firm with CallRail, Smith.ai and LegalMatch at $805 a month, and a business firm with Omniscient, Sales Navigator and UniCourt at $365 a month](/assets/blog/best-sales-tools-for-law-firms/two-sets.svg)
 
-A small consumer firm might use CallRail at $50, Smith.ai at $300 and LegalMatch at $455, which makes $805 a month before usage. A business firm with two partners could take two Omniscient seats at $118, one Sales Navigator license at $90 and UniCourt Professional at $166. That's $374 a month.
+A small consumer firm might use CallRail at $50, Smith.ai at $300 and LegalMatch at $455, which makes $805 a month before usage. A business firm with two partners could take Omniscient on Growth with the AI agent for both at $109, one Sales Navigator license at $90 and UniCourt Professional at $166. That's $365 a month.
 
 You don't have to buy a full set. Begin with one tool, give it 90 days, and write down each new client and where they came from.
 
@@ -467,5 +467,5 @@ A: A solo lawyer with steady referrals may only need a calendar link and a list 
 ```
 
 ```cta
-Find the companies your firm can help, and stay in touch without extra admin. Try Omniscient free for 14 days.
+Find the companies your firm can help, and stay in touch without extra admin. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -4,9 +4,9 @@
   "claims": [
     {
       "id": "omniscient-plan",
-      "claim": "One plan with every feature: $59 a seat a month billed yearly or $71 monthly; no free plan; 14-day trial, no card; per seat 500 verified contacts, 1,000 AI credits, 1 LinkedIn account; extra contacts 4 cents, extra AI credits 1 cent; a mobile number counts as 10 contacts; unlimited outreach emails; 2 prospecting agents a seat; 808 million professionals; no phone dialer; newer than most big CRMs",
+      "claim": "Unlimited outreach emails; a mobile number counts as 10 contacts; 2 agents that find leads with the AI add-on; 808 million professionals; no phone dialer; newer than most big CRMs",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md (read December 30 and 31, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/"
     },
     {
       "id": "omniscient-workflows",
@@ -46,15 +46,15 @@
     },
     {
       "id": "example-omniscient",
-      "claim": "Four Omniscient seats include 2,000 contacts, which cover 1,200 emails and 80 mobiles exactly",
+      "claim": "Growth with one extra pack has 2,000 contacts, which cover 1,200 emails and 80 mobiles exactly; four people pay $179 a month with the AI agent for everyone",
       "status": "math",
-      "evidence": "4 x 500 = 2,000; 1,200 + 80 x 10 = 2,000"
+      "evidence": "1,000 + 1,000 = 2,000; 1,200 + 80 x 10 = 2,000; 69 + 4 x 20 + 30 = 179"
     },
     {
       "id": "costs",
-      "claim": "Four people a month: Omniscient $236; Apollo Basic $196; Unify Base $80 with 3,200 credits; UpLead Essentials $296 with 680 contacts; lemlist Multichannel $348; Snov.io Starter $36.75; Omniscient is $40 more than Apollo Basic",
+      "claim": "Four people a month: Omniscient $179; Apollo Basic $196; Unify Base $80 with 3,200 credits; UpLead Essentials $296 with 680 contacts; lemlist Multichannel $348; Snov.io Starter $36.75; Omniscient is $17 less than Apollo Basic",
       "status": "math",
-      "evidence": "4 x 59; 4 x 49; 4 x 20 and 4 x 800; 4 x 74 and 4 x 170; 4 x 87; flat; 236 - 196"
+      "evidence": "69 + 80 + 30; 4 x 49; 4 x 20 and 4 x 800; 4 x 74 and 4 x 170; 4 x 87; flat; 196 - 179"
     },
     {
       "id": "unify",
@@ -199,6 +199,18 @@
       "claim": "Hunter shows phone numbers only when they are publicly available, with limited coverage",
       "status": "supported",
       "evidence": "https://help.hunter.io/en/articles/1922737-what-information-can-i-find-with-the-domain-search"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
     }
   ]
 }

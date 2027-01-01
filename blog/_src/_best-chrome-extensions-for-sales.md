@@ -40,11 +40,11 @@ Pick the one or two moments that cost you the most time, and start with a tool f
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want customer history beside the page they're on
-- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with the extension included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM, and its extension puts the CRM in Chrome's side panel. When you open someone's profile, it shows whether your team already knows them, who spoke to them last, and any open deal. That helps you avoid introducing yourself to a person your colleague met in May.
 
-If the person is new, you can save them with their company and work email, or save up to ten people at once from a search. For LinkedIn messages, you can work through a list and send each one yourself. A workflow can also send them from your own account, and one LinkedIn account comes with each seat.
+If the person is new, you can save them with their company and work email, or save up to ten people at once from a search. For LinkedIn messages, you can work through a list and send each one yourself. On the Growth plan, a workflow can also send them from your own account.
 
 This is the kind of company record behind the panel:
 
@@ -57,12 +57,12 @@ In Gmail, it lists everyone in the email you're reading. You can open their reco
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -87,14 +87,16 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 - **Only useful with the CRM:** The extension has no purpose if your team doesn't use Omniscient.
 - **No open notifications in the panel:** If you want an alert for each open, HubSpot Sales does that for free.
-- **The highest starting price here:** After the 14-day trial, a seat is $59 a month, while the other eleven are free to start or cost $17.
+- **Automatic LinkedIn messages need Growth:** That plan is $69 a month for the team. On Starter, you send each message yourself.
 
-**Pricing (per seat, billed yearly):**
+**Pricing (one price for the whole team, billed monthly):**
 
-- One plan: $59/month, with every feature and 500 verified contacts a month
-- Extra contacts: 4 cents each
-- Extra LinkedIn accounts: $25/month each
-- 14-day trial of every feature, with 300 verified contacts and no card
+- Starter: $19/month, with 1 inbox and 100 new contacts a month
+- Growth: $69/month, with 3 inboxes, 1,000 new contacts a month and 1 LinkedIn sender
+- AI agent: $20/month for each person who uses it
+- Extra contacts: $30/month for 1,000
+- Extra LinkedIn senders: $50/month each, on Growth
+- Free to start: the CRM, the extension and 25 contacts, with no card. Connecting an inbox needs a card and starts a 14-day trial
 
 Consider Omniscient if several people in your team talk to the same companies and you're also looking for a CRM. If you're happy with your current one, install that CRM's own extension instead.
 
@@ -502,7 +504,7 @@ Wappalyzer is ideal for agencies and software companies that sell to online busi
 
 ```tools
 Tool | Domain | Helps you with | Starts at | Best for
-Omniscient | tryomniscient.com | Customer history | $59 | Teams selling to companies
+Omniscient | tryomniscient.com | Customer history | [From $19 a month for the whole team](/pricing/) | Teams selling to companies
 HubSpot Sales | hubspot.com | Email tracking | $0 | A free start
 Mixmax | mixmax.com | Booking meetings | $0 | Gmail senders
 Streak | streak.com | Deals in the inbox | $0 | Working in Gmail
@@ -572,5 +574,5 @@ A: They can, especially those that run on every page. Setting them to work only 
 ```
 
 ```cta
-See your team's history with a customer before you write to them. Try Omniscient free for 14 days.
+See your team's history with a customer before you write to them. Start free in Omniscient with the CRM and 25 contacts.
 ```

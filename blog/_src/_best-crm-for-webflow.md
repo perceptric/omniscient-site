@@ -60,7 +60,7 @@ Here are all 14:
 Tool | Domain | How it connects | Five people a month | Best for
 HubSpot | hubspot.com | App in Webflow | [$100](https://www.hubspot.com/products/sales) | Most marketing teams
 Attio | attio.com | Zapier or a form tool | [$180](https://attio.com/pricing) | Software companies
-Omniscient | tryomniscient.com | Its own form or the API | [$295](/pricing/) | Visitors who don't fill in the form
+Omniscient | tryomniscient.com | Its own form or the API | [$69 on Growth](/pricing/) | Visitors who don't fill in the form
 Nutshell | nutshell.com | Zapier, included free | [$65](https://www.nutshell.com/pricing) | Keeping your own form
 Pipedrive | pipedrive.com | Its own form or Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | A clear sales board
 ActiveCampaign | activecampaign.com | App in Webflow | [By contacts](https://www.activecampaign.com/pricing) | Automatic emails
@@ -76,9 +76,9 @@ Salesforce | salesforce.com | Web-to-Lead or Zapier | [$125](https://www.salesfo
 
 This chart compares six of them for a team of five:
 
-![Monthly price for five people: monday CRM $60, HubSpot $100, Copper $115, Salesforce $125, Attio $180, Omniscient $295](/assets/blog/best-crm-for-webflow/five-people.svg)
+![Monthly price for five people: monday CRM $60, Omniscient Growth $69 for the whole team, HubSpot $100, Copper $115, Salesforce $125, Attio $180](/assets/blog/best-crm-for-webflow/five-people.svg)
 
-Omniscient is the most expensive in the chart. It has one plan with every feature, including lead lists, outreach and the list of companies visiting your website, while the others are shown on their first paid plans.
+Omniscient is shown on Growth, because that's where the list of companies visiting your website starts. It's one price for the whole team, billed monthly, and the AI agent costs extra. The others are shown on their first paid plans.
 
 ### 1. HubSpot
 
@@ -158,7 +158,7 @@ Attio is a great match for a small software company, especially if someone on th
 ### 3. Omniscient
 
 - **Best for:** Finding out which companies visited your site and left
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for business-to-business sales. Most CRMs begin their work when someone fills in your form. If 100 people look at your demo page in a week and two of them fill it in, Omniscient can help you see which companies were among the other 98.
 
@@ -177,12 +177,12 @@ There's no Webflow app for your form. You can use Omniscient's website form, whi
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -203,14 +203,14 @@ Here are Omniscient's main features:
 **Cons**
 
 - **No Webflow app:** Connecting your native form takes a developer.
-- **The highest price in the chart:** Five people pay $295 a month, and there's no cheaper plan if you only want to store form replies.
+- **The AI is an add-on:** Having Otto look for people and write emails is $20 a month for each person who uses it, so Growth comes to $169 if all five of you do.
 - **No newsletters:** For bulk marketing email, you'd add a tool such as ActiveCampaign.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-webflow&start=crm
 ```
 
-Omniscient makes sense if you spend money on traffic and most visitors leave without contacting you. Five people pay $295 a month. If you just need a place for form replies, HubSpot does that for $100.
+Omniscient makes sense if you spend money on traffic and most visitors leave without contacting you. Five people pay $69 a month on Growth. If you want a CRM with its own Webflow app for form replies, HubSpot has one, at $100 for five.
 
 ### 4. Nutshell
 
@@ -554,7 +554,7 @@ Here are Bigin's main features:
 
 **Pros**
 
-- **The lowest team price in this guide:** Five people pay $35 a month on Express.
+- **One of the lowest team prices in this guide:** Five people pay $35 a month on Express.
 - **Little to learn:** A board, a contact list and a few automations cover most of it.
 - **Replies land in the right stage:** You choose where when you build the form.
 
@@ -628,7 +628,7 @@ For a team of five, taking turns by week works well. Whoever's on duty gets ever
 
 For most teams, it's HubSpot. The app works with your own form, and $100 a month for five people is a fair price.
 
-If your customers need a few emails before they talk to you, choose ActiveCampaign. Software companies that want more flexibility will like Attio, and agencies that build sites for clients should look at monday CRM for projects or HighLevel for lead follow-up. On a small budget, Nutshell works with your own form and Bigin has the lowest price for a team.
+If your customers need a few emails before they talk to you, choose ActiveCampaign. Software companies that want more flexibility will like Attio, and agencies that build sites for clients should look at monday CRM for projects or HighLevel for lead follow-up. On a small budget, Nutshell works with your own form and Bigin has one of the lowest prices for a team.
 
 If plenty of people visit and few of them get in touch, [Omniscient can show you which companies they're from](/). You can see it on your own traffic in the 14-day trial.
 
@@ -651,5 +651,5 @@ A: Yes, you need an active Site plan or a paid Workspace to embed code. If you d
 ```
 
 ```cta
-See which companies visited your Webflow site this week. Try every feature free for 14 days.
+See which companies visited your Webflow site this week. Start free with the CRM and 25 contacts, with no card.
 ```

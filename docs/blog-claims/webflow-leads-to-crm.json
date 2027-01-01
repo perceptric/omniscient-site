@@ -3,15 +3,71 @@
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
-    {"id": "hubspot-app", "claim": "HubSpot app in the Webflow marketplace: install steps, maps Webflow forms, basic mapping in lower plans", "status": "supported", "evidence": "https://webflow.com/integrations/hubspot"},
-    {"id": "non-hubspot", "claim": "Non-HubSpot forms: settings path and limits (email field, hidden fields, repeated entries, same cookie)", "status": "supported", "evidence": "https://knowledge.hubspot.com/forms/use-non-hubspot-forms"},
-    {"id": "salesforce", "claim": "Form Connector is a third-party app; keeps entries in Webflow; error notices; Web-to-Lead", "status": "supported", "evidence": "https://webflow.com/integrations/salesforce"},
-    {"id": "zapier", "claim": "New Form Submission trigger, steps, form must be published and have an entry, renamed form, two-step Zaps on the free plan", "status": "supported", "evidence": "https://webflow.com/integrations/zapier"},
-    {"id": "pipedrive", "claim": "No native app; Zapier, Make, n8n, viaSocket; lead must be linked to a person or organization; Code Embed steps; form_submission webhook, signature", "status": "supported", "evidence": "https://webflow.com/integrations/pipedrive"},
-    {"id": "pipedrive-forms", "claim": "Leads > Web Forms > New Web Form; LeadBooster add-on; Share and embed; Copy to clipboard", "status": "supported", "evidence": "https://support.pipedrive.com/en/article/web-forms"},
-    {"id": "attio", "claim": "Attio through Zapier with Create or Update Record matched by email; Fillout forms", "status": "supported", "evidence": "https://webflow.com/integrations/attio"},
-    {"id": "omniscient", "claim": "Workflow starts from a form or webhook, round robin owner, Slack alert, first email from the owner's mailbox", "status": "supported", "evidence": "https://tryomniscient.com/product/workflows/"},
-    {"id": "example", "claim": "Padel court builder, Ana Duarte, 4 courts, four quote requests, Field 3 and Field 4", "status": "example", "evidence": "Sample business"},
-    {"id": "pricing", "claim": "Omniscient costs $59 per seat a month billed yearly; 14-day free trial", "status": "supported", "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md, as of 2026-12-31"}
+    {
+      "id": "hubspot-app",
+      "claim": "HubSpot app in the Webflow marketplace: install steps, maps Webflow forms, basic mapping in lower plans",
+      "status": "supported",
+      "evidence": "https://webflow.com/integrations/hubspot"
+    },
+    {
+      "id": "non-hubspot",
+      "claim": "Non-HubSpot forms: settings path and limits (email field, hidden fields, repeated entries, same cookie)",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/forms/use-non-hubspot-forms"
+    },
+    {
+      "id": "salesforce",
+      "claim": "Form Connector is a third-party app; keeps entries in Webflow; error notices; Web-to-Lead",
+      "status": "supported",
+      "evidence": "https://webflow.com/integrations/salesforce"
+    },
+    {
+      "id": "zapier",
+      "claim": "New Form Submission trigger, steps, form must be published and have an entry, renamed form, two-step Zaps on the free plan",
+      "status": "supported",
+      "evidence": "https://webflow.com/integrations/zapier"
+    },
+    {
+      "id": "pipedrive",
+      "claim": "No native app; Zapier, Make, n8n, viaSocket; lead must be linked to a person or organization; Code Embed steps; form_submission webhook, signature",
+      "status": "supported",
+      "evidence": "https://webflow.com/integrations/pipedrive"
+    },
+    {
+      "id": "pipedrive-forms",
+      "claim": "Leads > Web Forms > New Web Form; LeadBooster add-on; Share and embed; Copy to clipboard",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/web-forms"
+    },
+    {
+      "id": "attio",
+      "claim": "Attio through Zapier with Create or Update Record matched by email; Fillout forms",
+      "status": "supported",
+      "evidence": "https://webflow.com/integrations/attio"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Workflow starts from a form or webhook, round robin owner, Slack alert, first email from the owner's mailbox",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/workflows/"
+    },
+    {
+      "id": "example",
+      "claim": "Padel court builder, Ana Duarte, 4 courts, four quote requests, Field 3 and Field 4",
+      "status": "example",
+      "evidence": "Sample business"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    }
   ]
 }

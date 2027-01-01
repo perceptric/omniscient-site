@@ -531,7 +531,7 @@ Reply quickly as well. When a lead asks for a price, try to answer that day, bec
 
 If someone on your team can spend an hour a day on sales, software may cover enough of the work. It can cost much less than an agency, though your team has to write to people, answer them and take the meetings.
 
-[Omniscient](/) is one option for this. It's an agentic CRM for B2B teams, and its AI agent, Otto, builds a lead list from a description of your buyer. Otto finds verified work emails, writes the first message and sends follow-ups until the person replies. It costs [$59 per seat a month](/pricing/), billed yearly, with 500 verified contacts and LinkedIn steps from one account included.
+[Omniscient](/) is one option for this. It's an agentic CRM for B2B teams, and its AI agent, Otto, builds a lead list from a description of your buyer. Otto finds verified work emails, writes the first message and sends follow-ups until the person replies. The Growth plan is [$69 a month for the whole team](/pricing/), with 1,000 new contacts and LinkedIn steps from one sender. Otto is an add-on, at $20 a month for each person who uses it.
 
 ![Otto finds companies in Omniscient](/assets/blog/product/otto-find-leads.webp "A lead list built from a one-sentence description")
 
@@ -542,12 +542,12 @@ You can add people from LinkedIn, too. The Chrome extension saves up to 10 at a 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -593,5 +593,5 @@ A: Plan for a few meetings in the first month and a decision after about three. 
 ```
 
 ```cta
-Describe your ideal customer and see who Otto finds. Try Omniscient free for 14 days.
+Describe your ideal customer and see who Otto finds. Start free in Omniscient with the CRM and 25 contacts.
 ```

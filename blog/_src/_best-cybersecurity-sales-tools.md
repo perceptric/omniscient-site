@@ -37,7 +37,7 @@ Prices are the first paid option with yearly billing, unless the table says othe
 
 ```tools
 Tool | Domain | The job | Starting price | Best for
-Omniscient | tryomniscient.com | Leads, outreach and deals | [$59 a seat a month](/pricing/) | Small security vendors that need more first meetings
+Omniscient | tryomniscient.com | Leads, outreach and deals | [From $19 a month for the whole team](/pricing/) | Small security vendors that need more first meetings
 LinkedIn Sales Navigator | sales.linkedin.com | Finding people | [$89.99 a month](https://business.linkedin.com/sell/sales-navigator/compare-plans) | Mapping the buying group in a large company
 TheirStack | theirstack.com | Tech stack and hiring data | [$0, or $19 a month](https://theirstack.com/en/pricing) | Finding companies by the security tools they run
 Informa TechTarget | informatechtarget.com | Buyer intent | [Custom, through sales](https://www.informatechtarget.com/products/buyer-intelligence/) | Reaching people who are reading about your category
@@ -53,7 +53,7 @@ HubSpot | hubspot.com | CRM and marketing | [$0 for up to 2 users](https://www.h
 ### 1. Omniscient
 
 - **Best for:** Small security vendors and consultancies that need to find companies, write to them and keep track of long deals
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B sales teams. That means your customer records come with an AI agent, called Otto, that does part of the work: it finds people, drafts messages and keeps notes on each deal.
 
@@ -65,10 +65,10 @@ Security deals run for months, and the details are easy to lose. After a call, O
 
 ![A deal brief in Omniscient saying that Sofia is the champion and Tom, the CFO, is waiting on the security questionnaire before he signs](/assets/blog/product/deal-brief.webp "Who supports the deal, and what it's waiting for")
 
-Here are Omniscient's main features, all on its one plan:
+Here are Omniscient's main features:
 
 - **Lead lists:** search more than 800 million professionals by role, industry, company size and place
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Hiring signals and website visitors:** see which companies have a reason to talk
 - **Email outreach:** unlimited emails, with follow-ups that stop when someone replies
 - **Custom fields:** add your own, such as current vendor, renewal date or proof of concept result
@@ -78,7 +78,7 @@ Here are Omniscient's main features, all on its one plan:
 
 - **Leads and deals share a record:** The email that opened the conversation is still there when legal joins in month four.
 - **Answers come with a source:** Ask Otto what the CISO said about logging, and it shows the call or email.
-- **Affordable for a small vendor:** Three seats cost $177 a month, including contact data.
+- **Affordable for a small vendor:** Three people on Growth, each with the AI agent, cost $129 a month, including contact data.
 
 **Cons**
 
@@ -435,7 +435,7 @@ If you're a consultancy or a managed provider, your version may be a paid assess
 - **Deals stop at the security review:** Choose Vanta if you don't have a SOC 2 report yet, and Conveyor if you do.
 - **You sell to government:** HigherGov shows contracts early enough to prepare.
 
-A small vendor could start with three Omniscient seats at $177 a month, TheirStack's $19 plan and Crossbeam Free. That's $196 a month to test whether outbound works for you. Give it a full quarter, because security buyers rarely move faster than that.
+A small vendor could start with Omniscient's Growth plan with the AI agent for three people at $129 a month, TheirStack's $19 plan and Crossbeam Free. That's $148 a month to test whether outbound works for you. Give it a full quarter, because security buyers rarely move faster than that.
 
 These guides can help with the next steps:
 
@@ -456,5 +456,5 @@ A: It depends on who you sell to. Small companies may accept clear written answe
 ```
 
 ```cta
-Find companies with a security problem to solve, and keep every conversation on one record. Try Omniscient free for 14 days.
+Find companies with a security problem to solve, and keep every conversation on one record. Start free in Omniscient with the CRM and 25 contacts.
 ```

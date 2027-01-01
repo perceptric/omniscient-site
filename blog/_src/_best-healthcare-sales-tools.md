@@ -38,7 +38,7 @@ One more question is worth asking before you buy anything. Does your product dep
 ```tools
 Tool | Domain | The job | Starting price | Best for
 Definitive Healthcare | definitivehc.com | Hospital and provider data | [Custom](https://www.definitivehc.com/pricing) | Teams that sell to hospitals and health systems
-Omniscient | tryomniscient.com | Contacts, outreach and CRM | [$59 a seat a month](/pricing/) | Reaching owners, managers and executives
+Omniscient | tryomniscient.com | Contacts, outreach and CRM | [From $19 a month for the whole team](/pricing/) | Reaching owners, managers and executives
 AcuityMD | acuitymd.com | Medtech sales platform | [Custom](https://www.acuitymd.com/) | Medical device teams with several territories
 Alpha Sophia | alphasophia.com | Claims data | [Custom](https://www.alphasophia.com/pricing) | Smaller device and diagnostics companies
 MedScout | medscout.ai | Medtech targeting | [Custom](https://www.medscout.ai/) | Reps who want ranked physicians on a phone
@@ -87,7 +87,7 @@ Choose it if a single hospital contract would pay for the year. A small team sel
 ### 2. Omniscient
 
 - **Best for:** Selling software, services or supplies to the people who run healthcare organizations
-- **Pricing:** One plan at $59 a seat each month, billed yearly, or $71 on monthly billing
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for business sales. It combines a contact search, email and LinkedIn outreach, and a record of every deal.
 
@@ -97,18 +97,18 @@ Many healthcare products are bought by someone who never sees a patient: a pract
 
 From there it drafts a first email, follows up from your mailbox and stops when someone replies. Hospital deals involve a lot of people, so it helps that each email and meeting is saved to the same account.
 
-Here are Omniscient's main features, all on the one plan:
+Here are Omniscient's main features:
 
 - **Search by role and organization:** more than 800 million professionals
-- **500 verified contacts a month per seat:** extra ones cost 4 cents
+- **New contacts every month:** 1,000 on Growth or 100 on Starter, and another 1,000 cost $30
 - **Hiring signals:** a clinic hiring billers may need billing help
-- **Outreach from your own mailbox:** with replies sorted for you
+- **Outreach from your own mailbox:** with replies sorted for you by the AI add-on
 - **Meeting notes and briefs:** from Google Meet, Zoom and Teams transcripts
 - **Custom fields:** specialty, facility type, committee date
 
 **Pros**
 
-- **One bill for three jobs:** Contacts, outreach and CRM come together.
+- **One supplier for three jobs:** Contacts, outreach and CRM come together.
 - **It keeps long deals tidy:** Every stakeholder and promise is easy to find.
 
 **Cons**
@@ -542,5 +542,5 @@ A: It depends on the data. Contact details for doctors and managers aren't patie
 ```
 
 ```cta
-Find the person who runs the practice, and stay in touch. Try Omniscient free for 14 days.
+Find the person who runs the practice, and stay in touch. Start free in Omniscient with the CRM and 25 contacts.
 ```

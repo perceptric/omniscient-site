@@ -136,7 +136,7 @@ A tidy sheet makes the move much easier, because many CRMs can import CSV files.
 
 A free plan is a reasonable next step for a small team. Attio's covers up to 3 users, which would fit the sign shop. HubSpot's covers up to 2.
 
-**[Omniscient](/)** is an agentic CRM for B2B teams, and it goes further than storing contacts. It saves emails and meetings on the customer's record automatically, sends follow-ups when a deal stays in "Quoted", and builds lists of new companies to contact. There's no free plan. It costs $59 per seat a month, billed yearly, after a 14-day trial. That's worthwhile if you want to find customers and manage deals in one place, and more than you need if a shared contact list is enough.
+**[Omniscient](/)** is an agentic CRM for B2B teams, and it goes further than storing contacts. It saves emails and meetings on the customer's record automatically, sends follow-ups when a deal stays in "Quoted", and builds lists of new companies to contact. It's free to start with the CRM and 25 contacts, and paid plans begin at $19 a month for the whole team. That's worthwhile if you want to find customers and manage deals in one place, and more than you need if a shared contact list is enough.
 
 ![A pipeline board in Omniscient with deals in columns by stage, each with its value and owner](/assets/blog/product/pipeline-board.webp "The same information as the Deals sheet, shown as a pipeline board in Omniscient")
 

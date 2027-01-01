@@ -1,7 +1,50 @@
-[{"file":"office.svg","svgTitle":"What an association office pays each month","desc":"Monthly price for an office of three: Zoho CRM Free $0, Less Annoying CRM $45, Omniscient for one person $59, HubSpot Starter $60 before the nonprofit discount, Salesforce Starter Suite $75, Glue Up from about $250 as $3,000 a year. From the vendors' pricing pages, December 2026.","type":"bars","label":"An office of three, a month","title":"Most of these need a separate tool for dues","rows":[
-{"label":"Zoho CRM","logo":"zoho.com","value":0,"display":"$0"},
-{"label":"Less Annoying","logo":"lessannoyingcrm.com","value":45,"display":"$45"},
-{"label":"Omniscient","logo":"tryomniscient.com","value":59,"display":"$59","hero":true},
-{"label":"HubSpot","logo":"hubspot.com","value":60,"display":"$60"},
-{"label":"Salesforce","logo":"salesforce.com","value":75,"display":"$75"},
-{"label":"Glue Up","logo":"glueup.com","value":250,"display":"$250"}],"foot":"Omniscient is one person. WildApricot goes by contacts, from $66."}]
+[
+ {
+  "file": "office.svg",
+  "svgTitle": "What an association office pays each month",
+  "desc": "Monthly price for an office of three: Zoho CRM Free $0, Less Annoying CRM $45, HubSpot Starter $60 before the nonprofit discount, Salesforce Starter Suite $75, Omniscient Growth with the AI agent for everyone $129, Glue Up from about $250 as $3,000 a year. From the vendors' pricing pages.",
+  "type": "bars",
+  "label": "An office of three, a month",
+  "title": "Most of these need a separate tool for dues",
+  "rows": [
+   {
+    "label": "Zoho CRM",
+    "logo": "zoho.com",
+    "value": 0,
+    "display": "$0"
+   },
+   {
+    "label": "Less Annoying",
+    "logo": "lessannoyingcrm.com",
+    "value": 45,
+    "display": "$45"
+   },
+   {
+    "label": "HubSpot",
+    "logo": "hubspot.com",
+    "value": 60,
+    "display": "$60"
+   },
+   {
+    "label": "Salesforce",
+    "logo": "salesforce.com",
+    "value": 75,
+    "display": "$75"
+   },
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 129,
+    "display": "$129",
+    "hero": true
+   },
+   {
+    "label": "Glue Up",
+    "logo": "glueup.com",
+    "value": 250,
+    "display": "$250"
+   }
+  ],
+  "foot": "Omniscient is Growth with the AI agent for all three. WildApricot goes by contacts, from $66."
+ }
+]

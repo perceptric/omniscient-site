@@ -45,7 +45,7 @@ Email, and they're businesses | [+ Omniscient]
 ### 1. Omniscient
 
 - **Best for:** Small businesses that sell to other businesses
-- **Pricing:** [$59 per seat a month](/pricing/) billed yearly, or $71 billed monthly. There's one plan, with 500 verified contacts a month and one LinkedIn account in each seat
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B sales. It suits companies such as a coffee machine supplier that sells to offices, or a cleaning firm that works for clinics.
 
@@ -62,12 +62,12 @@ You can start follow-ups from LinkedIn as well. Save someone with the Chrome ext
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -81,7 +81,7 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Finds customers and follows up:** [Outreach](/product/outreach/) and lead lists both come with every seat.
+- **Finds customers and follows up:** [Outreach](/product/outreach/) and lead lists are both in Starter, at $19 a month for the whole team.
 - **Several channels in one workflow:** You can combine email, texts and LinkedIn, and the LinkedIn steps can run automatically.
 - **Remembers the details:** [Past conversations](/product/omniscience/) stay on each customer's record.
 
@@ -89,13 +89,13 @@ Here are Omniscient's main features:
 
 - **No phone dialer:** Choose Close or Freshsales if you call customers all day.
 - **Not for consumer sales:** The lead lists cover people at companies.
-- **The highest total in this comparison:** Three people pay $177 a month, and there's no free or cheaper plan after the 14-day trial.
+- **The AI agent raises the total:** Three people pay $129 a month on Growth when everyone uses it, and only Apollo costs more in this comparison.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-engagement-tools-for-small-business&start=crm
 ```
 
-Choose Omniscient if your customers are businesses and you want help reaching new ones. Three people pay $177 a month, with 1,500 verified contacts and three LinkedIn accounts between them. If you already have your contacts and only need follow-ups, Mixmax or Nutshell costs less. The trial includes every feature and 300 verified contacts, with no card.
+Choose Omniscient if your customers are businesses and you want help reaching new ones. Without the AI agent, Growth is $69 a month for all three people, with 1,000 new contacts and one LinkedIn sender between them. If you already have your contacts and work from Gmail, Mixmax may suit you better. You can start free with 25 contacts, and you don't need a card.
 
 ### 2. Mixmax
 
@@ -426,7 +426,7 @@ Salesmate is a good choice when you want your customer records and follow-ups in
 
 ```tools
 Tool | Domain | Reaches people by | Three people a month | Best for
-Omniscient | tryomniscient.com | Email, texts, LinkedIn | $177 | Selling to businesses
+Omniscient | tryomniscient.com | Email, texts, LinkedIn | $129 | Selling to businesses
 Freshsales | freshsales.io | Phone, chat, email | $27 plus calls | The lowest bill
 Woodpecker | woodpecker.co | Email | $39 | Cold email on one bill
 lemlist | lemlist.com | Email | $55 | One person sending
@@ -439,9 +439,9 @@ Nutshell | nutshell.com | Email, chat | $126 | Several jobs in one tool
 Apollo | apollo.io | Email | $147 | Finding new contacts
 ```
 
-![Three people a month: Freshsales $27, Woodpecker $39, lemlist $55, Mixmax $87, JustCall $87, Klenty $100, Close $105, Salesmate $117, Nutshell $126, Apollo $147, Omniscient $177](/assets/blog/best-sales-engagement-tools-for-small-business/three-people.svg)
+![Three people a month: Freshsales $27, Woodpecker $39, lemlist $55, Mixmax $87, JustCall $87, Klenty $100, Close $105, Salesmate $117, Nutshell $126, Omniscient Growth with the AI agent for everyone $129, Apollo $147](/assets/blog/best-sales-engagement-tools-for-small-business/three-people.svg)
 
-These totals use the plan suggested in each review, billed yearly, except Woodpecker's, which is billed monthly. Nutshell's and Salesmate's include automated follow-ups, while the Freshsales and Close totals don't.
+These totals use the plan suggested in each review, billed yearly, except Woodpecker's and Omniscient's, which are billed monthly. Omniscient's is Growth with the AI agent for all three people. Nutshell's and Salesmate's include automated follow-ups, while the Freshsales and Close totals don't.
 
 ## A simple follow-up plan
 
@@ -491,9 +491,9 @@ Q: What's the difference between a CRM and a sales engagement tool?
 A: A CRM stores who people are and what happened. A sales engagement tool contacts them and follows up. One tool that covers both keeps things simple for a small team.
 
 Q: What is the cheapest sales engagement tool?
-A: Mixmax is free for 50 people a month, and Apollo has a free plan. Woodpecker covers a whole team for $39 a month. Among the CRMs here, Freshsales starts at $9 per user a month and Close's Solo plan is $9 for one person, both billed yearly.
+A: Mixmax is free for 50 people a month, and Apollo has a free plan. Omniscient's Starter plan covers a whole team for $19 a month, with email follow-ups from one inbox, and Woodpecker does for $39. Among the CRMs here, Freshsales starts at $9 per user a month and Close's Solo plan is $9 for one person, both billed yearly.
 ```
 
 ```cta
-Find your next business customers and follow up on time. Try Omniscient free for 14 days.
+Find your next business customers and follow up on time. Start free in Omniscient with the CRM and 25 contacts.
 ```

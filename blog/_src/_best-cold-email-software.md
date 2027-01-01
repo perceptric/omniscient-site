@@ -46,11 +46,11 @@ If three people each send a little, paying per person can work well. If they sen
 
 ## The 14 best cold email tools compared
 
-Here are all 14, with the monthly price for three people:
+Here are all 14, with the monthly price for three people. Omniscient's price is for Growth with the AI agent for everyone:
 
 ```tools
 Tool | Domain | Leads included? | Three people a month | Best for
-Omniscient | tryomniscient.com | 500 a person | $177 | Replies kept in a CRM
+Omniscient | tryomniscient.com | 1,000 for the team | $129 | Replies kept in a CRM
 Snov.io | snov.io | 1,500 credits | $36.75 | Finding and checking emails
 Woodpecker | woodpecker.co | 100 credits | From $39 | Small budgets
 Smartlead | smartlead.ai | $59 add-on | $39 | Many mailboxes
@@ -66,12 +66,12 @@ Apollo | apollo.io | Yes, with credits | $147 | Finding contacts
 Reply.io | reply.io | 50 credits | $267 | Four channels per rep
 ```
 
-![Three people a month: Snov.io $36.75, Woodpecker $39, Smartlead $39, Instantly $47, Mailshake $49, QuickMail $49, lemlist $55, Saleshandy $76, Mixmax $87, Salesforge $96, GMass $119.85, Apollo $147, Omniscient $177, Reply.io $267](/assets/blog/best-cold-email-software/three-people.svg)
+![Three people a month: Snov.io $36.75, Woodpecker $39, Smartlead $39, Instantly $47, Mailshake $49, QuickMail $49, lemlist $55, Saleshandy $76, Mixmax $87, Salesforge $96, GMass $119.85, Omniscient $129, Apollo $147, Reply.io $267](/assets/blog/best-cold-email-software/three-people.svg)
 
 ### 1. Omniscient
 
 - **Best for:** Teams that want outreach and replies in the same CRM
-- **Pricing:** [$59 per seat a month](/pricing/) billed yearly, or $71 billed monthly. There's one plan, with 500 verified contacts a month and one LinkedIn account in each seat
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM with cold email included. You describe who you want to reach, and Otto, its AI agent, finds them with verified work emails and writes the messages. They go out from your own mailbox.
 
@@ -88,12 +88,12 @@ If you find someone on LinkedIn, the Chrome extension looks up their work email 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -109,15 +109,15 @@ Here are Omniscient's main features:
 
 - **[Finding, writing and following up together](/product/outreach/):** You don't need a separate database and sending tool.
 - **No copying into a CRM:** Replies are already on the customer's record.
-- **Contacts are in the price:** Three seats share 1,500 verified contacts a month.
+- **Contacts are in the price:** Growth comes with 1,000 new contacts a month for the team to share, each with a verified work email.
 
 **Cons**
 
-- **One of the higher prices in the table:** Each person pays, so three people cost $177 a month. If you already have a list and a CRM, a volume-based tool is much cheaper.
+- **Not the cheapest way to send:** Three people pay $129 a month with the AI agent, which is a separate $20 for each of them. If you already have a list and a CRM, a volume-based tool is much cheaper.
 - **A daily limit per mailbox:** It protects your address, and it rules out very large campaigns.
 - **No phone dialer:** For calls, look at Mailshake.
 
-Omniscient makes sense for a small team that sends focused campaigns and wants to manage the deals that follow. Three people pay $177 a month, and there's a 14-day trial of every feature with 300 verified contacts and no card. If you plan to send 100,000 emails a month, Instantly is the better tool.
+Omniscient makes sense for a small team that sends focused campaigns and wants to manage the deals that follow. Three people pay $129 a month on Growth with the AI agent. You can start free with 25 contacts and no card, and a 14-day trial begins when you add a card to connect your inbox. If you plan to send 100,000 emails a month, Instantly is the better tool.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-cold-email-software&start=crm
@@ -454,7 +454,7 @@ Here are Apollo's main features:
 
 **Cons**
 
-- **Every seat is charged:** Basic is $147 a month for three, and only Omniscient and Reply.io cost more in the table above.
+- **Every seat is charged:** Basic is $147 a month for three, and only Reply.io costs more in the table above.
 - **One plan for everyone:** If one rep needs Professional, the whole team moves up.
 - **Credits expire:** Anything you don't use in a billing cycle is lost.
 
@@ -638,5 +638,5 @@ A: Three after the first email is plenty. Add something new each time, and stop 
 ```
 
 ```cta
-Find leads, write to them and keep every reply in one place. Try Omniscient free for 14 days.
+Find leads, write to them and keep every reply in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

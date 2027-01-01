@@ -59,7 +59,7 @@ These are the best CRMs for Android, with the month each app was last updated:
 Tool | Domain | Last updated | Five people a month | Best for
 Zoho CRM | zoho.com | December | [$70 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Visiting customers all day
 Pipedrive | pipedrive.com | December | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Trade fairs
-Omniscient | tryomniscient.com | No app | [$295](/pricing/) | Finding people to visit
+Omniscient | tryomniscient.com | No app | [$169 on Growth with AI](/pricing/) | Finding people to visit
 Bigin by Zoho CRM | zoho.com | December | [$35 on Express](https://www.bigin.com/pricing.html) | Widgets and watches
 SPOTIO | spotio.com | December | [Custom](https://spotio.com/plans/) | Door-to-door and territory sales
 OnePageCRM | onepagecrm.com | December | [$50](https://www.onepagecrm.com/crm-pricing/) | A clear list of follow-ups
@@ -73,7 +73,7 @@ Less Annoying CRM | lessannoyingcrm.com | December | [$75](https://www.lessannoy
 Salesflare | salesflare.com | October | [$145](https://salesflare.com/pricing) | Selling to companies
 ```
 
-![Monthly price for five people: Freshsales $45, OnePageCRM $50, Nutshell $65, Less Annoying CRM $75, Capsule $90, HubSpot $100, Copper $115, Kommo $125, Salesflare $145, Omniscient $295](/assets/blog/best-crm-for-android/five-people.svg)
+![Monthly price for five people: Freshsales $45, OnePageCRM $50, Nutshell $65, Less Annoying CRM $75, Capsule $90, HubSpot $100, Copper $115, Kommo $125, Salesflare $145, Omniscient $169](/assets/blog/best-crm-for-android/five-people.svg)
 
 Three tools aren't in the chart besides Pipedrive. Five people pay $70 a month on Zoho CRM Standard or $35 on Bigin Express, and SPOTIO gives you a price after a demo.
 
@@ -151,7 +151,7 @@ Choose Pipedrive if most of your sales begin with a meeting in person. The prici
 ### 3. Omniscient
 
 - **Best for:** Finding new businesses to visit
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that covers the sale from finding buyers to closing the deal. It doesn't have an Android app. You can open it in your phone's browser, but it needs a connection and can't scan cards.
 
@@ -168,12 +168,12 @@ On a computer, the Chrome extension helps you find the right person while you're
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -187,7 +187,7 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Finds new customers to visit:** [Lead lists](/product/find-leads/) with work emails are included in every seat.
+- **Finds new customers to visit:** [Lead lists](/product/find-leads/) with work emails are part of both plans.
 - **Writes the introduction:** It drafts the emails and follow-ups that lead to a meeting.
 - **Prepares you for each visit:** You get [a one-page brief](/product/meetings/) before a meeting.
 
@@ -195,9 +195,9 @@ Here are Omniscient's main features:
 
 - **No Android app:** Field staff will need another tool for the day itself.
 - **Needs a connection:** It doesn't work offline.
-- **The highest price in the chart:** Five people pay $295 a month, about twice the cost of Salesflare, and they'd still need a phone app.
+- **The highest price in the chart:** Five people pay $169 a month on Growth with the AI agent for everyone. That's $24 more than Salesflare, and they'd still need a phone app.
 
-Omniscient fits the person who plans the visits and looks for new business customers. One seat for them is $59 a month, and the rest of the team can keep a phone app from this list. If your calendar is already full, you don't need it.
+Omniscient fits the person who plans the visits and looks for new business customers. The Starter plan plus the AI agent for that one person is $39 a month, and the rest of the team can keep a phone app from this list. If your calendar is already full, you don't need it.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-android&start=crm
@@ -622,5 +622,5 @@ A: You can open it in your browser, but there's no app to install. If you work o
 ```
 
 ```cta
-Find new businesses to visit next week. Try Omniscient free for 14 days, with 300 verified contacts.
+Find new businesses to visit next week. Start free in Omniscient with the CRM and 25 contacts.
 ```

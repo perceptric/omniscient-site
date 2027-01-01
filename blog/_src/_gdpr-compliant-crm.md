@@ -599,5 +599,5 @@ A: Usually one month from the day you get it. For complicated requests, you can 
 ```
 
 ```cta
-If you don't need European hosting, try Omniscient free for 14 days and find your next customers.
+If you don't need European hosting, start free in Omniscient and find your next customers.
 ```

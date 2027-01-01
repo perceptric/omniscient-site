@@ -44,7 +44,7 @@ Here are the best CRMs that work with Microsoft Teams:
 
 ```tools
 Tool | Domain | Alerts in a channel | Teams calls saved | Starting price
-Omniscient | tryomniscient.com | In Slack only | Yes, no guest | [$59/seat/month](/pricing/)
+Omniscient | tryomniscient.com | In Slack only | Yes, no guest | [From $19 a month for the whole team](/pricing/)
 Dynamics 365 Sales | microsoft.com | Ask first | Some, from Enterprise | [$65/user/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
 HubSpot | hubspot.com | Yes | Yes, admin install | [$0 for 2 users](https://www.hubspot.com/products/sales)
 Zoho CRM | zoho.com | Yes, with workflow rules | Teams Phone only | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html)
@@ -63,7 +63,7 @@ Clarify | clarify.ai | Not listed | Ask first | [$0 with 1,000 credits](https://
 ### 1. Omniscient
 
 - **Best for:** Sales teams that have their customer calls on Teams
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for the whole sale, from finding leads to closing deals. It uses the transcript Teams already creates for your meetings, so there's no guest to admit from the lobby.
 
@@ -87,12 +87,12 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
@@ -105,14 +105,14 @@ Here are Omniscient's main features:
 
 - **No bot in the meeting:** This helps if your company restricts outside guests in Teams.
 - **Answers with evidence:** You can read the customer's words behind each answer before you act on it.
-- **Finds new customers too:** Lead lists and email outreach are included.
+- **Finds new customers too:** Lead lists and email outreach are on both plans.
 
 **Cons**
 
 - **No alerts in Teams channels:** Deal alerts go to Slack only.
 - **Relies on Teams transcripts:** If IT doesn't allow them, the call notes won't work.
 
-Choose Omniscient if the important details come up on calls and your team loses time looking for them later. Twelve people pay $708 a month. If you mainly want a channel message when a deal is won, HubSpot or Pipedrive is a better fit.
+Choose Omniscient if the important details come up on calls and your team loses time looking for them later. Twelve people pay $309 a month on Growth, with the AI agent for everyone. If you mainly want a channel message when a deal is won, HubSpot or Pipedrive is a better fit.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-microsoft-teams&start=crm
@@ -599,7 +599,7 @@ Clarify is a strong free CRM for people who use Outlook, and Starter costs the s
 
 ## What does a CRM for Teams cost?
 
-Here's what the 12 salespeople would pay per month for the plan that fits, billed yearly:
+Here's what the 12 salespeople would pay per month for the plan that fits, billed yearly except for Omniscient, which bills monthly:
 
 | Tool | Plan | 12 people, per month |
 |---|---|---|
@@ -609,14 +609,14 @@ Here's what the 12 salespeople would pay per month for the plan that fits, bille
 | Zoho CRM | Standard | $168 |
 | HubSpot | Starter | $240 |
 | monday CRM | Standard, sold as 15 seats | $255 |
-| Omniscient | One plan, with call notes and asking Otto | $708 |
+| Omniscient | Growth, with the AI agent for everyone | $309 |
 | Attio | Pro, for call recording | $969 |
 | Dynamics 365 Sales | Enterprise, before extra licenses | $1,260 |
 | Salesforce | Core | $2,340 |
 
-Omniscient costs more than the simpler tools in this table and less than Attio, Dynamics or Salesforce. The price also covers lead lists, email outreach and a forecast, so it's a better deal if you'd use those too. If you only need meetings logged, Nutshell does that for far less. If you only need alerts, HubSpot and Zoho CRM do too.
+Omniscient costs more than the simpler tools in this table and far less than Attio, Dynamics or Salesforce. Its figure covers call notes and questions to Otto, along with lead lists, email outreach and a forecast, so it's a better deal if you'd use those too. If you only need meetings logged, Nutshell does that for about half the price. If you only need alerts, HubSpot and Zoho CRM do too.
 
-Starting with a smaller group keeps the risk low. Three people on Omniscient cost $177 a month, which is enough to judge whether it helps.
+Starting with a smaller group keeps the risk low. The plan price covers the whole team, so you could give the AI agent to three people first. Growth is $129 a month that way, which is enough to judge whether it helps.
 
 ## What to ask your IT admin before you start
 
@@ -683,5 +683,5 @@ A: Often, yes. One person can sometimes add basic alerts on their own. Access to
 ```
 
 ```cta
-Keep talking to customers in Teams, and let Otto write up the calls. Try Omniscient free for 14 days.
+Keep talking to customers in Teams, and let Otto write up the calls. Start free in Omniscient with the CRM and 25 contacts.
 ```

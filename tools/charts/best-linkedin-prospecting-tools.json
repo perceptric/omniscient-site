@@ -2,7 +2,7 @@
  {
   "file": "one-person.svg",
   "svgTitle": "What one person pays a month to prospect from LinkedIn",
-  "desc": "Monthly price for one person: LeadIQ Pro $15 for up to 5 users, folk Standard $24, Nimble $29.90, Lusha Starter $37.45, Surfe Essential $39, Clarify Starter $40 for the whole team, Apollo Basic $49, Kaspr Starter $49, Wiza Starter $49 paid monthly, Omniscient $59, Sales Navigator Core $119.99 paid monthly. From the vendors' pricing pages, December 2026.",
+  "desc": "Monthly price for one person: LeadIQ Pro $15 for up to 5 users, folk Standard $24, Nimble $29.90, Lusha Starter $37.45, Surfe Essential $39, Clarify Starter $40 for the whole team, Apollo Basic $49, Kaspr Starter $49, Wiza Starter $49 paid monthly, Omniscient Growth $69 for the whole team, Sales Navigator Core $119.99 paid monthly. From the vendors' pricing pages, December 2026 and January 2027.",
   "type": "bars",
   "label": "One person, a month",
   "title": "On top of free LinkedIn",
@@ -62,10 +62,10 @@
     "display": "$49"
    },
    {
-    "label": "Omniscient",
+    "label": "Omniscient Growth",
     "logo": "tryomniscient.com",
-    "value": 59,
-    "display": "$59",
+    "value": 69,
+    "display": "$69",
     "hero": true
    },
    {
@@ -75,6 +75,6 @@
     "display": "$119.99"
    }
   ],
-  "foot": "Sales Navigator and Wiza are paid monthly, the others yearly or at one price. Omniscient includes LinkedIn sending."
+  "foot": "Sales Navigator, Wiza and Omniscient are paid monthly, the others yearly or at one price. Omniscient's price is for the whole team and includes LinkedIn sending."
  }
 ]

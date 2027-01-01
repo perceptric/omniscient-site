@@ -176,7 +176,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 
-Omniscient costs $59 per seat a month, billed yearly, with the meeting features in this guide included, so a team of four would pay $236 a month. That's worth considering if your records are incomplete and you also want lead finding and outreach in the same place. If your CRM is in good shape, or you mainly want help with writing, Claude on its own may be enough, and you won't have to move your data.
+Omniscient starts at $19 a month for the whole team, and the meeting features in this guide come with its AI add-on, at $20 a month for each person who uses it. A team of four would pay $149 a month on the Growth plan with the add-on for everyone and up to 3 inboxes connected. That's worth considering if your records are incomplete and you also want lead finding and outreach in the same place. If your CRM is in good shape, or you mainly want help with writing, Claude on its own may be enough, and you won't have to move your data.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=claude-for-sales&start=crm

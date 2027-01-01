@@ -127,9 +127,9 @@ Pay particular attention to the first and third. Prices often depend on the plan
 
 [Omniscient](/) belongs in the third group. It puts emails and meetings on the right customer's record, and it suggests updates to your deals after a call. You can [ask it questions](/product/ask-ai/), such as Wednesday's one about the school, and see the quote behind the answer. It also finds new customers and handles follow-up emails.
 
-There's one plan, at [$59 per seat a month, billed yearly](/pricing/). It covers finding leads, email outreach, the pipeline board, call notes, deal updates and asking questions about customers. For the pool company's six people, that's $354 a month. The 14-day free trial has every feature, which leaves enough time for the test week.
+There are [two plans](/pricing/), and each is one monthly price for the whole team. Starter is $19 and covers the pipeline board, lead lists and email outreach. Growth is $69 and adds LinkedIn steps and more contacts. Call notes, deal updates and questions about customers come with the AI agent, at $20 a month for each person who uses it. For the pool company's six people, Growth with the agent for everyone is $189 a month. The 14-day free trial begins when you add a card, which leaves enough time for the test week.
 
-It's a good match if typing and missed follow-ups are high on your list. It has no phone dialer and no bulk marketing email, and it's a newer product with a shorter track record than the large platforms. There's also no cheaper plan, so a simple CRM may be better value if you only need a contact list and a deal board. If you need a complicated setup across several departments with its own administrator, one of those platforms will suit you better.
+It's a good match if typing and missed follow-ups are high on your list. It has no phone dialer and no bulk marketing email, and it's a newer product with a shorter track record than the large platforms. If you only need a contact list and a deal board, compare Starter with the simple CRMs in the first group. If you need a complicated setup across several departments with its own administrator, one of those platforms will suit you better.
 
 ![Otto in Omniscient helping to set up the CRM by asking what the company does](/assets/blog/product/setup-with-otto.webp "Setting up Omniscient with Otto, its built-in agent")
 

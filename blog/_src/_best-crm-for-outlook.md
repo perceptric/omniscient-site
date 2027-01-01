@@ -43,7 +43,7 @@ Here's how they compare on Outlook support and price:
 
 ```tools
 Tool | Domain | Works inside Outlook? | Own Exchange server? | Starting price
-Omniscient | tryomniscient.com | No, its own window | Ask first | [$59/seat/month](/pricing/)
+Omniscient | tryomniscient.com | No, its own window | Ask first | [From $19 a month for the whole team](/pricing/)
 HubSpot | hubspot.com | Yes, add-in | Yes | [$0 for 2 users](https://www.hubspot.com/products/sales)
 Dynamics 365 Sales | microsoft.com | Yes, with Copilot from Enterprise | Ask first | [$65/user/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
 Pipedrive | pipedrive.com | Yes, add-in | Yes | [See Pipedrive](https://www.pipedrive.com/en/pricing)
@@ -61,7 +61,7 @@ Freshsales | freshsales.io | Yes, add-in | Ask first | [$9/user/month](https://w
 ### 1. Omniscient
 
 - **Best for:** Small Outlook teams that also need to find new customers
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for the whole sales process, from finding leads to closing deals. It connects to Outlook with your Microsoft sign-in, brings in up to a year of email, and creates the people and companies from it. Each person decides how much of their email the team can see.
 
@@ -78,11 +78,11 @@ Here are Omniscient's main features:
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
@@ -96,17 +96,17 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Starts with your existing email:** Up to a year of Outlook history becomes customer records, so you don't begin with an empty CRM.
-- **Lead finding is included:** Each seat has 500 verified contacts a month, and outreach is sent from your own address.
+- **Lead finding is included:** The team gets 1,000 new contacts a month on Growth, and outreach is sent from your own address.
 - **Choice over inbox privacy:** There are three levels, and each person sets their own.
 - **Notes from Teams calls:** It uses the meeting's transcript, so no bot joins the call.
 
 **Cons**
 
 - **Limited inside Outlook:** The extension only adds templates there. The panel with customer records works in Gmail.
-- **No free plan:** You get a 14-day trial, and then every user needs a paid seat.
-- **Costs more than most tools here:** Six people pay $354 a month, and only Dynamics 365 comes to more in the chart below.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **The AI agent is extra:** Teams call notes and Otto's help cost $20 a month per person, which takes six people on Growth from $69 to $189.
 
-Choose Omniscient if your team needs more customers and is happy to manage them in a separate window. Six people [pay $354 a month](/pricing/), with 3,000 verified contacts a month included. If you'd rather work from your inbox all day, Salesflare or Nimble will suit you better.
+Choose Omniscient if your team needs more customers and is happy to manage them in a separate window. Six people [pay $189 a month](/pricing/) on Growth with the AI agent, in the middle of the chart below. If you'd rather work from your inbox all day, Salesflare or Nimble will suit you better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-outlook&start=crm
@@ -484,9 +484,9 @@ Freshsales is a good value for a small team that wants to call, email and track 
 
 Here's what a team of six would pay each month, billed yearly:
 
-![Monthly price for six Outlook users: Freshsales $54, Less Annoying CRM $90, HubSpot Starter $120, Nutshell $150, Salesflare $174, Nimble $179, Attio Plus $215, folk Premium $288, Omniscient $354, Dynamics 365 $390](/assets/blog/best-crm-for-outlook/six-people.svg)
+![Monthly price for six Outlook users: Freshsales $54, Less Annoying CRM $90, HubSpot Starter $120, Nutshell $150, Salesflare $174, Nimble $179, Omniscient $189, Attio Plus $215, folk Premium $288, Dynamics 365 $390](/assets/blog/best-crm-for-outlook/six-people.svg)
 
-These totals use the plan named at the end of each review, which isn't always the vendor's lowest-priced one. Pipedrive is missing because its price page couldn't be read.
+These totals use the plan named at the end of each review, which isn't always the vendor's lowest-priced one. Omniscient's is Growth with the AI agent for everyone, and it's billed monthly. Pipedrive is missing because its price page couldn't be read.
 
 ## How to connect a CRM to Outlook
 
@@ -536,5 +536,5 @@ A: HubSpot and Pipedrive both document support for Exchange. Attio doesn't suppo
 ```
 
 ```cta
-Turn your Outlook inbox into a customer list and find your next buyers. Try Omniscient free for 14 days.
+Turn your Outlook inbox into a customer list and find your next buyers. Start free in Omniscient with the CRM and 25 contacts.
 ```

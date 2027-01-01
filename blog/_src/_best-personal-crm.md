@@ -13,7 +13,7 @@ summary: "The 14 best personal CRMs, what one person pays for each, and a simple
 
 A personal CRM helps you stay in touch with the people who matter to you. It's a private address book that keeps your notes about each person, shows when you last spoke, and reminds you to get back in contact.
 
-You may want one to keep up with old friends, or because much of your work comes through people you know. Those two needs call for different tools, and prices range from free to $59 a month.
+You may want one to keep up with old friends, or because much of your work comes through people you know. Those two needs call for different tools, and prices range from free to $89 a month.
 
 This guide covers the 14 best personal CRMs and what each one costs for a single person. Some are made for friends and family, while others are business tools that also work well for one person. At the end, you'll find a simple routine for using whichever one you choose.
 
@@ -42,7 +42,7 @@ Here are the best personal CRMs, with the price for one person:
 Tool | Domain | Made for | Knows when you last emailed | Price for one person
 Dex | getdex.com | Personal use | Yes | [$12/month](https://getdex.com/pricing)
 Capsule | capsulecrm.com | Small companies | From Growth | [$0](https://capsulecrm.com/pricing/)
-Omniscient | tryomniscient.com | Sales and founders | Yes | [$59/month](/pricing/)
+Omniscient | tryomniscient.com | Sales and founders | Yes | [From $19 a month for the whole team](/pricing/)
 Mesh | me.sh | Personal use | Yes | [$0](https://me.sh/pricing)
 Monica | monicahq.com | Friends and family | If you note it | [$0 if you host it](https://www.monicahq.com/en/pricing/)
 Covve | covve.com | Personal use | If you note it | [$0 to download](https://apps.apple.com/us/app/covve-personal-crm-contacts/id958935377)
@@ -130,7 +130,7 @@ Capsule is a good first step if you're not sure a personal CRM is for you. Once 
 ### 3. Omniscient
 
 - **Best for:** People who sell, raise money or hire through their network
-- **Pricing:** $59 a month, billed yearly
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for sales, with lead lists, outreach and deal tracking. It isn't designed for birthdays or family, so it's here for one kind of reader. It becomes relevant when your network is how you earn a living, for example if you're a founder raising money or a consultant who works on referrals.
 
@@ -152,11 +152,11 @@ Here are Omniscient's main features:
 - **Custom objects and fields:** track whatever your business needs
 - **Pipeline board:** drag deals from the first call to won
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
@@ -172,7 +172,7 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **Expensive for one person:** It's $59 a month, with no free plan after the 14-day trial.
+- **Expensive for one person:** Growth with the AI agent is $89 a month. Starter is $19, without the AI.
 - **Too much for personal use:** Forecasts, lead lists and outreach don't help you keep up with friends.
 
 Consider Omniscient if your contacts are also your customers, investors or partners. For everyone else, Dex is cheaper and a much better fit.
@@ -635,5 +635,5 @@ A: About 60 is a manageable start, leaving out the people you talk to every week
 ```
 
 ```cta
-Does your work depend on your network? See your whole history with everyone in it. Try Omniscient free for 14 days.
+Does your work depend on your network? See your whole history with everyone in it. Start free in Omniscient with the CRM and 25 contacts.
 ```

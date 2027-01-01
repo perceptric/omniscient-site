@@ -167,7 +167,7 @@ It also sends a short summary each morning, so you can see the day's follow-ups 
 
 ![A morning digest email from Omniscient with today's meetings, the emails to answer and the deals that need attention](/assets/blog/product/morning-digest.webp "The morning summary from Omniscient, with meetings, emails to answer and deals that need attention")
 
-There are limits to know about. Omniscient has one plan, at $59 a seat a month billed yearly, which may be more than you need for a simple customer list. It's also a newer product with a shorter track record than the big CRMs.
+There are limits to know about. Asking those questions takes the AI agent, which is $20 a month for each person who uses it on top of a plan that starts at $19 for the team. That may be more than you need for a simple customer list. It's also a newer product with a shorter track record than the big CRMs.
 
 If you'd like to start with something simpler, use a spreadsheet with three columns: the customer, the last time you spoke and how it's going. Review it on the first Monday of every month.
 
@@ -200,5 +200,5 @@ A: Call the customers you haven't heard from in two months and fix what they tel
 ```
 
 ```cta
-Ask which customers have gone quiet, and give them a call today. Try Omniscient free for 14 days.
+Ask which customers have gone quiet, and give them a call today. Start free in Omniscient with the CRM and 25 contacts.
 ```

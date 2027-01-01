@@ -59,9 +59,9 @@ These are the other reasons that come up when you read the plans closely:
 
 ## What one mobile number costs
 
-![Cost of one mobile number: SignalHire $0.16, Apollo $0.21, RocketReach $0.48, BetterContact $0.49, FullEnrich $0.55, UpLead $0.58, Lusha $0.62, Kaspr $0.65, LeadIQ $1.00, Omniscient $1.42](/assets/blog/lusha-alternatives/cost-per-number.svg "The plan price divided by the most mobile numbers it can return in a month")
+![Cost of one mobile number: SignalHire $0.16, Apollo $0.21, RocketReach $0.48, BetterContact $0.49, FullEnrich $0.55, UpLead $0.58, Lusha $0.62, Kaspr $0.65, Omniscient $0.69, LeadIQ $1.00](/assets/blog/lusha-alternatives/cost-per-number.svg "The plan price divided by the most mobile numbers it can return in a month")
 
-This chart assumes you spend the whole plan on phone numbers, which few people do. Kaspr's price also includes work emails under a fair use policy, for example, and Omniscient's includes a full CRM. Cognism and ZoomInfo aren't shown because they don't publish how many numbers you get for a set price. Swordfish AI has no fixed count to divide by.
+This chart assumes you spend the whole plan on phone numbers, which few people do. Kaspr's price also includes work emails under a fair use policy, for example, and Omniscient's is the Growth plan, which includes a full CRM. Cognism and ZoomInfo aren't shown because they don't publish how many numbers you get for a set price. Swordfish AI has no fixed count to divide by.
 
 Treat the chart as a starting point. A $0.20 number that reaches the wrong person is worth less than a $0.60 one that's right, and that's why the test further down matters.
 
@@ -70,7 +70,7 @@ Treat the chart as a starting point. A $0.20 number that reaches the wrong perso
 ```tools
 Kaspr | kaspr.io | Contact finder that works on LinkedIn | $0, or $49 per user a month billed yearly | The closest swap for Lusha's extension
 Cognism | cognism.com | Contact database with phone-checked mobiles | By quote | Teams that call into Europe
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | Teams that email first and call a few people
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | Teams that email first and call a few people
 FullEnrich | fullenrich.com | Enrichment tool that checks 20+ sources | $29 a month with unlimited users | Finding numbers other tools miss
 Apollo | apollo.io | Contact database with a dialer and sequences | $0, or $49 per seat a month billed yearly | Finding and calling in one tool
 BetterContact | bettercontact.rocks | Enrichment tool that scores phone numbers | $15 a month, or $49 with scoring | Calling the likeliest numbers first
@@ -148,7 +148,7 @@ Put Cognism on your list if you have five or more callers and a European market.
 ### 3. Omniscient
 
 - **Best for:** B2B teams that start with email, then call the people who show interest
-- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly, for [everything](/pricing/), with 500 verified contacts a seat each month
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM, a customer database with an AI agent called Otto that finds leads, writes campaigns and keeps records up to date. It's a bigger change than the other tools here, because it can replace your CRM and outreach tool as well.
 
@@ -162,8 +162,8 @@ Save the person and they go into the CRM, ready for a campaign. When they reply 
 
 Here are Omniscient's main features:
 
-- **Contact search:** 808 million professionals, with 500 verified contacts per seat a month
-- **Mobile numbers:** each uses 10 contacts, and extra contacts are 4 cents each
+- **Contact search:** 808 million professionals, with 1,000 new contacts a month on Growth
+- **Mobile numbers:** each uses 10 contacts, and another 1,000 contacts is $30 a month
 - **Email campaigns:** unlimited outreach emails, with follow-ups that stop on a reply
 - **LinkedIn steps:** sent for you or left as tasks
 - **Website visitors:** see which companies looked at your site
@@ -177,12 +177,12 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **Numbers cost the most here:** A seat covers 50 mobiles if you buy nothing else, and extra ones are 40 cents each.
+- **Numbers use up your contacts:** Growth covers 100 mobiles a month if you look up nothing else, and Starter covers 10.
 - **No dialer:** You'll need a separate tool to place calls.
 - **The extension is installed by hand:** It isn't in the Chrome Web Store.
 - **A newer product:** Older tools have a longer list of public reviews.
 
-Omniscient fits a team that wants one place for leads, outreach and deals, with calls kept for the best prospects. If your reps make 50 calls a day, choose Apollo, Cognism or Kaspr. One seat is enough to try the full setup.
+Omniscient fits a team that wants one place for leads, outreach and deals, with calls kept for the best prospects. If your reps make 50 calls a day, choose Apollo, Cognism or Kaspr. The 14-day trial is long enough to try it on a few real calls.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=lusha-alternatives&start=crm
@@ -480,15 +480,15 @@ Tool | Monthly cost | What it covers
 {bettercontact.rocks} BetterContact Pro | $49 | 1,000 credits, plus phone scores
 {fullenrich.com} FullEnrich | $55 | 1,000 credits, shared
 {signalhire.com} SignalHire | $69 | 435 credits, shared
+{tryomniscient.com} Omniscient Growth | $69 | 1,000 contacts, plus outreach and a CRM
 {lusha.com} Lusha Pro | $69.90 | 600 credits, 2 users
 {kaspr.io} Kaspr Starter | $130 | 200 phone credits, plus work emails
 {apollo.io} Apollo Basic | $130 | 5,000 credits, plus sequences and a dialer
-{tryomniscient.com} Omniscient | $142 | 1,000 contacts, plus outreach and a CRM
 ```
 
 Lusha does well here, so moving to a new tool only for price might not be worth the effort at this size. It changes when you grow. At 200 numbers, Lusha Pro's starting 600 credits run out after 120, while SignalHire's $69 plan and Apollo's two seats still have room.
 
-Think about what else the reps pay for, too. With BetterContact, FullEnrich or SignalHire they'd still need somewhere to track deals. With Omniscient they'd use their full contact allowance on phones, so their emails would need extra contacts at 4 cents each.
+Think about what else the reps pay for, too. With BetterContact, FullEnrich or SignalHire they'd still need somewhere to track deals. With Omniscient they'd use their full contact allowance on phones, so finding more people to email would take extra contacts, at $30 a month for 1,000.
 
 ## How to test phone numbers before you switch
 
@@ -548,5 +548,5 @@ A: You can export them to a CSV file or your CRM before you go. Exports use cred
 ```
 
 ```cta
-Bring your leads, emails and customer history together, so every call starts with the full story. Omniscient is free for 14 days.
+Bring your leads, emails and customer history together, so every call starts with the full story. Omniscient is free to start, with 25 contacts and no card.
 ```

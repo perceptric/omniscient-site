@@ -126,7 +126,7 @@ The two are closely related, and many salespeople use both. **Consultative selli
 
 This process depends on details the customer told you: the top shelves, July, the tours, 60 wheels. By September you may have spoken with 30 other people, and those details are easy to mix up or forget.
 
-Write them down where you and your colleagues can find them. [Omniscient](/product/omniscience/), an agentic CRM for B2B teams, keeps what was said in calls and emails on the customer's record, with the quote and the date. When you call in September, you can read the line about the top shelves and ask about exactly that. If another cheese maker calls next year, you can [ask](/product/ask-ai/) which customers had the same problem and what was done about it. It costs $59 per seat a month, billed yearly, so for a few projects a year, a well-kept shared document may be the more economical choice.
+Write them down where you and your colleagues can find them. [Omniscient](/product/omniscience/), an agentic CRM for B2B teams, keeps what was said in calls and emails on the customer's record, with the quote and the date. When you call in September, you can read the line about the top shelves and ask about exactly that. If another cheese maker calls next year, you can [ask](/product/ask-ai/) which customers had the same problem and what was done about it. Plans start at $19 a month for the whole team, and asking questions takes the AI add-on, at $20 a month for each person who uses it. For a few projects a year, a well-kept shared document may be the more economical choice.
 
 ![A customer record in Omniscient with facts from calls and emails](/assets/blog/product/company-record.webp "The details behind a diagnosis, kept with the customer")
 

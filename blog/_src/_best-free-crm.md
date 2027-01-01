@@ -13,7 +13,7 @@ summary: "11 CRMs with a free plan that doesn't expire, the limit you'll hit fir
 
 A free CRM can be enough to run a small sales team, as long as you know where its limits are. Each one stops somewhere, whether that's the number of users, the number of contacts or a feature that's kept for paying customers.
 
-This list covers the 11 best free CRMs, and all of them have a free plan that doesn't expire. Tools that only offer a trial, Omniscient among them, aren't in the ranking.
+This list covers the 11 best free CRMs, and all of them have a free plan that doesn't expire. Omniscient isn't in the ranking, because its free version stops at 25 contacts and doesn't connect to your inbox.
 
 For each CRM, you'll see what's included, which limit you're likely to reach first and what the next plan costs. That way, you can choose one you won't have to replace a few months from now.
 
@@ -440,9 +440,9 @@ A free CRM does a good job of storing the customers you already have. It usually
 
 To decide whether you need more, count the hours you spend each week copying emails, updating deals and looking for people to contact. If that time adds up every week, a paid tool may be worth more to you than it costs.
 
-[Omniscient](/) is one to consider if you need more business customers. It costs $59 a seat a month, billed yearly, and includes 500 verified contacts a month. You describe who you want to sell to, and Otto, its AI agent, finds them, emails them from your address and keeps your records updated.
+[Omniscient](/) is one to consider if you need more business customers. Starter costs $19 a month for the whole team and comes with 100 new contacts a month, each with a verified work email. You describe who you want to sell to and get a list. Otto, its AI agent, can write to those people from your address and keep your records updated, for $20 a month for each person who uses it.
 
-It also goes through your calls and suggests updates to your deals, like this:
+Otto also goes through your calls and suggests updates to your deals, like this:
 
 ![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
@@ -453,12 +453,12 @@ The Chrome extension helps when you find someone yourself. Open their LinkedIn p
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -470,7 +470,7 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
-It does have limits to weigh up. There's no free plan, only a 14-day trial with no card, and it has no phone dialer. Four people pay $236 a month, which is more than any total in the chart above. If you have 30 customers and plenty of work, one of the free plans above will serve you well.
+It does have limits to weigh up. The free version stops at 25 contacts, there's no phone dialer, and Growth connects up to 3 inboxes. Four people pay $149 a month on Growth with the AI agent for everyone, and only Apollo costs more in the chart above. If you have 30 customers and plenty of work, one of the free plans above will serve you well.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-free-crm&start=crm
@@ -498,9 +498,9 @@ A: No, Google doesn't have its own CRM. You can connect a free one such as HubSp
 Q: What is the catch with a free CRM?
 A: The limits. Most free CRMs cap your users, contacts or emails, and leave out automated follow-up. When you go over the user limit, you usually pay for every person on the team.
 Q: Does Omniscient have a free plan?
-A: No. Omniscient has a 14-day trial with 300 verified contacts and no card. After that, it costs $59 a seat a month, billed yearly, with 500 verified contacts a month included.
+A: There's a small one. You can use the CRM and the Chrome extension with 25 contacts, and you don't need a card. To connect your inbox, you add a card and get 14 days free. After that, Starter is $19 a month for the whole team and Growth is $69.
 ```
 
 ```cta
-Looking for new customers too? Try Omniscient free for 14 days, with 300 verified contacts included.
+Looking for new customers too? Start free in Omniscient with your first 25 contacts.
 ```

@@ -184,7 +184,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 
-Webhooks, the API and workflows are all included at $59 per seat a month, billed yearly. It suits a team that wants most of its automation without code and a webhook now and then. If you plan to build a large custom system around your CRM, compare it with Attio and HubSpot, which offer developers more to build with.
+Webhooks, the API and workflows come with both plans, which start at $19 a month for the whole team. It suits a team that wants most of its automation without code and a webhook now and then. If you plan to build a large custom system around your CRM, compare it with Attio and HubSpot, which offer developers more to build with.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-webhooks&start=crm

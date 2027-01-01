@@ -48,11 +48,17 @@
   {
     "file": "starting-prices.svg",
     "svgTitle": "Starting price of the lowest paid seat",
-    "desc": "The lowest paid seat a month for eight CRMs with automatic data entry: HubSpot from $20, Copper $23 billed yearly, folk $24, Salesforce $25, Salesflare $29 billed yearly, Attio $40 for the workspace and first user billed yearly, Coffee $50 and Omniscient $59 billed yearly. Day AI, Clarify, Affinity, Lightfield and Pipedrive are left out because they price per agent, per workspace, per year or through sales, or have no figure here.",
+    "desc": "The lowest paid seat a month for eight CRMs with automatic data entry: Omniscient Starter $19 for the whole team billed monthly, HubSpot from $20, Copper $23 billed yearly, folk $24, Salesforce $25, Salesflare $29 billed yearly, Attio $40 for the workspace and first user billed yearly and Coffee $50. Day AI, Clarify, Affinity, Lightfield and Pipedrive are left out because they price per agent, per workspace, per year or through sales, or have no figure here.",
     "type": "bars",
     "label": "Starting prices",
     "title": "Lowest paid seat, per month",
     "rows": [
+      {
+        "label": "Omniscient Starter",
+        "logo": "tryomniscient.com",
+        "value": 19,
+        "display": "$19"
+      },
       {
         "label": "HubSpot",
         "logo": "hubspot.com",
@@ -94,15 +100,9 @@
         "logo": "coffee.ai",
         "value": 50,
         "display": "$50"
-      },
-      {
-        "label": "Omniscient",
-        "logo": "tryomniscient.com",
-        "value": 59,
-        "display": "$59"
       }
     ],
-    "foot": "Lowest paid tier per seat or user. Billing terms vary; see each entry. Left out: Day AI (per agent), Clarify (per workspace), Affinity (per year), Lightfield (through sales) and Pipedrive."
+    "foot": "Lowest paid tier per seat or user, except Omniscient Starter, which covers the whole team. Billing terms vary; see each entry. Left out: Day AI (per agent), Clarify (per workspace), Affinity (per year), Lightfield (through sales) and Pipedrive."
   },
   {
     "file": "what-fills.svg",
@@ -147,7 +147,7 @@
   {
     "file": "what-each-fills-2027.svg",
     "svgTitle": "What 13 CRMs fill in by themselves",
-    "desc": "What each CRM fills in. Omniscient: new people yes, emails and meetings yes, call notes yes, deal fields you approve. Attio: new people yes, emails and meetings yes, call notes from Pro, deal fields if you build it. Clarify: new people yes, emails and meetings yes, call notes every plan, deal fields yes, uses credits. Day AI: new people yes, emails and meetings yes, call notes every plan, deal fields by your rules, from Professional. HubSpot: new people if you switch it on, emails and meetings known contacts, call notes from Starter, deal fields you choose, from Starter. Pipedrive: new people you add them, emails and meetings from Growth, call notes every plan, deal fields you approve, every plan. Lightfield: new people yes, emails and meetings yes, call notes capture seat, deal fields you approve. Salesflare: new people yes, emails and meetings yes, and phone calls, call notes no, deal fields no. Streak: new people you pick, emails and meetings yes, call notes from recordings, deal fields one click, uses credits. folk: new people from Google contacts, emails and meetings yes, call notes phone calls, deal fields aI fields. Copper: new people you approve, emails and meetings yes, call notes one click, deal fields no. Salesforce: new people yes, emails and meetings yes, call notes from Core, deal fields if you build it. Affinity: new people yes, emails and meetings yes, call notes from Scale, deal fields by rule, on Advanced.",
+    "desc": "What each CRM fills in. Omniscient: new people yes, emails and meetings yes, call notes with the AI add-on, deal fields you approve, with the AI add-on. Attio: new people yes, emails and meetings yes, call notes from Pro, deal fields if you build it. Clarify: new people yes, emails and meetings yes, call notes every plan, deal fields yes, uses credits. Day AI: new people yes, emails and meetings yes, call notes every plan, deal fields by your rules, from Professional. HubSpot: new people if you switch it on, emails and meetings known contacts, call notes from Starter, deal fields you choose, from Starter. Pipedrive: new people you add them, emails and meetings from Growth, call notes every plan, deal fields you approve, every plan. Lightfield: new people yes, emails and meetings yes, call notes capture seat, deal fields you approve. Salesflare: new people yes, emails and meetings yes, and phone calls, call notes no, deal fields no. Streak: new people you pick, emails and meetings yes, call notes from recordings, deal fields one click, uses credits. folk: new people from Google contacts, emails and meetings yes, call notes phone calls, deal fields aI fields. Copper: new people you approve, emails and meetings yes, call notes one click, deal fields no. Salesforce: new people yes, emails and meetings yes, call notes from Core, deal fields if you build it. Affinity: new people yes, emails and meetings yes, call notes from Scale, deal fields by rule, on Advanced.",
     "type": "matrix",
     "label": "Automatic data entry, December 2026",
     "title": "What fills in by itself, and on which plan",
@@ -173,8 +173,8 @@
         "cells": [
           true,
           true,
-          true,
-          "You approve"
+          "AI add-on",
+          "You approve, AI add-on"
         ],
         "hero": true
       },
@@ -304,7 +304,7 @@
   {
     "file": "call-notes-bill-2027.svg",
     "svgTitle": "Monthly bill for five people on the first paid plan with call notes",
-    "desc": "Monthly bill for five people, December 2026. Clarify Starter, whole company $40. Day AI, one Professional agent $60. HubSpot Starter $100. folk Standard, phone calls $120. Streak Pro $245. Omniscient $295. Attio Pro $416. Affinity Scale $958. Salesforce Core $975.",
+    "desc": "Monthly bill for five people, December 2026. Clarify Starter, whole company $40. Day AI, one Professional agent $60. HubSpot Starter $100. folk Standard, phone calls $120. Omniscient Growth with the AI agent for everyone, billed monthly, $169. Streak Pro $245. Attio Pro $416. Affinity Scale $958. Salesforce Core $975.",
     "type": "bars",
     "label": "Five people, per month",
     "title": "The first paid plan that covers call notes",
@@ -338,19 +338,19 @@
         "group": 1
       },
       {
+        "label": "Omniscient",
+        "logo": "tryomniscient.com",
+        "value": 169,
+        "display": "$169",
+        "group": 1,
+        "hero": true
+      },
+      {
         "label": "Streak Pro",
         "logo": "streak.com",
         "value": 245,
         "display": "$245",
         "group": 1
-      },
-      {
-        "label": "Omniscient",
-        "logo": "tryomniscient.com",
-        "value": 295,
-        "display": "$295",
-        "group": 1,
-        "hero": true
       },
       {
         "label": "Attio Pro",
@@ -374,6 +374,6 @@
         "group": 1
       }
     ],
-    "foot": "Yearly billing where offered. Affinity is $2,300 a person a year, divided by 12. Clarify includes 5,000 credits."
+    "foot": "Yearly billing where offered. Omniscient is Growth with the AI agent for everyone. Affinity is $2,300 a person a year, divided by 12. Clarify includes 5,000 credits."
   }
 ]

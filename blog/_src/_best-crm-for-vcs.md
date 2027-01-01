@@ -60,7 +60,7 @@ Here are the best CRMs for venture capital:
 Tool | Domain | Best for | Creates records from your inbox | Price for 5 people
 Affinity | affinity.co | Warm introductions | Yes | [$10,000/year](https://www.affinity.co/pricing)
 Attio | attio.com | Newer funds | Yes | [$2,160/year](https://attio.com/pricing)
-Omniscient | tryomniscient.com | Finding companies, and remembering them | Yes | [$3,540/year](/pricing/)
+Omniscient | tryomniscient.com | Finding companies, and remembering them | Yes | [$2,028/year](/pricing/)
 4Degrees | 4degrees.ai | Introductions, with an open price | Yes | [From $7,500/year](https://www.4degrees.ai/pricing)
 folk | folk.app | Angels and syndicates | Not listed | [$2,880/year](https://www.folk.app/pricing)
 Edda | edda.co | Deals and portfolio together | From decks and forms | [Custom](https://edda.co/pricing)
@@ -150,7 +150,7 @@ Attio is a strong starting point for a new fund. Five people pay $2,160 a year o
 ### 3. Omniscient
 
 - **Best for:** Funds that search for founders before they raise
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds people, contacts them and keeps every conversation in one shared memory. For a fund, that covers both sourcing and looking back at past discussions.
 
@@ -167,12 +167,12 @@ If you find someone on LinkedIn, the Chrome extension saves them from their prof
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -195,7 +195,7 @@ Here are Omniscient's main features:
 - **Not made for venture funds:** You'd set up your own stages and fields, such as a reason for passing.
 - **No portfolio features:** There are no cap tables, company metrics or investor portal.
 
-Omniscient fits a fund that wants to reach founders early and keep a searchable record of every conversation. Five people pay $3,540 a year. If introductions are your main source of deals, choose Affinity, and if cost matters most, Attio is cheaper.
+Omniscient fits a fund that wants to reach founders early and keep a searchable record of every conversation. Five people pay $2,028 a year on Growth with the AI agent for everyone, billed monthly. That's a little less than Attio Plus. If introductions are your main source of deals, choose Affinity, and if your fund has three people or fewer, Attio is free.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-vcs&start=crm
@@ -666,5 +666,5 @@ A: Usually not in much depth. Most funds use a separate portfolio tool for compa
 ```
 
 ```cta
-Keep track of every founder you'd like to meet again. Try Omniscient free for 14 days.
+Keep track of every founder you'd like to meet again. Start free in Omniscient with the CRM and 25 contacts.
 ```

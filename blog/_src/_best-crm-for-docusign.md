@@ -36,7 +36,7 @@ Here's what each CRM's DocuSign connection covers, with the lowest price, billed
 
 ```tools
 Tool | Domain | Start an envelope from the deal | Signed copy in the CRM | Starting price
-Omniscient | tryomniscient.com | No | By hand | [$59/seat/month](/pricing/)
+Omniscient | tryomniscient.com | No | By hand | [From $19 a month for the whole team](/pricing/)
 Pipedrive | pipedrive.com | Yes | Yes | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Attio | attio.com | Yes, with templates | Activity only | [$0 for 3 seats](https://attio.com/pricing)
 Copper | copper.com | Yes, with templates | Yes | [$23/seat/month, DocuSign from $59](https://www.copper.com/pricing)
@@ -52,7 +52,7 @@ Salesforce | salesforce.com | Yes, with DocuSign's apps | Data written back | [$
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want more deals, and a clear view of who has to approve each one
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that covers finding customers, outreach and managing deals. It doesn't have a ready-made DocuSign connection. You'd send envelopes from DocuSign as you do today, or have a developer link the two with the [API and webhooks](/developers/).
 
@@ -69,12 +69,12 @@ When someone new joins an email thread, such as a contact from legal, the Chrome
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -89,14 +89,14 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Shows who's involved in the decision:** You can see who signs and who approves before you prepare the contract.
-- **Adds new deals:** Lead lists and outreach are included.
+- **Adds new deals:** Lead lists and email outreach come with both plans.
 - **Keeps the history together:** Emails and meetings are saved to the right deal.
 
 **Cons**
 
 - **No ready-made DocuSign connection:** You can't start an envelope from a deal without custom development.
 - **Signed copies are added by hand:** They won't appear on the record automatically.
-- **No cheaper plan:** Every seat is $59, even for someone who only checks on a contract.
+- **The approver details need the add-on:** Otto finds them in your emails and calls, and it costs $20 a month for each person who uses it.
 
 Omniscient suits a team whose bigger challenge is finding customers and getting decisions made. If your main need is to prepare 30 contracts a month, choose Pipedrive or HubSpot, which both work with DocuSign directly.
 
@@ -535,5 +535,5 @@ A: Often, yes. In CRMs such as HubSpot and Capsule, you can set a rule that upda
 ```
 
 ```cta
-Find your next customers and see who signs on every deal. Try Omniscient free for 14 days.
+Find your next customers and see who signs on every deal. Start free in Omniscient with the CRM and 25 contacts.
 ```

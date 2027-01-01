@@ -61,7 +61,7 @@ Prices are for monthly billing unless the table says otherwise:
 
 ```tools
 Tool | Domain | What it adds to Hunter's basics | Starting price | Best for
-Omniscient | tryomniscient.com | An AI agent and a full CRM | [$59/seat, billed yearly](/pricing/) | Finding leads and following them to a deal
+Omniscient | tryomniscient.com | An AI agent and a full CRM | [From $19 a month for the whole team](/pricing/) | Finding leads and following them to a deal
 Anymail Finder | anymailfinder.com | Credit back when a verified email bounces | [$29](https://anymailfinder.com/pricing) | Fewer bounces
 Snov.io | snov.io | Warm-up and a simple CRM | [$0, then $49](https://snov.io/pricing) | Running campaigns as a team
 Apollo | apollo.io | Phone numbers and a dialer | [$0, then $49/seat, billed yearly](https://www.apollo.io/pricing) | Email and calls together
@@ -80,7 +80,7 @@ UpLead | uplead.com | An email and mobile number in one credit | [$99, or $74 bi
 ### 1. Omniscient
 
 - **Best for:** Small B2B teams that want finding, emailing and deal tracking in one tool
-- **Pricing:** $71 a seat a month, or $59 billed yearly. One plan with every feature and 500 verified contacts a seat
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM, a customer database with an AI agent that helps with the work around each deal. The agent is called Otto. You tell it who you sell to, and it brings back people who fit, along with their companies and verified work emails.
 
@@ -97,7 +97,7 @@ Follow-ups are built as a [workflow](/product/outreach/). It can wait a few days
 Here are Omniscient's main features:
 
 - **Lead lists from a description:** drawn from 808 million professionals
-- **Verified contacts:** 500 a month for each seat, shared by the team, and 4 cents for each extra one
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Mobile numbers:** each one counts as 10 contacts
 - **Email campaigns:** unlimited, from your own mailboxes
 - **Sorted replies:** interested, not interested and out of office
@@ -113,8 +113,8 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **A higher price for email lookups:** Three seats cost $213 a month, and Hunter's Starter is $49 for everyone.
-- **No permanent free plan:** You get 14 days, with 300 verified contacts and no card.
+- **A higher price for email lookups:** Finding 1,500 emails a month costs $99 on Growth with extra contacts, and Hunter's Starter is $49 for everyone.
+- **A small free allowance:** You can save 25 contacts without a card, while Hunter gives you 50 credits a month.
 - **Sources aren't part of the picture:** Each email has a safety grade from A to F. The product pages don't mention a link to where it was found, which Hunter gives you.
 - **No phone dialer:** Teams that call all day will prefer Apollo.
 
@@ -547,11 +547,11 @@ Say three people sell cleaning supplies to hotels. Each month they find 1,500 ne
 
 Here's the smallest plan elsewhere that covers the same work:
 
-![Monthly price for a team of three: Hunter Starter $49, Tomba Basic $49, Anymail Finder $89, Skrapp Professional $99, Snov.io Pro $119, Apollo Basic $195, Omniscient $213](/assets/blog/hunter-alternatives/team-of-three.svg "1,500 emails found and 1,000 checked, billed monthly")
+![Monthly price for a team of three: Hunter Starter $49, Tomba Basic $49, Anymail Finder $89, Skrapp Professional $99, Omniscient $99, Snov.io Pro $119, Apollo Basic $195](/assets/blog/hunter-alternatives/team-of-three.svg "1,500 emails found and 1,000 checked, billed monthly")
 
-For Apollo and Omniscient, the figure is for three seats and covers finding the 1,500 emails. Ask each of them how they'd handle checking a list from somewhere else. The chart keeps to seven tools. Wiza and UpLead need a quote for three people, Dropcontact charges in euros, and GetProspect's allowance needs confirming. The others count users, phone numbers or checks in ways that are harder to line up, so price them for your own list.
+Apollo's figure is for three seats. Omniscient's is Growth for the whole team, which has 1,000 contacts and 3 inboxes, plus 1,000 extra contacts for $30. Both cover finding the 1,500 emails, so ask each of them how they'd handle checking a list from somewhere else. The chart keeps to seven tools. Wiza and UpLead need a quote for three people, Dropcontact charges in euros, and GetProspect's allowance needs confirming. The others count users, phone numbers or checks in ways that are harder to line up, so price them for your own list.
 
-The chart gives an honest answer: if this is all the team does, Hunter is hard to beat. The higher prices only make sense when they replace something else. Omniscient's $213 includes a CRM and unlimited campaigns, and Apollo's $195 includes a dialer. Add up everything you pay for today, and compare that total.
+The chart gives an honest answer: if this is all the team does, Hunter is hard to beat. The higher prices only make sense when they replace something else. Omniscient's $99 includes a CRM and unlimited campaigns, and Apollo's $195 includes a dialer. Add up everything you pay for today, and compare that total.
 
 ## How to switch from Hunter without losing work
 
@@ -600,5 +600,5 @@ A: Export them first. Hunter lets you download your saved leads as a CSV file, w
 ```
 
 ```cta
-Find new customers, email them and keep every conversation in one place. Try Omniscient free for 14 days.
+Find new customers, email them and keep every conversation in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

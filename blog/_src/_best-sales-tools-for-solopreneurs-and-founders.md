@@ -36,7 +36,7 @@ When you look at a tool, check these points:
 
 ```tools
 Tool | Domain | What it does for you | Starting price | Best for
-Omniscient | tryomniscient.com | Finds, contacts and tracks customers | [$59 a month](/pricing/) | Founders selling to businesses
+Omniscient | tryomniscient.com | Finds, contacts and tracks customers | [From $19 a month for the whole team](/pricing/) | Founders selling to businesses
 Claude | claude.com | Thinks and writes with you | [$0](https://claude.com/pricing) | Offers, emails and planning
 Lindy | lindy.ai | Runs small jobs as an AI agent | [$49.99 a month](https://www.lindy.ai/pricing) | Inbox and follow-up chores
 Hunter | hunter.io | Finds email addresses | [$0](https://hunter.io/pricing) | A short list of dream customers
@@ -53,7 +53,7 @@ Buffer | buffer.com | Social posts | [$0](https://buffer.com/pricing) | Staying 
 ### 1. Omniscient
 
 - **Best for:** Founders and consultants who sell to other businesses
-- **Pricing:** $59 a month for one seat billed yearly, or $71 billed monthly. There's a 14-day trial with no card
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds potential customers, writes to them and keeps track of every conversation. The AI agent inside it, Otto, works from plain instructions, much like a new assistant would.
 
@@ -61,10 +61,10 @@ Setup starts with your website address. Otto reads it and suggests stages and fi
 
 ![Otto's first question in Omniscient, asking for a company website so it can set up the pipeline, fields and words for the business](/assets/blog/product/setup-with-otto.webp "Setup begins with one question about your business")
 
-Here are Omniscient's main features, all on its one plan:
+Here are Omniscient's main features:
 
 - **Two prospecting agents:** they keep looking for people who fit while you do other work
-- **500 verified contacts a month:** and 1,000 AI credits
+- **1,000 new contacts a month on Growth:** or 100 on Starter
 - **Outreach from your own mailbox:** with follow-ups
 - **LinkedIn steps:** sent by hand if you like, which is safer, because LinkedIn [doesn't permit unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387)
 - **Morning email:** today's meetings and who's waiting for an answer
@@ -79,7 +79,7 @@ Here are Omniscient's main features, all on its one plan:
 
 **Cons**
 
-- **It costs more than a simple CRM:** With five clients and plenty of referrals, you don't need it yet.
+- **It costs more than a simple CRM:** Growth with the AI agent is $89 a month for one person. With five clients and plenty of referrals, you don't need it yet.
 - **It sells best to businesses:** If your customers are private individuals, its contact data won't help you much.
 - **No proposals, contracts or invoices:** Add HoneyBook or Stripe for those.
 - **It can't tell you who your customer is:** Have a few real conversations first.
@@ -437,9 +437,9 @@ Pick the one network your customers use, and write about the questions they ask 
 
 Turn the price into minutes. If you charge $75 an hour, this is how much time each tool has to save you in a month to pay for itself:
 
-![Minutes a tool must save each month at $75 an hour: Buffer 4, folk 19, Hunter Starter 27, Lindy 40 and Omniscient 47](/assets/blog/best-sales-tools-for-solopreneurs-and-founders/minutes-to-save.svg)
+![Minutes a tool must save each month at $75 an hour: Buffer 4, folk 19, Hunter Starter 27, Lindy 40 and Omniscient 71](/assets/blog/best-sales-tools-for-solopreneurs-and-founders/minutes-to-save.svg)
 
-To do it yourself, divide the monthly price by your hourly rate and multiply by 60. A $59 tool at $75 an hour comes to about 47 minutes a month.
+To do it yourself, divide the monthly price by your hourly rate and multiply by 60. An $89 tool at $75 an hour, which is Omniscient's Growth plan with the AI agent, comes to about 71 minutes a month.
 
 If you can picture where those minutes will come from, buy it. If you can't, wait. And a tool that brings you a customer is a different matter, since one new client might be worth $2,000.
 
@@ -493,5 +493,5 @@ A: Usually after you've closed a number of customers yourself and can explain wh
 ```
 
 ```cta
-Let Otto look for customers while you do the work. Try Omniscient free for 14 days.
+Let Otto look for customers while you do the work. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -65,7 +65,7 @@ What do you want from the connection?
 ### 1. Omniscient
 
 - **Best for:** Giving Claude or ChatGPT a CRM that stays up to date
-- **Pricing:** $59 per seat a month billed yearly, or $71 billed monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 Omniscient is an agentic CRM, which means an AI agent does part of the sales work. To [connect it](/product/mcp/), you paste one address into Claude, ChatGPT, or Cursor. An owner or admin approves the connection and chooses read only, or read and write. It can be turned off at any time.
 
@@ -84,12 +84,12 @@ The Chrome extension gives you the same records in a side panel while you browse
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -103,7 +103,7 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **MCP in every seat:** You can connect an AI app without paying for an add-on or a higher plan.
+- **MCP on both plans:** You can connect an AI app on Starter, at $19 a month for the whole team.
 - **Records that fill in automatically:** Emails and meetings are saved for you, so there's more for the AI to read.
 - **No delete tool:** An AI app can't remove a record, whichever access level you choose.
 - **Open to developers:** There's [an API and webhooks](/developers/) if you want to build something yourself.
@@ -112,9 +112,9 @@ Here are Omniscient's main features:
 
 - **Approval is needed:** An owner or admin has to approve each connection, so a rep can't set it up alone.
 - **A short list of tools:** The five tools cover records and notes. HubSpot does more with reports and marketing emails.
-- **No cheaper plan:** Every seat is $59, so Close, folk and Twenty all cost less if you only need a CRM to connect.
+- **Call notes cost extra:** Notes and deal updates from calls need the AI add-on, at $20 a month for each person. Without it, your AI app reads synced emails, meetings and your own notes.
 
-Each seat comes with 500 verified contacts and 1,000 AI credits a month, plus one LinkedIn account. Extra contacts are 4 cents each, extra AI credits are 1 cent each, and another LinkedIn account is $25 a month. The trial is 14 days with no card, and [the full price list is here](/pricing/).
+On Growth, with the AI agent for everyone, five people pay $169 a month and share 1,000 new contacts. Another 1,000 contacts cost $30. You can start free with 25 contacts and no card, and a 14-day trial begins when you add a card to connect your inbox. [The full price list is here](/pricing/).
 
 Choose Omniscient if your AI app often can't find anything about a customer, because emails and meetings are saved without any typing. If you want AI to work on marketing data as well, HubSpot is the better choice.
 
@@ -620,7 +620,7 @@ This table shows all 14 side by side:
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | - | Fills itself in, read only or read and write | $59/seat/month
+Omniscient | tryomniscient.com | - | Fills itself in, read only or read and write | [From $19 a month for the whole team](/pricing/)
 HubSpot | hubspot.com | - | Sales, marketing and service data | $0
 Attio | attio.com | - | Custom records and SQL on Ultra | $0
 Pipedrive | pipedrive.com | - | Every action in the change log | See Pipedrive's site
@@ -681,7 +681,7 @@ If you already use one of these CRMs, connect it first and see how far it gets y
 
 If you're starting fresh, decide what matters most. Close is the best choice for control, and HubSpot is best for marketing data. Clarify suits a big team on a small budget, and Streak suits a team that works in Gmail.
 
-If you want records that fill in from your email and meetings, so your AI app has more to read, choose [Omniscient](/). You can [try it free for 14 days](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-mcp-crm&start=crm).
+If you want records that fill in from your email and meetings, so your AI app has more to read, choose [Omniscient](/). You can [start for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-mcp-crm&start=crm).
 
 A good first step this week is to connect one CRM and ask it about your next meeting. We hope the answer saves you some preparation.
 
@@ -691,7 +691,7 @@ You can read more in the [best AI CRMs](/blog/best-ai-crm/) and in the guide to 
 Q: Which CRMs have an MCP server?
 A: All 14 CRMs in this guide have an official one, including Omniscient, HubSpot, Attio, Pipedrive, Zoho CRM and Salesforce. So do monday CRM and Nutshell.
 Q: Is MCP free with a CRM?
-A: Usually. HubSpot, Attio, Pipedrive, Close and folk include it in every plan, and Omniscient has one plan with it included. Pipedrive has a usage limit, Streak has it on paid plans, and Capsule has it from Growth. You may also need a paid plan for your AI app.
+A: Usually. HubSpot, Attio, Pipedrive, Close and folk include it in every plan, and so does Omniscient. Pipedrive has a usage limit, Streak has it on paid plans, and Capsule has it from Growth. You may also need a paid plan for your AI app.
 Q: Which MCP CRM works best with Claude?
 A: HubSpot, Attio, Pipedrive, Zoho CRM, Close, Clarify, Day AI and Capsule are all in Claude's directory, so those are the fastest to connect. With Omniscient, folk and Nimble, you paste in an address, which is one extra step.
 Q: Can an AI app delete CRM records through MCP?
@@ -701,5 +701,5 @@ A: They're good at different things. Built-in AI works in the background on your
 ```
 
 ```cta
-Give Claude and ChatGPT customer records that stay up to date. Try Omniscient free for 14 days.
+Give Claude and ChatGPT customer records that stay up to date. Start free in Omniscient with the CRM and 25 contacts.
 ```

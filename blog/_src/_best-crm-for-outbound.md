@@ -51,7 +51,7 @@ Here are the monthly prices for a team of four:
 
 ```tools
 Tool | Domain | Best for | Leads included | Price for 4 reps
-Omniscient | tryomniscient.com | Finding and emailing in one place | 2,000 a month | [$236/month](/pricing/)
+Omniscient | tryomniscient.com | Finding and emailing in one place | 1,000 a month | [$149/month on Growth with AI](/pricing/)
 Close | close.com | Calling | Not listed | [$396/month plus calls](https://www.close.com/pricing)
 Apollo | apollo.io | Teams that only do outbound | With credits | [$196/month](https://www.apollo.io/pricing)
 Instantly | instantly.ai | High-volume cold email | With separate credits | [$86/month for the account](https://instantly.ai/pricing)
@@ -64,12 +64,12 @@ monday CRM | monday.com | Sales that turn into projects | With an AI agent | [$1
 folk | folk.app | Short, careful lists | Finds their emails | [$192/month](https://www.folk.app/pricing)
 ```
 
-Each price is for the cheapest paid plan with sequences, because outbound is hard to run without them. For Instantly, it's the first plan that also includes the CRM. They're billed yearly, and HubSpot drops to $360 if you pay for the year upfront.
+Each price is for the cheapest paid plan with sequences, because outbound is hard to run without them. For Instantly, it's the first plan that also includes the CRM. Omniscient's price is the Growth plan with the AI agent for all four, billed monthly. The others are billed yearly, and HubSpot drops to $360 if you pay for the year upfront.
 
 ### 1. Omniscient
 
 - **Best for:** B2B teams whose outbound runs mainly on email and LinkedIn
-- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with every feature and 500 verified contacts a month per seat
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds leads, emails them and manages the deals that follow. You start with a description of your buyer. If you sell safety training, you could ask for "safety managers at food factories in Ohio with over 200 people". Its AI agent, Otto, returns a list with work emails.
 
@@ -84,12 +84,12 @@ If you find someone on LinkedIn, the Chrome extension can add them to a workflow
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -103,17 +103,17 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Leads in the seat price:** Four seats include 2,000 verified contacts a month, and unused ones stay with you.
+- **Leads in the price:** Growth includes 1,000 new contacts a month for the team, and unused ones stay with you.
 - **One system for the whole process:** Leads, emails and deals share the same records, so there's no sync to maintain between them.
-- **Email and LinkedIn in every seat:** Sequences don't require an upgrade, and one LinkedIn account is included.
+- **Email and LinkedIn together:** On Growth, both go in one workflow, with one LinkedIn sender for the team. Email sequences are on Starter too.
 
 **Cons**
 
 - **No phone dialer:** Teams that sell by phone should choose Close.
-- **Costs more than some rivals:** Freshsales, monday CRM, Nutshell, folk and Apollo all cost less for four people, and so does Instantly before you add leads.
+- **Extras for a LinkedIn-heavy team:** Each LinkedIn sender after the first is $50 a month, so four reps sending from their own accounts add $150.
 - **Shorter track record:** It's a newer product than most on this list.
 
-Omniscient is a strong fit if most of your outbound happens in writing and you want the CRM to supply the leads. Four reps pay $236 a month. If calling is your main channel, you'd need a second tool, so start with Close.
+Omniscient is a strong fit if most of your outbound happens in writing and you want the CRM to supply the leads. Four reps pay $149 a month on Growth with the AI agent, less than every other team price in the table except Instantly and monday CRM. If calling is your main channel, you'd need a second tool, so start with Close.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-outbound&start=crm
@@ -401,7 +401,7 @@ Here are Freshsales' main features:
 - **No sequences on Growth:** The $9 price won't cover automated outreach.
 - **Forecasting insights need Enterprise:** That's $59 a user.
 
-Freshsales is the best low-cost pick for a team with a list ready to go. Four people pay $156 a month on Pro, compared with $236 for four Omniscient seats. What's included differs too: Freshsales has a phone, and Omniscient has the leads.
+Freshsales is the best low-cost pick for a team with a list ready to go. Four people pay $156 a month on Pro, close to the $149 that Omniscient costs for four on Growth with the AI agent. What's included differs too: Freshsales has a phone, and Omniscient has the leads.
 
 ### 10. monday CRM
 
@@ -547,5 +547,5 @@ A: A few replies for every hundred emails is a reasonable result. Compare it wit
 ```
 
 ```cta
-Describe your buyer, get a list of leads and email them from one CRM. Try Omniscient free for 14 days.
+Describe your buyer, get a list of leads and email them from one CRM. Start free in Omniscient with the CRM and 25 contacts.
 ```

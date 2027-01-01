@@ -75,7 +75,7 @@ Database size is a weaker guide than it looks. A tool can list hundreds of milli
 ## The 11 best RocketReach alternatives
 
 ```tools
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that email the people they find
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that email the people they find
 Apollo | apollo.io | Contact database with email sequences and a dialer | $0, or $49 per seat a month billed yearly | Search, email and calls on a budget
 ContactOut | contactout.com | Contact finder with work and personal emails | $0, or $49 a month | Recruiters
 LeadIQ | leadiq.com | Prospecting tool that sends contacts to your CRM | $0, or $20 a month with 5 users | Reps who like the CRM they have
@@ -91,7 +91,7 @@ GetProspect | getprospect.com | B2B email finder with a contact database | $0, o
 ### 1. Omniscient
 
 - **Best for:** B2B teams that find people, email them and manage the deals that follow
-- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly, on [one plan](/pricing/) with 500 verified contacts a seat each month
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM, which means it has an AI agent inside that does part of the work. The agent is called Otto. You describe the people you want in a sentence, and it searches 808 million professionals and returns a list with verified work emails.
 
@@ -106,11 +106,11 @@ If you like RocketReach's extension, there's one here too. Open a company's webs
 Here are Omniscient's main features:
 
 - **Lead lists:** filter by title, seniority, industry, company size, revenue and location, or describe the buyer in plain words
-- **Verified contacts:** 500 a month with each seat, shared by the team, and 4 cents for each extra one
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Mobile numbers:** each one counts as 10 contacts
-- **Prospecting agents:** 2 per seat, which keep adding new people who fit a saved search
+- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
 - **Email campaigns:** unlimited outreach emails from your own Gmail or Outlook mailboxes
-- **LinkedIn steps:** sent for you or kept as a task, with one account included per seat
+- **LinkedIn steps:** sent for you or kept as a task, with 1 sender included on Growth
 - **CRM:** a timeline for every customer, a pipeline board and custom fields
 - **Import:** bring records from HubSpot, Salesforce, Attio, Pipedrive or a spreadsheet
 
@@ -119,16 +119,16 @@ Here are Omniscient's main features:
 - **Nothing to export:** The people you find are already in your CRM, with their emails and replies on the same record.
 - **Missing emails are free:** If an email can't be found or verified, you keep the person and it doesn't use a contact.
 - **Unused contacts carry on:** What you don't use this month stays with you.
-- **One price:** Finding people, writing to them and tracking deals are all in the same seat.
+- **One tool to pay for:** Finding people, writing to them and tracking deals are on both plans.
 
 **Cons**
 
-- **Mobile numbers use a lot of the allowance:** 500 contacts would buy 50 numbers, so heavy callers will do better elsewhere.
+- **Mobile numbers use a lot of the allowance:** Growth's 1,000 contacts a month would buy 100 numbers, so heavy callers will do better elsewhere.
 - **Made for selling:** It looks up work emails for business contacts, so recruiters who write to personal addresses will need a different tool.
 - **More than a finder:** If you're happy with your CRM and only need emails, you'd be paying for parts you won't use.
 - **No phone dialer:** You'd place calls from another tool.
 
-Omniscient fits a small sales team that's using RocketReach alongside an email tool and a CRM. Three seats cost $177 a month, billed yearly, and share 1,500 contacts. Recruiters should look at ContactOut or SignalHire, and solo users who only want addresses will spend less with Hunter or GetProspect.
+Omniscient fits a small sales team that's using RocketReach alongside an email tool and a CRM. Three people pay $129 a month on Growth with the AI agent for everyone, and share 1,000 new contacts a month. Recruiters should look at ContactOut or SignalHire, and solo users who only want addresses can start on the free plans from Hunter or GetProspect.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=rocketreach-alternatives&start=crm
@@ -457,13 +457,13 @@ GetProspect is a low-cost choice for list building. Send a small batch first, th
 
 Say you sell scheduling software to dental groups, and you add 300 new people a month to your CRM. You need their work emails, and you'd like to pay monthly while you're still learning what works.
 
-![Monthly price for 300 work emails: LeadIQ $30, GetProspect, Hunter and ContactOut $49, Lusha $49.90, Apollo and Kaspr $65, SignalHire $69, Omniscient $71, Wiza $79, UpLead $177, RocketReach Ultimate $209](/assets/blog/rocketreach-alternatives/cost-300-contacts.svg "One user, 300 work emails, billed monthly")
+![Monthly price for 300 work emails: LeadIQ $30, GetProspect, Hunter, ContactOut and Omniscient $49, Lusha $49.90, Apollo and Kaspr $65, SignalHire $69, Wiza $79, UpLead $177, RocketReach Ultimate $209](/assets/blog/rocketreach-alternatives/cost-300-contacts.svg "One user, 300 work emails, billed monthly")
 
 RocketReach is the highest here because its monthly Pro plan stops at 250, which pushes you up to Ultimate. The yearly Pro plan is a different story. It allows 3,600 exports, exactly 300 a month, for $899, or about $75 a month. If you can pay for the year, switching may save you less than you'd expect.
 
-Three of these figures need a note. Wiza's $79 is Starter plus 200 extra emails at $0.15. UpLead's $177 is Essentials plus 130 extra credits at $0.60, and each contact comes with a mobile number too. Lusha's $49.90 assumes you download a CSV. If you push all 300 contacts straight to a CRM, you'd use 600 credits, and that takes the $69.90 Pro plan.
+Four of these figures need a note. Omniscient's $49 is the Starter plan plus 1,000 extra contacts. Wiza's $79 is Starter plus 200 extra emails at $0.15. UpLead's $177 is Essentials plus 130 extra credits at $0.60, and each contact comes with a mobile number too. Lusha's $49.90 assumes you download a CSV. If you push all 300 contacts straight to a CRM, you'd use 600 credits, and that takes the $69.90 Pro plan.
 
-A $49 finder may also need a tool to send the emails and somewhere to track the replies, so include those in your comparison.
+A $49 finder may also need a tool to send the emails and somewhere to track the replies, so include those in your comparison. Omniscient's price covers both, with emails sent from 1 inbox.
 
 ## How to test a RocketReach alternative with 50 people
 
@@ -519,5 +519,5 @@ A: For one user, Essentials is $399 a year or $69 a month. Pro + Phone is $899 a
 ```
 
 ```cta
-Find the people you want to reach, write to them and keep every reply in one place. Try Omniscient free for 14 days.
+Find the people you want to reach, write to them and keep every reply in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

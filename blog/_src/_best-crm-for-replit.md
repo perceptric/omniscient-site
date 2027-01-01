@@ -62,7 +62,7 @@ Here's what ten people would pay on a plan with API access. Prices are for yearl
 Tool | Domain | API starts on | Ten people a month | Best for
 HubSpot | hubspot.com | Free | [$200](https://www.hubspot.com/products/sales) | Trying things out
 Attio | attio.com | Free | [$355](https://attio.com/pricing) | Data with its own shape
-Omniscient | tryomniscient.com | Its one plan | [$590](/pricing/) | Apps that need full records
+Omniscient | tryomniscient.com | Both plans | [From $19 a month for the whole team](/pricing/) | Apps that need full records
 Twenty | twenty.com | Every plan | [$90](https://twenty.com/pricing) | Low-cost custom records
 Airtable | airtable.com | Free, with a monthly cap | [$200](https://airtable.com/pricing) | Designing your own database
 Zoho CRM | zoho.com | Free, with daily credits | [$140](https://www.zoho.com/crm/zohocrm-pricing.html) | Small budgets
@@ -76,7 +76,7 @@ Streak | streak.com | Every paid plan | [$490](https://www.streak.com/pricing) |
 Salesforce | salesforce.com | Pro Suite, for $25 extra | [$1,250](https://www.salesforce.com/sales/pricing/) | Companies that have it already
 ```
 
-![Monthly price for ten people with API access: Twenty $90, HubSpot $200, Close $350, Attio $355, Omniscient $590, Salesforce $1,250](/assets/blog/best-crm-for-replit/ten-reps.svg)
+![Monthly price for ten people with API access: Twenty $90, HubSpot $200, Omniscient Growth with the AI agent for everyone $269, Close $350, Attio $355, Salesforce $1,250](/assets/blog/best-crm-for-replit/ten-reps.svg "Omniscient is the Growth plan with the AI agent for all ten people")
 
 The chart shows six of the fourteen, and the table has the rest. Relaticle and Frappe CRM charge for the workspace or the site, so their price doesn't depend on how many people you add.
 
@@ -159,7 +159,7 @@ Attio is a strong choice when your data structure is central to how you sell. Pr
 ### 3. Omniscient
 
 - **Best for:** Apps that need a lot of detail about each customer
-- **Pricing:** $59 per seat a month, billed yearly, or $71 billed monthly. There's one plan, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps customer records up to date. That last part matters here, because a small sales app is only as useful as the data behind it. If a quote tool needs the number of people in an office and nobody has entered it, the rep has to guess.
 
@@ -178,12 +178,12 @@ The Chrome extension shows people and companies from your CRM beside the page yo
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -197,14 +197,14 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Fuller records for your apps:** Company details, emails and meetings are added without typing.
-- **Custom records in the price:** You can [add your own objects and fields](/product/data-model/). Ten people pay $590 a month, compared with $811 on Attio Pro, where custom records start.
-- **Lead finding included:** Reps can build lists and email people from the same seat.
-- **No charge for API access:** It's part of each seat.
+- **Custom records on both plans:** You can [add your own objects and fields](/product/data-model/). Ten people pay $269 a month on Growth with the AI agent for everyone, compared with $811 on Attio Pro, where custom records start.
+- **Lead finding included:** Reps can build lists and email people from the same place.
+- **No charge for API access:** It's in Starter, at $19 a month for the whole team.
 
 **Cons**
 
-- **No free plan to practice on:** You have a 14-day trial, which is short for building and testing an app.
-- **Higher price than most here:** Ten people pay $590 a month, compared with $200 on HubSpot Starter and $90 on Twenty. There's no cheaper plan if you only need contacts and an API.
+- **Little room to practice for free:** You can start without paying, but 25 contacts is a small sample for building and testing an app.
+- **Facts from calls need the AI add-on:** It's $20 a month for each person who uses it. With everyone on it, ten people pay more than on HubSpot Starter at $200 or Twenty at $90.
 - **No phone dialer:** Close is a better fit for a calling team.
 
 ```try
@@ -640,7 +640,7 @@ If you need custom records, choose Twenty for a low price or Attio if you want a
 
 Airtable is the one to pick if you'd like to design the whole database, and monday CRM suits teams that prefer boards. Relaticle and Frappe CRM are open source with no charge per person. Bigin is enough for a very small team, Streak keeps a Gmail team in its inbox, and folk is best for sales built on relationships.
 
-If your apps need complete customer data from the first day, [you can try Omniscient free for 14 days](/) and connect it through the API.
+If your apps need complete customer data from the first day, [you can start free in Omniscient](/) and connect it through the API.
 
 These guides cover two related topics:
 

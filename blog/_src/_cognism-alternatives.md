@@ -44,7 +44,7 @@ It has three strengths that are worth keeping in mind as you compare:
 ## The 11 best Cognism alternatives
 
 ```tools
-Omniscient | tryomniscient.com | An agentic CRM with a contact database and outreach built in | [$59 per seat a month, billed yearly](/pricing/) | Email-first teams that also need a CRM
+Omniscient | tryomniscient.com | An agentic CRM with a contact database and outreach built in | [From $19 a month for the whole team](/pricing/) | Email-first teams that also need a CRM
 Kaspr | kaspr.io | LinkedIn extension with European emails and phones | [$0](https://www.kaspr.io/pricing), or $49 per user a month billed yearly | Reps who prospect on LinkedIn in Europe
 FullEnrich | fullenrich.com | Waterfall enrichment across 20+ vendors | [$29 a month](https://fullenrich.com/pricing) | Finding numbers one vendor misses
 Lusha | lusha.com | Contact database and browser extension | [$0](https://www.lusha.com/pricing/), or $37.45 a month billed yearly | Small teams with a low budget
@@ -60,7 +60,7 @@ ZoomInfo | zoominfo.com | Company and contact data platform | From [$3,000 a yea
 ### 1. Omniscient
 
 - **Best for:** Small teams that sell mainly by email and also need a CRM
-- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM with a searchable database of 808 million professionals and outreach tools inside. You tell Otto, its AI agent, who you want to meet, and it [builds the list](/product/find-leads/) by role, industry, company size and country.
 
@@ -72,11 +72,11 @@ Job changes matter with contact data, because an old title often means an old nu
 
 ![The Omniscient panel on a LinkedIn profile, with a notice that the title changed from Sales Director to VP Sales and a button to update it](/assets/blog/product/extension-changed.webp "A title change, ready to update")
 
-Here are Omniscient's main features, all on its one plan:
+Here are Omniscient's main features:
 
-- **Verified contacts:** 500 a month per seat, and 4 cents for each one after that
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Mobile numbers:** each one counts as 10 contacts
-- **Prospecting agents:** two per seat, searching for new people while you work
+- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
 - **Email and LinkedIn outreach:** with replies in one place
 - **Contacts, deals and pipelines:** updated from email, calendar and meetings
 - **Website visitors and hiring signals:** to help you pick who to contact first
@@ -85,16 +85,16 @@ Here are Omniscient's main features, all on its one plan:
 
 - **The data and the CRM are together:** There's nothing to sync.
 - **You pay only for verified emails:** The rest of the person's profile is still yours to keep.
-- **One plan with a public price:** Every feature is included for every seat.
+- **Prices are public:** Both plans and the AI add-on are on the website, so you can work out your bill without a sales call.
 
 **Cons**
 
-- **Not made for heavy calling:** There's no dialer, and 50 mobiles use up a seat's monthly allowance.
+- **Not made for heavy calling:** There's no dialer, and 50 mobiles use up half of Growth's monthly contacts.
 - **No Do Not Call screening listed:** You'd check the registers yourself before calling.
 - **LinkedIn has its own rules:** It [doesn't allow unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so send in small numbers or by hand.
-- **Trial only:** You get 14 days and 300 contacts, with no free plan after that.
+- **A small free plan:** It has 25 contacts and the CRM. To test outreach, you add a card and start a 14-day trial.
 
-Omniscient works for a team of one to ten that finds buyers by email and wants the CRM included. Two seats cost $118 a month billed yearly, with 1,000 contacts. If phone calls are how you win deals in Europe, stay with Cognism or try Kaspr.
+Omniscient works for a team of one to ten that finds buyers by email and wants the CRM included. Two people pay $109 a month on Growth with the AI agent for both, and they share 1,000 new contacts. If phone calls are how you win deals in Europe, stay with Cognism or try Kaspr.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=cognism-alternatives&start=crm
@@ -419,16 +419,16 @@ ZoomInfo makes sense if most of your revenue is American and Europe is growing. 
 
 ## What do 100 mobile numbers cost?
 
-Phone credits are hard to compare because each tool counts them differently. Here's the monthly price for one person who finds 100 mobile numbers a month, on yearly billing:
+Phone credits are hard to compare because each tool counts them differently. Here's the monthly price for one person who finds 100 mobile numbers a month, on yearly billing. Omniscient is billed monthly, and its price is for the Growth plan:
 
-![Monthly price for one person and 100 mobile numbers, billed yearly. BetterContact Pro $41, Kaspr Starter $49, FullEnrich $49, Apollo Basic $49, Lusha Pro $52.45, Omniscient $79, Surfe Pro $79.](/assets/blog/cognism-alternatives/hundred-mobiles.svg "100 mobile numbers a month for one person, billed yearly")
+![Monthly price for one person and 100 mobile numbers, billed yearly. BetterContact Pro $41, Kaspr Starter $49, FullEnrich $49, Apollo Basic $49, Lusha Pro $52.45, Omniscient Growth $69, Surfe Pro $79.](/assets/blog/cognism-alternatives/hundred-mobiles.svg "100 mobile numbers a month for one person, billed yearly")
 
 - **BetterContact:** 100 mobiles take all 1,000 of Pro's credits.
 - **Kaspr:** Starter includes exactly 100 phone credits a month.
 - **FullEnrich:** 100 mobiles take 1,000 credits.
 - **Apollo:** 100 mobiles take 800 of Basic's 2,500 credits.
 - **Lusha:** 100 mobiles take 500 of Pro's 600 credits.
-- **Omniscient:** 100 mobiles count as 1,000 contacts. A seat includes 500, and the other 500 cost $20.
+- **Omniscient:** 100 mobiles count as 1,000 contacts, which is all of Growth's for the month. It's billed monthly.
 - **Surfe:** Pro includes 100 mobiles.
 
 Vainu isn't in the chart because its price is per country. Cognism is missing too, as it doesn't publish a price. When you get a quote, divide it by the number of contacts you'd use, and you can place it here yourself.
@@ -484,7 +484,7 @@ If you're between two, use the free plan or trial on the same 60 people. The bet
 
 ```faq
 Q: What is the best alternative to Cognism?
-A: Omniscient is the best choice if you want the contacts, the outreach and a CRM in one plan. For small teams calling in Europe, Kaspr is the closest, and it's part of the same company. FullEnrich and BetterContact are good choices if you already have a list. Larger teams usually compare Cognism with ZoomInfo.
+A: Omniscient is the best choice if you want the contacts, the outreach and a CRM in one tool. For small teams calling in Europe, Kaspr is the closest, and it's part of the same company. FullEnrich and BetterContact are good choices if you already have a list. Larger teams usually compare Cognism with ZoomInfo.
 
 Q: Is there a free alternative to Cognism?
 A: Yes. Kaspr, Surfe, Lusha and Apollo all have free plans. Kaspr and Surfe each include five mobile numbers a month, which is enough for a first look. BetterContact gives you 50 credits to test with, enough for five.
@@ -500,5 +500,5 @@ A: Cognism and Kaspr focus on Europe, and FullEnrich, BetterContact and Surfe ch
 ```
 
 ```cta
-Find European buyers by role and country, then email them from your CRM. Try Omniscient free for 14 days.
+Find European buyers by role and country, then email them from your CRM. Start free in Omniscient with the CRM and 25 contacts.
 ```

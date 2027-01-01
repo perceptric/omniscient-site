@@ -125,7 +125,7 @@ Some CRMs bring these signals together. [Omniscient](/product/prospecting/), for
 
 ![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "The top company here made four visits and viewed 14 pages, so it's a sensible first call")
 
-Website visitors are included in Omniscient, at $59 a seat a month billed yearly. If you don't need a new CRM, your current website analytics is a good place to begin.
+Website visitors come with Omniscient's Growth plan, at $69 a month for the whole team. If you don't need a new CRM, your current website analytics is a good place to begin.
 
 ## What should you ask before buying intent data?
 

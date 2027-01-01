@@ -180,5 +180,5 @@ A: Cost per lead is what you pay for one person who's interested. CAC is what yo
 ```
 
 ```cta
-Give your salespeople more time to sell. Omniscient keeps the CRM up to date for them, free for 14 days.
+Give your salespeople more time to sell. Omniscient keeps the CRM up to date for them, and it's free to start.
 ```

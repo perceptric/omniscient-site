@@ -562,7 +562,7 @@ Is it on Google Play? | [- If not, skip it] | Avoid recorders from unknown websi
 
 A recording is useful only if someone can find the right part later. Few people will play back a forty-minute call to check what was promised six weeks ago.
 
-If you sell to other companies, a CRM can turn the recording into notes. With Omniscient, you upload the file, and Otto, its AI agent, writes down what was agreed on that customer's page, along with the exact words. This is included in its one plan, at $59 per seat a month billed yearly. Omniscient doesn't record calls, so you'd still need one of the apps above. You can [see how call notes work](/product/calls-email-intelligence/):
+If you sell to other companies, a CRM can turn the recording into notes. With Omniscient, you upload the file, and Otto, its AI agent, writes down what was agreed on that customer's page, along with the exact words. This is part of its AI add-on, at $20 a month for each person who uses it, on top of a plan that starts at $19 a month for the whole team. Omniscient doesn't record calls, so you'd still need one of the apps above. You can [see how call notes work](/product/calls-email-intelligence/):
 
 ![What Omniscient writes down after a call](/assets/blog/product/call-notes.webp "Notes and next steps from a call")
 
@@ -593,5 +593,5 @@ A: Cube ACR says it can on phones that support it. Test it first, and ask the ot
 ```
 
 ```cta
-Upload a customer call and see what was promised. Try Omniscient free for 14 days.
+Upload a customer call and see what was promised. Start free in Omniscient with the CRM and 25 contacts.
 ```

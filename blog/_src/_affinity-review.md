@@ -34,7 +34,7 @@ The main difference from a general CRM is how it gets its data. You connect the 
 ```tools
 Affinity | affinity.co | A CRM for investment firms that scores relationships | [from $2,000 a user a year](https://www.affinity.co/pricing) | Venture capital and private equity
 Attio | attio.com | A flexible CRM filled in from email and calendar | [Free for 3, then from $40 a month with 1 seat, billed yearly](https://attio.com/pricing) | Small funds that like to build
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B sales teams
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B sales teams
 folk | folk.app | A contact CRM for networks | [from $24 a user a month, billed yearly](https://www.folk.app/pricing) | People-heavy work on a budget
 Dex | getdex.com | A personal CRM with reminders | [from $12 a month, billed yearly](https://getdex.com/pricing) | One investor
 ```
@@ -164,7 +164,7 @@ If the price or the investor focus doesn't suit you, these cover different parts
 
 If you came to Affinity because it logs activity automatically, but you run a sales team, you can get that part without the fund features.
 
-[Omniscient](/) also builds its records from email and calendar. It then covers the sales work: finding new companies, sending follow-ups, writing call notes, suggesting deal updates and forecasting. There's one plan, at $59 a seat a month, billed yearly. That's $708 a year for each person, well below Affinity's $2,000 for Essential, though it doesn't do the same job for an investment firm.
+[Omniscient](/) also builds its records from email and calendar. It then covers the sales work: finding new companies, sending follow-ups, writing call notes, suggesting deal updates and forecasting. The price is for the whole team: $69 a month on Growth, plus $20 for each person who uses the AI agent, which writes the notes and suggests the updates. Five people pay $169 a month, or $2,028 a year, against $10,000 for five on Affinity Essential. It doesn't do the same job for an investment firm, and Growth connects 3 inboxes, so two of the five would work without their email synced.
 
 ![A company list in Omniscient with owners, last contact and deal value filled in](/assets/blog/product/companies-list.webp "The company list in Omniscient, with owners, last contact and deal value")
 
@@ -175,12 +175,12 @@ A Chrome extension saves people from LinkedIn and looks up their work emails, so
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -228,5 +228,5 @@ A: Yes, from the Advanced plan, and you need your own PitchBook subscription.
 ```
 
 ```cta
-Running a sales team? Find buyers, follow up and track every deal in one CRM. Try Omniscient free for 14 days.
+Running a sales team? Find buyers, follow up and track every deal in one CRM. Start free in Omniscient with the CRM and 25 contacts.
 ```

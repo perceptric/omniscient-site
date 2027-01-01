@@ -24,7 +24,7 @@ This guide compares the two on features, calling, meeting notes, AI and lead fin
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | A CRM with an AI agent that finds leads and suggests deal updates | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that sell through email and meetings
+Omniscient | tryomniscient.com | A CRM with an AI agent that finds leads and suggests deal updates | [From $19 a month for the whole team](/pricing/) | B2B teams that sell through email and meetings
 Close | close.com | A sales CRM with calling, email and texting built in | [$9 a month for 1 user, billed yearly](https://www.close.com/pricing) | Sales teams that work mostly by phone
 ```
 
@@ -113,12 +113,12 @@ The Chrome extension brings the same history to LinkedIn. Your past emails and m
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -132,15 +132,15 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **New leads with every seat:** You describe your buyer and get a list with work emails, so you don't need a separate data tool.
-- **Automatic follow-ups at $59:** They come with every seat, while Close starts them on Growth, at $99.
-- **AI credits in the seat price:** Each seat has 1,000 a month, and the ones you don't use stay with you.
+- **New leads on both plans:** You describe your buyer and get a list with work emails, so you don't need a separate data tool.
+- **Automatic follow-ups from $19:** They come with Starter for the whole team, while Close starts them on Growth, at $99 a user.
+- **Free to start:** You can use the CRM, the Chrome extension and 25 contacts without a card.
 - **Follow-up emails ready after a call:** Otto drafts them in your tone.
 
 **Cons**
 
 - **No phone or texting:** A team that calls its buyers needs another tool for that.
-- **No cheaper plan:** Every seat is $59, while Close Essentials is $35 and Solo is $9, all billed yearly.
+- **The AI is an add-on:** Otto costs $20 a month for each person who uses it, while Close has Chloe and AI Agents on every plan.
 - **No newsletters:** It isn't built for bulk marketing email.
 - **A newer product:** It hasn't been around as long as Close.
 
@@ -155,10 +155,10 @@ You can check the Close features on [its pricing page](https://www.close.com/pri
 | Calling | On every plan, with the Power Dialer on Growth and the Predictive Dialer on Scale | None |
 | Texting | On every plan, billed by use | None |
 | Email | On every plan, with bulk email and scheduling on Growth | Gmail and Outlook, with unlimited outreach emails and automatic follow-ups |
-| Meeting notes | AI Notetaker on every plan. Phone transcripts cost extra | Notes from Zoom, Google Meet and Teams, included |
-| Updating deals | Auto Updates on Growth and Scale, using AI credits | Otto suggests changes with the quote behind each one |
-| Finding leads | You bring a list or use website forms, and AI fills in the details | Lead lists with work emails, included |
-| AI | Chloe and AI Agents on every plan, on monthly credits | Otto finds leads, writes emails and answers questions, with 1,000 AI credits a seat each month |
+| Meeting notes | AI Notetaker on every plan. Phone transcripts cost extra | Notes from Zoom, Google Meet and Teams, with the AI add-on |
+| Updating deals | Auto Updates on Growth and Scale, using AI credits | With the AI add-on, Otto suggests changes with the quote behind each one |
+| Finding leads | You bring a list or use website forms, and AI fills in the details | Lead lists with work emails, on both plans |
+| AI | Chloe and AI Agents on every plan, on monthly credits | Otto finds leads, writes emails and answers questions, as an add-on with 1,000 AI credits a month for each person |
 | For developers | MCP and an open API | MCP server, API and webhooks |
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=omniscient-vs-close&start=crm)**
@@ -173,7 +173,7 @@ For online meetings, the two are closer. Close's AI Notetaker gives you a summar
 
 ![A meeting in Close with an AI summary in bullet points, a meeting recording player and a talk-time split between two speakers](/assets/blog/close-crm-review/close-notetaker.webp "The AI Notetaker comes with every plan. Image: Close help center")
 
-Having that on every plan is a real advantage, because Close starts at $9 a month for one person. Omniscient includes call notes too, at $59 a seat.
+Having that on every plan is a real advantage, because Close starts at $9 a month for one person. Omniscient has call notes too, as part of the AI add-on at $20 a month for each person who uses it.
 
 Omniscient does more with the meeting afterwards. Take a buyer who mentions a budget and a deadline. Otto suggests a new amount and close date for the deal, with the buyer's words beside them:
 
@@ -208,7 +208,7 @@ Most of this runs on credits. Here's what each plan includes:
 
 Teams share their credits, up to 10,000 a month on Essentials, 15,000 on Growth and 20,000 on Scale. Unused credits don't roll over, and you can buy more if you run out.
 
-Omniscient uses credits as well. Each seat includes 1,000 a month, the team shares them, and unused ones stay with you. A quick question to Otto takes 1 credit and a deep answer takes 20. Finding leads, sorting email, call notes and meeting briefs don't use any, and extra credits are 1 cent each.
+Omniscient uses credits as well. The AI add-on comes with 1,000 a month for each person who uses it. A quick question to Otto takes 1 credit and a deep answer takes 20. Finding leads, sorting email, call notes and meeting briefs don't use any.
 
 Otto works from [Omniscience](/product/omniscience/), a shared memory of your team's emails, calls and meetings. You can also reach that memory from Claude, ChatGPT or Cursor through the [MCP server](/product/mcp/).
 
@@ -218,7 +218,7 @@ So the choice depends on the work you want done. Close's AI is strongest on phon
 
 ## Which one is better for finding leads?
 
-Omniscient is the better choice here, because it includes the lead data.
+Omniscient is the better choice here, because lead data comes with both plans.
 
 With Close, you bring the names. You upload a list, or collect people through a form on your website. AI can then fill in missing details, and an AI Agent can make the first call. Both of those use credits.
 
@@ -226,7 +226,7 @@ With Omniscient, you describe who you're looking for. This search for heads of o
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "Names, titles and companies from one sentence")
 
-Each seat includes 500 verified contacts a month, and extra ones are 4 cents each. The [Find leads](/product/find-leads/) page shows how it works.
+Growth includes 1,000 new contacts a month for the team, and another 1,000 is $30. The [Find leads](/product/find-leads/) page shows how it works.
 
 Try it with your own market before you decide. Very small businesses, such as local shops, may not have a work email to find. If that's who you sell to, a good phone list and Close will usually get you further.
 
@@ -245,26 +245,26 @@ Here's what Close costs per month, billed yearly:
 
 ![What each Close plan adds, a month on yearly billing: Solo at $9 for 1 user has calling, email and SMS, Chloe and AI Agents, and website forms; Essentials at $35 per user adds unlimited users, Local Presence and team reports; Growth at $99 per user adds the Power Dialer, automated follow-up and Auto Updates; Scale at $139 per user adds the Predictive Dialer, live coaching and custom objects](plan-adds.svg "What each Close plan adds")
 
-And here's [Omniscient's pricing](/pricing/). There's one plan with every feature:
+And here's [Omniscient's pricing](/pricing/). There are two plans, each with one price for the whole team, billed monthly:
 
-- **Price:** $59 per seat billed yearly, or $71 monthly
-- **Each seat includes:** 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account, and unlimited outreach emails
-- **Extras:** verified contacts at 4 cents each, AI credits at 1 cent each, and more LinkedIn accounts at $25 a month each
+- **Price:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **New contacts:** 100 a month on Starter and 1,000 on Growth, with unlimited outreach emails on both
+- **Extras:** another 1,000 contacts for $30 a month, and another LinkedIn sender for $50 a month on Growth
 
-![Omniscient pricing, billed yearly: one plan at $59 per seat a month with every feature, including 500 verified contacts, 1,000 AI credits and 1 LinkedIn account; extra contacts are $0.04 each, extra AI credits $0.01 each and extra LinkedIn accounts $25 a month each](plans.svg "Omniscient pricing, billed yearly")
+![Omniscient pricing, billed monthly: Starter is $19 for the whole team with 100 new contacts a month, Growth is $69 with 1,000 new contacts, 3 inboxes and 1 LinkedIn sender, and the AI agent is $20 for each person who uses it with 1,000 AI credits; 1,000 extra contacts are $30 a month and an extra LinkedIn sender is $50 a month](plans.svg "Omniscient pricing, billed monthly")
 
-Both have a 14-day free trial with no credit card. Close also refunds a new customer's first subscription payment if they ask within 30 days, though usage such as calls and texts isn't included.
+Both have a 14-day free trial. Close's doesn't need a credit card. Omniscient is free to start with 25 contacts and no card, and its trial begins when you add a card to connect your inbox. Close also refunds a new customer's first subscription payment if they ask within 30 days, though usage such as calls and texts isn't included.
 
 ### What would your team pay?
 
-Here's a team of 5, billed yearly:
+Here's a team of 5. Close is billed yearly, and Omniscient is Growth with the AI agent for everyone, billed monthly:
 
-![What a team of 5 users pays a month on yearly billing: Close Essentials $175, Growth $495 and Scale $695, plus calling and SMS usage; Omniscient $295](team-cost.svg "A team of 5 users, billed yearly")
+![What a team of 5 users pays a month: Close Essentials $175, Growth $495 and Scale $695 on yearly billing, plus calling and SMS usage; Omniscient $169, billed monthly](team-cost.svg "A team of 5 users")
 
-It's more useful to compare the prices for the same job. For a team of six:
+It's more useful to compare the prices for the same job. For a team of six, again with Omniscient's Growth plan and the AI agent for everyone:
 
-- **Automatic email follow-ups:** Omniscient is $354 a month, and Close Growth is $594
-- **Meeting notes:** Close Essentials is $210, and Omniscient is $354. Omniscient's price also covers lead finding and automatic follow-ups, but if notes are all you need, Close costs less
+- **Automatic email follow-ups:** Omniscient is $189 a month, and Close Growth is $594
+- **Meeting notes:** Omniscient is $189 a month, and Close Essentials is $210. Omniscient's price also covers lead finding and automatic follow-ups, while Close's covers calling and texting, with usage billed on top
 
 ### Include the phone bill
 
@@ -285,7 +285,7 @@ Total | Before phone numbers, about $1 each and up | [~ About $1,076]
 
 The $594 plan becomes about $1,076. For a team that wins its deals by phone, that can still be good value, so include it in the budget from the start. You could also transcribe only the calls that matter most, because Call Assistant is charged per minute.
 
-The same goes for Omniscient. It has no calling, so if your team needs a phone, add the price of one to the seats.
+The same goes for Omniscient. It has no calling, so if your team needs a phone, add the price of one to your budget.
 
 ## How to switch from Close to Omniscient
 
@@ -322,7 +322,7 @@ Decide what happens to your phone numbers too, because existing customers will k
 
 - You need more people to sell to
 - You mostly sell through email and meetings
-- You want automatic follow-ups, call notes and a forecast in one plan
+- You want automatic follow-ups, call notes and a forecast in one tool
 
 If you're still undecided, count your calls and your meetings next week. If calls come out ahead, start with the Close trial. If it's meetings and emails, start with Omniscient's. Whichever you choose, bring a few real leads into the trial, because that will tell you more than any comparison can. Good luck!
 
@@ -330,9 +330,9 @@ If you're still undecided, count your calls and your meetings next week. If call
 Q: What is the main difference between Omniscient and Close?
 A: The phone. Close has calling and texting on every plan, and dialers on Growth and Scale. Omniscient doesn't have calling. It finds leads, sends your email follow-ups, writes up your meetings and suggests deal updates.
 Q: Is Omniscient cheaper than Close?
-A: It depends on the Close plan you need. For a team of 5 billed yearly, Omniscient is $295 a month and Close Essentials is $175, so Close costs less for a basic CRM or meeting notes. If you want automatic follow-ups, Omniscient costs less, because you'd need Close Growth at $495. Close also bills calls and texts on top.
+A: For most teams, yes. For five people, Omniscient's Growth plan with the AI agent for everyone is $169 a month. Close Essentials is $175 and Close Growth, which adds automatic follow-ups, is $495, both billed yearly. Close also bills calls and texts on top. If you work alone, Close can cost less, because its Solo plan is $9 a month.
 Q: Does Close have a free plan?
-A: No, but there's a 14-day free trial with no credit card, and new customers can get their first subscription payment back within 30 days. Omniscient doesn't have a free plan either. It has a 14-day trial of every feature, also with no card.
+A: No, but there's a 14-day free trial with no credit card, and new customers can get their first subscription payment back within 30 days. Omniscient is free to start, with the CRM, the Chrome extension and 25 contacts. Its 14-day trial begins when you add a card to connect your inbox.
 Q: Does Omniscient have a phone dialer like Close?
 A: No. If you make a lot of calls, Close is the better fit. Omniscient works with online meetings instead, and you get notes from Zoom, Google Meet and Teams.
 Q: Can you move your data from Close to Omniscient?
@@ -340,5 +340,5 @@ A: Yes. Export your contacts from Close as a CSV, drop it into a chat with Otto,
 ```
 
 ```cta
-Sell through email and meetings? Try Omniscient free for 14 days.
+Sell through email and meetings? Start free in Omniscient with the CRM and 25 contacts.
 ```

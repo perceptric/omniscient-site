@@ -29,7 +29,7 @@ Outreach tools have similar feature lists, but their bills can be very different
 kind: cards
 # Three ways to pay for outreach
 mail | By sending volume | The whole team can share a plan. You pay for emails, mailboxes or list size: Instantly, Woodpecker, Salesforge, QuickMail, lemlist, Klenty
-person | By seat | Each rep adds the full price: Apollo, Close, HubSpot, Omniscient
+person | By seat | Each rep adds the full price: Apollo, Close, HubSpot
 team | By people you email | The bill grows with your list: Mixmax
 ```
 
@@ -44,14 +44,14 @@ To compare them, take a translation agency that sells to medical device makers. 
 
 On Mailshake, that's Email Outreach at $49 plus one extra mailbox at $12, or **$61 a month** billed monthly. You can measure the others against that number:
 
-![Monthly bill for three reps and 600 new prospects: Woodpecker Email $39, Instantly Growth $47, QuickMail Starter $49, Mailshake $61, lemlist Email $69, Salesforge Growth $96, Klenty $100, Apollo Basic $147, Omniscient $213, HubSpot Professional $300 plus onboarding, Close Growth $327](/assets/blog/mailshake-alternatives/three-reps.svg "Billed monthly, except Apollo and Klenty, which show their yearly prices. A plus means setup fees or call minutes are extra")
+![Monthly bill for three reps and 600 new prospects: Woodpecker Email $39, Instantly Growth $47, QuickMail Starter $49, Mailshake $61, lemlist Email $69, Salesforge Growth $96, Klenty $100, Omniscient $129, Apollo Basic $147, HubSpot Professional $300 plus onboarding, Close Growth $327](/assets/blog/mailshake-alternatives/three-reps.svg "Billed monthly, except Apollo and Klenty, which show their yearly prices. A plus means setup fees or call minutes are extra")
 
 Mixmax and Outreach aren't in the chart. Mixmax's price depends on how many people each rep writes to, and Outreach only gives prices by quote.
 
 ## The 12 best Mailshake alternatives at a glance
 
 ```tools
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want outreach and the CRM in one place
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that want outreach and the CRM in one place
 Instantly | instantly.ai | Cold email at volume, with unlimited sending accounts | $47 a month for the workspace | Agencies and high volume senders
 Woodpecker | woodpecker.co | Cold email with free verification and unlimited contacts | $39 a month for the team | A careful sender at a low price
 Salesforge | salesforge.ai | Email and LinkedIn sequences with unlimited mailboxes | $48 a month for one user | LinkedIn and email without seat fees
@@ -68,7 +68,7 @@ Outreach | outreach.io | Sales engagement software for larger teams | Custom | B
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want the leads, the outreach and the deals in one CRM
-- **Pricing:** $71 per seat a month, or $59 billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/product/outreach/) is an agentic CRM with outreach built in. You describe your buyer, get a list of people with work emails, and add them to a workflow. The emails go out from your own mailbox and stop when someone answers. Replies are sorted as Interested, Not interested or Out of office.
 
@@ -87,12 +87,12 @@ To add someone you find on LinkedIn, use the Chrome extension. It looks up their
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -107,14 +107,14 @@ Here are Omniscient's main features:
 **Pros**
 
 - **No handover between tools:** A reply, the meeting and the deal are all on one record.
-- **Contacts are included:** Each seat comes with 500 verified ones a month, so the agency's three reps would share 1,500.
-- **Unlimited outreach emails:** You can connect as many mailboxes as you like, and each one has a safe daily limit.
-- **LinkedIn in the same price:** One account is included with each seat, so three reps pay $213 a month, compared with $327 on lemlist's Multichannel plan.
-- **A trial without a card:** You have 14 days to test it.
+- **Contacts are included:** Growth comes with 1,000 new ones a month, which is more than the 600 prospects the agency needs.
+- **Unlimited outreach emails:** Growth sends from 3 inboxes, one for each rep here, and each one has a safe daily limit.
+- **LinkedIn beside email:** With a sender for each of the three reps, Growth and the AI agent come to $229 a month, compared with $327 on lemlist's Multichannel plan.
+- **Free to start:** You can use the CRM and 25 contacts without a card. Connecting an inbox needs one, and then you have 14 free days.
 
 **Cons**
 
-- **Higher cost for a team:** Three people pay $213 a month, billed monthly, compared with $61 at Mailshake. There's no cheaper plan if you only want to send emails.
+- **Higher cost for email alone:** Three people pay $129 a month on Growth with the AI agent for everyone, compared with $61 at Mailshake.
 - **LinkedIn risk:** Automatic sending carries the same account risk as it does with Salesforge and lemlist.
 - **No phone dialer:** Mailshake's Sales Engagement plan and Close both have one.
 
@@ -557,5 +557,5 @@ A: Divide your emails per workday by about 40. For 120 a day, that's three mailb
 ```
 
 ```cta
-Keep your outreach, replies and deals in one place. Try Omniscient free for 14 days.
+Keep your outreach, replies and deals in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

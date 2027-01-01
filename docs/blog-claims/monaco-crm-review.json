@@ -351,18 +351,6 @@
       "evidence": "https://www.monaco.com/"
     },
     {
-      "id": "omni-plans",
-      "claim": "Omniscient has one plan, called Omniscient: $59 a seat a month billed yearly or $71 billed monthly, with every feature. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; outreach emails and mailboxes are unlimited; contacts and credits are shared by the team and unused ones stay; extra contacts are 4 cents each, AI credits 1 cent each and LinkedIn accounts $25 a month each; roles, SSO, SCIM and audit logs are included; the 14-day trial has every feature, 300 contacts and 1,000 AI credits, no card, and there's no free plan",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
-    },
-    {
-      "id": "omni-team",
-      "claim": "Five Omniscient seats cost $295 a month billed yearly",
-      "status": "math",
-      "evidence": "5 x $59"
-    },
-    {
       "id": "team",
       "claim": "A team of four, and a buyer described as a company with 20 to 200 staff",
       "status": "example",
@@ -376,27 +364,15 @@
     },
     {
       "id": "omni-year-team-of-5",
-      "claim": "Five Omniscient seats for a year cost $3,540 billed yearly",
+      "claim": "A year of Omniscient Growth with the AI agent for everyone is $2,028 for five people and $1,788 for four",
       "status": "math",
-      "evidence": "12 x $295"
-    },
-    {
-      "id": "omni-year-team-of-4",
-      "claim": "Four Omniscient seats for a year cost $2,832",
-      "status": "math",
-      "evidence": "4 x $59 x 12"
+      "evidence": "12 x $169; 12 x $149"
     },
     {
       "id": "features-monaco",
       "claim": "Feature list: Monaco: Target account list: built for you and ready on day one; Account scores: AI ranks every company and tells you why it fits; Signals: shows which companies to reach out to now; Sequences: automated outreach from the same tool; Automatic capture: emails, calls, meetings, and messages get saved and summed up; Call recording: built in; Pipeline tracking: in the same place as your outreach, with warnings on risky deals; Ask Monaco: a chat that tells you who to talk to next; Unlimited users and agents: no seat fees or platform fee; Spend breakdown: see where your credits go, almost in real time; Hands-on help: an account executive from Monaco helps you build and run it",
       "status": "supported",
       "evidence": "https://www.monaco.com/pricing (and docs/blog-tool-facts.md)"
-    },
-    {
-      "id": "omniscient-full",
-      "claim": "Feature list: each Omniscient seat has 500 verified contacts a month, 2 AI agents that look for leads and 1 LinkedIn account; about 100 apps; every feature in the list, including call notes, briefs, Ask Otto, deal updates, forecast, deal reviews, website visitors and skills, is in the one plan",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
     {
       "id": "omniscient-extension",
@@ -435,10 +411,16 @@
       "evidence": "Shown in the product screenshots or used as an example"
     },
     {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
       "status": "math",
-      "id": "omni-year-costs",
-      "claim": "A year of Omniscient: 5 people $3,540; 4 people $2,832",
-      "evidence": "seats x $59 x 12"
+      "evidence": "$69 + $20 x people"
     }
   ]
 }

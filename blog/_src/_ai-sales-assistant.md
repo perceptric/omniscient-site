@@ -80,7 +80,7 @@ This comparison is based on each company's pricing and help pages, read in Decem
 
 ```tools
 Tool | Domain | Best feature | Starting price | Best for
-Omniscient | tryomniscient.com | Answers with the quote and the date | [$59/seat/month billed annually](/pricing/) | One place for prep, notes and new leads
+Omniscient | tryomniscient.com | Answers with the quote and the date | [From $19 a month for the whole team](/pricing/) | One place for prep, notes and new leads
 HubSpot | hubspot.com | Breeze Assistant on every plan | [Free plan](https://knowledge.hubspot.com/ai/use-breeze-assistant) | Teams already in HubSpot
 Close | close.com | Chloe, next to a built-in dialer | [$9/month billed annually](https://www.close.com/pricing) | Selling by phone
 Apollo | apollo.io | Builds lists and email sequences | [Free plan](https://www.apollo.io/ai/assistant) | Finding new people
@@ -92,7 +92,7 @@ Claude | claude.ai | Drafts and web research | [Free plan](https://claude.com/pr
 ### 1. Omniscient: one assistant for the whole deal
 
 - **Best for:** B2B teams that want prep, notes, follow-ups and new leads in one CRM
-- **Pricing:** $59 per seat a month billed yearly, with the assistant, lead lists and email outreach included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM, and its built-in assistant is called Otto. It reads the emails, meetings and call notes your team connects, so you can [ask about any deal](/product/ask-ai/) and get an answer with the quote and date.
 
@@ -110,12 +110,12 @@ Otto prepares a brief before each meeting. Afterward it writes the notes, drafts
 
 **Cons**
 
-- **There's no free plan or cheaper seat:** Most of the tools here let you start for free, while Omniscient has a 14-day trial and then one price.
-- **Heavy use can cost extra:** Each seat has 1,000 AI credits a month. Briefs and call notes don't use them, but a deep answer takes 20, and extra credits are 1 cent each.
+- **The free plan leaves out the assistant:** You can start with the CRM, the Chrome extension and 25 contacts. Otto is part of the AI add-on, at $20 a month for each person who uses it.
+- **Long research uses credits:** The add-on comes with 1,000 AI credits a month for each person. Briefs and call notes don't use them, but a deep answer takes 20.
 - **There's no phone dialer:** Reps who make 80 cold calls a day will be better served by Close.
 - **It's a newer product:** It has a shorter track record than HubSpot or Close, so try it on real deals during the 14-day trial.
 
-Choose Omniscient if you want one system from the first lead to the closed deal. A team of five pays $295 a month, billed yearly. If you only need meeting notes, Fireflies costs far less.
+Choose Omniscient if you want one system from the first lead to the closed deal. A team of five pays $169 a month on Growth, with the assistant for everyone. If you only need meeting notes, Fireflies costs far less.
 
 ### 2. HubSpot: for teams already there
 

@@ -154,7 +154,7 @@ If the seat packs or email limits don't suit you, compare these:
 Tool | Domain | What it is | Price | Best for
 monday CRM | monday.com | Sales boards that turn into project boards | [from $12 a seat a month, billed yearly, 3 seats or more](https://mondaycrm.ai/pricing) | Teams that deliver projects
 Capsule | capsulecrm.com | A simple CRM with project boards | [Free for 2, then from $18 a user a month, billed yearly](https://capsulecrm.com/pricing/) | Sales and projects with less to set up
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | Long B2B sales with a lot of email and calls
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | Long B2B sales with a lot of email and calls
 Pipedrive | pipedrive.com | A pipeline built only for selling | [See pricing](https://www.pipedrive.com/en/pricing) | Teams that want a board focused on sales
 ```
 
@@ -181,12 +181,12 @@ The Chrome extension shows past emails and meetings next to a person's LinkedIn 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -198,7 +198,7 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
-It costs $59 a seat a month billed yearly, with every feature included. That's about twice the $28 seat price of monday CRM's Pro plan, although seat packs narrow the gap: six people pay $354 a month for Omniscient and $280 for the ten Pro seats they'd have to buy from monday. Omniscient also has no project management, so the caterer above would be much better served by monday CRM. You could also use both, selling in Omniscient and delivering in monday.com.
+On Growth, with the AI agent for everyone, six people pay $189 a month. monday CRM's Pro plan is $28 a seat, and seat packs mean those six people would have to buy ten seats for $280. Omniscient has no project management, though, and Growth connects up to 3 inboxes, so the caterer above would be much better served by monday CRM. You could also use both, selling in Omniscient and delivering in monday.com.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=monday-crm-review&start=crm
@@ -239,5 +239,5 @@ A: monday.com is the wider work platform for projects and tasks. monday CRM is i
 ```
 
 ```cta
-See the full story behind every deal, from the first email to the last call. Try Omniscient free for 14 days.
+See the full story behind every deal, from the first email to the last call. Start free in Omniscient with the CRM and 25 contacts.
 ```

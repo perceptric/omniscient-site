@@ -55,7 +55,7 @@ Prices in this table are for 11 people on the plan that suits a fund best, bille
 ```tools
 Tool | Domain | Collects email and meetings | Fund structure | Price for 11 people
 Affinity | affinity.co | Yes | Made for it | [From $22,000/year](https://www.affinity.co/pricing)
-Omniscient | tryomniscient.com | Yes | You add it | [$649/month](/pricing/)
+Omniscient | tryomniscient.com | Yes | You add it | [$289/month on Growth with AI](/pricing/)
 Satuit | satuit.com | Yes, from Outlook and Gmail | Made for it | [Listed from $150, 3 users minimum](https://satuit.com/pricing/)
 Salesforce | salesforce.com | With setup | Anything, with an admin | [$1,100/month on Pro Suite](https://www.salesforce.com/sales/pricing/)
 DealCloud | intapp.com | Yes, from Outlook | Made for it | [Ask for a quote](https://www.intapp.com/dealcloud/)
@@ -109,7 +109,7 @@ Affinity is the strongest choice when introductions bring in most of your commit
 ### 2. Omniscient
 
 - **Best for:** Smaller firms with most of their history in email
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that builds its records from your email, calendar and calls. For an investment firm, its value is in finding out what was said and when. Each email and meeting is saved to the right person and company, so an investor's record reads as one timeline:
 
@@ -130,12 +130,12 @@ Some gaps are important for this industry. The inbox sync goes back up to a year
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -159,7 +159,7 @@ Here are Omniscient's main features:
 - **No relationship scoring:** It won't tell you which colleague has the warmest connection.
 - **One year of inbox history:** Fundraising often runs longer than that, so plan an import.
 
-Omniscient is a good fit for a small firm that wants its conversations organized and easy to search. Eleven people pay $649 a month. If you need relationship scores, choose Affinity. If compliance requires detailed supplier paperwork, look at Salesforce or Dynamics.
+Omniscient is a good fit for a small firm that wants its conversations organized and easy to search. Eleven people pay $289 a month on Growth, with the AI agent for everyone. If you need relationship scores, choose Affinity. If compliance requires detailed supplier paperwork, look at Salesforce or Dynamics.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-asset-management&start=crm
@@ -571,5 +571,5 @@ A: Yes. Make one record for each allocator, one pipeline for the fund you're rai
 ```
 
 ```cta
-Keep each investor's emails and meetings on one page. Try Omniscient free for 14 days.
+Keep each investor's emails and meetings on one page. Start free in Omniscient with the CRM and 25 contacts.
 ```

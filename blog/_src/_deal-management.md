@@ -164,7 +164,7 @@ It also writes notes from your calls. After each one, it suggests what to change
 
 ![A deal in Omniscient with its stages, a short summary of where it stands, the next meeting and the activity timeline](/assets/blog/product/deal-brief.webp "A deal page in Omniscient, with a summary built from emails and calls")
 
-Omniscient costs $59 per seat a month, billed yearly. That includes the pipeline board, email sync, call notes, deal updates and deal reviews.
+Omniscient starts at $19 a month for the whole team, with the pipeline board and email sync. Call notes, deal updates and deal reviews come with the AI add-on, which is $20 a month for each person who uses it.
 
 Some teams will need something different. If your quotes have hundreds of parts and discount rules, add quoting software beside your CRM. If your team sells by phone all day, look at a CRM with a built-in dialer, such as Close.
 

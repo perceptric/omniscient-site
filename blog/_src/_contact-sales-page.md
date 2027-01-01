@@ -240,5 +240,5 @@ A: Yes, if you can keep a few slots open each day. It saves several emails, and 
 ```
 
 ```cta
-Send every sales request to the right teammate, with a first reply on its way. Try Omniscient free for 14 days.
+Send every sales request to the right teammate, with a first reply on its way. Start free in Omniscient with the CRM and 25 contacts.
 ```

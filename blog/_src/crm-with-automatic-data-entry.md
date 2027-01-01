@@ -51,7 +51,7 @@ Here's the full list, with the lowest paid price for each. Star ratings are from
 
 ```tools
 Tool | Domain | Rating | What it's best at | Starting price
-Omniscient | tryomniscient.com | Not rated | Contacts, emails, call notes, and deal updates | [$59/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | Contacts, emails, call notes, and deal updates | [From $19 a month for the whole team](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Logging email for contacts you already have | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Salesforce | salesforce.com | 4.4/5 | Syncing emails and events | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 Attio | attio.com | Not rated | Company details on every plan | [$40/month with the first user, billed annually](https://attio.com/pricing)
@@ -68,7 +68,7 @@ Affinity | affinity.co | Not rated | Investment firms | [$2,000/user/year billed
 
 Here are eight of those prices next to each other:
 
-![Bar chart of the lowest paid seat a month: HubSpot from $20, Copper $23, folk $24, Salesforce $25, Salesflare $29, Attio $40 with the first user, Coffee $50 and Omniscient $59](starting-prices.svg "Lowest paid seat for eight of the 13 CRMs")
+![Bar chart of the lowest paid plan a month: Omniscient $19 for the whole team, HubSpot from $20, Copper $23, folk $24, Salesforce $25, Salesflare $29, Attio $40 with the first user and Coffee $50](starting-prices.svg "Lowest paid plan for eight of the 13 CRMs. Omniscient's covers the whole team")
 
 If you already know what you want filled in, this will point you to the right tools:
 
@@ -91,7 +91,7 @@ What should it fill in for you?
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want contacts, emails, calls and deals all kept up to date
-- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, or $71 billed monthly. Call notes are included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 Omniscient is an agentic CRM that fills in records from your inbox, your calendar and your calls. When someone new emails you, they're added with their company, and meetings are saved on the right deal. It also writes call notes from Zoom, Google Meet and Teams.
 
@@ -123,11 +123,11 @@ Here are Omniscient's main features:
 - **[Email and calendar sync](/product/email-sync/):** works with Gmail and Outlook, and goes back up to a year
 - **[Chrome extension](/product/chrome-extension/):** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Pipeline board:** drag deals from the first call to won
 - **[Custom objects and fields](/product/data-model/):** track whatever your business needs
 - **[Clean data](/product/clean-data/):** merges duplicates, fills in missing details, and lets you undo changes
@@ -148,11 +148,11 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **No cheaper plan:** Five people pay $295 a month even if they only want contacts and emails filled in, which Salesflare does for $145.
+- **Call notes cost extra:** Notes, deal updates and fields filled by Otto are part of the AI add-on, at $20 a month for each person who uses it.
 - **Cheaper call notes elsewhere:** HubSpot, Clarify and Day AI all include them for less.
 - **Phone calls and visits need a note:** It works from email and video meetings, so you'll add the rest yourself.
 
-Omniscient is a good fit if you want one system to handle new leads, emails, calls and deal updates. Five people pay $295 a month. If you only need call notes, Clarify will save you a lot of money.
+Omniscient is a good fit if you want one system to handle new leads, emails, calls and deal updates. Five people pay $169 a month on Growth with the AI agent for everyone. If you only need call notes, Clarify will save you a lot of money.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-with-automatic-data-entry&start=crm
@@ -642,7 +642,7 @@ Affinity is a strong choice for a fund that sources deals through relationships.
 
 ## What automatic data entry looks like in practice
 
-To see how the pieces fit together, here's one deal followed through Omniscient. Every step comes with each seat.
+To see how the pieces fit together, here's one deal followed through Omniscient. Otto's part of it comes with the AI add-on.
 
 **The first email comes in.** It's saved under the person and their company. This list shows the company for each thread and whether the latest message was sent or received:
 
@@ -688,10 +688,10 @@ Start with the task that takes the most time. For many teams, it's call notes. H
 - **Clarify Starter:** $40 a month, for up to about 166 summaries
 - **HubSpot Starter:** from $100 a month, for 25 meetings from April
 - **Salesforce Starter:** $125 a month, with summaries of video calls
-- **Omniscient:** $295 a month
+- **Omniscient Growth:** $169 a month, with the AI agent for everyone
 - **Attio Pro:** $416 a month
 
-Omniscient is the second most expensive of the five, after Attio Pro. Its price also covers suggested deal updates, meeting briefs, a forecast, and 500 verified contacts per seat each month, so it's better value if you'd use those and poor value if you wouldn't.
+Omniscient is the second most expensive of the five, after Attio Pro. Its price also covers suggested deal updates, meeting briefs, a forecast, and 1,000 new contacts a month for the team, so it's better value if you'd use those and poor value if you wouldn't.
 
 There are two more things to check:
 
@@ -702,7 +702,7 @@ There are two more things to check:
 
 Match the tool to the typing you want to remove:
 
-- **Everything from new leads to deal updates:** [Omniscient](/), which you can [try free for 14 days](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-with-automatic-data-entry&start=crm)
+- **Everything from new leads to deal updates:** [Omniscient](/), where you can [start free with 25 contacts](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-with-automatic-data-entry&start=crm)
 - **Contacts and emails:** Salesflare, or Copper if you're on Google
 - **Free call notes:** Clarify
 - **Data entry in Salesforce or HubSpot:** Coffee
@@ -726,5 +726,5 @@ A: Omniscient is a good option for B2B teams, because it also finds leads, sends
 ```
 
 ```cta
-Connect your busiest inbox today and see what's filled in tomorrow morning. Try Omniscient free for 14 days.
+Connect your busiest inbox today and see what's filled in tomorrow morning. Start free in Omniscient with the CRM and 25 contacts.
 ```

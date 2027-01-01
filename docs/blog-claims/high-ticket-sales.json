@@ -3,12 +3,53 @@
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
-    {"id": "c1", "claim": "Leadership retreats: $45,000 for twelve people and three days; a $500 workshop seat; a $3,500 first day; an account worth about $300,000; budgets of $15,000 and 35 or 45 thousand; a company of 20; $5,000 for a café, $500,000 for a hospital; a 15-minute customer call; don't sell 15 if you can run 12", "status": "example", "evidence": "Sample situation worded as 'say you run'"},
-    {"id": "c2", "claim": "$540,000 / $500 = 1,080 seats; $540,000 / $45,000 = 12; 12 / 40% = 30 talks a year; 365 / 30 = one every 12 days; $15,000 + $20,000 + $10,000 = $45,000", "status": "math", "evidence": "sums"},
-    {"id": "c3", "claim": "Omniscient doesn't write proposals or send contracts", "status": "supported", "evidence": ".claude/skills/omniscient-positioning/SKILL.md (never say: proposals, contracts, e-signatures)"},
-    {"id": "omniscient-timeline", "claim": "Emails, meetings, calls and WhatsApp chats land on the account's timeline", "status": "supported", "evidence": "https://tryomniscient.com/product/calls-email-intelligence/"},
-    {"id": "omniscient-ask", "claim": "You can ask Omniscient about any deal or account in plain words, get a list of deals, and see the quote and date behind an answer", "status": "supported", "evidence": "https://tryomniscient.com/product/ask-ai/"},
-    {"id": "omniscient-brief", "claim": "Omniscient writes a one-page brief before each customer meeting: who's coming, what they said last time, what's still open", "status": "supported", "evidence": "https://tryomniscient.com/product/meetings/"},
-    {"id": "omniscient-price", "claim": "$59 a seat a month billed yearly, with asking about any customer and meeting briefs included", "status": "supported", "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"}
+    {
+      "id": "c1",
+      "claim": "Leadership retreats: $45,000 for twelve people and three days; a $500 workshop seat; a $3,500 first day; an account worth about $300,000; budgets of $15,000 and 35 or 45 thousand; a company of 20; $5,000 for a café, $500,000 for a hospital; a 15-minute customer call; don't sell 15 if you can run 12",
+      "status": "example",
+      "evidence": "Sample situation worded as 'say you run'"
+    },
+    {
+      "id": "c2",
+      "claim": "$540,000 / $500 = 1,080 seats; $540,000 / $45,000 = 12; 12 / 40% = 30 talks a year; 365 / 30 = one every 12 days; $15,000 + $20,000 + $10,000 = $45,000",
+      "status": "math",
+      "evidence": "sums"
+    },
+    {
+      "id": "c3",
+      "claim": "Omniscient doesn't write proposals or send contracts",
+      "status": "supported",
+      "evidence": ".claude/skills/omniscient-positioning/SKILL.md (never say: proposals, contracts, e-signatures)"
+    },
+    {
+      "id": "omniscient-timeline",
+      "claim": "Emails, meetings, calls and WhatsApp chats land on the account's timeline",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/calls-email-intelligence/"
+    },
+    {
+      "id": "omniscient-ask",
+      "claim": "You can ask Omniscient about any deal or account in plain words, get a list of deals, and see the quote and date behind an answer",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/ask-ai/"
+    },
+    {
+      "id": "omniscient-brief",
+      "claim": "Omniscient writes a one-page brief before each customer meeting: who's coming, what they said last time, what's still open",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    }
   ]
 }

@@ -57,7 +57,7 @@ Platform | Dialer | Call coaching | Price shown
 ## The 14 best sales engagement platforms
 
 ```tools
-Omniscient | tryomniscient.com | Agentic CRM with outreach built in | [$59 per seat a month](/pricing/) | Follow-ups, replies and deals in one place
+Omniscient | tryomniscient.com | Agentic CRM with outreach built in | [From $19 a month for the whole team](/pricing/) | Follow-ups, replies and deals in one place
 Outreach | outreach.io | Sales engagement, coaching and deals with AI agents | [Custom, through sales](https://www.outreach.ai/pricing) | Large teams with a RevOps person
 Salesloft | salesloft.com | Cadences, conversations and deals in one system | [Custom, through sales](https://www.salesloft.com/pricing) | Teams that want a guided daily list
 Gong Engage | gong.io | Outreach built on recorded conversations | [Custom, through sales](https://www.gong.io/pricing) | Companies already using Gong
@@ -76,24 +76,24 @@ Mixmax | mixmax.com | Sequences and scheduling inside Gmail | [$29 per user a mo
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want follow-ups, replies and deals in one place
-- **Pricing:** [$59 a seat a month](/pricing/) billed yearly, or $71 monthly, with every feature in one plan
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM with outreach built into it. Its AI agent, Otto, finds people who match your description, writes the campaign, and keeps each record up to date from emails and meetings.
 
 It's first here because one system covers the engagement and everything around it. You find the people, send the emails, texts and LinkedIn steps, follow up on time, and see the replies next to the deal. With most platforms, the CRM is a second tool that has to be kept in sync.
 
-![A workflow in Omniscient that waits three days, checks for a reply, then tells the owner or sends a follow-up from each rep's own mailbox](/assets/blog/product/workflow.webp "One workflow for the team, sent from each rep's own mailbox")
+![A workflow in Omniscient that waits three days, checks for a reply, then tells the owner or sends a follow-up from the rep's own mailbox](/assets/blog/product/workflow.webp "One workflow that waits, checks for a reply and follows up")
 
-Shared workflows send from each rep's own mailbox. Roles and field permissions decide who can see or change what, and people can join and leave through your company login.
+Shared workflows send from your reps' own mailboxes, up to three of them on Growth. Roles and field permissions decide who can see or change what, and people can join and leave through your company login.
 
 ![The Members page in Omniscient, with four people, the leads each one owns and their roles](/assets/blog/product/members.webp "Who's on the team, what they own and what they can do")
 
-Here are Omniscient's main features for teams, all in the one plan:
+Here are Omniscient's main features for teams:
 
 - **Shared workflows:** email, text and LinkedIn steps, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested and out of office, with an owner on each one
-- **Lead lists:** 500 verified contacts a month with each seat, shared by the team
-- **Prospecting agents:** two per seat
+- **Lead lists:** 1,000 new contacts a month on Growth, shared by the team
+- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
 - **Pipeline and customer timeline:** deals, emails and meetings together
 - **Call notes:** written from Google Meet, Zoom and Teams transcripts
 - **Deal updates:** suggested changes, each with the sentence it came from
@@ -101,8 +101,8 @@ Here are Omniscient's main features for teams, all in the one plan:
 
 **Pros**
 
-- **Security features aren't held back:** Single sign-on is in the same $59 plan.
-- **Contacts are included:** A 25-person team shares 12,500 a month.
+- **Security features aren't held back:** Single sign-on is part of both plans, including Starter at $19 a month.
+- **The price stays low for a big team:** 25 people on Growth cost $569 a month with the AI agent for everyone.
 - **Records update from real conversations:** Reps check a suggestion instead of typing it.
 
 **Cons**
@@ -115,7 +115,7 @@ Here are Omniscient's main features for teams, all in the one plan:
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-engagement-platforms&start=crm
 ```
 
-Omniscient is a strong choice if you want your team's outreach and customer records in one system, at a price you can see. If your managers coach on phone calls every week, Outreach, Gong or Nooks has more for that part of the job.
+Omniscient is a strong choice if you want your team's outreach and customer records in one system, at a price you can see. It suits teams where up to three people do the automated sending. If your managers coach on phone calls every week, Outreach, Gong or Nooks has more for that part of the job.
 
 ### 2. Outreach
 
@@ -564,7 +564,7 @@ Mixmax works best for a Google Workspace company whose reps manage relationships
 
 Say you sell payroll software to hotel groups, with 22 reps and three managers. Here are four well-known options with a public price you can use for a team that size:
 
-![Monthly cost for 25 seats: Salesforce Sales Engagement $1,250 on top of the CRM, Omniscient $1,475, Apollo Professional $1,975, HubSpot Professional $2,250](/assets/blog/best-sales-engagement-platforms/25-seats.svg "Yearly prices per month. Salesforce comes on top of the CRM plan, and HubSpot adds $1,500 once for onboarding")
+![Monthly cost for 25 seats: Omniscient $569 on Growth with the AI agent, Salesforce Sales Engagement $1,250 on top of the CRM, Apollo Professional $1,975, HubSpot Professional $2,250](/assets/blog/best-sales-engagement-platforms/25-seats.svg "Yearly prices per month, except Omniscient, which bills monthly. Salesforce comes on top of the CRM plan, and HubSpot adds $1,500 once for onboarding")
 
 The newer names on this list publish prices too. For 25 people, Outplay Premium is about $667 a month, lemlist Multichannel is $2,175, and Reply.io Multichannel is $2,225. Klenty doesn't charge by seat, so its bill depends on how many people you contact.
 
@@ -630,5 +630,5 @@ A: Ten or more reps with a manager is a reasonable point. Smaller teams can usua
 ```
 
 ```cta
-Give your team one place for leads, outreach and deals. Try Omniscient free for 14 days.
+Give your team one place for leads, outreach and deals. Start free in Omniscient with the CRM and 25 contacts.
 ```

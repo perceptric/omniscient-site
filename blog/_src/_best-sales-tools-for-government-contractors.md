@@ -43,7 +43,7 @@ Paid tools bring these sources together, add state and local bids, and send you 
 Tool | Domain | The job | Starting price | Best for
 SAM.gov | sam.gov | Federal bids | [Free](https://sam.gov/opportunities) | Every federal contractor
 HigherGov | highergov.com | Bids, awards and pipeline | [$500/year, 1 user](https://www.highergov.com/pricing/) | Small teams on a budget
-Omniscient | tryomniscient.com | Reaching primes and partners | [$59/seat/month](/pricing/) | Teaming outreach
+Omniscient | tryomniscient.com | Reaching primes and partners | [From $19 a month for the whole team](/pricing/) | Teaming outreach
 GovTribe | govtribe.com | Bids, awards and AI research | [$1,900/year, 1 seat](https://govtribe.com/plans) | Research from an AI assistant
 USAspending.gov | usaspending.gov | Past awards | [Free](https://www.usaspending.gov/) | Finding expiring contracts
 GovWin IQ | deltek.com | Early intelligence | [Under $400/month to start](https://www.deltek.com/products/govwin/) | Hearing about programs early
@@ -121,7 +121,7 @@ HigherGov is the first paid tool to try for most small contractors. Use the tria
 ### 3. Omniscient
 
 - **Best for:** Meeting prime contractors, subcontractors and commercial customers
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM, which means a CRM with AI agents that find people and help you write to them. It doesn't list government bids. Its place in this stack is the relationship work that happens around a bid.
 
@@ -133,10 +133,10 @@ Government relationships can take a year or more to pay off, so the history matt
 
 ![A prep brief in Omniscient listing why a meeting is happening, who's coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A brief to read before a teaming call")
 
-Here are Omniscient's main features, all on its one plan:
+Here are Omniscient's main features:
 
 - **People search:** by title, company, industry and location
-- **Verified contacts:** 500 a month with each seat
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Email outreach with follow-ups:** from your own mailbox
 - **LinkedIn steps:** sent for you or by hand
 - **Pipeline:** rename the stages to Forecast, Teaming, Bid and Award
@@ -147,7 +147,7 @@ Here are Omniscient's main features, all on its one plan:
 
 - **It fills the gap after the research:** You go from a list of primes to real conversations.
 - **Works for commercial sales too:** Many contractors sell to private companies as well, and one tool can cover both.
-- **A clear price:** Two people pay $118 a month.
+- **A clear price:** Two people pay $109 a month on Growth, with the AI agent for both.
 
 **Cons**
 
@@ -438,9 +438,9 @@ If you write to 30 people and five agree to talk, that's a strong start. One tea
 
 This is what one person would pay for a year of the tools with public prices:
 
-![Bar chart of yearly prices for one person: SAM.gov and USAspending $0, HigherGov Starter $500, BidNet Direct for one state $599, Omniscient $708 and GovTribe $1,900](/assets/blog/best-sales-tools-for-government-contractors/yearly.svg)
+![Bar chart of yearly prices for one person: SAM.gov and USAspending $0, HigherGov Starter $500, BidNet Direct for one state $599, Omniscient Growth with the AI agent $1,068 and GovTribe $1,900](/assets/blog/best-sales-tools-for-government-contractors/yearly.svg)
 
-A small federal contractor could begin with the free sites, HigherGov Starter and one seat of Omniscient for $1,208 a year. That covers finding contracts and contacting people, and leaves proposals to Word for now.
+A small federal contractor could begin with the free sites, HigherGov Starter and Omniscient Growth with the AI agent for $1,568 a year. That covers finding contracts and contacting people, and leaves proposals to Word for now.
 
 ## Which tools should a government contractor start with?
 
@@ -474,5 +474,5 @@ A: Yes, for relationships and a small pipeline. Rename the stages, add fields fo
 ```
 
 ```cta
-Know which primes you want to work with? Find the right people there and start the conversation in Omniscient. Try it free for 14 days.
+Know which primes you want to work with? Find the right people there and start the conversation in Omniscient. It's free to start.
 ```

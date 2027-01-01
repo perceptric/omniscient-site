@@ -36,7 +36,7 @@ Capsule Growth costs $36 a person billed yearly, or $180 a month for five. That 
 
 If you only upgraded for email sync, you can pay much less. This is what five people would pay for a plan that logs emails automatically:
 
-![Monthly cost for five people on a plan with automatic email logging: Nutshell $65, Less Annoying CRM $75, monday CRM $85, Salesflare $145, Nimble $149.50, Capsule $180, Omniscient $295](email-sync.svg "Billed yearly, December 2026. Less Annoying CRM has one monthly price")
+![Monthly cost for five people on a plan with automatic email logging: Nutshell $65, Omniscient Growth $69 with 3 inboxes, Less Annoying CRM $75, monday CRM $85, Salesflare $145, Nimble $149.50, Capsule $180](email-sync.svg "Billed yearly, except Less Annoying CRM and Omniscient, which bill monthly. Omniscient's price covers the team with 3 inboxes")
 
 ```graphic
 kind: cols
@@ -55,7 +55,7 @@ col: Switch if
 
 ```tools
 Tool | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | Winning new customers
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | Winning new customers
 Nutshell | nutshell.com | A sales CRM with marketing add-ons | [$13 per user a month, billed yearly](https://www.nutshell.com/pricing) | Email sync at a lower price
 Less Annoying CRM | lessannoyingcrm.com | A very simple CRM with one price | [$15 per user a month](https://www.lessannoyingcrm.com/pricing) | One plan with every feature
 monday CRM | monday.com | A CRM built on boards | [$12 per seat a month, billed yearly](https://mondaycrm.ai/pricing) | Delivery after the sale
@@ -73,7 +73,7 @@ Nimble | nimble.com | A contact manager for Google and Microsoft | [$29.90 per s
 ### 1. Omniscient
 
 - **Best for:** B2B companies that want to reach buyers they don't know yet
-- **Pricing:** $59 per seat a month, billed yearly, with every feature. There's a 14-day trial with no card
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. Its work starts before the first conversation. Capsule keeps your existing customers organized, and Omniscient adds a way to find the next ones.
 
@@ -90,12 +90,12 @@ You can add people while you browse, too. On a LinkedIn profile, the Chrome exte
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -109,7 +109,7 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Lead finding built in:** Each seat includes 500 verified contacts a month, so you can build a list for a new region yourself.
+- **Lead finding built in:** Growth comes with 1,000 new contacts a month, so you can build a list for a new region yourself.
 - **Email sync included:** It also brings in up to a year of past emails, which gives your team context from day one.
 - **Outreach from the same record:** Follow-ups stop when someone replies, and the conversation stays on the contact.
 
@@ -117,9 +117,9 @@ Here are Omniscient's main features:
 
 - **No project boards:** You'd need another tool to manage the work after a deal is won.
 - **No newsletters:** It isn't designed for bulk marketing email.
-- **A much higher price than Capsule:** Five seats cost $295 a month, against $180 on Capsule Growth, and there's no cheaper plan.
+- **The full setup costs far more than the entry price:** Starter is $19 a month. Growth with the AI agent for five people is $169, close to the $180 they'd pay on Capsule Growth.
 
-Choose Omniscient if you've already sold to most of the customers you know. The extra $115 a month for five people makes sense when you'll use it to find new ones. If your sales are steady and delivery is the bigger challenge, Capsule or monday CRM will help more.
+Choose Omniscient if you've already sold to most of the customers you know. Starter is enough for a pipeline and email sync from one inbox, and Growth makes sense when you'll use it to find new ones. If your sales are steady and delivery is the bigger challenge, Capsule or monday CRM will help more.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=capsule-crm-alternatives&start=crm
@@ -501,5 +501,5 @@ A: For a full setup, yes. Capsule Growth is $36 per user a month billed yearly. 
 ```
 
 ```cta
-Find new customers and follow up from the same CRM. Try Omniscient free for 14 days.
+Find new customers and follow up from the same CRM. Start free in Omniscient with the CRM and 25 contacts.
 ```

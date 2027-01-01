@@ -37,7 +37,7 @@ Before you book a demo, think about these questions:
 ```tools
 Tool | Domain | What it's for | Starting price | Best for
 RelPro | relpro.com | Business leads and loan data | [By quote](https://www.relpro.com/pricing) | Commercial bankers
-Omniscient | tryomniscient.com | Prospecting and follow-up | [$59 a seat a month](/pricing/) | Small teams winning new business clients
+Omniscient | tryomniscient.com | Prospecting and follow-up | [From $19 a month for the whole team](/pricing/) | Small teams winning new business clients
 IBISWorld | ibisworld.com | Industry research | [By quote](https://www.ibisworld.com/solutions/commercial-banking/) | Preparing for meetings
 360 View CRM | abrigo.com | Banking CRM | [By quote, on asset size](https://www.abrigo.com/software/banking-crm/) | Community banks and credit unions
 LinkedIn Sales Navigator | linkedin.com | People search and alerts | [About $90 a month, billed yearly](https://business.linkedin.com/sell/sales-navigator/compare-plans) | Introductions and job changes
@@ -85,7 +85,7 @@ If your bankers sell to established businesses, start here. Bring three companie
 ### 2. Omniscient
 
 - **Best for:** Small commercial teams, lenders and brokers who need to reach new business owners
-- **Pricing:** $59 per seat per month billed yearly, or $71 billed monthly, with a 14-day trial and no card
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds companies, helps you write to them and keeps the relationship moving after they reply. A small team can use it for new business without waiting for a bank-wide project.
 
@@ -93,10 +93,10 @@ You could tell Otto, its AI agent, "Find owners and CFOs of dental groups and me
 
 ![The people list in Omniscient, showing names, email addresses, job titles and companies](/assets/blog/product/people-list.webp "A prospect list shows who to talk to at each company")
 
-Here are Omniscient's main features, all included in one plan:
+Here are Omniscient's main features:
 
-- **2 prospecting agents a seat:** they keep looking for companies that match
-- **500 verified contacts a seat each month:** more cost 4 cents each
+- **2 prospecting agents:** they keep looking for companies that match, as part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, and 1,000 more cost $30
 - **Email outreach with follow-ups:** sent from your own mailbox
 - **Call notes:** from your meeting transcripts, with next steps
 - **Meeting briefs:** who's coming, what they've said and what's still open
@@ -106,7 +106,7 @@ Here are Omniscient's main features, all included in one plan:
 **Pros**
 
 - **You can begin this week:** Contacts, outreach and the CRM come together.
-- **The price is public:** Five bankers cost $295 a month.
+- **The price is public:** Five bankers on Growth, each with the AI agent, cost $169 a month.
 - **Follow-up gets easier:** You can see each morning who's waiting to hear from you.
 
 **Cons**
@@ -505,5 +505,5 @@ A: FDIC BankFind Suite and the SBA's lender reports are free and official. They 
 ```
 
 ```cta
-Find local business owners and reach out this week. Try Omniscient free for 14 days, with no card.
+Find local business owners and reach out this week. Start free in Omniscient with the CRM and 25 contacts.
 ```

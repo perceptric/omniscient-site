@@ -49,7 +49,7 @@ What's the main problem?
 
 ```tools
 Tool | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | Finding buyers, with custom records
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | Finding buyers, with custom records
 Attio | attio.com | A flexible CRM in the cloud | [$0 for 3 seats](https://attio.com/pricing) | Flexibility without hosting
 Zoho CRM | zoho.com | A large CRM with many features | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html) | Custom records on a budget
 folk | folk.app | A light CRM for relationships | [$24 per user a month, billed yearly](https://www.folk.app/pricing) | Partnerships and networks
@@ -68,14 +68,14 @@ Twenty includes unlimited custom record types on its cheapest plan. In most othe
 
 Say your company inspects wind turbines with drones, and six people use the CRM. Besides companies and deals, you keep a record for each wind farm and each turbine. This is what six people would pay on the first plan in each tool that allows custom records:
 
-![Monthly cost for six people on the first plan with custom records: Clarify $40, Twenty $54, folk $288, Omniscient $354, Freshsales $354, Attio $495, Close $834](custom-records.svg "Billed yearly. Clarify's plan allows two custom record types.")
+![Monthly cost for six people on the first plan with custom records: Omniscient Starter $19, Clarify $40, Twenty $54, folk $288, Freshsales $354, Attio $495, Close $834](custom-records.svg "Billed yearly, except Omniscient, which is $19 a month for the whole team. Clarify's plan allows two custom record types.")
 
 Before you compare further, list the record types your team really uses. If it's only one, a few extra fields on the company record may be enough, and then the cheaper plans become an option too.
 
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want custom records and help finding buyers
-- **Pricing:** $59 per seat a month billed yearly, or $71 billed monthly. There's one plan, and a 14-day trial with no card
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B teams that covers a sale from finding leads to closing the deal. It lets you [create your own record types](/product/data-model/) at no extra cost, as Twenty does, and it adds lead finding and email outreach to the same system.
 
@@ -83,19 +83,19 @@ The inspection company could ask for "operations managers at wind farm owners in
 
 ![The fields on a company record in Omniscient](/assets/blog/product/data-model.webp "The fields of a record type in Omniscient")
 
-There's an [API and an MCP server](/developers/) in the same plan, so your developers can still build on top of it. The Chrome extension shows people, deals and notes in a side panel while you browse:
+There's an [API and an MCP server](/developers/) on both plans, so your developers can still build on top of it. The Chrome extension shows people, deals and notes in a side panel while you browse:
 
 ![The People tab of the Omniscient side panel, listing people in the CRM](/assets/blog/product/extension-people-tab.webp "Your CRM in a side panel")
 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -109,17 +109,17 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Buyers and outreach included:** Each seat comes with 500 verified contacts a month, so you can fill a new pipeline from the CRM itself.
-- **Custom records included:** You can rebuild your Twenty model without moving to a higher plan. On Attio, six people pay $495 a month for that.
-- **Open to developers:** The API and MCP server come with every seat.
+- **Buyers and outreach built in:** Growth has 1,000 new contacts a month, so you can fill a new pipeline from the CRM itself.
+- **Custom records from $19 a month:** You can rebuild your Twenty model on Starter, and that price covers the whole team. On Attio, six people pay $495 a month for custom records.
+- **Open to developers:** The API and MCP server are on both plans.
 
 **Cons**
 
 - **Closed source:** You can't host it yourself or change the code.
-- **Higher seat price:** At $59, a seat costs over six times as much as Twenty Pro, and there's no cheaper plan if custom records are all you need.
+- **The AI costs more than Twenty Pro:** With Growth and the AI agent for everyone, six people pay $189 a month, compared with $54.
 - **No phone dialer:** Teams that sell by phone should look at Close.
 
-Six people pay $354 a month, with 3,000 verified contacts and call notes included. That's reasonable if you'd otherwise buy a contact database and an email tool as well. If you must keep your data on your own servers, stay with Twenty.
+Six people can start on Starter at $19 a month in total. Growth adds LinkedIn and more contacts for $69, which is reasonable if you'd otherwise buy a contact database and an email tool as well. If you must keep your data on your own servers, stay with Twenty.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=twenty-alternatives&start=crm
@@ -477,7 +477,7 @@ Workflows can't be exported, so write a one-sentence description of each before 
 
 For the turbine company, staying with Twenty and moving to its cloud is the best first step. It costs $54 a month for six people, the data model already fits, and there's no server to maintain.
 
-Switching makes sense when you need something more. If you want new wind farm owners to talk to, compare Omniscient's free trial with Attio's free plan, and import the same twenty companies into each.
+Switching makes sense when you need something more. If you want new wind farm owners to talk to, compare Omniscient's free version with Attio's free plan, and import the same twenty companies into each.
 
 If your team has stopped updating the CRM, choose a tool that captures email and calls by itself, such as Salesflare or Clarify. That will help more than another flexible system. Take your time with the trial, and involve the people who'll use it every day.
 
@@ -485,9 +485,9 @@ If your team has stopped updating the CRM, choose a tool that captures email and
 Q: What is the best alternative to Twenty CRM?
 A: Attio is the best fit for most people who like Twenty's flexibility and don't want to run it. Zoho CRM is a budget choice with custom record types, and Close is better for phone sales.
 Q: Is there anything cheaper than Twenty?
-A: Clarify can be, because its $40 Starter plan covers unlimited seats. Freshsales also starts at $9 per user a month billed yearly. If you host Twenty's Pro version yourself, the software is free.
+A: For three people or more, Omniscient's Starter plan is, at $19 a month for the whole team. Clarify can be for bigger teams, because its $40 Starter plan covers unlimited seats. Freshsales also starts at $9 per user a month billed yearly. If you host Twenty's Pro version yourself, the software is free.
 Q: Which alternatives include custom objects?
-A: Omniscient includes them in its one plan, Zoho CRM from Standard, folk from Premium, Attio from Pro, Freshsales on Enterprise and Close on Scale. Clarify Starter allows two.
+A: Omniscient has them on both plans, Zoho CRM from Standard, folk from Premium, Attio from Pro, Freshsales on Enterprise and Close on Scale. Clarify Starter allows two.
 Q: Can you export everything from Twenty?
 A: You can export each record type to CSV, or use the API for very large workspaces. The export includes only visible columns and filtered records, so check your view first.
 Q: Is it better to self-host Twenty or use its cloud?
@@ -495,5 +495,5 @@ A: Use the cloud unless you already look after servers or must keep the data you
 ```
 
 ```cta
-Keep your own record types and find new buyers in the same CRM. Try Omniscient free for 14 days.
+Keep your own record types and find new buyers in the same CRM. Start free in Omniscient with the CRM and 25 contacts.
 ```

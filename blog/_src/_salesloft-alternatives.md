@@ -53,7 +53,7 @@ Ask your team what they opened this week, and find it in this list. Most teams d
 ## The 12 best Salesloft alternatives
 
 ```tools
-Omniscient | tryomniscient.com | Agentic CRM with email and LinkedIn outreach | [$59 per seat a month](/pricing/) | Small teams that write more than they call
+Omniscient | tryomniscient.com | Agentic CRM with email and LinkedIn outreach | [From $19 a month for the whole team](/pricing/) | Small teams that write more than they call
 Outreach | outreach.io | The other full platform | [Custom, through sales](https://www.outreach.ai/pricing) | Replacing everything at once
 Gong | gong.io | Conversation analysis, outreach and forecasting | [Custom, through sales](https://www.gong.io/pricing) | Coaching and forecasting
 Apollo | apollo.io | Contact data, sequences and calls | [$0, then $49 per seat a month](https://www.apollo.io/pricing) | Cadences at a public price
@@ -72,7 +72,7 @@ Prices are monthly amounts with yearly billing.
 ### 1. Omniscient
 
 - **Best for:** Small B2B teams that use Cadence for email and social steps
-- **Pricing:** [$59 a seat a month](/pricing/) billed yearly, or $71 monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds leads, runs outreach and keeps the customer record up to date. Its AI agent, Otto, does the parts reps tend to put off, such as writing the follow-up and logging what was agreed.
 
@@ -87,8 +87,8 @@ After a call on Google Meet, Zoom or Teams, notes are written from the transcrip
 Here are Omniscient's main features:
 
 - **Outreach workflows:** email and LinkedIn, with each LinkedIn step automatic or by hand
-- **Unlimited emails and mailboxes:** with daily limits to protect your address
-- **Verified contacts:** 500 a month for each seat, from 808 million professionals
+- **Unlimited emails:** from 1 inbox on Starter or 3 on Growth, with daily limits to protect your address
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Deal updates:** Otto suggests a change and shows the sentence behind it
 - **Meeting briefs:** what to know before you join
 - **Pipeline and timeline:** the full history of each customer
@@ -97,7 +97,7 @@ Here are Omniscient's main features:
 **Pros**
 
 - **The CRM is part of it:** You can drop two subscriptions if you're ready to move.
-- **Everyone has the same features:** There are no add-ons for AI agents.
+- **Room for the whole team:** Growth stays at $69 however many people you add, and the AI agent is $20 for each person who uses it.
 - **Less typing after meetings:** Notes and updates are prepared for you to check.
 
 **Cons**
@@ -111,7 +111,7 @@ Here are Omniscient's main features:
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=salesloft-alternatives&start=crm
 ```
 
-Omniscient suits a team of two to fifteen that writes to customers and wants one place for the work. Nine people pay $531 a month. If you'd miss the dialer or the coaching in the first week, Outreach or Gong will serve you better.
+Omniscient suits a team of two to fifteen that writes to customers and wants one place for the work. Nine people pay $249 a month on Growth, with the AI agent for everyone. If you'd miss the dialer or the coaching in the first week, Outreach or Gong will serve you better.
 
 ### 2. Outreach
 
@@ -460,7 +460,7 @@ Here are lemlist's main features:
 
 **Pros**
 
-- **The lowest price for a team here:** Nine people can share the $55 Email plan.
+- **A low price for a team:** Nine people can share the $55 Email plan.
 - **Made for cold email:** Sending protection is included in every plan.
 - **Month-to-month is possible:** Email is $69 without a yearly term.
 
@@ -479,12 +479,12 @@ Say you sell scheduling software to dental clinics, with eight reps and one mana
 ```graphic
 kind: rows
 # Nine people, per month, with yearly billing
-> The plan closest to what a Salesloft team uses
+> The plan closest to what a Salesloft team uses. Omniscient bills monthly
 {lemlist.com} lemlist Email | $55 | Email only, and the price covers the whole team
 {klenty.com} Klenty with the dialer add-on | $200 | Up to 8,000 prospects and five email addresses
+{tryomniscient.com} Omniscient Growth, with the AI agent for everyone | $249 | Includes the CRM and 1,000 new contacts, no dialer
 {yesware.com} Yesware Premium | $315 | Email follow-up in Outlook or Gmail
 {salesforce.com} Salesforce Sales Engagement | $450 | On top of your Salesforce plan
-{tryomniscient.com} Omniscient | $531 | Includes the CRM and 4,500 contacts, no dialer
 {apollo.io} Apollo Professional | $711 | Includes contact data and call recording
 {reply.io} Reply.io Multichannel | $801 | Email, LinkedIn, calls and texts
 {hubspot.com} HubSpot Professional | $810 | Includes the CRM, plus $1,500 once
@@ -539,12 +539,12 @@ Q: How much does Salesloft cost?
 A: Salesloft doesn't publish prices. It charges per user by package, without a platform fee, and the dialer and AI agents are add-ons for each seat.
 
 Q: Is there a cheaper alternative to Salesloft for a small team?
-A: lemlist's Email plan is $55 a month for a whole team, and Klenty starts at $100 with unlimited users. Omniscient is $59 a seat and includes a CRM and contacts.
+A: Omniscient's Starter plan is $19 a month for the whole team, with a CRM and email from 1 inbox. lemlist's Email plan is $55 a month for a whole team, and Klenty starts at $100 with unlimited users.
 
 Q: Can Salesloft cadences be moved to another tool?
 A: Plan to rebuild them by hand, since each tool sets up its steps differently. Move the few that bring in meetings, and leave the rest behind.
 ```
 
 ```cta
-Run your outreach from the same place you keep your customers. Try Omniscient free for 14 days.
+Run your outreach from the same place you keep your customers. Start free in Omniscient with the CRM and 25 contacts.
 ```

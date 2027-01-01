@@ -33,12 +33,12 @@ Many of the customers it quotes are startups where a founder or a very small tea
 
 It's an expensive choice if you're still changing what you sell. Monaco says the $10,000 lasts most customers about three months, which works out at roughly $3,300 a month. Speaking to ten potential customers first will teach you a lot about your buyer at almost no cost.
 
-If the idea appeals but the price doesn't, Omniscient covers some of the same ground. You pay per person and can try it for free, though your team does the setup and the selling.
+If the idea appeals but the price doesn't, Omniscient covers some of the same ground. You pay a set monthly price and can start for free, though your team does the setup and the selling.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Monaco | monaco.com | An AI-native revenue platform with a target market, signals, sequences, agents and a forward-deployed sales expert | [$10,000 upfront commit in credits](https://www.monaco.com/pricing) | Venture-backed startups that want sales set up for them
-Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that need to find new customers too
+Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [From $19 a month for the whole team](/pricing/) | B2B teams that need to find new customers too
 ```
 
 ## What are Monaco's main features?
@@ -115,7 +115,7 @@ A list of companies to sell to | [+ There on day one] | You describe the buyer, 
 Outreach | [+ Monaco's team sets it up] | You build it
 Your current pipeline | [+ Monaco's team imports it] | You run the import
 A sales expert | [+ Included] | [- Not included]
-Cost to start | $10,000 upfront | $59 a seat a month, billed yearly
+Cost to start | $10,000 upfront | $69 a month on Growth, plus $20 for each person who uses the AI
 ```
 
 ## How much does Monaco cost?
@@ -149,13 +149,13 @@ Three more people on your team | [+ No change] | Users are unlimited
 
 Monaco doesn't publish how many credits each action uses, but it will give you an estimate on a call. Ask for a normal month and a busy month, so you can budget for the range.
 
-### How does that compare with paying per seat?
+### How does that compare with a monthly plan?
 
-This chart puts the $10,000 next to a full year of Omniscient for five people:
+This chart puts the $10,000 next to a full year of Omniscient for five people on Growth, all using the AI agent:
 
-![What it takes to start: Monaco begins with a $10,000 upfront commit in credits, which it says covers about the first three months for most customers; a team of 5 pays $3,540 for a full year of Omniscient, billed yearly](start-cost.svg "What you pay to begin")
+![What it takes to start: Monaco begins with a $10,000 upfront commit in credits, which it says covers about the first three months for most customers; a team of 5 pays $2,028 for a full year of Omniscient Growth with the AI agent for everyone](start-cost.svg "What you pay to begin")
 
-For four people, a year of Omniscient is $2,832.
+For four people, a year of Omniscient on the same basis is $1,788.
 
 The two prices don't buy the same thing, so compare them with care. Monaco's includes setup and a person's time. With Omniscient, your own team does that work.
 
@@ -186,7 +186,7 @@ If you want to compare more options, see the guide to the [AI-native CRM](/blog/
 
 ## What are the best Monaco alternatives?
 
-- **Omniscient:** for lead finding and deal updates at a set price per person, if your team can do the setup.
+- **Omniscient:** for lead finding and deal updates at a set monthly price, if your team can do the setup.
 - **Attio:** for technical teams that like to build their own system. It's free for up to 3 people.
 - **Lightfield:** for teams that mainly want every email and meeting captured. It's also sold through a sales call, and it's billed yearly.
 - **HubSpot:** for companies that plan to do a lot of marketing. Two founders can start for free.
@@ -200,12 +200,12 @@ Monaco runs much of the sales work with you. [Omniscient](/) gives your team the
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -245,11 +245,11 @@ The same history goes into [Omniscience](/product/omniscience/), a memory your t
 
 ### What it costs
 
-[Omniscient](/pricing/) is $59 per seat a month, billed yearly, or $71 billed monthly. There's one plan, and it has every feature.
+[Omniscient](/pricing/) has two plans, billed monthly, and each price covers the whole team. Starter is $19 and Growth is $69. Its AI agent, Otto, adds $20 a month for each person who uses it, with 1,000 AI credits.
 
-Each seat includes 500 verified contacts a month, one LinkedIn account and unlimited outreach emails, along with the pipeline board, call notes, deal updates and the forecast. Extra contacts are 4 cents each. You also get 1,000 AI credits a month with each seat, and more are 1 cent each.
+Growth includes 1,000 new contacts a month, one LinkedIn sender, 3 inboxes and unlimited outreach emails, along with the pipeline board and the forecast. Another 1,000 contacts are $30 a month. Call notes and suggested deal updates come with Otto.
 
-There's no sales expert to help you, no phone dialer and no bulk marketing email. Omniscient is also a newer product with a shorter track record. You can try every feature free for 14 days without a card.
+There's no sales expert to help you, no phone dialer and no bulk marketing email. Omniscient is also a newer product with a shorter track record. You can start free with 25 contacts and no card.
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=monaco-crm-review&start=crm)**
 
@@ -257,7 +257,7 @@ There's no sales expert to help you, no phone dialer and no bulk marketing email
 
 It can be, if you've raised a round, you know who you sell to, and nobody on the team has run sales before. In that situation, the setup and the sales expert could save you a lot of early work. Take the demo, and ask what month four is likely to cost.
 
-If you don't have $10,000 to commit before your first ten customers, start smaller. [Omniscient](/) has [lead finding](/product/find-leads/), [a shared memory](/product/omniscience/) and [skills](/product/skills/) for each sales job in every seat.
+If you don't have $10,000 to commit before your first ten customers, start smaller. [Omniscient](/) has [lead finding](/product/find-leads/), [a shared memory](/product/omniscience/) and [skills](/product/skills/) for each sales job.
 
 A useful test for either one is to build a list, write to the ten best names on it, and see who replies. Those replies will tell you how ready you are for a bigger investment. Good luck with it!
 
@@ -270,10 +270,10 @@ Q: What does Monaco CRM do?
 A: It builds a list of companies to sell to, watches for a good time to contact them, and runs the outreach by email, LinkedIn and phone. It also records your meetings and tracks your deals, and an account executive from Monaco helps you set it up.
 Q: Who is Monaco CRM for?
 A: It suits companies that have raised money, especially where a founder or a small team does the selling. Monaco also says teams of 20 to more than 40 users run on it. If you don't know who your buyer is yet, it's better to work that out first.
-Q: What is a good alternative to Monaco with per-seat pricing?
-A: Omniscient finds leads, sends your outreach, writes call notes and suggests deal updates for $59 a seat a month, billed yearly. If you want to build your own CRM, look at Attio.
+Q: What is a good alternative to Monaco with a set monthly price?
+A: Omniscient finds leads, sends your outreach, writes call notes and suggests deal updates for $69 a month on Growth, plus $20 for each person who uses the AI agent. If you want to build your own CRM, look at Attio.
 ```
 
 ```cta
-Build your first lead list and write to it this week. Omniscient is free to try for 14 days.
+Build your first lead list and write to it this week. Omniscient is free to start.
 ```

@@ -25,7 +25,7 @@ This comparison covers the main features of both, where they differ and what a t
 Name | Domain | What it is | Starting price | Best for
 Attio | attio.com | A flexible CRM with email sync, sequences on Pro and AI on credits | [Free for up to 3 users, Plus from $40 a month for the workspace and first user, billed yearly](https://attio.com/pricing) | Teams that want to design their own CRM
 HubSpot | hubspot.com | A customer platform with marketing, sales and service hubs on one CRM | [Free for up to 2 users, Sales Hub Starter from $20 per seat a month](https://www.hubspot.com/pricing/sales) | Teams whose leads come from marketing
-Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them, and keeps your deals up to date | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want help finding customers
+Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them, and keeps your deals up to date | [From $19 a month for the whole team](/pricing/) | B2B teams that want help finding customers
 ```
 
 ## Attio vs HubSpot at a glance
@@ -272,12 +272,12 @@ If you also need new customers, or your notes are always behind, [Omniscient](/)
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -303,11 +303,11 @@ Otto also writes up your video calls and suggests what to change on the deal, wi
 
 Emails, calls, and notes go into [Omniscience](/product/omniscience/), a memory the whole team shares. Otto also follows [skills](/product/skills/), which are set steps for each job, so two people who ask the same question get the same kind of answer.
 
-[Omniscient has one plan](/pricing/) with every feature, at $59 a seat a month billed yearly or $71 billed monthly. For six people, that's $354 a month on yearly billing.
+[Omniscient has two plans](/pricing/), each with one monthly price for the whole team. Starter is $19, and Growth is $69 with LinkedIn steps and more contacts. Otto is an add-on, at $20 a month for each person who uses it. Six people on Growth, all using Otto, pay $189 a month. Growth connects up to 3 inboxes.
 
-For automated follow-ups, it has the lowest price of the three: $354 for six people, compared with $495 on Attio Pro and $540 to $600 on HubSpot Professional. Call notes are part of that price too. If you don't need follow-ups, HubSpot Starter, from $120, and Attio Plus, at $215, both cost less. Omniscient also has no free plan, no phone dialer and no bulk marketing email, and it's the newest of the three.
+For automated follow-ups, it has the lowest price of the three: $189 for six people, compared with $495 on Attio Pro and $540 to $600 on HubSpot Professional. That figure covers call notes too. If you don't need follow-ups or AI, HubSpot Starter is from $120 and Omniscient's own Starter plan is $19. Omniscient has no phone dialer and no bulk marketing email, and it's the newest of the three.
 
-You can bring your companies, contacts, deals, and notes over from either CRM. The trial has every feature for 14 days, with no credit card.
+You can bring your companies, contacts, deals, and notes over from either CRM. It's free to start with the CRM and 25 contacts, without a card. Connecting an inbox needs one, and a 14-day free trial begins then.
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=attio-vs-hubspot&start=crm)**
 
@@ -318,12 +318,12 @@ You can bring your companies, contacts, deals, and notes over from either CRM. T
 How does your team usually sell?
   Forms, ads and email campaigns: HubSpot (hubspot.com) | Marketing and sales on one record
   Email to people you know: Attio (attio.com) | Objects you design, sequences on Pro
-  From finding leads to closing deals in one CRM: Omniscient (tryomniscient.com) | Lead lists and outreach in every seat
+  From finding leads to closing deals in one CRM: Omniscient (tryomniscient.com) | Lead lists and outreach on both plans
 ```
 
 - **Choose Attio** if you track more than companies and deals, and you mostly email people you already know. Six people pay $495 a month for the plan with sequences.
 - **Choose HubSpot** if many of your leads come from your website, or your team sells by phone. Budget $540 to $600 a month for six people on Professional, plus onboarding.
-- **Choose Omniscient** if you need more people to talk to and want less manual record keeping, at $354 a month for six.
+- **Choose Omniscient** if you need more people to talk to and want less manual record keeping, at $189 a month for six with the AI agent.
 
 Attio is the more flexible CRM, and HubSpot is the more complete platform. If you aren't doing any marketing yet, Attio is the simpler place to start. If your website already brings in leads, HubSpot will show your reps where each one came from.
 
@@ -344,9 +344,9 @@ A: Yes. Attio is free for up to 3 users with email and calendar sync, and new wo
 Q: Is Attio or HubSpot better for startups?
 A: Attio suits startups that want to design their own records, and HubSpot suits those whose leads come from marketing. Both have startup programs. Attio takes 80% off yearly Pro in the first year and 30% in the second. That's for venture-backed startups with up to 10 seats that apply within 90 days of opening their workspace.
 Q: What should you use if you need more than Attio or HubSpot?
-A: Omniscient is worth a look if you also need to find customers. Otto finds leads, writes up your calls and suggests deal updates. Each seat comes with 1,000 AI credits a month. If you depend on marketing campaigns, HubSpot is still the better choice.
+A: Omniscient is worth a look if you also need to find customers. Otto finds leads, writes up your calls and suggests deal updates. The agent costs $20 a month for each person who uses it, with 1,000 AI credits. If you depend on marketing campaigns, HubSpot is still the better choice.
 ```
 
 ```cta
-Find new customers and keep every record up to date. Try Omniscient free for 14 days.
+Find new customers and keep every record up to date. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -1059,18 +1059,6 @@
       "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html"
     },
     {
-      "id": "omni-plans",
-      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents, with unlimited outreach emails and mailboxes. Extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each. 14-day trial of every feature with 300 verified contacts, no card; no free plan",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
-    },
-    {
-      "id": "omni-team",
-      "claim": "Five Omniscient seats cost $295 a month billed yearly",
-      "status": "math",
-      "evidence": "5 x $59"
-    },
-    {
       "id": "count",
       "claim": "The post lists 13 tools",
       "status": "math",
@@ -1173,18 +1161,6 @@
       "evidence": "6 x $15 = $90"
     },
     {
-      "id": "omni-team-of-6",
-      "claim": "Six Omniscient seats cost $354 a month billed yearly, at least $186 less than HubSpot Professional",
-      "status": "math",
-      "evidence": "6 x $59 = $354; $540 - $354 = $186"
-    },
-    {
-      "id": "graphic-math-1",
-      "claim": "Six Omniscient seats cost $4,248 a year, $3,732 less than HubSpot Professional's first year",
-      "status": "math",
-      "evidence": "6 x 59 x 12 = 4,248; 7,980 - 4,248 = 3,732"
-    },
-    {
       "id": "graphic-math-2",
       "claim": "Six Freshsales Pro seats cost $2,808 a year",
       "status": "math",
@@ -1216,7 +1192,7 @@
     },
     {
       "id": "omni-features-app",
-      "claim": "Website visitors, meeting briefs, deal reviews, SSO, SCIM and audit logs are included in the one plan; Otto makes demo decks and proposals; the morning digest goes out on weekdays",
+      "claim": "Website visitors, meeting briefs, deal reviews, SSO; Otto makes demo decks and proposals; the morning digest goes out on weekdays",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026), and the app code read 2026-12-27 (src/lib/digest.ts, src/lib/skills/defs/win.ts)"
     },
@@ -1300,7 +1276,7 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list and plan: one plan with everything in the list; 500 verified contacts, 1,000 AI credits, 1 LinkedIn account and 2 AI agents per seat; about 100 apps; LinkedIn automation, call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors included",
+      "claim": "about 100 apps; LinkedIn automation, call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/ (read December 31, 2026)"
     },
@@ -1363,6 +1339,24 @@
       "claim": "The post covers 14 tools",
       "status": "math",
       "evidence": "14 numbered reviews in the post"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    },
+    {
+      "id": "omni-six",
+      "claim": "Omniscient for six people on Growth with the AI agent: $189 a month, $2,268 a year; $5,712 less than HubSpot Professional at $7,980 in the first year; $351 a month less than HubSpot Professional at $540; the AI for six is $120; Starter for a year $228",
+      "status": "math",
+      "evidence": "$189 x 12 = $2,268; $7,980 - $2,268 = $5,712; $540 - $189 = $351; 6 x $20 = $120; 12 x $19 = $228"
     }
   ]
 }

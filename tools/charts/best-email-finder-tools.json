@@ -2,7 +2,7 @@
  {
   "file": "thousand-emails.svg",
   "svgTitle": "What 1,000 work emails a month cost",
-  "desc": "Monthly price for 1,000 work emails: Skrapp Professional $39, Hunter Starter, Tomba Basic, Prospeo Starter, Snov.io Starter, Anymail Finder, GetProspect Starter and Voila Norbert $49 each, FullEnrich $55, Apollo Basic $65, Omniscient with one seat and 500 extra contacts $91, Lusha Pro $114.90, RocketReach Ultimate $209.",
+  "desc": "Monthly price for 1,000 work emails: Skrapp Professional $39, Hunter Starter, Tomba Basic, Prospeo Starter, Snov.io Starter, Anymail Finder, GetProspect Starter, Voila Norbert and Omniscient Starter with 1,000 extra contacts $49 each, FullEnrich $55, Apollo Basic $65, Lusha Pro $114.90, RocketReach Ultimate $209.",
   "type": "bars",
   "label": "One user, billed monthly",
   "title": "The price of 1,000 work emails a month",
@@ -56,6 +56,13 @@
     "display": "$49"
    },
    {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 49,
+    "display": "$49",
+    "hero": true
+   },
+   {
     "label": "FullEnrich",
     "logo": "fullenrich.com",
     "value": 55,
@@ -66,13 +73,6 @@
     "logo": "apollo.io",
     "value": 65,
     "display": "$65"
-   },
-   {
-    "label": "Omniscient",
-    "logo": "tryomniscient.com",
-    "value": 91,
-    "display": "$91",
-    "hero": true
    },
    {
     "label": "Lusha Pro",
@@ -87,7 +87,7 @@
     "display": "$209"
    }
   ],
-  "foot": "Omniscient: one $71 seat plus 500 extra contacts at 4 cents, with outreach and CRM."
+  "foot": "Omniscient: the $19 Starter plan plus 1,000 extra contacts for $30, with outreach and CRM."
  },
  {
   "file": "fifty-person-test.svg",

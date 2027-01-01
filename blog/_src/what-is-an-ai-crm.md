@@ -113,14 +113,14 @@ By step 3, the call is already on the deal, next to the emails and the next meet
 
 A team of three can start for free, or pay $1,035 a month or more for Salesforce with its sales agents. Much of the difference comes from how each vendor charges for the AI:
 
-![Four ways AI CRMs charge for AI: Omniscient puts AI in the seat, at $59 per seat a month billed yearly with 1,000 AI credits; Attio, Clarify and Salesforce draw AI features from a pool of credits; Day AI charges per agent, at $60 a month for the first agent and from $24 for more, with teammates free; and Zoho CRM and Salesforce put their richest AI on upper plans](pricing-models.svg "Four ways to pay for AI")
+![Four ways AI CRMs charge for AI: Omniscient charges for each person who uses the AI, at $20 a month with 1,000 AI credits, on top of a plan for the whole team; Attio, Clarify and Salesforce draw AI features from a pool of credits; Day AI charges per agent, at $60 a month for the first agent and from $24 for more, with teammates free; and Zoho CRM and Salesforce put their richest AI on upper plans](pricing-models.svg "Four ways to pay for AI")
 
-- **In the seat:** The AI features come with each seat, so check which plan has the ones you need and how much AI use it includes. On Omniscient, for example, a $59 seat has every feature and 1,000 AI credits a month.
+- **Per person:** You pay for each teammate who uses the AI. On Omniscient, for example, that's $20 a month each with 1,000 AI credits, on top of a plan for the whole team from $19.
 - **Credits:** You get a monthly amount, much like data on a phone plan. When it runs out, you wait for the next month or pay for more.
 - **Per agent:** You pay for each AI agent, and teammates may be free.
 - **Higher plans:** The most advanced AI is only on the more expensive plans, so compare those prices instead of the starting ones.
 
-Here's what that means for three people on yearly billing:
+Here's what that means for three people on yearly billing. Omniscient is billed monthly, and its price is for Growth with the AI agent for everyone:
 
 ```graphic
 kind: rows
@@ -129,7 +129,7 @@ kind: rows
 {attio.com} Attio Free | [+ $0] | Ask Attio, but no call notes until Pro
 {day.ai} Day AI | [= $60] | One Professional agent, teammates free
 {salesforce.com} Salesforce Starter Suite | [= $75] | AI sync of emails, events and contacts
-{tryomniscient.com} Omniscient | [= $177] | Lead agents, AI emails, call notes, briefs and deal updates
+{tryomniscient.com} Omniscient | [= $129] | Lead agents, AI emails, call notes, briefs and deal updates
 {attio.com} Attio Pro | [= $258] | Adds call notes
 {salesforce.com} Salesforce with sales agents | [= From $1,035] | Core plus Agentforce for Sales
 ```
@@ -142,7 +142,7 @@ These seven cover the main choices, from free plans for small teams to large pla
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | Helps from the first lead to the closed deal | [$59/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | Helps from the first lead to the closed deal | [From $19 a month for the whole team](/pricing/)
 Salesforce | salesforce.com | 4.4/5 | Agentforce agents at scale | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 Zoho CRM | zoho.com | 4.3/5 | Zia Agents and Agent Studio | [$14/user/month billed annually](https://www.zoho.com/crm/zohocrm-pricing.html)
 Attio | attio.com | Not rated | Custom agents on your own data model | [$40/month billed annually](https://attio.com/pricing)
@@ -169,7 +169,7 @@ What matters most to you?
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want help finding customers and keeping up with them
-- **Pricing:** $59 per seat a month, billed yearly, or $71 billed monthly. There's one plan, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 Omniscient is an agentic CRM, which means its AI agent, Otto, can complete whole sales jobs. Otto [finds people to sell to](/product/find-leads/) and [follows up with them by email](/product/workflows/) until they reply. It also writes up your calls and answers questions about your customers.
 
@@ -188,12 +188,12 @@ There's also a Chrome extension. In Gmail, it shows who's in an email and opens 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -213,12 +213,12 @@ Here are Omniscient's main features:
 - **Answers you can verify:** [Each answer](/product/ask-ai/) comes with the customer's quote.
 - **A shared way of working:** [Skills](/product/skills/) let the whole team use the same steps for the same job.
 - **Tidy data:** It [merges duplicates and fills in company details](/product/clean-data/), so lists stay usable as you grow.
-- **Works with other AI apps:** You can reach the CRM from [Claude and ChatGPT](/product/mcp/), and that's [included in the price](/pricing/).
+- **Works with other AI apps:** You can reach the CRM from [Claude and ChatGPT](/product/mcp/), and that comes with [both plans](/pricing/).
 
 **Cons**
 
-- **Heavy AI use can cost extra:** A team that asks Otto questions all day may need more AI credits, at 1 cent each.
-- **No free plan:** After the 14-day trial, three people pay $177 a month.
+- **The AI is charged per person:** Each teammate who uses Otto adds $20 a month, and a team that asks questions all day should watch its 1,000 credits each.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 - **Not made for phone teams:** There's no built-in dialer, so reps who call all day will need a separate tool.
 
 Omniscient makes the most sense if you'd use both the prospecting and the CRM. A team that only wants free call notes should start with Clarify.
@@ -485,5 +485,5 @@ A: Omniscient is a good match for B2B teams that want help with the whole sale. 
 ```
 
 ```cta
-Connect your inbox and let Otto keep your records up to date. Try Omniscient free for 14 days.
+Connect your inbox and let Otto keep your records up to date. Start free in Omniscient with the CRM and 25 contacts.
 ```

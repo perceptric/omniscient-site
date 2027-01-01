@@ -2,7 +2,7 @@
  {
   "file": "seven-people.svg",
   "svgTitle": "What seven people pay for a CRM next to tl;dv",
-  "desc": "Monthly price for seven people: monday CRM Basic $120 for ten seats, HubSpot Starter $140, Salesflare Growth $203, Close Essentials $245, Attio Plus $250, Copper Professional $413, Omniscient $413, Streak Pro+ $483, Salesforce Pro Suite $700. From the vendors' pricing pages, December 2026.",
+  "desc": "Monthly price for seven people: monday CRM Basic $120 for ten seats, HubSpot Starter $140, Salesflare Growth $203, Omniscient $209, Close Essentials $245, Attio Plus $250, Copper Professional $413, Streak Pro+ $483, Salesforce Pro Suite $700. From the vendors' pricing pages, December 2026.",
   "type": "bars",
   "label": "Seven people, a month",
   "title": "The CRM on its own",
@@ -26,6 +26,13 @@
     "display": "$203"
    },
    {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 209,
+    "display": "$209",
+    "hero": true
+   },
+   {
     "label": "Close",
     "logo": "close.com",
     "value": 245,
@@ -44,13 +51,6 @@
     "display": "$413"
    },
    {
-    "label": "Omniscient",
-    "logo": "tryomniscient.com",
-    "value": 413,
-    "display": "$413",
-    "hero": true
-   },
-   {
     "label": "Streak",
     "logo": "streak.com",
     "value": 483,
@@ -63,6 +63,6 @@
     "display": "$700"
    }
   ],
-  "foot": "tl;dv is extra. Close is before calls."
+  "foot": "tl;dv is extra. Close is before calls. Omniscient is Growth with AI for seven."
  }
 ]

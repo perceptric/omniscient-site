@@ -52,7 +52,7 @@ Here are the best LinkedIn CRMs, side by side:
 
 ```tools
 Tool | Domain | Save a profile | LinkedIn messages in the CRM | Starting price
-Omniscient | tryomniscient.com | One click, with work email | Replies | [$59/seat/month](/pricing/)
+Omniscient | tryomniscient.com | One click, with work email | Replies | [From $19 a month for the whole team](/pricing/)
 folk | folk.app | One click | Not listed | [$24/user/month](https://www.folk.app/pricing)
 Clarify | clarify.ai | Through your account | Yes | [$40/month for the team](https://www.clarify.ai/pricing)
 Salesflare | salesflare.com | Sidebar | Not listed | [$29/user/month](https://salesflare.com/pricing)
@@ -70,7 +70,7 @@ Capsule | capsulecrm.com | Pulls details | Not listed | [$0 for 2 users](https:/
 ### 1. Omniscient
 
 - **Best for:** Teams that find customers on LinkedIn and close them by email or on a call
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that covers the whole sale, from the first lead to the closed deal. On LinkedIn, you open a profile, click the [Chrome extension](/product/chrome-extension/) and save the person. It looks up their work email as it does.
 
@@ -89,12 +89,12 @@ Everyone you save is kept in one list with their company, job title and last con
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -111,16 +111,16 @@ Here are Omniscient's main features:
 - **Work emails included:** You can move a conversation to email without a separate lookup tool.
 - **Shared team history:** The extension shows what your coworkers already know about a person.
 - **A choice about sending:** You decide whether LinkedIn messages go out by hand or automatically.
-- **The full sale in one seat:** Leads, outreach and a pipeline board are all included, along with one LinkedIn account.
+- **The full sale in one plan:** Growth has leads, email outreach, a pipeline board and one LinkedIn sender, at $69 a month for the whole team.
 
 **Cons**
 
 - **Partial LinkedIn inbox:** It brings in replies and doesn't copy your whole message history.
-- **A higher starting price:** At $59 a seat, only HubSpot costs more on this list, and there's no cheaper plan for saving contacts alone.
-- **Extra LinkedIn accounts cost more:** Each one beyond the account in your seat is $25 a month.
+- **The AI agent is charged per person:** Otto is $20 a month for each teammate who uses it, on top of the plan.
+- **Extra LinkedIn senders cost more:** Each one beyond the sender in Growth is $50 a month.
 - **Manual extension install:** It isn't in the Chrome Web Store yet, so adding it takes a few extra steps.
 
-Omniscient fits best if LinkedIn is a main source of new customers. Two people pay [$118 a month](/pricing/). If you mostly want to stay in touch with people you know, Dex is cheaper and designed for that.
+Omniscient fits best if LinkedIn is a main source of new customers. Two people pay [$109 a month](/pricing/) on Growth with the AI agent for both. If you mostly want to stay in touch with people you know, Dex is cheaper and designed for that.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-linkedin&start=crm
@@ -532,9 +532,9 @@ A: It can. LinkedIn doesn't permit unauthorized tools that copy data or automate
 Q: Can you export LinkedIn connections to a CRM?
 A: Partly. You can download a file and import it, but [LinkedIn's help page](https://www.linkedin.com/help/linkedin/answer/a1339364) says that from December 20, 2026 it only has names, profile links and the date you connected. Emails, companies and job titles are gone.
 Q: What is the best free CRM for LinkedIn?
-A: Capsule is free for two users with 250 contacts. Clarify has a free plan too, but its LinkedIn connection starts on Starter. Omniscient has a 14-day free trial with 300 verified contacts and no card.
+A: Capsule is free for two users with 250 contacts. Clarify has a free plan too, but its LinkedIn connection starts on Starter. Omniscient is free to start with the Chrome extension and 25 contacts, and it doesn't ask for a card.
 ```
 
 ```cta
-Save people from LinkedIn, get their work email and keep every follow-up on time. Try Omniscient free for 14 days.
+Save people from LinkedIn, get their work email and keep every follow-up on time. Start free in Omniscient with the CRM and 25 contacts.
 ```

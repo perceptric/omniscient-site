@@ -67,7 +67,7 @@ Ratings are from Capterra. Prices are from each company's own site in December 2
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | Meeting notes, deal updates and new leads | [$59/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | Meeting notes, deal updates and new leads | [From $19 a month for the whole team](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Free CRM with marketing tools | [Free, then from $20/seat/month](https://www.hubspot.com/pricing/sales)
 Attio | attio.com | Not rated | Your own objects and fields | [$40/month, then $35/seat/month billed annually](https://attio.com/pricing)
 Day AI | day.ai | Not rated | Free teammates | [$60/month for the first agent, billed annually](https://day.ai/pricing)
@@ -104,7 +104,7 @@ What do you need most?
 ### 1. Omniscient
 
 - **Best for:** Teams that want their deals updated after a call, and new leads too
-- **Pricing:** $59 per seat a month, billed yearly, or $71 billed monthly. There's one plan, and it includes the meeting features
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds leads, runs outreach and keeps deals up to date. Its AI agent is called Otto, and he works from one shared history of your team's emails, meetings and notes.
 
@@ -137,12 +137,12 @@ Here are Omniscient's main features:
 - **[Ask Otto and deal updates](/product/ask-ai/):** answers about any customer, and suggested changes to your deals
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **[Lead lists](/product/find-leads/):** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page
 - **[Email outreach](/product/workflows/):** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **[Pipeline board](/product/agentic-crm/):** drag deals from the first call to won
 - **[Custom objects and fields](/product/data-model/):** track whatever your business needs
 - **Clean data:** merges duplicates, fills in missing details and lets you undo changes
@@ -154,16 +154,16 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **A public price with AI credits included:** [The pricing page](/pricing/) shows what you'd pay. Each seat has 1,000 AI credits a month, and call notes don't use any.
+- **A public price:** [The pricing page](/pricing/) shows what you'd pay. Each person on the AI add-on has 1,000 AI credits a month.
 - **Proof behind every deal update:** The buyer's own words sit next to each suggested change.
-- **A lower cost for each new hire:** A sixth person costs $59 a month, compared with $200 for an extra capture seat on Lightfield.
+- **A lower cost for each new hire:** A sixth person adds $20 a month for the AI agent, compared with $200 for an extra capture seat on Lightfield.
 - **Leads and deals in one place:** The people you email are already in the CRM when they reply, with the full thread on their record.
 
 **Cons**
 
-- **No cheaper plan:** Six people pay $354 a month, billed yearly, even if you only need the meeting features.
+- **The AI costs extra:** Call notes and deal updates come with the add-on, at $20 a month for each person who uses it. Six people on Growth pay $189 a month in total.
 - **No call recorder of its own:** You turn on transcription in Zoom, Google Meet or Teams, and Otto works from that.
-- **No free plan:** There's a 14-day trial of every feature, with no card needed.
+- **The full test needs a card:** You can start free with 25 contacts, but the 14-day trial begins only when you add a card to connect an inbox.
 - **A shorter track record:** It's a newer product than most of the tools on this list.
 
 Choose Omniscient if you like how Lightfield works and want to see the price and try it first. If you only need meeting summaries, Clarify costs much less.
@@ -630,7 +630,7 @@ Lightfield charges for a yearly plan that comes with a shared pool of credits. G
 
 The other tools use several different models:
 
-![Six ways these tools charge: Lightfield, yearly plans through sales plus $200 a month for each extra capture seat; Omniscient, HubSpot, Coffee, Salesflare, Apollo.io, Close, folk and Twenty, a price per seat; Attio, a workspace fee with 1 seat, then each added seat; Day AI, a price per agent, with the first at $60 a month, more from $24 and teammates free; Clarify, unlimited seats with a free plan, then Starter from $40 a month; Monaco, a $10,000 commit in credits, then pay as you go](how-they-charge.svg)
+![Six ways these tools charge: Lightfield, yearly plans through sales plus $200 a month for each extra capture seat; HubSpot, Coffee, Salesflare, Apollo.io, Close, folk and Twenty, a price per seat; Attio, a workspace fee with 1 seat, then each added seat; Day AI, a price per agent, with the first at $60 a month, more from $24 and teammates free; Omniscient and Clarify, one price for the whole team, with Omniscient from $19 a month plus $20 for each person who uses the AI, and Clarify from $40 a month priced by credits; Monaco, a $10,000 commit in credits, then pay as you go](how-they-charge.svg)
 
 If you do take the sales call with Lightfield, these questions will give you a number you can compare:
 
@@ -638,9 +638,9 @@ If you do take the sales call with Lightfield, these questions will give you a n
 - How many credits come with the plan, and what's the rate if we go over?
 - What happens if we need to leave partway through the year?
 
-This chart shows what a team of five would pay for the others:
+This chart shows what a team of five would pay for the others. Omniscient's figure is Growth with the AI agent for everyone:
 
-![What a team of 5 pays a month on yearly billing: Omniscient $295; Clarify Starter $40 for unlimited seats; Day AI $60 for one Professional agent with teammates free; Twenty Pro $45; HubSpot Starter from $100; folk Standard $120; Salesflare Growth $145; Close Essentials $175; Attio Plus $180; Apollo.io Basic $245; Coffee Grande $250. Lightfield sells yearly plans through sales, and Monaco starts with a $10,000 upfront commit in credits.](team-cost.svg)
+![What a team of 5 pays a month on yearly billing, except Omniscient, which bills monthly: Omniscient $169 on Growth with the AI agent for everyone; Clarify Starter $40 for unlimited seats; Day AI $60 for one Professional agent with teammates free; Twenty Pro $45; HubSpot Starter from $100; folk Standard $120; Salesflare Growth $145; Close Essentials $175; Attio Plus $180; Apollo.io Basic $245; Coffee Grande $250. Lightfield sells yearly plans through sales, and Monaco starts with a $10,000 upfront commit in credits.](team-cost.svg)
 
 ## How to move from Lightfield to another CRM
 
@@ -691,5 +691,5 @@ A: Omniscient is a strong choice, because it also finds leads and emails them fo
 ```
 
 ```cta
-See the notes and deal updates from your next meeting. Try Omniscient free for 14 days, no credit card needed.
+See the notes and deal updates from your next meeting. Start free in Omniscient, and add a card when you're ready for the 14-day trial.
 ```

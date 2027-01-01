@@ -50,7 +50,7 @@ Here are the best CRMs to use with Lusha:
 ```tools
 Tool | Domain | Lusha connection | Two people a month | Best for
 HubSpot | hubspot.com | Direct | [$0](https://www.hubspot.com/products/sales) | Buying signals on the contact
-Omniscient | tryomniscient.com | Finds people itself | [$118](/pricing/) | Leads, email and CRM in one
+Omniscient | tryomniscient.com | Finds people itself | [$109](/pricing/) | Leads, email and CRM in one
 Pipedrive | pipedrive.com | Direct, can update old records | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Refreshing old deals
 Salesforce | salesforce.com | Direct, updates in bulk | [$50](https://www.salesforce.com/sales/pricing/) | Large databases
 Zoho CRM | zoho.com | Direct, fills in new leads | [$0, or $28 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Website leads
@@ -106,7 +106,7 @@ HubSpot is the best place for most two-person teams to start, because it's free 
 ### 2. Omniscient
 
 - **Best for:** B2B teams that reach buyers by email and want lead finding and a CRM in one tool
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds leads itself, so there's nothing to bring in from another tool. You describe who you sell to, such as "heads of operations at logistics companies in the Midwest". Otto, its AI agent, then [builds the list](/product/find-leads/), and each result explains why that person matches:
 
@@ -118,17 +118,17 @@ There's a browser extension too, similar to Lusha's. When you save someone from 
 
 ![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "A contact saved from LinkedIn, with the details filled in")
 
-Whether it can replace Lusha depends on how you sell. For email, it may: two seats are $118 a month and include 1,000 verified contacts between them. For phone sales, Lusha is the better source. A mobile number uses 10 of your Omniscient contacts, and there's no dialer. An existing Lusha list can be imported as a file, though there's no direct connection.
+Whether it can replace Lusha depends on how you sell. For email, it may: two people on Growth, each with the AI agent, pay $109 a month and get 1,000 new contacts between them. For phone sales, Lusha is the better source. A mobile number uses 10 of your Omniscient contacts, and there's no dialer. An existing Lusha list can be imported as a file, though there's no direct connection.
 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -143,7 +143,7 @@ Here are Omniscient's main features:
 **Pros**
 
 - **One tool for three jobs:** Finding people, emailing them and tracking the deal happen in the same place.
-- **Contacts included in the seat:** You get 500 verified contacts per seat each month, and extra ones are 4 cents each.
+- **Contacts are part of the plan:** You don't buy a separate database, and you can add another 1,000 for $30 a month when you need more.
 - **Unverified emails aren't charged:** If an address can't be verified, it doesn't count against your contacts.
 - **A reason for each match:** You can see why someone is on the list before you write to them.
 
@@ -152,7 +152,7 @@ Here are Omniscient's main features:
 - **No phone dialer:** You'd need another tool to make calls.
 - **No Lusha connection:** Contacts you've already bought have to come in as a file.
 - **Mobile numbers use more contacts:** At 10 contacts each, a call list would use up your allowance quickly.
-- **A higher price than a simple CRM:** Two people pay $118 a month, compared with $58 on Salesflare Growth or $36 on Capsule Starter. There's no cheaper plan if you'd rather keep finding people in Lusha.
+- **A higher price than a simple CRM:** With the AI agent, two people pay $109 a month on Growth, compared with $58 on Salesflare Growth or $36 on Capsule Starter. Omniscient's own Starter plan is $19 for you both, with 100 new contacts a month.
 
 Omniscient is a good fit if you mostly start conversations by email and want its contacts to take the place of a separate database. If your sales depend on phone calls, Lusha with Close is a stronger combination.
 
@@ -616,7 +616,7 @@ HubSpot is the best CRM for most small teams using Lusha. The free plan covers t
 
 Capsule is a good alternative if you want something simpler. Choose Close if you plan to call most of the numbers you buy, and Zoho CRM if your leads come through your website. Recruiting agencies should look at Bullhorn first. Salesforce is best kept for companies that already use it.
 
-If you mostly write emails, you may not need two tools. The [Omniscient](/) trial includes 300 verified contacts, so you can look up a few people you'd normally find in Lusha and compare the results.
+If you mostly write emails, you may not need two tools. [Omniscient](/) is free to start with 25 contacts, so you can look up a few people you'd normally find in Lusha and compare the results.
 
 Start with ten contacts in your top choice and follow them from export to first conversation. You'll soon know if the process works for your team.
 
@@ -639,5 +639,5 @@ A: Lusha is made for finding contacts and keeping their details fresh. Most peop
 ```
 
 ```cta
-Describe who you sell to and get your first 300 verified contacts free with a 14-day Omniscient trial.
+Describe who you sell to, and get your first 25 contacts free in Omniscient.
 ```

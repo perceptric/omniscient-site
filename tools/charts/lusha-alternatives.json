@@ -4,7 +4,7 @@
   "type": "bars",
   "label": "Entry plan with phones, billed monthly",
   "title": "What one mobile number costs",
-  "desc": "Cost of one mobile number if the whole plan goes on phones: SignalHire $0.16, Apollo Basic $0.21, RocketReach Pro + Phone $0.48, BetterContact Pro $0.49, FullEnrich $0.55, UpLead Essentials $0.58, Lusha Starter $0.62, Kaspr Starter $0.65, LeadIQ Pro $1.00, Omniscient $1.42.",
+  "desc": "Cost of one mobile number if the whole plan goes on phones: SignalHire $0.16, Apollo Basic $0.21, RocketReach Pro + Phone $0.48, BetterContact Pro $0.49, FullEnrich $0.55, UpLead Essentials $0.58, Lusha Starter $0.62, Kaspr Starter $0.65, Omniscient Growth $0.69, LeadIQ Pro $1.00.",
   "rows": [
    {
     "label": "SignalHire",
@@ -55,17 +55,17 @@
     "display": "$0.65"
    },
    {
+    "label": "Omniscient Growth",
+    "logo": "tryomniscient.com",
+    "value": 0.69,
+    "display": "$0.69",
+    "hero": true
+   },
+   {
     "label": "LeadIQ Pro",
     "logo": "leadiq.com",
     "value": 1,
     "display": "$1.00"
-   },
-   {
-    "label": "Omniscient",
-    "logo": "tryomniscient.com",
-    "value": 1.42,
-    "display": "$1.42",
-    "hero": true
    }
   ]
  },

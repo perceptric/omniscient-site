@@ -79,7 +79,7 @@ The first four were built to work this way. The fifth adds an AI assistant to a 
 
 ```tools
 Tool | Domain | What it is | Price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that want one CRM for the whole sales motion
 Lightfield | lightfield.com | A CRM that updates itself from email, calls and Slack | [Talk to sales](https://lightfield.com/pricing) | Teams that want to replace several tools
 Attio | attio.com | A flexible CRM with an assistant and agents you design | [Free for up to 3 seats](https://attio.com/pricing) | Teams that like to shape their own system
 Day AI | day.ai | Agents with job titles, on top of a shared customer memory | [from $60 a month for the first agent, billed yearly](https://day.ai/pricing) | Small sales teams with many colleagues who need access
@@ -89,7 +89,7 @@ HubSpot with Claude | hubspot.com | A classic CRM that you talk to from an AI ap
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want one CRM for the whole sales motion
-- **Pricing:** One plan with every feature, at $59 per seat a month billed yearly or $71 billed monthly
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B teams, which means it has an AI agent that finds leads, runs outreach and keeps deals up to date. You describe the companies you want in a sentence, and Otto, its AI agent, returns a list of people with verified work emails.
 
@@ -104,12 +104,12 @@ The same information is available in Gmail. When you open an email, the Chrome e
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -125,17 +125,17 @@ Here are Omniscient's main features:
 
 - **Sources on every suggestion:** You can read the customer's own words before you accept a change, and undo it later if needed.
 - **Honest about gaps:** Otto says so when it doesn't have an answer.
-- **Starts before the first email:** Lead finding and outreach are included in every seat.
+- **Starts before the first email:** Lead lists and email outreach are on both plans, so the CRM helps before you have any deals to track.
 - **Works in other AI apps:** You can use your CRM data from [Claude or ChatGPT](/product/mcp/).
 
 **Cons**
 
-- **No free or cheaper plan:** After the 14-day trial, every seat is $59 a month, while Attio is free for up to 3 seats.
-- **Heavy use can cost extra:** Each seat has 1,000 AI credits a month. A team that asks Otto questions all day may need more, at 1 cent each.
+- **The AI is an add-on:** Otto costs $20 a month for each person who uses it, while Attio's free plan already has AI for up to 3 seats.
+- **AI credits have a limit:** Each person on the add-on has 1,000 a month, so a team that asks Otto questions all day should keep an eye on them.
 - **No phone dialer:** Teams that call all day will need a separate tool.
 - **Newer product:** It has a shorter track record than HubSpot, so try it on real deals during the trial.
 
-Choose Omniscient if you want AI to help with finding customers as well as managing them. The translation agency would pay $472 a month for eight people, which is $181 less than Attio Pro, the Attio plan with call notes. If you already have plenty of leads and a small budget, Attio's free plan is a lower-cost place to begin.
+Choose Omniscient if you want AI to help with finding customers as well as managing them. The translation agency would pay $229 a month for eight people on Growth, with the AI agent for everyone. That's $424 less than Attio Pro, the Attio plan with call notes. If you already have plenty of leads and a small budget, Attio's free plan is a lower-cost place to begin.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=ai-first-crm&start=crm
@@ -311,5 +311,5 @@ A: Attio's free plan is an easy way to try the idea with up to three people. If 
 ```
 
 ```cta
-Connect your inbox and see what Otto suggests from this week's emails. Try Omniscient free for 14 days.
+See what Otto suggests from this week's emails. Start free with the CRM and 25 contacts, then connect your inbox when you're ready for the 14-day trial.
 ```

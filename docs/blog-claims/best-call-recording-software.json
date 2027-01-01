@@ -87,12 +87,6 @@
       "evidence": "https://www.dialpad.com/pricing/ (read December 30, 2026)"
     },
     {
-      "id": "own",
-      "claim": "Omniscient reads Zoom, Google Meet, notetakers and uploads, and doesn't record; $59 a seat a month billed yearly, with the CRM, lead finding and email outreach included",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/product/calls-email-intelligence/ and https://tryomniscient.com/pricing/, read December 31, 2026"
-    },
-    {
       "id": "six",
       "claim": "6 x $19 = $114; 6 x $10 = $60; 6 x $29 = $174; 4 x $29 = $116; 6 x $18 = $108; 6 x $30 = $180; 6 x $50 = $300; 6 x $35 = $210; 6 x $39 = $234; 6 x $59 = $354",
       "status": "math",
@@ -103,12 +97,6 @@
       "claim": "1,400 calls, Martin, 40 seconds, 30 seconds, thirty sellers (30), 20 minutes a week",
       "status": "example",
       "evidence": "the example team"
-    },
-    {
-      "id": "omniscient-full",
-      "claim": "Feature list: each Omniscient seat has 500 verified contacts a month, 2 AI agents that look for leads and 1 LinkedIn account; extra contacts are 4 cents each; about 100 apps; every feature in the list, including call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors, is in the one plan",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -133,12 +121,6 @@
       "claim": "Grain and tl;dv are AI notetakers for meetings; JustCall is a phone and SMS platform for sales and support teams",
       "status": "supported",
       "evidence": "https://grain.com/, https://tldv.io/ and https://justcall.io/ (read December 31, 2026)"
-    },
-    {
-      "id": "omniscient-six",
-      "claim": "Six Omniscient seats cost $354 a month billed yearly",
-      "status": "math",
-      "evidence": "6 x $59 = $354. Seat price from https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "fathom",
@@ -181,6 +163,18 @@
       "claim": "Fathom 6 x $15 = $90, 6 x $25 = $150; Avoma 6 x $19 = $114, $19 + $29 = $48, 6 x $48 = $288; CloudTalk 6 x $25 = $150, 6 x $29 = $174; Aloware 10 x $30 = $300, 6 x $60 = $360; 8 + 6 = 14 tools",
       "status": "math",
       "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
     }
   ]
 }

@@ -43,7 +43,7 @@ If most of your problem deals are missing a next step, look for reminders. If th
 ### 1. Omniscient
 
 - **Best for:** B2B teams whose pipeline is out of date because nobody has time to update it
-- **Pricing:** [$59 per seat a month](/pricing/) billed yearly, or $71 billed monthly. There's one plan, with the pipeline board, suggested deal updates, the forecast and 500 verified contacts a month
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that covers the sale from finding leads to closing deals. Its pipeline works like the others here: a board where you drag deals from one stage to the next.
 
@@ -58,12 +58,12 @@ You can also change a deal from your browser. The Chrome extension shows it next
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -79,11 +79,11 @@ Here are Omniscient's main features:
 
 - **Updates from real conversations:** [Suggested changes](/product/calls-email-intelligence/) come from emails and calls, so the board relies less on memory.
 - **Questions in plain words:** You can [ask Otto](/product/ask-ai/) about any deal and get an answer with its source.
-- **Fills the pipeline as well:** Lead lists and outreach come with every seat.
+- **Fills the pipeline as well:** Lead lists and outreach come with both plans.
 
 **Cons**
 
-- **No cheaper plan for a simple board:** Five people pay $295 a month, the same as Copper Professional and more than the other five totals in the table below.
+- **Suggested updates cost extra:** They're part of the AI add-on, at $20 a month for each person who uses it. On Growth, that makes $169 for five people, which is more than Freshsales, monday CRM or HubSpot in the chart below.
 - **No phone dialer:** Teams that call all day should choose Close.
 - **More than a small pipeline needs:** With about ten deals a year, a simpler tool or a spreadsheet is enough.
 
@@ -91,7 +91,7 @@ Here are Omniscient's main features:
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-pipeline-management-software&start=crm
 ```
 
-Choose Omniscient if you want the CRM to help find deals and keep them current. Five people pay $295 a month, with suggested updates, call notes and a forecast included. That's less than HubSpot Professional, where the forecast starts, at $450 or more for five. It's worth the price if your team has many calls and emails to keep up with. If you only want a board, monday CRM or HubSpot Starter costs much less. The 14-day trial covers every feature, with 300 verified contacts and no card, so you can try it on live deals.
+Choose Omniscient if you want the CRM to help find deals and keep them current. Five people pay $169 a month on Growth with the AI agent for everyone, which covers suggested updates, call notes and a forecast. That's less than HubSpot Professional, where the forecast starts, at $450 or more for five. It's worth the price if your team has many calls and emails to keep up with. If you only want a board, Omniscient's Starter plan is $19 for the whole team, and monday CRM is a good choice at $60. You can start free with 25 contacts, and the 14-day trial begins when you add a card to connect your inbox.
 
 ### 2. Pipedrive
 
@@ -469,7 +469,7 @@ Streak is ideal for a small team that lives in Gmail. Five people pay $245 a mon
 
 ```tools
 Tool | Domain | How deals get updated | Five people a month | Best for
-Omniscient | tryomniscient.com | Suggested from emails and calls | $295 | No time to update
+Omniscient | tryomniscient.com | Suggested from emails and calls | $169 | No time to update
 Freshsales | freshsales.io | By you, with late deals marked | $45 | Calls on a budget
 monday CRM | monday.com | By you, with AI alerts | $60 | Work after the sale
 HubSpot | hubspot.com | By you | $100 | Starting free
@@ -483,7 +483,7 @@ Copper | copper.com | By you, with AI flags | $295 | Google Workspace
 Pipedrive | pipedrive.com | By you, with stuck-deal alerts | See Pipedrive's site | A clear board
 ```
 
-![Five people a month: Freshsales $45, monday CRM $60, HubSpot $100, Zoho CRM $115, Salesforce $125, Salesflare $145, Close $175, Attio $180, Streak $245, Copper $295, Omniscient $295](/assets/blog/best-pipeline-management-software/five-people.svg)
+![Five people a month: Freshsales $45, monday CRM $60, HubSpot $100, Zoho CRM $115, Salesforce $125, Salesflare $145, Omniscient $169, Close $175, Attio $180, Streak $245, Copper $295](/assets/blog/best-pipeline-management-software/five-people.svg)
 
 ## How to name your pipeline stages
 
@@ -543,5 +543,5 @@ A: Once a week, for about 15 minutes. Close anything that hasn't moved in a mont
 ```
 
 ```cta
-See which of your deals need attention this week. Try Omniscient free for 14 days.
+See which of your deals need attention this week. Start free in Omniscient with the CRM and 25 contacts.
 ```

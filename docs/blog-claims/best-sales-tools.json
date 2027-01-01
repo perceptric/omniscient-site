@@ -4,13 +4,13 @@
   "claims": [
     {
       "id": "omniscient",
-      "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; each seat adds 500 verified contacts, 1,000 AI credits, 1 LinkedIn account and 2 lead-finding agents; extra contacts 4 cents each; 800 million+ professionals (808M in the table); unlimited emails and mailboxes; smart stop; sorted replies; email and LinkedIn in one workflow, with an option to keep a LinkedIn step to do by hand; Chrome extension for LinkedIn and Sales Navigator; pipeline board, custom fields, one timeline per customer; call notes, meeting briefs; email and calendar sync; answers show the email or call they came from; 14-day trial, no card; MCP",
+      "claim": "Prices are in omni-plans-2027; 2 lead-finding agents and 1,000 AI credits with the AI add-on; 800 million+ professionals (808M in the table); unlimited emails and mailboxes; smart stop; sorted replies; email and LinkedIn in one workflow, with an option to keep a LinkedIn step to do by hand; Chrome extension for LinkedIn and Sales Navigator; pipeline board, custom fields, one timeline per customer; call notes, meeting briefs; email and calendar sync; answers show the email or call they came from; 14-day trial when a card is added; MCP",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
     },
     {
       "id": "omniscient-limits",
-      "claim": "No free plan, no phone dialer, no call recording bot, no coaching view, no newsletters; unused contacts stay; notes from Google Meet, Zoom and Teams transcripts with no bot; about 100 apps including Slack; newer product than most big CRMs",
+      "claim": "No phone dialer, no call recording bot, no coaching view, no newsletters; unused contacts stay; notes from Google Meet, Zoom and Teams transcripts with no bot; about 100 apps including Slack; newer product than most big CRMs",
       "status": "supported",
       "evidence": "docs/omniscient-description.md and docs/blog-prices.md (pricing page read 2026-12-31)"
     },
@@ -208,9 +208,9 @@
     },
     {
       "id": "omniscient-5",
-      "claim": "Five people pay $295",
+      "claim": "Five people pay $169 on Growth with AI for everyone",
       "status": "math",
-      "evidence": "5 x $59 = $295"
+      "evidence": "$69 + 5 x $20 = $169"
     },
     {
       "id": "lemlist-3",
@@ -232,21 +232,15 @@
     },
     {
       "id": "stack-1",
-      "claim": "$0 on free plans, $59 with Apollo Basic and Fireflies Pro",
+      "claim": "$0 on free plans, $59 with Apollo Basic and Fireflies Pro; Omniscient for one is $89, which is $30 more",
       "status": "math",
-      "evidence": "$49 + $10 = $59"
+      "evidence": "$49 + $10 = $59; $69 + $20 = $89; $89 - $59 = $30"
     },
     {
       "id": "stack-5",
-      "claim": "$385 first draft; $285 without Calendly and Fireflies, saving $1,200 a year; Omniscient version $333, $48 more; $57 to $77 each",
+      "claim": "$385 first draft; $285 without Calendly and Fireflies, saving $1,200 a year; Omniscient version $207, $78 less; about $41 to $77 each",
       "status": "math",
-      "evidence": "HubSpot 5 x $20 = $100; Apollo 3 x $49 = $147; Calendly 5 x 10 = 50; Fireflies 5 x 10 = 50; PandaDoc 2 x $19 = $38; total 385; 385 - 100 = 285; 100 x 12 = 1,200; 295 + 38 = 333; 333 - 285 = 48; 285 / 5 = 57; 385 / 5 = 77"
-    },
-    {
-      "id": "stack-12",
-      "claim": "$1,919 a month; $420 avoided; Omniscient version $1,333",
-      "status": "math",
-      "evidence": "HubSpot 12 x $90 = $1,080; Apollo 6 x $49 = $294; Aircall 6 x $50 = $300; PandaDoc 5 x $49 = $245; total 1,919. Calendly Teams 12 x 16 = 192 + Fireflies Business 12 x 19 = 228 = 420. Omniscient 12 x $59 = $708 + Calendly Teams 5 x $16 = $80 + 300 + 245 = 1,333"
+      "evidence": "HubSpot 5 x $20 = $100; Apollo 3 x $49 = $147; Calendly 5 x 10 = 50; Fireflies 5 x 10 = 50; PandaDoc 2 x $19 = $38; total 385; 385 - 100 = 285; 100 x 12 = 1,200; 169 + 38 = 207; 285 - 207 = 78; 207 / 5 = 41.4; 385 / 5 = 77"
     },
     {
       "id": "team-sizes",
@@ -271,6 +265,30 @@
       "claim": "200 people at different stages is an illustration",
       "status": "example",
       "evidence": "In the text"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    },
+    {
+      "id": "stack-12",
+      "claim": "Twelve people: HubSpot stack $1,919 a month; Omniscient stack $934, which is $985 less; Calendly Teams and Fireflies Business for twelve would add more, $420",
+      "status": "math",
+      "evidence": "HubSpot 12 x $90 = $1,080; Apollo 6 x $49 = $294; Aircall 6 x $50 = $300; PandaDoc 5 x $49 = $245; total 1,919; 69 + 12 x 20 = 309; Calendly 5 x $16 = $80; 309 + 80 + 300 + 245 = 934; 1,919 - 934 = 985; 12 x ($16 + $19) = $420"
+    },
+    {
+      "id": "otto-screenshot",
+      "claim": "The product screenshot shows 48 leads",
+      "status": "example",
+      "evidence": "Sample list in assets/blog/product/otto-find-leads.webp"
     }
   ]
 }

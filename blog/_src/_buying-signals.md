@@ -174,7 +174,7 @@ After each call, write one line about anything the customer asked that relates t
 
 ![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "The Visitors page in Omniscient, with the companies that visited and how many pages they viewed")
 
-Omniscient also goes through your calls and emails and suggests updates to the deal, like a new date or a next step. Each suggestion comes with the customer's own words, so you can check what was said.
+With the AI add-on, Omniscient also goes through your calls and emails and suggests updates to the deal, like a new date or a next step. Each suggestion comes with the customer's own words, so you can check what was said.
 
 ![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A suggested close date and next step for a deal in Omniscient")
 

@@ -43,7 +43,7 @@ Here are the best CRMs for sales teams, with the monthly price for 12 people:
 
 ```tools
 Tool | Domain | Strongest for | Check first | Price for 12 people
-Omniscient | tryomniscient.com | Teams that sell by email and meetings | No phone dialer | [$708/month](/pricing/)
+Omniscient | tryomniscient.com | Teams that sell by email and meetings | No phone dialer | [$309/month](/pricing/)
 HubSpot | hubspot.com | Sales and marketing together | Onboarding fee | [$1,080 to $1,200/month](https://www.hubspot.com/products/sales)
 Pipedrive | pipedrive.com | Getting reps to use it | Limits per plan | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Salesforce | salesforce.com | Complex sales processes | Needs an admin | [$1,200/month](https://www.salesforce.com/sales/pricing/)
@@ -59,12 +59,12 @@ Copper | copper.com | Teams that work in Gmail | Email series on the top plan | 
 SugarAI | sugarai.com | Reps with many existing accounts | Suits larger teams | [$1,176/month](https://sugarai.com/pricing)
 ```
 
-Each price is for the plan that suits a team this size. For most tools, that's the plan where automatic follow-ups start. Omniscient has one plan, so its price also covers call notes and the forecast.
+Each price is for the plan that suits a team this size. For most tools, that's the plan where automatic follow-ups start. Omniscient's price is for Growth with the AI agent for everyone, so it also covers call notes and the forecast.
 
 ### 1. Omniscient
 
 - **Best for:** B2B teams that sell by email and meetings and struggle to keep the CRM current
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for the whole sales motion, from finding leads to closing deals. Emails and meetings are matched to the right company, person and deal, so a rep doesn't have to log them one by one.
 
@@ -78,7 +78,7 @@ The Chrome extension lets a rep update a deal while looking at someone's LinkedI
 
 ![A deal being edited in the Omniscient side panel, next to a LinkedIn profile](/assets/blog/product/extension-edit-deal.webp "Stage, amount, close date, and next step, right next to the profile")
 
-You can find new customers in the same place. Describe who you're looking for, and you get names with verified work emails. With 12 seats, you have 6,000 verified contacts a month.
+You can find new customers in the same place. Describe who you're looking for, and you get names with verified work emails. Growth comes with 1,000 new contacts a month for the team, and another 1,000 is $30.
 
 Here are Omniscient's main features:
 
@@ -87,7 +87,7 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Pipeline board:** drag deals from the first call to won
@@ -100,19 +100,19 @@ Here are Omniscient's main features:
 
 - **Less data entry for reps:** Emails and meetings are filed automatically, and deal updates arrive as suggestions.
 - **Updates you can check:** Each suggested change shows the customer's own words, so a rep can confirm it quickly.
-- **Prospecting is part of the seat:** Finding leads and emailing them doesn't need a second tool.
+- **Prospecting is part of the plan:** Finding leads and emailing them doesn't need a second tool.
 
 **Cons**
 
-- **Cheaper options for 12 people:** At $708 a month, it costs more than Nutshell, Freshsales and monday CRM.
+- **One LinkedIn sender for the team:** Growth includes one, and each extra one is $50 a month, which adds up if all 12 people send.
 - **No phone dialer:** Reps who call through lists all day will be better served by Close.
-- **Heavy AI use can cost extra:** Questions to Otto use AI credits. Each seat has 1,000 a month, and extra ones are 1 cent each.
+- **AI credits have a limit:** Questions to Otto use them, and the AI add-on comes with 1,000 a month for each person.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-sales-teams&start=crm
 ```
 
-Omniscient is a good match if your team lives in email and meetings and the CRM is usually out of date. If you mostly need a pipeline board and reminders, Freshsales or Nutshell will cost roughly a third less.
+Omniscient is a good match if your team lives in email and meetings and the CRM is usually out of date. At $309 a month for 12 people, it's also one of the cheapest options here. Only Zoho CRM costs less, at $276, and it's worth a look if price matters most.
 
 ### 2. HubSpot
 
@@ -589,9 +589,9 @@ SugarAI is worth a demo if you sell physical products and most of your revenue c
 
 Here's the monthly bill for each tool side by side:
 
-![Bar chart of monthly prices for 12 people: Zoho CRM $276, monday CRM $420, Freshsales $468, Nutshell $504, Salesflare $588, Omniscient $708, Attio $969, SugarAI $1,176, Close $1,188, Copper $1,188, HubSpot $1,200, Salesforce $1,200 and Dynamics 365 $1,260](/assets/blog/best-crm-for-sales-teams/twelve.svg "Monthly cost for 12 people on the plan recommended above")
+![Bar chart of monthly prices for 12 people: Zoho CRM $276, Omniscient $309, monday CRM $420, Freshsales $468, Nutshell $504, Salesflare $588, Attio $969, SugarAI $1,176, Close $1,188, Copper $1,188, HubSpot $1,200, Salesforce $1,200 and Dynamics 365 $1,260](/assets/blog/best-crm-for-sales-teams/twelve.svg "Monthly cost for 12 people on the plan recommended above")
 
-These prices use yearly billing, except for HubSpot. If you pay HubSpot for the whole year, it comes down to $1,080 a month. Remember to add the $1,500 onboarding fee there, and calls and texts for Close.
+These prices use yearly billing, except for HubSpot and Omniscient. If you pay HubSpot for the whole year, it comes down to $1,080 a month. Remember to add the $1,500 onboarding fee there, and calls and texts for Close.
 
 Consider what each plan would replace as well. If you already pay for a lead database, an email outreach tool or a meeting note taker, add those bills to your comparison. A CRM that covers them may cost less overall than its seat price suggests.
 

@@ -125,7 +125,7 @@ If you already use HubSpot for marketing, its server is a good reason to stay. I
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | An agentic CRM for the whole sales motion | [$59 per seat a month, billed yearly](/pricing/) | B2B sales teams that want leads, outreach and records in one place
+Omniscient | tryomniscient.com | An agentic CRM for the whole sales motion | [From $19 a month for the whole team](/pricing/) | B2B sales teams that want leads, outreach and records in one place
 Attio | attio.com | A CRM with a flexible data model | [$0 for up to three seats](https://attio.com/pricing) | Teams with their own record types
 Pipedrive | pipedrive.com | A visual sales CRM | [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing) | Teams that want a simple pipeline
 Close | close.com | A CRM with calling built in | [$9 a month for one user, billed yearly](https://www.close.com/pricing) | Teams that sell by phone
@@ -133,7 +133,7 @@ Close | close.com | A CRM with calling built in | [$9 a month for one user, bill
 
 ### 1. Omniscient
 
-[Omniscient](/) is an agentic CRM for B2B teams. It finds leads, sends outreach from your own mailbox and keeps deals current. Its [MCP server](/product/mcp/) comes with every seat and works with Claude, ChatGPT and Cursor. You can make the connection read only, which is a simple way to begin.
+[Omniscient](/) is an agentic CRM for B2B teams. It finds leads, sends outreach from your own mailbox and keeps deals current. Its [MCP server](/product/mcp/) comes with both plans and works with Claude, ChatGPT and Cursor. You can make the connection read only, which is a simple way to begin.
 
 It saves each email and meeting on the right record and keeps the customer's words behind each fact, so an AI app can quote what a customer said:
 
@@ -157,17 +157,17 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **MCP and call notes in one plan:** Both are included at $59 per seat a month, billed yearly, so your AI app can use what was said on calls too.
+- **MCP from $19 a month:** It's on both plans for the whole team. With the AI add-on, your AI app can use what was said on calls too.
 - **Leads and outreach included:** You can find buyers and email them without adding another tool.
 - **Import from HubSpot:** You can bring your existing records with you.
 
 **Cons**
 
 - **No marketing or support tools:** It has no bulk marketing email, no landing pages and no help desk, so it can't replace all of HubSpot.
-- **Costs more than a basic CRM:** Five people pay $295 a month, compared with $180 on Attio Plus or $175 on Close Essentials.
-- **No free plan:** There's a 14-day trial, while HubSpot lets two people use its CRM for free.
+- **Call notes cost extra:** They're part of the AI add-on, at $20 a month for each person who uses it.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-Choose Omniscient if sales is your main use for a CRM and you want lead finding in the same place. Stay with HubSpot if marketing emails or tickets run your business. For five people, seats cost $295 a month, billed yearly. That's less than Attio Pro, at $416.
+Choose Omniscient if sales is your main use for a CRM and you want lead finding in the same place. Stay with HubSpot if marketing emails or tickets run your business. Five people pay $169 a month on Growth with the AI agent for everyone. That's a little less than Attio Plus, at $180, and much less than Attio Pro, at $416. Growth connects up to 3 inboxes, so check that's enough for your team.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=hubspot-mcp&start=crm
@@ -253,5 +253,5 @@ A: Not at the same time. One AI account connects to one HubSpot account. To swit
 ```
 
 ```cta
-Want a sales CRM that AI apps can read from day one? Try Omniscient free for 14 days.
+Want a sales CRM that AI apps can read from day one? Start free in Omniscient with the CRM and 25 contacts.
 ```

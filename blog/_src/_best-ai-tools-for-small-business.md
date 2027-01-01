@@ -50,7 +50,7 @@ These are the best AI tools for small businesses:
 Tool | Domain | The job | Starting price | Best for
 Quo | quo.com | Answering calls | [$15/user/month billed yearly](https://www.quo.com/pricing) | Teams that miss calls
 Kommo | kommo.com | Answering chats | [$25/user/month](https://www.kommo.com/pricing/) | WhatsApp and Instagram
-Omniscient | tryomniscient.com | Finding and following up | [$59/seat/month billed yearly](/pricing/) | Selling to other companies
+Omniscient | tryomniscient.com | Finding and following up | [From $19 a month for the whole team](/pricing/) | Selling to other companies
 ChatGPT | chatgpt.com | Writing | [$0](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq) | Your first AI tool
 Claude | claude.ai | Careful writing | [$0](https://claude.com/pricing) | Long documents
 Notion | notion.com | Writing things down | [$0](https://www.notion.com/pricing) | Training new people
@@ -137,7 +137,7 @@ Kommo is a strong choice if your customers prefer to message. Two people on Adva
 ### 3. Omniscient
 
 - **Best for:** Small businesses that sell to other businesses
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM, which means it keeps track of your customers and sales and has an AI agent, Otto, that does part of the work. It's for sales that take several conversations.
 
@@ -152,12 +152,12 @@ It also helps you find similar customers. You describe them in a sentence, and i
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -178,10 +178,10 @@ Here are Omniscient's main features:
 **Cons**
 
 - **Not for walk-in trade:** It won't help a shop whose customers come through the door, and it doesn't send newsletters.
-- **No free plan:** There's a 14-day trial, and then every user needs a paid seat.
-- **The highest starting price in this guide:** It's $59 a seat a month, billed yearly, and there's no cheaper plan for a business that only needs a contact list.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **The AI costs extra:** Otto is $20 a month for each person who uses it, on top of the $19 Starter plan for the whole team.
 
-Omniscient is worth a look if a few business customers could make a real difference to your year. One seat is often enough at first, at $59 a month. If you want a free CRM to begin with, HubSpot is the better starting point.
+Omniscient is worth a look if a few business customers could make a real difference to your year. Starter with Otto for one person is $39 a month, which is often enough at first. If you want a free CRM you can use for longer, HubSpot is the better starting point.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-tools-for-small-business&start=crm
@@ -624,5 +624,5 @@ A: Start with free plans. When a tool saves you more than half an hour a week, p
 ```
 
 ```cta
-Find your next business customers, and follow up with all of them. Try Omniscient free for 14 days.
+Find your next business customers, and follow up with all of them. Start free in Omniscient with the CRM and 25 contacts.
 ```

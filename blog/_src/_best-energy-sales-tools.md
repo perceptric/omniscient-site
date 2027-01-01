@@ -38,7 +38,7 @@ Selling to plants or utilities works a little differently. There, you'd watch pr
 ```tools
 Tool | Domain | The job | Starting price | Best for
 Energy Domain | energydomain.com | Rigs, permits and wells | [Custom](https://www.energydomain.com/) | Oilfield suppliers who sell on timing
-Omniscient | tryomniscient.com | Contacts, outreach and CRM | [$59 a seat a month](/pricing/) | Reaching the right person and following up
+Omniscient | tryomniscient.com | Contacts, outreach and CRM | [From $19 a month for the whole team](/pricing/) | Reaching the right person and following up
 WellDatabase | welldatabase.com | Well data | [$0](https://welldatabase.com/compare-plans) | Well research in the US and Canada
 RRC Permit Query | rrc.texas.gov | Texas permits | [$0](https://webapps2.rrc.texas.gov/EWA/drillingPermitsQueryAction.do) | A free weekly list of new wells
 ShaleXP | shalexp.com | Operator and owner data | [$83.33 a month](https://www.shalexp.com/pricing) | Small teams and mineral buyers
@@ -86,7 +86,7 @@ It's the best choice for suppliers whose work starts with a rig. If you only nee
 ### 2. Omniscient
 
 - **Best for:** Turning a company name on a permit into a conversation
-- **Pricing:** $59 a seat a month on a yearly plan, or $71 month to month, with everything included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds contacts, sends outreach and keeps the record of each customer.
 
@@ -99,7 +99,7 @@ You can also ask Otto, the agent, for a list: "completions engineers at oil and 
 Here are Omniscient's main features:
 
 - **People search:** more than 800 million professionals
-- **500 verified contacts a month per seat:** then 4 cents each
+- **1,000 new contacts a month on Growth:** or 100 on Starter, and $30 for another 1,000
 - **Email and LinkedIn sequences:** with replies sorted
 - **Hiring signals:** a company adding field staff is getting busier
 - **Custom fields:** basin, county, rig count, approval status
@@ -108,7 +108,7 @@ Here are Omniscient's main features:
 **Pros**
 
 - **It covers the step data tools leave out:** A person, an email and a next step.
-- **Clear pricing:** You can start with one seat.
+- **Clear pricing:** Starter is $19 a month for the whole team, and you can look around first without a card.
 - **Works for the whole industry:** Operators, midstream, power and commercial solar.
 
 **Cons**
@@ -458,5 +458,5 @@ A: Home solar teams use door-to-door visits, referrals and local ads. Commercial
 ```
 
 ```cta
-See a permit on Monday, reach the right person on Tuesday. Try Omniscient free for 14 days.
+See a permit on Monday, reach the right person on Tuesday. Start free in Omniscient with the CRM and 25 contacts.
 ```

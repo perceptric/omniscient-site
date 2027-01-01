@@ -1,8 +1,60 @@
-{"evidence_scope":"Google Docs Editors help on importing and dropdowns, attio.com/pricing, HubSpot pricing, tryomniscient.com/pricing, three CSV files on this site, and a sample sign shop","checked":"2026-12-27","claims":[
-{"id":"google-import","claim":"In Google Sheets, File > Import accepts CSV with options such as Replace current sheet and Insert new sheets","status":"supported","evidence":"https://support.google.com/docs/answer/40608"},
-{"id":"google-dropdown","claim":"Insert > Dropdown makes a dropdown list for selected cells","status":"supported","evidence":"https://support.google.com/docs/answer/186103"},
-{"id":"free-plans","claim":"HubSpot has a free plan for up to 2 users and Attio for up to 3","status":"supported","evidence":"https://www.hubspot.com/pricing/sales and https://attio.com/pricing"},
-{"id":"omniscient","claim":"14-day trial and no free plan; $59 per seat a month billed yearly; CSV import, email saved on the record, follow-ups by stage, lead lists","status":"supported","evidence":"https://tryomniscient.com/pricing/"},
-{"id":"count","claim":"3 sheets: Sheet 1, Sheet 2, Sheet 3; two formulas; four signs to switch and one to stay","status":"math","evidence":"Counted on the page"},
-{"id":"example","claim":"Sign shop with three people and around 90 customers; phones 555-0141, 555-0172, 555-0118; deals of $1,850, $4,200, $11,400, $960 and $2,300 with dates Jan 6, 8, 12 and 14; log on Dec 18 and 19; board on January 20; ranges to H500; 8 AM","status":"example","evidence":"Rows in the downloadable sheets"},
-{"id":"math","claim":"$17,450 of open deals; 20 minutes a day each over 21 days is 14 hours for two people","status":"math","evidence":"1,850 + 4,200 + 11,400 = 17,450; 2 x 20 x 21 = 840 minutes = 14 h"}]}
+{
+  "evidence_scope": "Google Docs Editors help on importing and dropdowns, attio.com/pricing, HubSpot pricing, tryomniscient.com/pricing, three CSV files on this site, and a sample sign shop",
+  "checked": "2026-12-27",
+  "claims": [
+    {
+      "id": "google-import",
+      "claim": "In Google Sheets, File > Import accepts CSV with options such as Replace current sheet and Insert new sheets",
+      "status": "supported",
+      "evidence": "https://support.google.com/docs/answer/40608"
+    },
+    {
+      "id": "google-dropdown",
+      "claim": "Insert > Dropdown makes a dropdown list for selected cells",
+      "status": "supported",
+      "evidence": "https://support.google.com/docs/answer/186103"
+    },
+    {
+      "id": "free-plans",
+      "claim": "HubSpot has a free plan for up to 2 users and Attio for up to 3",
+      "status": "supported",
+      "evidence": "https://www.hubspot.com/pricing/sales and https://attio.com/pricing"
+    },
+    {
+      "id": "omniscient",
+      "claim": "CSV import, email saved on the record, follow-ups by stage, lead lists",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "count",
+      "claim": "3 sheets: Sheet 1, Sheet 2, Sheet 3; two formulas; four signs to switch and one to stay",
+      "status": "math",
+      "evidence": "Counted on the page"
+    },
+    {
+      "id": "example",
+      "claim": "Sign shop with three people and around 90 customers; phones 555-0141, 555-0172, 555-0118; deals of $1,850, $4,200, $11,400, $960 and $2,300 with dates Jan 6, 8, 12 and 14; log on Dec 18 and 19; board on January 20; ranges to H500; 8 AM",
+      "status": "example",
+      "evidence": "Rows in the downloadable sheets"
+    },
+    {
+      "id": "math",
+      "claim": "$17,450 of open deals; 20 minutes a day each over 21 days is 14 hours for two people",
+      "status": "math",
+      "evidence": "1,850 + 4,200 + 11,400 = 17,450; 2 x 20 x 21 = 840 minutes = 14 h"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    }
+  ]
+}

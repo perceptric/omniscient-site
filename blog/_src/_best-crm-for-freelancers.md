@@ -54,7 +54,7 @@ These are the best CRMs for freelancers:
 Tool | Domain | Tracks your quotes | Finds new clients | Price for one person
 Bigin | zoho.com | Yes | Not listed | [$0](https://www.bigin.com/pricing.html)
 Capsule | capsulecrm.com | Yes | Not listed | [$0](https://capsulecrm.com/pricing/)
-Omniscient | tryomniscient.com | Yes | Yes | [$708/year](/pricing/)
+Omniscient | tryomniscient.com | Yes | Yes | [$228/year](/pricing/)
 Moxie | withmoxie.com | Yes | Not listed | [$120/year](https://www.withmoxie.com/pricing)
 HubSpot | hubspot.com | Yes | Not listed | [$0](https://www.hubspot.com/products/sales)
 Attio | attio.com | Yes | Not listed | [$0](https://attio.com/pricing)
@@ -68,7 +68,7 @@ Nimble | nimble.com | Yes | Finds emails | [$358.80/year](https://www.nimble.com
 Streak | streak.com | Yes | Not listed | [$588/year](https://www.streak.com/pricing)
 ```
 
-Paid prices are for the cheapest plan that fits one person, with yearly billing where it's offered. Streak has free email tools, but its pipelines need the paid plan shown. "Not listed" means the vendor's page didn't mention the feature when it was read in December 2026.
+Paid prices are for the cheapest plan that fits one person, with yearly billing where it's offered. Omniscient's is 12 months of Starter, without the AI agent. Streak has free email tools, but its pipelines need the paid plan shown. "Not listed" means the vendor's page didn't mention the feature when it was read in December 2026.
 
 ### 1. Bigin
 
@@ -146,7 +146,7 @@ Choose Capsule if you'd like something plainer than Bigin. The free plan is enou
 ### 3. Omniscient
 
 - **Best for:** Freelancers who want to choose their next clients
-- **Pricing:** $59 a month billed yearly, or $71 month to month, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds potential clients, helps you contact them and tracks the deals that follow. Most tools on this list focus on people who already know you or who contact you first.
 
@@ -165,11 +165,11 @@ After that, it works as a regular CRM. Your emails and meetings are filed under 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
@@ -179,14 +179,14 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Search, outreach and CRM together:** One seat covers all three, so you don't need separate tools.
-- **Plenty of contacts:** You get 500 verified contacts a month, and unused ones stay with you.
-- **Trial without a card:** You can try every feature for 14 days.
+- **Search, outreach and CRM together:** Starter covers all three for $19 a month, so you don't need separate tools.
+- **New contacts every month:** You get 100 on Starter, and unused ones stay with you.
+- **Free to start:** You can use the CRM and 25 contacts without a card.
 
 **Cons**
 
-- **Highest yearly price here:** It costs $708 a year, against $0 for four other tools in the table.
-- **One plan only:** There's no cheaper option if you just want a contact list and a pipeline.
+- **Costs more than the free tools:** Starter adds up to $228 a year, against $0 for four other tools in the table.
+- **The AI agent is extra:** Having Otto write your emails and reply to questions adds $20 a month, or $240 a year.
 - **No newsletters:** You'd need another tool for bulk email.
 
 Omniscient makes sense if you do larger projects and want to approach clients yourself. If one new client is worth $5,000, a single project covers the yearly cost. If three regular clients already keep you busy, you don't need it, and Bigin's free plan is a better choice.
@@ -558,7 +558,7 @@ Streak is a CRM that works as part of Gmail. Your quotes appear as a board next 
 
 The free version includes the email tools only. You can see when someone opens your email and send up to 50 mail merge messages a day. Pipelines start on Pro.
 
-For one person, that's expensive. Pro has the second-highest yearly price in the table, and several free tools here include a pipeline.
+For one person, that's expensive. Pro has the highest yearly price in the table, and several free tools here include a pipeline.
 
 Here are Streak's main features:
 
@@ -588,7 +588,7 @@ The free email tools are worth trying if you use Gmail. Pay for Pro only if keep
 
 Monthly prices can look small, so here's what each one adds up to over a year:
 
-![Bar chart of yearly prices for one person: Bigin, Capsule, HubSpot and Attio $0, Bonsai $108, Moxie $120, Dex $144, Less Annoying CRM $180, folk $288, Dubsado $335, Nimble $358.80, HoneyBook $360, Streak $588 and Omniscient $708](/assets/blog/best-crm-for-freelancers/one-year.svg "What one person pays for a year")
+![Bar chart of yearly prices for one person: Bigin, Capsule, HubSpot and Attio $0, Bonsai $108, Moxie $120, Dex $144, Less Annoying CRM $180, Omniscient Starter $228, folk $288, Dubsado $335, Nimble $358.80, HoneyBook $360 and Streak $588](/assets/blog/best-crm-for-freelancers/one-year.svg "What one person pays for a year")
 
 To judge whether a paid tool is worth it, compare it with the value of one extra project. If a project brings in $1,200, for example, then one more would pay for a $180 CRM for over six years. If a free plan does the same job for you, choose that.
 

@@ -47,7 +47,7 @@ Here's how they compare. Prices are in US dollars and billed yearly, and the las
 
 ```tools
 Tool | Domain | How it works with Gmail | Starting price | First plan with email sync
-Omniscient | tryomniscient.com | Background sync, a side panel, and outreach from your mailbox | [$59/seat/month](/pricing/) | The only plan
+Omniscient | tryomniscient.com | Background sync, a side panel, and outreach from your mailbox | [From $19 a month for the whole team](/pricing/) | Starter
 Streak | streak.com | Inside Gmail | [$49/user/month for the CRM](https://www.streak.com/pricing) | Pro
 Copper | copper.com | Inside Gmail and Google Calendar | [$23/seat/month](https://www.copper.com/pricing) | Basic
 HubSpot | hubspot.com | Connected inbox | [$0 for two users](https://www.hubspot.com/products/crm/gmail) | Free
@@ -63,7 +63,7 @@ Clarify | clarify.ai | Background sync with Gmail, Calendar and Meet | [$0](http
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want to find new customers and keep their CRM up to date while they work in Gmail
-- **Pricing:** $59 per seat a month, billed yearly, or $71 billed monthly
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/product/email-sync/) is an agentic CRM. That means it has a built-in AI agent, called Otto, which finds leads, writes outreach and helps keep your records current.
 
@@ -91,14 +91,14 @@ Here are Omniscient's main features:
 - **Email templates:** your team's own messages, ready to use while you write in Gmail
 - **Inbox privacy:** each person picks what the team can see
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
 - **Email outreach:** unlimited emails from your own mailboxes, with daily limits and bounce protection
 - **Sorted replies:** interested, not interested, and out of office
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs, not just contacts and deals
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
 - **MCP and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack and Notion
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **A/B/C testing, opens, and clicks:** try up to three versions of an email
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
@@ -108,16 +108,16 @@ Here are Omniscient's main features:
 
 - **A full record from the start:** Up to a year of past Gmail messages is matched to the right people, so you aren't starting with an empty CRM.
 - **Customer history beside the email:** The extension shows who's in a thread and what you've discussed, without leaving Gmail.
-- **Lead finding included:** You can build a list and email it from your own address, with 500 verified contacts a month for each seat.
+- **Lead finding included:** You can build a list and email it from your own address, with 100 new contacts a month on Starter or 1,000 on Growth.
 - **Personal control over privacy:** Each teammate decides how much of their inbox the others can see.
 
 **Cons**
 
 - **The pipeline is in a separate app:** You can see a person's deals in the Gmail panel, but the board itself opens in Omniscient.
-- **No cheaper plan for email sync alone:** You pay $59 a seat even if you only want Gmail sync, which Nutshell offers from $13 a user.
+- **Drafted replies cost extra:** Otto writes them as part of the AI add-on, at $20 a month for each person who uses it.
 - **Manual extension setup:** It isn't in the Chrome Web Store yet, so installing it takes a few extra steps.
 
-Omniscient suits B2B teams that need new leads as well as a tidy record of the customers they have. Five people pay $295 a month. If you'd like the whole pipeline inside Gmail, Streak or Copper will fit you better.
+Omniscient suits B2B teams that need new leads as well as a tidy record of the customers they have. Five people pay $69 a month on Growth, or $169 with the AI agent for everyone. If you'd like the whole pipeline inside Gmail, Streak or Copper will fit you better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-gmail&start=crm
@@ -502,9 +502,9 @@ Clarify is a good way for a larger group to try an AI CRM on a small budget, sin
 
 The plan with email sync often isn't the one that sends automated follow-ups. This chart shows what five people would pay each month for both:
 
-![Monthly cost for five Gmail users: Nutshell $65 for sync and $210 with automated follow-up, Copper $115 and $495, folk $120 and $240, Salesflare $145 and $245, Attio $180 and $416, Streak $245 and $345, Omniscient $295 for both](/assets/blog/best-crm-for-gmail/five-people.svg)
+![Monthly cost for five Gmail users: Omniscient $19 for sync and $69 on the plan with three sending inboxes, Nutshell $65 for sync and $210 with automated follow-up, Copper $115 and $495, folk $120 and $240, Salesflare $145 and $245, Attio $180 and $416, Streak $245 and $345](/assets/blog/best-crm-for-gmail/five-people.svg)
 
-The Attio figure uses Plus, since that's the first plan where teammates can read each other's emails. HubSpot and Clarify aren't in the chart because both sync Gmail for free. Pipedrive is left out because its pricing page couldn't be read, so check it directly.
+Omniscient's two prices are Starter and Growth for the whole team, without the AI agent. Starter sends automated emails from one inbox, and Growth sends from three. The Attio figure uses Plus, since that's the first plan where teammates can read each other's emails. HubSpot and Clarify aren't in the chart because both sync Gmail for free. Pipedrive is left out because its pricing page couldn't be read, so check it directly.
 
 Gmail also has a sending limit of its own. Google says a personal account can be stopped after more than 500 emails in a day, and work accounts have their own limit. A CRM that sends through Gmail has to stay within it, so use an email marketing tool for large newsletters.
 
@@ -539,5 +539,5 @@ A: Omniscient, HubSpot, Pipedrive, Attio, Salesflare, Nutshell, Nimble, folk and
 ```
 
 ```cta
-Connect Gmail and bring up to a year of emails to the right customers. Try Omniscient free for 14 days.
+Connect Gmail and bring up to a year of emails to the right customers. Start free in Omniscient with the CRM and 25 contacts.
 ```

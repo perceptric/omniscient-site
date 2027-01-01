@@ -38,7 +38,7 @@ Prices and features come from each company's website and Fireflies' own integrat
 
 ```tools
 Tool | Domain | Where the note goes | Starting price | Five people a month
-Omniscient | tryomniscient.com | The deal, with suggested changes | [$59/seat/month](/pricing/) | $295
+Omniscient | tryomniscient.com | The deal, with suggested changes | [From $19 a month for the whole team](/pricing/) | $169 on Growth, with AI for everyone
 HubSpot | hubspot.com | Contact, company, and deal | [$0 for 2 users](https://www.hubspot.com/products/sales) | $100
 Pipedrive | pipedrive.com | Contact, lead, or deal | [See Pipedrive](https://www.pipedrive.com/en/pricing) | See their site
 Attio | attio.com | Person and company | [$0 for 3 seats](https://attio.com/pricing) | $180
@@ -54,7 +54,7 @@ Affinity | affinity.co | Person and organization | [$2,000/user/year](https://ww
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want a call to update the deal
-- **Pricing:** $59 per seat a month, billed yearly, or $71 billed monthly. There's one plan, and the call features are part of it
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds leads, runs outreach and tracks deals in one place. Its AI agent, Otto, reads your meeting transcripts and suggests what should change on the deal.
 
@@ -74,12 +74,12 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
@@ -91,15 +91,15 @@ Here are Omniscient's main features:
 
 - **Calls lead to deal changes:** You review a suggested amount or date, which is quicker than reading a full note and editing the fields yourself.
 - **Answers with sources:** Ask what a customer said about price, and you'll get their words with the call or email they came from.
-- **Covers the start of the sale too:** Lead finding and email outreach come with the same seat, so you may need fewer separate tools.
+- **Covers the start of the sale too:** Lead finding and email outreach are in the same product, so you may need fewer separate tools.
 
 **Cons**
 
-- **More than you need for notes alone:** At $59 a seat, it's one of the highest prices per person in the table below, and there's no cheaper plan if you only want call summaries saved.
-- **No free plan:** You get a 14-day trial, and then you'll need a paid seat.
+- **More than you need for notes alone:** Call summaries need the AI agent, at $20 a month for each person on top of a plan, and you'd also be paying for a whole CRM.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 - **Shorter track record:** It's newer than HubSpot or Salesforce, so try it with real deals before you move everything.
 
-Choose Omniscient if updating deals after calls takes up too much of your week and you also need new leads. Five people pay $295 a month, billed yearly. If you only want notes saved to the right record, HubSpot does that for much less.
+Choose Omniscient if updating deals after calls takes up too much of your week and you also need new leads. With Growth and the AI agent for everyone, five people pay $169 a month. If you only want notes saved to the right record, HubSpot does that for less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-fireflies&start=crm
@@ -470,14 +470,14 @@ These are the CRM costs on top. All of them are the price per month on yearly bi
 | Zoho CRM | Standard | $70 |
 | HubSpot | Starter | $100 |
 | Salesforce | Starter Suite | $125 |
+| Omniscient | Growth, with the AI agent for everyone | $169, billed monthly |
 | Close | Essentials | $175, plus calls |
 | Attio | Plus | $180 |
 | folk | Premium | $240 |
-| Omniscient | One plan | $295 |
 | Copper | Professional | $295 |
 | Affinity | Essential | About $833 |
 
-The higher prices cover different things. Omniscient includes call notes, lead lists and email outreach in its one plan, so it can replace other subscriptions. If you already have those tools and they work well, a cheaper CRM is the better buy.
+The prices cover different things. Omniscient's $169 pays for call notes, lead lists and email outreach, so it can replace other subscriptions. If you already have those tools and they work well, a cheaper CRM is the better buy.
 
 Check two of these prices before you sign up. HubSpot sometimes offers new customers a lower Starter price, and Close adds your phone minutes.
 
@@ -527,5 +527,5 @@ A: Maybe not. Close, Attio Pro and Omniscient can all take notes on your calls. 
 ```
 
 ```cta
-Bring your Fireflies notes and let your calls update your deals. Free for 14 days, no card needed.
+Bring your Fireflies notes and let your calls update your deals. Set up your CRM free, with no card needed.
 ```

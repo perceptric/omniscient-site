@@ -47,7 +47,7 @@ If you do very little marketing, you'd be paying for a lot you won't use. In tha
 ```tools
 Name | Domain | What it is | Starting price | Best for
 HubSpot | hubspot.com | A CRM platform with sales, marketing, service and website tools on one database | [Free CRM for up to 2 users](https://www.hubspot.com/pricing/sales) | Teams that want sales and marketing on one database
-Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that need to find new customers too
+Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [From $19 a month for the whole team](/pricing/) | B2B teams that need to find new customers too
 ```
 
 ## What are HubSpot's main features?
@@ -219,7 +219,7 @@ The [HubSpot pricing guide](/blog/hubspot-crm-pricing/) goes through every plan 
 
 A good time to compare is when you've outgrown Starter and haven't yet paid for Professional. These five each suit a different kind of team:
 
-- **Omniscient:** for B2B teams that need to find new customers and want AI to keep deals up to date. Lead lists, email outreach and the forecast come in one plan, at $59 a seat a month, billed yearly.
+- **Omniscient:** for B2B teams that need to find new customers and want AI to keep deals up to date. Lead lists, email outreach and the forecast start at $19 a month for the whole team, and the AI agent is $20 for each person who uses it.
 - **Attio:** for teams that want to design their own data model. Sequences start on Pro, which is $337 a month for four people, billed yearly.
 - **Pipedrive:** for sales teams that plan their work around pipeline stages. Sequences start on Growth, its second plan.
 - **Close:** for teams that sell by phone. The power dialer starts on Growth, at $99 a user a month billed yearly.
@@ -234,12 +234,12 @@ HubSpot connects your sales team to your marketing. [Omniscient](/) is an agenti
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -273,18 +273,18 @@ Otto works from [skills](/product/skills/), which are written instructions for o
 
 ### What each one costs
 
-[Omniscient](/pricing/) has one plan with every feature. It's $59 per seat a month billed yearly, or $71 billed monthly, and there's no onboarding fee.
+[Omniscient](/pricing/) has two plans, each with one price for the whole team. Starter is $19 a month, Growth is $69, and the AI agent is $20 a month for each person who uses it. It's billed monthly, and there's no onboarding fee.
 
 For the same four people, with automatic follow-ups and a forecast:
 
-- **Omniscient:** $236 a month, or $2,832 a year on yearly billing.
-- **HubSpot Professional:** $5,820 to $6,300 in the first year, and $4,320 to $4,800 after that. If follow-ups by hand are enough, Starter costs less than either, from $20 a seat a month.
+- **Omniscient:** $149 a month on Growth with the AI agent for all four and 3 inboxes connected, or $1,788 over a year.
+- **HubSpot Professional:** $5,820 to $6,300 in the first year, and $4,320 to $4,800 after that. If follow-ups by hand are enough, HubSpot Starter costs them from $80 a month.
 
 HubSpot is the better choice if you send newsletters or your reps need a dialer, because Omniscient has neither. Omniscient is also a newer product with a shorter track record.
 
 ### Moving your data from HubSpot
 
-Omniscient has a 14-day free trial, and you can import your companies, contacts, deals and notes from HubSpot:
+You can start free in Omniscient with 25 contacts. Once you're ready to move, you can import your companies, contacts, deals and notes from HubSpot:
 
 ![Omniscient's Imports page with HubSpot picked, a Connect HubSpot button and two finished imports below it](/assets/blog/product/import-hubspot.webp "Connecting HubSpot on the Imports page")
 
@@ -296,7 +296,7 @@ For a feature-by-feature comparison, see [Omniscient vs HubSpot](/blog/omniscien
 
 Choose HubSpot if sales and marketing work closely together. Start on the free plan, and work out the cost of Professional early, because that's where sequences and the forecast begin.
 
-If you only need help with sales, [Omniscient](/) is worth a trial. It has [lead finding](/product/find-leads/) and [a shared memory of your conversations](/product/omniscience/) with no onboarding fee, and it costs less than HubSpot Professional for a team that needs a forecast.
+If you only need help with sales, [Omniscient](/) is worth a look. It has [lead finding](/product/find-leads/) and [a shared memory of your conversations](/product/omniscience/) with no onboarding fee, and it costs less than HubSpot Professional for a team that needs a forecast.
 
 To decide between them, take one real sales inquiry and work it through both, from the first reply to the next meeting. An hour of that will tell you more than any feature list. Best of luck with your choice!
 
@@ -310,9 +310,9 @@ A: No, they expire at the end of each monthly period. You get 500 a month on Sta
 Q: Is HubSpot good for small businesses?
 A: Yes, especially if you do your own marketing. Two people can use it for free, and funded startups can get 90% off the first year. Check the Professional price early, because that's where automatic follow-ups start.
 Q: What's the best CRM if you need more than HubSpot's sales tools?
-A: Omniscient is a good option if you need to find new customers. It costs $59 a seat a month, billed yearly, with lead finding, meeting briefs, deal updates and a forecast. If you sell mostly by phone, Close is a better fit.
+A: Omniscient is a good option if you need to find new customers. Plans start at $19 a month for the whole team, with lead finding and a forecast. Meeting briefs and deal updates come with the AI agent, at $20 a month for each person who uses it. If you sell mostly by phone, Close is a better fit.
 ```
 
 ```cta
-Bring your HubSpot data over and see your deals in Omniscient. It's free to try for 14 days, with no card needed.
+Bring your HubSpot data over and see your deals in Omniscient. It's free to start, with no card needed.
 ```

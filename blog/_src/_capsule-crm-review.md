@@ -157,7 +157,7 @@ It can be for one or two people. You get 250 contacts, five custom fields and on
 Name | Domain | What it is | Starting price | Best for
 Capsule | capsulecrm.com | A simple CRM with project boards | [$18 per user a month, billed yearly](https://capsulecrm.com/pricing/) | Service businesses that sell a job and then deliver it
 Copper | copper.com | A CRM that works inside Gmail and Google Calendar | [$23 per seat a month, billed yearly](https://www.copper.com/pricing) | Teams that use Google Workspace all day
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that have to find their buyers first
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that have to find their buyers first
 Close | close.com | A sales CRM with calling, email and texting built in | [$35 per user a month, billed yearly](https://www.close.com/pricing) | Teams that sell by phone
 ```
 
@@ -175,7 +175,7 @@ Close includes calling, texting and email on every plan, with calls and texts ch
 
 ![A list of leads found by Omniscient from one sentence, with names, job titles and companies, and a button to save them](/assets/blog/product/otto-find-leads.webp "Omniscient finding people from a plain description")
 
-It costs $59 a seat a month billed yearly, with 500 verified contacts and call notes included. Five people pay $295, which is $115 more than Capsule Growth. The extra cost makes sense if you'd use it to find new customers, and there's no cheaper plan if you wouldn't.
+Starter is $19 a month for the whole team, and Growth is $69 with 1,000 new contacts a month. Call notes come with the AI add-on, at $20 a month for each person who uses it. Five people on Growth, all with the add-on, pay $169 a month. That's $11 less than Capsule Growth, and the gap widens as you add people. One limit to plan for is that Growth connects 3 inboxes. Capsule's Starter plan is still cheaper, at $90 for five.
 
 Omniscient is built for winning customers, and it doesn't have Capsule's project boards for the weeks of work that follow. If delivery is the harder part of your business, Capsule is the better buy.
 
@@ -210,5 +210,5 @@ A: Small businesses that sell a service and then deliver it, such as consultants
 ```
 
 ```cta
-Find your next customers and keep every conversation in one place. Try Omniscient free for 14 days.
+Find your next customers and keep every conversation in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

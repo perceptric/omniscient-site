@@ -60,7 +60,7 @@ This table shows what one paid seat costs in each tool, since that's most likely
 
 ```tools
 Tool | Domain | Rating | Best for | Starting price
-Omniscient | tryomniscient.com | Not rated | Finding customers and following up by email | [$59/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | Finding customers and following up by email | [From $19 a month for the whole team](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Starting for free | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Attio | attio.com | Not rated | Fundraising and selling at the same time | [$40/month, then $35/user/month billed annually](https://attio.com/pricing)
 Pipedrive | pipedrive.com | 4.5/5 | Seeing every deal on a board | [See pricing](https://www.pipedrive.com/en/pricing)
@@ -93,7 +93,7 @@ How do most of your deals start?
 ### 1. Omniscient
 
 - **Best for:** Founders who sell through email and meetings and need more customers
-- **Pricing:** [$59 a month](/pricing/) for one seat billed yearly, or $71 billed monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that helps you find customers, contact them and manage the deals that follow. You describe who you want to sell to, and you get people with verified work emails. A workflow then writes to them from your own mailbox and follows up, so outreach continues in weeks when the product needs your full attention.
 
@@ -112,12 +112,12 @@ If you post on LinkedIn, the Chrome extension can save the people who comment, u
 Here are Omniscient's main features:
 
 - **[Lead lists](/product/find-leads/):** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **[Chrome extension](/product/chrome-extension/):** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **[Email outreach](/product/workflows/):** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **[Email and calendar sync](/product/email-sync/):** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -133,15 +133,15 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Leads and outreach in one seat:** You can build a list, email it and track the deals for $59 a month.
+- **Leads and outreach in one plan:** You can build a list, email it and track the deals from $19 a month.
 - **A clear start to the day:** The morning email shows who to answer first.
 - **Inbox privacy settings:** You choose what teammates see, and a do not track list keeps investors out.
 - **A useful history for your first hire:** A new salesperson can read what was said before they joined.
 
 **Cons**
 
-- **No free plan:** You'll pay at least $59 a month after the 14-day trial.
-- **A higher price for one seat:** There's no smaller plan, and folk, Salesflare and Close all start for less.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **The AI agent costs extra:** Otto adds $20 a month for each person who uses it, so one founder on Growth pays $89 with it.
 - **No phone dialer:** If you sell by calling, Close is a better fit.
 - **More than you need for a few deals:** With only two or three open, a free CRM is enough.
 
@@ -687,21 +687,21 @@ This table shows the monthly cost for you alone, and for you and one salesperson
 ```graphic
 kind: table
 # What your first sales hire adds to the bill
-> A month, on yearly billing
+> A month, on yearly billing. Omniscient is billed monthly, on Growth with the AI agent
 CRM | Just you | You and one seller
 {hubspot.com} HubSpot Free | $0 | $0
 {clarify.ai} Clarify Free | $0 | $0, within 1,000 credits a month
 {close.com} Close | $9 on Solo | $70 on Essentials
 {folk.app} folk Standard | $24 | $48
 {salesflare.com} Salesflare Growth | $29 | $58
-{tryomniscient.com} Omniscient | $59 | $118
+{tryomniscient.com} Omniscient | $89 | $109
 ```
 
 Close has the largest jump, from $9 to $70. Solo is for one person only, so both of you would move to Essentials. That's still a fair price, and it's good to know before you hire.
 
 ## Which CRM should you choose?
 
-- **You sell by email and need more customers:** [Omniscient](/). You can [try it free for 14 days](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-founders&start=crm)
+- **You sell by email and need more customers:** [Omniscient](/). You can [start free with 25 contacts](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-founders&start=crm)
 - **You need a free tool:** HubSpot, or Clarify if you take many video calls
 - **You sell by phone:** Close
 - **Your customers come from people you know:** folk
@@ -733,5 +733,5 @@ A: Omniscient is a good fit for founders who sell by email, because it also find
 ```
 
 ```cta
-Connect your inbox and get a short email each weekday morning with who to answer first. Try Omniscient free for 14 days.
+Connect your inbox and get a short email each weekday morning with who to answer first. Start free in Omniscient with the CRM and 25 contacts.
 ```

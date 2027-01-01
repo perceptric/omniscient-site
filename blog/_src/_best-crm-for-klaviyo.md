@@ -57,7 +57,7 @@ Here are the options, with the price for three people:
 Tool | Domain | What crosses over | Three people a month | Best for
 Klaviyo by itself | klaviyo.com | Nothing to connect | [From $20, by list size](https://www.klaviyo.com/pricing) | Selling to shoppers only
 HubSpot | hubspot.com | Contacts, both ways | [$60](https://www.hubspot.com/products/sales) | A growing wholesale side
-Omniscient | tryomniscient.com | Nothing directly | [$177](/pricing/) | Finding new stockists
+Omniscient | tryomniscient.com | Nothing directly | [$129](/pricing/) | Finding new stockists
 Pipedrive | pipedrive.com | Trade sign-ups become deals | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Trade shows
 Nutshell | nutshell.com | New CRM contacts join a list | [$39](https://www.nutshell.com/pricing) | A trade newsletter
 Attio | attio.com | New profiles become records | [$0](https://attio.com/pricing) | Many kinds of contacts
@@ -69,9 +69,9 @@ Streak | streak.com | Your own Zapier steps, either way | [$207 on Pro+](https:/
 Salesforce | salesforce.com | Contacts and leads, both ways | [$375 with API access](https://www.salesforce.com/sales/pricing/) | Large, complex accounts
 ```
 
-![Monthly CRM price for three people: Attio $0, Zoho CRM $0, monday CRM $36, Nutshell $39, Capsule $54, HubSpot $60, Close $105, Omniscient $177, Streak $207, Salesforce $375](/assets/blog/best-crm-for-klaviyo/three-people.svg)
+![Monthly CRM price for three people: Attio $0, Zoho CRM $0, monday CRM $36, Nutshell $39, Capsule $54, HubSpot $60, Close $105, Omniscient $129, Streak $207, Salesforce $375](/assets/blog/best-crm-for-klaviyo/three-people.svg)
 
-These prices are in addition to your Klaviyo bill, and most of them assume yearly billing.
+These prices are in addition to your Klaviyo bill, and most of them assume yearly billing. Omniscient bills monthly, and its price is Growth with the AI agent for all three people.
 
 ### 1. Klaviyo by itself
 
@@ -154,7 +154,7 @@ HubSpot is the best choice if you expect wholesale to become a major part of you
 ### 3. Omniscient
 
 - **Best for:** Brands that want to find new wholesale buyers
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for the whole sale, and it starts earlier than the others here by finding the buyers. You could describe "small hotel groups in Oregon, and the person who buys supplies for the rooms". Otto, its AI agent, returns a list of people with work emails. It can also write your first email and the follow-ups, which go out from your own mailbox.
 
@@ -171,12 +171,12 @@ There's no ready-made link with Klaviyo. That's workable for many brands, becaus
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -191,17 +191,17 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Finds new stockists:** You can [search for businesses by description](/product/find-leads/) and get contacts with work emails.
-- **Outreach is included:** It [writes the emails and follow-ups](/product/outreach/), which stop when someone answers.
-- **One seat may be enough:** If a single person handles wholesale, you'd pay $59 a month, with every feature included.
+- **Outreach in the same tool:** The AI agent [writes the emails and follow-ups](/product/outreach/), which stop when someone answers.
+- **Everyone can have a login:** A plan covers the whole team, so you only pay for the AI agent for whoever handles wholesale. With one such person, Growth comes to $89 a month.
 
 **Cons**
 
 - **No Klaviyo connection:** Moving contacts between the two is manual or needs a developer.
 - **No newsletters or cart emails:** You'll still need Klaviyo for marketing.
-- **No free plan:** You get a 14-day trial, and then every user needs a paid seat.
-- **A high price for a simple list:** Three people pay $177 a month, more than on seven of the CRMs here, and there's no cheaper plan.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **A high price for a simple list:** At $129 a month for three people with the AI agent, it costs more than seven of the CRMs here.
 
-Choose Omniscient if your main need is more wholesale customers. Three people pay $177 a month. If you already have enough stockists and only need to organize them, Nutshell at $39 or Attio's free plan makes more sense.
+Choose Omniscient if your main need is more wholesale customers, and expect to pay $129 a month for three people. If you already have enough stockists and only need to organize them, Nutshell at $39 or Attio's free plan makes more sense.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-klaviyo&start=crm
@@ -541,7 +541,7 @@ Say you have 500 active profiles in Klaviyo and three people who need the CRM. K
 | Capsule | $54 | $74 |
 | HubSpot | $60 | $80 |
 | Close, plus calls | $105 | $125 |
-| Omniscient | $177 | $197 |
+| Omniscient, with the AI agent | $129 | $149 |
 | Streak, on Pro+ | $207 | $227 |
 | Salesforce, with API access | $375 | $395 |
 
@@ -557,7 +557,7 @@ If you also sell to businesses, Attio is a good place to start because it's free
 
 The way you work can also decide it. Pick monday CRM to follow samples and orders in tables, Close to sell by phone, or Streak to stay in Gmail. Salesforce is for bigger brands with complicated accounts.
 
-If you need more wholesale buyers, [Omniscient](/) can help you find them. Its trial includes 300 verified contacts.
+If you need more wholesale buyers, [Omniscient](/) can help you find them. You can start free with 25 contacts.
 
 Before you choose, set up the trade form and list first. It works with whichever CRM you pick, and it gives you a few real inquiries to test with. Best of luck with your first wholesale orders!
 
@@ -578,5 +578,5 @@ A: It's free for up to 250 active profiles and 500 emails a month. After that, E
 ```
 
 ```cta
-Describe the places you'd like to be stocked in and get your first 300 verified contacts free.
+Describe the places you'd like to be stocked in and get your first 25 contacts free.
 ```

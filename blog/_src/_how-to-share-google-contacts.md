@@ -124,11 +124,11 @@ Delegate access opens one person's list to others, and a CSV creates a second li
 
 That becomes a problem when somebody leaves. The contacts were in their account, along with the history: who introduced each client, what was agreed and how they like to be contacted. A CRM keeps all of this in a shared place. Many can sync with Gmail and Google Calendar, which saves you from typing in hundreds of people.
 
-[Omniscient](/) is a CRM of this kind for B2B sales teams. Each person connects their own Gmail, and [the people they write to land on a shared record](/product/email-sync/) with the emails and meetings next to them. Duplicates are merged. You also choose what teammates can see from your inbox: full threads, only that you were in touch, or nothing.
+[Omniscient](/) is a CRM of this kind for B2B sales teams. You connect 1 inbox on the Starter plan or up to 3 on Growth, and [the people you write to land on a shared record](/product/email-sync/) with the emails and meetings next to them. Duplicates are merged. You also choose what teammates can see from your inbox: full threads, only that you were in touch, or nothing.
 
 ![A company record in Omniscient with its people, emails and meetings in one place](/assets/blog/product/company-record.webp "A company record in Omniscient, with the history the whole team can see")
 
-Omniscient costs $59 per seat a month, billed yearly, and there's no free plan after the 14-day trial. That price makes sense if you sell to other companies and several people follow up with the same customers. A studio of four that only needs a tidy phone list can use delegate access in the Google account it already has. If you'd like to compare a few options, the guide to the [best CRMs for founders](/blog/best-crm-for-founders/) covers light ones as well.
+Omniscient starts at $19 a month for the whole team, and you can look around for free with 25 contacts. Connecting an inbox needs a paid plan, after a 14-day trial. That makes sense if you sell to other companies and several people follow up with the same customers. A studio of four that only needs a tidy phone list can use delegate access in the Google account it already has. If you'd like to compare a few options, the guide to the [best CRMs for founders](/blog/best-crm-for-founders/) covers light ones as well.
 
 ## Tidy the list before you share it
 
@@ -172,5 +172,5 @@ A: No. Access to your contacts doesn't include your email account.
 ```
 
 ```cta
-Give your whole team one contact list, filled in from Gmail. Try Omniscient free for 14 days.
+Give your whole team one contact list, filled in from Gmail. Start free in Omniscient with the CRM and 25 contacts.
 ```

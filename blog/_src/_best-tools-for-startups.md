@@ -58,7 +58,7 @@ Here are the best startup tools. The prices are for four people, on the first pa
 Tool | Domain | Free plan | Four people, when you pay | Best for
 Google Workspace | workspace.google.com | 14-day trial | [$28 a month](https://workspace.google.com/pricing) | Email and files
 Slack | slack.com | Yes | [$29 a month](https://slack.com/pricing) | Quick chats
-Omniscient | tryomniscient.com | 14-day trial | [$236 a month](/pricing/) | Finding and keeping customers
+Omniscient | tryomniscient.com | Yes, with 25 contacts | [$149 a month](/pricing/) | Finding and keeping customers
 Notion | notion.com | Yes | [$40 a month](https://www.notion.com/pricing) | Writing things down
 Claude | claude.ai | Yes | [$68 a month](https://claude.com/pricing) | Writing, research and code
 Lovable | lovable.dev | Yes | [$25 a month](https://lovable.dev/pricing) | Your first version
@@ -143,7 +143,7 @@ Start on Free, and move to Pro when the 90-day limit gets in your way. Four peop
 ### 3. Omniscient
 
 - **Best for:** Finding customers and keeping track of them
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM. A CRM is one shared place for every customer and every conversation, and this one also helps you find new customers and contact them. You connect your email and calendar, and it adds up to a year of past messages to the right people.
 
@@ -160,12 +160,12 @@ When you find someone on LinkedIn, the Chrome extension saves them to your CRM:
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -185,12 +185,12 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **No free plan:** You get a 14-day trial, then pay $59 a seat.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 - **Too early for some teams:** With three customers, a spreadsheet does the job.
-- **The most expensive tool on this list:** Four seats cost $236 a month, and there's no cheaper plan for a simple contact list.
+- **The most expensive tool on this list:** Four people pay $149 a month on Growth with the AI agent for everyone. Starter is $19 for the team if you can do without AI and LinkedIn.
 - **No phone dialer:** If you'll sell mainly by calling people, a CRM such as Close is a better fit.
 
-Omniscient makes sense once you need more customers or can't remember where every conversation stands. If only one or two of you sell, you only need one or two seats, which brings the cost down to $59 or $118 a month. Before that point, a spreadsheet will do.
+Omniscient makes sense once you need more customers or can't remember where every conversation stands. If only one or two of you use the AI agent, Growth comes to $89 or $109 a month, and the others can still log in. Before that point, a spreadsheet will do.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-tools-for-startups&start=crm
@@ -516,9 +516,9 @@ Zapier becomes useful once you have a few customers and repeat the same copying 
 
 Here's what each one comes to per month once you start paying. Google Workspace is another $28 on top of these, and Stripe takes a share of each sale:
 
-![Monthly cost for four people once you pay: Figma $16 for one designer, GitHub $16, Zapier $19.99, Lovable $25, Slack $29, Notion $40, Calendly $40, Granola $56, Claude $68, Omniscient $236](/assets/blog/best-tools-for-startups/four-people.svg)
+![Monthly cost for four people once you pay: Figma $16 for one designer, GitHub $16, Zapier $19.99, Lovable $25, Slack $29, Notion $40, Calendly $40, Granola $56, Claude $68, Omniscient $149](/assets/blog/best-tools-for-startups/four-people.svg)
 
-Paying for all of them would cost about $574 a month before Stripe's fees, and you won't need that at the start. In the first few months, you could manage with Google Workspace and two seats of Claude Pro, which comes to $62.
+Paying for all of them would cost about $487 a month before Stripe's fees, and you won't need that at the start. In the first few months, you could manage with Google Workspace and two seats of Claude Pro, which comes to $62.
 
 ## Which tools can a startup wait on?
 
@@ -549,7 +549,7 @@ Subscriptions add up when nobody reviews them. Once a month, spend ten minutes o
 
 On day one, get Google Workspace, and use Slack and Notion for free. In the first weeks, add Claude for everyday work and Lovable to build something you can show. If someone on the team codes, set up GitHub's free plan too. Before your first customer call, apply for Granola's free year and set up a Calendly link. Open a Stripe account when the first person agrees to pay.
 
-Around your tenth customer, or when a second person starts selling, it's time for a CRM. You can [try Omniscient](/product/ask-ai/) free for 14 days without a card.
+Around your tenth customer, or when a second person starts selling, it's time for a CRM. You can [try Omniscient](/product/ask-ai/) free without a card, with room for 25 contacts.
 
 If you're starting today, set up your company email and book one conversation with a possible customer this week. That will tell you more about what you need than any list can. We wish you the best with it!
 
@@ -565,11 +565,11 @@ A: Start with email, chat, a place to write things down and an AI assistant. The
 Q: What free tools are best for startups?
 A: Slack, Notion, Claude, Lovable, Figma, GitHub, Granola, Calendly and Zapier all have free plans, and Stripe has no monthly fee. Granola also gives accepted startups 12 months of its Business plan for free.
 Q: How much should a startup spend on software?
-A: Spend as little as you can until a free plan gets in your way. If four people paid for every tool on this list, it would come to about $574 a month, plus Stripe's fee on each sale.
+A: Spend as little as you can until a free plan gets in your way. If four people paid for every tool on this list, it would come to about $487 a month, plus Stripe's fee on each sale.
 Q: When does a startup need a CRM?
 A: You need one when you can't say from memory where every customer conversation stands. A good rule of thumb is around ten customers, or when a second person starts selling.
 ```
 
 ```cta
-Find your next ten customers, and keep track of every one. Try Omniscient free for 14 days.
+Find your next ten customers, and keep track of every one. Start free in Omniscient with the CRM and 25 contacts.
 ```

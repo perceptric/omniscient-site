@@ -160,7 +160,7 @@ A document for each company is enough at first. The main challenge is rememberin
 
 A CRM starts to help when you have around ten sales open at once, or when a colleague joins you and needs the same history.
 
-**[Omniscient](/product/omniscience/)** is an agentic CRM for B2B teams. Emails and meetings are saved on the company's record. It also adds call notes and prepares a page before each meeting on who's coming, what was said last time and what's still open. You can ask a question there too, such as "What did he say about the directors?", and get his words back with the date. Omniscient costs $59 a seat a month, billed yearly.
+**[Omniscient](/product/omniscience/)** is an agentic CRM for B2B teams. Emails and meetings are saved on the company's record. It also adds call notes and prepares a page before each meeting on who's coming, what was said last time and what's still open. You can ask a question there too, such as "What did he say about the directors?", and get his words back with the date. Starter is $19 a month for the whole team, and the AI agent that writes the notes and answers is $20 a month for each person who uses it.
 
 ![A short brief on a customer in Omniscient, with the next step, the timeline and an open question, each with the customer's own sentence below it](/assets/blog/product/facts-with-quotes.webp "A customer brief in Omniscient, with the customer's own words under each point")
 

@@ -3,12 +3,6 @@
   "checked": "2026-12-27",
   "claims": [
     {
-      "id": "omniscient",
-      "claim": "One plan, Omniscient: $59 a seat a month billed yearly or $71 billed monthly, with every feature; per seat 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; extra contacts $0.04, AI credits $0.01, LinkedIn accounts $25 a month each; contacts and credits shared by the team, unused ones stay; unlimited outreach emails and mailboxes; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API, call notes, briefs, follow-up drafts, deal updates, Ask Otto, forecast, deal reviews, skills and website visitors all included; every person needs a seat; roles, SSO, SCIM and audit logs included; about 100 apps; 14-day trial of everything with 300 verified contacts and 1,000 AI credits, no card, no free plan; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md, as of 2026-12-31"
-    },
-    {
       "id": "folk",
       "claim": "Standard $24 and Premium $48 a user yearly, Enterprise from $80; deals, sequences, dashboards and API from Premium; last 30 interactions on Standard; email, calendar and WhatsApp sync; folkX extension saves from LinkedIn and Gmail; unlimited contacts; MCP on every plan; 14-day trial, no card",
       "status": "supported",
@@ -153,12 +147,6 @@
       "evidence": "https://www.linkedin.com/help/linkedin/answer/a1339364"
     },
     {
-      "id": "omniscient-full",
-      "claim": "One plan, Omniscient: $59 a seat a month billed yearly or $71 billed monthly, with every feature; per seat 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; extra contacts $0.04, AI credits $0.01, LinkedIn accounts $25 a month each; contacts and credits shared by the team, unused ones stay; unlimited outreach emails and mailboxes; lead lists, outreach, workflows, email sync, pipeline, custom objects, clean data, MCP and API, call notes, briefs, follow-up drafts, deal updates, Ask Otto, forecast, deal reviews, skills and website visitors all included; every person needs a seat; roles, SSO, SCIM and audit logs included; about 100 apps; 14-day trial of everything with 300 verified contacts and 1,000 AI credits, no card, no free plan; Gmail and Outlook sync up to a year back; notes from Zoom, Google Meet and Microsoft Teams with no bot",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md, as of 2026-12-31"
-    },
-    {
       "id": "omniscient-extension",
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
@@ -166,7 +154,7 @@
     },
     {
       "id": "omniscient-extension-install",
-      "claim": "The Chrome extension isn't in the Chrome Web Store yet; you download it in Settings and add it by hand. One LinkedIn account comes with each seat, and extra ones are $25 a month each. LinkedIn steps can be sent by hand or automatically",
+      "claim": "The Chrome extension isn't in the Chrome Web Store yet; you download it in Settings and add it by hand. LinkedIn steps can be sent by hand or automatically",
       "status": "supported",
       "evidence": "docs/omniscient-description.md, as of 2026-12-31"
     },
@@ -255,10 +243,16 @@
       "evidence": "https://www.hubspot.com/pricing/sales (docs/blog-prices.md, re-read December 30, 2026); 2 x 90 = 180, 2 x 100 = 200"
     },
     {
-      "id": "omniscient-totals",
-      "claim": "Two people: 2 x $59 = $118. Of the prices listed, only HubSpot Professional ($90 to $100) is above $59",
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
       "status": "math",
-      "evidence": "seats x $59; https://tryomniscient.com/pricing/, read December 31, 2026"
+      "evidence": "$69 + $20 x people"
     }
   ]
 }

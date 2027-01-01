@@ -50,13 +50,13 @@ The examples below follow a company that sells scheduling software to gyms, with
 
 ## 14 best CRMs for Zendesk in 2027
 
-Here's how each CRM connects to Zendesk and what five salespeople would pay, with yearly billing where there's a choice:
+Here's how each CRM connects to Zendesk and what five salespeople would pay, with yearly billing where there's a choice. Omniscient bills monthly:
 
 ```tools
 Tool | Domain | Zendesk connection | Five people a month | Best for
 Nutshell | nutshell.com | Its own, every plan | [$65](https://www.nutshell.com/pricing) | Tickets on the customer's timeline
 HubSpot | hubspot.com | Two apps, or Zapier | [$100](https://www.hubspot.com/products/sales) | Marketing and sales together
-Omniscient | tryomniscient.com | One of about 100 apps | [$295](/pricing/) | Finding out who's ready for more
+Omniscient | tryomniscient.com | One of about 100 apps | [$169](/pricing/) | Finding out who's ready for more
 Zoho CRM | zoho.com | Its own free extension | [$70](https://www.zoho.com/crm/zohocrm-pricing.html) | Raising tickets from the CRM
 Capsule | capsulecrm.com | Its own, paid plans | [$90](https://capsulecrm.com/pricing/) | Small teams
 Copper | copper.com | Its own, from Professional | [$295](https://www.copper.com/pricing) | Teams in Gmail
@@ -70,9 +70,9 @@ SugarAI | sugarai.com | A partner's paid module | [$340 plus the module](https:/
 Zendesk Sell | zendesk.com | Same company | [From $19](https://www.zendesk.com/sell/) | Teams already on it, until August 2027
 ```
 
-![Monthly price for five people: Nutshell $65, Capsule $90, HubSpot $100, Copper $295, Omniscient $295, Salesforce $500](/assets/blog/best-crm-for-zendesk/five-in-sales.svg)
+![Monthly price for five people: Nutshell $65, Capsule $90, HubSpot $100, Omniscient $169, Copper $295, Salesforce $500](/assets/blog/best-crm-for-zendesk/five-in-sales.svg)
 
-The chart covers six of the CRMs you can still buy, and the table has the rest. Vitally and Planhat only give prices through their sales teams.
+Omniscient is on Growth, with the AI agent for all five. The chart covers six of the CRMs you can still buy, and the table has the rest. Vitally and Planhat only give prices through their sales teams.
 
 ### 1. Nutshell
 
@@ -157,7 +157,7 @@ HubSpot suits teams that want marketing and sales on one database and only need 
 ### 3. Omniscient
 
 - **Best for:** Finding out which customers are ready to buy more
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that manages the sale from first lead to closed deal. For teams with existing customers, its most useful feature is asking questions about them. You could ask its AI agent, Otto, "Which gyms asked about adding locations this month?" It reads your team's emails and meeting notes and replies with names and the message behind each one.
 
@@ -176,12 +176,12 @@ When a customer writes to you directly, the Chrome extension lists the people in
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -196,12 +196,12 @@ Here are Omniscient's main features:
 
 - **Answers with sources:** You can [ask about any customer](/product/ask-ai/) and see the message each answer came from.
 - **Finds new customers too:** It can [look for companies](/product/find-leads/) similar to the ones you serve best.
-- **Outreach included:** Lead lists and email follow-ups are part of every seat, so you may not need another tool.
+- **Outreach included:** Lead lists and email follow-ups are on both plans, so you may not need another tool.
 
 **Cons**
 
-- **No cheaper plan:** Five people pay $295 a month, while Nutshell, Capsule and HubSpot start at $100 or less for the same team.
-- **Heavy use of Otto can cost extra:** Each seat includes 1,000 AI credits a month, and a deep answer takes 20. Extra credits are 1 cent each.
+- **Asking Otto costs extra:** The AI agent is $20 a month for each person who uses it, which brings five people on Growth to $169.
+- **A monthly limit on questions:** Each person with the AI add-on has 1,000 AI credits a month.
 - **Less detail about tickets:** Its Zendesk connection isn't documented as clearly as Nutshell's or Copper's.
 - **Doesn't replace a help desk:** Your support team will still need Zendesk.
 - **Shorter track record:** It's newer than most tools here.
@@ -210,7 +210,7 @@ Here are Omniscient's main features:
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-zendesk&start=crm
 ```
 
-Choose Omniscient if you want to grow existing accounts and find new ones in the same CRM. Five people pay $295 a month, the same as Copper Professional. If you only need to see open tickets, Nutshell costs less than a quarter of that.
+Choose Omniscient if you want to grow existing accounts and find new ones in the same CRM. Five people pay $169 a month with the AI agent, compared with $295 on Copper Professional. If you only need to see open tickets, Nutshell does that for $65.
 
 ### 4. Zoho CRM
 
@@ -665,5 +665,5 @@ A: Zendesk has partnered with Pipedrive to help its Sell customers move, and Pip
 ```
 
 ```cta
-Ask which customers want more, and see what they said. Try Omniscient free for 14 days.
+Ask which customers want more, and see what they said. Start free in Omniscient with the CRM and 25 contacts.
 ```

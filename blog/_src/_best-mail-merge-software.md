@@ -134,7 +134,7 @@ Use Word for anything you plan to print, especially if you already have Microsof
 ### 3. Omniscient
 
 - **Best for:** Sales emails that need a second or third follow-up
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B sales. It's meant for emails that start a business conversation, where a standard mail merge would sound too general.
 
@@ -151,12 +151,12 @@ It can also find the people to write to. You describe them in a sentence and get
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -177,11 +177,11 @@ Here are Omniscient's main features:
 **Cons**
 
 - **Not for newsletters:** It has no tools for designed campaigns to a marketing list.
-- **No free plan:** You get a 14-day trial, and then you need a paid seat.
-- **A high price for email alone:** Three people pay $177 a month, compared with $147 for Streak Pro and $89.70 for Nimble.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **More than email alone needs to cost:** Three people pay $129 a month on Growth with the AI agent, compared with $89.70 for Nimble. Streak Pro is $147.
 - **It's a full CRM:** That's a bigger change than adding a mail merge tool.
 
-Omniscient is worth it if your emails are meant to win new business customers and you want the replies and deals in the same place. Three people pay $177 a month, billed yearly, with 1,500 verified contacts a month between them. Use Brevo for a newsletter, and Gmail for a single announcement.
+Omniscient is worth it if your emails are meant to win new business customers and you want the replies and deals in the same place. Three people share 1,000 new contacts a month on Growth, and the plans start at $19 for the whole team. Use Brevo for a newsletter, and Gmail for a single announcement.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-mail-merge-software&start=crm
@@ -517,7 +517,7 @@ For a single email to people you know, use Gmail if your plan includes mail merg
 
 Streak and Mailmeteor both track opens for free. GMass is built for large sends with follow-ups, and Brevo is the one to pick when your list runs into the thousands.
 
-If you're writing to win new business customers, [Omniscient's outreach](/product/outreach/) is free to try for 14 days without a card.
+If you're writing to win new business customers, [Omniscient's outreach](/product/outreach/) has a 14-day free trial that starts when you add a card, and the CRM with 25 contacts is free.
 
 Whichever you use, send the first ten and check them before the rest. These guides may help with what comes next:
 
@@ -539,5 +539,5 @@ A: A mail merge sends normal emails from your own address, and the replies come 
 ```
 
 ```cta
-Write a personal email to every prospect, with follow-ups that stop when they reply. Try Omniscient free for 14 days.
+Write a personal email to every prospect, with follow-ups that stop when they reply. Start free in Omniscient with the CRM and 25 contacts.
 ```

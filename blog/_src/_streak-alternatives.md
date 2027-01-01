@@ -48,7 +48,7 @@ What's the main reason you're leaving?
 
 ```tools
 Tool | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that also need to find new buyers
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that also need to find new buyers
 NetHunt | nethunt.com | A CRM inside Gmail, with messengers | [$24 per user a month, billed yearly](https://nethunt.com/pricing) | Staying in Gmail for about half the price
 Copper | copper.com | A CRM for Google Workspace | [$23 per seat a month, billed yearly](https://www.copper.com/pricing) | Google teams that also want an app outside the inbox
 Salesflare | salesflare.com | A CRM that fills itself in from Gmail or Outlook | [$29 per user a month, billed yearly](https://salesflare.com/pricing) | Mixed inboxes
@@ -67,7 +67,7 @@ Say you run a translation agency. Four people work with clients, and two founder
 
 Here's what the same team would pay elsewhere, using the first plan on each tool that's suitable for tracking deals:
 
-![Monthly cost for six people billed yearly: Less Annoying CRM $90, NetHunt Basic $144, Salesflare Growth $174, Attio Plus $215, Streak Pro $294, Copper Professional $354, Omniscient $354](six-people.svg "From each vendor's pricing page, December 2026. Less Annoying CRM has one monthly price")
+![Monthly cost for six people billed yearly: Less Annoying CRM $90, NetHunt Basic $144, Salesflare Growth $174, Omniscient Growth with the AI agent $189, Attio Plus $215, Streak Pro $294, Copper Professional $354](six-people.svg "From each vendor's pricing page, December 2026. Less Annoying CRM and Omniscient bill monthly")
 
 Copper has a low starting price, but it costs more than Streak here because its $23 plan doesn't track won and lost deals. NetHunt is the only tool on the chart that keeps your pipeline inside Gmail and also costs less than Streak.
 
@@ -76,7 +76,7 @@ Copper has a low starting price, but it costs more than Streak here because its 
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want one CRM for finding buyers and managing deals
-- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with every feature, a 14-day free trial and no card
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that covers the whole sales motion. It's most relevant to teams leaving Streak because they need more than their inbox can offer, starting with new people to contact.
 
@@ -91,12 +91,12 @@ The pipeline is in Omniscient's own app, which is a change if you're used to Str
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -114,19 +114,19 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pros**
 
-- **New buyers included:** Each seat comes with 500 verified contacts a month, and Streak has no lead database.
+- **New buyers included:** Growth comes with 1,000 new contacts a month, and Streak has no lead database.
 - **Gmail and Outlook:** A colleague with a Microsoft account can use it like everyone else.
-- **Automations included:** Workflows come with every seat, while Streak starts them on Pro+ at $69.
+- **Automations from the first plan:** Workflows are on Starter and Growth, while Streak starts them on Pro+ at $69.
 
 **Cons**
 
 - **The pipeline isn't in Gmail:** Your team would need to open a separate app to manage deals.
-- **More expensive than Streak Pro:** It's $59 a seat, compared with $49, and there's no cheaper plan.
-- **Viewers pay too:** Like Streak, it charges a full seat for people who only look.
+- **The AI costs extra:** Call notes, deal updates and Otto's answers are $20 a month for each person who uses them.
+- **LinkedIn needs Growth:** Starter doesn't send LinkedIn messages. Growth includes one sender, and each extra one is $50 a month.
 - **No phone dialer:** Teams that call prospects need another tool.
 - **A shorter track record:** It's newer than most products on this list.
 
-Omniscient makes sense if your next problem is finding customers. All six people at the agency would need a seat, so that's $354 a month, billed yearly. It's $60 more than Streak Pro and $60 less than Streak Pro+, with lead lists, LinkedIn messages and call notes included. If your only complaint is price, or if keeping deals in Gmail matters most, choose NetHunt.
+Omniscient makes sense if your next problem is finding customers. For all six people at the agency, Growth with the AI agent is $189 a month. That's $105 less than Streak Pro, and it covers lead lists, LinkedIn messages and call notes. The two founders who check in now and then don't need the agent, which brings it to $149. If keeping deals in Gmail matters most, choose NetHunt.
 
 ### 2. NetHunt
 
@@ -504,5 +504,5 @@ A: Its Basic plan is, at $23 per seat billed yearly, but Basic doesn't track won
 ```
 
 ```cta
-Find new buyers and manage every deal in one CRM. Try Omniscient free for 14 days.
+Find new buyers and manage every deal in one CRM. Start free in Omniscient with the CRM and 25 contacts.
 ```

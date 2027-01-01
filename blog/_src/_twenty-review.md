@@ -183,7 +183,7 @@ If those limits rule it out, these two are worth comparing:
 Tool | Domain | What it is | Starting price | Best for
 Twenty | twenty.com | An open-source CRM you can rent or host yourself | [$9 per user a month, billed yearly](https://twenty.com/pricing) | Teams with unusual data and someone who likes setup
 Attio | attio.com | A flexible CRM with no server to run | [$0 for 3 seats](https://attio.com/pricing) | Custom records without running anything yourself
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that need to find buyers too
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that need to find buyers too
 ```
 
 ### Attio
@@ -194,7 +194,7 @@ Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motio
 
 [Omniscient](/) is an agentic CRM for teams that also need to find their next customers. You describe the companies you want, and it [finds the people](/product/find-leads/) and emails them from your own mailbox. It has [custom records](/product/data-model/) too. After a call, it [suggests deal updates](/product/calls-email-intelligence/) and shows the sentence from the call or email behind each one.
 
-It isn't open source, and you can't host it yourself. There's one plan, at $59 a seat a month billed yearly, which is more than six times the price of Twenty Pro. Eight people would pay $472 a month, compared with $72. For a crane company that gets most of its work from the same thirty contractors, Twenty is the better buy.
+It isn't open source, and you can't host it yourself. Starter is $19 a month for the whole team and Growth is $69, and the AI agent is $20 for each person who uses it. Eight people who all use it on Growth would pay $229 a month, compared with $72 on Twenty Pro, and 3 of them could connect an inbox. A crane company that gets most of its work from the same thirty contractors has little use for lead finding, so Twenty is the better fit there.
 
 ## Final verdict
 
@@ -218,5 +218,5 @@ A: Not for custom records, fields, views and simple workflows, which are made in
 ```
 
 ```cta
-Find your next customers and manage every deal in one CRM. Try Omniscient free for 14 days.
+Find your next customers and manage every deal in one CRM. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -125,7 +125,7 @@ Emails are part of the same record. You can [ask](/product/ask-ai/) "what did th
 
 ![Call notes in Omniscient with a summary, action items and quotes from the customer](/assets/blog/product/call-notes.webp "Call notes in Omniscient, with a summary and the next steps")
 
-Omniscient costs $59 per seat a month, billed yearly. There's one plan, so that price includes call notes, questions about customers, the CRM, lead finding and email outreach. If you're happy with your CRM and only want notes from calls, that may be more than you need. It has no rep scorecards or coaching view, so a manager who needs to score a large team's calls should choose a dedicated tool.
+For five people, Omniscient costs $169 a month on Growth with the AI agent for everyone. That covers call notes, questions about customers, the CRM, lead finding and email outreach from up to 3 inboxes. If you're happy with your CRM and only want notes from calls, that may be more than you need. It has no rep scorecards or coaching view, so a manager who needs to score a large team's calls should choose a dedicated tool.
 
 ## Conversation intelligence vs call recording
 

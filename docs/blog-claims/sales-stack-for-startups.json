@@ -40,27 +40,21 @@
   },
   {
    "id": "omniscient",
-   "claim": "One plan with every feature: $59 a seat a month billed yearly, $71 billed monthly; each seat includes 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 lead-finding agents; extra contacts $0.04, extra AI credits $0.01, extra LinkedIn accounts $25 a month each; unlimited outreach emails and mailboxes; contacts and credits shared by the team, unused ones stay; about 100 apps; MCP, API, call notes, meeting briefs, deal updates, forecast and website visitors included; 14-day trial of everything with 300 verified contacts and 1,000 AI credits, no card; no free plan; no phone dialer; no call recorder; no bulk newsletters; notes come from Google Meet, Zoom and Teams transcripts or a notetaker",
+   "claim": "Unlimited outreach emails; contacts and credits shared by the team, unused ones stay; about 100 apps; MCP, API, call notes, meeting briefs, deal updates, forecast and website visitors on the plans or add-on listed on the pricing page; no phone dialer; no call recorder; no bulk newsletters; notes come from Google Meet, Zoom and Teams transcripts or a notetaker",
    "status": "supported",
    "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
   },
   {
    "id": "math",
-   "claim": "Option A: $75 + $55 + $16 + $20 + $20 = $186, under $190; option B: $118 + $20 = $138; $48 apart; a year $2,232 and $1,656",
+   "claim": "Option A: $75 + $55 + $16 + $20 + $20 = $186, under $190; option B: $109 + $20 = $129; $57 apart; a year $2,232 and $1,548",
    "status": "math",
-   "evidence": "40+35=75; 2x10=20; 2x59=118; 2x500=1,000 contacts; 186-138=48; 186x12=2,232; 138x12=1,656"
+   "evidence": "40+35=75; 2x10=20; 69+2x20=109; 186-129=57; 186x12=2,232; 129x12=1,548"
   },
   {
    "id": "example",
    "claim": "Vet clinic software with four people, clinics paying $3,000 a year; stages at 0 to 10 and 10 to 30 customers; 60 leads; 500 leads a month",
    "status": "example",
    "evidence": "Sample startup worded as 'say you're four people making software for vet clinics'"
-  },
-  {
-   "id": "omniscient-new-sums",
-   "claim": "$186 x 12 = $2,232, a little over $2,200; $138 x 12 = $1,656, a little over $1,650",
-   "status": "math",
-   "evidence": "Multiplication and sums. Omniscient prices from https://tryomniscient.com/pricing/, read December 31, 2026"
   },
   {
    "id": "free-limits",
@@ -70,15 +64,15 @@
   },
   {
    "id": "monthly-prices",
-   "claim": "Billed monthly: Attio Plus $50 then $44; lemlist Email $69 and credits $20; Fireflies Pro $18; Calendly Standard $12; Omniscient $71",
+   "claim": "Billed monthly: Attio Plus $50 then $44; lemlist Email $69 and credits $20; Fireflies Pro $18; Calendly Standard $12",
    "status": "supported",
-   "evidence": "https://attio.com/pricing, https://www.lemlist.com/pricing, https://fireflies.ai/pricing, https://calendly.com/pricing (last three read 2026-12-30), https://tryomniscient.com/pricing/"
+   "evidence": "https://attio.com/pricing, https://www.lemlist.com/pricing, https://fireflies.ai/pricing, https://calendly.com/pricing (last three read 2026-12-30)"
   },
   {
    "id": "monthly-math",
-   "claim": "Month to month, option A is $243 and option B is $166",
+   "claim": "Month to month, option A is $243 and option B is $133",
    "status": "math",
-   "evidence": "50+44+69+20+2x18+2x12 = 243; 2x71+2x12 = 166"
+   "evidence": "50+44+69+20+2x18+2x12 = 243; 109+2x12 = 133"
   },
   {
    "id": "close-plans",
@@ -87,10 +81,22 @@
    "evidence": "docs/blog-tool-facts.md (https://www.close.com/pricing)"
   },
   {
-   "id": "third-seller",
-   "claim": "A third seller adds Attio $35 + Fireflies $10 + Calendly $10 = $55 on option A, and Omniscient $59 + Calendly $10 = $69 on option B",
+   "id": "omni-plans-2027",
+   "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+  },
+  {
+   "id": "omni-team-2027",
+   "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
    "status": "math",
-   "evidence": "Multiplication and sums. Omniscient prices from https://tryomniscient.com/pricing/, read December 31, 2026"
+   "evidence": "$69 + $20 x people"
+  },
+  {
+   "id": "omni-math-2027",
+   "claim": "A third seller adds $55 on option A and $30 on option B; a year is a little over $2,200 and a little under $1,550",
+   "status": "math",
+   "evidence": "35 + 10 + 10 = 55; 20 + 10 = 30; 2,232; 1,548"
   }
  ]
 }

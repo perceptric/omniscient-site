@@ -37,7 +37,7 @@ Many of these vendors only quote through sales. That's normal at this size, and 
 Tool | Domain | The job | Starting price | Best for
 Salesforce | salesforce.com | Enterprise sales CRM | [$195 on Core](https://www.salesforce.com/sales/pricing/) | Large teams with their own process
 LinkedIn Sales Navigator | sales.linkedin.com | Finding people | [$1,079.88 a year](https://business.linkedin.com/sell/sales-navigator/compare-plans) | Mapping who works where
-Omniscient | tryomniscient.com | Prospecting, outreach and deals | [$59](/pricing/) | Smaller teams that sell to large companies
+Omniscient | tryomniscient.com | Prospecting, outreach and deals | [From $19 a month for the whole team](/pricing/) | Smaller teams that sell to large companies
 Dynamics 365 Sales | dynamics.microsoft.com | Enterprise sales CRM | [$105 on Enterprise](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing) | Companies that run on Microsoft
 ZoomInfo | zoominfo.com | Contact data | [$3,000 a year](https://www.zoominfo.com/pricing) | Data for a whole department
 Cognism | cognism.com | Contact data | [Custom, through sales](https://www.cognism.com/pricing) | Calling into Europe
@@ -112,7 +112,7 @@ Most teams that sell to large companies will get good use out of this one. Start
 ### 3. Omniscient
 
 - **Best for:** Smaller sales teams that sell to large companies, or a new team inside one
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B sales teams. It has an AI agent called Otto, which finds people who match your description, drafts the outreach and keeps deal records up to date.
 
@@ -122,10 +122,10 @@ Emails and meetings land on the company's record, and Otto pulls out the points 
 
 ![A company record in Omniscient for Lumen Health with a $36,000 expansion deal, and facts from emails: pricing due by Friday, a board meeting on the 16th, and a question about SAML single sign-on](/assets/blog/product/company-record.webp "The board date and the IT question, each with the email it came from")
 
-Here are Omniscient's main features, all on its one plan:
+Here are Omniscient's main features:
 
 - **Lead lists:** search 808 million professionals by role, industry, company size and place
-- **Verified contacts:** 500 a month with each seat, shared by the team
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Market Signals:** companies hiring for roles that relate to what you sell
 - **Meeting briefs and notes:** notes come from Google Meet, Zoom and Teams transcripts
 - **Admin controls:** roles, field permissions, single sign-on, SCIM and audit logs
@@ -133,7 +133,7 @@ Here are Omniscient's main features, all on its one plan:
 
 **Pros**
 
-- **SSO and audit logs come with the plan:** You won't have to move up to a bigger edition to get them.
+- **SSO and audit logs are on both plans:** You won't have to move up to a bigger edition to get them.
 - **It can run beside another CRM:** A team can use it for prospecting before deciding on a switch.
 - **Every fact has a source:** A new account owner can see who asked for what, and when.
 
@@ -144,7 +144,7 @@ Here are Omniscient's main features, all on its one plan:
 - **No phone dialer or call recorder:** It reads transcripts that your meeting app already makes.
 - **A newer product:** A company with hundreds of sellers and years of custom reports will find more depth in Salesforce or Dynamics.
 
-Omniscient makes sense for a team of 3 to 30 that sells into large accounts and would otherwise buy data, outreach and a CRM separately. Ten seats cost $590 a month. If your whole company already lives in Salesforce, a data tool and an engagement tool that plug into it are the simpler choice.
+Omniscient makes sense for a team of 3 to 30 that sells into large accounts and would otherwise buy data, outreach and a CRM separately. Ten people pay $269 a month on Growth, with the AI agent for everyone. If your whole company already lives in Salesforce, a data tool and an engagement tool that plug into it are the simpler choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-tools-for-enterprise&start=crm
@@ -539,5 +539,5 @@ A: It depends on the price, the product and the buyer. The example here uses 26 
 ```
 
 ```cta
-Find the people behind your next enterprise deal, and keep every conversation in one place. Try Omniscient free for 14 days.
+Find the people behind your next enterprise deal, and keep every conversation in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

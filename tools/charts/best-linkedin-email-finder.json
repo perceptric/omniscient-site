@@ -1,4 +1,120 @@
 [
-{"file":"one-rep.svg","svgTitle":"What 140 LinkedIn lookups a month cost","desc":"Monthly price for 140 LinkedIn lookups: LeadIQ Pro $20, Skrapp $39, ContactOut $49, GetProspect $49, Snov.io Starter $49, Surfe Essential $49, Lusha Starter $49.90, Wiza Starter with 40 extra emails $55, Apollo Basic $65, Kaspr Starter $65, SignalHire Emails $69, Omniscient $71, UpLead Essentials $99.","type":"bars","label":"One rep, billed monthly","title":"The price of 140 lookups a month","rows":[{"label":"LeadIQ Pro","value":20,"display":"$20"},{"label":"Skrapp","value":39,"display":"$39"},{"label":"ContactOut Email","value":49,"display":"$49"},{"label":"GetProspect Starter","value":49,"display":"$49"},{"label":"Snov.io Starter","value":49,"display":"$49"},{"label":"Surfe Essential","value":49,"display":"$49"},{"label":"Lusha Starter","value":49.9,"display":"$49.90"},{"label":"Wiza Starter","value":55,"display":"$55"},{"label":"Apollo Basic","value":65,"display":"$65"},{"label":"Kaspr Starter","value":65,"display":"$65"},{"label":"SignalHire Emails","value":69,"display":"$69"},{"label":"Omniscient","value":71,"display":"$71","hero":true},{"label":"UpLead Essentials","value":99,"display":"$99"}],"foot":"Wiza: $49 plus 40 extra emails at $0.15. Omniscient's price includes outreach and a CRM."},
-{"file":"daily-routine.svg","svgTitle":"A daily routine for finding emails on LinkedIn","desc":"Six steps: narrow your search, open one profile, check their job, click once for the email, write down why you picked them, then send a short email.","type":"steps","label":"About 20 minutes a day","title":"From one profile to one good email","cols":2,"items":[{"icon":"filter","name":"Narrow your search","text":"Job title, industry and place"},{"icon":"user","name":"Open one profile","text":"Read their role and latest post"},{"icon":"briefcase","name":"Check their job","text":"Make sure they still work there"},{"icon":"pointer","name":"Click once","text":"Look at the email's status too"},{"icon":"pencil","name":"Write down why","text":"One line about the reason"},{"icon":"mail","name":"Send a short email","text":"One reason and one question"}]}
+{
+"file": "one-rep.svg",
+"svgTitle": "What 140 LinkedIn lookups a month cost",
+"desc": "Monthly price for 140 LinkedIn lookups: LeadIQ Pro $20, Skrapp $39, ContactOut $49, GetProspect $49, Omniscient Starter with extra contacts $49, Snov.io Starter $49, Surfe Essential $49, Lusha Starter $49.90, Wiza Starter with 40 extra emails $55, Apollo Basic $65, Kaspr Starter $65, SignalHire Emails $69, UpLead Essentials $99.",
+"type": "bars",
+"label": "One rep, billed monthly",
+"title": "The price of 140 lookups a month",
+"rows": [
+{
+"label": "LeadIQ Pro",
+"value": 20,
+"display": "$20"
+},
+{
+"label": "Skrapp",
+"value": 39,
+"display": "$39"
+},
+{
+"label": "ContactOut Email",
+"value": 49,
+"display": "$49"
+},
+{
+"label": "GetProspect Starter",
+"value": 49,
+"display": "$49"
+},
+{
+"label": "Omniscient Starter",
+"value": 49,
+"display": "$49",
+"hero": true
+},
+{
+"label": "Snov.io Starter",
+"value": 49,
+"display": "$49"
+},
+{
+"label": "Surfe Essential",
+"value": 49,
+"display": "$49"
+},
+{
+"label": "Lusha Starter",
+"value": 49.9,
+"display": "$49.90"
+},
+{
+"label": "Wiza Starter",
+"value": 55,
+"display": "$55"
+},
+{
+"label": "Apollo Basic",
+"value": 65,
+"display": "$65"
+},
+{
+"label": "Kaspr Starter",
+"value": 65,
+"display": "$65"
+},
+{
+"label": "SignalHire Emails",
+"value": 69,
+"display": "$69"
+},
+{
+"label": "UpLead Essentials",
+"value": 99,
+"display": "$99"
+}
+],
+"foot": "Wiza: $49 plus 40 extra emails at $0.15. Omniscient: Starter at $19 plus 1,000 contacts at $30."
+},
+{
+"file": "daily-routine.svg",
+"svgTitle": "A daily routine for finding emails on LinkedIn",
+"desc": "Six steps: narrow your search, open one profile, check their job, click once for the email, write down why you picked them, then send a short email.",
+"type": "steps",
+"label": "About 20 minutes a day",
+"title": "From one profile to one good email",
+"cols": 2,
+"items": [
+{
+"icon": "filter",
+"name": "Narrow your search",
+"text": "Job title, industry and place"
+},
+{
+"icon": "user",
+"name": "Open one profile",
+"text": "Read their role and latest post"
+},
+{
+"icon": "briefcase",
+"name": "Check their job",
+"text": "Make sure they still work there"
+},
+{
+"icon": "pointer",
+"name": "Click once",
+"text": "Look at the email's status too"
+},
+{
+"icon": "pencil",
+"name": "Write down why",
+"text": "One line about the reason"
+},
+{
+"icon": "mail",
+"name": "Send a short email",
+"text": "One reason and one question"
+}
+]
+}
 ]

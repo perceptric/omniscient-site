@@ -2,7 +2,7 @@
  {
   "file": "two-people.svg",
   "svgTitle": "What two people pay for a CRM on a Mac",
-  "desc": "Monthly price for two people: Attio, HubSpot and Capsule $0, Bigin Express $14, Copper Basic $46, folk Standard $48, Daylite Growth $60, Streak Pro $98, Omniscient $118. From the vendors' pricing pages, December 2026.",
+  "desc": "Monthly price for two people: Attio, HubSpot and Capsule $0, Bigin Express $14, Copper Basic $46, folk Standard $48, Daylite Growth $60, Streak Pro $98, Omniscient $109. From the vendors' pricing pages, December 2026 and January 2027.",
   "type": "bars",
   "label": "Two people, a month",
   "title": "Three of them are free",
@@ -58,11 +58,11 @@
    {
     "label": "Omniscient",
     "logo": "tryomniscient.com",
-    "value": 118,
-    "display": "$118",
+    "value": 109,
+    "display": "$109",
     "hero": true
    }
   ],
-  "foot": "Paid plans are billed yearly."
+  "foot": "Paid plans are billed yearly. Omniscient is Growth with the AI agent for everyone, billed monthly."
  }
 ]

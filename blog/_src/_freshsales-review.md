@@ -152,7 +152,7 @@ These are the tools most worth comparing with it:
 ```tools
 Freshsales | freshsales.io | A CRM with phone, chat and email inside | [from $9 a user a month, billed yearly](https://www.freshworks.com/crm/pricing/) | Small teams that call
 Zoho CRM | zoho.com | A wide CRM with early forecasts and cadences | [Free for 3, then from $14 a user a month, billed yearly](https://www.zoho.com/crm/zohocrm-pricing.html) | Teams with someone to set it up
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B sales by email and meetings
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B sales by email and meetings
 Close | close.com | A CRM made around the phone | [from $9 a month for one user, billed yearly](https://www.close.com/pricing) | Teams that dial from lists
 ```
 
@@ -164,9 +164,9 @@ Close | close.com | A CRM made around the phone | [from $9 a month for one user,
 
 If the phone is your main sales tool, choose Freshsales. [Omniscient](/) doesn't have a dialer.
 
-Freshsales is also the cheaper of the two for most teams. Omniscient has one plan, at $59 a seat billed yearly, so five people pay $295 a month, compared with $195 on Freshsales Pro. Pro gives you the phone, contact scoring and sequences. Omniscient gives you outreach from your own mailboxes and 500 verified contacts a month for each seat.
+On price, it depends on the plan. Five people pay $45 a month on Freshsales Growth and $195 on Pro, billed yearly. Omniscient is $169 for the same five on its own Growth plan with the AI agent for everyone, billed monthly. Freshsales Pro gives you the phone, contact scoring and sequences. Omniscient gives you outreach from up to 3 inboxes and 1,000 new contacts a month for the team.
 
-The prices meet at Freshsales Enterprise, which is also $59 a user. That's the plan you'd need for custom modules and forecasting insights, while Omniscient includes your own record types and a forecast in every seat. Its notes from video calls also become suggested updates to the deal.
+For custom modules and forecasting insights, you'd need Freshsales Enterprise at $59 a user, or $295 for five people. Omniscient has your own record types and a forecast on both plans, from $19 a month for the whole team. With the AI agent, notes from video calls also become suggested updates to the deal.
 
 ![Notes from a customer call in Omniscient with the main points and the next step](/assets/blog/product/call-notes.webp "Call notes in Omniscient, made from the transcript of a video call")
 
@@ -179,12 +179,12 @@ Omniscient also has a Chrome extension for finding buyers. It saves up to 10 peo
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -232,5 +232,5 @@ A: Yes, called Freddy. It scores contacts, finds duplicates, writes emails and h
 ```
 
 ```cta
-If your deals happen over email and video calls, try Omniscient free for 14 days.
+If your deals happen over email and video calls, start free in Omniscient with the CRM and 25 contacts.
 ```

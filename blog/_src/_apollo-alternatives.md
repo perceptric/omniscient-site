@@ -60,7 +60,7 @@ Sending campaigns | {lemlist.com} {reply.io} {instantly.ai} | [~ Check how conta
 
 ```tools
 Tool | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | Agentic CRM | [$59/seat a month, billed yearly](/pricing/) | Finding, contacting and tracking buyers together
+Omniscient | tryomniscient.com | Agentic CRM | [From $19 a month for the whole team](/pricing/) | Finding, contacting and tracking buyers together
 Unify | unifygtm.com | AI prospecting | [$0](https://www.unifygtm.com/pricing) | Reps who like working in a chat
 Snov.io | snov.io | Email finder and campaigns | [$36.75 a month, billed yearly](https://snov.io/pricing) | Several people sharing one plan
 lemlist | lemlist.com | Outreach platform | [$55 a month, billed yearly](https://www.lemlist.com/pricing) | Email, LinkedIn and calls
@@ -79,7 +79,7 @@ Instantly | instantly.ai | Cold email platform | [$37.60 a month, billed yearly]
 ### 1. Omniscient
 
 - **Best for:** Small B2B teams that want prospecting, follow-ups and a full CRM in one tool
-- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds buyers, contacts them and keeps every deal up to date. You describe who you're after in a sentence, such as "heads of operations at logistics companies in the Midwest". Otto, its AI agent, returns a list and tells you why each person fits.
 
@@ -89,27 +89,27 @@ From there, one workflow can use email, text and LinkedIn. It writes from your o
 
 This is also where it goes further than Apollo's deal list. Your email and calendar sync to each record, calls get notes, and Otto suggests changes to the deal for you to approve.
 
-Here are Omniscient's main features, all on the one plan:
+Here are Omniscient's main features:
 
 - **Lead lists:** search 808 million professionals in plain words
-- **Verified contacts:** 500 a month for each seat, then 4 cents each. A mobile number uses 10
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Fit scores:** out of 100, with every reason shown
 - **Workflows:** email, text and LinkedIn steps, with A/B/C testing
-- **Unlimited outreach emails and mailboxes:** new mailboxes warm up gradually
+- **Unlimited outreach emails:** from up to 3 inboxes on Growth, and new ones warm up gradually
 - **Hiring signals and website visitors:** reasons to write today
 - **A full CRM:** pipeline board, email and calendar sync, and call notes
 
 **Pros**
 
-- **One plan for everyone:** Nobody has to upgrade the whole team for one feature.
-- **The CRM is part of the price:** Leads, emails and deals share one record, so there's no export between tools.
+- **No charge for extra teammates:** Starter and Growth each have one price for the team, so a new hire doesn't raise it.
+- **The CRM is built in:** Leads, emails and deals share one record, so there's no export between tools.
 - **Missing emails are free:** If there's no verified address, it doesn't count.
 
 **Cons**
 
 - **No phone dialer:** Apollo, or a calling tool, is better for long call lists.
-- **Fewer contacts per seat:** Apollo Basic includes 2,500 credits, so heavy list builders should add up the extras.
-- **No free plan:** The trial lasts 14 days and doesn't need a card.
+- **Fewer contacts:** Growth has 1,000 a month for the whole team, while Apollo Basic gives each person 2,500 credits. Heavy list builders should add up the extras.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
 A note on LinkedIn: its [rules on outside software](https://www.linkedin.com/help/linkedin/answer/a1341387) don't permit tools that act on the site for you, and accounts can be restricted. If your profile is important to you, leave those steps as tasks and send them by hand.
 
@@ -511,9 +511,9 @@ Instantly fits when email is your one channel and volume is your challenge. If y
 
 These are the plans closest to what four people use on Apollo Basic, billed yearly unless noted. The tools do different amounts of work, so check the last column before you compare prices.
 
-![Monthly cost for four people: Apollo Basic $196, Omniscient $236, Unify Base $80, Snov.io Starter $36.75, UpLead Essentials $296, lemlist Multichannel $348](/assets/blog/apollo-alternatives/team-of-four.svg "Unify's price is billed monthly. The others are billed yearly")
+![Monthly cost for four people: Apollo Basic $196, Omniscient $179, Unify Base $80, Snov.io Starter $36.75, UpLead Essentials $296, lemlist Multichannel $348](/assets/blog/apollo-alternatives/team-of-four.svg "Omniscient and Unify are billed monthly. The others are billed yearly")
 
-Omniscient costs $40 a month more than Apollo Basic here. For the example team, the 2,000 contacts it includes cover 1,200 emails and 80 mobile numbers exactly. The extra pays for itself if it replaces a CRM you're also paying for. If it doesn't, Snov.io or Unify is the cheaper move.
+Omniscient's $179 is Growth at $69, the AI agent for all four people at $80, and 1,000 extra contacts at $30. That makes 2,000 contacts, which cover 1,200 emails and 80 mobile numbers exactly. It's $17 a month less than Apollo Basic for this team, and it includes a full CRM. Apollo still gives you far more data for the money, plus a US dialer. If you only need outreach, Snov.io or Unify is the cheaper move.
 
 ## How do you switch from Apollo?
 
@@ -566,5 +566,5 @@ A: Yes, you can export contacts to a CSV file and import them. Bring your do-not
 ```
 
 ```cta
-Find the right people, follow up on time and keep every deal in one place. Try Omniscient free for 14 days.
+Find the right people, follow up on time and keep every deal in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

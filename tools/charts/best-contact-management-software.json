@@ -2,11 +2,18 @@
  {
   "file": "three-people.svg",
   "svgTitle": "What three people pay a month for contact management",
-  "desc": "Monthly price for three people: Bigin Express $21, ContactsPlus Teams $38.97, Less Annoying CRM $45, Covve Pro $49.77, Capsule Starter $54, HubSpot Starter $60, Copper Basic $69, folk Standard $72, Nimble $89.70, Dex Team $117, Mesh Team $120, Omniscient $177. From the vendors' pricing pages, December 2026.",
+  "desc": "Monthly price for three people: Omniscient Starter $19, Bigin Express $21, ContactsPlus Teams $38.97, Less Annoying CRM $45, Covve Pro $49.77, Capsule Starter $54, HubSpot Starter $60, Copper Basic $69, folk Standard $72, Nimble $89.70, Dex Team $117, Mesh Team $120. From the vendors' pricing pages, December 2026.",
   "type": "bars",
   "label": "Three people, a month",
   "title": "One shared list",
   "rows": [
+   {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 19,
+    "display": "$19",
+    "hero": true
+   },
    {
     "label": "Bigin",
     "logo": "zoho.com",
@@ -14,7 +21,8 @@
     "display": "$21"
    },
    {
-    "label": "ContactsPlus","logo":"contactsplus.com",
+    "label": "ContactsPlus",
+    "logo": "contactsplus.com",
     "value": 38.97,
     "display": "$38.97"
    },
@@ -25,7 +33,8 @@
     "display": "$45"
    },
    {
-    "label": "Covve","logo":"covve.com",
+    "label": "Covve",
+    "logo": "covve.com",
     "value": 49.77,
     "display": "$49.77"
    },
@@ -66,18 +75,12 @@
     "display": "$117"
    },
    {
-    "label": "Mesh","logo":"me.sh",
+    "label": "Mesh",
+    "logo": "me.sh",
     "value": 120,
     "display": "$120"
-   },
-   {
-    "label": "Omniscient",
-    "logo": "tryomniscient.com",
-    "value": 177,
-    "display": "$177",
-    "hero": true
    }
   ],
-  "foot": "Google Contacts and Attio's Free plan are $0."
+  "foot": "Google Contacts and Attio's Free plan are $0. Omniscient is Starter, for the whole team."
  }
 ]

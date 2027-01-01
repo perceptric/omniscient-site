@@ -62,7 +62,7 @@ Here's how the 11 tools compare, with the lowest starting price for each:
 
 ```tools
 Tool | Domain | What it tells you | Starting price | Best for
-Omniscient | tryomniscient.com | Who, and what they said | [$59/seat/month](/pricing/) | Your own customer history
+Omniscient | tryomniscient.com | Who, and what they said | [From $19 a month for the whole team](/pricing/) | Your own customer history
 ZoomInfo | zoominfo.com | Who, and why now | [$3,000 a year](https://www.zoominfo.com/pricing) | Bigger sales teams
 Apollo | apollo.io | Who | [$0](https://www.apollo.io/pricing) | Finding and emailing in one place
 Cognism | cognism.com | Who, and why now | [Ask for a quote](https://www.cognism.com/pricing) | Calling people in Europe
@@ -78,11 +78,11 @@ SalesIntel | salesintel.io | Who, and why now | [Ask for a quote](https://salesi
 ### 1. Omniscient
 
 - **Best for:** Small B2B teams that want new leads and their full customer history in one CRM
-- **Pricing:** $59 per seat a month, billed yearly, or $71 billed monthly. There's one plan, with call notes and answers included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B teams, which means an AI agent does part of the sales work. Its job is wider than that of the data tools on this list. It covers the whole sale, from finding a buyer to closing the deal, and keeps every email and meeting on the right record.
 
-For contact data, you describe the people you want in a sentence and its agent, Otto, [finds them](/product/find-leads/) with verified work emails. Each seat comes with 500 verified contacts a month.
+For contact data, you describe the people you want in a sentence and its agent, Otto, [finds them](/product/find-leads/) with verified work emails. Growth has 1,000 new contacts a month for the team, and Starter has 100.
 
 Its history of your own conversations is where it differs most. If a buyer said in October that the new factory opens in spring and that long contracts are a problem, no outside database will have that. Omniscient keeps your synced emails on that buyer's record. It also takes facts like these from your calls and emails and saves them on the deal, each with the sentence it came from:
 
@@ -97,12 +97,12 @@ The Chrome extension brings the same record into your browser. On a company's we
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -117,17 +117,17 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Answers from your own history:** Otto uses what was said in emails and calls, and shows the quote behind each fact.
-- **Leads and call notes in one price:** Both come with the $59 seat. On Apollo, AI call notes start on Professional, at $79.
+- **Leads and call notes in one tool:** Call notes come with the AI add-on, at $20 a month for each person. On Apollo, AI call notes start on Professional, at $79.
 - **No separate CRM to sync:** New contacts are saved in the same place you manage your deals.
 
 **Cons**
 
 - **More than a data tool:** If you're happy with your current CRM, you'd be buying a second one.
-- **No cheaper plan for contact data alone:** Apollo starts at $49 a seat and Lusha at $37.45, so they cost less if a list is all you need.
-- **No free plan:** You get a 14-day trial, and then you'll need a paid seat.
+- **Built for more than a list:** If contact data is all you need, Apollo's and Lusha's free plans are a simpler place to start.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 - **Shorter track record:** It's newer than ZoomInfo or Gong, so test it on real deals first.
 
-Choose Omniscient if your team sells by email and meetings and wants leads and customer history together. Five people pay $295 a month, billed yearly, compared with $245 on Apollo Basic. For intent data, ZoomInfo is the better option, and teams that depend on European mobile numbers should speak to Cognism first.
+Choose Omniscient if your team sells by email and meetings and wants leads and customer history together. Five people pay $169 a month on Growth with the AI agent for everyone, compared with $245 on Apollo Basic. For intent data, ZoomInfo is the better option, and teams that depend on European mobile numbers should speak to Cognism first.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-intelligence-tools&start=crm
@@ -565,5 +565,5 @@ A: You can start for $0 with Apollo, Clay, Lusha, or LeadIQ. LeadIQ's paid plans
 ```
 
 ```cta
-Find new leads and keep every customer's history in one CRM. Try Omniscient free for 14 days.
+Find new leads and keep every customer's history in one CRM. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -4,12 +4,13 @@ Every list post takes prices from here. Each line was read on the vendor's own p
 
 Ratings: only the Capterra scores already in our posts (listed under each tool). G2 blocks our reader, so no G2 scores. Never add a score that isn't listed here.
 
-## Omniscient (tryomniscient.com/pricing, re-read December 31, 2026)
-- One plan with every feature: $59/seat/month billed annually or $71/seat/month billed monthly. The Email, Multichannel, Pro and Enterprise plans ($39, $79, $139) are gone, and there's no Free plan. /pricing/ is right if this sheet ever differs.
-- Each seat adds 500 verified contacts, 1,000 AI credits, 1 LinkedIn account and 2 prospecting agents. The team shares contacts and credits, and unused ones stay with you.
-- Extras: contacts 4 cents each, AI credits 1 cent each, LinkedIn accounts $25/month each. A mobile number counts as 10 contacts. Outreach emails and mailboxes are unlimited.
-- 14-day free trial of every feature, no credit card, with 300 verified contacts and 1,000 AI credits.
-- Billed annually, a month: 2 people $118, 3 $177, 4 $236, 5 $295, 6 $354, 8 $472, 10 $590
+## Omniscient (tryomniscient.com/pricing, January 1, 2027)
+- Two plans, one price for the whole team, billed monthly: Starter $19/month, Growth $69/month. There's no yearly price. The older plans are gone, so never name them. /pricing/ is right if this sheet ever differs.
+- Starter: CRM, Chrome extension, email automation from 1 inbox, 100 new contacts a month. Growth: 3 inboxes, 1,000 new contacts, LinkedIn automation with 1 sender, website visitors and market signals.
+- Otto, the AI agent (the self-updating CRM): $20/month for each person who uses it, on either plan, with 1,000 AI credits and 2 agents that find leads. Call notes, meeting briefs, deal updates and AI writing are all in this add-on.
+- Extras: 1,000 contacts $30/month, another LinkedIn sender $50/month on Growth. A mobile number counts as 10 contacts. Outreach emails are unlimited.
+- Free to start with the CRM, the Chrome extension and 25 contacts, no card. Adding a card to connect an inbox starts a 14-day free trial.
+- Growth with Otto for everyone, a month: 1 person $89, 2 $109, 3 $129, 4 $149, 5 $169, 6 $189, 7 $209, 8 $229, 10 $269, 20 $469
 - No call recording bot, no phone dialer and no manager mode or coaching view: none is built, so never list them.
 
 ## Attio (attio.com/pricing, main prices re-read December 26, 2026)

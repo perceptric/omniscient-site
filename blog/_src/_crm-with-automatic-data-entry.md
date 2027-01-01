@@ -78,9 +78,9 @@ For the fields only you care about, such as "number of dock doors", [you write a
 
 **You still type:** what happened on a site visit, unless you record it and upload the file. New people are added for you when they turn up in your email, and your sync settings decide who gets in. They also come in from forms, WhatsApp and the Chrome extension.
 
-**Plan:** email, meetings and company details are on Email, the first plan. Call notes, deal suggestions, fields filled by rules and Ask Omniscient need Pro.
+**Plan:** email, meetings and company details are on Starter, the first plan. Call notes, deal suggestions, fields filled by rules and Ask Omniscient need the AI add-on.
 
-**Price:** [Email $39 a seat a month, Multichannel $79, Pro $139](/pricing/), billed yearly. Enterprise has a custom price. Filling in the missing details of someone you already have uses one verified contact, and each seat includes 750 a month on Email or 1,500 on Pro. The trial gives you all of Pro for 14 days, with no card.
+**Price:** [Starter is $19 a month and Growth is $69](/pricing/), each for the whole team, and the AI add-on is $20 for each person who uses it. Filling in the missing details of someone you already have uses one contact. Starter has 100 new contacts a month, and Growth has 1,000. You can start free with 25 contacts and no card.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-with-automatic-data-entry&start=crm
@@ -272,17 +272,17 @@ It [makes the people and companies](https://www.affinity.co/product/activity-cap
 
 Contacts and emails are cheap now. The written-up call is what you pay for. This is the monthly bill for our five people, on the first paid plan that covers it:
 
-![Monthly bill for five people on the first paid plan with call notes: Clarify Starter $40, Day AI with one Professional agent $60, HubSpot Starter $100, folk Standard $120 for phone calls, Streak Pro $245, Attio Pro $416, Omniscient Pro $695, Affinity Scale $958 and Salesforce Core $975](call-notes-bill-2027.svg)
+![Monthly bill for five people on the first paid plan with call notes: Clarify Starter $40, Day AI with one Professional agent $60, HubSpot Starter $100, folk Standard $120 for phone calls, Omniscient Growth with the AI agent for everyone $169, Streak Pro $245, Attio Pro $416, Affinity Scale $958 and Salesforce Core $975](call-notes-bill-2027.svg)
 
 Two more to add yourself: Pipedrive has notes on every plan (see [Pipedrive's pricing](https://www.pipedrive.com/en/pricing)), and Lightfield gives you a quote.
 
-Now compare that with the ten hours a week. At $30 an hour, typing costs our dock door company $300 a week, or about $1,300 a month. Even the longest bar is less. The short bars aren't automatically the bargain, though. Clarify's $40 runs out of credits, and HubSpot's $100 buys 25 bot meetings a month from April. Ours is one of the longer bars. For that you also get the suggested deal changes, plus 7,500 verified contacts a month for the five of you.
+Now compare that with the ten hours a week. At $30 an hour, typing costs our dock door company $300 a week, or about $1,300 a month. Even the longest bar is less. The short bars aren't automatically the bargain, though. Clarify's $40 runs out of credits, and HubSpot's $100 buys 25 bot meetings a month from April. Omniscient is in the middle, at $169. For that you also get the suggested deal changes, plus 1,000 new contacts a month for the team.
 
 ## All 13 side by side
 
 ```tools
 Tool | Domain | Best at filling in | Still yours | Starting price
-Omniscient | tryomniscient.com | Deal changes, with the quote | Notes from site visits | [$59/seat/month](/pricing/)
+Omniscient | tryomniscient.com | Deal changes, with the quote | Notes from site visits | [From $19 a month for the whole team](/pricing/)
 Attio | attio.com | People and companies | Deal fields | [Free for 3 people](https://attio.com/pricing)
 Clarify | clarify.ai | Visits, from a phone | Checking its work | [Free with 1,000 credits](https://www.clarify.ai/pricing)
 Day AI | day.ai | Everything, by your rules | Writing the rules | [$60/agent/month](https://day.ai/pricing)
@@ -337,5 +337,5 @@ A: Start with approvals on. After a few weeks, you'll know which fields it gets 
 ```
 
 ```cta
-Let your calls and emails fill in the CRM. Try Omniscient free for 14 days.
+Let your calls and emails fill in the CRM. Start free in Omniscient with the CRM and 25 contacts.
 ```

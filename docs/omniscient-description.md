@@ -10,15 +10,15 @@ Omniscient is an agentic CRM for B2B sales teams. "Agentic" means there's an AI 
 
 The CRM side fills itself in too. Emails and meetings from Gmail or Outlook land on the right person, and Otto writes the notes after a call and suggests what to change on the deal, with the buyer's own words next to each change. So your team spends more of the day talking to customers, and a lot less of it typing.
 
-Most teams buy a lead database, an email tool and a CRM, then pay someone to connect them. Omniscient covers all three in one seat, for $59 a month.
+Most teams buy a lead database, an email tool and a CRM, then pay someone to connect them. Omniscient covers all three, from $19 a month for the whole team.
 
 ### Key features
 
 **Find new customers**
 
 - **Lead lists from one sentence:** Describe your buyer in plain words, and Otto searches 808 million professionals and gives you a list. You can narrow it by job title, seniority, industry, company size, revenue and location.
-- **AI agents that look for leads day and night:** Save a search as an agent, and new people who fit keep coming in until you reach your number for the month. You get 2 per seat.
-- **Verified emails and mobile numbers:** 500 verified contacts a month come with each seat, and extra ones are 4 cents each. If an email is missing or can't be verified, you keep the person and it doesn't count.
+- **AI agents that look for leads day and night:** Save a search as an agent, and new people who fit keep coming in until you reach your number for the month. You get 2, as part of the AI add-on.
+- **Verified emails and mobile numbers:** Growth comes with 1,000 new contacts a month and Starter with 100. Another 1,000 is $30 a month. If an email is missing or can't be verified, you keep the person and it doesn't count.
 - **Market Signals:** See which companies are hiring for the roles that match what you sell, so you have a good reason to reach out this week.
 - **Chrome extension:** Save people and companies from LinkedIn, Sales Navigator, Gmail and any company website, and see their whole history beside the page.
 - **Website visitors:** See which companies are looking at your site, and who to contact there.
@@ -26,8 +26,8 @@ Most teams buy a lead database, an email tool and a CRM, then pay someone to con
 **Reach out to them**
 
 - **Campaigns written for you:** Say who you want to reach, and Otto writes the emails and follow-ups. They go out from your own mailbox.
-- **Unlimited outreach emails:** Connect as many mailboxes as you like. Each one gets a safe daily limit, domain checks and bounce protection, so more of your emails reach the inbox.
-- **LinkedIn in the same workflow:** Send connection requests and messages from your own LinkedIn account, before or after an email. One account comes with each seat, and more are $25 a month each. You can also keep any LinkedIn step for yourself and send it by hand.
+- **Unlimited outreach emails:** Starter sends from 1 inbox and Growth from 3. Each one gets a safe daily limit, domain checks and bounce protection, so more of your emails reach the inbox.
+- **LinkedIn in the same workflow:** Send connection requests and messages from your own LinkedIn account, before or after an email. It comes with Growth, with one sender included, and more are $50 a month each. You can also keep any LinkedIn step for yourself and send it by hand.
 - **Smart stop:** Follow-ups end as soon as someone replies, books a meeting or unsubscribes, so nobody gets a "just checking in" after they've said yes.
 - **Sorted replies:** Interested, not interested and out of office are split for you, so you can start with the people who want to talk.
 - **A/B/C testing, opens and clicks:** Try up to three versions of an email and keep the one that gets replies.
@@ -61,37 +61,37 @@ Most teams buy a lead database, an email tool and a CRM, then pay someone to con
 
 ### What I like
 
-- One seat covers the lead list, the outreach and the CRM, so there's less to buy and connect
-- There's one plan with every feature in it, so you don't have to work out which one has what
-- 500 verified contacts a month come with each seat, and unused ones stay with you
+- The lead list, the outreach and the CRM are in one place, so there's less to buy and connect
+- One price covers the whole team, so adding people doesn't raise the bill
+- Growth comes with 1,000 new contacts a month, and unused ones stay with you
 - Otto shows the email or call behind its answers, so you can check them yourself
 - The Chrome extension is included, and it does a lot more than save a contact
-- You can try everything for 14 days without a card
+- You can start free with the CRM and 25 contacts, without a card
 
 ### What to know before you pick it
 
-- There's no cheaper plan, so if you only want a simple contact list, $59 a seat may be more than you need
-- A team that asks Otto questions all day may need extra AI credits, at 1 cent each
+- The AI agent costs extra, at $20 a month for each person who uses it, and LinkedIn automation needs Growth
+- Connecting an inbox needs a card, and then you get 14 days free
 - There's no built-in phone dialer, so a team that calls all day may be happier with Close
 - It doesn't send newsletters or other bulk marketing emails, which HubSpot does well
 - It's a newer product than most big CRMs, so it's worth using the trial on real deals
 
 ### Price
 
-There's one plan, and it has every feature.
+There are two plans. Each is one price for the whole team, billed monthly.
 
-| | What you get |
-|---|---|
-| Price | $59 a seat a month billed yearly, or $71 billed monthly |
-| Verified contacts | 500 a month with each seat, extra ones 4 cents each |
-| AI credits | 1,000 a month with each seat, extra ones 1 cent each |
-| LinkedIn accounts | 1 with each seat, more are $25 a month each |
-| Outreach emails and mailboxes | Unlimited |
-| Prospecting agents | 2 per seat |
+| | Starter | Growth |
+|---|---|---|
+| Price for the whole team | $19 a month | $69 a month |
+| New contacts, each with a verified work email | 100 a month | 1,000 a month |
+| Inboxes to send from | 1 | 3 |
+| LinkedIn automation | No | Yes, with 1 sender |
+| Website visitors and who's hiring | No | Yes |
+| AI agent (Otto) | $20 a month for each person who uses it | $20 a month for each person who uses it |
 
-Contacts and AI credits are shared by the team, and unused ones stay with you. A mobile number counts as 10 contacts. A quick question to Otto takes 1 AI credit, an AI step in a workflow 10, a deep answer 20 and Think harder 40. Finding leads, sorting email, call notes and meeting briefs take none.
+1,000 more contacts are $30 a month on either plan, and another LinkedIn sender on Growth is $50. Unused contacts stay with you, and a mobile number counts as 10. Otto comes with 1,000 AI credits for each person: a quick question takes 1, an AI step in a workflow 10, a deep answer 20 and Think harder 40. Finding leads, sorting email, call notes and meeting briefs take none.
 
-The 14-day trial has every feature, with 300 verified contacts, 1,000 AI credits and no credit card.
+You can start free with the CRM, the Chrome extension and 25 contacts, with no credit card. When you add a card to connect your inbox, you get 14 days free.
 
 ## The Chrome extension, up close
 

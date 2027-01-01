@@ -51,12 +51,6 @@
       "evidence": "https://www.apollo.io/pricing"
     },
     {
-      "id": "omniscient",
-      "claim": "Omniscient has one plan: $59 a seat a month billed yearly or $71 billed monthly. 808 million professionals to search. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents. Extra contacts 4 cents, credits 1 cent, LinkedIn accounts $25 a month. Unlimited outreach emails and mailboxes, up to three versions of an email, follow-ups stop on a reply, booking or unsubscribe. 14-day trial, no card, 300 verified contacts. No phone dialer, no newsletters. New mailboxes start at 20 emails a day",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and https://tryomniscient.com/product/outreach/, read December 31, 2026"
-    },
-    {
       "id": "outreach",
       "claim": "Outreach: quote only; sequences on Core, Plus and Pro; dialer and Research Agent on every package; 10,000 to 100,000 AI credits; out-of-office pause; A/B testing with significance",
       "status": "supported",
@@ -100,7 +94,7 @@
     },
     {
       "id": "math",
-      "claim": "$59 + $69 + $29 = $157; $109 - $99 = $10; 3 x $99 = $297; 3 x $109 = $327; 3 x €120 = €360; 3 x €60 = €180; $100 + $100 = $200; 3 x $65 = $195; 3 x $71 = $213; 3 x 400 to 500 = 1,200 to 1,500; 200 x 8 = 1,600, plus 200 = 1,800 credits; 9 + 11 + 2 = 22 meetings",
+      "claim": "$59 + $69 + $29 = $157; $109 - $99 = $10; 3 x $99 = $297; 3 x $109 = $327; 3 x €120 = €360; 3 x €60 = €180; $100 + $100 = $200; 3 x $65 = $195; 3 x 400 to 500 = 1,200 to 1,500; 200 x 8 = 1,600, plus 200 = 1,800 credits; 9 + 11 + 2 = 22 meetings",
       "status": "math",
       "evidence": "Arithmetic on the prices above"
     },
@@ -181,6 +175,30 @@
       "claim": "Saleshandy lists 852M+ verified contacts, so more than 852 million people",
       "status": "supported",
       "evidence": "https://www.saleshandy.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    },
+    {
+      "id": "omni-three-senders",
+      "claim": "Three people on Omniscient Growth with the AI agent and three LinkedIn senders pay $229 a month",
+      "status": "math",
+      "evidence": "$129 + 2 x $50 = $229"
+    },
+    {
+      "id": "omni-808",
+      "claim": "Omniscient searches 808 million professionals from a description of the buyer",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (pricing/index.html, January 1, 2027)"
     }
   ]
 }

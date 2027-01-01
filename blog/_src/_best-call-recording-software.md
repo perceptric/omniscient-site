@@ -654,7 +654,7 @@ Tell your own team why you record as well. People are more open when they know r
 
 One job remains after the recording is saved. Suppose you agreed to send a safety sheet, a colleague named Martin needs a two-year price, and the customer decides in May. Someone has to put those details on the deal and act on them.
 
-Omniscient can handle that step. It isn't in the list above because it doesn't record calls, so you'd use it next to one of these tools. Connect Zoom, Google Meet or a notetaker, or upload a file. Otto, its AI agent, then adds those points to the deal with the customer's exact words and drafts the follow-up email. It costs $59 a seat a month billed yearly, so six people would pay $354 a month on top of the recording tool. That price also covers the CRM, lead finding and email outreach:
+Omniscient can handle that step. It isn't in the list above because it doesn't record calls, so you'd use it next to one of these tools. Connect Zoom, Google Meet or a notetaker, or upload a file. Otto, its AI agent, then adds those points to the deal with the customer's exact words and drafts the follow-up email. Six people would pay $189 a month on top of the recording tool, on Growth with the AI agent for everyone. That price also covers the CRM, lead finding and email outreach from up to 3 inboxes:
 
 ![Omniscient shows what a customer said and when](/assets/blog/product/facts-with-quotes.webp "What was said, next to what it means for the deal")
 
@@ -668,12 +668,12 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
@@ -712,5 +712,5 @@ A: Only as long as you use them. A year is enough for many teams, and some custo
 ```
 
 ```cta
-Turn what was said on a call into the next step on the deal. Try Omniscient free for 14 days.
+Turn what was said on a call into the next step on the deal. Start free in Omniscient with the CRM and 25 contacts.
 ```

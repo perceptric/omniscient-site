@@ -32,7 +32,7 @@ There's also a comparison with Omniscient, HubSpot and Attio further down, so yo
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Salesforce | salesforce.com | A sales platform you can shape to almost any process | [Free Suite at $0, Starter Suite at $25 per user a month](https://www.salesforce.com/sales/pricing/) | Growing and large companies with someone to set it up
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | Small B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | Small B2B teams that want one CRM for the whole sales motion
 ```
 
 ## What do you get with Salesforce?
@@ -259,13 +259,13 @@ Overall, Starter Suite is good value for a small team. The higher editions are w
 
 This chart shows what a team of 5 pays a month. Depending on the edition, Salesforce is both the cheapest and the most expensive option on it:
 
-![What a team of 5 pays a month on yearly billing: Salesforce Starter Suite $125, Pro Suite $500 and Core $975; HubSpot Sales Hub Professional $450 plus a $1,500 onboarding fee; Attio Pro $416; Omniscient $295](compare.svg "A team of 5 users, billed yearly")
+![What a team of 5 pays a month: Salesforce Starter Suite $125, Pro Suite $500 and Core $975; HubSpot Sales Hub Professional $450 plus a $1,500 onboarding fee; Attio Pro $416; Omniscient $169](compare.svg "A team of 5 users")
 
-The HubSpot bar uses its $90 rate. At $100 a seat, five people would pay $500 a month.
+Omniscient's price is for Growth with the AI agent for everyone, billed monthly. The others are billed yearly, and the HubSpot bar uses its $90 rate. At $100 a seat, five people would pay $500 a month.
 
 - **HubSpot** suits companies that want sales and marketing on one database. [Sales Hub Professional is $90 to $100 per seat a month](https://www.hubspot.com/pricing/sales), depending on how you pay, plus a one-time $1,500 onboarding fee. Starter begins at $20
 - **Attio** suits teams that want to design their own setup without an admin. [Pro is $100 a month](https://attio.com/pricing) with the first seat, then $79 per seat, billed yearly
-- **Omniscient** suits B2B teams that want help finding customers. It has [one plan at $59 per seat a month](/pricing/), billed yearly, with every feature
+- **Omniscient** suits B2B teams that want help finding customers. Plans are [$19 or $69 a month for the whole team](/pricing/), and the AI agent is $20 a month for each person who uses it
 
 For a closer look at the product itself, read the [Salesforce review](/blog/salesforce-review/). There's also a list of [Salesforce alternatives for startups](/blog/salesforce-alternatives-for-startups/) if you'd like something lighter.
 
@@ -278,12 +278,12 @@ Salesforce is the better choice for a larger company with territories, commissio
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -309,14 +309,14 @@ Your team's emails, meetings and calls are kept in [Omniscience](/product/omnisc
 
 ### Which one costs less?
 
-It depends on what you need. For eight people, billed yearly, Omniscient is $472 a month with every feature.
+It depends on what you need. For eight people, Omniscient is $229 a month on Growth with the AI agent for everyone and up to 3 inboxes connected.
 
-- **A basic CRM:** Salesforce costs less, at $200 a month on Starter Suite. That includes summaries of your video calls.
+- **A basic CRM:** Omniscient Starter is $19 a month for the whole team. Salesforce Starter Suite is $200, and that includes summaries of your video calls. Adding those on Starter with the AI agent brings Omniscient to $179.
 - **A forecast:** Omniscient costs less here. Pro Suite is $800 a month.
-- **A forecast with deal reviews and insights from calls:** Omniscient costs $1,088 a month less than Salesforce Core.
-- **Finding leads and emailing them:** Omniscient covers both, with 500 verified contacts a month for each seat.
+- **A forecast with deal reviews and insights from calls:** Omniscient costs $1,331 a month less than Salesforce Core.
+- **Finding leads and emailing them:** Omniscient covers both, with 1,000 new contacts a month for the team.
 
-If you'd rather pay monthly, [Omniscient](/pricing/) is $71 per seat.
+[Omniscient](/pricing/) bills monthly, while the Salesforce totals above use yearly billing.
 
 Teams that already use Salesforce can [import their data](/integrations/) to compare the two side by side. The import only reads from Salesforce:
 
@@ -335,7 +335,7 @@ The free trial includes every feature for 14 days, and you don't need a card.
 - **Advanced** if you have strict security or backup requirements
 - **Max** if you have a large sales team and want the AI agents included
 
-If finding customers is the bigger need, compare the cost with [Omniscient](/). [Lead finding](/product/find-leads/) comes with every seat, and so do [skills](/product/skills/) for common sales jobs, such as preparing for a meeting.
+If finding customers is the bigger need, compare the cost with [Omniscient](/). [Lead finding](/product/find-leads/) comes with both plans. The AI add-on has [skills](/product/skills/) for common sales jobs, such as preparing for a meeting.
 
 Before you sign, write down the yearly total with every add-on, the API access and any setup help included. With that one number in hand, you'll be able to compare your options fairly and choose with confidence.
 
@@ -349,9 +349,9 @@ A: Extra credits are $500 per 100,000. A standard action uses 20, so that's abou
 Q: Does Salesforce still sell Enterprise and Unlimited?
 A: They're sold under new names. Enterprise is now Core at $195 per user a month, Unlimited is now Advanced at $395, and Agentforce 1 is now Max at $550, all billed yearly.
 Q: What's a good alternative to Salesforce for a small B2B team?
-A: Omniscient is worth comparing if you want to find new customers from the same tool. It finds leads, sends outreach emails, writes call notes and suggests deal updates, for $59 a seat a month billed yearly. If you need deep customization or territory planning, Salesforce is the better choice.
+A: Omniscient is worth comparing if you want to find new customers from the same tool. It finds leads, sends outreach emails, writes call notes and suggests deal updates, for $69 a month on Growth plus $20 for each person who uses the AI agent. If you need deep customization or territory planning, Salesforce is the better choice.
 ```
 
 ```cta
-Find new customers and run your pipeline in one CRM. Try Omniscient free for 14 days.
+Find new customers and run your pipeline in one CRM. Start free in Omniscient with the CRM and 25 contacts.
 ```

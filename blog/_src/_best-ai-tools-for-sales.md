@@ -33,7 +33,7 @@ Here's the full list, with the moment in the day when each one helps:
 
 ```tools
 Tool | Domain | When you'd use it | Starting price | Best for
-Omniscient | tryomniscient.com | Planning your day | [$59/seat/month](/pricing/) | One CRM from lead to deal
+Omniscient | tryomniscient.com | Planning your day | [From $19 a month for the whole team](/pricing/) | One CRM from lead to deal
 Claude | claude.ai | All day | [$0](https://claude.com/pricing) | Thinking and writing
 ChatGPT | chatgpt.com | Preparing for calls | [$0](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq) | Research and practice
 Apollo | apollo.io | Finding people | [$0](https://www.apollo.io/pricing) | Long lists
@@ -52,7 +52,7 @@ Zapier | zapier.com | In the background | [$0](https://zapier.com/pricing) | Mov
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want one CRM to find leads, plan the day and manage deals
-- **Pricing:** $59 per seat a month, billed yearly, with call notes and answers included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM. It keeps your customers and deals in one place, and its agent, Otto, handles much of the routine work around them, from finding new buyers to following up.
 
@@ -69,12 +69,12 @@ To find new people, you describe them. "Office managers at companies with 50 to 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -89,17 +89,17 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Emails are logged for you:** Messages and meetings land on the right customer without any typing.
-- **One tool for several jobs:** Lead lists, outreach and the pipeline are all included in the $59 seat.
+- **One tool for several jobs:** Lead lists, email outreach and the pipeline all come with the Starter plan, at $19 a month for the team.
 - **Quick call prep:** You can ask about a customer and get an answer with its source.
 
 **Cons**
 
 - **A team decision:** It replaces your CRM, so one rep can't adopt it alone.
 - **No phone dialer:** Reps who call all day will need something else for that.
-- **No cheaper plan:** Every seat is $59, which is a lot if you only want call notes or a list of leads.
-- **No free plan:** There's a 14-day trial, and then you need a paid seat.
+- **The AI is a separate cost:** Call notes, answers from Otto and drafted emails are $20 a month for each person who uses them.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-Omniscient is a good fit if your team is choosing a CRM, or if the one you have is mostly empty. Five reps pay $295 a month, billed yearly. If your company is happy with its CRM, or you sell mainly by phone, the other tools here will be easier to add.
+Omniscient is a good fit if your team is choosing a CRM, or if the one you have is mostly empty. Five reps pay $169 a month on Growth with the AI agent for everyone. If your company is happy with its CRM, or you sell mainly by phone, the other tools here will be easier to add.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-tools-for-sales&start=crm
@@ -592,5 +592,5 @@ A: Ask your company first, and check the tool's privacy page. Look for where the
 ```
 
 ```cta
-Start each day knowing which customers and deals need you. Try Omniscient free for 14 days.
+Start each day knowing which customers and deals need you. Start free in Omniscient with the CRM and 25 contacts.
 ```

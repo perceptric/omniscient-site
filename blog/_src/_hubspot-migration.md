@@ -148,11 +148,11 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 
-There's one plan with every feature, at $59 per seat a month billed yearly. For three salespeople, that's $177 a month.
+There are two plans, and each price covers the whole team. Starter is $19 a month and Growth is $69. For three salespeople on Growth, all using the AI agent, that's $129 a month. Call notes, Ask Otto and deal updates come with the agent.
 
 **Who it suits:** sales teams that want lead finding, outreach and deals in one CRM, and don't rely on HubSpot's marketing tools.
 
-**Who should stay with HubSpot:** teams whose marketing runs on it. Omniscient doesn't send newsletters or bulk marketing email. If you need those every week, stay with HubSpot, or keep it for marketing and move only your sales team. HubSpot's Starter plan also costs less, from $20 a seat, so it may be enough if you only need a simple CRM.
+**Who should stay with HubSpot:** teams whose marketing runs on it. Omniscient doesn't send newsletters or bulk marketing email. If you need those every week, stay with HubSpot, or keep it for marketing and move only your sales team. If you only need a simple CRM and like how HubSpot works, its own Starter plan is from $20 a seat and saves you the move.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=hubspot-migration&start=crm

@@ -43,7 +43,7 @@ If you've set reminders before and often skipped them, choose a tool that sends 
 ### 1. Omniscient
 
 - **Best for:** B2B sellers who want follow-ups based on the real conversation
-- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with every feature and 500 verified contacts a month
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for companies that sell to other businesses. Its workflows send follow-ups from your own mailbox and stop when someone replies.
 
@@ -58,12 +58,12 @@ For quick follow-ups you write yourself, the Chrome extension puts your team's t
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -78,22 +78,22 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Specific drafts:** [Otto works from past conversations](/product/ask-ai/), so a follow-up can mention what matters to that customer.
-- **Automatic follow-ups in every seat:** [Outreach](/product/outreach/) is included and ends when someone answers, so there's no higher plan to move to.
+- **Automatic follow-ups on the first plan:** [Outreach](/product/outreach/) from one inbox is part of Starter, and it ends when someone answers.
 - **Dates are kept:** If a customer asks you to return after Easter, it's on their record for the team to see.
-- **Finds new customers too:** Lead lists are part of every seat.
+- **Finds new customers too:** You can build lead lists on either plan.
 
 **Cons**
 
 - **Made for B2B:** If your customers are homeowners, a simpler tool is a better match.
-- **The highest starting price here:** It's $59 a month for one person, and there's no smaller plan if follow-ups are all you need.
+- **Drafts from Otto cost extra:** The AI agent that writes follow-ups from your calls adds $20 a month for each person who uses it.
 - **No phone dialer:** Choose Close if you follow up by phone.
-- **No free plan:** There's a 14-day trial of every feature, with 300 verified contacts and no card.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-follow-up-software&start=crm
 ```
 
-Choose Omniscient if your deals involve several emails and meetings before a decision. One person pays $59 a month. To send follow-ups automatically, that's less than HubSpot Professional, Jobber Connect or Close Growth, and more than Mixmax, Streak Pro or Salesflare Pro. For ten short quotes a week, Mixmax or Less Annoying CRM is enough.
+Choose Omniscient if your deals involve several emails and meetings before a decision. Sending follow-ups automatically starts at $19 a month for the whole team, which is less than any other paid plan here that does it. With Otto's drafts for one person, it's $39, above Mixmax at $29 and below Streak Pro and Salesflare Pro at $49. For ten short quotes a week, Mixmax or Less Annoying CRM is enough.
 
 ### 2. Gmail
 
@@ -427,7 +427,7 @@ Close is the best choice if a call is how you usually win the job. One person ca
 
 ```tools
 Tool | Domain | Reminds or sends? | Starts at | Best for
-Omniscient | tryomniscient.com | Sends, with drafts from your calls | $59 | B2B sales
+Omniscient | tryomniscient.com | Sends, with drafts from your calls | [From $19 a month for the whole team](/pricing/) | B2B sales
 Gmail | gmail.com | Reminds | $0 | A few quotes a week
 Boomerang | boomeranggmail.com | Reminds, if there's no reply | $0 | Gmail and Outlook reminders
 Less Annoying CRM | lessannoyingcrm.com | Reminds | $15 | One list each morning
@@ -498,5 +498,5 @@ A: About three days is a good starting point. It gives the customer time to read
 ```
 
 ```cta
-Give every customer a follow-up that fits the conversation. Try Omniscient free for 14 days.
+Give every customer a follow-up that fits the conversation. Start free in Omniscient with the CRM and 25 contacts.
 ```

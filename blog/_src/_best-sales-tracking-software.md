@@ -39,7 +39,7 @@ Deals with no next step | Who needs help | [+ Every Monday]
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want forecasts based on what customers say
-- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, or $71 billed monthly. The forecast and deal reviews are included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that covers a B2B sale from finding leads to closing the deal. For tracking, its main difference is where the numbers come from. Most tools here add up what people enter. Omniscient also reads your team's emails and calls.
 
@@ -56,12 +56,12 @@ If a number is wrong, you can correct it from your browser. The Chrome extension
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -85,19 +85,20 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Cons**
 
-- **A high price for simple tracking:** Six people pay $354 a month, more than twice what Nutshell costs on Growth, and there's no cheaper plan.
+- **A higher price than simple trackers:** Six people pay $189 a month with the AI agent, compared with $150 on Nutshell Growth and $90 on Less Annoying CRM.
 - **Not made for retail:** It doesn't track till sales or web shop orders.
 - **No phone dialer:** Teams that sell by phone all day should look at a CRM with calling built in.
 
-**Pricing (per seat, billed yearly):**
+**Pricing (billed monthly, for the whole team):**
 
-- One plan: $59/month, with every feature
-- Included each month: 500 verified contacts and 1,000 AI credits a seat
-- The 14-day trial has every feature, with 300 verified contacts and no card
+- Starter: $19/month, with 100 new contacts a month
+- Growth: $69/month, with LinkedIn steps and 1,000 new contacts a month
+- AI agent: $20/month for each person who uses it, for deal reviews, call notes and questions
+- Free to start with 25 contacts and no card. Connecting an inbox needs a card and starts a 14-day trial
 
-Omniscient is worth the higher price if you sell larger deals to businesses and your forecast is often wrong. It also costs less than HubSpot Professional, where HubSpot's forecast starts. For simple totals and targets, Nutshell or Less Annoying CRM costs much less.
+Omniscient is worth the higher price if you sell larger deals to businesses and your forecast is often wrong. It also costs far less than HubSpot Professional, where HubSpot's forecast starts. For simple totals and targets, Nutshell or Less Annoying CRM will do the job for less.
 
-**Six people pay:** $354 a month
+**Six people pay:** $189 a month on Growth with the AI agent for everyone
 
 ### 2. Google Sheets
 
@@ -477,7 +478,7 @@ Ask SPOTIO for a quote if most of your sales happen at the customer's door or of
 
 ```tools
 Tool | Domain | Where numbers come from | Six people a month | Best for
-Omniscient | tryomniscient.com | Emails, calls and typing | $354 | Forecasts with evidence
+Omniscient | tryomniscient.com | Emails, calls and typing | $189 | Forecasts with evidence
 Google Sheets | workspace.google.com | Typing | $0 | Your first year
 Zoho CRM | zoho.com | Typing | $84 | Detailed reports
 Less Annoying CRM | lessannoyingcrm.com | Typing | $90 | Small, simple teams
@@ -492,7 +493,7 @@ SPOTIO | spotio.com | Visits logged on a phone | See SPOTIO's plans | Field sale
 
 Each total is for the plan named in that tool's review. Here's how five of them compare side by side:
 
-![Six people a month: Less Annoying CRM $90, HubSpot $120, monday CRM $120, Nutshell $150, Omniscient $354](/assets/blog/best-sales-tracking-software/six-people.svg)
+![Six people a month: Less Annoying CRM $90, HubSpot $120, monday CRM $120, Nutshell $150, Omniscient $189](/assets/blog/best-sales-tracking-software/six-people.svg)
 
 ## How to forecast next month's sales
 
@@ -549,5 +550,5 @@ A: Multiply the value of your open deals at each stage by how often deals at tha
 ```
 
 ```cta
-Ask how this month's deals are going, and get the reasons too. Try Omniscient free for 14 days.
+Ask how this month's deals are going, and get the reasons too. Start free in Omniscient with the CRM and 25 contacts.
 ```

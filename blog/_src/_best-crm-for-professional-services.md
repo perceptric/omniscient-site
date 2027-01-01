@@ -35,7 +35,7 @@ Here are the best CRMs for professional services firms:
 
 ```tools
 Tool | Domain | Best for | Records activity automatically | Price for 10 people
-Omniscient | tryomniscient.com | Firms that don't log their contacts | Yes | [$590/month](/pricing/)
+Omniscient | tryomniscient.com | Firms that don't log their contacts | Yes | [$269/month](/pricing/)
 Affinity | affinity.co | Firms that win work by introduction | Yes | [$20,000/year](https://www.affinity.co/pricing)
 InterAction+ | lexisnexis.com | Law firms | Yes | [Custom](https://www.lexisnexis.com/en-us/products/interaction/default.page)
 Unanet CRM | unanet.com | Architects, engineers and builders | Emails, calls and meetings | [Custom](https://unanet.com/crm-aec/crm-overview)
@@ -49,14 +49,14 @@ Capsule | capsulecrm.com | A simple tool at a low cost | Emails, on Growth | [$1
 Pipedrive | pipedrive.com | Many small tenders | Emails, from Growth | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 ```
 
-And here are the monthly prices of eight general CRMs from the table next to each other:
+And here are the monthly prices of eight general CRMs from the table next to each other. Omniscient's is for Growth with the AI agent for everyone:
 
-![Bar chart of the monthly price for ten people: Capsule $180, HubSpot $200, Salesforce Starter $250, Attio $355, Omniscient $590, Copper $590, Dynamics $650 and Affinity $1,667](/assets/blog/best-crm-for-professional-services/ten-people.svg "Price for ten client-facing people on the plan listed in the table")
+![Bar chart of the monthly price for ten people: Capsule $180, HubSpot $200, Salesforce Starter $250, Omniscient $269, Attio $355, Copper $590, Dynamics $650 and Affinity $1,667](/assets/blog/best-crm-for-professional-services/ten-people.svg "Price for ten client-facing people on the plan listed in the table")
 
 ### 1. Omniscient
 
 - **Best for:** Firms whose partners have many contacts and little time to record them
-- **Pricing:** $59 per seat a month, billed yearly, with every feature included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that builds client histories from email and calendar. Each partner connects their account once. It goes back up to a year and files every email and meeting under the right client.
 
@@ -73,12 +73,12 @@ Before a partner writes to an old contact, the Chrome extension shows what the f
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -99,10 +99,10 @@ Here are Omniscient's main features:
 **Cons**
 
 - **No project or billing tools:** Timesheets and invoices need separate software.
-- **No cheaper plan:** Ten people pay $590 a month, compared with $180 for Capsule Starter.
+- **The AI agent is charged per person:** Otto is $20 a month for each partner or colleague who uses it, on top of the plan.
 - **Shorter track record:** It's a newer product than Salesforce or Dynamics 365, so try it with a few real clients first.
 
-Omniscient is a good fit if your main problem is that client knowledge never gets written down. Ten people pay $590 a month. If you want one system for clients, projects and billing, look at Scoro or at practice management software instead.
+Omniscient is a good fit if your main problem is that client knowledge never gets written down. Ten people pay $269 a month with the AI agent for everyone, compared with $180 on Capsule Starter and $590 on Copper Professional. If you want one system for clients, projects and billing, look at Scoro or at practice management software instead.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-professional-services&start=crm
@@ -577,5 +577,5 @@ A: In many CRMs, yes. In Omniscient, each person chooses what the team can see f
 ```
 
 ```cta
-Find out who at your firm knows whom. Try Omniscient free for 14 days.
+Find out who at your firm knows whom. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -41,12 +41,12 @@ Lightfield says more than 5,000 companies use it. It raised a $47 million Series
 
 It's a harder choice for two founders with a handful of leads. Both plans are billed yearly, which is a big commitment while you're still working out how you sell.
 
-If you'd like something with public prices and a free trial, compare it with Omniscient. Both are covered below, including where each one falls short.
+If you'd like something with public prices and a free way to start, compare it with Omniscient. Both are covered below, including where each one falls short.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Lightfield | lightfield.com | An AI-native CRM that updates itself from every customer interaction, with agents for outbound and deal risk | [Custom pricing, billed annually](https://lightfield.com/pricing) | Funded sales teams that want one system
-Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that need to find new customers too
+Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [From $19 a month for the whole team](/pricing/) | B2B teams that need to find new customers too
 ```
 
 ## What are Lightfield's main features?
@@ -224,12 +224,12 @@ tryomniscient.com | Omniscient | Otto suggests the change and shows the buyer's 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -253,7 +253,7 @@ Omniscient's agent, Otto, reads your call notes and emails for changes such as a
 
 ### Outreach by email and LinkedIn
 
-You describe who you sell to, and Otto returns a list of people with their work emails. That comes with every seat. LinkedIn connection requests and messages can go in the same sequence as your emails. One LinkedIn account is included with each seat, extra ones are $25 a month each, and your team writes the messages.
+You describe who you sell to, and Otto returns a list of people with their work emails. Lead lists are part of both plans. On Growth, LinkedIn connection requests and messages can go in the same sequence as your emails. It comes with one LinkedIn sender, extra ones are $50 a month each, and your team writes the messages.
 
 Workflows can follow up later in the deal too. This one waits three days after a proposal and replies in the same thread if the buyer hasn't answered:
 
@@ -267,16 +267,16 @@ Every conversation goes into [Omniscience](/product/omniscience/), Omniscient's 
 
 ### What it costs
 
-[Omniscient](/pricing/) is $59 per seat a month, billed yearly, or $71 billed monthly. There's one plan, and it includes call notes, deal updates and every other feature.
+[Omniscient](/pricing/) has one price for the whole team, billed monthly. Starter is $19 and Growth is $69. The AI agent, which covers call notes, deal updates and questions to Otto, is $20 a month for each person who uses it.
 
-For that same team of 12:
+For that same team of 12 on Growth:
 
-- **The five sellers only:** $295 a month
-- **All 12 people:** $708 a month
+- **The AI agent for the five sellers only:** $169 a month
+- **The AI agent for all 12 people:** $309 a month
 
-Omniscient has no viewer seats, so everyone who signs in needs a paid seat. That's a point for Lightfield if most of your team only looks things up. Omniscient also has no phone dialer or bulk marketing email, and it's a newer product with a shorter track record.
+Everyone can sign in at no extra cost, so the seven who only look things up don't add to the bill. Omniscient has limits too. It has no phone dialer or bulk marketing email, and it's a newer product with a shorter track record.
 
-You can try every feature free for 14 days without a card, and import your data from HubSpot, Salesforce, Attio or Pipedrive.
+You can start free with the CRM and 25 contacts, with no card, and import your data from HubSpot, Salesforce, Attio or Pipedrive.
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=lightfield-crm-review&start=crm)**
 
@@ -284,7 +284,7 @@ You can try every feature free for 14 days without a card, and import your data 
 
 Lightfield is worth a sales call if you've raised money, you're paying for several sales tools, and you want records that stay current with little effort. Count your capture seats and add up your current tools first, because those two numbers will tell you whether the quote is good.
 
-If you'd rather start this week at a price you can see, [Omniscient](/) has [lead finding](/product/find-leads/), [the shared memory](/product/omniscience/), call notes and Otto's [skills](/product/skills/) in one plan.
+If you'd rather start this week at a price you can see, [Omniscient](/) has [lead finding](/product/find-leads/), [the shared memory](/product/omniscience/), call notes and Otto's [skills](/product/skills/) in one product.
 
 Whichever you try, run one real customer call through it and read the notes and updates closely. That's the quickest way to see whether you'd trust it with the rest of your pipeline. Good luck with the demo!
 
@@ -298,9 +298,9 @@ A: It's the seat that syncs your email and meetings, records your calls and upda
 Q: Does Lightfield CRM have AI agents?
 A: Yes. They run outreach, flag deals at risk and point out where to focus. You can also build automations with them, which use your shared credits.
 Q: What is a good Lightfield alternative with public pricing?
-A: Omniscient finds leads, writes call notes and suggests deal updates for $59 a seat a month, billed yearly. If you'd rather design your own CRM, look at Attio.
+A: Omniscient finds leads, writes call notes and suggests deal updates from $19 a month for the whole team, plus $20 for each person who uses the AI agent. If you'd rather design your own CRM, look at Attio.
 ```
 
 ```cta
-Try Omniscient on your next customer call. It's free for 14 days, with no card needed.
+Try Omniscient on your next customer call. It's free to start, with no card needed.
 ```

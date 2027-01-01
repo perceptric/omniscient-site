@@ -1,9 +1,67 @@
-{"evidence_scope":"HubSpot merge, duplicates manager and deduplication help; Pipedrive Merge Duplicates help (two articles); Attio merge help; tryomniscient.com/product/clean-data and /integrations","checked":"2026-12-27","prices":false,"claims":[
-{"id":"hs-merge","claim":"HubSpot: Actions, Merge, choose values; up to 30 minutes to sync; second email kept as secondary; lifecycle stage furthest down wins; both records leave active workflows unless in the beta; no unmerge","status":"supported","evidence":"https://knowledge.hubspot.com/records/merge-records"},
-{"id":"hs-dup","claim":"Manage duplicates via three dots on the contacts page, Professional and Enterprise, merge or reject, rejected pairs don't return","status":"supported","evidence":"https://knowledge.hubspot.com/records/manage-duplicate-records"},
-{"id":"hs-import","claim":"Without an email or unique ID column, each row becomes a new contact","status":"supported","evidence":"https://knowledge.hubspot.com/records/deduplication-of-records"},
-{"id":"pd","claim":"Tools and apps > Merge Duplicates, primary, Preview, can't be un-merged, admins or permission, More (...) > Merge also for deals","status":"supported","evidence":"https://support.pipedrive.com/en/article/merge-duplicates"},
-{"id":"pd-match","claim":"Same name plus phone, email or organization","status":"supported","evidence":"https://support.pipedrive.com/en/article/how-does-the-merge-duplicates-feature-identify-duplicates-in-pipedrive"},
-{"id":"attio","claim":"Three-dot menu, Merge Records, + on the left, right record wins, new record with new ID and URL, people and companies only, one pair at a time","status":"supported","evidence":"https://attio.com/help/reference/managing-your-data/records/merge-and-delete-records"},
-{"id":"omni","claim":"Matches new records by email and website; Merge a duplicate; emails, meetings, contacts, notes move; undo from history; duplicates merge on import","status":"supported","evidence":"https://tryomniscient.com/product/clean-data/ and https://tryomniscient.com/integrations/"},
-{"id":"example","claim":"A coffee supplier with three records of one hotel buyer; 2 years of messages; don't call before 10; 400 duplicates, 100 pairs at two minutes each, a little over three hours, start with 20 customers","status":"example","evidence":"Sample situation and rules of thumb"}]}
+{
+  "evidence_scope": "HubSpot merge, duplicates manager and deduplication help; Pipedrive Merge Duplicates help (two articles); Attio merge help; tryomniscient.com/product/clean-data and /integrations",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "hs-merge",
+      "claim": "HubSpot: Actions, Merge, choose values; up to 30 minutes to sync; second email kept as secondary; lifecycle stage furthest down wins; both records leave active workflows unless in the beta; no unmerge",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/records/merge-records"
+    },
+    {
+      "id": "hs-dup",
+      "claim": "Manage duplicates via three dots on the contacts page, Professional and Enterprise, merge or reject, rejected pairs don't return",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/records/manage-duplicate-records"
+    },
+    {
+      "id": "hs-import",
+      "claim": "Without an email or unique ID column, each row becomes a new contact",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/records/deduplication-of-records"
+    },
+    {
+      "id": "pd",
+      "claim": "Tools and apps > Merge Duplicates, primary, Preview, can't be un-merged, admins or permission, More (...) > Merge also for deals",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/merge-duplicates"
+    },
+    {
+      "id": "pd-match",
+      "claim": "Same name plus phone, email or organization",
+      "status": "supported",
+      "evidence": "https://support.pipedrive.com/en/article/how-does-the-merge-duplicates-feature-identify-duplicates-in-pipedrive"
+    },
+    {
+      "id": "attio",
+      "claim": "Three-dot menu, Merge Records, + on the left, right record wins, new record with new ID and URL, people and companies only, one pair at a time",
+      "status": "supported",
+      "evidence": "https://attio.com/help/reference/managing-your-data/records/merge-and-delete-records"
+    },
+    {
+      "id": "omni",
+      "claim": "Matches new records by email and website; Merge a duplicate; emails, meetings, contacts, notes move; undo from history; duplicates merge on import",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/clean-data/ and https://tryomniscient.com/integrations/"
+    },
+    {
+      "id": "example",
+      "claim": "A coffee supplier with three records of one hotel buyer; 2 years of messages; don't call before 10; 400 duplicates, 100 pairs at two minutes each, a little over three hours, start with 20 customers",
+      "status": "example",
+      "evidence": "Sample situation and rules of thumb"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    }
+  ]
+}

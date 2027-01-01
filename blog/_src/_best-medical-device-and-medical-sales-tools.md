@@ -40,7 +40,7 @@ Most companies in this field give prices after a demo. Where a price is public, 
 Tool | Domain | The job | Starting price | Best for
 AcuityMD | acuitymd.com | Surgeon targeting | [Request a demo](https://www.acuitymd.com/platform/products/targeting) | Device teams with several territories
 MedScout | medscout.ai | Claims data and AI | [Free two-week AI trial](https://www.medscout.ai/trial-medscout-mcp) | Reps who want quick answers
-Omniscient | tryomniscient.com | Business contacts and CRM | [$59 a seat a month](/pricing/) | Reaching administrators and distributors
+Omniscient | tryomniscient.com | Business contacts and CRM | [From $19 a month for the whole team](/pricing/) | Reaching administrators and distributors
 Alpha Sophia | alphasophia.com | Provider search | [Custom, 5 users included](https://www.alphasophia.com/pricing) | Smaller teams that build their own lists
 Definitive Healthcare | definitivehc.com | Hospital data | [Custom](https://www.definitivehc.com/pricing) | Selling to large health systems
 Open Payments | openpaymentsdata.cms.gov | Industry payments | [Free](https://openpaymentsdata.cms.gov/) | Seeing who works with competitors
@@ -117,7 +117,7 @@ MedScout suits teams that want strong data without much training. Compare it wit
 ### 3. Omniscient
 
 - **Best for:** Reaching administrators, supply chain managers and distributors
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly. The 14-day trial doesn't need a card
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM with contact search, outreach and follow-up built in. Its AI agent, Otto, finds people from a plain description, drafts the emails and updates the record after each reply.
 
@@ -127,9 +127,9 @@ If you sell through independent distributors, you can keep each one as a company
 
 ![The companies list in Omniscient, with columns for domain, owner, relationship and yearly revenue](/assets/blog/product/companies-list.webp "Label each company as a customer, prospect or partner, which works well for distributors")
 
-Here are Omniscient's main features, all on the same plan:
+Here are Omniscient's main features:
 
-- **Verified business contacts:** 500 a month per seat
+- **Verified business contacts:** 1,000 new ones a month on Growth, or 100 on Starter
 - **Email sequences:** sent from your own Gmail or Outlook, ending when someone replies
 - **LinkedIn steps:** by hand or automatic. LinkedIn [forbids unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so by hand is the safer choice
 - **Call notes:** from Google Meet, Zoom and Teams transcripts
@@ -138,7 +138,7 @@ Here are Omniscient's main features, all on the same plan:
 **Pros**
 
 - **Good for the people around the surgeon:** You can reach a whole buying group.
-- **One price with everything in it:** Search, email and CRM don't need three contracts.
+- **One price for the whole team:** Search, email and CRM don't need three contracts, and your distributor managers can all log in.
 - **Long approvals don't get forgotten:** A workflow can follow up in the same email thread when nobody has replied.
 
 **Cons**
@@ -529,5 +529,5 @@ A: It's best to leave it out. Health information is sensitive, and most sales no
 ```
 
 ```cta
-Find the administrators, buyers and distributors behind your next approval. Try Omniscient free for 14 days.
+Find the administrators, buyers and distributors behind your next approval. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -183,7 +183,7 @@ LinkedIn holds your messages, but you still need one place that shows who's at w
 
 For hiring, that's usually an applicant tracking system, or a spreadsheet if you only hire a few people a year. A sales CRM isn't built for this, and that includes Omniscient.
 
-Recruiting **agencies** are a different case, because half of the work is selling: winning clients, following up and keeping the ones you have. That half fits well in a CRM. [Omniscient](/) keeps [client emails, calls and next steps](/for/agencies/) on one record, so you can see which client needs a follow-up while you're busy with candidates. It costs $59 per seat a month, billed yearly. You'd still keep the candidates themselves in your recruiting software.
+Recruiting **agencies** are a different case, because half of the work is selling: winning clients, following up and keeping the ones you have. That half fits well in a CRM. [Omniscient](/) keeps [client emails, calls and next steps](/for/agencies/) on one record, so you can see which client needs a follow-up while you're busy with candidates. It starts at $19 a month for the whole agency, and its AI agent is $20 more for each person who uses it. You'd still keep the candidates themselves in your recruiting software.
 
 ## Conclusion
 

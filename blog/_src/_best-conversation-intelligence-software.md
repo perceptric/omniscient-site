@@ -40,7 +40,7 @@ With that reason in mind, look at these points:
 ```tools
 Gong | gong.io | Revenue AI platform built on recorded conversations | Custom pricing, through sales | Larger teams with sales managers
 Avoma | avoma.com | Meeting assistant with a coaching add-on | $48 a seat/mo with coaching, billed yearly | Growing teams that want public prices
-Omniscient | tryomniscient.com | CRM that updates deals from calls and email | $59 a seat/mo billed yearly | Small teams that want deals kept current
+Omniscient | tryomniscient.com | CRM that updates deals from calls and email | From $19/mo for the whole team, plus $20 a person for the AI | Small teams that want deals kept current
 Jiminny | jiminny.com | Conversation intelligence with three seat types | Custom pricing, through sales | Managers who coach every week
 Claap | claap.io | Meeting recorder with coaching and CRM updates | $60 a seat/mo with coaching, billed yearly | Teams that want free seats for viewers
 Modjo | modjo.ai | European platform with free listener seats | Custom pricing, through sales | European sales teams
@@ -118,7 +118,7 @@ Avoma is a comfortable place to begin coaching. If you have hundreds of sellers 
 ### 3. Omniscient
 
 - **Best for:** founders and small sales teams who want what buyers say to update the deal, with the CRM and outreach included.
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly, with every feature. There's a 14-day trial with no card.
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that reads your calls, emails and chats, then keeps each deal up to date from them. It looks at conversations from the deal's side: what does this buyer need, what did we promise, and what should happen next?
 
@@ -128,7 +128,7 @@ It reads the transcripts Google Meet, Zoom and Teams already make, so nothing jo
 
 For coaching with scores and talk time, choose Gong, Avoma or Jiminny. Omniscient doesn't grade calls. It's here for the many small teams whose bigger worry is that a promise from Tuesday's call never reached the CRM.
 
-Here are Omniscient's main features, all in one plan:
+Here are Omniscient's main features:
 
 - **Notes with quotes** from calls, and next steps with an owner and a date
 - **Suggested deal changes** from calls and emails
@@ -143,7 +143,7 @@ Here are Omniscient's main features, all in one plan:
 
 - **You can check every suggestion:** the buyer's words are right there.
 - **Email counts too:** a change of plan sent by email is picked up like one said on a call.
-- **It replaces several tools:** CRM, notes and outreach come at one price.
+- **It replaces several tools:** CRM, notes and outreach are in one product. Five people pay $169 a month on Growth, with the AI for everyone.
 
 **Cons**
 
@@ -486,5 +486,5 @@ A: Tell them, and check the consent rules for your location and theirs. Some pla
 ```
 
 ```cta
-Let what your buyers say keep your deals up to date. Try Omniscient free for 14 days.
+Let what your buyers say keep your deals up to date. Start free in Omniscient with the CRM and 25 contacts.
 ```

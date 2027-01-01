@@ -581,5 +581,5 @@ A: Its security page doesn't list one. It covers encryption, email privacy for e
 ```
 
 ```cta
-If your customers don't ask for SOC 2, see how Omniscient finds and wins new ones. Try it free for 14 days.
+If your customers don't ask for SOC 2, see how Omniscient finds and wins new ones. It's free to start.
 ```

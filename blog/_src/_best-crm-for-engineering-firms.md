@@ -63,7 +63,7 @@ Here are the best CRMs for engineers, with the price for four people who sell:
 Tool | Domain | After you win | Best for | Price for 4 people
 Unanet CRM | unanet.com | Links to Unanet's ERP and others | Lots of proposals | [Ask Unanet](https://unanet.com/crm-aec/crm-overview)
 Deltek Vantagepoint | deltek.com | Same system | Running the whole firm | [Ask Deltek](https://www.deltek.com/products/erp/vantagepoint/)
-Omniscient | tryomniscient.com | Your project tool | Meeting clients early | [$236/month](/pricing/)
+Omniscient | tryomniscient.com | Your project tool | Meeting clients early | [$149/month](/pricing/)
 BQE CORE | bqe.com | Same system | The cost of chasing work | [Ask BQE](https://www.bqe.com/pricing)
 TrebleHook | treblehook.com | Links to your ERP | Pursuits on Salesforce | [Ask TrebleHook](https://treblehook.com/plans/)
 Insightly | insightly.com | The deal becomes a project | The handover | [$116/month](https://www.insightly.com/pricing/)
@@ -149,7 +149,7 @@ Vantagepoint is a strong option if your project software is due for replacement 
 ### 3. Omniscient
 
 - **Best for:** Meeting clients before there's a tender
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that covers the sale from finding clients to closing the deal. For an engineering firm, its strongest part is the beginning, when you're trying to meet the right people early.
 
@@ -170,8 +170,8 @@ The Chrome extension supports your research. When you open a company's website, 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
@@ -195,9 +195,9 @@ Here are Omniscient's main features:
 
 - **No proposal tools:** It doesn't store resumes or build proposals.
 - **No project management:** Time and project tracking need another system.
-- **A higher starting price:** Four seats cost $236 a month, about twice as much as Insightly's Plus plan, and there's no cheaper plan for a simple contact list.
+- **The AI raises the bill:** Growth is $69 for the whole firm, and four people using Otto bring it to $149. Insightly's Plus plan is $116 for the same four.
 
-Choose Omniscient if you often hear about jobs too late. Four sellers pay $236 a month. If proposals are the harder problem, Unanet is the better choice.
+Choose Omniscient if you often hear about jobs too late. Four sellers pay $149 a month on Growth with the AI agent. If proposals are the harder problem, Unanet is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-engineering-firms&start=crm
@@ -489,9 +489,9 @@ Salesforce makes sense once you have several offices and a person to run the sys
 
 Here's what four sellers pay each month with some of the tools that publish their prices:
 
-![Monthly price for four sellers: monday CRM $60, HubSpot $80, Copper $92, Omniscient $236, Salesforce $400](/assets/blog/best-crm-for-engineering-firms/four-sellers.svg)
+![Monthly price for four sellers: monday CRM $60, HubSpot $80, Copper $92, Omniscient $149, Salesforce $400](/assets/blog/best-crm-for-engineering-firms/four-sellers.svg)
 
-The plans in the chart aren't equal, so compare them with care. monday CRM, HubSpot and Copper are shown on their first paid plans, and Salesforce is on Pro Suite. Omniscient has one plan, so its $236 covers lead lists and outreach as well as call notes and meeting briefs. That's the same as four seats of Copper Professional.
+The plans in the chart aren't equal, so compare them with care. monday CRM, HubSpot and Copper are shown on their first paid plans, and Salesforce is on Pro Suite. Omniscient is on Growth, billed monthly, with the AI agent for all four, so its $149 covers lead lists and outreach as well as call notes and meeting briefs. Four seats of Copper Professional cost $236.
 
 It's also worth comparing the price with the cost of your proposals. If an hour of an engineer's time is worth $120, a sixty-hour proposal costs $7,200. A CRM that helps you avoid one unlikely bid a year could pay for itself.
 
@@ -526,7 +526,7 @@ The third step has the most effect, because it gives people a clear reason to ke
 
 If you write a lot of proposals, talk to Unanet. If you want clients, projects and invoices in one system, talk to Deltek, and get a quote from BQE too if you're a smaller firm. TrebleHook is worth a demo if you like the idea of Salesforce but want the engineering stages ready. For a firm of around twelve, Insightly is the best place to start because of its handover, and Copper is a good alternative if everyone works in Gmail.
 
-If you'd like to meet clients before jobs are public, try [Omniscient](/). You can build a first list of target clients during the free trial.
+If you'd like to meet clients before jobs are public, try [Omniscient](/). You can start free and save your first 25 contacts without a card.
 
 Whichever you choose, begin with the four people who sell and your current pursuits. Once those are up to date, the next bid decision should be easier to make. Best of luck with it!
 
@@ -547,5 +547,5 @@ A: Try Heard about it, Met them, Asked to bid, Submitted, Interview and Won. Add
 ```
 
 ```cta
-Meet your next client before there's a tender. Try Omniscient free for 14 days.
+Meet your next client before there's a tender. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -2,7 +2,7 @@
  {
   "file": "ten-people.svg",
   "svgTitle": "Price for ten people",
-  "desc": "Capsule $180; HubSpot $200; Salesforce $250; Attio $355; Omniscient $590; Copper $590; Dynamics $650; Affinity $1,667.",
+  "desc": "Capsule $180; HubSpot $200; Salesforce $250; Omniscient $269; Attio $355; Copper $590; Dynamics $650; Affinity $1,667.",
   "type": "bars",
   "label": "Price a month for ten people",
   "title": "Capsule has the lowest price in this chart and Affinity costs about nine times more",
@@ -26,17 +26,17 @@
     "display": "$250"
    },
    {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 269,
+    "display": "$269",
+    "hero": true
+   },
+   {
     "label": "Attio",
     "logo": "attio.com",
     "value": 355.0,
     "display": "$355"
-   },
-   {
-    "label": "Omniscient",
-    "logo": "tryomniscient.com",
-    "value": 590,
-    "display": "$590",
-    "hero": true
    },
    {
     "label": "Copper",
@@ -57,6 +57,6 @@
     "display": "$1,667"
    }
   ],
-  "foot": "Vendors' pricing pages, December 27, 2026. Affinity is billed yearly."
+  "foot": "Vendors' pricing pages, December 27, 2026. Affinity is billed yearly. Omniscient is Growth with the AI agent for everyone, billed monthly."
  }
 ]

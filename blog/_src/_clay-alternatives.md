@@ -54,7 +54,7 @@ Only emails and phone numbers | {fullenrich.com} {bettercontact.rocks} | [~ No w
 ```tools
 Tool | Domain | What it is | Starting price | Best for
 Databar | databar.ai | Data tables | [$0, then $99 a month](https://databar.ai/pricing) | Keeping Clay's way of working
-Omniscient | tryomniscient.com | Agentic CRM | [$59/seat a month, billed yearly](/pricing/) | Leads, outreach and deals without building tables
+Omniscient | tryomniscient.com | Agentic CRM | [From $19 a month for the whole team](/pricing/) | Leads, outreach and deals without building tables
 Freckle | freckle.io | Data for coding agents | [$0, then from $99](https://www.freckle.io/pricing) | Working from Claude Code or Codex
 Bitscale | bitscale.ai | Data tables and playbooks | [$0, then $149](https://bitscale.ai/pricing) | HubSpot and Salesforce teams
 Cargo | getcargo.ai | Sales automation as code | [$0, then $0.08 a credit](https://www.getcargo.ai/pricing) | Teams with an engineer
@@ -103,7 +103,7 @@ Databar is the closest replacement here for someone who enjoys Clay but not its 
 ### 2. Omniscient
 
 - **Best for:** Small B2B teams that want good leads and follow-ups without building a data system
-- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds business buyers, scores their fit and contacts them by email, text and LinkedIn. You describe the buyer in a sentence or name a few customers you'd like more of. It returns people from a database of 808 million professionals, and each one has a fit score with the reasons listed.
 
@@ -113,10 +113,10 @@ That replaces the most common Clay project: make a list, fill in the emails, dec
 
 It keeps working after the first email. Follow-ups stop when someone replies or books, and answers are sorted so the interested people come first. Missing emails and company details are filled in for you, and you hear about it when a contact changes jobs.
 
-Here are Omniscient's main features, all on the one plan:
+Here are Omniscient's main features:
 
 - **Lead search in plain words:** including companies similar to your customers
-- **500 verified contacts a month for each seat:** extra ones cost 4 cents
+- **New contacts every month:** 1,000 on Growth or 100 on Starter, and $30 for an extra 1,000
 - **Fit scores:** fixed rules, with every reason shown
 - **Workflows:** email, text and LinkedIn steps with A/B/C testing
 - **Hiring signals and website visitors:** good moments to get in touch
@@ -126,14 +126,14 @@ Here are Omniscient's main features, all on the one plan:
 **Pros**
 
 - **No table to maintain:** A new salesperson can build a useful list on the first day.
-- **Outreach and CRM are included:** Clay's CRM connection alone needs its Growth plan.
+- **Outreach and CRM from $19 a month:** Clay's CRM connection alone needs its Growth plan.
 - **You pay for results:** A missing or unverified email doesn't count against you.
 
 **Cons**
 
 - **No custom research columns:** You can't ask your own web question about every row, as Claygent does.
-- **Credits for AI work are separate:** Each seat has 1,000 a month, and extra ones are 1 cent.
-- **No free plan:** You can try it for 14 days without a card.
+- **The AI is an add-on:** Otto costs $20 a month for each person who uses it, with 1,000 AI credits.
+- **The free version is small:** It has 25 contacts. Connecting your inbox needs a card, which starts a 14-day trial.
 
 A quick word on LinkedIn: it [doesn't permit outside tools](https://www.linkedin.com/help/linkedin/answer/a1341387) that act on its site for you and may restrict an account. You can leave those steps on your to-do list and send them yourself.
 
@@ -420,9 +420,9 @@ n8n is a great tool in the right hands. If you've never built an automation, beg
 
 For many teams, this is the point where Clay's price jumps. Here's the first plan with a CRM connection on each of the closest alternatives:
 
-![First plan with a CRM connection: Omniscient $71 a seat with the CRM included, Databar Build $99, Freckle Build from $99, Bitscale Growth $149 for HubSpot, Clay Growth $495](/assets/blog/clay-alternatives/crm-plan.svg "Billed monthly. Omniscient is priced per seat and the others per account")
+![First plan with a CRM connection: Omniscient Starter $19 with the CRM included, Databar Build $99, Freckle Build from $99, Bitscale Growth $149 for HubSpot, Clay Growth $495](/assets/blog/clay-alternatives/crm-plan.svg "Billed monthly. Each price is for the whole account")
 
-Remember to multiply Omniscient's price by your team. Seven people would pay $497 a month, about the same as Clay Growth, although that includes the CRM and the outreach. For a team that already has a CRM it loves, Databar is the least expensive way to keep it filled.
+Omniscient's $19 covers the whole team without the AI agent. Seven people on Growth, each with the agent, would pay $209 a month, which is less than half the price of Clay Growth and includes the CRM and the outreach. Clay still gives you far more control over how each row is researched. For a team that already has a CRM it loves, Databar is the least expensive way to keep it filled.
 
 ## How to test a Clay alternative fairly
 
@@ -489,5 +489,5 @@ A: No. Clay finds and prepares data, while a CRM keeps the history of each custo
 ```
 
 ```cta
-Describe your buyer, see who fits and start the conversation, with no tables to build. Try Omniscient free for 14 days.
+Describe your buyer, see who fits and start the conversation, with no tables to build. Start free in Omniscient with the CRM and 25 contacts.
 ```

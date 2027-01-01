@@ -157,19 +157,19 @@ Here's a quick comparison, followed by a closer look at each tool.
 ### Omniscient
 
 - **Best for:** B2B teams that want to find, score and contact leads in one CRM
-- **Pricing:** [$59 a seat a month, billed yearly](/pricing/), or $71 billed monthly. There's one plan, and fit scores are part of it
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 Omniscient is an agentic CRM that covers the whole sales motion, from finding leads to closing deals. It gives each person a fit score based on how closely they match your best customers, so your list starts with the most promising names. You can also [describe a buyer in a sentence](/product/find-leads/) and get a list with a reason next to each person.
 
 **Pros**
 
-- **Scoring in every seat:** You don't need a higher plan or an add-on to see who fits best.
+- **Scoring on both plans:** Fit scores are part of Starter at $19 a month, and that price covers the whole team.
 - **Reasons included:** Each person in a new lead list comes with the reason they were chosen.
 
 **Cons**
 
 - **No points for clicks and page views:** If your scoring depends on email engagement, HubSpot or ActiveCampaign is a better match.
-- **More than you need for scoring alone:** There's no cheaper plan, and Freshsales and Zoho CRM both offer AI scoring for less, at $39 and $23 a user.
+- **Few new contacts on Starter:** It comes with 100 a month, so scoring long lists of new leads calls for Growth or extra contacts.
 - **Shorter track record:** It's a newer product than most of the CRMs here, so test it on real leads during the trial.
 
 ![A lead list in Omniscient: heads of operations at Midwest logistics companies, each with a title and company](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from a description of the buyer")

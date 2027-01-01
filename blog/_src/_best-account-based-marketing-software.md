@@ -31,9 +31,9 @@ The quickest way to narrow your list is to look at how your team works right now
 
 ABM platforms are often sold by the year, and ads are paid for on top. Here's what the entry plan costs for 12 months at the tools with public prices:
 
-![First-year cost of an entry plan: ZenABM $708, Omniscient with three seats $2,124, Factors.ai $2,388, HubSpot $12,600 with onboarding, Recotap $17,988, Propensity $24,000, N.Rich $35,520 and Vector $36,000](/assets/blog/best-account-based-marketing-software/first-year.svg "Software only. Ads are extra with every tool that runs them")
+![First-year cost of an entry plan: ZenABM $708, Omniscient for three people $1,548, Factors.ai $2,388, HubSpot $12,600 with onboarding, Recotap $17,988, Propensity $24,000, N.Rich $35,520 and Vector $36,000](/assets/blog/best-account-based-marketing-software/first-year.svg "Software only. Ads are extra with every tool that runs them")
 
-HubSpot's figure is $800 a month for Marketing Hub Professional plus $3,000 for onboarding. Omniscient's is for three people. Each tool does a different set of jobs, so use the chart to see which group fits your budget, and compare features within that group.
+HubSpot's figure is $800 a month for Marketing Hub Professional plus $3,000 for onboarding. Omniscient's is for three people on Growth, each with the AI agent, at $129 a month. Each tool does a different set of jobs, so use the chart to see which group fits your budget, and compare features within that group.
 
 ## 12 best ABM software tools in 2027
 
@@ -41,7 +41,7 @@ HubSpot's figure is $800 a month for Marketing Hub Professional plus $3,000 for 
 Tool | Domain | What it's for | Starting price | Best for
 HubSpot | hubspot.com | CRM and marketing with ABM tools | [$800 a month](https://www.hubspot.com/pricing/marketing) | Starting ABM inside a CRM you know
 ZenABM | zenabm.com | Tracks which companies respond to ads | [$0](https://zenabm.com/pricing) | Teams that run LinkedIn ads
-Omniscient | tryomniscient.com | CRM with email and LinkedIn outreach | [$59 a seat a month](/pricing/) | Small teams doing outreach to chosen accounts
+Omniscient | tryomniscient.com | CRM with email and LinkedIn outreach | [From $19 a month for the whole team](/pricing/) | Small teams doing outreach to chosen accounts
 Factors.ai | factors.ai | Account tracking, alerts and ad audiences | [$199 a month](https://www.factors.ai/pricing) | Learning which visitors are target accounts
 Demandbase | demandbase.com | Full ABM platform | [Custom, through sales](https://www.demandbase.com/pricing/) | Larger marketing and sales teams
 6sense | 6sense.com | Account scoring and ads | [See pricing](https://6sense.com/pricing/) | Deciding which accounts come first
@@ -118,7 +118,7 @@ Pick ZenABM if LinkedIn is your main ad channel. If you don't run ads and don't 
 ### 3. Omniscient
 
 - **Best for:** Small teams that contact a short list of accounts by email and LinkedIn
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly, with everything included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for finding customers, contacting them and keeping track of each deal. It has no advertising, no personalized web pages and no campaign reports for a marketing department. If those are what you mean by ABM, one of the other tools will suit you better.
 
@@ -132,9 +132,9 @@ Everything you learn about an account stays on its page, with the email each fac
 
 ![A company page in Omniscient for Lumen Health, with an open deal, a short brief from Otto, and next steps that quote the emails they came from](/assets/blog/product/company-record.webp "Anyone on the team can open the account and catch up")
 
-Here are Omniscient's main features, included in its one plan:
+Here are Omniscient's main features:
 
-- **Finding people:** 500 verified contacts a month for each seat
+- **Finding people:** 1,000 new contacts a month on Growth, with verified work emails
 - **Email and LinkedIn sequences:** they stop when someone replies
 - **Website visitors:** see when a target company comes to your site
 - **Market Signals:** companies hiring for roles that relate to what you sell
@@ -142,9 +142,9 @@ Here are Omniscient's main features, included in its one plan:
 
 **Pros**
 
-- **A price a small team can plan for:** Three people cost $177 a month with yearly billing.
+- **A price a small team can plan for:** Three people on Growth, all using the AI agent, cost $129 a month.
 - **Less time spent on research:** You describe who you need, and check the names it finds.
-- **You can try it with real accounts:** The 14-day trial includes everything, with no card.
+- **You can look around for free:** The CRM and 25 contacts need no card. A 14-day trial starts once you add one to connect your inbox.
 
 **Cons**
 
@@ -508,5 +508,5 @@ A: Give it a full quarter before you judge it, and longer if your customers usua
 ```
 
 ```cta
-Pick your accounts, find the right people and write to them from one place. Try Omniscient free for 14 days.
+Pick your accounts, find the right people and write to them from one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -55,7 +55,7 @@
  {
   "file": "pricing.svg",
   "svgTitle": "How AI-native CRMs charge for AI",
-  "desc": "Five ways AI-native CRMs charge: Omniscient puts most of its AI in the seat, at $59 per seat a month billed yearly with 1,000 AI credits; Day AI charges per agent, at $60 a month for the first agent and from $24 for more, with teammates free; Lightfield sells yearly plans through its sales team, with $200 a month for each extra capture seat; Clarify has a free plan and charges for the work its AI does, with Starter at $40 a month billed yearly; Attio and Twenty sell seats that include monthly AI credits. From each vendor's site, December 2026.",
+  "desc": "Five ways AI-native CRMs charge: Omniscient charges $20 a month for each person who uses its AI, with 1,000 AI credits, on top of a team plan from $19; Day AI charges per agent, at $60 a month for the first agent and from $24 for more, with teammates free; Lightfield sells yearly plans through its sales team, with $200 a month for each extra capture seat; Clarify has a free plan and charges for the work its AI does, with Starter at $40 a month billed yearly; Attio and Twenty sell seats that include monthly AI credits. From each vendor's site, December 2026.",
   "type": "cards",
   "label": "Pricing",
   "title": "Five ways to pay for AI",
@@ -63,8 +63,8 @@
   "items": [
    {
     "icon": "user",
-    "name": "Mostly in the seat",
-    "text": "$59 per seat a month billed yearly, with 1,000 AI credits",
+    "name": "Per person who uses it",
+    "text": "$20 a month each with 1,000 AI credits, plus a team plan from $19",
     "hero": true,
     "logos": [
      "tryomniscient.com"
@@ -109,7 +109,7 @@
  {
   "file": "signs.svg",
   "svgTitle": "5 signs a CRM is AI-native",
-  "desc": "Five signs a CRM is AI-native: it was built around AI from day one; it reads every conversation from email, calendar and calls on its own; its agents run whole jobs beyond answers and summaries; it shows a source behind every change; and its AI pricing is clear, whether in the seat, per agent or on credits.",
+  "desc": "Five signs a CRM is AI-native: it was built around AI from day one; it reads every conversation from email, calendar and calls on its own; its agents run whole jobs beyond answers and summaries; it shows a source behind every change; and its AI pricing is clear, whether per person, per agent or on credits.",
   "type": "steps",
   "label": "Checklist",
   "title": "5 signs a CRM is AI-native",
@@ -140,7 +140,7 @@
    {
     "icon": "dollar",
     "name": "Clear AI pricing",
-    "text": "In the seat, per agent or on credits"
+    "text": "Per person, per agent or on credits"
    }
   ]
  }

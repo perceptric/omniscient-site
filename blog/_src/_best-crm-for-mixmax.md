@@ -53,7 +53,7 @@ These are the best CRMs to use with Mixmax:
 
 ```tools
 Tool | Domain | With Mixmax | Three people a month | Best for
-Omniscient | tryomniscient.com | Does both jobs itself | [$177](/pricing/) | One tool for both
+Omniscient | tryomniscient.com | Does both jobs itself | [$129](/pricing/) | One tool for both
 HubSpot | hubspot.com | Sidebar, logging, and lists | [$60](https://www.hubspot.com/products/sales) | Most Gmail teams
 Salesforce | salesforce.com | Sidebar, edits, and rules | [$300](https://www.salesforce.com/sales/pricing/) | Companies on Salesforce
 Copper | copper.com | Sequences and logging, by Zapier | [$177](https://www.copper.com/pricing) | Google Workspace
@@ -69,7 +69,7 @@ Microsoft Dynamics 365 Sales | dynamics.microsoft.com | Sequences and logging, b
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want sequences and a CRM in one tool
-- **Pricing:** $59 per seat a month, billed yearly, with every feature. Opens and clicks are included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that combines customer records, email sequences and your inbox. You connect Gmail or Outlook, and each email is placed with the right company, so there's nothing to log:
 
@@ -88,11 +88,11 @@ Here are Omniscient's main features:
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
@@ -107,17 +107,17 @@ Here are Omniscient's main features:
 
 - **Nothing to connect:** [Sequences](/product/outreach/) and deals share the same records from the start.
 - **Supports Gmail and Outlook:** Teams that use both can work in one system.
-- **Finds leads as well:** Each seat includes 500 verified contacts a month.
-- **Call notes in every seat:** [Meetings are written up](/product/meetings/) with suggested changes to the deal.
+- **Finds leads as well:** On Growth, the team gets 1,000 new contacts a month.
+- **Call notes:** With the AI add-on, [meetings are written up](/product/meetings/) with suggested changes to the deal.
 
 **Cons**
 
 - **No interactive emails:** You can't add polls or buttons.
-- **Costs more than Mixmax with a low-cost CRM:** Three people pay $177 a month, compared with $147 for Mixmax and HubSpot Starter, or $87 for Mixmax and Attio's free plan.
+- **Costs more than Mixmax with a free CRM:** Three people pay $129 a month on Growth with the AI agent for everyone, compared with $87 for Mixmax and Attio's free plan.
 - **Less work inside Gmail:** You'll switch to Omniscient for campaigns and pipeline.
-- **No free plan:** There's a 14-day trial, then a paid seat for each person.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-Omniscient makes sense if you'd like one tool in place of two, and you'd also use its lead finding and call notes. At $177 a month for three, it costs less than Mixmax with Copper Professional, at $264, and more than Mixmax with HubSpot Starter. If your team values how Mixmax works inside Gmail, keep it and add HubSpot.
+Omniscient makes sense if you'd like one tool in place of two, and you'd also use its lead finding and call notes. At $129 a month for three, it costs $18 less than Mixmax with HubSpot Starter, and less than half of Mixmax with Copper Professional, at $264. If your team values how Mixmax works inside Gmail, keep it and add HubSpot.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-mixmax&start=crm
@@ -493,9 +493,9 @@ Mixmax's price depends on how many people you add to sequences each month. It's 
 
 This is the total for three people who each write to about 100 new people a month:
 
-![Mixmax and the CRM for three people: Attio $87, monday CRM $123, HubSpot $147, Omniscient alone $177, Copper $264, Salesforce $387](/assets/blog/best-crm-for-mixmax/with-mixmax.svg)
+![Mixmax and the CRM for three people: Attio $87, monday CRM $123, Omniscient alone $129, HubSpot $147, Copper $264, Salesforce $387](/assets/blog/best-crm-for-mixmax/with-mixmax.svg)
 
-Some totals aren't in the chart: Zoho CRM on Standard would be $129, Insightly on Plus $174, Streak on Pro $234 and Dynamics 365 Sales Professional $282. For Pipedrive, check its site for the price.
+Omniscient's bar is Growth with the AI agent for all three. Some totals aren't in the chart: Zoho CRM on Standard would be $129, Insightly on Plus $174, Streak on Pro $234 and Dynamics 365 Sales Professional $282. For Pipedrive, check its site for the price.
 
 If you need Zapier, check whether its free plan covers your volume, or add its cost to the total.
 
@@ -556,5 +556,5 @@ A: Attio for three people, since it's free for three seats. Zoho CRM is free for
 ```
 
 ```cta
-Keep your emails, deals and follow-ups in one place. Try Omniscient free for 14 days, no card needed.
+Keep your emails, deals and follow-ups in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -39,7 +39,7 @@ So look for tools that help with three questions: which institutions fit, who to
 
 ```tools
 Tool | Domain | The job | Starting price | Best for
-Omniscient | tryomniscient.com | Contacts, outreach and CRM | [$59 a seat a month](/pricing/) | Finding the right people and staying in touch through a long deal
+Omniscient | tryomniscient.com | Contacts, outreach and CRM | [From $19 a month for the whole team](/pricing/) | Finding the right people and staying in touch through a long deal
 FI Navigator | fi-navigator.com | Bank and vendor data | [Custom](https://www.fi-navigator.com/vendors-consultants/) | Knowing which core and vendors a bank uses
 FDIC BankFind Suite | fdic.gov | Free bank data | [$0](https://banks.data.fdic.gov/bankfind-suite/) | Building a bank list by state and size
 NCUA credit union data | ncua.gov | Free credit union data | [$0](https://ncua.gov/analysis/credit-union-corporate-call-report-data) | Building a credit union list
@@ -58,7 +58,7 @@ Close | close.com | Calling and CRM | [$9 a month](https://www.close.com/pricing
 ### 1. Omniscient
 
 - **Best for:** Small fintech teams that need to find buyers, write to them and keep a six-person deal straight
-- **Pricing:** $59 a seat a month when you pay for the year, or $71 month to month. It's a single plan with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B sales, which means there's an AI agent inside that does part of the work. The agent is called Otto. You tell it who you sell to, and it finds the people, drafts the first emails and keeps the CRM up to date from your inbox and meetings.
 
@@ -68,10 +68,10 @@ Then the deal grows. Risk, IT and compliance join, and each of them asks somethi
 
 ![A deal timeline in Omniscient with an upcoming security review, a questionnaire email and call notes from Otto](/assets/blog/product/deal-timeline.webp "The security review, the email behind it and the last call, on one timeline")
 
-Here are Omniscient's main features, all part of the one plan:
+Here are Omniscient's main features:
 
 - **Search by description:** job title, seniority, industry, size, revenue and place, across more than 800 million professionals
-- **Verified contacts:** 500 a month with each seat
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Email and LinkedIn steps:** LinkedIn [doesn't allow unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so you can keep those steps to send by hand
 - **Custom fields:** add asset size, core processor and charter type to each company
 - **Meeting notes:** written from Google Meet, Zoom or Teams transcripts, with no bot in the call
@@ -484,7 +484,7 @@ It also helps to ask one question on the first good call: "What would your vendo
 
 ## Which fintech sales tools should you choose?
 
-- **You sell to banks and have a small budget:** BankFind, the NCUA list and [Omniscient](/) for the contacts and follow-up. That's $59 a month for one seat, billed yearly.
+- **You sell to banks and have a small budget:** BankFind, the NCUA list and [Omniscient](/) for the contacts and follow-up. That's $89 a month for one person on Growth with the AI agent.
 - **Your product depends on the bank's core system:** FI Navigator.
 - **Credit unions are your main market:** Callahan Peer Suite.
 - **You sell to online merchants:** BuiltWith for the list, and Close if you call.
@@ -507,7 +507,7 @@ A: It's the work of finding banks, businesses or other companies that could use 
 Q: How do fintech companies find bank customers?
 A: Many start with the FDIC's free list and filter by asset size and state. Then they find the people who run digital banking, operations and risk, write to them directly, and ask partners for introductions.
 Q: What are the best fintech sales tools for a startup?
-A: BankFind and the NCUA list are free, and Omniscient adds contacts, outreach and a CRM for $59 a seat a month billed yearly. If you sell to merchants by phone, Close starts at $9 a month for one person.
+A: BankFind and the NCUA list are free, and Omniscient adds contacts, outreach and a CRM from $19 a month for the whole team. If you sell to merchants by phone, Close starts at $9 a month for one person.
 Q: Is SOC 2 required to sell to banks?
 A: No single rule says every vendor must have it, but banks often ask for a SOC report as part of their review. If you don't have one yet, share your security policies and the date you expect the report.
 Q: How long does it take to sell to a bank?
@@ -515,5 +515,5 @@ A: Plan for months, and sometimes for the next budget year. The timing depends o
 ```
 
 ```cta
-Find the right people at the banks and businesses you want to serve. Try Omniscient free for 14 days.
+Find the right people at the banks and businesses you want to serve. Start free in Omniscient with the CRM and 25 contacts.
 ```

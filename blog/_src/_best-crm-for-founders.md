@@ -80,24 +80,24 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pros:**
 
-- [Finds buyers](/product/find-leads/) and [follows up with them](/product/outreach/) on the cheapest plan
+- [Finds buyers](/product/find-leads/) and [follows up with them](/product/outreach/) on the Starter plan
 - [Puts the people waiting on you at the top](/product/email-sync/)
 - A do-not-track list, plus a sharing setting for each inbox
-- Notes from Zoom, Google Meet and Teams calls, with no bot in the meeting (Pro)
+- Notes from Zoom, Google Meet and Teams calls, with no bot in the meeting (AI add-on)
 
 **Cons:**
 
-- No free plan. After 14 days you pay or you leave
+- The free plan stops at 25 contacts, and connecting an inbox needs a card
 - No phone dialer, so callers should look at Close
-- Asking Otto about a customer, call notes and drafted follow-ups need Pro
+- Asking Otto about a customer, call notes and drafted follow-ups need the AI add-on
 
 **Price for one:**
 
-- Email: [$39/month billed yearly](/pricing/), or $47 monthly, with 750 verified contacts a month
-- Multichannel: $79/month billed yearly, or $95 monthly, with 1,000 contacts and LinkedIn messages
-- Pro: $139/month billed yearly, or $167 monthly, with 1,500 contacts
-- Extra contacts: $0.04 each, or $0.03 on Pro
-- 14-day trial of everything with 300 verified contacts, no card
+- Starter: [$19 a month](/pricing/) for the whole team, with email automation from 1 inbox and 100 new contacts a month
+- Growth: $69 a month, with 3 inboxes, LinkedIn messages and 1,000 new contacts a month
+- The AI agent: $20 a month for each person who uses it
+- Extra contacts: $30 a month for 1,000
+- Free to start with 25 contacts and no card, and a 14-day trial when you add a card to connect your inbox
 
 ### 2. HubSpot
 
@@ -417,15 +417,15 @@ It doesn't replace a sales CRM. As a second tool, it's good: Dex Premium and Clo
 
 The cheapest plan is rarely the one you'll use. What you'll want soon is the second email, the one that goes out on Thursday if nobody replied to Monday's. So this is what one person pays for a plan that sends it.
 
-![What one person pays each month for follow-ups that send themselves: Clarify Free $0 with one campaign, Omniscient Email $39, folk Premium $48, Salesflare Pro $49, Day AI Professional $60, Close Growth $99, Attio Pro $100 and HubSpot Professional from $100](one-seat-2027.svg)
+![What one person pays each month for follow-ups that send themselves: Clarify Free $0 with one campaign, Omniscient Starter $19, folk Premium $48, Salesflare Pro $49, Day AI Professional $60, Close Growth $99, Attio Pro $100 and HubSpot Professional from $100](one-seat-2027.svg)
 
-HubSpot adds the $1,500 onboarding fee. Our own $39 includes 750 verified contacts a month. Clarify wins on price if one campaign is enough for you.
+HubSpot adds the $1,500 onboarding fee. Omniscient's $19 sends from one inbox and includes 100 new contacts a month, and the AI agent is another $20. Clarify wins on price if one campaign is enough for you.
 
 And here's the full list, with the plan I'd actually put one founder on:
 
 ```tools
 Tool | Domain | Best for | Plan for one founder | Free option
-Omniscient | tryomniscient.com | Finding buyers and following up | [Email, $39/month](/pricing/) | 14-day trial
+Omniscient | tryomniscient.com | Finding buyers and following up | [Starter, $19/month](/pricing/) | Yes, 25 contacts
 HubSpot | hubspot.com | A free start | [Free, $0](https://www.hubspot.com/products/sales) | Yes, 2 users
 Attio | attio.com | Raising and selling | [Free, $0](https://attio.com/pricing) | Yes, 3 users
 folk | folk.app | Introductions | [Premium, $48/month](https://www.folk.app/pricing) | 14-day trial
@@ -501,7 +501,7 @@ Then use it for two weeks. If by the second Friday you're still opening your Sen
 
 If you have no money for this, take HubSpot's free plan, or Attio's if you're raising too. If you call people, Close Solo at $9 is hard to argue with. If all you want is a nudge every morning, Less Annoying CRM will do that for $15 and ask nothing else of you.
 
-If you sell by email and meetings and you also need a steady supply of new people to talk to, we'd pick [Omniscient](/), and yes, we make it. Finding buyers and following up both come with the $39 plan, and those are the two jobs that go first when you're busy.
+If you sell by email and meetings and you also need a steady supply of new people to talk to, we'd pick [Omniscient](/), and yes, we make it. Finding buyers and following up both come with the $19 plan, and those are the two jobs that go first when you're busy.
 
 But do the Sent folder search before you do anything else. It's free, and one of those people probably still wants to buy.
 

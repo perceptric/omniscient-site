@@ -58,7 +58,7 @@ Here are the best CRMs for Quo users:
 Tool | Domain | What it gets from Quo | Three people a month | Best for
 HubSpot | hubspot.com | Calls, texts, voicemails, summaries | [$60](https://www.hubspot.com/products/sales) | Most small teams
 Pipedrive | pipedrive.com | Those plus recordings | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Working through deals
-Omniscient | tryomniscient.com | Nothing directly | [$177](/pricing/) | Selling by video and email
+Omniscient | tryomniscient.com | Nothing directly | [$129 on Growth, with the AI agent for everyone](/pricing/) | Selling by video and email
 Attio | attio.com | Calls, texts, voicemails, summaries | [$0](https://attio.com/pricing) | Startups
 HighLevel | gohighlevel.com | Those plus recordings | [$97 in total](https://www.gohighlevel.com/pricing) | Agencies
 monday CRM | monday.com | Calls, texts, summaries, recording links | [$36](https://mondaycrm.ai/pricing) | Jobs that start with a call
@@ -150,7 +150,7 @@ Pipedrive is a strong choice if you spend as much time following up on quotes as
 ### 3. Omniscient
 
 - **Best for:** B2B teams that sell in video meetings and by email
-- **Pricing:** $59 per seat a month, billed yearly, or $71 billed monthly. There's one plan, with meeting notes included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for the whole sale, from finding leads to closing deals. It has no phone line and no Quo connection. If most of your day is calls and texts, any of the other ten CRMs will suit you better.
 
@@ -170,12 +170,12 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
@@ -188,14 +188,14 @@ Here are Omniscient's main features:
 
 - **Meetings become updates:** [Notes and suggested deal changes](/product/meetings/) save reps from typing up calls.
 - **Accepts uploaded recordings:** A phone call can still be added to the deal.
-- **Lead finding in every seat:** You can [build a list of new customers](/product/find-leads/), with 500 verified contacts a month for each person.
+- **Lead finding on both plans:** You can [build a list of new customers](/product/find-leads/), with 1,000 new contacts a month on Growth.
 
 **Cons**
 
 - **No Quo connection:** Calls and texts won't be logged automatically.
 - **No phone line:** You can't call from it, and texts are only a step in an outreach sequence.
-- **Costs more than the other general CRMs here:** Three people pay $177 a month, and there's no cheaper plan if you only need contacts and a pipeline.
-- **No free plan:** There's a 14-day trial, with no card needed.
+- **Meeting notes raise the bill:** They need the AI agent. With it, three people on Growth pay $129 a month, more than the other general CRMs in the table.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
 Omniscient isn't suited to a local service business like the pool company in this guide. It's a better match for a B2B team that books meetings and wants more of them.
 
@@ -550,5 +550,5 @@ A: Attio and Zoho CRM are both free for three people, and HubSpot is free for tw
 ```
 
 ```cta
-Turn your next meeting into notes and find your next customers. Try every feature in Omniscient free for 14 days.
+Turn your next meeting into notes and find your next customers. Start free in Omniscient with the CRM and 25 contacts.
 ```

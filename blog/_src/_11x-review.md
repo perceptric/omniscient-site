@@ -36,7 +36,7 @@ It's harder to justify for a small team with a few dozen leads a month. The pric
 ```tools
 Tool | Domain | What it is | Starting price | Best for
 11x | 11x.ai | AI agents for outbound sales and inbound calls | [By quote](https://www.11x.ai/demo) | Larger teams with many leads
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | Small B2B teams that want outbound and a CRM in one
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | Small B2B teams that want outbound and a CRM in one
 Close | close.com | A CRM with built-in calling and texting | [$35 per user a month, billed yearly](https://www.close.com/pricing) | Teams whose reps make the calls
 ```
 
@@ -174,7 +174,7 @@ A small team that needs more buyers | [= Omniscient] | Lead lists, outreach and 
 
 ![A list of buyers found from one sentence in Omniscient](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from a one-sentence description")
 
-It costs $59 per seat a month billed yearly, with every feature and 500 verified contacts a month, and there's a 14-day free trial. Because it's also the CRM, replies and deals are kept in the same place.
+The CRM and outreach from one inbox cost $19 a month for the whole team. Growth, at $69 a month, has 1,000 new contacts a month and LinkedIn automation, and Otto is $20 a month for each person who uses it. You can start free with 25 contacts and no card. Because it's also the CRM, replies and deals are kept in the same place.
 
 It doesn't make or answer phone calls, and it doesn't manage a set of separate sending domains for you. If you need either one, 11x is the better choice.
 
@@ -219,5 +219,5 @@ A: It has direct connections to Salesforce, HubSpot, Pipedrive and Zoho. For oth
 ```
 
 ```cta
-Find your next buyers and manage every deal in one place. Try Omniscient free for 14 days.
+Find your next buyers and manage every deal in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

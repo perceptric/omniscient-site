@@ -2,7 +2,7 @@
  {
   "file": "team-of-five.svg",
   "svgTitle": "What a team of five in Los Angeles pays for a CRM",
-  "desc": "Monthly price for five people: monday CRM Basic $60, Less Annoying CRM $75, HubSpot Starter $100, HoneyBook Premium $109, Copper Basic $115, Kommo Base $125, Jobber Core $145, Close Essentials $175 before calls, Attio Plus $180, Follow Up Boss Grow $290 before tax, Omniscient $295. From the vendors' pricing pages, December 2026.",
+  "desc": "Monthly price for five people: monday CRM Basic $60, Less Annoying CRM $75, HubSpot Starter $100, HoneyBook Premium $109, Copper Basic $115, Kommo Base $125, Jobber Core $145, Omniscient $169, Close Essentials $175 before calls, Attio Plus $180, Follow Up Boss Grow $290 before tax. From the vendors' pricing pages, December 2026.",
   "type": "bars",
   "label": "Five people, a month",
   "title": "The lowest plan that holds five people",
@@ -50,6 +50,13 @@
     "display": "$145"
    },
    {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 169,
+    "display": "$169",
+    "hero": true
+   },
+   {
     "label": "Close",
     "logo": "close.com",
     "value": 175,
@@ -66,15 +73,8 @@
     "logo": "followupboss.com",
     "value": 290,
     "display": "$290"
-   },
-   {
-    "label": "Omniscient",
-    "logo": "tryomniscient.com",
-    "value": 295,
-    "display": "$295",
-    "hero": true
    }
   ],
-  "foot": "Close is before calls, and Follow Up Boss is before tax. Prices are billed yearly where possible."
+  "foot": "Omniscient is Growth with AI for five, billed monthly. Close is before calls, Follow Up Boss before tax."
  }
 ]

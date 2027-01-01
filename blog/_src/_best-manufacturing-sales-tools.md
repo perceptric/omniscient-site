@@ -35,7 +35,7 @@ A few questions help you compare tools within a job:
 
 ```tools
 Tool | Domain | The job | Starting price | Best for
-Omniscient | tryomniscient.com | Find, contact and follow up | [$59/seat/month](/pricing/) | Reaching new plants and OEMs
+Omniscient | tryomniscient.com | Find, contact and follow up | [From $19 a month for the whole team](/pricing/) | Reaching new plants and OEMs
 IndustrySelect | industryselect.com | Find plants | [From $100/year for one state](https://www.industryselect.com/databases/) | US manufacturer lists
 Thomas | thomasnet.com | Be found | [Free profile](https://business.thomasnet.com/) | Buyers searching for a supplier
 MFG | mfg.com | Get RFQs | [Free profile](https://www.mfg.com/marketplace-faqs/) | Filling open machine time
@@ -51,7 +51,7 @@ Method CRM | method.me | Track and bill | [$35/user/month](https://www.method.me
 ### 1. Omniscient
 
 - **Best for:** Manufacturers who want to go out and find new accounts
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM, which means a CRM with AI agents that do some of the selling work. For a manufacturer, that work is finding companies that could use your parts, writing to the right people there, and keeping track of each conversation afterwards.
 
@@ -63,14 +63,14 @@ When you already know the plant, open its website with the Chrome extension on. 
 
 ![The website of a warehouse robot maker with Omniscient's side panel, showing departments to pick and four people with emails](/assets/blog/product/extension-find-people.webp "Find a second contact at a company you're quoting")
 
-Here are Omniscient's main features, all on the one plan:
+Here are Omniscient's main features:
 
 - **Lead lists:** search by job title, industry, company size, revenue and location
-- **AI agents for leads:** two per seat, which keep looking for new people who fit
-- **Verified contacts:** 500 a month with each seat
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Email outreach:** unlimited emails, with follow-ups that stop when someone replies
 - **LinkedIn steps:** sent for you or left for you to send by hand
-- **Hiring signals:** see companies hiring for roles that match what you sell
+- **Hiring signals:** see companies hiring for roles that match what you sell, on Growth
 - **Pipeline:** rename the stages to RFQ, Quoted, Sample and First order
 - **Email and calendar sync:** Gmail and Outlook
 
@@ -78,7 +78,7 @@ Here are Omniscient's main features, all on the one plan:
 
 - **It goes past the first list:** The search, the emails and the follow-up are in one place, so names don't sit in a spreadsheet.
 - **Both sides of the decision:** You can look up the engineer and the buyer at the same plant.
-- **One price:** You don't need a higher plan for outreach or LinkedIn steps.
+- **Room for the whole shop:** Engineers and estimators can log in too, because each plan is one price for the team.
 
 **Cons**
 
@@ -87,7 +87,7 @@ Here are Omniscient's main features, all on the one plan:
 - **No machine lists:** It finds people by role and company details, and won't tell you which presses a plant runs.
 - **No phone dialer:** Calls happen on your own phone.
 
-Choose Omniscient if you have capacity to fill and nobody has time to look for new accounts. If your inbox is already full of RFQs, start with Paperless Parts, because faster quotes will help you sooner. Three people pay $177 a month.
+Choose Omniscient if you have capacity to fill and nobody has time to look for new accounts. If your inbox is already full of RFQs, start with Paperless Parts, because faster quotes will help you sooner. Three people pay $129 a month on Growth with the AI agent for everyone.
 
 ```try
 Find your next customers | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-manufacturing-sales-tools&start=crm
@@ -431,9 +431,9 @@ Then plan for a slow answer. Let's say you write to 120 people at 60 plants. If 
 
 It also helps to know what a year of finding leads costs. This chart compares four options for one person:
 
-![Bar chart of yearly cost for one person: IndustrySelect Basic for Ohio $345, Omniscient $708, Sales Navigator Core $1,080 and IndustrySelect Pro+ for Ohio $1,924](/assets/blog/best-manufacturing-sales-tools/one-year.svg)
+![Bar chart of yearly cost for one person: IndustrySelect Basic for Ohio $345, Omniscient Growth $828, Sales Navigator Core $1,080 and IndustrySelect Pro+ for Ohio $1,924](/assets/blog/best-manufacturing-sales-tools/one-year.svg)
 
-They don't all do the same job. Basic shows company profiles without direct emails, Sales Navigator gives you names, and Omniscient includes emails and outreach. Our guides to an [ideal customer profile](/blog/ideal-customer-profile/) and [writing a cold email](/blog/how-to-write-a-cold-email/) can help with steps 2 and 6.
+They don't all do the same job. Basic shows company profiles without direct emails, Sales Navigator gives you names, and Omniscient's Growth plan, at $69 a month for the whole team, covers work emails and outreach. Its AI agent costs extra. Our guides to an [ideal customer profile](/blog/ideal-customer-profile/) and [writing a cold email](/blog/how-to-write-a-cold-email/) can help with steps 2 and 6.
 
 ## Which manufacturing sales tools should you choose?
 
@@ -467,5 +467,5 @@ A: It means giving reps what they need to answer a buyer well: current drawings,
 ```
 
 ```cta
-Find the plants that need what you make, and follow up with every one. Try Omniscient free for 14 days.
+Find the plants that need what you make, and follow up with every one. Start free in Omniscient with the CRM and 25 contacts.
 ```

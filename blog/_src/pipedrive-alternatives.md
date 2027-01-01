@@ -78,7 +78,7 @@ What do you want next?
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want to find new customers and keep deals up to date with less typing
-- **Pricing:** $59 per seat a month billed yearly, or $71 billed monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that covers the whole sale, from building a lead list to closing the deal. You still work from a pipeline board much like Pipedrive's, and an AI agent called Otto handles research, follow-ups and record keeping around it.
 
@@ -108,12 +108,12 @@ The Chrome extension shows a person's deals next to their LinkedIn profile or em
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -127,21 +127,21 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Lead finding included:** [Finding leads](/product/find-leads/) and [emailing them](/product/workflows/) both come with every seat, so you don't need a separate prospecting tool.
+- **Lead finding in the same tool:** [Finding leads](/product/find-leads/) and [emailing them](/product/workflows/) are on both plans, so you don't need a separate prospecting tool.
 - **Deal updates with evidence:** [Suggested changes](/product/meetings/) and [answers from Otto](/product/ask-ai/) show the customer's own words, which makes them quick to check.
-- **Gmail and Outlook:** [Email and calendar sync](/product/email-sync/) is included, while Pipedrive starts email sync on Growth.
+- **Gmail and Outlook:** [Email and calendar sync](/product/email-sync/) is on the first plan, while Pipedrive starts email sync on Growth.
 - **A structure you can change:** You can add [your own fields, record types and stages](/product/data-model/).
 - **Shared ways of working:** [Skills](/product/skills/) let the whole team follow the same steps for jobs like a deal review.
 - **A direct import:** There's an [importer for your Pipedrive data](/integrations/), and your stages come with it.
 
 **Cons**
 
-- **No cheaper plan:** Every seat is $59, even if you only need a deal board, and several tools here start for less.
+- **The AI agent costs extra:** Call notes, deal suggestions and answers from Otto are $20 a month for each person who uses them.
 - **No bulk marketing email:** It isn't made for newsletters or large campaigns to your whole list.
 - **No phone dialer:** Teams that call all day will be better served by Close.
 - **Newer product:** It has a shorter track record than most CRMs here, so try it with a few real deals first.
 
-Omniscient makes sense if you like working from a board and also need new leads to put on it. A team of five pays $295 a month, [billed yearly](/pricing/). You can try every feature for 14 days without a card. If all you need is a tidy pipeline with reminders, Less Annoying CRM costs far less.
+Omniscient makes sense if you like working from a board and also need new leads to put on it. A team of five pays [$169 a month](/pricing/) on Growth with the AI agent for everyone. You can start free with 25 contacts and no card. If all you need is a tidy pipeline with reminders, Less Annoying CRM is the simpler choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=pipedrive-alternatives&start=crm
@@ -659,7 +659,7 @@ Here are all 13 side by side:
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | Finds leads and keeps deals up to date | [$59/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Not rated | Finds leads and keeps deals up to date | [From $19 a month for the whole team](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Free CRM with marketing tools | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Zoho CRM | zoho.com | 4.3/5 | Blueprint keeps everyone on the same steps | [$14/user/month billed annually](https://www.zoho.com/crm/zohocrm-pricing.html)
 monday CRM | monday.com | 4.7/5 | Agents with simulation mode | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)
@@ -749,7 +749,7 @@ The right choice depends on why you're leaving:
 - **You want to spend less:** Look at Freshsales or Less Annoying CRM.
 - **Marketing brings in most of your leads:** Choose HubSpot.
 - **Your team lives in Gmail:** Compare Streak and Copper.
-- **You want one CRM for finding leads and managing deals:** Try [Omniscient](/). Bring three real deals over, see how it compares with your current board, and [start your free trial here](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=pipedrive-alternatives&start=crm).
+- **You want one CRM for finding leads and managing deals:** Try [Omniscient](/). Bring three real deals over, see how it compares with your current board, and [start free here](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=pipedrive-alternatives&start=crm).
 
 If manual entry is your main frustration, our guide to [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/) compares them on that one point. For a closer look at agents and assistants, see the [best AI CRMs](/blog/best-ai-crm/).
 
@@ -769,5 +769,5 @@ A: Omniscient is a good fit for B2B teams that sell by email and meetings, becau
 ```
 
 ```cta
-Bring your Pipedrive deals over and try Omniscient free for 14 days, with no credit card.
+Bring your Pipedrive deals over and see them on your new board. Start free in Omniscient, with no credit card.
 ```

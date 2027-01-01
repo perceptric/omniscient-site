@@ -56,11 +56,11 @@ For an agency, the account at risk belongs to someone else. It may hold ten year
 
 Say your agency books meetings for IT support companies. You have twelve clients, with one LinkedIn account each. This chart shows the list price for a month, without yearly discounts.
 
-![Monthly cost for twelve LinkedIn accounts: Linked Helper $323, Omniscient $346, HeyReach Growth $708, Kanbox Agency 30 $749, Botdog 20 senders $799, La Growth Machine Basic $828, GetSales Agency $847, Expandi Launch $948, Meet Alfred Agency $948, Closely Unlimited $999, Skylead Agency $999, SalesRobot Professional $1,188](twelve-accounts.svg "Twelve LinkedIn accounts, billed monthly at list price")
+![Monthly cost for twelve LinkedIn accounts: Linked Helper $323, Omniscient $619, HeyReach Growth $708, Kanbox Agency 30 $749, Botdog 20 senders $799, La Growth Machine Basic $828, GetSales Agency $847, Expandi Launch $948, Meet Alfred Agency $948, Closely Unlimited $999, Skylead Agency $999, SalesRobot Professional $1,188](twelve-accounts.svg "Twelve LinkedIn accounts, billed monthly at list price")
 
 The numbers need a little explaining, because the tools count differently:
 
-- **Omniscient** is one seat at $71 plus eleven extra LinkedIn accounts at $25. Your own team runs the outreach, and each extra seat is $71.
+- **Omniscient** is the Growth plan at $69, which has one LinkedIn sender, plus eleven more at $50 each. Your own team runs the outreach, and the AI agent is another $20 for each person who uses it.
 - **Kanbox, Botdog and Skylead** sell packages. You'd have room for 30, 20 and 25 accounts, so the price stays the same while you grow.
 - **Closely** has a $329 plan for ten accounts. Above that, the listed plan is $999 and starts with 100.
 - **Linked Helper** is $29.90 for each account with cloud storage, less 10% for buying at least ten. You also need computers that stay on.
@@ -72,7 +72,7 @@ The numbers need a little explaining, because the tools count differently:
 
 ```tools
 Tool | Domain | What it is | Twelve accounts a month | Best for
-Omniscient | tryomniscient.com | An agentic CRM with LinkedIn, email and text outreach | [$346](/pricing/) | Outreach, replies and deals together
+Omniscient | tryomniscient.com | An agentic CRM with LinkedIn, email and text outreach | [$619](/pricing/) | Outreach, replies and deals together
 HeyReach | heyreach.io | LinkedIn automation across many accounts | [$708](https://www.heyreach.io/pricing) | Agencies that focus on LinkedIn
 GetSales | getsales.io | LinkedIn and email platform for agencies | [$847](https://getsales.io/pricing) | Clients who sign in under your brand
 Closely | closelyhq.com | LinkedIn and email with client logins | [$999, or $329 for ten](https://closelyhq.com/pricing) | Your own branding at a small size
@@ -88,7 +88,7 @@ SalesRobot | salesrobot.co | LinkedIn and cold email automation | [$1,188](https
 ### 1. Omniscient
 
 - **Best for:** Agencies and sales teams that want to find buyers, contact them and manage the deals in one place
-- **Pricing:** $71 a seat a month, or $59 billed yearly, with one LinkedIn account in each seat. Extra LinkedIn accounts are $25 a month each
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds leads, runs email, text and LinkedIn outreach, and keeps the replies and deals together. An AI agent called Otto searches for people and helps you write to them.
 
@@ -107,15 +107,15 @@ Here are Omniscient's main features:
 - **Email, text and LinkedIn steps:** in one workflow, sent automatically or kept for you to send
 - **Smart stop:** follow-ups end when someone replies, books or unsubscribes
 - **Reply sorting:** across every connected mailbox
-- **Verified contacts:** 500 a month with each seat, shared by the team
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Lookalike companies:** start from a client's best customers and find similar ones
-- **Unlimited outreach emails and mailboxes:** on the one plan
+- **Unlimited outreach emails:** from up to 3 inboxes on Growth
 - **CRM:** clients, pitches, deals and your own custom fields
 - **HubSpot, Salesforce, Attio and Pipedrive import:** to bring your records over
 
 **Pros**
 
-- **A low total for twelve accounts:** One seat and eleven extra accounts come to $346 a month, with the CRM included.
+- **A low total for twelve accounts:** Growth and eleven extra senders come to $619 a month, with the CRM included. In the chart above, only Linked Helper costs less.
 - **It covers the work around outreach:** Lists, sending, replies and deals don't need four tools.
 - **Email doesn't cost more:** You can offer clients email campaigns without another subscription.
 
@@ -487,7 +487,7 @@ What do your clients want from you?
   LinkedIn only, at a fixed price: Kanbox, Botdog
 ```
 
-For the agency with twelve IT support clients, Omniscient costs $346 a month and covers the lists, outreach, replies and the agency's own deals. If three or four of those clients insist on their own branded login, GetSales is the one to see in a demo. If the budget is tight and someone can look after the computers, Linked Helper costs about $323.
+For the agency with twelve IT support clients, Omniscient costs $619 a month and covers the lists, outreach, replies and the agency's own deals. If three or four of those clients insist on their own branded login, GetSales is the one to see in a demo. If the budget is tight and someone can look after the computers, Linked Helper costs about $323.
 
 Start with a trial and your own LinkedIn account, so you know how it feels before a client asks. For more ideas, read about [CRMs for agencies](/blog/best-crm-for-agencies/), [the best sales tools](/blog/best-sales-tools/), or [how to qualify a lead](/blog/how-to-qualify-a-lead/).
 
@@ -505,5 +505,5 @@ A: Yes. These tools let you connect more than one account and work through the r
 ```
 
 ```cta
-Build the list, send the outreach and keep every client conversation in one place. Try Omniscient free for 14 days.
+Build the list, send the outreach and keep every client conversation in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

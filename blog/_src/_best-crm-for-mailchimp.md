@@ -49,7 +49,7 @@ Here are the best CRMs for people who send newsletters:
 Tool | Domain | Sync with Mailchimp | Campaign activity in the CRM | Starting price
 Copper | copper.com | Both ways | Yes | [$59/seat/month](https://www.copper.com/pricing)
 Nutshell | nutshell.com | By pipeline stage | Not listed | [$13/user/month](https://www.nutshell.com/pricing)
-Omniscient | tryomniscient.com | No, import a file | No | [$59/seat/month](/pricing/)
+Omniscient | tryomniscient.com | No, import a file | No | [From $19 a month for the whole team](/pricing/)
 Less Annoying CRM | lessannoyingcrm.com | Groups to tags | Yes, in the history | [$15/user/month](https://www.lessannoyingcrm.com/pricing)
 Pipedrive | pipedrive.com | Both ways, from Growth | Yes | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Capsule | capsulecrm.com | Contacts out, new and unsubscribed readers back | Subscriber changes only | [$0 for 2 users](https://capsulecrm.com/signup/)
@@ -145,7 +145,7 @@ Nutshell is the best value here if your main goal is to send the right campaign 
 ### 3. Omniscient
 
 - **Best for:** Teams that want to contact their best readers one by one
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds buyers, emails them from your own mailbox and tracks the deals that follow. It doesn't send newsletters, and it doesn't sync with Mailchimp or beehiiv, so you'd keep your newsletter tool next to it.
 
@@ -164,12 +164,12 @@ You can also find people outside your list. Say you post about night shifts on L
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -183,16 +183,16 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Identifies promising readers:** Missing details are filled in and each person gets a fit score, so you know who to write to first.
-- **Contacts included:** Each seat comes with 500 verified contacts a month.
+- **Contacts included:** Growth comes with 1,000 new contacts a month and Starter with 100, so you can write to people beyond your list.
 - **One place for the conversation:** Emails, meetings and deals are on the same page.
 
 **Cons**
 
 - **No newsletter connection:** You'd export and import a file, because there's no sync with Mailchimp or beehiiv.
 - **No bulk email:** It doesn't send newsletters or other marketing campaigns to a full list.
-- **One plan only:** There's no cheaper option if you just want to email a short list of readers.
+- **AI drafts cost extra:** Otto writes the personal emails as part of an add-on, at $20 a month for each person who uses it.
 
-Consider Omniscient if your newsletter does well but doesn't lead to enough sales meetings. You'd keep Mailchimp for the newsletter and pay $59 a seat for personal outreach. If you want one tool for both, choose HubSpot or Brevo.
+Consider Omniscient if your newsletter does well but doesn't lead to enough sales meetings. You'd keep Mailchimp for the newsletter and use Omniscient for personal outreach, from $19 a month for the whole team. If you want one tool for both, choose HubSpot or Brevo.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-mailchimp&start=crm
@@ -678,5 +678,5 @@ A: It's better to bring in only the ones who could become customers. A CRM with 
 ```
 
 ```cta
-Turn your most interested readers into customers. Try Omniscient free for 14 days.
+Turn your most interested readers into customers. Start free in Omniscient with the CRM and 25 contacts.
 ```

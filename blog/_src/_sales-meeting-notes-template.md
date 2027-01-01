@@ -196,7 +196,7 @@ Actions (who, what, by when):
 
 AI is good at catching details while you're talking, such as each deadline and who agreed to it. It's less reliable on how people feel, because much of that doesn't appear in a transcript.
 
-It makes sense to share the work. [Omniscient](/product/meetings/), an agentic CRM, works from the transcript that Zoom, Google Meet or Teams creates. After the meeting, it saves a summary, action items with an owner and a date, and key quotes on the deal. Before the next one, it writes a brief on who's coming, what they said last time and what's still open. You then add who's for the project, who's against it and who was missing. Notes and briefs are [included with every seat](/pricing/).
+It makes sense to share the work. [Omniscient](/product/meetings/), an agentic CRM, works from the transcript that Zoom, Google Meet or Teams creates. After the meeting, it saves a summary, action items with an owner and a date, and key quotes on the deal. Before the next one, it writes a brief on who's coming, what they said last time and what's still open. You then add who's for the project, who's against it and who was missing. Notes and briefs come with the [AI add-on](/pricing/), at $20 a month for each person who uses it.
 
 ![A meeting brief in Omniscient: why this meeting, who's coming and what they care about, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A meeting brief in Omniscient, with the open items from last time")
 

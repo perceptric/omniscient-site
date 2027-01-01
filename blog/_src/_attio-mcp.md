@@ -160,7 +160,7 @@ If your team already works well in Attio, there's little reason to switch for th
 If you're still choosing a CRM, these four connect to AI apps as well:
 
 ```tools
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that want one CRM for the whole sales motion
 HubSpot | hubspot.com | A CRM with marketing, sales and service tools on one database | [Free for two users, then from $20 per seat a month](https://www.hubspot.com/pricing/sales) | Teams that send a lot of marketing email
 Close | close.com | A sales CRM with calling built in | [Essentials is $35 per user a month, billed yearly](https://www.close.com/pricing) | Teams that sell by phone
 folk | folk.app | A light CRM for contacts and relationships | [From $24 per user a month, billed yearly](https://www.folk.app/pricing) | Agencies and small teams
@@ -189,14 +189,14 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Choice of access:** You can start with a read-only connection and allow changes later.
-- **Covers the work before a deal:** Lead lists and outreach come with every seat, so you may not need a separate database or email tool.
+- **Covers the work before a deal:** Lead lists and email outreach are on both plans, so you may not need a separate database or email tool.
 - **Deal updates come with evidence:** Each suggested change shows the customer's words from the call.
 
 **Cons**
 
 - **Fewer MCP tools than Attio:** The AI can't create fields, views or objects from a chat.
-- **No free or cheaper plan:** There's a 14-day trial, then every seat is $59 a month, billed yearly. Attio is free for up to three people.
-- **Heavy use may need extra AI credits:** Each seat comes with 1,000 a month for questions to Otto, its AI agent, and extra ones are 1 cent each.
+- **Free use is limited:** You can start free with the CRM and 25 contacts, but connecting an inbox needs a paid plan. Attio is free for up to three people, with email sync.
+- **The AI is an add-on:** Otto, its AI agent, costs $20 a month for each person who uses it, with 1,000 AI credits. That covers call notes and suggested deal updates.
 
 Choose Omniscient if you want lead finding, call notes and your CRM in one place. Stay with Attio if you'd like the AI to help shape your data model, or if a free plan matters most.
 
@@ -280,5 +280,5 @@ A: No. It can find and read emails that are synced to Attio, and your AI app can
 ```
 
 ```cta
-Find leads, write to them and keep your deals up to date in one CRM. Try Omniscient free for 14 days.
+Find leads, write to them and keep your deals up to date in one CRM. Start free in Omniscient with the CRM and 25 contacts.
 ```

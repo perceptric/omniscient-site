@@ -93,14 +93,8 @@
       "evidence": "A sample search"
     },
     {
-      "id": "omni-price",
-      "claim": "Omniscient: $59 a seat a month yearly or $71 monthly, one plan; 500 verified contacts a seat shared, extra 4 cents; mobile uses 10 contacts; unlimited emails; trial 14 days, no card",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/"
-    },
-    {
       "id": "omni-desc",
-      "claim": "808 million professionals; 300 contacts in the trial; A to F grade per email; unused contacts stay; sorted replies; meeting notes from Zoom, Meet and Teams transcripts; website visitors; extension on company sites and LinkedIn; no dialer",
+      "claim": "808 million professionals; 25 contacts on the free start; A to F grade per email; unused contacts stay; sorted replies; meeting notes from Zoom, Meet and Teams transcripts; website visitors; extension on company sites and LinkedIn; no dialer",
       "status": "supported",
       "evidence": "docs/omniscient-description.md (read December 30, 2026) and https://tryomniscient.com/product/find-leads/"
     },
@@ -180,7 +174,7 @@
       "id": "team-math",
       "claim": "500 credits for checking on Hunter and the prices in the chart",
       "status": "math",
-      "evidence": "Hunter 1,500 + 1,000 x 0.5 = 2,000 credits, $49; Tomba Basic covers 2,500 and 2,500, $49; Anymail 1,500 + 200 = 1,700, 2,000 plan $89; Skrapp 2,500, 5,000 plan $99; Snov.io 2,500, Pro S $119; Apollo 3 x $65 = $195; Omniscient 3 x $71 = $213 with 3 x 500 = 1,500 contacts"
+      "evidence": "Hunter 1,500 + 1,000 x 0.5 = 2,000 credits, $49; Tomba Basic covers 2,500 and 2,500, $49; Anymail 1,500 + 200 = 1,700, 2,000 plan $89; Skrapp 2,500, 5,000 plan $99; Snov.io 2,500, Pro S $119; Apollo 3 x $65 = $195; Omniscient Growth $69 + $30 = $99 with 1,000 + 1,000 = 2,000 contacts"
     },
     {
       "id": "switch",
@@ -241,6 +235,18 @@
       "claim": "Wiza: Free 20 emails and 5 phones a month; Starter $49 a user a month with 100 emails and 100 phones; Email $83 a month billed $990 a year with unlimited one-by-one emails and 2,500 exports a month; overage $0.35 a phone on monthly; Risky emails free; custom plan for 3+ users; works on LinkedIn profiles through Wiza Anywhere",
       "status": "supported",
       "evidence": "https://wiza.co/pricing, https://wiza.co/ and https://wiza.co/product/wiza-anywhere (read December 31, 2026)"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
     }
   ]
 }

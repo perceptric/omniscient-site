@@ -44,11 +44,11 @@ A general CRM makes sense if your main job is finding tenants and buyers and fol
 
 ## 11 best CRMs for commercial real estate in 2027
 
-The last column shows what five brokers would pay each month on yearly billing, with the plan used for the math. Realhound lists a price per year, so it's shown that way:
+The last column shows what five brokers would pay each month on yearly billing, with the plan used for the math. Omniscient bills monthly, and its price is for Growth with the AI agent for all five. Realhound lists a price per year, so it's shown that way:
 
 ```tools
 Tool | Domain | Best for | Property records | Five people pay
-Omniscient | tryomniscient.com | Finding tenants and buyers | You create them | [$295/month](/pricing/)
+Omniscient | tryomniscient.com | Finding tenants and buyers | You create them | [$169/month, Growth with AI](/pricing/)
 Buildout | buildout.com | Running the whole brokerage | Built in | [Custom](https://www.buildout.com/pricing)
 AscendixRE | ascendix.com | CRE records on Salesforce | Built in | [$395/month, Foundations](https://ascendix.com/ascendixre-pricing/)
 ClientLook | lightboxre.com | A CRE CRM that's quick to start | Built in | [$445/month](https://www.lightboxre.com/product/clientlook)
@@ -64,7 +64,7 @@ Salesforce | salesforce.com | Large firms with an admin | You create them, on Pr
 ### 1. Omniscient
 
 - **Best for:** Tenant reps and investment sales brokers who need new conversations
-- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, or $71 billed monthly. The 14-day trial needs no card
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM, which means it has an AI agent inside that does part of the work. The agent is called Otto. You describe the companies or people you'd like to meet, and it builds a list with verified work emails, drafts the first message and sorts the replies.
 
@@ -83,8 +83,8 @@ Properties, spaces and leases aren't set up when you begin. You can add them as 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence, and narrow it by job title, industry, company size and location
-- **Prospecting agents:** saved searches that keep adding new people who fit, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Market Signals:** see which companies are hiring for roles you choose, which can be a hint that they need more space
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
@@ -93,7 +93,7 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Prospecting is included:** You can search for tenants and business buyers without paying for a separate contact database.
+- **Prospecting in the same tool:** You can search for tenants and business buyers without paying for a separate contact database.
 - **Follow-ups that know when to stop:** Nobody gets another automated email after they've replied or booked a meeting.
 - **A record of what was said:** If a tenant mentions in February that they need a loading dock, you can ask Otto about it in June and see the email or call it came from.
 
@@ -104,7 +104,7 @@ Here are Omniscient's main features:
 - **No brokerage tools:** It doesn't build offering memorandums, publish listings to CRE sites or pay out commission splits.
 - **No phone dialer:** If you cold call owners for hours a day, Buildout's Core plan is a better match.
 
-Omniscient suits a broker or small team whose biggest need is more tenants and buyers to talk to. Five people pay $295 a month. If property records, comps and commissions are at the center of your day, choose one of the CRE specialists below.
+Omniscient suits a broker or small team whose biggest need is more tenants and buyers to talk to. Five people pay $169 a month on Growth with the AI agent for everyone, or $69 without it. If property records, comps and commissions are at the center of your day, choose one of the CRE specialists below.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-commercial-real-estate&start=crm
@@ -520,7 +520,7 @@ A: It's software that keeps your contacts, properties, leases and deals together
 Q: What is the best CRM for commercial real estate brokers?
 A: Buildout covers the most ground for a brokerage with listings and commissions. ClientLook is a simpler choice for a small team, RealNex suits tenant reps, and Omniscient is best for finding new tenants and buyers.
 Q: Can you use a general CRM for commercial real estate?
-A: Yes, if you're happy to add your own property and lease records. Omniscient includes custom record types in its one plan, Attio has them from Pro and Salesforce has them from Pro Suite. If you also need comps and stacking plans, a CRE specialist will save you time.
+A: Yes, if you're happy to add your own property and lease records. Omniscient includes custom record types on both of its plans, Attio has them from Pro and Salesforce has them from Pro Suite. If you also need comps and stacking plans, a CRE specialist will save you time.
 Q: Is Apto still available?
 A: Buildout, which owns Apto, says it's no longer sold to new customers and is maintained for existing ones. If you use it today, ask Buildout what it recommends for your account and export a copy of your data.
 Q: How do you generate leads in commercial real estate?
@@ -528,5 +528,5 @@ A: Start with lease expiry dates, past clients and research into who owns a buil
 ```
 
 ```cta
-Find your next tenant or buyer in Omniscient. Try it free for 14 days.
+Find your next tenant or buyer in Omniscient. You can start free, without a card.
 ```

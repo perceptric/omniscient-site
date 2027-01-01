@@ -536,7 +536,7 @@ Add your business address in the system's emergency settings as well. If someone
 
 A phone system handles the call. It doesn't always keep track of what was agreed afterwards, such as who promised to send the quote. If your customers are other businesses, a CRM can do that part.
 
-Omniscient isn't on the list because it has no phone numbers or dialer. It works next to a phone system. It brings in your emails, meetings and WhatsApp Business chats, and [Otto, its AI agent, keeps track of what was promised](/product/calls-email-intelligence/). Its one plan costs $59 per seat a month billed yearly, and call notes are included.
+Omniscient isn't on the list because it has no phone numbers or dialer. It works next to a phone system. It brings in your emails, meetings and WhatsApp Business chats, and [Otto, its AI agent, keeps track of what was promised](/product/calls-email-intelligence/). Plans start at $19 a month for the whole team. Call notes come with the AI agent, which is $20 more for each person who uses it.
 
 For customers who email, the Chrome extension shows their history beside the message in Gmail:
 
@@ -545,12 +545,12 @@ For customers who email, the Chrome extension shows their history beside the mes
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -590,5 +590,5 @@ A: Most apps carry on over mobile data, and you can set calls to forward to anot
 ```
 
 ```cta
-Keep track of what every customer was promised. Try Omniscient free for 14 days.
+Keep track of what every customer was promised. Start free in Omniscient with the CRM and 25 contacts.
 ```

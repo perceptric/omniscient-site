@@ -68,7 +68,7 @@ Here are the best CRMs for government contractors, including which ones help you
 Tool | Domain | Finds bids | Tracks pursuits | Five people a month | Best for
 Unanet | unanet.com | Connects to market intelligence | Yes, made for it | [Ask Unanet](https://unanet.com/crm-for-government-contracting) | Growth and finance together
 Deltek GovWin IQ | deltek.com | Yes, early | Use it with a CRM | [Under $400 to start, then ask](https://www.deltek.com/products/govwin/) | Early notice
-Omniscient | tryomniscient.com | No, finds partners | Rename the stages | [$295](/pricing/) | Meeting primes
+Omniscient | tryomniscient.com | No, finds partners | Rename the stages | [$169](/pricing/) | Meeting primes
 GovDash | govdash.com | Yes | Yes, made for it | [Ask GovDash](https://www.govdash.com/pricing) | Capture through proposal
 TechnoMile | technomile.com | Yes | Yes, made for it | [Ask TechnoMile](https://technomile.com/products/growth-suite) | Building on Salesforce
 HigherGov | highergov.com | Yes | Yes, built in | [About $208](https://www.highergov.com/pricing/) | Small teams on a budget
@@ -82,9 +82,9 @@ HubSpot | hubspot.com | Not listed | Rename the stages | [$100](https://www.hubs
 monday CRM | monday.com | Not listed | On boards | [$60](https://mondaycrm.ai/pricing) | Proposal month
 ```
 
-![Monthly price for a growth team of five: monday CRM $60, HubSpot $100, HigherGov $208, Omniscient $295, Dynamics 365 $325, CLEATUS $390, Salesforce $500, GovTribe $583](/assets/blog/best-crm-for-government-contractors/growth-team.svg)
+![Monthly price for a growth team of five: monday CRM $60, HubSpot $100, Omniscient $169, HigherGov $208, Dynamics 365 $325, CLEATUS $390, Salesforce $500, GovTribe $583](/assets/blog/best-crm-for-government-contractors/growth-team.svg)
 
-Omniscient has one plan, so its $295 includes call notes and every other feature. Dynamics 365 is shown on Sales Professional, and Salesforce on Pro Suite. HigherGov and GovTribe charge by the year, so their figures are a twelfth of the yearly price. CLEATUS is shown on DATA + AI, which has the pursuit board without the full CRM. The remaining government tools give prices through sales.
+Omniscient is on Growth with the AI agent for everyone, so its $169 includes call notes. Dynamics 365 is shown on Sales Professional, and Salesforce on Pro Suite. HigherGov and GovTribe charge by the year, so their figures are a twelfth of the yearly price. CLEATUS is shown on DATA + AI, which has the pursuit board without the full CRM. The remaining government tools give prices through sales.
 
 ### 1. Unanet
 
@@ -164,7 +164,7 @@ GovWin IQ is worth the cost once you know which agencies you want to work with. 
 ### 3. Omniscient
 
 - **Best for:** Meeting primes and teaming partners
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds companies and people to sell to. For a contractor, that means introductions to primes. Many need small businesses on their teams, and the hard part is finding out who manages those partnerships.
 
@@ -181,12 +181,12 @@ Omniscient also [writes up your calls](/product/meetings/) and lists the next st
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -208,10 +208,10 @@ Here are Omniscient's main features:
 
 - **No bid search:** It doesn't find opportunities or read solicitations.
 - **No government compliance features:** Keep CUI out of it.
-- **A higher price than HubSpot Starter:** Five people pay $295 a month, compared with $100, and there's no cheaper plan if you only need a pipeline.
+- **A higher price than HubSpot Starter:** With the AI agent for all five people, Growth costs $169 a month, compared with $100.
 - **General sales stages:** You'll rename them for capture work, as with HubSpot.
 
-Omniscient fits small contractors who win work through partners. Five people pay $295 a month, which is a little less than Dynamics 365 Sales Professional. If you write large proposals every month, Unanet should come first.
+Omniscient fits small contractors who win work through partners. Five people pay $169 a month with the AI agent, about half the price of Dynamics 365 Sales Professional. If you write large proposals every month, Unanet should come first.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-government-contractors&start=crm
@@ -671,5 +671,5 @@ A: A good time is when you're chasing more than about ten bids at once, or when 
 ```
 
 ```cta
-Meet the primes in your field before the next RFP comes out. Your first 300 contacts are free.
+Meet the primes in your field before the next RFP comes out. Your first 25 contacts are free, and you don't need a card.
 ```

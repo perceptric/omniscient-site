@@ -131,7 +131,7 @@ All the steps above search your own contacts and email. If a coworker dealt with
 
 For contractors and suppliers, a shared spreadsheet with one row per person is usually enough. For customers, a CRM connected to everyone's email lets you search once and find a person no matter who wrote to them.
 
-[Omniscient](/) is an agentic CRM that does this for B2B sales teams. It connects to Gmail or Outlook and puts people and companies on [one shared record](/product/omniscience/). You can [ask in plain words](/product/ask-ai/), for example "who did we talk to about the Leipzig site last year?", and the answer comes with the email it's from, so you can check it.
+[Omniscient](/) is an agentic CRM that does this for B2B sales teams. It connects to Gmail or Outlook and puts people and companies on [one shared record](/product/omniscience/). With its AI add-on, you can [ask in plain words](/product/ask-ai/), for example "who did we talk to about the Leipzig site last year?", and the answer comes with the email it's from, so you can check it.
 
 ![An answer from Omniscient with the source it came from](/assets/blog/product/otto-what-they-agreed.webp "Ask a question, and get the answer with its source")
 

@@ -50,7 +50,7 @@ Here are the best CRMs for recruiters, with the monthly price for a team of thre
 
 ```tools
 Tool | Domain | Client side | Candidate side | Price for 3 people
-Omniscient | tryomniscient.com | Job changes, hiring signals, history | No | [$177/month](/pricing/)
+Omniscient | tryomniscient.com | Job changes, hiring signals, history | No | [$129/month on Growth with AI](/pricing/)
 Recruit CRM | recruitcrm.io | Deals and a client portal | Full ATS | [$405/month](https://recruitcrm.io/pricing/)
 Attio | attio.com | Good | Small, careful lists | [$0](https://attio.com/pricing)
 Bullhorn | bullhorn.com | Records, with deals on Pro | Full ATS | [$297/month](https://www.bullhorn.com/pricing/)
@@ -69,7 +69,7 @@ monday CRM | monday.com | Basic | Who's working where | [$36/month](https://mond
 ### 1. Omniscient
 
 - **Best for:** Agencies that need more roles to fill
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that helps B2B teams find clients, contact them and manage the relationship afterwards. For recruiters, the most useful part is its tracking of people. It checks for job changes every two weeks and shows which companies are hiring, so you can call a contact while they're still planning their team.
 
@@ -88,12 +88,12 @@ The Chrome extension shows your history while you browse. Open a company's page,
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -107,7 +107,7 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Early signs of hiring:** Job changes and open roles give you a timely reason to call.
+- **Early signs of hiring:** Job changes, and open roles on the Growth plan, give you a timely reason to call.
 - **Client search included:** You can find new companies and email them without a second tool.
 - **Works beside LinkedIn:** The extension saves up to 10 people in one click.
 - **Briefings on record:** Client requirements are written up from the call.
@@ -115,10 +115,10 @@ Here are Omniscient's main features:
 **Cons**
 
 - **Not an ATS:** It doesn't parse CVs or post to job boards, so you'd keep a separate tool for candidates.
-- **Higher price than many general CRMs:** Three people pay $177 a month, the same as Copper and more than folk or HubSpot.
+- **Briefing notes are an add-on:** They come with the AI agent, at $20 a month for each recruiter who uses it.
 - **No phone dialer:** If you win clients through cold calls, Close is a better fit.
 
-Omniscient suits agencies that are short on clients. Three recruiters pay $177 a month. If you have plenty of roles and struggle to keep up with applications, invest in an ATS first.
+Omniscient suits agencies that are short on clients. Three recruiters pay $129 a month on Growth with the AI agent for each. That's less than folk or Copper, and more than HubSpot Starter. If you have plenty of roles and struggle to keep up with applications, invest in an ATS first.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-recruiting&start=crm
@@ -657,5 +657,5 @@ A: Watch for signs of hiring, such as a new leader, new funding or a second site
 ```
 
 ```cta
-Hear about it when your contacts change jobs. Try Omniscient free for 14 days.
+Hear about it when your contacts change jobs. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -3,12 +3,6 @@
  "checked": "2026-12-31",
  "claims": [
   {
-   "id": "omni-price",
-   "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts, 1,000 AI credits, 1 LinkedIn account and 2 prospecting agents a month; extra contacts 4 cents each; a mobile number counts as 10 contacts; more LinkedIn accounts $25 a month. 14-day trial, 300 verified contacts, no card. No free plan",
-   "status": "supported",
-   "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"
-  },
-  {
    "id": "omni-feat",
    "claim": "Omniscient: 808M (808 million, more than 800 million) professionals; lead lists from one sentence; email and LinkedIn in one workflow, LinkedIn steps can wait in To do; follow-ups stop on a reply, meeting or unsubscribe; sorted replies; Market Signals for hiring; website visits; notes from Google Meet, Zoom and Teams transcripts with no bot; upload a recording; briefs; custom fields; about 100 apps; roles and field permissions, single sign-on, SCIM and audit logs; MCP and API; can run next to a current CRM",
    "status": "supported",
@@ -111,12 +105,6 @@
    "evidence": "19 + 29 = 48; 19 + 29 + 29 = 77; 8 x 48 = 384"
   },
   {
-   "id": "math-2",
-   "claim": "Omniscient for nine people is $531",
-   "status": "math",
-   "evidence": "9 x $59"
-  },
-  {
    "id": "math-3",
    "claim": "Ten people on Ambition Activate cost $400",
    "status": "math",
@@ -163,6 +151,18 @@
    "claim": "The list has 11 tools",
    "status": "example",
    "evidence": "Count of the reviews"
+  },
+  {
+   "id": "omni-plans-2027",
+   "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+   "status": "supported",
+   "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+  },
+  {
+   "id": "omni-team-2027",
+   "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+   "status": "math",
+   "evidence": "$69 + $20 x people"
   }
  ]
 }

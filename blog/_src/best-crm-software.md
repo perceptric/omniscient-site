@@ -63,7 +63,7 @@ Here are the best CRMs. Prices are in US dollars, billed yearly, and were read o
 
 ```tools
 Tool | Domain | Best feature | Starting price | Best for
-Omniscient | tryomniscient.com | Finds leads, contacts them and keeps deals current | [$59/seat/month](/pricing/) | B2B teams that contact new customers
+Omniscient | tryomniscient.com | Finds leads, contacts them and keeps deals current | [From $19 a month for the whole team](/pricing/) | B2B teams that contact new customers
 HubSpot | hubspot.com | Sales and marketing on one database | [$0 for two users](https://www.hubspot.com/products/sales) | Teams with many marketing leads
 Salesforce | salesforce.com | Can be shaped to almost any process | [$25/user/month](https://www.salesforce.com/sales/pricing/) | Large companies with an admin
 Microsoft Dynamics 365 Sales | dynamics.microsoft.com | Works inside Outlook, Teams and Excel | [$65/user/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing) | Companies on Microsoft 365
@@ -85,7 +85,7 @@ Twenty | twenty.com | Open source | [$9/user/month](https://twenty.com/pricing) 
 ### 1. Omniscient
 
 - **Best for:** B2B teams that find and contact new customers
-- **Pricing:** $59 per seat a month, billed yearly, or $71 billed monthly. There's one plan, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM, which means an AI agent does part of the work. The agent is called Otto, and it helps from the first list of leads to the closed deal. That lets one product take the place of a lead database, an email tool and a CRM.
 
@@ -104,13 +104,13 @@ Once a conversation starts, emails and meetings are added to the right customer.
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence, or filter by title, industry, company size, revenue, and location
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Market Signals:** see which companies are hiring for what you sell
 - **Chrome extension:** save people and companies, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with daily limits and bounce protection
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **A/B/C testing, opens, and clicks:** try up to three versions of an email and see which one gets replies
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won, or switch to a table, spreadsheet, calendar, or list
@@ -122,22 +122,22 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
-- **Permissions, SSO, and audit logs:** included in every seat
+- **Permissions, SSO, and audit logs:** on both plans
 
 **Pros**
 
-- **Leads are included:** Each seat has 500 verified contacts every month, and unused ones stay with you.
-- **Extension included:** You can save people from LinkedIn and see their records at no extra cost.
+- **Leads are included:** Growth has 1,000 new contacts every month for the team, and unused ones stay with you.
+- **Extension on every plan:** You can save people from LinkedIn and see their records, even on the free plan.
 - **Answers with a source:** Each answer shows what the customer said and when.
-- **A full trial:** You get every feature for 14 days, with 300 verified contacts and no card.
+- **Free to start:** You can use the CRM with 25 contacts and no card. The 14-day trial starts when you add a card to connect your inbox.
 
 **Cons**
 
-- **No cheaper plan:** If you only want a simple contact list, $59 a seat may be more than you need.
+- **The AI is an add-on:** Starter is $19 a month for the whole team, and Otto is another $20 for each person who uses it.
 - **No built-in phone dialer:** Close is a better fit if your team calls all day.
 - **A younger product:** It has a shorter track record than most of this list, so use the trial on real deals.
 
-Choose Omniscient if finding the next customer is the hard part of your job. Ten people pay $590 a month. If marketing already brings you more leads than you can handle, HubSpot will suit you better. You can see [what's included here](/pricing/).
+Choose Omniscient if finding the next customer is the hard part of your job. Ten people pay $269 a month on Growth with the AI agent for everyone. If marketing already brings you more leads than you can handle, HubSpot will suit you better. You can see [what's included here](/pricing/).
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-software&start=crm
@@ -648,11 +648,11 @@ The price you see first is for the lowest plan, which rarely includes automated 
 
 This chart shows what ten people would pay each month for the first plan that has it:
 
-![Monthly cost for ten people on the first plan with automated follow-up: monday CRM Pro $280, Freshsales Pro $390, Nutshell Pro $420, folk Premium $480, Omniscient $590, Attio Pro $811, Copper Business $990, Close Growth $990, HubSpot Professional $1,000 and Salesforce Pro Suite $1,000](/assets/blog/best-crm-software/ten-people.svg)
+![Monthly cost for ten people on the first plan with automated follow-up: Omniscient $269, monday CRM Pro $280, Freshsales Pro $390, Nutshell Pro $420, folk Premium $480, Attio Pro $811, Copper Business $990, Close Growth $990, HubSpot Professional $1,000 and Salesforce Pro Suite $1,000](/assets/blog/best-crm-software/ten-people.svg)
 
-The step can be large. Freshsales goes from $90 to $390, and HubSpot goes from $200 to as much as $1,000 before onboarding. HubSpot's total is $900 if you pay at its lower Professional rate. Zoho CRM isn't in the chart, but its Standard plan includes follow-up cadences for $140 a month.
+Omniscient's price is for Growth with the AI agent for everyone, and it's billed monthly. For the others, the step up can be large. Freshsales goes from $90 to $390, and HubSpot goes from $200 to as much as $1,000 before onboarding. HubSpot's total is $900 if you pay at its lower Professional rate. Zoho CRM isn't in the chart, but its Standard plan includes follow-up cadences for $140 a month.
 
-Look at costs outside the seat price too. With Close, that's your calls. With a CRM that doesn't include leads, it's the database you'd buy next to it. Omniscient's $590 includes 5,000 verified contacts a month, and extra ones are $0.04 each.
+Look at costs outside the seat price too. With Close, that's your calls. With a CRM that doesn't include leads, it's the database you'd buy next to it. Omniscient's $269 includes 1,000 new contacts a month, and another 1,000 is $30.
 
 ## How to test a CRM in one week
 
@@ -672,7 +672,7 @@ If you only have time for one, choose the fourth. When a coworker can pick up a 
 
 The best CRM is the one your team will still be using in six months, so match it to how you already sell.
 
-Choose Close if you're on the phone all day, HubSpot if marketing brings in your leads, and Less Annoying CRM if you want something simple at a low price. If you sell to other businesses and need to find your next customer, [Omniscient](/) covers that in its one plan.
+Choose Close if you're on the phone all day, HubSpot if marketing brings in your leads, and Less Annoying CRM if you want something simple at a low price. If you sell to other businesses and need to find your next customer, [Omniscient](/) covers that for one team price, plus $20 for each person who uses the AI agent.
 
 Once you have two names, run the one-week test above with a coworker. It's a small amount of work that can save you a second move later. Good luck with your search!
 
@@ -690,11 +690,11 @@ A: Pipedrive and Less Annoying CRM. Pipedrive is one drag-and-drop board, and Le
 Q: Is there good free CRM software?
 A: Yes. HubSpot is free for two users, Attio for three seats and Zoho CRM for three users. Check what each free plan leaves out, because automated follow-up usually needs a paid one.
 Q: How much does CRM software cost for ten people?
-A: If you want automated follow-up, it goes from about $140 a month for Zoho CRM Standard to as much as $1,000 for HubSpot or Salesforce. Omniscient is $590, billed yearly, and that includes 5,000 verified contacts a month.
+A: If you want automated follow-up, it goes from about $140 a month for Zoho CRM Standard to as much as $1,000 for HubSpot or Salesforce. Omniscient is $269 on Growth with the AI agent for everyone, and that includes 1,000 new contacts a month.
 Q: How long does it take to set up a CRM?
 A: A small team can connect email and add its live deals in a day. Salesforce and Dynamics 365 take longer, because someone has to set up the fields, permissions and processes first.
 ```
 
 ```cta
-See your own pipeline in Omniscient, with 300 verified contacts to start. It's free for 14 days.
+See your own pipeline in Omniscient. It's free to start, with the CRM and 25 contacts.
 ```

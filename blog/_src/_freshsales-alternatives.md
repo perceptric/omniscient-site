@@ -28,12 +28,12 @@ Tool | Automatic follow-ups | Forecast
 Freshsales | [~ Pro, $39] | [- Enterprise, $59]
 Zoho CRM | [+ Standard, $14] | [+ Standard, $14]
 Pipedrive | [+ Second plan] | [+ Second plan]
-Omniscient | [- One plan, $59] | [- One plan, $59]
+Omniscient | [+ Starter, $19 for the team] | [+ Starter, $19 for the team]
 Capsule | [- No sequences] | [+ Growth, $36]
 HubSpot | [- From $90] | [- From $90]
 ```
 
-A third reason is needing your own type of record, such as a site or a machine. Freshsales offers that on Enterprise. Zoho CRM has it on Standard, Omniscient includes it at $59 a seat, and Attio has it on Pro.
+A third reason is needing your own type of record, such as a site or a machine. Freshsales offers that on Enterprise. Zoho CRM has it on Standard, Omniscient includes it on both plans, from $19 a month for the team, and Attio has it on Pro.
 
 Zoho CRM gives you these features earliest and at the lowest price in the table, though it also takes the most setup, as its section explains.
 
@@ -48,7 +48,7 @@ Staying is the better decision for some teams:
 ## The best Freshsales alternatives at a glance
 
 ```tools
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that also need new leads
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that also need new leads
 Pipedrive | pipedrive.com | A pipeline CRM with forecasting | [See pricing](https://www.pipedrive.com/en/pricing) | A clear visual pipeline
 Zoho CRM | zoho.com | A wide CRM with a setting for everything | [Free for 3, then from $14 a user a month, billed yearly](https://www.zoho.com/crm/zohocrm-pricing.html) | Many features early
 Nutshell | nutshell.com | A CRM with email marketing and forms | [from $13 a user a month, billed yearly](https://www.nutshell.com/pricing) | Smaller steps between plans
@@ -66,9 +66,9 @@ The team costs in each section are for a solar installer with seven people in sa
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want lead finding, outreach and a CRM together
-- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with every feature and a 14-day free trial
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
-[Omniscient](/) is an agentic CRM that covers the sales process from the first lead to the closed deal. It has one plan, which costs the same as Freshsales Enterprise, so it's a natural comparison if you're considering the top plan.
+[Omniscient](/) is an agentic CRM that covers the sales process from the first lead to the closed deal. Its plans have one price for the whole team, so the comparison with Freshsales changes as you add people. Seven people pay $209 a month on Growth with the AI agent for everyone, about half of the $413 for Freshsales Enterprise.
 
 For that price, you get outreach from your own mailboxes, workflows, a forecast, your own record types and a way to find new customers. You could type "property managers in Arizona with 50 to 200 people" and get back a list of names with work emails. Records are kept up to date from your email and calendar, which cuts down on manual entry.
 
@@ -81,12 +81,12 @@ If you know the company but not the right person, the Chrome extension can find 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -104,17 +104,17 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pros**
 
-- **Leads are included:** Seven seats come with 3,500 verified contacts a month, so you don't need a separate database.
-- **Forecast and call notes in every seat:** You don't have to upgrade later to see what's likely to close or to have your meetings written up.
+- **Leads are included:** Growth comes with 1,000 new contacts a month for the team, so you may not need a separate database.
+- **A forecast on the first plan:** You don't have to upgrade later to see what's likely to close.
 - **Your own record types:** You can track sites or machines as separate records, as you can on Freshsales Enterprise.
 
 **Cons**
 
 - **No phone or website chat:** These are two of the best parts of Freshsales, and you'd need other tools for them.
-- **Costs more than Freshsales Pro:** It's $59 a seat against $39, and there's no cheaper plan if automatic follow-ups are all you need.
+- **AI is paid for by the person:** Call notes, deal updates and answers from Otto add $20 a month for each rep who wants them.
 - **Built for selling to businesses:** The lead finder searches for people at companies, so it won't help much if you sell to homeowners.
 
-Pick Omniscient if you sell to other companies and need more people to contact. Seven seats cost $413 a month, billed yearly, or $140 more than Freshsales Pro. Teams that sell mainly by phone, or to consumers, will do better with Freshsales or Close.
+Pick Omniscient if you sell to other companies and need more people to contact. At $209 a month with the AI agent for all seven, it costs $64 less than Freshsales Pro. Teams that sell mainly by phone, or to consumers, will do better with Freshsales or Close.
 
 ### 2. Pipedrive
 
@@ -461,11 +461,11 @@ Copper is worth paying for if your whole company works in Google and wants a CRM
 
 This chart compares the tools on the plan where follow-up emails become automatic:
 
-![Monthly cost for seven people with automatic follow-up emails: Zoho CRM Standard $98, Freshsales Pro $273, monday CRM Pro $280, Nutshell Pro $294, Salesflare Pro $343, Omniscient $413, Attio Pro $574, HubSpot Professional from $630 and Close Growth $693](seven-people.svg "Seven people on the first plan with automatic follow-up emails, billed yearly")
+![Monthly cost for seven people with automatic follow-up emails: Zoho CRM Standard $98, Omniscient $209, Freshsales Pro $273, monday CRM Pro $280, Nutshell Pro $294, Salesflare Pro $343, Attio Pro $574, HubSpot Professional from $630 and Close Growth $693](seven-people.svg "Seven people on the first plan with automatic follow-up emails, billed yearly except for Omniscient")
 
-Zoho CRM is the clear exception on price, at $175 a month less than Freshsales Pro. The saving comes with more setup and a limit of 250 mass emails a day, so weigh both before you move. Pipedrive isn't on the chart because we couldn't read its prices.
+Two tools cost less than Freshsales Pro. Omniscient is $64 a month less, on Growth with the AI agent for all seven, and its Starter plan sends follow-ups from one inbox for $19. Zoho CRM saves the most in the chart, at $175 a month less. Zoho's saving comes with more setup and a limit of 250 mass emails a day, so weigh both before you move. Pipedrive isn't on the chart because we couldn't read its prices.
 
-Among the rest, Freshsales Pro is already at the low end. If Zoho CRM doesn't suit you, a move makes sense when another tool handles something you need and Freshsales doesn't, such as finding leads, dialing through long lists or managing projects.
+Among the rest, Freshsales Pro is already at the low end. If neither of those suits you, a move makes sense when another tool handles something you need and Freshsales doesn't, such as finding leads, dialing through long lists or managing projects.
 
 ## Which Freshsales alternative is right for you?
 
@@ -495,9 +495,9 @@ A: Yes. Zoho CRM and Attio are free for up to 3 people, and HubSpot and Capsule 
 Q: Which Freshsales alternative has a built-in phone?
 A: Close has calling, texting and email on every plan, with usage billed on top. It's the strongest choice for teams that call all day. Zoho CRM lists built-in calling from Standard.
 Q: Is Freshsales cheaper than its alternatives?
-A: Often, yes. Growth costs $9 a user a month billed yearly. Pro, at $39, is close to Nutshell Pro at $42 and less than Omniscient at $59. Zoho CRM Standard costs less than Pro, at $14, and includes automatic follow-ups.
+A: Often, yes. Growth costs $9 a user a month billed yearly. Pro, at $39, is close to Nutshell Pro at $42. Omniscient starts at $19 a month for the whole team, so it can cost less once several people need follow-ups. Zoho CRM Standard costs less than Pro, at $14, and includes automatic follow-ups.
 ```
 
 ```cta
-Find leads, send follow-ups and manage deals for $59 a seat a month, billed yearly. Try Omniscient free for 14 days.
+Find leads, send follow-ups and manage deals, from $19 a month for your whole team. Start free in Omniscient with the CRM and 25 contacts.
 ```

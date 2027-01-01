@@ -42,11 +42,11 @@ Six things make the biggest difference for a small team:
 
 ## 14 best CRMs for small business in 2027
 
-The table below lists each CRM's lowest price, billed yearly. The last column shows the monthly bill for four people on the plan that suits most small teams:
+The table below lists each CRM's lowest price, billed yearly where that's offered. The last column shows the monthly bill for four people on the plan that suits most small teams:
 
 ```tools
 Tool | Domain | Best for | Starting price | Team of four pays
-Omniscient | tryomniscient.com | Finding new business customers | [$59/seat/month](/pricing/) | $236
+Omniscient | tryomniscient.com | Finding new business customers | [From $19 a month for the whole team](/pricing/) | $149 on Growth, with the AI agent for everyone
 HubSpot | hubspot.com | Getting leads from your website | [$0 for two users](https://www.hubspot.com/products/sales) | $80
 Less Annoying CRM | lessannoyingcrm.com | Keeping things simple | [$15/user/month](https://www.lessannoyingcrm.com/pricing) | $60
 Bigin by Zoho CRM | zoho.com | Solo business owners | [$0 for one user](https://www.bigin.com/pricing.html) | $28 on Express
@@ -65,7 +65,7 @@ Close | close.com | Selling by phone | [$9/month for one user](https://www.close
 ### 1. Omniscient
 
 - **Best for:** Small businesses that sell to other businesses and want more customers
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM. Its AI agent, Otto, finds leads, writes emails and keeps your records updated, so one tool covers the work from first contact to a closed deal.
 
@@ -80,12 +80,12 @@ The conversation is saved as it happens, so when someone answers, their full his
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -99,29 +99,29 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Finds customers as well as storing them:** You can [build a lead list from one sentence](/product/find-leads/), with 500 verified contacts per seat each month.
+- **Finds customers as well as storing them:** You can [build a lead list from one sentence](/product/find-leads/), with 1,000 new contacts a month on Growth.
 - **Follow-up from your own address:** [Outreach](/product/outreach/) goes out from your mailbox and stops when someone replies.
 - **Little typing:** [Emails and contacts are saved for you](/product/email-sync/) from Gmail or Outlook.
 - **Easy to move to:** You can import from a spreadsheet, HubSpot, Salesforce, Attio or Pipedrive.
 
 **Cons**
 
-- **No free plan:** There's a 14-day trial, and then every person needs a paid seat.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 - **Made for business customers:** Shops and salons that sell to the public won't get much from the lead finder.
 - **No phone dialer or invoicing:** You'd need separate tools for both.
-- **One of the highest bills here:** A team of four pays $236 a month, the same as on Copper.
+- **Above most bills here with the AI added:** A team of four pays $149 a month on Growth with the AI agent for everyone. Of the CRMs compared, only Copper costs more.
 
 Omniscient makes sense when finding new business customers is your main goal. If you already have as much work as you can handle, a simpler and cheaper CRM such as Less Annoying CRM will cover what you need.
 
 #### Omniscient pricing
 
-There's [one plan](/pricing/), with every feature:
+You can choose between [two plans](/pricing/), and add the AI agent for the people who want it:
 
-- **Price:** $59 per seat a month billed yearly, or $71 billed monthly
-- **Included with each seat:** 500 verified contacts and 1,000 AI credits a month, and one LinkedIn account
-- **Extras:** $0.04 a contact, $0.01 an AI credit and $25 a month for another LinkedIn account
+- **Price:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **New contacts:** 1,000 a month on Growth, or 100 on Starter
+- **Extras:** another 1,000 contacts for $30 a month, or another LinkedIn sender for $50 on Growth
 
-A team of four pays $236 a month, with 2,000 new contacts a month included.
+A team of four pays $149 a month on Growth with the AI agent for everyone. If you only need the CRM and email from one inbox, Starter is $19 for all four.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-small-business&start=crm
@@ -248,7 +248,7 @@ Here are Bigin's main features:
 - **Email needs a paid plan:** Connecting Gmail or Outlook starts on Express.
 - **AI is on the higher plan:** AI writing and sequences start on Premier.
 
-Bigin is a good first CRM if you work alone, and it stays affordable when you hire. Four people pay $28 a month on Express, the lowest bill in this guide. If two of you need free access, HubSpot and Capsule both allow it.
+Bigin is a good first CRM if you work alone, and it stays affordable when you hire. Four people pay $28 a month on Express, the lowest of the bills compared in the table. If two of you need free access, HubSpot and Capsule both allow it.
 
 ### 5. Pipedrive
 
@@ -516,7 +516,7 @@ Here are Copper's main features:
 - **Contact limit on Basic:** It stops at 2,500.
 - **Google only:** Teams on Outlook should choose something else.
 
-Copper is a comfortable fit for a Google team that dislikes separate software. Budget for Professional, which is [$236 a month](https://www.copper.com/pricing) for four people, compared with $92 on Basic. That ties it with Omniscient as the most expensive option here, so try a cheaper one such as Salesflare as well.
+Copper is a comfortable fit for a Google team that dislikes separate software. Budget for Professional, which is [$236 a month](https://www.copper.com/pricing) for four people, compared with $92 on Basic. That's the highest bill in the table, so try a cheaper one such as Salesflare as well.
 
 ### 12. Salesflare
 
@@ -634,11 +634,11 @@ Close is the strongest CRM here for phone sales. Four people [pay $140 a month](
 
 Here's the monthly bill for a team of four on each CRM, from lowest to highest:
 
-![Monthly bill for a four-person company: Freshsales $36, EngageBay Basic $55, Less Annoying CRM $60, HubSpot Starter $80, monday CRM $85, Nutshell $100, Salesforce $100, Salesflare $116, Close $140 plus calls, Capsule $144, Copper $236, and Omniscient $236](/assets/blog/best-crm-for-small-business/bills.svg)
+![Monthly bill for a four-person company: Freshsales $36, EngageBay Basic $55, Less Annoying CRM $60, HubSpot Starter $80, monday CRM $85, Nutshell $100, Salesforce $100, Salesflare $116, Close $140 plus calls, Capsule $144, Omniscient $149, and Copper $236](/assets/blog/best-crm-for-small-business/bills.svg)
 
-Two CRMs aren't in the chart. Bigin would come to $28 a month on Express, and Pipedrive's US prices couldn't be read, so check its page.
+Omniscient is shown on Growth with the AI agent for everyone. Two CRMs aren't in the chart. Bigin would come to $28 a month on Express, and Pipedrive's US prices couldn't be read, so check its page.
 
-The lowest bill isn't always the best value, so compare what each price includes. Freshsales is $36 a month and gives you a phone, chat and email for the customers you have. Omniscient is $236 and comes with 2,000 new contacts a month to reach out to. Which one is worth more depends on whether you need more customers or a better way to look after them.
+The lowest bill isn't always the best value, so compare what each price includes. Freshsales is $36 a month and gives you a phone, chat and email for the customers you have. Omniscient is $149 and comes with 1,000 new contacts a month to reach out to. Which one is worth more depends on whether you need more customers or a better way to look after them.
 
 ## How to move from a spreadsheet to a CRM
 
@@ -660,7 +660,7 @@ It comes down to what you need most:
 - **A free start:** HubSpot is the best option for two people with a website.
 - **Newsletters and sales together:** EngageBay has both on every plan, including the free one.
 - **Phone sales:** Close has calling built into every plan.
-- **More business customers:** [Omniscient](/) finds leads, emails them and saves the replies, and you can try it free for 14 days.
+- **More business customers:** [Omniscient](/) finds leads, emails them and saves the replies, and it's free to start with 25 contacts.
 
 Pick two and use each with a few real customers for a week. You'll soon notice which one your team is happy to open.
 
@@ -684,5 +684,5 @@ A: For a while, yes. It works when one person looks after a short list of custom
 ```
 
 ```cta
-Find your next business customers in Omniscient. Try it free for 14 days.
+Find your next business customers in Omniscient. Start free with 25 contacts, no card needed.
 ```

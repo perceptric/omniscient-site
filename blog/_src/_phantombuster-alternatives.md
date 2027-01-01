@@ -57,7 +57,7 @@ For web data, the other three tools are Octoparse, Bardeen and Outscraper. If yo
 Tool | Domain | The job it takes over | Starting price | How usage is counted
 Browse AI | browse.ai | Web data without code | [$0](https://www.browse.ai/pricing) | Pages and rows
 Apify | apify.com | Web data in large amounts | [$0](https://apify.com/pricing) | Usage in dollars
-Omniscient | tryomniscient.com | Finding and contacting leads | [$59 a seat a month, billed yearly](/pricing/) | Seats and verified contacts
+Omniscient | tryomniscient.com | Finding and contacting leads | [From $19 a month for the whole team](/pricing/) | One team price and new contacts
 Octoparse | octoparse.com | Web data from templates | [$0](https://www.octoparse.com/pricing) | Rows and saved tasks
 Bardeen | bardeen.ai | Small lists with AI checks | [$10 a month](https://www.bardeen.ai/pricing) | Rows
 Evaboot | evaboot.com | Sales Navigator exports | [$9 a month](https://evaboot.com/pricing) | Leads
@@ -135,7 +135,7 @@ Apify is the strongest option for volume. Beginners can use it, but plan some ti
 ### 3. Omniscient
 
 - **Best for:** B2B sales teams that collect data mainly to find and contact customers
-- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds leads, writes to them and keeps track of the deals that follow. It isn't a web scraper, so it won't pull prices from a shop or posts from Instagram.
 
@@ -149,11 +149,11 @@ You can also start from a company's website. The Chrome extension shows people w
 
 From there, a workflow sends emails from your mailbox. It can add LinkedIn steps too, sent automatically or by you.
 
-Here are Omniscient's main features, all on the one plan:
+Here are Omniscient's main features:
 
 - **Lead lists from a description:** filter by role, industry, size and place
-- **Lead-finding agents:** two per seat, which bring in new matches over time
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **Lead-finding agents:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Email outreach:** unlimited sends, with follow-ups that stop on a reply
 - **Website visitors:** see which companies look at your site
 - **CRM:** contacts, companies and a deal board
@@ -168,9 +168,9 @@ Here are Omniscient's main features, all on the one plan:
 **Cons**
 
 - **No scraping of websites or social networks:** You'd keep Browse AI or Apify for that.
-- **Charged by seat:** PhantomBuster has unlimited users, so a large team may pay more here.
+- **The AI agent is charged per person:** Otto adds $20 a month for each one who uses it, and PhantomBuster has unlimited users.
 - **You take on a CRM:** It's more than you need if you only want a spreadsheet.
-- **A newer product:** Try it on your own market in the 14-day trial before you move everything.
+- **A newer product:** Start with the 25 free contacts and see how well they match your market before you move everything.
 
 Omniscient is a good choice if your exports always end up in a sales campaign. For research projects, journalism, price tracking or social media data, choose one of the scrapers.
 
@@ -478,10 +478,10 @@ kind: table
 Tool | What you'd use | Monthly cost
 PhantomBuster Grow | 17 of 80 hours, and 600 of 2,500 email credits | $159
 {evaboot.com} Evaboot | 1,000 leads for $49, plus Sales Navigator Core at $119.99 | $168.99
-{tryomniscient.com} Omniscient | One seat at $71, plus 100 extra contacts at 4 cents | $75
+{tryomniscient.com} Omniscient | Growth, with 1,000 new contacts a month | $69
 ```
 
-PhantomBuster Start has just enough hours for this list. Its 500 email credits run out before you reach 600, though, and that's what moves you to Grow. If 500 emails are enough, Start at $69 is the cheapest of these options. PhantomBuster can also work from a regular LinkedIn search, so Sales Navigator isn't counted in its row.
+PhantomBuster Start has just enough hours for this list. Its 500 email credits run out before you reach 600, though, and that's what moves you to Grow. If 500 emails are enough, Start costs $69, the same as Omniscient's Growth plan. Otto, the AI agent in Omniscient, is another $20 a month for each person who uses it. PhantomBuster can also work from a regular LinkedIn search, so Sales Navigator isn't counted in its row.
 
 Numbers like these only compare price. Before you choose, search for 20 venues you know well in each tool and see how many managers it gets right. The one that knows your market will save you more than the one with the lowest bill.
 
@@ -529,5 +529,5 @@ A: Billed monthly, Start is $69, Grow is $159 and Scale is $439. Billed yearly, 
 ```
 
 ```cta
-Describe your next customer, get their work email, and write to them from one place. Try Omniscient free for 14 days.
+Describe your next customer, get their work email, and write to them from one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

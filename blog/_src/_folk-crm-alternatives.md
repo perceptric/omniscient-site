@@ -58,11 +58,13 @@ Be honest with yourself about these before you book any demos.
 
 Here's the agency's monthly bill on the first plan in each tool that has both deals and email that logs itself, which is roughly what you'd be leaving Standard to get.
 
-![Monthly cost for five people: Clarify Starter $40, Twenty Pro $45, HubSpot Starter $100, Salesflare Growth $145, Nimble $149.50, Attio Plus $180, Capsule Growth $180, Omniscient Email $195, folk Premium $240, Streak Pro $245, Copper Professional $295 and Affinity Essential $833](five-people-2027.svg "Five people. Billed yearly, except HubSpot's monthly list price")
+![Monthly cost for five people: Clarify Starter $40, Twenty Pro $45, Omniscient Growth $69, HubSpot Starter $100, Salesflare Growth $145, Nimble $149.50, Attio Plus $180, Capsule Growth $180, folk Premium $240, Streak Pro $245, Copper Professional $295 and Affinity Essential $833](five-people-2027.svg "Five people. Billed yearly, except HubSpot and Omniscient, which are monthly prices")
+
+Omniscient's $69 covers the whole team with 3 inboxes connected, without its AI agent. With the agent for all five people, it's $169.
 
 Clarify's free plan has deals too, but its LinkedIn connection starts on Starter, and folk people will want that. Two tools are missing: Pipedrive, whose prices you'll find on its own page, and Dex, which has no deals.
 
-Look at the middle of that chart. Six tools sit between $100 and $200, so price won't choose for you. What you do all day will.
+Look at the middle of that chart. Five tools sit between $100 and $200, so price won't choose for you. What you do all day will.
 
 ```tree
 # Which folk alternative should you try first?
@@ -81,7 +83,7 @@ What's the next problem to solve?
 ## The 13 best folk alternatives
 
 ```tools
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | Finding clients beyond your own network
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | Finding clients beyond your own network
 Attio | attio.com | A CRM you shape yourself | [Free for 3, then from $40 a month](https://attio.com/pricing) | Growing out of folk without losing the polish
 Nimble | nimble.com | A relationship CRM with one plan | [$29.90 per seat a month, billed yearly](https://www.nimble.com/pricing/) | The nearest swap
 Capsule | capsulecrm.com | A small CRM with project boards | [Free for 2, then from $18 per user a month, billed yearly](https://capsulecrm.com/pricing/) | Client work after the signature
@@ -106,7 +108,7 @@ folk works for as long as you know enough people. The agency knows eleven hospit
 
 The rest will feel familiar. Email and meetings land on the right person by themselves, going back up to a year. There's a [Chrome extension](/product/chrome-extension/) that saves the LinkedIn profile you're on, or 10 people at a time from a search. And everyone chooses what the team can see of their inbox: all of it, only that you were in touch, or nothing. On folk, hiding a sensitive conversation takes Enterprise.
 
-**Go somewhere else if** new business comes to you through friends and you like it that way. You'd be paying for a search engine you never open. Nimble or Dex would be kinder to your budget.
+**Go somewhere else if** new business comes to you through friends and you like it that way. You'd be paying for a search engine you never open. Nimble or Dex would suit you better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=folk-crm-alternatives&start=crm
@@ -122,16 +124,16 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 #### Cons
 
 - Personal WhatsApp numbers can't connect
-- Sending LinkedIn requests and messages for you, from your own account, starts on Multichannel
-- Call notes, and asking "what did Dana's boss say about price?", start on Pro
+- Sending LinkedIn requests and messages for you, from your own account, needs the Growth plan
+- Call notes, and asking "what did Dana's boss say about price?", need the AI add-on
 
 #### Price and plans
 
-- **Email:** $39 per seat a month billed yearly, with 750 verified contacts
-- **Multichannel:** $79, with 1,000 contacts and LinkedIn steps
-- **Pro:** $139, with 1,500 contacts and call notes
-- **Enterprise:** custom price
-- Two weeks free on Pro with 300 verified contacts and no card
+- **Starter:** $19 a month for the whole team, with 1 inbox for outreach and 100 new contacts a month
+- **Growth:** $69 a month for the whole team, with 3 inboxes, 1,000 new contacts and LinkedIn steps
+- **AI add-on:** $20 a month for each person who uses it, with call notes and answers about any client
+- **More contacts:** $30 a month for another 1,000
+- Free to start with 25 contacts and no card. Adding a card to connect your inbox starts a 14-day trial
 
 ### 2. Attio
 
@@ -475,5 +477,5 @@ A: Yes. Every plan can export a view as a CSV file, which is the format most CRM
 ```
 
 ```cta
-Know everyone already? Find the people you don't, free for 14 days.
+Know everyone already? Find the people you don't, and start free with 25 contacts.
 ```

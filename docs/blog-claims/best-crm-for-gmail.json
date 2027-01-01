@@ -4,7 +4,7 @@
   "claims": [
     {
       "id": "omniscient",
-      "claim": "Gmail sync with up to a year of past emails; replies first; drafts; three privacy levels; one plan at $59 a seat a month billed yearly ($71 monthly) with 500 verified contacts; extension for LinkedIn, Gmail and company sites; 14-day trial",
+      "claim": "Gmail sync with up to a year of past emails; replies first; drafts; three privacy levels; extension for LinkedIn, Gmail and company sites",
       "status": "supported",
       "evidence": "https://tryomniscient.com/product/email-sync and https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html) and https://tryomniscient.com/product/chrome-extension"
     },
@@ -75,12 +75,6 @@
       "evidence": "https://support.google.com/mail/answer/22839"
     },
     {
-      "id": "five",
-      "claim": "5 seats: Omniscient 59 = $295; Nutshell 13 = $65 and 42 = $210; folk 24 = $120 and 48 = $240; Salesflare 29 = $145 and 49 = $245; Streak 49 = $245 and 69 = $345; Attio Plus 40 + 4 x 35 = $180, Pro 100 + 4 x 79 = $416; Copper 23 = $115 and 99 = $495",
-      "status": "math",
-      "evidence": "https://attio.com/pricing and https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html)"
-    },
-    {
       "id": "example",
       "claim": "80 more seats in the email draft screenshot is an illustration",
       "status": "example",
@@ -94,7 +88,7 @@
     },
     {
       "id": "features-omniscient",
-      "claim": "Feature list: Gmail sync: up to a year of past emails, matched to the right people and companies; Chrome extension: save people from LinkedIn and Sales Navigator; Lead lists: describe your buyer in a sentence and get a list of people with verified work emails; Email outreach: write a sequence once and it goes out from your own mailbox until someone replies; Calendar sync: your meetings get saved to the right person and deal by themselves; Pipeline board: drag deals from the first call to won; Clean data: merges duplicates, fills in missing details, and lets you undo changes; Custom objects and fields: track whatever your business needs, not just contacts and deals; MCP: use your CRM from Claude, ChatGPT, or Cursor; LinkedIn automation: connection requests and messages, one account included per seat; Call notes and meeting briefs: from Zoom, Google Meet, and Teams; Ask Otto and deal updates: ask about any customer, and approve suggested changes to your deals; Sales forecast: see what's likely to close",
+      "claim": "Feature list: Gmail sync: up to a year of past emails, matched to the right people and companies; Chrome extension: save people from LinkedIn and Sales Navigator; Lead lists: describe your buyer in a sentence and get a list of people with verified work emails; Email outreach: write a sequence once and it goes out from your own mailbox until someone replies; Calendar sync: your meetings get saved to the right person and deal by themselves; Pipeline board: drag deals from the first call to won; Clean data: merges duplicates, fills in missing details, and lets you undo changes; Custom objects and fields: track whatever your business needs, not just contacts and deals; MCP: use your CRM from Claude, ChatGPT, or Cursor; Call notes and meeting briefs: from Zoom, Google Meet, and Teams; Ask Otto and deal updates: ask about any customer, and approve suggested changes to your deals; Sales forecast: see what's likely to close",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html) (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     },
@@ -160,7 +154,7 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "808 million professionals; one plan, $59 a seat a month billed yearly, with every feature; per seat 500 verified contacts and 1,000 AI credits a month, 2 AI agents and 1 LinkedIn account, extra LinkedIn accounts $25 a month each; unused contacts stay; about 100 apps; A/B/C testing, follow-up drafts, notes, briefs, Ask Otto, forecast, deal reviews, website visitors, SSO and audit logs included; 14-day trial with 300 verified contacts",
+      "claim": "808 million professionals; unused contacts stay; about 100 apps; A/B/C testing, follow-up drafts, notes, briefs, Ask Otto, forecast, deal reviews, website visitors, SSO and audit logs included",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html)"
     },
@@ -187,6 +181,24 @@
       "claim": "Nimble $35.90 billed monthly; Pipedrive Premium syncs 3 email accounts a user; Salesflare trial 30 days with no card, Growth has 5 lead credits; folk Standard syncs 1 account a member and WhatsApp counts as one; Clarify AI features pause when credits run out",
       "status": "supported",
       "evidence": "docs/blog-prices.md and docs/blog-tool-facts.md (https://www.nimble.com/pricing/, https://support.pipedrive.com/en/article/email-sync, https://salesflare.com/pricing, https://www.folk.app/pricing, https://www.clarify.ai/pricing)"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    },
+    {
+      "id": "five",
+      "claim": "5 seats: Nutshell 13 = $65 and 42 = $210; folk 24 = $120 and 48 = $240; Salesflare 29 = $145 and 49 = $245; Streak 49 = $245 and 69 = $345; Attio Plus 40 + 4 x 35 = $180, Pro 100 + 4 x 79 = $416; Copper 23 = $115 and 99 = $495",
+      "status": "math",
+      "evidence": "https://attio.com/pricing and docs/blog-prices.md"
     }
   ]
 }

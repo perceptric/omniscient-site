@@ -155,7 +155,7 @@ Conversations on LinkedIn are easy to lose, because your colleagues can't see th
 
 The [Omniscient Chrome extension](/product/chrome-extension/) helps you avoid that. Beside a LinkedIn profile, it shows whether the person is already in your CRM and what you last discussed, and you can save new people with a click.
 
-LinkedIn steps can also be part of [your outreach](/product/outreach/) in Omniscient. They can wait in a list for you to send by hand or go out from your own account. One LinkedIn account is included with each seat. Write those messages yourself where you can, since a message based on something real is what makes personalization work.
+LinkedIn steps can also be part of [your outreach](/product/outreach/) in Omniscient. They can wait in a list for you to send by hand or go out from your own account. That's part of the Growth plan, which has one LinkedIn sender. Write those messages yourself where you can, since a message based on something real is what makes personalization work.
 
 ![A list of people in Omniscient with their job titles and companies](/assets/blog/product/people-list.webp "A people list in Omniscient, with each person's job title and company")
 

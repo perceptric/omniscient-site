@@ -51,7 +51,7 @@ Here are the best CRMs for coaches, with the monthly price for one person:
 ```tools
 Tool | Domain | Best for | Booking page | Price for one coach
 Capsule | capsulecrm.com | A free and simple start | Not listed | [$0](https://capsulecrm.com/pricing/)
-Omniscient | tryomniscient.com | Finding clients and following up | No | [$59/month](/pricing/)
+Omniscient | tryomniscient.com | Finding clients and following up | No | [From $19 a month for the whole team](/pricing/)
 Bigin | zoho.com | Bookings and forms on a free plan | Yes | [$0](https://www.bigin.com/pricing.html)
 Simply.Coach | simply.coach | Client records and coaching tools together | Yes | [$9/month](https://simply.coach/pricing/)
 HubSpot | hubspot.com | Coaches who write or speak | Yes | [$0 or $20/month](https://www.hubspot.com/products/sales)
@@ -107,7 +107,7 @@ Capsule is a good place to begin if you've never used a CRM. If you work alone, 
 ### 2. Omniscient
 
 - **Best for:** Business and executive coaches who want more clients
-- **Pricing:** $59 a month billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for people who sell to businesses. It finds potential clients, keeps your emails and meetings on one record per person, and helps you follow up.
 
@@ -129,12 +129,12 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
@@ -146,16 +146,16 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Follow-ups based on the call:** Drafts use what the person told you, which saves writing time after a busy day.
-- **Finds clients for you:** Lead lists with verified emails are included, and most CRMs here don't have them.
-- **Full trial:** The 14 days include every feature, and you don't need a card.
+- **Finds clients for you:** Both plans have lead lists with verified emails, and most CRMs here don't.
+- **Free to begin:** You can try the CRM and the Chrome extension with 25 contacts, and you don't need a card.
 
 **Cons**
 
 - **No coaching admin:** There's no booking page, packages or payments.
 - **Made for selling to businesses:** The lead search won't help a life coach find private clients.
-- **No free plan:** After the trial, it costs $59 a month.
+- **Call notes cost extra:** They come with the AI add-on, at $20 a month for each person who uses it.
 
-Omniscient suits coaches who work with leaders or teams and want a steady flow of new conversations. One person pays $59 a month to find and email prospects, with call notes included. Life coaches, and anyone just starting out, will be better served by Capsule or Bigin.
+Omniscient suits coaches who work with leaders or teams and want a steady flow of new conversations. One person pays $39 a month to find and email prospects on Starter, with the AI agent for call notes and follow-up drafts. Life coaches, and anyone just starting out, will be better served by Capsule or Bigin.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-coaches&start=crm
@@ -672,5 +672,5 @@ A: A coaching platform runs the work, with sessions, packages, payments and work
 ```
 
 ```cta
-Find new clients and follow up while the call is still fresh. Try Omniscient free for 14 days.
+Find new clients and follow up while the call is still fresh. Start free in Omniscient with the CRM and 25 contacts.
 ```

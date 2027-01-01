@@ -201,7 +201,7 @@ If you feel you need a special technique to close, check for a gap earlier in th
 
 Write down what buyers tell you near the end in their own words. Karim's concern about Saturday deliveries belongs in the agreement email and in the notes for whoever looks after his account next.
 
-If you hold your calls on Zoom, Google Meet or Teams, [Omniscient](/product/calls-email-intelligence/) can keep that record for you. It's an agentic CRM that saves the notes and key quotes on the deal, suggests the next step and drafts a follow-up email in your tone for you to check and send. Later, you can ask "what did Karim say about Saturdays?" and get the quote with its date. These features are included in its [one plan](/pricing/). It has no phone dialer, so if you close mostly by phone, a CRM with calling built in may suit you better.
+If you hold your calls on Zoom, Google Meet or Teams, [Omniscient](/product/calls-email-intelligence/) can keep that record for you. It's an agentic CRM that saves the notes and key quotes on the deal, suggests the next step and drafts a follow-up email in your tone for you to check and send. Later, you can ask "what did Karim say about Saturdays?" and get the quote with its date. These features are part of its [AI add-on](/pricing/), at $20 a month for each person who uses it. It has no phone dialer, so if you close mostly by phone, a CRM with calling built in may suit you better.
 
 ![Asking Omniscient what a customer agreed to on the last call, with the answer and a suggested next step to confirm](/assets/blog/product/otto-what-they-agreed.webp "Asking Omniscient what a customer agreed to on the last call")
 

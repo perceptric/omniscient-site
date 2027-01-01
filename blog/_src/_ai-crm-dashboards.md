@@ -135,7 +135,7 @@ The number of reports you can create depends on your plan. Attio suits teams tha
 
 ### Omniscient
 
-In [Omniscient](/), an agentic CRM for the whole sales motion, you ask Otto, its built-in agent, in a chat. Lists come back as a table that you can save as a view or export, and you can ask for charts and spreadsheets too. Reports by asking, questions about your deals and the sales forecast all come with [every seat](/pricing/), at $59 a month billed yearly. Questions use AI credits. Each seat has 1,000 a month, and a team that asks a lot may need extra ones, at 1 cent each.
+In [Omniscient](/), an agentic CRM for the whole sales motion, you ask Otto, its built-in agent, in a chat. Lists come back as a table that you can save as a view or export, and you can ask for charts and spreadsheets too. The sales forecast is part of [both plans](/pricing/), which start at $19 a month for the whole team. Asking Otto comes with the AI add-on, at $20 a month for each person who uses it. Questions use AI credits, and each of those people has 1,000 a month.
 
 Its answers can draw on what customers wrote and said, as well as on the fields in the CRM. Ask "Which deals need my attention this week?" and each deal comes with a reason:
 
@@ -159,7 +159,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 
-Choose Omniscient if you want the reasons behind your pipeline numbers and you'd also use it to find and contact customers. There's no cheaper plan, so $59 a seat is a lot to pay for reports alone. It also doesn't replace a full reporting tool. If your finance team needs to combine CRM data with invoices, stock and five years of history, a product such as Power BI or Looker is a better fit, and you can give it an export.
+Choose Omniscient if you want the reasons behind your pipeline numbers and you'd also use it to find and contact customers. Reports from a question need the AI add-on, and you'd have to keep your deals in Omniscient, so it's a big step for reports alone. It also doesn't replace a full reporting tool. If your finance team needs to combine CRM data with invoices, stock and five years of history, a product such as Power BI or Looker is a better fit, and you can give it an export.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=ai-crm-dashboards&start=crm

@@ -155,7 +155,7 @@ You can then add a small group to an [outreach workflow](/product/outreach/) tha
 
 ![Emails in Omniscient sorted by who is waiting for an answer](/assets/blog/product/emails-list.webp "Customer emails in Omniscient, each with its company")
 
-It costs $59 per seat a month, billed yearly, and that includes the email outreach and the questions about your customers. There's no cheaper plan for a simple contact list. It has no built-in phone dialer, so a team that mostly calls its warm contacts will need another tool for that. It suits teams that sell to other businesses and want outreach and deals in one place. If you write to a few people a month, the spreadsheet is enough.
+Email outreach is part of both plans, which start at $19 a month for the whole team. Asking questions about your customers needs the AI add-on, at $20 a month for each person who uses it. It has no built-in phone dialer, so a team that mostly calls its warm contacts will need another tool for that. It suits teams that sell to other businesses and want outreach and deals in one place. If you write to a few people a month, the spreadsheet is enough.
 
 ## Conclusion
 

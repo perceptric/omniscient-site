@@ -47,7 +47,7 @@ Prices and features come from each vendor's website, and connection details from
 
 ```tools
 Tool | Domain | Link to monday.com | Three people a month | Best for
-Omniscient | tryomniscient.com | Webhook or API | [$177](/pricing/) | Winning new clients
+Omniscient | tryomniscient.com | Webhook or API | [$129 on Growth with AI](/pricing/) | Winning new clients
 monday CRM | monday.com | Same platform | [$51](https://mondaycrm.ai/pricing) | One login for everyone
 Pipedrive | pipedrive.com | Zapier, both ways | [See Pipedrive](https://www.pipedrive.com/en/pricing) | A board made for deals
 HubSpot | hubspot.com | Listed by monday.com, plus Zapier | [$60](https://www.hubspot.com/products/sales) | Leads from marketing
@@ -63,7 +63,7 @@ Streak | streak.com | Zapier, into Streak | [$207](https://www.streak.com/pricin
 ### 1. Omniscient
 
 - **Best for:** B2B teams that deliver well but need more new clients
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM, which means an AI agent does some of the sales work for you. The agent is called Otto. You describe who you'd like to sell to, and Otto finds matching people and writes the first emails.
 
@@ -80,12 +80,12 @@ The Chrome extension opens beside the page you're on. When you visit a company's
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -100,16 +100,16 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Starts before the first conversation:** It [finds new clients](/product/find-leads/) and helps you write to them, so sales can grow without waiting for inquiries.
-- **Contacts are included:** Each seat comes with 500 verified contacts a month, so three sellers share 1,500.
-- **Automation in every seat:** [Workflows](/product/workflows/) are part of the one plan, so follow-ups don't require an upgrade.
+- **Contacts are included:** The Growth plan comes with 1,000 new contacts a month for your sellers to share.
+- **Automation from the first plan:** Email [workflows](/product/workflows/) are part of Starter, so follow-ups don't require an upgrade.
 
 **Cons**
 
 - **The monday.com link needs a developer:** There's no app or ready-made Zap to switch on.
-- **No free viewers:** Everyone who logs in needs a paid seat, so your delivery team would stay in monday.com.
-- **A higher price for a simple handover:** Three sellers pay $177 a month, compared with $51 for monday CRM on Standard, and there's no cheaper plan.
+- **The AI is an add-on:** Otto's drafts, call notes and deal suggestions are $20 a month for each person who uses them.
+- **A higher price for a simple handover:** Three sellers pay $129 a month on Growth with the AI agent, compared with $51 for monday CRM on Standard.
 
-Choose Omniscient if your delivery team has capacity and your sellers need more people to contact. Three people pay $177 a month, billed yearly, with call notes and deal suggestions included. If you have enough clients and only want an easier handover, monday CRM does that for less.
+Choose Omniscient if your delivery team has capacity and your sellers need more people to contact. The $129 a month for three covers finding leads, outreach, call notes and deal suggestions, and your delivery team can log in at no extra cost. If you have enough clients and only want an easier handover, monday CRM does that for less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-monday&start=crm
@@ -463,9 +463,9 @@ Streak is a comfortable choice for a Gmail team that answers many client questio
 
 This is what three sellers would pay each month:
 
-![Monthly price for three sellers: Zoho CRM $0, Attio $0, monday CRM $51, HubSpot $60, Salesforce $75, Insightly $87, Close $105, folk $144, Omniscient $177, Streak $207](/assets/blog/best-crm-for-monday/three-people.svg)
+![Monthly price for three sellers: Zoho CRM $0, Attio $0, monday CRM $51, HubSpot $60, Salesforce $75, Insightly $87, Close $105, Omniscient $129, folk $144, Streak $207](/assets/blog/best-crm-for-monday/three-people.svg)
 
-The chart uses the plan that best fits this setup in each case: Standard for monday CRM, Starter for HubSpot and Salesforce, Plus for Insightly, Essentials for Close, Premium for folk, and Pro+ for Streak. Omniscient has one plan. Pipedrive isn't included because its prices couldn't be confirmed.
+The chart uses the plan that best fits this setup in each case: Standard for monday CRM, Starter for HubSpot and Salesforce, Plus for Insightly, Essentials for Close, Premium for folk, and Pro+ for Streak. Omniscient's price is Growth with the AI agent for all three, billed monthly. Pipedrive isn't included because its prices couldn't be confirmed.
 
 Three costs aren't shown: Zapier, if your CRM needs it, Insightly's $1,500 onboarding, and what you already pay for monday.com.
 
@@ -520,5 +520,5 @@ A: Zoho CRM and Attio are both free for three people, and HubSpot is free for tw
 ```
 
 ```cta
-Fill your boards with new clients. Otto finds them and writes the first email, with 300 verified contacts free in your trial.
+Fill your boards with new clients. Otto finds them and writes the first email, and you can start free with 25 contacts.
 ```

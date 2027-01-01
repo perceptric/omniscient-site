@@ -49,14 +49,14 @@ If you're not yet sure who your buyer is, start with [an ideal customer profile]
 
 Say you sell maintenance contracts for industrial freezers. Your buyers are maintenance managers and plant directors at food factories. Two reps each want 250 new contacts with work emails every month, so 500 in total.
 
-![Monthly price for two reps who need 500 contacts with emails, billed monthly: Lusha Pro $69.90, Apollo Basic $130, Omniscient $142, Sales Navigator Core $239.98 without an email list, UpLead Plus $398](two-reps.svg "Billed monthly. Sales Navigator is shown for comparison and doesn't include a work email for each person")
+![Monthly price for two reps who need 500 contacts with emails, billed monthly: Lusha Pro $69.90, Omniscient $109, Apollo Basic $130, Sales Navigator Core $239.98 without an email list, UpLead Plus $398](two-reps.svg "Billed monthly. Sales Navigator is shown for comparison and doesn't include a work email for each person")
 
-Of the tools in the chart, Lusha costs the least for 500 emails, since both reps share one plan. Hunter and Snov.io aren't shown, and each has a $49 plan that two reps can share if they only need email. With Omniscient, the $142 covers 1,000 verified contacts, the emails and LinkedIn steps you send them, and the CRM where replies are saved. If you now pay for Sales Navigator, an outreach tool and a CRM, compare the total of all three.
+Of the tools in the chart, Lusha costs the least for 500 emails, since both reps share one plan. Hunter and Snov.io aren't shown, and each has a $49 plan that two reps can share if they only need email. With Omniscient, $109 is the Growth plan with the AI agent for both reps. It covers 1,000 new contacts, the emails and LinkedIn steps you send them, and the CRM where replies are saved. If you now pay for Sales Navigator, an outreach tool and a CRM, compare the total of all three.
 
 ## The 14 best LinkedIn Sales Navigator alternatives
 
 ```tools
-Omniscient | tryomniscient.com | An agentic CRM that finds buyers and contacts them | [$59 per seat a month, billed yearly](/pricing/) | Finding, contacting and tracking buyers in one place
+Omniscient | tryomniscient.com | An agentic CRM that finds buyers and contacts them | [From $19 a month for the whole team](/pricing/) | Finding, contacting and tracking buyers in one place
 Apollo | apollo.io | Contact database with sequences and a dialer | [$0](https://www.apollo.io/pricing), or $49 per seat a month billed yearly | Starting for free
 ZoomInfo | zoominfo.com | Business data with buying signals | From [$3,000 a year](https://www.zoominfo.com/pricing) | Larger teams that need many seats
 Cognism | cognism.com | Contact database with phone-checked mobiles | [Custom](https://www.cognism.com/pricing) | Calling buyers in Europe
@@ -75,7 +75,7 @@ RocketReach | rocketreach.co | Lookup tool for emails and phone numbers | [$399 
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want to go from a search to a conversation in one tool
-- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly. There's one plan with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds your next customers, contacts them by email, text and LinkedIn, and keeps every conversation with the deal. "Agentic" means there's an AI agent inside, called Otto, that does part of the work for you.
 
@@ -89,11 +89,11 @@ Omniscient also helps with timing. It tracks job changes after you save someone,
 
 ![The Omniscient side panel beside a LinkedIn profile, showing that the person's title changed from Sales Director to VP Sales, with a button to update it](/assets/blog/product/extension-changed.webp "The panel tells you when a title has changed since you saved the person")
 
-Here are Omniscient's main features, all on the one plan:
+Here are Omniscient's main features:
 
 - **Lead lists:** search in plain words, or with filters such as title, seniority, industry and location
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
-- **Lead-finding agents:** two per seat, working around the clock
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
+- **Lead-finding agents:** 2 agents that look for new people around the clock, part of the AI add-on
 - **Lookalike companies:** name your best customers and get similar ones
 - **Workflows:** email, text and LinkedIn steps, with follow-ups that stop on a reply
 - **Sorted replies:** all in one inbox
@@ -103,9 +103,9 @@ Here are Omniscient's main features, all on the one plan:
 
 **Pros**
 
-- **Emails are part of the price:** Each seat has 500 verified contacts, and an address that can't be verified isn't counted.
+- **Emails are part of the price:** Growth has 1,000 new contacts a month, and an address that can't be verified isn't counted.
 - **One tool for the whole process:** You search, write, follow up and track the deal without exporting a list.
-- **Costs less than Core on monthly billing:** A seat is $71, compared with $119.99.
+- **Costs less than Core on monthly billing:** One person pays $89 for Growth with the AI agent, compared with $119.99.
 
 **Cons**
 
@@ -113,7 +113,7 @@ Here are Omniscient's main features, all on the one plan:
 - **Mobile numbers use more contacts:** Each one counts as 10.
 - **No phone dialer:** Reps who call all day will want Apollo or a separate phone tool.
 
-Choose Omniscient if you use Sales Navigator to build lists that you then contact somewhere else. Two reps pay $142 a month, or $118 billed yearly. If warm introductions are your main way in, keep a Sales Navigator seat for that.
+Choose Omniscient if you use Sales Navigator to build lists that you then contact somewhere else. Two reps pay $109 a month on Growth with the AI agent. If warm introductions are your main way in, keep a Sales Navigator seat for that.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=linkedin-sales-navigator-alternatives&start=crm
@@ -576,7 +576,7 @@ What happens once you've found someone?
   Wait for the right moment: LeadIQ, Clay
 ```
 
-For the two freezer reps, Omniscient is the closest fit. They'd describe the buyer once, email the people who match, and spend their time on the plants that answer, with the CRM included in the $142. If they already have a CRM they like, Apollo Basic at $130 is the one to compare.
+For the two freezer reps, Omniscient is the closest fit. They'd describe the buyer once, email the people who match, and spend their time on the plants that answer, with the CRM included in the $109. If they already have a CRM they like, Apollo Basic at $130 is the one to compare.
 
 Whichever you choose, begin with your 30 known buyers. If you'd like to go further, read [what sales prospecting is](/blog/what-is-sales-prospecting/) for the basics, [the best sales tools](/blog/best-sales-tools/) for the rest of your setup, or [what an agentic CRM is](/blog/agentic-crm/).
 
@@ -594,5 +594,5 @@ A: Yes, and it often works well. You can follow key accounts and ask for introdu
 ```
 
 ```cta
-Describe your buyer, get people with verified work emails, and follow up from the same place. Try Omniscient free for 14 days.
+Describe your buyer, get people with verified work emails, and follow up from the same place. Start free in Omniscient with the CRM and 25 contacts.
 ```

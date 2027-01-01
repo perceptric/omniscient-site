@@ -155,7 +155,7 @@ Context7 is the best first server if you use libraries that change often, becaus
 ### 3. Omniscient
 
 - **Best for:** Developers at companies that sell to other businesses
-- **Pricing:** $59 per seat a month billed yearly, with MCP included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 Omniscient is an agentic CRM for B2B sales teams that finds leads, runs outreach and keeps deals up to date. It's a different kind of tool from the others here. It won't help you write or test code. It can tell you who a feature is for and why they need it.
 
@@ -188,14 +188,14 @@ Here are Omniscient's main features:
 
 - **Customer context in your terminal:** You can find out who asked for a feature without waiting for a meeting.
 - **Read-only access:** You can look up accounts with no risk of changing sales data.
-- **No extra cost for MCP:** It comes with every seat, and so does the API.
+- **No extra cost for MCP:** Both plans include it, and the API too.
 
 **Cons**
 
 - **Not a developer tool:** It has nothing to offer a side project or a consumer app.
 - **Your company has to use it:** It only works if sales keeps its customers there.
-- **No cheaper seat for looking things up:** A developer who only reads accounts pays the same $59 a month as a salesperson.
-- **No free plan:** There's a 14-day trial, then a paid seat.
+- **Call notes cost extra:** The notes and quotes from calls need the AI add-on, at $20 a month for each person who uses it.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-mcp-servers-claude-code&start=crm

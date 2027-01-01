@@ -159,7 +159,7 @@ Twenty is a good choice if you want to own your CRM and shape it yourself. Cloud
 
 ```tools
 Tool | Domain | What it is | Plans with MCP | Best for
-Omniscient | tryomniscient.com | An agentic CRM for the whole sales motion | Its one plan | Finding leads, outreach and deals in one place
+Omniscient | tryomniscient.com | An agentic CRM for the whole sales motion | Both plans | Finding leads, outreach and deals in one place
 Twenty | twenty.com | An open source CRM | Every Cloud plan | Owning and reshaping everything
 Attio | attio.com | A flexible CRM, hosted for you | Every plan | Custom data without a server
 HubSpot | hubspot.com | Sales, marketing and service in one | Every plan | One system for several teams
@@ -196,7 +196,7 @@ Close is a sales CRM with email, texting and phone calls built in. Calling is pa
 ### Omniscient
 
 - **Best for:** B2B teams that want one CRM from the first lead to the closed deal
-- **Pricing:** $59 a seat a month billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM with lead lists, email outreach and a pipeline in one place. You connect your inbox and calendar, and it adds the people and companies you're already talking to. [Its MCP server](/product/mcp/) keeps to five actions: search, open, list, update and add a note. None of them deletes anything, which makes it easier to share with a team.
 
@@ -218,7 +218,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 
-**The drawback** is control. Omniscient isn't open source, you can't host it yourself, and an AI can't redesign it over MCP. It also costs $59 a seat a month, while Twenty's Cloud plans start at $9, and there's no cheaper plan for a simple contact list. Stay with Twenty if owning the code matters to you.
+**The drawback** is control. Omniscient isn't open source, you can't host it yourself, and an AI can't redesign it over MCP. One person also pays more to start, at $19 a month compared with $9 on Twenty's Cloud, and the AI agent is another $20 for each person who uses it. Stay with Twenty if owning the code matters to you.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=twenty-mcp&start=crm

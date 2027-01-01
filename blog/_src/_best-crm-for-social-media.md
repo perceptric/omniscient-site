@@ -54,7 +54,7 @@ The table shows what each tool catches, and what three people would pay:
 Tool | Domain | DMs and comments | Ad forms | Three people a month | Best for
 Kommo | kommo.com | Both | Meta, TikTok, LinkedIn | [$75](https://www.kommo.com/pricing/) | Selling in DMs
 HubSpot | hubspot.com | With its marketing plan | Facebook | [$60](https://www.hubspot.com/products/sales) | Seeing which posts sell
-Omniscient | tryomniscient.com | No | Facebook, Instagram | [$177](/pricing/) | Finding business buyers
+Omniscient | tryomniscient.com | No | Facebook, Instagram | [$129](/pricing/) | Finding business buyers
 HighLevel | gohighlevel.com | Both | Facebook, Instagram | [$97](https://www.gohighlevel.com/pricing) | Local businesses
 Bitrix24 | bitrix24.com | Both | Facebook | [See pricing](https://www.bitrix24.com/prices/) | Messages, orders and tasks together
 Zoho CRM | zoho.com | Facebook and X | With its free add-on | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | Ads on a small budget
@@ -68,7 +68,7 @@ Nimble | nimble.com | Not listed | Not listed | [$90](https://www.nimble.com/pri
 Pipedrive | pipedrive.com | Not listed | Facebook, Instagram | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Slow, bigger sales
 ```
 
-![Monthly price for a workshop of three: EngageBay $41, SleekFlow $49, HubSpot $60, folk $72, Kommo $75, respond.io $79, Nimble $90, HighLevel $97, Brevo $111, Omniscient $177, Agorapulse $237](/assets/blog/best-crm-for-social-media/three-people.svg)
+![Monthly price for a workshop of three: EngageBay $41, SleekFlow $49, HubSpot $60, folk $72, Kommo $75, respond.io $79, Nimble $90, HighLevel $97, Brevo $111, Omniscient Growth with the AI agent for everyone $129, Agorapulse $237](/assets/blog/best-crm-for-social-media/three-people.svg "Omniscient is the Growth plan with the AI agent for all three people")
 
 Zoho CRM isn't in the chart because it's free for three people, or $42 a month on Standard. Bitrix24 and Pipedrive are also left out, so check their pricing pages for current figures.
 
@@ -153,7 +153,7 @@ HubSpot is a strong choice for a company with a marketing team and a budget to m
 ### 3. Omniscient
 
 - **Best for:** Finding business customers who don't follow you yet
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for selling to businesses. It helps you find buyers who haven't contacted you yet. In the sign workshop example, a bar owner with five locations could be worth far more than a single order, and there may be hundreds of similar owners who never see your posts.
 
@@ -170,12 +170,12 @@ If you run ads on Facebook or Instagram, the forms people fill in can come strai
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -197,10 +197,10 @@ Here are Omniscient's main features:
 
 - **No social inbox:** You can't read or answer Instagram DMs and comments.
 - **No publishing:** You'll need another tool to plan and schedule posts.
-- **One of the higher prices in the chart above:** Three seats cost $177 a month, and there's no cheaper plan for a small shop.
+- **One of the higher prices in the chart above:** Three people pay $129 a month on Growth when they all use the AI agent. Without it, Growth is $69.
 - **Business sales only:** It won't help you sell one-off orders to individual consumers.
 
-Omniscient is a good choice if you want orders from bars, hotels and shops. Three people pay $177 a month. If your customers are individuals who message you, choose Kommo. Some teams could use both, with Kommo for messages and one $59 seat here for larger accounts.
+Omniscient is a good choice if you want orders from bars, hotels and shops. If your customers are individuals who message you, choose Kommo. Some teams could use both, with Kommo for messages and Omniscient's $19 Starter plan for larger accounts.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-social-media&start=crm
@@ -667,5 +667,5 @@ A: As fast as you can, and the same day at the latest. If you can't be on your p
 ```
 
 ```cta
-Find the bars, hotels and shops that don't follow you yet. Try Omniscient free for 14 days.
+Find the bars, hotels and shops that don't follow you yet. Start free in Omniscient with the CRM and 25 contacts.
 ```

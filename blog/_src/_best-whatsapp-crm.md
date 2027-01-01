@@ -71,7 +71,7 @@ The table shows which number each tool uses and what four people would pay:
 Tool | Domain | Number it uses | Four people a month | Best for
 Kommo | kommo.com | Business | [$100](https://www.kommo.com/pricing/) | Selling in chats
 respond.io | respond.io | Business | [$79](https://respond.io/pricing) | Lots of chats at once
-Omniscient | tryomniscient.com | Business | [$236](/pricing/) | Sales that also happen by email and on calls
+Omniscient | tryomniscient.com | Business | [$149](/pricing/) | Sales that also happen by email and on calls
 Zoho CRM | zoho.com | Business | [$56](https://www.zoho.com/crm/zohocrm-pricing.html) | Automatic updates
 NetHunt CRM | nethunt.com | Business or personal | [$136](https://nethunt.com/pricing) | Teams in Gmail
 SleekFlow | sleekflow.io | Business | [$64](https://sleekflow.io/pricing) | Selling in several chat apps
@@ -82,9 +82,9 @@ Rasayel | rasayel.io | Business | [$150, for five seats](https://www.rasayel.io/
 folk | folk.app | Personal | [$96](https://www.folk.app/pricing) | Saving your own chats
 ```
 
-![Monthly price for a team of four: respond.io $79, folk $96, Kommo $100, NetHunt $136, Omniscient $236](/assets/blog/best-whatsapp-crm/team-of-four.svg)
+![Monthly price for a team of four: respond.io $79, folk $96, Kommo $100, NetHunt $136, Omniscient $149](/assets/blog/best-whatsapp-crm/team-of-four.svg)
 
-The chart shows five of the tools, and the table has the rest. Kommo's price is for six months paid at once, and the others in the chart are for yearly billing. WhatsApp's own fees can come on top, and they're explained after the reviews.
+The chart shows five of the tools, and the table has the rest. Kommo's price is for six months paid at once, and the others in the chart are for yearly billing, except for Omniscient, which bills monthly. WhatsApp's own fees can come on top, and they're explained after the reviews.
 
 ### 1. Kommo
 
@@ -161,7 +161,7 @@ respond.io is the strongest option here for a high volume of chats. Your team of
 ### 3. Omniscient
 
 - **Best for:** B2B sales that move between email, calls and WhatsApp
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that keeps every conversation with a customer in one shared memory. That's useful for longer sales. With a hotel chain, for example, you might email the architect, meet the buyer on Zoom, and then get a WhatsApp message from the site manager.
 
@@ -181,12 +181,12 @@ Here are Omniscient's main features:
 
 - **WhatsApp Business:** chats on the right person, replies from their page, and your approved templates
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -208,14 +208,14 @@ Here are Omniscient's main features:
 
 - **No bulk WhatsApp messages or chatbot:** Kommo and respond.io have both.
 - **Business number required:** A personal WhatsApp number won't work.
-- **The highest price in the chart:** It's $59 a seat, billed yearly, and there's no cheaper plan if you only need WhatsApp chats.
-- **No free plan:** You get a 14-day trial, then pay for each seat.
+- **The highest price in the chart:** Four people pay $149 a month on Growth with the AI agent for everyone, which is a lot if you only need WhatsApp chats.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-whatsapp-crm&start=crm
 ```
 
-Omniscient suits teams that use WhatsApp as one of several ways to talk to a customer. Four people pay $236 a month, compared with $100 for Kommo's Base plan. If nearly all your selling is in chat, Kommo is a better fit, and respond.io is better for a high volume of messages.
+Omniscient suits teams that use WhatsApp as one of several ways to talk to a customer. Four people pay $149 a month, compared with $100 for Kommo's Base plan, and that covers email, LinkedIn and the AI agent too. If nearly all your selling is in chat, Kommo is a better fit, and respond.io is better for a high volume of messages.
 
 ### 4. Zoho CRM
 

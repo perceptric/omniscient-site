@@ -209,5 +209,5 @@ A: Search Claude's directory for the name first. If it isn't there, check the ve
 ```
 
 ```cta
-Give Claude a CRM that's always up to date. Try Omniscient free for 14 days.
+Give Claude a CRM that's always up to date. Start free in Omniscient with the CRM and 25 contacts.
 ```

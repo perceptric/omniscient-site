@@ -45,12 +45,12 @@ Total | [~ Billed upfront: $1,440] | $120
 
 The last row matters for your budget. The listed prices are for a full year paid upfront, so the first bill in this example would be $1,440.
 
-If you'd rather pay per person, or your main need is finding new customers, the table below adds Omniscient for comparison. There's more on how the two differ further down.
+If you'd rather pay one price for the team, or your main need is finding new customers, the table below adds Omniscient for comparison. There's more on how the two differ further down.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Day AI | day.ai | A customer memory with AI agents that each have a name, a job and a person they report to | [$60 a month for the first agent, billed annually](https://day.ai/pricing) | GTM teams that want to hire agents for set roles
-Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that need to find new customers too
+Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [From $19 a month for the whole team](/pricing/) | B2B teams that need to find new customers too
 ```
 
 ## Day AI's main features
@@ -156,7 +156,9 @@ You can move an agent to a different plan at any time, and billing adjusts right
 
 The total depends on the mix of agents:
 
-![What a team of 5 pays a month: on Day AI, 1 Professional and 4 Turbo agents cost $156, 5 Professional agents $300 and 5 Executive agents $1,000; Omniscient costs $295](team-cost.svg "A team of 5's monthly bill")
+![What a team of 5 pays a month: on Day AI, 1 Professional and 4 Turbo agents cost $156, 5 Professional agents $300 and 5 Executive agents $1,000; Omniscient costs $169](team-cost.svg "A team of 5's monthly bill")
+
+Omniscient's $169 is its Growth plan with the AI agent for all five people and up to 3 inboxes connected. These are the Day AI totals:
 
 1. **One Professional and four Turbo agents:** $156 a month
 2. **Five Professional agents:** $300 a month
@@ -207,7 +209,7 @@ If agents in a CRM are new to you, this guide to the [agentic CRM](/blog/agentic
 
 The right one depends on what you'd want to change:
 
-- **Omniscient** finds new companies for $59 a seat a month, billed yearly.
+- **Omniscient** finds new companies from $19 a month for the whole team.
 - **Lightfield** suggests record updates after each meeting. The price takes a sales call, and there's more in this [Lightfield CRM review](/blog/lightfield-crm-review/).
 - **Attio** lets you design your own setup. It's free for up to 3 people, and custom objects start on Pro.
 - **HubSpot** keeps sales and marketing in one place, and it's free for up to 2 people.
@@ -220,21 +222,21 @@ Both products remember your conversations and use AI that works from them. They 
 kind: table
 # Day AI and Omniscient side by side
 What to compare | {day.ai} Day AI | {tryomniscient.com} Omniscient
-You pay for | Each agent | Each person
+You pay for | Each agent | The team's plan, plus each person who uses the AI
 Agents to set up | Several, one per job | One, called Otto
-Finding new companies | On Super, $800 a month | [+ In every seat]
-Teammates who only help out | [+ Free] | A paid seat
+Finding new companies | On Super, $800 a month | [+ On both plans]
+Teammates who only help out | [+ Free] | [+ Free]
 ```
 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -258,9 +260,9 @@ You choose a [skill](/product/skills/) for the task at hand. Common ones are rea
 
 ![Omniscient's skills library with Find leads, Research an account and Draft an email](/assets/blog/product/skills.webp "Ready-made skills. Type / in Ask to use one.")
 
-### Finding customers in every seat
+### Finding customers on every plan
 
-This is the largest difference between the two. You tell Otto who you sell to, such as finance leads at mid-size software companies, and get back a list with work emails. Each seat includes 500 verified contacts a month.
+This is the largest difference between the two. You tell Otto who you sell to, such as finance leads at mid-size software companies, and get back a list with work emails. The whole team gets 1,000 new contacts a month on Growth, or 100 on Starter.
 
 ### How each one handles deal changes
 
@@ -270,20 +272,20 @@ In this example, Otto reviews the deals that close soon. One customer's email po
 
 ![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000 with the Confirm button ringed](/assets/blog/product/otto-deals-this-week.webp "Otto suggests the new amount and waits")
 
-The deals themselves sit on a pipeline board, which is included with every seat:
+The deals themselves sit on a pipeline board, which comes with both plans:
 
 ![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board")
 
 ### Which one costs less?
 
-[Omniscient](/pricing/) is $59 per seat a month, billed yearly, and its one plan has every feature. For three people, that's $177 a month.
+[Omniscient](/pricing/) is $19 a month on Starter or $69 on Growth for the whole team, billed monthly. The AI agent adds $20 for each person who uses it, so three people pay $129 a month on Growth with the agent for everyone.
 
 The cheaper option depends on the job:
 
 - **For finding new companies,** Omniscient costs far less than an $800 Super agent.
-- **For meeting notes and help with current customers,** Day AI costs less. The team of three from earlier pays $120 a month, while three Omniscient seats are $177.
+- **For meeting notes and help with current customers,** Day AI costs a little less. The team of three from earlier pays $120 a month, compared with $129 on Omniscient.
 
-Omniscient charges for every person, including those who only help out. It has no phone dialer or bulk marketing email, and it's a newer product with a shorter track record. You can import your data from HubSpot, Salesforce, Attio or Pipedrive if you decide to move.
+Teammates who only help out are free on both products. Omniscient has no phone dialer or bulk marketing email, and it's a newer product with a shorter track record. You can import your data from HubSpot, Salesforce, Attio or Pipedrive if you decide to move.
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=day-ai-review&start=crm)**
 
@@ -291,7 +293,7 @@ Omniscient charges for every person, including those who only help out. It has n
 
 Day AI is worth it if you have someone who can manage a few agents and only part of your team needs one. Start with one Professional agent, at $720 for the year, for the person with the most meetings. Add a second once the first is doing reliable work.
 
-Choose something else if finding new customers is your main problem, or if you'd like to test the product for free first. [Omniscient](/) includes [lead finding](/product/find-leads/) and [skills](/product/skills/) in every seat, and has a 14-day free trial, so you can see whether it finds companies you'd want to contact.
+Choose something else if finding new customers is your main problem, or if you'd like to test the product for free first. [Omniscient](/) has [lead finding](/product/find-leads/) on both plans and [skills](/product/skills/) with its AI agent. You can start free with 25 contacts and no card, so you can see whether it finds companies you'd want to contact.
 
 If Day AI is on your shortlist, ask to see an agent work on one of your own deals before you pay for a year. We hope this helps you choose with confidence.
 
@@ -305,9 +307,9 @@ A: Yes. It keeps your people and companies updated, and Professional agents mana
 Q: What can a Day AI agent do?
 A: It depends on its job. An Account Executive agent gets you ready for calls and drafts follow-ups, for example. Agents run skills on a schedule, when something happens, or when you ask. You choose what needs your approval.
 Q: What's the best option if Day AI's pricing doesn't fit your team?
-A: Omniscient is a good option if you need new customers. It finds leads, writes call notes and suggests deal updates for $59 a seat a month, billed yearly. If you mainly want records that stay up to date, look at Lightfield too.
+A: Omniscient is a good option if you need new customers. It finds leads, writes call notes and suggests deal updates. Five people pay $169 a month on Growth, with the AI agent for everyone. If you mainly want records that stay up to date, look at Lightfield too.
 ```
 
 ```cta
-Find new customers and manage every deal with one AI agent. Try Omniscient free for 14 days.
+Find new customers and manage every deal with one AI agent. Start free in Omniscient with the CRM and 25 contacts.
 ```

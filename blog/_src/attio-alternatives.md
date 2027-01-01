@@ -61,7 +61,7 @@ The ratings are from Capterra, and the prices are in US dollars, billed yearly:
 
 ```tools
 Tool | Domain | Rating | Best for | Starting price
-Omniscient | tryomniscient.com | Not rated | Finding customers and keeping deals updated | [$59/seat/month](/pricing/)
+Omniscient | tryomniscient.com | Not rated | Finding customers and keeping deals updated | [From $19 a month for the whole team](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Sales and marketing together | [Free for 2 users, then from $20/seat/month](https://www.hubspot.com/pricing/sales)
 Pipedrive | pipedrive.com | 4.5/5 | A pipeline that's ready right away | [See pricing](https://www.pipedrive.com/en/pricing)
 folk | folk.app | 4.5/5 | Managing your network | [$24/user/month](https://www.folk.app/pricing)
@@ -101,7 +101,7 @@ What do you need from your next CRM?
 ### 1. Omniscient
 
 - **Best for:** Teams that want to find new customers and spend less time updating the CRM
-- **Pricing:** [$59 per seat a month](/pricing/) billed yearly, or $71 billed monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM, which means a built-in AI agent, called Otto, does part of the work for you. Like Attio, it lets you create your own objects, fields and relationships. In this example, Health, ARR and Plan are all custom fields:
 
@@ -122,12 +122,12 @@ It helps with finding customers as well. You describe your buyer in one sentence
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -141,8 +141,8 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Flexible from the start:** [Custom objects and relationships](/product/data-model/) come with every seat. Attio keeps custom objects for Pro.
-- **Lead finding and follow-ups included:** [Lead lists](/product/find-leads/) and [email workflows](/product/workflows/) are part of the $59 seat.
+- **Flexible from the start:** [Custom objects and relationships](/product/data-model/) are on both plans. Attio keeps custom objects for Pro.
+- **Lead finding and follow-ups included:** [Lead lists](/product/find-leads/) and [email workflows](/product/workflows/) are part of both plans, starting at $19 a month for the whole team.
 - **Less updating by hand:** You get [suggested deal updates after meetings](/product/meetings/), and [every answer shows the quote it came from](/product/ask-ai/).
 - **Gmail and Outlook:** It [syncs with both](/product/email-sync/), so a mixed team can share one CRM.
 - **An importer for Attio:** You can [bring over your records](/integrations/) without preparing a spreadsheet.
@@ -150,12 +150,12 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **No cheaper plan:** Nine people pay $531 a month even if they only need a shared contact list, while Attio Plus is $320.
+- **The AI costs extra:** Call notes, deal updates and questions to Otto need the add-on, at $20 a month for each person who uses it.
 - **Custom objects don't come over:** The Attio importer brings the standard records, so you'd rebuild the rest.
-- **No free plan:** There's a 14-day trial, while Attio is free for 3 people.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 - **No phone dialer:** Close is the better choice for teams that call all day.
 
-Omniscient suits B2B teams that like Attio's flexibility and want help with finding leads and keeping deals current. Nine people pay [$531 a month](/pricing/), which is $201 less than Attio Pro. If you'd mainly like a cheaper place to build, choose Twenty.
+Omniscient suits B2B teams that like Attio's flexibility and want help with finding leads and keeping deals current. Nine people pay [$249 a month](/pricing/) on Growth with the AI agent for everyone, which is $483 less than Attio Pro and $71 less than Attio Plus. If you'd mainly like to build a CRM yourself, choose Twenty.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=attio-alternatives&start=crm
@@ -695,9 +695,9 @@ Affinity is a strong choice for a fund that wins deals through its network. For 
 
 Here's what each plan costs per seat, for the tools that charge that way:
 
-![Price per seat a month for each plan, from each vendor in December 2026: Omniscient $59; Twenty Pro $9 and Organization $19; monday CRM Basic $12, Standard $17 and Pro $28, from 3 seats; Copper Basic $23, Professional $59 and Business $99; folk Standard $24, Premium $48 and Enterprise from $80; Salesflare Growth $29, Pro $49 and Enterprise $99; Salesforce Starter Suite $25, Pro Suite $100 and Core $195; Attio Plus $35 and Pro $79 for each user after the first, whose seat comes with a $40 or $100 workspace fee. All on yearly billing. HubSpot, Close, Pipedrive, Clarify, Affinity, Day AI and Lightfield are priced differently and not shown](pricing.svg "Seat prices on yearly billing, for the tools that price per seat")
+![Price per seat a month for each plan, from each vendor in December 2026: Twenty Pro $9 and Organization $19; monday CRM Basic $12, Standard $17 and Pro $28, from 3 seats; Copper Basic $23, Professional $59 and Business $99; folk Standard $24, Premium $48 and Enterprise from $80; Salesflare Growth $29, Pro $49 and Enterprise $99; Salesforce Starter Suite $25, Pro Suite $100 and Core $195; Attio Plus $35 and Pro $79 for each user after the first, whose seat comes with a $40 or $100 workspace fee. All on yearly billing. Omniscient, HubSpot, Close, Pipedrive, Clarify, Affinity, Day AI and Lightfield are priced differently and not shown](pricing.svg "Seat prices on yearly billing, for the tools that price per seat")
 
-Many of the tools have a wide gap between the first plan and the second or third. The features sales teams ask for most, such as sequences and deal tracking, are often on the other side of it, so compare the plan you'd really use.
+Omniscient isn't in the chart because it has one price for the whole team: $19 a month on Starter or $69 on Growth, billed monthly, plus $20 for each person who uses the AI agent. Many of the other tools have a wide gap between the first plan and the second or third. The features sales teams ask for most, such as sequences and deal tracking, are often on the other side of it, so compare the plan you'd really use.
 
 ## When should you stay with Attio?
 
@@ -776,7 +776,7 @@ Once you have two favorites, connect the same inbox to both and wait a couple of
 
 ![A deal's activity in Omniscient: an upcoming meeting, an email from the customer and a past call with Otto's notes](/assets/blog/product/deal-timeline.webp "What to look for in your test: the emails, meetings and call notes for one deal in one place")
 
-That short test will tell you more than a feature list can. If Omniscient is one of your two, you can [try it for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=attio-alternatives&start=crm) for 14 days. We hope your next CRM gives you more time with your customers.
+That short test will tell you more than a feature list can. If Omniscient is one of your two, you can [try it for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=attio-alternatives&start=crm). The CRM and 25 contacts are free, and the 14-day trial starts when you add a card to connect your inbox. We hope your next CRM gives you more time with your customers.
 
 ```faq
 Q: What is the best Attio alternative?
@@ -784,7 +784,7 @@ A: It depends on why you're leaving. Omniscient suits teams that want to find cu
 Q: How do Attio alternatives keep customer records up to date?
 A: They connect to your email and calendar, then match each email and meeting to the right person and deal. Some do more. Salesflare reads email signatures for new phone numbers, and in Omniscient, Otto suggests changes to your deals after a call.
 Q: Is there an Attio alternative with cheaper sequences?
-A: Yes. folk has them on Premium at $48 a user and Salesflare has them on Pro at $49. An extra seat on Attio Pro is $79. Omniscient includes email outreach in its $59 seat.
+A: Yes. folk has them on Premium at $48 a user and Salesflare has them on Pro at $49. An extra seat on Attio Pro is $79. Omniscient has email follow-ups on Starter, at $19 a month for the whole team, sent from 1 inbox.
 Q: What features should you look for in an Attio alternative?
 A: Email and calendar sync, a pipeline board, automatic contact details and help with follow-ups. If your team uses AI a lot, also check that it shows you where each answer came from.
 Q: Which CRM should you use if you need more than a flexible data model?
@@ -792,5 +792,5 @@ A: Omniscient finds leads, sends the emails and runs your pipeline in one place.
 ```
 
 ```cta
-Bring your Attio records over and let Otto help with the updates. Try Omniscient free for 14 days, no card needed.
+Bring your Attio records over and let Otto help with the updates. Start free in Omniscient with the CRM and 25 contacts.
 ```

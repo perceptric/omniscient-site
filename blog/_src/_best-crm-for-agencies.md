@@ -34,7 +34,7 @@ Here's how they compare:
 
 ```tools
 Tool | Domain | Best for | Starting price | Free view-only seats listed?
-Omniscient | tryomniscient.com | Finding new clients | [$59/seat/month](/pricing/) | No
+Omniscient | tryomniscient.com | Finding new clients | [From $19 a month for the whole team](/pricing/) | Not needed, teammates are unlimited
 folk | folk.app | Referrals and relationships | [$24/user/month](https://www.folk.app/pricing) | No
 Attio | attio.com | Unusual mixes of work | [$0 for 3 seats](https://attio.com/pricing) | No
 HubSpot | hubspot.com | Agencies that set up HubSpot for clients | [$0 for 2 users](https://www.hubspot.com/products/sales) | Yes, on paid plans
@@ -50,7 +50,7 @@ Nimble | nimble.com | One simple plan | [$29.90/user/month](https://www.nimble.c
 ### 1. Omniscient
 
 - **Best for:** Agencies that want to find new clients and manage them in the same CRM
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/for/agencies/) is an agentic CRM that covers the whole sales process, from finding a client to closing the deal and keeping the account. Its built-in AI agent, Otto, does much of the routine work. You describe your ideal client, such as "marketing directors at outdoor brands with 50 to 300 people", and Otto returns a list of matching people. Choose the ones you want to contact, and it drafts a short email to each, sent from your own address.
 
@@ -65,12 +65,12 @@ There's also a Chrome extension for researching one company at a time. Open a br
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -85,27 +85,27 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Finds new clients:** You can [build a lead list](/product/find-leads/) from a one-sentence description, which helps when referrals slow down.
-- **Contacts are included:** Each seat comes with 500 verified contacts a month, so you may not need a separate lead database.
+- **Contacts are included:** Growth comes with 1,000 new contacts a month, so you may not need a separate lead database.
 - **Client emails are saved for you:** [Email sync](/product/email-sync/) works with Gmail and Outlook and goes back up to a year.
 - **Outreach comes from your address:** Replies reach your own inbox, and follow-ups stop once someone answers.
 
 **Cons**
 
 - **No delivery tools:** It has no project boards, time tracking or invoices, so you'll need another tool to run the work.
-- **Every user pays:** There's no free plan and no free seat for a designer who only wants to look something up.
-- **No cheaper plan:** If you only want a client list, $59 a seat may be more than you need.
+- **The AI is priced per person:** Otto is $20 a month for each person who uses it. A designer who only looks things up doesn't need it.
+- **LinkedIn needs Growth:** Starter covers the CRM and email outreach, and LinkedIn automation begins at $69.
 
 Choose Omniscient if winning new clients is your main problem this year and you already have a project management tool. If nearly all your work arrives through introductions, folk is a closer match. If you want sales and delivery in one place, look at monday CRM.
 
 #### Omniscient pricing
 
-There's [one plan](/pricing/), with every feature:
+There are [two plans](/pricing/), and you can add the AI agent to either one:
 
-- **Price:** $59 per seat a month billed yearly, or $71 billed monthly
-- **Included with each seat:** 500 verified contacts and 1,000 AI credits a month, and one LinkedIn account
-- **Extras:** $0.04 a contact, $0.01 an AI credit and $25 a month for another LinkedIn account
+- **Price:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **New contacts:** 100 a month on Starter and 1,000 on Growth
+- **Extras:** $30 a month for 1,000 more contacts, and $50 a month for another LinkedIn sender on Growth
 
-Three people pay $177 a month. An agency that gives all eight of its people a seat pays $472.
+Three people pay $129 a month on Growth, with the AI agent for everyone. If all eight people at an agency use the agent, it's $229.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-agencies&start=crm
@@ -479,11 +479,11 @@ Nimble is a practical choice for a Microsoft-based agency that wants to stay clo
 
 ## How much does an agency CRM cost?
 
-Here's the monthly bill for three people who sell, billed yearly:
+Here's the monthly bill for three people who sell. Prices are billed yearly, except Omniscient, which bills monthly and is shown on Growth with the AI agent for everyone:
 
-![Monthly bill for three sellers at an agency: monday CRM $51, HubSpot Starter $60, Salesflare $87, Nimble $90, Capsule $108, Attio Plus $110, folk $144, Streak $147, Copper $177, Omniscient $177](/assets/blog/best-crm-for-agencies/studio.svg)
+![Monthly bill for three sellers at an agency: monday CRM $51, HubSpot Starter $60, Salesflare $87, Nimble $90, Capsule $108, Attio Plus $110, Omniscient $129, folk $144, Streak $147, Copper $177](/assets/blog/best-crm-for-agencies/studio.svg)
 
-If your creative team also needs to look things up, count those people before you compare prices. monday CRM and HubSpot's paid plans are the only two on this list whose pages offer free seats for viewing. Pipedrive isn't in the chart because its price page couldn't be read.
+If your creative team also needs to look things up, count those people before you compare prices. monday CRM and HubSpot's paid plans are the only two on this list whose pages offer free seats for viewing, and Omniscient doesn't charge by the seat. Pipedrive isn't in the chart because its price page couldn't be read.
 
 ## How to keep new clients coming in
 
@@ -531,5 +531,5 @@ A: For three people who sell, between $51 and $177 a month on the plans compared
 ```
 
 ```cta
-Find your next clients and manage every account in one place. Try Omniscient free for 14 days.
+Find your next clients and manage every account in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

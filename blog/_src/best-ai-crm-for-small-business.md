@@ -52,7 +52,7 @@ Here are the best AI CRMs for small business. Prices are in US dollars, on yearl
 
 ```tools
 Tool | Domain | Rating | Best for | Starting price
-Omniscient | tryomniscient.com | - | Finding customers and following up | $59/seat/month
+Omniscient | tryomniscient.com | - | Finding customers and following up | [From $19 a month for the whole team](/pricing/)
 HubSpot | hubspot.com | - | Starting for free | $0 for two users
 Nutshell | nutshell.com | - | Getting help from a real person | $13/user/month
 Bigin by Zoho CRM | zoho.com | - | Replacing a spreadsheet | $0, then $7/user/month
@@ -90,7 +90,7 @@ What do you need most?
 ### 1. Omniscient
 
 - **Best for:** Small businesses that sell to other businesses and want more customers
-- **Pricing:** [$59 per seat a month](/pricing/) billed yearly, or $71 billed monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 Omniscient is an agentic CRM, which means its AI agent, Otto, does part of the sales work. It covers finding customers, emailing them and keeping track of each deal.
 
@@ -100,7 +100,7 @@ You start by describing who you'd like to sell to in plain words, such as "heads
 
 The people you pick are emailed from your own address, with follow-ups that stop once they reply.
 
-There's one plan, and it's $295 a month for five people. It has the lead lists, the outreach, the pipeline, the call notes and the deal updates. If you only need somewhere to keep contacts and deals, Bigin costs much less.
+For five people, it's $169 a month on Growth with the AI agent for everyone. That covers the lead lists, the outreach and the pipeline, along with call notes and deal updates. If you only need somewhere to keep contacts and deals, Bigin costs much less.
 
 If you come across a promising company yourself, the Chrome extension can find the right person there. Open the company's website, choose someone and save them with their work email:
 
@@ -109,12 +109,12 @@ If you come across a promising company yourself, the Chrome extension can find t
 Here are Omniscient's main features:
 
 - **[Lead lists](/product/find-leads/):** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **[Email outreach](/product/workflows/):** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **[Email and calendar sync](/product/email-sync/):** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -129,17 +129,17 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Leads and outreach in one tool:** You don't need to pay for a separate lead list and email tool.
-- **Contacts are included:** Each seat has 500 verified contacts a month.
+- **Contacts are included:** Growth comes with 1,000 new contacts a month for the team, and Starter has 100.
 - **Sorted replies:** Interested people are separated from the rest, so you know who to answer first.
-- **A full trial:** You can use every feature for 14 days without a card.
+- **Room for everyone:** The plan price stays the same when a colleague joins, and you only pay more if they use the AI.
 
 **Cons**
 
-- **No free plan:** Everyone who uses it needs a paid seat.
-- **A higher price than most:** Five people pay $295 a month, the most in the cost chart below.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **The AI is a separate charge:** It's $20 a month for each person who uses it. Clarify and monday CRM both cost less for five people in the chart below.
 - **Not made for shops or salons:** It's for selling to other businesses, so a booking tool will suit walk-in trade better.
 
-Choose Omniscient if finding customers is the hard part of your business. Five people pay $295 a month. If you have no budget yet, HubSpot or Clarify is a better first step.
+Choose Omniscient if finding customers is the hard part of your business. Five people pay $169 a month with the AI agent, and you can leave out anyone who doesn't need it. If you have no budget yet, HubSpot or Clarify is a better first step.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-crm-for-small-business&start=crm
@@ -527,9 +527,9 @@ Streak is a comfortable choice if your business runs in Gmail and you want your 
 
 The lowest price on the page is often for the plan without the AI. This chart shows what five people would pay on a plan that includes it:
 
-![Monthly cost for five people on the plan with the AI, billed yearly: Clarify $40, monday CRM $85, Salesforce $125, Salesflare $145, Freshsales $195, Nutshell $210, Streak $245 and Omniscient $295](/assets/blog/best-ai-crm-for-small-business/cost-for-five.svg)
+![Monthly cost for five people on the plan with the AI, billed yearly except Omniscient, which bills monthly: Clarify $40, monday CRM $85, Salesforce $125, Salesflare $145, Omniscient $169, Freshsales $195, Nutshell $210 and Streak $245](/assets/blog/best-ai-crm-for-small-business/cost-for-five.svg)
 
-HubSpot isn't in the chart because its assistant is on the free plan. Bigin's Premier plan would be $60 a month for five people. For Pipedrive, check the price in your currency on its own site.
+Omniscient's figure is for Growth with the AI agent for everyone. HubSpot isn't in the chart because its assistant is on the free plan. Bigin's Premier plan would be $60 a month for five people. For Pipedrive, check the price in your currency on its own site.
 
 It's worth adding up what you already pay as well. If you have a lead list, an email tool, and a meeting recorder, an AI CRM might replace two of those three bills.
 
@@ -555,7 +555,7 @@ A good rule is to let the AI write drafts and reminders, and to handle prices, p
 
 Start with the problem that costs you the most time or money.
 
-If you need more customers, choose [Omniscient](/). It finds them, emails them, and keeps the replies with each record. You can [try it free for 14 days](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-crm-for-small-business&start=crm).
+If you need more customers, choose [Omniscient](/). It finds them, emails them, and keeps the replies with each record. You can [start for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-crm-for-small-business&start=crm) with the CRM and 25 contacts.
 
 If you'd rather not pay yet, choose HubSpot, or Clarify if there are more than two of you. To replace a spreadsheet, try Bigin or Pipedrive. And if you'd like a person to help you get set up, Nutshell is the best fit.
 
@@ -573,7 +573,7 @@ A: If you sell to other businesses, Omniscient is a strong choice, since it find
 Q: Is there a free AI CRM for small business?
 A: Yes. HubSpot's free CRM has an AI assistant for up to two users and 1,000 contacts. Clarify's free plan has unlimited seats and 1,000 AI credits a month, which is about 33 meeting summaries.
 Q: How much does an AI CRM cost for a small business?
-A: On a plan that includes the AI, five people pay anywhere from $40 a month with Clarify to $295 with Omniscient. Omniscient's price includes 2,500 verified contacts a month, along with call notes and deal updates.
+A: On a plan that includes the AI, five people pay anywhere from $40 a month with Clarify to $245 with Streak. Omniscient is $169 on Growth with the AI agent for everyone, and that includes 1,000 new contacts a month, call notes and deal updates.
 Q: Do you need technical skills to use an AI CRM?
 A: No. You connect your inbox, import a spreadsheet and name your stages. If you'd like help, Nutshell does onboarding and data migration for free.
 Q: Is an AI CRM safe for customer data?
@@ -581,5 +581,5 @@ A: Check three things before you connect your inbox: who on your team can see th
 ```
 
 ```cta
-Describe your ideal customer and see who Otto finds. Try Omniscient free for 14 days, with 300 verified contacts.
+Describe your ideal customer and see who Otto finds. Start free in Omniscient with the CRM and 25 contacts.
 ```

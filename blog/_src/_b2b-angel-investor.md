@@ -121,7 +121,7 @@ You can manage investors the same way you manage sales deals. Six columns are en
 
 A spreadsheet is enough for one round. If you already use a CRM for your customers, you can add a second pipeline for investors.
 
-[Omniscient](/for/founders/) works this way, for example. Your emails and meetings with each person go onto their record without typing, so you can check what you promised before a second call. It doesn't come with a list of investors, though its [lead search](/product/find-leads/) can help you find people by job and industry. It costs $59 per seat a month, billed yearly, so it only makes sense if you'll also use it to sell.
+[Omniscient](/for/founders/) works this way, for example. Your emails and meetings with each person go onto their record without typing, so you can check what you promised before a second call. It doesn't come with a list of investors, though its [lead search](/product/find-leads/) can help you find people by job and industry. The Starter plan is $19 a month for your whole team, and it makes the most sense if you'll also use it to sell.
 
 ![A person's record in Omniscient with emails and meetings in one place](/assets/blog/product/deal-timeline.webp "Emails and calls in Omniscient, in the order they happened")
 
@@ -180,5 +180,5 @@ A: Allow several months, and start while you still have enough cash to be select
 ```
 
 ```cta
-Keep every investor and customer conversation in one place. Try Omniscient free for 14 days.
+Keep every investor and customer conversation in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

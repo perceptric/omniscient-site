@@ -65,7 +65,7 @@ Here's how the 14 compare. "Finds new shops" means the tool can search for busin
 
 ```tools
 Tool | Domain | Finds new shops | Best part for wholesale | Starting price
-Omniscient | tryomniscient.com | Yes, with buyer emails | Finds shops and spots the quiet ones | [$59/seat/month](/pricing/)
+Omniscient | tryomniscient.com | Yes, with buyer emails | Finds shops and spots the quiet ones | [From $19 a month for the whole team](/pricing/)
 Pipedrive | pipedrive.com | As an extra | Clear stages | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 SimplyDepo | simplydepo.com | Yes, by area and type | Orders and visits in the shop | [$69/rep/month](https://simplydepo.com/pricing/)
 Capsule | capsulecrm.com | Not listed | Xero and QuickBooks | [$0 for 2 users](https://capsulecrm.com/pricing/)
@@ -84,7 +84,7 @@ HubSpot | hubspot.com | Not listed | Shops and shoppers together | [$0 for 2 use
 ### 1. Omniscient
 
 - **Best for:** Brands that want to get into more shops
-- **Pricing:** $59 per seat a month, billed yearly, with every feature included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds new buyers, contacts them and keeps the history with each one. For a wholesale brand, the lead search is the main draw. You can describe the kind of shop you want, or start from one that already sells well for you, and get a list of similar companies with people to contact and their verified work emails.
 
@@ -103,12 +103,12 @@ Otto can also draft an email to each of them, using what you've discussed before
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -131,10 +131,10 @@ Here are Omniscient's main features:
 
 - **No stock, order forms or invoices:** You'll keep a separate tool for operations.
 - **Small independents can be hard to find:** Business databases often have less information on very small shops, so check coverage for your market.
-- **Higher price for a small team:** Two people pay $118 a month, compared with $36 on Capsule Starter.
-- **No free plan:** There's a 14-day trial, and then each seat is paid.
+- **More than a basic CRM costs:** Two people pay $109 a month on Growth with the AI agent for both, compared with $36 on Capsule Starter.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-Choose Omniscient if your goal is to grow from 140 shops to 300. Two people pay $118 a month. The trial includes 300 verified contacts, so search for your type of shop first and look at the quality of the results. If you're happy with your current stockists, Capsule or Pipedrive will be enough.
+Choose Omniscient if your goal is to grow from 140 shops to 300. Plans start at $19 a month for the whole team, and it's free to start with 25 contacts. Use those to search for your type of shop and look at the quality of the results. If you're happy with your current stockists, Capsule or Pipedrive will be enough.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-wholesale&start=crm
@@ -675,5 +675,5 @@ A: Look at your best shops and search for more like them. Trade shows, distribut
 ```
 
 ```cta
-Find more shops like your best ones. Try Omniscient free for 14 days, with 300 verified contacts.
+Find more shops like your best ones. Start free in Omniscient with the CRM and 25 contacts.
 ```

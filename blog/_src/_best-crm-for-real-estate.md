@@ -59,7 +59,7 @@ Here's the full list, with what a team of five would pay each month:
 Tool | Domain | Best for | Handy for real estate | Price for 5 people
 Follow Up Boss | followupboss.com | Leads from several websites | Shares new leads between agents | [$290/month](https://www.followupboss.com/pricing)
 HubSpot | hubspot.com | Agents with their own website | Forms and booking links | [$100/month](https://www.hubspot.com/products/sales)
-Omniscient | tryomniscient.com | Commercial property and investors | Emails and WhatsApp in one place | [$295/month](/pricing/)
+Omniscient | tryomniscient.com | Commercial property and investors | Emails and WhatsApp in one place | [$169/month](/pricing/)
 Pipedrive | pipedrive.com | Teams with lots of showings | A map of contacts near you | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Wise Agent | wiseagent.com | Small home sales teams | Closing checklists | [$42/month with a shared login](https://www.wiseagent.com/pricing)
 Close | close.com | Calling new leads right away | Calls and texts built in | [$175/month plus calls](https://www.close.com/pricing)
@@ -141,7 +141,7 @@ HubSpot is the best place to start if you work alone or with one partner. Five p
 ### 3. Omniscient
 
 - **Best for:** Commercial property, investors, and agencies that rely on referrals
-- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B teams, and in real estate it suits commercial work best. You might handle ten deals a year there, each involving a landlord, a tenant and their lawyers, with conversations spread over many months.
 
@@ -158,12 +158,12 @@ When you come across an investor on LinkedIn, the Chrome extension saves them an
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -179,16 +179,16 @@ Here are Omniscient's main features:
 
 - **One history per person:** Emails, meetings and WhatsApp chats are kept together.
 - **Your own record types:** You can add properties or units.
-- **Finds commercial buyers:** Lead search is included with every seat.
+- **Finds commercial buyers:** Lead search comes with both plans.
 
 **Cons**
 
 - **Not made for home sales:** It doesn't list homes or help you run open houses.
 - **No phone dialer:** If you respond to leads by calling, Close is a better fit.
-- **A high price for a simple contact list:** Five people pay $295 a month, and Less Annoying CRM does that job for $75 plus tax.
+- **AI answers cost extra:** Questions to Otto and call notes need the add-on, at $20 a month for each person who uses it. For a simple contact list, Less Annoying CRM is $75 plus tax for five people.
 - **Shorter track record:** It's newer than most CRMs on this list.
 
-Omniscient suits teams with a small number of large, slow deals. Five people pay $295 a month. If you sell family homes and most of your leads come from portals, a tool made for agents, such as Follow Up Boss, will serve you much better.
+Omniscient suits teams with a small number of large, slow deals. Five people pay $169 a month on Growth with the AI agent for everyone. If you sell family homes and most of your leads come from portals, a tool made for agents, such as Follow Up Boss, will serve you much better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-real-estate&start=crm
@@ -468,7 +468,7 @@ Here are Copper's main features:
 - **Contact limit:** Professional stops at 15,000.
 - **Made for Google:** An office that uses Outlook would lose the main benefit.
 
-Copper is a comfortable choice for a team on Google Workspace. Five people pay $295 a month on Professional, which is the same as Omniscient and close to Follow Up Boss. If you don't need the Gmail integration, Pipedrive or Nutshell will cover similar ground.
+Copper is a comfortable choice for a team on Google Workspace. Five people pay $295 a month on Professional, which is close to Follow Up Boss and more than the $169 for Omniscient. If you don't need the Gmail integration, Pipedrive or Nutshell will cover similar ground.
 
 ### 12. Salesforce
 
@@ -582,5 +582,5 @@ A: Two or three times a year is plenty, as long as it's useful. The sale price o
 ```
 
 ```cta
-Remember what every buyer told you, years later. Try Omniscient free for 14 days.
+Remember what every buyer told you, years later. Start free in Omniscient with the CRM and 25 contacts.
 ```

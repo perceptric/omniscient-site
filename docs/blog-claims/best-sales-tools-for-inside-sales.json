@@ -4,15 +4,15 @@
   "claims": [
     {
       "id": "om-price",
-      "claim": "Omniscient costs $59 a seat a month billed yearly, or $71 monthly, one plan with every feature; 14-day trial without a card",
+      "claim": "Prices are in omni-plans-2027; 14-day trial when a card is added",
       "status": "supported",
       "evidence": "https://www.tryomniscient.com/pricing/ (docs/blog-prices.md, re-read December 31, 2026)"
     },
     {
       "id": "om-contacts",
-      "claim": "500 verified contacts a month with each seat, 4 cents for each extra one, 1,000 AI credits, one LinkedIn account and 2 prospecting agents per seat",
+      "claim": "2 prospecting agents and 1,000 AI credits for each person with the AI add-on; contacts are in omni-plans-2027",
       "status": "supported",
-      "evidence": "docs/omniscient-description.md, from tryomniscient.com/pricing read December 30, 2026"
+      "evidence": "https://tryomniscient.com/pricing/"
     },
     {
       "id": "om-features",
@@ -43,12 +43,6 @@
       "claim": "Free plans cost $0, and the list has the number of tools in its title (11, 12 or 14)",
       "status": "math",
       "evidence": "The pricing pages logged for each tool, and a count of the list"
-    },
-    {
-      "id": "team5",
-      "claim": "A team of 5 pays $295 on Omniscient",
-      "status": "math",
-      "evidence": "5 x $59 = $295"
     },
     {
       "id": "close",
@@ -85,12 +79,6 @@
       "claim": "JustCall: Team $29, Pro $49, Pro Plus $89 a user a month billed annually, 2 licenses minimum; unlimited minutes in the region under fair use; unlimited AI transcription; 500 and 1,000 SMS segments; numbers in 70+ (70) countries; 100+ (100) integrations; power dialer and Salesforce CTI from Pro; call scoring and agent assist from Pro Plus; a separate Sales Suite with sales dialers",
       "status": "supported",
       "evidence": "https://justcall.io/pricing/"
-    },
-    {
-      "id": "combo",
-      "claim": "Five seats of Omniscient and JustCall Pro cost $540 a month",
-      "status": "math",
-      "evidence": "5 x $59 + 5 x $49 = $295 + $245 = $540"
     },
     {
       "id": "lusha",
@@ -169,6 +157,24 @@
       "claim": "Team sizes, list sizes, sample call opening and habits, such as 60 named accounts, 3,000 names, 500 people, eight reps, 20 and 80 calls a day, 50 to 60 people a block",
       "status": "example",
       "evidence": "Advice and sample amounts, worded as suggestions"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    },
+    {
+      "id": "justcall-omni",
+      "claim": "Omniscient Growth with AI for five plus JustCall Pro for five is $414 a month",
+      "status": "math",
+      "evidence": "$69 + 5 x $20 = $169; 5 x $49 = $245; $169 + $245 = $414"
     }
   ]
 }

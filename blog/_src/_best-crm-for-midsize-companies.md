@@ -55,7 +55,7 @@ The prices are for 35 seats a month, on the plan a company like the door maker w
 Tool | Domain | Best for | Who looks after it | Price for 35 seats
 HubSpot | hubspot.com | Sales, marketing, and service together | Someone part-time | [$3,500/month](https://www.hubspot.com/pricing/sales)
 Salesforce | salesforce.com | Complicated products and rules | A full-time administrator | [$3,500/month](https://www.salesforce.com/sales/pricing/)
-Omniscient | tryomniscient.com | Teams that never update the CRM | A few hours a month | [$2,065/month](/pricing/)
+Omniscient | tryomniscient.com | Teams that never update the CRM | A few hours a month | [$769/month](/pricing/)
 Dynamics 365 Sales | microsoft.com | Companies that run on Microsoft | An administrator or a partner | [$2,275/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
 Zoho CRM | zoho.com | Lots of features on a budget | A patient administrator | [$805/month](https://www.zoho.com/crm/zohocrm-pricing.html)
 SugarAI | sugarai.com | Repeat orders and ERP data | An administrator or a partner | [$3,430/month](https://sugarai.com/pricing)
@@ -140,7 +140,7 @@ Salesforce is a good choice if your way of selling is truly complex and you're r
 ### 3. Omniscient
 
 - **Best for:** Teams whose CRM is always out of date
-- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B teams. Its AI agent, Otto, reads your team's emails, meetings and calls, then suggests what should change on each deal. It's aimed at a common problem at this size: reps finish one call, start the next, and the update is never written.
 
@@ -154,17 +154,17 @@ Reps can also edit a deal from the Chrome extension while they're looking at som
 
 ![A deal being edited in the Omniscient side panel, next to a LinkedIn profile](/assets/blog/product/extension-edit-deal.webp "Stage, amount, close date, and next step, next to the profile")
 
-At 35 seats, Omniscient costs $2,065 a month, which is less than HubSpot Professional or Salesforce Pro Suite. Everyone who opens it needs a seat, so count carefully. For 20 people, it would be $1,180.
+For 35 people, Omniscient costs $769 a month on Growth, with the AI agent for everyone. That's the lowest total in this comparison. Teammates who don't use the agent add nothing to the bill, and 20 people with it would cost $469. Growth has 1,000 new contacts a month and 3 outreach inboxes for the whole team, so a large outbound team should ask about its limits first.
 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -180,16 +180,16 @@ Here are Omniscient's main features:
 
 - **Deals stay current:** Suggested updates come from what the customer said, with the quote attached.
 - **Easy import:** You can bring your data from HubSpot, Salesforce, Attio or Pipedrive.
-- **Lead finding included:** Reps can build lists and email new buyers from the same system.
-- **Company-wide controls included:** Single sign-on, roles, field permissions and audit logs come with every seat.
+- **Lead finding in the same system:** Reps can build lists and email new buyers without another tool.
+- **Company-wide controls included:** Single sign-on, roles, field permissions and audit logs come with both plans.
 
 **Cons**
 
-- **Not the lowest price:** Zoho CRM, monday CRM, Freshsales, Nutshell and Insightly all cost less for 35 seats.
+- **Most of the bill is the AI:** $700 of the $769 pays for the agent, so decide who'll really use it.
 - **No service desk:** If support tickets need to sit beside deals, HubSpot is a better fit.
 - **Shorter track record:** It's a newer product, so run it with one team before you move 35 people.
 
-Omniscient makes sense when missing updates are costing you deals or making your forecast unreliable. Compare the $2,065 with the hours your reps spend on data entry today. If your team already keeps its records up to date, a cheaper CRM on this list will do the job.
+Omniscient makes sense when missing updates are costing you deals or making your forecast unreliable. Compare the $769 with the hours your reps spend on data entry today. If your team already keeps its records up to date, you may care more about the deeper service and customization tools in HubSpot or Salesforce.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-midsize-companies&start=crm
@@ -234,7 +234,7 @@ Dynamics is the natural choice for a company that already runs its business on M
 - **Best for:** Companies that want a lot of features on a limited budget
 - **Pricing:** [Professional is $23 per user a month](https://www.zoho.com/crm/zohocrm-pricing.html), billed yearly, and Enterprise is $40
 
-Zoho CRM is a full sales CRM from a company that makes a wide range of business apps. It has the lowest price in this comparison: 35 people cost $805 a month on Professional and $1,400 on Enterprise.
+Zoho CRM is a full sales CRM from a company that makes a wide range of business apps. It has the lowest price per user in this comparison: 35 people cost $805 a month on Professional and $1,400 on Enterprise.
 
 Enterprise covers what midsize companies often ask for, such as territories, reporting lines and a sandbox. A sandbox is a copy of your CRM where you can test a change without affecting the real one.
 
@@ -250,7 +250,7 @@ Here are Zoho CRM's main features:
 
 **Pros**
 
-- **Lowest price for 35 people:** Even Enterprise costs less than most rivals' middle plans.
+- **Low price for 35 people:** Even Enterprise costs less than most rivals' middle plans.
 - **Forecasting from the first paid plan:** It's included on Standard, at $14 a user.
 - **Consistent stages:** Blueprint guides every region through the same steps, which helps "won" mean the same thing everywhere.
 
@@ -473,9 +473,9 @@ Nutshell is a good option if a past CRM project went badly and you want this one
 
 Here's how most of them compare:
 
-![Bar chart of monthly prices for 35 seats: monday CRM $1,120, Freshsales $1,365, Nutshell $1,470, Insightly $1,715, Omniscient $2,065, Dynamics $2,275, Attio $2,786, SugarAI $3,430, HubSpot $3,500 and Salesforce $3,500](/assets/blog/best-crm-for-midsize-companies/seats.svg "Software only. Setup, training, and your own time come on top")
+![Bar chart of monthly prices for 35 seats: Omniscient $769, monday CRM $1,120, Freshsales $1,365, Nutshell $1,470, Insightly $1,715, Dynamics $2,275, Attio $2,786, SugarAI $3,430, HubSpot $3,500 and Salesforce $3,500](/assets/blog/best-crm-for-midsize-companies/seats.svg "Software only. Setup, training, and your own time come on top")
 
-Zoho CRM isn't in the chart, but it would be the lowest, at $805 on Professional. HubSpot is shown at its $100 rate, and at $90 a seat it would be $3,150.
+Omniscient's bar is Growth with the AI agent for all 35 people. Zoho CRM isn't in the chart, but it would be close behind, at $805 on Professional. HubSpot is shown at its $100 rate, and at $90 a seat it would be $3,150.
 
 The software is only part of the first-year cost. Plan for these as well:
 
@@ -539,5 +539,5 @@ A: For about 35 people, plan on ten weeks. That's two to work out what you need,
 ```
 
 ```cta
-See your deals kept up to date from your calls and emails. Try Omniscient free for 14 days.
+See your deals kept up to date from your calls and emails. Start free in Omniscient with the CRM and 25 contacts.
 ```

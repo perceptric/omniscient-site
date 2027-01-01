@@ -48,7 +48,7 @@ Here are the best contact management tools:
 
 ```tools
 Tool | Domain | Shared with a team | Three people a month | Best for
-Omniscient | tryomniscient.com | Yes | $177 | Teams that sell
+Omniscient | tryomniscient.com | Yes | $19 | Teams that sell
 Google Contacts | google.com | Not easily | $0 | One person
 ContactsPlus | contactsplus.com | On the Teams plan | $38.97 | Joining separate accounts
 Dex | getdex.com | On the Team plan | $117 | Keeping in touch
@@ -66,12 +66,12 @@ Nimble | nimble.com | Yes | $89.70 | Microsoft 365 offices
 
 And here are the ones that cost money for three people, next to each other. Google Contacts and Attio's Free plan are $0:
 
-![Three people a month: Bigin $21, ContactsPlus $38.97, Less Annoying CRM $45, Covve $49.77, Capsule $54, HubSpot $60, Copper $69, folk $72, Nimble $89.70, Dex $117, Mesh $120, Omniscient $177](/assets/blog/best-contact-management-software/three-people.svg)
+![Three people a month: Omniscient $19, Bigin $21, ContactsPlus $38.97, Less Annoying CRM $45, Covve $49.77, Capsule $54, HubSpot $60, Copper $69, folk $72, Nimble $89.70, Dex $117, Mesh $120](/assets/blog/best-contact-management-software/three-people.svg)
 
 ### 1. Omniscient
 
 - **Best for:** Teams that sell to the people on their list
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM, so contacts are one part of a wider sales tool. Connect Gmail or Outlook, and up to a year of emails and meetings lands on the right people and companies. When someone new writes to you, they're added. [Job titles and company details fill in](/product/clean-data/), and duplicates are merged with their full history.
 
@@ -86,12 +86,12 @@ It can find people you don't know yet as well. You describe who you sell to, and
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -107,16 +107,16 @@ Here are Omniscient's main features:
 
 - **Contacts are added from your email:** You don't have to type in each new person.
 - **Conversation history on each record:** You can see what you last discussed next to the phone number.
-- **Finds new people too:** Lead lists and outreach are included in every seat.
+- **Finds new people too:** Lead lists and email outreach come with both plans.
 - **Quick answers:** You can [ask Otto who you know](/product/ask-ai/) at a company, and it shows the email or call behind its answer.
 
 **Cons**
 
 - **Too much for an address book:** It's designed for selling, so you'd leave most of it unused if you only need phone numbers and notes.
-- **No free plan:** You can try it for 14 days, then it's $59 a seat.
-- **The highest price here for three people:** It comes to $177 a month, and there's no cheaper plan for a shared list.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **The AI agent is charged per person:** The shared list, email history and duplicate merging are in the $19 plan. Asking Otto and having calls written up adds $20 a month for each person who uses it.
 
-Omniscient fits a B2B team whose contacts are customers or future customers. Three people pay $177 a month, compared with $117 on Dex's Team plan. If you don't sell to the people on your list, Less Annoying CRM, Capsule or folk will suit you better and cost less than half as much for a team of three.
+Omniscient fits a B2B team whose contacts are customers or future customers. Three people pay $19 a month between them on Starter, which is less than the other paid options in the chart. With LinkedIn and the AI agent for all three, it's $129, a little more than the $117 on Dex's Team plan. If you don't sell to the people on your list, Less Annoying CRM, Capsule or folk will be simpler to live with.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-contact-management-software&start=crm
@@ -400,7 +400,7 @@ Here are Bigin's main features:
 
 **Pros**
 
-- **The lowest paid price here for three:** Express comes to $21 a month in total.
+- **The lowest paid price here for each person:** Express is $7 a user, so three people pay $21 a month in total.
 - **Good mobile coverage:** There are apps for iPhone, iPad, Android and Mac.
 - **Help is included:** Paid plans come with phone, email and chat support, and help with importing your data.
 
@@ -655,5 +655,5 @@ A: In Google Contacts, open "Merge & fix" and accept the suggestions. In a sprea
 ```
 
 ```cta
-Keep every customer's details up to date, and find new ones to add. Try Omniscient free for 14 days.
+Keep every customer's details up to date, and find new ones to add. Start free in Omniscient with the CRM and 25 contacts.
 ```

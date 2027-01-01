@@ -48,7 +48,7 @@ Here are the best CRMs for Notion users:
 Tool | Domain | Link to Notion | Keep in Notion | Starting price
 Attio | attio.com | Attio's own app | Projects and the wiki | [$0 for 3 seats](https://attio.com/pricing)
 Clarify | clarify.ai | Clarify's own | Plans and research | [$0 with 1,000 credits](https://www.clarify.ai/pricing)
-Omniscient | tryomniscient.com | On its app list, plus MCP | Projects and documents | [$59/seat/month](/pricing/)
+Omniscient | tryomniscient.com | On its app list, plus MCP | Projects and documents | [From $19 a month for the whole team](/pricing/)
 Day AI | day.ai | Its own connector, in chat | Pages the agent can read | [$60/agent/month](https://day.ai/pricing)
 folk | folk.app | Zapier, from Premium | Projects and the wiki | [$24/user/month](https://www.folk.app/pricing)
 HubSpot | hubspot.com | Zapier | Content plans | [$0 for 2 users](https://www.hubspot.com/products/sales)
@@ -131,7 +131,7 @@ Clarify is a good choice if your account plans and research live in Notion and y
 ### 3. Omniscient
 
 - **Best for:** B2B teams that want records kept up to date for them and also need new customers
-- **Pricing:** $59 per seat a month, billed yearly, with every feature included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for the whole sales motion, from finding leads to closing deals. When you connect Gmail or Outlook, up to a year of past emails and meetings is sorted onto the right people and companies. Owner and last contact are filled in from the start, with no formula to maintain:
 
@@ -154,12 +154,12 @@ Here are Omniscient's main features:
 - **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
 - **Pipeline board:** drag deals from the first call to won
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
@@ -169,15 +169,15 @@ Here are Omniscient's main features:
 
 - **History from day one:** Up to a year of email and meetings is added when you connect your inbox.
 - **Customization included:** Custom objects and fields don't need an upgrade, as they do on Attio and folk.
-- **Finds new customers as well:** Lead lists and outreach are included in the price.
+- **Finds new customers as well:** Lead lists and email outreach come with both plans.
 
 **Cons**
 
-- **Higher starting price:** At $59 a seat, it costs more to start than most CRMs in the table.
-- **No free plan:** After the 14-day trial, you'll need a paid seat.
+- **Call notes cost extra:** They come with the AI agent, along with Otto's answers, at $20 a month for each person who uses it.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 - **Less detail on the Notion link:** If you want a page created in Notion for each won deal, Attio documents that far more clearly.
 
-Omniscient is worth a trial if manual updates are the reason you're leaving Notion and you also need new leads. A team of six pays $354 a month. For a more flexible database at no cost, start with Attio.
+Omniscient is worth a trial if manual updates are the reason you're leaving Notion and you also need new leads. A team of six pays $189 a month on Growth, with the AI agent for everyone. For a more flexible database at no cost, start with Attio.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-notion&start=crm
@@ -539,5 +539,5 @@ A: Open the database, choose Export from the menu at the top right and pick CSV.
 ```
 
 ```cta
-Keep your customer records up to date without the typing. Try Omniscient free for 14 days.
+Keep your customer records up to date without the typing. Start free in Omniscient with the CRM and 25 contacts.
 ```

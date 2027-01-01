@@ -124,7 +124,7 @@ At that point, connect your number to a shared system. The right choice depends 
 
 **Selling to companies by email, in meetings and on WhatsApp.** [Omniscient](/) is an agentic CRM made for this. A [new number that writes in](/product/whatsapp/) becomes a new person with their WhatsApp name, and the chat stays on that person's record, beside the emails. You can link them to a company and add a deal with a stage and an owner. You can also ask in plain words what they said about the roof.
 
-It costs $59 per seat a month, billed yearly. You need a WhatsApp Business number, and Omniscient doesn't make calls. If you run a shop that gets hundreds of quick questions a day, a chat tool is a better fit.
+It starts at $19 a month for the whole team, and the AI agent that answers your questions is $20 for each person who uses it. You need a WhatsApp Business number, and Omniscient doesn't make calls. If you run a shop that gets hundreds of quick questions a day, a chat tool is a better fit.
 
 ![A pipeline in Omniscient with deals in stages](/assets/blog/product/pipeline-board.webp "A pipeline in Omniscient, with a stage and an owner for every deal")
 

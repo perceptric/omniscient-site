@@ -59,7 +59,7 @@ kind: table
 > With LinkedIn steps only, and with email added
 Tool | LinkedIn steps | LinkedIn and email | Good to know
 {waalaxy.com} Waalaxy | $19 | [= $69] | Inbox costs extra
-{tryomniscient.com} Omniscient | $71 | [+ $71] | CRM and 500 contacts included
+{tryomniscient.com} Omniscient Growth | $69 | [+ $69] | CRM and 1,000 new contacts included
 {kanbox.io} Kanbox | $20 | [- Not listed] | Inbox and pipelines included
 {closelyhq.com} Closely | $49 | [+ $49] | Bring your own email addresses
 {lagrowthmachine.com} La Growth Machine | $69 | [+ $69] | Finds 250 emails a month
@@ -81,7 +81,7 @@ Two groups appear here. If you only want LinkedIn, Linked Helper, Waalaxy and Ka
 
 ```tools
 Tool | Domain | What it is | Price, monthly | Best for
-Omniscient | tryomniscient.com | An agentic CRM with LinkedIn, email and text outreach | [$71, or $59 yearly](/pricing/) | Outreach and deals in one tool
+Omniscient | tryomniscient.com | An agentic CRM with LinkedIn, email and text outreach | [$69 on Growth](/pricing/) | Outreach and deals in one tool
 Kanbox | kanbox.io | LinkedIn outreach with an inbox and pipelines | [$20, or $12 yearly](https://www.kanbox.io/pricing) | A small LinkedIn-only setup
 Closely | closelyhq.com | LinkedIn and email from the cloud | [$49, or $29 yearly](https://closelyhq.com/pricing) | Email steps at a low price
 La Growth Machine | lagrowthmachine.com | LinkedIn, email and voice messages | [$69, or $58 yearly](https://lagrowthmachine.com/pricing/) | Finding emails for a campaign
@@ -100,11 +100,11 @@ HeyReach | heyreach.io | LinkedIn across many accounts | [$79, or $64 yearly](ht
 ### 1. Omniscient
 
 - **Best for:** Founders and small teams who want to find clients, write to them and track the deal in one tool
-- **Pricing:** $71 a seat a month, or $59 billed yearly. LinkedIn, email, text and the CRM are all on the one plan
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds people who match your ideal client and contacts them for you. An AI agent called Otto does the searching and drafting, and the CRM remembers what everyone said.
 
-This takes care of the three extras that push Waalaxy's price up. Email steps are included. Replies from your outreach arrive in one inbox, sorted into interested, not interested and out of office. And the person who said "maybe in March" becomes a deal on your board.
+This takes care of the three extras that push Waalaxy's price up. Email steps are on both plans. Replies from your outreach arrive in one inbox, and the AI add-on sorts them into interested, not interested and out of office. And the person who said "maybe in March" becomes a deal on your board.
 
 You can start without a LinkedIn search at all. Describe your client to Otto, for example "owners of craft breweries in Colorado and Oregon with 10 to 50 staff", and save the people who fit. Then add them to [a workflow](/product/outreach/), where a connection request goes first and an email follows a few days later. The follow-ups stop as soon as someone answers.
 
@@ -117,26 +117,26 @@ LinkedIn steps can be sent from your own account, starting slowly and keeping a 
 Here are Omniscient's main features:
 
 - **Email, text and LinkedIn steps:** in one workflow, with automatic follow-ups
-- **Verified contacts:** 500 each month with a seat, and unused ones stay
-- **Unlimited outreach emails:** from as many mailboxes as you connect
-- **Lead-finding agents:** two per seat that keep looking for new matches
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
+- **Unlimited outreach emails:** from 1 inbox on Starter or 3 on Growth
+- **Lead-finding agents:** 2 agents that look for new people around the clock, part of the AI add-on
 - **A/B testing:** compare up to three versions of a message
 - **Chrome extension:** save people from LinkedIn, one click at a time
 - **CRM:** contacts, deals, tasks, and Gmail or Outlook sync
 
 **Pros**
 
-- **Everything after the reply is included:** You don't need a separate inbox add-on or a second subscription for your deals.
-- **A lot of contact data:** 500 verified contacts a month, where Waalaxy Pro and Advanced have 25 email credits.
+- **Replies and deals in one place:** You don't need a separate inbox add-on or a second subscription for your deals.
+- **A lot of contact data:** Growth has 1,000 new contacts a month, where Waalaxy Pro and Advanced have 25 email credits.
 - **You choose how LinkedIn works:** Send automatically, or keep the steps to do by hand.
 
 **Cons**
 
-- **No LinkedIn-only plan:** If invitations are all you want, Waalaxy Pro costs $52 less a month.
+- **No LinkedIn-only plan:** If invitations are all you want, Waalaxy Pro costs $50 less a month than Growth.
 - **LinkedIn steps are requests and messages:** InMail and voice notes aren't on the feature list.
 - **There's more to set up:** Connecting your mailbox and building a pipeline takes longer than choosing a template.
 
-Omniscient makes sense when outreach is how you win clients and you want to stop losing track of them. It costs nearly the same as Waalaxy Business, and the CRM comes with it. If you already have a CRM and only need invitations sent, Kanbox or Linked Helper will do that for less.
+Omniscient makes sense when outreach is how you win clients and you want to stop losing track of them. Growth costs the same as Waalaxy Business for one person, and the CRM comes with it. Having Otto search and draft is $20 more. If you already have a CRM and only need invitations sent, Kanbox or Linked Helper will do that for less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=waalaxy-alternatives&start=crm
@@ -615,5 +615,5 @@ A: LinkedIn doesn't publish a number. Starting with 5 to 10 personal invitations
 ```
 
 ```cta
-Find clients, write to them and keep every reply in one place. Try Omniscient free for 14 days.
+Find clients, write to them and keep every reply in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

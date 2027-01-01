@@ -183,7 +183,7 @@ Any CRM (customer relationship management software) can store a close date. Thes
 
 **Pipedrive** helps you notice deals that have gone still. You choose how many days without activity is too long for each stage, and deals past that limit show in red on the board. You switch it on from the pipeline view, one stage at a time. It tracks inactivity, though, so a busy deal with an unrealistic date won't turn red.
 
-**Omniscient** works from what buyers say. If someone mentions on a call that the order "might be after the holidays", its agent, Otto, suggests a new close date and shows the sentence it came from. You can also ask questions such as "which deals closing this month haven't replied in two weeks?" These features are included in [its one plan](/pricing/), at $59 a seat a month billed yearly. It doesn't list a ready-made slippage report, so choose HubSpot if you want a regular chart of push rate per rep.
+**Omniscient** works from what buyers say. If someone mentions on a call that the order "might be after the holidays", its agent, Otto, suggests a new close date and shows the sentence it came from. You can also ask questions such as "which deals closing this month haven't replied in two weeks?" These features come with [the AI add-on](/pricing/), at $20 a month for each person who uses it, on top of a plan from $19 for the whole team. It doesn't list a ready-made slippage report, so choose HubSpot if you want a regular chart of push rate per rep.
 
 ![A deal in Omniscient with a suggested new close date and next step, each waiting to be accepted or dismissed](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 

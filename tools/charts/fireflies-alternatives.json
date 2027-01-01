@@ -2,7 +2,7 @@
  {
   "file": "five-people.svg",
   "svgTitle": "What five people pay a month with CRM sync, billed yearly",
-  "desc": "MeetGeek Pro $50, Fireflies Pro $50, Granola Business $70, Circleback Pro $75, Read AI Pro $75, Fellow Business $75, tl;dv Pro $90, Avoma Startup $95, Otter Business $100, Fathom Business $125, Grain Business $145, Sybill Pro $150, Omniscient $295 with the CRM included.",
+  "desc": "MeetGeek Pro $50, Fireflies Pro $50, Granola Business $70, Circleback Pro $75, Read AI Pro $75, Fellow Business $75, tl;dv Pro $90, Avoma Startup $95, Otter Business $100, Fathom Business $125, Grain Business $145, Sybill Pro $150, Omniscient Growth with the AI agent $169, CRM included.",
   "type": "bars",
   "label": "Five people, billed yearly",
   "title": "Monthly cost with CRM sync for everyone",
@@ -10,8 +10,8 @@
    {
     "label": "Omniscient, CRM included",
     "logo": "tryomniscient.com",
-    "value": 295,
-    "display": "$295",
+    "value": 169,
+    "display": "$169",
     "hero": true
    },
    {
@@ -87,6 +87,6 @@
     "logo": "meetgeek.ai"
    }
   ],
-  "foot": "Prices on each vendor's site, December 31, 2026, rounded to the dollar. The others connect to a CRM you pay for separately."
+  "foot": "Omniscient bills monthly. Prices on each vendor's site, December 31, 2026, rounded to the dollar. The others connect to a CRM you pay for separately."
  }
 ]

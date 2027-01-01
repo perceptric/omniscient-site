@@ -47,7 +47,7 @@ Here are the best CRMs for travel agencies:
 Tool | Domain | Builds itineraries | Three advisors a month | Best for
 Travefy | travefy.com | Yes | [$79](https://travefy.com/plans/pricing) | The whole trip in one tool
 Less Annoying CRM | lessannoyingcrm.com | Not listed | [$45](https://www.lessannoyingcrm.com/pricing) | Remembering your regulars
-Omniscient | tryomniscient.com | No | [$177](/pricing/) | Company retreats and groups
+Omniscient | tryomniscient.com | No | [$129](/pricing/) | Company retreats and groups
 Tern | tern.travel | Yes | [$75](https://tern.travel/pricing) | Advisors who work as a team
 TravelJoy | traveljoy.com | Yes | [$32 for one, extra seats cost more](https://traveljoy.com/pricing.html) | New and solo advisors
 Kommo | kommo.com | Not listed | [$75](https://www.kommo.com/pricing/) | WhatsApp and Instagram
@@ -59,7 +59,7 @@ Zoho CRM | zoho.com | Not listed | [$0, or $42 on Standard](https://www.zoho.com
 Sembark | sembark.com | Yes | [See pricing](https://sembark.com/pricing) | Reselling packages
 ```
 
-![Monthly price for three travel advisors: Zoho CRM $0, Less Annoying CRM $45, HubSpot $60, Kommo $75, Tern $75, Travefy $79, Omniscient $177, Tourwriter $297, Safari Portal $366](/assets/blog/best-crm-for-travel-agencies/three-advisors.svg)
+![Monthly price for three travel advisors: Zoho CRM $0, Less Annoying CRM $45, HubSpot $60, Kommo $75, Tern $75, Travefy $79, Omniscient $129, Tourwriter $297, Safari Portal $366](/assets/blog/best-crm-for-travel-agencies/three-advisors.svg)
 
 ### 1. Travefy
 
@@ -139,7 +139,7 @@ This is a very good choice for an agency that lives on repeat clients and person
 ### 3. Omniscient
 
 - **Best for:** Selling retreats, conferences, and group trips to companies
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for business-to-business sales, so it helps with the corporate side of an agency. A single retreat could be 60 people with a hotel and activities, and a company that enjoyed it may want another one next year.
 
@@ -156,12 +156,12 @@ If you come across the right person on LinkedIn, the Chrome extension can save t
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -176,16 +176,16 @@ Here are Omniscient's main features:
 **Pros**
 
 - **A way to fill slower months:** You can contact companies about group trips yourself when fewer inquiries are coming in.
-- **Outreach is included:** Follow-ups go out from your mailbox and stop when someone replies, and there's no extra charge for sending.
+- **Outreach is on both plans:** Follow-ups go out from your mailbox and stop when someone replies, and there's no extra charge for sending.
 - **Remembers what companies said:** You can [ask it](/product/ask-ai/) which ones wanted to travel in June.
 
 **Cons**
 
 - **Doesn't find leisure travelers:** It looks for people at companies, so it won't bring you honeymooners.
 - **No travel tools:** It doesn't make itineraries, take bookings or track commissions.
-- **The highest price among the regular CRMs here:** Three advisors pay $177 a month, compared with $45 for Less Annoying CRM, and there's no cheaper plan for simple client records.
+- **A higher price with the AI agent:** Three advisors pay $129 a month on Growth if each of them uses Otto, compared with $45 for Less Annoying CRM.
 
-Omniscient is worth it if company travel is a real part of your business, or you'd like it to be. Three seats cost $177 a month, though you may only need one, at $59, for the advisor who handles groups. For families and couples, Travefy is a much better choice.
+Omniscient is worth it if company travel is a real part of your business, or you'd like it to be. If only the advisor who handles groups uses the AI agent, Growth comes to $89 a month for the whole agency. For families and couples, Travefy is a much better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-travel-agencies&start=crm
@@ -574,5 +574,5 @@ A: Call them three days after they're home and ask what they loved. Then send on
 ```
 
 ```cta
-Find companies that are planning their next retreat, and the person to talk to. Your trial comes with 300 verified contacts.
+Find companies that are planning their next retreat, and the person to talk to. It's free to start, with the CRM and 25 contacts.
 ```

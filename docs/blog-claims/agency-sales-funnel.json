@@ -2,9 +2,35 @@
   "evidence_scope": "tryomniscient.com/for/agencies, /product/find-leads and /product/workflows, and a sample web agency",
   "checked": "2026-12-27",
   "claims": [
-    {"id": "omniscient", "claim": "Lead lists from a description, follow-ups from your own mailbox that stop on reply, job changes noticed; no project management or time tracking", "status": "supported", "evidence": "https://tryomniscient.com/for/agencies/, https://tryomniscient.com/product/find-leads/, https://tryomniscient.com/product/workflows/"},
-    {"id": "example", "claim": "Nine-person web agency for private schools, $28,000 a project, twelve a year; 10 interested, 6 calls, 3 offers, 1 client a month; 60 emails a month with 3 replies; $2,500 paid review; range of $22,000 to $40,000; 20 to 34 tour bookings; 25-minute call; follow-ups on day 0, 3, 8 and 15; 30 and 90 minute blocks; sheet works until about 15 open conversations", "status": "example", "evidence": "Sample agency worded as 'say you run a nine-person web agency'"},
-    {"id": "math", "claim": "15 schools a week is 60 a month; 4 + 3 + 3 = 10; ten a month is two to three a week; six minutes a school is six hours; about three hours a week", "status": "math", "evidence": "15 x 4 = 60; 60 x 6 minutes = 6 hours; 30 + 90 + 30 + 30 = 180 minutes"},
-    {"id": "omniscient-price", "claim": "Lead lists and email outreach are in the one plan, $59 a seat a month billed yearly", "status": "supported", "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md"}
+    {
+      "id": "omniscient",
+      "claim": "Lead lists from a description, follow-ups from your own mailbox that stop on reply, job changes noticed; no project management or time tracking",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/for/agencies/, https://tryomniscient.com/product/find-leads/, https://tryomniscient.com/product/workflows/"
+    },
+    {
+      "id": "example",
+      "claim": "Nine-person web agency for private schools, $28,000 a project, twelve a year; 10 interested, 6 calls, 3 offers, 1 client a month; 60 emails a month with 3 replies; $2,500 paid review; range of $22,000 to $40,000; 20 to 34 tour bookings; 25-minute call; follow-ups on day 0, 3, 8 and 15; 30 and 90 minute blocks; sheet works until about 15 open conversations",
+      "status": "example",
+      "evidence": "Sample agency worded as 'say you run a nine-person web agency'"
+    },
+    {
+      "id": "math",
+      "claim": "15 schools a week is 60 a month; 4 + 3 + 3 = 10; ten a month is two to three a week; six minutes a school is six hours; about three hours a week",
+      "status": "math",
+      "evidence": "15 x 4 = 60; 60 x 6 minutes = 6 hours; 30 + 90 + 30 + 30 = 180 minutes"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    }
   ]
 }

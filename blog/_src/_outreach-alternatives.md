@@ -58,7 +58,7 @@ Email follow-ups from Gmail | [+ Mixmax]
 ## The 14 best Outreach alternatives
 
 ```tools
-Omniscient | tryomniscient.com | Agentic CRM with outreach | [$59 per seat a month](/pricing/) | Dropping the CRM sync altogether
+Omniscient | tryomniscient.com | Agentic CRM with outreach | [From $19 a month for the whole team](/pricing/) | Dropping the CRM sync altogether
 Salesloft | salesloft.com | The closest like-for-like platform | [Custom, through sales](https://www.salesloft.com/pricing) | Teams that want the same scope
 Apollo | apollo.io | Contact data with sequences and calls | [$0, then $49 per seat a month](https://www.apollo.io/pricing) | Paying less, with data included
 Gong Engage | gong.io | Sequences on top of call recordings | [Custom, through sales](https://www.gong.io/pricing) | Teams led by call coaching
@@ -79,7 +79,7 @@ Monthly figures are with yearly billing.
 ### 1. Omniscient
 
 - **Best for:** B2B teams that are tired of keeping Outreach and a CRM in step
-- **Pricing:** [$59 a seat a month](/pricing/) billed yearly, or $71 monthly. Every feature is in the one plan
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM, so the customer records and the outreach are in the same product. An AI agent called Otto finds people who fit your description, drafts the emails and follow-ups, and updates the record when somebody answers.
 
@@ -95,12 +95,12 @@ Here are Omniscient's main features:
 
 - **Email and LinkedIn workflows:** follow-ups stop on a reply, a booked meeting or an unsubscribe
 - **LinkedIn by hand or automatic:** you choose for each step
-- **Lead lists:** 500 verified contacts a month with each seat
-- **Prospecting agents:** two per seat, adding people who match
+- **Lead lists:** 1,000 new contacts a month on Growth, or 100 on Starter
+- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
 - **A/B/C testing:** with opens, clicks and replies
 - **Pipeline, custom fields and timeline:** the CRM is included
 - **Call notes and meeting briefs:** from Google Meet, Zoom and Teams transcripts
-- **Permissions and single sign-on:** in the same plan
+- **Permissions and single sign-on:** in both plans
 
 **Pros**
 
@@ -119,7 +119,7 @@ Here are Omniscient's main features:
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=outreach-alternatives&start=crm
 ```
 
-Omniscient makes sense for a small or mid-size team that writes more than it calls and would like to stop paying for a CRM separately. Twelve people pay $708 a month and share 6,000 verified contacts. If calling is a daily job, choose Apollo, Nooks or Outplay.
+Omniscient makes sense for a small or mid-size team that writes more than it calls and would like to stop paying for a CRM separately. Twelve people pay $309 a month on Growth, with the AI agent for everyone and 1,000 new contacts a month to share. If calling is a daily job, choose Apollo, Nooks or Outplay.
 
 ### 2. Salesloft
 
@@ -554,9 +554,9 @@ Mixmax works well for account managers and small sales teams on Google Workspace
 
 Say you sell warehouse equipment, and 12 reps each contact about 50 new people a week. This chart compares five of the alternatives with a public price:
 
-![Monthly cost for 12 reps: Outplay Premium $667, Omniscient $708, Apollo Professional $948, Reply.io Multichannel $1,068, HubSpot Professional $1,080](/assets/blog/outreach-alternatives/twelve-reps.svg "With yearly billing. HubSpot adds $1,500 once, and Outplay's price covers up to 30 users")
+![Monthly cost for 12 reps: Omniscient $309, Outplay Premium $667, Apollo Professional $948, Reply.io Multichannel $1,068, HubSpot Professional $1,080](/assets/blog/outreach-alternatives/twelve-reps.svg "With yearly billing, except Omniscient, which bills monthly. HubSpot adds $1,500 once, and Outplay's price covers up to 30 users")
 
-For the same 12 reps, lemlist Multichannel would be $1,044 a month, Mixmax $1,068 and Close Growth $1,188 before call charges.
+Omniscient's price is the Growth plan with the AI agent for all 12, billed monthly. It sends from three inboxes and includes 1,000 new contacts a month, and another 1,000 are $30, so it's the best value when a few people do the sending. For the same 12 reps, lemlist Multichannel would be $1,044 a month, Mixmax $1,068 and Close Growth $1,188 before call charges.
 
 To compare your Outreach quote, divide the yearly total by 12 and include the AI credits. Then add anything the alternative would make you buy, such as a dialer next to Omniscient or a contact database next to Outplay.
 
@@ -616,5 +616,5 @@ A: No, they're separate companies that compete with each other. Salesloft merged
 ```
 
 ```cta
-Keep your outreach and your customers in one system. Try Omniscient free for 14 days.
+Keep your outreach and your customers in one system. Start free in Omniscient with the CRM and 25 contacts.
 ```

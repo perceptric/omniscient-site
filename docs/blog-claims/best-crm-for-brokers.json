@@ -21,12 +21,6 @@
       "evidence": "https://www.affinity.co/pricing"
     },
     {
-      "id": "omniscient-plans",
-      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents, shared by the team; extra contacts are 4 cents each, AI credits 1 cent each and LinkedIn accounts $25 a month each; a mobile number counts as 10 contacts. Outreach emails and mailboxes are unlimited. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan, no phone dialer, no call recorder bot",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
-    },
-    {
       "id": "hubspot-plans",
       "claim": "Free plan is $0. Free for up to 2 users and 1,000 contacts. Starter $20 a seat ($10 for new customers for a limited time), Professional $100 a seat ($90 to $100 by how you pay) plus $1,500 onboarding, Enterprise $150 a seat plus $3,500. Sequences and forecast start on Professional",
       "status": "supported",
@@ -79,12 +73,6 @@
       "claim": "A brokerage of six and 48 people in the screenshot",
       "status": "example",
       "evidence": "a sample brokerage of six"
-    },
-    {
-      "id": "omniscient-full",
-      "claim": "Feature list: each Omniscient seat has 500 verified contacts a month, 2 AI agents that look for leads and 1 LinkedIn account; about 100 apps; every feature in the list, including call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors, is in the one plan",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -195,12 +183,6 @@
       "evidence": "6 x $14 = $84"
     },
     {
-      "id": "omniscient-totals",
-      "claim": "Omniscient team totals and comparisons on yearly billing: 6 x $59 = $354; Attio Pro $495 - $354 = $141",
-      "status": "math",
-      "evidence": "$59 a seat from https://tryomniscient.com/pricing/, read December 31, 2026; the other prices are in this log"
-    },
-    {
       "id": "dealrelations",
       "claim": "DealRelations: $99 per user per month, discounts for teams of 4 users or more; a CRM for business brokers and M&A advisors; buyer wish registration, NDA management, e-signature, virtual data rooms, BizBuySell contact and interest creation, seller and buyer access, offer and LOI management, newsletters and mass emails, WordPress; data room opens after the NDA is signed; set up on a 2-hour call",
       "status": "supported",
@@ -241,6 +223,24 @@
       "claim": "Six people: DealRelations 6 x $99 = $594 before discount; AscendixRE 6 x $79 = $474 and 6 x $99 = $594; ClientLook 6 x $89 = $534; Salesdash 6 x $59 = $354; BNTouch 6 x $95 = $570; Follow Up Boss 6 x $58 = $348; Grow with calling $58 + $33 = $91 a user, 6 x $91 = $546, more than Pro at $416; BNTouch $165 - $95 = $70",
       "status": "math",
       "evidence": "the prices above"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    },
+    {
+      "id": "omni-sums-2027",
+      "claim": "Six people: Attio Pro $495 - Omniscient $189 = $306",
+      "status": "math",
+      "evidence": "$189 is $69 + $20 x 6"
     }
   ]
 }

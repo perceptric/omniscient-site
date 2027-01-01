@@ -57,7 +57,7 @@ This table shows how each CRM links to accounting software, along with the price
 ```tools
 Tool | Domain | Accounting link | Best for | Price for 6 people
 Capsule | capsulecrm.com | QuickBooks and Xero | A small firm that wants invoices beside contacts | [$108/month](https://capsulecrm.com/pricing/)
-Omniscient | tryomniscient.com | QuickBooks, as a connected app | Email history and new clients | [$354/month](/pricing/)
+Omniscient | tryomniscient.com | QuickBooks, as a connected app | Email history and new clients | [$189/month](/pricing/)
 Financial Cents | financial-cents.com | QuickBooks Online | Client records and deadlines together | [$294/month](https://financial-cents.com/pricing/)
 Zoho CRM | zoho.com | Zoho Books | Getting everything from one company | [$84/month](https://www.zoho.com/crm/zohocrm-pricing.html)
 Less Annoying CRM | lessannoyingcrm.com | Lists a QuickBooks sync | Teams that want very simple software | [$90/month](https://www.lessannoyingcrm.com/pricing)
@@ -106,12 +106,12 @@ Here are Capsule's main features:
 - **Limited free plan:** It holds 250 contacts and one pipeline.
 - **No tax deadlines:** You'll still need a separate system for due dates.
 
-Choose Capsule if you want an affordable CRM that shows invoices and client history together. Six people pay $108 a month on Starter or $216 on Growth. If shared email history is your main need, compare the Growth price with Omniscient's.
+Choose Capsule if you want an affordable CRM that shows invoices and client history together. Six people pay $108 a month on Starter or $216 on Growth. If shared email history is your main need, compare the Growth price with Omniscient's, which is $189 for six with its AI agent for everyone.
 
 ### 2. Omniscient
 
 - **Best for:** Firms whose client history is in email, and firms that want to grow
-- **Pricing:** $59 per seat a month, billed yearly, with every feature included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that builds client records from your inbox. It connects to Gmail or Outlook and places up to a year of past emails and meetings with the right clients. When a colleague is away, someone else can open the record and see what was agreed. Emails that still need an answer rise to the top, which helps you catch new inquiries in a busy week.
 
@@ -130,11 +130,11 @@ Here are Omniscient's main features:
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
@@ -148,17 +148,17 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Shared history across six inboxes:** Your team can see past conversations without forwarding emails to each other.
-- **Finds new clients:** Lead lists are included, which helps if you want to specialize in one field.
+- **Finds new clients:** Lead lists are part of both plans, which helps if you want to specialize in one field.
 - **Works with your other apps:** It connects to QuickBooks and about 100 other tools.
 
 **Cons**
 
 - **No client portal:** You'll need a separate, secure place to exchange documents.
 - **No return deadlines:** It doesn't track when each filing is due.
-- **Costs more than most tools here:** Six people pay $354 a month, compared with $108 for Capsule Starter.
-- **No free plan:** There's a 14-day trial, and after that every seat is paid.
+- **Costs more than most tools here:** On Growth, with the AI agent for everyone, six people pay $189 a month. Capsule Starter is $108.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-Omniscient is a good fit if your client history is spread over several inboxes or you want more clients in a certain field. Six people pay $354 a month. If you mainly want invoices beside contacts, Capsule does that for less.
+Omniscient is a good fit if your client history is spread over several inboxes or you want more clients in a certain field. At $189 a month for six, it costs less than Capsule Growth or Copper Professional. If you mainly want invoices beside contacts, Capsule does that for less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-accountants&start=crm
@@ -500,9 +500,9 @@ Nutshell is excellent value for a small firm that wants support during the move.
 
 ## How much does a CRM cost for an accounting firm?
 
-This chart shows the monthly cost of eight of them for six people, on yearly billing where it's offered. Three aren't in the chart: Zoho CRM comes to $84 a month on Standard, Method to $210 on Quick Start and Financial Cents to $294 on Team.
+This chart shows the monthly cost of eight of them for six people, on yearly billing where it's offered. Three aren't in the chart: Zoho CRM comes to $84 a month on Standard, Method to $210 on Quick Start and Financial Cents to $294 on Team. Omniscient bills monthly, and its bar is Growth with the AI agent for all six.
 
-![Monthly cost for six people: Nutshell $78, Less Annoying CRM $90, Capsule $108, HubSpot Starter $120, monday CRM $120, Nimble $179, Omniscient $354 and Copper Professional $354](/assets/blog/best-crm-for-accountants/six.svg)
+![Monthly cost for six people: Nutshell $78, Less Annoying CRM $90, Capsule $108, HubSpot Starter $120, monday CRM $120, Nimble $179, Omniscient $189 and Copper Professional $354](/assets/blog/best-crm-for-accountants/six.svg)
 
 You may not need a seat for everyone. If only two partners talk to new clients, start with two and add people later. Capsule and HubSpot are free for two users, so you can test the idea without spending anything.
 
@@ -564,5 +564,5 @@ A: A secure client portal is a safer place for the documents. Keep your notes, d
 ```
 
 ```cta
-Turn a year of client emails into records your whole firm can search. Try Omniscient free for 14 days.
+Turn a year of client emails into records your whole firm can search. Start free in Omniscient with the CRM and 25 contacts.
 ```

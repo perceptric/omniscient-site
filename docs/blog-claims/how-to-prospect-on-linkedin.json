@@ -3,18 +3,83 @@
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
-    {"id": "search", "claim": "Search bar, Companies and People tabs, All filters", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a523136"},
-    {"id": "250", "claim": "Free search shows up to 250 results", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a520842"},
-    {"id": "natural", "claim": "Plain-language people search, no quotation marks", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a525054"},
-    {"id": "boolean", "claim": "Operators in capitals, square brackets and * not supported", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a524335"},
-    {"id": "commercial", "claim": "Commercial use limit, resets on the 1st, number not shown, People tab views count, name searches don't", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a564226"},
-    {"id": "notes", "claim": "Three notes a month on free, 200 characters, Premium unlimited", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a563153"},
-    {"id": "restrict", "claim": "Ignored or spam-marked invitations can pause sending; most end within one week; invite people you know and trust; tools that copy or automate can lead to restriction", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a551012 and https://www.linkedin.com/help/linkedin/answer/a1341387"},
-    {"id": "withdraw", "claim": "No new invitation for up to three weeks after withdrawing; My Network, invitations, Sent", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a568295"},
-    {"id": "follow", "claim": "Following puts posts in your feed without an invitation", "status": "supported", "evidence": "https://www.linkedin.com/help/linkedin/answer/a702683"},
-    {"id": "omniscient", "claim": "Lookalike companies with work emails; LinkedIn requests and messages send from your own account, or wait in To do; emails go from your own mailbox and stop on a reply", "status": "supported", "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31) and https://tryomniscient.com/product/find-leads/ and https://tryomniscient.com/product/outreach/"},
-    {"id": "example", "claim": "20 companies, 16 fit, 27 people, 10 with a reason, 6 accept, 4 answer, 2 calls; five working days, 15 minutes, four and thirty people, fourteen days", "status": "example", "evidence": "Sample fortnight: 20-4=16 companies, 27-10=17 people without a reason yet"},
-    {"id": "omniscient-new-plans", "claim": "$59 a seat a month billed yearly, with every feature", "status": "supported", "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31)"},
-    {"id": "omniscient-linkedin-price", "claim": "One LinkedIn account is included with each seat; extra accounts are $25 a month each", "status": "supported", "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31) and docs/omniscient-description.md"}
+    {
+      "id": "search",
+      "claim": "Search bar, Companies and People tabs, All filters",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a523136"
+    },
+    {
+      "id": "250",
+      "claim": "Free search shows up to 250 results",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a520842"
+    },
+    {
+      "id": "natural",
+      "claim": "Plain-language people search, no quotation marks",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a525054"
+    },
+    {
+      "id": "boolean",
+      "claim": "Operators in capitals, square brackets and * not supported",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a524335"
+    },
+    {
+      "id": "commercial",
+      "claim": "Commercial use limit, resets on the 1st, number not shown, People tab views count, name searches don't",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a564226"
+    },
+    {
+      "id": "notes",
+      "claim": "Three notes a month on free, 200 characters, Premium unlimited",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a563153"
+    },
+    {
+      "id": "restrict",
+      "claim": "Ignored or spam-marked invitations can pause sending; most end within one week; invite people you know and trust; tools that copy or automate can lead to restriction",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a551012 and https://www.linkedin.com/help/linkedin/answer/a1341387"
+    },
+    {
+      "id": "withdraw",
+      "claim": "No new invitation for up to three weeks after withdrawing; My Network, invitations, Sent",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a568295"
+    },
+    {
+      "id": "follow",
+      "claim": "Following puts posts in your feed without an invitation",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a702683"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Lookalike companies with work emails; LinkedIn requests and messages send from your own account, or wait in To do; emails go from your own mailbox and stop on a reply",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ (read 2026-12-31) and https://tryomniscient.com/product/find-leads/ and https://tryomniscient.com/product/outreach/"
+    },
+    {
+      "id": "example",
+      "claim": "20 companies, 16 fit, 27 people, 10 with a reason, 6 accept, 4 answer, 2 calls; five working days, 15 minutes, four and thirty people, fourteen days",
+      "status": "example",
+      "evidence": "Sample fortnight: 20-4=16 companies, 27-10=17 people without a reason yet"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    }
   ]
 }

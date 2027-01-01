@@ -55,7 +55,7 @@ Here are the best CRMs for Grain users. The last column shows the monthly cost f
 ```tools
 Tool | Domain | Where the recording goes | Starting price | Six people a month
 HubSpot | hubspot.com | Contact, company, and deal | [$0 for 2 users](https://www.hubspot.com/products/sales) | $120
-Omniscient | tryomniscient.com | It writes its own notes | [$59/seat/month](/pricing/) | $354
+Omniscient | tryomniscient.com | It writes its own notes | [From $19 a month for the whole team](/pricing/) | $189 on Growth with AI
 Salesforce | salesforce.com | Lead, contact, account, and opportunity | [$25/user/month](https://www.salesforce.com/sales/pricing/) | $150
 Pipedrive | pipedrive.com | A note, with Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | See their site
 Attio | attio.com | Any record, with Zapier | [$0 for 3 seats](https://attio.com/pricing) | $215
@@ -107,7 +107,7 @@ HubSpot is the best starting point for most Grain users. Six people on Starter p
 ### 2. Omniscient
 
 - **Best for:** B2B teams that mainly use the written summary of a call and want it to update the deal
-- **Pricing:** $59 per seat a month, billed yearly, with call notes and every other feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that covers the whole sale, from finding buyers to closing the deal. It doesn't connect to Grain. It's on this list because it can replace the note-taking part of Grain for teams that rarely use video.
 
@@ -127,12 +127,12 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
@@ -145,17 +145,17 @@ Here are Omniscient's main features:
 
 - **Deals updated from the call:** [Suggested changes](/product/meetings/) to dates, amounts and next steps come with the client's own words.
 - **Answers with a source:** You can ask what a client wanted for the lighting and see the call or email the answer came from.
-- **Finds new clients:** Each seat includes 500 verified contacts a month for [building lead lists](/product/find-leads/).
+- **Finds new clients:** Growth has 1,000 new contacts a month for [building lead lists](/product/find-leads/).
 - **Email outreach included:** Follow-ups go out from your own mailbox and stop when someone replies, so you may not need a separate tool.
 
 **Cons**
 
 - **No connection to Grain:** Your existing recordings won't appear on your deals.
 - **No clips:** You can't cut or share a video highlight.
-- **One of the higher prices here:** Six people pay $354 a month, while most of the other totals listed here run from $84 to $215.
-- **No free plan:** After the 14-day trial, everyone who needs access needs a paid seat.
+- **Notes come with the AI add-on:** Everyone who wants them adds $20 a month. Six people pay $189 on Growth with the agent for all, while HubSpot Starter is $120.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-Choose Omniscient if you mostly read Grain's summaries and would also use the lead lists and outreach. If your team shares clips every week, HubSpot with Grain is the better choice. It costs about half as much, at $178 a month for six people with two paid Grain seats.
+Choose Omniscient if you mostly read Grain's summaries and would also use the lead lists and outreach. If your team shares clips every week, HubSpot with Grain is the better choice. The cost is similar, at $178 a month for six people with two paid Grain seats.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-grain&start=crm
@@ -487,7 +487,7 @@ Choose Streak if two or three of you handle all the clients and never leave Gmai
 
 This chart compares the monthly cost if all six people have a paid seat. Prices are for yearly billing where there's a choice:
 
-![Monthly CRM price for six people: Zoho CRM $84, Less Annoying CRM $90, HubSpot $120, monday CRM $120, Salesforce $150, Salesflare $174, Close $210, Attio $215, Omniscient $354, Streak $414](/assets/blog/best-crm-for-grain/six-people.svg)
+![Monthly CRM price for six people: Zoho CRM $84, Less Annoying CRM $90, HubSpot $120, monday CRM $120, Salesforce $150, Salesflare $174, Omniscient $189, Close $210, Attio $215, Streak $414](/assets/blog/best-crm-for-grain/six-people.svg)
 
 You may not need six, though. In the exhibit studio, only the two project leads and the founder change anything in the CRM. The designer, writer and bookkeeper just look things up.
 
@@ -497,11 +497,11 @@ HubSpot has free view-only seats on its paid plans, and monday CRM has free view
 |---|---|---|---|
 | HubSpot Starter | $120 | $60 | View-only seats, free |
 | monday CRM Basic | $120 (10 seats) | $36 (3 seats) | Viewers, free |
-| Omniscient | $354 | $177 | No access, since each person needs a seat |
+| Omniscient Growth, with AI for those who pay | $189 | $129 | Full access to the CRM, without the AI agent |
 
 With HubSpot Starter and Grain Business, the studio would pay $60 + $58, or $118 a month in total.
 
-Streak and Omniscient are the most expensive options in this comparison. With Streak, the total is for Pro+, the first plan with Zapier. Each Omniscient seat includes lead lists, email outreach and call notes, so the price is easier to justify if you'd otherwise pay for those separately. Omniscient also costs less than Attio Pro, the Attio plan with call recording and notes, which would be $495 a month for six.
+Streak is the most expensive option in this comparison, and its total is for Pro+, the first plan with Zapier. Omniscient is in the upper half at $189, which covers lead lists, email outreach and call notes for all six. That's easier to justify if you'd otherwise pay for those separately. It also costs less than Attio Pro, the Attio plan with call recording and notes, which would be $495 a month for six.
 
 ## Which clips should you save?
 
@@ -526,7 +526,7 @@ These habits will make the clips easy to find later:
 
 HubSpot is the best CRM for most Grain users. The recording is saved on the contact, company and deal, Grain can fill in fields, and people who only view records don't cost extra.
 
-Choose monday CRM if your sales turn into projects, or Less Annoying CRM if you want something simple at a low price. Zoho CRM is the lowest-cost way to get automation, Salesflare saves you typing contact details, and Streak is for people who stay in Gmail. Salesforce is the better option for a larger team with an administrator. If you rarely cut clips and want your calls to update your deals, try [Omniscient](/) on your next two client calls during its 14-day trial.
+Choose monday CRM if your sales turn into projects, or Less Annoying CRM if you want something simple at a low price. Zoho CRM is the lowest-cost way to get automation, Salesflare saves you typing contact details, and Streak is for people who stay in Gmail. Salesforce is the better option for a larger team with an administrator. If you rarely cut clips and want your calls to update your deals, try [Omniscient](/) on your next two client calls.
 
 Whichever you choose, connect it to one real call first and check where the recording appears. That short test will tell you a lot before you move your whole team over.
 
@@ -550,5 +550,5 @@ A: It's $29 per seat a month billed yearly, or $39 billed monthly.
 ```
 
 ```cta
-Turn your next client call into notes and a clear next step. Try Omniscient free for 14 days, no card needed.
+Turn your next client call into notes and a clear next step. Start free in Omniscient with the CRM and 25 contacts.
 ```

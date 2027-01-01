@@ -397,7 +397,7 @@ A CRM | [+ A team with a pipeline] | Shared templates that are linked to the dea
 
 In Gmail, turn templates on from a computer in the advanced settings, and they'll appear under the three dots in a new message.
 
-**[Omniscient](/product/workflows/)** is an agentic CRM with templates the whole team shares. A workflow can send one, or leave it as a draft, when a deal changes stage. Its AI agent, Otto, can also draft follow-up emails such as number 10 from what was said in the meeting, so details like the 74 pieces can be in the draft already. It costs $59 a seat a month, billed yearly.
+**[Omniscient](/product/workflows/)** is an agentic CRM with templates the whole team shares. A workflow can send one, or leave it as a draft, when a deal changes stage. Its AI agent, Otto, can also draft follow-up emails such as number 10 from what was said in the meeting, so details like the 74 pieces can be in the draft already. Plans start at $19 a month for the whole team, and Otto is $20 a month for each person who uses it.
 
 ![An email drafted by Otto in Omniscient that answers exactly what the customer asked, ready to open in Gmail](/assets/blog/product/otto-email-draft.webp "An email drafted by Otto in Omniscient, based on the conversation")
 

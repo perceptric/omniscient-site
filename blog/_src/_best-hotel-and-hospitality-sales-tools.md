@@ -37,7 +37,7 @@ Tools 1 to 7 help you find business, 8 to 13 help you win and run it, and 14 is 
 ```tools
 Tool | Domain | The job | Starting price | Best for
 Cvent | cvent.com | Planner network | [Custom](https://www.cvent.com/en/supplier-venue) | Hotels with real meeting space
-Omniscient | tryomniscient.com | Contacts, outreach and CRM | [$59 a seat a month](/pricing/) | Finding local companies that book rooms and meetings
+Omniscient | tryomniscient.com | Contacts, outreach and CRM | [From $19 a month for the whole team](/pricing/) | Finding local companies that book rooms and meetings
 Knowland | knowland.com | Past event data | [Custom](https://www.knowland.com/) | Learning which groups meet in your market
 HopSkip | myhopskip.com | Group requests | [$0, or $4,500 a year](https://myhopskip.com/hotel-pricing) | Answering planner requests without a fee
 GroupSync by Groups360 | groups360.com | Instant group booking | [Custom](https://groups360.com/hotel-solutions/) | Selling simple group stays online
@@ -86,7 +86,7 @@ It belongs on the list of any hotel with a ballroom or several meeting rooms. A 
 ### 2. Omniscient
 
 - **Best for:** Hotel sales teams that want to reach companies nearby before those companies start looking
-- **Pricing:** One plan, $59 a seat a month billed yearly or $71 billed monthly
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for selling to other businesses. You describe the people you'd like to meet, and its AI agent, Otto, finds them and helps you start the conversation.
 
@@ -96,10 +96,10 @@ Once people reply, each account keeps its own record: who books, which months th
 
 ![An email reply drafted by Otto in Omniscient, ready to open in Gmail](/assets/blog/product/otto-email-draft.webp "Otto drafts a reply from what's already been said, and you decide whether to send it")
 
-Here are Omniscient's main features, included in every seat:
+Here are Omniscient's main features:
 
 - **People search:** by title, company size, industry and city, across more than 800 million professionals
-- **500 verified contacts a month:** then 4 cents each
+- **New contacts each month:** 1,000 on Growth or 100 on Starter, then $30 for another 1,000
 - **Email sequences:** from your own Gmail or Outlook, stopping when someone replies
 - **Custom fields:** negotiated rates, usual dates, room nights and dietary notes
 - **Hiring signals:** see which local companies are growing
@@ -109,7 +109,7 @@ Here are Omniscient's main features, included in every seat:
 
 - **You choose who hears from you:** Go after the companies and dates that suit your hotel.
 - **Good for repeat accounts:** Company travel is won once and looked after for years.
-- **Low cost for a small team:** Two seats are $118 a month, billed yearly.
+- **Low cost for a small team:** Two people pay $109 a month on Growth, with the AI agent for both.
 
 **Cons**
 
@@ -546,5 +546,5 @@ A: Try for the same day, and within a few hours if you can. Planners often conta
 ```
 
 ```cta
-Meet the companies near your hotel that book rooms and meetings. Try Omniscient free for 14 days.
+Meet the companies near your hotel that book rooms and meetings. Start free in Omniscient with the CRM and 25 contacts.
 ```

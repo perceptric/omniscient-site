@@ -30,7 +30,7 @@ The table also includes Omniscient, a CRM for teams that sell mainly by email an
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Close | close.com | A sales CRM with built-in calling, email, SMS and AI | [$9 a month for 1 user, billed yearly](https://www.close.com/pricing) | Sales teams that sell by phone and email
-Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them, and keeps your deals up to date | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that sell through email and meetings
+Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them, and keeps your deals up to date | [From $19 a month for the whole team](/pricing/) | B2B teams that sell through email and meetings
 ```
 
 ## Close's main features
@@ -233,12 +233,14 @@ These five steps can lower the bill or help you avoid paying for more than you n
 
 This is what five people would pay for the plan alone:
 
-![What a team of 5 pays a month on yearly billing: Close Essentials $175 and Growth $495, plus calls and texts; Omniscient $295; Copper Basic $115 and Professional $295; Salesflare Growth $145 and Pro $245](compare.svg "A team of 5 users, billed yearly")
+![What a team of 5 pays a month on yearly billing: Close Essentials $175 and Growth $495, plus calls and texts; Omniscient $169; Copper Basic $115 and Professional $295; Salesflare Growth $145 and Pro $245](compare.svg "A team of 5, billed yearly. Omniscient is billed monthly")
+
+Omniscient is on Growth in this chart, with the AI agent for all five people. Its plans cover the whole team, so the table shows one price for everyone:
 
 | CRM | First plan for a team, per user a month | Next plan up, per user a month | Free trial |
 |---|---|---|---|
 | Close | [Essentials, $35](https://www.close.com/pricing) | [Growth, $99](https://www.close.com/pricing) | 14 days, no credit card |
-| Omniscient | [Omniscient, $59](/pricing/) | None, because one plan has every feature | 14 days, no credit card |
+| Omniscient | [Starter, $19 for the whole team](/pricing/) | [Growth, $69 for the whole team](/pricing/) | 14 days, starting when you add a card |
 | Copper | [Basic, $23](https://www.copper.com/pricing) | [Professional, $59](https://www.copper.com/pricing) | 14 days, no credit card |
 | Salesflare | [Growth, $29](https://salesflare.com/pricing) | [Pro, $49](https://salesflare.com/pricing) | 30 days, no credit card |
 
@@ -255,12 +257,12 @@ Close and Omniscient are built for different ways of selling. A team that makes 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -272,7 +274,7 @@ Here are Omniscient's main features:
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 - **Website visitors:** see which companies are looking at your site
 
-The Chrome extension comes with every seat. In Gmail, it shows who's in the email you're reading and opens their record next to it.
+The Chrome extension comes with both plans. In Gmail, it shows who's in the email you're reading and opens their record next to it.
 
 ![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "The people in an email, next to your inbox")
 
@@ -288,16 +290,16 @@ Everything is saved in [Omniscience](/product/omniscience/), a shared memory of 
 
 ![A deal's activity in Omniscient: an upcoming meeting, an email from the customer and a past call with Otto's notes](/assets/blog/product/deal-timeline.webp "Emails, meetings and call notes on one timeline")
 
-[Omniscient has one plan](/pricing/), with every feature in it:
+[Omniscient has two plans](/pricing/), and both cover everyone on your team:
 
-- **Price:** $59 per seat a month billed yearly, or $71 billed monthly. On yearly billing, five seats are $295 a month. That's $120 more than Close Essentials and $200 less than Close Growth, before calls and texts.
-- **In each seat:** 500 verified contacts and 1,000 AI credits a month, one LinkedIn account, and unlimited outreach emails.
-- **Extras:** verified contacts are 4 cents each, AI credits are 1 cent each, and LinkedIn accounts are $25 a month each.
-- **For bigger teams:** roles, single sign-on, and audit logs are included.
+- **Price:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Contacts and email:** Starter has 100 new contacts a month and 1 inbox for outreach. Growth has 1,000 contacts, 3 inboxes and 1 LinkedIn sender. Outreach emails are unlimited.
+- **Extras:** another 1,000 contacts cost $30 a month, and another LinkedIn sender is $50 a month on Growth.
+- **For bigger teams:** roles, single sign-on, and audit logs come with both plans.
 
-Automated follow-ups are the clearest point of comparison. Close includes them from Growth at $99, and Omniscient includes them in its $59 seat.
+Automated follow-ups are the clearest point of comparison. Close includes them from Growth at $99, and Omniscient includes them from Starter, at $19 a month for the whole team.
 
-Omniscient has limits to weigh too. It's newer than Close, there's no free plan, it doesn't send bulk marketing email, and there's no cheaper plan if you only need a basic CRM.
+Omniscient has limits to weigh too. It's newer than Close, it doesn't send bulk marketing email, its AI agent costs extra, and its free version stops at 25 contacts.
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=close-crm-pricing&start=crm)**
 
@@ -346,9 +348,9 @@ A: It depends on how much you call. On Essentials, at $35 a user, you dial and f
 Q: Can users on the same Close account have different plans?
 A: No. Everyone shares one plan. If two people need the Power Dialer, the whole team moves to Growth. Pick the plan for your heaviest user first, then work out the price for everyone.
 Q: What's a good CRM for teams that sell by email and meetings instead of phone?
-A: Omniscient is worth a look. Otto finds leads, writes your outreach emails, takes call notes and suggests deal updates, for $59 a seat a month billed yearly. If your team is dialing all day, Close is the better choice.
+A: Omniscient is worth a look. Otto finds leads, writes your outreach emails, takes call notes and suggests deal updates. Five people pay $169 a month on Growth, with the AI agent for everyone. If your team is dialing all day, Close is the better choice.
 ```
 
 ```cta
-Sell by email and in meetings? Try Omniscient free for 14 days with your own deals.
+Sell by email and in meetings? Start free in Omniscient, with no card needed.
 ```

@@ -50,7 +50,7 @@ Here's what each tool helps with and where its price starts:
 Tool | Domain | Helps you | Starts at | Best for
 LinkedIn Recruiter | linkedin.com | Find people | [Ask LinkedIn](https://business.linkedin.com/hire/recruiter) | Teams that hire all the time
 LinkedIn Recruiter Lite | linkedin.com | Find people | [See LinkedIn](https://business.linkedin.com/hire/recruiter-lite) | A few hires a year
-Omniscient | tryomniscient.com | Win clients | [$59 per seat a month](/pricing/) | Recruitment agencies
+Omniscient | tryomniscient.com | Win clients | [From $19 a month for the whole team](/pricing/) | Recruitment agencies
 Zoho Recruit | zoho.com | Sort applications | [$0](https://www.zoho.com/recruit/pricing.html) | Keeping everyone in one list
 Workable | workable.com | Sort applications | [$299 a month](https://www.workable.com/pricing) | Hiring and HR together
 Breezy HR | breezy.hr | Sort applications | [$157 a month](https://breezy.hr/pricing) | Many managers, one price
@@ -135,11 +135,11 @@ Choose Recruiter Lite if you hire in short bursts and do it yourself. Check the 
 ### 3. Omniscient
 
 - **Best for:** Recruitment agencies that want more clients
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B sales. For an agency, it covers the client side of the business, from finding companies that need people to closing the deal and keeping the account.
 
-You start by describing the client you want. An agency that places vet nurses might ask for "practice managers at animal hospitals in Ohio" and get a list of people with verified work emails. Market Signals shows which companies are hiring for the roles you fill, so you can contact the ones with an open position first. The example below is a search for heads of operations:
+You start by describing the client you want. An agency that places vet nurses might ask for "practice managers at animal hospitals in Ohio" and get a list of people with verified work emails. On the Growth plan, Market Signals shows which companies are hiring for the roles you fill, so you can contact the ones with an open position first. The example below is a search for heads of operations:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "A lead list from one sentence, with 48 results")
 
@@ -152,12 +152,12 @@ The Chrome extension shows the same history while you're on a company's website,
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -178,10 +178,10 @@ Here are Omniscient's main features:
 **Cons**
 
 - **No recruiting tools:** It has no CV parsing, job board posting or applicant stages, so you'll need an ATS as well.
-- **No free plan:** You get a 14-day trial, and then you'll need a paid seat.
-- **No cheaper plan:** Every seat is $59 a month, so it's a lot to pay if you only want a list of clients to keep in touch with.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **Hiring signals need Growth:** Starter is $19 a month for the whole team, but seeing who's hiring starts on the $69 plan.
 
-Omniscient makes sense for an agency that has good candidates and needs more companies to place them with. A team of five pays $295 a month, billed yearly. If you hire for your own company, or your agency has more clients than it can serve, put the money into one of the other tools here.
+Omniscient makes sense for an agency that has good candidates and needs more companies to place them with. A team of five pays $169 a month on Growth with the AI agent for everyone. If you hire for your own company, or your agency has more clients than it can serve, put the money into one of the other tools here.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-recruiting-tools&start=crm
@@ -625,7 +625,7 @@ When you hire most months, a fuller system starts to pay off. Pick Breezy HR if 
 
 Companies that recruit all year should ask LinkedIn for a price on the full Recruiter, and compare it with Juicebox. If taking notes gets in the way of your interviews, try Granola, or Metaview if you want scorecards filled in. Use folk to keep up with the people you couldn't hire this time.
 
-Agencies with steady work should look at Recruit CRM, or Manatal on a smaller budget. Those that need more clients can try [Omniscient](/product/prospecting/) free for 14 days without a card.
+Agencies with steady work should look at Recruit CRM, or Manatal on a smaller budget. Those that need more clients can start free in [Omniscient](/product/prospecting/) with 25 contacts and no card.
 
 These guides may help with the next step:
 
@@ -647,5 +647,5 @@ A: An ATS, or applicant tracking system, follows people who've applied for a job
 ```
 
 ```cta
-Find the companies that are hiring for the roles you fill. Try Omniscient free for 14 days.
+Find the companies that are hiring for the roles you fill. Start free in Omniscient with the CRM and 25 contacts.
 ```

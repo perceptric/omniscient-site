@@ -49,7 +49,7 @@ Say six of your ten calls ended with you copying notes into the CRM and writing 
 
 ```tools
 tl;dv | tldv.io | Recorder with CRM field mapping and consent tools | Free, then $18 a seat/mo billed yearly | Growing teams that still want a recorder
-Omniscient | tryomniscient.com | CRM that updates deals and drafts follow-ups | $59 a seat/mo billed yearly | Sellers who want less to do after a call
+Omniscient | tryomniscient.com | CRM that updates deals and drafts follow-ups | From $19/mo for the whole team, plus $20 for each person who uses the AI | Sellers who want less to do after a call
 Fireflies | fireflies.ai | Note taker with many connections | Free, then $10 a seat/mo billed yearly | Teams with lots of apps
 Grain | grain.com | Recorder made for clips and team learning | Free, then $15/mo billed yearly | Sharing customer moments
 Granola | granola.ai | Notepad that needs no bot | Free, then $14 a user/mo | People who take their own notes
@@ -96,7 +96,7 @@ tl;dv is the simplest move for a team that has outgrown the three-person CRM lim
 ### 2. Omniscient
 
 - **Best for:** founders and salespeople who spend longer on the admin after a call than on the call.
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly, for every feature. The trial is 14 days, with no card.
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that takes what was said on a call and moves the deal forward with it. You can keep Fathom as your recorder, since the two connect, or use the transcript that Google Meet, Zoom or Teams makes for you.
 
@@ -104,7 +104,7 @@ After the call, the summary and action items are on the deal. If the buyer gave 
 
 ![A deal in Omniscient called Brightline Freight, Platform rollout, where a new close date and a clearer next step are waiting to be accepted](/assets/blog/product/suggested-updates.webp "The deal, a moment after the call, with two changes to approve")
 
-On weekday mornings, a short email shows your meetings, the messages waiting for an answer and the deals that need you. Because the CRM and outreach are part of the plan, you can also find new buyers, contact them by email, text or LinkedIn, and see all their replies sorted in one place.
+On weekday mornings, a short email shows your meetings, the messages waiting for an answer and the deals that need you. Because the CRM and outreach are in the same product, you can also find new buyers, contact them by email, text or LinkedIn, and see all their replies sorted in one place.
 
 ![A morning email from Omniscient that says today has 2 meetings and 3 emails to answer, with 2 deals that need attention, followed by the names and times](/assets/blog/product/morning-digest.webp "Your day in one email, before the first call")
 
@@ -114,14 +114,14 @@ Here are Omniscient's main features:
 - **Suggested updates with quotes** from calls and emails
 - **Drafted follow-ups** and workflows that stop on a reply
 - **Meeting briefs and a morning summary**
-- **Lead finding and outreach** included
+- **Lead finding and outreach** on both plans, with LinkedIn on Growth
 - **Imports** from other CRMs or a file
 
 **Pros**
 
 - **The deal looks after itself more:** you approve, it files.
 - **Works with Fathom:** your team can keep recording the way they do now.
-- **No limit on who has CRM access:** every seat is a CRM seat.
+- **No limit on who has CRM access:** the whole team can log in on either plan, and you pay for the AI only for the people who use it.
 
 **Cons**
 
@@ -441,7 +441,7 @@ Four is where Fathom's CRM limit matters, since three people can connect below B
 
 ```graphic
 kind: table
-# Four people with CRM sync, billed yearly
+# Four people with CRM sync, billed yearly unless noted
 Tool and plan | Per month | What to know
 Fireflies Pro | $40 | 8,000 minutes of storage each
 MeetGeek Pro | $40 | 20 hours of transcription each
@@ -455,7 +455,7 @@ Fathom Business | $100 | Coaching and field sync included
 Grain Business | $116 | Free seats for people who only watch
 Sybill Pro | $120 | Summaries only; fields start on Business
 Bluedot Business | $128 | Video with no bot
-Omniscient | $236 | The CRM, lead lists and outreach are included
+Omniscient Growth with AI | $149 | Billed monthly, with the CRM, lead lists and outreach
 ```
 
 Omniscient costs the most here because it replaces the CRM as well. If you'd keep paying for a CRM beside a notetaker, add the two together before you compare.
@@ -508,5 +508,5 @@ A: Grain, tl;dv and Fireflies have coaching or conversation reports on their Bus
 ```
 
 ```cta
-Let your calls keep your deals up to date and your follow-ups ready. Try Omniscient free for 14 days.
+Let your calls keep your deals up to date and your follow-ups ready. Start free in Omniscient with the CRM and 25 contacts.
 ```

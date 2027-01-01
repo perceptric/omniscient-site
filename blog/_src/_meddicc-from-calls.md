@@ -149,7 +149,7 @@ It's the natural option if your team already uses one of those plans, because yo
 
 ![Facts on a record in Omniscient, each with the quote it came from: next step, timeline and an open question](/assets/blog/product/facts-with-quotes.webp "Facts on a record in Omniscient, each with its source quote")
 
-Omniscient costs $59 a seat a month billed yearly. It works from the transcripts that Zoom, Google Meet and Teams create. To see who else might be involved in a decision, you can use the Chrome extension, which shows the people you know at a company beside its website.
+Filling in those fields is part of Omniscient's AI add-on, at $20 a month for each person who uses it, and plans start at $19 a month for the whole team. It works from the transcripts that Zoom, Google Meet and Teams create. To see who else might be involved in a decision, you can use the Chrome extension, which shows the people you know at a company beside its website.
 
 ![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "A company's record in Omniscient, beside its website")
 
@@ -191,5 +191,5 @@ A: It works, but it's more than you need. For a deal that closes in one or two c
 ```
 
 ```cta
-See who said what on every deal, with the quote beside it. Try Omniscient free.
+See who said what on every deal, with the quote beside it. Start free in Omniscient with the CRM and 25 contacts.
 ```

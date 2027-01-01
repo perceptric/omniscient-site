@@ -57,7 +57,7 @@ What would you like to change?
 Here's a summary of all fourteen. The details come from each vendor's own pages, read in December 2026:
 
 ```tools
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want records to fill themselves in
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that want records to fill themselves in
 Attio | attio.com | A flexible CRM built on objects and lists | $0 for up to 3 seats | People who love Airtable's data model
 folk | folk.app | A light CRM for contacts and relationships | $24 per user a month, billed yearly | Agencies and partnerships
 Salesflare | salesflare.com | A CRM that fills in contacts from your inbox | $29 per user a month, billed yearly | Small teams that sell to companies
@@ -80,7 +80,7 @@ Each review starts with how similar the tool feels to Airtable, so you know how 
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want emails, meetings and new leads recorded without typing
-- **Pricing:** One plan with every feature, at $59 per seat a month billed yearly or $71 billed monthly
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for finding customers and tracking the deals that follow. It feels somewhat like Airtable, with tables, boards, calendars, custom objects and formulas, but the sales parts are already built:
 
@@ -95,12 +95,12 @@ You can also use it to [find people to sell to](/product/find-leads/). Describe 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -116,16 +116,16 @@ Here are Omniscient's main features:
 
 - **Much less logging:** Emails and meetings reach the right record by themselves, and calls are written up for you.
 - **Still flexible:** You can add your own objects, fields and formulas, as you would in a base.
-- **Lead finding included:** Each seat comes with 500 verified contacts a month.
+- **Lead finding included:** You can search for new people on either plan, and Growth adds 1,000 of them a month with work emails.
 - **Imports from a file:** You can bring your tables over as CSVs.
 
 **Cons**
 
 - **Made for sales:** If your base also tracks booth inventory, freelancers or time off, those tables should stay in Airtable.
-- **The highest price in the comparison below:** Three people pay $177 a month, and there's no cheaper plan if you only want a contact list.
-- **No free plan:** There's a 14-day trial, so a very small team on a tight budget may prefer Attio.
+- **More than a contact list needs:** Three people pay $129 a month on Growth with the AI agent for everyone, while Less Annoying CRM costs them $45.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-Choose Omniscient if keeping records current and finding new buyers are both taking up your time. Three people pay $177 a month, with call notes included. That's less than the $258 they'd pay on Attio Pro, where Attio's call notes start. If you only want a tidy database with email sync, Attio or Less Annoying CRM will cost you less.
+Choose Omniscient if keeping records current and finding new buyers are both taking up your time. Three people pay $129 a month on Growth with the AI agent, call notes included. That's half of the $258 they'd pay on Attio Pro, where Attio's call notes start. If you only want a tidy database with email sync, Starter covers the three of you for $19 a month, and Attio's free plan has room for three people too.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=airtable-crm-alternatives&start=crm
@@ -597,9 +597,9 @@ Less Annoying CRM is a great match if building and maintaining a system is the p
 
 ## What three people pay
 
-This chart shows the first plan that logs or organizes your sales well enough to replace the base. For monday CRM, that's Standard, because of email sync. For HubSpot, it's three Starter seats, since the free plan covers two people:
+This chart shows the first plan that logs or organizes your sales well enough to replace the base. For monday CRM, that's Standard, because of email sync. For HubSpot, it's three Starter seats, since the free plan covers two people. Omniscient is shown on Growth with the AI agent for all three, and its Starter plan is $19 a month for the team without AI:
 
-![Monthly cost for three sellers, billed yearly: Bigin Express $21, Twenty Pro $27, ClickUp Core $27, Notion Plus $30, Baserow Premium $30, Less Annoying CRM $45, SmartSuite Team $45, monday CRM Standard $51, HubSpot Starter $60, folk Standard $72, Salesflare Growth $87, Attio Plus $110, Streak Pro $147, Omniscient $177](/assets/blog/airtable-crm-alternatives/three-sellers.svg "Yearly billing, except for HubSpot and Less Annoying CRM. Checked December 2026")
+![Monthly cost for three sellers, billed yearly: Bigin Express $21, Twenty Pro $27, ClickUp Core $27, Notion Plus $30, Baserow Premium $30, Less Annoying CRM $45, SmartSuite Team $45, monday CRM Standard $51, HubSpot Starter $60, folk Standard $72, Salesflare Growth $87, Attio Plus $110, Omniscient $129, Streak Pro $147](/assets/blog/airtable-crm-alternatives/three-sellers.svg "Yearly billing, except for HubSpot, Less Annoying CRM and Omniscient. Checked December 2026")
 
 Attio can also cost nothing here, because three seats fit on its free plan.
 
@@ -652,5 +652,5 @@ A: For a few thousand clean records, plan a day or two for the import and two we
 ```
 
 ```cta
-Import your base from a CSV and let your emails and meetings log themselves. Try Omniscient free for 14 days.
+Import your base from a CSV and let your emails and meetings log themselves. Start free in Omniscient with the CRM and 25 contacts.
 ```

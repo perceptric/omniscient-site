@@ -45,7 +45,7 @@ Here they are side by side. Prices are for monthly billing unless the table says
 Tool | Domain | How it finds emails | Starting price | Best for
 Hunter | hunter.io | Public web pages and patterns | [$0, then $49](https://hunter.io/pricing) | Most small teams
 Anymail Finder | anymailfinder.com | Live checks on each address | [$29](https://anymailfinder.com/pricing) | Paying for verified results only
-Omniscient | tryomniscient.com | Describe your buyer in a sentence | [$59/seat, billed yearly](/pricing/) | Finding buyers, emailing them and tracking the deal
+Omniscient | tryomniscient.com | Describe your buyer in a sentence | [From $19 a month for the whole team](/pricing/) | Finding buyers, emailing them and tracking the deal
 Apollo | apollo.io | Contact database with filters | [$0, then $49/seat, billed yearly](https://www.apollo.io/pricing) | Building lists from a database
 FullEnrich | fullenrich.com | Asks over 20 suppliers in turn | [$29](https://fullenrich.com/pricing) | People other finders miss
 Snov.io | snov.io | Database, domain and name search | [$0, then $49](https://snov.io/pricing) | Finding and emailing with unlimited seats
@@ -126,13 +126,13 @@ Anymail Finder makes sense when a bounce would really hurt, for example when you
 ### 3. Omniscient
 
 - **Best for:** B2B teams that want to go from "who should we talk to?" to a tracked conversation
-- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly. Each seat has 500 verified contacts a month
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM, which means a customer database with an AI agent inside that does some of the work. Finding emails is the first part of what it does. You describe the buyer you want, and Otto, its AI agent, [searches 808 million professionals](/product/find-leads/) and returns people who match, with their companies and work emails.
 
 ![Otto in Omniscient answering a request for heads of operations at Midwest logistics companies, with 48 leads found and a button to save six](/assets/blog/product/otto-find-leads.webp "Describe the people you need, then choose who to save")
 
-You choose who to save, and each email gets a grade from A to F so you can see how safe it is to send to. If an address is missing or can't be verified, you still keep the person and it doesn't count toward your 500.
+You choose who to save, and each email gets a grade from A to F so you can see how safe it is to send to. If an address is missing or can't be verified, you still keep the person and it doesn't count toward your monthly contacts.
 
 The [Chrome extension](/product/chrome-extension/) covers the times when you already have a company in mind. Open its website, pick a department, and you'll see people who work there, their emails and the company's address pattern:
 
@@ -143,29 +143,29 @@ After that, the same tool writes to them and saves what they say. Emails go out 
 Here are Omniscient's main features:
 
 - **Lead lists from a sentence:** with filters for job title, industry, company size, revenue and location
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Mobile numbers:** each one uses 10 contacts
 - **Chrome extension:** for LinkedIn, Gmail and company websites
-- **Email outreach:** unlimited emails and mailboxes, with follow-ups and up to three versions of a message
+- **Email outreach:** unlimited emails from 1 inbox on Starter or 3 on Growth, with follow-ups and up to three versions of a message
 - **CRM:** contacts, a pipeline board, and email and calendar sync with Gmail or Outlook
 - **Connections:** an API, about 100 apps, and access from Claude or ChatGPT
 
-Every feature is on the one plan.
+The CRM, the lead lists and the Chrome extension are on both plans. Otto is part of the AI add-on.
 
 **Pros**
 
-- **The next steps are included:** You don't have to export a list, load it somewhere else and match the replies later.
+- **The next steps are in the same tool:** You don't have to export a list, load it somewhere else and match the replies later.
 - **Unused contacts stay with you:** A slow month doesn't waste what you've paid for.
 - **You can start without names:** A clear description of your buyer is enough.
 
 **Cons**
 
-- **Expensive if you only need addresses:** 1,000 contacts a month cost $91 on one seat billed monthly, against $49 at Hunter.
-- **No free plan:** There's a 14-day trial with 300 verified contacts and no card.
+- **Starter has few contacts:** You get 100 a month, and 1,000 more adds $30. That comes to $49, the same as Hunter's Starter plan.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 - **No phone dialer:** You can get mobile numbers, but you'd call from another tool.
 - **A newer product:** It has a shorter track record than Hunter or Apollo, so try it on real work first.
 
-Omniscient fits a team that would otherwise buy an email finder, a sending tool and a CRM. If you have a CRM you like and only want addresses, Hunter or Anymail Finder will cost you less.
+Omniscient fits a team that would otherwise buy an email finder, a sending tool and a CRM. If you have a CRM you like and only want addresses, Hunter or Anymail Finder is simpler to run beside it.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-email-finder-tools&start=crm
@@ -522,7 +522,7 @@ Dropcontact suits a team that already has a list, for example from an event, and
 
 Credits make these tools hard to compare, so here's one amount for all of them. Say you want 1,000 new work emails every month, and you pay monthly. This is the smallest plan at each vendor that covers it:
 
-![Monthly price for 1,000 work emails: Skrapp Professional $39, Hunter Starter, Tomba Basic, Prospeo Starter, Snov.io Starter, Anymail Finder, GetProspect Starter and Voila Norbert $49 each, FullEnrich $55, Apollo Basic $65, Omniscient with one seat and 500 extra contacts $91, Lusha Pro $114.90, RocketReach Ultimate $209](/assets/blog/best-email-finder-tools/thousand-emails.svg "One user, billed monthly. Omniscient's price also covers outreach and a CRM")
+![Monthly price for 1,000 work emails: Skrapp Professional $39, Hunter Starter, Tomba Basic, Prospeo Starter, Snov.io Starter, Anymail Finder, GetProspect Starter, Voila Norbert and Omniscient Starter with 1,000 extra contacts $49 each, FullEnrich $55, Apollo Basic $65, Lusha Pro $114.90, RocketReach Ultimate $209](/assets/blog/best-email-finder-tools/thousand-emails.svg "One user, billed monthly. Omniscient's price also covers outreach and a CRM")
 
 Dropcontact isn't on the chart because it charges in euros. Its €59 plan covers 1,500. Skrapp is shown at its list price.
 
@@ -573,5 +573,5 @@ A: It depends on where you and the other person are, and on how you use the addr
 ```
 
 ```cta
-Find the right people, write to them and keep every reply in one place. Try Omniscient free for 14 days.
+Find the right people, write to them and keep every reply in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

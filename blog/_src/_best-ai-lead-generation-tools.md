@@ -46,7 +46,7 @@ AI does best with work that's repetitive and easy to check, such as reading 100 
 
 ```tools
 Tool | Domain | What the AI does | Starting price | Best for
-Omniscient | tryomniscient.com | Finds leads, writes and sorts replies | [$59/seat a month, billed yearly](/pricing/) | Small B2B teams
+Omniscient | tryomniscient.com | Finds leads, writes and sorts replies | [From $19 a month for the whole team](/pricing/) | Small B2B teams
 Clay | clay.com | Researches companies | [$0](https://www.clay.com/pricing) | People who like to build
 Unify | unifygtm.com | Builds lists and sequences in a chat | [$0](https://www.unifygtm.com/pricing) | Reps who prospect for themselves
 Apollo | apollo.io | Suggests leads and drafts sequences | [$0](https://www.apollo.io/pricing) | A low-cost start
@@ -63,7 +63,7 @@ Qualified | qualified.com | Talks to website visitors | [Custom](https://www.qua
 ### 1. Omniscient
 
 - **Best for:** Small B2B teams that want AI to handle the search, the first message and the sorting
-- **Pricing:** $59 per seat a month billed yearly, or $71 billed monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM with an AI agent called Otto that finds leads, writes outreach and helps keep customer records up to date. You work with it by asking, in the same way you'd ask a colleague.
 
@@ -80,16 +80,16 @@ It can write one-off emails too. You see the draft first and choose whether to s
 Here are Omniscient's main features:
 
 - **Lead search:** 808 million professionals, described in plain words
-- **Prospecting agents:** 2 with each seat
-- **Verified contacts:** 500 a month per seat, then 4 cents each
-- **AI credits:** 1,000 a month per seat, then 1 cent each
+- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
+- **AI credits:** 1,000 a month for each person with the AI add-on
 - **Email campaigns:** written by Otto and sent from your own mailbox
 - **Answers with proof:** ask about a customer and see the email or call behind the answer
 - **MCP:** use your CRM from Claude, ChatGPT or Cursor (MCP is a standard way to connect AI apps to other tools)
 
 **Pros**
 
-- **Everyday work is included:** Finding leads, sorting email and preparing meeting briefs don't count toward your AI credits.
+- **The routine work is covered:** With the AI add-on, lead finding, reply sorting and meeting briefs run in the background.
 - **The results have a home:** Leads and replies are already in the CRM, so your team can see who has been contacted.
 - **You don't need a technical person:** A sentence is enough to get started.
 
@@ -97,7 +97,7 @@ Here are Omniscient's main features:
 
 - **It won't talk to your visitors:** There's no AI chat for your website, and no AI phone agent.
 - **Less control over research than Clay:** If you want to design each research step, a table-based tool suits you better.
-- **No free plan:** The trial is 14 days, with no card needed.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
 Pick Omniscient if you'd like one tool to cover the path from "who should we talk to?" to a reply. If your leads mostly come through your website and need an instant answer, look at Qualified or 11x.
 
@@ -438,7 +438,7 @@ Here are Warmly's main features:
 - **The full agent costs three times as much:** Chat and follow-up are on the higher packages.
 - **Privacy needs attention:** Rules on identifying a person are strict in Europe, so ask for advice before you switch it on.
 
-Warmly is worth comparing with Qualified if your site brings in several thousand business visitors a month. If you mainly want to see which companies came by, Omniscient includes that in its seat price.
+Warmly is worth comparing with Qualified if your site brings in several thousand business visitors a month. If you mainly want to see which companies came by, Omniscient shows you that on its Growth plan, at $69 a month for the team.
 
 ### 12. Qualified
 
@@ -540,5 +540,5 @@ A: They take over much of the searching, note-taking and first drafts. People ar
 ```
 
 ```cta
-Describe your buyer in one sentence, and Omniscient will find people who match. Try it free for 14 days.
+Describe your buyer in one sentence, and Omniscient will find people who match. You can start free with 25 contacts.
 ```

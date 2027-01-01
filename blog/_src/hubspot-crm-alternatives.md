@@ -49,9 +49,9 @@ A sequence is a set of emails that go out on their own until someone replies. Fo
 
 ![A HubSpot sequence step, Automated Email Day 1, with company and first name tokens in the email and a menu to edit, replace or clone the email](/assets/blog/hubspot-crm-review/hubspot-sequence.webp "An automated email step in a sequence. Image: HubSpot Knowledge Base")
 
-Several alternatives include sequences for much less. Zoho CRM, monday CRM and Freshsales all have them for under $40 a seat, and Omniscient has them at $59. This chart compares the first paid plan of each tool:
+Several alternatives include sequences for much less. Zoho CRM, monday CRM and Freshsales all have them for under $40 a seat, and Omniscient has them from $19 a month for the whole team. This chart compares the first paid plan of each tool:
 
-![Price per seat a month on yearly billing, on each alternative's first paid plan for a team: Freshsales Growth $9, monday CRM Basic $12 with a 3 seat minimum, EngageBay Basic $13.79, Zoho CRM Standard $14, Copper Basic $23, folk Standard $24, Salesflare Growth $29, Close Essentials $35 and Omniscient $59, next to HubSpot Sales Hub Professional at $90 to $100 plus a $1,500 onboarding fee. Not shown: Pipedrive, Attio, Nutshell, Less Annoying CRM and ActiveCampaign.](seat-prices.svg)
+![Price per seat a month on yearly billing, on each alternative's first paid plan for a team: Freshsales Growth $9, monday CRM Basic $12 with a 3 seat minimum, EngageBay Basic $13.79, Zoho CRM Standard $14, Omniscient Starter $19 for the whole team, Copper Basic $23, folk Standard $24, Salesflare Growth $29 and Close Essentials $35, next to HubSpot Sales Hub Professional at $90 to $100 plus a $1,500 onboarding fee. Not shown: Pipedrive, Attio, Nutshell, Less Annoying CRM and ActiveCampaign.](seat-prices.svg)
 
 ## How to choose a HubSpot alternative
 
@@ -68,16 +68,16 @@ Here's the first year for six people on several of these plans:
 ```graphic
 kind: table
 # The first year for a team of six
-> On yearly billing. HubSpot at its lowest Professional price.
+> On yearly billing, except Omniscient, which bills monthly. HubSpot at its lowest Professional price.
 Plan | First year | What to know
 {hubspot.com} HubSpot Professional | $7,980 | $1,500 of it is onboarding
-{tryomniscient.com} Omniscient | $4,248 | Sequences, forecast, call notes and verified contacts
 {nutshell.com} Nutshell Pro | $3,324 | With email marketing for 1,000 contacts
 {freshsales.io} Freshsales Pro | $2,808 | No forecasting insights
+{tryomniscient.com} Omniscient Growth, with the AI agent for everyone | $2,268 | Sequences, forecast, call notes and new contacts
 {zoho.com} Zoho CRM Standard | $1,008 | Mass email stops at 250 a day
 ```
 
-Omniscient costs $3,732 less than HubSpot Professional in that first year, but more than the other three, because it adds call notes, verified contacts and AI on top of the forecast. If you only need sequences and a forecast, Zoho CRM is the cheapest option here.
+Omniscient costs $5,712 less than HubSpot Professional in that first year, and that includes call notes and AI on top of the forecast. Zoho CRM costs less again. If you only need sequences and a forecast, Omniscient's Starter plan has both for $228 a year for the whole team, with sending from one inbox. Zoho CRM is the better value if each rep needs to send.
 
 ## The 14 best HubSpot CRM alternatives in 2027
 
@@ -85,7 +85,7 @@ Prices come from each company's own site, and most are for yearly billing:
 
 ```tools
 Tool | Domain | Best feature | Starting price
-Omniscient | tryomniscient.com | Finds leads and emails them for you | [$59/seat/month billed annually](/pricing/)
+Omniscient | tryomniscient.com | Finds leads and emails them for you | [From $19 a month for the whole team](/pricing/)
 Pipedrive | pipedrive.com | Easy pipeline board | [See pricing](https://www.pipedrive.com/en/pricing)
 Zoho CRM | zoho.com | Sequences and a forecast for less | [$14/user/month billed annually](https://www.zoho.com/crm/zohocrm-pricing.html)
 monday CRM | monday.com | Sales and projects on the same boards | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)
@@ -122,7 +122,7 @@ What do you need the new CRM to do best?
 ### 1. Omniscient
 
 - **Best for:** Sales teams that find their own customers
-- **Pricing:** $59 per seat a month billed yearly, or $71 billed monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that covers a sale from the first lead to the closed deal. HubSpot is strongest when buyers come to you through content and forms. Omniscient puts more weight on going out to find them.
 
@@ -130,7 +130,7 @@ You tell Otto, its AI agent, who you sell to, and he returns a list of people wi
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "One sentence in, 48 leads out. You pick which ones to save.")
 
-A workflow then emails them from your own mailbox and follows up until they reply. Both are part of the $59 seat. Six people pay $354 a month, which is at least $186 less than HubSpot Professional.
+A workflow then emails them from your own mailbox and follows up until they reply. Both come with each plan. Six people pay $189 a month on Growth with the AI agent for everyone, which is at least $351 less than HubSpot Professional.
 
 Otto also reads the transcript from your Zoom, Google Meet or Teams calls. He writes down what you learned and the next steps for each side:
 
@@ -147,12 +147,12 @@ The Chrome extension helps if you find customers on LinkedIn. You can save someo
 Here are Omniscient's main features:
 
 - **[Lead lists](/product/find-leads/):** describe your buyer in a sentence and get people with verified work emails
-- **[AI agents for leads](/product/prospecting/):** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **[AI agents for leads](/product/prospecting/):** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **[Email outreach](/product/workflows/):** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **[Email and calendar sync](/product/email-sync/):** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -167,16 +167,16 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Sequences in every seat:** Automated follow-ups, lead lists, the pipeline board and the forecast all come for $59 a seat.
-- **AI is included:** [It's part of the seat price](/pricing/), with 1,000 AI credits a month for each person.
+- **Sequences on the first plan:** Automated follow-ups, lead lists, the pipeline board and the forecast all start at $19 a month for the whole team.
+- **Extra logins are free:** [The price covers your whole team](/pricing/), so a third or tenth person doesn't raise the plan's cost.
 - **No onboarding fee:** You can start without the $1,500 that HubSpot adds on Professional.
 - **Direct import from HubSpot:** Companies, contacts, deals and notes come over in one import.
 
 **Cons**
 
 - **No newsletter tool:** Your marketer would need a separate product for bulk email.
-- **No cheaper plan:** Six people pay $354 a month, while Zoho CRM has sequences and a forecast from $14 a user.
-- **No free plan:** There's a 14-day trial with no card, and then every person needs a paid seat.
+- **The AI costs extra:** Otto is $20 a month for each person who uses it, which comes to $120 for six people.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 - **Shorter track record:** It's a much newer product than HubSpot, so try it on real deals before you move everything.
 
 Choose Omniscient if your sales team does its own prospecting and wants leads, outreach and deals in one place. If most of your deals start with blog posts, forms and campaigns, HubSpot or EngageBay will suit you better.
@@ -770,7 +770,7 @@ Then rebuild your most useful follow-up. Unanswered proposals are a good place t
 These are the best starting points for common situations:
 
 - **You find your own customers:** Omniscient
-- **You want sequences and a forecast at the lowest price:** Zoho CRM
+- **You want sequences and a forecast at the lowest price:** Omniscient Starter for one sending inbox, or Zoho CRM if everyone sends
 - **You need marketing tools too:** EngageBay, or Nutshell if you want help moving
 - **Email campaigns bring in most of your sales:** ActiveCampaign, with its Pipelines add-on for the deals
 - **You want a clear pipeline and little else:** Pipedrive
@@ -780,7 +780,7 @@ These are the best starting points for common situations:
 
 Choose your top two and run a few real deals through both. After a week, ask your team which one was easier to keep up to date, because a CRM only helps when people use it.
 
-If Omniscient is one of them, [the trial is free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=hubspot-crm-alternatives&start=crm), and you can use it beside HubSpot while you decide. New companies may also like this guide to the [best CRMs for startups](/blog/best-crm-for-startups/).
+If Omniscient is one of them, [it's free to start](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=hubspot-crm-alternatives&start=crm), and you can use it beside HubSpot while you decide. New companies may also like this guide to the [best CRMs for startups](/blog/best-crm-for-startups/).
 
 Take your time with the trial, and good luck with the move.
 
@@ -790,7 +790,7 @@ A: It's a CRM that can take over your contacts, deals and conversations from Hub
 Q: How do HubSpot CRM alternatives keep your pipeline up to date?
 A: They connect to your inbox and calendar, so emails and meetings get added to the right contact. Many can import your HubSpot data too. Omniscient only reads from HubSpot, so you can run both until you're sure.
 Q: Is a HubSpot CRM alternative worth it for a small sales team?
-A: It usually is if you need sequences and a forecast. HubSpot charges $90 to $100 a seat for them, plus $1,500 for onboarding. Zoho CRM has both from $14 a user, billed yearly.
+A: It usually is if you need sequences and a forecast. HubSpot charges $90 to $100 a seat for them, plus $1,500 for onboarding. Zoho CRM has both from $14 a user, billed yearly, and Omniscient has both from $19 a month for the whole team.
 Q: What features should a HubSpot CRM alternative have?
 A: Look for contacts, deals, a visual pipeline, email and calendar sync, and reports. If your team makes a lot of calls, choose one that writes the notes for you. Omniscient does that, and it keeps the customer's own words next to each fact.
 Q: Which tool should you choose if you need more than contacts and a pipeline?
@@ -798,5 +798,5 @@ A: Omniscient is a good option, because it finds leads and emails them too. If y
 ```
 
 ```cta
-Get lead lists, automated follow-ups and a pipeline for $59 a seat. Try Omniscient free for 14 days, no credit card needed.
+Get lead lists, automated follow-ups and a pipeline from $19 a month for your whole team. Start free in Omniscient, no credit card needed.
 ```

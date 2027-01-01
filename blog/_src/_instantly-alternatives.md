@@ -53,7 +53,7 @@ Prices are for one month without a yearly contract, unless the table says otherw
 
 ```tools
 Tool | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | Agentic CRM with outreach | [$59/seat, billed yearly](/pricing/) | Following a reply through to a deal
+Omniscient | tryomniscient.com | Agentic CRM with outreach | [From $19 a month for the whole team](/pricing/) | Following a reply through to a deal
 Smartlead | smartlead.ai | Cold email platform | [$39/month](https://www.smartlead.ai/pricing) | High volume on a budget
 Saleshandy | saleshandy.com | Cold email with lead data | [$41/month](https://www.saleshandy.com/pricing) | Contacts and sending in one price
 lemlist | lemlist.com | Multichannel outreach | [$69/month](https://www.lemlist.com/pricing) | Email, LinkedIn and calls
@@ -70,7 +70,7 @@ GMass | gmass.co | Gmail extension | [$39.95/month for follow-ups](https://www.g
 ### 1. Omniscient
 
 - **Best for:** B2B teams that lose track of people after the first reply
-- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly. There's one plan, and it has everything
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that also finds contacts and sends outreach. A CRM keeps the history of your customers and deals, and "agentic" means AI agents do some of the work in it. You can type a request like the one below and get a list of people to save:
 
@@ -80,14 +80,14 @@ From there, you send a sequence from your own mailboxes. Each one keeps to a saf
 
 That last part is what Instantly users will notice most. If a person says "call me in March", the note is still there in March.
 
-Here are Omniscient's main features, all on the one plan:
+Here are Omniscient's main features:
 
 - **Lead search:** 808 million professionals, described in plain words
-- **Verified contacts:** 500 a month with each seat, then 4 cents each
-- **Outreach:** unlimited emails and mailboxes, with domain checks before the first send
-- **LinkedIn steps:** sent automatically or by you, with one account per seat
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
+- **Outreach:** unlimited emails from 1 mailbox on Starter or 3 on Growth, with domain checks before the first send
+- **LinkedIn steps:** sent automatically or by you, with one sender on Growth
 - **Pipeline:** a board for deals, with emails and meetings attached
-- **Prospecting agents:** two per seat, which keep looking for people who fit
+- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
 
 **Pros**
 
@@ -98,10 +98,10 @@ Here are Omniscient's main features, all on the one plan:
 **Cons**
 
 - **Built for careful sending:** Teams that send 100,000 emails a month should choose Smartlead or stay with Instantly.
-- **You pay for each person:** A flat-price sender can be cheaper for a large group.
+- **The AI is an add-on:** Otto's drafts and reply sorting cost $20 a month for each person who uses them.
 - **No phone dialer:** You'd make calls in another tool.
 
-Choose Omniscient if you'd rather contact fewer people and follow each one properly. One seat costs $71 a month without a yearly contract. If you're happy with your CRM and only need a sender, one of the others will be a better use of the money.
+Choose Omniscient if you'd rather contact fewer people and follow each one properly. Growth costs $69 a month for the whole team, without a yearly contract. If you're happy with your CRM and only need a sender, one of the others will be a better use of the money.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=instantly-alternatives&start=crm
@@ -467,11 +467,11 @@ GMass is a comfortable move for a solo sender who found Instantly too much to ma
 
 Sending prices look similar until you add the contacts. Take an IT support company where one person contacts 400 new people a month, with three emails each. That's 1,200 emails, which fits every plan below. They also need 400 verified addresses:
 
-![Monthly price of sending plus 400 verified addresses for one person: Saleshandy $41, Hunter $49, Snov.io $49, Apollo $65, Omniscient $71, lemlist $89, Instantly $94, Smartlead $98](/assets/blog/instantly-alternatives/cost-400.svg "The first plan that covers both jobs, billed monthly")
+![Monthly price of sending plus 400 verified addresses for one person: Saleshandy $41, Hunter $49, Snov.io $49, Apollo $65, Omniscient Growth $69, lemlist $89, Instantly $94, Smartlead $98](/assets/blog/instantly-alternatives/cost-400.svg "The first plan that covers both jobs, billed monthly")
 
 Instantly's $94 is Growth plus its first credit plan. Smartlead's $98 is Base plus verified emails, and lemlist's $89 is the Email plan plus $20 of credits. The others include enough data already. QuickMail, Salesforge and GMass aren't in the chart because contacts aren't part of their plans. Reply.io and Woodpecker include only a few data credits, so you'd need to buy more there too.
 
-Two things can change the order for you. If you have your own contacts, Smartlead and Woodpecker are the cheapest with follow-ups, at $39 each. And if four people need a login, tools with a price per seat move to the bottom.
+Two things can change the order for you. If you have your own contacts, Smartlead and Woodpecker are the cheapest with follow-ups, at $39 each. And if four people need a login, tools with a price per seat move to the bottom, while Omniscient Growth stays at $69.
 
 ## How to switch from Instantly
 
@@ -528,5 +528,5 @@ A: Yes. It has email, calls, texts and tasks in one place, and it's included fro
 ```
 
 ```cta
-Find the right people, write to them and follow every reply to the end. Try Omniscient free for 14 days.
+Find the right people, write to them and follow every reply to the end. Start free in Omniscient with the CRM and 25 contacts.
 ```

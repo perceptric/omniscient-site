@@ -62,7 +62,7 @@ Here's how the 11 compare. Prices are each tool's lowest plan, and paid plans ar
 
 ```tools
 Tool | Domain | With Apollo | With Clay | Starting price
-Omniscient | tryomniscient.com | Finds leads itself | Through the API | [$59/seat/month](/pricing/)
+Omniscient | tryomniscient.com | Finds leads itself | Through the API | [From $19 a month for the whole team](/pricing/)
 Attio | attio.com | Own app | Both ways | [$0 for 3 seats](https://attio.com/pricing)
 Clarify | clarify.ai | Search and sequences | Not listed | [$0 with 1,000 credits](https://www.clarify.ai/pricing)
 Close | close.com | Through Zapier | Leads and sequences | [$35/user/month](https://www.close.com/pricing)
@@ -80,7 +80,7 @@ Dynamics 365 Sales | microsoft.com | Not listed | Create and update | [$65/user/
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want to find leads and manage customers in one CRM
-- **Pricing:** [$59 per seat a month, billed yearly](/pricing/), with 500 verified contacts a month per seat. Call notes and deal updates are included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that covers the sale from the first lead to the closed deal. It has its own lead search, so some teams won't need Apollo alongside it. You describe who you're looking for in a sentence, and its AI agent, Otto, builds the list.
 
@@ -97,12 +97,12 @@ If you plan to keep Apollo or Clay, look closely at the connection. Omniscient h
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -116,17 +116,17 @@ Here are Omniscient's main features:
 **Pros**
 
 - **No list to move:** Leads, emails and deals are in the same system from the start.
-- **Contacts included:** Each seat comes with 500 verified contacts a month, and unused ones stay with you.
+- **Contacts included:** Growth has 1,000 new contacts a month, and you can add another 1,000 for $30.
 - **Replies are sorted:** Interested, not interested and out of office replies are separated for you.
 
 **Cons**
 
 - **No ready-made Apollo or Clay connection:** You'd use a file import or the API.
 - **No phone dialer:** Close is a better fit for teams that call.
-- **Higher starting price:** At $59 a seat, it costs more to start than most of the tools here. Only Dynamics 365 has a higher first price.
+- **The AI agent is extra:** Otto adds $20 a month for each person who uses it, on either plan.
 - **Shorter track record:** It's a newer product than HubSpot, Salesforce or Pipedrive.
 
-Omniscient makes sense if you use Apollo mostly for names and emails and would like one subscription in place of two. Four people pay $236 a month. If your process depends on Clay tables, choose Attio.
+Omniscient makes sense if you use Apollo mostly for names and emails and would like one subscription in place of two. Four people pay $149 a month on Growth, with the AI agent for everyone. If your process depends on Clay tables, choose Attio.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-apollo&start=crm
@@ -487,14 +487,14 @@ Dynamics 365 is worth considering if your company already runs on Microsoft and 
 
 ## Do you need Apollo, Clay, and a CRM?
 
-Some teams do, and some can manage with fewer tools. Adding up the cost makes the decision easier. Here's what four people would pay each month, billed yearly:
+Some teams do, and some can manage with fewer tools. Adding up the cost makes the decision easier. Here's what four people would pay each month. Apollo and Attio are billed yearly, and Omniscient is billed monthly:
 
 | Setup | The math | Total |
 |---|---|---|
 | Apollo Basic and Attio Plus | $196 + $145 | $341 |
-| Omniscient | 4 × $59 | $236 |
+| Omniscient Growth, with the AI agent for everyone | $69 + 4 × $20 | $149 |
 
-Apollo's Basic plan is [$49 a seat](https://www.apollo.io/pricing). The $236 includes 2,000 verified contacts a month, so the example team's 1,000 names would fit. Clay would be an extra cost on top of the first setup.
+Apollo's Basic plan is [$49 a seat](https://www.apollo.io/pricing). The $149 includes 1,000 new contacts a month, so the example team's 1,000 names would fit. Clay would be an extra cost on top of the first setup.
 
 A lower price isn't always a reason to switch. If your team knows Apollo's filters well, or one of your Clay tables regularly books meetings, that's likely worth more than the difference. If you're not sure what each tool adds, list the last ten deals you won and note where each one started.
 
@@ -542,5 +542,5 @@ A: A CRM that finds leads itself can be enough for a small team. With Omniscient
 ```
 
 ```cta
-Find leads, email them and keep every reply in one CRM. Try Omniscient free for 14 days.
+Find leads, email them and keep every reply in one CRM. Start free in Omniscient with the CRM and 25 contacts.
 ```

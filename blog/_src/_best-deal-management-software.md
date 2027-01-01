@@ -41,7 +41,7 @@ When you compare tools, bring that same deal to the trial. A vendor's sample dea
 
 ```tools
 Tool | Domain | Kind | Starting price | Best for
-Omniscient | tryomniscient.com | Agentic CRM | [$59/seat, billed yearly](/pricing/) | B2B teams whose deals live in email and calls
+Omniscient | tryomniscient.com | Agentic CRM | [From $19 a month for the whole team](/pricing/) | B2B teams whose deals live in email and calls
 HubSpot | hubspot.com | CRM | [$0](https://www.hubspot.com/pricing/sales) | Deals that begin with marketing
 Dock | dock.us | Deal room | [$0](https://www.dock.us/pricing) | Sharing one page with the buyer
 Pipedrive | pipedrive.com | CRM | [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing) | Spotting deals that have stopped moving
@@ -57,7 +57,7 @@ Midaxo | midaxo.com | M&A | [Custom](https://www.midaxo.com/) | Teams buying com
 ### 1. Omniscient
 
 - **Best for:** B2B sales teams that want every deal kept current from their emails and calls
-- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that keeps a deal's people, conversations and next steps on one page. It reads your synced emails and the transcripts from Google Meet, Zoom and Teams. Otto, its AI agent, then writes a short brief of where the deal stands.
 
@@ -71,7 +71,7 @@ You can also ask about a deal in plain words. In this example, Otto lists what t
 
 Before a meeting, you get a one-page brief on who's coming and what they said last time. If the buyer goes silent after a proposal, a workflow can wait a few days, check for a reply and send your follow-up.
 
-Here are Omniscient's main features, all on the one plan:
+Here are Omniscient's main features:
 
 - **Deal pages:** people, emails, meetings, notes, tasks and files together
 - **Pipeline board:** drag deals between stages, or view them as a table or calendar
@@ -86,15 +86,15 @@ Here are Omniscient's main features, all on the one plan:
 
 - **The record stays current:** Updates are suggested from real conversations, so there's less to type on Friday afternoon.
 - **Evidence beside each fact:** A manager or a teammate covering for you can see why the close date moved.
-- **It helps you find the next deal too:** Lead lists and outreach come with the same seat.
+- **It helps you find the next deal too:** Lead lists and email outreach are on both plans.
 
 **Cons**
 
 - **No shared page for buyers:** Add Dock or GetAccept if you want the customer to see a joint plan.
 - **No quote builder or e-signature:** Connect a document tool for that part.
-- **No free plan:** You get 14 days to try it, without a card.
+- **Briefs and updates cost extra:** They're part of the AI agent, at $20 a month for each person who uses it.
 
-Omniscient is a strong choice for a small or mid-sized B2B team that sells through emails and video calls. Five seats cost $295 a month, billed yearly. If your hardest problem is approving complex prices, begin with DealHub instead.
+Omniscient is a strong choice for a small or mid-sized B2B team that sells through emails and video calls. Five people pay $169 a month on Growth, with the AI agent for everyone. If your hardest problem is approving complex prices, begin with DealHub instead.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-deal-management-software&start=crm
@@ -462,5 +462,5 @@ A: It's a private web page for one sale, where the buyer can find the proposal, 
 ```
 
 ```cta
-Keep every deal current with the buyer's own words beside each update. Try Omniscient free for 14 days.
+Keep every deal current with the buyer's own words beside each update. Start free in Omniscient with the CRM and 25 contacts.
 ```

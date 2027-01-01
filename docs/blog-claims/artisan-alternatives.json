@@ -4,9 +4,9 @@
   "claims": [
     {
       "id": "omniscient",
-      "claim": "One plan with every feature: $59 a seat a month billed yearly or $71 billed monthly; 500 verified contacts a month with each seat, extra ones 4 cents each, a mobile number counts as 10 contacts; 1,000 AI credits a seat, extra ones 1 cent each; a deep answer takes 20 credits, a quick question 1, an AI workflow step 10; 2 prospecting agents and 1 LinkedIn account a seat; 808 million professionals; unlimited outreach emails from your own mailbox; up to three versions of an email; replies sorted into interested, not interested and out of office; follow-ups stop on a reply; Market Signals show hiring; website visitors; meeting notes from Google Meet, Zoom and Teams transcripts with no bot; MCP; about 100 apps; 14-day trial with no card and no free plan; no phone dialer; email, text and LinkedIn steps in one workflow; follow-ups stop on a reply, booking or unsubscribe; domain checks, daily limits, pause when bounces rise; lookalike company search; job changes checked monthly; workflows start from a new lead, stage change, booked meeting, email, form or webhook, assign owners round robin and alert in Slack",
+      "claim": "A mobile number counts as 10 contacts; a deep answer takes 20 AI credits, a quick question 1, an AI workflow step 10; 2 prospecting agents with the AI add-on; 808 million professionals; unlimited outreach emails from your own mailbox; up to three versions of an email; replies sorted into interested, not interested and out of office with the AI add-on; follow-ups stop on a reply, booking or unsubscribe; Market Signals on Growth show hiring; website visitors on Growth; meeting notes from Google Meet, Zoom and Teams transcripts with no bot, in the AI add-on; MCP; about 100 apps; no phone dialer; email, text and LinkedIn steps in one workflow; domain checks, daily limits, pause when bounces rise; lookalike company search; job changes checked monthly; workflows start from a new lead, stage change, booked meeting, email, form or webhook, assign owners round robin and alert in Slack",
       "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md; https://tryomniscient.com/product/outreach/, /product/workflows/, /product/prospecting/ and /product/find-leads/ (read December 31, 2026)"
+      "evidence": "https://tryomniscient.com/pricing/, read January 1, 2027 and docs/omniscient-description.md"
     },
     {
       "id": "linkedin-rules",
@@ -223,6 +223,24 @@
       "claim": "Warmly has an Inbound agent and a TAM agent; identifies visitors at the person level, chats, retargets by email and ads",
       "status": "supported",
       "evidence": "https://www.warmly.ai/"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    },
+    {
+      "id": "omni-sums-2027",
+      "claim": "Two people on Omniscient Growth with the AI agent for a year: 12 x $109 = $1,308",
+      "status": "math",
+      "evidence": "$109 is $69 + $20 x 2"
     }
   ]
 }

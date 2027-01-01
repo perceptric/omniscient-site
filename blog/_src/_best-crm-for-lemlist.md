@@ -37,7 +37,7 @@ Here's how each CRM connects to the two tools, with its lowest price:
 Tool | Domain | Link to lemlist | Link to Smartlead | Starting price
 Attio | attio.com | Attio's own app | Yes | [$0 for 3 seats](https://attio.com/pricing)
 Clarify | clarify.ai | Clarify's own | Not listed | [$0 with 1,000 credits](https://www.clarify.ai/pricing)
-Omniscient | tryomniscient.com | Sends its own emails | Sends its own emails | [$59/seat/month](/pricing/)
+Omniscient | tryomniscient.com | Sends its own emails | Sends its own emails | [From $19 a month for the whole team](/pricing/)
 HubSpot | hubspot.com | lemlist's own, both ways | Yes | [$0 for 2 users](https://www.hubspot.com/products/sales)
 Pipedrive | pipedrive.com | lemlist's own, both ways | Yes | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Capsule | capsulecrm.com | Native, on every plan | Not listed | [$0 for 2 users](https://capsulecrm.com/pricing/)
@@ -120,7 +120,7 @@ Clarify is a great choice for a lemlist team that wants a quick setup. A team of
 ### 3. Omniscient
 
 - **Best for:** Small B2B teams that want leads, emails, and deals in one tool
-- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds leads, emails them and keeps track of the deals that follow. Because it sends outreach itself, it's an alternative to lemlist or Smartlead more than a companion. You describe who you want to reach, such as "dental clinics in the north of England with two or more dentists", and it builds a list with verified work emails. Its AI agent, Otto, writes the first email and the follow-ups.
 
@@ -137,12 +137,12 @@ If you find people on LinkedIn, the Chrome extension saves them, looks up their 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -156,17 +156,17 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **One tool in place of several:** The lead list, the emails and the CRM are all part of the seat.
-- **Contacts included:** Each seat has 500 verified contacts a month.
-- **Use your own mailboxes:** You can connect as many as you like, which helps you send more while keeping each one within its limit.
+- **One tool in place of several:** The lead list, the emails and the CRM are all part of one plan.
+- **Contacts included:** The team gets 1,000 new ones a month on Growth, or 100 on Starter.
+- **Use your own mailboxes:** Starter connects one and Growth connects three, and each keeps to its own daily limit.
 
 **Cons**
 
 - **No ready-made lemlist or Smartlead connection:** You'd need the API to link either one.
-- **No free plan:** After the 14-day trial, you'll need a paid seat.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 - **Shorter track record:** It's newer than the specialist sending tools and most CRMs here.
 
-Omniscient is worth trying if you're a small team paying separately for a lead database, a sending tool and a CRM. Three people pay $177 a month. If your lemlist setup already works well, or you send tens of thousands of emails a month for clients, keep the specialist and pick another CRM from this list.
+Omniscient is worth trying if you're a small team paying separately for a lead database, a sending tool and a CRM. Three people pay $129 a month on Growth, with the AI agent for everyone. If your lemlist setup already works well, or you send tens of thousands of emails a month for clients, keep the specialist and pick another CRM from this list.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-lemlist&start=crm
@@ -454,7 +454,7 @@ Here's what three people would pay, with yearly billing where there's a choice. 
 | HighLevel | $97 | Starter, unlimited users, billed monthly |
 | Close | $105 | Essentials |
 | Breakcold | about $118 | X1 |
-| Omniscient | $177 | One plan, with sending and 1,500 verified contacts |
+| Omniscient | $129 | Growth with the AI agent for all three, billed monthly, with sending and 1,000 new contacts |
 
 Omniscient has the highest price in this table. It includes the lead list and the sending, which you'd otherwise pay for separately. If you only need a place to manage replies, one of the cheaper options is the better value.
 
@@ -531,9 +531,9 @@ A: Its integrations page lists HubSpot, Salesforce, Pipedrive, Attio, HighLevel 
 Q: Should you put every cold email contact in your CRM?
 A: It's better to add people when they reply and keep the rest in the sending tool. Share one "do not contact" list between the two.
 Q: Can a CRM replace a cold email tool?
-A: For smaller volumes, often yes. Omniscient includes outreach with every seat, Attio has it from Pro and Close from Growth. If you send very large volumes or run campaigns for clients, a specialist still makes sense.
+A: For smaller volumes, often yes. Omniscient includes email outreach on both plans, Attio has it from Pro and Close from Growth. If you send very large volumes or run campaigns for clients, a specialist still makes sense.
 ```
 
 ```cta
-Find leads, email them and keep every reply on the right deal. Try Omniscient free for 14 days.
+Find leads, email them and keep every reply on the right deal. Start free in Omniscient with the CRM and 25 contacts.
 ```

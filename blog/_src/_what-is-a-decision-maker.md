@@ -132,7 +132,7 @@ You can still help him make the case:
 
 For each company, record who signs, who recommends and who'll use the product. A few fields in any CRM or a shared spreadsheet are enough, as long as they're updated after each conversation.
 
-[Omniscient](/product/omniscience/) can fill in some of this from your conversations. When Tim says that Karen has to approve the purchase, it can note her role along with the quote, and it shows when nobody who signs has been part of the deal yet. You'll also hear about it when a contact [changes jobs](/product/prospecting/). Omniscient costs $59 per seat a month, billed yearly, so a simple spreadsheet may suit you if you mostly sell by email.
+[Omniscient](/product/omniscience/) can fill in some of this from your conversations. When Tim says that Karen has to approve the purchase, it can note her role along with the quote, and it shows when nobody who signs has been part of the deal yet. You'll also hear about it when a contact [changes jobs](/product/prospecting/). Omniscient starts at $19 a month for the whole team, and the AI agent that notes these roles is $20 a month for each person who uses it. If you only have a few deals open, a simple spreadsheet may be enough.
 
 ![A deal record in Omniscient showing the people involved and what's known about the deal](/assets/blog/product/deal-record.webp "A deal in Omniscient, with the people involved and what's known so far")
 

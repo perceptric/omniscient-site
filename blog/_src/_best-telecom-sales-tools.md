@@ -37,7 +37,7 @@ Three things shape which tools are worth paying for.
 ```tools
 Tool | Domain | The job | Starting price | Best for
 FiberLocator | fiberlocator.com | Fiber and building maps | [$0, or $4,600 a year](https://www.fiberlocator.com/get-fiberlocator/) | Seeing which carriers reach an address
-Omniscient | tryomniscient.com | Contacts, outreach and CRM | [$59 a seat a month](/pricing/) | Selling to businesses, one good list at a time
+Omniscient | tryomniscient.com | Contacts, outreach and CRM | [From $19 a month for the whole team](/pricing/) | Selling to businesses, one good list at a time
 USAC E-Rate open data | usac.org | School and library bids | [$0](https://opendata.usac.org/) | Providers that can serve public buildings
 GeoTel TeleTracker | geo-tel.com | Telecom infrastructure maps | [Custom](https://www.geo-tel.com/products/teletracker/) | Studying whole markets and routes
 Telarus | telarus.com | Supplier access and quoting | [$0 to join](https://www.telarus.com/become-advisor/) | Technology advisors who sell many carriers
@@ -84,7 +84,7 @@ Get this if you sell circuits to businesses every week. If you only look up an a
 ### 2. Omniscient
 
 - **Best for:** Advisors, resellers and business phone companies that sell to other companies
-- **Pricing:** $59 a seat a month on a yearly plan, or $71 month to month
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM. It holds your customers and deals like any CRM, and its AI agent, Otto, also finds new people to talk to and helps with the messages.
 
@@ -94,10 +94,10 @@ The part that pays off later is the memory. When a prospect says, "We're locked 
 
 ![A workflow in Omniscient that waits a few days after a deal moves to Proposal, then checks for a reply](/assets/blog/product/workflow.webp "A workflow can wait after a proposal, check for a reply and let the owner know")
 
-Here are Omniscient's main features, included for every seat:
+Here are Omniscient's main features:
 
 - **People and company search:** more than 800 million professionals, by title, place, size and industry
-- **500 verified contacts a month:** and 4 cents for each one after that
+- **New contacts with verified emails:** 1,000 a month on Growth or 100 on Starter, and $30 for another 1,000
 - **Email sequences:** sent from your own Gmail or Outlook
 - **Custom fields and objects:** contract end dates, sites, circuits and carriers
 - **Website visitor tracking:** see which companies looked at your coverage or pricing page
@@ -107,7 +107,7 @@ Here are Omniscient's main features, included for every seat:
 
 - **Renewal dates don't get lost:** The date, the email it came from and the reminder sit together.
 - **List and outreach in one place:** You can go from an idea to a first email in an afternoon.
-- **One price for everything:** No feature waits on a higher plan.
+- **Most tools start on the first plan:** Workflows, custom objects, the forecast and single sign-on are all in Starter.
 
 **Cons**
 
@@ -461,5 +461,5 @@ A: Large carriers often choose an industry product such as Salesforce Communicat
 ```
 
 ```cta
-Find the businesses near your network and remember every renewal date. Try Omniscient free for 14 days.
+Find the businesses near your network and remember every renewal date. Start free in Omniscient with the CRM and 25 contacts.
 ```

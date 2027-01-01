@@ -160,7 +160,7 @@ That saves you roughly four hours. Most of the time that's left goes into checki
 
 **Gmail's mail merge.** On the paid Google plans that include it, any column in your Google Sheet can become a tag in the email. Add a column called Opener, then insert @opener where the first line goes. Tags don't work in the subject line, so choose one subject that suits the whole list. Gmail also adds an unsubscribe link at the bottom automatically.
 
-**Your CRM.** A CRM already holds what people have told you, which suits follow-ups especially well. In [Omniscient](/product/outreach/), an agentic CRM, you describe who you want to reach, and its AI agent Otto writes the emails. For people you've already talked to, Otto drafts from [the history on their record](/product/email-sync/). Outreach and drafted follow-ups after a call are both included in its one plan.
+**Your CRM.** A CRM already holds what people have told you, which suits follow-ups especially well. In [Omniscient](/product/outreach/), an agentic CRM, you describe who you want to reach, and its AI agent Otto writes the emails. For people you've already talked to, Otto drafts from [the history on their record](/product/email-sync/). Sending is part of both plans, which start at $19 a month for the whole team. Otto's writing is part of the AI add-on, at $20 a month for each person who uses it.
 
 ![Otto in Omniscient writing a reply that uses the customer's own request: pricing for more seats and an answer about single sign-on](/assets/blog/product/otto-email-draft.webp "Otto drafting a reply from the customer's own questions")
 

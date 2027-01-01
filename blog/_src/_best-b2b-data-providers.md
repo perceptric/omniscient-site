@@ -46,7 +46,7 @@ Provider | An email | A mobile number
 ## The 11 best B2B data providers
 
 ```tools
-Omniscient | tryomniscient.com | An agentic CRM with a contact database and outreach built in | [$59 per seat a month, billed yearly](/pricing/) | Teams that need contacts and a place to work them
+Omniscient | tryomniscient.com | An agentic CRM with a contact database and outreach built in | [From $19 a month for the whole team](/pricing/) | Teams that need contacts and a place to work them
 ZoomInfo | zoominfo.com | Company and contact data with buying signals | From [$3,000 a year](https://www.zoominfo.com/pricing) | Larger teams that sell mostly in the US
 Cognism | cognism.com | Contact database with phone-checked mobiles | [Custom](https://www.cognism.com/pricing) | Teams that call people in Europe
 Apollo | apollo.io | Contact database with email and calling built in | [$0](https://www.apollo.io/pricing), or $49 per seat a month billed yearly | Small teams that want data and outreach
@@ -62,7 +62,7 @@ Coresignal | coresignal.com | Company, employee and job post data by API | [$49 
 ### 1. Omniscient
 
 - **Best for:** B2B teams that need new contacts and a CRM to manage them in
-- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly, with 500 verified contacts a month in each seat
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM with a contact database and outreach built in. "Agentic" means there's an AI agent inside, called Otto, that does part of the work.
 
@@ -76,11 +76,11 @@ The Chrome extension helps when you're starting from a company. Open its website
 
 ![A company website with the Omniscient panel beside it, showing four people in sales, their emails and the company's email pattern](/assets/blog/product/extension-find-people.webp "People at a company, found from its own website")
 
-Here are Omniscient's main features, all on its one plan:
+Here are Omniscient's main features:
 
 - **Lead lists from a sentence:** with filters for role, company and location
-- **Verified contacts:** 500 a month for each seat, and 4 cents for each extra one
-- **Prospecting agents:** two per seat, which keep looking for new people who fit
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
+- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
 - **Hiring signals:** companies recruiting for roles that relate to what you sell
 - **Website visitors:** companies that look at your site
 - **Email and LinkedIn outreach:** with follow-ups that stop when someone replies
@@ -94,13 +94,13 @@ Here are Omniscient's main features, all on its one plan:
 
 **Cons**
 
-- **Mobile numbers are expensive:** Each one counts as 10 contacts, so 500 contacts is 50 numbers.
+- **Mobile numbers are expensive:** Each one counts as 10 contacts, so Growth's 1,000 contacts a month would buy 100 numbers.
 - **No third-party intent feed:** It shows hiring and website visits, but not which topics companies are researching elsewhere.
 - **It's a full CRM:** If you're happy with yours, a pure data provider costs less.
 - **LinkedIn automation has a risk:** LinkedIn's rules [don't allow unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so keep it light or send by hand.
-- **No free plan:** You get a 14-day trial with 300 verified contacts, and no card is needed.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-Omniscient suits a small team that would otherwise buy data, an email tool and a CRM separately. Three seats cost $177 a month billed yearly, with 1,500 contacts to share. If your team lives on the phone, choose Cognism.
+Omniscient suits a small team that would otherwise buy data, an email tool and a CRM separately. Three people pay $129 a month on Growth with the AI agent for everyone, and share 1,000 new contacts a month. If your team lives on the phone, choose Cognism.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-b2b-data-providers&start=crm
@@ -505,5 +505,5 @@ A: Buying it is common, and the rules on using it depend on the country. In the 
 ```
 
 ```cta
-Describe your next customer in a sentence and get people with verified work emails. Try Omniscient free for 14 days.
+Describe your next customer in a sentence and get people with verified work emails. Start free in Omniscient with the CRM and 25 contacts.
 ```

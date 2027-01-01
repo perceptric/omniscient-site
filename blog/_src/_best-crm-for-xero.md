@@ -65,7 +65,7 @@ Here are the best CRMs that work with Xero:
 Tool | Domain | See unpaid invoices | Three people a month | Best for
 HubSpot | hubspot.com | Yes | [$60](https://www.hubspot.com/products/sales) | The full picture
 Capsule | capsulecrm.com | Yes | [$54](https://capsulecrm.com/pricing/) | Small teams that like it simple
-Omniscient | tryomniscient.com | No | [$59 for one person](/pricing/) | Finding more customers
+Omniscient | tryomniscient.com | No | [From $19 a month for the whole team](/pricing/) | Finding more customers
 Nutshell | nutshell.com | Order details | [$75](https://www.nutshell.com/pricing) | Turning a yes into an invoice
 OnePageCRM | onepagecrm.com | Invoice list | [$29.85](https://www.onepagecrm.com/pricing/) | Follow-ups on a small budget
 Pipedrive | pipedrive.com | With an add-on | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Lots of open quotes
@@ -77,7 +77,7 @@ Scoro | scoro.com | Yes | [$285, with 5 users](https://www.scoro.com/pricing/) |
 Accelo | accelo.com | Yes | [Custom](https://www.accelo.com/pricing) | Service firms with retainers
 ```
 
-![Monthly price for a team of three: Zoho CRM $0, OnePageCRM $29.85, Capsule $54, Omniscient for one person $59, HubSpot $60, Nutshell $75, Copper $177, Method CRM $177, Prospect CRM $243, Scoro $285](/assets/blog/best-crm-for-xero/team-of-three.svg)
+![Monthly price for a team of three: Zoho CRM $0, OnePageCRM $29.85, Capsule $54, HubSpot $60, Nutshell $75, Omniscient with AI for one person $89, Copper $177, Method CRM $177, Prospect CRM $243, Scoro $285](/assets/blog/best-crm-for-xero/team-of-three.svg)
 
 Copper is shown on Professional, because that's the plan its Xero connection starts on. Method CRM is on CRM Pro. Prospect CRM's price covers 4 users and Scoro's covers 5, since those are the smallest teams they sell to.
 
@@ -158,7 +158,7 @@ Choose Capsule if your main goal is to stop offering new products to customers w
 ### 3. Omniscient
 
 - **Best for:** Finding customers who aren't in Xero yet
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for selling to other businesses. It has no Xero connection, so it's on this list for a different job: using what you know about your best customers to find more like them.
 
@@ -177,12 +177,12 @@ It can't tell you who's late with a payment. You'd keep using Xero for that, or 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -197,16 +197,16 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Builds on your customer list:** You can turn a pattern in your best accounts into a list of similar businesses.
-- **Email and follow-ups are included:** Outreach comes with every seat and stops when someone writes back.
+- **Email and follow-ups are built in:** Outreach goes out from your own mailbox and stops when someone writes back.
 - **Finds old details quickly:** You can [ask Otto](/product/ask-ai/) what a customer said about price.
 
 **Cons**
 
 - **No Xero connection:** Your customers come in as a file, and you'd have to import again to refresh them.
 - **No invoices or payments:** Nobody can check a balance from the CRM.
-- **A higher price per person:** At $59, one seat costs more than three times Capsule's Starter, and there's no cheaper plan.
+- **AI is an added cost:** The list, emails and CRM start at $19 a month for the team, and Otto adds $20 for each person who uses it.
 
-Omniscient is a good choice if you need more business customers. It costs $59 a month for one person, which is close to what all three pay for HubSpot Starter. Only the person who sells needs a seat, and giving one to all three would cost $177. If late payers are the problem you want to solve, pick HubSpot or Capsule.
+Omniscient is a good choice if you need more business customers. Growth costs $89 a month when one person uses the AI agent, and all three of you can log in. With the agent for everyone, it's $129, compared with $60 for three people on HubSpot Starter. If late payers are the problem you want to solve, pick HubSpot or Capsule.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-xero&start=crm
@@ -588,5 +588,5 @@ A: Yes. HubSpot, Nutshell, Prospect CRM, Method CRM, Scoro and Accelo can. OnePa
 ```
 
 ```cta
-Find more customers like your ten best ones. Your trial comes with 300 verified contacts.
+Find more customers like your ten best ones. You can start free with 25 contacts.
 ```

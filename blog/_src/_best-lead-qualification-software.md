@@ -51,7 +51,7 @@ Prices are per month and billed yearly unless the table says otherwise:
 
 ```tools
 Tool | Domain | How it qualifies | Starting price | Best for
-Omniscient | tryomniscient.com | Fit score with visible reasons | [$59/seat](/pricing/) | B2B teams that want finding, qualifying and outreach together
+Omniscient | tryomniscient.com | Fit score with visible reasons | [From $19 a month for the whole team](/pricing/) | B2B teams that want finding, qualifying and outreach together
 RevenueHero | revenuehero.io | Form rules and routing | [$79, plus $25 a seat](https://www.revenuehero.io/pricing) | Small and mid-sized inbound teams
 Chili Piper | chilipiper.com | Form rules, routing and AI chat | [$1,250 with 15 seats](https://www.chilipiper.com/pricing) | Busy demo forms at larger teams
 Default | default.com | Enrichment, rules and routing | [$12,000 a year](https://www.default.com/pricing) | Inbound with a lot of lookups
@@ -68,7 +68,7 @@ Typeform | typeform.com | Questions, branching and points | [$0](https://www.typ
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want to find leads, see who fits and follow up from one place
-- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds business buyers, scores how well they fit and reaches them by email, text and LinkedIn. You begin by describing the customers you want. Each person then gets a fit score out of 100.
 
@@ -80,11 +80,11 @@ It works for leads who come to you as well. Website forms and Facebook or Instag
 
 The next check is the reply itself. Answers are sorted into interested, not interested and out of office, so your team can start with the people who want to talk. After a call, Otto, its AI agent, reads the transcript and suggests updates to the record, with the buyer's own words beside them.
 
-Here are Omniscient's main features, all on the one plan:
+Here are Omniscient's main features:
 
 - **Fit scores:** out of 100, with every reason shown
 - **Lead lists:** describe a buyer and search 808 million professionals
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Lead capture:** website forms, webhooks and lead ads
 - **Lead assignment:** by turn or by territory, with a Slack alert
 - **Workflows:** email, text and LinkedIn steps that stop when someone replies
@@ -102,9 +102,9 @@ Here are Omniscient's main features, all on the one plan:
 
 - **Booking happens by link:** An interested lead gets your booking link by email. If you want a rep's calendar to open on the form page, look at RevenueHero.
 - **The score is about fit:** It doesn't add points for page views or email clicks, which HubSpot's can.
-- **No free plan:** There's a 14-day trial, and after that you pay for each seat.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-Omniscient suits a small B2B team that wants to know who's worth contacting and then contact them. Five seats cost $295 a month, billed yearly. If your main need is an AI agent that talks to visitors on your site or answers the phone, Qualified and Retell AI do those jobs.
+Omniscient suits a small B2B team that wants to know who's worth contacting and then contact them. Five people pay $169 a month on Growth with the AI agent for everyone. If your main need is an AI agent that talks to visitors on your site or answers the phone, Qualified and Retell AI do those jobs.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-lead-qualification-software&start=crm
@@ -520,5 +520,5 @@ A: Typeform's free plan has branching and scores for 10 responses a month, Clay'
 ```
 
 ```cta
-See who fits, and why, before you write the first email. Try Omniscient free for 14 days.
+See who fits, and why, before you write the first email. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -78,7 +78,7 @@ These five solve the same problem in different ways. The right one depends mostl
 
 ```tools
 Tool | Domain | Best feature | Starting price | Best for
-Omniscient | tryomniscient.com | Emails and meetings saved on one timeline automatically | [$59/seat/month billed annually](/pricing/) | Small B2B teams that want less data entry
+Omniscient | tryomniscient.com | Emails and meetings saved on one timeline automatically | [From $19 a month for the whole team](/pricing/) | Small B2B teams that want less data entry
 HubSpot | hubspot.com | Mentions on any record, every plan | [Free plan](https://www.hubspot.com/pricing/sales) | Marketing, sales and service together
 Salesforce | salesforce.com | Slack working with the CRM | [$25/user/month](https://www.salesforce.com/sales/pricing/) | Large companies on Slack
 Streak | streak.com | Shared pipelines inside Gmail | [$49/user/month billed annually](https://www.streak.com/pricing) | Teams that work in Gmail
@@ -88,7 +88,7 @@ Zoho CRM | zoho.com | Portals for outside people | [Free, then $14/user/month bi
 ### 1. Omniscient
 
 - **Best for:** Small B2B teams whose shared records are often out of date
-- **Pricing:** $59 per seat a month, billed yearly ($71 billed monthly), with every feature and a 14-day free trial
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B teams, which means it includes an AI agent, called Otto, that helps with the work. A shared CRM only helps if people add to it, and that's difficult for teams such as operations that have other work to do. Omniscient reduces the effort by saving emails, meetings and WhatsApp Business chats on the right customer automatically. The result is one timeline per customer that anyone on the team can read before they call.
 
@@ -100,13 +100,13 @@ You can also ask Otto what a customer said and see the email or call behind the 
 
 - **Less manual logging:** The timeline builds up from email and calendar sync.
 - **Privacy per person:** Each user decides whether the team sees everything in their mailbox or only who they wrote to and when.
-- **Covers sales as well:** Lead finding, outreach and the pipeline board are part of the same seat.
+- **Covers sales as well:** Lead finding, outreach and the pipeline board are in the same product, on both plans.
 
 **Cons**
 
-- **Every user needs a paid seat:** All 24 people at the freight company would cost $1,416 a month, so decide who really needs to look things up.
+- **The AI is charged per person:** All 24 people at the freight company can log in for $19 a month on Starter or $69 on Growth, and each one who asks Otto questions adds $20.
 - **It isn't a help desk:** Service teams that handle hundreds of tickets a day with response times will want a support tool beside it.
-- **The highest starting price of the five:** There's one plan, so a colleague who only checks a record now and then costs $59 a month too.
+- **The free plan is small:** It stops at 25 contacts, and connecting an inbox needs a paid plan after a 14-day trial. HubSpot and Zoho CRM have free plans too.
 
 **Verdict:** Choose it if your main problem is that nobody has time to update the record. If your service team is the largest user, HubSpot is a better match.
 

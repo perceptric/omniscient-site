@@ -79,7 +79,7 @@ Tool | A LinkedIn profile | Several people at once | Company websites
 
 ```tools
 Tool | Domain | What you see beside the profile | Starting price | Best for
-Omniscient | tryomniscient.com | Work email, fit score and your team's history | [$59/seat, billed yearly](/pricing/) | B2B teams that want the person in a CRM
+Omniscient | tryomniscient.com | Work email, fit score and your team's history | [From $19 a month for the whole team](/pricing/) | B2B teams that want the person in a CRM
 Skrapp | skrapp.io | Work email with its status | [$0, then $39](https://skrapp.io/pricing) | A low-cost email finder for two people
 Wiza | wiza.co | Email, phone and CRM fields | [$0, then $49/user](https://wiza.co/pricing) | Clear labels on uncertain emails
 Apollo | apollo.io | Email, phone and lists | [$0, then $49/user, billed yearly](https://www.apollo.io/pricing) | Finding and emailing in one tool
@@ -98,7 +98,7 @@ Evaboot | evaboot.com | Exports from Sales Navigator | [$9, billed yearly](https
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want each person saved with their email, history and next step
-- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly. The extension is included, with 500 verified contacts a seat
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM with a [Chrome extension](/product/chrome-extension/) that opens as a side panel beside LinkedIn. "Agentic" means there's an AI agent inside that does part of the work, such as writing the first draft of an email.
 
@@ -124,7 +124,7 @@ Here are Omniscient's main features:
 - **Email campaigns:** from your own mailbox, stopping when someone replies
 - **Lead search without LinkedIn:** describe your buyer and get a list with work emails
 
-All of it is on the one plan. Omniscient can also send LinkedIn requests and messages for you in a workflow. That's a separate option from the extension, and it's automation, so think about LinkedIn's rules before you turn it on.
+The extension is free to start with and comes with both plans. On Growth, Omniscient can also send LinkedIn requests and messages for you in a workflow. That's separate from the extension, and it's automation, so think about LinkedIn's rules before you turn it on.
 
 **Pros**
 
@@ -136,7 +136,7 @@ All of it is on the one plan. Omniscient can also send LinkedIn requests and mes
 
 - **A manual install:** It isn't in the Chrome Web Store yet. You download it from the settings and add it to Chrome by hand.
 - **More than a finder:** If you're happy with your CRM and only need emails, Skrapp costs less.
-- **No free plan:** The trial lasts 14 days, with no card needed.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 - **No phone dialer:** You'd make calls with another tool.
 
 Choose Omniscient if you find people on LinkedIn every week and tend to lose track of them afterwards. If you want thousands of rows in a spreadsheet, it's the wrong shape for that job.
@@ -561,11 +561,11 @@ Evaboot is for people who already pay for Sales Navigator and accept the risk of
 
 Say you look up seven new people each working day. That's 35 a week, or 140 in a four-week month, and you want a work email for each one. Here's the smallest plan that covers it when you pay monthly:
 
-![Monthly price for 140 LinkedIn lookups: LeadIQ Pro $20, Skrapp $39, ContactOut $49, GetProspect $49, Snov.io Starter $49, Surfe Essential $49, Lusha Starter $49.90, Wiza Starter with 40 extra emails $55, Apollo Basic $65, Kaspr Starter $65, SignalHire Emails $69, Omniscient $71, UpLead Essentials $99](/assets/blog/best-linkedin-email-finder/one-rep.svg "One person, billed monthly, at list prices except the current offers from ContactOut and SignalHire")
+![Monthly price for 140 LinkedIn lookups: LeadIQ Pro $20, Skrapp $39, ContactOut $49, GetProspect $49, Omniscient Starter with extra contacts $49, Snov.io Starter $49, Surfe Essential $49, Lusha Starter $49.90, Wiza Starter with 40 extra emails $55, Apollo Basic $65, Kaspr Starter $65, SignalHire Emails $69, UpLead Essentials $99](/assets/blog/best-linkedin-email-finder/one-rep.svg "One person, billed monthly, at list prices except the current offers from ContactOut and SignalHire")
 
 Evaboot isn't in the chart, because you'd also pay for Sales Navigator.
 
-Omniscient is one of the more expensive options here. The $71 includes the CRM, email campaigns and 500 contacts, so it's the better deal only if you'd use those too. For the email address alone, the tools at the top of the chart are cheaper.
+Omniscient's $49 is the Starter plan plus 1,000 extra contacts, and it includes the CRM and email campaigns from 1 inbox. That makes it good value if you'd use those too. For the email address alone, LeadIQ and Skrapp cost less.
 
 ## A daily routine for finding emails on LinkedIn
 
@@ -617,5 +617,5 @@ A: No. People change jobs, and some company servers won't confirm an address. Lo
 ```
 
 ```cta
-Save people from LinkedIn with their work email, and see your team's history beside the page. Try Omniscient free for 14 days.
+Save people from LinkedIn with their work email, and see your team's history beside the page. Start free in Omniscient with the CRM and 25 contacts.
 ```

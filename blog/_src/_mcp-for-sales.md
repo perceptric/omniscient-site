@@ -142,7 +142,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 
-There's one plan with all of this, at $59 a seat a month billed yearly. Each seat comes with 1,000 AI credits a month, and a quick question to Otto uses one.
+MCP is part of both plans, which start at $19 a month for the whole team. Otto's answers, call notes and briefs are $20 a month for each person who uses them. That includes 1,000 AI credits, and a quick question uses one.
 
 Omniscient makes sense if you're choosing a CRM and want lead finding, outreach and deals in one system. If you already have a CRM that works well for you, connect it to your AI app first, since that takes far less effort than switching.
 

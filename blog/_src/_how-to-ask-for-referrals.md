@@ -159,7 +159,7 @@ Your CRM can help you keep that list. In [Omniscient](/product/ask-ai/), an agen
 
 ![Facts in Omniscient with the customer's quote and the date](/assets/blog/product/facts-with-quotes.webp "Facts on a customer record in Omniscient, each with the quote and date behind it")
 
-Omniscient costs $59 per seat a month, billed yearly. If you have a few dozen customers and one person who talks to all of them, a spreadsheet with three columns will do the job well.
+Omniscient starts at $19 a month for the whole team, and asking questions like that one is part of the AI agent, at $20 a month for each person who uses it. If you have a few dozen customers and one person who talks to all of them, a spreadsheet with three columns will do the job well.
 
 ## Mistakes to avoid
 

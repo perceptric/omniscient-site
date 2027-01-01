@@ -160,7 +160,7 @@ For a few dozen people, a "last contact" column in a spreadsheet is usually enou
 
 ![Importing a CSV file into Omniscient](/assets/blog/product/import-csv.webp "Omniscient can import the same CSV file")
 
-It costs $59 per seat a month, billed yearly, after a 14-day free trial. It's more than you need for personal contacts or a simple address list, and Google Contacts is the better choice there. To see what else this kind of tool does, read [what an AI CRM is](/blog/what-is-an-ai-crm/).
+It starts at $19 a month for the whole team, and you can try it free with 25 contacts. It's more than you need for personal contacts or a simple address list, and Google Contacts is the better choice there. To see what else this kind of tool does, read [what an AI CRM is](/blog/what-is-an-ai-crm/).
 
 ## Conclusion
 
@@ -182,5 +182,5 @@ A: On Android, yes. In the Contacts app, tap Fix & manage, then Export to file. 
 ```
 
 ```cta
-Bring in your contacts, and see who's waiting for a reply. Try Omniscient free for 14 days.
+Bring in your contacts, and see who's waiting for a reply. Start free in Omniscient with the CRM and 25 contacts.
 ```

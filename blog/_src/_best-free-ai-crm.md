@@ -551,23 +551,23 @@ Here's a question like that in Omniscient. The answer lists the people, the date
 
 A free plan is ideal when you're small and can work within its limits. A trial is better when you want to see a complete product in a short time and have the budget to continue.
 
-[Omniscient](/) is one example. It's an agentic CRM for B2B sales with no free plan, so it isn't ranked above. The 14-day trial includes every feature, with 300 verified contacts and no credit card. In that time, you can describe who you sell to and get a list of people, email them from your own address, and have your call notes written for you.
+[Omniscient](/) is one example. It's an agentic CRM for B2B sales. You can use the CRM, the Chrome extension and 25 contacts for free, without a card. The AI is paid, so it isn't ranked above. Connecting your inbox needs a card and starts a 14-day trial. In that time, you can describe who you sell to and get a list of people, email them from your own address, and have your call notes written for you.
 
 ![A list of leads that Omniscient found from one sentence, with names, job titles, and companies](/assets/blog/product/otto-find-leads.webp "Describe who you're looking for, and get a list back")
 
-The Chrome extension is part of the trial too. When you save someone from their LinkedIn profile, it looks up their work email.
+The Chrome extension is free to use too. When you save someone from their LinkedIn profile, it looks up their work email.
 
 ![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Save someone while you're looking at their profile")
 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -581,12 +581,12 @@ Here are Omniscient's main features:
 **Pros**
 
 - **One trial covers the whole sale:** You can judge lead finding, outreach and call notes together.
-- **No credit card to start:** The trial is easy to leave if it doesn't suit you.
+- **No credit card to look around:** You can set up the CRM and save your first 25 contacts before you decide on a trial.
 
 **Cons**
 
-- **It isn't free after 14 days:** A seat is [$59 a month](/pricing/), billed yearly, and there's no cheaper plan if you only need a simple contact list.
-- **Questions use AI credits:** Each seat comes with 1,000 a month, so a team that asks Otto questions all day may need extra ones at 1 cent each.
+- **You'll pay after the trial:** [Starter is $19 a month](/pricing/) for the whole team, and the AI agent is $20 more for each person who uses it.
+- **Questions use AI credits:** The AI add-on comes with 1,000 a month for each person, and long answers use more of them than quick ones.
 
 If you need something that stays free, one of the 12 CRMs above is the better choice.
 
@@ -618,5 +618,5 @@ A: It isn't a good idea to use it alone, because it isn't built to keep a custom
 ```
 
 ```cta
-Find new customers, email them and get your call notes written. Try it all free for 14 days.
+Find new customers, email them and get your call notes written. Start free, with no card needed.
 ```

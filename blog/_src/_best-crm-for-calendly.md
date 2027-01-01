@@ -48,7 +48,7 @@ This table shows what each CRM creates from a booking and how it connects. Price
 ```tools
 Tool | Domain | What a booking creates | Connection | Starting price
 HubSpot | hubspot.com | Contact and activity | Built by Calendly | [$0 for 2 users](https://www.hubspot.com/products/sales)
-Omniscient | tryomniscient.com | Meeting, then what your workflow does | Through your calendar | [$59/seat/month](/pricing/)
+Omniscient | tryomniscient.com | Meeting, then what your workflow does | Through your calendar | [From $19 a month for the whole team](/pricing/)
 Close | close.com | Contact and lead | Built in | [$35/user/month for teams](https://www.close.com/pricing)
 Salesforce | salesforce.com | Lead, contact or opportunity | Built by Calendly | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 ActiveCampaign | activecampaign.com | Contact, and a deal with the add-on | Built in, from Plus | [$49/month for 1,000 contacts](https://www.activecampaign.com/pricing)
@@ -104,7 +104,7 @@ HubSpot is the best choice if your priority is having every booking recorded cor
 ### 2. Omniscient
 
 - **Best for:** Teams that want to be prepared for the call and follow up afterwards
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B sales, and it reaches Calendly through your calendar. Calendly adds the booking to Google Calendar or Outlook, and Omniscient syncs with that calendar. There's no direct Calendly connection.
 
@@ -125,12 +125,12 @@ One limit matters if you use a detailed booking form. The answers stay in the ca
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -146,15 +146,15 @@ Here are Omniscient's main features:
 
 - **Nothing extra to connect:** Bookings arrive through the calendar you already sync, so Zapier isn't needed.
 - **Preparation and follow-up in one tool:** You get a brief before the call, then notes and a draft email after it.
-- **Helps fill your calendar:** Lead lists and email outreach come with every seat, so you can bring in more bookings as well.
+- **Helps fill your calendar:** Lead lists and email outreach come with both plans, so you can bring in more bookings as well.
 
 **Cons**
 
 - **No direct Calendly connection:** You rely on the calendar event for the details.
 - **Booking answers don't fill in fields:** If you report on those answers, this will be a problem.
-- **No free plan:** You get a 14-day trial, then pay $59 a seat.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-Choose Omniscient if the time before and after the call is where you lose deals. Three seats cost $177 a month. If you need every form answer in its own field, HubSpot, Close or Salesforce will suit you better.
+Choose Omniscient if the time before and after the call is where you lose deals. Three people pay $129 a month on Growth with the AI agent for everyone. If you need every form answer in its own field, HubSpot, Close or Salesforce will suit you better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-calendly&start=crm
@@ -564,5 +564,5 @@ A: With HubSpot, the meeting is updated for you, and ActiveCampaign can update t
 ```
 
 ```cta
-Know who you're meeting before you join the call. Try Omniscient free for 14 days.
+Know who you're meeting before you join the call. Start free in Omniscient with the CRM and 25 contacts.
 ```

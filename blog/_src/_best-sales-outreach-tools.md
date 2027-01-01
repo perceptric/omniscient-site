@@ -58,7 +58,7 @@ Tool | Email | LinkedIn | Phone
 ## The 11 best sales outreach tools
 
 ```tools
-Omniscient | tryomniscient.com | Lead lists, outreach and a CRM | [$59 per seat a month](/pricing/) | Email and LinkedIn with the deals attached
+Omniscient | tryomniscient.com | Lead lists, outreach and a CRM | [From $19 a month for the whole team](/pricing/) | Email and LinkedIn with the deals attached
 Reply.io | reply.io | Email, LinkedIn, calls and texts in one sequence | [$89 per user a month](https://reply.io/pricing/) | Using all three channels
 lemlist | lemlist.com | Personalized outreach on several channels | [$55 a month per team](https://www.lemlist.com/pricing) | Creative, personal campaigns
 Apollo | apollo.io | Contact database with outreach | [$0, then $49 per seat a month](https://www.apollo.io/pricing) | Teams that still need a list
@@ -76,7 +76,7 @@ Prices are for yearly billing unless the table says otherwise.
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want to find people, write to them and track the deals in one place
-- **Pricing:** [$59 a seat a month](/pricing/) billed yearly, or $71 billed monthly. There's one plan, and it includes a LinkedIn account for each seat
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM, which means a customer database with an AI agent that does part of the sales work. The agent is called Otto. You tell it who you sell to, and it builds a list of people with verified work emails, drafts the campaign and sorts the answers.
 
@@ -88,12 +88,12 @@ Emails go out from your own mailboxes, and LinkedIn steps sit in the same workfl
 
 It's first here because it covers the whole job, from finding people to following up and closing the deal. Emails, texts and LinkedIn steps run in one workflow, and the conversation, the person and the deal share one record, so nothing has to be copied into a CRM. Calls are made from your own phone app.
 
-Here are Omniscient's main features, all on the one plan:
+Here are Omniscient's main features:
 
 - **Lead lists:** search 808 million professionals by describing your buyer
-- **Prospecting agents:** two per seat, which keep adding people who match
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
-- **Email campaigns:** unlimited emails and mailboxes, with a safe daily limit for each mailbox
+- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
+- **Email campaigns:** unlimited emails from 1 inbox on Starter or 3 on Growth, with a safe daily limit for each
 - **LinkedIn steps:** connection requests and messages, automatic or by hand
 - **Sorted replies:** interested, not interested and out of office
 - **A/B/C testing:** up to three versions of an email
@@ -109,11 +109,11 @@ Here are Omniscient's main features, all on the one plan:
 **Cons**
 
 - **No dialer:** A team that sells mainly by phone should pick Close, Klenty or Reply.io.
-- **Mobile numbers use more of your allowance:** Each one counts as 10 contacts, so 500 contacts would be 50 mobile numbers.
-- **No small plan for email alone:** Instantly or lemlist's Email plan costs less if that's all you need.
+- **Mobile numbers use more of your allowance:** Each one counts as 10 contacts, so Growth's 1,000 contacts would be 100 mobile numbers.
+- **Three inboxes on Growth:** That suits a small team. If you spread campaigns over many addresses, choose Instantly.
 - **A newer product:** It hasn't been around as long as most tools on this list.
 
-Omniscient fits a team that would otherwise buy a contact database, an outreach tool and a CRM. Four reps pay $236 a month and share 2,000 verified contacts. If you already have a CRM that everyone likes, a tool that only does outreach will be easier to add.
+Omniscient fits a team that would otherwise buy a contact database, an outreach tool and a CRM. Four reps pay $149 a month on Growth with the AI agent for everyone, and share 1,000 new contacts. If you already have a CRM that everyone likes, a tool that only does outreach will be easier to add.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-outreach-tools&start=crm
@@ -335,7 +335,7 @@ Here are Outplay's main features:
 **Pros**
 
 - **Good value for a full team:** The price stays at $4,999 from the first user to the tenth.
-- **Room for many senders:** You can connect as many mailboxes as you need without a charge for each one.
+- **Three inboxes on Growth:** A small team can send from three addresses for one price, and outreach emails are unlimited.
 - **A free plan for one person:** It covers manual emails and click-to-dial calls for up to 2,000 people a month.
 
 **Cons**
@@ -447,7 +447,7 @@ Instantly is a sensible pick when email is what works for you and you want to do
 
 Say you sell safety training to freight companies, and four reps each run their own outreach. These totals use the plan recommended in each review.
 
-![Monthly cost for four reps: Salesforge Growth $96, Klenty Multi-Channel $100, Instantly Hypergrowth $107, Apollo Basic $196, Omniscient $236, lemlist Multichannel $348, Reply.io Multichannel $356, Mixmax $356, Close Growth $396, Outplay Pro $417](/assets/blog/best-sales-outreach-tools/four-reps.svg "Yearly billing, except Salesforge and Instantly, which are billed monthly. Call charges and extra contacts come on top")
+![Monthly cost for four reps: Salesforge Growth $96, Klenty Multi-Channel $100, Instantly Hypergrowth $107, Omniscient $149, Apollo Basic $196, lemlist Multichannel $348, Reply.io Multichannel $356, Mixmax $356, Close Growth $396, Outplay Pro $417](/assets/blog/best-sales-outreach-tools/four-reps.svg "Yearly billing, except Salesforge, Instantly and Omniscient, which are billed monthly. Omniscient is Growth with the AI agent for everyone. Call charges and extra contacts come on top")
 
 La Growth Machine isn't in the chart because it bills in euros. The cheapest tools leave something for you to add. Salesforge, Klenty and Instantly's sending plan don't come with contacts, while Apollo and Omniscient do. Outplay costs the most for four people, but the same $417 would cover ten. Add the price of a CRM too, if you don't have one.
 
@@ -491,7 +491,7 @@ Q: What is a sales outreach tool?
 A: It's software that contacts possible customers through steps you plan, such as emails, LinkedIn messages and calls. It follows up on time and stops when a person answers.
 
 Q: What is the best sales outreach tool for a small team?
-A: Omniscient gives you the contact list, the outreach and the CRM in one plan. Reply.io is a good choice if you also need a phone dialer, and Salesforge or Instantly keeps the cost low if you already have both.
+A: Omniscient gives you the contact list, the outreach and the CRM in one product. Reply.io is a good choice if you also need a phone dialer, and Salesforge or Instantly keeps the cost low if you already have both.
 
 Q: Are there free outreach tools?
 A: Apollo has a free plan with two sequences and a limited number of credits. Outplay is free for one user who sends emails by hand, and Mixmax is free for 50 recipients a month. Most of the others offer a 14-day trial, which is long enough to run one small campaign.
@@ -504,5 +504,5 @@ A: Some can, including Reply.io's Jason and Salesforge's Agent Frank. It's wise 
 ```
 
 ```cta
-Find your next buyers and reach them by email and LinkedIn from one place. Try Omniscient free for 14 days.
+Find your next buyers and reach them by email and LinkedIn from one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

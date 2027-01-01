@@ -33,12 +33,6 @@
       "evidence": "https://www.apollo.io/pricing (read December 31, 2026)"
     },
     {
-      "id": "omniscient-1",
-      "claim": "Omniscient: $59 a seat yearly or $71 monthly, one plan, 500 verified contacts and 1,000 AI credits a seat, extra contacts 4 cents, a mobile number counts as 10 contacts, 2 prospecting agents and 1 LinkedIn account a seat, unused contacts stay, unlimited outreach emails, 14-day trial without a card, 808 million professionals, website visitors, Market Signals, no phone dialer; missing or unverified emails do not count; saves up to 10 people a click",
-      "status": "supported",
-      "evidence": "docs/omniscient-description.md, read on https://tryomniscient.com/pricing/ December 30, 2026"
-    },
-    {
       "id": "uplead-1",
       "claim": "UpLead: Essentials $99 monthly or $74 yearly, 170 credits a month (2,040 a year); Plus $199 or $149, 400 (4,800 a year); 1 credit = one contact with email and mobile; one user on both; extra credits $0.60 and $0.50; 7-day trial with 5 credits; CRM integrations from Essentials; technographics (16,000 technologies), enrichment and suppression lists from Plus; intent data, API and team seats on Professional, annual only by quote",
       "status": "supported",
@@ -124,9 +118,9 @@
     },
     {
       "id": "s-trial",
-      "claim": "The Omniscient trial lasts 14 days with 300 verified contacts and no card",
+      "claim": "Omniscient is free to start with 25 contacts and no card",
       "status": "supported",
-      "evidence": "docs/omniscient-description.md, https://tryomniscient.com/pricing/ read December 30, 2026"
+      "evidence": "https://tryomniscient.com/pricing/, read January 1, 2027 and docs/omniscient-description.md"
     },
     {
       "id": "e-team",
@@ -136,7 +130,7 @@
     },
     {
       "id": "m-year",
-      "claim": "First year for three reps: Snov.io 36.75 x 12 = $441; Adapt $990; Lusha $629.10 + $449.10 = $1,078.20, about $1,078; Apollo 3 x 49 x 12 = $1,764; Clay 167 x 12 = $2,004; Omniscient 3 x 59 x 12 = $2,124; UpLead 3 x 74 x 12 = $2,664; ZoomInfo from $3,000",
+      "claim": "First year for three reps: Snov.io 36.75 x 12 = $441; Adapt $990; Lusha $629.10 + $449.10 = $1,078.20, about $1,078; Apollo 3 x 49 x 12 = $1,764; Clay 167 x 12 = $2,004; Omniscient Growth with the AI agent (69 + 3 x 20) x 12 = $1,548; UpLead 3 x 74 x 12 = $2,664; ZoomInfo from $3,000",
       "status": "math",
       "evidence": "from the prices above"
     },
@@ -193,6 +187,24 @@
       "claim": "First year for three reps: LeadIQ Pro $180, Hunter Starter $408, Kaspr Starter $1,764; 200 LeadIQ credits are 20 phones or about 67 emails each for three reps; 11 tools",
       "status": "math",
       "evidence": "12 x $15 = $180; 12 x $34 = $408; 3 x $49 x 12 = $1,764; 200 / 10 = 20; 200 / 3 = 66.7; rows counted"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    },
+    {
+      "id": "omni-find",
+      "claim": "Otto searches 808 million professionals",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md"
     }
   ]
 }

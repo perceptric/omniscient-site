@@ -126,7 +126,7 @@ The team also receives a digest each weekday morning, which suits updates that c
 
 You can ask questions in the channel too. Type "@Omniscient who signs off on this one?" under an alert, and it answers with the email the name came from.
 
-There's one plan with every feature, at $59 per seat a month, billed yearly. That's a lot to pay if alerts are all you need. If you're happy with your current CRM, there's no need to switch for alerts alone, since the other tools here handle the basic ones well.
+Plans start at $19 a month for the whole team, and the AI agent that answers questions is $20 a month for each person who uses it. If you're happy with your current CRM, there's no need to switch for alerts alone, since the other tools here handle the basic ones well.
 
 ### Other CRMs
 

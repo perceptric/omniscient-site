@@ -39,7 +39,7 @@ Prices are for the first paid plan and were read on each company's own site in D
 
 ```tools
 Tool | Domain | The job | Starting price | Best for
-Omniscient | tryomniscient.com | Finding people, outreach and deals | [$59 a seat a month, billed yearly](/pricing/) | Selling to stores, or stores seeking wholesale buyers
+Omniscient | tryomniscient.com | Finding people, outreach and deals | [From $19 a month for the whole team](/pricing/) | Selling to stores, or stores seeking wholesale buyers
 Store Leads | storeleads.app | Finding online stores | [$75 a month](https://storeleads.app/) | Selling to stores
 BuiltWith | builtwith.com | Finding stores by technology | [$0, or $295 a month](https://builtwith.com/plans) | Selling to stores
 SmartScout | smartscout.com | Finding Amazon brands and sellers | [$29 a month](https://www.smartscout.com/pricing) | Selling to Amazon sellers
@@ -56,7 +56,7 @@ SparkLayer | sparklayer.io | Wholesale ordering | [$0, or $49 a month](https://w
 ### 1. Omniscient
 
 - **Best for:** Selling an app or service to online stores, or finding shops to stock your products
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly, for all features
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM. It stores your contacts and deals like any CRM, and its AI agent, Otto, finds new people and helps you write to them.
 
@@ -66,11 +66,11 @@ Selling to stores is hard at the last step. You know the brand, but you don't kn
 
 From there, Otto writes a first email for each person and you make changes. The messages leave from your own inbox. When someone answers, they're taken out of the follow-ups and the reply shows up on their record.
 
-Here are Omniscient's main features, all included with a seat:
+Here are Omniscient's main features:
 
 - **Search in plain words:** across more than 800 million professionals
-- **500 verified contacts a month:** and 4 cents for each one after that
-- **Email sequences:** with LinkedIn steps, automatic or done by you
+- **1,000 new contacts a month:** on Growth, or 100 on Starter
+- **Email sequences:** with LinkedIn steps on Growth, automatic or done by you
 - **Website visitors:** which companies looked at your site, and which pages
 - **CSV import:** bring in a store list from a tool like Store Leads
 - **Pipeline:** with stages you name yourself, such as "Sample sent"
@@ -439,7 +439,7 @@ Your own numbers will differ, so measure for a month first. To raise the 3%, off
 **If you sell to stores:**
 
 - **You're testing an idea:** Use BuiltWith's free lookups and Apollo's free plan.
-- **You need steady new clients:** Store Leads Pro and [Omniscient](/) together cost $309 a month for one person, which covers finding the store, the person and the reply.
+- **You need steady new clients:** Store Leads Pro and [Omniscient](/) on Growth with the AI agent together cost $339 a month for one person, which covers finding the store, the person and the reply.
 - **Your clients sell on Amazon:** SmartScout Business will tell you more than a store database.
 
 **If you run a store:**
@@ -473,5 +473,5 @@ A: Many places allow it for business emails if you're honest about who you are a
 ```
 
 ```cta
-Find the people behind the stores you'd love to work with, and write to them from your own inbox. Try Omniscient free for 14 days.
+Find the people behind the stores you'd love to work with, and write to them from your own inbox. Start free in Omniscient with the CRM and 25 contacts.
 ```

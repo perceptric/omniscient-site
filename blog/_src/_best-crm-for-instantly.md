@@ -51,7 +51,7 @@ Prices and features come from each vendor's website, and connection details from
 
 ```tools
 Tool | Domain | After a good reply | Three people a month | Best for
-Omniscient | tryomniscient.com | Already in the CRM | [$177](/pricing/) | Fewer, better emails
+Omniscient | tryomniscient.com | Already in the CRM | [$129](/pricing/) | Fewer, better emails
 Instantly CRM | instantly.ai | Already in the inbox | [$107, sending included](https://instantly.ai/pricing) | Trying it without a new tool
 Close | close.com | Lead, contact, and opportunity | [$105 plus calls](https://www.close.com/pricing) | Calling right away
 HubSpot | hubspot.com | Reply synced back | [$60](https://www.hubspot.com/products/sales) | Using lists you have
@@ -70,7 +70,7 @@ Salesforce | salesforce.com | Lead or contact, with Zapier | [$75](https://www.s
 ### 1. Omniscient
 
 - **Best for:** B2B teams that prefer fewer emails to better-matched people
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM with lead finding and email outreach built in. It does some of the same work as Instantly, so for certain teams it could replace both the sending tool and the CRM.
 
@@ -91,12 +91,12 @@ There's no ready-made connection between the two. A developer could send your go
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -111,17 +111,17 @@ Here are Omniscient's main features:
 **Pros**
 
 - **No handover to build:** Leads, emails, replies and deals are in the same system.
-- **Contacts come with the seat:** You get 500 verified contacts a month per person, so there may be no separate list to buy.
+- **Contacts come with the plan:** You get 1,000 new ones a month on Growth, so there may be no separate list to buy.
 - **Replies are sorted for you:** Out-of-office messages are kept apart from people who want to talk.
 
 **Cons**
 
 - **Not made for mass sending:** Agencies that send very high volumes should stay with Instantly.
 - **No ready-made Instantly connection:** Using both together takes developer time.
-- **One of the two highest prices listed here:** Three people pay $177 a month, the same as Copper, and there's no cheaper plan for a team that only needs somewhere to manage replies.
-- **No free plan:** The trial lasts 14 days.
+- **Sorted replies cost extra:** They come with the AI agent, at $20 a month for each person who uses it, on top of the plan.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-Choose Omniscient if you'd rather write to 300 well-matched people than 5,000 possible ones. Three people pay $177 a month, billed yearly, with the outreach included. If high volume works for your business, keep Instantly and pair it with one of the other CRMs here.
+Choose Omniscient if you'd rather write to 300 well-matched people than 5,000 possible ones. Three people pay $129 a month on Growth with the AI agent for everyone, and the outreach is included. If high volume works for your business, keep Instantly and pair it with one of the other CRMs here.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-instantly&start=crm
@@ -582,9 +582,9 @@ Connect Instantly to Salesforce if your company already uses it and has an admin
 
 This chart shows the monthly price for a team of three on the plan that best suits this setup. Pipedrive isn't included because its prices couldn't be read:
 
-![Monthly price for three people: Attio $0, Zoho CRM $0, Nutshell $39, monday CRM $51, HubSpot $60, Salesforce $75, HighLevel $97, Close $105, Instantly CRM $107 with sending, folk $144, Streak $147, Copper $177, Omniscient $177](/assets/blog/best-crm-for-instantly/three-people.svg)
+![Monthly price for three people: Attio $0, Zoho CRM $0, Nutshell $39, monday CRM $51, HubSpot $60, Salesforce $75, HighLevel $97, Close $105, Instantly CRM $107 with sending, Omniscient $129, folk $144, Streak $147, Copper $177](/assets/blog/best-crm-for-instantly/three-people.svg)
 
-These prices don't all cover the same things. Instantly CRM's $107 includes the sending. Omniscient and Copper have the highest price in the chart, at $177. For Omniscient, that includes outreach and 1,500 verified contacts a month across the three seats. With the others, you'd still pay for Instantly on top, from $47 a month. That brings folk to $191, Streak to $194 and Copper to $224, so all three cost more than Omniscient once you add sending.
+These prices don't all cover the same things. Instantly CRM's $107 includes the sending. Omniscient's $129 is for Growth with the AI agent for all three, and it includes outreach from 3 inboxes and 1,000 new contacts a month. With the others, you'd still pay for Instantly on top, from $47 a month. That brings Close to $152, folk to $191, Streak to $194 and Copper to $224, so all four cost more than Omniscient once you add sending. Nutshell at $86 and HubSpot at $107 still cost less.
 
 A free CRM with Instantly costs $47 a month in total, which is the lowest combination here.
 
@@ -629,5 +629,5 @@ A: For careful outreach from your own mailboxes, yes. For very high volumes over
 ```
 
 ```cta
-Write to fewer people who fit better. Your first 300 verified contacts come with the free trial.
+Write to fewer people who fit better. Your first 25 contacts are free.
 ```

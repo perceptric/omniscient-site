@@ -59,7 +59,7 @@ This table compares how each CRM handles phone calls, with the lowest price that
 Tool | Domain | Logs phone calls | AI summary of phone calls | Starting price
 Nutshell | nutshell.com | Yes | Yes, with a monthly limit | [$13/user/month](https://www.nutshell.com/pricing)
 Close | close.com | Yes, own phone | As a paid extra | [$35/user/month for teams, plus calls](https://www.close.com/pricing)
-Omniscient | tryomniscient.com | No, online meetings only | Online meetings only | [$59/seat/month](/pricing/)
+Omniscient | tryomniscient.com | No, online meetings only | Online meetings only | [From $19 a month for the whole team](/pricing/)
 Copper | copper.com | Yes | Not listed | [$59/seat/month](https://www.copper.com/pricing)
 Zoho CRM | zoho.com | Yes, with Aircall's app | From Aircall | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html)
 Capsule | capsulecrm.com | Yes | Not listed | [$0 for 2 users](https://capsulecrm.com/pricing/)
@@ -153,7 +153,7 @@ Choose Close if selling by phone takes up most of your day. Six users pay $210 a
 ### 3. Omniscient
 
 - **Best for:** Teams whose important calls happen on Zoom, Google Meet or Teams
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B teams that sell through email and online meetings. It doesn't connect to Aircall or RingCentral, and it has no dialer. If customers reach you on a phone number, one of the CRMs that connects to your phone system will serve you better.
 
@@ -179,12 +179,12 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
@@ -196,15 +196,15 @@ Here are Omniscient's main features:
 
 - **Meeting notes without a bot:** Your customers don't see an extra participant in the call.
 - **Records fill in from email:** Messages and meetings are saved to the right customer for you.
-- **Finds new customers too:** Lead lists and email outreach are part of the $59 seat.
+- **Finds new customers too:** Lead lists and email outreach are in both plans.
 
 **Cons**
 
 - **No phone connection:** Aircall, RingCentral and Ringover aren't supported.
 - **No built-in phone:** Reps can't call from the CRM.
-- **One plan only:** There's no cheaper option if you just want notes from your video calls.
+- **Call notes cost extra:** They're part of the AI add-on, so each person who wants them adds $20 a month.
 
-Omniscient works well for teams that sell over video and email. Six people pay $354 a month. If your phone rings throughout the day, choose Nutshell to keep your current system or Close to replace it.
+Omniscient works well for teams that sell over video and email. Six people pay $189 a month on Growth, with the AI agent for everyone. If your phone rings throughout the day, choose Nutshell to keep your current system or Close to replace it.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-aircall&start=crm
@@ -589,5 +589,5 @@ A: In many places, yes. The rules differ by country and state, so check yours an
 ```
 
 ```cta
-Get notes and a follow-up draft after every video call. Try Omniscient free for 14 days.
+Get notes and a follow-up draft after every video call. Start free in Omniscient with the CRM and 25 contacts.
 ```

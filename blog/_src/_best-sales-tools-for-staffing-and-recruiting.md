@@ -57,7 +57,7 @@ Prices are per person per month with yearly billing, unless the table says somet
 
 ```tools
 Tool | Domain | The job it does | Starting price | Best for
-Omniscient | tryomniscient.com | Client leads, outreach and CRM | [$59](/pricing/) | Winning new client companies
+Omniscient | tryomniscient.com | Client leads, outreach and CRM | [From $19 a month for the whole team](/pricing/) | Winning new client companies
 TheirStack | theirstack.com | Job ad data | [$0, then $19 a month per team](https://theirstack.com/en/pricing) | Lists of companies hiring now
 Loxo | loxo.co | Candidates and clients together | [$149](https://www.loxo.co/pricing) | Search and direct hire firms
 SourceWhale | sourcewhale.com | Outreach by email, text and phone | [$198, 24-month contract](https://sourcewhale.com/pricing-us/) | Replacing several tools at once
@@ -73,7 +73,7 @@ Calendly | calendly.com | Booking calls | [$0](https://calendly.com/pricing) | I
 ### 1. Omniscient
 
 - **Best for:** Agencies that want more client companies and one place to follow up with them
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds business contacts, writes to them by email and LinkedIn, and keeps each conversation on record. "Agentic" means an AI agent does part of the work. Here it's called Otto, and you give it instructions in plain words.
 
@@ -83,13 +83,13 @@ For an agency, those instructions could be "plant managers at food manufacturers
 
 You can then save a search as an agent, so new managers who match keep arriving. Emails and follow-ups go out from your own mailbox and stop when someone answers. The reply, the calls you had last year and the open job order all sit on the same company record.
 
-Here are Omniscient's main features, all on its one plan:
+Here are Omniscient's main features:
 
 - **Lead search:** more than 800 million professionals, filtered by title, industry, size and place
 - **Hiring signals:** companies recruiting for the roles you pick
-- **Verified contacts:** 500 a month with each seat, then 4 cents each
-- **Email campaigns:** unlimited emails and mailboxes, with replies sorted by interest
-- **LinkedIn steps:** one account per seat, sent automatically or by hand
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
+- **Email campaigns:** unlimited emails from up to 3 inboxes on Growth, with replies sorted by interest when you have the AI agent
+- **LinkedIn steps:** one sender on Growth, with steps sent automatically or by hand
 - **Chrome extension:** save a manager from LinkedIn and see when their title has changed
 - **Meeting notes:** written from Google Meet, Zoom and Teams transcripts
 
@@ -105,7 +105,7 @@ Here are Omniscient's main features, all on its one plan:
 - **No timesheets, payroll or invoices:** Temp agencies need a back office tool for those.
 - **No built-in phone dialer:** A desk that calls all day will want Quo or another phone app.
 
-Omniscient suits permanent and project-based agencies that need to open new accounts, and temp firms that already have a system for shifts and pay. For candidates and clients in one database, look at Loxo or Bullhorn first. Two business developers would pay $118 a month.
+Omniscient suits permanent and project-based agencies that need to open new accounts, and temp firms that already have a system for shifts and pay. For candidates and clients in one database, look at Loxo or Bullhorn first. Two business developers would pay $109 a month on Growth with the AI agent.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-tools-for-staffing-and-recruiting&start=crm
@@ -461,12 +461,12 @@ Keep the companies that said "we're fine for now". They're your best list for ne
 
 ## What does a staffing sales stack cost?
 
-These two examples use list prices from the reviews:
+These two examples use list prices from the reviews, with Omniscient on Growth and the AI agent for each person who sells:
 
 | Team | Tools | Per month |
 |---|---|---|
-| Solo recruiter | Omniscient $59, TheirStack Free, Calendly Free | $59 |
-| Two in sales, two recruiters | Loxo Core for 4 at $596, Omniscient for 2 at $118, TheirStack's 5,000 credits at $45 | $759 |
+| Solo recruiter | Omniscient $89, TheirStack Free, Calendly Free | $89 |
+| Two in sales, two recruiters | Loxo Core for 4 at $596, Omniscient for 2 at $109, TheirStack's 5,000 credits at $45 | $750 |
 | The same four people, one supplier | SourceWhale for 4 | $792 |
 
 The second and third rows are close in price. The mixed set lets you change one part at a time, and Loxo Core is billed yearly. SourceWhale gives you one supplier and one login with a 24-month contract.
@@ -500,9 +500,9 @@ A: Most agencies need both jobs done. The ATS follows candidates and the CRM fol
 Q: How many follow-ups should a recruiter send to a client?
 A: Four touches over about 10 days is a fair start: an email, a call, a second useful message and a polite last note. Then wait for a new reason to write, such as another job ad.
 Q: What do staffing sales tools cost?
-A: A solo recruiter can start free or for about $59 a month. Full recruiting platforms on this list start between $99 and $198 a user a month, and several ask for a yearly contract or longer.
+A: A solo recruiter can start free or for about $89 a month. Full recruiting platforms on this list start between $99 and $198 a user a month, and several ask for a yearly contract or longer.
 ```
 
 ```cta
-Find companies that are hiring, reach the right manager and keep every client conversation in Omniscient. Try it free for 14 days.
+Find companies that are hiring, reach the right manager and keep every client conversation in Omniscient. Start free with the CRM and 25 contacts.
 ```

@@ -49,7 +49,7 @@ Keep it if your team relies on a connection that others don't have, or if Busine
 
 ```tools
 Fathom | fathom.ai | Recorder with unlimited free recordings | Free, then $16/mo billed yearly | Leaving storage limits behind
-Omniscient | tryomniscient.com | CRM that turns calls into deal updates | $59 a seat/mo billed yearly | Sales teams that want less admin
+Omniscient | tryomniscient.com | CRM that turns calls into deal updates | [From $19 a month for the whole team](/pricing/) | Sales teams that want less admin
 Granola | granola.ai | Notepad that works without a bot | Free, then $14 a user/mo | Private or sensitive conversations
 tl;dv | tldv.io | Recorder with on-screen consent | Free, then $18 a seat/mo billed yearly | European teams
 Avoma | avoma.com | Sales notes with coaching add-ons | $19 a recorder seat/mo billed yearly | Few recorders, many readers
@@ -97,7 +97,7 @@ If storage is your only complaint, try Fathom and stop there. If you use a less 
 ### 2. Omniscient
 
 - **Best for:** salespeople who copy Fireflies notes into a CRM and then write the follow-up by hand.
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly. All features and the CRM are included, with a 14-day trial and no card.
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that turns a call into notes, a deal update and a follow-up email. With Fireflies, a summary arrives in your CRM and someone still has to act on it. Here the acting is the point.
 
@@ -127,7 +127,7 @@ Here are Omniscient's main features:
 **Cons**
 
 - **It isn't a video library:** keep a recorder if you replay calls.
-- **Priced as a CRM:** it costs more than a note taker, and makes sense when it takes over from your current one.
+- **Priced as a CRM:** five people pay $169 a month on Growth with the AI agent, which writes the notes. That makes sense when it takes over from your current CRM.
 
 Choose Omniscient when notes were never the real problem and the follow-up was. If you need recordings of internal meetings, choose one of the others.
 
@@ -439,7 +439,7 @@ Read AI is right for someone who often remembers a promise and can't remember wh
 
 Here's the monthly cost for five people on yearly billing. Each price is for the lowest plan where all five can sync with a CRM:
 
-![Monthly cost for five people with CRM sync on yearly billing: MeetGeek Pro $50, Granola $70, Circleback $75, Read AI $75, Fellow $75, tl;dv $90, Avoma $95, Otter $100, Fathom $125, Grain $145, Sybill $150, and Omniscient $295 with the CRM included. Fireflies Pro is $50](/assets/blog/fireflies-alternatives/five-people.svg "Omniscient is the CRM as well, so compare it with your note taker and CRM together")
+![Monthly cost for five people with CRM sync on yearly billing: MeetGeek Pro $50, Granola $70, Circleback $75, Read AI $75, Fellow $75, tl;dv $90, Avoma $95, Otter $100, Fathom $125, Grain $145, Sybill $150, and Omniscient $169 on Growth with the AI agent and the CRM included. Fireflies Pro is $50](/assets/blog/fireflies-alternatives/five-people.svg "Omniscient is the CRM as well, so compare it with your note taker and CRM together")
 
 Granola's price is the same on monthly billing. Avoma's is for five people who record, and anyone who only reads is free. Omniscient takes the place of the CRM too, so add what you pay for yours before you compare.
 
@@ -497,5 +497,5 @@ A: Fireflies lets you download transcripts, summaries and recordings on its paid
 ```
 
 ```cta
-Turn your next call into an updated deal and a follow-up ready to send. Try Omniscient free for 14 days.
+Turn your next call into an updated deal and a follow-up ready to send. Start free in Omniscient with the CRM and 25 contacts.
 ```

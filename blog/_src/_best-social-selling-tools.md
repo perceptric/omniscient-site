@@ -47,7 +47,7 @@ One rule matters before you choose. [LinkedIn doesn't allow](https://www.linkedi
 ### 1. Omniscient
 
 - **Best for:** B2B sellers who want social contacts and sales history in one CRM
-- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with every feature, 500 verified contacts a month and one LinkedIn account
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for the whole B2B sale. For social selling, the main part is its Chrome extension. When you're on a LinkedIn profile, you can save the person and their company, look up a work email and see whether a colleague already knows them.
 
@@ -62,12 +62,12 @@ There are two ways to send LinkedIn messages. The first puts them on a list with
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -81,7 +81,7 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Saves people where you find them:** [The extension](/product/chrome-extension/) works beside LinkedIn, Gmail and company websites, and it's included in every seat.
+- **Saves people where you find them:** [The extension](/product/chrome-extension/) works beside LinkedIn, Gmail and company websites, and it's on both plans.
 - **Remembers what was agreed:** You can [ask about past promises](/product/ask-ai/) and see the source.
 - **Shows team connections:** You'll know if a colleague has spoken with someone before you write.
 - **Continues into outreach and deals:** You don't need to move people to another tool when they're ready to buy.
@@ -89,15 +89,15 @@ Here are Omniscient's main features:
 **Cons**
 
 - **No posting tools:** It doesn't publish, schedule, like or comment for you.
-- **A high price for light networking:** One person pays $59 a month, compared with $24 for folk and $12 for Dex, and there's no cheaper plan.
+- **More than light networking needs:** With the AI agent, one person on Starter pays $39 a month, compared with $24 for folk and $12 for Dex.
 - **Limited for Instagram:** It brings in leads from ads, but not direct messages.
-- **Heavy use of Otto can cost extra:** Each seat has 1,000 AI credits a month, and more are 1 cent each.
+- **Automatic LinkedIn steps need Growth:** That plan is $69 a month and has one sender.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-social-selling-tools&start=crm
 ```
 
-Choose Omniscient if social selling is one part of a longer B2B sale. One person pays $59 a month, with call notes and 500 verified contacts included. The 14-day trial has every feature, with 300 verified contacts and no card. If you only want reminders to stay in touch, Dex does that for much less.
+Choose Omniscient if social selling is one part of a longer B2B sale. Starter is $19 a month for the whole team, with email outreach and 100 new contacts a month. You can look around free with 25 contacts and no card. If you only want reminders to stay in touch, Dex does that for less.
 
 ### 2. LinkedIn Sales Navigator
 
@@ -436,7 +436,7 @@ HighLevel is good value for a local business with several staff and channels. Fo
 
 ```tools
 Tool | Domain | Helps you | Starts at | Best for
-Omniscient | tryomniscient.com | Keep contacts and deals together | $59 | Longer B2B sales
+Omniscient | tryomniscient.com | Keep contacts and deals together | [From $19 a month for the whole team](/pricing/) | Longer B2B sales
 LinkedIn Sales Navigator | sales.linkedin.com | Find people | $119.99 | Frequent LinkedIn sellers
 folk | folk.app | Organize your network | $24 | Large networks
 Nimble | nimble.com | See who people are | $29.90 | Outlook and Google users
@@ -510,5 +510,5 @@ A: Plan for months. Fifteen minutes on most days with the same 50 people is easi
 ```
 
 ```cta
-Save the people you meet on LinkedIn and keep every conversation. Try Omniscient free for 14 days.
+Save the people you meet on LinkedIn and keep every conversation. Start free in Omniscient with the CRM and 25 contacts.
 ```

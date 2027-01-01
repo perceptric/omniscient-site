@@ -79,7 +79,7 @@ Data can reach a CRM in six ways, and each has its strengths:
 
 The sixth way is fairly new, and it changes which types of data you end up with. When people type, you mostly get identity and transaction data. When the CRM reads the conversations, you get opinions as well.
 
-[Omniscient](/product/omniscience/) works this way. It saves your emails, meetings and call notes on the customer's record. What customers said becomes a list of facts, each with the quote and the date, so you can check where it came from. Email sync and call notes are both included with every seat. Several other CRMs log conversations too, and our guide to [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/) compares them.
+[Omniscient](/product/omniscience/) works this way. It saves your emails, meetings and call notes on the customer's record. What customers said becomes a list of facts, each with the quote and the date, so you can check where it came from. Email sync is on both plans, and call notes come with the AI add-on. Several other CRMs log conversations too, and our guide to [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/) compares them.
 
 ![Facts about a customer in Omniscient, with the quote and date for each one](/assets/blog/product/facts-with-quotes.webp "Opinion data in Omniscient, with the quote and date behind each fact")
 

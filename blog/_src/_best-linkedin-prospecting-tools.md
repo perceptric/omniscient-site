@@ -42,7 +42,7 @@ Here's what each tool adds to LinkedIn and what one person pays a month:
 Tool | Domain | What it adds | One person a month | Best for
 LinkedIn, the free one | linkedin.com | Search and job change news | $0 | Starting out
 LinkedIn Sales Navigator | sales.linkedin.com | Filters and alerts | $119.99 | Prospecting every week
-Omniscient | tryomniscient.com | Work emails and a CRM | $59 | Leads and deals together
+Omniscient | tryomniscient.com | Work emails and a CRM | [From $19 a month for the whole team](/pricing/) | Leads and deals together
 folk | folk.app | Contact groups | $24 | Organizing a network
 Surfe | surfe.com | Your CRM beside each profile | $39 | Teams with a CRM
 Lusha | lusha.com | Phone numbers | $37.45 | Calling
@@ -54,9 +54,9 @@ Nimble | nimble.com | Background on people | $29.90 | Research before you write
 Clarify | clarify.ai | LinkedIn chats beside email | $40 for the team | Startups
 ```
 
-This chart puts the paid tools side by side:
+This chart puts the paid tools side by side, with Omniscient on Growth, the plan that sends LinkedIn messages:
 
-![Monthly price for one person: LeadIQ $15, folk $24, Nimble $29.90, Lusha $37.45, Surfe $39, Clarify $40, Kaspr $49, Apollo $49, Wiza $49, Omniscient $59, Sales Navigator $119.99](/assets/blog/best-linkedin-prospecting-tools/one-person.svg)
+![Monthly price for one person: LeadIQ $15, folk $24, Nimble $29.90, Lusha $37.45, Surfe $39, Clarify $40, Kaspr $49, Apollo $49, Wiza $49, Omniscient $69, Sales Navigator $119.99](/assets/blog/best-linkedin-prospecting-tools/one-person.svg)
 
 ### 1. LinkedIn, the free one
 
@@ -127,7 +127,7 @@ Sales Navigator is worth paying for if LinkedIn is your main source of leads and
 ### 3. Omniscient
 
 - **Best for:** B2B teams that want LinkedIn leads, email outreach and deals in one CRM
-- **Pricing:** [$59 a seat a month](/pricing/), billed yearly, or $71 billed monthly. There's one plan, with 500 verified contacts a month, LinkedIn steps and call notes included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM with a Chrome extension for LinkedIn. When you're on someone's profile, you click once to save them, and it looks up their work email. If a colleague has already spoken to that person, the panel shows it, so you don't contact the same company twice by accident.
 
@@ -135,7 +135,7 @@ From a search, you can pick up to 10 people at a time. The panel marks the ones 
 
 ![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Search results, ready to save")
 
-You can then add people to a workflow that emails them from your own mailbox. LinkedIn can be one of the steps. If you do it by hand, the step waits in a list with your team's text filled in, and you send it yourself. Omniscient can also send connection requests and messages from your account. Each seat includes one LinkedIn account for this, and extra accounts are $25 a month each. LinkedIn's rules on automation apply to it, so read them before you turn it on.
+You can then add people to a workflow that emails them from your own mailbox. LinkedIn can be one of the steps. If you do it by hand, the step waits in a list with your team's text filled in, and you send it yourself. Omniscient can also send connection requests and messages from your account. Growth includes one LinkedIn sender for this, and each extra one is $50 a month. LinkedIn's rules on automation apply to it, so read them before you turn it on.
 
 It can also find buyers without LinkedIn. You describe who you want and get a list with verified emails:
 
@@ -144,12 +144,12 @@ It can also find buyers without LinkedIn. You describe who you want and get a li
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -163,18 +163,18 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Quick saving from LinkedIn:** The extension [saves up to 10 people in one click](/product/chrome-extension/), and it's included with every seat.
+- **Quick saving from LinkedIn:** The extension [saves up to 10 people in one click](/product/chrome-extension/), and it's part of both plans.
 - **Shows existing contact:** You can see whether your team already knows someone before you write.
 - **Other ways to find leads:** It can [build a list from a description](/product/find-leads/), so you don't depend on LinkedIn alone.
 
 **Cons**
 
-- **A higher price for one person:** At $59 a month, only Sales Navigator costs more in the table above, and there's no cheaper plan if you only want contact details.
+- **LinkedIn sending needs Growth:** For one person, $69 a month is more than anything in the chart except Sales Navigator. Starter is $19 and has the extension without automatic LinkedIn steps.
 - **Automatic LinkedIn steps need care:** They fall under LinkedIn's rules on automation. You can keep those steps for yourself and send them by hand.
-- **No free plan:** There's a 14-day trial with 300 verified contacts and no card.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 - **Shorter track record:** It's a newer product, so test it on a real list during the trial.
 
-Omniscient suits a team that finds buyers on LinkedIn and wants the emails, replies and deals to stay together. Five people pay $295 a month, billed yearly, with LinkedIn sending included. If you're happy with your current CRM, a lookup tool such as Lusha will be cheaper and simpler.
+Omniscient suits a team that finds buyers on LinkedIn and wants the emails, replies and deals to stay together. Five people pay $69 a month on Growth with LinkedIn sending included, or $169 with the AI agent for everyone. If you're happy with your current CRM, a lookup tool such as Lusha will be simpler.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-linkedin-prospecting-tools&start=crm
@@ -528,7 +528,7 @@ Free LinkedIn is enough while you're learning who responds. Move to Sales Naviga
 
 If you already have a CRM you like, add Surfe, which connects it to LinkedIn.
 
-To keep track of the people you find, folk suits a personal network, and Clarify works well for startups that talk to buyers on LinkedIn. If you'd like lead finding, outreach and deals in one CRM, try [Omniscient's Chrome extension](/product/chrome-extension/) with the 14-day trial.
+To keep track of the people you find, folk suits a personal network, and Clarify works well for startups that talk to buyers on LinkedIn. If you'd like lead finding, outreach and deals in one CRM, try [Omniscient's Chrome extension](/product/chrome-extension/). It's free to start with 25 contacts.
 
 Pick one tool and follow the weekly plan for a month. By then, you'll know which step needs more help. For more, read [what a CRM for founders needs](/blog/best-crm-for-founders/) and our [folk review](/blog/folk-crm-review/). We hope it leads to some very good conversations.
 
@@ -547,5 +547,5 @@ A: Look at the contact info on their profile first. If it's not there, tools suc
 ```
 
 ```cta
-Save buyers from LinkedIn and keep every email and deal in one CRM. Try Omniscient free for 14 days.
+Save buyers from LinkedIn and keep every email and deal in one CRM. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -15,12 +15,6 @@
       "evidence": "https://www.kommo.com/pricing/"
     },
     {
-      "id": "omniscient-plans",
-      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents. Extra contacts are 4 cents, extra AI credits 1 cent, extra LinkedIn accounts $25 a month each. Outreach emails and mailboxes are unlimited. A quick question to Otto takes 1 AI credit, an AI step in a workflow 10, a deep answer 20; call notes and meeting briefs take none. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan and no phone dialer",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
-    },
-    {
       "id": "attio-plans",
       "claim": "Free plan is $0. Free up to 3 users. Plus $40 a month with 1 seat then $35 a seat billed yearly ($50 then $44 monthly), up to 10 seats. Pro $100 with 1 seat then $79 a seat billed yearly ($125 then $99 monthly). Ultra $1,000 with 5 seats. Sequences and call recording start on Pro. 14-day Pro trial. MCP on every plan",
       "status": "supported",
@@ -76,7 +70,7 @@
     },
     {
       "id": "omniscient-full",
-      "claim": "Feature list, all in the one plan: lead lists, 2 prospecting agents a seat, 500 verified contacts a seat a month, Chrome extension, unlimited email outreach, sorted replies, LinkedIn automation with 1 account a seat, email and calendar sync up to a year back, pipeline board, custom objects, clean data, import, MCP, API and about 100 apps, call notes and briefs with no bot, Ask Otto, deal updates, forecast, deal reviews and website visitors",
+      "claim": "Feature list across the two plans and the AI add-on: lead lists, 2 prospecting agents with the AI add-on, Chrome extension, unlimited email outreach, sorted replies, LinkedIn automation on Growth, email and calendar sync up to a year back, pipeline board, custom objects, clean data, import, MCP, API and about 100 apps, call notes and briefs with no bot, Ask Otto, deal updates, forecast, deal reviews and website visitors",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
@@ -153,12 +147,6 @@
       "evidence": "https://www.hubspot.com/products/crm (and docs/blog-tool-facts.md, docs/blog-prices.md)"
     },
     {
-      "id": "omniscient-totals",
-      "claim": "Five people: 5 x $59 = $295, the same as Copper Professional, 5 x $59 = $295",
-      "status": "math",
-      "evidence": "seats x $59; https://tryomniscient.com/pricing/, read December 31, 2026"
-    },
-    {
       "id": "fub",
       "claim": "Follow Up Boss Grow $58 a user a month billed yearly ($69 monthly) plus tax, calling $33 a user billed yearly; Pro $416 a month billed yearly with 10 users and calling; 200+ lead sources; round robin and first to claim; advanced distribution by price or ZIP code; Action Plans, Smart Lists, email and calendar sync, deal tracking, reports, mobile app; phone and email support 7 days a week",
       "status": "supported",
@@ -187,6 +175,18 @@
       "claim": "Follow Up Boss 5 x $58 = $290, 5 x ($58 + $33) = $455, $58 + $33 = $91; HoneyBook Premium $109 flat; Jobber Core $29 + 4 x $29 = $145; monday 5 x $12 = $60, 5 x $17 = $85",
       "status": "math",
       "evidence": "sums from the pricing pages"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
     }
   ]
 }

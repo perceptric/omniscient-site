@@ -146,7 +146,7 @@ Contact details usually survive a handover. Context is easier to lose, such as "
 
 ![The team in Omniscient, with each member and their role](/assets/blog/product/members.webp "The team page in Omniscient, where each member has a role")
 
-Meeting briefs and call notes are included with every seat. Omniscient has no phone dialer, so a team of SDRs who call all day will be better served by a CRM with calling built in.
+Meeting briefs and call notes come with the AI add-on, so you can give it only to the roles that need them. Omniscient has no phone dialer, so a team of SDRs who call all day will be better served by a CRM with calling built in.
 
 ## Conclusion
 

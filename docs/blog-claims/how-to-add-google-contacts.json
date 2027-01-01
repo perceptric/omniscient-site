@@ -3,16 +3,77 @@
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
-    {"id": "add", "claim": "Create contact, Create multiple contacts, Save; Android Add button and Add fields; Other contacts and the Gmail setting", "status": "supported", "evidence": "https://support.google.com/contacts/answer/1069522"},
-    {"id": "import", "claim": "Template, keep header row, one contact per row, download CSV, Import > Select file; phone needs + and country code (+49 89 1234567 is a format sample); birthday YYYY-MM-DD; CSV and vCard; missing details in notes", "status": "supported", "evidence": "https://support.google.com/contacts/answer/15147365"},
-    {"id": "labels", "claim": "Manage labels > Apply", "status": "supported", "evidence": "https://support.google.com/contacts/answer/30970"},
-    {"id": "sync", "claim": "Google Contacts sync for device and SIM contacts, not for Workspace accounts, depends on the phone", "status": "supported", "evidence": "https://support.google.com/contacts/answer/9423168"},
-    {"id": "iphone", "claim": "Settings > Apps > Contacts > Add account > Google", "status": "supported", "evidence": "https://support.google.com/accounts/answer/17302831"},
-    {"id": "export", "claim": "Export steps on computer; can't select all in Directory; Android Fix & manage > Export to file, VCF", "status": "supported", "evidence": "https://support.google.com/contacts/answer/7199294"},
-    {"id": "merge", "claim": "Merge & fix, Merge or Merge all", "status": "supported", "evidence": "https://support.google.com/contacts/answer/7078226"},
-    {"id": "trash", "claim": "Trash keeps contacts 30 days; undo changes for the last 30 days", "status": "supported", "evidence": "https://support.google.com/contacts/answer/7280886"},
-    {"id": "omniscient", "claim": "CSV import, Gmail and Outlook sync, details filled in, duplicates merged, replies on top", "status": "supported", "evidence": "https://tryomniscient.com/integrations/ and https://tryomniscient.com/product/clean-data/"},
-    {"id": "pricing", "claim": "Omniscient has one plan at $59 per seat a month billed yearly, with a 14-day free trial", "status": "supported", "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"},
-    {"id": "example", "claim": "A refrigerated trailer seller with 63 cards from a Munich fair in Sept 2026, 12 trailers, 20 seconds, half an hour, ten people, a three-row test with 60 left", "status": "example", "evidence": "Sample business"}
+    {
+      "id": "add",
+      "claim": "Create contact, Create multiple contacts, Save; Android Add button and Add fields; Other contacts and the Gmail setting",
+      "status": "supported",
+      "evidence": "https://support.google.com/contacts/answer/1069522"
+    },
+    {
+      "id": "import",
+      "claim": "Template, keep header row, one contact per row, download CSV, Import > Select file; phone needs + and country code (+49 89 1234567 is a format sample); birthday YYYY-MM-DD; CSV and vCard; missing details in notes",
+      "status": "supported",
+      "evidence": "https://support.google.com/contacts/answer/15147365"
+    },
+    {
+      "id": "labels",
+      "claim": "Manage labels > Apply",
+      "status": "supported",
+      "evidence": "https://support.google.com/contacts/answer/30970"
+    },
+    {
+      "id": "sync",
+      "claim": "Google Contacts sync for device and SIM contacts, not for Workspace accounts, depends on the phone",
+      "status": "supported",
+      "evidence": "https://support.google.com/contacts/answer/9423168"
+    },
+    {
+      "id": "iphone",
+      "claim": "Settings > Apps > Contacts > Add account > Google",
+      "status": "supported",
+      "evidence": "https://support.google.com/accounts/answer/17302831"
+    },
+    {
+      "id": "export",
+      "claim": "Export steps on computer; can't select all in Directory; Android Fix & manage > Export to file, VCF",
+      "status": "supported",
+      "evidence": "https://support.google.com/contacts/answer/7199294"
+    },
+    {
+      "id": "merge",
+      "claim": "Merge & fix, Merge or Merge all",
+      "status": "supported",
+      "evidence": "https://support.google.com/contacts/answer/7078226"
+    },
+    {
+      "id": "trash",
+      "claim": "Trash keeps contacts 30 days; undo changes for the last 30 days",
+      "status": "supported",
+      "evidence": "https://support.google.com/contacts/answer/7280886"
+    },
+    {
+      "id": "omniscient",
+      "claim": "CSV import, Gmail and Outlook sync, details filled in, duplicates merged, replies on top",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/integrations/ and https://tryomniscient.com/product/clean-data/"
+    },
+    {
+      "id": "example",
+      "claim": "A refrigerated trailer seller with 63 cards from a Munich fair in Sept 2026, 12 trailers, 20 seconds, half an hour, ten people, a three-row test with 60 left",
+      "status": "example",
+      "evidence": "Sample business"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    }
   ]
 }

@@ -3,13 +3,59 @@
   "checked": "2026-12-27",
   "prices": false,
   "claims": [
-    {"id": "meet-notes", "claim": "Take notes for me writes notes into Google Docs, emails the organizer a link to the recap after the meeting, and needs an eligible Workspace edition or Google AI plan", "status": "supported", "evidence": "https://support.google.com/meet/answer/14754931?hl=en&co=GENIE.Platform%3DDesktop"},
-    {"id": "gmail", "claim": "Help me write: Compose or reply, prompt bar at the bottom, Shorten option, uses details from other emails and Drive files, Sources button", "status": "supported", "evidence": "https://support.google.com/mail/answer/13384326?hl=en&co=GENIE.Platform%3DDesktop"},
-    {"id": "outlook", "claim": "Copilot icon, Draft in a new mail", "status": "supported", "evidence": "https://support.microsoft.com/en-us/outlook/copilot-pages/draft-an-email-message-with-copilot-in-outlook"},
-    {"id": "outlook-instructions", "claim": "Draft Instructions in Copilot settings apply to later drafts", "status": "supported", "evidence": "https://support.microsoft.com/en-us/outlook/copilot-outlook/ask-copilot-to-make-email-drafts-sound-like-you"},
-    {"id": "omniscient", "claim": "Omniscient writes notes and action items from Zoom, Google Meet and Teams transcripts; Otto drafts follow-ups in your tone; you send from your own inbox", "status": "supported", "evidence": "https://tryomniscient.com/product/meetings/ , https://tryomniscient.com/product/email-sync/ and https://tryomniscient.com/pricing/"},
-    {"id": "example", "claim": "A 30-minute call; ten minutes saved and two spent checking; under 130 words; the finished email is around 100 words", "status": "example", "evidence": "Sample situation: a stock software seller and a brewery with two sites; word count of the sample email"},
-    {"id": "length", "claim": "100 to 150 words covers most calls", "status": "example", "evidence": "Rule of thumb, worded as advice"},
-{"id":"omniscient-price","claim":"One plan, $59 a seat a month billed yearly, with call notes and follow-up drafts included","status":"supported","evidence":"https://tryomniscient.com/pricing/ (2026-12-31, new page as in pricing/index.html)"}
-]
+    {
+      "id": "meet-notes",
+      "claim": "Take notes for me writes notes into Google Docs, emails the organizer a link to the recap after the meeting, and needs an eligible Workspace edition or Google AI plan",
+      "status": "supported",
+      "evidence": "https://support.google.com/meet/answer/14754931?hl=en&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "id": "gmail",
+      "claim": "Help me write: Compose or reply, prompt bar at the bottom, Shorten option, uses details from other emails and Drive files, Sources button",
+      "status": "supported",
+      "evidence": "https://support.google.com/mail/answer/13384326?hl=en&co=GENIE.Platform%3DDesktop"
+    },
+    {
+      "id": "outlook",
+      "claim": "Copilot icon, Draft in a new mail",
+      "status": "supported",
+      "evidence": "https://support.microsoft.com/en-us/outlook/copilot-pages/draft-an-email-message-with-copilot-in-outlook"
+    },
+    {
+      "id": "outlook-instructions",
+      "claim": "Draft Instructions in Copilot settings apply to later drafts",
+      "status": "supported",
+      "evidence": "https://support.microsoft.com/en-us/outlook/copilot-outlook/ask-copilot-to-make-email-drafts-sound-like-you"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Omniscient writes notes and action items from Zoom, Google Meet and Teams transcripts; Otto drafts follow-ups in your tone; you send from your own inbox",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/meetings/ , https://tryomniscient.com/product/email-sync/ and https://tryomniscient.com/pricing/"
+    },
+    {
+      "id": "example",
+      "claim": "A 30-minute call; ten minutes saved and two spent checking; under 130 words; the finished email is around 100 words",
+      "status": "example",
+      "evidence": "Sample situation: a stock software seller and a brewery with two sites; word count of the sample email"
+    },
+    {
+      "id": "length",
+      "claim": "100 to 150 words covers most calls",
+      "status": "example",
+      "evidence": "Rule of thumb, worded as advice"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    }
+  ]
 }

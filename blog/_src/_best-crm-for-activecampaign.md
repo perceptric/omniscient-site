@@ -52,7 +52,7 @@ The prices below are for a company of four that sells playground equipment to sc
 
 ```tools
 Tool | Domain | Best for | Link to ActiveCampaign | Your team a month
-Omniscient | tryomniscient.com | Finding buyers and running calls | File, API or webhooks | [$118 for two sellers](/pricing/)
+Omniscient | tryomniscient.com | Finding buyers and running calls | File, API or webhooks | [$109, with AI for two sellers](/pricing/)
 ActiveCampaign's own CRM | activecampaign.com | Short sales | Part of it | [See their site](https://www.activecampaign.com/pricing)
 Pipedrive | pipedrive.com | Most small teams | Deals out, contacts in | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Salesforce | salesforce.com | Companies on Enterprise | Two-way, Enterprise only | [$50 for two sellers](https://www.salesforce.com/sales/pricing/)
@@ -69,7 +69,7 @@ Capsule | capsulecrm.com | Simple contact management | New contacts, one way | [
 ### 1. Omniscient
 
 - **Best for:** B2B teams whose sellers need more conversations and help with call notes
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that handles the sales side of the work, from finding buyers to tracking deals. ActiveCampaign reaches the people on your list, and Omniscient helps you find and contact those who aren't on it.
 
@@ -88,12 +88,12 @@ The Chrome extension helps with prospecting on LinkedIn. You can save up to 10 p
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -107,16 +107,16 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Reaches people outside your list:** [Lead search](/product/find-leads/) gives sellers new buyers to contact when sign-ups are slow.
-- **Less writing after calls:** [Call notes and next steps](/product/meetings/) are drafted from the transcript, on every seat.
-- **Seats for sellers only:** Your marketing team can stay in ActiveCampaign, so you pay for two people in this example.
+- **Less writing after calls:** [Call notes and next steps](/product/meetings/) are drafted from the transcript, for everyone who has the AI add-on.
+- **Marketing can join for free:** Teammates don't add to the plan price, so your marketing team can open the same deals. You'd pay for the AI only for the two sellers.
 
 **Cons**
 
 - **No ready-made ActiveCampaign link:** Without a developer, you'll move contacts by file.
 - **No newsletters:** It doesn't replace ActiveCampaign for bulk email.
-- **A higher price than simpler CRMs:** Two seats cost $118 a month, while Freshsales Growth covers all four people for $36.
+- **A higher price than simpler CRMs:** Growth with the AI agent for two sellers costs $109 a month, while Freshsales Growth covers all four people for $36.
 
-Omniscient suits teams whose automations work well but whose sellers have too few people to speak to. Two sellers pay $118 a month, with lead finding, outreach and call notes included. For an automatic link to ActiveCampaign, Pipedrive is the better choice.
+Omniscient suits teams whose automations work well but whose sellers have too few people to speak to. The company pays $109 a month for lead finding, outreach and call notes for both sellers. For an automatic link to ActiveCampaign, Pipedrive is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-activecampaign&start=crm
@@ -565,5 +565,5 @@ A: If one person does both, yes. When somebody starts selling full time, a separ
 ```
 
 ```cta
-Fill your sellers' calendars and get their call notes written. Try Omniscient free for 14 days.
+Fill your sellers' calendars and get their call notes written. Start free in Omniscient with the CRM and 25 contacts.
 ```

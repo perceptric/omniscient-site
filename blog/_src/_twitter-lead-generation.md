@@ -154,7 +154,7 @@ The notes in step four are easy to skip, but much of the value comes from them. 
 
 Record each person's name and company, a link to the conversation, what they said and when to write again. A spreadsheet handles this well for up to about 30 people.
 
-Beyond that, a CRM makes it easier. In [Omniscient](/), you can add the studio and look up its owner's [work email](/product/find-leads/). Your emails and meetings with them then land on their record. Omniscient doesn't connect to X, so you'd add the public conversation by hand. It costs $59 per seat a month, billed yearly. If your team mainly needs to answer X messages together, a social inbox tool will suit you better.
+Beyond that, a CRM makes it easier. In [Omniscient](/), you can add the studio and look up its owner's [work email](/product/find-leads/). Your emails and meetings with them then land on their record. Omniscient doesn't connect to X, so you'd add the public conversation by hand. The Starter plan is $19 a month for the whole team, with 100 new contacts a month. If your team mainly needs to answer X messages together, a social inbox tool will suit you better.
 
 ![Finding people with Omniscient](/assets/blog/product/otto-find-leads.webp "Omniscient can build a list of similar companies once you know who buys from you")
 
@@ -178,5 +178,5 @@ A: Move when a question needs details, a file or a price. Offer email in the sam
 ```
 
 ```cta
-Keep track of every lead, wherever the conversation started. Try Omniscient free for 14 days.
+Keep track of every lead, wherever the conversation started. Start free in Omniscient with the CRM and 25 contacts.
 ```

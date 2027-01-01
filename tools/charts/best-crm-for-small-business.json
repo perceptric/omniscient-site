@@ -2,9 +2,9 @@
  {
   "file": "bills.svg",
   "svgTitle": "Monthly bill for a four-person company",
-  "desc": "Freshsales $36, EngageBay Basic $55, Less Annoying CRM $60, HubSpot Starter $80, monday CRM $85, Nutshell $100, Salesforce $100, Salesflare $116, Close $140 plus calls, Capsule $144, Copper $236, and Omniscient $236.",
+  "desc": "Freshsales $36, EngageBay Basic $55, Less Annoying CRM $60, HubSpot Starter $80, monday CRM $85, Nutshell $100, Salesforce $100, Salesflare $116, Close $140 plus calls, Capsule $144, Omniscient Growth with the AI agent for everyone $149, and Copper $236.",
   "type": "bars",
-  "label": "Four people, billed yearly",
+  "label": "Four people, billed yearly where offered",
   "title": "What a team of four pays a month",
   "rows": [
    {
@@ -68,19 +68,19 @@
     "display": "$144"
    },
    {
+    "label": "Omniscient",
+    "logo": "tryomniscient.com",
+    "value": 149,
+    "display": "$149",
+    "hero": true
+   },
+   {
     "label": "Copper Professional",
     "logo": "copper.com",
     "value": 236,
     "display": "$236"
-   },
-   {
-    "label": "Omniscient",
-    "logo": "tryomniscient.com",
-    "value": 236,
-    "display": "$236",
-    "hero": true
    }
   ],
-  "foot": "Omniscient includes 2,000 verified contacts a month. + means calls and texts are billed on top. Before tax. monday CRM is priced for its next pack of seats."
+  "foot": "Omniscient is Growth with the AI agent for everyone, billed monthly. + means calls and texts are billed on top. Before tax. monday CRM is priced for its next pack of seats."
  }
 ]

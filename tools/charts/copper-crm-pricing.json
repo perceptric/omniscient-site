@@ -91,11 +91,11 @@
  },
  {
   "file": "compare.svg",
-  "svgTitle": "What a team of 5 pays a month on yearly billing, Copper vs other CRMs",
-  "desc": "A team of 5 a month on yearly billing: Copper Basic $115, Professional $295 and Business $495; Omniscient $295; Close Essentials $175 and Growth $495, plus calls and texts; Salesflare Growth $145 and Pro $245. From each vendor's site, December 2026.",
+  "svgTitle": "What a team of 5 pays a month, Copper vs other CRMs",
+  "desc": "A team of 5 a month on yearly billing: Copper Basic $115, Professional $295 and Business $495; Omniscient, billed monthly, Growth with the AI agent for everyone $169; Close Essentials $175 and Growth $495, plus calls and texts; Salesflare Growth $145 and Pro $245. From each vendor's site.",
   "type": "bars",
   "label": "Team of 5",
-  "title": "Monthly bill, billed yearly",
+  "title": "Monthly bill for five people",
   "rows": [
    {
     "label": "Copper Basic",
@@ -121,8 +121,8 @@
    {
     "label": "Omniscient",
     "logo": "tryomniscient.com",
-    "value": 295,
-    "display": "$295",
+    "value": 169,
+    "display": "$169",
     "group": 2
    },
    {
@@ -154,6 +154,6 @@
     "group": 4
    }
   ],
-  "foot": "Close bills calls and texts on top."
+  "foot": "Close bills calls and texts on top. Billed yearly, except Omniscient: Growth with the AI agent for all five, billed monthly."
  }
 ]

@@ -52,7 +52,7 @@ The first seven are for sales, and the last seven are for marketing:
 
 ```tools
 Tool | Domain | Kind | Starting price for sequences | Best for
-Omniscient | tryomniscient.com | Sales | [$59/seat, billed yearly](/pricing/) | Finding leads and following up in one CRM
+Omniscient | tryomniscient.com | Sales | [From $19 a month for the whole team](/pricing/) | Finding leads and following up in one CRM
 Apollo | apollo.io | Sales | [$0, with 2 sequences](https://www.apollo.io/pricing) | Teams that need contact data
 lemlist | lemlist.com | Sales | [$55/month, billed yearly](https://www.lemlist.com/pricing) | Personal outreach on several channels
 GMass | gmass.co | Sales | [$39.95/month](https://www.gmass.co/pricing) | Sending from Gmail
@@ -73,7 +73,7 @@ Loops | loops.so | Marketing | [$0](https://loops.so/pricing) | Young software c
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want the leads, the sequence and the CRM in one place
-- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly, with every feature on one plan
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM with sales email automation built in. "Agentic" means it has an AI agent, called Otto, that does part of the work. You describe who you sell to, and Otto returns a list of people with verified work emails. It can draft the first campaign for you as well.
 
@@ -81,15 +81,15 @@ You build the sequence as a workflow. Something starts it, such as a new lead or
 
 ![A workflow in Omniscient that starts when an opportunity moves to Proposal, waits 3 days, then either notifies the owner if there was a reply or sends an email in the same thread](/assets/blog/product/workflow.webp "If the buyer has replied, the owner is told. If they haven't, a follow-up goes out")
 
-Emails go out from each rep's own mailbox and stop when the person replies, books a meeting or unsubscribes. LinkedIn steps can sit between them, and they can run automatically or wait for you to send by hand. LinkedIn's rules don't allow unauthorized automation, so sending by hand is the safer choice for an account you care about.
+Emails go out from the inboxes you connect, 1 on Starter or up to 3 on Growth, and they stop when the person replies, books a meeting or unsubscribes. LinkedIn steps can sit between them, and they can run automatically or wait for you to send by hand. LinkedIn's rules don't allow unauthorized automation, so sending by hand is the safer choice for an account you care about.
 
-Here are Omniscient's main features, all on the one plan:
+Here are Omniscient's main features:
 
 - **Workflows:** emails, waits and branches that start from a lead or a deal
-- **Unlimited outreach emails:** from as many mailboxes as you connect, each with a safe daily limit
+- **Unlimited outreach emails:** from 1 inbox on Starter or 3 on Growth, each with a safe daily limit
 - **Testing:** up to three versions of an email
 - **Sorted replies:** interested, not interested and out of office
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Full CRM:** deals, companies, and synced email and calendar history
 
 **Pros**
@@ -101,10 +101,10 @@ Here are Omniscient's main features, all on the one plan:
 **Cons**
 
 - **No newsletters or marketing drips:** You'll need a tool from the second half of this list for those.
-- **No cheaper plan for sending only:** If you already like your CRM, a sender such as GMass costs less.
+- **You'd be paying for a CRM too:** If you already like yours, a sender such as GMass is an easier addition.
 - **No phone dialer:** Teams that call as part of a sequence will need another product for that step.
 
-Choose Omniscient if your sequences are written to business buyers and you'd like the replies and deals in the same place. Two seats cost $118 a month, billed yearly. If you mainly welcome new subscribers, one of the marketing tools below is the right purchase.
+Choose Omniscient if your sequences are written to business buyers and you'd like the replies and deals in the same place. Two people pay $109 a month on Growth, with the AI agent for both. If you mainly welcome new subscribers, one of the marketing tools below is the right purchase.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-email-sequence-software&start=crm
@@ -602,5 +602,5 @@ A: Three is a sensible start for sales, spread over one to two weeks. A welcome 
 ```
 
 ```cta
-Find the right people, follow up on time and keep every reply in one place. Try Omniscient free for 14 days.
+Find the right people, follow up on time and keep every reply in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

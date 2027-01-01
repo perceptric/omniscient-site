@@ -59,7 +59,7 @@ The prices below are for a training company with three people and 4,000 contacts
 
 ```tools
 Tool | Domain | Best for | How it links to Brevo | Three people a month
-Omniscient | tryomniscient.com | Finding new customers | File, API or webhooks | [$177](/pricing/)
+Omniscient | tryomniscient.com | Finding new customers | File, API or webhooks | [$129](/pricing/)
 Brevo Sales | brevo.com | A short list of deals | Part of Brevo | [$0 to start](https://www.brevo.com/pricing/see-all-features/)
 HubSpot | hubspot.com | Keeping both in sync | Two-way sync | [$60](https://www.hubspot.com/products/sales)
 Pipedrive | pipedrive.com | Emails when a deal moves | Zapier, Make or n8n | [See Pipedrive](https://www.pipedrive.com/en/pricing)
@@ -75,7 +75,7 @@ Odoo | odoo.com | CRM with invoices and stock | Paid connector | [$183 on Custom
 ### 1. Omniscient
 
 - **Best for:** B2B teams that need new customers while Brevo looks after their existing list
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that covers a sale from the first contact to the closed deal. It complements Brevo because it reaches people who aren't on your newsletter list yet.
 
@@ -94,12 +94,12 @@ The Chrome extension gives you another source of leads. When people comment on a
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -120,10 +120,10 @@ Here are Omniscient's main features:
 
 - **No direct Brevo connection:** Moving data takes a file import or some developer time.
 - **No newsletters:** You'll still need Brevo for messages to your whole list.
-- **A higher price than most here:** Three people pay $177 a month, and there's no cheaper plan if you only need a place to keep your deals.
-- **No free plan:** You get a 14-day trial, and then every user needs a paid seat.
+- **A higher price than most here:** Three people pay $129 a month on Growth with the AI agent for everyone. Starter is $19 for the whole team if you only need a place to keep your deals and email from one inbox.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-Omniscient is a good partner for Brevo when your newsletter performs well but you don't have enough new conversations. Three people pay $177 a month, billed yearly, with 1,500 verified contacts between them. That's about twice what Salesflare costs, so it makes the most sense if you'll use the lead lists and outreach. If your main goal is a live sync with your Brevo list, pick another tool here.
+Omniscient is a good partner for Brevo when your newsletter performs well but you don't have enough new conversations. The $129 for three people comes with 1,000 new contacts a month to share. That's $42 more than Salesflare, so it makes the most sense if you'll use the lead lists and outreach. If your main goal is a live sync with your Brevo list, pick another tool here.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-brevo&start=crm
@@ -488,9 +488,9 @@ Odoo makes sense if you already run your company on it, or plan to. If you only 
 
 ## How much would you pay for both?
 
-The CRM's price is only part of the cost, because the connection can decide which Brevo plan you need. This chart adds the two together for a team of three. It uses Brevo Standard at $18 a month, and Professional for Salesforce:
+The CRM's price is only part of the cost, because the connection can decide which Brevo plan you need. This chart adds the two together for a team of three. It uses Brevo Standard at $18 a month, and Professional for Salesforce. Omniscient is on Growth, with the AI agent for all three:
 
-![Monthly cost for three people with the CRM and Brevo together: Attio $18, Bigin $39, monday CRM $69, Salesflare $105, Omniscient $195, Salesforce $574](/assets/blog/best-crm-for-brevo/with-brevo.svg)
+![Monthly cost for three people with the CRM and Brevo together: Attio $18, Bigin $39, monday CRM $69, Salesflare $105, Omniscient $147, Salesforce $574](/assets/blog/best-crm-for-brevo/with-brevo.svg)
 
 Zoho CRM isn't in the chart. With Brevo Standard, three people would pay $18 a month on Zoho's free plan, or $60 with Zoho CRM Standard.
 
@@ -539,5 +539,5 @@ A: No. Omniscient finds new customers and emails them one at a time from your ow
 ```
 
 ```cta
-Keep your newsletter in Brevo, and find your next customers with Omniscient. It's free for 14 days.
+Keep your newsletter in Brevo, and find your next customers with Omniscient. It's free to start, with 25 contacts and no card.
 ```

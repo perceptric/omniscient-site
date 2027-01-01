@@ -49,7 +49,7 @@ Prices are for one person per month with yearly billing, unless the table says o
 
 ```tools
 Tool | Domain | The job | Starting price | Best for
-Omniscient | tryomniscient.com | Leads, outreach and deals | [$59](/pricing/) | Small B2B teams that want fewer tools
+Omniscient | tryomniscient.com | Leads, outreach and deals | [From $19 a month for the whole team](/pricing/) | Small B2B teams that want fewer tools
 LinkedIn Sales Navigator | sales.linkedin.com | Finding people | [$89.99](https://business.linkedin.com/sell/sales-navigator/compare-plans) | Selling to larger companies
 Apollo | apollo.io | Contact data and email | [$0](https://www.apollo.io/pricing) | Outbound on a small budget
 Clay | clay.com | Research | [$0](https://www.clay.com/pricing) | Very specific lists
@@ -68,7 +68,7 @@ Gong | gong.io | Coaching | [Custom, through sales](https://www.gong.io/pricing)
 ### 1. Omniscient
 
 - **Best for:** Small B2B teams that want to find customers, reach out and track deals in one place
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is a platform of AI agents for go-to-market (GTM) teams, with a CRM built in. Go-to-market means everyone who brings in customers, which in a small company is often one or two people doing all of it.
 
@@ -80,13 +80,13 @@ When someone replies, the conversation is already on their record. Emails and me
 
 ![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A brief, ready before the call")
 
-Here are Omniscient's main features, all on its one plan:
+Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer and search more than 800 million professionals
-- **AI agents for leads:** two per seat, which keep looking for new people who fit
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
-- **Email outreach:** unlimited emails and mailboxes, with follow-ups that stop when someone replies
-- **LinkedIn steps:** connection requests and messages in the same workflow, with one account per seat
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
+- **Email outreach:** unlimited emails from 1 inbox on Starter or 3 on Growth, with follow-ups that stop when someone replies
+- **LinkedIn steps:** connection requests and messages in the same workflow, with one sender on Growth
 - **Sorted replies:** interested, not interested and out of office
 - **Chrome extension:** save people from LinkedIn and Sales Navigator
 - **Pipeline board:** deals, custom fields and one timeline per customer
@@ -96,19 +96,19 @@ Here are Omniscient's main features, all on its one plan:
 
 **Pros**
 
-- **Three jobs in one seat:** Contact data, outreach and the CRM share one bill and one customer record.
-- **Every feature is on the one plan:** You won't find out later that sequences or LinkedIn need an upgrade.
-- **Unused contacts stay with you:** A slow month doesn't waste the 500 you paid for.
+- **Three jobs in one tool:** Contact data, outreach and the CRM share one bill and one customer record.
+- **The plan price covers the team:** Starter is $19 and Growth is $69, however many people you add.
+- **Unused contacts stay with you:** A slow month doesn't waste the ones you paid for.
 - **You can check its answers:** Otto shows the email or call behind what it says.
 
 **Cons**
 
-- **No free plan:** There's a 14-day trial without a card, and then it's $59 a seat.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 - **No phone dialer:** A team that sells by phone would need Aircall or another phone system.
 - **No newsletters:** HubSpot is a better fit if marketing emails are a big part of your work.
 - **A newer product:** It has a shorter track record than the large CRMs, so try it on real deals during the trial.
 
-Omniscient makes the most sense when you'd otherwise pay for a contact database, an email tool and a CRM. If you only need somewhere to store contacts, HubSpot's free plan or Pipedrive will do that with less to learn. Five people pay $295 a month.
+Omniscient makes the most sense when you'd otherwise pay for a contact database, an email tool and a CRM. If you only need somewhere to store contacts, HubSpot's free plan or Pipedrive will do that with less to learn. Five people pay $169 a month on Growth with the AI agent for everyone.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-tools&start=crm
@@ -554,9 +554,9 @@ Gong is a strong choice for a company with a full-time sales manager and many ca
 
 ## How to build a sales stack by team size
 
-A sales stack is the set of tools your team uses together. These three examples use list prices, with yearly billing where it's offered. You can copy the method: write down the jobs, choose one tool for each, then remove whatever is covered twice.
+A sales stack is the set of tools your team uses together. These three examples use list prices, with yearly billing where it's offered. Omniscient bills monthly. You can copy the method: write down the jobs, choose one tool for each, then remove whatever is covered twice.
 
-### One person: $0 to $59 a month
+### One person: $0 to $89 a month
 
 If you're a founder selling alone, free plans can cover every job for a while:
 
@@ -571,9 +571,9 @@ If you're a founder selling alone, free plans can cover every job for a while:
 
 You'll reach the limits one at a time. Apollo's free plan has 75 credits a month, and Fireflies keeps 400 minutes. When both feel tight, Apollo Basic at $49 and Fireflies Pro at $10 bring you to $59.
 
-One seat of Omniscient costs the same $59, and it covers the leads, emails, notes and CRM together. Choose that if you'd like one place for everything, and stay on the free plans if you're still finding out who your customers are.
+Omniscient costs $89 a month for one person on Growth with the AI agent. That's $30 more, and it covers the leads, emails, notes and CRM together. Choose that if you'd like one place for everything, and stay on the free plans if you're still finding out who your customers are.
 
-### Five people: $285 to $385 a month
+### Five people: $207 to $385 a month
 
 Say three people look for new customers and two close deals. A first draft often looks like this:
 
@@ -588,11 +588,11 @@ Say three people look for new customers and two close deals. A first draft often
 
 Now look for overlaps. HubSpot Starter already includes booking links and a notetaker, so this team could leave out Calendly and Fireflies. The bill drops to $285, which saves $1,200 a year.
 
-The same team could also choose five seats of Omniscient at $295, keep PandaDoc, and use Calendly's free plan for booking. That's $333 a month, or $48 more than the trimmed HubSpot stack. For the difference, all five people can find leads and send sequences, and LinkedIn steps are included. If your two closers never prospect, the HubSpot version is better value.
+The same team could also choose Omniscient at $169, keep PandaDoc, and use Calendly's free plan for booking. That's Growth with the AI agent for all five, and the total is $207 a month, or $78 less than the trimmed HubSpot stack. Automated emails go out from 3 inboxes, one for each person who prospects, and LinkedIn steps are included. HubSpot is still the better choice if you expect to need its marketing tools.
 
-![Bar chart of monthly costs for five people: $385 for the first HubSpot stack, $285 with the overlaps removed, and $333 for Omniscient with PandaDoc](/assets/blog/best-sales-tools/team-of-five.svg)
+![Bar chart of monthly costs for five people: $385 for the first HubSpot stack, $285 with the overlaps removed, and $207 for Omniscient with PandaDoc](/assets/blog/best-sales-tools/team-of-five.svg)
 
-### Twelve people: $1,333 to $1,919 a month
+### Twelve people: $934 to $1,919 a month
 
 This team has six people prospecting by phone and email, five closing, and one manager who coaches:
 
@@ -606,7 +606,7 @@ This team has six people prospecting by phone and email, five closing, and one m
 
 HubSpot also charges its $1,500 onboarding fee once. In return, Professional includes sequences, call analysis and booking links. Leaving out Calendly Teams and Fireflies Business for twelve people avoids another $420 a month.
 
-With Omniscient as the CRM and lead finder, the same team would pay $708 for twelve seats, $80 for five Calendly Teams seats, and the same amounts for Aircall and PandaDoc. That comes to $1,333 a month. The trade is that Omniscient has no call coaching or marketing emails. If your manager reviews calls every week, HubSpot's version is likely worth the extra.
+With Omniscient as the CRM and lead finder, the same team would pay $309 for Growth with the AI agent for everyone, $80 for five Calendly Teams seats, and the same amounts for Aircall and PandaDoc. That comes to $934 a month, which is $985 less. The trade is that Omniscient has no call coaching or marketing emails, and Growth sends automated emails from 3 inboxes. If your manager reviews calls every week, HubSpot's version may be worth the extra.
 
 ### How to avoid paying twice for the same feature
 
@@ -637,7 +637,7 @@ Some overlap is fine. If your team calls all day, for example, a full phone syst
 It depends on what's holding your sales back today:
 
 - **You need more people to talk to:** Try Apollo's free plan first. Choose Sales Navigator for large companies, and Clay for unusual lists.
-- **You want leads, outreach and deals together:** [Omniscient](/) covers the three with one seat.
+- **You want leads, outreach and deals together:** [Omniscient](/) covers the three in one tool.
 - **You have a small business and no budget yet:** HubSpot Free, with PandaDoc Free for proposals, is a very good start.
 - **You have leads but lose track of them:** Pipedrive or HubSpot will show you what needs attention.
 - **You sell by phone:** Aircall Professional, connected to your CRM.
@@ -656,15 +656,15 @@ These guides go deeper into each part:
 Q: What are the most important B2B sales tools?
 A: Most B2B teams need a CRM, a source of contact data and a way to send follow-ups. Add scheduling, call notes and documents when those jobs start taking up your time. Some tools cover several of these, so you may only need two or three.
 Q: What are the best sales tools for small business?
-A: HubSpot Free and PandaDoc Free are a good pair if customers already come to you. If you need to find new business customers, Apollo has a free plan, and Omniscient combines leads, outreach and a CRM for $59 a seat a month billed yearly.
+A: HubSpot Free and PandaDoc Free are a good pair if customers already come to you. If you need to find new business customers, Apollo has a free plan, and Omniscient combines leads, outreach and a CRM from $19 a month for the whole team.
 Q: Which sales productivity tools save the most time?
 A: Look at the jobs you repeat every day. For many reps, that's booking meetings, writing call notes and sending follow-ups, so Calendly, Fireflies and a tool with email sequences are good places to begin.
 Q: How much should a small sales team spend on tools?
-A: In the example above, five people pay between $285 and $385 a month, or $57 to $77 each. Start lower if you can, and pay for more when a free plan gets in your way.
+A: In the example above, five people pay between $207 and $385 a month, or about $41 to $77 each. Start lower if you can, and pay for more when a free plan gets in your way.
 Q: Do we need both a CRM and a sales engagement tool?
 A: Many small teams don't. Check whether your CRM sends automated sequences on a plan you can afford. If it doesn't, connect a tool such as lemlist or Apollo.
 ```
 
 ```cta
-Find customers, reach out and keep track of every deal in Omniscient. Try it free for 14 days.
+Find customers, reach out and keep track of every deal in Omniscient. Start free with 25 contacts.
 ```

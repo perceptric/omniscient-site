@@ -4,7 +4,7 @@
   "claims": [
     {
       "id": "omniscient",
-      "claim": "One plan with every feature: $59 a seat a month billed yearly or $71 monthly; 14-day trial, no free plan; per seat 500 verified contacts, 1,000 AI credits, 1 LinkedIn account and 2 prospecting agents; extra contacts 4 cents, extra credits 1 cent; unused contacts stay; unlimited outreach emails; Market Signals, website visitors, CRM, call notes with no bot, MCP, API, about 100 apps; 808 million professionals; no phone dialer; newer than HubSpot",
+      "claim": "Unused contacts stay; unlimited outreach emails; Market Signals, website visitors, CRM, call notes with no bot, MCP, API, about 100 apps; 808 million professionals; no phone dialer; newer than HubSpot",
       "status": "supported",
       "evidence": "https://tryomniscient.com/pricing/ and docs/omniscient-description.md (read December 30 and 31, 2026)"
     },
@@ -160,7 +160,7 @@
     },
     {
       "id": "teams",
-      "claim": "Omniscient 5 x $59 = $295; Apollo Basic 5 x $49 = $245; Unify Pro 5 x $60 = $300; Attio Pro $100 + 4 x $79 = $416; Common Room $2,500 x 12 = $30,000 a year; Default 5 x $540 = $2,700, plus $12,000 = $14,700 a year",
+      "claim": "Apollo Basic 5 x $49 = $245; Unify Pro 5 x $60 = $300; Attio Pro $100 + 4 x $79 = $416; Common Room $2,500 x 12 = $30,000 a year; Default 5 x $540 = $2,700, plus $12,000 = $14,700 a year",
       "status": "math",
       "evidence": "the prices above"
     },
@@ -172,7 +172,7 @@
     },
     {
       "id": "month-math",
-      "claim": "$59 / 3 meetings = about $20; 100 people x 10 minutes = 1,000 minutes, almost 17 hours",
+      "claim": "$89 / 3 meetings = about $30; 100 people x 10 minutes = 1,000 minutes, almost 17 hours",
       "status": "math",
       "evidence": "from the sample month"
     },
@@ -241,6 +241,18 @@
       "claim": "By quote: seats plus AI credits; Essentials 10,000 credits, Core 25,000 with sequences, Plus 50,000, Pro 100,000; Outreach Voice and MCP on every package; research and personalization agents from Core; transcription, live coaching and deal management on Essentials, Plus and Pro",
       "status": "supported",
       "evidence": "https://www.outreach.ai/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
     }
   ]
 }

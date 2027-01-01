@@ -35,11 +35,11 @@ Before you compare manufacturing CRM software, write down the name and version o
 
 ## 11 best CRMs for manufacturers in 2027
 
-The price column shows what five people pay each month on the plan that suits most small manufacturers. Prices are billed yearly unless the review says otherwise:
+The price column shows what five people pay each month on the plan that suits most small manufacturers. Prices are billed yearly unless the review says otherwise. Omniscient is on Growth with the AI agent for everyone, billed monthly:
 
 ```tools
 Tool | Domain | Best for | Five people pay | Watch out for
-Omniscient | tryomniscient.com | Finding new plants to sell to | [$295/month](/pricing/) | No stock or invoicing
+Omniscient | tryomniscient.com | Finding new plants to sell to | [$169/month](/pricing/) | No stock or invoicing
 Prospect CRM | prospectsoft.com | Seeing stock while you quote | [$570/month](https://www.prospectsoft.com/en-us/pricing/) | Starts at 4 users
 Method CRM | method.me | Shops that run on QuickBooks | [$295/month](https://www.method.me/crm-quickbooks/pricing/) | Stock needs QuickBooks Online
 Odoo | odoo.com | Sales and production together | [$124.50/month](https://www.odoo.com/pricing) | Price rises after year one
@@ -55,7 +55,7 @@ Pipedrive | pipedrive.com | A simple quote pipeline | [See pricing](https://www.
 ### 1. Omniscient
 
 - **Best for:** Manufacturers who want more new customers
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly. Five people pay $295
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM, which means AI agents inside it do some of the sales work for you. They find companies that fit what you make, draft the first emails, and keep each conversation on the customer's record.
 
@@ -69,11 +69,11 @@ Sometimes you know the plant and still need the right person there. When you ope
 
 You can also set the CRM up around your own process. The pipeline stages can be RFQ, Quoted, Sample and First order, and custom objects (record types you create) can hold distributors, parts or blanket orders.
 
-Here are Omniscient's main features, all included in the one plan:
+Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence, then narrow by job title, industry, company size, and location
-- **AI agents for leads:** they keep looking for new people who fit, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, shared by the team
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Website visitors:** see which companies are looking at your site
 - **Email and calendar sync:** with Gmail and Outlook, going back up to a year
@@ -83,7 +83,7 @@ Here are Omniscient's main features, all included in the one plan:
 
 **Pros**
 
-- **New customers and existing ones in one place:** The lead list, the emails and the CRM are part of the same seat.
+- **New customers and existing ones in one place:** The lead list, the emails and the CRM are part of the same plan.
 - **Several contacts per plant:** You can find an engineer or plant manager when you only know the buyer.
 - **History that saves itself:** Emails and meetings land on the right customer, which helps when an RFQ goes on for months.
 
@@ -92,9 +92,9 @@ Here are Omniscient's main features, all included in the one plan:
 - **No stock, production or invoicing:** Your ERP or accounting tool still does that work.
 - **An ERP link may need a developer:** If yours isn't among the apps it connects to, you'd use the API.
 - **No phone dialer:** A team that sells mostly by calling will need another tool for it.
-- **No free plan:** You get a 14-day trial with no card, and then it's $59 a seat.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-Omniscient makes the most sense when you want to reach plants that don't know you yet. If nearly all your revenue is repeat orders and reps mainly need stock levels and past invoices, Prospect CRM or SugarAI will suit you better. You can see [everything in the plan here](/pricing/).
+Omniscient makes the most sense when you want to reach plants that don't know you yet. If nearly all your revenue is repeat orders and reps mainly need stock levels and past invoices, Prospect CRM or SugarAI will suit you better. You can [compare the two plans here](/pricing/).
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-manufacturing&start=crm
@@ -504,5 +504,5 @@ A: A simple pipeline with your open quotes can be ready in a few days. Connectin
 ```
 
 ```cta
-Find the next plants to sell to with Omniscient. Try it free for 14 days.
+Find the next plants to sell to with Omniscient. It's free to start, with 25 contacts and no card.
 ```

@@ -118,7 +118,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 
-Everything you need for scoring calls comes with the one plan, at $59 per seat a month billed yearly. That's less than a HubSpot Professional seat, and it's a fair price if you'd use the lead lists and outreach as well. If you only want scores, a chat app and five fields in the CRM you already have will cost less. Teams that sell by phone should also know that it has no built-in dialer.
+Scoring calls needs the AI agent, which is $20 a month for each person who uses it, on top of Starter at $19 or Growth at $69 for the whole team. One person on Starter would pay $39, which is less than a HubSpot Professional seat, and the lead lists and email outreach come with it. If you only want scores, a chat app and five fields in the CRM you already have may be all you need. Teams that sell by phone should also know that it has no built-in dialer.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=bant-from-calls&start=crm

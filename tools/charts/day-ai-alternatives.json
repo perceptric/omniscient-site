@@ -2,7 +2,7 @@
  {
   "file": "how-they-charge.svg",
   "svgTitle": "How Day AI and its alternatives charge",
-  "desc": "Six ways these tools charge, from each vendor's site in December 2026. Day AI: a price per agent, $60 a month for the first and from $24 for more, billed annually, with teammates free. Omniscient, HubSpot, Coffee, Apollo.io, Close and folk: a price per seat. Attio: a monthly workspace fee that includes one seat, then a price for each added seat. Lightfield and Reevo: plans through their sales teams. Clarify: unlimited seats, with plans priced by monthly credits. Monaco: a $10,000 upfront commit in usage credits, then pay as you go.",
+  "desc": "Six ways these tools charge, from each vendor's site in December 2026. Day AI: a price per agent, $60 a month for the first and from $24 for more, billed annually, with teammates free. HubSpot, Coffee, Apollo.io, Close and folk: a price per seat. Omniscient and Attio: a base price plus people. Omniscient has one price for the team, then a price for each person who uses the AI. Attio has a monthly workspace fee that includes one seat, then a price for each added seat. Lightfield and Reevo: plans through their sales teams. Clarify: unlimited seats, with plans priced by monthly credits. Monaco: a $10,000 upfront commit in usage credits, then pay as you go.",
   "type": "cards",
   "label": "Pricing",
   "title": "Six ways to pay",
@@ -20,19 +20,19 @@
     "icon": "user",
     "name": "Per seat",
     "text": "A set price for each person, also on Coffee, Apollo.io, Close and folk",
-    "hero": true,
     "logos": [
-     "tryomniscient.com",
      "hubspot.com"
     ]
    },
    {
     "icon": "building",
-    "name": "Workspace plus seats",
-    "text": "A workspace fee with 1 seat, then each added seat",
+    "name": "Base price plus people",
+    "text": "Omniscient: a team price, then AI per person. Attio: 1 seat, then each added seat",
     "logos": [
+     "tryomniscient.com",
      "attio.com"
-    ]
+    ],
+    "hero": true
    },
    {
     "icon": "briefcase",
@@ -63,17 +63,17 @@
  },
  {
   "file": "team-cost.svg",
-  "svgTitle": "What a team of 5 pays a month on each Day AI alternative, billed yearly",
-  "desc": "What a team of 5 pays a month to start, billed yearly, from each vendor's site in December 2026: Omniscient $295; Day AI $60 for one Professional agent, with teammates free; Clarify Starter $40 for unlimited seats with 5,000 credits a month; HubSpot Starter from $100; folk Standard $120; Close Essentials $175; Attio Plus $180, which is $40 for the workspace and first seat plus $35 for each of 4 more seats; Apollo.io Basic $245; Coffee Grande $250. Not shown: Lightfield and Reevo, which sell their plans through sales, and Monaco, which starts with a $10,000 upfront commit in credits.",
+  "svgTitle": "What a team of 5 pays a month on each Day AI alternative",
+  "desc": "What a team of 5 pays a month to start, from each vendor's site: Omniscient Growth with the AI agent for everyone $169, billed monthly. The others are billed yearly: Day AI $60 for one Professional agent, with teammates free; Clarify Starter $40 for unlimited seats with 5,000 credits a month; HubSpot Starter from $100; folk Standard $120; Close Essentials $175; Attio Plus $180, which is $40 for the workspace and first seat plus $35 for each of 4 more seats; Apollo.io Basic $245; Coffee Grande $250. Not shown: Lightfield and Reevo, which sell their plans through sales, and Monaco, which starts with a $10,000 upfront commit in credits.",
   "type": "bars",
   "label": "Team of 5",
-  "title": "A team of 5, a month, billed yearly",
+  "title": "A team of 5, a month",
   "rows": [
    {
-    "label": "Omniscient",
+    "label": "Omniscient Growth + AI for 5",
     "logo": "tryomniscient.com",
-    "value": 295,
-    "display": "$295",
+    "value": 169,
+    "display": "$169",
     "hero": true,
     "group": 1
    },
@@ -134,6 +134,6 @@
     "group": 2
    }
   ],
-  "foot": "Lightfield and Reevo sell their plans through sales, and Monaco starts with a $10,000 upfront commit in credits. From each vendor's site, December 2026."
+  "foot": "Omniscient is billed monthly, the others yearly. Lightfield and Reevo sell their plans through sales, and Monaco starts with a $10,000 upfront commit in credits."
  }
 ]

@@ -2,7 +2,7 @@
  {
   "file": "pricing.svg",
   "svgTitle": "How Lightfield and Omniscient charge",
-  "desc": "How Lightfield and Omniscient charge. Lightfield sells yearly plans through its sales team: Growth for up to 20 seats, with base credits and up to 750,000 records; Enterprise for 21 seats and up, with custom record limits; an extra capture seat costs $200 a month, billed annually. Omniscient, per seat a month billed yearly: one plan at $59 with every feature, including 500 verified contacts and 1,000 AI credits a month, unlimited outreach emails, one LinkedIn account, call notes, deal updates and the forecast. From lightfield.com/pricing and tryomniscient.com/pricing, December 2026.",
+  "desc": "How Lightfield and Omniscient charge. Lightfield sells yearly plans through its sales team: Growth for up to 20 seats, with base credits and up to 750,000 records; Enterprise for 21 seats and up, with custom record limits; an extra capture seat costs $200 a month, billed annually. Omniscient, billed monthly for the whole team: Starter at $19 with 100 new contacts a month, and Growth at $69 with 1,000 new contacts and one LinkedIn sender. The AI agent, with call notes and deal updates, is $20 a month for each person who uses it. From lightfield.com/pricing and tryomniscient.com/pricing, December 2026.",
   "type": "plans",
   "label": "Pricing",
   "title": "How each one charges",
@@ -34,17 +34,17 @@
    {
     "name": "Omniscient",
     "logo": "tryomniscient.com",
-    "price": "$59",
-    "unit": "/ seat",
-    "note": "Every feature, 500 verified contacts and 1,000 AI credits a month"
+    "price": "$19 or $69",
+    "unit": "",
+    "note": "A month for the whole team on Starter or Growth, plus $20 for each person who uses the AI agent"
    }
   ],
-  "foot": "From lightfield.com/pricing and tryomniscient.com/pricing, December 2026. Omniscient prices are billed yearly."
+  "foot": "From lightfield.com/pricing and tryomniscient.com/pricing, December 2026. Omniscient is billed monthly."
  },
  {
   "file": "getting-started.svg",
   "svgTitle": "How you get started with Lightfield and Omniscient",
-  "desc": "How you get started. Lightfield: request a demo, its agent and team move your old CRM data and rebuild your data model, on Enterprise it can run beside Salesforce or HubSpot with a two-way sync, and plans are billed annually. Omniscient: a 14-day free trial of every feature with no credit card, connect your inbox and calendar in minutes, import from HubSpot, Salesforce, Attio or Pipedrive, and pay yearly or monthly.",
+  "desc": "How you get started. Lightfield: request a demo, its agent and team move your old CRM data and rebuild your data model, on Enterprise it can run beside Salesforce or HubSpot with a two-way sync, and plans are billed annually. Omniscient: start free with the CRM and 25 contacts and no card, connect your inbox and calendar in minutes, import from HubSpot, Salesforce, Attio or Pipedrive, and pay monthly.",
   "type": "compare",
   "label": "Getting started",
   "title": "Your first week with each one",
@@ -77,8 +77,8 @@
     "hero": true,
     "items": [
      {
-      "name": "14-day free trial",
-      "text": "Every feature, 300 verified contacts, no credit card"
+      "name": "Start free",
+      "text": "The CRM, Chrome extension and 25 contacts, no card"
      },
      {
       "name": "Connect in minutes",
@@ -89,8 +89,8 @@
       "text": "From HubSpot, Salesforce, Attio or Pipedrive"
      },
      {
-      "name": "Yearly or monthly",
-      "text": "$59 a seat billed yearly, or $71 monthly"
+      "name": "Billed monthly",
+      "text": "$19 or $69 for the team, and the AI is $20 a person"
      }
     ]
    }

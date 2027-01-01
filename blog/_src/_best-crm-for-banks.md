@@ -36,7 +36,7 @@ Price works differently in this market, too. Some banking CRMs charge by asset s
 Tool | Domain | Best for | Pricing | Watch out for
 Abrigo 360 View CRM | abrigo.com | Community banks and credit unions | [Quote, by asset size](https://www.abrigo.com/software/banking-crm/) | Months to set up
 Salesforce Financial Services Cloud | salesforce.com | Regional banks with a CRM team | [From $325/user/month](https://www.salesforce.com/financial-services/pricing/) | Cost for branch staff
-Omniscient | tryomniscient.com | Finding new business customers | [$59/seat/month](/pricing/) | No core connection
+Omniscient | tryomniscient.com | Finding new business customers | [From $19 a month for the whole team](/pricing/) | No core connection
 CRMNEXT | businessnext.us | Credit unions that want ready workflows | [Ask in a demo](https://businessnext.us/crmnext/) | No price on its product page
 VeriTouch | veripark.com | Banks that want a finished banking CRM on Microsoft | [Ask in a demo](https://www.veripark.com/products/veritouch) | You also depend on Dynamics 365
 Total Expert | totalexpert.com | Mortgage and consumer lending teams | [Ask in a demo](https://www.totalexpert.com/industry/banking) | Built around loan officers
@@ -131,7 +131,7 @@ Choose it if you have several business lines with different processes and people
 ### 3. Omniscient
 
 - **Best for:** Commercial banking and treasury sales teams that need new business customers
-- **Pricing:** [$59 a seat each month](/pricing/) billed yearly, or $71 billed monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds business prospects, contacts them by email and LinkedIn, and keeps the conversations in one place. "Agentic" means it has an AI agent, called Otto, that does some of the work for you.
 
@@ -148,10 +148,10 @@ You can then write to them from your own mailbox, with follow-ups that stop when
 Here are Omniscient's main features:
 
 - **Lead lists:** describe a buyer in plain words and get people with work emails
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
-- **Prospecting agents:** keep looking for people who fit, with 2 per seat
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
+- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop on a reply
-- **LinkedIn steps:** connection requests and messages, with one account per seat
+- **LinkedIn steps:** connection requests and messages, with one sender on Growth
 - **Chrome extension:** find people from a company's website and save them
 - **Email and calendar sync:** Gmail and Outlook
 - **Pipeline board and custom fields:** set your own stages
@@ -161,9 +161,9 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Starts with new customers:** You don't need an existing list, because the contacts come with the seat.
+- **Starts with new customers:** You don't need an existing list, because new contacts come with every plan.
 - **Prospecting in one place:** The list, the outreach and the replies are together.
-- **An easy budget to work out:** Five bankers cost $295 a month, billed yearly.
+- **An easy budget to work out:** Five bankers cost $169 a month on Growth when all of them have the AI agent, and you can add colleagues without paying for more logins.
 - **You can check what it says:** A saved fact shows the sentence it came from.
 
 **Cons**
@@ -173,7 +173,7 @@ Here are Omniscient's main features:
 - **No loan processing or branch referral program:** It covers the sales conversation before an application.
 - **No built-in phone dialer:** Bankers who mainly call will need another tool.
 
-Omniscient is worth a look if your bank already has its customer records in order and five or ten bankers need more first meetings. If you need one CRM for the bank, choose one of the banking specialists here. Once your review is finished, you can test it with a few bankers for 14 days without a card.
+Omniscient is worth a look if your bank already has its customer records in order and five or ten bankers need more first meetings. If you need one CRM for the bank, choose one of the banking specialists here. Once your review is finished, a few bankers can look around the CRM without a card. Connecting a mailbox needs one and starts a 14-day trial.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-banks&start=crm
@@ -647,5 +647,5 @@ A: Published prices here run from $0 for the small free plans from HubSpot and Z
 ```
 
 ```cta
-Help your commercial bankers find their next business customer. Try Omniscient free for 14 days.
+Help your commercial bankers find their next business customer. Start free in Omniscient with the CRM and 25 contacts.
 ```

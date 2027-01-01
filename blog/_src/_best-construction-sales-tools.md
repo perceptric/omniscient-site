@@ -39,7 +39,7 @@ These are the first published prices. "Custom" means the vendor gives you a quot
 ```tools
 Tool | Domain | The job | Starting price | Best for
 ConstructConnect | constructconnect.com | Project leads | [$117 a month per market and seat](https://www.constructconnect.com/pricing) | Finding commercial projects out for bid
-Omniscient | tryomniscient.com | Contacts, outreach and CRM | [$59 a seat a month](/pricing/) | Meeting GCs, owners and architects before the bid
+Omniscient | tryomniscient.com | Contacts, outreach and CRM | [From $19 a month for the whole team](/pricing/) | Meeting GCs, owners and architects before the bid
 PlanHub | planhub.com | Bid network | [$1,999 a year](https://planhub.com/pricing-subcontractors/) | Subcontractors who want open bid lists nearby
 Dodge | construction.com | Project leads | [Custom](https://www.construction.com/find-projects-first/) | Suppliers and firms that sell during design
 BuildingConnected | buildingconnected.com | Bid invitations | [Custom](https://construction.autodesk.com/pricing/) | Subs who get invites from many GCs
@@ -86,7 +86,7 @@ ConstructConnect is a strong first purchase for a trade contractor in a busy met
 ### 2. Omniscient
 
 - **Best for:** Building relationships with GCs, owners and architects, so you're invited before the list goes out
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds business contacts, writes to them by email and LinkedIn, and keeps the whole conversation on one record. "Agentic" means it has an AI agent, named Otto, that does part of the work.
 
@@ -96,10 +96,10 @@ When you find a company through a project database, its Chrome extension helps y
 
 ![Omniscient's Chrome extension beside a company website, showing departments to choose from, the email pattern and four people with work emails](/assets/blog/product/extension-find-people.webp "Finding the right person from a company's own website")
 
-Here are Omniscient's main features, all on its one plan:
+Here are Omniscient's main features:
 
 - **Lead search:** describe the role, company type and area in a sentence
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Email outreach:** follow-ups that stop when someone answers
 - **LinkedIn steps:** done for you or by hand. LinkedIn [doesn't permit unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so doing them yourself is safer
 - **Custom objects and fields:** track projects, bid dates and prequalification
@@ -117,7 +117,7 @@ Here are Omniscient's main features, all on its one plan:
 - **No takeoff, estimates or bid documents:** That work stays in STACK, JobTread or your spreadsheet.
 - **No phone dialer:** Calls to job sites and offices happen on your own phone.
 
-Omniscient fits a commercial contractor, supplier or design firm that wants to choose who it works with. If your phone rings enough already and you mainly need plans, begin with a project database. Two seats cost $118 a month.
+Omniscient fits a commercial contractor, supplier or design firm that wants to choose who it works with. If your phone rings enough already and you mainly need plans, begin with a project database. Two people pay $109 a month for the Growth plan with the AI agent for both.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-construction-sales-tools&start=crm
@@ -493,5 +493,5 @@ A: Start from your win rate. If you win one in six and need two new jobs a month
 ```
 
 ```cta
-Meet the GCs, owners and architects you'd like to work with. Try Omniscient free for 14 days.
+Meet the GCs, owners and architects you'd like to work with. Start free in Omniscient with the CRM and 25 contacts.
 ```

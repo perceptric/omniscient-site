@@ -43,7 +43,7 @@ Prices are for one user per month with yearly billing, unless the table says oth
 
 ```tools
 Tool | Domain | The job it does | Starting price | Best for
-Omniscient | tryomniscient.com | Finds, contacts and tracks business customers | [$59](/pricing/) | Selling to other companies
+Omniscient | tryomniscient.com | Finds, contacts and tracks business customers | [From $19 a month for the whole team](/pricing/) | Selling to other companies
 Google Business Profile | google.com | Listing on Search and Maps | [$0](https://business.google.com/us/business-profile/) | Every local business
 Less Annoying CRM | lessannoyingcrm.com | Simple customer records | [$15, billed monthly](https://www.lessannoyingcrm.com/pricing) | First-time CRM users
 Quo | quo.com | Shared business phone and texts | [$15](https://www.quo.com/pricing) | Teams that miss calls
@@ -60,7 +60,7 @@ Zapier | zapier.com | Connects your apps | [$0 for 100 tasks](https://zapier.com
 ### 1. Omniscient
 
 - **Best for:** Small companies whose customers are other businesses
-- **Pricing:** $59 a seat a month with yearly billing, or $71 billed monthly. The trial is 14 days, with no card
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM, which means it holds your customer records and also does part of the sales work for you. Its AI agent is called Otto, and you ask it for things the way you'd ask a colleague.
 
@@ -70,10 +70,10 @@ Setup is friendly to a team without IT help. You enter your website address, and
 
 ![The first setup screen in Omniscient, which asks for a website address so Otto can build the CRM](/assets/blog/product/setup-with-otto.webp "Setup begins with your website address")
 
-Here are Omniscient's main features, all in one plan:
+Here are Omniscient's main features:
 
 - **Search for people and companies:** by job title, industry, place and size
-- **Verified contacts:** 500 a month for each seat
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Email and LinkedIn outreach:** with follow-ups that end at the first reply
 - **Records that fill in from email and calendar:** less typing for you
 - **Morning message:** today's meetings and who's waiting for an answer
@@ -83,13 +83,13 @@ Here are Omniscient's main features, all in one plan:
 
 - **Several jobs on one bill:** Contacts, outreach and customer records come together, so there's less to connect.
 - **It takes on the follow-up:** That's usually the first thing to slip when you're busy.
-- **One plan to understand:** You won't find a needed feature locked in a higher tier.
+- **A price that doesn't grow with the team:** Starter is $19 a month and Growth is $69, whether two people use it or ten.
 
 **Cons**
 
 - **It's not for walk-in customers:** If you sell to homeowners or shoppers, most of the contact search won't help you.
 - **No quotes, invoices or newsletters:** Jobber, PandaDoc and Mailchimp cover those.
-- **There are cheaper address books:** Less Annoying CRM is $15 if you only need records and reminders.
+- **The AI adds to the bill:** Otto is $20 a month for each person who uses it. If you only need records and reminders, Less Annoying CRM is $15 a user.
 
 Omniscient is a good fit when you need more business customers and don't have time to chase them. If the phone already rings all day, begin with Quo or Jobber.
 
@@ -475,7 +475,7 @@ These three examples use the prices above:
 |---|---|---|
 | Solo home service owner | Google Business Profile, Quo Starter $15, Jobber Core $29 | $44 |
 | Shop with three staff | Google Business Profile, Less Annoying CRM $45, Mailchimp Free | $45 |
-| Three-person company selling to businesses | Omniscient $177, Quo Starter $45, Calendly Free | $222 |
+| Three-person company selling to businesses | Omniscient Growth with the AI agent for all three $129, Quo Starter $45, Calendly Free | $174 |
 
 Add tools one at a time, about a month apart. It's easier to tell what helped, and your team gets time to learn each one.
 
@@ -506,13 +506,13 @@ A: Most need three: a way to be found or to find customers, a fast way to answer
 Q: Which small business sales tools are free?
 A: Google Business Profile is free. HubSpot, Mailchimp, Calendly, PandaDoc, Apollo and Zapier have free plans with limits, and those limits are listed in each review above.
 Q: What is the best sales software for a small business that sells to other companies?
-A: Omniscient is a strong choice, because it finds contacts, writes and follows up, and keeps the records. Apollo is cheaper to start with if you're happy to do more of the work.
+A: Omniscient is a strong choice, because it finds contacts, writes and follows up, and keeps the records. Apollo's free plan is a good place to start if you're happy to do more of the work.
 Q: How can a small business automate sales?
 A: Start with one step that repeats, such as quote reminders or saving website leads. Jobber can chase quotes, Zapier can move details between apps, and Omniscient can follow up by email. Keep the first real conversation personal.
 Q: How much should a small business spend on sales tools?
-A: There's no set amount. The examples in this guide run from $44 to $222 a month. A fair test is whether the tool brings in, or saves, more than it costs within a few months.
+A: There's no set amount. The examples in this guide run from $44 to $174 a month. A fair test is whether the tool brings in, or saves, more than it costs within a few months.
 ```
 
 ```cta
-Tell Otto who your best customers are, and get a list of similar companies with a first email ready to check. Try Omniscient free for 14 days.
+Tell Otto who your best customers are, and get a list of similar companies with a first email ready to check. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -145,7 +145,7 @@ When you've finished, delete the test records so that nobody contacts them later
 
 A booking gives you a name, a time and a deal. What was said in the meeting still has to be written down, and your next step depends on it.
 
-**[Omniscient](/)** is an agentic CRM that covers that part as well. It reads your Gmail or Outlook and your calendar, and it takes notes from Zoom, Google Meet and Teams calls. It also [suggests the next step and stage](/product/meetings/) with the customer's words beside each suggestion. A [booked meeting can also start a workflow](/product/workflows/), such as an alert in Slack or a first email. It costs $59 a seat a month, billed yearly, with all of this included.
+**[Omniscient](/)** is an agentic CRM that covers that part as well. It reads your Gmail or Outlook and your calendar, and it takes notes from Zoom, Google Meet and Teams calls. It also [suggests the next step and stage](/product/meetings/) with the customer's words beside each suggestion. A [booked meeting can also start a workflow](/product/workflows/), such as an alert in Slack or a first email. Plans start at $19 a month for the whole team. The notes and suggestions are part of the AI add-on, at $20 a month for each person who uses it.
 
 ![A meeting brief in Omniscient, with who is coming and what was said before](/assets/blog/product/meeting-prep.webp "A meeting brief in Omniscient")
 

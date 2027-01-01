@@ -49,7 +49,7 @@ Here are the best CRMs for brokers, with the cost for six people:
 Tool | Domain | Matching buyers to a listing | Best for | Price for 6 people
 Attio | attio.com | Linked records, on Pro | Your own setup | [$495/month](https://attio.com/pricing)
 Pipedrive | pipedrive.com | Labels and filters | Phone and car | [See Pipedrive](https://www.pipedrive.com/en/pricing)
-Omniscient | tryomniscient.com | Linked records, and it finds new buyers | The missing buyer | [$354/month](/pricing/)
+Omniscient | tryomniscient.com | Linked records, and it finds new buyers | The missing buyer | [$189/month](/pricing/)
 DealRelations | dealrelations.com | Buyer wish lists | Selling small companies | [Up to $594/month](https://www.dealrelations.com/pages/pricing)
 Affinity | affinity.co | By who knows whom | Selling companies | [$1,000/month](https://www.affinity.co/pricing)
 AscendixRE | ascendix.com | Map search and saved needs | Commercial property | [$474/month](https://ascendix.com/ascendixre-pricing/)
@@ -141,7 +141,7 @@ Pipedrive is the quickest start on this list and works well for an office with f
 ### 3. Omniscient
 
 - **Best for:** Finding buyers and sellers you don't know yet
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that covers the sale from finding customers to closing the deal. For brokers, the most useful part is finding new people when your own network has no match.
 
@@ -160,12 +160,12 @@ The Chrome extension shows a buyer's record next to their LinkedIn profile, so y
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -180,7 +180,7 @@ Here are Omniscient's main features:
 **Pros**
 
 - **Reaches beyond your network:** You can find both buyers and owners from a description.
-- **Listing records are included:** Custom objects come with the $59 seat. For six people, that's $141 a month less than Attio Pro, where Attio starts them.
+- **Listing records are included:** Custom objects come with both plans. Six people on Growth with the AI agent pay $306 a month less than on Attio Pro, where Attio starts them.
 - **Outreach is included:** Emails go out from your own mailbox, with automatic follow-ups.
 - **Buyer requests are written down:** [Call notes](/product/meetings/) capture details such as the size someone is waiting for.
 
@@ -189,9 +189,9 @@ Here are Omniscient's main features:
 - **No listing pages or data rooms:** You'll need other tools to publish listings and share documents.
 - **Business contacts only:** It won't help you find families who need a home loan.
 - **No phone dialer:** Calls are made outside the CRM.
-- **Costs more than a basic setup:** Zoho CRM Standard also lets you create your own record types, at $84 a month for six people.
+- **Otto costs extra:** Searches, drafts and call notes by the AI agent add $20 a month for each broker who uses it.
 
-Choose Omniscient if you have good listings and not enough people to contact. Six people pay $354 a month, billed yearly. If you already have plenty of buyers and only need to organize them, Attio or Pipedrive is the better option.
+Choose Omniscient if you have good listings and not enough people to contact. Six people pay $189 a month on Growth, with the AI agent for everyone. If you already have plenty of buyers and only need to organize them, Attio or Pipedrive is the better option.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-brokers&start=crm
@@ -603,9 +603,9 @@ Salesforce makes the most sense once you have several offices. Six people on Pro
 
 Here's what an office of six pays each month:
 
-![Monthly price for six brokers: HubSpot $120, Copper $138, Follow Up Boss $348, Omniscient $354, Salesdash $354, AscendixRE $474, Attio $495, ClientLook $534, BNTouch $570, DealRelations $594, Salesforce $600, Affinity $1,000](/assets/blog/best-crm-for-brokers/six-brokers.svg)
+![Monthly price for six brokers: HubSpot $120, Copper $138, Omniscient $189, Follow Up Boss $348, Salesdash $354, AscendixRE $474, Attio $495, ClientLook $534, BNTouch $570, DealRelations $594, Salesforce $600, Affinity $1,000](/assets/blog/best-crm-for-brokers/six-brokers.svg)
 
-HubSpot, Copper, Follow Up Boss, Salesdash, AscendixRE and Affinity are shown on their first paid plans, and Omniscient has one plan. ClientLook is on yearly billing, BNTouch is at its team price, and DealRelations is before its team discount. Attio is on Pro, because that's where listing records start, and Salesforce is on Pro Suite. Zoho CRM isn't in the chart, and at $84 a month on Standard it costs less than any total shown.
+HubSpot, Copper, Follow Up Boss, Salesdash, AscendixRE and Affinity are shown on their first paid plans, and Omniscient is on Growth with the AI agent for everyone. ClientLook is on yearly billing, BNTouch is at its team price, and DealRelations is before its team discount. Attio is on Pro, because that's where listing records start, and Salesforce is on Pro Suite. Zoho CRM isn't in the chart, and at $84 a month on Standard it costs less than any total shown.
 
 It helps to compare the price with what one deal earns you. If your average fee is $20,000, a full year of Attio Pro costs $5,940. One extra match would more than cover it, so the lowest price isn't always the best value.
 
@@ -655,5 +655,5 @@ A: Start with the ones who match on type, size, place and budget. Ten good calls
 ```
 
 ```cta
-Find new buyers for your next listing. Try Omniscient free for 14 days.
+Find new buyers for your next listing. Start free in Omniscient with the CRM and 25 contacts.
 ```

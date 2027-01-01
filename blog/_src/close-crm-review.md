@@ -41,7 +41,7 @@ Two details affect the price, so check them before you sign up:
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Close | close.com | A sales CRM with built-in calling, email, SMS and AI | [$9 a month for 1 user, billed yearly](https://www.close.com/pricing) | Sales teams that sell by phone and email
-Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them, and keeps your deals up to date | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that sell through email and meetings
+Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them, and keeps your deals up to date | [From $19 a month for the whole team](/pricing/) | B2B teams that sell through email and meetings
 ```
 
 ## Who is Close for?
@@ -161,9 +161,9 @@ They're billed on top of every plan. Each one is cheap, but a busy team should b
 
 ### What would a team of 5 pay?
 
-For the plan alone, it's $175 a month on Essentials, $495 on Growth, or $695 on Scale. The chart shows those next to Omniscient's one plan, since the two are compared later on:
+For the plan alone, it's $175 a month on Essentials, $495 on Growth, or $695 on Scale. The chart shows those next to Omniscient's Growth plan with the AI agent for everyone, since the two are compared later on:
 
-![What a team of 5 users pays a month on yearly billing: Close Essentials $175, Growth $495 and Scale $695, plus calling and SMS usage; Omniscient $295](team-cost.svg "A team of 5 users, billed yearly")
+![What a team of 5 users pays a month on yearly billing: Close Essentials $175, Growth $495 and Scale $695, plus calling and SMS usage; Omniscient Growth with the AI agent $169, billed monthly](team-cost.svg "A team of 5 users, on yearly billing for Close")
 
 Next, add the phone. Say each person makes 25 calls a day, up to two minutes each, for 20 days a month. That's 2,500 calls. With [Close's US rates](https://close.com/rates/united-states), the bill on Growth looks like this:
 
@@ -229,12 +229,12 @@ Close is strongest once you have a list of people to call. [Omniscient](/) start
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -264,11 +264,11 @@ Every email and meeting goes into one shared memory called [Omniscience](/produc
 
 Otto also follows [skills](/product/skills/) for each job, which are set steps your team can add to.
 
-[Omniscient's one plan](/pricing/) is $59 per seat a month billed yearly, or $71 billed monthly, and it has every feature. For five people, that's $295 a month on yearly billing.
+[Omniscient](/pricing/) has one price for the whole team, billed monthly. Starter is $19 with 1 inbox, and Growth is $69 with 3 inboxes, LinkedIn automation and more contacts. The AI agent, which covers call notes and deal updates, is $20 a month for each person who uses it. For five people on Growth, all with the agent, that's $169 a month.
 
-If automated email follow-ups are what you need, Omniscient costs five people $200 a month less than Close Growth, where Workflows start. If you don't need them, Close Essentials is $120 a month less than Omniscient, and it has an AI Notetaker for meetings too.
+If automated email follow-ups are what you need, Omniscient costs five people $326 a month less than Close Growth, where Workflows start. If you don't need them, the two are close: Close Essentials is $175 a month, and it comes with the phone and an AI Notetaker for meetings.
 
-Omniscient has its own limits. It has no phone dialer, it doesn't send bulk marketing email, there's no free plan, and it's a newer product than Close. If your team is on the phone all day, Close is the better choice.
+Omniscient has its own limits. It has no phone dialer, it doesn't send bulk marketing email, its free plan stops at 25 contacts, and it's a newer product than Close. If your team is on the phone all day, Close is the better choice.
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=close-crm-review&start=crm)**
 
@@ -290,9 +290,9 @@ A: Growth. It calls through your list one lead after another, and you can drop a
 Q: What AI features does Close CRM have?
 A: Every plan has Chloe, an assistant that answers questions about your pipeline, preps calls and creates tasks, plus an AI Notetaker for meetings. Growth adds AI Playbooks, Auto Updates and Lead Summaries. It runs on monthly credits, from 500 on Solo to 2,000 per user on Scale.
 Q: What's a good CRM for teams that need more than calling tools?
-A: It depends on what's missing. Omniscient finds leads, drafts outreach, writes call notes and suggests deal updates for $59 a seat a month billed yearly. If you mostly want sales and marketing in one place, HubSpot may fit you better.
+A: It depends on what's missing. Omniscient finds leads, drafts outreach, writes call notes and suggests deal updates. It starts at $19 a month for the whole team, and the AI agent is $20 for each person who uses it. If you mostly want sales and marketing in one place, HubSpot may fit you better.
 ```
 
 ```cta
-Find new buyers, email them and manage every deal in one place. Try Omniscient free for 14 days.
+Find new buyers, email them and manage every deal in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

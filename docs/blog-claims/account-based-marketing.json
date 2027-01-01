@@ -1,7 +1,49 @@
-{"evidence_scope":"HubSpot knowledge base on ABM, LinkedIn Marketing Solutions help on company lists, tryomniscient.com/product/find-leads and /omniscience, and a sample hospital software company","checked":"2026-12-27","prices":false,"claims":[
-{"id":"hubspot","claim":"HubSpot ABM: target account checkbox, three ICP tiers, buying roles, sync to LinkedIn matched audience; Professional and Enterprise, which cost far more than Starter ($20 a seat against $90 or more for Sales Hub)","status":"supported","evidence":"https://knowledge.hubspot.com/branding/get-started-with-account-based-marketing-in-hubspot and docs/blog-prices.md"},
-{"id":"linkedin","claim":"A company list needs at least 300 rows to upload and must match at least 300 member accounts to be used","status":"supported","evidence":"https://www.linkedin.com/help/lms/answer/a423102"},
-{"id":"omniscient","claim":"Lookalike companies, people at each, emails and calls on the right company, champions and decision makers, shows when a finance contact is missing; no ads","status":"supported","evidence":"https://tryomniscient.com/product/find-leads/ and https://tryomniscient.com/product/omniscience/"},
-{"id":"omniscient-price","claim":"Omniscient has one plan with every feature, at $59 a seat a month billed yearly","status":"supported","evidence":"https://tryomniscient.com/pricing/, read December 31, 2026"},
-{"id":"example","claim":"400 hospitals, 30 chosen, tiers of 5, 10 and 15 at 4, 1.5 and 0.5 hours, $60,000 a customer, 380 beds, 18, 8 and 3 hospitals after a year, $45,000 cost, 300 downloads, $50 a month customer, 101 in the title, 20 to 50 companies, 12 names","status":"example","evidence":"Sample company worded as 'say you make software that helps hospitals'"},
-{"id":"math","claim":"20 + 15 + 7.5 = 42.5 hours a month; 15 hospitals in tier 1 is 60 hours; 370 others; $180,000 a year, four times the $45,000 cost","status":"math","evidence":"5x4=20, 10x1.5=15, 15x0.5=7.5; 15x4=60; 400-30=370; 3 x 60,000 = 180,000; 180,000 / 45,000 = 4"}]}
+{
+  "evidence_scope": "HubSpot knowledge base on ABM, LinkedIn Marketing Solutions help on company lists, tryomniscient.com/product/find-leads and /omniscience, and a sample hospital software company",
+  "checked": "2026-12-27",
+  "prices": false,
+  "claims": [
+    {
+      "id": "hubspot",
+      "claim": "HubSpot ABM: target account checkbox, three ICP tiers, buying roles, sync to LinkedIn matched audience; Professional and Enterprise, which cost far more than Starter ($20 a seat against $90 or more for Sales Hub)",
+      "status": "supported",
+      "evidence": "https://knowledge.hubspot.com/branding/get-started-with-account-based-marketing-in-hubspot and docs/blog-prices.md"
+    },
+    {
+      "id": "linkedin",
+      "claim": "A company list needs at least 300 rows to upload and must match at least 300 member accounts to be used",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/lms/answer/a423102"
+    },
+    {
+      "id": "omniscient",
+      "claim": "Lookalike companies, people at each, emails and calls on the right company, champions and decision makers, shows when a finance contact is missing; no ads",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/product/find-leads/ and https://tryomniscient.com/product/omniscience/"
+    },
+    {
+      "id": "example",
+      "claim": "400 hospitals, 30 chosen, tiers of 5, 10 and 15 at 4, 1.5 and 0.5 hours, $60,000 a customer, 380 beds, 18, 8 and 3 hospitals after a year, $45,000 cost, 300 downloads, $50 a month customer, 101 in the title, 20 to 50 companies, 12 names",
+      "status": "example",
+      "evidence": "Sample company worded as 'say you make software that helps hospitals'"
+    },
+    {
+      "id": "math",
+      "claim": "20 + 15 + 7.5 = 42.5 hours a month; 15 hospitals in tier 1 is 60 hours; 370 others; $180,000 a year, four times the $45,000 cost",
+      "status": "math",
+      "evidence": "5x4=20, 10x1.5=15, 15x0.5=7.5; 15x4=60; 400-30=370; 3 x 60,000 = 180,000; 180,000 / 45,000 = 4"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    }
+  ]
+}

@@ -132,7 +132,7 @@ If you'd rather stay inside the CRM, Omniscient's own agent, Otto, answers the s
 
 ![Asking Otto in Omniscient about this week's deals and getting an answer with details](/assets/blog/product/otto-deals-this-week.webp "A question about this week's deals, answered by Otto in Omniscient")
 
-The connector comes with every seat, at $59 a month, billed yearly. If you already use a CRM you like, check whether it has an official MCP connector of its own before you think about switching.
+The connector is on both plans, and Starter is $19 a month for the whole team. If you already use a CRM you like, check whether it has an official MCP connector of its own before you think about switching.
 
 ## Conclusion
 

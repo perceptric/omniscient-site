@@ -53,7 +53,7 @@ This table shows how the 14 compare on access controls and yearly cost. The pric
 ```tools
 Tool | Domain | Best for | Walls between deal teams | Price for 6 people
 Affinity | affinity.co | Relationship-heavy banks | On Enterprise | [$12,000/year](https://www.affinity.co/pricing)
-Omniscient | tryomniscient.com | Staying close to owners | Roles and field permissions | [$4,248/year](/pricing/)
+Omniscient | tryomniscient.com | Staying close to owners | Roles and field permissions | [$2,268/year on Growth with AI](/pricing/)
 4Degrees | 4degrees.ai | A banking CRM for less | Role-based access | [$9,000/year](https://www.4degrees.ai/pricing)
 DealCloud | intapp.com | Banks with compliance teams | Role-based permissions | [Custom](https://www.intapp.com/dealcloud/)
 Salesforce | salesforce.com | Large banks | Ask your setup partner | [$7,200/year](https://www.salesforce.com/sales/pricing/)
@@ -107,7 +107,7 @@ Affinity is the first one to consider if your bank has the budget. Six people pa
 ### 2. Omniscient
 
 - **Best for:** Boutiques that need to stay in touch with hundreds of owners
-- **Pricing:** [$59 per seat a month](/pricing/), billed yearly
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. For a bank, it's strongest in the years before a mandate. Your team connects Gmail or Outlook, and up to a year of emails and meetings is added to the right owner's record. New ones are added as they happen, so a banker can check who last spoke to an owner before getting in touch.
 
@@ -124,12 +124,12 @@ Each person chooses how much of their inbox the team can see. That setting prote
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -149,12 +149,12 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **No formal deal walls:** Roles, field permissions and audit logs are included, but it isn't designed around information barriers.
+- **No formal deal walls:** Roles, field permissions and audit logs are on both plans, but it isn't designed around information barriers.
 - **No SOC 2 report listed:** SOC 2 is an outside auditor's report on how a company protects customer data. Omniscient's [security page](/security/) doesn't mention one, so ask about it before your compliance team starts its review.
 - **Not made for banking:** You'd set up the mandate and buyer records yourself.
 - **Shorter track record:** It's newer than most tools here, so test it with real owners first.
 
-Choose Omniscient if your main difficulty is staying in touch with 700 owners. Six people pay $4,248 a year. If two of your teams must not see each other's deals, look at Affinity's Enterprise plan or DealCloud.
+Choose Omniscient if your main difficulty is staying in touch with 700 owners. Six people pay $2,268 a year for Growth with the AI agent for everyone, which is billed monthly at $189. If two of your teams must not see each other's deals, look at Affinity's Enterprise plan or DealCloud.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-investment-banking&start=crm
@@ -638,5 +638,5 @@ A: Yes. With two to six people, a flexible CRM is enough. Make one list per mand
 ```
 
 ```cta
-Keep years of owner conversations where your whole team can find them. Try Omniscient free for 14 days.
+Keep years of owner conversations where your whole team can find them. Start free in Omniscient with the CRM and 25 contacts.
 ```

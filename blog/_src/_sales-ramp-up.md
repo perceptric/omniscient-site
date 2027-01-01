@@ -175,7 +175,7 @@ A CRM can help with the third one. **[Omniscient](/for/sales/)** is an agentic C
 
 ![The skills library in Omniscient, with ready-made skills such as Find leads, Research an account and Draft an email](/assets/blog/product/skills.webp "The skills library in Omniscient, with ready-made skills your team can share")
 
-Omniscient costs $59 a seat a month, billed yearly. It doesn't have scorecards or a coaching view for managers, and it isn't training software. If you're hiring twenty people at a time, choose a dedicated sales training tool. For one or two new reps, a shared page, a calendar and a mentor with enough time will cover most of what you need.
+Plans start at $19 a month for the whole team, and these three features come with the AI agent, at $20 a month for each person who uses it. It doesn't have scorecards or a coaching view for managers, and it isn't training software. If you're hiring twenty people at a time, choose a dedicated sales training tool. For one or two new reps, a shared page, a calendar and a mentor with enough time will cover most of what you need.
 
 ## Conclusion
 

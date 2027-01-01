@@ -165,7 +165,7 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
 
-It isn't a dedicated coaching tool. There are no rep scorecards, no coaching view and no recording bot, and it has no built-in dialer. It costs [$59 per seat a month](/pricing/), billed yearly, so five reps would pay $295. That's less than five seats of HubSpot Professional or Close Scale, though both of those have features made for coaching. It's good value if you'd use the CRM and outreach too. If you need to score calls for thirty reps, choose a conversation intelligence tool.
+It isn't a dedicated coaching tool. There are no rep scorecards, no coaching view and no recording bot, and it has no built-in dialer. For five reps, [Growth with the AI agent for everyone](/pricing/) costs $169 a month. That's less than five seats of HubSpot Professional or Close Scale, though both of those have features made for coaching. It's good value if you'd use the CRM and outreach too, as long as 3 connected inboxes are enough for the team. If you need to score calls for thirty reps, choose a conversation intelligence tool.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=ai-call-coaching&start=crm

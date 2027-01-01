@@ -59,7 +59,7 @@ Here's how each one runs, with the monthly price for two people:
 Tool | Domain | On your Mac | Two people a month | Best for
 Attio | attio.com | Its own app | [$0](https://attio.com/pricing) | People who love good design
 folk | folk.app | Its own app | [$48](https://www.folk.app/pricing) | Staying in touch
-Omniscient | tryomniscient.com | Browser | [$118](/pricing/) | Finding new clients
+Omniscient | tryomniscient.com | Browser | [$109](/pricing/) | Finding new clients
 Daylite | daylite.app | Its own app | [$60](https://www.daylite.app/pricing) | Clients and projects, even offline
 Bigin | bigin.com | Its own app | [$14](https://www.bigin.com/pricing.html) | A low-cost sales board
 Copper | copper.com | Inside Gmail, in Chrome | [$46](https://www.copper.com/pricing) | Google studios
@@ -70,7 +70,7 @@ Contacts Journal CRM | contactsjournal.com | Its own app | [$100 once](https://a
 Capsule | capsulecrm.com | Browser or phone app | [$0](https://capsulecrm.com/pricing/) | Keeping it small
 ```
 
-![Monthly price for two people: Attio $0, HubSpot $0, Capsule $0, Bigin $14, Copper $46, folk $48, Daylite $60, Streak $98, Omniscient $118](/assets/blog/best-crm-for-mac/two-people.svg)
+![Monthly price for two people: Attio $0, HubSpot $0, Capsule $0, Bigin $14, Copper $46, folk $48, Daylite $60, Streak $98, Omniscient $109](/assets/blog/best-crm-for-mac/two-people.svg)
 
 Contacts Journal isn't in the chart, because its main plan is a one-time purchase of $49.99 for each person.
 
@@ -151,7 +151,7 @@ folk is an excellent choice if your work comes from relationships. If you mainly
 ### 3. Omniscient
 
 - **Best for:** Finding new business clients
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that covers the sale from finding buyers to closing the deal. It's useful for small companies that are good at their work but have little time to look for clients.
 
@@ -168,12 +168,12 @@ There's no Mac app. You use it in a browser, and you can add it to your Dock lik
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -187,14 +187,14 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **It finds clients for you:** [Lead lists](/product/find-leads/) with verified emails come with every seat.
+- **It finds clients for you:** [Lead lists](/product/find-leads/) with verified emails are on both plans.
 - **It handles the outreach:** Otto [writes the messages and follows up](/product/outreach/) from your own mailbox.
 - **Answers about any client:** You can [ask what was said or agreed](/product/ask-ai/).
 
 **Cons**
 
 - **No Mac app:** You'll need the browser or a Dock shortcut.
-- **The highest price listed for two:** You'd pay $118 a month after the trial, while three CRMs here are free for two people.
+- **The highest price in the chart:** Two people pay $109 a month on Growth with the AI agent, while three CRMs here are free for two. Starter is $19 without the AI.
 - **For business clients only:** It finds people through their work, so it won't help much if you sell to families or couples.
 
 Omniscient is worth trying if you need more clients than you have now and they're businesses. If you have enough work and mainly want a good Mac app to organize it, choose Attio.
@@ -539,5 +539,5 @@ A: No, that only works on Macs with an Apple chip. On an Intel Mac, use the brow
 ```
 
 ```cta
-Describe your ideal client, and Otto will build the list. Try Omniscient free for 14 days.
+Describe your ideal client, and Otto will build the list. Start free in Omniscient with the CRM and 25 contacts.
 ```

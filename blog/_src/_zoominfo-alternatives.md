@@ -49,7 +49,7 @@ Filling gaps in your CRM | {clay.com} {leadiq.com} | [~ Check which plan has CRM
 ## The 12 best ZoomInfo alternatives
 
 ```tools
-Omniscient | tryomniscient.com | An agentic CRM with contacts and outreach built in | [$59 per seat a month, billed yearly](/pricing/) | Replacing the data tool and the CRM together
+Omniscient | tryomniscient.com | An agentic CRM with contacts and outreach built in | [From $19 a month for the whole team](/pricing/) | Replacing the data tool and the CRM together
 Apollo | apollo.io | Contact database with email and calling | [$0](https://www.apollo.io/pricing), or $49 per seat a month billed yearly | Replacing most of ZoomInfo on a small budget
 Cognism | cognism.com | Contact database with phone-verified mobiles | [Custom](https://www.cognism.com/pricing) | Teams that sell in Europe
 Lusha | lusha.com | Contact database and browser extension | [$0](https://www.lusha.com/pricing/), or $37.45 a month billed yearly | The lowest cost for a few users
@@ -66,11 +66,11 @@ Kaspr | kaspr.io | LinkedIn extension with European numbers | [$0](https://www.k
 ### 1. Omniscient
 
 - **Best for:** Small B2B teams replacing a data tool, an email tool and a CRM together
-- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds contacts, writes to them and keeps the records up to date. Its AI agent, Otto, works across all of it, so you can type a request such as "find finance leads at software companies in Boston" and [get a list back](/product/find-leads/).
 
-Each seat includes 500 verified contacts a month from a search across 808 million professionals. If a person's work email is missing or fails the check, they don't count toward that number.
+Growth includes 1,000 new contacts a month, and Starter 100, from a search across 808 million professionals. If a person's work email is missing or fails the check, they don't count toward that number.
 
 ZoomInfo's visitor tracking has a match here too. Omniscient shows which companies view your site, how often they visit and how many pages they read.
 
@@ -80,19 +80,19 @@ The CRM part removes some data entry. When you save someone from LinkedIn with t
 
 ![A LinkedIn profile with the Omniscient panel beside it, showing the person's email, company, job title, location and start date](/assets/blog/product/extension-filled-in.webp "A saved profile with its details filled in")
 
-Here are Omniscient's main features, all on its one plan:
+Here are Omniscient's main features:
 
-- **Contact search and lead lists:** 500 verified contacts per seat, then 4 cents each
-- **Two prospecting agents per seat:** they keep adding people who match your description
+- **Contact search and lead lists:** 1,000 new contacts a month on Growth, then $30 for each extra 1,000
+- **Two prospecting agents:** they keep adding people who match your description, as part of the AI add-on
 - **Website visitors and hiring signals:** two signs that a company may be ready to talk
-- **Email and LinkedIn campaigns:** with unlimited mailboxes
+- **Email and LinkedIn campaigns:** from 3 inboxes and one LinkedIn sender on Growth
 - **CRM records and pipelines:** updated from your email, calendar and meetings
 - **Duplicate merging and enrichment:** to keep the records clean
 - **Import:** from HubSpot, Salesforce, Attio, Pipedrive or a CSV file
 
 **Pros**
 
-- **One bill for three jobs:** Data, outreach and CRM are on the same plan.
+- **One supplier for three jobs:** Data, outreach and CRM are in the same tool.
 - **Signals lead to action:** A visitor can go straight into a campaign.
 - **Unused contacts carry on:** They stay with you after the month ends.
 
@@ -103,7 +103,7 @@ Here are Omniscient's main features, all on its one plan:
 - **Care with LinkedIn campaigns:** LinkedIn's rules [don't allow unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so keep volumes low or send messages by hand.
 - **The extension isn't in the Chrome Web Store yet:** You install it by hand.
 
-Omniscient makes sense if you're also rethinking your CRM. Five seats cost $295 a month billed yearly, with 2,500 contacts between them. If you're staying on your current CRM and only need records, choose Apollo or Lusha.
+Omniscient makes sense if you're also rethinking your CRM. Five people pay $169 a month on Growth with the AI agent for everyone, with 1,000 new contacts a month between them. If you're staying on your current CRM and only need records, choose Apollo or Lusha.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=zoominfo-alternatives&start=crm
@@ -471,11 +471,11 @@ Kaspr suits a small team opening a European market. Check your own countries on 
 
 Say your team has three reps. Each month they need 500 new contacts with work emails, and mobile numbers for 60 of them. Here's what that would cost on tools with public prices, billed yearly:
 
-![Monthly cost for three reps, billed yearly. Lusha Pro $107.40, Apollo Basic $147, Omniscient $177, ZoomInfo from $250.](/assets/blog/zoominfo-alternatives/three-rep-cost.svg "Three reps, 500 contacts and 60 mobile numbers a month")
+![Monthly cost for three reps, billed yearly except for Omniscient. Lusha Pro $107.40, Apollo Basic $147, Omniscient $159, ZoomInfo from $250.](/assets/blog/zoominfo-alternatives/three-rep-cost.svg "Three reps, 500 contacts and 60 mobile numbers a month")
 
 - **Lusha:** 500 emails and 60 phones use 800 credits. Pro with 800 credits is $69.95, and the third user adds $37.45.
 - **Apollo:** the same list uses 980 credits, well inside the 7,500 that three Basic seats include.
-- **Omniscient:** 500 contacts plus 60 mobiles count as 1,100, and three seats include 1,500. This price also covers a CRM.
+- **Omniscient:** 500 contacts plus 60 mobiles count as 1,100. Growth with the AI agent for three is $129 and includes 1,000, so the chart adds $30 for another 1,000. Without the agent, the same list costs $99. Both prices also cover a CRM.
 - **ZoomInfo:** $250 is its $3,000 starting price divided by 12. Ask how many records that includes.
 
 Your numbers will change the order. If you double the phone numbers, for example, Lusha's 800 credits are no longer enough.
@@ -533,5 +533,5 @@ A: For a small team that needs contacts and email, Apollo often covers enough. Z
 ```
 
 ```cta
-Find new contacts, write to them and track the deals in one place. Try Omniscient free for 14 days, with no card.
+Find new contacts, write to them and track the deals in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -45,12 +45,6 @@
       "evidence": "https://salesflare.com/pricing"
     },
     {
-      "id": "omniscient",
-      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents, shared by the team; extra contacts are 4 cents each, AI credits 1 cent each and LinkedIn accounts $25 a month each; a mobile number counts as 10 contacts. Outreach emails and mailboxes are unlimited. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan, no phone dialer, no call recorder bot",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
-    },
-    {
       "id": "mb-nut",
       "claim": "Nutshell's mobile app has a map view to plan visits, a business card scanner and voice logging with AI, at no extra cost on every plan",
       "status": "supported",
@@ -121,12 +115,6 @@
       "claim": "The list covers 14 tools",
       "status": "math",
       "evidence": "14 numbered reviews in the article = 14 rows in the table"
-    },
-    {
-      "id": "omniscient-full",
-      "claim": "Feature list: each Omniscient seat has 500 verified contacts a month, 2 AI agents that look for leads and 1 LinkedIn account; about 100 apps; every feature in the list, including call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors, is in the one plan",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
     },
     {
       "id": "omniscient-extension",
@@ -231,12 +219,6 @@
       "evidence": "https://www.zoho.com/crm/zohocrm-pricing.html, read in a browser in December 2026 (docs/blog-prices.md)"
     },
     {
-      "id": "omniscient-totals",
-      "claim": "Omniscient team totals and comparisons on yearly billing: 6 x $59 = $354; 6 x 500 = 3,000 contacts; Nutshell Foundation 6 x $13 = $78",
-      "status": "math",
-      "evidence": "$59 a seat from https://tryomniscient.com/pricing/, read December 31, 2026; the other prices are in this log"
-    },
-    {
       "id": "badger-maps",
       "claim": "Badger Maps Business $58 a user a month billed annually or $69 monthly; 14-day free plan with 120 stops, card scanner, mileage reports; Business adds two-way CRM sync, lead generation and voice-to-CRM; Enterprise adds location and time stamped activity reports; mobile-first lightweight CRM for accounts, contacts and deals, without forecasting or quoting; free team pilot with setup and training; its features page does not mention offline",
       "status": "supported",
@@ -283,6 +265,18 @@
       "claim": "150 garden shops per rep (900 / 6), three customers a day, a team of three and red watering cans are illustrations",
       "status": "example",
       "evidence": "900 / 6 = 150"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
     }
   ]
 }

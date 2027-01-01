@@ -39,7 +39,7 @@ Personal names sound better, and they do save time. They also come with tighter 
 Tool | Domain | Who it identifies | Starting price | Best for
 Leadfeeder | leadfeeder.com | Companies | [€0](https://www.leadfeeder.com/pricing/) | Understanding B2B traffic, especially in Europe
 Snitcher | snitcher.com | Companies | [$49 a month](https://www.snitcher.com/pricing) | A low yearly price with no fee per person
-Omniscient | tryomniscient.com | Companies | [$59 a seat a month](/pricing/) | Small teams that want outreach and CRM included
+Omniscient | tryomniscient.com | Companies | [$69 a month for the whole team, on Growth](/pricing/) | Small teams that want outreach and CRM included
 RB2B | rb2b.com | People in the US, companies elsewhere | [$0](https://www.rb2b.com/pricing) | Selling to US buyers on LinkedIn
 HubSpot | hubspot.com | Companies | [$0](https://www.hubspot.com/pricing/marketing) | Teams that already use HubSpot
 Albacross | albacross.com | Companies | [€59 a month](https://albacross.com/pricing) | Email and LinkedIn follow-up in one tool
@@ -115,7 +115,7 @@ Choose Snitcher if a person on your team will check the list every week and you'
 ### 3. Omniscient
 
 - **Best for:** Small B2B teams that want to go from a visit to a conversation in one place
-- **Pricing:** $59 a seat a month billed yearly, or $71 monthly, with every feature included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM, which means it holds your contacts and deals and has an AI agent that does part of the work. Its Visitors page shows the companies on your website, how many pages they viewed, how often they came back, and who to contact there.
 
@@ -125,10 +125,10 @@ The next step happens in the same tool. You can ask Otto, the AI agent, for the 
 
 It identifies companies, so it won't name the anonymous person who was reading. It's also a full CRM, and that makes it more than you need if you're happy with the one you have.
 
-Here are Omniscient's main features, all in one plan:
+Here are Omniscient's main features:
 
 - **Website visitors:** companies, pages viewed, visits and suggested contacts
-- **Verified contacts:** 500 a month with each seat
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Email and LinkedIn sequences:** a reply stops the follow-ups
 - **Otto:** finds people, drafts emails and prepares you for meetings
 - **CRM:** deals, tasks and history, with email and calendar kept up to date
@@ -136,14 +136,14 @@ Here are Omniscient's main features, all in one plan:
 **Pros**
 
 - **Fewer steps:** The visit, the contact and the email are in the same tool.
-- **Included in the plan:** Visitor identification isn't sold as an extra, so you can plan your cost by counting seats.
-- **A trial with everything switched on:** You get 14 days, and no card is needed.
+- **One price for the whole team:** Visitor identification is part of Growth at $69 a month, and adding colleagues doesn't change that.
+- **A lead list beside the visitors:** Growth comes with 1,000 new contacts a month, so you can look up the right person at a company that came by.
 
 **Cons**
 
 - **Fewer traffic reports:** Leadfeeder tells you far more about channels and campaigns.
 - **No person-level matching:** US teams that want names should look at RB2B or Warmly.
-- **You pay by seat:** Five people cost $295 a month, while Leadfeeder and Snitcher let the whole team in for one price.
+- **Not on the first plan:** Starter, at $19, leaves website visitors out. Asking Otto to find people or draft the email adds $20 a month for each person who uses it.
 
 Choose Omniscient if you need the outreach and the CRM as well. If you only want a list of companies to add to your current CRM, Snitcher or Leadfeeder will cost you less.
 
@@ -475,5 +475,5 @@ A: It reports on traffic in groups, such as country or channel, and it isn't mad
 ```
 
 ```cta
-See which companies visit your website, find the right person and write to them in one place. Try Omniscient free for 14 days.
+See which companies visit your website, find the right person and write to them in one place. Start free in Omniscient with the CRM and 25 contacts.
 ```

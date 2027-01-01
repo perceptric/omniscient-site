@@ -37,7 +37,7 @@ Switching makes more sense in these cases:
 ## The best Clarify alternatives at a glance
 
 ```tools
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [$59 per seat a month, billed yearly](/pricing/) | Workflows at a lower price
+Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | Workflows at a lower price
 Attio | attio.com | A flexible CRM with AI and workflows | [Free for 3, then from $40 a month with 1 seat, billed yearly](https://attio.com/pricing) | Custom data
 Day AI | day.ai | A CRM made of AI agents, priced per agent | [from $60 an agent a month, billed yearly](https://day.ai/pricing) | A flat AI bill
 Lightfield | lightfield.com | An AI CRM built from your conversations | [Talk to sales](https://lightfield.com/pricing) | Replacing several sales tools
@@ -55,7 +55,7 @@ The starting price only tells you part of the cost, so it helps to see what each
 | Tool | People | AI and automation |
 |---|---|---|
 | Clarify | Free to add | Credits, shared by everyone |
-| Omniscient | Counted | 1,000 AI credits and 500 new contacts a seat each month, more for sale |
+| Omniscient | Free to add, and AI users are counted | 1,000 AI credits a month for each person with the AI add-on |
 | Attio | Counted | Credits per plan, more for sale |
 | Day AI | Free teammates | A flat price per agent |
 | Lightfield | Capture seats counted | Pooled credits |
@@ -67,14 +67,14 @@ Every one of these tools limits something. Choose the measure you can forecast m
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams that want outreach, a pipeline and workflows at a price per person
-- **Pricing:** [$59 per seat a month](/pricing/), billed yearly, with every feature and a 14-day free trial
+- **Best for:** B2B teams that want outreach, a pipeline and workflows at one price for the team
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for the whole sales motion, from finding the next customer to closing the deal. Otto, its built-in agent, works from a shared memory of your team's emails, meetings and notes. It overlaps with Clarify in several places: both build records from your inbox and calendar, both find leads, and both answer questions about your deals.
 
-The main difference is where automation starts. Workflows come with every Omniscient seat, so the training company above could send a template, wait ten days and alert the deal's owner if nobody replied. On Clarify, workflow automation starts on Growth.
+The main difference is where automation starts. Workflows come with both Omniscient plans, so the training company above could send a template, wait ten days and alert the deal's owner if nobody replied. On Clarify, workflow automation starts on Growth.
 
-![A workflow in Omniscient that starts when something happens on a deal and then takes the next steps](/assets/blog/product/workflow.webp "Workflows come with every Omniscient seat")
+![A workflow in Omniscient that starts when something happens on a deal and then takes the next steps](/assets/blog/product/workflow.webp "Workflows come with both Omniscient plans")
 
 There's also a Chrome extension. In Gmail, it shows who's in an email and opens their record, and on LinkedIn it saves people with their work email.
 
@@ -83,12 +83,12 @@ There's also a Chrome extension. In Gmail, it shows who's in an email and opens 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -106,19 +106,19 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pros**
 
-- **Workflows included:** You can automate follow-ups and alerts at $59 a seat, where Clarify asks for a $1,000 plan.
-- **Custom objects included:** You won't meet the two-object limit that Clarify Starter has.
+- **Workflows on both plans:** You can automate follow-ups and alerts from $19 a month for the team, where Clarify asks for a $1,000 plan.
+- **Custom objects on Starter:** You won't meet the two-object limit that Clarify Starter has.
 - **Meetings don't use credits:** Call notes and meeting briefs take none, so a month with more calls costs the same as a slow one.
-- **New contacts included:** Each seat comes with 500 verified contacts a month.
+- **New contacts every month:** Growth comes with 1,000, each with a verified work email.
 
 **Cons**
 
 - **No phone dialer:** Clarify has one, so a team that calls for a living would need a separate tool.
 - **No recorder of its own:** It reads transcripts from Zoom, Meet, Teams or your notetaker, while Clarify can record the call itself.
-- **Every user is a paid seat:** Clarify Starter is $40 a month for the whole team, and people who only look in now and then cost nothing extra.
-- **Some AI work uses credits:** A deep answer from Otto takes 20 of the 1,000 each seat gets a month, and an AI step in a workflow takes 10. Extra credits are 1 cent each.
+- **The AI is charged per person:** Everyone who uses Otto adds $20 a month, while Clarify Starter is $40 for the whole team with its AI credits shared by everyone.
+- **Some AI work uses credits:** A deep answer from Otto takes 20 of the 1,000 each AI user gets a month, and an AI step in a workflow takes 10.
 
-Choose Omniscient if you want lead finding, outreach and automation in one CRM and can forecast your headcount. Four people pay $236 a month, billed yearly. If you mostly need call summaries for a large, occasional team, Clarify is the better value.
+Choose Omniscient if you want lead finding, outreach and automation in one CRM. Four people pay $149 a month on Growth with the AI agent for everyone. If you mostly need call summaries for a large, occasional team, Clarify is the better value.
 
 ### 2. Attio
 
@@ -465,7 +465,7 @@ What matters most in your next CRM?
   A simpler CRM: Salesflare, Pipedrive
 ```
 
-For the four-person training company, the answer depends on what it's missing. If the team only needs more meeting summaries, the next credit step on Clarify is the cheapest solution. If it needs follow-ups that run on their own, several tools offer that for far less than $1,000 a month, including Omniscient at $236 for four people.
+For the four-person training company, the answer depends on what it's missing. If the team only needs more meeting summaries, the next credit step on Clarify is the cheapest solution. If it needs follow-ups that run on their own, several tools offer that for far less than $1,000 a month, including Omniscient at $149 for four people with the AI agent.
 
 ## How to switch from Clarify
 
@@ -475,15 +475,15 @@ Then run both tools side by side for two weeks. Clarify's free plan helps here, 
 
 ```faq
 Q: What is the best Clarify alternative?
-A: It depends on why you're switching. Omniscient fits teams that want workflows and outreach at a price per person. Attio is a strong choice for custom data, Day AI for flat AI pricing and Close for calling.
+A: It depends on why you're switching. Omniscient fits teams that want workflows and outreach at one price for the team. Attio is a strong choice for custom data, Day AI for flat AI pricing and Close for calling.
 Q: Is Clarify free?
 A: It has a free plan with unlimited seats, 1,000 credits a month and 20,000 records. Starter is $40 a month billed yearly with 5,000 credits.
 Q: What happens when Clarify credits run out?
 A: AI features pause until the next billing cycle, unless you're on a paid plan and turn on extra credits. Meetings are still recorded. Clarify emails you when you reach 80%, 90% and 100% of your allowance.
 Q: Which Clarify alternatives don't use credits?
-A: Day AI says it has no usage pricing. Omniscient includes 1,000 AI credits a month with each seat, and call notes don't use any. Attio, Lightfield, Twenty and Monaco all use credits in some form too.
+A: Day AI says it has no usage pricing. Omniscient's AI add-on has 1,000 credits a month for each person who uses it, and call notes don't use any. Attio, Lightfield, Twenty and Monaco all use credits in some form too.
 ```
 
 ```cta
-Find leads, follow up and manage every deal in one CRM. Try Omniscient free for 14 days.
+Find leads, follow up and manage every deal in one CRM. Start free in Omniscient with the CRM and 25 contacts.
 ```

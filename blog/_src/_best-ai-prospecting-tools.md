@@ -47,7 +47,7 @@ Privacy rules apply to business contacts too, and they differ by country. If you
 
 ```tools
 Tool | Domain | How it searches | Starting price | Best for
-Omniscient | tryomniscient.com | Description, lookalikes and agents | [$59/seat a month, billed yearly](/pricing/) | Finding and contacting in one place
+Omniscient | tryomniscient.com | Description, lookalikes and agents | [From $19 a month for the whole team](/pricing/) | Finding and contacting in one place
 Ocean.io | ocean.io | Lookalikes of your best customers | [By quote](https://ocean.io/pricing) | Companies with won deals to learn from
 Clay | clay.com | Custom research in a table | [$0](https://www.clay.com/pricing) | Unusual questions
 LinkedIn Sales Navigator | sales.linkedin.com | Filters and AI summaries | [$119.99 a month](https://business.linkedin.com/sell/sales-navigator/compare-plans) | Relationship selling
@@ -63,11 +63,11 @@ ZoomInfo | zoominfo.com | Deep company data and intent | [$3,000 a year](https:/
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want to go from a sentence to a real conversation
-- **Pricing:** $59 per seat a month billed yearly, or $71 billed monthly, with 500 verified contacts a month
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM with a prospecting agent called Otto that finds buyers from a description and helps you contact them. It searches 808 million professionals in 249 countries. You see the search plan and a few sample leads first, so you can correct it before running the full list.
 
-You can also name a few good customers and ask for companies like them. People who are already in your CRM are marked. If you'd like the search to continue, each seat includes two agents that keep looking for new matches.
+You can also name a few good customers and ask for companies like them. People who are already in your CRM are marked. If you'd like the search to continue, the AI add-on has two agents that keep looking for new matches.
 
 The Chrome extension helps while you're browsing. On a company's website, it shows who works there by department, with their emails:
 
@@ -96,11 +96,11 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **500 contacts a month per seat:** Teams that need thousands will buy extra, at 4 cents each.
+- **Shared contact limits:** The whole team gets 1,000 new contacts a month on Growth or 100 on Starter. Teams that need more pay $30 for each extra 1,000.
 - **No outside intent data:** It uses hiring, job changes and your own visitors. ZoomInfo has wider buying signals.
-- **No free plan:** You can try it for 14 days, with 300 contacts and no card.
+- **The AI costs extra:** Otto is $20 a month for each person who uses it. You can look around first with 25 contacts and no card.
 
-Omniscient earns first place in this list by covering search, contact details and outreach at one price, with the CRM included. It's a good fit for B2B teams of any size that value a smaller, well-chosen list. If you only need raw data for another system, Apollo or ZoomInfo will suit you better.
+Omniscient earns first place in this list by covering search, contact details, outreach and the CRM in one product. Five people pay $169 a month on Growth, with the AI agent for everyone. It's a good fit for B2B teams of any size that value a smaller, well-chosen list. If you only need raw data for another system, Apollo or ZoomInfo will suit you better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-prospecting-tools&start=crm
@@ -461,5 +461,5 @@ A: In many countries you can email business contacts if you say who you are and 
 ```
 
 ```cta
-Describe your best customer in one sentence, and see who Omniscient finds. The first 14 days are free.
+Describe your best customer in one sentence, and see who Omniscient finds. You can start free with 25 contacts.
 ```

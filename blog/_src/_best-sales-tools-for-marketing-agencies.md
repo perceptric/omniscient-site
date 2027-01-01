@@ -43,7 +43,7 @@ Prices are per user per month with yearly billing, unless the table says otherwi
 
 ```tools
 Tool | Domain | The job it does | Starting price | Best for
-Omniscient | tryomniscient.com | Finds, contacts and tracks clients | [$59](/pricing/) | Agencies that want steady outreach
+Omniscient | tryomniscient.com | Finds, contacts and tracks clients | [From $19 a month for the whole team](/pricing/) | Agencies that want steady outreach
 Winmo | winmo.com | Brand and ad spend database | [Custom quote](https://www.winmo.com/pricing) | Agencies pitching large brands
 Insites | insites.com | Local prospects and audits | [$399 per account](https://insites.com/pricing) | Selling SEO and websites locally
 BuiltWith | builtwith.com | Lists by website technology | [$295 per account, billed monthly](https://builtwith.com/plans) | Web, Shopify and email agencies
@@ -59,7 +59,7 @@ HighLevel | gohighlevel.com | CRM and funnels to resell | [$97 per account, bill
 ### 1. Omniscient
 
 - **Best for:** Agencies that want new business to keep moving during busy client weeks
-- **Pricing:** $59 a seat a month with yearly billing, or $71 monthly. You can try it for 14 days without a card
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for finding clients and managing the relationship from the first message on. You describe the client you'd like, and its AI agent, Otto, does the searching and the follow-up with your approval.
 
@@ -69,10 +69,10 @@ The Chrome extension is handy for agency work, because you spend so much time on
 
 ![Omniscient's Chrome extension open beside a company's website, with four people at the company and buttons to save them](/assets/blog/product/extension-find-people.webp "Find the right person while you're looking at a prospect's site")
 
-Here are Omniscient's main features, all part of one plan:
+Here are Omniscient's main features:
 
-- **Verified contacts:** 500 per seat each month
-- **Prospecting agents:** 2 per seat, which look for new matches
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
+- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
 - **Email and LinkedIn outreach:** follow-ups stop once someone replies
 - **Website visitors:** see which companies looked at your case studies
 - **Meeting briefs:** who's coming and what's still open
@@ -82,7 +82,7 @@ Here are Omniscient's main features, all part of one plan:
 
 - **New business carries on in busy months:** Outreach continues while your team is finishing a launch.
 - **Referrals and cold leads share one board:** You can see which source brings better clients.
-- **It fits a small team's budget:** Two people pay $118 a month, contacts included.
+- **It fits a small team's budget:** Two people pay $109 a month on Growth with the AI agent for both, and 1,000 new contacts are included.
 
 **Cons**
 
@@ -445,10 +445,10 @@ Here are three setups with the prices above:
 | Agency | Tools | Per month |
 |---|---|---|
 | Freelancer starting out | Apollo Free, Loom Starter, Better Proposals Starter $13 | $13 |
-| Three-person agency with a niche | Omniscient for 2 people $118, Semrush SEO $117.33, Loom Starter, Better Proposals Premium for 2 people $42 | $277.33 |
-| Local SEO agency with a sales team | Insites from $399, Omniscient for 3 people $177, Better Proposals Premium for 3 people $63 | $639 |
+| Three-person agency with a niche | Omniscient for 2 people $109, Semrush SEO $117.33, Loom Starter, Better Proposals Premium for 2 people $42 | $268.33 |
+| Local SEO agency with a sales team | Insites from $399, Omniscient for 3 people $129, Better Proposals Premium for 3 people $63 | $591 |
 
-At $277.33 a month, the second setup costs about $3,328 a year. One client on a $3,000 retainer covers that in a little over a month.
+Omniscient is on Growth with the AI agent for each person. At $268.33 a month, the second setup costs about $3,220 a year. One client on a $3,000 retainer covers that in a little over a month.
 
 ## Which sales tool is right for your agency?
 
@@ -482,5 +482,5 @@ A: Yes, if it's accurate, short and kind. Share one or two findings from public 
 ```
 
 ```cta
-Describe your ideal client, and Otto will find matching companies, draft the first email and follow up for you. Try Omniscient free for 14 days.
+Describe your ideal client, and Otto will find matching companies, draft the first email and follow up for you. Start free in Omniscient with the CRM and 25 contacts.
 ```

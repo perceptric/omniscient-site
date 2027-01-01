@@ -33,12 +33,6 @@
       "evidence": "https://www.nimble.com/pricing/"
     },
     {
-      "id": "omniscient-plans",
-      "claim": "Omniscient has one plan with every feature: $59 a seat a month billed yearly or $71 billed monthly. Each seat has 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account and 2 prospecting agents, shared by the team; extra contacts are 4 cents each, AI credits 1 cent each and LinkedIn accounts $25 a month each; a mobile number counts as 10 contacts. Outreach emails and mailboxes are unlimited. 14-day trial of every feature with 300 verified contacts and 1,000 AI credits, no card. No free plan, no phone dialer, no call recorder bot",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
-    },
-    {
       "id": "gmail",
       "claim": "Eligible plans incl. Business Standard and Workspace Individual; any spreadsheet column as a merge tag; up to 1,500 recipients a day; no merge tags in the subject line",
       "status": "supported",
@@ -93,12 +87,6 @@
       "evidence": "the examples in the post"
     },
     {
-      "id": "omniscient-full",
-      "claim": "Feature list: each Omniscient seat has 500 verified contacts a month, 2 AI agents that look for leads and 1 LinkedIn account; about 100 apps; every feature in the list, including call notes, briefs, Ask Otto, deal updates, forecast, deal reviews and website visitors, is in the one plan",
-      "status": "supported",
-      "evidence": "https://tryomniscient.com/pricing/, read December 31, 2026"
-    },
-    {
       "id": "omniscient-extension",
       "claim": "The Chrome extension saves up to 10 people per click from a search, a post's comments or a company page; looks up work emails; fit score out of 100; shows records beside LinkedIn, Gmail and company websites; deals and notes can be edited there; people can be added to a workflow; team templates in Gmail and Outlook on the web",
       "status": "supported",
@@ -141,12 +129,6 @@
       "evidence": "https://tryomniscient.com/pricing and docs/blog-features.md (read December 29, 2026)"
     },
     {
-      "id": "picture-draft",
-      "claim": "The picture otto-email-draft.webp shows a draft with the price of 80 more seats",
-      "status": "example",
-      "evidence": "the picture /assets/blog/product/otto-email-draft.webp"
-    },
-    {
       "id": "features-streak",
       "claim": "Feature list: Mail merge: 50 sends a day on the free plan, and more when you pay; Email and link tracking: see who opened and clicked, even on the free plan; Snippets: reusable bits of text for emails you write a lot; Pipelines inside Gmail: your deals sit right next to your inbox, on every paid plan; Unlimited contacts, pipelines, and records: on every paid plan; Contact enrichment: fills in details about your contacts, on every paid plan; Automations and integrations: Zapier, Slack, and Calendly, from Pro+",
       "status": "supported",
@@ -181,12 +163,6 @@
       "claim": "Gmail is Google's email service",
       "status": "supported",
       "evidence": "https://workspace.google.com/products/gmail/ (page title read December 31, 2026)"
-    },
-    {
-      "id": "omniscient-totals",
-      "claim": "Omniscient team totals and comparisons on yearly billing: 3 x $59 = $177; 3 x 500 = 1,500 contacts; Streak Pro 3 x $49 = $147; Nimble 3 x $29.90 = $89.70",
-      "status": "math",
-      "evidence": "$59 a seat from https://tryomniscient.com/pricing/, read December 31, 2026; the other prices are in this log"
     },
     {
       "id": "brevo-automation",
@@ -235,6 +211,24 @@
       "claim": "The article reviews 11 tools",
       "status": "math",
       "evidence": "8 reviews plus Mailmeteor, YAMM and GMass = 11"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    },
+    {
+      "id": "picture-draft",
+      "claim": "The picture otto-email-draft.webp shows a draft with the price of 80 more seats",
+      "status": "example",
+      "evidence": "the picture /assets/blog/product/otto-email-draft.webp"
     }
   ]
 }

@@ -34,7 +34,7 @@ Here's each CRM with its starting price, billed yearly where there's a choice, a
 
 ```tools
 Tool | Domain | Best for | Starting price | You'll miss
-Omniscient | tryomniscient.com | Asking instead of clicking | [$59/seat/month](/pricing/) | A free plan
+Omniscient | tryomniscient.com | Asking instead of clicking | [From $19 a month for the whole team](/pricing/) | A roomier free plan
 Less Annoying CRM | lessannoyingcrm.com | The easiest setup | [$15/user/month](https://www.lessannoyingcrm.com/pricing) | Automated follow-ups
 Pipedrive | pipedrive.com | Seeing deals on one board | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Email sync on Lite
 Capsule | capsulecrm.com | An uncluttered layout | [$0 for 2 users](https://capsulecrm.com/pricing/) | Email logging on Starter
@@ -50,7 +50,7 @@ Clarify | clarify.ai | Not paying per person | [$0 with 1,000 credits](https://w
 ### 1. Omniscient
 
 - **Best for:** People who'd rather ask for something than learn menus
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM with an AI agent called Otto that you talk to in plain language. If you type "find event planners in Austin", you get a list of people with their work emails. Your own emails are saved to the right customer automatically, so there's nothing to log.
 
@@ -67,12 +67,12 @@ Adding people from LinkedIn takes one step. You open their profile, press save i
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -88,17 +88,17 @@ Here are Omniscient's main features:
 
 - **Plain-language requests:** You can describe the people you're looking for instead of setting up filters.
 - **Records that fill themselves in:** Emails and contacts are saved for you.
-- **New customers as well as old ones:** Each seat includes 500 verified contacts a month.
-- **An easy trial:** You get 14 days of every feature, with no card.
+- **New customers as well as old ones:** Your team gets 1,000 new contacts a month on Growth, or 100 on Starter.
+- **Everyone can join:** Teammates are unlimited on both plans, so adding a colleague doesn't raise the price unless they use the AI.
 
 **Cons**
 
 - **Many features to grow into:** It covers the whole sales process, which is more than a basic contact list needs.
-- **The highest bill in the chart below:** Three people pay $177 a month, and there's no cheaper plan.
-- **No free plan:** Several CRMs here cost nothing for one or two people.
+- **The AI raises the bill:** Three people pay $129 a month on Growth with the AI agent for everyone. Of the CRMs in the chart below, only Streak costs more.
+- **The free plan is small:** It stops at 25 contacts, and several CRMs here have more room for one or two people.
 - **No phone dialer or project boards:** You'd need other tools for those.
 
-Omniscient is simple in the sense that it does much of the work for you, and it's a good fit if you also want more customers. Three people pay $177 a month. If you only need a place to keep names and phone numbers, Less Annoying CRM is cheaper and easier to learn. You can see [what Omniscient includes here](/pricing/).
+Omniscient is simple in the sense that it does much of the work for you, and it's a good fit if you also want more customers. If you only need a place to keep names and phone numbers, Less Annoying CRM is easier to learn. You can see [what Omniscient includes here](/pricing/).
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-simple-crm&start=crm
@@ -284,7 +284,7 @@ Here are Bigin's main features:
 - **AI starts on Premier:** That's the second paid plan.
 - **500 records on Free:** Contacts, companies, deals and notes all count, so the space can fill up quickly.
 
-Bigin is the best free option for a business of one. If you hire, three people pay $21 a month on Express, the lowest bill in this guide. To stay free with a colleague, look at Capsule, which covers two people, or Clarify, which has no seat limit.
+Bigin is the best free option for a business of one. If you hire, three people pay $21 a month on Express, one of the lowest bills in this guide. To stay free with a colleague, look at Capsule, which covers two people, or Clarify, which has no seat limit.
 
 ### 7. Streak
 
@@ -469,9 +469,9 @@ Clarify costs nothing to start, so it's [well worth testing](https://www.clarify
 
 ## How much does a simple CRM cost?
 
-A simple CRM isn't always a cheap one. Here's what three people would pay each month on the first paid plan:
+A simple CRM isn't always a cheap one. Here's what three people would pay each month on the first paid plan. Omniscient is shown on Growth with the AI agent for everyone, because the agent is what lets you ask for things in plain words. Its Starter plan is $19 for the whole team without it.
 
-![Monthly cost for three people: Clarify $40, Less Annoying CRM $45, Capsule $54, Copper $69, folk $72, Salesflare $87, Nimble $90, Streak $147, Omniscient $177](/assets/blog/best-simple-crm/three-people.svg)
+![Monthly cost for three people: Clarify $40, Less Annoying CRM $45, Capsule $54, Copper $69, folk $72, Salesflare $87, Nimble $90, Omniscient $129, Streak $147](/assets/blog/best-simple-crm/three-people.svg)
 
 Two CRMs aren't in the chart. Bigin would be $21 a month on Express, and Pipedrive's US prices couldn't be read, so check its page. Make sure too that the first paid plan has what you need. On Capsule and Copper, for example, some teams will have to move up.
 
@@ -515,5 +515,5 @@ A: A spreadsheet only stores what you type. A CRM also keeps your emails, remind
 ```
 
 ```cta
-Describe who you'd like to sell to, and Otto will find them. Try Omniscient free for 14 days.
+Describe who you'd like to sell to, and Otto will find them. Start free in Omniscient with the CRM and 25 contacts.
 ```

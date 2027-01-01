@@ -32,7 +32,7 @@ This table sums up the two CRMs covered in this post:
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Attio | attio.com | A flexible CRM with custom agents, email sequences and call recording, with AI on credits | [Paid from $40 a month for the workspace and first user, billed yearly](https://attio.com/pricing) | Teams that want to design their own CRM
-Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them, and keeps your deals up to date | [$59 per seat a month, billed yearly](/pricing/) | B2B teams that want help finding customers
+Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them, and keeps your deals up to date | [From $19 a month for the whole team](/pricing/) | B2B teams that want help finding customers
 ```
 
 ## Attio's plans compared
@@ -270,12 +270,12 @@ Run the workflows you'd really use for the 14 days and look at the total. If you
 
 It depends on which plan you need. Here's what five people would pay a month on four CRMs:
 
-![What a team of 5 pays a month on yearly billing: Attio Plus $180 and Pro $416; Omniscient $295; Copper Basic $115 and Professional $295; Salesflare Growth $145 and Pro $245](compare.svg "A team of 5 users, billed yearly")
+![What a team of 5 pays a month: Attio Plus $180 and Pro $416; Omniscient $169 on Growth with the AI agent for everyone; Copper Basic $115 and Professional $295; Salesflare Growth $145 and Pro $245](compare.svg "A team of 5 users. Omniscient is billed monthly, and the others are on yearly billing")
 
 | CRM | First paid plan, per user a month | Popular plan, per user a month | Free trial |
 |---|---|---|---|
 | Attio | Plus, $40 for the first user, then $35 | Pro, $100 for the first user, then $79 | 14 days of Pro |
-| Omniscient | [One plan, $59](/pricing/) | The same plan, $59 | 14 days of every feature, no credit card |
+| Omniscient | [Starter, $19 for the whole team](/pricing/) | Growth, $69 for the whole team | 14 days once you add a card, and free with 25 contacts before that |
 | Copper | [Basic, $23](https://www.copper.com/pricing) | [Professional, $59](https://www.copper.com/pricing) | 14 days, no credit card |
 | Salesflare | [Growth, $29](https://salesflare.com/pricing) | [Pro, $49](https://salesflare.com/pricing) | 30 days, no credit card |
 
@@ -285,21 +285,21 @@ Salesflare is a good choice if you want something simple at a low price, though 
 
 [Omniscient](/) is an agentic CRM, which means an AI agent does part of the work. It also finds new leads, so it covers a step that comes before Attio's records.
 
-The cheaper option depends on the features you need. For five people, billed yearly:
+Omniscient costs less for each of the needs below, because its plans have one price for the whole team. These figures are for five people, with Attio billed yearly and Omniscient billed monthly:
 
-- **Basic shared CRM:** Attio Plus is $180 a month, which is $115 less than Omniscient.
-- **Custom objects and automatic follow-ups:** Omniscient includes both, at $295. Attio has them on Pro, at $416.
-- **Call notes:** Omniscient is cheaper here too, because they're part of the same $295. Attio has them on Pro, at $416.
+- **Basic shared CRM:** Omniscient's Starter plan is $19 a month, and Attio Plus is $180.
+- **Custom objects and automatic follow-ups:** Both are on Omniscient's Starter plan too. Growth, at $69, adds LinkedIn and more contacts. Attio has them on Pro, at $416.
+- **Call notes:** In Omniscient, they're part of the AI add-on. Growth with the add-on for all five people is $169, which is $247 less than Attio Pro, where call intelligence starts.
 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -327,16 +327,16 @@ Those notes go into [Omniscience](/product/omniscience/), a memory of emails, me
 
 ![The Lumen Health record in Omniscient with Otto's brief at the top and three facts ringed, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "A customer record with the words behind each fact")
 
-There's [one plan](/pricing/), and it has every feature:
+There are [two plans](/pricing/), and the AI agent is an add-on:
 
-- **Price:** $59 per seat a month billed yearly, or $71 billed monthly. Six seats are $354 on yearly billing.
-- **Each seat includes:** 500 verified contacts and 1,000 AI credits a month, 1 LinkedIn account, and unlimited outreach emails.
-- **Extras:** verified contacts are 4 cents each, AI credits are 1 cent each, and another LinkedIn account is $25 a month.
-- **Security:** roles, SSO, SCIM, and audit logs are included.
+- **Price:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **What the plans include:** Starter has email automation from 1 inbox and 100 new contacts a month. Growth has 3 inboxes, 1,000 new contacts and 1 LinkedIn sender. Outreach emails are unlimited on both.
+- **Extras:** 1,000 more contacts are $30 a month, and another LinkedIn sender is $50 a month on Growth.
+- **Security:** roles, SSO, and audit logs come with both plans.
 
-The 14-day trial has every feature, and you don't need a card.
+You can start free with the CRM, the Chrome extension and 25 contacts, and you don't need a card. The 14-day trial starts when you add one to connect your inbox.
 
-Omniscient has its own limits. It's newer than Attio, it doesn't send bulk marketing email, and there's no free plan. For a team of three with no budget, Attio Free is the better choice.
+Omniscient has its own limits. It's newer than Attio, it doesn't send bulk marketing email, and its free version stops at 25 contacts. For a team of three with no budget, Attio Free is the better choice.
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=attio-pricing&start=crm)**
 
@@ -381,9 +381,9 @@ A: They're how you pay for AI in Attio. Seat credits are for Ask Attio, and you 
 Q: Does Attio have a startup discount?
 A: Yes. Venture-backed startups with up to 10 users get 80% off yearly Pro and credits in the first year, then 30% off in the second. You need to apply within 90 days of creating your workspace.
 Q: What's a good Attio alternative with AI?
-A: Omniscient is worth a look, at $59 a seat a month billed yearly. Its agent, Otto, finds leads, writes your call notes and suggests deal updates. If you want something simpler, take a look at Salesflare.
+A: Omniscient is worth a look. Plans start at $19 a month for the whole team, and its AI agent, Otto, is $20 a month for each person who uses it. Otto finds leads, writes your call notes and suggests deal updates. If you want something simpler, take a look at Salesflare.
 ```
 
 ```cta
-Find new leads and manage every deal in one CRM. Try Omniscient free for 14 days.
+Find new leads and manage every deal in one CRM. Start free in Omniscient with the CRM and 25 contacts.
 ```

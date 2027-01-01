@@ -39,7 +39,7 @@ Prices are per user a month with yearly billing, unless the table says something
 ```tools
 Tool | Domain | Job on the team | Starting price | Best for
 Close | close.com | CRM with calling | [$35](https://www.close.com/pricing) | Teams that sell mostly by phone
-Omniscient | tryomniscient.com | Prospecting, outreach and CRM | [$59](/pricing/) | Filling the pipeline with little admin
+Omniscient | tryomniscient.com | Prospecting, outreach and CRM | [From $19 a month for the whole team](/pricing/) | Filling the pipeline with little admin
 VanillaSoft | vanillasoft.com | Lead queue and dialer | [Quote, 5 seats included](https://vanillasoft.com/pricing) | Larger floors working many leads
 Trellus | trellus.ai | Dialer | [$99.99 billed monthly](https://www.trellus.ai/pricing) | A dialer with no seat minimum
 Orum | orum.com | Dialer | [Quote, 9 seats minimum](https://www.orum.com/pricing) | Big outbound teams
@@ -85,20 +85,20 @@ Close is the first tool to try if most of your deals begin and end on a call. If
 ### 2. Omniscient
 
 - **Best for:** Inside sales prospecting, and teams that want less data entry
-- **Pricing:** $59 a seat a month billed yearly, or $71 billed monthly. A team of 5 pays $295
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B teams that builds your lead list, runs email and LinkedIn outreach, and keeps the deal record up to date. The AI agent that does the work is called Otto.
 
-For inside sales lead generation, that covers the hours before the first conversation. A manager can describe the target in one sentence, and Otto comes back with people and verified emails. Emails go out from each rep's own mailbox and stop when a person answers. Replies are sorted, so the morning starts with those who said yes.
+For inside sales lead generation, that covers the hours before the first conversation. A manager can describe the target in one sentence, and Otto comes back with people and verified emails. Emails go out from the inboxes you connect, up to 3 on Growth, and stop when a person answers. Replies are sorted, so the morning starts with those who said yes.
 
 After a video call, Otto reads the transcript from Zoom, Meet or Teams, writes the notes and suggests what to change on the deal.
 
 ![Notes from a rollout planning call in Omniscient, with a summary, what was learned and next steps for each person, taken from a Google Meet transcript](/assets/blog/product/call-notes.webp "Notes and next steps after a video call, ready for the rep to check")
 
-Here are Omniscient's main features, all on its one plan:
+Here are Omniscient's main features:
 
-- **Prospecting agents:** two per seat, which keep adding people who match
-- **500 verified contacts a month per seat:** shared across the team
+- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
+- **1,000 new contacts a month on Growth:** shared across the team, or 100 on Starter
 - **Mobile numbers:** each one uses 10 contacts
 - **Email sequences and LinkedIn steps:** do the LinkedIn ones by hand, as LinkedIn [doesn't permit unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387)
 - **Website visitors:** see which companies came by, and call them while they're curious
@@ -107,15 +107,15 @@ Here are Omniscient's main features, all on its one plan:
 
 **Pros**
 
-- **It replaces a few subscriptions:** The list, the email tool and the CRM are one seat.
+- **It replaces a few subscriptions:** The list, the email tool and the CRM are on one bill.
 - **Reps type less:** Meetings and emails file themselves.
-- **No plan ladder:** The newest rep has the same features as the manager.
+- **Easy to add reps:** A new rep doesn't change the plan price, and the AI is $20 a month if they use it.
 
 **Cons**
 
 - **There's no dialer:** Pair it with JustCall or Trellus if you call all day.
 - **It doesn't record phone calls:** Notes come from online meeting transcripts.
-- **Mobile numbers add up:** Fifty of them would use a seat's whole month of contacts.
+- **Mobile numbers add up:** Fifty of them would use 500 contacts, half of what Growth gives the team each month.
 - **No coaching scorecards or leaderboards:** Look at Avoma and SalesScreen for those.
 
 Omniscient suits teams where email opens the door and a video call closes the deal. A pure cold calling floor should start with Close or VanillaSoft.
@@ -248,7 +248,7 @@ Here are JustCall's main features:
 - **Coaching features need Pro Plus:** That's a big step up from Team.
 - **Your deals live elsewhere:** You'll connect it to a CRM.
 
-JustCall pairs nicely with Omniscient. For five reps, Omniscient plus JustCall Pro comes to $540 a month with yearly billing.
+JustCall pairs nicely with Omniscient. For five reps, Omniscient's Growth plan with the AI agent for everyone, plus JustCall Pro billed yearly, comes to $414 a month.
 
 ### 7. Lusha
 
@@ -467,5 +467,5 @@ A: It depends on the deal size and the list. A rep with large named accounts mig
 ```
 
 ```cta
-Give your inside sales team people worth calling. Try Omniscient free for 14 days.
+Give your inside sales team people worth calling. Start free in Omniscient with the CRM and 25 contacts.
 ```

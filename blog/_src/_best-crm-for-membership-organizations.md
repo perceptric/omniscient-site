@@ -61,7 +61,7 @@ Here are the best CRMs for associations, chambers, and clubs:
 Tool | Domain | Dues and events | For our 400 members | Best for
 WildApricot | wildapricot.com | Yes, both | [$154/month](https://www.wildapricot.com/pricing) | Clubs run by volunteers
 Glue Up | glueup.com | Yes, both | [From $250/month](https://www.glueup.com/pricing) | Chambers with staff
-Omniscient | tryomniscient.com | No | [$59/month for one person](/pricing/) | Finding sponsors
+Omniscient | tryomniscient.com | No | [From $19 a month for the whole team](/pricing/) | Finding sponsors
 MembershipWorks | membershipworks.com | Yes, both | [$59/month](https://membershipworks.com/pricing/) | Keeping your website
 Join It | joinit.com | Yes, both | [$39/month plus 3% of payments](https://joinit.com/pricing) | A quick start
 GrowthZone | growthzone.com | Yes, both | [Custom pricing](https://www.growthzone.com/pricing) | Chambers of commerce
@@ -75,9 +75,9 @@ Zoho CRM | zoho.com | You build it | [$0, or $42/month on Standard](https://www.
 Salesforce | salesforce.com | With extra setup | [$75/month](https://www.salesforce.com/sales/pricing/) | National associations
 ```
 
-![Monthly price for an association office: Zoho CRM $0, Less Annoying CRM $45, Omniscient for one person $59, HubSpot $60, Salesforce $75, Glue Up from $250](/assets/blog/best-crm-for-membership-organizations/office.svg)
+![Monthly price for an association office: Zoho CRM $0, Less Annoying CRM $45, HubSpot $60, Salesforce $75, Omniscient $129, Glue Up from $250](/assets/blog/best-crm-for-membership-organizations/office.svg)
 
-The chart shows the general CRMs next to Glue Up. The other membership systems with public prices start at $39 to $292 a month at this size, and they do much more of the administration. With a general CRM, you'll still need a way to take payments.
+The chart shows the general CRMs next to Glue Up. Omniscient is on Growth, with the AI agent for all three people. The other membership systems with public prices start at $39 to $292 a month at this size, and they do much more of the administration. With a general CRM, you'll still need a way to take payments.
 
 ### 1. WildApricot
 
@@ -157,7 +157,7 @@ Glue Up is a good investment for an organization with a permanent office and a f
 ### 3. Omniscient
 
 - **Best for:** Finding sponsors and new company members
-- **Pricing:** $59 per seat a month, billed yearly, with every feature
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM for B2B teams that finds companies, contacts them and keeps track of the conversations. An association can use it for recruitment and sponsorship. It doesn't manage members or collect dues.
 
@@ -174,12 +174,12 @@ For existing sponsors, every email and meeting is saved to the right company. A 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -202,9 +202,9 @@ Here are Omniscient's main features:
 - **No membership administration:** Dues, event sign-ups and badges need separate software.
 - **No member login:** People can't update their own details or register through it.
 - **Companies only:** It isn't useful for a club whose members are private individuals.
-- **A higher price per person:** There's no free or cheaper plan after the 14-day trial. Three staff would pay $177 a month, compared with $60 on HubSpot Starter.
+- **Costs more than a simple CRM:** Three staff pay $129 a month on Growth with the AI agent, compared with $60 on HubSpot Starter.
 
-Omniscient works best beside your membership software, for associations that need sponsors or company members. One person costs $59 a month, so you may only need a seat for whoever looks after sponsors. If dues and renewals are your main concern, choose WildApricot first.
+Omniscient works best beside your membership software, for associations that need sponsors or company members. Everyone in the office can use it at no extra cost, so you may only need the AI agent for whoever looks after sponsors. That's $89 a month on Growth. If dues and renewals are your main concern, choose WildApricot first.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-membership-organizations&start=crm
@@ -671,5 +671,5 @@ A: Look for the ones who've stopped showing up, and call them within about 90 da
 ```
 
 ```cta
-Meet the companies that haven't joined yet. Your first 300 contacts are free.
+Meet the companies that haven't joined yet. You can add your first 25 contacts for free.
 ```

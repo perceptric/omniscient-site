@@ -49,7 +49,7 @@ Here are the best CRMs for tl;dv users. The last column shows the monthly cost f
 
 ```tools
 Tool | Domain | tl;dv connection | Starting price | Seven people a month
-Omniscient | tryomniscient.com | Direct, suggests deal changes | [$59/seat/month](/pricing/) | $413
+Omniscient | tryomniscient.com | Direct, suggests deal changes | [From $19 a month for the whole team](/pricing/) | $209
 HubSpot | hubspot.com | Direct, on the timeline | [$0 for 2 users](https://www.hubspot.com/products/sales) | $140
 Pipedrive | pipedrive.com | Direct, as an activity or a note | [See Pipedrive](https://www.pipedrive.com/en/pricing) | See their site
 Salesforce | salesforce.com | Direct, with clips | [$25/user/month](https://www.salesforce.com/sales/pricing/) | $700 on Pro Suite
@@ -65,7 +65,7 @@ Streak | streak.com | Zapier, as a meeting | [$49/user/month](https://www.streak
 ### 1. Omniscient
 
 - **Best for:** Teams that want deals updated from the conversation, along with help finding new customers
-- **Pricing:** $59 per seat a month billed yearly, with the tl;dv connection included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that covers the sale from finding leads to closing the deal. It works with the recordings you already make in tl;dv, so your team can keep its current setup. Otto, its AI agent, reads what was said and picks out the facts that matter, along with the words behind each one:
 
@@ -73,7 +73,7 @@ Streak | streak.com | Zapier, as a meeting | [$49/user/month](https://www.streak
 
 It then suggests what to change on the deal, such as the close date or the next step. If a customer says they want to go live before the summer, you'll see a new date with that sentence next to it.
 
-Anyone with a seat can also ask Otto a question, such as "What did they say about their reporting needs?", and get an answer from the call. That's useful for a customer success manager who wasn't there.
+Anyone with the AI agent can also ask Otto a question, such as "What did they say about their reporting needs?", and get an answer from the call. That's useful for a customer success manager who wasn't there.
 
 The Chrome extension shows the same history in your browser. When you open someone's LinkedIn profile, your team's meetings and emails with them appear beside it:
 
@@ -85,12 +85,12 @@ Here are Omniscient's main features:
 - **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
 - **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
@@ -105,16 +105,16 @@ Here are Omniscient's main features:
 - **Deal changes come with a reason:** Each [suggested update](/product/meetings/) shows the sentence it's based on, which makes it quick to check.
 - **Colleagues can ask about any call:** They get an answer from the conversation without watching the recording.
 - **It can replace a separate notetaker:** Omniscient also writes its own notes from Google Meet, Zoom and Teams, if you'd like to have one tool fewer.
-- **Lead finding is included:** Each seat has 500 verified contacts a month.
+- **Lead finding in the same place:** Growth brings 1,000 new contacts a month with verified work emails.
 
 **Cons**
 
-- **A higher bill than most:** Seven people pay $413 a month. Among the totals in this guide, only Streak on Pro+ and Salesforce on Pro Suite are higher.
-- **No free seats:** Everyone who wants to look something up needs a paid one.
-- **No free plan:** After the 14-day trial, you'll need a subscription.
+- **It costs more than the simplest options:** Seven people pay $209 a month on Growth with the AI agent for everyone, compared with $98 on Zoho CRM Standard.
+- **Otto is charged per person:** Everyone can open a record, but each person who wants to ask about a call adds $20 a month.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 - **No video clips:** Those stay in tl;dv, so you'll keep using it for sharing moments from a call.
 
-Choose Omniscient if your deals often fall behind your calls and you also need new customers. Seven seats cost $413 a month. If you only want the notes saved, HubSpot or Zoho CRM will do that for much less.
+Choose Omniscient if your deals often fall behind your calls and you also need new customers. Seven people pay $209 a month, with the AI agent for each of them. If you only want the notes saved, HubSpot or Zoho CRM will do that for much less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-tldv&start=crm
@@ -247,7 +247,7 @@ Here are Zoho CRM's main features:
 
 **Pros**
 
-- **Low cost:** Seven people on Standard pay $98 a month, the lowest price found for this guide.
+- **Low cost:** Seven people on Standard pay $98 a month, one of the lowest prices found for this guide.
 - **It can update deals:** The connection goes further than saving a page of text.
 - **Forecasting on the first paid plan:** Many CRMs keep it for a higher tier.
 
@@ -464,13 +464,13 @@ Streak is best for a small team that already uses it, or for one that prefers to
 
 This chart shows the cost of the CRM on its own, billed yearly where there's a choice:
 
-![Monthly CRM price for seven people: monday CRM $120, HubSpot $140, Salesflare $203, Close $245, Attio $250, Copper $413, Omniscient $413, Streak $483, Salesforce $700](/assets/blog/best-crm-for-tldv/seven-people.svg)
+![Monthly CRM price for seven people: monday CRM $120, HubSpot $140, Salesflare $203, Omniscient $209, Close $245, Attio $250, Copper $413, Streak $483, Salesforce $700](/assets/blog/best-crm-for-tldv/seven-people.svg)
 
 Zoho CRM on Standard isn't in the chart, but it costs less than all of these, at 7 × $14, or $98. Pipedrive is left out because its prices couldn't be read.
 
 tl;dv is a separate cost. If all seven people have Pro, that's 7 × $18, or $126 a month.
 
-Omniscient is one of the more expensive choices in the chart, level with Copper on Professional. Only Streak and Salesforce cost more. If only the four people who sell and manage accounts need a seat, it's $236 a month. Each of those seats includes 500 verified contacts a month, so it can be a fair price if you'd also be paying for a lead database. If you don't need new leads, one of the cheaper options is a better use of your budget.
+Omniscient sits in the lower half of the chart at $209, close to Salesflare and below Close and Attio. That's for Growth with the AI agent for all seven. If only the four people who sell and manage accounts use the agent, it's $149 a month, and the other three can still open the records. The price includes 1,000 new contacts a month, so it's good value if you'd also be paying for a lead database. If you don't need new leads, HubSpot or monday CRM costs less.
 
 ## How to hand over a customer without another meeting
 
@@ -523,5 +523,5 @@ A: There's a free plan with unlimited recordings and AI notes for up to 10 meeti
 ```
 
 ```cta
-Connect tl;dv, finish your next call and see what Otto suggests. Free for 14 days, no card needed.
+Connect tl;dv, finish your next call and see what Otto suggests. You can start free, and adding a card begins a 14-day trial.
 ```

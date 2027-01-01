@@ -46,7 +46,7 @@ Offer a discount | [~ Person] | It changes the deal, so keep it with you
 
 ```tools
 Tool | Domain | What it automates | Starting price | Best for
-Omniscient | tryomniscient.com | Finding leads, outreach, follow-ups and deal updates | [$59/seat a month, billed yearly](/pricing/) | The whole process in one CRM
+Omniscient | tryomniscient.com | Finding leads, outreach, follow-ups and deal updates | [From $19 a month for the whole team](/pricing/) | The whole process in one CRM
 HubSpot Sales Hub | hubspot.com | Sequences, workflows and prospecting | [$20/seat a month](https://www.hubspot.com/pricing/sales) | Sales and marketing together
 Close | close.com | Calls, texts and email follow-up | [$99/seat a month, billed yearly](https://www.close.com/pricing) | Inside sales by phone
 Apollo | apollo.io | Lead data and outbound email | [$49/seat a month, billed yearly](https://www.apollo.io/pricing) | High-volume prospecting
@@ -65,7 +65,7 @@ Gong | gong.io | Call notes, CRM fields and coaching | [Custom](https://www.gong
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want outreach, follow-up and deal updates handled in one CRM
-- **Pricing:** $59 per seat a month billed yearly, or $71 billed monthly. Every feature is included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that automates the sales process from finding a buyer to keeping the deal record current. Its AI agent, Otto, finds leads, writes campaigns, sorts replies and prepares you for meetings. Around it, there's a workflow builder for everything that should happen the same way each time.
 
@@ -85,13 +85,13 @@ Here are Omniscient's main features:
 - **Otto:** lead lists, campaign drafts, sorted replies and meeting briefs
 - **Deal updates:** suggested from calls and emails, with the quote
 - **Webhooks and about 100 apps:** for sending updates to your other tools
-- **AI credits:** 1,000 a seat each month. An AI step in a workflow uses 10
+- **AI credits:** 1,000 a month for each person with the AI add-on. An AI step in a workflow uses 10
 
 **Pros**
 
 - **Fewer gaps between tools:** The lead, the emails and the deal are in one record, so a workflow can use all of them.
 - **You can check the AI:** Suggested updates come with the line they're based on.
-- **The price is easy to plan:** Five seats cost $295 a month billed yearly.
+- **The price is easy to plan:** Five people pay $169 a month on Growth, with the AI agent for everyone.
 
 **Cons**
 
@@ -525,11 +525,11 @@ LinkedIn needs its own rule. LinkedIn [doesn't permit unauthorized tools](https:
 
 ### What it costs for a team of five
 
-These are monthly prices with yearly billing, using a plan with enough room for everyday workflows:
+These are monthly prices, using a plan with enough room for everyday workflows. Omniscient's is Growth with the AI agent for everyone, billed monthly. The others are on yearly billing:
 
-![Monthly cost for five people: Zapier Team 69 dollars, Clay Launch 167, Omniscient 295, Apollo Professional 395, HubSpot Professional 450, Close Growth 495 and Salesforce Core 975](/assets/blog/best-ai-sales-automation-tools/five-people.svg "Zapier and Clay work beside a CRM, so add the cost of yours")
+![Monthly cost for five people: Zapier Team 69 dollars, Clay Launch 167, Omniscient 169, Apollo Professional 395, HubSpot Professional 450, Close Growth 495 and Salesforce Core 975](/assets/blog/best-ai-sales-automation-tools/five-people.svg "Zapier and Clay work beside a CRM, so add the cost of yours")
 
-The chart shows seven of the tools. On the same basis, Attio Pro costs $416 a month for five people, Reply.io Multichannel $445 and Lindy about $250.
+The chart shows seven of the tools. On yearly billing, Attio Pro costs $416 a month for five people, Reply.io Multichannel $445 and Lindy about $250.
 
 A few costs sit outside it. HubSpot Professional has a one-time onboarding fee of $1,500, and Default starts at $1,000 a month before seats. Artisan, Outreach and Gong will send you a quote.
 
@@ -562,7 +562,7 @@ For the process behind the automation, these can help:
 Q: What is AI sales automation?
 A: It's software that does sales tasks for your team. Rules handle steps that are always the same, such as reminders, and AI handles steps that need reading or writing, such as sorting replies or summing up a call.
 Q: What's the best AI sales automation software for a small team?
-A: Omniscient suits a small B2B team that wants outreach, follow-ups and a CRM together, from $59 a seat a month billed yearly. If you already have a CRM you like, Zapier can automate a single gap for much less.
+A: Omniscient suits a small B2B team that wants outreach, follow-ups and a CRM together. Starter is $19 a month for the whole team, and the AI agent is $20 more for each person who uses it. If you already have a CRM you like, Zapier can automate a single gap.
 Q: Is there free sales automation software?
 A: Yes, enough to get started. Zapier includes 100 tasks a month, Apollo allows 2 sequences and 2 workflows, and Clay has a free plan for research. Most teams move to a paid plan once the automation is used every day.
 Q: Which sales tasks should stay with a person?
@@ -572,5 +572,5 @@ A: Sometimes, and that's fine if the message is useful and a real person answers
 ```
 
 ```cta
-Build your first follow-up workflow in Omniscient, and let the reminders look after themselves. Your first 14 days are free.
+Build your first follow-up workflow in Omniscient, and let the reminders look after themselves. It's free to start.
 ```

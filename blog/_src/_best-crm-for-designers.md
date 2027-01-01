@@ -42,12 +42,12 @@ You'll see two types of software in this list. Most are general CRMs, which are 
 
 ## 12 best CRMs for designers in 2027
 
-Prices in this table are per month for three people, using yearly billing where it's offered:
+Prices in this table are per month for three people, using yearly billing where it's offered. Omniscient's is for Growth with the AI agent for everyone, billed monthly:
 
 ```tools
 Tool | Domain | Best for | Projects too | Price for 3 people
 Capsule | capsulecrm.com | A small studio that wants clients and projects together | Yes, on Growth | [$54/month](https://capsulecrm.com/pricing/)
-Omniscient | tryomniscient.com | Finding clients and staying in touch | No | [$177/month](/pricing/)
+Omniscient | tryomniscient.com | Finding clients and staying in touch | No | [$129/month](/pricing/)
 Attio | attio.com | Studios that want a clean, flexible design | You build it | [$0](https://attio.com/pricing)
 HoneyBook | honeybook.com | Proposals, contracts and payments in one link | Yes | [$109/month](https://www.honeybook.com/pricing)
 folk | folk.app | Work that comes through referrals | No | [$72/month](https://www.folk.app/pricing)
@@ -102,7 +102,7 @@ Capsule is the best all-round choice for a small studio. Budget $108 a month for
 ### 2. Omniscient
 
 - **Best for:** Studios that need more business clients, or a steadier flow of them
-- **Pricing:** $59 per seat a month, billed yearly, or $177 for three people
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds potential clients, writes to them and keeps the history of each relationship. You describe who you'd like to work with in a sentence, such as "marketing managers at small hotels in Portugal", and get a list of people with verified work emails.
 
@@ -119,12 +119,12 @@ It's helpful for past clients too. Up to a year of emails is added to the right 
 Here are Omniscient's main features:
 
 - **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** they look for new people around the clock, with 2 per seat
-- **Verified contacts:** 500 a month with each seat, and 4 cents for each extra one
+- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
 - **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
 - **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
 - **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one account included per seat
+- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
 - **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
 - **Pipeline board:** drag deals from the first call to won
 - **Custom objects and fields:** track whatever your business needs
@@ -138,18 +138,18 @@ Here are Omniscient's main features:
 
 **Pros**
 
-- **Brings in new clients:** Lead lists and outreach are included, along with 500 verified contacts a month for each seat.
+- **Brings in new clients:** Lead lists and email outreach are on both plans, and Growth adds 1,000 new contacts a month.
 - **Works while you're on a project:** Follow-ups go out on schedule, so busy months don't stop your outreach.
-- **You may need only one seat:** If one person handles new business, the cost is $59 a month.
+- **One price for the studio:** Growth is $69 a month however many of you log in. If one person handles new business, adding Otto for them brings it to $89.
 
 **Cons**
 
 - **No project tools:** Invoices, mood boards and project plans need separate software.
-- **The highest price here for three people:** The other tools in the table start at $147 a month or less.
+- **Costs more than a simple CRM:** With Otto for all three people, the bill is $129 a month, compared with $54 on Capsule Starter.
 - **Made for business clients:** It isn't suited to wedding or family photography.
-- **No free plan:** You get a 14-day trial before you need to pay.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-Choose Omniscient if quiet months are your biggest problem and you work for companies. One seat costs $59 a month and three cost $177. If you have enough work and need to organize it, Capsule is the better choice.
+Choose Omniscient if quiet months are your biggest problem and you work for companies. Three people pay $129 a month on Growth with the AI agent for everyone, and plans start at $19. If you have enough work and need to organize it, Capsule is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-designers&start=crm
@@ -591,5 +591,5 @@ A: Mostly by staying in touch with people who already liked their work. Five sho
 ```
 
 ```cta
-Find your next clients while you're busy with this one. Try Omniscient free for 14 days.
+Find your next clients while you're busy with this one. Start free in Omniscient with the CRM and 25 contacts.
 ```
