@@ -1,9 +1,11 @@
 # Builds the home page and every product, solution, team, integration, developer, security and pricing page.
 # Sources: tools/site/pages/<path>.html (title and description, a line of ---, then the page), nav.html, footer.html
 # and icons.html. Styles and motion: assets/web*.css and assets/web*.js. The clickable app: assets/app-demo.*
+# Each page is also written in the languages of i18n.py, from the translations in tools/site/i18n/.
 # Run: python3 tools/site/build.py   then: node tools/layout.mjs
-import hashlib, html, os, re
+import hashlib, html, os, re, sys
 
+import i18n
 from wrap import keep_phrases
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -62,23 +64,36 @@ SCRIPT = read(ROOT, 'assets', 'web.js')
 FROM_SCRIPT = {'i-' + n for n in re.findall(r'"([A-Z][A-Za-z0-9]+)"', SCRIPT)}
 
 
-def page(path, source):
+WORDS = {code: i18n.Words(code) for code in i18n.LANGS}
+PATHS = set()  # every page's path, so translated pages link to each other
+
+
+def page(path, source, code=''):
     meta, body = source.split('\n---\n', 1)
     meta = dict(line.split(': ', 1) for line in meta.splitlines())
     for k, v in INSTALLS.items():
         body = body.replace(k, v)
-    title, text = html.escape(meta['title']), html.escape(meta['description'])
-    url = f'{SITE}/{path}/' if path else f'{SITE}/'
-    used = set(re.findall(r'href="#([\w-]+)"', NAV + body + FOOTER)) | FROM_SCRIPT
+    say = WORDS[code] if code else str
+    title, text = html.escape(say(meta['title'])), html.escape(say(meta['description']))
+    folder = '/'.join(x for x in (code, path) if x)
+    url = f'{SITE}/{folder}/' if folder else f'{SITE}/'
+    lang = i18n.LANGS[code][0] if code else 'en-US'
+    footer = FOOTER.replace('<!--lang-->', i18n.menu(path, code))
+    used = set(re.findall(r'href="#([\w-]+)"', NAV + body + footer)) | FROM_SCRIPT
     icons = ''.join(f'<symbol id="{k}"{v}' for k, v in ICONS.items() if k in used)
     # the open page is marked in the menu
     nav = NAV.replace(f'<a href="/{path}/"', f'<a aria-current="page" href="/{path}/"') if path else NAV
+    main, words = keep_phrases(body.strip()) if not code else body.strip(), ''
+    if code:
+        nav, main, footer = (i18n.links(i18n.translate(x, say), code, PATHS) for x in (nav, main, FOOTER))
+        footer = footer.replace('<!--lang-->', i18n.menu(path, code))
+        words = f'<script>window.omniWords={say.script()};window.omniLocale="{i18n.LANGS[code][2]}"</script>\n'
     globe = '<script src="/assets/web-globe.js" defer></script>\n' if 'id="horizon"' in body else ''
     globe += '<script src="/assets/web-cosmos.js" defer></script>\n' if 'id="brain"' in body else ''
     globe += '<script type="module" src="/assets/web-ext.js"></script>\n' if 'id="ext"' in body else ''
     ext = '<link rel="stylesheet" href="/assets/web-ext.css">\n' if 'id="ext"' in body else ''
     return stamp(f'''<!doctype html>
-<html lang="en-US">
+<html lang="{lang}">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -90,7 +105,7 @@ def page(path, source):
 <title>{title}</title>
 <meta name="description" content="{text}">
 <link rel="canonical" href="{url}">
-<meta property="og:type" content="website">
+{i18n.alternates(path, SITE)}<meta property="og:type" content="website">
 <meta property="og:site_name" content="Omniscient">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{text}">
@@ -109,23 +124,28 @@ def page(path, source):
 {ext}</head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>{icons}</defs></svg>
-{NAV if not path else nav}
+{nav}
 <main id="main">
-{keep_phrases(body.strip())}
+{main}
 </main>
-{FOOTER}
-<script type="module" src="/assets/web.js"></script>
+{footer}
+{words}<script type="module" src="/assets/web.js"></script>
 {globe}<script src="/assets/consent.js" defer></script>
 </body>
 </html>
 ''')
 
 
-count = 0
+pages = {}
 for folder, _, files in os.walk(os.path.join(HERE, 'pages')):
     for f in sorted(files):
         path = os.path.relpath(os.path.join(folder, f), os.path.join(HERE, 'pages'))[:-5]
-        path = '' if path == 'index' else path
-        write(page(path, read(folder, f)), ROOT, path, 'index.html')
-        count += 1
-print(f'Built {count} pages')
+        pages['' if path == 'index' else path] = read(folder, f)
+PATHS.update(pages)
+for path, source in pages.items():
+    for code in ('', *i18n.LANGS):
+        write(page(path, source, code), ROOT, code, path, 'index.html')
+print(f'Built {len(pages)} pages in {len(i18n.LANGS) + 1} languages', file=sys.stderr)
+for code, w in WORDS.items():
+    if w.missing:
+        print(f'{code}: {len(w.missing)} texts have no translation yet and show in English (python3 tools/site/i18n.py {code})', file=sys.stderr)

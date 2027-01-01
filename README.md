@@ -12,6 +12,7 @@ The app itself lives at app.tryomniscient.com. This repo is only the marketing s
 | `tools/site/pages/<path>.html` | The source of each landing page: a `title:` and a `description:` line, a line of `---`, then the page's HTML. The file path is the URL (`product/meetings.html` becomes `/product/meetings/`, `index.html` is the home page). |
 | `tools/site/nav.html`, `tools/site/footer.html`, `tools/site/icons.html` | The menu, the footer and the icons of the landing pages. Each page gets only the icons it uses. The blog and legal pages use `partials/` instead, so change a menu link in both places. |
 | `tools/site/wrap.py` | Keeps short phrases such as "close more deals" on one line. `build.py` runs it on every landing page, so write pages with ordinary spaces. Add a phrase to `PHRASES` to keep it together. |
+| `tools/site/i18n.py`, `tools/site/i18n/<code>.json` | The landing pages in German, French, Portuguese and Spanish, at `/de/`, `/fr/`, `/pt/` and `/es/`. Each file maps an English text to its translation. The blog, the legal pages, the product pictures and the sample app stay in English. |
 | `assets/web.css`, `assets/web-scenes.css`, `assets/web.js` | The landing pages' styles and motion: menus, the pinned walk-through (each stage plays its product scene), the people around the globe, the line figures, the pause button and the home page form, which opens the app's sign-up page with the email filled in. |
 | `assets/web-ext.css`, `assets/web-ext.js` | The Chrome extension page: the browser visitors can click through, the history and the LinkedIn to-do list. The page's install buttons come from `STORE` in `tools/site/build.py`: paste the Chrome Web Store link there and they say "Add to Chrome". |
 | `assets/web-figures.js`, `assets/web-hairline.js`, `assets/web-globe.js` | The Hairline line figures and the globe the landing pages load. |
@@ -45,6 +46,7 @@ The app itself lives at app.tryomniscient.com. This repo is only the marketing s
 ## Editing
 
 - **A landing page:** edit its file in `tools/site/pages/`, then run `python3 tools/site/build.py` and `node tools/layout.mjs`.
+- **After changing English text on a landing page:** `build.py` says how many texts have no translation yet; they show in English until then. List them with `python3 tools/site/i18n.py de`, add them to each file in `tools/site/i18n/` (keep the numbered tags such as `<1>`), and build again. Text written by `assets/web.js` or `assets/consent.js` also goes in `SCRIPT` in `i18n.py`.
 - **A legal page:** edit its `index.html` between `<!-- header:end -->` and `<!-- footer:start -->`.
 - **Header, footer, icons or fonts:** edit the file in `partials/`, then run `node tools/layout.mjs`.
 - **CSS or JS:** edit the file in `assets/`, then run `node tools/layout.mjs`. It adds `?v=<hash>` to each CSS and JS

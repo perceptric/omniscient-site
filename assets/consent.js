@@ -5,6 +5,7 @@
    Other scripts can read window.omniConsent.get() ("accepted", "rejected" or null) and listen with window.omniConsent.on(fn). */
 (function () {
   var KEY = "omni_consent", DAYS = 365, fns = [];
+  function T(s) { return (window.omniWords || {})[s] || s; } // translated pages bring their own words
 
   function read() {
     try {
@@ -47,9 +48,9 @@
     if (!card) {
       var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
       card = document.createElement("div");
-      card.className = "ck"; card.setAttribute("role", "dialog"); card.setAttribute("aria-label", "Cookie choices");
-      card.innerHTML = "<b>Cookies</b><p>We use cookies to understand how people use this site and to improve it. Storage the site needs to work is always on. <a href=\"/privacy/\">Privacy policy</a></p>"
-        + "<div class=\"ck-row\"><button type=\"button\" class=\"ck-y\">Accept</button><button type=\"button\" class=\"ck-n\">Reject</button></div>";
+      card.className = "ck"; card.setAttribute("role", "dialog"); card.setAttribute("aria-label", T("Cookie choices"));
+      card.innerHTML = "<b>" + T("Cookies") + "</b><p>" + T("We use cookies to understand how people use this site and to improve it. Storage the site needs to work is always on.") + " <a href=\"/privacy/\">" + T("Privacy policy") + "</a></p>"
+        + "<div class=\"ck-row\"><button type=\"button\" class=\"ck-y\">" + T("Accept") + "</button><button type=\"button\" class=\"ck-n\">" + T("Reject") + "</button></div>";
       card.querySelector(".ck-y").addEventListener("click", function () { choose("accepted"); });
       card.querySelector(".ck-n").addEventListener("click", function () { choose("rejected"); });
       document.body.appendChild(card);

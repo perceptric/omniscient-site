@@ -15,13 +15,17 @@ const onStill = [];
   document.documentElement.style.setProperty("--stars", `url(${c.toDataURL()})`);
 }
 
+// on a translated page, build.py puts the words this script writes in window.omniWords
+const T = (s, n) => ((window.omniWords || {})[s] || s).replace("{n}", n);
+const num = (n) => n.toLocaleString(window.omniLocale || "en-US", { useGrouping: "always" });
+
 // people riding around the globe
 if ($("#horizon")) {
   const box = $("#horizon"), ride = $("#ride");
   const PEOPLE = [
     ["curls", "Meeting booked", "Calendar", "60% 20%"], ["suitphone", "Account sourced", "Search", "50% 10%"], ["pink", "Sequence live", "Send", "62% 20%"], ["bar", "Call logged", "NotebookPen", "48% 20%"], ["bob", "Buyer replied", "Reply", "50% 20%"], ["beard", "Closed won", "Trophy", "56% 20%"],
   ];
-  ride.innerHTML = PEOPLE.map(([p, t, i, at]) => `<figure><img src="/assets/img/web/${p}.webp" alt="" style="object-position:${at || "50% 20%"}"><figcaption>${icon(i)}${t}</figcaption></figure>`).join("");
+  ride.innerHTML = PEOPLE.map(([p, t, i, at]) => `<figure><img src="/assets/img/web/${p}.webp" alt="" style="object-position:${at || "50% 20%"}"><figcaption>${icon(i)}${T(t)}</figcaption></figure>`).join("");
   const figs = $$("figure", ride), N = figs.length;
   let top = 300, R = 800, rim = 300, ch = 240, cw = 190, turn = 0, last = 0, seen = true, hover = false, speed = 1;
   const size = () => {
@@ -191,7 +195,7 @@ function walk(use, signal) {
 }
 
 // every pause button stops and starts all the motion
-function sync() { document.body.classList.toggle("still", still); $$(".ps").forEach((b) => { b.innerHTML = icon(still ? "Play" : "Pause"); b.setAttribute("aria-label", still ? "Play motion" : "Pause motion"); }); }
+function sync() { document.body.classList.toggle("still", still); $$(".ps").forEach((b) => { b.innerHTML = icon(still ? "Play" : "Pause"); b.setAttribute("aria-label", T(still ? "Play motion" : "Pause motion")); }); }
 
 // start everything inside one page
 function mount(root, signal) {
@@ -231,24 +235,24 @@ function mount(root, signal) {
   });
   // Starter and Growth: one price per team, and each slider adds its extra. Keep the prices in step with src/lib/plans.ts in the app
   $$("[data-two]", root).forEach((box) => {
-    const f = (n) => n.toLocaleString("en-US"), inp = (k) => $(`[data-in="${k}"]`, box), packs = [0, 1, 2, 4, 9, 19];
+    const f = num, inp = (k) => $(`[data-in="${k}"]`, box), packs = [0, 1, 2, 4, 9, 19];
     const plans = {
-      starter: { name: "Starter", price: 19, contacts: 100, mail: "Email automation from 1 inbox", line: "Keep track of your deals and email people" },
-      growth: { name: "Growth", price: 69, contacts: 1000, mail: "Email automation from 3 inboxes", line: "Find new customers by email and LinkedIn" },
+      starter: { name: "Starter", price: 19, contacts: 100, mail: T("Email automation from 1 inbox"), line: T("Keep track of your deals and email people") },
+      growth: { name: "Growth", price: 69, contacts: 1000, mail: T("Email automation from 3 inboxes"), line: T("Find new customers by email and LinkedIn") },
     };
     let pick = "growth";
     const put = (k, out, left, usd, none) => {
-      const i = inp(k); i.style.setProperty("--f", ((i.value - i.min) / (i.max - i.min)) * 100 + "%"); i.setAttribute("aria-valuetext", out + (usd ? `, adds $${f(usd)} a month` : ""));
+      const i = inp(k); i.style.setProperty("--f", ((i.value - i.min) / (i.max - i.min)) * 100 + "%"); i.setAttribute("aria-valuetext", out + (usd ? T(", adds ${n} a month", f(usd)) : ""));
       $(`[data-out="${k}"]`, box).textContent = out; $(`[data-hint="${k}"]`, box).innerHTML = `<span>${left}</span><b>${usd ? `+$${f(usd)}` : none}</b>`;
     };
     const show = () => {
       const p = plans[pick], grow = pick === "growth", pack = packs[+inp("c").value], n = f(p.contacts + pack * 1000), li = +inp("l").value, people = +inp("o").value, lk = grow ? (li - 1) * 50 : 0;
       $("[data-name]", box).textContent = p.name; $("[data-for]", box).textContent = p.line; $("[data-tot]", box).textContent = "$" + f(p.price + pack * 30 + lk + people * 20);
-      $("[data-xt]", box).textContent = "For your whole team, billed monthly"; $('[data-row="l"]', box).hidden = !grow;
-      put("c", n, "$30 for 1,000 more", pack * 30, "Included"); put("l", String(li), "$50 for each extra one", lk, "Included");
-      put("o", people ? `${people} ${people === 1 ? "person" : "people"}` : "Off", "$20 for each person who uses it", people * 20, "Optional");
-      $("[data-mb]", box).textContent = p.mail; $("[data-ct]", box).textContent = `${n} new contacts a month`;
-      const tag = $("[data-ot]", box); tag.textContent = people ? "Added" : "Add-on"; tag.classList.toggle("on", !!people);
+      $("[data-xt]", box).textContent = T("For your whole team, billed monthly"); $('[data-row="l"]', box).hidden = !grow;
+      put("c", n, T("$30 for 1,000 more"), pack * 30, T("Included")); put("l", String(li), T("$50 for each extra one"), lk, T("Included"));
+      put("o", people ? T(people === 1 ? "{n} person" : "{n} people", people) : T("Off"), T("$20 for each person who uses it"), people * 20, T("Optional"));
+      $("[data-mb]", box).textContent = p.mail; $("[data-ct]", box).textContent = T("{n} new contacts a month", n);
+      const tag = $("[data-ot]", box); tag.textContent = T(people ? "Added" : "Add-on"); tag.classList.toggle("on", !!people);
       $$("li.gw", box).forEach((l) => l.classList.toggle("dim", !grow)); $$("li.ot", box).forEach((l) => l.classList.toggle("dim", !people));
       $$("[data-pick]", root).forEach((b) => b.setAttribute("aria-pressed", b.dataset.pick === pick));
     };
@@ -266,7 +270,7 @@ function mount(root, signal) {
 if ($("#join")) $("#join").onsubmit = (e) => {
   e.preventDefault(); const i = $("#email");
   if (i.checkValidity()) location.href = "https://app.tryomniscient.com/signup?email=" + encodeURIComponent(i.value.trim());
-  else { $("#sure").innerHTML = "<li>Enter your work email, such as you@company.com.</li>"; i.focus(); }
+  else { $("#sure").innerHTML = `<li>${T("Enter your work email, such as you@company.com.")}</li>`; i.focus(); }
 };
 
 // menus: hover or click on a computer, a sheet with sections on a phone
@@ -294,4 +298,10 @@ if (location.hash.length > 1) {
   for (const x of ["wheel", "touchstart", "keydown", "pointerdown"]) addEventListener(x, () => (moved = true), { once: true, passive: true });
   const go = () => el && !moved && el.scrollIntoView({ behavior: "instant" });
   go(); document.fonts.ready.then(go); document.readyState === "complete" ? go() : addEventListener("load", go);
+}
+
+// the language menu closes on a click elsewhere or Escape
+{
+  const m = $(".lang");
+  if (m) { addEventListener("click", (e) => m.contains(e.target) || (m.open = false)); addEventListener("keydown", (e) => { if (e.key === "Escape" && m.open) { m.open = false; $("summary", m).focus(); } }); }
 }
