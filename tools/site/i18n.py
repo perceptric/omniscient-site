@@ -133,7 +133,9 @@ class Words:
 
 
 def links(text, code, paths):
-    """Links to a page that has a translation go to it. The blog and the legal pages stay as they are."""
+    """Links to a page that has a translation go to it, and sign-up and sign-in open the app in the same language. The
+    blog and the legal pages stay as they are."""
+    text = re.sub(r'(href="https://app\.tryomniscient\.com/sign(?:up|in))"', rf'\1?lang={code}"', text)
     return re.sub(r'href="/((?:[\w-]+/)*)((?:#[\w-]+)?)"', lambda m: f'href="/{code}/{m[1]}{m[2]}"' if m[1].strip('/') in paths else m[0], text)
 
 

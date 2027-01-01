@@ -269,7 +269,7 @@ function mount(root, signal) {
 // the home form: a work email opens the sign-up page with the address filled in
 if ($("#join")) $("#join").onsubmit = (e) => {
   e.preventDefault(); const i = $("#email");
-  if (i.checkValidity()) location.href = "https://app.tryomniscient.com/signup?email=" + encodeURIComponent(i.value.trim());
+  if (i.checkValidity()) location.href = "https://app.tryomniscient.com/signup?" + (window.omniLocale ? "lang=" + window.omniLocale.slice(0, 2) + "&" : "") + "email=" + encodeURIComponent(i.value.trim());
   else { $("#sure").innerHTML = `<li>${T("Enter your work email, such as you@company.com.")}</li>`; i.focus(); }
 };
 
