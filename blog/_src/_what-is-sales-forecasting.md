@@ -164,7 +164,7 @@ Outdated amounts are simple to correct, as long as someone remembers to do it. A
 
 ![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A suggested close date in Omniscient, based on what the customer said on a call")
 
-The forecast is included too, at $59 a seat a month billed yearly. That makes sense if your team has regular sales calls and many open deals. If you only have about ten deals, a spreadsheet is enough.
+The forecast is on both plans, which start at $19 a month for the whole team, and the AI agent is $20 for each person who uses it. That makes sense if your team has regular sales calls and many open deals. If you only have about ten deals, a spreadsheet is enough.
 
 ## Final thoughts
 

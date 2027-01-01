@@ -155,7 +155,7 @@ It's time to consider a change if you notice two or more of these:
 
 ![A pipeline board in Omniscient](/assets/blog/product/pipeline-board.webp "A pipeline board in Omniscient")
 
-It costs $59 per seat a month, billed yearly, with every feature included. That's a big step up from Notion, so it makes sense once missed follow-ups or time spent on logging cost you more than the subscription. It also won't replace Notion for project documents, and many teams could sensibly keep both: Notion for the work, and a CRM for sales.
+It starts at $19 a month for the whole team, and the AI agent is $20 for each person who uses it. It makes sense once missed follow-ups or time spent on logging cost you more than the subscription. It also won't replace Notion for project documents, and many teams could sensibly keep both: Notion for the work, and a CRM for sales.
 
 If you'd like to compare other tools for very small teams, see our guide to the [best CRMs for founders](/blog/best-crm-for-founders/).
 

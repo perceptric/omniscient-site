@@ -178,7 +178,7 @@ LinkedIn keeps your messages, but it won't remind you that Ana asked you to writ
 
 [Omniscient](/) is an agentic CRM that can help before and after an InMail. Before you spend a credit, it can [find the person's work email](/product/find-leads/), which is sometimes the better way to reach them. Once the conversation moves to email or a call, it keeps everything on their record and shows the next step.
 
-It doesn't send InMails. It can send connection requests and messages you've written from your own LinkedIn account, and the replies land in its inbox. One account is included with each seat, at $59 a month billed yearly. LinkedIn's rule about tools that send for you applies here as well, so read it before you turn this on. You can also keep any LinkedIn step for yourself and send it by hand.
+It doesn't send InMails. It can send connection requests and messages you've written from your own LinkedIn account, and the replies land in its inbox. One sender is included on the Growth plan, at $69 a month for the whole team. LinkedIn's rule about tools that send for you applies here as well, so read it before you turn this on. You can also keep any LinkedIn step for yourself and send it by hand.
 
 ![Asking Omniscient what a buyer agreed to, with the answer taken from emails and calls](/assets/blog/product/otto-what-they-agreed.webp "Asking Omniscient what a buyer agreed to, with the source for the answer")
 

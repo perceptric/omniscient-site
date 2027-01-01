@@ -322,7 +322,7 @@ Teams that already use Salesforce can [import their data](/integrations/) to com
 
 ![Omniscient's Imports page with Salesforce picked, a Connect Salesforce button and two finished imports below it](/assets/blog/product/import-salesforce.webp "Connecting Salesforce for an import")
 
-The free trial includes every feature for 14 days, and you don't need a card.
+It's free to start with the CRM and 25 contacts, without a card. Connecting an inbox needs one, and your 14-day free trial starts then.
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=salesforce-pricing&start=crm)**
 

@@ -294,7 +294,7 @@ You can try it alongside Salesforce. The [import](/integrations/) only reads you
 
 ![Omniscient's Imports page with Salesforce picked, a Connect Salesforce button and two finished imports below it](/assets/blog/product/import-salesforce.webp "Connecting Salesforce for an import")
 
-The trial covers every feature for 14 days, with no credit card.
+You can start free with the CRM and 25 contacts, and a 14-day trial begins when you add a card to connect your inbox.
 
 👉 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=salesforce-review&start=crm)**
 

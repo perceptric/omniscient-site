@@ -168,7 +168,7 @@ col: CRM | [= Paid, mostly]
 
 ![A CSV file being imported into Omniscient, with each column matched to a field](/assets/blog/product/import-csv.webp "Importing a CSV file into Omniscient, with each column matched to a field")
 
-It costs $59 a seat a month, billed yearly. For two people with a handful of open deals, the spreadsheet above costs little or nothing and does the job well.
+It starts at $19 a month for the whole team. For two people with a handful of open deals, the spreadsheet above costs little or nothing and does the job well.
 
 Omniscient tracks deals with other businesses, so it isn't made for counting daily shop sales. A point-of-sale system or your online shop's own reports will suit that better. To compare more options, see the guide to [CRMs for startups](/blog/best-crm-for-startups/).
 

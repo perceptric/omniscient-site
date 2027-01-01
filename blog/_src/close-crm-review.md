@@ -278,7 +278,7 @@ Close is an excellent choice for a team that sells mainly by phone. Growth is th
 
 It's harder to recommend when only part of the team calls, or when your deals start and finish in email and meetings. A simple way to decide is to look at your last five customers. If most of them began with a phone call, Close should suit you well. If they began with an email or a meeting, compare a CRM designed for that, such as Omniscient.
 
-Both have a 14-day trial with no card, so you can see how each one feels with your own leads. We hope this makes the choice easier!
+Close has a 14-day trial with no card, and Omniscient is free to start with 25 contacts, so you can see how each one feels with your own leads. We hope this makes the choice easier!
 
 ```faq
 Q: What is the price of Close CRM?

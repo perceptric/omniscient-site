@@ -150,7 +150,7 @@ The amount of setup depends partly on the CRM. Some need customer history entere
 
 ![Importing a CSV file into Omniscient, with columns matched to fields](/assets/blog/product/import-csv.webp "A CSV import in Omniscient, with each column matched to a field")
 
-It suits B2B teams that want to find leads, send outreach and manage deals in one place. It's a newer product with a shorter track record, and it doesn't include a phone dialer or bulk marketing email, so check those needs first. It costs $59 a seat a month billed yearly, with call notes and the forecast included. You'll still need to choose which records to move, whichever CRM you use.
+It suits B2B teams that want to find leads, send outreach and manage deals in one place. It's a newer product with a shorter track record, and it doesn't include a phone dialer or bulk marketing email, so check those needs first. It starts at $19 a month for the whole team, with the forecast included, and the AI agent that writes call notes is $20 for each person who uses it. You'll still need to choose which records to move, whichever CRM you use.
 
 ## Conclusion
 
