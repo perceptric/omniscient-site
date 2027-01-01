@@ -408,3 +408,19 @@ body.still .dm-spark,body.still .dm-w i{animation-play-state:paused}
 .cx.c1 tr>:first-child:not([colspan]){width:72%}.cx.c1 td{background:none!important;text-align:right}
 @media(max-width:1000px){.one .buy{position:static}.one{grid-template-columns:minmax(0,1fr)}.one .all{border-left:0;border-top:1px solid var(--line)}}
 @media(max-width:700px){.one .buy,.one .all{padding:22px}.one .all{grid-template-columns:minmax(0,1fr)}.cx.c1 tr:not(.gr){grid-template-columns:minmax(0,1fr) auto;align-items:center}.cx.c1 tbody tr:not(.gr) th{grid-column:auto;padding:13px 0}.cx.c1 tbody tr:not(.gr) td{padding:13px 0 13px 14px;max-width:42vw}}
+/* the plan card: Starter or Growth, what each extra adds, and the two plans side by side */
+.pk{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:560px;margin-top:20px}
+.pk button{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px;padding:18px 20px;border-radius:14px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.16);text-align:left;cursor:pointer;transition:background .15s,color .15s}
+.pk b{font-size:20px;font-weight:500;letter-spacing:-.02em}.pk span{font-size:16px}
+.pk button:hover{background:#f6f6f6}.pk [aria-pressed=true],.pk [aria-pressed=true]:hover{background:var(--ink);color:#fff;box-shadow:0 0 0 1px var(--ink)}
+.cx .tp{position:relative;display:inline-block;max-width:100%}.cx .tp button{display:inline-flex;align-items:center;gap:7px;padding:0;border:0;background:none;color:inherit;font:inherit;letter-spacing:inherit;text-align:left;cursor:help}
+.inf{flex:none;width:16px;height:16px;color:#8a8a8a}.tp:hover .inf,.tp:focus-within .inf{color:var(--ink)}
+.cx .tip{right:auto;bottom:calc(100% + 4px);width:max-content;max-width:min(320px,76vw);padding:8px 12px;border-radius:10px;font-size:14px;font-weight:400;letter-spacing:0;line-height:1.4}
+.cx .gt button{font-size:24px;font-weight:500;letter-spacing:-.03em}.cx .gr .st2{margin-left:12px}
+@media(max-width:700px){.cx .gt button{font-size:21px}.pk button{padding:14px 16px}.cx .gr .st2{margin:6px 0 0;display:table}}
+.sl label img{width:18px;height:18px;border-radius:4px}
+.one .fx li{transition:opacity .2s}.one .fx li.dim{opacity:.38}
+.st2{display:inline-block;margin-left:8px;padding:2px 9px;border-radius:6px;background:#f2f2f2;font-size:14px;font-weight:500;letter-spacing:0;vertical-align:1px}.st2.on{background:var(--ink);color:#fff}
+.one .cost b{flex:none}.sl[hidden]{display:none}.cx .ad{font-size:15px;color:#6b6b6b}.cx .no{color:#8a8a8a}
+@media(max-width:700px){.cx.c2 thead td{display:none}.cx.c2 thead tr,.cx.c2 tr:not(.gr){grid-template-columns:repeat(2,minmax(0,1fr))}.cx.c2 tbody td{text-align:center}}
+#plans .pk{margin:28px auto 0}#plans .per{text-align:center}

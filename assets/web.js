@@ -229,20 +229,30 @@ function mount(root, signal) {
     signal?.addEventListener("abort", stop);
     $$("[data-bill]", root).forEach((b) => b.addEventListener("click", show, { signal })); show();
   });
-  // the one plan: each slider moves through its stops, and the price is a seat plus what's above the plan's own contacts and AI credits
-  $$("[data-one]", root).forEach((card) => {
-    const [y, m, cc, ac] = card.dataset.one.split(",").map(Number), f = (x) => x.toLocaleString("en-US"), sl = $$("[data-sl]", card);
-    const show = () => {
-      const yearly = $('[data-bill="y"]', root)?.getAttribute("aria-pressed") !== "false"; let tot = yearly ? y : m;
-      sl.forEach((s) => {
-        const k = s.dataset.sl, stops = s.dataset.stops.split(",").map(Number), n = stops[+s.value], usd = (n - stops[0]) * (k === "c" ? cc : ac) / 100; tot += usd;
-        s.style.setProperty("--f", (s.value / s.max) * 100 + "%"); s.setAttribute("aria-valuetext", f(n) + (usd ? `, adds $${f(usd)} a month` : ", included"));
-        $(`[data-out="${k}"]`, card).textContent = f(n);
-        $(`[data-hint="${k}"]`, card).innerHTML = `<span>${k === "c" ? "People with a checked work email" : `${f(n)} quick answers or ${f(n / 20)} deep ones`}</span><b>${usd ? `+$${f(usd)}` : "Included"}</b>`;
-      });
-      $("[data-tot]", card).textContent = "$" + f(tot); $("[data-xt]", card).textContent = yearly ? "Billed yearly" : "Billed monthly";
+  // Starter and Growth: one price per team, and each slider adds its extra. Keep the prices in step with src/lib/plans.ts in the app
+  $$("[data-two]", root).forEach((box) => {
+    const f = (n) => n.toLocaleString("en-US"), inp = (k) => $(`[data-in="${k}"]`, box), packs = [0, 1, 2, 4, 9, 19];
+    const plans = {
+      starter: { name: "Starter", price: 19, contacts: 100, mail: "Email automation from 1 inbox", line: "Keep track of your deals and email people" },
+      growth: { name: "Growth", price: 69, contacts: 1000, mail: "Email automation from 3 inboxes", line: "Find new customers by email and LinkedIn" },
     };
-    sl.forEach((s) => (s.oninput = show)); $$("[data-bill]", root).forEach((b) => b.addEventListener("click", show, { signal })); show();
+    let pick = "growth";
+    const put = (k, out, left, usd, none) => {
+      const i = inp(k); i.style.setProperty("--f", ((i.value - i.min) / (i.max - i.min)) * 100 + "%"); i.setAttribute("aria-valuetext", out + (usd ? `, adds $${f(usd)} a month` : ""));
+      $(`[data-out="${k}"]`, box).textContent = out; $(`[data-hint="${k}"]`, box).innerHTML = `<span>${left}</span><b>${usd ? `+$${f(usd)}` : none}</b>`;
+    };
+    const show = () => {
+      const p = plans[pick], grow = pick === "growth", pack = packs[+inp("c").value], n = f(p.contacts + pack * 1000), li = +inp("l").value, people = +inp("o").value, lk = grow ? (li - 1) * 50 : 0;
+      $("[data-name]", box).textContent = p.name; $("[data-for]", box).textContent = p.line; $("[data-tot]", box).textContent = "$" + f(p.price + pack * 30 + lk + people * 20);
+      $("[data-xt]", box).textContent = "For your whole team, billed monthly"; $('[data-row="l"]', box).hidden = !grow;
+      put("c", n, "$30 for 1,000 more", pack * 30, "Included"); put("l", String(li), "$50 for each extra one", lk, "Included");
+      put("o", people ? `${people} ${people === 1 ? "person" : "people"}` : "Off", "$20 for each person who uses it", people * 20, "Optional");
+      $("[data-mb]", box).textContent = p.mail; $("[data-ct]", box).textContent = `${n} new contacts a month`;
+      const tag = $("[data-ot]", box); tag.textContent = people ? "Added" : "Add-on"; tag.classList.toggle("on", !!people);
+      $$("li.gw", box).forEach((l) => l.classList.toggle("dim", !grow)); $$("li.ot", box).forEach((l) => l.classList.toggle("dim", !people));
+      $$("[data-pick]", root).forEach((b) => b.setAttribute("aria-pressed", b.dataset.pick === pick));
+    };
+    $$("[data-pick]", root).forEach((b) => (b.onclick = () => { pick = b.dataset.pick; show(); })); $$("[data-in]", box).forEach((i) => (i.oninput = show)); show();
   });
   const fit = () => $$(".fd-sc", root).forEach((s) => { s.style.zoom = 1; const st = s.parentNode; if (!st.offsetHeight || !matchMedia("(min-width: 1000px) and (min-height: 690px)").matches) return; const pad = parseFloat(getComputedStyle(s).paddingTop) * 2, need = [...s.children].reduce((a, c) => a + c.offsetHeight + 10, pad - 10); s.style.zoom = Math.max(.7, Math.min(st.clientWidth > 560 ? 1.18 : 1, st.clientHeight / need)).toFixed(3); });
   fit(); document.fonts.ready.then(fit); addEventListener("resize", fit, { signal });
