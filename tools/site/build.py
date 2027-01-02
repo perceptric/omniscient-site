@@ -131,6 +131,7 @@ def page(path, source, code=''):
 {footer}
 {words}<script type="module" src="/assets/web.js"></script>
 {globe}<script src="/assets/consent.js" defer></script>
+<script src="/assets/chat.js" defer></script>
 </body>
 </html>
 ''')
