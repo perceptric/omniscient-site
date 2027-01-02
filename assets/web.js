@@ -237,8 +237,8 @@ function mount(root, signal) {
   $$("[data-two]", root).forEach((box) => {
     const f = num, inp = (k) => $(`[data-in="${k}"]`, box), packs = [0, 1, 2, 4, 9, 19];
     const plans = {
-      starter: { name: "Starter", price: 19, contacts: 100, mail: T("Email automation from 1 inbox"), line: T("Keep track of your deals and email people") },
-      growth: { name: "Growth", price: 69, contacts: 1000, mail: T("Email automation from 3 inboxes"), line: T("Find new customers by email and LinkedIn") },
+      starter: { name: "Starter", price: 19, contacts: 100, mail: T("1 inbox"), line: T("Keep track of your deals and email people") },
+      growth: { name: "Growth", price: 69, contacts: 1000, mail: T("3 inboxes"), line: T("Find new customers by email and LinkedIn") },
     };
     let pick = "growth";
     const put = (k, out, left, usd, none) => {

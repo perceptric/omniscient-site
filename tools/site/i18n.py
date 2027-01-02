@@ -18,7 +18,7 @@ WORD = re.compile(r'[A-Za-z]{2}')
 # text the scripts write (assets/web.js and assets/consent.js)
 SCRIPT = [
     'Play motion', 'Pause motion', 'Enter your work email, such as you@company.com.',
-    'Email automation from 1 inbox', 'Email automation from 3 inboxes', 'Keep track of your deals and email people',
+    '1 inbox', '3 inboxes', 'Keep track of your deals and email people',
     'Find new customers by email and LinkedIn', 'For your whole team, billed monthly', '$30 for 1,000 more',
     '$50 for each extra one', '$20 for each person who uses it', 'Included', 'Optional', 'Off', 'Added', 'Add-on',
     '{n} person', '{n} people', '{n} new contacts a month', ', adds ${n} a month',
