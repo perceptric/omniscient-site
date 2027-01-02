@@ -249,8 +249,8 @@ function mount(root, signal) {
       const p = plans[pick], grow = pick === "growth", pack = packs[+inp("c").value], n = f(p.contacts + pack * 1000), li = +inp("l").value, people = +inp("o").value, lk = grow ? (li - 1) * 50 : 0;
       $("[data-name]", box).textContent = p.name; $("[data-for]", box).textContent = p.line; $("[data-tot]", box).textContent = "$" + f(p.price + pack * 30 + lk + people * 20);
       $("[data-xt]", box).textContent = T("For your whole team, billed monthly"); $('[data-row="l"]', box).hidden = !grow;
-      put("c", n, T("$30 for 1,000 more"), pack * 30, T("Included")); put("l", String(li), T("$50 for each extra one"), lk, T("Included"));
-      put("o", people ? T(people === 1 ? "{n} person" : "{n} people", people) : T("Off"), T("$20 for each person who uses it"), people * 20, T("Optional"));
+      put("c", n, T("$0.03/contact"), pack * 30, T("Included")); put("l", String(li), T("$50/account"), lk, T("Included"));
+      put("o", people ? T(people === 1 ? "{n} person" : "{n} people", people) : T("Off"), T("$20/seat"), people * 20, T("Optional"));
       $("[data-mb]", box).textContent = p.mail; $("[data-ct]", box).textContent = T("{n} new contacts a month", n);
       const tag = $("[data-ot]", box); tag.textContent = T(people ? "Added" : "Add-on"); tag.classList.toggle("on", !!people);
       $$("li.gw", box).forEach((l) => l.classList.toggle("dim", !grow)); $$("li.ot", box).forEach((l) => l.classList.toggle("dim", !people));

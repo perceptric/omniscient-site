@@ -19,8 +19,8 @@ WORD = re.compile(r'[A-Za-z]{2}')
 SCRIPT = [
     'Play motion', 'Pause motion', 'Enter your work email, such as you@company.com.',
     '1 inbox', '3 inboxes', 'Keep track of your deals and email people',
-    'Find new customers by email and LinkedIn', 'For your whole team, billed monthly', '$30 for 1,000 more',
-    '$50 for each extra one', '$20 for each person who uses it', 'Included', 'Optional', 'Off', 'Added', 'Add-on',
+    'Find new customers by email and LinkedIn', 'For your whole team, billed monthly', '$0.03/contact',
+    '$50/account', '$20/seat', 'Included', 'Optional', 'Off', 'Added', 'Add-on',
     '{n} person', '{n} people', '{n} new contacts a month', ', adds ${n} a month',
     'Meeting booked', 'Account sourced', 'Sequence live', 'Call logged', 'Buyer replied', 'Closed won',
     'Cookie choices', 'Cookies', 'Accept', 'Reject', 'Privacy policy',
