@@ -13,7 +13,7 @@ LANGS = {  # folder: (the page's lang, its name in the menu, how numbers are wri
 VOID = {'br', 'img', 'input', 'path', 'use', 'hr', 'rect', 'circle', 'ellipse', 'line', 'source', 'wbr', 'meta', 'link', 'polyline', 'polygon'}
 SKIP_TAGS = {'svg', 'script', 'style', 'pre', 'iframe'}
 SKIP_CLASS = re.compile(r'(?:^|\s)(?:win|show|fig|brand|sr-demo)(?=\s|$)')
-ATTRS = re.compile(r'(?<=\s)(alt|title|aria-label|placeholder)="([^"]*[A-Za-z]{2}[^"]*)"')
+ATTRS = re.compile(r'(?<=\s)(alt|title|aria-label|placeholder|data-h)="([^"]*[A-Za-z]{2}[^"]*)"')
 WORD = re.compile(r'[A-Za-z]{2}')
 # text the scripts write (assets/web.js and assets/consent.js)
 SCRIPT = [

@@ -256,5 +256,6 @@
 .oc .mm-eco a:hover{transform:translateY(-1px)}
 @media (prefers-reduced-motion:reduce){.oc .mm-otto,.oc .mm-ft,.oc .mm-ft i,.oc .mm-i,.oc .mm-eco a,.oc .mm-ol>svg:first-child,.oc .mm-fl a::after,.oc .mm-i b::after{transition:none!important}
 .oc .mm-otto:hover,.oc .mm-ft:hover,.oc .mm-ft:hover i,.oc .mm-i:hover,.oc .mm-eco a:hover,.oc .mm-otto:hover .mm-ol>svg:first-child{transform:none}}
-.oc .fgrid{grid-template-columns:1.2fr repeat(5,minmax(0,1fr))!important}
+.oc .fgrid{grid-template-columns:1.2fr repeat(6,minmax(0,1fr))!important}
 @media (max-width:900px){.oc .fgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+.oc .fleg a{display:inline;margin-left:14px;padding:0}

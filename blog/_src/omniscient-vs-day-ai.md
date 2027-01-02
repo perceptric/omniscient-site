@@ -5,7 +5,7 @@ target_keyword: "omniscient vs day ai"
 meta_description: "Omniscient vs Day AI for 2027: one charges per agent, the other one price for the team. Compare customer memory, lead finding, outbound and what a team of four would pay."
 type: versus
 topic: crm
-updated: 2026-12-30
+updated: 2027-01-02
 summary: "Day AI charges per agent and lets teammates join for free. Omniscient has one price for the whole team and comes with lead lists. Here's how their features, agents, outreach and real team costs compare."
 ---
 
@@ -131,17 +131,47 @@ Omniscient fits best when most of the team talks to buyers and you need a regula
 
 This table covers the main differences. [Day AI's pricing page](https://day.ai/pricing) lists everything each type of agent includes.
 
-| | Day AI | Omniscient |
-|---|---|---|
-| How you pay | Per agent, with free teammates | One price for the team, $19 or $69, plus $20 for each person who uses Otto |
-| Getting started | You need at least one Professional or Executive agent | Free with 25 contacts, then a 14-day trial when you add a card |
-| Memory | Email, calendar, meetings and Slack | Email, calendar, calls and notes, from 1 inbox on Starter or 3 on Growth |
-| Agents | One or more for each person, with their own jobs | One for the whole team, with ready skills, plus 2 searches that find leads every day |
-| Pipeline | From Professional | A board on every plan, and a forecast from Starter |
-| Finding buyers | People at companies you name on Executive, and brand-new companies on Super | A lead list for your ideal customer on every plan, with 1,000 contacts a month on Growth. Other searches with the AI add-on |
-| Outreach | Sequences from Professional, campaigns from your lists on Executive | Unlimited emails to any list from Starter, plus LinkedIn from 1 account on Growth |
-| Calls | A notetaker for Zoom, Meet and Teams, and it connects to Gong, Granola and Fireflies | Notes and next steps from Meet, Zoom and Teams transcripts, and from Fireflies, Fathom or tl;dv summary emails, with the AI add-on |
-| Your other CRM | Can read and update Salesforce and HubSpot | Imports once from HubSpot, Salesforce, Attio and Pipedrive, with no ongoing sync |
+### Who is stronger at each job
+
+```verdict
+Finding new companies | us | On every plan, next to $800 a month on Day AI
+Remembering everyone's meetings | them | Free teammates are covered too
+Price when one person sells | them | One $60 agent covers a whole team
+Outreach to your own list | us | From $19 for the team, next to a $200 agent
+Designing agents for each job | them | Every agent has its own skills and permissions
+Starting on day one | us | One agent with ready-made skills
+Keeping Salesforce or HubSpot | them | Its agents work on top of both
+Checking an answer | us | Each fact keeps the customer's own words
+```
+
+### Feature by feature
+
+This is the full list, with the plan each feature starts on.
+
+```matrix
+## Finding customers
+New leads | + A lead list on every plan, with 100 new contacts a month on Starter and 1,000 on Growth | ~ Brand-new companies on Super, at $800 a month
+People at a company you name | + From the Chrome extension, on every plan | ~ On Executive, at $200 a month
+## Email and outreach
+Email sync | + Gmail, Outlook or IMAP, with 1 inbox for the team on Starter and 3 on Growth | + Gmail and calendar, for free teammates too
+Automatic follow-ups | + Unlimited emails on both plans, 100 a day from a work mailbox by default | ~ From Professional
+Outreach to your own list | + On both paid plans | ~ On Executive
+## Calls and meetings
+Call recording | - Not included. Notes come from the Meet, Zoom or Teams transcript | + For every teammate, with clips
+Meeting notes | ~ With the AI add-on, for Meet, Zoom and Teams | + For every teammate
+## AI
+Memory | + Emails, meetings, calls and notes | + Emails, calendar, meetings and Slack
+Agents | = One for the whole team, plus 2 that find leads, with the AI add-on | = One or more for each person, each with its own job
+Work on a schedule | = Workflows, lead agents and a morning digest | + 2 skill slots on Turbo, 5 on Professional, 10 on Executive
+Claude and ChatGPT | + MCP server with 80+ tools, for Claude, ChatGPT and Cursor | + Claude, Cursor and Claude Code
+## Pipeline and reports
+Pipeline | + A board on every plan, free included | ~ From Professional
+## Security, setup and price
+Working beside another CRM | - One-time imports, with no ongoing sync | + Agents read and update Salesforce and HubSpot
+How you pay | = One price for the whole team, $19 or $69 a month | = For each agent: $24, $60, $200 or $800 a month
+Teammates | = Unlimited on both paid plans | = Free, once you have a Professional agent or higher
+Billing | = Monthly | = Prices shown are for a year paid upfront
+```
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=omniscient-vs-day-ai&start=crm)**
 
@@ -273,6 +303,20 @@ Here's the same comparison for five people:
 ![What a team of 5 pays a month. On Day AI, billed annually: one Professional agent with four free teammates $60, one Professional and four Turbo agents $156, and five Professional agents $300. On Omniscient, billed monthly, Growth with the AI agent for five people is $169](team-cost.svg "A team of 5, a month")
 
 Larger teams get a discount on Day AI, starting at 10% off once you have 21 agents.
+
+### Work out the price for your team
+
+Move the sliders to your own numbers. On both tools, you only pay for an AI agent for the people who need one.
+
+```cost
+agents: People who need an AI agent
+us: Starter | $19 base, $20 agent | 1 connected inbox, 100 new contacts a month, follow-ups and a forecast
+us: Growth | $69 base, $20 agent | 3 connected inboxes, 1,000 new contacts a month and LinkedIn steps
+them: Professional | $60 agent | Pipeline work, sequences and 5 skill slots
+them: Executive | $200 agent | Campaigns from your own lists and people at companies you name
+them: Super | $800 agent | Finds brand-new companies
+note: Day AI's prices are for a year paid upfront, with one agent for each person who needs one and free teammates. Omniscient's prices are monthly, and the AI agent is $20 for each person who uses it.
+```
 
 ## How to move from Day AI to Omniscient
 

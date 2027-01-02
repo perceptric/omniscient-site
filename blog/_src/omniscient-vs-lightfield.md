@@ -5,7 +5,7 @@ slug: omniscient-vs-lightfield
 target_keyword: "omniscient vs lightfield"
 type: versus
 topic: crm
-updated: 2026-12-30
+updated: 2027-01-02
 summary: "Lightfield and Omniscient are two AI CRMs that do a lot of the same things. Here's how they compare on features, lead finding, outreach, setup, and what a team of ten would pay."
 ---
 
@@ -129,16 +129,54 @@ These are the main features and the plans they're on:
 
 The two are close on calls and outreach. Setup, account scoring and billing are where they differ most. You can check the full details on [Lightfield's pricing page](https://lightfield.com/pricing).
 
-| | Lightfield | Omniscient |
-|---|---|---|
-| Getting started | Request a demo, and its team moves your data | Sign up free, then connect your inbox to start a 14-day trial |
-| Finding buyers | Scored accounts, list building, and new lookalike companies every week | One lead list for your ideal customer on every plan, with 100 new contacts a month on Starter or 1,000 on Growth. More searches and 2 agents with the AI add-on |
-| Buying signals | New executives, job changes, team growth, tech changes, and funding | Job changes for people you've saved, checked monthly. Hiring and website visitors on Growth. No funding data |
-| Outreach | Email and LinkedIn sequences | Unlimited emails from 1 inbox on Starter or 3 on Growth, plus LinkedIn from 1 account on Growth |
-| Calls | Recording, transcripts, and suggested updates | Notes, next steps and suggested deal updates from Meet, Zoom and Teams transcripts, with the AI add-on. No recording |
-| AI | Ask Lightfield, plus an assistant that works before you ask | Otto searches for leads, drafts emails and answers questions, for $20 a month a person with 1,000 AI credits |
-| Next to another CRM | Two-way sync with Salesforce or HubSpot, on Enterprise | One-time imports from HubSpot, Salesforce, Attio, and Pipedrive, with no two-way sync |
-| How you pay | Yearly, through sales, with credits for automations and sequences | A public price for the whole team, billed monthly, plus the AI for each person who uses it |
+### Who is stronger at each job
+
+```verdict
+Starting this week | us | Sign up free and connect an inbox
+Help with moving an old CRM | them | Its team and an AI agent do the move
+Finding people without a list | us | Describe the buyer, on every plan
+Ranking a list you have | them | Every account gets a score and buying signals
+Asking the AI about a customer | even | Both answer from your emails and calls
+Call recording | them | Recording and transcripts are built in
+A price you can see | us | $19 or $69 a month, listed on the website
+Adding one more seller | us | $20 a month with the AI, next to $200 for a capture seat
+```
+
+### Feature by feature
+
+This is the full list, with the plan each feature starts on.
+
+```matrix
+## Finding customers
+New leads | + A lead list on every plan, with 100 new contacts a month on Starter and 1,000 on Growth | + Prospecting and list building
+Buying signals | ~ Companies that are hiring, on Growth. Job changes for saved people, from Starter | + New executives, job changes, team growth, tech changes and funding
+Scoring | = A fit score out of 100 for each person | + A score for each target account
+## Email and outreach
+Email sync | + Gmail, Outlook or IMAP, with 1 inbox for the team on Starter and 3 on Growth | + For everyone with a capture seat
+Slack conversations | - Not captured. Slack gets a daily digest | + Captured
+Automatic follow-ups | + Unlimited emails on both plans, 100 a day from a work mailbox by default | + Email sequences
+LinkedIn steps | ~ 1 sender on Growth, and more at $50 a month each | + LinkedIn sequences
+## Calls and meetings
+Call recording | - Not included. Notes come from the Meet, Zoom or Teams transcript | + With a capture seat
+Meeting notes | ~ With the AI add-on, for Meet, Zoom and Teams | + With a capture seat
+Meeting briefs | ~ With the AI add-on, up to a day ahead | + Meeting prep
+## AI
+AI assistant | ~ Ask Otto, at $20 a month for each person who uses it | + Chat, for viewer seats too
+Suggested deal updates | ~ With the AI add-on, each with the customer's own words | + With a capture seat
+AI credits | = 1,000 a month for each person with the AI add-on | = One pool for the year, with a hard cap if you want one
+## Pipeline and reports
+Reports | + Outreach reports on both plans. Reports from a question need the AI add-on | + Dashboards and reporting
+Workflows | + Up to 50 steps in each one | + Described in plain words, or built step by step
+Records | = 500,000 on both paid plans | = Up to 750,000 on Growth
+## Security, setup and price
+Audit logs and field permissions | + On both paid plans | ~ On Enterprise, for 21 seats or more
+Working beside another CRM | - One-time imports, with no ongoing sync | ~ Two-way sync, on Enterprise
+Moving your data | = Imports from HubSpot, Salesforce, Attio, Pipedrive and CSV files | = Its team and an AI agent move it for you
+How you pay | = One price for the whole team, $19 or $69 a month | = A quote from sales
+Adding a person | = No extra charge, or $20 a month with the AI | = $200 a month for a capture seat beyond your plan
+Free trial | = 14 days, starting when you add a card to connect an inbox | = Starts with a demo
+Billing | = Monthly | = Yearly
+```
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=omniscient-vs-lightfield&start=crm)**
 
@@ -271,6 +309,17 @@ A sixth seller | $200 a month past your included seats | [+ $20 a month with the
 ```
 
 Each new salesperson who uses the AI agent adds $20 a month on Omniscient. On Lightfield, it's $200 once you're past the seats in your plan, and that includes saving the person's email. On Omniscient, a sixth seller's inbox wouldn't be synced if you've already connected 3.
+
+### Work out the price for your team
+
+Move the sliders to your own numbers. You only add the AI agent for the people who'd use it.
+
+```cost
+us: Starter | $19 base, $20 agent | 1 connected inbox, 100 new contacts a month, follow-ups and a forecast
+us: Growth | $69 base, $20 agent | 3 connected inboxes, 1,000 new contacts a month and LinkedIn steps
+them: (your quote) | ask team | Divide the yearly total by 12
+note: Lightfield gives its prices on a sales call, so add your quote when you have it. Omniscient's prices are monthly, and the AI agent is $20 for each person who uses it.
+```
 
 ## How to move from Lightfield to Omniscient
 

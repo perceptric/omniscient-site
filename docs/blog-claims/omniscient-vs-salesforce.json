@@ -1,6 +1,6 @@
 {
   "evidence_scope": "Own pages of Attio, HubSpot, Pipedrive, Salesforce Sales Cloud, and tryomniscient.com/pricing",
-  "checked": "2026-12-26",
+  "checked": "2027-01-02",
   "claims": [
     {
       "id": "attio-prices",
@@ -499,6 +499,24 @@
       "claim": "The lead search in the screenshot found 48 people",
       "status": "example",
       "evidence": "Shown in the product screenshot beside it"
+    },
+    {
+      "id": "matrix-them",
+      "claim": "Every cell about the other tool in the feature matrix and the verdict, with the plan each feature starts on",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/sales/pricing/ (read December 30, 2026, docs/blog-prices.md; the page refused automated reading on January 2, 2027), and docs/blog-tool-facts.md"
+    },
+    {
+      "id": "matrix-us",
+      "claim": "Every Omniscient cell in the feature matrix: 500,000 records, an MCP server with 80+ tools, Gmail, Outlook and Microsoft 365 or IMAP, up to 50 steps in a workflow, up to 50 custom objects, and the plan each feature starts on",
+      "status": "supported",
+      "evidence": "docs/omniscient-facts.md, sections 2 to 13 (read January 2, 2027)"
+    },
+    {
+      "id": "calculator",
+      "claim": "What the calculator shows for a team of 5 where all five use the AI: Omniscient Starter $119, Growth $169. Other tool: 5 x $25 = $125; 5 x $100 = $500; 5 x $195 = $975",
+      "status": "math",
+      "evidence": "$19 + 5 x $20 = $119; $69 + 5 x $20 = $169; year one is 12 x the month plus any one-time fee. 5 x $25 = $125; 5 x $100 = $500; 5 x $195 = $975"
     }
   ]
 }

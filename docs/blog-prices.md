@@ -2,6 +2,8 @@
 
 Every list post takes prices from here. Each line was read on the vendor's own pricing page this month. Write prices in the listicle format: `Tier: $X/user/month billed annually or $Y/user/month billed monthly`. Where a page gives one figure with no billing label, write the figure with no billing term. Where we couldn't read a price, link "See pricing" to the vendor's page and log it in docs/blog-checks.md.
 
+Re-read on January 2, 2027 with no change: Attio, Copper, folk, Day AI, Lightfield and Monaco. Close, Pipedrive and Salesforce refused automated reading that day, so their last read dates stand.
+
 Ratings: only the Capterra scores already in our posts (listed under each tool). G2 blocks our reader, so no G2 scores. Never add a score that isn't listed here.
 
 ## Omniscient (tryomniscient.com/pricing, January 1, 2027)
@@ -21,7 +23,8 @@ Ratings: only the Capterra scores already in our posts (listed under each tool).
 - 14-day free trial of Pro. Startup program: 80% off yearly Pro and credits in year 1, 30% in year 2, up to 10 users.
 - AI on credits: 200 to 5,000 Ask Attio credits per user a month, 250 to 20,000 workspace credits a month by plan.
 
-## HubSpot Sales Hub (hubspot.com/pricing/sales, plan prices re-read December 30, 2026)
+## HubSpot Sales Hub (hubspot.com/pricing/sales, plan prices re-read January 2, 2027)
+- January 2, 2027: new customers see Starter at $7 a seat next to the $20 list price. Posts use $20 for the math and mention $7.
 - Free: $0/month, up to 2 users
 - Starter: from $20/seat/month, with lower prices for new customers
 - Professional: $90 to $100/seat/month by how you pay, plus $1,500 one-time onboarding
