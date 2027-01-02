@@ -178,9 +178,17 @@ Good tracking depends on up-to-date deals. When every deal shows its current sta
 
 For three people, a shared spreadsheet can do the job as long as someone updates it every week.
 
-If those updates keep slipping, a CRM can take over some of the work. [Omniscient](/product/meetings/), for example, is an agentic CRM for B2B teams. It suggests changes to a deal's stage and amount based on what the customer said on the call. That means less typing for your team and a board that stays closer to the real state of each deal. If you have only a few deals open at a time, the spreadsheet is likely enough for now.
+If those updates keep slipping, a CRM can take over some of the work. [Omniscient](/product/meetings/) is an agentic CRM for B2B teams, and it lets you set a target for each rep or for the team, by month or by quarter.
 
-![The pipeline board in Omniscient with deals by stage](/assets/blog/product/pipeline-board.webp "Every open deal by stage, so you can see what's left to win")
+For the camera rental team, you'd enter $95,000 for the senior rep, $80,000 for the second and $50,000 for the new one. The forecast then sets each person's deals beside that number. A deal counts at its amount times the win chance of its stage, so an $11,000 booking at a 60% stage adds $6,600. If the new rep has signed $20,000 and has $24,000 in weighted deals, you can see in week six that $6,000 is still missing.
+
+In your weekly check-in, open Opportunities as a table and sort by close date or owner. Each row shows the stage, amount, close date and next meeting, which makes it clear which deals have nothing booked.
+
+![The Opportunities table in Omniscient with 13 deals, showing company, stage, amount, close date, owner and next meeting, where seven deals have no meeting booked](/assets/blog/product/deals-table.webp "Sorted by next meeting, so the deals without one are together at the bottom")
+
+The numbers stay closer to reality with the AI add-on. If a studio says on a call that it needs the lights for four weeks instead of two, Otto, the AI agent, suggests a new amount with that sentence beside it, and the rep accepts or dismisses it.
+
+Targets and the forecast are on both paid plans, which start at $19 a month for the whole team. Otto adds $20 a month for each person who uses it. If you have only a few deals open at a time, the spreadsheet is likely enough for now.
 
 With the numbers already in view, you can use your weekly check-ins to talk about specific deals and where people need help.
 
@@ -204,5 +212,5 @@ A: Once a year works for a lot of teams, or every quarter if your business chang
 ```
 
 ```cta
-See what's won, what's open, and what's left to sell on one board.
+See what's won, what's open, and what's left to sell for each person.
 ```

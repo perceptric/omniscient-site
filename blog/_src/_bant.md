@@ -151,29 +151,35 @@ Keep the buyer's own words where they matter. "No more than forty thousand" tell
 
 ### Using a CRM to keep track
 
-It takes discipline to write notes after every call, and software can take over part of the work. In [Omniscient](/product/ask-ai/), an agentic CRM for B2B teams, you can ask its agent, Otto, "What's the budget for the Greta deal, and who has to sign?" It searches the calls and emails and shows the sentence behind each answer. If nobody has mentioned a budget, it says so, which tells you what to ask next.
+It takes discipline to write notes after every call, and software can take over part of the work. [Omniscient](/product/ask-ai/) is an agentic CRM for B2B teams, and its AI agent, Otto, can score a deal on BANT from what the buyer has said.
 
-![A company in Omniscient with a brief and three facts: next step, timeline and an open question, each with the quote it came from](/assets/blog/product/facts-with-quotes.webp "Facts on a company record in Omniscient, each with the quote it came from")
+If you call Greta over Google Meet, Zoom or Microsoft Teams, Otto writes the notes from the transcript. You then open Ask Otto, type / and pick the skill called Qualify a deal. Asked to use BANT on the Greta deal, it goes through the four letters and backs each one with a quote:
 
-Otto depends on calls, emails and notes. If you sell mostly in person, for example in a showroom, someone still needs to type a short note after each meeting.
+- **Budget:** "No more than forty thousand", with a question to ask next: are the chairs included?
+- **Authority:** Greta chooses and Lindqvist signs.
+- **Need:** people are sharing desks, and more colleagues start in May.
+- **Timeline:** the keys on April 15, and everyone in on May 3.
 
-You can add those notes from the Chrome extension, which opens a person's record beside LinkedIn or Gmail.
+![The Ask Otto screen in Omniscient with a slash typed and a list of skills, including Prep for a meeting, Wrap up a call and Qualify a deal](/assets/blog/product/skill-picker.webp "Type / to choose Qualify a deal")
 
-![Notes about a person in the Omniscient side panel](/assets/blog/product/extension-notes.webp "Notes on a contact in the Omniscient side panel")
+You can also ask one thing at a time, such as "What's the budget for the Greta deal, and who has to sign?" The answer comes with its source, so you can read the sentence yourself.
 
-Here are Omniscient's main features:
+Otto depends on calls, emails and notes. If you sell mostly in person, for example in a showroom, someone still needs to type a short note after each meeting. You can add it from the Chrome extension, which opens a person's record beside LinkedIn or Gmail. The note below covers authority and timing in two lines: 40 seats by March, and a CFO who signs off on anything over $50,000.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+![The Omniscient side panel next to a LinkedIn profile, open on the Notes tab with two saved notes about seats, timing and who signs](/assets/blog/product/extension-notes.webp "Two short notes that answer the authority and timeline questions")
 
-It's a good fit if you want your leads, outreach and deal notes in one system. It has no phone dialer, so if your team qualifies leads by phone all day, look for a CRM with built-in calling.
+To keep the answers where you can filter by them, add four fields to your deals: Budget as currency, Signs off as person, Need as text and Decision date as date. You can also make a stage require a field, so a deal can't move to Quoted until Budget is filled in.
+
+Here are the Omniscient features that help most with BANT, and the plan each one needs:
+
+- **Your own fields and required fields (free):** the four letters as real fields on each deal
+- **Chrome extension (free):** notes and deal details beside LinkedIn and Gmail
+- **Email and calendar sync (Starter):** up to a year of past messages, filed under the right person and deal
+- **Roles on a deal (free):** mark people as Economic buyer, Decision maker, Champion or Blocker
+- **Call notes (AI add-on):** a summary, what was learned and the next steps, with no bot in the call
+- **Qualify a deal (AI add-on):** BANT, MEDDPICC or SPICED, with a quote for each point and a question for each gap
+
+Starter is $19 a month for the whole team, and the AI add-on is $20 a month for each person who uses it. It's a good fit if you want your leads, outreach and deal notes in one system. It has no phone dialer, so if your team qualifies leads by phone all day, look for a CRM with built-in calling.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=bant&start=crm

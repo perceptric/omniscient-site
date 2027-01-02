@@ -130,7 +130,7 @@ Affinity is a strong choice for private capital firms, and its relationship scor
 
 ```tools
 Tool | Domain | What it is | Plans with MCP | Best for
-Omniscient | tryomniscient.com | An agentic CRM for the whole sales motion | Both plans | A company that sells to customers
+Omniscient | tryomniscient.com | An agentic CRM for B2B sales teams | Starter and Growth | A portfolio company that sells to other businesses
 Affinity | affinity.co | A CRM for private capital | Scale and up | A fund that relies on introductions
 folk | folk.app | A light CRM built around people | Every plan | A small fund or studio
 Attio | attio.com | A CRM you shape yourself | Every plan | A fund that wants its own data model
@@ -156,30 +156,52 @@ Attio is a customizable CRM that pulls in contacts from your email and calendar.
 
 ### Omniscient
 
-- **Best for:** B2B companies that want one CRM for finding leads, outreach and deals
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** portfolio companies and other B2B teams that want to find customers and run their deals from Claude or ChatGPT
+- **Pricing:** [From $19 a month](/pricing/) for the whole team, MCP included. Growth is $69 a month, and the built-in AI agent is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM for sales teams. It finds leads from a description, sends outreach from your own mailbox, and keeps each email and meeting on the right account. Its [MCP server](/product/mcp/) connects to Claude, ChatGPT and Cursor at no extra cost, and you can choose read-only access.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It combines a database of people to sell to, email and LinkedIn outreach, and a CRM that files emails and meetings under the right company and deal. "Agentic" means it has its own AI agent, Otto, and you can also work with the same records from Claude, ChatGPT or Cursor.
 
-![Call notes in Omniscient with a summary, what was learned and the next steps for each side](/assets/blog/product/call-notes.webp "Call notes with a summary, what the buyer said and the next steps for each side")
+It tracks buyers and sales, where Affinity tracks founders and introductions. That makes it an option for the companies you've invested in.
 
-There's also a Chrome extension that shows a company's record next to its website, so you can check your history with a company while you read about it.
+#### Connecting it to Claude or ChatGPT
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "A company's record beside its own website")
+The [MCP server](/product/mcp/) address is `https://app.tryomniscient.com/api/mcp`. You paste it into your AI app, sign in to Omniscient and press Allow. The approval screen lists what the connection may do, and switches let you limit it to reading records.
 
-Here are Omniscient's main features:
+![The Connect Claude to Northwind screen in Omniscient, listing search and read, add and update records, and add notes, with Cancel and Allow buttons](/assets/blog/product/connect-claude.webp "The approval screen names each thing Claude may do with your sales records")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+The server has more than 80 tools. Say one of your portfolio companies sells warehouse software, and its founder wants the numbers for Monday's board call. The founder can ask Claude:
 
-**The drawback** for investors is that Omniscient isn't made for investing. It has no relationship score and no fund setup, so a fund is better served by Affinity, folk or Attio. Starter comes to $228 a year for a whole team, well below $288 a person on folk Standard or $2,300 a person on Affinity Scale, but a fund would be paying for sales tools it may never open. It fits portfolio companies and other teams that sell to customers.
+> Using Omniscient, list our open deals above $20,000 that close this quarter. For each one, give me the stage, the next step and the date of the last email or meeting.
+
+Claude reads the live deals and answers with that list. A second message, such as "set the next step on the Brightline deal to 'send the security answers by Friday'", writes the change to the deal.
+
+#### A meeting history you can question
+
+Affinity users often ask "have we met this company, and what did we write down?" Omniscient answers that for customers. Each company has a page with its emails, meetings, notes and files, and with the AI add-on Otto writes notes from the transcript that Zoom, Google Meet or Teams makes.
+
+![Call notes on a 30-minute Brightline call in Omniscient, with a summary, three things learned and next steps for Jordan and Sofia](/assets/blog/product/call-notes.webp "Notes from a customer call, ready for Otto or Claude to quote later")
+
+These notes say that the CFO signs, and that he wants a security questionnaire and a reference first. Ask "what does Brightline need before it signs?" a month later, and that's the answer you get, with its source.
+
+#### Checking a company while you're on its website
+
+The Chrome extension opens a panel beside any company's site. It shows whether the company is already in the CRM, who you know there and which deals are open. You can also pick a department, such as Finance, and get people who work there with their work emails.
+
+![The Omniscient side panel next to the website of Verda, a robotics company, with its industry, size, one known contact and an open deal in Proposal](/assets/blog/product/extension-company.webp "Your history with a company, beside its own website")
+
+Here are Omniscient's main features for a team comparing MCP servers:
+
+- **MCP server (Starter):** read and change companies, people, deals and notes, up to 100 records at a time and 600 calls a minute
+- **Email through MCP (Starter):** up to 20 emails an hour from your AI app
+- **Email and calendar sync (Starter):** up to a year of Gmail or Outlook history, from 1 inbox on Starter or 3 on Growth
+- **Lead finding (free):** one list that follows your ideal customer on every plan, with more searches through Otto, such as "Warehouse managers at 3PL companies in Ohio" (AI add-on)
+- **Call notes and meeting briefs (AI add-on):** written from your meeting app's transcript, with no bot in the call
+- **Custom objects (free):** up to 50 kinds of record, such as Investors or Board meetings, which you set up by hand
+- **Chrome extension (free):** records beside LinkedIn, Gmail and company websites
+
+**The drawback** for investors is that Omniscient has no score for how well a colleague knows someone, and no ready setup for a fund. You'd create the Fund and Portfolio objects yourself, and lead finding and outreach would be parts of the product your firm may never open. Growth also connects 3 inboxes at most, so a seven-person fund couldn't sync every partner's email.
+
+A fund is better served by Affinity, folk or Attio. For a portfolio company with five sellers, Omniscient costs $69 a month on Growth, or $169 if all five use Otto.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=affinity-mcp&start=crm
@@ -205,5 +227,5 @@ A: The AI gets the same access as the person who signed in. The rest is up to yo
 ```
 
 ```cta
-Does your company sell to other businesses? See what Omniscient does with your own inbox and calendar.
+Does your company sell to other businesses? Connect Omniscient to Claude and ask about your own deals.
 ```

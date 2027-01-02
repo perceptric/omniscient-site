@@ -145,56 +145,71 @@ Claude is the strongest choice here for the reading part of a deal at a small fi
 ### 3. Omniscient
 
 - **Best for:** Firms that write to owners before there's a banker involved
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the firm, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn. The AI agent costs $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM. It's built for B2B sales, and direct deal sourcing works in a similar way: you find the right owner, start a conversation and stay in touch until the timing is right.
+[Omniscient](/) is an agentic CRM, which means a shared record of contacts and deals with an AI agent, called Otto, working inside it. It's built for B2B sales teams. Direct deal sourcing follows similar steps: you find the owner, write to them, and stay in touch until they're ready to talk about selling.
 
-You describe who you're looking for, such as "owners of playground equipment makers in the Midwest", and get people with verified work emails. You can narrow the list by industry, location, company size and revenue. Otto, its built-in agent, helps you write to them, and the emails go out from your own mailbox.
+For a small private equity firm, it covers the years before a letter of intent. Due diligence and portfolio reporting stay in other tools.
 
-The record matters most over the long run. If an owner replies that she won't sell for at least two years, that email stays with her details. Facts from calls are saved with the person's own words next to them:
+#### Build a target list of owners
 
-![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact comes with what the person actually said")
+Type a request such as "Owners and presidents of playground and park equipment manufacturers in the Midwest with 20 to 150 employees". Otto can filter by title, industry, employee count, revenue and place. It shows 8 people to check first, and you mark who fits before it finds the rest, up to 500 in the first list.
 
-You could add a date field called "Call again" and sort by it. When the time comes, whoever opens the record has the full background, even if a different partner had the first conversation.
+Each person then gets a fit score out of 100 against the ideal target you describe, with a Yes, Close, No or Not known for title, size, industry and place. The score is a way to sort the list. It says nothing about the quality of the business.
 
-The Chrome extension helps during research. On a company's website, it shows whether anyone at your firm has been in touch:
+![The Omniscient panel showing a score of 92, strong fit, with a check or a dash next to title, seniority, industry, company size and place](/assets/blog/product/extension-fit-score.webp "Each part of the score is listed, so you can see that company size was close and the rest matched")
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "What your firm knows about a company")
+A firm with one buy box can do this without the AI agent. Every plan has one lead list that follows the titles, industry, size and place you describe. Typing separate searches to Otto, such as one for each platform you're building, is what the add-on is for.
 
-Here are Omniscient's main features:
+Small family companies are less likely to list staff online, so some owners won't come back with a work email. People without a verified email don't count toward your monthly contacts.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### Write to them from a partner's own address
+
+Save the list, then add it to a workflow: an email on day one, a wait, a second email, and a LinkedIn connection request if you're on Growth. Otto can draft the emails from a Knowledge document that explains what your firm buys and how it treats staff after a sale. The emails go out from the partner's mailbox on weekdays between 9 and 5 in the owner's time zone. Follow-ups stop when the owner replies.
+
+With the AI add-on, replies are sorted into Interested, Not interested, Out of office and Other. For a firm that writes to 40 owners a week, that puts the two or three real conversations at the top.
+
+#### Remember what an owner said two years ago
+
+Say an owner replies that she won't think about selling until her daughter finishes college in 2029. The email is filed under her and her company. Otto's brief on the company can then show that as a Timeline fact, with her words beneath it. The example below shows the same layout for a customer called Lumen Health.
+
+![Otto's brief on Lumen Health with a next step, a timeline and an open question, each followed by the customer's own sentence](/assets/blog/product/facts-with-quotes.webp "A Timeline fact keeps the person's own sentence, which helps when a different partner picks up the phone")
+
+To act on it, add a date field named Call again and a saved view sorted by that date. You can also add fields such as Owner age, Succession plan and Estimated EBITDA. These are set up by hand in Settings, Data model, along with stages such as Identified, In contact, NDA signed, Letter of intent and Closed.
+
+#### Check the firm's history from a company's website
+
+While you research a target, open its website with the Chrome extension on. The panel shows whether the company is already in Omniscient, who your firm knows there, and any open deal. If nobody is saved yet, pick a department such as Leaders or Finance to look for people and their work emails.
+
+![A company's website with the Omniscient panel beside it, showing its industry, size and location, one saved person and one open opportunity](/assets/blog/product/extension-company.webp "A quick check before you write to a company a colleague may already know")
+
+Here are Omniscient's main features for a private equity firm, and where each one starts:
+
+- **One target list (free):** owners who fit your criteria, arriving until the plan's contacts run out
+- **More searches (AI add-on):** a new list for each sector, typed to Otto as a sentence
+- **New contacts (Starter):** 100 a month with a verified work email, 1,000 on Growth, and $30 for another 1,000
+- **Agents that keep looking (AI add-on):** 2 extra agents that add 10 to 100 people a day, with your approval if you want it
+- **Outreach (Starter):** email steps from your own mailbox, with up to 3 versions compared
+- **Email and calendar sync (Starter):** Gmail, Outlook or IMAP, with up to a year of history
+- **Custom fields and pipelines (free):** separate pipelines for add-ons and platforms, each with its own stages
+- **Chrome extension (free):** company history beside LinkedIn, Gmail or a target's website
+- **Field permissions and audit logs (Starter):** hide a field such as Asking price from people who don't need it
+- **Meeting briefs and call notes (AI add-on):** written from your meeting transcripts, with no bot in the call
 
 **Pros**
 
-- **Search and outreach together:** It [finds companies and writes to them](/product/prospecting/) from one place.
-- **A lasting record:** It [keeps every conversation](/product/omniscience/) with an owner, whoever had it.
-- **Lower price than a private equity CRM:** Five people pay $169 a month on Growth, with the AI agent for everyone. That's $2,028 a year, compared with at least $10,000 for Affinity.
+- **Search and outreach together:** You can [find owners and write to them](/product/prospecting/) without exporting a list between two tools.
+- **A long memory:** It [keeps every conversation](/product/omniscience/) with an owner on one timeline, whoever had it.
+- **Lower price than a private equity CRM:** A firm of five pays $169 a month on Growth with the AI agent for all of them. That's $2,028 a year, compared with at least $10,000 for Affinity.
 
 **Cons**
 
-- **Made for sales:** There's no investor reporting and no data room.
-- **The AI agent is charged per person:** It's $20 a month for each user. If you only want to search for companies, the whole firm can share Clay's Flex plan for $50 a month.
+- **Made for sales:** There's no investor reporting, fund accounting or data room.
+- **No ownership data:** You can search for people with the title Owner, but you can't filter for founder-owned companies, which is Grata's strength.
 - **No relationship scores:** It doesn't rate who on your team knows whom, as Affinity does.
-- **Shorter track record:** It's a newer product, so use the free start to check that it fits your process.
+- **Three connected mailboxes on Growth:** A firm of five picks which three partners' email is synced.
 
-Omniscient fits firms that source their own deals and build relationships over years. If most of your deals come from bankers, or you need fund-level reporting, Affinity is the better choice.
+Omniscient fits firms that source their own deals and build relationships over years, at $169 a month for five people. If most of your deals come from bankers, or you need fund-level reporting, Affinity is the better choice. If you only want to search for companies, the whole firm can share Clay's Flex plan for $50 a month.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-tools-for-private-equity&start=crm
@@ -527,7 +542,7 @@ Choose Affinity if deals come to you through your network. For due diligence, a 
 
 For finding companies, Grata is made for buyers and covers small, founder-owned businesses. ZoomInfo suits larger targets, while Clay is better when you're looking for a very particular kind of company.
 
-If you contact owners directly and follow up over years, [Omniscient](/product/outreach/) can help you find them and keep track of what they said. It's free to start with 25 contacts, and you don't need a card.
+If you contact owners directly, [Omniscient](/product/outreach/) can build the list, send the first emails from a partner's address, and hold a Call again date with the owner's own words next to it. The CRM is free to start with 25 contacts and no card. That includes one list of owners who fit your criteria. Email needs Starter, and searches you type to Otto need the AI add-on.
 
 Start with the stage that costs your team the most time, and test one tool there on a past deal. These guides go further:
 
@@ -545,9 +560,9 @@ A: Claude is a strong choice, because it can read long documents and works insid
 Q: Is it safe to put deal documents into AI?
 A: Only if your NDA allows it, and only on a business plan whose terms you've read. Keep them out of personal accounts.
 Q: What CRM do private equity firms use?
-A: Affinity is one that's built for private capital. Smaller firms that write to owners directly can also use a sales CRM, such as Omniscient.
+A: Affinity is one that's built for private capital. Smaller firms that write to owners directly can also use a sales CRM, such as Omniscient, with fields like Call again and Succession plan added by hand.
 ```
 
 ```cta
-Find the owners you'd like to meet, and keep every conversation on record. Start free in Omniscient with the CRM and 25 contacts.
+Find owners by industry, size and place, and keep what each one told you on record. Start free in Omniscient with the CRM and 25 contacts.
 ```

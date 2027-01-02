@@ -181,11 +181,19 @@ You may not need slides at all for a small meeting. If you're only meeting Carla
 
 Steps 1 and 2 take the most time, and how long depends on the quality of your records. A note such as "good call, likes bikes" won't give you a first slide. Encourage your team to write down what buyers say in their own words, or save call transcripts with the deal.
 
-[Omniscient](/product/omniscience/) can help with this part. It keeps emails and meeting transcripts on each deal, so you can ask "What has Carla said about bikes and reception, word for word?" and get the quotes with their dates. You can also ask for a list, such as hotels that have been customers for more than a season, and [export it to CSV](/product/ask-ai/).
+[Omniscient](/product/omniscience/) can help with this part. It's an agentic CRM that keeps emails and meeting transcripts on each deal, and its agent, Otto, answers questions about them.
 
-![A brief for a deal in Omniscient, with a short summary of where it stands and what's still open](/assets/blog/product/deal-brief.webp "A deal brief in Omniscient, useful for slides 1, 3 and 8")
+**For slide 1,** ask "What has Carla said about bikes and reception, word for word?" You get the three sentences, each with the call or email it came from, so you can open the source before you put a quote on a slide. Facts like these also collect under the brief on her company's record:
 
-Asking about deals comes with its AI add-on, at $20 a month for each person who uses it. The CRM itself starts at $19 a month for the whole team. Omniscient doesn't make slides, so you'd still build the deck in Google Slides, PowerPoint or a similar tool. If you only prepare a few decks a year, careful notes in your current CRM will be enough.
+![A company brief in Omniscient with a next step, a timeline and an open question under it, each followed by the words the customer used](/assets/blog/product/facts-with-quotes.webp "Each fact is followed by the words the customer used, ready for the first slide")
+
+**For slides 3 and 8,** open the deal. The brief says who wants what, and the fields beside it hold the amount, the close date and the next step:
+
+![A deal in Omniscient with its amount, close date and stage, a two-sentence brief on what the CFO is waiting for, and the next meeting](/assets/blog/product/deal-brief.webp "The stage, the amount and what the customer is waiting for, on one screen")
+
+**For slide 4,** filter your companies to hotels that are customers, save the view and export it to Excel or CSV. If you add a field for the number of bikes, you can sort by it and choose the three hotels closest in size to Carla's.
+
+The records, filters and export are free. Saving emails from one inbox starts at $19 a month for the whole team, and asking Otto is $20 a month for each person who uses it. Omniscient doesn't make slides, so you'd still build the deck in Google Slides, PowerPoint or a similar tool. If you only prepare a few decks a year, careful notes in your current CRM will be enough.
 
 ## Conclusion
 

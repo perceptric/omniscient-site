@@ -111,40 +111,66 @@ Most teams that sell to large companies will get good use out of this one. Start
 
 ### 3. Omniscient
 
-- **Best for:** Smaller sales teams that sell to large companies, or a new team inside one
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Teams of 3 to 30 that sell to large companies, or a new team inside one
+- **Pricing:** [Starter is $19 a month](/pricing/) for the whole team, with 1 inbox connected. Growth is $69 with 3 inboxes, LinkedIn and hiring signals, and the AI agent adds $20 for each person who uses it
 
-[Omniscient](/) is an agentic CRM for B2B sales teams. It has an AI agent called Otto, which finds people who match your description, drafts the outreach and keeps deal records up to date.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It combines a contact database, email and LinkedIn outreach, and the record of every account and deal. Its AI agent, Otto, finds the people you describe, drafts your messages and suggests updates to deals. For enterprise work, it helps with the part that takes longest: finding each member of a buying committee and keeping track of what each one has asked for.
 
-For enterprise lead generation, you'd use it to fill in the committee. Ask for "IT security directors and finance leaders at US hospital groups with over 2,000 employees", and save the people who fit. Otto writes the emails and follow-ups for you to check, and they go out from your own mailbox. When someone replies, the follow-ups to them stop.
+#### Finding the rest of the buying committee
 
-Emails and meetings land on the company's record, and Otto pulls out the points that matter with the sentence each one came from.
+Say your contact at a hospital group is the director of nursing, and you sell scheduling software. She can't approve it alone. You'd ask Otto for "IT security directors and finance leaders at US hospital groups with over 2,000 employees", or search for people at that one company. You check the first 8 names, press Looks right, and save the ones who fit. Searches you type come with the AI add-on, and every plan has one lead list that follows your ideal customer without it.
 
-![A company record in Omniscient for Lumen Health with a $36,000 expansion deal, and facts from emails: pricing due by Friday, a board meeting on the 16th, and a question about SAML single sign-on](/assets/blog/product/company-record.webp "The board date and the IT question, each with the email it came from")
+On the deal, give each person a role: Economic buyer, Decision maker, Champion, Influencer, User or Blocker. If the Economic buyer is still empty at the demo stage, you know who to look for next.
 
-Here are Omniscient's main features:
+A large account also deserves a slow pace. By default, a workflow sends at most 2 first emails a day to one company, so your outreach to six people at the same hospital group is spread over several days.
 
-- **Lead lists:** search 808 million professionals by role, industry, company size and place
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Market Signals:** companies hiring for roles that relate to what you sell
-- **Meeting briefs and notes:** notes come from Google Meet, Zoom and Teams transcripts
-- **Admin controls:** roles, field permissions, single sign-on, SCIM and audit logs
-- **MCP and API:** connect Claude, ChatGPT or your own systems
+#### Keeping what each stakeholder said, with the source
+
+Emails and meetings are filed under the company and its open deal. Otto then writes a brief with short facts below it, and each fact carries the words it came from. In the account below, operations wants pricing before a board meeting on the 16th, and IT wants to know about single sign-on with Okta. Both are on one page, so a solutions engineer who joins in month five can read the history in a few minutes.
+
+![A company record in Omniscient for Lumen Health with a $36,000 expansion deal and three facts: pricing due by Friday, a board meeting on the 16th, and a question about SAML single sign-on](/assets/blog/product/company-record.webp "The board date and the IT question, each with the email it came from")
+
+#### Qualifying a six-figure deal before the forecast call
+
+MEDDPICC is a checklist for complex deals that covers points such as the metrics, the economic buyer and the paper process. In Ask Otto, type / and pick the skill called Qualify a deal. Otto scores the deal against MEDDPICC, quotes an email or a call for each point, and gives you one question to ask for every gap.
+
+The pipeline can enforce part of this too. You could require Amount and a date field such as Security review due before a deal moves to Negotiation. Each stage has its own win chance, and the lane totals show both the full and the weighted amount.
+
+![A $96,000 Brightline Freight deal in Omniscient, 12 days in Negotiation, with a brief that names the champion and the CFO who is waiting on a security questionnaire](/assets/blog/product/deal-brief.webp "The stage, the champion and what the CFO is waiting for, at the top of the deal")
+
+#### Passing your own company's IT review
+
+An enterprise seller usually works for a company with its own rules. Starter and Growth both include roles, field permissions, single sign-on, SCIM (which adds and removes users from your identity system) and an audit log. An admin can require two-step verification for everyone.
+
+![Sign-in settings in Omniscient with required two-step verification, the allowed ways to sign in, a verified domain and SCIM](/assets/blog/product/sign-in-rules.webp "Sign-in rules come with both paid plans")
+
+Here are Omniscient's main features for an enterprise team:
+
+- **One lead list for your ideal customer (free):** new people who fit, up to the plan's monthly contacts
+- **As many typed searches as you like (AI add-on):** 808 million professionals, searched by title, seniority, department, industry, size, revenue and place
+- **New contacts:** work emails are verified first, with 100 people a month on Starter and 1,000 on Growth
+- **Deal roles and products (free):** who decides, plus price, quantity and discount lines that add up to the amount
+- **Hiring searches (Growth with the AI add-on):** for example, hospital groups recruiting a head of workforce planning
+- **Meeting briefs and call notes (AI add-on):** notes come from Google Meet, Zoom or Teams transcripts
+- **Forecast and targets (Starter):** by rep or team, each month or quarter
+- **Salesforce and HubSpot import (free):** companies, people, pipelines, deals and notes, read from the old CRM without changing it
+- **API, webhooks and MCP (Starter):** connect your own systems, or update deals from Claude and ChatGPT
 
 **Pros**
 
-- **SSO and audit logs are on both plans:** You won't have to move up to a bigger edition to get them.
-- **It can run beside another CRM:** A team can use it for prospecting before deciding on a switch.
-- **Every fact has a source:** A new account owner can see who asked for what, and when.
+- **SSO and audit logs are on both paid plans:** You won't have to move up to a bigger edition to get them.
+- **Each fact is traceable:** A new account owner can see who asked for what, and read the original sentence.
+- **Qualification with evidence:** The MEDDPICC score points to an email or a call, which makes a forecast review easier to settle.
+- **A flat plan price:** Legal, product and executives can log in to read an account without adding to the $69.
 
 **Cons**
 
 - **No SOC 2 report listed:** Its [security page](/security/) explains how data is protected and doesn't list one, so check this first if your IT team requires it.
 - **No quoting, RFP or contract tools:** You'd add DealHub, Responsive or Docusign for that stage.
-- **No phone dialer or call recorder:** It reads transcripts that your meeting app already makes.
+- **Three inboxes for the whole team:** On Growth, a team of ten has to choose which three mailboxes sync and send.
 - **A newer product:** A company with hundreds of sellers and years of custom reports will find more depth in Salesforce or Dynamics.
 
-Omniscient makes sense for a team of 3 to 30 that sells into large accounts and would otherwise buy data, outreach and a CRM separately. Ten people pay $269 a month on Growth, with the AI agent for everyone. If your whole company already lives in Salesforce, a data tool and an engagement tool that plug into it are the simpler choice.
+Omniscient makes sense for a team that sells into large accounts and would otherwise buy data, outreach and a CRM separately. Ten people pay $269 a month on Growth with the AI agent for everyone, or $149 if four of them use it. If your whole company already lives in Salesforce, keep it, and add a data tool such as ZoomInfo and an engagement tool such as Outreach that plug into it.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-tools-for-enterprise&start=crm
@@ -531,7 +557,7 @@ A: It's software that helps you sell to large organizations, where many people t
 Q: What is the best enterprise sales CRM?
 A: Salesforce and Microsoft Dynamics 365 Sales are the two that large companies compare most often. Salesforce gives you more ways to customize, from $195 a user a month on Core. Dynamics costs $105 on Enterprise and works closely with Outlook and Teams.
 Q: What tools help with enterprise lead generation?
-A: Sales Navigator helps you find the right people, and ZoomInfo or Cognism adds emails and phone numbers. Demandbase shows which target accounts are active. Omniscient finds contacts and also sends the outreach, which suits a smaller team.
+A: Sales Navigator helps you find the right people, and ZoomInfo or Cognism adds emails and phone numbers. Demandbase shows which target accounts are active. Omniscient finds the people you describe, such as "IT security directors at US hospital groups", and emails them from your own mailbox, which suits a smaller team.
 Q: What is enterprise sales enablement?
 A: It's the work of giving a large sales team the right content, training and coaching. Seismic, which now includes Highspot, is made for this. Smaller teams can begin with a shared folder and one person who keeps it up to date.
 Q: How long does an enterprise sale take?

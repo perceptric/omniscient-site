@@ -33,7 +33,7 @@ Here's the full list, with the moment in the day when each one helps:
 
 ```tools
 Tool | Domain | When you'd use it | Starting price | Best for
-Omniscient | tryomniscient.com | Planning your day | [From $19 a month for the whole team](/pricing/) | One CRM from lead to deal
+Omniscient | tryomniscient.com | Planning, prep, notes and follow-up | [From $19 a month for the whole team](/pricing/) | A team that's choosing a CRM
 Claude | claude.ai | All day | [$0](https://claude.com/pricing) | Thinking and writing
 ChatGPT | chatgpt.com | Preparing for calls | [$0](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq) | Research and practice
 Apollo | apollo.io | Finding people | [$0](https://www.apollo.io/pricing) | Long lists
@@ -52,54 +52,69 @@ Zapier | zapier.com | In the background | [$0](https://zapier.com/pricing) | Mov
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want one CRM to find leads, plan the day and manage deals
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [Starter is $19 a month and Growth $69](/pricing/), for the whole team. A rep who wants the AI agent adds $20. Starter connects 1 inbox and Growth 3
 
-[Omniscient](/) is an agentic CRM. It keeps your customers and deals in one place, and its agent, Otto, handles much of the routine work around them, from finding new buyers to following up.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It keeps your customers, emails, meetings and deals in one place, and its AI agent, Otto, prepares the routine work around them: briefs, notes, drafts, lead lists and deal updates.
 
-It's useful at the start of the day. A morning email lists your meetings, the messages you haven't answered and the deals that need attention:
+Since this guide follows the working day, here's what it does for a coffee machine rep from morning to afternoon.
 
-![A morning digest listing which deals need attention](/assets/blog/product/morning-digest.webp "Your day in one email: meetings, emails to answer, and deals to look at")
+#### First thing: planning the day
 
-There's less typing than in a traditional CRM, because it reads your synced emails and your meeting notes. You can also [ask questions](/product/ask-ai/) such as "What did the law firm say about the lease?"
+On weekdays, one email lists today's meetings, the messages you haven't answered and the deals that need attention. With 30 offices in your pipeline, that saves you opening each one to see who's waiting.
 
-To find new people, you describe them. "Office managers at companies with 50 to 300 people in Denver" returns names with verified work emails. And when you're viewing someone on LinkedIn, the Chrome extension shows the emails and meetings you've already had:
+![Omniscient's morning digest with two meetings today, three emails to answer and two deals that need attention](/assets/blog/product/morning-digest.webp "Your day in one email: meetings, emails to answer, and deals to look at")
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Your history with someone, right next to their profile")
+#### Before a visit: the history in a minute
 
-Here are Omniscient's main features:
+Up to a day before a meeting, Otto writes a one-page brief with who's coming, where things stand, open items and questions to ask. For something quick, [ask a question](/product/ask-ai/) such as "What did the law firm say about the lease on their old machine?" You get the answer and the email it came from.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+If you look up your contact on LinkedIn first, the Chrome extension shows the open deal and your past emails and meetings next to the profile:
+
+![The Activity tab of the Omniscient side panel beside a LinkedIn profile, with an open deal at Proposal and a list of recent emails and a meeting](/assets/blog/product/extension-activity.webp "The open deal, the next step and the last few emails, right next to the profile")
+
+You can also change the deal's stage, amount, close date or next step from that panel.
+
+#### After a call: notes and the deal update
+
+Otto writes notes from the transcript that Google Meet, Zoom or Teams makes. If Ana says "We'd need two machines, and the noise has to be low", you'll find that under what you learned, and a suggested change to the amount on the deal. Press the check mark to save it. For an in-person visit, you can upload a recording or type a note.
+
+![Call notes in Omniscient with a summary, what was learned and next steps with a name on each](/assets/blog/product/call-notes.webp "Read it once, fix anything it misheard, and go to the next call")
+
+Then ask for a follow-up. Otto drafts it from the call and your product notes, and you edit and send it.
+
+#### In a quiet hour: finding new offices
+
+Your ideal customer gets a lead list on every plan, so new office managers keep arriving until the month's contacts are used. With the AI agent, you can also type a search of your own, such as "Office managers at companies with 50 to 300 people in Denver". Otto shows 8 people to check, and then builds the list with verified work emails.
+
+Add the people you want to a workflow. The first email and follow-ups go out from your own address and stop for anyone who replies.
+
+Here are Omniscient's main features for a sales rep:
+
+- **Morning digest (Starter):** by email on weekdays, with a team version in Slack
+- **Email and calendar sync (Starter):** messages and meetings land on the right customer, up to a year back
+- **Meeting briefs and call notes (AI add-on):** they don't use your AI credits
+- **Ask Otto (AI add-on):** typed or by voice, which helps between visits
+- **Lead list (every plan):** 100 new contacts a month on Starter or 1,000 on Growth, shared by the team
+- **Typed lead searches (AI add-on):** a separate list for each city or industry
+- **Chrome extension (free):** records beside LinkedIn, Gmail and company websites
+- **Pipeline (free):** deals as a board, table, calendar or list, with days in each stage
+- **Claude and ChatGPT (Starter):** ask about your deals from the AI app you already use
 
 **Pros**
 
-- **Emails are logged for you:** Messages and meetings land on the right customer without any typing.
-- **One tool for several jobs:** Lead lists, email outreach and the pipeline all come with the Starter plan, at $19 a month for the team.
-- **Quick call prep:** You can ask about a customer and get an answer with its source.
+- **It covers several parts of the day:** Planning, prep, notes and follow-up use the same customer history.
+- **Less typing:** Emails and meetings are filed for you, and a deal update is often one click.
+- **Answers with a source:** You can read the original email before you repeat a promise to a customer.
+- **Managers see the same record:** You spend less of a pipeline meeting explaining where each deal is.
 
 **Cons**
 
 - **A team decision:** It replaces your CRM, so one rep can't adopt it alone.
+- **Three inboxes at most:** On a team of five, two reps would have to record their emails another way, such as in notes.
 - **No phone dialer:** Reps who call all day will need something else for that.
-- **The AI is a separate cost:** Call notes, answers from Otto and drafted emails are $20 a month for each person who uses them.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **The AI is a separate cost:** Briefs, call notes, answers and drafts are $20 a month for each person who uses them.
 
-Omniscient is a good fit if your team is choosing a CRM, or if the one you have is mostly empty. Five reps pay $169 a month on Growth with the AI agent for everyone. If your company is happy with its CRM, or you sell mainly by phone, the other tools here will be easier to add.
+Omniscient is a good fit if your team is choosing a CRM, or if the one you have is mostly empty. Five reps pay $169 a month on Growth with the AI agent for everyone. If your company is happy with its CRM, start with Granola for notes or Claude for writing, because you can add either one on your own.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-tools-for-sales&start=crm
@@ -560,7 +575,7 @@ Look for two answers on the tool's website: where it stores your data, and wheth
 
 Look back at yesterday and choose the task you'd most like to hand over:
 
-- **Finding leads and managing deals in one CRM:** Omniscient
+- **Keeping track of customers, and finding new ones, in one CRM:** Omniscient
 - **Writing something difficult:** Claude
 - **Researching a company or practicing a call:** ChatGPT
 - **Looking for people:** Apollo, Lusha, or Clay
@@ -592,5 +607,5 @@ A: Ask your company first, and check the tool's privacy page. Look for where the
 ```
 
 ```cta
-Start each day knowing which customers and deals need you. Start free in Omniscient with the CRM and 25 contacts.
+Start each weekday with your meetings, unanswered emails and deals in one message. Omniscient's CRM and 25 contacts are free, and connecting your inbox starts a 14-day trial.
 ```

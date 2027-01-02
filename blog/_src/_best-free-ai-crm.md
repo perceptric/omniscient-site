@@ -543,7 +543,7 @@ Connect your email, wait a few days so there's some history, and then ask questi
 
 The second one tells you the most. If the AI shows you the exact sentence, you can check it and trust the answer. If it can't, confirm what it says before you act on it.
 
-Here's a question like that in Omniscient. The answer lists the people, the dates and what's still missing:
+Here's a question like that in Omniscient, where the AI is a paid add-on. "What did Brightline agree to on the last call?" gets the start city, the number of drivers, who still has to sign and what he's waiting for. The Confirm button saves the next step to the deal:
 
 ![An answer in Omniscient about what a customer agreed to, with what is still open and an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Ask what they agreed to, and get the details with it")
 
@@ -551,44 +551,58 @@ Here's a question like that in Omniscient. The answer lists the people, the date
 
 A free plan is ideal when you're small and can work within its limits. A trial is better when you want to see a complete product in a short time and have the budget to continue.
 
-[Omniscient](/) is one example. It's an agentic CRM for B2B sales. You can use the CRM, the Chrome extension and 25 contacts for free, without a card. The AI is paid, so it isn't ranked above. Connecting your inbox needs a card and starts a 14-day trial. In that time, you can describe who you sell to and get a list of people, email them from your own address, and have your call notes written for you.
+[Omniscient](/) is one example. It's an agentic CRM for B2B sales, which means an AI agent, called Otto, does part of the work. The CRM is free, and the AI is paid, so it isn't ranked above.
 
-![A list of leads that Omniscient found from one sentence, with names, job titles, and companies](/assets/blog/product/otto-find-leads.webp "Describe who you're looking for, and get a list back")
+### What you can use for free
 
-The Chrome extension is free to use too. When you save someone from their LinkedIn profile, it looks up their work email.
+With no card, you get people, companies, deals, pipelines with your own stages, custom fields, imports and the Chrome extension. The free plan covers 25 contacts with a verified work email in total. One lead list is included too: you describe your ideal customer, and people who fit arrive until the 25 are used.
 
-![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Save someone while you're looking at their profile")
+That's enough to try the extension on people you'd like to sell to. Open a LinkedIn profile, pick a stage such as New or Qualified, add a note and press Save to Omniscient. It looks up the person's work email and gives them a fit score out of 100, using fixed rules about title, industry and company size.
 
-Here are Omniscient's main features:
+![A LinkedIn profile beside the Omniscient panel, with a stage, a list named SaaS sales leaders, a note and a Save to Omniscient button](/assets/blog/product/extension-save-profile.webp "Saving a person is part of the free plan")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Website visitors:** see which companies are looking at your site
+### What to test in the 14 days
+
+Connecting your inbox needs a card and starts a 14-day trial. The AI is an add-on, so add it for yourself when you pick a plan, and it's part of the trial too. Here's a plan that lets you see each part of the AI on real work:
+
+1. **Days 1 and 2, your history:** Connect Gmail or Outlook and choose how far back to read, up to a year. Ask Otto "Which customers are waiting for an answer from us?"
+2. **Days 3 to 5, new people:** Type a search to Otto, such as "Heads of operations at logistics companies in the Midwest with 200 to 2,000 employees". Check the first 8 people, then build a list of 25.
+3. **Days 6 to 10, outreach:** Let Otto draft a first email and one follow-up, edit both, and send them to that list from your own address.
+4. **Days 11 to 14, calls:** Turn on call notes before a Google Meet, Zoom or Teams meeting. Read the notes, and accept or dismiss the changes Otto suggests for the deal.
+
+![Otto's reply to a request for operations leaders in Midwest logistics, with 48 leads and six shown by name, title and company](/assets/blog/product/otto-find-leads.webp "Day 3 of the trial: one sentence, then a list to check")
+
+At the end, count the replies you got and the minutes of typing you saved. Those two numbers tell you if it's worth paying for.
+
+### What it costs afterwards
+
+[Starter is $19 a month](/pricing/) for the whole team, with 1 inbox and 100 new contacts a month. Otto is another $20 for each person who uses it, so one person pays $39 and a team of three pays $79. Growth is $69 with 3 inboxes, 1,000 contacts and LinkedIn, before the AI add-on.
+
+Each add-on has 1,000 AI credits a month. A quick question uses 1 and a deep answer 20. Finding leads, sorting email, call notes and meeting briefs don't use any.
+
+Here are Omniscient's main AI features, all part of the add-on:
+
+- **Ask Otto:** questions about your emails, calls and deals, answered with the source
+- **Lead lists from a sentence:** as many different searches as you like, beside the one list every plan includes
+- **2 agents that keep looking:** each finds 10 to 100 new matches a day, for other kinds of buyers
+- **Email drafts and sorted replies:** Interested, Not interested, Out of office and Other
+- **Call notes and meeting briefs:** from your meeting app's transcript, with no bot in the call
+- **Suggested deal updates:** stage, amount, close date and next step, each with the customer's sentence
+- **Skills:** saved steps for jobs such as Qualify a deal or Review the pipeline, picked by typing /
 
 **Pros**
 
-- **One trial covers the whole sale:** You can judge lead finding, outreach and call notes together.
-- **No credit card to look around:** You can set up the CRM and save your first 25 contacts before you decide on a trial.
+- **One trial covers the whole sale:** You can judge lead finding, outreach and call notes together, on the same customers.
+- **No card to look around:** You can set up the pipeline and save your first 25 contacts before you decide on a trial.
+- **The AI price follows its users:** In a team of five where two people use Otto, you pay for two.
 
 **Cons**
 
-- **You'll pay after the trial:** [Starter is $19 a month](/pricing/) for the whole team, and the AI agent is $20 more for each person who uses it.
-- **Questions use AI credits:** The AI add-on comes with 1,000 a month for each person, and long answers use more of them than quick ones.
+- **No free AI after the trial:** Clarify, Attio and HubSpot all include some on their free plans.
+- **A small free plan:** 25 contacts won't hold a customer list for long, and your inbox isn't connected on it.
+- **A limit on inboxes:** The whole team can connect 1 on Starter and 3 on Growth.
 
-If you need something that stays free, one of the 12 CRMs above is the better choice.
+If you need something that stays free, one of the 12 CRMs above is the better choice. If finding new business customers is the reason you want AI, the trial is worth two weeks of your time.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-free-ai-crm&start=crm
@@ -618,5 +632,5 @@ A: It isn't a good idea to use it alone, because it isn't built to keep a custom
 ```
 
 ```cta
-Find new customers, email them and get your call notes written. Start free, with no card needed.
+Save your first 25 contacts in Omniscient with no card. Connect your inbox when you want to try the AI on real work for 14 days.
 ```

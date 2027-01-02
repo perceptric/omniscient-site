@@ -40,7 +40,7 @@ All prices come from the companies' own pages, read in December 2026:
 ```tools
 Tool | Domain | The job | Starting price | Best for
 Reonomy | reonomy.com | Property and owner data | [$400 a month](https://www.reonomy.com/) | Finding who really owns a building
-Omniscient | tryomniscient.com | Contacts, outreach and CRM | [From $19 a month for the whole team](/pricing/) | Reaching tenants and business owners
+Omniscient | tryomniscient.com | Tenant lists, outreach and CRM | [From $19 a month for the whole team](/pricing/) | Reaching tenants and business owners
 Prospect by Buildout | prospect-by-buildout.com | Likely sellers | [$199 a month](https://www.prospect-by-buildout.com/pricing) | Brokers who work a few counties
 Terrakotta | terrakotta.ai | Owner research and calling | [See pricing](https://www.terrakotta.ai/pricing) | Brokers who cold call every day
 TenantBase | tenantbase.com | Tenant leads | [Ask TenantBase](https://www.tenantbase.com/broker/) | Tenant reps who want inbound leads
@@ -89,38 +89,65 @@ Choose Reonomy if finding owners is your main bottleneck. If you only work two o
 ### 2. Omniscient
 
 - **Best for:** Tenant reps, leasing brokers and anyone whose prospects are companies
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for a whole brokerage team with 1 inbox. Growth is $69 with 3 inboxes, LinkedIn and hiring signals, and the AI agent is $20 more for each broker who uses it
 
-[Omniscient](/) is an agentic CRM that finds people at companies, reaches out by email and LinkedIn, and keeps track of every reply. Its AI agent, Otto, does the searching and drafting, and you decide what goes out.
+[Omniscient](/) is an agentic CRM that finds people at companies, contacts them by email and LinkedIn, and stores every reply on one record. Its AI agent, Otto, runs the searches and drafts the emails. It knows about companies and the people in them. It has no ownership records, loan dates or lease comps.
 
-Tenant work starts with a company, which is why it fits here. If you lease flex space near an airport, you might ask for "operations directors at medical supply distributors in Tampa with 20 to 150 employees". Hiring is a useful clue too. A company adding warehouse staff may soon run out of room, and Omniscient's Market Signals shows you who's hiring.
+That makes it a tool for the tenant side of the business, and for owners who run a company in their own building.
 
-It also suits owners who are businesses themselves, such as a manufacturer that owns its plant and might consider a sale and leaseback. For private investors behind an LLC, a property database will do better.
+#### Find tenants by company size, industry and hiring
 
-![A workflow in Omniscient: when an opportunity moves to Proposal, wait 3 days, then notify the owner if they replied or send an email in the same thread if they didn't](/assets/blog/product/workflow.webp "A follow-up like this can run after you send a pricing opinion")
+If you lease flex space near an airport, ask Otto for "Operations directors at medical supply distributors in Tampa with 20 to 150 employees". You mark 8 sample people as Good fit or Not a fit, then get a list of up to 500 with work emails.
 
-Here are Omniscient's main features:
+You need the AI add-on to type searches like this one. Every plan also includes one lead list that follows a fixed profile, such as "distributors in Tampa with 20 to 150 employees", and fills up to the plan's contact limit.
 
-- **Contact search:** 1,000 new contacts a month on Growth or 100 on Starter, with verified work emails
-- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
-- **Email sequences:** from your own mailbox, stopping when someone replies
-- **LinkedIn steps:** sent by hand or automatically. LinkedIn [prohibits unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so sending them yourself is wiser
-- **Custom records:** add buildings, suites and leases, then link them to people
-- **Pipeline board:** separate boards for listings and tenant searches
+Hiring is a useful clue that a company may soon need more room. On Growth, you can search for "Distributors in Tampa Bay that opened warehouse jobs in the last 30 days" or for companies opening new offices. Each result links to the job post on the employer's own site, so you can mention the new shift in your first email.
+
+![A lead search in Ask Otto with 48 operations leaders found at Midwest logistics companies, six shown with their titles and companies](/assets/blog/product/otto-find-leads.webp "Logistics companies and their heads of operations, a common search for warehouse brokers")
+
+The same search works for owner-occupiers, such as the CFO of a manufacturer that owns its plant and might consider a sale and leaseback.
+
+#### Keep the building, the suite and the lease date together
+
+Set up an industry in Settings, General has a Real estate option. It adds a Properties object and a listings pipeline with the stages Appointment, Listing signed, Active, Under contract and Sold. The buyer fields lean toward home sales, so for commercial work you'd add your own: Square feet, Clear height and Asking rent on Properties, and Lease expires on Companies.
+
+Say a distributor tells you its lease on 18,000 square feet ends in March 2028. You set Lease expires to that month and link the company to the building it's in now. A saved view of leases ending within 18 months becomes your call list.
+
+![Settings in Omniscient with the workspace name and the Set up an industry button, currently on Software and SaaS](/assets/blog/product/industry-setup.webp "Real estate is one of ten setups you can choose here, and every field can be changed afterward")
+
+#### Follow up after a pricing opinion
+
+Brokers often wait weeks for an answer after sending numbers. A workflow can start when a deal moves to a stage such as Pricing sent. It waits 3 days, looks for a reply, and then either tells you about it or sends a short note in the same email thread. You can add later steps too, such as one useful market update after 60 days.
+
+![A workflow in Omniscient: when an opportunity moves to Proposal, wait 3 days, then notify the owner if they replied or send an email in the same thread if they didn't](/assets/blog/product/workflow.webp "Rename Proposal to Pricing sent, and the same follow-up runs after each opinion of value")
+
+Here are Omniscient's main features for a commercial broker, with the plan you'd need:
+
+- **One tenant list (free):** companies that match a single profile of industry, size and place
+- **Tenant searches by sentence (AI add-on):** a new list for each listing or requirement
+- **Hiring signals (Growth):** open jobs, new offices and growing teams, each with its job post
+- **New contacts (Starter):** 100 a month with verified emails, or 1,000 on Growth
+- **Email sequences (Starter):** sent from your own address, and stopped by a reply, a booking or an unsubscribe
+- **LinkedIn steps (Growth):** automatic, or by hand from a To do list. LinkedIn [prohibits unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so sending them yourself is wiser
+- **Custom records (free):** properties, suites and leases, linked to people and companies
+- **Separate pipelines (free):** one board for listings and one for tenant searches
+- **Chrome extension (free):** save a CFO from LinkedIn, or find people from a company's website
+- **Meeting briefs (AI add-on):** who's coming to the tour, what they've said and what's still open
 
 **Pros**
 
-- **It covers the tenant side:** You can build a list by industry, job title and size.
-- **Follow-up runs for months:** Leasing decisions take time, and a sequence remembers.
+- **It covers the tenant side:** You can build a list by industry, job title and size, which property databases aren't made for.
+- **Expiry dates drive your calls:** One date field and a sorted view show whose lease ends next.
 - **A modest price:** One broker on Growth with the AI agent pays $89 a month, which leaves room in the budget for a property database.
 
 **Cons**
 
-- **No ownership, loan or lease data:** You'll need Reonomy, Prospect or county records for buildings.
+- **No ownership, loan or lease data:** You type in lease dates as you learn them. For buildings, you'll need Reonomy, Prospect or county records.
 - **No phone dialer:** Brokers who make 80 calls a day should look at Terrakotta.
 - **No offering memorandums or listing pages:** Henry AI or TheAnalyst PRO covers those.
+- **Private owners are hard to reach here:** A search finds people by their job at a company, so it won't find the investor behind an LLC.
 
-Omniscient suits a broker who sells to companies and wants the outreach and the client history in one place. If you only call private owners, begin with property data.
+Omniscient suits a broker who sells to companies and wants the search, the emails and the client history in one place. A team of three pays $129 a month on Growth with the AI agent for each of them. If you only call private owners, begin with Reonomy or Prospect, and choose ClientLook if you need comps next to your contacts.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-commercial-real-estate-sales-tools&start=crm
@@ -442,14 +469,14 @@ Here's an email that works after a call that went to voicemail:
 
 > Hi Robert, I left you a message about 1420 Commerce Drive. The 22,000-square-foot building two doors down sold last month, and I can share the price and terms if they're useful. Are you holding yours for the long term, or would you look at the numbers at some point?
 
-If you represent tenants, the same plan works with 200 companies. Replace the loan date with the lease date, and use hiring as your sign. When you know a company's name and need the right person, its website is a good place to start.
+If you represent tenants, the same plan works with 200 companies. Replace the loan date with the lease date, and use hiring as your sign. When you know a company's name and need the right person, open its website with Omniscient's Chrome extension on, pick a department, and save the people you want to contact. The example below has Sales picked.
 
 ![Omniscient's Chrome extension beside a company website, with department buttons and four people with work emails](/assets/blog/product/extension-find-people.webp "Choose Operations or Finance to get closer to the person who handles the lease")
 
 ## Which CRE tool should you start with?
 
 - **You sell investment property in one metro:** Prospect by Buildout Regional, then Reonomy when you outgrow it.
-- **You represent tenants:** [Omniscient](/) to reach companies, plus TenantBase for inbound leads.
+- **You represent tenants:** [Omniscient](/) to search companies by size, industry and hiring, plus TenantBase for inbound leads.
 - **You love the phone:** Terrakotta.
 - **You lease retail:** Placer.ai for the story and the void analysis.
 - **You sell apartments:** Yardi Matrix Starter for your metro.
@@ -471,9 +498,9 @@ More guides that may help:
 Q: How do you get commercial real estate leads for free?
 A: County assessor and recorder websites show owners, sale dates and often loans. Your state's business search can name the person behind an LLC. It's slower than a paid database, and it works well for your first 50 buildings.
 Q: What is the best commercial real estate lead generation software?
-A: For owners, Reonomy is strong across the country, and Prospect by Buildout costs less for a few counties. For tenants, Omniscient finds company contacts and handles the outreach. Terrakotta suits brokers who work mainly by phone.
+A: For owners, Reonomy is strong across the country, and Prospect by Buildout costs less for a few counties. For tenants, Omniscient lists people by job title, industry and company size, and sends the emails from your own address. Terrakotta suits brokers who work mainly by phone.
 Q: Which AI tools help commercial real estate brokers?
-A: Terrakotta researches owners, Prospect predicts likely sellers, Cactus reviews a deal and Henry AI builds decks and models. Omniscient's agent finds business contacts and drafts emails. Check any number or name an AI gives you before you share it with a client.
+A: Terrakotta researches owners, Prospect predicts likely sellers, Cactus reviews a deal and Henry AI builds decks and models. Omniscient's agent, Otto, builds lists of business contacts, drafts emails and writes meeting notes. Check any number or name an AI gives you before you share it with a client.
 Q: How long does CRE prospecting take to work?
 A: Plan on months. An owner may like you in March and sell the year after next. That's why a fixed list and a reminder every quarter are more helpful than one large campaign.
 Q: Do you need a CRM as well as a property database?
@@ -481,5 +508,5 @@ A: Yes, once you're speaking to more than about 50 owners. The database tells yo
 ```
 
 ```cta
-Reach the companies that need space, and stay in touch until they move. Start free in Omniscient with the CRM and 25 contacts.
+Reach the companies that need space, and keep each lease date on their record until they move. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -157,9 +157,19 @@ Notes from a sales call often look like "14 deliveries, wants tracking". That re
 
 It's hard to write that down word for word while you're listening. A recording or a note-taking tool helps, as long as everyone on the call knows about it. After the call, put the customer's own sentence in your follow-up email, because it's more convincing than your summary of it.
 
-[Omniscient](/product/meetings/), an agentic CRM for B2B teams, can do this step for you. It writes notes from your Zoom, Google Meet and Teams transcripts, keeps the quotes, and prepares a brief before the next meeting so you remember what came up. If you only have a few calls a week, a shared document may be all you need.
+[Omniscient](/product/meetings/) is an agentic CRM for B2B teams, and with its AI add-on it can do this step for you. It writes notes from the transcript of a Zoom, Google Meet or Teams call, and they hold a summary, what was learned and the next steps for each side. For a conversation in the store, you can upload a recording if Ruth agrees to one.
 
-![Call notes in Omniscient with what was discussed and the next steps](/assets/blog/product/call-notes.webp "Call notes in Omniscient, with the discussion and next steps")
+![Call notes in Omniscient with a summary, three points under What we learned and next steps for each side](/assets/blog/product/call-notes.webp "Standard notes cover what was learned and who does what next")
+
+You can also get the same call sorted the SPIN way. In Skills, write your own instructions in plain text and save them for the team:
+
+> Sort this call into Situation, Problem, Implication and Need-payoff. For each one, give the customer's own sentence. If a part is missing, suggest one question for the next call.
+
+Pick that skill with / after the call with Ruth, and Otto, the AI agent, would put her line about keeping two people free all morning under Problem and "When the line gets long, people put things down and leave" under Implication. Copy the second sentence into your follow-up email. If nothing is listed under Need-payoff, you know what to ask next time.
+
+![A skill open in Omniscient, with a one-line description, three numbered steps and a Use in chat button](/assets/blog/product/skill-file.webp "This skill checks renewals, and a SPIN one is written in the same plain text")
+
+Up to a day before the next meeting, a one-page brief reminds you of what came up, including what's still open. The add-on costs $20 a month for each person who uses it, on a plan from $19 for the whole team. If you only have a few calls a week, a shared document may be all you need.
 
 ## Conclusion
 

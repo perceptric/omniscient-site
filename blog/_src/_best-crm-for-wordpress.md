@@ -55,7 +55,7 @@ Here's the list, with monthly prices for three people:
 Tool | Domain | How it connects | Three people a month | Best for
 HubSpot | hubspot.com | Its own plugin | [$60](https://www.hubspot.com/products/sales) | Forms and chat in one go
 Jetpack CRM | jetpackcrm.com | It is a plugin | [$0 to start](https://jetpackcrm.com/pricing/) | Quotes and invoices
-Omniscient | tryomniscient.com | Webhook | [$129 on Growth, with the AI agent for everyone](/pricing/) | Finding business customers
+Omniscient | tryomniscient.com | Its own form or a webhook | [$129 on Growth, with the AI agent for everyone](/pricing/) | Finding business customers
 FluentCRM | fluentcrm.com | It is a plugin | [$0 to start](https://wordpress.org/plugins/fluent-crm/) | Newsletters
 Groundhogg | groundhogg.io | It is a plugin | [$0 to start](https://groundhogg.io/pricing/) | Automated journeys on your own server
 Pipedrive | pipedrive.com | Form plugin or Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Following up on quotes
@@ -145,57 +145,77 @@ Choose Jetpack CRM if quotes and invoices take up most of your admin time. If yo
 
 ### 3. Omniscient
 
-- **Best for:** Companies that sell to businesses and want to find new customers
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Companies that get website inquiries and also want to contact businesses directly
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with website forms, 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 contacts and website visitors. Otto, the AI agent, is charged at $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that covers the sale from finding buyers to closing the deal. Most tools here organize the people who write to you. This one also helps you reach companies that haven't, which is useful when website inquiries slow down.
+[Omniscient](/) is an agentic CRM for selling to other businesses. It works outside WordPress, in its own web app, and it collects your form entries, emails, meetings and quotes on one record for each customer. "Agentic" means its AI agent, Otto, does some of the work, such as finding new customers and drafting replies.
 
-You describe the customers you want, such as "owners of small hotels and campsites in Vermont". Otto, its AI agent, returns a list with verified work emails, and it can write the first email and the follow-ups.
+The examples use the garden sauna company from this guide. Its website brings in homeowners, and the three people there would also like to sell to small hotels and campsites.
 
-You can also see which companies looked at your website without filling in the form:
+#### Get WordPress form entries into the CRM
 
-![A list of companies that visited a website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "Companies that visited, how many pages they saw, and how often they came back")
+You connect a form in one of two ways, both in **Settings, Capture**:
 
-When one looks promising, open its website. The Chrome extension shows what you already know about the company and helps you find the right person to contact:
+- **Use Omniscient's form.** Press the plus sign next to Forms, tick the fields you want, and paste the embed code into a page in WordPress. You don't need a form plugin for that page.
+- **Keep your form plugin.** Press the plus sign next to Webhooks to get an address, then paste it into your plugin's webhook settings. A webhook is a small message one tool sends another when something happens. WPForms and Gravity Forms can both send them, but check which of their plans includes it.
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "The company's details, people, and deals, right next to its website")
+![The Capture settings in Omniscient, with assignment rules, a website form, and a webhook address that other form tools can send leads to](/assets/blog/product/lead-capture.webp "Forms made in Omniscient, and below them the address your WordPress plugin sends to")
 
-There's no WordPress plugin. To bring in form entries, you'd use a webhook, a small automatic message one app sends to another. WPForms and Gravity Forms can both send them, but check which of their plans includes it.
+Each entry creates a person, and a company if one was given. Under **Assignment**, choose **Take turns**, so the three of you get new inquiries in order. The owner gets an email that names the person and the form.
 
-Here are Omniscient's main features:
+#### Answer every inquiry the same day
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+Set up a workflow that starts when a person is added from the form. For a sauna inquiry, it could send "Thanks for getting in touch. Which size are you considering?", wait 4 days, check for a reply and then either notify the owner or send a follow-up.
+
+You write each email in the panel beside the steps. Fields such as `{{first_name}}` are filled from the record:
+
+![A workflow in Omniscient with the email step open, showing a short message with first name and owner name fields](/assets/blog/product/workflow-email-step.webp "The message on the right goes out only if the person hasn't replied")
+
+Everyone who replies, unsubscribes or books a meeting leaves the workflow, so a customer who's already talking to you won't get an automatic reminder.
+
+#### See which companies looked at your site
+
+On Growth, add a small script to your WordPress site, or use Google Tag Manager. The Visitors page then shows the names of companies that came by, how many pages they viewed and how often they returned.
+
+![Companies that visited a website, listed in Omniscient with pages viewed and number of visits](/assets/blog/product/website-visitors.webp "Companies that visited, including those that never filled in a form")
+
+It only identifies companies, so a homeowner won't be named there. Say a small hotel group has looked at your largest sauna twice. Press **Find buyers**, and Omniscient looks for up to 3 people at the group you could write to.
+
+#### Find hotels and campsites that haven't heard of you
+
+Each plan, Free included, gives you one standing lead list. Describe your ideal customer once, as owners and general managers of small hotels in Vermont for example, and people who fit keep arriving with verified work emails. You add the ones you want to People or to a workflow, until the month's contacts are used.
+
+With the AI add-on, you can type other searches to Otto, such as "Owners of campsites and spas in New Hampshire". You check a sample of 8 before it builds the full list. Otto also drafts the first email from your Knowledge, where you'd keep your models, prices and delivery times.
+
+Put these buyers in a separate pipeline with stages such as **Contacted**, **Site visit**, **Quote sent** and **Ordered**, so they don't mix with homeowners' quotes.
+
+Here are Omniscient's main features for a WordPress site:
+
+- **Website form (Starter):** embedded in a page or hosted by Omniscient, with your own questions and thank-you message
+- **Webhook address (Starter):** takes entries from a form plugin that can send them
+- **Lead source (Starter):** the channel and UTM tags for each person, so you know which page or ad worked
+- **Website visitors (Growth):** the companies behind your traffic for the last 90 days
+- **Email workflows (Starter):** replies and follow-ups from your own mailbox
+- **Lead finding:** one standing list on every plan, with more lists and searches on the AI add-on
+- **Several pipelines (free):** one for homeowners and one for hotels, each with its own stages
+- **Products (free):** models, options and discounts that add up to the amount of a quote
+- **Email sync (Starter):** past conversations on each record, from 1 inbox or 3 on Growth
 
 **Pros**
 
-- **It finds companies for you:** You get [people who match your description](/product/find-leads/), with 1,000 new contacts a month on Growth.
-- **Outreach comes with both plans:** It [sends your emails and follow-ups](/product/outreach/) from your own mailbox.
-- **Inbound leads land in the same place:** Website forms and Facebook lead ads can both feed the CRM.
-- **You can see interested companies:** It lists the ones that visited your site, even if nobody filled in the form.
+- **Two ways to connect a form:** You can embed a new one or keep the plugin you already use.
+- **The CRM keeps working if your site is down:** Your records are in a separate web app, and nothing is added to your WordPress database.
+- **Every inquiry has an owner:** Turns are assigned for you, which helps when three people share one inbox.
+- **You can go after bigger orders:** A list of hotels and campsites is a second source of work when inquiries slow down.
 
 **Cons**
 
-- **No WordPress plugin:** Connecting your form means setting up a webhook.
-- **Not designed for private customers:** It finds people at companies, so it won't help you reach homeowners.
-- **Visitors and the AI raise the price:** Seeing who visited your site needs Growth, and the AI agent is extra. Three people pay $129 a month for both, compared with $60 on HubSpot Starter.
+- **The connection takes some setup:** You'll paste an embed code or a webhook address. HubSpot, Zoho CRM and Brevo have their own WordPress plugins.
+- **It isn't built for an online shop:** If customers buy on your site, Jetpack CRM or FluentCRM can show their WooCommerce orders.
+- **Little help with homeowners:** They can fill in your form, but the lead search and the visitor list only cover companies.
+- **Visitors and AI raise the price:** Three people pay $129 a month for Growth with Otto, compared with $60 on HubSpot Starter.
 
-Choose Omniscient if businesses are your best customers and you'd like more of them. If you sell mainly to homeowners, or your form already keeps you busy, HubSpot or Zoho CRM will serve you better.
+Choose Omniscient if businesses are your best customers and you'd like more of them. Three people pay $129 a month on Growth with the AI agent for everyone, or $89 if one person uses it. If you sell mainly to homeowners, or your form already keeps you busy, HubSpot or Zoho CRM will serve you better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-wordpress&start=crm
@@ -496,7 +516,7 @@ HubSpot is the best first choice. Its plugin is easy to install, and two people 
 
 To keep everything inside WordPress, pick Jetpack CRM for quotes and invoices, FluentCRM for newsletters, or Groundhogg if you want detailed automations. Brevo is a good middle way for one person who mostly sends email. If you'd like help with the setup, Nutshell is the one to call.
 
-If you sell to businesses and want to reach more of them, [Omniscient can help you find companies to write to](/). You can start free with 25 contacts and no card.
+If you sell to businesses and want to reach more of them, [Omniscient](/) keeps a lead list of hotels, offices or shops that fit your description, and takes in your WordPress form through an embed or a webhook. The CRM and the list are free with 25 contacts and no card, and forms start on the $19 plan.
 
 Start with one tool and one form, and send yourself a test entry. Once that works, you can be confident that the next real customer will get an answer.
 

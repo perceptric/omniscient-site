@@ -150,54 +150,72 @@ Choose Pipedrive if most of your sales begin with a meeting in person. The prici
 
 ### 3. Omniscient
 
-- **Best for:** Finding new businesses to visit
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** The person who plans the week's visits and looks for new businesses to call on
+- **Pricing:** [From $19 a month](/pricing/) for the whole team, including 1 connected inbox. Growth costs $69 and has 3 inboxes and LinkedIn. Otto, the AI agent, is a $20 a month add-on, and only the planner may need it
 
-[Omniscient](/) is an agentic CRM that covers the sale from finding buyers to closing the deal. It doesn't have an Android app. You can open it in your phone's browser, but it needs a connection and can't scan cards.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It combines a lead database, email outreach and a record of every customer and deal, and its AI agent, Otto, does part of the work in each. It doesn't have an Android app. You can open it in your phone's browser, but it needs a connection and can't scan cards or show who's calling.
 
-It's useful for planning the week before you leave. You can ask Otto, its AI agent, for "vineyards and large farms near Fresno, and the person who runs them". You'll get a list with verified work emails, and it can write the first message for you.
+It's most useful at a desk, the week before you travel. You can build the list of places to visit, book the meetings and have a brief ready for each one. Your team would use a phone app from this list on the day itself.
 
-A short daily summary shows what's coming up:
+#### Building a list of businesses to visit
 
-![A morning note from Omniscient with two meetings, three emails to answer and two things that need attention](/assets/blog/product/morning-digest.webp "Today's meetings, the emails to answer, and the deals that need attention")
+Say you sell irrigation equipment and you'll be in the Fresno area in two weeks. With the AI add-on, you'd type "Owners and operations managers at vineyards and large farms near Fresno, California", and Otto searches by job title, industry, company size and place. You check 8 people first, then build a list of 25 to 500. Each new contact comes with a verified work email.
 
-On a computer, the Chrome extension helps you find the right person while you're looking at a company's website:
+Save the list with a name you'll recognize, such as "Fresno, week of March 8". From there, a workflow can send each person a short email that suggests a day, and stop as soon as they answer. Otto can write the email with the AI add-on, or you can use your team's own template.
 
-![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "Pick a department, and see who works there")
+If you already have a company in mind, open its website on a computer. The Chrome extension finds people who work there by department and shows the company's email pattern. Below, a search for Sales at a robotics company found four people with their work emails, and one was already saved.
 
-Here are Omniscient's main features:
+![The Omniscient side panel on a company's website, with Sales picked and four people listed with their job titles and work emails](/assets/blog/product/extension-find-people.webp "Pick a department and see who to ask for when you arrive")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### Knowing what to say at each stop
+
+The night before, open the meeting in Omniscient and read its brief. It fits on one page: why you're meeting, who's coming, where the deal stands, open items and questions to ask. In this example, the buyer needs pricing for 80 more seats to take to her board, and Otto suggests asking who else signs off after that.
+
+![A prep brief in Omniscient with why the meeting is happening, who's coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "One page to read before you get out of the car")
+
+For a farm visit, the same page might tell you that the owner asked about drip lines in October and is waiting for a price on 40 acres. Otto takes that from your emails, past meetings and notes.
+
+#### The day's plan, sent to your phone
+
+You don't have to open the CRM to see your day. If your account is connected, Omniscient emails you each weekday morning with today's meetings, the emails to answer and the deals that need attention. It arrives in whichever mail app you use on your phone.
+
+![A morning email from Omniscient with two meetings today, three emails to answer and two deals that need attention](/assets/blog/product/morning-digest.webp "The day at a glance, in your normal inbox")
+
+If your team has Slack on its phones, the team digest posts there at 8 AM on weekdays, with the day's meetings, emails to answer and deals that need attention. Questions to Otto are asked in Omniscient itself, in the phone's browser.
+
+#### Saving what happened after a visit
+
+Without an app, notes take an extra step. You could record a two-minute voice memo on your phone and upload the file later, at up to 500 MB. Otto turns it into a summary with next steps, then suggests changes to the deal. If you said "They want the pump quote by Friday and they'd install in April", you'd see a next step and a close date to accept with a check mark.
+
+Here are the main features for a team that plans visits with Omniscient:
+
+- **One lead list (free):** people who fit the customer you describe, by job title, industry, company size and place
+- **A list for each trip (AI add-on):** separate searches typed to Otto, such as one for Fresno and one for Bakersfield
+- **New contacts (free):** 25 in total, 100 a month on Starter or 1,000 on Growth, each with a verified work email
+- **Meeting briefs (AI add-on):** ready up to a day before each visit that's on your calendar
+- **Morning digest (Starter):** one email each weekday, plus a team version in Slack at 8 AM
+- **Calendar sync (Starter):** visits go on the right person, company and deal, for 1 connected account or 3 on Growth
+- **Custom fields (free):** add Address, Next visit and Crop or site type, then sort the list by Next visit
+- **Calendar and board views (free):** see visits by date, or deals by stage
+- **Notes from a recording (AI add-on):** upload an audio file or a transcript from your phone or computer
+- **Chrome extension (free):** works in Chrome, Edge, Arc and Brave on a computer
 
 **Pros**
 
-- **Finds new customers to visit:** [Lead lists](/product/find-leads/) with work emails are part of both plans.
-- **Writes the introduction:** It drafts the emails and follow-ups that lead to a meeting.
-- **Prepares you for each visit:** You get [a one-page brief](/product/meetings/) before a meeting.
+- **Finds new places to visit:** [Lead lists](/product/find-leads/) can be built around the area you're traveling to.
+- **Sets up the meeting too:** Outreach emails go out from your own address, and replies come back to you.
+- **Prepares you for each stop:** [A one-page brief](/product/meetings/) saves reading old threads before you go in.
+- **Logins for everyone:** The whole field team can have access without changing the plan price.
 
 **Cons**
 
-- **No Android app:** Field staff will need another tool for the day itself.
-- **Needs a connection:** It doesn't work offline.
-- **The highest price in the chart:** Five people pay $169 a month on Growth with the AI agent for everyone. That's $24 more than Salesflare, and they'd still need a phone app.
+- **No Android app:** Field staff need another tool for notes, caller ID and card scanning.
+- **Needs a connection:** It doesn't work offline, which rules it out for basements and remote farms.
+- **The highest price in the chart:** Five people pay $169 a month on Growth when all of them have the AI agent. That's $24 more than Salesflare, and they'd still need a phone app.
+- **Not every rep's inbox:** Growth connects 3 mailboxes, with their calendars, and a team of five would have two left out.
+- **No route planning:** It can list businesses in an area, but it won't put the stops in driving order.
 
-Omniscient fits the person who plans the visits and looks for new business customers. The Starter plan plus the AI agent for that one person is $39 a month, and the rest of the team can keep a phone app from this list. If your calendar is already full, you don't need it.
+Omniscient fits the person who plans the visits. Starter is $19 a month with one lead list for your usual area. Adding the AI agent for that one person, to search trip by trip, makes it $39, and the rest of the team can keep a phone app. Choose Zoho CRM if your team is out all day, or Capsule if signal is the main problem. If your calendar is already full, you don't need a lead finder yet.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-android&start=crm
@@ -601,7 +619,7 @@ Pipedrive is better if you collect a lot of business cards, and Nutshell suits p
 
 Some teams need something more specific. SPOTIO is made for reps who work a territory street by street, Copper fits companies that run on Google Workspace, and Kommo is the one to try if customers write to you on WhatsApp.
 
-If you also need more businesses to visit, [Omniscient can help you find them](/).
+If you also need more businesses to visit, [Omniscient can help you find them](/). Type the job title, the kind of business and the area, and you'll get a list with work emails to write to before the trip.
 
 Pick the two apps that fit your working day best, and try both for a day on the road. You'll soon know which one feels easier to use.
 
@@ -618,7 +636,7 @@ A: Zoho CRM, Capsule, Freshsales, and SPOTIO all say so on their Google Play pag
 Q: Is there a CRM that shows who's calling on Android?
 A: Yes, Pipedrive, Zoho CRM, and Bigin list caller ID. You'll need to give the app permission to see your calls.
 Q: Can you use Omniscient on an Android phone?
-A: You can open it in your browser, but there's no app to install. If you work on the road, use one of the CRMs with an Android app for that part.
+A: You can open it in your browser, but there's no app to install and it doesn't work offline. Its morning summary arrives by email, and the team's digest can post to Slack, so both reach your phone. For notes, caller ID or card scanning on the road, use one of the CRMs with an Android app.
 ```
 
 ```cta

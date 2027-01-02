@@ -24,7 +24,7 @@ Start with the step that slows you down, because the tools are good at different
 ```graphic
 kind: rows
 # Match the problem to a tool
-You're not sure who to look for | [+ Omniscient] | Describe the buyer in a sentence and get a list
+You're not sure who to look for | [+ Omniscient] | Describe your buyer, and people who fit keep arriving
 You know the companies but not the people | [+ Sales Navigator] | Search by title, team and recent job changes
 You have a name but no phone number | [+ Lusha] | Look it up from their profile
 You know the company but not the email address | [+ Hunter] | Search by website and check the source
@@ -44,7 +44,7 @@ You have everything but rarely send | [+ lemlist] | Set up the sequence once
 
 ```tools
 Tool | Domain | What it handles | Starts at | Best for
-Omniscient | tryomniscient.com | Finding, checking, writing | [From $19 a month for the whole team](/pricing/) | Small B2B teams
+Omniscient | tryomniscient.com | Finding, checking, writing | [Free, then $19 a month for the whole team](/pricing/) | Small B2B teams
 LinkedIn Sales Navigator | sales.linkedin.com | Finding the person | $119.99 a month | Current job titles
 Apollo | apollo.io | Finding, contact details and email | $0 | Your first tool
 Lusha | lusha.com | Contact details | $0 | Callers
@@ -61,49 +61,64 @@ HubSpot | hubspot.com | Choosing from your own contacts | $0 | Lots of website v
 ### 1. Omniscient
 
 - **Best for:** Small B2B teams that want finding, writing and tracking in one tool
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** Every plan finds leads. Free has 25 contacts in total, [Starter has 100 a month for $19](/pricing/), and Growth has 1,000 a month for $69, both for the whole team. Otto, the AI agent, is $20 a month for each person who uses it and adds more searches
 
-[Omniscient](/) is an agentic CRM for B2B teams that covers a sale from finding leads to closing deals. It starts with prospecting. You [describe your buyer in a sentence](/product/prospecting/), such as "dental practices in Texas with two or more locations", and Otto, its AI agent, returns a list of people with verified work emails:
+[Omniscient](/) is an agentic CRM for B2B teams that starts with finding people and ends with a closed deal. "Agentic" means it has an AI agent, called Otto, that can search for buyers, draft emails and sort replies. The sections below use a company that sells booking software to dental groups.
 
-![Otto finds a list of companies in Omniscient](/assets/blog/product/otto-find-leads.webp "One sentence in, a list out")
+#### A list that follows your ideal customer
 
-You remove anyone who doesn't fit, then write to the rest from your own mailbox. Follow-ups stop when someone replies. Because it's also a CRM, the next time you prospect, you can see who answered, who declined and who asked you to come back later.
+You describe who buys from you once: office managers and practice directors, dental groups, 20 to 200 employees, Texas. That becomes a lead list on any plan. People who fit keep arriving with verified work emails until your contacts are used, and you add the ones you want to People or to an email workflow. Starter's 100 contacts cover the 25 names a week in the plan below.
 
-If you prefer to search LinkedIn or Sales Navigator yourself, the Chrome extension saves up to 10 people per click:
+With the AI add-on, you can search for other buyers at any time. Type "Dental groups in Arizona, practice directors only", look at 8 people first, mark who fits, and then let it build a list of up to 500. This example found 48 operations leaders in logistics:
 
-![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Pick the people you want and save them together")
+![Otto's answer to a search for heads of operations at Midwest logistics companies, with 48 leads and six of them listed](/assets/blog/product/otto-find-leads.webp "The plan in one sentence, the count, then the people")
 
-Here are Omniscient's main features:
+#### A way to choose the best 15
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Website visitors:** see which companies are looking at your site
+The plan below asks you to remove ten names from each 25. Save someone from LinkedIn, and the Chrome extension shows a fit score out of 100 with the reasons: title, seniority, department, industry, company size, revenue and place. Here, the title and industry match, and the company is slightly outside the size this team wants. Scores under 50 are weak, so those are the first ones to drop.
+
+![A fit score of 92 for Amara Okafor in the Omniscient side panel, with title, seniority, industry and place matched and company size marked close](/assets/blog/product/extension-fit-score.webp "Why this person is worth one of your 15 messages")
+
+#### The right person at a company you've already picked
+
+Sometimes you know the company and need a name. Open its website, choose a department in the side panel and press Search people. You get the people who work there, their work emails and the email pattern the company uses. Save the ones you need, and add them all to a workflow with one button.
+
+![The Omniscient side panel on a company website, with Sales picked and four people listed with their work emails](/assets/blog/product/extension-find-people.webp "Four salespeople, found without leaving the company's site")
+
+#### A reason to write this week
+
+Growth adds two kinds of timing. Market signals search employers' own job boards, so you can look for "Dental groups hiring a front desk coordinator in the last 30 days" and read the job post before you write. Website visitors names the companies that looked at your site. Brightline Freight, below, viewed 14 pages in 4 visits, and Find buyers looks for up to 3 people there.
+
+![The Visitors page in Omniscient with five companies and the pages each one viewed, led by Brightline Freight with 14](/assets/blog/product/website-visitors.webp "Companies that already know who you are")
+
+#### Emails that go out, and stop
+
+Add your 15 people to a workflow with a first email and two follow-ups. They're sent from your own mailbox on weekdays between 9 and 5 in the reader's time zone, and they end when someone replies, unsubscribes or books a meeting. A "not now" stays on the person's record, so next year you'll know they asked you to wait.
+
+Here are Omniscient's main features for prospecting:
+
+- **Lead list (free):** one list for your ideal customer, within your plan's contacts
+- **Chrome extension (free):** save a profile, or up to 10 people per click from LinkedIn and Sales Navigator
+- **Email workflows (Starter):** unlimited emails, with up to 3 versions of each one compared
+- **Market signals and website visitors (Growth):** who's hiring, and who's reading your site
+- **LinkedIn automation (Growth):** requests and messages from 1 account. LinkedIn's rules restrict automation, so you can also send by hand
+- **More searches (AI add-on):** typed requests, and 2 agents that look for other kinds of buyers
+- **Email drafts (AI add-on):** written from the person's record and your own product notes
+- **CRM (free):** people, companies, deals and a pipeline for the ones who say yes
 
 **Pros**
 
-- **[A list from one sentence](/product/prospecting/):** You don't have to learn a set of filters.
-- **Verified emails included:** Growth includes 1,000 new people a month, and unused contacts stay with you.
-- **[A shared memory of every conversation](/product/omniscience/):** You're less likely to contact the same person twice by mistake.
+- **You start with people instead of filters:** The list is built from a description of your customer.
+- **Leftover contacts stay:** If you use 60 of 100 in a month, the other 40 are still yours.
+- **[A record of every conversation](/product/omniscience/):** You can see who answered, who declined and who asked you to come back later.
+- **Lead finding on the free plan:** You can check 25 people against your market before you pay.
 
 **Cons**
 
-- **Extra contacts cost more:** Once you've used the ones in your plan each month, another 1,000 are $30.
-- **No phone dialer:** Callers should compare Lusha or Cognism with a calling tool.
-- **More than a list:** You'd be paying for a CRM, so it's a poor fit if you're keeping the one you have.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **Extra contacts cost more:** Once you've used the ones in your plan, another 1,000 are $30.
+- **No search by funding round or buying intent:** If those are your main filters, compare the research tools here, such as Clay and Unify.
+- **No phone dialer:** Mobile numbers take 10 contacts each, so callers should compare Lusha or Cognism with a calling tool.
+- **Best coverage is in the United States:** Try the free 25 contacts first if your market is elsewhere.
 
 Omniscient is a good match for a founder or a small team that sells to companies by email. Growth costs $69 a month for the whole team, which is $20 more than one seat on Apollo Basic, and it includes the CRM. The AI agent adds $20 for each person who uses it. If you only need contact data for another CRM, Apollo's free plan is a better place to begin.
 
@@ -487,7 +502,7 @@ Omniscient | Growth, with 1,000 contacts a month | [~ $69]
 Sales Navigator | Core, and you find the emails yourself | [~ $119.99]
 ```
 
-LeadIQ costs the least, since one email uses one credit, but you'll need another tool to write to people. Clay is next if Flex has enough credits for your list. Omniscient's Growth plan covers the 500 people with another 500 to spare, and it sends the emails too.
+LeadIQ costs the least, since one email uses one credit, but you'll need another tool to write to people. Clay is next if Flex has enough credits for your list. Omniscient's Growth plan covers the 500 people with another 500 to spare, and those stay in your account for next month. It sends the emails too, from up to 3 inboxes.
 
 Check that you can use that many before you buy them. If you contact eight people a day, 500 will last about three months, and some details will be out of date by then. Start with 100, see who answers, and use what you learn to choose the next group.
 
@@ -531,7 +546,7 @@ The third takes the most effort and is often the most convincing, because it sho
 - **You need a specific reason to write:** Clay, or Unify if you'd prefer to ask in a chat
 - **You don't follow up regularly:** lemlist
 - **You have lots of old contacts:** HubSpot
-- **You want the list, the emails and the CRM together:** [Omniscient](/product/find-leads/)
+- **You want the list, the emails and the CRM together:** [Omniscient](/product/find-leads/), starting with a list that follows your ideal customer
 
 Pick one tool and try the two-hour plan with it next week. Fifteen careful messages will show you if the data is good and if your reason to write is a strong one. It gets easier after the first few weeks, and we hope your first replies come quickly.
 
@@ -552,5 +567,5 @@ A: Contact as many as you can write to properly. For one person who also has oth
 ```
 
 ```cta
-Describe your buyer in a sentence and get a list you can email today. Start free in Omniscient with the CRM and 25 contacts.
+Describe who buys from you and see who fits, with work emails included. Start free in Omniscient with the CRM and 25 contacts.
 ```

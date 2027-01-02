@@ -164,11 +164,41 @@ HubSpot has dedicated ABM tools. You can mark target accounts, sort them into th
 
 ### Omniscient
 
-[Omniscient](/) is an agentic CRM that suits the research and conversation side of ABM. You can ask for [companies that look like your best customers](/product/find-leads/) and then find the right people at each one. Emails and calls are filed under the right company. [Omniscience](/product/omniscience/), its shared memory of customer conversations, shows who supports you, who signs off and whether anyone from finance has been involved yet.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It holds your target companies, the people at each one and every email and meeting with them, and its AI agent, Otto, finds more of both. It covers the research and the conversations in ABM, while the ads stay in another tool.
 
-**The drawback** is that Omniscient doesn't run ads. If ads are a big part of your plan, HubSpot is the better choice. Otto, the AI agent that answers questions about your accounts, also costs extra. Plans start at $19 a month for the whole team, and the agent adds $20 a month for each person who uses it.
+Here's how the thirty-hospital plan would work in it.
 
-![A company page in Omniscient with a short brief at the top and facts from past conversations, each with the quote it came from](/assets/blog/product/company-record.webp "One page per account, with what each person said")
+#### 1. Build the list and mark the tiers
+
+Ask Otto for "hospitals in Ohio and Pennsylvania with 1,000 to 5,000 employees", or name two current customers and ask for [companies like them](/product/find-leads/). Otto shows 8 matches first. You mark each one Good fit or Not a fit, press Looks right, and the full list follows.
+
+Save the hospitals you agree on, then add one select field to Companies called Tier, with the values 1, 2 and 3. Filter by it and save the result as a view named "Tier 1 hospitals". That view is what you open in the meeting every two weeks.
+
+On Growth, you can also search by open jobs. "Hospitals that posted a bed manager role in the last 30 days" returns companies with a link to each job post, which gives you the "why now" line in your account plan.
+
+#### 2. Find the three to five people per hospital
+
+Open a hospital's website with the free Chrome extension on and pick a department, such as Operations or Finance. The panel lists people who work there with their work emails, and you press Save next to the ones you need. Here's the same search on a robotics company's site:
+
+![The Omniscient side panel on a company website with the Sales department picked, showing the email pattern and four people with work emails, one of them already saved](/assets/blog/product/extension-find-people.webp "People at one target account, found from its website")
+
+Once there's a deal, give each person a role on it: Economic buyer, Decision maker, Champion, Influencer, User or Blocker. If nobody on a $60,000 deal is marked Economic buyer, finance is the next introduction to ask for.
+
+#### 3. See what each account has said
+
+Emails and meetings from your connected inboxes land on the hospital's page. Otto writes a brief above them and lists facts with the customer's own words. In the example below, the next step, the board date and an open question about single sign-on each come with a quote, so anyone on the team can prepare for a call from one page.
+
+![A company page in Omniscient with a short brief and three facts, a next step, a timeline and an open question, each with the quote it came from](/assets/blog/product/company-record.webp "One page per account, with the customer's own words")
+
+#### 4. Notice when a target company visits your site
+
+On Growth, a script on your website names the companies that visit, with their page and visit counts, for 90 days. It names the company and never the person. If a tier 2 hospital opens your pricing page twice in a week, that's a fair reason to move it up to tier 1.
+
+![The Visitors page in Omniscient listing five companies with pages viewed and number of visits](/assets/blog/product/website-visitors.webp "Companies that visited your site, to compare with your target list")
+
+**The drawback** is that Omniscient doesn't run ads or send newsletters. If ads are a big part of your plan, HubSpot is the better choice. The lead database is also strongest in the United States, so check a small list first if your accounts are elsewhere.
+
+For the four-person team above, Growth is $69 a month in total, with 3 connected inboxes. Otto is $20 more for each person who uses it, so two people using it brings the bill to $109. Starter is $19 for the whole team, with 1 inbox and without hiring searches or website visitors.
 
 ## Conclusion
 

@@ -59,7 +59,7 @@ Tool | Ava's job: outbound | Aaron's job: website chat | CRM included
 
 ```tools
 Tool | Domain | What it replaces | Starting price | Best for
-Omniscient | tryomniscient.com | Ava, plus your CRM | [From $19 a month for the whole team](/pricing/) | Outreach and deals in one place
+Omniscient | tryomniscient.com | Ava, plus your CRM | [From $19 a month for the whole team](/pricing/) | AI outreach where your reps answer
 AiSDR | aisdr.com | Ava | [$1.50 per person contacted](https://aisdr.com/pricing/) | The closest match without a contract
 11x | 11x.ai | Ava and Aaron | [Custom](https://www.11x.ai/demo) | Phone calls from new leads
 Alta | altahq.com | Ava and Aaron | [From $1,400 a month, by quote](https://www.altahq.com/plans) | Agents that share what they learn
@@ -77,44 +77,71 @@ Warmly | warmly.ai | Aaron | [From $20,000 a year with chat](https://www.warmly.
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams that want AI outreach without paying for a separate CRM
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that want AI to find people and write to them, with a rep answering each reply
+- **Pricing:** [From $19 a month](/pricing/) for your whole team. Most teams replacing Ava will want Growth at $69, with 3 inboxes, 1,000 new contacts and LinkedIn. The AI agent is $20 for each person who uses it
 
-[Omniscient](/) is an agentic CRM whose AI agent, Otto, finds leads, writes campaigns and follows up by email, text and LinkedIn. It replaces the outbound work you'd give Ava, and it also holds the contacts, meetings and deals that come after.
+[Omniscient](/) is an agentic CRM with an AI agent, Otto, that finds leads, writes the emails and sorts the replies. Artisan sells you the agents and connects them to Salesforce or HubSpot. Omniscient includes the CRM, so the people Otto contacts, their replies and the deals that follow are kept on one set of records.
 
-You describe a buyer, look over the people Otto found and save the ones you like. The campaign goes out from your own mailbox, and it stops for anyone who replies, books a meeting or unsubscribes. Then a person on your team takes over the conversation.
+The main difference from Ava comes when a buyer answers. Otto can draft a response, and your rep sends it.
 
-Every email your team sends or receives is attached to the right company, so nobody has to forward threads or copy notes:
+#### Otto finds the buyers
 
-![The Emails list in Omniscient, showing each subject with its company, the people on it and the date](/assets/blog/product/emails-list.webp "Every conversation, next to the company it belongs to")
+Take the packaging company from the cost example further down. You'd type "Packaging and operations managers at food brands in the United States with 50 to 500 employees". Otto shows 8 people first. You mark who fits, and it builds the list with verified work emails.
 
-When an outreach lead turns into a deal, Otto writes a short brief of what matters. Each fact has the sentence it came from below it, which makes it easy to trust.
+To keep it going, press "Keep finding 24/7" and set an even pace for the month. New people wait for your approval, or go straight into a workflow if you'd rather not check each one. It's the closest setting to how Ava works by default.
+
+#### The campaign goes out from your own mailbox
+
+Otto writes the first email and the follow-ups from Knowledge, where your team keeps its products, prices and typical buyer. You read and edit the wording before the workflow goes live.
+
+![A workflow email step in Omniscient, with the message text, a box that asks Otto what should change and an Approved label](/assets/blog/product/workflow-email-step.webp "Edit the email yourself, or tell Otto what to change")
+
+Emails go out Monday to Friday, 9 to 5 in each buyer's time zone. A new mailbox starts at 20 a day and adds 10 more each day, so 500 new people a month is a comfortable pace for two reps. On Growth you can add LinkedIn steps, with text your team writes.
+
+#### Replies are sorted, then a rep takes over
+
+Each reply is marked Interested, Not interested, Out of office or Other, and the follow-ups stop. If a food brand writes "Can you do compostable pouches, and what's the minimum order?", your rep sees it under Interested. Otto can draft an answer from your Knowledge, and the rep checks it and presses send. Someone who's away gets their next email the day after they return.
+
+Ava would answer that question herself. If you want that, AiSDR is a closer replacement.
+
+#### The deal after the first meeting
+
+Once there's a meeting, Otto writes a short brief on the company. Each fact has the sentence it came from below it, such as the date of a board meeting or a question about certificates.
 
 ![A company record in Omniscient with a brief from Otto and three facts, each with a quote from the customer's email](/assets/blog/product/company-record.webp "The next step, the timeline and an open question, each with its source")
 
-Here are Omniscient's main features:
+#### Companies on your website
 
-- **Lead search:** from 808 million professionals, with 2 agents that keep looking if you add the AI
-- **New contacts:** 1,000 a month for the team on Growth, or 100 on Starter
-- **Workflows:** outreach steps, waiting times and alerts for your team
-- **Sorted replies:** interested, not interested and out of office
-- **Website visitors:** see which companies came by
-- **Pipeline and meeting notes:** the notes come with the AI add-on, and no bot joins your calls
-- **Import:** from HubSpot, Salesforce, Attio, Pipedrive or a file
+Aaron chats with visitors. Omniscient doesn't have a chat, but on Growth it names the companies that came to your site, with the pages they viewed and how often they came back. "Find buyers" then looks up to 3 people at one of them, and you can add those to a workflow.
+
+![The Visitors page in Omniscient listing five companies with pages viewed and visits](/assets/blog/product/website-visitors.webp "Companies that visited your site, never the individual people")
+
+Here are Omniscient's main features if you're replacing Artisan:
+
+- **One list for your ideal customer (free):** new people who match arrive until your plan's contacts are used
+- **Extra lead agents (AI add-on):** 2 that look for other kinds of buyers, from 808 million professionals
+- **New contacts (Starter):** 100 a month for the team, or 1,000 on Growth
+- **Email writing (AI add-on):** first emails, follow-ups and reply drafts from your own product facts
+- **Email tests (Starter):** up to 3 versions of one email, each with its own reply rate
+- **LinkedIn (Growth):** requests and messages from 1 account, capped at 80 requests a week
+- **Booking link (Starter):** sent to interested people about 3 minutes after they reply, if you switch it on
+- **Call notes (AI add-on):** from Google Meet, Zoom or Teams, with no bot in the meeting
+- **Imports (free):** from HubSpot, Salesforce, Attio, Pipedrive or a CSV file
 
 **Pros**
 
-- **You can see the price:** Two people on Growth, both with the AI agent, pay $1,308 a year, and nobody needs to call you.
-- **One history for each customer:** The first cold email and the signed deal are on the same page.
-- **People handle the conversations:** Buyers hear from your team as soon as they answer.
+- **A public price:** Two people on Growth, both with the AI agent, pay $1,308 a year, and you can start without a sales call.
+- **No second system to sync:** Artisan needs Salesforce or HubSpot beside it, and here the contacts and deals are already in the CRM.
+- **People handle the conversations:** Buyers hear from your rep once they answer, with a draft ready to edit.
 
 **Cons**
 
-- **It won't answer replies for you:** Otto can help you write, and you press send. Ava goes further there.
-- **No website chat:** You'll see which companies visit, and Aaron's chat has no direct match here.
+- **It won't answer replies for you:** Otto writes drafts, so someone has to check the inbox each day.
+- **No website chat:** You'll see which companies visit, and Aaron's conversations have no direct match here.
 - **No phone dialer:** Call-heavy teams will need another tool.
+- **More of the setup is yours:** You fill in Knowledge and check the first emails, while every Artisan plan comes with onboarding and a success manager.
 
-Omniscient comes first here because it covers finding, contacting and following up with buyers, and you don't need to buy a CRM beside it. It suits B2B teams whose reps want to hold the conversations themselves. If you want replies handled without a person, AiSDR is the closer swap.
+Choose Omniscient if your reps want to hold the conversations themselves and you don't want to buy a CRM beside the outreach tool. Two reps pay $109 a month on Growth with the AI agent. If you want replies handled without a person, AiSDR is the closer swap, and 11x covers website chat and calls.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=artisan-alternatives&start=crm
@@ -540,7 +567,7 @@ If the only problem is a message that sounds off, try fixing the inputs before y
 
 ## Which Artisan alternative should you choose?
 
-- **You want outreach, replies and deals in one place:** [Omniscient](/).
+- **You want AI to find and email buyers, your reps to answer, and the CRM included:** [Omniscient](/).
 - **You want an agent like Ava, with no contract:** AiSDR.
 - **You want a voice agent, or both of Artisan's jobs covered:** 11x.
 - **You want outbound and inbound agents that share a memory:** Alta.
@@ -568,7 +595,7 @@ For the campaign itself, these can help:
 Q: What is Artisan AI?
 A: Artisan is a sales platform with AI agents. Ava finds prospects, writes to them and books meetings, and Aaron talks to visitors on your website. Prices come from the sales team.
 Q: What's the best Artisan alternative?
-A: Omniscient is a strong choice for B2B teams that want outreach and a CRM together, from $19 a month for the whole team, plus $20 a month for each person who uses its AI agent. If you want an agent that also answers replies, AiSDR is the closest match to Ava.
+A: Omniscient is a strong choice for B2B teams that want AI to find leads and write the emails, a person to answer the replies, and a CRM in the same product. It's from $19 a month for the whole team, plus $20 a month for each person who uses its AI agent. If you want an agent that also answers replies, AiSDR is the closest match to Ava.
 Q: Is there a cheaper alternative to Artisan?
 A: Several have low public prices. Unify is free for up to 3 seats, Apollo and RegieGO have free plans, Omniscient starts at $19 a month for the whole team, and Instantly at $47. AiSDR charges $1.50 for each person contacted, so a small test costs very little.
 Q: Can an AI agent make cold calls?

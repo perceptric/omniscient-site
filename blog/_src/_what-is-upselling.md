@@ -124,9 +124,17 @@ A simple split helps. The person who looks after the customer notices the need a
 
 For this to work, both teams need the same history. If a customer tells support in April that they're opening in Denver, sales should be able to see it that month.
 
-A shared CRM solves this. [Omniscient](/solutions/expansion/) puts emails and meetings from everyone on the team on the same company record. You can also [ask](/product/ask-ai/) "which customers mentioned a new office this year?" and get a list with quotes. If you have a small number of customers, the table above and a shared notes file can cover the same need.
+A shared CRM solves this. In [Omniscient](/solutions/expansion/), an agentic CRM for B2B teams, sales and customer success open the same company page. An email to support and a call with sales both appear on its timeline, as long as those inboxes are connected.
 
-![A customer record in Omniscient with facts from past conversations](/assets/blog/product/company-record.webp "A customer record in Omniscient, with facts from past conversations")
+**See what each customer has.** Turn the table of gaps from earlier into a field. Add a multi-select field called "Services" to Companies, with Coffee cart, Bakery and Evening bar. Then filter for companies that have the cart and don't have the bakery. The bank appears on that list, and the law firm doesn't.
+
+**Catch the hints.** With the AI add-on, Otto, the built-in AI agent, picks facts out of emails and call notes and keeps the customer's sentence with each one. "We're opening in Denver" would be saved with its date. You can also [ask](/product/ask-ai/) "Which customers mentioned a new office this year?" and get each name with its source. In the screenshot, a customer is growing from 120 to 200 seats, and the extra seats are already an open deal.
+
+![A customer page in Omniscient with an expansion deal worth $36,000, a brief about growing from 120 to 200 seats, and three facts with quotes](/assets/blog/product/company-record.webp "The growth plan, the deadline and the open question were all picked up from emails")
+
+**Keep the offer separate.** Open a deal called "Second cart, spring conference" on the same company, with the amount at $600. Give expansion its own pipeline with stages such as Need noticed, Offer made and Agreed, so these deals don't mix with new customers. Whoever noticed the need can hand the deal over by changing its owner.
+
+The CRM, fields and pipelines are free, and syncing email starts at $19 a month for the whole team, with 1 inbox, or 3 for $69. The add-on is $20 for each person who uses it. If you have a small number of customers, the table above and a shared notes file can cover the same need.
 
 ## Conclusion
 

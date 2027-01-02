@@ -146,7 +146,7 @@ Here's a quick comparison, followed by a closer look at each tool.
 
 | Tool | How it scores | Pick it if... |
 |---|---|---|
-| [Omniscient](/) | Fit scores that show who resembles your best customers | You want finding, scoring and contacting leads in one CRM |
+| [Omniscient](/) | Fit scores out of 100 by fixed rules, with a reason for each part | You want finding, scoring and contacting leads in one CRM |
 | [HubSpot](https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool) | Rules for fit and engagement, plus AI-built scores | Marketing and sales already share HubSpot |
 | [Salesforce](https://www.salesforce.com/sales/pricing/) | A predictive model built on your past leads | You have a big sales team and years of data |
 | [Apollo](https://www.apollo.io/product/scores) | AI models or your own, right in the search results | You're choosing new prospects from a database |
@@ -157,22 +157,58 @@ Here's a quick comparison, followed by a closer look at each tool.
 ### Omniscient
 
 - **Best for:** B2B teams that want to find, score and contact leads in one CRM
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [Starter is $19 a month](/pricing/) for the whole team with 100 new contacts, and Growth is $69 with 1,000. Each includes a lead list that follows your ideal customer. Typing your own searches and scoring rules needs the AI agent, at $20 a month a person
 
-Omniscient is an agentic CRM that covers the whole sales motion, from finding leads to closing deals. It gives each person a fit score based on how closely they match your best customers, so your list starts with the most promising names. You can also [describe a buyer in a sentence](/product/find-leads/) and get a list with a reason next to each person.
+Omniscient is an agentic CRM for B2B teams that covers finding leads, contacting them and tracking the deals. It scores each person out of 100 on how closely they match your ideal customer, using fixed rules you can read. A separate skill lets its AI agent, Otto, apply your own scoring instructions to records you already have.
+
+#### How the fit score works
+
+You describe your ideal customer once: titles, seniority, industries, departments, company size, revenue and places. Every person is then checked against it. Title carries the most weight at 35, followed by seniority and industry at 20 each, department and company size at 15, and revenue and place at 10. The result is scaled to 100.
+
+A score of 75 and up is strong, 50 to 74 is good and under 50 is weak. Each rule shows Yes, Close, No or Not known, so a rep can see why someone scored the way they did. In the example below, a VP of Sales at a software company scores 92, and the one rule marked close is company size:
+
+![A LinkedIn profile with the Omniscient panel open, showing a fit score of 92 and a list of rules with title, seniority, industry and place matched and company size close](/assets/blog/product/extension-fit-score.webp "A fit score with the reason for each part")
+
+#### Score the leads you already have
+
+The fit score covers who someone is. For signs such as "asked about pricing" or "has used two of our trials", pick the Sort and score records skill in Ask Otto. Write your rules in plain words, such as "Give 30 points if they asked for a price in an email, and take off 20 if they're a student". It handles up to 500 records at a time.
+
+It helps to test it the way step 4 describes. Run it on 50 old leads where you know the result, compare the scores with who bought, and adjust the instructions before you use them on new leads.
+
+#### Act on the score
+
+A new list from Otto comes with a check of its own. You type "VPs of Sales at US software companies with 51 to 200 employees", and Otto finds 8 people for you to mark Good fit or Not a fit before it builds the full list. You can then sort the saved list by score and add the strong matches to an email workflow first.
+
+![A lead list in Omniscient: six heads of operations at Midwest logistics companies, each with a title and company, and a Save button](/assets/blog/product/otto-find-leads.webp "A lead list built from a description of the buyer, ready to save and sort")
+
+On Growth, website visitors add a sign of interest. A company is marked Hot when it visited in the last 30 days and matches your ideal customer, and visits to pricing, demo and contact pages rank first. It names companies only, so the score of an individual person doesn't change when someone at their company opens a page.
+
+![The Visitors page in Omniscient with a Hot filter and five companies, each with pages viewed and visits](/assets/blog/product/website-visitors.webp "The Hot filter shows visitors that match your ideal customer")
+
+Here are Omniscient's main features for scoring leads:
+
+- **Fit score with reasons (Chrome extension, all plans):** seven rules against your ideal customer
+- **Sort and score records (AI add-on):** your own rules in plain words, for up to 500 records
+- **Lead list for your ideal customer (all plans):** people who fit keep arriving with verified work emails, up to the plan's contacts
+- **Searches you type (AI add-on):** any other list, from 808 million professionals, with 8 to check first
+- **Email grades:** A, B, D or F for how safe each address is to send to
+- **Website visitors and hiring signals (Growth):** who's looking at your site, and who's hiring for a role you sell to
+- **Form leads (Starter):** new submissions assigned in turn or by fewest open deals
 
 **Pros**
 
-- **Scoring on both plans:** Fit scores are part of Starter at $19 a month, and that price covers the whole team.
-- **Reasons included:** Each person in a new lead list comes with the reason they were chosen.
+- **Scores you can explain:** Each of the seven rules shows whether it matched, so reps can question a score.
+- **One price for the team:** Starter is $19 a month in total, and the extension that shows the score is part of the free plan too.
+- **The next step is in the same place:** You can add strong matches to an email workflow without exporting them.
 
 **Cons**
 
 - **No points for clicks and page views:** If your scoring depends on email engagement, HubSpot or ActiveCampaign is a better match.
+- **No trained model:** The fit score follows fixed rules, so it won't learn from your past deals the way a predictive score does.
 - **Few new contacts on Starter:** It comes with 100 a month, so scoring long lists of new leads calls for Growth or extra contacts.
 - **Shorter track record:** It's a newer product than most of the CRMs here, so test it on real leads during the trial.
 
-![A lead list in Omniscient: heads of operations at Midwest logistics companies, each with a title and company](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from a description of the buyer")
+Choose Omniscient if you don't have years of sales data yet and want a clear rule-based score on people you can also contact. Three people on Growth pay $69 a month, or $129 if all three use the AI agent. If you have hundreds of won and lost deals to learn from, a predictive score in HubSpot or Salesforce will use that history better.
 
 ### HubSpot
 

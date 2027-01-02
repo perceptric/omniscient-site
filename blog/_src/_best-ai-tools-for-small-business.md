@@ -50,7 +50,7 @@ These are the best AI tools for small businesses:
 Tool | Domain | The job | Starting price | Best for
 Quo | quo.com | Answering calls | [$15/user/month billed yearly](https://www.quo.com/pricing) | Teams that miss calls
 Kommo | kommo.com | Answering chats | [$25/user/month](https://www.kommo.com/pricing/) | WhatsApp and Instagram
-Omniscient | tryomniscient.com | Finding and following up | [From $19 a month for the whole team](/pricing/) | Selling to other companies
+Omniscient | tryomniscient.com | Winning business customers | [From $19 a month for the whole team](/pricing/) | Selling to other companies
 ChatGPT | chatgpt.com | Writing | [$0](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq) | Your first AI tool
 Claude | claude.ai | Careful writing | [$0](https://claude.com/pricing) | Long documents
 Notion | notion.com | Writing things down | [$0](https://www.notion.com/pricing) | Training new people
@@ -137,51 +137,65 @@ Kommo is a strong choice if your customers prefer to message. Two people on Adva
 ### 3. Omniscient
 
 - **Best for:** Small businesses that sell to other businesses
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [$19 a month for the whole team](/pricing/), with 1 inbox, or $69 with 3 inboxes and LinkedIn. The AI agent is $20 a month for each person who uses it, so an owner who wants it starts at $39
 
-[Omniscient](/) is an agentic CRM, which means it keeps track of your customers and sales and has an AI agent, Otto, that does part of the work. It's for sales that take several conversations.
+[Omniscient](/) is an agentic CRM, which is a shared list of customers, conversations and sales with an AI agent inside. The agent is called Otto. It drafts replies, writes meeting notes, finds new businesses to contact and suggests updates to each sale.
 
-Suppose a hotel asks you to supply 20 bikes for its guests and service them every month. That involves emails, a visit, a quote and a few weeks of waiting. Omniscient keeps the whole history in one place, and Otto can draft your next email:
+It's for sales that take several conversations. The example bike shop wouldn't use it for repairs or walk-in customers, and it could use it to win business customers.
 
-![A draft reply to a customer, ready to check](/assets/blog/product/otto-email-draft.webp "Ask for a reply, and get a draft that answers their questions")
+#### A large order you can keep track of
 
-It also helps you find similar customers. You describe them in a sentence, and it [looks for the people to contact](/product/find-leads/). If you're already on a hotel's website, the Chrome extension shows you who works there:
+Suppose a hotel asks you to supply 20 bikes for its guests and service them every month. That involves emails, a visit, a quote and a few weeks of waiting. In Omniscient, the order is a deal that moves through your own stages, such as Inquiry, Visit, Quote sent and Won. You'd type those stage names in yourself, which takes a few minutes.
 
-![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "From a company's website to the person you should email")
+Once your inbox is connected, the hotel's emails appear on its page. When the manager writes "We'd like 25 bikes, delivered by May 10", Otto suggests a new amount and close date, with that sentence beside each one. You press the check mark to accept.
 
-Here are Omniscient's main features:
+#### A reply that answers every question
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+Ask Otto to "reply to the hotel with the price for 25 bikes and the service plan". It reads the emails and the price list you keep in Knowledge, then writes a draft. In the example below, one customer asked about a price and her colleague asked a technical question, and the draft covers both:
+
+![A draft reply by Otto with a price, an answer for a second person and an offer to send a summary, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "Check the price and the wording, then send it from your own Gmail")
+
+#### A follow-up for every quote
+
+People who ask for a price and go silent were on the list at the top of this guide. You can set up one workflow for them: when a deal reaches Quote sent, wait 3 days, and if there's no reply, send a short email you've written. Further follow-ups stop as soon as they answer.
+
+![A workflow in Omniscient that starts when an opportunity moves to Proposal, waits 3 days, then notifies the owner or sends a follow-up](/assets/blog/product/workflow.webp "Set it up once, and every quote gets a second email")
+
+#### More customers like the hotel
+
+On every plan, you can describe your ideal customer, for example general managers of hotels in Vermont with 20 to 200 employees. [People who fit keep arriving](/product/find-leads/) with verified work emails until the plan's contacts are used, and you choose which ones to add. The AI agent lets you type extra searches, such as one for office parks.
+
+If you're already on a hotel's website, the Chrome extension shows you who works there:
+
+![The Omniscient side panel beside a company website, with a department picked and four people listed with their work emails](/assets/blog/product/extension-find-people.webp "From a company's website to the person you should email")
+
+Here are Omniscient's main features for a small business:
+
+- **Customer and deal records (free):** with your own fields and stages
+- **Lead list for your ideal customer (every plan):** 25 contacts in total on Free, then 100 a month on Starter
+- **Chrome extension (free):** find people from a company's website, LinkedIn or Gmail
+- **Email and calendar sync (Starter):** works with Gmail, Outlook and most other mailboxes
+- **Follow-up workflows (Starter):** unlimited emails from your own address
+- **Website form (Starter):** a request for a quote becomes a customer record
+- **Call notes and reply drafts (AI add-on):** from video calls, or from a recording you upload
+- **Spreadsheet import (free):** bring your customer list in, and undo it if something looks wrong
+- **QuickBooks and Stripe (AI add-on):** ask Otto whether an invoice was paid, and it looks it up
 
 **Pros**
 
 - **Finding and contacting customers together:** You can build a list and [write to them](/product/outreach/) without a second tool.
 - **Less data entry:** Emails and meetings are added to the right customer from your inbox and calendar.
-- **Follow-ups that know when to stop:** They end as soon as someone replies.
+- **One price for the team:** On a paid plan, a part-time helper can look up a customer without adding to the bill.
+- **Free to set up:** You can add your stages and your first 25 contacts before you pay or enter a card.
 
 **Cons**
 
 - **Not for walk-in trade:** It won't help a shop whose customers come through the door, and it doesn't send newsletters.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **No phone answering:** Calls and texts stay in your phone system, so a shop that misses calls should start with Quo.
+- **The free plan doesn't read email:** You need Starter for that, and its first 14 days are free once you add a card.
 - **The AI costs extra:** Otto is $20 a month for each person who uses it, on top of the $19 Starter plan for the whole team.
 
-Omniscient is worth a look if a few business customers could make a real difference to your year. Starter with Otto for one person is $39 a month, which is often enough at first. If you want a free CRM you can use for longer, HubSpot is the better starting point.
+Omniscient is worth a look if a few business customers could make a real difference to your year. Starter is $19 a month, $39 with Otto for one person and $59 with Otto for two. If you want a free CRM you can use for longer, HubSpot is the better starting point.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-tools-for-small-business&start=crm
@@ -597,7 +611,7 @@ Here's the short version, by problem:
 - **Writing takes too long:** ChatGPT, or Claude for long documents
 - **Only you know how things work:** Notion
 - **Past customers don't come back:** Brevo, or Klaviyo if you sell online
-- **You sell to other companies:** Omniscient, or HubSpot's free plan
+- **You sell to other companies:** Omniscient, which finds businesses to contact and follows up on quotes, or HubSpot's free plan
 - **You spend time arranging appointments:** Calendly
 - **You need better notes:** Otter in person, and Granola on video
 - **You copy the same details every day:** Zapier
@@ -624,5 +638,5 @@ A: Start with free plans. When a tool saves you more than half an hour a week, p
 ```
 
 ```cta
-Find your next business customers, and follow up with all of them. Start free in Omniscient with the CRM and 25 contacts.
+Describe the business customers you'd like, and your first 25 contacts are free. Omniscient's CRM needs no card to set up.
 ```

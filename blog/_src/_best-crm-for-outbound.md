@@ -69,51 +69,85 @@ Each price is for the cheapest paid plan with sequences, because outbound is har
 ### 1. Omniscient
 
 - **Best for:** B2B teams whose outbound runs mainly on email and LinkedIn
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [$69 a month on Growth](/pricing/) for the whole team, with 1,000 new contacts, 3 inboxes and 1 LinkedIn sender. Starter is $19 with 100 contacts and 1 inbox, and the AI agent is $20 a month per person
 
-[Omniscient](/) is an agentic CRM that finds leads, emails them and manages the deals that follow. You start with a description of your buyer. If you sell safety training, you could ask for "safety managers at food factories in Ohio with over 200 people". Its AI agent, Otto, returns a list with work emails.
+[Omniscient](/) is an agentic CRM that finds leads, writes to them by email and LinkedIn, and keeps the deals that follow. The AI agent is called Otto. It builds the lists, drafts the emails and sorts the replies, while you choose who gets contacted and run the sales conversations.
 
-![Otto's list of heads of operations at logistics companies in the Midwest, ready to save](/assets/blog/product/otto-find-leads.webp "Describe who you want to reach, and save the ones you like")
+For an outbound team, this means the lead database, the sequence tool and the pipeline share one set of records. When a buyer replies, the follow-up sequence knows.
 
-Otto can write the emails too, and they go out from your own mailbox. When someone answers, their follow-ups stop, the reply is sorted by interest, and it's saved on their record.
+#### Build a lead list from one sentence
 
-If you find someone on LinkedIn, the Chrome extension can add them to a workflow from their profile. A workflow is the set of steps you've planned, such as email, wait, then email again.
+Say you sell safety training. You type "Safety managers at food manufacturers in Ohio with 200 to 2,000 employees", and Otto searches 808 million professionals by title, industry, company size and place. It repeats your request back as a plan, and you choose a list size from 25 to 500.
 
-![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "Pick a workflow without leaving the profile")
+It finds 8 people first. You mark each one Good fit or Not a fit, press Looks right, and the full list follows with verified work emails. Current customers, companies with an open deal and anyone on your Do not contact list are left out before you see it.
 
-Here are Omniscient's main features:
+![Otto's list of heads of operations at logistics companies in the Midwest, ready to save](/assets/blog/product/otto-find-leads.webp "A search for heads of operations, with 48 leads found and the best matches shown first")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+To keep the supply going, press "Keep finding 24/7". The search becomes an agent that looks for 10 to 100 new people a day, and you decide whether they save on their own or wait for your approval. The AI add-on covers 2 of these agents, along with as many typed searches as you like.
+
+A rep without the add-on still gets leads. Every plan has one list that follows your ideal customer: you set the job titles, industry, company size and place once, and people who fit keep arriving until the month's contacts are used.
+
+#### Reach people who have a reason to talk
+
+On Growth, you can search by open jobs as well. "Food manufacturers in Ohio hiring production workers in the last 30 days" is a good list for a safety trainer, because new staff need training soon. Each lead links to the job post, which gives your first line something real to mention.
+
+#### Send a sequence by email and LinkedIn
+
+A sequence is built as a workflow, which is a set of steps drawn on a canvas. A simple one for the safety managers could be:
+
+1. Send the first email.
+2. Wait 3 days, then check for a reply.
+3. If there's no reply, send a LinkedIn connection request.
+4. Wait 4 days, then send a second email in the same thread.
+
+The first email can have up to 3 versions, and their reply rates are compared after 50 sends each. Emails go out Monday to Friday, 9 to 5 in the buyer's time zone. A Google or Microsoft work mailbox sends up to 100 a day by default. A new mailbox starts at 20 and adds 10 a day, which protects your domain.
+
+![The email step of an Omniscient workflow open beside the canvas, with the message text and its fields](/assets/blog/product/workflow-email-step.webp "Each email step holds its message, with fields such as the first name filled in for each person")
+
+LinkedIn steps send from your own account, at 15 requests and 40 messages a day by default. Your team writes the LinkedIn text, and Otto can write the emails.
+
+#### Work the replies
+
+A sequence stops for a person once they reply, book a meeting or unsubscribe. Each reply is sorted as Interested, Not interested, Out of office or Other, so a rep with 30 answers can open the interested ones first. An out-of-office reply pauses the sequence until the day after the person is back.
+
+An interested reply can also get your booking link about 3 minutes later, from Calendly, Google Calendar, Cal.com or another scheduler. The Runs tab then shows how many of each email went out and how many were answered.
+
+![The Runs tab of a workflow in Omniscient, with sent and replied counts and each person's current step](/assets/blog/product/workflow-runs.webp "Sent and replied counts for each email, then everyone who's still in the sequence")
+
+#### Add people while you browse LinkedIn
+
+The Chrome extension opens beside LinkedIn and Sales Navigator. It saves one profile or up to 10 people per click from a search page, and marks the ones you already have. After saving, it looks up a work email and shows a fit score out of 100 against your ideal customer. You can then pick a workflow from the same panel.
+
+![Adding a person to a workflow from the Omniscient side panel next to a LinkedIn profile](/assets/blog/product/extension-workflow.webp "Three workflows to choose from, without leaving the profile")
+
+Here are Omniscient's main features for outbound, with the plan each one starts on:
+
+- **Monthly contacts with verified work emails (Starter):** 100, or 1,000 on Growth. Another 1,000 is $30, and unused ones stay
+- **Email sequences (Starter):** unlimited emails from 1 inbox, or 3 on Growth, with up to 50 steps in a workflow
+- **A/B/C tests and outreach reports (Starter):** opens, clicks and replies for each version
+- **LinkedIn automation (Growth):** 1 sender, with more at $50 a month each
+- **Hiring signals and website visitors (Growth):** companies with open jobs, and the companies looking at your site
+- **One standing lead list (free):** follows your ideal customer, with 25 contacts in total on Free
+- **Typed searches and 2 more lead agents (AI add-on):** as many different lists as you need
+- **Reply sorting and follow-up drafts (AI add-on):** answers grouped by interest, with a reply ready to edit
+- **Chrome extension (free):** save people from LinkedIn, Gmail and company websites
+- **Pipeline (free):** your own stages, win chances and required fields, as a board or a table
 
 **Pros**
 
-- **Leads in the price:** Growth includes 1,000 new contacts a month for the team, and unused ones stay with you.
-- **One system for the whole process:** Leads, emails and deals share the same records, so there's no sync to maintain between them.
-- **Email and LinkedIn together:** On Growth, both go in one workflow, with one LinkedIn sender for the team. Email sequences are on Starter too.
+- **Leads in the price:** Growth includes 1,000 new contacts a month for the team, and anyone without a verified email doesn't count.
+- **Duplicate outreach is prevented:** Lists skip customers, open deals and Do not contact entries, and at most 2 first emails a day go to one company.
+- **Email and LinkedIn in one sequence:** A reply on either one can change what happens next.
+- **A usable CRM after the sale:** Won deals stay on the same company record, with every email that led to them.
 
 **Cons**
 
-- **No phone dialer:** Teams that sell by phone should choose Close.
-- **Extras for a LinkedIn-heavy team:** Each LinkedIn sender after the first is $50 a month, so four reps sending from their own accounts add $150.
-- **Shorter track record:** It's a newer product than most on this list.
+- **No phone dialer:** Calls happen in another tool. Aircall and Dialpad can be connected, and teams that sell by phone should choose Close.
+- **Three inboxes on the largest plan:** Four reps can't each send from a connected mailbox, and high-volume senders will find Instantly a better fit.
+- **Extra LinkedIn senders cost $50 each:** Four reps sending from their own accounts add $150 a month to Growth.
+- **Less proven than older tools:** It's newer than Apollo, HubSpot and Pipedrive, with fewer public reviews.
 
-Omniscient is a strong fit if most of your outbound happens in writing and you want the CRM to supply the leads. Four reps pay $149 a month on Growth with the AI agent, less than every other team price in the table except Instantly and monday CRM. If calling is your main channel, you'd need a second tool, so start with Close.
+Omniscient is a strong fit if most of your outbound happens in writing and you want the CRM to supply the leads. Four reps pay $149 a month on Growth with the AI agent for everyone, or $109 if two of them use it. Choose Close for calling, Instantly for large volumes of cold email, and folk for short lists you research by hand.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-outbound&start=crm
@@ -225,7 +259,7 @@ Here are Instantly's main features:
 - **Leads cost extra:** Add the credits when you compare it with Apollo.
 - **Less suited to life after the sale:** The product is built around campaigns, so look closely at how you'd manage existing customers.
 
-Instantly is a good fit if email is your main channel and you already know which message works. The software costs about $86 a month for four reps. If you write to 50 carefully chosen companies a month, folk or Omniscient will suit you better.
+Instantly is a good fit if email is your main channel and you already know which message works. The software costs about $86 a month for four reps. If you write to 50 carefully chosen companies a month, folk or Omniscient will suit you better, since both keep the whole relationship on the company's record.
 
 ### 5. Attio
 
@@ -503,7 +537,7 @@ It works because the reason is specific, the benefit is clear, and she can answe
 
 Send a second email about four days later with something new in it, such as a short example or a useful guide. A third one a week after that is usually enough. If there's still no answer, wait until you have a good reason to write again.
 
-Here's how waiting and checking for a reply looks in Omniscient, in this case after a proposal:
+In Omniscient, each wait is its own step, followed by a branch that checks for a reply. The workflow below does this after a proposal. It waits three days, then tells the deal's owner if the buyer has answered, or sends the next email in the same thread if they haven't. For a cold sequence, you'd start it when a person is added to the workflow:
 
 ![A workflow in Omniscient that waits three days after a proposal, checks for a reply, then notifies the owner or sends an email](/assets/blog/product/workflow.webp "Wait three days, check for a reply, then decide what happens")
 
@@ -525,7 +559,7 @@ Rules for cold email differ from country to country, so check the ones that appl
 
 Choose Close if you sell by phone. Apollo is a good choice if you only do outbound and want the leads included. If you already have a list and a small budget, try Freshsales. Instantly suits teams that send a lot of cold email.
 
-If you'd like to find people, email them, and keep them in the same system after they buy, try [Omniscient](/).
+If you'd like to find people, email them, and keep them in the same system after they buy, try [Omniscient](/). The free plan finds 25 people who match your ideal customer, so you can judge the quality first. Sending starts on Starter.
 
 Before you commit, run one test in the trial: send a sequence to a colleague, ask them to reply, and check that the next email doesn't go out. It takes a few minutes, and it's the simplest way to protect the replies you're about to earn. We wish you a full calendar!
 
@@ -547,5 +581,5 @@ A: A few replies for every hundred emails is a reasonable result. Compare it wit
 ```
 
 ```cta
-Describe your buyer, get a list of leads and email them from one CRM. Start free in Omniscient with the CRM and 25 contacts.
+Find leads, email them and work the replies in one CRM. Start free in Omniscient with the CRM and 25 contacts.
 ```

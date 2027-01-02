@@ -155,9 +155,17 @@ You don't need to be outgoing to do well. Careful listeners who take good notes 
 
 The third skill gets harder once you have 20 deals open at the same time. A CRM helps with that. It's software that keeps your customers, conversations, and deals in one place.
 
-[Omniscient](/product/omniscience/) is one example. It saves your emails and call notes on the right deal, so before you call Paul, you can ask what he was worried about and read the answer in his own words. Here's an example answer:
+[Omniscient](/product/omniscience/) is one example. It's an agentic CRM for B2B teams, and it files your emails and meetings under the right person, company and deal once you connect your inbox.
 
-![Otto answering what a buyer agreed to on the last call, with what is still open and an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Look up what they agreed to before you call them again")
+For the chair order, the deal would hold Nadia and Paul, the $24,000 amount, the May 1 move and every message so far. You can give each person a role, such as Champion for Nadia and Economic buyer for Paul. The timeline puts the emails, meetings and notes in order, so in week 4 you can scroll back to the first call and find the moving date.
+
+![The activity tab of a deal in Omniscient with an upcoming meeting, an email from the buyer and a past meeting with its call notes](/assets/blog/product/deal-timeline.webp "The timeline of a deal, with an email and the notes from a call in the order they happened")
+
+With the AI add-on, you can also ask Otto, its AI agent. Before you call Paul, type "What was Paul worried about?" and the answer comes back from your emails and calls. If there's something to record, Otto offers it as a card, such as setting the next step to "Send the split payment terms by Friday". You press Confirm to save it. The example below is from a software sale, and it works the same way for 60 chairs.
+
+![Otto answering what a buyer agreed to on the last call, with what is still open and a card to set the next step, with a Confirm button](/assets/blog/product/otto-what-they-agreed.webp "What was agreed, what is still open, and the next step ready to confirm")
+
+It costs $19 a month for a whole team with 1 connected inbox, and the AI add-on is $20 a month for each person who uses it.
 
 If you only have a few deals, a notebook or a spreadsheet works well too, as long as you write things down soon after each conversation.
 

@@ -48,7 +48,7 @@ This table shows what each CRM creates from a booking and how it connects. Price
 ```tools
 Tool | Domain | What a booking creates | Connection | Starting price
 HubSpot | hubspot.com | Contact and activity | Built by Calendly | [$0 for 2 users](https://www.hubspot.com/products/sales)
-Omniscient | tryomniscient.com | Meeting, then what your workflow does | Through your calendar | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | Person, company and meeting, then your workflow | Through your calendar, plus lookups | [From $19 a month for the whole team](/pricing/)
 Close | close.com | Contact and lead | Built in | [$35/user/month for teams](https://www.close.com/pricing)
 Salesforce | salesforce.com | Lead, contact or opportunity | Built by Calendly | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 ActiveCampaign | activecampaign.com | Contact, and a deal with the add-on | Built in, from Plus | [$49/month for 1,000 contacts](https://www.activecampaign.com/pricing)
@@ -103,58 +103,83 @@ HubSpot is the best choice if your priority is having every booking recorded cor
 
 ### 2. Omniscient
 
-- **Best for:** Teams that want to be prepared for the call and follow up afterwards
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Teams that want to be prepared for each booked call and follow up the same day
+- **Pricing:** [From $19 a month](/pricing/) for the whole team, which covers workflows and 1 connected inbox with its calendar. Growth is $69 with 3 inboxes and LinkedIn. Briefs and call notes come with the AI agent, at $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM for B2B sales, and it reaches Calendly through your calendar. Calendly adds the booking to Google Calendar or Outlook, and Omniscient syncs with that calendar. There's no direct Calendly connection.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It keeps customers, meetings and deals together, and its AI agent, Otto, prepares a brief before each call, writes the notes afterwards and drafts the follow-up. It also finds new people to invite to a call.
 
-From there, a [workflow](/product/workflows/) can start each time a meeting is booked. It can assign an owner, write a brief and post it in Slack:
+Calendly bookings reach it through your calendar, and you can connect Calendly itself for lookups and booking links.
 
-![A workflow in Omniscient that starts from a booked meeting and assigns an owner](/assets/blog/product/workflow.webp "A workflow that runs each time a meeting is booked")
+#### What happens when someone books
 
-The brief is a one-page summary of who you're meeting, what their company does and what you've said to each other before. It's most useful when the booking form tells you very little.
+Calendly adds the booking to your Google Calendar or Outlook. Omniscient reads that calendar, so the meeting appears on the Meetings page with its time, length, attendees, company and deal.
 
-![A meeting brief in Omniscient with who is coming, their company and past conversations](/assets/blog/product/meeting-prep.webp "A meeting brief, ready before the call")
+Say you design commercial kitchens, and the owner of a restaurant group books a 30-minute call:
 
-After the call, you get notes, suggested changes to the deal and a draft follow-up email. If you'd like to look someone up yourself, open their LinkedIn profile and the Chrome extension shows your team's history with them.
+- **If she's new,** she's saved as a person, and her work domain becomes a company.
+- **If you've spoken before,** the meeting goes on her existing record and on the open deal, so there's no second contact to merge.
+- **If she books with a gmail.com address,** she's left out unless you turn on personal addresses in the sync settings. It's worth turning on if many of your clients are small restaurants.
 
-![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "A contact's record beside their LinkedIn profile")
+![The Meetings page in Omniscient, with each meeting's time, length, company, deal and attendees, and a prep brief ready for the next one](/assets/blog/product/meetings-list.webp "Booked calls, each next to the company and deal it belongs to")
 
-One limit matters if you use a detailed booking form. The answers stay in the calendar event, so they won't fill in separate fields in Omniscient.
+A [workflow](/product/workflows/) can start from the booking too. It could notify the owner in Slack, create a deal in your Inquiry stage and set its source to Calendly. Another can start when a meeting is missed and send an email that offers a new time.
 
-Here are Omniscient's main features:
+Moves and cancellations come through the calendar event, so include both in the five test bookings later in this guide.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### A brief before every call
+
+With about 40 calls a month, looking each person up takes hours. Otto writes a one-page brief up to a day ahead. It says why you're meeting, who's coming, where things stand, what's still open and what to ask.
+
+For the restaurant owner, that might be: she emailed in March about a second site, she asked whether you handle ventilation, and nobody has asked about her opening date. The brief below has the same parts for a software customer who needs pricing for her board.
+
+![A prep brief in Omniscient with the reason for the meeting, two attendees, where the deal stands, open items and questions to ask](/assets/blog/product/meeting-prep.webp "The brief opens from the meeting itself")
+
+#### What about the answers on your booking form?
+
+The answers stay in Calendly and in the calendar event. They don't fill separate fields in Omniscient. With Calendly connected in Settings, under Integrations, you can ask Otto, "What did the 2 PM booking write on the form?" and then tell it to set Project type to Refit. It shows the change, and you press Confirm.
+
+That's fine for a few calls a day. If you report on every answer, you need a CRM that maps them to fields.
+
+#### Notes and a follow-up after the call
+
+Otto writes notes from the transcript that Zoom, Google Meet or Teams makes, with no bot in the call. If the owner says, "We open on September 1, and the budget is about $180,000", it suggests a close date, an amount and a next step, each with her words beside it.
+
+Then ask for the follow-up. The draft uses the thread, the deal and your Knowledge, which holds documents such as your services and prices. You edit it and press Open in Gmail, or send it from Omniscient.
+
+![A follow-up email drafted by Otto with pricing, an answer for a second person and an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A follow-up that answers what was asked, ready to edit")
+
+#### Getting more bookings on the page
+
+Every plan has one lead list that follows the client you describe. With the AI add-on, Otto can also build a list from a sentence such as "Owners of restaurant groups with 3 to 20 locations in Illinois", and a workflow emails them from your address. When someone replies that they're interested, Omniscient can send them your Calendly link about 3 minutes later. You write that message yourself and turn it on once. The follow-ups stop as soon as a meeting is booked.
+
+Here are Omniscient's main features for a Calendly team:
+
+- **Calendar sync (Starter):** Google Calendar or Outlook, for 1 person, or 3 on Growth
+- **Calendly connection (Starter):** your link in replies to interested people, plus lookups through Otto on the AI add-on
+- **Workflows from a meeting (Starter):** start when it's booked, held or missed, or when it ends with notes
+- **Meeting briefs (AI add-on):** one page per call, up to a day ahead
+- **Call notes and deal updates (AI add-on):** from the transcript, with suggested stage, amount and close date
+- **Morning digest (Starter):** today's calls and the emails to answer, sent each weekday
+- **Agency and consulting setup (free):** stages from Inquiry and Discovery call to Signed, which suit design studios
+- **Lead list (free):** one list that follows your ideal client, with 25 contacts in total, 100 a month on Starter or 1,000 on Growth
+- **Chrome extension (free):** a person's emails, meetings and deals beside their LinkedIn profile
 
 **Pros**
 
-- **Nothing extra to connect:** Bookings arrive through the calendar you already sync, so Zapier isn't needed.
-- **Preparation and follow-up in one tool:** You get a brief before the call, then notes and a draft email after it.
-- **Helps fill your calendar:** Lead lists and email outreach come with both plans, so you can bring in more bookings as well.
+- **Bookings arrive without Zapier:** The calendar you already sync brings them in, whichever Calendly plan you're on.
+- **Preparation and follow-up together:** The brief, the notes and the draft email are all attached to the same meeting.
+- **Missed calls get a second chance:** A workflow can email people who didn't show up.
+- **Helps fill your calendar:** Lead lists and outreach come from the same tool, and interested people get your link within minutes.
 
 **Cons**
 
-- **No direct Calendly connection:** You rely on the calendar event for the details.
-- **Booking answers don't fill in fields:** If you report on those answers, this will be a problem.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **Up to 3 connected calendars:** A larger team taking bookings would have some calls missing, because Growth connects 3 accounts and Starter 1.
+- **Booking answers don't fill in fields:** You can look them up, but you can't sort or report on them without entering them.
+- **The best parts need the add-on:** Briefs, notes and follow-up drafts all come with Otto.
+- **Personal addresses are skipped at first:** You have to change a setting if clients book with Gmail or Yahoo.
+- **A small free plan:** It holds 25 contacts. Connecting a calendar means starting a 14-day trial with a card.
 
-Choose Omniscient if the time before and after the call is where you lose deals. Three people pay $129 a month on Growth with the AI agent for everyone. If you need every form answer in its own field, HubSpot, Close or Salesforce will suit you better.
+Choose Omniscient if the time before and after the call is where you lose deals. Three people pay $129 a month on Growth with the AI agent for everyone, or $79 on Starter, where only one of you can connect a calendar. If you need every form answer in its own field, HubSpot, Close or Salesforce will suit you better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-calendly&start=crm
@@ -542,7 +567,7 @@ HubSpot is the best starting point for most people. You can begin on the free pl
 
 Choose Close if you arrange most calls by phone and text, or ActiveCampaign if a series of emails should follow each booking. Choose Nutshell if you're a small team and want someone else to set up the connection.
 
-If bookings are already recorded well and you'd like to be better prepared, look at [Omniscient](/), which covers the brief, the notes and the follow-up.
+If bookings are already recorded well and you'd like to be better prepared, look at [Omniscient](/). It writes a one-page brief up to a day before the call, then notes, suggested deal changes and a follow-up draft after it.
 
 Once you've picked one, run the five test bookings above with your real booking page. You'll know within an hour whether it handles your calls the way you need. Good luck with the setup!
 

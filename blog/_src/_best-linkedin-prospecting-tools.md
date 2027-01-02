@@ -42,7 +42,7 @@ Here's what each tool adds to LinkedIn and what one person pays a month:
 Tool | Domain | What it adds | One person a month | Best for
 LinkedIn, the free one | linkedin.com | Search and job change news | $0 | Starting out
 LinkedIn Sales Navigator | sales.linkedin.com | Filters and alerts | $119.99 | Prospecting every week
-Omniscient | tryomniscient.com | Work emails and a CRM | [From $19 a month for the whole team](/pricing/) | Leads and deals together
+Omniscient | tryomniscient.com | Work emails and a CRM | [Free, then $19 a month for the whole team](/pricing/) | Leads and deals together
 folk | folk.app | Contact groups | $24 | Organizing a network
 Surfe | surfe.com | Your CRM beside each profile | $39 | Teams with a CRM
 Lusha | lusha.com | Phone numbers | $37.45 | Calling
@@ -127,54 +127,71 @@ Sales Navigator is worth paying for if LinkedIn is your main source of leads and
 ### 3. Omniscient
 
 - **Best for:** B2B teams that want LinkedIn leads, email outreach and deals in one CRM
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** The Chrome extension is free, with the CRM and 25 contacts. [Starter is $19 a month](/pricing/) for the whole team with email outreach, and Growth is $69 with 1,000 contacts and LinkedIn sending. Each person who uses Otto, the AI agent, adds $20 a month
 
-[Omniscient](/) is an agentic CRM with a Chrome extension for LinkedIn. When you're on someone's profile, you click once to save them, and it looks up their work email. If a colleague has already spoken to that person, the panel shows it, so you don't contact the same company twice by accident.
+[Omniscient](/) is an agentic CRM with a Chrome extension that opens beside LinkedIn. The extension saves people and looks up their work emails, and the CRM keeps the messages, meetings and deals that follow. "Agentic" means it also has an AI agent, Otto, which finds leads and drafts emails for you.
 
-From a search, you can pick up to 10 people at a time. The panel marks the ones you already have:
+The sections below follow the weekly plan at the end of this guide, using a company that helps food distributors plan deliveries.
 
-![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Search results, ready to save")
+#### Monday: save ten people, with a reason
 
-You can then add people to a workflow that emails them from your own mailbox. LinkedIn can be one of the steps. If you do it by hand, the step waits in a list with your team's text filled in, and you send it yourself. Omniscient can also send connection requests and messages from your account. Growth includes one LinkedIn sender for this, and each extra one is $50 a month. LinkedIn's rules on automation apply to it, so read them before you turn it on.
+Search LinkedIn for "logistics manager" at food distributors, and open the panel. It lists the 10 people on the page and marks anyone who's already in Omniscient, so you won't add a colleague's contact twice. Untick the ones who don't fit, choose a list such as "Food distributors, spring", and press Save.
 
-It can also find buyers without LinkedIn. You describe who you want and get a list with verified emails:
+![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Nine new people, and one your team already knows")
 
-![A plain-words search for people in Omniscient](/assets/blog/product/otto-find-leads.webp "Say who you're looking for")
+For your best matches, open the profile and save it with a note, for example "Hiring two drivers in Columbus". Each person then gets a work email where one can be found and a fit score out of 100. Anyone at 75 or above is a strong match with the customers you've described.
 
-Here are Omniscient's main features:
+#### Check who changed jobs
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+A new manager often reviews the tools they've inherited, which makes a job change a good reason to write. Omniscient checks the people you've saved once a month, so you can see who moved company or title. When you open a profile that has changed, the panel also shows the old title beside the new one, with a button to update the record.
+
+![The Omniscient panel beside a LinkedIn profile with a Changed on LinkedIn notice, showing a new title of VP Sales and the earlier title of Sales Director](/assets/blog/product/extension-changed.webp "A promotion, and one button to update the record")
+
+#### Thursday: write to five of them
+
+Use email when you have an address. Add the five people to a workflow, which could send your first email, wait 4 days and follow up in the same thread. It stops for anyone who replies or books a meeting.
+
+For LinkedIn, pick one of your team's templates in the panel and press Insert. The words go into the open chat, where you change the first line and press Send. If LinkedIn is a step in the workflow, the message waits in a To do list with the text ready.
+
+![A profile with the Omniscient panel showing a LinkedIn message ready for Diego Ruiz, an Insert button and two more people up next](/assets/blog/product/extension-todo.webp "The message your team wrote, and who's next in line")
+
+On Growth, those steps can also be sent from your account without you, up to 15 requests and 40 messages a day by default. That's automation, which LinkedIn's rules don't allow without approval, so weigh the risk to your account first.
+
+#### Fill a quiet week without LinkedIn
+
+One lead list comes with every plan, free included, and it follows the ideal customer you describe. Set it to logistics managers at food distributors, and new people who fit keep arriving with verified work emails until your contacts are used.
+
+With the AI add-on, you can also run one-off searches. Ask Otto for "Logistics managers at food distributors in the Midwest with 50 to 500 employees", and it shows 8 people to check, then builds the rest of the list with verified work emails. This example found 48 heads of operations at logistics companies.
+
+![Otto's list of 48 heads of operations at Midwest logistics companies in Omniscient, with six shown and a button to save them](/assets/blog/product/otto-find-leads.webp "A list built from a description, with no LinkedIn search")
+
+Here are Omniscient's main features for LinkedIn prospecting:
+
+- **Save from LinkedIn and Sales Navigator (free):** one profile, or up to 10 people from a search, a People tab or a post's comments
+- **Fit score (free):** out of 100, with the reason for each part
+- **Team history beside the profile (free):** notes and deals, plus synced emails and meetings from Starter up
+- **New contacts (Starter):** 100 people a month whose work email is verified, 1,000 on Growth, and $30 for 1,000 more
+- **Email workflows (Starter):** follow-ups from your own mailbox, with opens, clicks and replies counted
+- **LinkedIn steps (Growth):** from 1 account, with each extra account at $50 a month
+- **Ideal customer list (free):** one ongoing list, filled up to your plan's contacts
+- **Agents for other buyers (AI add-on):** 2 more searches that bring 10 to 100 new people a day
+- **Hiring signals (Growth):** companies with an open job for the role you name, with a link to the post
 
 **Pros**
 
-- **Quick saving from LinkedIn:** The extension [saves up to 10 people in one click](/product/chrome-extension/), and it's part of both plans.
-- **Shows existing contact:** You can see whether your team already knows someone before you write.
+- **A reason is saved with each person:** Your note, list and stage are on the record when you write on Thursday.
+- **Your team's contact is visible first:** You can see past emails and deals before you send a request.
 - **Other ways to find leads:** It can [build a list from a description](/product/find-leads/), so you don't depend on LinkedIn alone.
+- **Priced for the whole team:** Five people can use the extension and the CRM on Starter for $19 a month in total.
 
 **Cons**
 
-- **LinkedIn sending needs Growth:** For one person, $69 a month is more than anything in the chart except Sales Navigator. Starter is $19 and has the extension without automatic LinkedIn steps.
-- **Automatic LinkedIn steps need care:** They fall under LinkedIn's rules on automation. You can keep those steps for yourself and send them by hand.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
-- **Shorter track record:** It's a newer product, so test it on a real list during the trial.
+- **LinkedIn sending needs Growth:** For one person, $69 a month is more than anything in the chart except Sales Navigator.
+- **Automatic LinkedIn steps need care:** They fall under LinkedIn's rules on automation. Sending by hand from the To do list is the careful option.
+- **It doesn't replace Sales Navigator's alerts:** You won't see who viewed your profile or posted this week.
+- **The extension takes a few minutes to install:** It's a downloaded file, because it isn't in the Chrome Web Store yet.
 
-Omniscient suits a team that finds buyers on LinkedIn and wants the emails, replies and deals to stay together. Five people pay $69 a month on Growth with LinkedIn sending included, or $169 with the AI agent for everyone. If you're happy with your current CRM, a lookup tool such as Lusha will be simpler.
+Omniscient suits a team that finds buyers on LinkedIn and wants the emails, replies and deals to stay together. Five people pay $69 a month on Growth with LinkedIn sending included, or $169 if all five use Otto. If you're happy with your current CRM, a lookup tool such as Lusha will be simpler, and Surfe puts that CRM beside each profile.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-linkedin-prospecting-tools&start=crm
@@ -528,7 +545,7 @@ Free LinkedIn is enough while you're learning who responds. Move to Sales Naviga
 
 If you already have a CRM you like, add Surfe, which connects it to LinkedIn.
 
-To keep track of the people you find, folk suits a personal network, and Clarify works well for startups that talk to buyers on LinkedIn. If you'd like lead finding, outreach and deals in one CRM, try [Omniscient's Chrome extension](/product/chrome-extension/). It's free to start with 25 contacts.
+To keep track of the people you find, folk suits a personal network, and Clarify works well for startups that talk to buyers on LinkedIn. If you'd like lead finding, outreach and deals in one CRM, try [Omniscient's Chrome extension](/product/chrome-extension/). It saves up to 10 people from a search in one click, and it's free to start with 25 contacts.
 
 Pick one tool and follow the weekly plan for a month. By then, you'll know which step needs more help. For more, read [what a CRM for founders needs](/blog/best-crm-for-founders/) and our [folk review](/blog/folk-crm-review/). We hope it leads to some very good conversations.
 

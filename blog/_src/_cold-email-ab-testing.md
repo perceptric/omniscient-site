@@ -146,11 +146,24 @@ For most small teams, this is the more practical plan. You can always run a full
 
 A spreadsheet and two saved templates are enough for a first test. You'll split the list and count the replies yourself, which is manageable with a few hundred people.
 
-An outreach tool can handle the sending and the split. [Omniscient](/product/outreach/), an agentic CRM with email outreach, can run up to three versions of an email in a workflow. Starter is $19 a month for the whole team, with email from one inbox. With its AI agent, at $20 a month for each person who uses it, each reply is also marked, for example as Interested or Not interested, which makes the right group easier to count. It's a better fit if you'll use it regularly than for a single test.
+An outreach tool can handle the sending and the split. [Omniscient](/product/outreach/) is an agentic CRM with email outreach built in, and an email step in one of its workflows can hold up to three versions. Here's the translation agency's test, step by step:
+
+1. Save the export managers you want to reach to one list.
+2. Create a workflow that starts when people are added from that list, and add an email step.
+3. Write version A about machines held at customs, and version B about orders lost because of the website language.
+4. Add the list. Each person gets one version, and both go out from your own mailbox over the same days.
+
+![A workflow in Omniscient with an email step open on the right, showing the text with a first name field and the steps before it](/assets/blog/product/workflow-email-step.webp "The email step is where you write the text, and where a second version goes")
+
+Omniscient compares reply rates once each version has been sent 50 times. By the table in step 3, that's early. To notice a jump from 5% to 10%, you'd want about 430 people per version, so let the test run to 860 people before you decide. At the default of 100 emails a day from one work mailbox, that takes nine working days.
 
 Keep the sample size in mind with any tool. Three versions need the number from the table three times, once for each group.
 
-![A list of people in Omniscient with name, email, title and company, ready to be split for a test](/assets/blog/product/people-list.webp "A list of people in Omniscient, with their company beside each name")
+With its AI agent, Omniscient also sorts each reply as Interested, Not interested, Out of office or Other. That makes it easier to count interested replies, as step 6 recommends, because an out-of-office message no longer looks like a success.
+
+![The Runs page in Omniscient with an email step that was sent 9 times and got 3 replies, above a list of people and their status](/assets/blog/product/workflow-runs.webp "Sent and replied counts for each email step")
+
+Starter is $19 a month for the whole team, with email from one inbox and 100 new contacts a month. A list of 860 fits Growth better, at $69 with 1,000 contacts, unless you bring your own list. Reply sorting is part of the AI add-on, at $20 a month for each person who uses it. All of this pays off more if you'll send outreach regularly than for a single test.
 
 If you send hundreds of thousands of marketing emails, use an email marketing tool instead. With lists that large, even small wording changes can give you a clear answer.
 

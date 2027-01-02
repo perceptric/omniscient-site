@@ -60,39 +60,67 @@ Nimble | nimble.com | The only plan | Not listed | [$89.70/month](https://www.ni
 ### 1. Omniscient
 
 - **Best for:** B2B teams that need to find people to contact as well as follow up with them
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with sequences from 1 inbox. Growth is $69 and sends from 3 inboxes, with LinkedIn steps. The AI agent, which writes emails and builds extra lists, is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that covers the whole sale, and sequences come with both plans. It can also build the list. If you type "owners of restaurants with 50 to 200 staff in Chicago", you get people with verified work emails. Tell it what you're selling, and Otto, its AI agent, writes the first email and the follow-ups.
+[Omniscient](/product/outreach/) is an agentic CRM with email sequences on both of its paid plans. A sequence here is called a workflow: something starts it, then emails, waits and branches follow in order. Each plan also finds people to send it to, and an AI agent named Otto can draft the emails.
 
-You arrange the steps in a workflow. The one below waits three days after a quote goes out. If the buyer has replied, it tells the owner, and if they haven't, it sends the next email:
+There's no limit on how many workflows you run or how many emails they send. The limits are 1 or 3 connected inboxes and a safe daily number for each.
 
-![A workflow in Omniscient with emails, waits and a stop on reply](/assets/blog/product/workflow.webp "Wait three days, check for a reply, then send the next email")
+#### Set up a three-email sequence
 
-Emails go out from your own mailbox. Follow-ups stop when someone replies, books a meeting or unsubscribes. Replies are then sorted into interested, not interested and out of office, so you can answer the most promising ones first.
+Say you sell acoustic panels to restaurants. Press New workflow and choose how it starts, such as when a person is added. Then add the steps: an email about the noise in the dining room, a wait of three days, a check for a reply, and a second email in the same thread with a photo of a finished room. After four more days, a third email asks for a yes or no.
 
-You can also add people one at a time. If you find a restaurant owner on LinkedIn, the Chrome extension lets you save her and add her to a workflow from the same panel:
+The workflow below uses the same parts for a quote. It starts when a deal moves to Proposal and waits three days. If the buyer replied, the deal's owner gets a notification, and if not, the next email goes out.
 
-![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "Start someone's follow-ups while you're still on their profile")
+![An Omniscient workflow that starts when an opportunity moves to Proposal, waits 3 days, checks for a reply, then notifies the owner or sends an email](/assets/blog/product/workflow.webp "A wait, a check for a reply, and a different step for each answer")
 
-Here are Omniscient's main features:
+You write the text with fields such as {{first_name}} and {{company}}, so one template fits every restaurant. Otto can also draft an email, or rewrite yours if you type what should change, for example "make it shorter and mention the free site visit".
 
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
+![The email step of a workflow in Omniscient, with the message text on the right, a first name field and a box that asks Otto what should change](/assets/blog/product/workflow-email-step.webp "Edit the message beside the step it belongs to")
+
+You can test up to three versions of a step. After 50 sends of each, you compare the reply rates and keep the best one.
+
+#### Find the people to put in it
+
+Both plans have a lead list that follows your ideal customer. You describe who buys from you, such as restaurant owners in your state, and people who fit keep arriving with verified work emails. You add the ones you want to the workflow.
+
+With the AI add-on, you can make other lists by typing a sentence. Ask Otto for "owners of restaurants with 50 to 200 staff in Chicago". It shows 8 people first, you mark who fits, and the full list follows with verified work emails. Add the list to your workflow in one step, up to 2,000 people at a time.
+
+You can also add people one by one. With a restaurant owner's LinkedIn profile open, the Chrome extension saves her and offers your live workflows in the same panel.
+
+![A LinkedIn profile next to the Omniscient panel, with three workflows to choose from under Add to workflow](/assets/blog/product/extension-workflow.webp "Start someone's sequence while you're on their profile")
+
+#### What stops a sequence
+
+- **A reply, a booked meeting or an unsubscribe** ends it for that person.
+- **An out-of-office message** pauses it until the day after they're back, or for 7 days if there's no date.
+- **Too many bounces** pause the whole mailbox, at 3% of its emails.
+
+Emails leave between 9 and 5 on weekdays in the reader's time zone. A work mailbox sends up to 100 a day by default, and a free Gmail address 50. At that pace, 300 restaurants get their first email over several days and not all in one morning.
+
+#### See who's waiting and who answered
+
+The Runs tab lists every person in the workflow, the step they're on and the date of the next one. Totals at the top show how many emails each step sent and how many got a reply.
+
+![The Runs tab for a proposal follow-up workflow, showing four people with their status, current step and next date](/assets/blog/product/workflow-runs.webp "Each person's place in the sequence, with the date of the next step")
+
+Replies arrive in the Inbox. With the AI add-on, they're sorted into Interested, Not interested, Out of office and Other. An interested one can get your booking link about three minutes later, and you can move that person onto the pipeline as a deal.
+
+Here are Omniscient's main features for sequences:
+
+- **Workflows (Starter):** up to 50 steps, started by a new person, a stage change, a missed meeting, a reply or a schedule
+- **Opens, clicks and outreach reports (Starter):** for every step
+- **Templates (Starter):** messages your team writes once and reuses in workflows and in Gmail
+- **LinkedIn steps (Growth):** a connection request or message between two emails, 15 requests and 40 messages a day by default
+- **Verified contacts (Starter):** 100 a month, or 1,000 on Growth
+- **Email sync (Starter):** every sent email and reply is on the person's timeline, with the deal
+- **Pipeline (free):** board, table and calendar, with your own stages
+- **Lead agents (AI add-on):** 2 agents that look for other kinds of buyers each day and can add them to a workflow
 
 **Pros**
 
-- **No upgrade for sequences:** Starter sends them from 1 inbox and Growth from 3, and both let you test up to three versions of an email. Nine of the 11 tools here start sequences on a higher plan.
+- **No upgrade for sequences:** Starter sends them from 1 inbox and Growth from 3. Nine of the 11 tools here start sequences on a higher plan.
+- **Sequences can start from a deal:** A stage change or a missed meeting can begin one, so nobody has to build a list by hand.
 - **Contacts are included:** Growth has 1,000 new ones a month for the team, so you may not need a separate database.
 - **Email and LinkedIn in one workflow:** On Growth, you can alternate between them for people who rarely answer email.
 
@@ -100,9 +128,10 @@ Here are Omniscient's main features:
 
 - **Not made for newsletters:** You'll need another tool to email a large subscriber list.
 - **Having Otto write costs extra:** With the AI agent for all three people, the bill goes from $69 to $129 a month, which is more than monday CRM, Nimble, Freshsales or Nutshell.
+- **Three inboxes at most:** A fourth rep's mailbox can't be connected on Growth, so that person's follow-ups would come from a colleague's address.
 - **No built-in dialer:** Reps who follow up by phone will need a separate calling tool.
 
-Omniscient suits teams that want to find new customers and follow up with them in one place. Three people pay $69 a month on Growth, with 1,000 new contacts between them, or $129 with the AI agent for everyone. If you already have your list and sell to people in your pipeline, compare it with Nutshell and Freshsales. If your team makes more calls than it sends emails, choose Close.
+Omniscient suits teams that want to find new customers and follow up with them in one place. Three people pay $69 a month on Growth, or $129 with the AI agent for everyone. If you already have your list and sell to people in your pipeline, compare it with Nutshell and Freshsales. If your team makes more calls than it sends emails, choose Close.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-with-email-sequences&start=crm
@@ -513,7 +542,7 @@ These five checks take about ten minutes:
 
 Start with 20 people instead of 200. If something in the first email needs fixing, you can correct it before the other 180 receive it.
 
-When someone answers, reply the same day while they're still interested. In Omniscient, Otto can draft that reply for you to edit:
+When someone answers, reply the same day while they're still interested. In Omniscient, you can ask Otto to "draft a reply to Maya with the pricing for 80 more seats". The draft uses her email and your price list, and you edit it before you open it in Gmail and send:
 
 ![Otto drafting a personal reply after someone answers](/assets/blog/product/otto-email-draft.webp "A drafted reply, ready for you to edit")
 
@@ -521,7 +550,7 @@ When someone answers, reply the same day while they're still interested. In Omni
 
 Close is the best choice if your team also sells by phone. On a tight budget, Omniscient's Growth plan is the lowest here for a team of three at $69, followed by monday CRM at $84. For one person, Omniscient's Starter is $19 and Nimble is $29.90. If your company already runs on HubSpot, sequences are a good reason to consider Professional. Nutshell is worth a look if you want each stage of a deal to have its own emails.
 
-If you'd like help finding people and writing the emails, try [Omniscient](/). Both plans find people, and the AI agent can write to them.
+If you'd like help finding people and writing the emails, try [Omniscient](/). Both plans have a lead list that fills with people who match your ideal customer. The AI agent, at $20 a month, writes a first draft of each email and builds more lists when you ask.
 
 Whichever you choose, start with one short sequence to 20 people you know something about. You'll learn from their replies, and your next one will be easier to write. Good luck with it!
 
@@ -535,7 +564,7 @@ Here are a few more posts you might like:
 Q: What is an email sequence in a CRM?
 A: It's a set of emails that goes to one person over days or weeks. You write them once, choose the waiting time, and the CRM sends them. A good one stops when the person replies.
 Q: Which CRM includes sequences on its cheapest plan?
-A: Nimble and Omniscient do. Nimble has a single plan at $29.90 a seat a month. Omniscient includes them on Starter, which is $19 a month for the whole team and sends from 1 inbox. The other nine on this list start them on a higher plan.
+A: Nimble and Omniscient do. Nimble has a single plan at $29.90 a seat a month. Omniscient includes them on Starter, which is $19 a month for the whole team, sends from 1 inbox and has no limit on the number of sequences. The other nine on this list start them on a higher plan.
 Q: How many emails should a sequence have?
 A: Three is a good start for people who don't know you yet. Add another one only if you have something new to say.
 Q: Are email sequences legal?
@@ -543,5 +572,5 @@ A: It depends on the country and on who you're writing to. Many places allow bus
 ```
 
 ```cta
-Write your follow-ups once, and let them go out on time. Start free in Omniscient with the CRM and 25 contacts.
+Write a three-email sequence in Omniscient, and it stops for anyone who replies. Start with the free CRM, then try sending for 14 days.
 ```

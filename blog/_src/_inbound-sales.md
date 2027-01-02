@@ -154,9 +154,15 @@ If you get about five leads a week, a shared list with a name next to each one w
 
 A CRM is software that keeps your contacts, conversations and deals in one place. Once several people answer leads, it can assign them automatically and show which ones still need a reply.
 
-[Omniscient](/solutions/inbound/) is an agentic CRM for B2B teams that covers this part of the process. When someone fills in your form, a [workflow](/product/workflows/) can choose an owner, alert them in Slack and send a first email from their mailbox. The inbox also puts emails that are waiting for an answer at the top, so older messages are harder to miss.
+[Omniscient](/solutions/inbound/) is an agentic CRM for B2B teams that covers this part of the process. For the uniform company, the setup would look like this:
 
-![A workflow in Omniscient with a trigger and the steps that follow it](/assets/blog/product/workflow.webp "A workflow in Omniscient: the steps run each time a new lead arrives")
+- **The form:** Build one with Name, Work email and "What do you need?", and put it on your site. If you already use Typeform, Tally, Jotform or Webflow, connect that form directly. Each submission creates the person and their company.
+- **The owner:** Choose "Take turns" and tick the two people who answer leads, or give each new lead to whoever has the fewest open deals. With "Account owner first" ticked, a hotel group you already supply goes to the person who knows them. The owner gets an email with the lead's name and the form.
+- **The second message:** A [workflow](/product/workflows/) can send your first reply, wait two days, check for an answer and write again only if there isn't one.
+
+![The Capture settings in Omniscient, with owners set to Take turns between three people, Account owner first ticked, a website form with 128 submissions and a webhook for other forms](/assets/blog/product/lead-capture.webp "New leads take turns between three people, and existing customers go to their own account owner")
+
+Leads who write to your normal inbox are covered too. Incoming email gets a label such as Lead or Customer, and a thread waiting for your answer is marked "Needs reply", so the message that came in on Friday afternoon is easy to find on Monday. Forms, assignment and workflows are on the Starter plan, at $19 a month for the whole team with one inbox connected.
 
 It has no built-in phone dialer, so if your team spends most of the day on calls, a CRM designed around calling will suit you better. Whichever tool you choose, the conversation itself is still up to you.
 

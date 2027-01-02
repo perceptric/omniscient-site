@@ -156,11 +156,24 @@ Google Contacts stores who people are. It doesn't show which of the 63 people fr
 
 For a few dozen people, a "last contact" column in a spreadsheet is usually enough. A CRM starts to make sense when two or more of you follow up with the same people, because everyone can see the history before they write.
 
-[Omniscient](/) is one to consider if you sell to other companies. You can import a CSV like the one above, and it then [adds people from Gmail or Outlook](/product/email-sync/) as you write to them. It fills in company details and [merges duplicates](/product/clean-data/), and replies that are waiting for you come to the top.
+### Import the same list into a CRM
 
-![Importing a CSV file into Omniscient](/assets/blog/product/import-csv.webp "Omniscient can import the same CSV file")
+[Omniscient](/) is an agentic CRM for companies that sell to other companies. It holds people, companies and deals, and an AI agent called Otto helps to keep them current. You can bring in the trade fair spreadsheet in a few minutes:
 
-It starts at $19 a month for the whole team, and you can try it free with 25 contacts. It's more than you need for personal contacts or a simple address list, and Google Contacts is the better choice there. To see what else this kind of tool does, read [what an AI CRM is](/blog/what-is-an-ai-crm/).
+1. Open **Settings**, then **Imports**, and add the CSV. A file can have up to 5,000 rows and 150 columns.
+2. Read the plan. It says how many companies and people are new, and which field each column goes to, with a few sample values under each name.
+3. Change any column that's wrong. For example, send "wants a price for 12 trailers" to a field you've added called Request.
+4. Start the import. If something looks off afterwards, **Undo import** removes it all.
+
+![An import plan in Omniscient for contacts.csv with six new companies, six new people and each column matched to a field](/assets/blog/product/import-csv.webp "Each column shows sample values from the file, so you can spot a wrong match")
+
+People who are already in Omniscient only get their blank fields filled, so a second import doesn't overwrite what you've corrected. If one company is in there twice, you can [merge the two records](/product/clean-data/), and the emails and notes from both are kept. A merge can't be undone, so check the two names first.
+
+![The Merge into Lumen Health window in Omniscient, with a search box for finding the duplicate company](/assets/blog/product/merge-duplicate.webp "The record you started from keeps its values and takes over the duplicate's history")
+
+Once you connect an inbox, [people you write to are added with their company](/product/email-sync/), and each email appears on their record. Say you answer a visitor who asked for that 12-trailer price. The thread is on his record, and when he writes back, it's marked "Needs reply" until you answer. That shows you who from the fair is still waiting.
+
+The free plan includes the CRM, imports and 25 new contacts with a verified work email. Email sync starts at $19 a month for the whole team, with 1 inbox. Omniscient is more than you need for personal contacts or a simple address list, and Google Contacts is the better choice there. To see what else this kind of tool does, read [what an AI CRM is](/blog/what-is-an-ai-crm/).
 
 ## Conclusion
 
@@ -182,5 +195,5 @@ A: On Android, yes. In the Contacts app, tap Fix & manage, then Export to file. 
 ```
 
 ```cta
-Bring in your contacts, and see who's waiting for a reply. Start free in Omniscient with the CRM and 25 contacts.
+Import your contact spreadsheet into Omniscient for free, and see every column matched before you start.
 ```

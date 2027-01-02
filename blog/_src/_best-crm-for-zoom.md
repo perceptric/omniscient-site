@@ -60,56 +60,72 @@ Day AI | day.ai | Summary and action items | Yes | [Professional, $60/agent](htt
 
 ### 1. Omniscient
 
-- **Best for:** Teams whose deals move forward on Zoom calls
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Teams that sell on Zoom and want the deal, the notes and the follow-up done from each call
+- **Pricing:** [From $19 a month](/pricing/) for your whole team with 1 inbox, or $69 on Growth with 3. Call notes are part of the AI agent, at $20 a month for each person who uses it. Three people with notes pay $79 on Starter or $129 on Growth
 
-[Omniscient](/) is an agentic CRM that covers the whole sale, from finding leads to closing deals. For Zoom calls, it reads the transcript Zoom already makes, so no extra guest joins. Otto, its AI agent, then turns that transcript into a summary, action items and key quotes, all saved on the deal:
+[Omniscient](/) is an agentic CRM for B2B sales teams. Otto, its AI agent, reads the transcript of each Zoom call and writes the notes, suggests changes to the deal and drafts the follow-up. The CRM around it holds your companies, people, pipeline and email history.
 
-![Call notes in Omniscient with a summary, action items with owners and quotes from the customer](/assets/blog/product/call-notes.webp "Call notes saved on the deal, with an owner for each action item")
+It uses the transcript Zoom already makes, so no recorder joins the meeting. The examples follow the team in this guide, which sells payroll software to dental clinics.
 
-Otto also looks for details that changed. If a clinic owner says "we'd need it live by March", it suggests that date for the deal and shows the sentence it came from:
+#### Get notes without an extra guest in the call
 
-![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
+Turn on transcripts in Zoom, then connect Zoom to Omniscient in the Call notes settings. Choose whether Otto writes notes for meetings with people outside your company, for every meeting, or for none:
 
-A follow-up email is drafted as well. At 25 demos a week, that's 25 emails your team can edit instead of writing from the start.
+![The Call notes settings in Omniscient, with external meetings only, all meetings or no call notes to choose from](/assets/blog/product/call-notes-settings.webp "External meetings only keeps your team's own calls out of the CRM")
 
-Before a call, the Chrome extension helps you catch up. Open the person's LinkedIn profile and the side panel shows your past emails and meetings with them:
+After a demo, the notes have a short summary, a section on what you learned and next steps with a name beside each one. They're saved on the meeting, the clinic's record and the open deal. This example came from a Google Meet transcript, and notes from Zoom have the same sections:
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Past emails and meetings, shown next to a LinkedIn profile")
+![Notes from a 30-minute call in Omniscient, with a summary, three things learned and three next steps with names](/assets/blog/product/call-notes.webp "A summary at the top, then what was learned and who does what next")
 
-Here are Omniscient's main features:
+If a call wasn't transcribed live, you can upload the recording, up to 500 MB, or a transcript file. Summary emails from Zoom AI Companion are matched to the right meeting too.
 
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### Update the deal from the clinic's own words
+
+Say a clinic owner tells you, "We'd need it live by March, and my office manager has to approve it." Otto suggests March for the close date and adds the approval to the next step, with that sentence next to each suggestion. A check mark saves the change, and an X removes the suggestion.
+
+![A deal in Omniscient with a suggested close date and a suggested next step under the current values](/assets/blog/product/suggested-updates.webp "An earlier close date and a more exact next step, suggested after a call")
+
+At about 25 demos a week, those small edits add up. If each one takes three minutes to type, that's over an hour of data entry a week, shared between three people.
+
+#### Send the follow-up while the call is fresh
+
+Ask Otto to "write a follow-up to the clinic with the price for 18 employees and the March start date". The draft uses the notes, the deal and the price list in your Knowledge. You edit it and send it from Omniscient, or press **Open in Gmail**.
+
+If the clinic doesn't answer, a workflow can continue from there. Start it when a deal moves to Proposal, wait three days, check for a reply, then send a second email or tell the owner that the clinic wrote back.
+
+#### Start the next demo prepared
+
+Up to a day before the call, Otto writes a one-page brief with who's coming, where the deal stands, what's still open and questions to ask. For a second demo, that includes what the clinic said in the first one.
+
+![A prep brief in Omniscient for an upcoming review, with attendees, open items and three questions to ask](/assets/blog/product/meeting-prep.webp "Tomorrow's meeting on one page, including the questions still to ask")
+
+Here are Omniscient's main features for a team that sells on Zoom:
+
+- **Call notes (AI add-on):** from Zoom, Google Meet and Teams transcripts, or a file you upload
+- **Suggested deal updates (AI add-on):** stage, amount, close date and next step, each with its quote
+- **Follow-up drafts (AI add-on):** written from the notes and your own prices
+- **Deal scoring (AI add-on):** BANT, SPICED or MEDDPICC, three checklists for how ready a buyer is, with one question for each gap
+- **Ask Otto (AI add-on):** "What did the clinic say about their current payroll provider?", answered from the call
+- **Booking link replies (Starter):** someone who answers your email with interest can get your Zoom Scheduler or Calendly link about 3 minutes later
+- **Calendar sync (Starter):** each meeting on the right clinic and deal, from 1 connected account or 3 on Growth
+- **Pipeline (free):** your own stages, days in stage and a weighted total
+- **Lead finding:** one list of clinics that fit your description on every plan, and 1,000 new contacts a month on Growth
 
 **Pros**
 
-- **No extra guest:** Notes come from Zoom's own transcript, so customers only see your team in the call.
-- **Suggestions you can check:** Each proposed deal change comes with the customer's words, which makes a wrong one easy to spot.
-- **Covers more than calls:** Lead lists and email outreach come with both plans, so it can also help you book the demos.
+- **Customers only see your team:** There's no notetaker in the participant list to explain.
+- **Suggestions show their evidence:** A wrong date is easy to spot, because the sentence it came from is right there.
+- **Notes don't use AI credits:** Call notes and briefs take none of the 1,000 credits each person has, so a busy week doesn't run out.
+- **It can help fill the calendar:** The same tool finds clinics and emails them, so demos don't all have to come from your website.
 
 **Cons**
 
-- **A high price for call notes alone:** Three people pay $129 a month on Growth with the AI agent, compared with $40 for Clarify and $60 for Day AI.
-- **Depends on a Zoom setting:** Transcripts must be turned on in Zoom before any notes can be written.
+- **More than you need for notes alone:** Three people pay $79 or $129 a month, compared with $40 for Clarify and $60 for Day AI.
+- **It depends on a Zoom setting:** Without a transcript from Zoom, there's nothing to write notes from until you upload a file.
+- **No video clips or call recording:** The recording stays in Zoom, and you'd go there to rewatch a moment.
 - **No phone dialer:** If your reps also call all day, Close is a better fit.
 
-Omniscient makes sense when demos turn into deals and someone has to keep those deals current. The payroll team would pay $129 a month on Growth, with the AI agent for all three people. If you only want a written summary of each call, Clarify costs much less, and Capsule is worth a look too.
+Omniscient makes sense when demos turn into deals and someone has to keep those deals current. The payroll team would pay $129 a month on Growth with the AI agent for all three people, which covers each of their inboxes. On Starter it's $79, with one inbox connected. If you only want a written summary of each call, Clarify costs less, and Capsule is worth a look too.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-zoom&start=crm
@@ -515,7 +531,7 @@ Because call notes often sit on a higher plan, starting prices are a poor guide.
 
 monday CRM isn't in the table, because its notetaker uses AI credits on top of the seats.
 
-Omniscient costs less than Nutshell or Coffee and more than Clarify, Capsule or Day AI. Its price, billed monthly, also covers deal updates, follow-up drafts, lead lists, email outreach and 1,000 new contacts a month for the team. If you already pay for some of those separately, add them up before you compare. If you don't need them, a cheaper tool is the better buy.
+Omniscient costs less than Nutshell or Coffee and more than Clarify, Capsule or Day AI. Its price, billed monthly, also covers deal updates, follow-up drafts, lead lists, email outreach and 1,000 new contacts a month for the team. Starter with the AI agent for all three is $79, with one connected inbox and 100 new contacts a month. If you already pay for some of those features separately, add them up before you compare. If you don't need them, a cheaper tool is the better buy.
 
 Remember to include Zoom in your budget. A CRM that uses cloud recording means you'll need a paid Zoom plan too.
 
@@ -548,7 +564,7 @@ Recording rules differ from place to place, so look up what applies where you an
 
 For low-cost call summaries, start with Clarify's free plan. If you already use Zoom's AI Companion, look at Capsule. If you want to stay on Salesforce or HubSpot, Coffee can add the notes there. Close is the better choice when many of your conversations happen by phone, and Pipedrive is worth a trial if you want meeting notes alongside a simple pipeline.
 
-If demos are where your deals are won and you'd like the notes, deal updates and follow-up email handled together, consider [Omniscient](/).
+If demos are where your deals are won and you'd like the notes, deal updates and follow-up email handled together, consider [Omniscient](/). Run one demo with Zoom's transcript turned on, then check the notes, the suggested close date and the draft against what you'd have written.
 
 Once you have two favorites, connect each one to the same Zoom account and compare what they save from your next few calls. We hope this makes the choice easier and gives you a little more time between meetings.
 

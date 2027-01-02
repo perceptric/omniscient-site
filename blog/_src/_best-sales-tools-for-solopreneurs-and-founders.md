@@ -52,39 +52,65 @@ Buffer | buffer.com | Social posts | [$0](https://buffer.com/pricing) | Staying 
 
 ### 1. Omniscient
 
-- **Best for:** Founders and consultants who sell to other businesses
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Founders and consultants who sell to other businesses and do all of the selling themselves
+- **Pricing:** [Starter is $19 a month](/pricing/) with 1 inbox and 100 new contacts, or $39 with the AI agent for one person. Growth is $69, or $89 with the agent, and has 3 inboxes and 1,000 contacts
 
-[Omniscient](/) is an agentic CRM that finds potential customers, writes to them and keeps track of every conversation. The AI agent inside it, Otto, works from plain instructions, much like a new assistant would.
+[Omniscient](/) is an agentic CRM for B2B sales. It stores your contacts, conversations and deals, and its AI agent, Otto, works from plain instructions: build me a list, draft a reply, tell me what this customer asked for. For one person, it takes over the research and the record keeping, and leaves you the conversations.
 
-Setup starts with your website address. Otto reads it and suggests stages and fields that suit your business, so you don't stare at an empty screen. Then you might ask for "HR managers at Texas companies with 50 to 200 staff", choose 30 people from the list and check the emails it drafts. If somebody answers, the follow-ups stop, and the reply is waiting for you.
+#### A pipeline built from your website
+
+Setup asks for your website address and company name. Otto reads the site and suggests stages and fields in about two minutes. Say you're a consultant who helps companies with hiring. You'd likely get the Agency and consulting setup, with Inquiry, Discovery call, Proposal sent, Negotiation and Signed, and a Monthly retainer field on each client. Rename whatever doesn't match the way you talk about your work.
 
 ![Otto's first question in Omniscient, asking for a company website so it can set up the pipeline, fields and words for the business](/assets/blog/product/setup-with-otto.webp "Setup begins with one question about your business")
 
-Here are Omniscient's main features:
+#### One small list a week
 
-- **Two prospecting agents:** they keep looking for people who fit while you do other work
-- **1,000 new contacts a month on Growth:** or 100 on Starter
-- **Outreach from your own mailbox:** with follow-ups
-- **LinkedIn steps:** sent by hand if you like, which is safer, because LinkedIn [doesn't permit unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387)
-- **Morning email:** today's meetings and who's waiting for an answer
-- **Follow-up drafts:** written after each call
-- **Claude and ChatGPT connection:** ask about your customers from the AI app you already use
+Even the free plan has one lead list, built around your ideal customer. You describe the buyer, and people who fit keep arriving with verified work emails until the plan's contacts are used: 25 in total on Free, or 100 a month on Starter.
+
+With the AI agent, you can also search in your own words. Ask for "HR managers at Texas companies with 50 to 200 employees" and choose 25 people, the smallest list. Otto shows 8 of them first. If two work at schools and you don't serve schools, mark them Not a fit, and the full list follows. Twenty-five a week fits inside Starter's monthly contacts, and it's a number you can handle alone.
+
+![Omniscient's answer to a search for heads of operations at Midwest logistics companies, with names, titles and companies and a Save button](/assets/blog/product/otto-find-leads.webp "You read the names before anything is saved")
+
+#### Emails that wait for your approval and stop on a reply
+
+Otto writes the first email and a follow-up for the list, using your Knowledge. That's a set of short documents you fill in once, such as What we sell and How we write emails. Change what sounds wrong, then turn the workflow on. It sends from your own address on weekdays between 9 and 5 where the other person is.
+
+If an HR manager answers on Wednesday, Friday's follow-up to her is cancelled. With your booking link added, someone who says yes can get your Cal.com or Calendly page about 3 minutes later, while you're working for a client.
+
+#### Remembering a lead from March
+
+A person you met in spring may be ready in autumn. Gmail or Outlook sync keeps each thread on the contact's record, and the brief at the top lists facts with the person's own words. Before you write again, ask Otto "What did Dana say about budget?" The answer comes with the email it's from: "We'll have money for this after our fiscal year starts in October."
+
+If you use Claude or ChatGPT for your writing, connect it to Omniscient with a sign-in and an Allow button. You can then ask about a customer from that chat, without copying notes across.
+
+![The approval screen for connecting Claude to Omniscient, listing search and read, add and update records, and add notes, with an Allow button](/assets/blog/product/connect-claude.webp "Choose what Claude may read and change in your CRM")
+
+Here are Omniscient's main features for a business of one:
+
+- **CRM, industry setup and one lead list (free):** contacts, deals and stages, with 25 new people in total
+- **Chrome extension (free):** save a person from LinkedIn with a note on how you met
+- **Email sync and outreach (Starter):** unlimited emails from one inbox
+- **Morning email (Starter):** today's meetings and the messages waiting for an answer
+- **Typed searches and two more prospecting agents (AI add-on):** each agent finds 10 to 100 people a day, and can wait for your approval
+- **Call notes and follow-up drafts (AI add-on):** from Zoom, Meet or Teams transcripts, or an uploaded recording
+- **LinkedIn steps (Growth):** sent by hand if you like, which is safer, because LinkedIn [doesn't permit unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387)
+- **Claude and ChatGPT connection (Starter):** look up a customer or add a note from your usual chat
 
 **Pros**
 
-- **It covers the part founders put off:** Finding and following up are both handled in one place.
-- **There's nothing to connect:** The lead list, the email tool and the CRM are already together.
-- **It remembers for you:** A lead from March won't vanish when a busy April arrives.
+- **Finding and following up are handled together:** You don't export a list from one tool to email it from another.
+- **Starter is enough for one person:** $19 a month covers the lead list, one inbox and 100 new contacts, and $39 adds the AI agent.
+- **Quiet weeks don't waste contacts:** What you don't use this month stays for the next one.
+- **You can start before you pay:** The CRM, the extension and the first 25 contacts are free, without a card.
 
 **Cons**
 
-- **It costs more than a simple CRM:** Growth with the AI agent is $89 a month for one person. With five clients and plenty of referrals, you don't need it yet.
-- **It sells best to businesses:** If your customers are private individuals, its contact data won't help you much.
+- **The AI agent is a paid extra:** Drafts, call notes and typed searches need the $20 add-on, so a founder with five clients and plenty of referrals may not need it yet.
+- **It works best for selling to businesses:** If your customers are private individuals, its contact data won't help you much.
 - **No proposals, contracts or invoices:** Add HoneyBook or Stripe for those.
-- **It can't tell you who your customer is:** Have a few real conversations first.
+- **You need to know who buys from you:** A lead list is only as good as the job title you give it, so have a few real conversations first.
 
-Omniscient suits you if you've sold to a handful of companies and want more like them. If you're still working out what to sell, use the free tools first and come back later.
+Omniscient suits you if you've sold to a handful of companies and want more like them. Start on Starter with Otto at $39 a month, and move to Growth at $89 when 100 contacts run out. If you're still working out what to sell, use Claude and Tally first and come back later, and if you mostly look after people you know, folk is a better match.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-tools-for-solopreneurs-and-founders&start=crm
@@ -181,7 +207,7 @@ Here are Hunter's main features:
 - **Tiny companies may be missing:** A one-person shop often has only a contact form.
 - **It isn't a place to manage deals:** Keep track of replies somewhere else.
 
-Choose Hunter if you'd rather send ten thoughtful emails than a thousand quick ones. When you want people found for you every week, move up to something like Omniscient.
+Choose Hunter if you'd rather send ten thoughtful emails than a thousand quick ones. When you'd like people who fit to arrive each week without searching, move up to something like Omniscient.
 
 ### 5. Carrd
 
@@ -307,7 +333,7 @@ Here are Fathom's main features:
 - **A new owner:** Fathom [joined Superhuman](https://www.fathom.ai/superhuman) in September 2026. It says the app and login stay the same.
 - **It needs a meeting:** Notes from a chat at an event are still up to you.
 
-Install it before your next customer call. It also works with Omniscient, which can turn the transcript into updates on the deal.
+Install it before your next customer call. It also works with Omniscient, which matches Fathom's summary email to the right meeting, so the notes sit on that customer's record.
 
 ### 9. folk
 
@@ -459,6 +485,8 @@ A first email from a founder can be very plain:
 
 If you write that last line, please keep the promise. You'll learn more, and people often ask to try it anyway.
 
+Omniscient's morning email can set up that first 45 minutes. It lists the day's meetings and each email that's waiting for you, such as a pricing question from a customer:
+
 ![A morning email from Omniscient that says today has 2 meetings and 3 emails to answer, with 2 deals that need attention, followed by the names and times](/assets/blog/product/morning-digest.webp "On Monday, a summary like this shows you who's waiting")
 
 ## Which tools should you choose?
@@ -481,7 +509,7 @@ If you'd like to keep reading:
 
 ```faq
 Q: What are the best AI tools for solopreneurs?
-A: Claude is the best all-round helper, Fathom takes care of call notes, and Lindy can run small daily jobs. If you sell to businesses, Omniscient finds the customers and follows up with them.
+A: Claude is the best all-round helper, Fathom takes care of call notes, and Lindy can run small daily jobs. If you sell to businesses, Omniscient keeps a list of people who match your ideal customer and follows up by email until someone replies.
 Q: Can an AI agent do sales for a one-person business?
 A: It can do a good share of the preparation, such as finding people, drafting emails, sorting replies and writing notes. The conversation and the price should still come from you, because that's what people are buying into.
 Q: What sales tools can you use for free?

@@ -126,9 +126,19 @@ The two are closely related, and many salespeople use both. **Consultative selli
 
 This process depends on details the customer told you: the top shelves, July, the tours, 60 wheels. By September you may have spoken with 30 other people, and those details are easy to mix up or forget.
 
-Write them down where you and your colleagues can find them. [Omniscient](/product/omniscience/), an agentic CRM for B2B teams, keeps what was said in calls and emails on the customer's record, with the quote and the date. When you call in September, you can read the line about the top shelves and ask about exactly that. If another cheese maker calls next year, you can [ask](/product/ask-ai/) which customers had the same problem and what was done about it. Plans start at $19 a month for the whole team, and asking questions takes the AI add-on, at $20 a month for each person who uses it. For a few projects a year, a well-kept shared document may be the more economical choice.
+Write them down where you and your colleagues can find them. In [Omniscient](/product/omniscience/), an agentic CRM for B2B teams, the cheese cellar could be recorded like this:
 
-![A customer record in Omniscient with facts from calls and emails](/assets/blog/product/company-record.webp "The details behind a diagnosis, kept with the customer")
+- **A note on the customer's page,** written right after the visit: "Loses about 60 of 800 wheels each summer, mostly in July, always the top shelves. Door stays open for five minutes during tours."
+- **Three fields on the deal:** "Cost of the problem" at $5,400, "Agreed result" as "Fewer than 15 wheels lost by the end of August", and "Check result on" as a date in September.
+- **The emails and meetings,** which are added to the same page from your connected inbox and calendar.
+
+![The Notes tab on a company page in Omniscient, with one saved note about the budget and a technical requirement, and the next meeting above it](/assets/blog/product/company-notes.webp "The diagnosis goes in a note, next to the emails and meetings with that customer")
+
+Make "Agreed result" required before a deal moves to your proposal stage, and the deal can't get there until someone has filled in what "fixed" means to the customer. In September, sort the won deals by "Check result on", and you have your list of calls to make.
+
+If your diagnosis call was on Google Meet, Zoom or Teams, the AI add-on can write the note from the transcript. It also lets you [ask Otto](/product/ask-ai/), the built-in AI agent, about past cases. When another cheese maker calls next year, try "Which customers lost stock because of warm air, and what did we install?" The answer names the deals and the calls it came from.
+
+Notes and custom fields are on the free plan. Email sync starts at $19 a month for the whole team, and the add-on is $20 more for each person who uses it. For a few projects a year, a well-kept shared document may be the more economical choice.
 
 ## Conclusion
 

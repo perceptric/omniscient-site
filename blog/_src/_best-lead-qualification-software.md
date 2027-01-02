@@ -51,7 +51,7 @@ Prices are per month and billed yearly unless the table says otherwise:
 
 ```tools
 Tool | Domain | How it qualifies | Starting price | Best for
-Omniscient | tryomniscient.com | Fit score with visible reasons | [From $19 a month for the whole team](/pricing/) | B2B teams that want finding, qualifying and outreach together
+Omniscient | tryomniscient.com | Fit score with visible reasons, and deal checks after a call | [From $19 a month for the whole team](/pricing/) | B2B teams that want finding, qualifying and outreach together
 RevenueHero | revenuehero.io | Form rules and routing | [$79, plus $25 a seat](https://www.revenuehero.io/pricing) | Small and mid-sized inbound teams
 Chili Piper | chilipiper.com | Form rules, routing and AI chat | [$1,250 with 15 seats](https://www.chilipiper.com/pricing) | Busy demo forms at larger teams
 Default | default.com | Enrichment, rules and routing | [$12,000 a year](https://www.default.com/pricing) | Inbound with a lot of lookups
@@ -68,43 +68,73 @@ Typeform | typeform.com | Questions, branching and points | [$0](https://www.typ
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want to find leads, see who fits and follow up from one place
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [$19 a month](/pricing/) for the whole team on Starter, or $69 on Growth with 1,000 new contacts, hiring signals and website visitors. Otto, the AI agent, is an extra $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that finds business buyers, scores how well they fit and reaches them by email, text and LinkedIn. You begin by describing the customers you want. Each person then gets a fit score out of 100.
+[Omniscient](/) is an agentic CRM for B2B teams that checks leads at three points: before you contact them, when they reply and after you've talked. "Agentic" means its AI agent, Otto, does part of the work, such as finding people, sorting replies and pulling facts out of a call.
 
-The score follows fixed rules, so the same person always gets the same number for the same reasons. Click it and you'll see each one. In the example below, the title, seniority and industry match, and the company is slightly outside the size that was asked for.
+The examples here follow the stock control company from later in this guide. It sells to wholesalers with at least 20 employees, and it gets 300 demo requests a month.
+
+#### A fit score you can argue with
+
+A person you save from LinkedIn gets a score out of 100 against the ideal customer you've described. The rules are fixed, and no AI decides the number. Title carries the most weight, at 35, followed by seniority and industry at 20 each, department and company size at 15, and revenue and place at 10. The total is then scaled to 100. A score of 75 or more is strong, 50 to 74 is good, and anything lower is weak.
+
+Each rule shows Yes, Close, No or Not known. In the example below, the title, seniority, industry and place match. The company size is marked close, because this team asked for 51 to 200 people.
 
 ![A LinkedIn profile with Omniscient beside it, showing a fit score of 92 and five reasons: title, seniority, industry, company size and place](/assets/blog/product/extension-fit-score.webp "Each reason is listed, so you can decide whether you agree")
 
-It works for leads who come to you as well. Website forms and Facebook or Instagram lead ads can create the contact, with the company's details filled in. A [workflow](/solutions/inbound/) then gives the lead an owner, alerts that person in Slack and sends the first email from their mailbox.
+"Not known" is the useful one for your unsure group. It tells a rep which single fact to look up before they decide.
 
-The next check is the reply itself. Answers are sorted into interested, not interested and out of office, so your team can start with the people who want to talk. After a call, Otto, its AI agent, reads the transcript and suggests updates to the record, with the buyer's own words beside them.
+#### Check 8 people before you build a list of 250
 
-Here are Omniscient's main features:
+If you contact people first, the qualifying can happen in the search. Every plan has one lead list that follows the ideal customer you've set, so the people who arrive already match your titles, industry, size and place.
 
-- **Fit scores:** out of 100, with every reason shown
-- **Lead lists:** describe a buyer and search 808 million professionals
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Lead capture:** website forms, webhooks and lead ads
-- **Lead assignment:** by turn or by territory, with a Slack alert
-- **Workflows:** email, text and LinkedIn steps that stop when someone replies
-- **Sorted replies:** the interested ones first
-- **Website visitors and hiring signals:** more reasons to reach out
-- **CRM:** deals, call notes, and email and calendar sync
+The AI add-on lets you check a search before it runs in full. Type "Operations managers at wholesale distributors in Texas with 20 to 200 employees", and Otto finds 8 people to check. You mark each one Good fit or Not a fit, and the full list follows once you press Looks right. The search leaves out your current customers, companies with an open deal and everyone on Do not contact.
+
+On Growth, you can add a hiring signal as a rule. "Wholesalers hiring a warehouse manager in the last 30 days" returns companies with that job open, and each lead links to the job post.
+
+![Otto in Omniscient with 48 heads of operations found at Midwest logistics companies, six of them listed by name, title and company](/assets/blog/product/otto-find-leads.webp "A search already narrowed by title, industry, place and company size")
+
+#### Ask the deciding questions on the form
+
+For people who come to you, build a form and choose which questions are required. The stock control company could ask "How many warehouses do you have?" and "What do you sell?". A submission creates the person and the company, and assigns an owner in turn or by who has the fewest open opportunities.
+
+Then run the Sort and score records skill, which works through up to 500 records at once. You could ask Otto to "sort last month's demo requests into fit, unsure and not a fit, by employees, country and whether they sell physical goods". You review the result before it's saved.
+
+![The New form window in Omniscient with name marked as required and company, job title and How can we help as optional questions](/assets/blog/product/new-form.webp "Pick the questions that separate a fit from a maybe")
+
+#### Qualify the deal after the first call
+
+Notes are written from the transcript that Google Meet, Zoom or Teams makes. Then type / in Ask Otto and pick Qualify a deal. It scores the deal on MEDDPICC, BANT or SPICED, which are checklists for things like budget, decision maker and timing. Each point has a quote from the buyer, such as "We have 35 people and four warehouses", and each gap comes with one question to ask next time.
+
+![The skill menu in Ask Otto, opened with a slash, with Find leads, Research an account, Prep for a meeting and Qualify a deal in the list](/assets/blog/product/skill-picker.webp "Qualify a deal is at the end of the list")
+
+Here are Omniscient's main features for qualifying leads:
+
+- **Fit score (free):** shown beside a LinkedIn profile in the Chrome extension, with a reason for each rule
+- **Lifecycle field (free):** New, Contacted, Engaged, Qualified, Customer or Lost, set when you save someone
+- **Required fields per stage (free):** a deal can't move to Demo, for example, until Employees is filled in
+- **Forms and lead assignment (Starter):** your questions, a source on each lead and two assignment rules
+- **Ideal customer list (free):** one list that keeps bringing people who fit, within your plan's contacts
+- **More lead searches (AI add-on):** 808 million professionals, filtered by title, seniority, industry, size, revenue and place
+- **Reply sorting (AI add-on):** Interested, Not interested, Out of office and Other
+- **Qualify a deal (AI add-on):** MEDDPICC, BANT or SPICED, with quotes and the missing questions
+- **Website visitors (Growth):** a company is marked Hot when it matches your ideal customer and came in the last 30 days
 
 **Pros**
 
-- **You can check the score:** A rep who disagrees can see exactly which point to question.
-- **Qualifying happens before the first email:** You spend your contacts on people who match.
-- **The follow-up is built in:** Reasons, messages and replies stay on the same record.
+- **You can check the score:** A rep who disagrees can see exactly which rule to question.
+- **Bad fits cost less time:** Marking 8 people first corrects a search before you have hundreds of names to sort.
+- **Evidence from the buyer:** After a call, each qualification point has the sentence it came from.
+- **The next step is in the same place:** A lead who fits can go straight into an email workflow.
 
 **Cons**
 
-- **Booking happens by link:** An interested lead gets your booking link by email. If you want a rep's calendar to open on the form page, look at RevenueHero.
-- **The score is about fit:** It doesn't add points for page views or email clicks, which HubSpot's can.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **Booking happens by link:** An interested lead gets your Calendly or Google Calendar link by email. If you want a rep's calendar to open on the form page, look at RevenueHero.
+- **The score is about fit only:** It doesn't add points for page views or email clicks, which HubSpot's can.
+- **No instant routing by form answer:** Leads are shared by turn or by workload, so a rule such as "over 100 employees goes to Sam" is a job for Chili Piper or Default.
+- **AI checks are an add-on:** Without Otto, you have one lead list, the fit score, forms and stage rules, and you do the rest by hand.
 
-Omniscient suits a small B2B team that wants to know who's worth contacting and then contact them. Five people pay $169 a month on Growth with the AI agent for everyone. If your main need is an AI agent that talks to visitors on your site or answers the phone, Qualified and Retell AI do those jobs.
+Omniscient suits a small B2B team that wants to know who's worth contacting and then contact them. For five people on Growth, the bill is $169 a month if everyone uses Otto, or $109 if two do. If your main need is an AI agent that talks to visitors on your site or answers the phone, Qualified and Retell AI do those jobs.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-lead-qualification-software&start=crm
@@ -485,7 +515,7 @@ Be kind with the "no" group. A short reply that points to a cheaper option or a 
 
 ## Which lead qualification software should you choose?
 
-- **You want to find, qualify and contact buyers in one place:** [Omniscient](/).
+- **You want to find, qualify and contact buyers in one place:** [Omniscient](/). It scores each person out of 100 and shows why.
 - **You want a calendar on your demo form:** RevenueHero, or Chili Piper for a large team with tangled territories.
 - **Your form asks only for an email:** Default, since it looks up the rest.
 - **You already run marketing in HubSpot:** its own scoring tool.

@@ -30,7 +30,7 @@ CRM software keeps your customers, conversations, and deals in one place, so any
 
 It helps with three jobs. It remembers past conversations, so customers don't have to repeat themselves. It reminds you about follow-ups, so a quote isn't left waiting. And it reports on your pipeline, so you can see early in the month whether you're on track.
 
-Record keeping has changed the most in recent years. Some CRMs now read an email or a call and suggest the update for you. This is how a suggestion looks in Omniscient:
+Record keeping has changed the most in recent years. Some CRMs now read an email or a call and suggest the update for you. In the Omniscient deal below, a call moved the close date to December 18 and added a deadline to the next step. The check mark saves each suggestion and the X removes it:
 
 ![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
@@ -63,7 +63,7 @@ Here are the best CRMs. Prices are in US dollars, billed yearly, and were read o
 
 ```tools
 Tool | Domain | Best feature | Starting price | Best for
-Omniscient | tryomniscient.com | Finds leads, contacts them and keeps deals current | [From $19 a month for the whole team](/pricing/) | B2B teams that contact new customers
+Omniscient | tryomniscient.com | Builds lead lists, emails them and suggests deal updates | [From $19 a month for the whole team](/pricing/) | B2B teams that contact new customers
 HubSpot | hubspot.com | Sales and marketing on one database | [$0 for two users](https://www.hubspot.com/products/sales) | Teams with many marketing leads
 Salesforce | salesforce.com | Can be shaped to almost any process | [$25/user/month](https://www.salesforce.com/sales/pricing/) | Large companies with an admin
 Microsoft Dynamics 365 Sales | dynamics.microsoft.com | Works inside Outlook, Teams and Excel | [$65/user/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing) | Companies on Microsoft 365
@@ -84,60 +84,79 @@ Twenty | twenty.com | Open source | [$9/user/month](https://twenty.com/pricing) 
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams that find and contact new customers
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that find and contact new customers themselves
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 contacts and LinkedIn. Otto, the AI agent, adds $20 a month per person, only for those who use it
 
-[Omniscient](/) is an agentic CRM, which means an AI agent does part of the work. The agent is called Otto, and it helps from the first list of leads to the closed deal. That lets one product take the place of a lead database, an email tool and a CRM.
+[Omniscient](/product/agentic-crm/) is an agentic CRM, which means an AI agent does part of the work. The agent is called Otto. It finds people to sell to, writes the first emails, sorts the replies, takes notes from calls and suggests changes to your deals.
 
-It starts with finding people. You describe who you sell to in a sentence, and Otto searches 808 million professionals and builds a list with verified work emails. It can also show you which companies are hiring for roles that match what you sell, which gives you a timely reason to get in touch.
+Many teams buy a lead database, an email tool and a CRM separately, then pay to connect them. Here they share one set of records. A person you find on Monday and email on Tuesday is the same record as the one on your pipeline in June.
 
-Next comes the outreach. Otto writes the campaign, and it goes out from your own mailbox until someone replies, books a meeting, or unsubscribes. You can add LinkedIn requests and messages to the same workflow. Replies arrive already sorted into interested, not interested, and out of office.
+#### Find the next customers
 
-The Chrome extension brings the CRM to LinkedIn, Sales Navigator, Gmail, and company websites. You can save up to 10 people in one click. It looks up their work email, gives each person a fit score out of 100, and shows your team's past emails, meetings, and deals with them.
+On every plan, you describe your ideal customer once by job title, industry, company size and place. People who fit then keep arriving on a lead list, with verified work emails, until your plan's contacts are used. You add the ones you want to your CRM or to an email campaign.
+
+With the AI add-on, you can ask for other lists in a sentence. You type who you're after, such as "Operations managers at 50 to 200 person clinics in Texas". Otto searches 808 million professionals and shows 8 people to check. You mark who fits, and it builds a list of 25 to 500 with verified work emails. Your customers and companies with open deals are left out.
+
+![A request for heads of operations at Midwest logistics companies, answered by Otto with 48 leads and six of them listed with titles and companies](/assets/blog/product/otto-find-leads.webp "One sentence in, a list of named people out")
+
+On Growth, you can also search by who's hiring. If you sell payroll software, a clinic with an open job for its first payroll manager has a reason to talk now, and the lead links to that job post.
+
+You can work the other way around with the Chrome extension, which is free on every plan. Open a LinkedIn or Sales Navigator search, and the panel saves up to 10 people per click. It marks those already in your CRM and gives each new one a fit score out of 100.
 
 ![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save and one already in the CRM](/assets/blog/product/extension-search-list.webp "Save a page of search results from the side panel")
 
-Once a conversation starts, emails and meetings are added to the right customer. Otto writes the notes after a call, drafts the follow-up, and suggests what to change on the deal, with the customer's own words next to it. You can also ask questions such as "what did they say about security?" and get an answer with the quote and the date.
+#### Contact them from your own mailbox
 
-![The Omniscient pipeline board, with deals in columns by stage](/assets/blog/product/pipeline-board.webp "Every deal, from the first call to won")
+A campaign is a workflow with steps: an email, a wait, a check for a reply, another email. On Growth, LinkedIn requests and messages can be steps too. Emails go out on weekdays from 9 to 5 in each person's time zone, up to 100 a day for a work mailbox. They stop for anyone who replies, books a meeting or unsubscribes.
 
-Here are Omniscient's main features:
+Otto sorts the answers into Interested, Not interested, Out of office and Other, so you open the interested ones first.
 
-- **Lead lists:** describe your buyer in a sentence, or filter by title, industry, company size, revenue, and location
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Market Signals:** see which companies are hiring for what you sell
-- **Chrome extension:** save people and companies, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with daily limits and bounce protection
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **A/B/C testing, opens, and clicks:** try up to three versions of an email and see which one gets replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won, or switch to a table, spreadsheet, calendar, or list
-- **Custom objects and fields:** track whatever your business needs, with formulas and linked records
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack and Stripe
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
-- **Permissions, SSO, and audit logs:** on both plans
+#### Run each deal to a close
+
+An interested person becomes an opportunity on your board. You set the stages, a win chance for each, and the fields a deal needs before it moves forward, such as an amount before Proposal. The column totals show how much is at each stage.
+
+![The Omniscient pipeline board with Lead, Discovery, Demo and Proposal columns, each showing its number of deals and total value](/assets/blog/product/pipeline-board.webp "Each card has the company, amount, close date and owner")
+
+After a call, Otto writes the notes from the Zoom, Google Meet or Teams transcript and suggests what to change. When a buyer says "We'll take it to the board on the 12th", the deal gets a suggested close date with that sentence next to it, as in the picture near the top of this guide.
+
+Before your Monday meeting, ask "Which deals need my attention this week?" The answer names each deal, its amount and close date, and what the buyer is waiting for. If an amount looks out of date, Otto offers the new one with a Confirm button.
+
+![Otto's answer to "Which deals need my attention this week?", with three deals closing in two weeks and an offer to set one amount to $48,000](/assets/blog/product/otto-deals-this-week.webp "Three deals, what each is waiting for, and one amount to confirm")
+
+#### Fit it to your business
+
+Ten industry setups add the right stages and fields in one step. Recruiting, for example, gets Sourced to Placed and a Roles object, and Construction gets Invited to Awarded with a bid due date. For anything else, you add your own fields and up to 50 custom objects by hand.
+
+Here are Omniscient's main features, and the lowest plan that has each one:
+
+- **CRM (free):** companies, people, deals, several pipelines, saved views and your own fields
+- **Chrome extension (free):** records, notes and deal changes beside LinkedIn, Gmail and company websites
+- **Email and calendar sync (Starter):** Gmail, Outlook or IMAP, with up to a year of history
+- **Email outreach (Starter):** unlimited emails, A/B/C tests, and a pause if 3% of a mailbox's emails bounce
+- **Forecast and targets (Starter):** by rep or team, each month or quarter
+- **Website visitors (Growth):** the companies on your site, with the pages they viewed
+- **LinkedIn steps (Growth):** from 1 connected account, and $50 a month for each one more
+- **A lead list for your ideal customer (free):** 25 contacts in total on the free plan, 100 a month on Starter and 1,000 on Growth
+- **More lists and 2 lead agents (AI add-on):** searches you type to Otto, and agents that look for other kinds of buyers each day
+- **Imports (free):** from HubSpot, Salesforce, Attio and Pipedrive, with deals and notes
+- **Claude, ChatGPT and Cursor (Starter):** read and update the CRM from the AI app you already use
+- **Roles, single sign-on and audit logs (Starter):** on both paid plans, where many CRMs keep them for the top one
 
 **Pros**
 
 - **Leads are included:** Growth has 1,000 new contacts every month for the team, and unused ones stay with you.
-- **Extension on every plan:** You can save people from LinkedIn and see their records, even on the free plan.
-- **Answers with a source:** Each answer shows what the customer said and when.
-- **Free to start:** You can use the CRM with 25 contacts and no card. The 14-day trial starts when you add a card to connect your inbox.
+- **The price doesn't rise with headcount:** Growth is $69 for three people or thirty. Only those who use Otto add $20.
+- **Answers show their source:** Ask what a customer said about security, and you get the quote and the date.
+- **Free to try with your own deals:** The CRM, the extension and 25 contacts need no card.
 
 **Cons**
 
-- **The AI is an add-on:** Starter is $19 a month for the whole team, and Otto is another $20 for each person who uses it.
-- **No built-in phone dialer:** Close is a better fit if your team calls all day.
-- **A younger product:** It has a shorter track record than most of this list, so use the trial on real deals.
+- **The AI is an add-on:** The plan's own lead list works without it, but typed searches, call notes and deal suggestions need Otto, at $20 a month for each person who uses it.
+- **Three inboxes at most:** A team of ten on Growth connects 3 mailboxes, so the other seven log in and work from the shared records.
+- **No phone dialer and no newsletters:** Close is better for calling all day, and HubSpot for marketing emails.
+- **A younger product:** It has fewer reviews than the older CRMs here, so use the 14-day trial on real deals.
 
-Choose Omniscient if finding the next customer is the hard part of your job. Ten people pay $269 a month on Growth with the AI agent for everyone. If marketing already brings you more leads than you can handle, HubSpot will suit you better. You can see [what's included here](/pricing/).
+Choose Omniscient if finding the next customer is the hard part of your job. Ten people pay $269 a month on Growth with the AI agent for everyone. If marketing already brings you more leads than you can handle, HubSpot will suit you better, and if a simple shared pipeline is all you need, look at Pipedrive or Less Annoying CRM.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-software&start=crm
@@ -398,7 +417,7 @@ Here are Nutshell's main features:
 - **Open leads are capped:** Foundation holds 100, so you may need Growth, at $25.
 - **Automation starts on Pro:** It costs more than three times the Foundation price.
 
-Nutshell is a friendly first CRM, especially if you'd value a person to talk to during setup. Ten people on Pro pay $420 a month. If your priority is AI that updates deals for you, compare it with Omniscient.
+Nutshell is a friendly first CRM, especially if you'd value a person to talk to during setup. Ten people on Pro pay $420 a month. If you'd like AI that suggests a deal's next step and close date from your calls, compare it with Omniscient.
 
 ### 9. monday CRM
 
@@ -672,7 +691,7 @@ If you only have time for one, choose the fourth. When a coworker can pick up a 
 
 The best CRM is the one your team will still be using in six months, so match it to how you already sell.
 
-Choose Close if you're on the phone all day, HubSpot if marketing brings in your leads, and Less Annoying CRM if you want something simple at a low price. If you sell to other businesses and need to find your next customer, [Omniscient](/) covers that for one team price, plus $20 for each person who uses the AI agent.
+Choose Close if you're on the phone all day, HubSpot if marketing brings in your leads, and Less Annoying CRM if you want something simple at a low price. If you sell to other businesses and need to find your next customer, [Omniscient](/) builds the list, sends the emails and tracks the deals for one team price, plus $20 for each person who uses the AI agent.
 
 Once you have two names, run the one-week test above with a coworker. It's a small amount of work that can save you a second move later. Good luck with your search!
 
@@ -696,5 +715,5 @@ A: A small team can connect email and add its live deals in a day. Salesforce an
 ```
 
 ```cta
-See your own pipeline in Omniscient. It's free to start, with the CRM and 25 contacts.
+Import your deals and see your own pipeline in Omniscient. It's free to start, with the CRM and 25 contacts.
 ```

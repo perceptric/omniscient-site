@@ -68,7 +68,7 @@ Here are the best CRMs for government contractors, including which ones help you
 Tool | Domain | Finds bids | Tracks pursuits | Five people a month | Best for
 Unanet | unanet.com | Connects to market intelligence | Yes, made for it | [Ask Unanet](https://unanet.com/crm-for-government-contracting) | Growth and finance together
 Deltek GovWin IQ | deltek.com | Yes, early | Use it with a CRM | [Under $400 to start, then ask](https://www.deltek.com/products/govwin/) | Early notice
-Omniscient | tryomniscient.com | No, finds partners | Rename the stages | [$169](/pricing/) | Meeting primes
+Omniscient | tryomniscient.com | No, finds contacts at primes | Add the stages by hand | [$169](/pricing/) | Meeting primes
 GovDash | govdash.com | Yes | Yes, made for it | [Ask GovDash](https://www.govdash.com/pricing) | Capture through proposal
 TechnoMile | technomile.com | Yes | Yes, made for it | [Ask TechnoMile](https://technomile.com/products/growth-suite) | Building on Salesforce
 HigherGov | highergov.com | Yes | Yes, built in | [About $208](https://www.highergov.com/pricing/) | Small teams on a budget
@@ -84,7 +84,7 @@ monday CRM | monday.com | Not listed | On boards | [$60](https://mondaycrm.ai/pr
 
 ![Monthly price for a growth team of five: monday CRM $60, HubSpot $100, Omniscient $169, HigherGov $208, Dynamics 365 $325, CLEATUS $390, Salesforce $500, GovTribe $583](/assets/blog/best-crm-for-government-contractors/growth-team.svg)
 
-Omniscient is on Growth with the AI agent for everyone, so its $169 includes call notes. Dynamics 365 is shown on Sales Professional, and Salesforce on Pro Suite. HigherGov and GovTribe charge by the year, so their figures are a twelfth of the yearly price. CLEATUS is shown on DATA + AI, which has the pursuit board without the full CRM. The remaining government tools give prices through sales.
+Omniscient is on Growth with the AI agent for everyone, so its $169 includes typed lead searches, LinkedIn outreach and call notes. Dynamics 365 is shown on Sales Professional, and Salesforce on Pro Suite. HigherGov and GovTribe charge by the year, so their figures are a twelfth of the yearly price. CLEATUS is shown on DATA + AI, which has the pursuit board without the full CRM. The remaining government tools give prices through sales.
 
 ### 1. Unanet
 
@@ -163,55 +163,73 @@ GovWin IQ is worth the cost once you know which agencies you want to work with. 
 
 ### 3. Omniscient
 
-- **Best for:** Meeting primes and teaming partners
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Small contractors that win work through primes and teaming partners
+- **Pricing:** [From $19 a month](/pricing/) for the whole company, with 1 connected inbox. Growth is $69 and includes LinkedIn, hiring searches and 3 inboxes. Otto, the AI agent, adds $20 a month for each person on your growth team who uses it
 
-[Omniscient](/) is an agentic CRM that finds companies and people to sell to. For a contractor, that means introductions to primes. Many need small businesses on their teams, and the hard part is finding out who manages those partnerships.
+[Omniscient](/) is an agentic CRM for companies that sell to other organizations. It finds the right contacts, emails them from your address, and keeps every conversation on one record. Otto, its AI agent, does the searching, the first drafts and the call notes.
 
-You describe who you're looking for, such as "people who manage small business partnerships at defense contractors in Virginia". Otto, its AI agent, [finds people who match](/product/find-leads/) with verified work emails, writes a short introduction and follows up until they answer.
+For a contractor, its main use is introductions. Many primes need small businesses on their teams, and it can take hours to find out who manages those partnerships at each one.
 
-You can also search LinkedIn yourself and save people from the results, up to 10 in one click:
+#### Build a list of partnership contacts at primes
 
-![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Choose the people you want and save them together")
+Type "Small business liaison officers and supplier diversity managers at defense contractors in Virginia" into Ask Otto. It [searches by job title, industry and place](/product/find-leads/), shows you 8 people to check, and then finds up to 500. Competitors you've named in Knowledge and companies you already have a deal with are left out.
 
-Omniscient also [writes up your calls](/product/meetings/) and lists the next steps. If a prime needs a second supplier nine months from now, you can [ask Otto](/product/ask-ai/) what they told you in the spring.
+Asking Otto is part of the AI add-on. One lead list comes with every plan too, and it can follow a single buyer type, such as liaison officers in your state.
 
-![Notes and next steps after a call, in Omniscient](/assets/blog/product/call-notes.webp "What was learned on the call, and who does what next")
+Save the list with a name such as "Primes, Virginia", and write one short introduction that gives your NAICS codes, your set-aside status and one past contract. A workflow sends it from your own mailbox, follows up after a few days, and stops for anyone who answers.
 
-Here are Omniscient's main features:
+#### Save people from a LinkedIn search
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+If you'd rather pick names yourself, run the search on LinkedIn with the Chrome extension open. It lists the people on the page, marks anyone you already have, and saves up to 10 per click. In this example, Rina Sato is already in the CRM, so the button offers to save the other nine.
+
+![A LinkedIn search beside the Omniscient side panel, with ten people listed, nine ticked and one marked as already saved](/assets/blog/product/extension-search-list.webp "Nine new people to save, and one you already know")
+
+Saved people get a current title, company and work email where one can be found. They're also checked each month, so you'll see when a liaison officer moves to another prime.
+
+#### Keep what a prime told you for as long as the pursuit lasts
+
+[Call notes](/product/meetings/) come from the Teams, Zoom or Google Meet transcript, with what was learned and the next steps for each side. Say a partnership manager tells you in April, "We'll need a second cyber sub when the recompete comes out in January." Otto can suggest that as the next step on the pursuit, with the quote attached.
+
+![Notes from a planning call in Omniscient, with a summary, three things learned, three next steps and the participants](/assets/blog/product/call-notes.webp "What was said on the call, and who does what next")
+
+In January, anyone on the team can [ask](/product/ask-ai/) "Which primes said they'd need a cyber sub?" and get the names with the source of each answer.
+
+#### Set up capture stages and partners
+
+There's no ready-made government setup, so you'd enter the stages from the table above by hand: Watching, Shaping, Go or no-go, Writing, Waiting and Award. You can require a field before a pursuit moves on, such as "Why we'd win" before Writing.
+
+Add fields for Agency, Contract vehicle, RFP date and Set-aside. A custom object called Teaming partners can then link each pursuit to its prime and subs, which shows you every pursuit you share with one company.
+
+![The Objects page in Omniscient's settings, with Companies, People and Opportunities listed and a New object button](/assets/blog/product/data-model.webp "New object is where you'd add Teaming partners")
+
+Here are Omniscient's main features for contractors, with the plan each one needs:
+
+- **Pursuit board (free):** your own capture stages, required fields and a win chance for each stage
+- **Chrome extension (free):** save people from LinkedIn, Sales Navigator and company websites
+- **Email and calendar sync (Starter):** Microsoft 365, Gmail and other mailboxes, with up to a year of history, from 1 inbox or 3 on Growth
+- **Outreach workflows (Starter):** introductions and follow-ups by email, with replies sorted by interest
+- **Admin controls (Starter):** roles, field permissions, single sign-on and an audit log
+- **Hiring searches (Growth):** primes with new job posts for a program or a contract skill you provide
+- **One lead list (free):** liaison officers who match your description, up to 25 in total, 100 a month on Starter or 1,000 a month on Growth
+- **Typed searches and 2 more agents (AI add-on):** separate lists for primes, subs and agencies
+- **Call notes and Ask Otto (AI add-on):** summaries, and answers that name the call or email they came from
 
 **Pros**
 
-- **Finds partnership contacts:** You can list the right people at 30 primes without researching each one.
-- **Consistent follow-up:** Messages go out on schedule, which helps when your team is busy with a proposal.
-- **Useful long-term memory:** Answers about past conversations show the email or call they came from.
+- **Named contacts at primes:** You can list partnership managers at 30 primes without researching each company's website.
+- **Introductions continue during proposals:** The follow-ups are scheduled, so they go out while your team is writing.
+- **Job changes are visible:** Saved people are checked monthly, which helps when a pursuit lasts two years.
+- **One price for the company:** All 60 people could log in, and only the growth team would need the AI add-on.
 
 **Cons**
 
-- **No bid search:** It doesn't find opportunities or read solicitations.
-- **No government compliance features:** Keep CUI out of it.
-- **A higher price than HubSpot Starter:** With the AI agent for all five people, Growth costs $169 a month, compared with $100.
-- **General sales stages:** You'll rename them for capture work, as with HubSpot.
+- **No bid search:** It doesn't find opportunities on SAM.gov or read solicitations. HigherGov and GovWin IQ do that.
+- **Not a place for CUI:** Keep controlled information out of it, along with anything your security officer hasn't cleared.
+- **Three connected inboxes at most:** On Growth, 3 mailboxes can sync and send. On a growth team of five, pick the people who speak to agencies and primes most often.
+- **Capture stages are added by hand:** Unanet and TechnoMile include them, along with go or no-go steps.
+- **A higher price than HubSpot Starter:** With Otto for all five people, Growth costs $169 a month, compared with $100.
 
-Omniscient fits small contractors who win work through partners. Five people pay $169 a month with the AI agent, about half the price of Dynamics 365 Sales Professional. If you write large proposals every month, Unanet should come first.
+Omniscient fits small contractors who win work through partners. Five people pay $169 a month on Growth with the AI agent for everyone, or $109 if two of them use it. If you write large proposals every month, Unanet should come first, and if you need to find bids, compare HigherGov.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-government-contractors&start=crm
@@ -648,7 +666,7 @@ If government work is your whole business, book a demo with Unanet and consider 
 
 For a first contract, HubSpot's free plan is enough. monday CRM is a low-cost way to manage proposals. When you're ready to pay for bid search as well, HigherGov has the lowest price for a team of five among the government tools here.
 
-If you mostly need introductions to primes, try [Omniscient](/) and build a list of the 30 you'd like to meet.
+If you mostly need introductions to primes, try [Omniscient](/). Search for "small business liaison officers at defense contractors" in your state, save 30 of them, and send each one a short introduction from your own address.
 
 Start by adding every agency contact you already have, along with the date you last spoke. That list alone will show you which relationships to renew this month.
 
@@ -671,5 +689,5 @@ A: A good time is when you're chasing more than about ten bids at once, or when 
 ```
 
 ```cta
-Meet the primes in your field before the next RFP comes out. Your first 25 contacts are free, and you don't need a card.
+Meet the primes in your field before the next RFP comes out. Start free in Omniscient with 25 contacts and no card.
 ```

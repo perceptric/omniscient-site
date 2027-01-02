@@ -531,40 +531,57 @@ Reply quickly as well. When a lead asks for a price, try to answer that day, bec
 
 If someone on your team can spend an hour a day on sales, software may cover enough of the work. It can cost much less than an agency, though your team has to write to people, answer them and take the meetings.
 
-[Omniscient](/) is one option for this. It's an agentic CRM for B2B teams, and its AI agent, Otto, builds a lead list from a description of your buyer. Otto finds verified work emails, writes the first message and sends follow-ups until the person replies. The Growth plan is [$69 a month for the whole team](/pricing/), with 1,000 new contacts and LinkedIn steps from one sender. Otto is an add-on, at $20 a month for each person who uses it.
+### Running your own outreach in Omniscient
 
-![Otto finds companies in Omniscient](/assets/blog/product/otto-find-leads.webp "A lead list built from a one-sentence description")
+[Omniscient](/) is an agentic CRM for B2B sales teams, which means it keeps your customer records and has an AI agent, called Otto, that does part of the sales work. It covers three jobs an agency would bill you for: building the list, sending the messages and sorting the answers. Your team still takes the calls.
 
-You can add people from LinkedIn, too. The Chrome extension saves up to 10 at a time from a search and looks up their work emails.
+For one person, the Growth plan with Otto is [$89 a month](/pricing/). That includes 1,000 new contacts with verified work emails, 3 connected inboxes and LinkedIn steps from one account. The cheapest agency above, Cleverly, starts at $397.
 
-![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Save up to 10 people from a search in one click")
+**1. Build the list an agency would build.** Type your buyer as a sentence, such as "Heads of operations at logistics companies in the Midwest with 200 to 2,000 employees". Otto searches 808 million professionals, then shows 8 people for you to mark Good fit or Not a fit. Once you press Looks right, it finds the rest. The search below returned 48 leads, each with a name, a title and a company.
 
-Here are Omniscient's main features:
+![Otto's answer to a search for heads of operations at Midwest logistics companies, with 48 leads found, six of them listed and a Save 6 button](/assets/blog/product/otto-find-leads.webp "The sentence you'd put in an agency brief, answered with names")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Website visitors:** see which companies are looking at your site
+Your current customers and companies with an open deal are left out of the results. With an agency, you'd usually have to send that list over yourself.
+
+Typed searches like this one need the AI add-on. Without it, every plan still has one lead list that follows your ideal customer: you set the titles, industry, company size and place, and people who fit keep arriving until the plan's contacts are used.
+
+**2. Add the people you spot on LinkedIn.** Search "sales leader" on LinkedIn with the Chrome extension open, and the panel lists the 10 people on the page. Anyone you already have is marked "In Omniscient". Tick the others, pick a list and save them in one click. Their work emails are looked up afterward.
+
+![A LinkedIn search for sales leaders with the Omniscient panel beside it, where nine of ten people are ticked and one is marked as already saved](/assets/blog/product/extension-search-list.webp "Someone you already know isn't added twice")
+
+**3. Send the first message and the follow-ups.** A workflow is a set of steps that runs for each person you add. Say you run a fleet safety company and have 250 people on your list. Your workflow could send an email on day 1, a LinkedIn request on day 3 and a second email on day 7. Otto can write the emails, and your team writes the LinkedIn text.
+
+Emails go out on weekdays between 9 and 5 in the recipient's time zone. A mailbox sends up to 100 a day by default, and a brand-new one starts at 20 and adds 10 a day, so plan about two weeks for a new mailbox to reach full pace. Anyone who replies, books a meeting or unsubscribes leaves the workflow.
+
+**4. Answer the interested people first.** Each reply gets one of four labels: Interested, Not interested, Out of office or Other. You can have an interested reply answered with your Calendly or Google Calendar link about 3 minutes later. The Runs page shows where each person is and how many emails were sent and answered, which is the report you'd ask an agency for.
+
+![The Runs page of a workflow in Omniscient, with 9 emails sent, 3 replies and four people waiting on their next step](/assets/blog/product/workflow-runs.webp "Sent and replied counts, and who gets the next message")
+
+**What it could cost you.** Say those 250 people lead to 5 held meetings in the first month. At $89, the software comes to about $18 a meeting, plus your own hours. Put that beside the $547 a meeting in the CIENCE example, and then count how many hours a week you can really spend on it.
+
+Here are Omniscient's main features for a team doing its own lead generation:
+
+- **One standing lead list (free):** people who fit your ideal customer, with verified work emails, up to your plan's contacts
+- **Searches in plain words (AI add-on):** 25 to 500 people at a time, for as many kinds of buyer as you like
+- **Extra agents (AI add-on):** 2 more searches that keep running and add 10 to 100 people a day, saved on their own or held for your approval
+- **New contacts (Starter):** 100 a month on Starter or 1,000 on Growth, and unused ones carry over
+- **Email workflows (Starter):** up to 3 versions of each email, with reply rates compared
+- **LinkedIn automation (Growth):** up to 15 requests and 40 messages a day by default, from your own account
+- **Website visitors (Growth):** the companies looking at your pricing and contact pages
+- **Meeting briefs and call notes (AI add-on):** a page to read before each call, and notes from the Zoom, Google Meet or Teams transcript after it
+- **CRM and pipeline (free):** each meeting becomes a deal with an amount, an owner and a close date
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-lead-generation-agencies&start=crm
 ```
 
-There are limits to know about. Omniscient has no phone dialer and doesn't provide people to make calls for you. If your buyers mostly respond to calls, or nobody on your team has time for outreach, an agency is the better choice.
+There are limits to know about before you choose this route:
 
-The two also work together. An agency can book the meetings while your CRM keeps the notes, so when someone says "ask again in spring", your team can see it and follow up.
+- **Nobody makes calls for you:** Omniscient has no callers and no phone dialer. If your buyers mostly answer the phone, SalesRoads or Intelemark is the better choice.
+- **Someone has to run it:** You check the lists, approve the wording and answer the replies.
+- **Sending is capped by your inboxes:** Starter connects 1 inbox for the whole team and Growth connects 3.
+
+The two also work together. If an agency books your meetings, ask for its contact list as a spreadsheet and import it as a CSV, up to 5,000 rows a file. Add a field named Agency to your deals, and you can filter by it later to see which meetings became customers. When someone says "ask again in spring", that email stays on their record after the contract with the agency ends.
 
 ## Which lead generation agency should you choose?
 

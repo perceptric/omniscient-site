@@ -148,11 +148,45 @@ For a few dozen people, a phone, an inbox and a shared spreadsheet will do. Once
 
 ### Omniscient
 
-[Omniscient](/product/outreach/) is an agentic CRM with outreach built in. A workflow can send emails and texts, wait a few days, and place a LinkedIn step in your To do so you can send it by hand. When the person replies, the workflow stops for them. Emails and [WhatsApp chats](/product/whatsapp/) are saved to the same record, so your team can see who's already answered.
+[Omniscient](/product/outreach/) is an agentic CRM with outreach built in. Its workflows cover two of the channels above, email and LinkedIn, and the replies, meetings and notes stay on one record. WhatsApp chats can be there as well. Phone calls, texts and site visits happen outside it, and you'd note them by hand.
 
-It can also send LinkedIn requests and messages from your own account at a steady daily pace. That needs [Growth, at $69 a month](/pricing/) for the whole team, with one LinkedIn sender. If you only want to send email, Starter is $19. LinkedIn's rules on automation still apply, so sending by hand remains the cautious option for short lists.
+#### The property manager plan as a workflow
 
-![A deal timeline in Omniscient where emails, meetings and call notes appear in one history](/assets/blog/product/deal-timeline.webp "A deal timeline in Omniscient, with emails, meetings and call notes together")
+Here's how the two-week plan would be built. Each step is one block on the canvas:
+
+1. **Day 1:** Send email, with your text about the gate at Linden Court
+2. **Day 3:** Notify the owner, so Nico gets "Call Rosa" in the app and in Slack
+3. **Day 6:** LinkedIn connection request, with or without a note of up to 200 characters
+4. **Day 8:** Send email, with the half-day price
+5. **Day 13:** Send email, the polite last message
+
+The workflow stops for Rosa when she replies, unsubscribes or books a meeting. That applies to every channel in it, so a reply to the first email also cancels the LinkedIn step.
+
+#### LinkedIn by hand
+
+By default, a LinkedIn step waits in a To do list. Open Rosa's profile with the Chrome extension on, and the panel shows the message your team wrote. You press Insert to put it in the message box, read it and press Send on LinkedIn yourself. Then the panel takes you to the next person.
+
+![A LinkedIn profile with the Omniscient panel showing a message from a workflow, an Insert button and two more people up next](/assets/blog/product/extension-todo.webp "The message your team wrote, ready to check and send by hand")
+
+On [Growth](/pricing/), at $69 a month for the whole team, LinkedIn steps can also go out from your own account. The defaults are 15 requests and 40 messages a day, and never more than 80 requests a week. LinkedIn's rules on automation still apply, so sending by hand remains the cautious option for short lists.
+
+#### One history for everyone
+
+Emails, meetings and notes are on one timeline in date order. After Nico's phone call, he adds a note such as "Rosa uses a contractor, call Brightway Gutters". A colleague who opens the record sees it before writing again.
+
+![A deal timeline in Omniscient with an upcoming meeting, an email and notes from the last call](/assets/blog/product/deal-timeline.webp "Emails, meetings and call notes in one history")
+
+#### WhatsApp for people who already know you
+
+On Starter and Growth, you can connect [one WhatsApp Business number](/product/whatsapp/) for the team. Once a property manager is talking to you, you could confirm a visit there and reply from their record. These are one-to-one chats, so WhatsApp isn't a step in the two-week workflow. If the person hasn't written in the last 24 hours, you start with a template that WhatsApp has approved.
+
+#### Which step brings the answers
+
+Each workflow has a Runs tab with the people in it, their next step and the number of emails sent and answered. In the example below, one follow-up went to 9 people and 3 replied. You can also test up to 3 versions of an email against each other.
+
+![The Runs tab of a workflow in Omniscient with 9 emails sent, 3 replies and four people waiting for their next step](/assets/blog/product/workflow-runs.webp "Sent and replied counts for each email step")
+
+If you only want to send email, Starter is $19 a month for the whole team with 1 inbox. Growth has 3 inboxes and one LinkedIn account, and each further LinkedIn account is $50.
 
 It suits teams that reach people mainly by email and LinkedIn and want the replies and deals in the same place. It has no built-in phone dialer, so it isn't the right choice if calls make up most of your day.
 

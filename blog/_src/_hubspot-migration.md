@@ -126,33 +126,58 @@ Comparing the total deal value is especially useful. A difference tells you righ
 
 ## Moving from HubSpot to Omniscient
 
-[Omniscient](/integrations/) is an agentic CRM for B2B sales teams, and it has a built-in HubSpot importer. You'll find it in Settings, under Imports. After you connect HubSpot, it brings over companies, people, deals with their stages and owners, and notes on the records they belong to. Duplicates merge along the way.
+[Omniscient](/integrations/) is an agentic CRM for B2B sales teams. It keeps companies, people and deals, finds new leads, sends outreach from your own mailbox, and has an AI agent called Otto that writes call notes and suggests deal updates. It also has a built-in HubSpot importer, so you don't need the CSV files for the main records.
 
-![The Imports page in Omniscient with HubSpot selected, a Connect HubSpot button and finished imports below](/assets/blog/product/import-hubspot.webp "The Imports page, with a finished HubSpot import")
+Here's the move for the label printer company, step by step.
 
-**What the importer doesn't bring:** custom properties, workflows, sequences, and contacts that have no email address. In the example, you'd recreate the 14 properties as fields and rebuild the four workflows. Connect your inbox before the import, and up to a year of past email will land on the right people.
+### 1. Connect your inbox first
 
-If your team uses HubSpot's browser extension today, Omniscient has a similar one. It shows a person's record beside LinkedIn and Gmail, and saves new people with their work email.
+Connect the mailbox that talks to customers most and set it to read 1 year back. Old emails then appear on the right people, which covers part of the history that HubSpot's export leaves out. Starter connects 1 inbox for the team and Growth connects 3, so Growth fits a company with three people in sales.
 
-![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "A person's full record in the side panel")
+### 2. Run the HubSpot import
 
-Here are Omniscient's main features:
+Open **Settings**, then **Imports**, choose HubSpot and press **Connect HubSpot**. The import brings companies, people, leads, pipelines with their stages, deals with their owners, and notes. It only reads from HubSpot, fills blank fields and merges duplicates.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+![The Imports page in Omniscient with HubSpot selected, a Connect HubSpot button and two finished imports below](/assets/blog/product/import-hubspot.webp "A finished import lists its accounts, opportunities and notes, so you can compare the totals with HubSpot")
 
-There are two plans, and each price covers the whole team. Starter is $19 a month and Growth is $69. For three salespeople on Growth, all using the AI agent, that's $129 a month. Call notes, Ask Otto and deal updates come with the agent.
+When it's done, compare the three totals with your own list. In this example you'd look for 1,900 companies and 140 open deals.
 
-**Who it suits:** sales teams that want lead finding, outreach and deals in one CRM, and don't rely on HubSpot's marketing tools.
+**What the importer doesn't bring:** custom properties, workflows, sequences, and contacts that have no email address. Those are the next two steps.
 
-**Who should stay with HubSpot:** teams whose marketing runs on it. Omniscient doesn't send newsletters or bulk marketing email. If you need those every week, stay with HubSpot, or keep it for marketing and move only your sales team. If you only need a simple CRM and like how HubSpot works, its own Starter plan is from $20 a seat and saves you the move.
+### 3. Recreate the properties you use
+
+Open **Settings**, **Data model**, pick Companies, People or Opportunities, and press **New field**. Give each of the 14 properties you kept a name and a type, such as a Select field for Printer model or a Date field for Service due. Then import a CSV with an email or website column and those 14 columns. People and companies who are already there only get their blank fields filled, so the values land where they belong. A file holds up to 5,000 rows, which is enough for the 3,500 contacts you kept.
+
+![The Companies object in Omniscient's data model with its fields, their types and a New field button](/assets/blog/product/data-model.webp "Each HubSpot property you still use becomes a field with a type")
+
+### 4. Rebuild the workflows and forms
+
+Each of the 4 HubSpot workflows you kept becomes a workflow in Omniscient. Say one of them reminds a rep about quotes. You'd start it when a deal moves to Proposal, wait 3 days, check for a reply, and send a follow-up in the same thread if there isn't one.
+
+![A workflow in Omniscient that starts at the Proposal stage, waits 3 days and branches on whether the person replied](/assets/blog/product/workflow.webp "The quote reminder, rebuilt with a trigger, a wait and a branch")
+
+For the 6 website forms, build each one under lead capture. You pick the fields, the button and the thank-you message, then embed it on the page or link to its own address. New leads go to your reps in turn, and the owner gets an email with the person's name and the form they filled in. Typeform, Tally, Jotform and Webflow forms can also send leads in directly.
+
+### 5. Give the team their side panel back
+
+If your team uses HubSpot's browser extension today, Omniscient has a similar one. It opens beside LinkedIn, Gmail and company websites, and shows the person's details, past emails, notes and open deals. A rep can change a deal's stage or next step from there, and save someone new with their work email.
+
+![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "Details, activity and notes beside the page a rep already has open")
+
+### What you get and what it costs
+
+- **CRM, imports and extension (free):** including custom fields, several pipelines and saved views
+- **Email sync, outreach and workflows (Starter):** $19 a month for the whole team, with 1 inbox
+- **Three inboxes, LinkedIn steps and website visitors (Growth):** $69 a month for the whole team
+- **New leads (free):** one list that follows your ideal customer, with verified work emails for 25 people in total, 100 a month on Starter or 1,000 a month on Growth
+- **Forecast and targets (Starter):** by rep or by team, for each month or quarter
+- **Call notes, Ask Otto and deal updates (AI add-on):** $20 a month for each person who uses them
+
+For three salespeople on Growth, all using the AI agent, that's $129 a month. The other six people in the company can log in without a fee.
+
+**Who it suits:** sales teams that want lead finding, outreach and deals in one CRM, and don't rely on HubSpot's marketing tools. It's newer than HubSpot and has fewer reviews, so run one real pipeline in it for a few weeks before your renewal date.
+
+**Who should stay with HubSpot:** teams whose marketing runs on it. Omniscient doesn't send newsletters or bulk marketing email, and it has no help desk. If you need those every week, stay with HubSpot, or keep it for marketing and move only your sales team. If you only need a simple CRM and like how HubSpot works, its own Starter plan is from $20 a seat and saves you the move.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=hubspot-migration&start=crm
@@ -184,5 +209,5 @@ A: Yes, and it can be the right choice if the newsletter works well. Decide whic
 ```
 
 ```cta
-Connect HubSpot and see your deals in a new home before you decide. Try Omniscient free.
+Connect HubSpot to Omniscient and see your companies, deals and notes there before you decide.
 ```

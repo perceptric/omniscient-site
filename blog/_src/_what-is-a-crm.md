@@ -45,7 +45,7 @@ money | The open deal | The amount, the stage and the next step
 
 These records are linked, which is what makes them useful. From a person, you can open their company. From the company, you can open the deal and read all six emails about it.
 
-Here's a company record in Omniscient, an agentic CRM for B2B teams:
+Here's a company record in Omniscient, an agentic CRM for B2B teams. At the top is the open deal, an expansion worth $36,000 at the Proposal stage, with its next step. Under that, a short brief says what the customer wants, and each fact has the sentence the customer wrote. The next meeting and the tabs for emails, meetings, notes and files complete the page:
 
 ![The Lumen Health record in Omniscient with a brief at the top and facts from past conversations below it](/assets/blog/product/company-record.webp "A company record, with what the customer has said and what happens next")
 
@@ -118,7 +118,13 @@ A CRM also costs money, often per person per month, and someone has to look afte
 2. **Connect your email and calendar on the first day.** Much of your history can then come in without any typing.
 3. **Use it in your meetings.** When the weekly sales meeting runs from the CRM, everyone has a reason to keep their deals current.
 
-You can also choose a CRM that does more of the data entry for you. [Omniscient](/product/agentic-crm/), for example, syncs Gmail or Outlook so emails and meetings are saved to the right customer. It also suggests deal updates after a call and shows the customer's words behind each one.
+You can also choose a CRM that does more of the data entry for you. [Omniscient](/product/agentic-crm/) is one example. You connect Gmail or Outlook, and it reads up to a year of past email and meetings. Each customer you've written to becomes a person, their work address creates the company, and the conversations are filed under both.
+
+It has an AI agent, called Otto, for the part that usually gets skipped. Say a customer of the coffee machine company tells you on a video call, "Let's order two more machines, but after the move in March." After the call, Otto suggests a higher amount and a new close date on the deal, with that sentence next to them. You press the check mark to save it or the X to skip it:
+
+![A deal in Omniscient with a suggested close date and next step under the current values, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggested changes on a deal, waiting for a yes or a no")
+
+Omniscient is free for the CRM itself. Connecting one inbox costs $19 a month for the whole team, and Otto is $20 a month for each person who uses it.
 
 It has no phone dialer and doesn't send bulk marketing emails, so a team that relies on either should look at other tools. This list of [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/) compares several options.
 

@@ -135,31 +135,46 @@ The number of reports you can create depends on your plan. Attio suits teams tha
 
 ### Omniscient
 
-In [Omniscient](/), an agentic CRM for the whole sales motion, you ask Otto, its built-in agent, in a chat. Lists come back as a table that you can save as a view or export, and you can ask for charts and spreadsheets too. The sales forecast is part of [both plans](/pricing/), which start at $19 a month for the whole team. Asking Otto comes with the AI add-on, at $20 a month for each person who uses it. Questions use AI credits, and each of those people has 1,000 a month.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It keeps your contacts, emails, meetings and deals in one place, and it has a built-in AI agent, Otto, that you can ask for a report in a chat. The data behind each answer includes the fields on your deals and what customers wrote or said.
 
-Its answers can draw on what customers wrote and said, as well as on the fields in the CRM. Ask "Which deals need my attention this week?" and each deal comes with a reason:
+#### Asking for a report
 
-![Otto in Omniscient answers which deals need attention this week with three deals, their amounts and what each buyer is waiting for](/assets/blog/product/otto-deals-this-week.webp "Otto lists three deals, each with the reason it needs attention")
+Open Ask Otto and type the question with its four parts, such as "How many deals in Proposal did we win in May, by industry?" To run the same report every week, pick the Build a report skill by typing / in the chat. A skill is a saved set of steps, so the answer keeps the same format each time.
 
-A standard report can tell you that a deal hasn't moved for 14 days. An answer based on the conversation can also tell you that the CFO is waiting for a completed questionnaire.
+Otto can also give you the reason behind a number. Ask "Which deals need my attention this week?" and you get names, amounts, close dates and what each buyer is waiting for:
 
-When a report shows an outdated figure, you can correct the deal from your browser. The Chrome extension opens it beside a LinkedIn profile.
+![Otto in Omniscient answers which deals need attention this week with three deals worth $96,000, $64,000 and $36,000, and offers to change the amount on the third](/assets/blog/product/otto-deals-this-week.webp "Three deals, each with its amount, close date and the thing holding it up")
 
-![A deal being edited in the Omniscient side panel, next to a LinkedIn profile](/assets/blog/product/extension-edit-deal.webp "A deal open for editing in the Omniscient side panel")
+A standard report would show the $36,000 deal in Proposal. This answer adds that the buyer's last email asks for 80 more seats, which is closer to $48,000. Press Confirm, and the amount on the deal changes, so next week's pipeline total is right.
 
-Here are Omniscient's main features:
+#### Keeping a report as a saved view
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API and about 100 apps:** use your CRM from Claude, ChatGPT or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+The reports you check every week work better as a view. For a packaging company that wants its open quotes in one place, that means opening Opportunities, filtering by the Proposal stage and sorting by Close date, oldest first. Save the view under a name such as "Quotes to follow up" and share it with the team.
 
-Choose Omniscient if you want the reasons behind your pipeline numbers and you'd also use it to find and contact customers. Reports from a question need the AI add-on, and you'd have to keep your deals in Omniscient, so it's a big step for reports alone. It also doesn't replace a full reporting tool. If your finance team needs to combine CRM data with invoices, stock and five years of history, a product such as Power BI or Looker is a better fit, and you can give it an export.
+![Deals in Omniscient as a table with company, stage, amount, close date, owner and next meeting for each](/assets/blog/product/deals-table.webp "A table view you can filter, sort and save for the team")
+
+The Display menu switches the same list between table, board, calendar and list. A view holds up to 30 filters and 5 sorts, and it exports as CSV, Excel or JSON. On the board, each stage shows its total in dollars, which covers "open deals by stage", and you can see how many days a quote has been waiting in its stage.
+
+#### Comparing orders with a target
+
+Set a target for each rep or team, by month or quarter, and the forecast compares it with what's won and what's open. The forecast uses a weighted amount, which is the deal amount times the chance of winning at that stage. At a 60% chance for Proposal, say a $10,000 quote counts as $6,000.
+
+![The Stages panel in Omniscient with a win chance for each stage, from 10 percent at Lead to 80 percent at Negotiation](/assets/blog/product/edit-stages.webp "You set the win chance for each stage, and the forecast uses it")
+
+Here are Omniscient's main features for reporting:
+
+- **Saved views (free):** table, sheet, board, calendar and list, with exports
+- **Custom fields (free):** formula fields, and rollups that total linked records, such as all orders for one customer
+- **Field history (free):** who changed a deal's amount or close date, and when
+- **Forecast and targets (Starter):** by rep or team, each month or quarter
+- **Outreach reports (Starter):** emails sent, opened, clicked and replied to for each workflow
+- **Reports from a question (AI add-on):** a quick question takes 1 of each person's 1,000 monthly credits, and a deep answer takes 20
+- **Deal reviews (AI add-on):** the Review the pipeline skill goes through open deals and says what each one needs next
+- **Team digest (Starter):** today's meetings and the deals that need attention, sent to Slack at 8 AM
+
+Omniscient starts at [$19 a month for the whole team](/pricing/), and asking Otto costs another $20 a month for each person who uses it. For the packaging team of seven, Growth is $69 a month, or $89 if only the sales manager asks for reports.
+
+Choose it if you'd also use it to find customers and run your deals, since reports alone don't justify moving CRMs. It doesn't replace a full reporting tool either. If your finance team needs to combine CRM data with invoices, stock and five years of history, a product such as Power BI or Looker is a better fit, and you can give it an export.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=ai-crm-dashboards&start=crm
@@ -185,5 +200,5 @@ A: A report answers one question. A dashboard is a page with several reports tha
 ```
 
 ```cta
-Ask about your pipeline and see the reasons behind the numbers. Try Omniscient free.
+Ask which deals need attention this week, and see what each buyer is waiting for. Try Omniscient free.
 ```

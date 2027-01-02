@@ -32,7 +32,7 @@ There's also a comparison with Omniscient, HubSpot and Attio further down, so yo
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Salesforce | salesforce.com | A sales platform you can shape to almost any process | [Free Suite at $0, Starter Suite at $25 per user a month](https://www.salesforce.com/sales/pricing/) | Growing and large companies with someone to set it up
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | Small B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM with a lead database, outreach, custom objects and a forecast | [From $19 a month for the whole team](/pricing/) | Small B2B teams that want one CRM for the whole sales motion
 ```
 
 ## What do you get with Salesforce?
@@ -265,7 +265,7 @@ Omniscient's price is for Growth with the AI agent for everyone, billed monthly.
 
 - **HubSpot** suits companies that want sales and marketing on one database. [Sales Hub Professional is $90 to $100 per seat a month](https://www.hubspot.com/pricing/sales), depending on how you pay, plus a one-time $1,500 onboarding fee. Starter begins at $20
 - **Attio** suits teams that want to design their own setup without an admin. [Pro is $100 a month](https://attio.com/pricing) with the first seat, then $79 per seat, billed yearly
-- **Omniscient** suits B2B teams that want help finding customers. Plans are [$19 or $69 a month for the whole team](/pricing/), and the AI agent is $20 a month for each person who uses it
+- **Omniscient** suits B2B teams that want help finding customers. Plans are [$19 or $69 a month for the whole team](/pricing/), with the forecast, custom objects and API access on both. Add $20 a month for each person who uses the AI agent
 
 For a closer look at the product itself, read the [Salesforce review](/blog/salesforce-review/). There's also a list of [Salesforce alternatives for startups](/blog/salesforce-alternatives-for-startups/) if you'd like something lighter.
 
@@ -273,52 +273,54 @@ For a closer look at the product itself, read the [Salesforce review](/blog/sale
 
 Salesforce is the better choice for a larger company with territories, commission plans or a process that needs heavy customization. Omniscient can't be shaped that far. It also has no phone dialer or bulk marketing email, and it's a newer product with a shorter track record.
 
-[Omniscient](/) is a better match for a small B2B team whose main goal is more customers. You describe who you want to sell to, and its AI agent, Otto, builds a list of people with work emails. The same CRM then handles the outreach and the deals.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It combines a lead database, email and LinkedIn outreach, and a CRM, with an AI agent called Otto that takes searches in plain words, writes call notes and suggests deal updates. It's a better match for a small team whose main goal is more customers, or one that would be paying for Pro Suite to get a single feature.
 
-Here are Omniscient's main features:
+#### The features that push teams to Pro Suite
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+On Salesforce, the forecast, custom objects and Flow Builder start at $100 a user, and API access is $25 more. This is where each one sits in Omniscient:
 
-When you save someone from LinkedIn with the Chrome extension, it looks up their work email and gives them a fit score based on who you sell to. That helps you decide who to contact first:
+- **Forecast (Starter):** a target for each rep or team, by month or quarter, compared with won and open deals
+- **Custom objects (free):** up to 50, such as Security reviews or Renewals, each with its own fields and links to a deal
+- **Workflows (Starter):** emails, waits, reply checks, field updates and notifications, with up to 50 steps in each
+- **API and webhooks (Starter):** 600 requests a minute, at no extra cost
+- **A lead list (free):** people who match your ideal customer, 25 in total on Free, 100 a month on Starter and 1,000 on Growth
+- **Products on a deal (free):** price, quantity and discount, which set the amount
+- **Required fields (free):** a stage can ask for an amount before a deal moves in
+- **Roles, field permissions and SSO (Starter):** control over who sees and edits what
 
-![A person saved from LinkedIn in the Omniscient side panel, with a fit score and the reasons behind it](/assets/blog/product/extension-fit-score.webp "A fit score with the reasons behind it")
+Say your eight-person team sells compliance software, and each deal needs a security review. You'd add an object called Security reviews, give it fields for Reviewer, Status and Due date, and link it to the deal. That takes a few minutes in Settings, under Data model, and it doesn't need an admin.
 
-Otto also suggests changes to a deal after a call, such as a new close date or next step. The deal's fields are on the right of this page, beside the full history:
+#### What the AI agent adds
 
-![An Omniscient opportunity with Otto's brief, a timeline of meetings and emails, and fields such as amount, close date and next step on the right](/assets/blog/product/deal-record.webp "Everything about one deal on one page")
+Salesforce's Starter Suite already includes an assistant that answers questions and summarizes video calls. Otto does that too, and it also works on new leads and deal fields. The lead list above runs without it, while the add-on lets you search for other buyers at any time.
 
-Your team's emails, meetings and calls are kept in [Omniscience](/product/omniscience/), a memory everyone shares. Anyone taking over an account can see what the customer was promised, in the customer's own words:
+Ask for "heads of compliance at credit unions in the Midwest with 100 to 1,000 employees". Otto shows 8 people first, you mark who fits, and it builds a list of up to 500. Everyone you save gets a fit score out of 100. In this example, a VP of Sales scores 92, and the panel shows how she did on each rule:
 
-![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact keeps the customer's own words")
+![A person saved from LinkedIn in the Omniscient side panel, with a fit score of 92 and the five reasons behind it](/assets/blog/product/extension-fit-score.webp "A fit score you can check, rule by rule")
+
+After a call, it suggests new values under the fields they'd change. On the deal below, the close date would move to December 18, and the next step gets a deadline. Press the check mark to save each one.
+
+![An Omniscient opportunity with Otto's brief, a timeline of meetings and emails, and fields on the right with a suggested close date and next step](/assets/blog/product/deal-record.webp "The deal's history on the left, its fields and two suggestions on the right")
+
+Your team's emails, meetings and calls are kept in [Omniscience](/product/omniscience/), a memory everyone shares. If a rep leaves, whoever takes over can read what the customer asked for, in the customer's own words:
+
+![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Three facts to read before taking over an account")
 
 ### Which one costs less?
 
-It depends on what you need. For eight people, Omniscient is $229 a month on Growth with the AI agent for everyone and up to 3 inboxes connected.
+It depends on what you need. For eight people, Omniscient is $229 a month on Growth with the AI agent for everyone.
 
 - **A basic CRM:** Omniscient Starter is $19 a month for the whole team. Salesforce Starter Suite is $200, and that includes summaries of your video calls. Adding those on Starter with the AI agent brings Omniscient to $179.
 - **A forecast:** Omniscient costs less here. Pro Suite is $800 a month.
+- **A forecast and a connection to your billing system:** Pro Suite with API access is $1,000 a month. Omniscient's $19 plan has both.
 - **A forecast with deal reviews and insights from calls:** Omniscient costs $1,331 a month less than Salesforce Core.
-- **Finding leads and emailing them:** Omniscient covers both, with 1,000 new contacts a month for the team.
+- **Finding leads and emailing them:** Omniscient covers both, with a lead list of up to 1,000 new people a month on the $69 plan.
+
+Check one limit before you compare totals. Omniscient connects 1 inbox on Starter and 3 on Growth, for the whole team. If all eight people email customers, five of them couldn't connect a mailbox, and Salesforce syncs email for each user from Starter Suite up.
 
 [Omniscient](/pricing/) bills monthly, while the Salesforce totals above use yearly billing.
 
-Teams that already use Salesforce can [import their data](/integrations/) to compare the two side by side. The import only reads from Salesforce:
+Teams that already use Salesforce can [import their data](/integrations/) to compare the two side by side. In Settings, open Imports and press Connect Salesforce. Accounts, contacts, leads, deals, stages and notes come across, and the import only reads from Salesforce:
 
 ![Omniscient's Imports page with Salesforce picked, a Connect Salesforce button and two finished imports below it](/assets/blog/product/import-salesforce.webp "Connecting Salesforce for an import")
 
@@ -335,7 +337,7 @@ It's free to start with the CRM and 25 contacts, without a card. Connecting an i
 - **Advanced** if you have strict security or backup requirements
 - **Max** if you have a large sales team and want the AI agents included
 
-If finding customers is the bigger need, compare the cost with [Omniscient](/). [Lead finding](/product/find-leads/) comes with both plans. The AI add-on has [skills](/product/skills/) for common sales jobs, such as preparing for a meeting.
+If finding customers is the bigger need, compare the cost with [Omniscient](/). Both plans have [a lead list](/product/find-leads/) that follows your ideal customer, with 100 or 1,000 new contacts a month. The AI add-on adds searches you type, and it has [skills](/product/skills/) for common sales jobs, such as preparing for a meeting.
 
 Before you sign, write down the yearly total with every add-on, the API access and any setup help included. With that one number in hand, you'll be able to compare your options fairly and choose with confidence.
 
@@ -349,7 +351,7 @@ A: Extra credits are $500 per 100,000. A standard action uses 20, so that's abou
 Q: Does Salesforce still sell Enterprise and Unlimited?
 A: They're sold under new names. Enterprise is now Core at $195 per user a month, Unlimited is now Advanced at $395, and Agentforce 1 is now Max at $550, all billed yearly.
 Q: What's a good alternative to Salesforce for a small B2B team?
-A: Omniscient is worth comparing if you want to find new customers from the same tool. It finds leads, sends outreach emails, writes call notes and suggests deal updates, for $69 a month on Growth plus $20 for each person who uses the AI agent. If you need deep customization or territory planning, Salesforce is the better choice.
+A: Omniscient is worth comparing if you want to find new customers from the same tool. Growth is $69 a month for the whole team, with a lead list of up to 1,000 new contacts a month, outreach emails, a forecast and API access. The AI agent, at $20 for each person who uses it, runs extra lead searches, writes call notes and suggests deal updates. If you need deep customization or territory planning, Salesforce is the better choice.
 ```
 
 ```cta

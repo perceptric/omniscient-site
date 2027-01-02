@@ -40,7 +40,7 @@ Many companies in this market quote each customer separately. Where a price is p
 Tool | Domain | Where the signal comes from | Starting price | Best for
 Bombora | bombora.com | A network of B2B websites | [Quoted by sales](https://bombora.com/intent/) | Wide topic coverage in tools you already use
 G2 Buyer Intent | g2.com | Software review sites | [Add-on to a paid plan, from $250 a month](https://sell.g2.com/plans) | B2B software companies
-Omniscient | tryomniscient.com | Your website and job ads | [From $19 a month for the whole team](/pricing/) | Acting on signals from your own market
+Omniscient | tryomniscient.com | Your website and job ads | [$69 a month for the whole team](/pricing/) | Acting on signals from your own market
 ZoomInfo | zoominfo.com | The wider web | [$3,000 a year](https://www.zoominfo.com/pricing) | Intent and contact details together
 Cognism | cognism.com | Bombora | [Custom, through sales](https://www.cognism.com/pricing) | Teams that call prospects, especially in Europe
 6sense | 6sense.com | Keywords, your site and partners | [See pricing](https://6sense.com/pricing/) | Larger teams that want scores and buying stages
@@ -120,38 +120,64 @@ G2 is a very good choice if buyers in your category read reviews before they tal
 
 ### 3. Omniscient
 
-- **Best for:** Small B2B teams that want to act on their own signals
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Small B2B teams that want to act on their own website visits and on hiring news
+- **Pricing:** Both signals are on Growth, at [$69 a month](/pricing/) for your whole team, with 1,000 new contacts a month. Starter, at $19, has the CRM and outreach without them. The AI agent is $20 for each person who uses it
 
-[Omniscient](/) is an agentic CRM that finds potential customers, reaches out to them by email and LinkedIn, and keeps each conversation and deal together. There's one limit to know about first. It has no third-party intent feed, so it can't tell you what a company reads on other websites.
+[Omniscient](/product/find-leads/) is an agentic CRM that finds potential customers, emails them and keeps each conversation and deal together. It has no third-party intent feed, so it can't tell you what a company reads on other websites. What it offers is two signals of a different kind, and a way to act on them the same day.
 
-It does show you two signals of a different kind. The first is your own website: you can see which companies visited, how many pages they looked at, and who to contact there. The second is Market Signals, which lists companies hiring for roles that match what you sell. A business hiring its first payroll manager may well be thinking about payroll software.
+#### Which companies visited your website
+
+You add a script to your site, or a tag in Google Tag Manager. Omniscient then names the companies that visit, with the pages they viewed and the number of visits, for the last 90 days. It never names the individual person.
+
+A company is marked Hot when it visited in the last 30 days and matches your ideal customer. Visits to your pricing, demo and contact pages rank first, since those say more than a blog post does.
 
 ![The Visitors page in Omniscient with five companies, their pages viewed and number of visits, led by Brightline Freight with 14 pages over four visits](/assets/blog/product/website-visitors.webp "Interest in your own website is a signal you already own")
 
-From there, Otto, its AI agent, can find the right people at that company, get their verified work email and draft the first message for you to check.
+In this list, Brightline Freight came back four times and read 14 pages. Press Find buyers and Omniscient looks for up to 3 people there who fit your buyer's job titles, with their work emails.
 
-Here are Omniscient's main features:
+#### Which companies are hiring for the problem you solve
 
-- **Website visitors:** the companies on your site, and who to contact
-- **Market Signals:** companies hiring for relevant roles
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email and LinkedIn outreach:** follow-ups stop when someone replies
-- **CRM:** a pipeline, with emails and meetings saved to the right customer
+Market signals reads open jobs on employers' own job boards. Say you sell payroll software. With the AI add-on, you ask for "Companies in Illinois with 50 to 500 employees hiring their first payroll manager". Each result links to the job post, so you can check the signal yourself before you write.
+
+You can search by a role or department, a tool named in the post, jobs posted in the last 30 days, a new office, or a move away from older software. A post that says "experience moving off spreadsheets" tells you a lot about that company's plans.
+
+#### From a signal to a message
+
+Each person gets a fit score out of 100, based on job title, seniority, industry, company size and place. That keeps a busy signal from distracting you: a company with ten visits and a score of 30 can wait.
+
+![A LinkedIn profile beside the Omniscient panel, where a score of 92 is explained by title, seniority, industry, company size and place](/assets/blog/product/extension-fit-score.webp "A signal says when to write, and the fit score says if it's worth it")
+
+Add the people you picked to a workflow. Otto, the AI agent, can draft an email that mentions the job post, and you edit it before it goes out from your own mailbox. Follow-ups stop when the person replies.
+
+![A follow-up workflow in Omniscient with a wait of 3 days and a branch that checks for a reply before the next email](/assets/blog/product/workflow.webp "The same kind of workflow can follow up on companies that showed a signal")
+
+After a quarter, you can look at the deals that began with each signal and see whether they closed. That's the same test this guide suggests for any provider, run on your own results.
+
+Here are Omniscient's main features for acting on intent:
+
+- **Website visitors (Growth):** companies, pages and visits, kept for 90 days
+- **Market signals (Growth):** hiring, new offices, new leaders and growing teams
+- **A lead list for your ideal customer (every plan):** new people who fit, even when no signal has fired yet
+- **Typed searches and 2 more lead agents (AI add-on):** a hiring search can run every day and bring you new matches
+- **Email outreach (Starter):** unlimited emails from 1 inbox, or 3 on Growth
+- **LinkedIn steps (Growth):** requests and messages from 1 connected account
+- **Form sources (Starter):** the channel and campaign stay on each person who fills in your form, including visits from AI assistants
+- **CRM (free):** companies, people and deals, with your own fields and stages
 
 **Pros**
 
+- **You can check each signal:** A job post has a link, and a visit has a page name. You don't have to trust a score you can't see into.
 - **The signal leads to a conversation:** The company, the contact, the message and the deal stay on one record.
-- **One price for the team:** Growth has both signals, and it's $69 a month however many people use it.
-- **Free to start:** You can use the CRM and 25 contacts without a card.
+- **One price for the team:** Growth is $69 a month however many people use it, with no yearly contract.
 
 **Cons**
 
 - **No third-party intent topics:** You can't follow a subject across the web, so you'd need a provider such as Bombora or Apollo for that.
-- **It depends on your traffic:** If few people visit your website, there's less to see.
+- **It depends on your traffic:** If few companies visit your website, the visitor list will be short. Hiring signals don't need traffic.
+- **Companies only:** A visitor is a company name, and you still have to choose whom to write to.
 - **No ads:** You can't turn a list of interested accounts into an advertising audience here.
 
-Choose Omniscient if your own website and hiring news would keep your team busy, and you'd like the outreach and CRM in the same place. If the main thing you need is research activity on other sites, Bombora, G2 or ZoomInfo will serve you better.
+Choose Omniscient if your own website and hiring news would keep your team busy, and you'd like the outreach and CRM in the same place. Three people pay $129 a month on Growth with the AI agent for everyone. If the main thing you need is research activity on other sites, Bombora, G2 or ZoomInfo will serve you better. For visitor reports beside a CRM you already have, look at Leadfeeder.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-intent-data-providers&start=crm
@@ -476,7 +502,7 @@ Begin with where your buyers do their research:
 - **You're building an account-based program:** Ask for demos of 6sense and Demandbase.
 - **You want help running the campaigns:** Intentsify.
 - **You'd like to learn for free first:** Apollo, with its one free topic.
-- **You already get visitors and don't follow up:** Omniscient shows you which companies they are and helps you contact people there. Leadfeeder is the better pick if you want detailed website reports and will keep your current CRM.
+- **You already get visitors and don't follow up:** Omniscient names the companies, finds up to 3 people at each one and sends your email from your own mailbox. Leadfeeder is the better pick if you want detailed website reports and will keep your current CRM.
 
 If you're still unsure, ask three recent customers where they did their research. Their answers will make every call with a provider more useful.
 
@@ -499,5 +525,5 @@ A: It's an estimate. Matching a visit to a company can go wrong, and a reader ma
 ```
 
 ```cta
-See which companies visit your website, and who to contact there. Start free in Omniscient with the CRM and 25 contacts.
+See which companies visit your website and find up to 3 buyers at each one. Start with Omniscient's free CRM, and add website visitors on Growth.
 ```

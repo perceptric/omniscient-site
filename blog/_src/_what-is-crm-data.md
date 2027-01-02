@@ -79,9 +79,16 @@ Data can reach a CRM in six ways, and each has its strengths:
 
 The sixth way is fairly new, and it changes which types of data you end up with. When people type, you mostly get identity and transaction data. When the CRM reads the conversations, you get opinions as well.
 
-[Omniscient](/product/omniscience/) works this way. It saves your emails, meetings and call notes on the customer's record. What customers said becomes a list of facts, each with the quote and the date, so you can check where it came from. Email sync is on both plans, and call notes come with the AI add-on. Several other CRMs log conversations too, and our guide to [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/) compares them.
+[Omniscient](/product/omniscience/) works this way. It's an agentic CRM for B2B teams, which means an AI agent, called Otto, does part of the record keeping. Here's how each type of data about Green Corner would get in:
 
-![Facts about a customer in Omniscient, with the quote and date for each one](/assets/blog/product/facts-with-quotes.webp "Opinion data in Omniscient, with the quote and date behind each fact")
+- **Identity:** When you email Mia, she's added as a person, and her work domain becomes the company. Fields such as Employees can be set to "Fill when empty", so Otto adds a figure from the company's website and leaves alone anything you typed.
+- **Interaction:** The 9 emails and the visit on March 4 come from your connected inbox and calendar. They're listed in order on the company's timeline.
+- **Transaction:** Deals you mark as won hold the amount. Invoices aren't copied over. You can connect QuickBooks or FreshBooks and ask Otto to look up what Green Corner paid last year.
+- **Opinion:** Otto picks out facts from emails and call notes, and each one keeps the customer's sentence. "The blue ones never sell" would be saved with its date, so whoever calls next can read it before offering more pots.
+
+![Three facts about a customer in Omniscient, each with a label, a one-line summary, the quote behind it and how long ago it was said](/assets/blog/product/facts-with-quotes.webp "Opinion data in practice: a short fact with the customer's sentence under it")
+
+Email sync is on both paid plans, from $19 a month for the team. Call notes and facts come with the AI add-on, at $20 a month per person who uses it. Several other CRMs log conversations too, and our guide to [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/) compares them.
 
 ## How to tell whether your CRM data is any good
 

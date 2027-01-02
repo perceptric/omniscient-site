@@ -563,7 +563,25 @@ A customer may question a contract years after signing it, so make sure you can 
 6. Check your renewal date: Then cancel in writing.
 ```
 
-It also helps to note when each contract ends, because a signed PDF won't remind you. Plan to call the customer about a month before. A CRM is a good place for that date. [Omniscient](/), for example, keeps the deal and the conversation around it in one place, though it doesn't collect signatures, so you'd use it beside one of the tools above.
+It also helps to note when each contract ends, because a signed PDF won't remind you. Plan to call the customer about a month before. A CRM, where you keep customers and deals, is a good place for that date.
+
+### How to track contract end dates in a CRM
+
+[Omniscient](/) is a CRM for B2B sales teams. It doesn't collect signatures, so you'd use it beside one of the tools above. What it can hold is the customer, the signed PDF, the end date and every email about the contract. These steps work on the free plan:
+
+![The Fields tab for Companies in Omniscient, with standard and custom fields and a New field button](/assets/blog/product/data-model.webp "New field adds the contract end date to every company")
+
+1. **Add the fields.** Open Settings, Data model, Companies and press New field. Create a date field called Contract ends and a currency field called Monthly price.
+2. **Attach the signed copy.** Open the customer's page and add the PDF and its certificate under Files.
+3. **Save a view.** On the Companies page, press the filter button, pick Contract ends and choose the next 60 days. Save the view as "Contracts to renew" and share it with the team.
+
+![The filter menu on Omniscient's Companies page, listing the fields you can filter by, such as Relationship, Health and ARR](/assets/blog/product/filter-menu.webp "Your own date field joins this list, so you can filter customers by when their contract ends")
+
+Say the cleaning company's office manager opens that view on the first of each month. It might list six offices whose contracts end by March, with the monthly price beside each one. Switch the layout to Calendar to see the same dates on a calendar.
+
+On Starter, at $19 a month for the whole team, you can connect one inbox. Emails with those customers are then saved on their pages, so you can check what was agreed about price before you call.
+
+If you choose PandaDoc or Dropbox Sign, you can connect it to Omniscient. With the AI add-on, $20 a month for each person who uses it, you can ask the agent, Otto, to look something up there. Signed files don't copy themselves onto the customer's page, so step 2 is still yours to do.
 
 ## Which DocuSign alternative should you choose?
 

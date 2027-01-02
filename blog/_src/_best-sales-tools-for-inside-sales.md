@@ -84,41 +84,64 @@ Close is the first tool to try if most of your deals begin and end on a call. If
 
 ### 2. Omniscient
 
-- **Best for:** Inside sales prospecting, and teams that want less data entry
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Inside sales teams that open with email, close on video calls, and want less typing after each one
+- **Pricing:** [Starter is $19 a month](/pricing/) for the whole team, with 1 inbox and 100 new contacts. Growth is $69 with 3 inboxes, 1,000 contacts and LinkedIn, and the AI agent is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM for B2B teams that builds your lead list, runs email and LinkedIn outreach, and keeps the deal record up to date. The AI agent that does the work is called Otto.
+[Omniscient](/) is an agentic CRM for B2B sales teams that builds your lead list, runs email and LinkedIn outreach, and stores every deal. Its AI agent, Otto, does the research, the first drafts and the notes after a call. For an inside team, that covers the hours on either side of a conversation. The phone calls themselves need a dialer from this list.
 
-For inside sales lead generation, that covers the hours before the first conversation. A manager can describe the target in one sentence, and Otto comes back with people and verified emails. Emails go out from the inboxes you connect, up to 3 on Growth, and stop when a person answers. Replies are sorted, so the morning starts with those who said yes.
+#### A fresh list for each calling block
 
-After a video call, Otto reads the transcript from Zoom, Meet or Teams, writes the notes and suggests what to change on the deal.
+A manager types the target in one sentence, such as "Heads of customer support at US online retailers with 50 to 500 employees". Otto shows 8 people to check, then returns the full list of up to 500. Each person who's saved gets a fit score out of 100, based on title, seniority, company size and a few other rules, so reps can begin with those at 75 and up.
+
+You can turn the same search into an agent with "Keep finding 24/7". Set it to 20 leads a day, and a team of two reps starts each morning with ten new people each. Typed searches and these agents belong to the AI add-on. A team that sells to one kind of buyer can also use the single lead list that comes with each plan. Phone numbers are on request: a mobile number uses 10 of your monthly contacts.
+
+![A LinkedIn profile beside the Omniscient panel, with a fit score of 92 and the reasons for it: title, seniority, industry, company size and place](/assets/blog/product/extension-fit-score.webp "Reps can see why a person scored 92 before they pick up the phone")
+
+#### Emails first, so calls reach people who've answered
+
+Say you load 200 support leaders into a workflow on Monday. Each one gets an email, a wait of three days and a second email in the same thread. Work mailboxes send up to 100 emails a day by default, and the 1 to 3 inboxes you connect do all the sending, so one established inbox covers 200 first emails in two days. A new mailbox starts at 20 a day and builds up.
+
+With the AI add-on, replies are sorted into Interested, Not interested, Out of office and Other. Reps open Interested first and call those people. The Runs page shows who's waiting, who replied, and how many emails each step has sent.
+
+![The Runs page of a workflow in Omniscient with 9 emails sent, 3 replies and four people listed with their status, step and next date](/assets/blog/product/workflow-runs.webp "See which step each person is on before you call them")
+
+#### Notes and deal updates after a video demo
+
+When a demo ends on Zoom, Meet or Teams, Otto reads the transcript and writes a summary, what was learned and the next steps for each person. It also suggests changes to the deal. If a buyer says, "We have 30 agents and need this live by June," you might see a new amount and a close date, each with the sentence it came from and a check mark. The rep accepts both and moves on to the next call.
 
 ![Notes from a rollout planning call in Omniscient, with a summary, what was learned and next steps for each person, taken from a Google Meet transcript](/assets/blog/product/call-notes.webp "Notes and next steps after a video call, ready for the rep to check")
 
-Here are Omniscient's main features:
+#### Inbound leads shared fairly
 
-- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
-- **1,000 new contacts a month on Growth:** shared across the team, or 100 on Starter
-- **Mobile numbers:** each one uses 10 contacts
-- **Email sequences and LinkedIn steps:** do the LinkedIn ones by hand, as LinkedIn [doesn't permit unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387)
-- **Website visitors:** see which companies came by, and call them while they're curious
-- **Pipeline board, tasks and automations:** for the deals in progress
-- **About 100 connections:** and an API for the rest
+Put an Omniscient form on your "Book a demo" page, or connect one you have in Typeform, Tally, Jotform or Webflow. Under Assignment, choose Take turns or Fewest open opportunities, and tick Account owner first so returning companies go to the rep who knows them. That rep gets an email with the person's name and the form they used.
+
+Here are Omniscient's main features for inside sales:
+
+- **Pipeline board (free):** days in stage, lane totals and a weighted amount for each column
+- **One lead list that follows your ideal customer (free):** it refills each month with the plan's contacts
+- **Two more prospecting agents (AI add-on):** 10 to 100 new people a day each
+- **Email sequences with A/B/C tests (Starter):** up to 3 versions, compared after 50 sends each
+- **Team templates:** the messages your reps already trust, with fields such as {{first_name}}
+- **LinkedIn steps (Growth):** LinkedIn [doesn't permit unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so you can also send each one by hand from a To do list
+- **Website visitors (Growth):** companies on your site, with the pages they read, and up to 3 people to contact at each
+- **Forecast and targets (Starter):** by rep, each month or quarter
+- **Aircall and Dialpad connections (Starter):** with the add-on, Otto looks up calls there when you ask, and calls don't sync on their own
 
 **Pros**
 
-- **It replaces a few subscriptions:** The list, the email tool and the CRM are on one bill.
-- **Reps type less:** Meetings and emails file themselves.
-- **Easy to add reps:** A new rep doesn't change the plan price, and the AI is $20 a month if they use it.
+- **The list, the sending and the CRM are on one bill:** For five reps with Otto that's $169 a month in all.
+- **Reps call warmer people:** Sorted replies and fit scores give each calling block an order.
+- **Video calls end with the record done:** Notes, next step and close date are waiting to be accepted.
+- **New reps are quick to add:** The plan price stays the same, and a new rep can read each account's history on day one.
 
 **Cons**
 
 - **There's no dialer:** Pair it with JustCall or Trellus if you call all day.
-- **It doesn't record phone calls:** Notes come from online meeting transcripts.
+- **It doesn't record phone calls:** Notes come from online meetings, or from a recording you upload.
 - **Mobile numbers add up:** Fifty of them would use 500 contacts, half of what Growth gives the team each month.
-- **No coaching scorecards or leaderboards:** Look at Avoma and SalesScreen for those.
+- **No coaching scores or leaderboards:** Look at Avoma and SalesScreen for those.
 
-Omniscient suits teams where email opens the door and a video call closes the deal. A pure cold calling floor should start with Close or VanillaSoft.
+Omniscient suits teams where email opens the door and a video call closes the deal. Three reps with the AI agent pay $129 a month on Growth, and a team of ten pays $269. A pure cold calling floor should start with Close or VanillaSoft, and a team that only needs phone numbers should look at Lusha.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-tools-for-inside-sales&start=crm
@@ -248,7 +271,7 @@ Here are JustCall's main features:
 - **Coaching features need Pro Plus:** That's a big step up from Team.
 - **Your deals live elsewhere:** You'll connect it to a CRM.
 
-JustCall pairs nicely with Omniscient. For five reps, Omniscient's Growth plan with the AI agent for everyone, plus JustCall Pro billed yearly, comes to $414 a month.
+JustCall covers the phone, and Omniscient covers the list and the emails that come first. For five reps, Omniscient's Growth plan with the AI agent for everyone, plus JustCall Pro billed yearly, comes to $414 a month.
 
 ### 7. Lusha
 
@@ -431,6 +454,8 @@ An opening that gives people an easy way out tends to feel better for both of yo
 
 Then write down which it was. A "send me an email" is a real next step, as long as the email goes out today.
 
+Open deals deserve a slot in the same block. In Omniscient, ask Otto "Which deals need my attention this week?" and it lists the ones closing soon with the reason for each. In the answer below, a CFO is waiting for a questionnaire, so that's a call with something to say.
+
 ![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000](/assets/blog/product/otto-deals-this-week.webp "Before the calling block, ask which open deals need something from you first")
 
 ## Which should you choose?
@@ -459,7 +484,7 @@ A: They're the programs a team uses to sell remotely. The usual set is a CRM, a 
 Q: What's the difference between inside sales and outside sales?
 A: Inside sales happens by phone, email and video. Outside sales, also called field sales, happens in person at the customer's site. Many companies use both, with field reps handling the largest accounts.
 Q: What's the best inside sales CRM?
-A: Close is a strong choice for teams that sell by phone, because calling is built in. Omniscient fits better if you need the CRM to find leads and run email outreach as well.
+A: Close is a strong choice for teams that sell by phone, because calling is built in. Omniscient fits better if you need the CRM to build the lead list and run the email outreach as well, with a separate phone app.
 Q: Is inside sales the same as telemarketing?
 A: No. Telemarketing usually follows a script to make a quick sale in one call. Inside sales often runs over several calls and demos, with a rep who gets to know the account.
 Q: How many calls should an inside sales rep make a day?

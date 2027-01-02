@@ -125,29 +125,51 @@ Go through this list first:
 
 ## Moving from Attio to Omniscient
 
-[Omniscient](/integrations/) is an agentic CRM for the whole sales motion, and it has an importer for Attio. In Settings, under Imports, choose Attio and connect your account. Companies, people, deals and notes come over together, and duplicates are merged as they arrive.
+[Omniscient](/integrations/) is an agentic CRM for B2B sales teams. It combines a contact database, outreach and a CRM with an AI agent called Otto, and it has an importer for Attio. Here's how each part of the podcast agency's workspace would move.
 
-![The Imports page in Omniscient with Attio selected, a Connect Attio button and finished imports listed below](/assets/blog/product/import-attio.webp "The Imports page in Omniscient, with Attio selected")
+### Companies, people, deals and notes
 
-The importer doesn't bring custom objects. You create them again under [your data model](/product/data-model/), using the exported CSV as your reference. The podcast agency would set up one object, Shows, linked to companies.
+In Settings, open Imports, choose Attio and press Connect Attio. Companies, people, pipelines with their stages, deals and notes come over together. The import only reads Attio, so nothing there changes. If a company already exists in Omniscient, blank fields are filled and the duplicate is merged.
 
-Industry, size and location are filled in for you, which covers three common columns that Attio's export leaves blank. Connecting Gmail or Outlook brings back up to a year of email.
+![The Imports page in Omniscient with Attio selected, a Connect Attio button and two finished imports, one with 61 accounts, 18 opportunities and 52 notes](/assets/blog/product/import-attio.webp "A finished import lists how many accounts, opportunities and notes arrived")
 
-The main reason to switch is the work Omniscient takes on around the records, such as finding leads, writing call notes and suggesting deal updates. Your team can also use a Chrome extension that shows a person's record next to LinkedIn, Gmail or a company's website.
+Compare those counts with your export files. They're a quick first check before you open ten companies by hand.
 
-![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "A person's record in the side panel, beside their LinkedIn profile")
+### Lists and custom objects
 
-Here are Omniscient's main features:
+The importer doesn't bring custom objects, so you set those up by hand with the exported CSV as your reference. The agency would do three things:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API and about 100 apps:** use your CRM from Claude, ChatGPT or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+- **"Renewals Q3" becomes a pipeline.** Under Opportunities, add a pipeline with stages such as Upcoming, In talks and Renewed, and a win chance for each.
+- **"Wine brands" becomes a saved view.** Filter Companies by industry, save the view and share it with the team.
+- **Shows becomes a custom object.** In Settings, under Data model, press New object. Add fields for price and status, and a relation to the advertiser's company.
+
+![The Companies object in Omniscient's data model with a New field button and each field's data type](/assets/blog/product/data-model.webp "Each object has its own fields, and relations link one object to another")
+
+File imports cover companies, people and deals, so the 180 shows would go in through the [API](/developers/) or by hand. That's the part of this move to plan time for.
+
+### Emails and the columns that came out blank
+
+Connect Gmail or Outlook and pick how far back to read, up to one year. Past emails and meetings are then filed under the right advertiser. Starter connects 1 inbox and Growth connects 3, so an agency of six would choose the three people with the most customer conversations.
+
+For blank columns, set a field such as Industry to "Fill when empty", and Otto fills it from the company's website and your emails. This needs the AI add-on. The values are then yours to export as CSV, Excel or JSON.
+
+### What works differently afterward
+
+Otto does some of the work you'd have built as an Attio workflow. Say an advertiser emails, "We'd like to add two more shows in May for $6,000." Otto suggests a new amount and next step on the deal, with that sentence beside them, and you press the check mark to save each one.
+
+![An Omniscient deal with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Suggested changes appear under the fields they'd update")
+
+Here are Omniscient's main features for a team leaving Attio:
+
+- **Attio importer (free):** companies, people, pipelines, deals and notes
+- **Custom objects (free):** up to 50, while Attio starts them on Pro
+- **Email sync and outreach (Starter):** from 1 inbox, or 3 on Growth
+- **Duplicate merging and Trash (free):** one record with both histories, and deleted records kept for 30 days
+- **Lead finding (free):** one list for your ideal customer, such as marketing directors at US wine brands, with verified work emails. Otto searches for other buyers with the AI add-on
+- **Call notes and deal updates (AI add-on):** from Zoom, Google Meet or Teams transcripts
+- **Chrome extension (free):** a person's record beside LinkedIn, Gmail or a company's website
+
+[Growth is $69 a month](/pricing/) for the whole team, and $189 if all six people use Otto.
 
 Attio gives you more freedom to design your own workspace. If your team depends on list-specific columns and a detailed custom setup, staying with Attio is a reasonable decision. For more options, see this comparison of [Attio alternatives](/blog/attio-alternatives/).
 

@@ -54,39 +54,67 @@ HubSpot | hubspot.com | CRM and marketing | [$0, or $20 a seat](https://www.hubs
 ### 1. Omniscient
 
 - **Best for:** SaaS teams of 1 to 20 people who'd rather not connect a database, an email tool and a CRM themselves
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the whole startup, with 1 inbox and 100 new contacts a month. Growth is $69, for 3 inboxes, 1,000 contacts, LinkedIn and website visitors. Each person who works with the AI agent adds $20 a month
 
-[Omniscient](/) is an agentic CRM that finds business buyers, contacts them by email and LinkedIn, and keeps each deal up to date. The word "agentic" means an AI agent does some of the work. Here, that agent is called Otto.
+[Omniscient](/) is an agentic CRM that finds business buyers, contacts them by email and LinkedIn, and keeps each deal up to date. The word "agentic" means an AI agent does some of the work. Here, that agent is called Otto. A SaaS founder can use it from the first list of prospects through the demo, the signed deal and the renewal a year later.
 
-You describe your buyer in a sentence, for example "heads of finance at US software companies with 50 to 300 people". Otto comes back with a list, and you choose who to keep. It can then draft the emails, which go out from your own mailbox and stop when the person replies.
+#### A list of buyers for a narrow product
+
+Describe your buyer in a sentence, for example "heads of finance at US software companies with 50 to 300 employees". Otto shows 8 people, you mark who fits, and the full list follows with verified work emails. Once you have a few happy customers, try "companies like our best ten customers", which starts from accounts already in your CRM.
+
+Every person gets a fit score out of 100 against your ideal customer. Job title counts most, at 35 points, and then seniority and industry at 20 each. You can sort by it, so the head of finance at a 120-person software company is above the accountant at a 12-person agency.
 
 ![Omniscient's agent, Otto, answering a request for heads of operations at Midwest logistics companies with 48 leads and a button to save six](/assets/blog/product/otto-find-leads.webp "You describe the buyer, then choose which people to save")
 
-Two of its signals are helpful for SaaS prospecting. Market Signals shows companies hiring for roles related to what you sell. If your software helps support teams, a company hiring five support agents may be glad to hear from you. The visitors page shows which companies have been reading your website.
+#### Two signs that now is a good time
 
-After a demo on Google Meet, Zoom or Teams, Omniscient reads the transcript, writes the notes and suggests changes to the deal. You approve each one.
+On Growth, Otto can search for companies that are hiring. If your software helps support teams, ask for "software companies that posted three or more support jobs in the last 30 days", or "job posts that mention Zendesk". Each lead links to the job post.
 
-Here are Omniscient's main features:
+The Visitors page covers the other sign. It names the companies reading your site, with pages and visit counts, and a company that read your pricing page and fits your ideal customer is marked Hot. "Find buyers" then looks for up to 3 people there.
 
-- **Lead search:** 1,000 new contacts a month on Growth, or 100 on Starter
-- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
-- **Email and LinkedIn sequences:** LinkedIn steps can be automatic or done by hand. LinkedIn [doesn't allow unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so doing them yourself is the careful choice
-- **Website visitors and hiring signals:** two reasons to get in touch
-- **Pipeline and custom fields:** track seats, plan, trial end date or renewal date
-- **Meeting notes and briefs:** from the transcripts your meeting app makes
+#### A SaaS pipeline that's ready on the first day
+
+Pick Software and SaaS in Settings, General, and Omniscient adds the stages Lead, Discovery, Demo, Proposal, Negotiation and Won. A second pipeline for renewals has Upcoming, In talks and Renewed. Companies get fields for ARR (yearly recurring revenue), Plan, Health and Renewal date. You can add your own, such as Seats or Trial end date.
+
+Three saved views come with the setup: Renewals in the next 90 days, Commit this quarter and Customers at risk.
+
+![The General settings in Omniscient with an Industry section, where Software and SaaS is set up and Companies, People and Opportunities are switched on in the sidebar](/assets/blog/product/industry-setup.webp "The Software and SaaS setup in use, with a switch for each list in the sidebar")
+
+#### From a demo to an updated deal
+
+After a demo on Google Meet, Zoom or Teams, Otto reads the transcript, writes the notes and suggests changes to the deal. Say your plan is $50 a seat each month and the buyer says, "We'd start with 40 seats in March." That's $24,000 a year, and you'd see a suggested amount and close date with the sentence they came from. You approve each one with a check mark.
+
+Later you can ask "What did they say about single sign-on?" and get the answer with its source. If the order grows, Otto offers a card to update the amount, as below.
+
+![Otto listing three deals that close in the next two weeks and what each is waiting on, then offering to set the amount on one to 48,000 with a Confirm button](/assets/blog/product/otto-deals-this-week.webp "Otto noticed a buyer asking for more seats, and offers to change the amount")
+
+Here are Omniscient's main features for SaaS sales, with the plan each one starts on:
+
+- **One lead list (every plan):** describe your ideal customer, and people who fit keep arriving, up to 25 in total on Free or 100 a month on Starter
+- **Typed searches and 2 more agents (AI add-on):** a list for each segment, and agents that add 10 to 100 leads a day
+- **Email and LinkedIn sequences:** email from Starter, and LinkedIn on Growth, automatic or by hand. LinkedIn [doesn't allow unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so doing those steps yourself is the careful choice
+- **Website visitors (Growth):** companies on your site, kept for 90 days
+- **SaaS fields and renewal views (free):** ARR, plan, health and renewal date
+- **Demo request form (Starter):** creates the person and company, and gives each new lead to a rep in turn
+- **Meeting notes and briefs (AI add-on):** from the transcripts your meeting app makes, with no bot in the demo
+- **Stripe, Intercom and PostHog (Starter):** connect them so Otto can look up a customer when you ask. They don't sync in the background
+- **MCP, API and webhooks (Starter):** update the CRM from Claude, ChatGPT, Cursor or your own product
 
 **Pros**
 
 - **One subscription for a small team:** Three people pay $129 a month on Growth with the AI agent, and that covers leads, outreach and the CRM.
 - **Demos turn into records:** The notes, next step and buyer's words are on the deal soon after the call.
+- **Renewals have their own pipeline:** A customer who signed in March shows up in the 90-day view in December.
+- **Open to your own tools:** A developer can create a contact through the API when someone starts a trial.
 
 **Cons**
 
-- **No tech stack or funding data:** If you need "every company that runs Zendesk", start in BuiltWith.
+- **No list of who uses which software, and no funding filter:** It can find a tool named in a job post. For "every company that runs Zendesk", start in BuiltWith, and for recent funding, use Crunchbase.
 - **No interactive demos:** Storylane does that job.
 - **No phone dialer:** A team that books most demos by calling should look at Apollo or a dialer.
+- **Product usage isn't synced:** You'd send it in through the API, or ask Otto to check PostHog or Mixpanel for one account at a time.
 
-Omniscient suits a SaaS company that sells through email, LinkedIn and demos, and wants to begin this week. If your growth comes from thousands of free signups, Common Room reads that kind of activity better.
+Omniscient suits a SaaS company that sells through email, LinkedIn and demos, and wants to begin this week. If your growth comes from thousands of free signups, Common Room reads that kind of activity better. If you already have a large inbound program, HubSpot has more marketing tools, at a higher price once you need sequences.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-saas-sales-tools&start=crm
@@ -435,13 +463,13 @@ An email for step 4 could look like this:
 
 > Hi Dana, I saw you're hiring two more people for support, and that you run Zendesk. Teams your size often tell us that tagging tickets takes an hour a day. Here's a two-minute tour of how we do it automatically: [link]. Would it help to try it on last week's tickets?
 
-A visitors list shows whether the emails brought people to your site. A company that keeps coming back is a good one to contact next.
+A visitors list shows whether the emails brought people to your site. In Omniscient, open Visitors the week after you send and compare it with the 100 companies you wrote to. A company that read six pages over two visits is a good one to contact next, even if nobody has replied.
 
-![The Visitors page in Omniscient listing five companies with the pages they viewed and their number of visits](/assets/blog/product/website-visitors.webp "Repeat visits are a good reason to follow up")
+![The Visitors page in Omniscient listing five companies with the pages they viewed and their number of visits, including one with 6 pages over 2 visits](/assets/blog/product/website-visitors.webp "Repeat visits are a good reason to follow up")
 
 ## Which SaaS sales software should you choose?
 
-- **You're a founder with your first few customers:** Use Omniscient for finding and contacting people, Fathom's free plan for demos and one free Storylane tour. That's $19 a month on Omniscient's Starter plan, or $39 with its AI agent.
+- **You're a founder with your first few customers:** Use Omniscient for finding and contacting people, Fathom's free plan for demos and one free Storylane tour. That's $19 a month on Omniscient's Starter plan, which includes one lead list and 100 contacts a month, or $39 with its AI agent.
 - **Your product works with another tool:** BuiltWith for the list, then Omniscient or Apollo for the people.
 - **You sell to startups:** Crunchbase Pro, and write a few weeks after the funding news.
 - **You have thousands of free users:** Common Room, with product signals in the quote.
@@ -461,7 +489,7 @@ These guides may help next:
 
 ```faq
 Q: What is the best lead generation tool for SaaS?
-A: For a small team, Omniscient covers the list, the outreach and the CRM in one plan. BuiltWith is better if your customers share a certain technology, Crunchbase if they've recently raised money, and Common Room if they already use your free plan.
+A: For a small team, Omniscient covers a lead list, the outreach and the CRM from $19 a month, and its AI add-on builds further lists from a typed request. BuiltWith is better if your customers share a certain technology, Crunchbase if they've recently raised money, and Common Room if they already use your free plan.
 Q: How do you generate B2B SaaS leads with a small budget?
 A: Start with the free plans. BuiltWith looks up one site at a time, Apollo gives you 75 credits a month, Storylane hosts one demo and Fathom records your calls.
 Q: How can AI agents help a SaaS sales team?

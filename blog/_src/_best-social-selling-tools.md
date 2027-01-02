@@ -46,58 +46,74 @@ One rule matters before you choose. [LinkedIn doesn't allow](https://www.linkedi
 
 ### 1. Omniscient
 
-- **Best for:** B2B sellers who want social contacts and sales history in one CRM
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B sellers who meet buyers on LinkedIn and need the later emails, calls and deals in the same place
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, and the Chrome extension is free. Growth is $69 with 3 inboxes and LinkedIn automation, and the AI agent is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM for the whole B2B sale. For social selling, the main part is its Chrome extension. When you're on a LinkedIn profile, you can save the person and their company, look up a work email and see whether a colleague already knows them.
+[Omniscient](/) is an agentic CRM for B2B sales, with a Chrome extension that opens as a side panel next to LinkedIn. You save people as you meet them, and everything that follows, from the first message to the signed deal, is kept on their record.
 
-![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "One click to save the person you're looking at")
+It helps with two parts of social selling: remembering people and answering on time. Posting and commenting are still yours to do. In the examples below, you sell payroll software, as in the comment example later in this guide.
 
-From then on, their emails and meetings are kept on the same record. You can ask Otto, its AI agent, questions such as "What did we promise to send her?" and get an answer with the original quote.
+#### Save people while you're on LinkedIn
 
-![A person in Omniscient, with everything that's been said](/assets/blog/product/facts-with-quotes.webp "What you know about someone, and when they said it")
+On someone's profile, the panel shows their current job, past company and school. Choose a stage, pick a list such as "50 people to know" and add a note: "Just hired their tenth employee. Asked who approves time off." Press Save, and Omniscient looks up their work email.
 
-There are two ways to send LinkedIn messages. The first puts them on a list with the text ready, and you send each one yourself. The second is an optional workflow step that sends connection requests and messages from your own account. LinkedIn's rules on automation apply to the second option, so sending by hand is the safer choice for relationships you care about.
+![A LinkedIn profile beside the Omniscient panel, with the Qualified stage picked, a list called SaaS sales leaders and a note about an expo](/assets/blog/product/extension-save-profile.webp "The stage, the list and how you met, saved with the person")
 
-Here are Omniscient's main features:
+Comments are a good source of people too. If an HR leader's post about hiring gets a lively discussion, open the comments and the panel lists who wrote them, up to 10 per click. People you already have are marked, so you can save only the new names.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+![Four people who commented on a LinkedIn post, ticked in the Omniscient side panel, with a Save these 4 button](/assets/blog/product/extension-post-comments.webp "People from one discussion, ready to save together")
+
+#### Remember the last conversation
+
+Go back to a profile you saved in October, and the panel shows your notes, past emails, meetings and any open deal. If a colleague has already spoken with this person, their notes are there as well, so you won't introduce yourself twice.
+
+![The Notes tab of the Omniscient side panel next to a LinkedIn profile, with two dated notes and a box to add another](/assets/blog/product/extension-notes.webp "Past notes next to the profile, before you write again")
+
+With the AI add-on, you can ask Otto "What did we promise to send her?" and get the answer with the message it came from. Saved people are also checked monthly for a new job. When someone's profile shows a new title, the panel points it out and offers Update from LinkedIn, which gives you a good reason to write.
+
+#### Send LinkedIn messages yourself, or in a workflow
+
+There are two ways to send. By hand, each message waits in a list with the text ready. Insert puts it in the LinkedIn message box, and you read it and press Send. Your team writes the text, with fields such as {{first_name}}.
+
+![A LinkedIn message to Diego Ruiz placed in the message box, with the Omniscient panel saying Now press Send on LinkedIn](/assets/blog/product/extension-insert.webp "Your own words in the message box, and you press Send")
+
+The second way needs Growth. A workflow sends connection requests and messages from your own account, by default 15 requests and 40 messages a day. LinkedIn's rules on automation apply to this option, so sending by hand is the safer choice for relationships you care about.
+
+#### Move from a chat to a deal
+
+When someone asks "What does something like that cost?", open a deal for their company and set the next step, such as "Send prices for 12 employees". You can change its stage, amount and close date from the same panel later. If they move to email, a connected inbox adds those messages to the record too.
+
+Here are Omniscient's main features for social selling, with the plan each one needs:
+
+- **LinkedIn and Sales Navigator panel (free):** save a profile, or up to 10 people from a search, a post or a company's People tab
+- **Lists and stages (free):** keep your 50 people together and see who you've contacted
+- **Templates (free):** your own messages, ready to insert on LinkedIn or in Gmail
+- **Fit score (free):** how well a person matches your ideal customer, with a reason for each rule
+- **Email and calendar sync (Starter):** 1 inbox for the team, or 3 on Growth
+- **Follow-up emails (Starter):** for people who'd like to continue by email
+- **Automatic LinkedIn steps (Growth):** 1 sender, and $50 a month for each extra one
+- **Job change checks (Starter):** saved people are checked monthly, so you see who moved
+- **Ask Otto (AI add-on):** what you last talked about with someone, with the source
 
 **Pros**
 
-- **Saves people where you find them:** [The extension](/product/chrome-extension/) works beside LinkedIn, Gmail and company websites, and it's on both plans.
-- **Remembers what was agreed:** You can [ask about past promises](/product/ask-ai/) and see the source.
-- **Shows team connections:** You'll know if a colleague has spoken with someone before you write.
-- **Continues into outreach and deals:** You don't need to move people to another tool when they're ready to buy.
+- **Works where you meet people:** [The extension](/product/chrome-extension/) sits beside LinkedIn, Gmail and company websites, and it's on the free plan.
+- **Past promises are easy to find:** You can [ask what was agreed](/product/ask-ai/) and see the message it came from.
+- **Shared notes:** You'll know whether a colleague has spoken with someone before you write.
+- **Continues to the sale:** The person, the emails and the deal stay together when a chat turns into business.
 
 **Cons**
 
-- **No posting tools:** It doesn't publish, schedule, like or comment for you.
+- **No posting tools:** It doesn't publish, schedule, like or comment, so add Buffer or AuthoredUp for that.
+- **LinkedIn only:** There's no panel for Instagram or Facebook messages. Kommo covers those.
 - **More than light networking needs:** With the AI agent, one person on Starter pays $39 a month, compared with $24 for folk and $12 for Dex.
-- **Limited for Instagram:** It brings in leads from ads, but not direct messages.
-- **Automatic LinkedIn steps need Growth:** That plan is $69 a month and has one sender.
+- **Extra setup for the extension:** It isn't in the Chrome Web Store yet, so you install it from a file.
+
+Choose Omniscient if social selling is one part of a longer B2B sale. You can start with the free plan and the extension, then move to Starter at $19 a month when you want your inbox connected. If you only want reminders to stay in touch, Dex does that for less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-social-selling-tools&start=crm
 ```
-
-Choose Omniscient if social selling is one part of a longer B2B sale. Starter is $19 a month for the whole team, with email outreach and 100 new contacts a month. You can look around free with 25 contacts and no card. If you only want reminders to stay in touch, Dex does that for less.
 
 ### 2. LinkedIn Sales Navigator
 
@@ -436,7 +452,7 @@ HighLevel is good value for a local business with several staff and channels. Fo
 
 ```tools
 Tool | Domain | Helps you | Starts at | Best for
-Omniscient | tryomniscient.com | Keep contacts and deals together | [From $19 a month for the whole team](/pricing/) | Longer B2B sales
+Omniscient | tryomniscient.com | Save LinkedIn contacts and track the deals | [From $19 a month for the whole team](/pricing/) | Longer B2B sales
 LinkedIn Sales Navigator | sales.linkedin.com | Find people | $119.99 | Frequent LinkedIn sellers
 folk | folk.app | Organize your network | $24 | Large networks
 Nimble | nimble.com | See who people are | $29.90 | Outlook and Google users
@@ -489,7 +505,7 @@ Sales Navigator is the best way to find and follow people on LinkedIn. To stay i
 
 If your posts bring people to you, AuthoredUp helps you write for LinkedIn, and Buffer covers several networks with a free plan. Teams that already have HubSpot, Salesforce, Pipedrive or Copper can add Surfe and keep the CRM they know.
 
-If your conversations lead to B2B deals, compare Salesflare with Omniscient, which keeps [every conversation in one shared memory](/product/omniscience/).
+If your conversations lead to B2B deals, compare Salesflare with Omniscient, which keeps [LinkedIn notes, emails, meetings and deals on one record](/product/omniscience/) for each person.
 
 You can begin today without buying anything. Pick your first 50 people, follow the routine for two weeks, and see who writes back. Good relationships take time, and a steady start is the best thing you can give them.
 
@@ -500,7 +516,7 @@ Q: What is social selling?
 A: It's getting to know possible customers on social networks by being helpful and staying in touch, so they think of you when they need something.
 
 Q: What is the best tool for social selling on LinkedIn?
-A: Sales Navigator is the strongest tool for finding and following people. Add a CRM such as folk, Salesflare or Omniscient to keep notes and follow-ups.
+A: Sales Navigator is the strongest tool for finding and following people. Add a CRM such as folk, Salesflare or Omniscient to keep notes and follow-ups. Omniscient's side panel opens next to a LinkedIn profile and is free.
 
 Q: Can you automate social selling?
 A: Reminders and record keeping are fine to automate. LinkedIn doesn't allow third-party software that automates likes, comments or connection requests, and using it can lead to restrictions on your account.

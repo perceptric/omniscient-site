@@ -150,9 +150,21 @@ If you have no requests but plenty of the right followers, it's reasonable to co
 
 Good inquiries can still be lost if they wait in a shared inbox. Before week eight, agree with your sales team who answers, how quickly, and where each inquiry is recorded. Note the source as well, so you can see months later which deals started on LinkedIn.
 
-Any CRM can do this with one extra field. [Omniscient](/) is an agentic CRM for B2B teams. Emails and call notes from those inquiries are added to the deal, and once the source is filled in, you can [ask in plain words](/product/ask-ai/) which open deals came from LinkedIn. Questions about deals and call notes come with the AI add-on, at $20 a month for each person who uses it, on top of a plan from $19 for the whole team.
+Any CRM can do this with one extra field. In [Omniscient](/), an agentic CRM for B2B teams, the handover can start on the quote form itself:
 
-![Deals in Omniscient laid out by stage, with amounts and owners](/assets/blog/product/pipeline-board.webp "Each inquiry has an owner and a stage")
+1. **Build the form.** Under Settings, Capture, add a form with work email, name, university and a text field for "How did you hear about us?" You can embed it on your site or link to its own page from a LinkedIn post.
+2. **Choose who gets each inquiry.** Under Assignment, pick the salespeople and choose Take turns, or the person with the fewest open opportunities. The owner gets an email with the person's name and the form.
+3. **Keep the source.** UTM tags, the small labels you add to a link, stay on the person. A link tagged `utm_source=linkedin` tells you where the visitor came from, even if they leave the text field blank.
+
+![Omniscient's lead capture settings with owners who take turns, a website form with 128 submissions and a webhook address](/assets/blog/product/lead-capture.webp "Who owns the next inquiry is decided before it arrives")
+
+If your site already uses Typeform, Tally, Jotform or Webflow forms, those can send answers to Omniscient directly.
+
+From there, each inquiry is a deal on the board, with a stage, an amount and an owner. Say a lab manager writes "Owen's post about the hinges" in the form and asks for a price for two freezers. Sales moves the deal from Lead to Proposal, and the emails about it are filed on the same record. At day 90 you can filter People by source and see who has an open deal, or [ask Otto](/product/ask-ai/), the AI agent, "Which open deals came from LinkedIn, and what are they worth?"
+
+![Deals in Omniscient laid out by stage, with amounts, close dates and owners](/assets/blog/product/pipeline-board.webp "Each inquiry has an owner and a stage, and each stage shows its total")
+
+Forms come with Starter, at $19 a month for the whole team. Questions to Otto and call notes are part of the AI add-on, at $20 a month for each person who uses it.
 
 Omniscient doesn't run ads, schedule posts or measure your Page. LinkedIn's own tools cover those jobs well at this size.
 
@@ -181,5 +193,5 @@ A: Expect useful comments within a few weeks and inquiries within a quarter, if 
 ```
 
 ```cta
-Give every LinkedIn inquiry an owner and a next step on the day it arrives. Try Omniscient free.
+Add a quote form with Omniscient, and give each LinkedIn inquiry an owner as soon as it arrives.
 ```

@@ -37,65 +37,82 @@ Phone | [+ Close] or Freshsales
 Text message | [+ JustCall]
 Several ways, on a small budget | [+ Nutshell] or Salesmate
 Calls and email, with several people selling | [+ Klenty]
-Email, and they're businesses | [+ Omniscient]
+Email or LinkedIn, and they're businesses | [+ Omniscient]
 ```
 
 ## The 11 best sales engagement tools for small business
 
 ### 1. Omniscient
 
-- **Best for:** Small businesses that sell to other businesses
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Small businesses that sell to other businesses and need new customers as well as follow-ups
+- **Pricing:** [From $19 a month](/pricing/) for everyone in the business, with 1 mailbox. Growth is $69 a month with 3 mailboxes and LinkedIn. The AI agent is another $20 for each person on the team who wants it
 
-[Omniscient](/) is an agentic CRM for B2B sales. It suits companies such as a coffee machine supplier that sells to offices, or a cleaning firm that works for clinics.
+[Omniscient](/) is an agentic CRM for B2B sales: one place for your customers and open quotes, with an AI agent named Otto that helps with the work around them. It finds companies you could sell to, emails them from your own address and follows up on time.
 
-You describe the customers you want, and its agent, Otto, builds a list with verified work emails. A workflow then sends the first message and follows up until the person replies. Workflows can include texts and LinkedIn steps as well.
+It suits a coffee machine supplier that sells to offices, or a cleaning firm that works for clinics. The examples below follow the cleaning firm, from a list of clinics to a signed contract.
 
-Every reply is saved with the customer. If an office manager says they have a contract until May, your team can find that note and come back at the right time.
+#### Find businesses to contact
 
-![A follow-up workflow in Omniscient](/assets/blog/product/workflow.webp "The workflow waits, checks for a reply and then continues")
+Omniscient keeps one lead list for your ideal customer on every plan. You describe the job titles, industry, size and place once, and people who fit keep arriving until your monthly contacts are used. For the cleaning firm, that's practice managers at clinics in Denver.
 
-You can start follow-ups from LinkedIn as well. Save someone with the Chrome extension, and add them to a workflow from the same page.
+With the AI add-on, you can also type a search for a different group, such as "Practice managers at dental and medical clinics in Denver with 10 to 100 employees". Otto shows 8 people first, and you mark each one Good fit or Not a fit. Press Looks right, and it builds the rest of the list, from 25 people up to 500.
 
-![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "Add someone to a workflow from their profile")
+You save the ones you want from either list. Each new contact with a verified work email counts toward your monthly number, which is 100 on Starter and 1,000 on Growth.
 
-Here are Omniscient's main features:
+![Otto answering a search for heads of operations at Midwest logistics companies with 48 leads, six of them shown with name, title and company](/assets/blog/product/otto-find-leads.webp "The same kind of search for logistics companies, with a button to save the people you want")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### Follow up on a quote
+
+A workflow is a set of steps that runs by itself once you turn it on. This one starts when a deal moves to Proposal, which for the cleaning firm means a quote has gone out. It waits three days and checks for a reply. If the clinic answered, you're told. If not, a short email goes out in the same thread.
+
+![A follow-up workflow in Omniscient with a three-day wait, a check for a reply, and two paths after it](/assets/blog/product/workflow.webp "Start it from the Proposal stage and every quote gets a follow-up")
+
+You write the message once, with fields such as {{first_name}} and {{company}} that fill themselves in. The steps end for that person when they reply, book a meeting or unsubscribe. Emails go out on weekdays from 9 to 5 in the customer's time zone.
+
+#### Remember what each customer said
+
+Connect your inbox and past emails are filed under the right company, going back up to a year. If a practice manager writes "we're with another cleaner until May", that line stays on the clinic's record. In April you can ask Otto "Which clinics have a contract ending in May?" and get the names with the email each answer came from.
+
+The same facts appear at the top of a company's page. In the one below, the customer asked for pricing by Friday and said when their board meets.
+
+![A company page in Omniscient with a $36,000 deal, a short brief by Otto and three facts with the customer's own words](/assets/blog/product/company-record.webp "What the customer asked for, when they need it, and the sentence they wrote")
+
+#### Add someone from LinkedIn
+
+If you meet a clinic owner at a local event, open their LinkedIn profile with the Chrome extension on. Press Save, then pick a workflow in the same panel. The extension looks up their work email, so you don't have to hunt for it.
+
+![A LinkedIn profile next to the Omniscient side panel, with three workflows listed and a plus sign beside each](/assets/blog/product/extension-workflow.webp "Pick a workflow without leaving the profile")
+
+Here are Omniscient's main features for a small business, and where each one starts:
+
+- **Contacts and quotes (free):** companies, people and deals, on a board with stages you name yourself
+- **Chrome extension (free):** saves people from LinkedIn, Gmail and company websites
+- **Email follow-ups (Starter):** unlimited emails from 1 mailbox, or 3 on Growth
+- **Website form (Starter):** each request creates a person and a company, and the owner gets an email
+- **Email and calendar sync (Starter):** Gmail, Outlook or another mailbox
+- **Booking link replies (AI add-on):** someone who says yes can get your Calendly or Google Calendar link about 3 minutes later
+- **LinkedIn steps (Growth):** connection requests and messages from 1 account
+- **One lead list (free):** people who match your ideal customer, up to 25 on the free plan
+- **More lead searches, reply sorting and drafted emails (AI add-on):** done by Otto, for each person who has it
 
 **Pros**
 
-- **Finds customers and follows up:** [Outreach](/product/outreach/) and lead lists are both in Starter, at $19 a month for the whole team.
-- **Several channels in one workflow:** You can combine email, texts and LinkedIn, and the LinkedIn steps can run automatically.
-- **Remembers the details:** [Past conversations](/product/omniscience/) stay on each customer's record.
+- **New customers and follow-ups together:** You can go from a list of clinics to a sent email without a second subscription.
+- **One bill for the team:** Three people pay $69 a month on Growth, and a fourth adds nothing unless they use the AI agent.
+- **Quotes get a reply check:** The workflow looks for an answer before it writes again, so customers who replied aren't asked twice.
 
 **Cons**
 
-- **No phone dialer:** Choose Close or Freshsales if you call customers all day.
-- **Not for consumer sales:** The lead lists cover people at companies.
-- **The AI agent raises the total:** Three people pay $129 a month on Growth when everyone uses it, and only Apollo costs more in this comparison.
+- **No phone or text messages:** Choose Close or Freshsales if customers call you, and JustCall if they text.
+- **Lead lists cover businesses only:** A house cleaner or a roofer who sells to homeowners won't find those people here.
+- **One inbox on Starter:** If two of you email customers, you'd need Growth for the second mailbox.
+- **AI raises the total:** Three people pay $129 a month on Growth when everyone uses Otto, and only Apollo costs more in this comparison.
+
+Choose Omniscient if your customers are businesses and you need more of them. Starter alone gives you the lead list and email follow-ups for $19 a month. If one person wants Otto as well, it's $39, and teammates can still log in and see every record. If you already have enough contacts and work from Gmail, Mixmax costs less to begin with. You can try the CRM free with 25 contacts, and you don't need a card.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-engagement-tools-for-small-business&start=crm
 ```
-
-Choose Omniscient if your customers are businesses and you want help reaching new ones. Without the AI agent, Growth is $69 a month for all three people, with 1,000 new contacts and one LinkedIn sender between them. If you already have your contacts and work from Gmail, Mixmax may suit you better. You can start free with 25 contacts, and you don't need a card.
 
 ### 2. Mixmax
 
@@ -426,7 +443,7 @@ Salesmate is a good choice when you want your customer records and follow-ups in
 
 ```tools
 Tool | Domain | Reaches people by | Three people a month | Best for
-Omniscient | tryomniscient.com | Email, texts, LinkedIn | $129 | Selling to businesses
+Omniscient | tryomniscient.com | Email, LinkedIn | $129 | Selling to businesses
 Freshsales | freshsales.io | Phone, chat, email | $27 plus calls | The lowest bill
 Woodpecker | woodpecker.co | Email | $39 | Cold email on one bill
 lemlist | lemlist.com | Email | $55 | One person sending
@@ -441,7 +458,7 @@ Apollo | apollo.io | Email | $147 | Finding new contacts
 
 ![Three people a month: Freshsales $27, Woodpecker $39, lemlist $55, Mixmax $87, JustCall $87, Klenty $100, Close $105, Salesmate $117, Nutshell $126, Omniscient Growth with the AI agent for everyone $129, Apollo $147](/assets/blog/best-sales-engagement-tools-for-small-business/three-people.svg)
 
-These totals use the plan suggested in each review, billed yearly, except Woodpecker's and Omniscient's, which are billed monthly. Omniscient's is Growth with the AI agent for all three people. Nutshell's and Salesmate's include automated follow-ups, while the Freshsales and Close totals don't.
+These totals use the plan suggested in each review, billed yearly, except Woodpecker's and Omniscient's, which are billed monthly. Omniscient's is Growth with the AI agent for all three people. It's $69 if nobody uses the agent, and $89 if one person does. Nutshell's and Salesmate's include automated follow-ups, while the Freshsales and Close totals don't.
 
 ## A simple follow-up plan
 
@@ -474,7 +491,7 @@ Follow-up reminders | [+ Yes] | They have the most direct effect on sales
 
 Freshsales has the lowest bill, and Mixmax is the easiest step for anyone who works in Gmail. If customers prefer to talk, choose Close. If they'd rather text, JustCall adds that to your current CRM. Nutshell and Salesmate bring several jobs together, while Apollo, lemlist and Woodpecker help you reach new people. Once several people are selling by phone and email, compare Klenty, since its price doesn't depend on the size of your team.
 
-If you sell to businesses and want one tool to find them and follow up, see how [outreach works in Omniscient](/product/outreach/).
+If you sell to businesses and need more of them, Omniscient builds the list, sends the emails from your address and stops when someone answers. Here's how [outreach works in Omniscient](/product/outreach/), step by step.
 
 Before you buy anything, try the four-step plan on five open quotes this week. It'll show you which channel gets answers, and you may well win back a customer or two along the way.
 

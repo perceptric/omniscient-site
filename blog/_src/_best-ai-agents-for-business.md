@@ -49,7 +49,7 @@ The extra freedom is what makes agents useful, and it's also why they need limit
 Tool | Domain | Department | Starting price | Best for
 ChatGPT | chatgpt.com | Any team | [$20/seat a month, billed yearly](https://openai.com/business/pricing/) | Everyday office work
 Claude | claude.ai | Any team | [$20/seat a month, billed yearly](https://claude.com/pricing) | Longer projects with files
-Omniscient | tryomniscient.com | Sales | [From $19 a month for the whole team](/pricing/) | Finding and following up with buyers
+Omniscient | tryomniscient.com | Sales | [From $19 a month for the whole team](/pricing/) | Lead lists, follow-up and deal updates
 Fin | fin.ai | Customer support | [$0.99 per outcome](https://fin.ai/pricing) | Answering customers
 Devin | devin.ai | Software | [$20 a month](https://devin.ai/pricing) | Coding tasks
 Microsoft Copilot Studio | microsoft.com | IT and operations | [$200 per 25,000 credits a month](https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/copilot-studio) | Companies on Microsoft 365
@@ -124,41 +124,67 @@ Claude and ChatGPT cost the same for a standard business seat, so the best test 
 
 ### 3. Omniscient
 
-- **Best for:** B2B sales teams that want an agent to find buyers and keep deals moving
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B sales teams that want an agent to research buyers, follow up and keep deals current
+- **Pricing:** The agent is $20 a month for each person who uses it, on top of [Starter at $19 or Growth at $69](/pricing/) a month for the whole team. Starter connects 1 inbox and Growth 3
 
-[Omniscient](/) is an agentic CRM, which means the customer database has an AI agent working inside it. The agent is called Otto. It finds people who fit your description, writes the campaign, sorts the replies and prepares you before each meeting.
+[Omniscient](/) is an agentic CRM for B2B sales. A CRM is the shared record of every customer, conversation and deal, and "agentic" means an AI agent works inside it. That agent is called Otto.
 
-A general assistant can write a nice sales email, but it doesn't know who you emailed last week or what the customer said on Tuesday. Otto does, because the emails, meetings and deals are in the same place. You can ask which deals need you this week and get an answer with the details behind it:
+A general assistant such as ChatGPT or Claude starts each sales task with whatever you paste in. Otto starts with your team's emails, meetings, notes and deals, because they're already in the same place. So it can answer "What did the hotel group say about delivery dates?" and show you the email.
 
-![Otto, the agent in Omniscient, answering which deals need attention this week and suggesting an update to confirm](/assets/blog/product/otto-deals-this-week.webp "Otto suggests the change, and you confirm it")
+#### Lead research, the job with the most hours
 
-Your sales team can also teach it repeatable jobs, called skills. A few come ready to use, such as finding leads or researching an account.
+Take the furniture rental company that appears later in this guide, where lead research uses 10 hours a week. Someone would type "Event managers at hotels and conference centers in Illinois with 50 to 1,000 employees". Otto shows its plan as a sentence and brings back 8 people to mark as Good fit or Not a fit. Once you press Looks right, it builds the full list of 25 to 500 people with work emails.
 
-![The skills page in Omniscient, with ready-made skills to find leads, research an account and draft an email](/assets/blog/product/skills.webp "Pick a ready-made skill, or write one for how your team works")
+For the weeks after, "Keep finding 24/7" turns that search into an agent. You choose how many leads it brings, from 10 to 100 a day or an even pace for the month, and whether they're saved on their own or wait for your approval. Two of these agents come with the add-on.
 
-Here are Omniscient's main features:
+![Otto in Omniscient answering a request for heads of operations at Midwest logistics companies, with 48 leads found and a Save 6 button](/assets/blog/product/otto-find-leads.webp "The request is one sentence, and the result is a list you can save or leave")
 
-- **Lead finding:** from a database of 808 million professionals
-- **Two prospecting agents:** they keep looking for new matches, and come with the AI add-on
-- **Outreach:** email, text and LinkedIn steps that stop when someone replies
-- **Meeting notes:** from Google Meet, Zoom or Teams transcripts
-- **Suggested deal updates:** with the customer's own words beside them
-- **MCP:** use your CRM from Claude or ChatGPT
+#### Questions about your deals, with the change ready
+
+Before the Monday meeting, a manager can ask which deals need attention. Otto names them, explains what each buyer is waiting for, and offers any correction as a card. In this answer, the amount on one deal is out of date, so there's a button to set it to $48,000:
+
+![Otto, the agent in Omniscient, naming three deals that need attention this week with their amounts, and offering to change one amount with a Confirm button](/assets/blog/product/otto-deals-this-week.webp "An answer about three deals, with one correction to confirm")
+
+This fits the rule on permissions above: Otto reads a lot by itself, and a person presses Confirm before a record changes. You can also set single fields to fill themselves when they're empty, such as a job title.
+
+#### Jobs you teach it once
+
+A skill is a saved way to do a job, written as plain text. Omniscient comes with ready ones, including Find leads, Research an account, Prep for a meeting, Qualify a deal and Review the pipeline. You type / in the chat to pick one.
+
+![The Explore skills page in Omniscient, with cards for Find leads, Research an account and Draft an email](/assets/blog/product/skills.webp "Each card says what the skill does and when to use it")
+
+You can write your own too. A rental company might save one called "Event check", with steps such as "Read the event date and the guest count, look for the last three emails about delivery, and list what we still need to ask." Everyone on the team then gets the same check. This is the half page of instructions that this guide recommends below, saved where the agent can use it.
+
+#### Outreach and replies
+
+Otto writes the emails, you edit them, and a workflow sends them from your own mailbox with follow-ups. Each answer is sorted as Interested, Not interested, Out of office or Other, and the follow-ups stop for anyone who replies. LinkedIn steps can go in the same workflow on Growth, in your team's own words.
+
+Here are Omniscient's main features for a business buying its first sales agent:
+
+- **Lead list for your ideal customer (every plan):** matches keep arriving until the plan's contacts run out, which is 1,000 a month on Growth
+- **Typed searches and two more lead agents (AI add-on):** by title, industry, size, revenue and place, from 808 million professionals
+- **Call notes and meeting briefs (AI add-on):** from Google Meet, Zoom or Teams transcripts
+- **Suggested deal updates (AI add-on):** with the customer's own words beside them
+- **Knowledge (AI add-on):** documents such as "What we sell" that Otto uses in drafts and answers
+- **Email outreach (Starter):** unlimited emails, with a default limit of 100 a day for a work mailbox
+- **Team digest in Slack (Starter):** meetings, emails to answer and deals that need attention, each weekday at 8 AM
+- **MCP (Starter):** read and update the CRM from Claude or ChatGPT, if you chose one of those as your general agent
 
 **Pros**
 
-- **It knows the customer:** Answers point to the email or call they came from.
-- **You approve changes:** A deal is updated when you click.
-- **It works with the general agents:** You can ask Claude or ChatGPT about your pipeline.
+- **It knows the customer:** Answers point to the email or call they came from, so you can check one in a click.
+- **Clear points for approval:** You choose the leads, edit the emails and confirm the deal changes, which suits a team using its first agent.
+- **Usage you can estimate:** Finding leads, sorting email, call notes and meeting briefs use none of the 1,000 monthly credits. A quick question uses 1.
+- **It works with the general agents:** You can ask Claude or ChatGPT about your pipeline through MCP.
 
 **Cons**
 
-- **It's made for sales:** For support tickets or code, choose another agent on this list.
-- **No phone dialer:** Teams that call all day will want one elsewhere.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **It's made for selling to businesses:** For support tickets, code or company-wide search, choose another agent on this list.
+- **It sorts replies and leaves the answer to you:** Otto can draft one when you ask, and a person sends it.
+- **Other apps are checked on request:** Otto can look something up in a connected tool such as Notion or Zendesk, but their data isn't copied in the background.
+- **A small free plan:** It has the CRM, the Chrome extension and one lead list with 25 contacts in total. Typed searches, notes and drafts need a paid plan with the agent.
 
-Omniscient is the sales pick here because it does the whole chain, from finding a buyer to updating the deal, at a published price. If you don't sell to other businesses, you can skip it.
+Omniscient is the sales pick here because one agent covers the research, the follow-up and the deal record, at a published price. Three salespeople on Growth, each with Otto, cost $129 a month, and the rest of the company can look up customers at no extra charge. If you don't sell to other businesses, start with ChatGPT or Claude for general work, or Fin if the hours are in support.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-agents-for-business&start=crm
@@ -423,7 +449,7 @@ It's normal for the first week to feel slower. You're training it and checking i
 ## Which AI agent is best for your business?
 
 - **You want one agent for everyone:** ChatGPT or Claude. Try both on the same task.
-- **Your sales team needs more buyers and fewer admin hours:** [Omniscient](/).
+- **Your sales team needs more buyers and fewer admin hours:** [Omniscient](/), whose agent builds the lead list, drafts the emails and suggests the deal changes.
 - **Customers ask the same things every day:** Fin.
 - **Developers have too many small tasks:** Devin.
 - **You're a Microsoft company with an IT team:** Copilot Studio.
@@ -446,7 +472,7 @@ If sales is where you'd like to start, these explain more:
 Q: What are AI agents for business?
 A: They're AI programs that complete tasks for a company. You give one a goal, such as answering delivery questions or researching a list of companies, and it plans the steps and uses your tools to get there.
 Q: What's the best AI agent for a small business?
-A: For general work, ChatGPT and Claude both start at $20 a seat a month billed yearly. If you need help with email and scheduling, look at Lindy, and for B2B sales, look at Omniscient.
+A: For general work, ChatGPT and Claude both start at $20 a seat a month billed yearly. If you need help with email and scheduling, look at Lindy, and for B2B sales, look at Omniscient, which is $39 a month for one person on Starter with its agent.
 Q: How much do AI agents cost?
 A: Many cost $20 to $60 per person a month. Others charge by use: Fin is $0.99 for each solved request, and Copilot Studio sells 25,000 credits for $200 a month. Add up a normal month before you choose.
 Q: Are AI agents safe to use with customer data?
@@ -456,5 +482,5 @@ A: In most small companies, it takes over tasks and leaves the jobs in place. So
 ```
 
 ```cta
-If finding buyers takes up your week, let Otto do the looking. Start free in Omniscient with the CRM and 25 contacts.
+If lead research takes up your week, describe your buyer to Otto and check the first 8 people it finds. You can set up Omniscient's CRM for free with 25 contacts.
 ```

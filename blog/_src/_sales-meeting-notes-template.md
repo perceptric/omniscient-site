@@ -196,11 +196,21 @@ Actions (who, what, by when):
 
 AI is good at catching details while you're talking, such as each deadline and who agreed to it. It's less reliable on how people feel, because much of that doesn't appear in a transcript.
 
-It makes sense to share the work. [Omniscient](/product/meetings/), an agentic CRM, works from the transcript that Zoom, Google Meet or Teams creates. After the meeting, it saves a summary, action items with an owner and a date, and key quotes on the deal. Before the next one, it writes a brief on who's coming, what they said last time and what's still open. You then add who's for the project, who's against it and who was missing. Notes and briefs come with the [AI add-on](/pricing/), at $20 a month for each person who uses it.
+It makes sense to share the work. [Omniscient](/product/meetings/), an agentic CRM, works from the transcript that Zoom, Google Meet or Teams creates. After the meeting with the university, it would handle these lines of the template:
 
-![A meeting brief in Omniscient: why this meeting, who's coming and what they care about, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A meeting brief in Omniscient, with the open items from last time")
+- **Who was there:** Everyone on the calendar invite is saved as a person at the university, so Beth from finance is easy to find months later.
+- **Decided and actions:** The notes hold a summary, what was learned, such as "the old building is out for now", and next steps with a name on each.
+- **The deal:** It suggests a next step, "Bring a glass-mount sample on June 9", with the sentence it came from. You press the check mark to save it.
 
-It doesn't join or record meetings itself. For a meeting in person, someone needs to record it with everyone's permission, and you can then upload the file. If recording isn't suitable, a notebook and the template above will do the job well.
+You add the stances yourself. Each person on a deal can have a role, so Helen becomes the Champion, Beth the Economic buyer and Moira the Blocker.
+
+Your "still open" list comes back when you need it. Up to a day before the June 9 meeting, a one-page brief is ready with why you're meeting, who's coming, where things stand, what's open and questions to ask. Here's one for another customer:
+
+![A prep brief in Omniscient with the reason for the meeting, what two attendees care about, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "Who is coming, what is still open and what to ask, on one page")
+
+Notes and briefs come with the [AI add-on](/pricing/), at $20 a month for each person who uses it, on top of a plan from $19 for the whole team.
+
+It doesn't join or record meetings itself. For a meeting in person, someone needs to record it with everyone's permission, and you can then upload the file, up to 500 MB. If recording isn't suitable, a notebook and the template above will do the job well.
 
 ## Conclusion
 

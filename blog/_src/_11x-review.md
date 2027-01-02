@@ -36,7 +36,7 @@ It's harder to justify for a small team with a few dozen leads a month. The pric
 ```tools
 Tool | Domain | What it is | Starting price | Best for
 11x | 11x.ai | AI agents for outbound sales and inbound calls | [By quote](https://www.11x.ai/demo) | Larger teams with many leads
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | Small B2B teams that want outbound and a CRM in one
+Omniscient | tryomniscient.com | An agentic CRM that builds lead lists from a sentence, emails them from your mailbox and tracks the deals | [From $19 a month for the whole team](/pricing/) | Small B2B teams that want outbound and a CRM in one
 Close | close.com | A CRM with built-in calling and texting | [$35 per user a month, billed yearly](https://www.close.com/pricing) | Teams whose reps make the calls
 ```
 
@@ -170,13 +170,42 @@ A small team that needs more buyers | [= Omniscient] | Lead lists, outreach and 
 
 ### Omniscient
 
-[Omniscient](/) is an agentic CRM for B2B teams. You [describe your buyer in a sentence](/product/find-leads/), and Otto, its AI agent, returns people with verified work emails. You can then email them from your own mailbox, with follow-ups that stop when someone replies.
 
-![A list of buyers found from one sentence in Omniscient](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from a one-sentence description")
+[Omniscient](/) is an agentic CRM for B2B sales teams. It holds your companies, people and deals, and its AI agent, Otto, does part of the outbound work that 11x's Alice does: finding buyers, writing the emails and sorting the replies. You see the price before you talk to anyone, and there's no separate CRM to pay for.
 
-The CRM and outreach from one inbox cost $19 a month for the whole team. Growth, at $69 a month, has 1,000 new contacts a month and LinkedIn automation, and Otto is $20 a month for each person who uses it. You can start free with 25 contacts and no card. Because it's also the CRM, replies and deals are kept in the same place.
+**Building the list.** Every plan, Free included, has one [lead list](/product/find-leads/) that follows your ideal customer. You set the job titles, industry, company size and place, and people who fit keep arriving with verified work emails until the plan's contacts are used.
 
-It doesn't make or answer phone calls, and it doesn't manage a set of separate sending domains for you. If you need either one, 11x is the better choice.
+For other kinds of buyers, the AI add-on lets you ask Otto in a sentence, such as "Heads of operations at Midwest logistics companies with 200 to 2,000 employees". Otto searches 808 million professionals and shows 8 people first. You mark each one Good fit or Not a fit and press Looks right. The full list follows, without your current customers, companies with an open deal or anyone on your Do not contact list.
+
+![Otto's answer to a request for heads of operations at Midwest logistics companies, with 48 leads found, six listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "A lead list from one sentence, ready to save and contact")
+
+To keep one of these searches running, press "Keep finding 24/7" and choose 10 to 100 leads a day. New people can wait for your approval or go straight into a workflow.
+
+**Writing to them.** A workflow is a set of steps that runs for each person. For the operations leaders above, it could send an email on day 1, a LinkedIn connection request on day 3 and a second email on day 7. A reply, an unsubscribe or a booked meeting ends it for that person. Emails go out from your own mailbox, Monday to Friday between 9 and 5 in the recipient's time zone.
+
+The Runs tab shows who's in the workflow, which step they're on and how many emails were sent and answered:
+
+![The Runs tab of an Omniscient workflow called Follow up on proposals, with 9 emails sent, 3 replied and four people listed with their status and next step](/assets/blog/product/workflow-runs.webp "Sent and replied counts for a workflow, with each person's next step")
+
+**Handling the answers.** Otto sorts replies into Interested, Not interested, Out of office and Other. An interested person can get your Calendly or Google Calendar booking link about 3 minutes later. If someone is away, the workflow waits until the day after they're back.
+
+**Answering inbound leads.** A form on your website creates the person and the company, and gives them to a rep by turns. That rep gets an email with the lead's name. The next step is a person's job, so a form sent at 11 PM usually gets its answer in the morning. 11x calls that lead within 60 seconds.
+
+![Omniscient's lead capture settings, with owners set to take turns among three reps, a website demo request form with 128 submissions, and a webhook for another form tool](/assets/blog/product/lead-capture.webp "New form leads are shared out among the reps you pick")
+
+These are the features an 11x buyer would use most, with the plan each one needs:
+
+- **One lead list for your ideal customer (free):** 25 people in total on Free, 100 a month on Starter and 1,000 on Growth
+- **Searches you type to Otto (AI add-on):** 25, 50, 100, 250 or 500 people per search, with verified work emails
+- **Two more lead-finding agents (AI add-on):** each one searches every day for another kind of buyer
+- **Email workflows (Starter):** unlimited emails from 1 inbox, or from 3 on Growth
+- **LinkedIn steps (Growth):** up to 15 connection requests and 40 messages a day by default, from 1 account
+- **Hiring signals (Growth):** companies with an open job for a role you name, with a link to the job post
+- **Mailbox checks (Starter):** SPF, DKIM and DMARC records are checked, and a mailbox pauses when 3% of its emails bounce
+
+Starter is $19 a month for the whole team, with 100 new contacts a month. Growth is $69, with 1,000 contacts. Otto is another $20 for each person who uses it, so a team of three on Growth pays $129 a month with the agent for everyone. The CRM, the Chrome extension and 25 contacts are free, with no card.
+
+There are three limits to weigh. Omniscient makes and answers no phone calls. It sends from at most 3 connected mailboxes at 100 emails a day each, and it doesn't run a set of separate sending domains for you. Your team also writes the LinkedIn messages, because Otto only writes email. If you have hundreds of inbound leads a month or need high sending volume, 11x is the better choice.
 
 ```tree
 # Do you need an AI SDR?
@@ -219,5 +248,5 @@ A: It has direct connections to Salesforce, HubSpot, Pipedrive and Zoho. For oth
 ```
 
 ```cta
-Find your next buyers and manage every deal in one place. Start free in Omniscient with the CRM and 25 contacts.
+Describe your buyer, email the list from your own mailbox and track the deals that follow. Start free in Omniscient with the CRM and 25 contacts.
 ```

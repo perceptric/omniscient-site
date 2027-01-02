@@ -90,27 +90,58 @@ If you aren't a customer yet, judge Salesloft as a whole system first. The exten
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want email logged automatically, plus a side panel for looking people up
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [The extension is free](/pricing/) with the CRM. Email sync starts at $19 a month for the whole team with 1 inbox, or $69 with 3, and the AI agent is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM, which means it has an AI agent that does part of the work for you. You connect Gmail or Outlook once, and emails and meetings [go on the right record](/product/email-sync/) without a Log box to tick.
+[Omniscient](/) is an agentic CRM for B2B sales teams, which means it has an AI agent, called Otto, that does part of the work for you. [Its Chrome extension](/product/chrome-extension/) opens a side panel next to Gmail, LinkedIn and company websites. Email logging happens separately: you connect an inbox once, and emails and meetings [go on the right record](/product/email-sync/) without a Log box to tick.
 
-[The Chrome extension](/product/chrome-extension/) covers the other half of the job, which is looking people up. It opens in Chrome's side panel beside a LinkedIn profile, an email in Gmail or a company's website. You can save a person or company in one click, and see who on your team owns the account, the deal stage and the last emails. That way you'll know if a colleague is already in touch. When a workflow has a LinkedIn step for you to send by hand, the message waits in the panel.
+#### In Gmail
 
-![A person's emails and meetings in Omniscient](/assets/blog/product/deal-timeline.webp "Emails and meetings on a deal's timeline in Omniscient")
+Open an email, and the panel lists everyone in it. In the example below, Amara Okafor is already saved and Paul Hale, who's copied in, isn't. Click Amara to read her past emails, notes and deals, or press Save next to Paul.
+
+![The Omniscient side panel next to an open email in Gmail, with one person marked In Omniscient and a Save button beside the other](/assets/blog/product/extension-gmail.webp "Everyone in the email, and who's new to your CRM")
+
+While you write, a Templates button shows the messages your team has saved, filled in with the person's name and company. You pick one, change what you like and send it from Gmail as usual.
+
+![The Templates menu in Gmail with three team templates filled in for Amara Okafor, next to a new message window](/assets/blog/product/extension-gmail-templates.webp "Team templates, filled in for the person you're writing to")
+
+#### On LinkedIn
+
+On a profile, the panel shows whether your team knows the person. If you do, you'll see the open deal, recent emails and notes, so you'd notice that a colleague sent pricing on Tuesday before you write. You can change the deal's stage, amount, close date, next step and owner from there.
+
+![A LinkedIn profile with the Omniscient panel showing an open deal at the Proposal stage and the latest emails and meetings](/assets/blog/product/extension-activity.webp "The deal and the latest emails, next to the profile")
+
+If the person is new, press Save to Omniscient with a stage, a list and a note. It then looks up their current title, company and work email. From a search page, you can save up to 10 people per click.
+
+#### On a company's website
+
+Open any company's site to see the people and deals you have there. To find someone new, pick a department such as Sales or Finance, and the panel lists people with their work emails. This is the part that overlaps most with Apollo's extension.
+
+Here are the main features, with the plan each one needs:
+
+- **Side panel for Gmail, LinkedIn and websites (free):** records, notes and deals beside the page
+- **Saving people and companies (free):** with 25 new work emails in total, or 100 a month on Starter and 1,000 on Growth
+- **Fit score (free):** a number out of 100 against your ideal customer, with the reasons
+- **Team templates (free):** inserted in Gmail or a LinkedIn message box
+- **Automatic email logging (Starter):** Gmail, Outlook or IMAP, with up to a year of past mail
+- **Opens and clicks (Starter):** for outreach you send from Omniscient
+- **LinkedIn steps (Growth for automatic sending):** or by hand from the panel, where you press Send yourself
+- **Otto's brief on a person (AI add-on):** what they want and what you promised
 
 **Pros**
 
 - **Automatic logging:** Emails and meetings reach the right record from the connected inbox, so the history doesn't depend on anyone remembering.
+- **Past emails are included:** You choose how far back to read, up to one year, while HubSpot's extension starts with emails you send from now on.
 - **Useful context while you research:** The panel shows the owner, the deal and recent emails next to the page you're on.
 - **Works in four browsers:** Chrome, Edge, Arc and Brave are all supported.
 
 **Cons**
 
 - **Manual install:** The extension isn't in the Chrome Web Store yet, so you download it from Omniscient's settings and add it yourself.
-- **It comes with a CRM:** You'd be moving your records too, and paying from $19 a month for the team. That's more than you need if you only want tracking in Gmail.
+- **It comes with a CRM:** You'd be moving your records too. That's more than you need if you only want tracking in Gmail.
+- **Few inboxes:** Automatic logging covers 1 inbox for the team on Starter and 3 on Growth.
 - **LinkedIn's rules still apply:** A workflow can send LinkedIn requests and messages from your own account. Read number 4 in the checklist below before you switch that on.
 
-Choose Omniscient if you want a CRM that keeps its own records up to date. If you're happy with HubSpot and only want tracking in Gmail, HubSpot's own extension is the better choice.
+Choose Omniscient if you want a CRM that logs email for a small team and shows it beside LinkedIn. Three reps pay $69 a month in total on Growth, or $129 with the AI agent for each of them. If you're happy with HubSpot and only want tracking in Gmail, HubSpot's own extension is the better choice, and if you'd like the whole pipeline inside Gmail, look at Streak.
 
 ### 2. Apollo
 

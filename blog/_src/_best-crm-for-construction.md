@@ -46,7 +46,7 @@ The prices below are the first paid plan, or the free plan where there is one:
 
 ```tools
 Tool | Domain | Best for | Starting price | Watch out for
-Omniscient | tryomniscient.com | Finding new GCs and owners to work with | [From $19 a month for the whole team](/pricing/) | No estimating or job management
+Omniscient | tryomniscient.com | Finding new GCs, with bid stages ready | [From $19 a month for the whole team](/pricing/) | No estimating or job management
 Followup CRM | followupcrm.com | Subcontractors tracking lots of bids | [$0 for up to 3 users](https://www.followupcrm.com/pricing) | $3,000 training fee on Professional
 ProjectMark | projectmark.com | Commercial teams that win work through relationships | [Custom](https://www.projectmark.com/plans) | Key connections are add-ons
 Unanet CRM | unanet.com | Larger firms that write long proposals | [Custom](https://unanet.com/crm-aec/crm-overview) | No public price
@@ -63,48 +63,71 @@ monday CRM | monday.com | Building your own bid board | [$12/seat/month](https:/
 ### 1. Omniscient
 
 - **Best for:** Commercial contractors and suppliers who want to work with more GCs, owners and developers
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the whole company, with 1 inbox connected. Growth is $69 and connects 3 inboxes, plus LinkedIn. Estimators or owners who use the AI agent add $20 a month each
 
-[Omniscient](/) is an agentic CRM that finds potential customers, contacts them by email and LinkedIn, and keeps each conversation and deal in one place. "Agentic" means it has an AI agent, called Otto, that carries out sales tasks when you ask.
+[Omniscient](/) is an agentic CRM with a setup for construction. It tracks bids, GCs and projects, and it also finds companies you haven't worked with yet. "Agentic" means it has an AI agent, called Otto, that searches for contacts, drafts emails and suggests changes to a bid.
 
-For a contractor, that's most useful before the bid invitation arrives. Say you're a fire protection subcontractor and most of your work comes from four GCs. You could type "preconstruction managers and chief estimators at general contractors in Texas with 50 to 500 employees". Otto builds a list with verified work emails, and drafts a short introduction for you to check. The emails go out from your own address.
+It covers the work up to the award. Takeoffs, estimates, schedules and job costs stay in your estimating or project management tool.
+
+#### Track bids with the construction setup
+
+Go to Settings, General, press Set up an industry, and pick Construction. Your bid pipeline gets the stages Invited, Estimating, Bid submitted, Shortlisted and Awarded. Every bid has Bid due, Delivery method, Walkthrough and Margin. Projects have Contract value, Change orders, Retainage and Percent complete.
+
+![Omniscient's General settings page, showing the current industry setup and the Set up an industry button](/assets/blog/product/industry-setup.webp "Press Set up an industry and choose Construction to add the bid stages and fields")
+
+Three saved views come with it. "Bids due this week" is the one to open on Monday, "Active projects" lists what you've won, and "Insurance expiring in 30 days" covers certificates. You'd add two fields yourself: Go or no-go, and Reason for result.
+
+Say a GC invites you to price the sprinkler system for a clinic, due April 9 with a walkthrough on March 30. You create one bid with both dates and link it to the GC and the project. When two more GCs ask for the same price, each gets its own bid linked to that one project, so you can see that all three numbers belong to one job.
+
+#### Require the facts before a bid moves forward
+
+Stages can ask for a field before a deal enters them. You could require Amount and Margin for Bid submitted, and Reason for result when a bid is lost. The board's totals then include a price for every bid you've sent, and after 20 lost bids you can filter by reason and by GC.
+
+![A pipeline board in Omniscient, with an amount, date and owner on each deal](/assets/blog/product/pipeline-board.webp "A board with software sales stages. With the construction setup, the columns are Invited, Estimating and so on")
+
+#### Follow up after bid day
+
+A workflow can start when a bid moves to Bid submitted. It waits two days, sends a short email to confirm the GC has your number, waits two weeks, and asks how it compared. The emails come from your own address and stop when the GC answers.
+
+When the answer does arrive, Otto can suggest the update. If the GC writes, "You're in the final two, and the owner decides on the 20th," the suggestion would move the bid to Shortlisted and set the close date, with that sentence beside it. You accept or dismiss each change.
+
+![A deal in Omniscient with a suggested close date and a suggested next step outlined, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Suggestions sit next to the current value, so you can compare before you accept")
+
+#### Meet GCs who haven't invited you yet
+
+Say you're a fire protection subcontractor and most of your work comes from four GCs. Every plan has one lead list for this. You describe who you want to meet, such as preconstruction managers and chief estimators at Texas general contractors with 50 to 500 employees, and matching people arrive with work emails until the plan's contacts are used.
+
+With the AI add-on, you can type other searches to Otto as well: "Facilities directors at hospitals in Dallas", or "Purchasing managers at mechanical contractors" if you're a supplier. You check 8 people before it finds the rest.
 
 ![A lead list in Omniscient built from a one-sentence request, with names, job titles and companies](/assets/blog/product/otto-find-leads.webp "You describe who you want to meet, then choose who to save")
 
-If you already know which GC you'd like to work for, you can start from their website instead. The Chrome extension shows people at that company, their work emails and the pattern the company uses for its addresses.
+Here are Omniscient's main features for a contractor or supplier, with the plan you need:
 
-![The Omniscient side panel open beside a company's website, listing people who work there with their emails](/assets/blog/product/extension-find-people.webp "Look up people at a company from its own website")
-
-Once they reply, the conversation is saved to that person and company. You can add your own fields for the bid due date, the go/no-go decision and pre-qualification status.
-
-![A pipeline board in Omniscient, with an amount, date and owner on each deal](/assets/blog/product/pipeline-board.webp "Each card shows the company, amount, date and owner")
-
-Here are Omniscient's main features:
-
-- **Lead lists:** describe your buyer in a sentence, or filter by job title, company size and location
-- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **LinkedIn outreach:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** Gmail or Outlook, going back up to a year
-- **Custom objects and fields:** set up projects, bids and suppliers, and link them together
-- **Meeting notes:** from the transcripts Google Meet, Zoom and Teams make
+- **Construction setup (free):** bids, projects, trades, prequalification and insurance dates
+- **Required fields by stage (free):** no bid is marked as submitted without an amount
+- **Spreadsheet import (free):** last year's bid log as a CSV file, with an undo if a column is wrong
+- **One lead list (free):** estimators or owners who match your title, place and company size
+- **More searches (AI add-on):** separate lists for developers, architects or a second trade
+- **New contacts (Starter):** 100 people with verified emails each month, or 1,000 on Growth
+- **Bid follow-up workflows (Starter):** emails from your address and a notice to the bid's owner
+- **Email and calendar sync (Starter):** walkthroughs and threads filed under the GC and the bid
+- **Ask Otto (AI add-on):** questions such as "Which GCs gave us work this year?", answered from your bids
+- **Meeting notes (AI add-on):** from Meet, Zoom and Teams transcripts, or an uploaded recording
 
 **Pros**
 
+- **Bid fields are ready:** Bid due, Walkthrough and Margin come with the setup, on every plan.
 - **Finds companies you don't know yet:** You can build a list of GCs, developers or facility owners without buying a separate database.
-- **First emails are drafted for you:** This helps when the person who does business development also runs jobs.
-- **Projects can have their own record:** Custom objects let you link several GCs to one project.
 - **A price for the whole company:** Estimators, project managers and owners can all log in for $69 a month on Growth. Adding the AI agent for five of them makes it $169.
 
 **Cons**
 
-- **Bid tracking needs setting up:** Fields like bid due date don't come ready-made, so set aside time to add them.
 - **No estimating, takeoffs or job management:** You'll need another tool once you're pricing and running the work.
-- **It isn't a source of bid invitations:** It finds people and companies, so you'd still use a plan room or bid network to see open projects.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **It isn't a source of bid invitations:** You'd still use a plan room or bid network to see open projects.
+- **Project numbers are typed in:** Change orders and percent complete don't arrive from your accounting or job software.
+- **Made for business customers:** The lead list won't find homeowners who need a roof or a kitchen.
 
-Omniscient is a good choice if your next step is to get on more GCs' bid lists, or to sell materials to contractors who don't know you yet. If you already receive more invitations than you can price, start with Followup CRM or Buildr, since your problem is choosing and tracking bids.
+Omniscient is a good choice if your next step is to get on more GCs' bid lists, or to sell materials to contractors who don't know you yet. A two-person sales team pays $109 a month on Growth when both use the AI agent. If you already receive more invitations than you can price, start with Followup CRM or Buildr. If you build or remodel homes, look at Buildertrend or JobTread.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-construction&start=crm
@@ -523,7 +546,7 @@ Start with the part of the job that gives you the most trouble:
 - **You sell windows, fences, floors or baths in the home:** Builder Prime.
 - **Your website brings in quote requests:** HubSpot.
 - **You want to build your own bid board:** monday CRM on Standard.
-- **You need more GCs, owners or contractors to sell to:** [Omniscient](/).
+- **You need more GCs, owners or contractors to sell to:** [Omniscient](/), which finds their estimators and tracks each bid from Invited to Awarded.
 
 Before you pay for anything, take five real bids from last month and enter them in a trial or ask to see them in a demo. Include one project where several GCs asked for your price.
 
@@ -537,7 +560,7 @@ These guides can help with the next step:
 Q: What is a construction CRM?
 A: It's software that keeps your leads, bids, projects and contacts in one place. A CRM made for construction usually has bid due dates and projects built in, while a general CRM needs those fields added.
 Q: What is the best CRM for contractors?
-A: For subcontractors who bid to GCs, Followup CRM is a good place to start. General contractors should look at Buildr, roofers at JobNimbus, and home builders and remodelers at Buildertrend or JobTread. If your main goal is meeting new business customers, look at Omniscient.
+A: For subcontractors who bid to GCs, Followup CRM is a good place to start. General contractors should look at Buildr, roofers at JobNimbus, and home builders and remodelers at Buildertrend or JobTread. If your main goal is meeting new business customers, look at Omniscient, which also has a construction setup for bids and projects.
 Q: Is there a free CRM for construction companies?
 A: Followup CRM has a free Starter plan for up to 3 users, and it's made for contractors. HubSpot is free for up to 2 users, though you'd add the bid stages yourself.
 Q: What's the difference between a construction CRM and project management software?
@@ -545,5 +568,5 @@ A: A CRM helps you win the job, and project management software helps you build 
 ```
 
 ```cta
-Find the general contractors you'd like to work with. Start free in Omniscient with the CRM and 25 contacts.
+Find the general contractors you'd like to work with, and see which bids are due this week. Start free in Omniscient with the construction setup and 25 contacts.
 ```

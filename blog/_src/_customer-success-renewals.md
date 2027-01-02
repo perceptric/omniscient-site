@@ -161,11 +161,23 @@ You need four fields on each customer: renewal date, yearly value, notice period
 
 A spreadsheet won't show you what customers have said, though. A comment such as "we're looking at our suppliers in the autumn" can sit in the middle of an email about passwords, where only one person sees it.
 
-[Omniscient](/for/customer-success/) is built for that part. It's an agentic CRM that keeps emails, meetings and notes on the right customer. You add the renewal date to the company, and you can see what renews in the next 90 days with a brief for each account. Accounts that have gone quiet or lost a key contact are flagged. While you prepare for the 90-day conversation, you can ask, "What did Maple House say about inspections?" and get the line with a name and a date.
+[Omniscient](/for/customer-success/) is an agentic CRM that keeps the four fields and the conversations together. Emails and meetings go onto the right customer, and its AI agent, Otto, keeps a short brief on each account with facts in the customer's words.
 
-![A customer's record in Omniscient with a short brief, and three facts each with the email line it came from](/assets/blog/product/company-record.webp "What the customer needs, when they need it, and the sentence behind each fact")
+**Setting it up for 64 homes.** In Settings, "Set up an industry" has an option for software and SaaS companies that also suits yearly training contracts. It adds a Renewal date and ARR (yearly recurring revenue), plus a second pipeline for renewals with the stages Upcoming, In talks and Renewed. You'd add Notice period yourself, as a number field. A view called "Renewals in the next 90 days" comes with it, and you can change the filter to 120 to match the timeline above.
 
-Omniscient isn't a support desk, and it doesn't measure how people use your product. If you rely on those two, look at a customer success platform or a helpdesk with health scores built in.
+**At 120 days.** Open the record for one of the homes, such as Maple House. The brief might list "Two night shifts still need the fall prevention course" as an open question, with the manager's sentence below it.
+
+![A customer record in Omniscient with a short brief and three facts, each with the email line it came from, above the next meeting](/assets/blog/product/company-record.webp "What the customer needs, when they need it, and the sentence behind each fact")
+
+**At 90 days.** While you prepare for the results conversation, ask, "What did Maple House say about inspections?" You get the answer with the email or call it came from.
+
+**For all 14 at once.** A skill is a saved way for Otto to do a job. You could write one called Renewal check, which reads the contract value, health, renewal date and the last month of emails and meetings, then tells you in three lines how the renewal looks.
+
+![A skill called Renewal check in Omniscient, with three written steps that read the account fields, read the last 30 days of emails and meetings, and sum up the renewal](/assets/blog/product/skill-file.webp "Your own renewal check, written as plain steps")
+
+Omniscient starts at $19 a month for the whole team, and everything Otto does is part of the AI add-on, at $20 a month for each person who uses it. Renewals that are coming up appear in the saved view, so it helps to open it once a week.
+
+It also isn't a support desk, and it doesn't measure how people use your product. If you rely on those two, look at a customer success platform or a helpdesk with health scores built in.
 
 ## Conclusion
 

@@ -63,7 +63,7 @@ Here are the best CRMs for engineers, with the price for four people who sell:
 Tool | Domain | After you win | Best for | Price for 4 people
 Unanet CRM | unanet.com | Links to Unanet's ERP and others | Lots of proposals | [Ask Unanet](https://unanet.com/crm-aec/crm-overview)
 Deltek Vantagepoint | deltek.com | Same system | Running the whole firm | [Ask Deltek](https://www.deltek.com/products/erp/vantagepoint/)
-Omniscient | tryomniscient.com | Your project tool | Meeting clients early | [$149/month](/pricing/)
+Omniscient | tryomniscient.com | Your project tool | Meeting owners before the tender | [$149/month](/pricing/)
 BQE CORE | bqe.com | Same system | The cost of chasing work | [Ask BQE](https://www.bqe.com/pricing)
 TrebleHook | treblehook.com | Links to your ERP | Pursuits on Salesforce | [Ask TrebleHook](https://treblehook.com/plans/)
 Insightly | insightly.com | The deal becomes a project | The handover | [$116/month](https://www.insightly.com/pricing/)
@@ -148,56 +148,77 @@ Vantagepoint is a strong option if your project software is due for replacement 
 
 ### 3. Omniscient
 
-- **Best for:** Meeting clients before there's a tender
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Firms that want to meet owners and facility managers before a job goes out to tender
+- **Pricing:** [From $19 a month](/pricing/) for the whole firm. Growth is $69 and adds LinkedIn, hiring signals and 2 more connected inboxes. Otto, the AI agent, is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that covers the sale from finding clients to closing the deal. For an engineering firm, its strongest part is the beginning, when you're trying to meet the right people early.
+[Omniscient](/) is an agentic CRM that covers the sale from the first contact to the signed job. Its AI agent, Otto, finds people at companies you'd like to work for, drafts the first email and keeps notes on what each client tells you.
 
-You describe who you'd like to work for, such as "heads of facilities at food factories in Ohio". You get a [list of people](/product/find-leads/) with verified work emails, and Otto, its AI agent, writes a first email and the follow-ups. They go out from your own mailbox and stop when the person answers.
+For an engineering firm, the most useful part comes early, in the months before a tender is written. The proposal itself, with resumes and project sheets, still gets made in another tool.
+
+#### Find the people who will own the next project
+
+Type the kind of owner you want to meet into [Ask Otto](/product/find-leads/), such as "Heads of facilities at food processing companies in Ohio with 200 to 2,000 employees". You check 8 people first, and Otto then builds a list of up to 500 with job title, company and a verified work email where there is one.
+
+Asking Otto takes the AI add-on. Every plan also has one lead list you set up yourself, so a firm that always looks for heads of facilities can leave it running and review who arrives.
+
+On the Growth plan, you can also search by who's hiring. A food company advertising for a plant manager in Dayton, or opening its first office in a new state, may need design work soon. Each result links to the job post, so you can mention it when you write.
 
 A useful, specific message works better here than a sales pitch. For example:
 
-> Hi Dana, I read that you're adding a second line in Dayton. We did the floor loading for a plant about that size last year, and the drains needed the most attention. Happy to share what we learned, if it helps.
+> Hi Dana, I saw that you're hiring a plant manager in Dayton. We did the floor loading for a plant about that size last year, and the drains needed the most attention. Happy to share what we learned, if it helps.
 
-Once you're in contact, your emails and meetings are saved to the right company automatically. You also get a one-page brief before each meeting, which helps when you're coming straight from a site visit:
+#### Check who your firm already knows
 
-![A brief for the next meeting in Omniscient, with who is coming, open items and questions to ask](/assets/blog/product/meeting-prep.webp "Who's coming, what's open and what to ask, on one page")
+One of your engineers may have worked with the client years ago. Open the company's website with the Chrome extension on, and the panel shows the people you have saved there and any open deals. The example below shows one contact and one open opportunity at Verda.
 
-The Chrome extension supports your research. When you open a company's website, it shows who your firm already knows there and which deals are open:
+![Verda's website with the Omniscient panel beside it, showing one saved contact, one open opportunity and buttons to find people by department](/assets/blog/product/extension-company.webp "Who your firm knows at a company, shown beside its website")
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "Your history with a company, next to its website")
+If nobody knows the right person, press Operations or Engineering and search for people who work there.
 
-Here are Omniscient's main features:
+#### Set up your pursuits
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+There's no ready-made setup for engineering firms, so you'd add your stages by hand. Open the pipeline, choose its stages and type your own, each with a win chance: Heard about it at 10%, Met them at 20%, Asked to bid at 35%, Submitted at 50% and Interview at 70%.
+
+![The Stages panel in Omniscient, with a list of stage names, a win chance for each one and an Add stage button](/assets/blog/product/edit-stages.webp "Rename the stages and set a win chance for each")
+
+Then add fields for Service, Region, Bid due and Go/no-go. You can require a field before a deal moves on, which is helpful here: if Go/no-go is required for Submitted, no bid goes out without a decision on record. With an amount on each pursuit, the board also adds up a weighted total, so a $400,000 job at 35% counts as $140,000.
+
+#### Arrive at a client meeting prepared
+
+Each meeting on a connected calendar is matched to its company and pursuit. Up to a day ahead, Otto writes a one-page brief with who's coming, what was agreed and which questions are still open. That helps when you're coming straight from a site visit.
+
+![A prep brief in Omniscient listing why the meeting is happening, who is coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A brief you can read in the car park before a client meeting")
+
+After an online meeting, it writes a summary from the Teams, Zoom or Google Meet transcript. If the client says, "The bid documents will be out on May 4", it suggests that date for the next step, with the sentence beside it.
+
+Here are Omniscient's main features for engineering firms, with the plan each one needs:
+
+- **Pursuit pipeline (free):** your own stages, required fields and win chances, on a board, table or calendar
+- **Custom objects (free):** up to 50 kinds of record, such as Sites or Past projects, linked to the client
+- **Email and calendar sync (Starter):** Outlook, Microsoft 365 and Gmail, with up to a year of history from 1 account, or 3 on Growth
+- **Outreach emails (Starter):** unlimited, from the same connected addresses
+- **Hiring searches (Growth):** companies with new job posts, new offices or a growing team
+- **Website visitors (Growth):** the names of companies that looked at your project pages
+- **Meeting briefs and call notes (AI add-on):** before and after each client meeting
+- **A lead list for your ideal owner (free):** heads of facilities in your region, for example, with 25 contacts to start and 100 a month on Starter or 1,000 on Growth
+- **Roles on a deal (free):** mark who decides, who influences and who'll use the building
 
 **Pros**
 
-- **You can reach clients early:** Lead lists help you contact owners and facility managers before a tender is written.
-- **Little manual entry:** Emails and meetings are recorded for you.
-- **Fields you can define:** You can track service, region and expected bid date.
-- **Prepared for each meeting:** The brief covers who's coming and what's still open.
+- **Early contact with owners:** You can reach a head of facilities months before the work is public.
+- **A bid decision on every pursuit:** A required Go/no-go field makes the choice visible and easy to review later.
+- **Records without extra typing:** Emails and meetings from connected accounts are filed under the client, so engineers don't have to log them.
+- **Free logins for the whole firm:** All twelve people can look up a client, and only those who use Otto cost extra.
 
 **Cons**
 
-- **No proposal tools:** It doesn't store resumes or build proposals.
-- **No project management:** Time and project tracking need another system.
-- **The AI raises the bill:** Growth is $69 for the whole firm, and four people using Otto bring it to $149. Insightly's Plus plan is $116 for the same four.
+- **No proposal tools:** It doesn't store resumes, project sheets or boilerplate, and it won't assemble a proposal.
+- **No project accounting:** Time, staffing and invoices stay in a system such as Deltek or BQE.
+- **Three inboxes for the firm:** Growth connects 3 mailboxes, for sync and outreach together. If four people sell, the fourth can use the CRM but would log emails as notes.
+- **Stages take some setup:** Unanet and TrebleHook come with engineering terms in place, while here you add them yourself.
+- **Private companies more than public bodies:** The lead search looks for people by job title and company, and it doesn't list public tenders.
 
-Choose Omniscient if you often hear about jobs too late. Four sellers pay $149 a month on Growth with the AI agent. If proposals are the harder problem, Unanet is the better choice.
+Choose Omniscient if you often hear about jobs too late. Four people who sell pay $149 a month on Growth with Otto, and the other eight can log in at no extra cost. If proposals take most of your time, Unanet is the better choice, and Insightly is stronger for turning a won job into a project.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-engineering-firms&start=crm
@@ -491,7 +512,7 @@ Here's what four sellers pay each month with some of the tools that publish thei
 
 ![Monthly price for four sellers: monday CRM $60, HubSpot $80, Copper $92, Omniscient $149, Salesforce $400](/assets/blog/best-crm-for-engineering-firms/four-sellers.svg)
 
-The plans in the chart aren't equal, so compare them with care. monday CRM, HubSpot and Copper are shown on their first paid plans, and Salesforce is on Pro Suite. Omniscient is on Growth, billed monthly, with the AI agent for all four, so its $149 covers lead lists and outreach as well as call notes and meeting briefs. Four seats of Copper Professional cost $236.
+The plans in the chart aren't equal, so compare them with care. monday CRM, HubSpot and Copper are shown on their first paid plans, and Salesforce is on Pro Suite. Omniscient is on Growth, billed monthly, with the AI agent for all four, so its $149 covers 1,000 new contacts a month, email and LinkedIn outreach, call notes and meeting briefs. Four seats of Copper Professional cost $236.
 
 It's also worth comparing the price with the cost of your proposals. If an hour of an engineer's time is worth $120, a sixty-hour proposal costs $7,200. A CRM that helps you avoid one unlikely bid a year could pay for itself.
 
@@ -526,7 +547,7 @@ The third step has the most effect, because it gives people a clear reason to ke
 
 If you write a lot of proposals, talk to Unanet. If you want clients, projects and invoices in one system, talk to Deltek, and get a quote from BQE too if you're a smaller firm. TrebleHook is worth a demo if you like the idea of Salesforce but want the engineering stages ready. For a firm of around twelve, Insightly is the best place to start because of its handover, and Copper is a good alternative if everyone works in Gmail.
 
-If you'd like to meet clients before jobs are public, try [Omniscient](/). You can start free and save your first 25 contacts without a card.
+If you'd like to meet clients before jobs are public, try [Omniscient](/). You can search for heads of facilities in your region, see which companies are hiring for a new site, and write to them from your own address. The free plan holds 25 contacts and needs no card.
 
 Whichever you choose, begin with the four people who sell and your current pursuits. Once those are up to date, the next bid decision should be easier to make. Best of luck with it!
 
@@ -541,7 +562,7 @@ A: Many large ones use systems made for the industry, such as Deltek Vantagepoin
 Q: What is the difference between a CRM and an ERP for engineers?
 A: The CRM helps you win work, so it holds people, pursuits and proposals. The ERP helps you do the work, so it holds staffing, time, costs and invoices. Deltek Vantagepoint and BQE CORE have both in one system.
 Q: Do all your engineers need a seat in the CRM?
-A: No. The ones who talk to clients about new work need one. HubSpot's paid plans and monday CRM both have free view-only access, so everyone else can still look things up.
+A: No. The ones who talk to clients about new work need one. HubSpot's paid plans and monday CRM both have free view-only access, and Omniscient has one price for the whole firm, so everyone else can still look things up.
 Q: What stages should an engineering pipeline have?
 A: Try Heard about it, Met them, Asked to bid, Submitted, Interview and Won. Add Lost too, and write down the reason each time.
 ```

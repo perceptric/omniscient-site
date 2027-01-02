@@ -102,61 +102,78 @@ Here are Affinity's main features:
 - **Restricted deals need Enterprise:** Limiting a deal to named people is only on that plan, at a custom price.
 - **PitchBook isn't included:** You need your own subscription and the Advanced plan to see its data.
 
-Affinity is the first choice if bankers bring you most of your deals and the budget is there. Eight people pay $16,000 a year on Essential, or $18,400 on Scale with the AI agents and mobile app. Smaller firms that find their own targets can spend much less with Omniscient or Attio.
+Affinity is the first choice if bankers bring you most of your deals and the budget is there. Eight people pay $16,000 a year on Essential, or $18,400 on Scale with the AI agents and mobile app. Smaller firms that find their own targets can spend much less with Omniscient, at $2,748 a year for eight, or Attio.
 
 ### 2. Omniscient
 
 - **Best for:** Firms that want to reach owners directly
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [$69 a month on Growth](/pricing/) for the whole firm, with 1,000 new contacts and 3 inboxes, plus $20 for each person who uses the AI agent. Starter is $19, with 100 contacts and 1 inbox
 
-[Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. In private equity, its main strength is sourcing. It helps you find and contact owners before a sale process starts, when there's less competition.
+[Omniscient](/) is an agentic CRM for B2B teams that want to find new companies, contact them and track the deals. Its AI agent, Otto, searches for people, drafts emails, writes call notes and answers questions about your past deals.
 
-You describe the kind of company you want, such as "owners of HVAC service companies in Texas with 40 to 150 staff", and get a list of people with their job title, company and work email. If a past acquisition went well, you can also ask for similar companies, which is a practical way to find add-ons.
+In private equity, its main strength is sourcing. You can find and contact owners before a sale process starts, then keep the history for the years it takes until they're ready. It wasn't built for funds, so you'd set up the deal stages yourself.
 
-This example shows a search for a different kind of company:
+#### Find owners in one sector and region
 
-![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "One sentence in, 48 people out")
+Say your firm buys heating and elevator maintenance companies. You could ask for "Owners and presidents of HVAC service companies in Texas with 20 to 200 employees". Otto searches 808 million professionals by title, industry, company size, revenue and place. It shows 8 people to check, and builds the full list once you press Looks right. Firms with two or three target sectors will want the AI add-on for this, because each search can be its own list. Without it, every plan still has one list that follows a single buyer profile, such as HVAC owners in Texas.
 
-You then write to them from your own mailbox, and every reply is saved on the company's record. Most owners will say they're not selling yet. Over a few years, that becomes a list of people who already know your firm.
+![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save button](/assets/blog/product/otto-find-leads.webp "The same kind of search for another sector, with 48 people found from one sentence")
 
-When you read about a company, the Chrome extension opens beside its website. It shows any history your firm has with it and can look for people who work there:
+If a past acquisition went well, ask for companies like it, which is a practical way to find add-ons. Revenue is available as a filter. Profit and ownership aren't, so confirm those on the first call.
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "Your firm's history with a company, beside its website")
+#### Write to owners, then stay in touch for years
 
-Here are Omniscient's main features:
+Put the list in a workflow, and each owner gets your email from a partner's own mailbox. A short first note, a second one after a week and a third after a month is a respectful pace. It stops for anyone who replies.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+Most owners will say they aren't selling yet. Save that reply with a date to look again, and it becomes a list of people who already know your firm. Otto also checks saved people once a month for a new title or employer, so you can see when a founder hands over to a new president.
+
+#### Build your deal pipeline and pass reasons
+
+In Settings, you'd create a pipeline called Acquisitions with stages such as Sourced, Owner contacted, First call, NDA signed, Letter of intent, Due diligence and Closed. Then add fields to the deal: EBITDA (profit before interest, tax, depreciation and amortization), Banker, Pass reason and Look again on.
+
+![The Stages panel in Omniscient, with each stage of a pipeline, its win chance and an Add stage button](/assets/blog/product/edit-stages.webp "Rename these to your own steps, and give each one a chance of closing")
+
+A stage can require fields. For example, you can ask for Pass reason and Look again on before a deal moves into a stage called Passed. A saved view of passed deals, filtered by Look again on for this month, then gives you the call list for that month.
+
+#### Ask why you said no
+
+With the AI add-on, you can ask, "Why did we pass on the Dallas elevator company in 2026?" Otto answers from the emails, call notes and records, and links to the source. Each company's page also has a brief with the facts people have stated, in their own words. An owner's line such as "We'd consider it once my daughter finishes her degree" stays there for the associate who picks it up next.
+
+![Otto's brief on a company with three facts, each with the exact sentence the contact wrote](/assets/blog/product/facts-with-quotes.webp "Each fact keeps the sentence it came from. For an owner, that could be a price expectation or a family date")
+
+#### See your firm's history beside a target's website
+
+When an analyst opens a company's website, the Chrome extension shows whether the firm already has it, who you know there and any open deal. If it's new, they can save it and search for its leaders by department.
+
+![A company's record in the Omniscient side panel next to the company's own website, with a person, an open deal and departments to search](/assets/blog/product/extension-company.webp "The person you know, the open deal and a search for others at the same company")
+
+Here are Omniscient's main features for a firm that sources its own deals, with the plan for each:
+
+- **Owner finding (free):** one list for one target profile, with 25 contacts on Free, 100 a month on Starter or 1,000 on Growth
+- **Email outreach (Starter):** unlimited emails from your own mailboxes, with sent and replied counts
+- **Email and calendar sync (Starter):** up to a year of history from 1 inbox, or 3 on Growth
+- **Several pipelines (free):** one for acquisitions, one for add-ons and one for fund investors
+- **Custom record types (free):** up to 50, such as Funds, Bankers or Portfolio companies, linked to each other
+- **Roles and field permissions (Starter):** hide fields such as EBITDA from people who don't need them
+- **More searches and 2 agents (AI add-on):** for example, one agent for elevator firms and one for fire safety, each adding 10 owners a day
+- **Call notes and meeting briefs (AI add-on):** from Zoom, Google Meet and Teams transcripts
+- **Export (free):** any view as CSV, Excel or JSON, for your investment committee papers
 
 **Pros**
 
-- **Sourcing and tracking together:** You can find owners, write to them and manage the deal in one tool.
-- **Contacts included:** Growth adds 1,000 new contacts a month, shared by the whole firm.
-- **Searchable deal history:** You can ask why you passed on a company and see the email behind the answer.
+- **Sourcing and tracking together:** The owner you find, the emails you send and the deal that follows are on one record.
+- **Low cost for eight people:** $2,748 a year covers the firm, including 1,000 new contacts a month.
+- **Pass reasons you can search:** Required fields and quoted facts keep the reasoning after an associate leaves.
+- **Flexible record types:** One company can be linked to a fund, a banker and a later add-on.
 
 **Cons**
 
-- **No fund tools:** It has no fund accounting and no investor portal, so you'd keep separate software for those.
-- **Limited deal privacy:** You can set roles and field permissions, but there's no formal wall between deal teams.
-- **No SOC 2 report listed:** SOC 2 is an outside auditor's report on how a company protects customer data. Omniscient's [security page](/security/) doesn't mention one, so ask about it if your investors or compliance team expect to see one.
-- **Shorter track record:** It's newer than Affinity and Salesforce, and it isn't built only for private capital.
+- **Only 3 connected inboxes:** In a firm of eight, five people's emails won't sync. Affinity suits you better if every partner's relationships have to be captured.
+- **No fund tools:** Fund accounting and an investor portal need separate software.
+- **No formal wall between deal teams:** There are roles and field permissions, which may not be enough for confidential deals.
+- **No SOC 2 report listed:** SOC 2 is an outside auditor's report on how a company protects customer data. Omniscient's [security page](/security/) doesn't mention one, so ask if your investors expect it.
 
-Omniscient is a good choice if you want to generate your own deals. Eight people pay $2,748 a year on Growth with the AI agent for everyone, billed at $229 a month. That covers finding and writing to owners as well as call notes and briefs. If all of your deals come from bankers, Affinity is designed more closely around that work.
+Omniscient is a good choice if you want to generate your own deals. Eight people pay $229 a month on Growth with the AI agent for everyone, or $2,748 a year. If only the three people who source deals use Otto, it's $129 a month. Choose Affinity or 4Degrees if bankers bring you most of your deals, and DealCloud if you need strict controls across several funds.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-private-equity&start=crm
@@ -196,7 +213,7 @@ Here are 4Degrees' main features:
 - **Outside data needs its own contract:** PitchBook, Grata and Inven connect only if you already pay for them.
 - **No fund administration:** Capital calls, distributions and the investor portal stay in separate software.
 
-Compare 4Degrees with Affinity if bankers and introductions are how you buy companies. Eight people pay from $12,000 a year, which is $4,000 less than Affinity's starting price. If you'd like to contact owners who have never heard of you, Omniscient covers that part better.
+Compare 4Degrees with Affinity if bankers and introductions are how you buy companies. Eight people pay from $12,000 a year, which is $4,000 less than Affinity's starting price. If you'd like to contact owners who have never heard of you, Omniscient covers that part better, because it finds them and sends the emails.
 
 ### 4. DealCloud
 
@@ -502,7 +519,7 @@ Owners can usually tell whether you've read about their company or only about it
 - Who else in the family works there
 - One question that isn't about money
 
-You can prepare that by hand. In Omniscient, a page like this is created before each meeting:
+You can prepare that by hand. In Omniscient, the AI agent writes a page like this up to a day before a meeting in your calendar. It uses past emails, call notes and the deal record, so a family detail from a call last year is included if someone recorded it:
 
 ![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "Why you're meeting, who's coming, and three things to ask")
 
@@ -533,11 +550,11 @@ A: It's a system for keeping track of target companies, bankers, owners and fund
 Q: What CRM do private equity firms use?
 A: Affinity, 4Degrees and DealCloud are made for dealmaking firms, and Salesforce has a version for financial services. Smaller firms and search funds can also look at Attio, folk or Omniscient.
 Q: Can a private equity CRM help find off-market deals?
-A: Some can. Omniscient finds owners and similar companies from a description. With many of the others, you find the companies somewhere else and add them.
+A: Some can. Omniscient finds owners from a description such as "Presidents of elevator service companies in Texas", and can look for companies similar to one you already own. With many of the others, you find the companies somewhere else and add them.
 Q: Does a private equity CRM handle fund accounting?
 A: Usually not. Most firms use separate tools for accounting, reporting and investor portals, and keep the relationships and deal history in the CRM.
 ```
 
 ```cta
-Find owners, contact them and keep every conversation in one CRM. Start free in Omniscient with the CRM and 25 contacts.
+Keep owners, bankers and pass reasons on one record. Start free in Omniscient with the CRM and 25 contacts.
 ```

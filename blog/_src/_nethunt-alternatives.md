@@ -39,7 +39,7 @@ If your company is less than three years old, check the startup plan before you 
 
 Say you have four people in sales, and you want a second email to go out when a lead doesn't reply. This is what four people pay each month for the first plan that can do it:
 
-![Monthly cost for four people with automatic follow-ups: Nimble $119.60, Omniscient $149, Freshsales Pro $156, folk Premium $192, Salesflare Pro $196, Streak Pro $196, NetHunt Business $240, Copper Business $396, Close Growth $396](follow-ups.svg "Billed yearly, except NetHunt Business, which shows a monthly price only, and Omniscient, which bills monthly")
+![Monthly cost for four people with automatic follow-ups: Nimble $119.60, Omniscient $149, Freshsales Pro $156, folk Premium $192, Salesflare Pro $196, Streak Pro $196, NetHunt Business $240, Copper Business $396, Close Growth $396](follow-ups.svg "Billed yearly, except NetHunt Business, which shows a monthly price only, and Omniscient, which bills monthly and is shown on Growth with the AI agent for all four")
 
 Six more tools aren't in the chart:
 
@@ -58,7 +58,7 @@ Prices are from each company's own site in December 2026.
 
 ```tools
 Tool | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | Finding buyers, with follow-ups included
+Omniscient | tryomniscient.com | An agentic CRM with a lead database and automatic email follow-ups | [From $19 a month for the whole team](/pricing/) | Finding buyers, with follow-ups included
 Nimble | nimble.com | A contact manager for Google and Microsoft | [$29.90 per seat a month, billed yearly](https://www.nimble.com/pricing/) | One plan with everything in it
 Streak | streak.com | A CRM inside Gmail | [$49 per user a month, billed yearly](https://www.streak.com/pricing) | Never leaving the inbox
 folk | folk.app | A light CRM for relationships | [$24 per user a month, billed yearly](https://www.folk.app/pricing) | WhatsApp and LinkedIn contacts
@@ -82,7 +82,7 @@ What do you need most?
   Cheaper follow-ups: Do you want to stay in Gmail?
     Yes: Bigin, Nimble, Streak
     No: EngageBay, Freshsales, Zoho CRM
-  Chats next to email: Kommo, folk, Omniscient
+  Chats next to email: Kommo, folk
   Outlook as well: Salesflare
   Something new: Which one?
     New buyers: Omniscient
@@ -95,55 +95,76 @@ What do you need most?
 ### 1. Omniscient
 
 - **Best for:** B2B teams that need new buyers as well as follow-ups
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with follow-ups from 1 connected inbox. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent adds $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that starts with finding the people you want to sell to. You describe them, for example "owners of Italian restaurants in Chicago with more than one location", and it [brings back people](/product/find-leads/) with work emails. The [outreach](/product/outreach/) and follow-ups then go out from your own mailbox.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It keeps your companies, people and deals in one place, sends follow-ups from your own mailbox, and has an AI agent, Otto, that finds new people to write to and drafts replies.
 
-Its AI agent, Otto, can also draft individual replies for you to edit and send. Here's a follow-up it wrote:
+Two things will feel different after NetHunt. Automatic follow-ups are on the first paid plan, and the main app opens in its own browser tab, with a side panel for Gmail.
 
-![A follow-up email drafted by Otto in Omniscient](/assets/blog/product/otto-email-draft.webp "A follow-up drafted by Otto, ready to edit")
+#### Follow-ups that stop when someone answers
 
-If your customers message you, you can [connect a WhatsApp Business number](/product/whatsapp/), and each conversation is saved on the right person's record. Personal WhatsApp numbers, Instagram and Telegram aren't supported.
+Follow-ups run in a [workflow](/product/outreach/), which is a set of steps you draw once. The one below starts when a deal moves to the Proposal stage. It waits 3 days and checks for a reply. If one came, the deal's owner gets a notification. If not, a short email goes out in the same thread.
 
-The CRM itself opens in its own tab, unlike NetHunt. Inside Gmail, a Chrome extension lists everyone in the email you're reading and opens their record in a side panel:
+![A workflow in Omniscient that starts when an opportunity moves to Proposal, waits 3 days, checks for a reply, then notifies the owner or sends an email in the same thread](/assets/blog/product/workflow.webp "A proposal follow-up, set up once for every deal")
 
-![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "Everyone in the email, next to your inbox")
+A person leaves the workflow when they reply, unsubscribe or book a meeting. If an out-of-office message comes back, the follow-up waits until the day after they return. You can use up to 50 steps, which is enough for a long email series with branches.
 
-Here are Omniscient's main features:
+The Runs tab shows who's in the workflow now, the step they're on, and how many emails were sent and answered. So if you put 40 open proposals through it, you can see which ones still need a call.
 
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+![The Runs tab of a proposal follow-up in Omniscient, with 9 emails sent, 3 replies, and four people with their current step and next step date](/assets/blog/product/workflow-runs.webp "Who's waiting, who's next, and how many replied")
+
+#### What you keep in Gmail
+
+Install the free Chrome extension, open an email, and a panel lists everyone in the thread. In this one, Amara is already in the CRM and her CFO isn't, so a Save button sits next to his name.
+
+![The Omniscient side panel next to an email in Gmail, showing Amara Okafor as saved and Paul Hale with a Save button](/assets/blog/product/extension-gmail.webp "One contact is in the CRM, and the other is one click away")
+
+Click Amara to read her notes, past emails and open deal, and change the deal's stage, amount or close date. The panel also inserts your team's own templates while you write. You'd still go to the other tab to see the full pipeline board.
+
+#### New people to follow up with
+
+Say you sell ordering software to restaurants. You type "Owners of restaurant groups in Illinois with 20 to 200 employees", and Otto [searches 808 million professionals](/product/find-leads/) by job title, industry, company size and place. You pick how many you want, from 25 to 500, and mark 8 sample people as Good fit or Not a fit before the full list is built.
+
+Each person you save comes with a verified work email. One list that follows your ideal customer comes with every plan, and searches you type to Otto are part of the AI add-on. Add the list to a workflow, and the first emails go out on weekdays between 9 and 5 in each person's time zone.
+
+#### WhatsApp chats on the same record
+
+If restaurant owners send you messages, you can [connect one WhatsApp Business number](/product/whatsapp/) for the whole team by signing in with Meta. Each chat is matched by phone number, so it shows on that person's record and their company's, beside their emails and meetings. You can reply from there, and someone who isn't in the CRM yet is added as a new person.
+
+WhatsApp has one rule to plan for. If the customer hasn't written for 24 hours, you need to start again with a template that WhatsApp has approved, and you pick it in the same place.
+
+#### Your NetHunt folders as custom objects
+
+If you built your own folders in NetHunt, you can recreate them as custom objects, which are record types you name yourself. A wholesaler might add Orders with a Delivery date, a Status and a link to the company. You set these up by hand in Settings, under Data model. Companies and people come in from a CSV file first, with up to 5,000 rows each, so a large folder may need splitting.
+
+Here are Omniscient's main features for a team leaving NetHunt, with the plan each one needs:
+
+- **Workflows (Starter):** unlimited emails, with waits, branches and field updates
+- **A/B/C tests (Starter):** up to 3 versions of an email, compared by reply rate
+- **Sorted replies (AI add-on):** Interested, Not interested, Out of office or Other
+- **Email and calendar sync (Starter):** Gmail, Outlook or any IMAP mailbox, with up to a year of history
+- **Chrome extension (free):** records and deals beside Gmail, LinkedIn and company websites
+- **People to contact (Starter):** 100 verified work emails a month, and 1,000 on Growth
+- **WhatsApp Business (Starter):** one shared number, with each chat on the person's record
+- **LinkedIn steps (Growth):** connection requests and messages in the same workflow as your emails
+- **Custom objects and fields (free):** up to 50 objects, with formulas and totals from linked records
+- **MCP server (Starter):** read and update the CRM from Claude, ChatGPT or Cursor
 
 **Pros**
 
-- **Follow-ups on the first plan:** Starter sends them from one inbox, so you don't have to move up when you want a second email to go out.
-- **Lead finding included:** Growth comes with 1,000 new contacts a month, so you may not need a separate data tool.
-- **Two email systems:** It syncs with Gmail and Outlook.
-- **Business chats on the record:** WhatsApp Business conversations sit next to emails and meetings.
+- **Follow-ups on the $19 plan:** One inbox can send them from the start, where NetHunt puts sequences on Business at $60 a user.
+- **Gmail and Outlook together:** A team that uses both can connect both, within its inbox limit.
+- **New contacts included:** You get 100 or 1,000 a month with verified emails, so you may not need a separate data tool.
+- **No limit on workflow actions:** Outreach emails are unlimited on both plans, apart from each mailbox's daily sending limit.
 
 **Cons**
 
-- **The pipeline isn't inside Gmail:** Only the people panel is, so you'll work in a second tab.
-- **Fewer messaging apps than NetHunt:** WhatsApp Business is the only one that connects.
+- **The pipeline isn't inside Gmail:** The panel edits one deal at a time, and the board opens in another tab.
+- **Three inboxes at most:** In a team of four on Growth, one person's mailbox would stay unconnected.
+- **WhatsApp is the only chat app:** Instagram and Telegram can't be connected, and a personal WhatsApp number won't work. Follow-ups in workflows go by email and LinkedIn, so WhatsApp replies are written by hand.
 - **No phone dialer or newsletters:** You'd need another tool for either one.
-- **Drafts and call notes cost extra:** They come with Otto, at $20 a month for each person who uses it.
 
-Choose Omniscient if your follow-ups work but you're running short of new people to write to. Four people pay $149 a month on Growth with the AI agent for everyone, $91 less than NetHunt Business. That covers 1,000 new contacts a month, LinkedIn messages and call notes, and you can start free without a card. If working inside Gmail is what you like most about NetHunt, Streak will feel more familiar.
+Choose Omniscient if your follow-ups work but you're running short of new people to write to. Four people pay $69 a month on Growth, or $149 with the AI agent for everyone, which is $91 less than NetHunt Business. If working inside Gmail is what you like most about NetHunt, Streak will feel more familiar, and Kommo is the better pick if you also sell through Instagram or Telegram.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=nethunt-alternatives&start=crm
@@ -642,7 +663,7 @@ If it doesn't, choose by what matters most:
 - **Calling:** Close, or Freshsales on a smaller budget
 - **Marketing and sales together:** HubSpot
 - **Records shaped around your business:** Attio
-- **New leads to follow up with:** Omniscient
+- **New leads to follow up with:** Omniscient, which finds people from a one-sentence description and follows up by email
 
 Try your first choice with a few real contacts and one follow-up sequence. A week of normal work will show you whether it suits your team, and we hope the switch goes smoothly.
 
@@ -660,5 +681,5 @@ A: Not at the start, at $49 against $24. With automatic email follow-ups, Streak
 ```
 
 ```cta
-Looking for new people to follow up with? Start free in Omniscient with the CRM and 25 contacts.
+Describe who you sell to, and follow up from your own mailbox. Start free in Omniscient with the CRM and 25 contacts.
 ```

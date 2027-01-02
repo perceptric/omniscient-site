@@ -31,7 +31,7 @@ The products differ a lot. These four questions will save you some demos:
 ```tools
 Gong | gong.io | Revenue AI platform built on recorded conversations | Custom pricing, through sales | Teams that sell through many calls
 Salesloft with Clari | salesloft.com | Forecasting and sales execution platform | Custom pricing, through sales | Companies with a formal forecast process
-Omniscient | tryomniscient.com | CRM that keeps deals current from calls and email | From $19/mo for the whole team, plus $20 for each person who uses the AI | Small teams without revenue operations staff
+Omniscient | tryomniscient.com | CRM that suggests deal changes from calls and email | From $19/mo for the whole team, plus $20 for each person who uses the AI | Small teams without revenue operations staff
 Weflow | weflow.ai | Revenue AI for Salesforce teams | $49 a user/mo billed yearly, 10 users or more | Salesforce teams that want clear prices
 Avoma | avoma.com | Meeting assistant with a deal intelligence add-on | $48 a seat/mo billed yearly with the add-on | Smaller teams that also need a recorder
 Forecastio | forecastio.ai | Forecasting and deal insight for HubSpot | $369/mo billed yearly, 2 seats included | HubSpot teams with a monthly target
@@ -108,39 +108,66 @@ This is a dependable shortlist entry for a company with regional managers and a 
 ### 3. Omniscient
 
 - **Best for:** founders and small teams who want deals to stay accurate without a revenue operations person.
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [$19 a month](/pricing/) on Starter for the whole team, with 1 synced inbox and the forecast. Growth is $69 with 3 inboxes. The parts that read conversations come with the AI add-on, at $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that reads your team's emails, meetings and calls, and keeps every deal up to date from them. The other platforms here sit on top of a CRM. Omniscient is the CRM, so there's no second system to feed.
+[Omniscient](/) is an agentic CRM that reads your team's emails, meetings and call transcripts and compares them with what the deal says. The reading is done by an AI agent, Otto, which is what "agentic" refers to. Most platforms here sit on top of a CRM you already have. Omniscient is the CRM, so the deals, the conversations and the forecast are in one system.
 
-When a buyer writes that the start date has moved, a new close date is suggested on the deal, with the buyer's sentence next to it. You accept or skip. On Monday you can ask Otto, its AI assistant, "which deals need my attention this week?" and get a short list with a reason for each one.
+That suits a founder or a team of three to ten sellers, where nobody's job is to keep the data clean.
+
+#### What it reads, and what it does with it
+
+Email and calendar sync covers Gmail, Outlook and other mailboxes, going back up to a year. Call notes are written from the transcript that Google Meet, Zoom or Teams makes. You can also upload a transcript or a recording.
+
+From those, Otto suggests changes to four fields: stage, amount, close date and next step. Suppose a buyer writes, "Legal needs another week, so let's say the 18th." The close date gets a suggestion of the 18th, with that sentence beside it. You press the check mark or the X. In this deal, two fields have a suggestion waiting:
+
+![A deal in Omniscient with a suggested close date and a suggested next step, each waiting for a yes or no](/assets/blog/product/suggested-updates.webp "The CRM says December 22, and the buyer said December 18")
+
+#### Which deals need attention, and why
+
+Ask Otto "Which deals need my attention this week?" before your Monday meeting. In this answer, a CFO is waiting for a security questionnaire, a customer has asked about a January start, and a third needs pricing before a board meeting. Each line names the deal, its amount and its close date. The reason is a fact you can check, where a score would leave you guessing.
 
 ![Otto in Omniscient listing three deals that need attention this week, what each one is waiting on, and a suggested new amount to confirm](/assets/blog/product/otto-deals-this-week.webp "The answer to a Monday question, with a change ready to confirm")
 
-It can act on what it finds too. A workflow can wait a few days after a proposal, tell the owner if the buyer replied, and send a follow-up from their own mailbox if not. It can also find new buyers and reach them by email and text, or by LinkedIn on Growth, so the pipeline gets filled as well as watched.
+A morning email also lists the day's meetings, the emails to answer and the deals that need attention. A team version can go to Slack at 8 AM.
 
-Here are Omniscient's main features:
+#### What's missing from a deal
 
-- **Suggested changes** to stage, amount, close date and next step, with quotes
-- **Email, calendar and meeting history** saved on each customer
-- **Answers in plain language**, with the source
-- **Workflows** that follow up and stop on a reply
-- **Lead lists** with verified work emails
-- **Imports** from HubSpot, Salesforce, Attio, Pipedrive or a file
+Type / in Ask Otto and pick Qualify a deal. It scores the deal on MEDDPICC, a checklist that covers things like the economic buyer, the decision process and the competition. BANT and SPICED are available too. Each point is backed by a quote, and each gap comes with one question to ask. If nobody has named who signs, you'll see that before the forecast call.
 
-![A deal in Omniscient with a suggested close date and a suggested next step, each waiting for a yes or no](/assets/blog/product/suggested-updates.webp "You approve each change to the deal")
+For your pilot with closed deals, the Study closed deals skill looks back at the ones you've won and lost. Connect a mailbox with a year of history first, so there's something to read.
+
+![The skills page in Omniscient with Find leads, Research an account and Draft an email, and groups such as Know your deals and Win the deal](/assets/blog/product/skills.webp "Qualify a deal and Study closed deals are picked the same way")
+
+#### A forecast a small team can explain
+
+Each stage has a win chance, and the weighted pipeline multiplies each deal by it. A $48,000 deal in Proposal at 60% adds $28,800. You set targets by rep or by team for the month or the quarter, and compare them with what's been won and what's open. It's simple arithmetic, so anyone can trace the number back to the deals.
+
+Here are Omniscient's main features for revenue intelligence:
+
+- **Suggested deal changes (AI add-on):** stage, amount, close date and next step, each with a quote
+- **Ask Otto (AI add-on):** questions about any deal, answered with the source
+- **Call notes and meeting briefs (AI add-on):** from Google Meet, Zoom and Teams transcripts
+- **Forecast and targets (Starter):** by rep or team
+- **Email and calendar sync (Starter):** each thread and meeting on the person, company and deal
+- **Follow-up workflows (Starter):** wait 3 days after a proposal, then tell the owner about a reply or send the next email
+- **Field history (free):** who changed a close date, when, and what it was before
+- **Imports (free):** companies, people, deals and notes from HubSpot, Salesforce, Attio, Pipedrive or a CSV
 
 **Pros**
 
-- **You can start this week:** no separate CRM or data project is required first.
-- **Reasons come with the changes:** you see what the buyer said before you agree.
-- **A public price:** five people pay $169 a month on Growth with the AI agent for everyone.
+- **You can start this week:** No separate CRM or data project is required first.
+- **Reasons come with the changes:** You see what the buyer said before you agree to a new date or amount.
+- **A public price:** Five people pay $169 a month on Growth when everyone uses Otto, and there's no minimum team size.
+- **It can act on a warning:** The follow-up to a silent buyer can be sent from the same system.
 
 **Cons**
 
-- **It's a CRM to move to:** it isn't meant as a layer over Salesforce.
-- **Calls need a transcript:** use the ones from Meet, Zoom or Teams, or connect a recorder.
+- **It's a CRM to move to:** It isn't meant as a layer over Salesforce, so Weflow is the better fit if you're staying there.
+- **Calls need a transcript:** It doesn't record them. Use the ones from Meet, Zoom or Teams, or upload a file.
+- **A simple forecast:** It uses stage win chances. For AI predictions across regions and products, look at Aviso or Terret.
+- **Three inboxes at most:** With more than three sellers, some email conversations won't be read.
 
-Choose Omniscient if deals go stale because nobody has time to update them. A company with hundreds of sellers and a settled Salesforce setup should pick one of the platforms made to sit on top of it.
+Choose Omniscient if your deals go out of date because updating them takes time nobody has. Three people pay $129 a month on Growth with Otto for each of them. A company with hundreds of sellers and a settled Salesforce setup should pick one of the platforms made to sit on top of it, and a team that sells through long calls should look at Gong.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-revenue-intelligence-platforms&start=crm
@@ -443,7 +470,7 @@ If the pilot includes call recordings, check that customers knew about them. [So
 
 - **Your deals are won on calls:** Gong.
 - **Managers submit a forecast each week:** Salesloft with Clari.
-- **You're a small team and your deals go out of date:** Omniscient.
+- **You're a small team and your deals go out of date:** Omniscient, which suggests each change with the buyer's sentence beside it.
 - **You use Salesforce and want a clear price:** Weflow.
 - **You need a call recorder and deal warnings at a public price:** Avoma.
 - **You run on HubSpot and want a better forecast:** Forecastio.
@@ -469,7 +496,7 @@ A: It's software that collects what happens in emails, meetings, calls and your 
 Q: What's the difference between revenue intelligence and conversation intelligence?
 A: Conversation intelligence studies calls and helps with coaching. Revenue intelligence looks at the whole deal, including email, meetings and CRM changes. Gong, Salesloft, Avoma and Terret offer both.
 Q: Do small businesses need revenue intelligence tools?
-A: Small teams need the same clear view, and a CRM that keeps itself current can provide it. Omniscient updates deals from email and calls and tells you which ones need attention. Larger platforms make more sense once several managers combine their forecasts.
+A: Small teams need the same clear view, and a CRM that reads email and calls can provide it. Omniscient suggests changes to each deal from what the buyer said, and tells you which deals need attention when you ask. Larger platforms make more sense once several managers combine their forecasts.
 Q: Which revenue intelligence tools work without Salesforce?
 A: Omniscient is a CRM itself, so nothing else is needed. Gong connects to HubSpot and Dynamics 365 as well as Salesforce, and Terret works with HubSpot too. Avoma also connects to Zoho CRM, Pipedrive and Copper, and Forecastio is made for HubSpot alone. Weflow and Salesforce Revenue Intelligence do need Salesforce.
 Q: How much do revenue intelligence platforms cost?
@@ -477,5 +504,5 @@ A: Avoma is $48 a seat a month with its revenue add-on, and Weflow starts at $49
 ```
 
 ```cta
-See which deals need you this week, with the reason beside each one. Start free in Omniscient with the CRM and 25 contacts.
+See which deals need you this week, with the reason beside each one. Start free in Omniscient with the CRM and 25 contacts, and add the AI agent when you want it to read your emails and calls.
 ```

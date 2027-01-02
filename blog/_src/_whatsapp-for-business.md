@@ -139,13 +139,31 @@ Tools handle this differently. Pipedrive's page says you can switch between the 
 | You chat with customers all day, on several apps | [Kommo](https://www.kommo.com/whatsapp/) or [respond.io](https://respond.io/help/whatsapp/whatsapp-coexistence) |
 | You already use HubSpot | [Its WhatsApp channel](https://knowledge.hubspot.com/inbox/connect-whatsapp-to-the-conversations-inbox), on higher plans |
 | You already use Pipedrive | [Its WhatsApp integration](https://support.pipedrive.com/en/article/whatsapp-integration), in beta |
-| You sell to other companies, mostly by email and meetings | [Omniscient](/product/whatsapp/) |
+| You sell to other companies, mostly by email and meetings | [Omniscient](/product/whatsapp/), on both paid plans |
 
 **Kommo and respond.io** bring several messaging apps into one shared inbox, so they suit teams whose work happens mainly in chat. **HubSpot and Pipedrive** make sense if your customer data is already there, because the chats join the records you have.
 
-**Omniscient** is an agentic CRM for B2B sales. You connect a WhatsApp Business number, and the chats sit on each person's record with your emails and meetings. Everyone on the team can see them and answer from there, and a new number that writes in becomes a new person. It doesn't make phone calls or connect personal numbers. A local business like the driving school would be better served by a shared inbox and a booking calendar.
+**Omniscient** is an agentic CRM for B2B sales teams. It keeps emails, meetings, notes and deals on one record for each customer, and [WhatsApp Business chats](/product/whatsapp/) join them there. It fits when most of the sale happens by email and the chat is for "Are you still on for three?"
 
-![A person's emails and meetings in Omniscient](/assets/blog/product/deal-timeline.webp "The history of emails and meetings in Omniscient, which WhatsApp chats join")
+### How WhatsApp works in Omniscient
+
+You open Settings, then Integrations, search for WhatsApp Business, sign in with Meta and pick one business number for the whole team. Your old chats come over when you connect.
+
+![Omniscient's Integrations page, with a search box above a list of apps and the ones that are connected](/assets/blog/product/integrations.webp "WhatsApp Business is connected from the Integrations page, like your other tools")
+
+Say the driving school starts teaching staff for a delivery company, and its office manager writes, "Can we add two drivers in June?"
+
+1. **The chat finds the right record.** Omniscient matches it by phone number and shows it on the office manager and on the delivery company, beside the emails and meetings. A number that isn't in the CRM yet becomes a new person.
+2. **Anyone on the team can answer.** You reply from the record, and the message goes out from the school's number. After 24 hours without a message from the customer, you pick one of your approved templates instead.
+3. **You update the deal.** Change the number of drivers and the amount, and type the next step: "Send lesson dates for June".
+
+![A deal in Omniscient with its stage, a brief, the next meeting, and fields for the amount and the next step](/assets/blog/product/deal-record.webp "The deal you update after a chat, with the amount and the next step on the right")
+
+If a customer only has your personal number, which can't be connected this way, paste the important message into the customer's Notes. The request is then still on the record for whoever takes the next call.
+
+![The Notes tab on a company record in Omniscient, with a box for a new note and a saved note about budget and next steps](/assets/blog/product/company-notes.webp "A note keeps what was agreed in a chat on a personal phone")
+
+The connection is part of [Starter, at $19 a month](/pricing/), and Growth, at $69, for the whole team. Omniscient doesn't send bulk WhatsApp messages or make phone calls. For the school's private students, who book and cancel by chat all day, a shared inbox and a booking calendar would serve better.
 
 ## Get People to Write to You
 

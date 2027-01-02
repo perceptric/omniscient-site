@@ -167,7 +167,15 @@ People miss emails on busy days, so plan to send two or three more. Leave a few 
 
 A message that only says "bumping this to the top of your inbox" gives them no new reason to answer. A tip, an example or a clearer question does.
 
-When someone replies, stop their follow-ups right away so they don't get an automatic message in the middle of a conversation. You can track this by hand with a short list, or use an outreach tool. In [Omniscient](/product/outreach/), for instance, follow-ups stop when a person replies, and all replies are collected in one list.
+When someone replies, stop their follow-ups right away so they don't get an automatic message in the middle of a conversation. You can track this by hand with a short list, or use an outreach tool.
+
+In [Omniscient](/product/outreach/), a CRM with cold email built in, the schedule above becomes a workflow. It starts when you add a person from a list, sends your first email, waits 3 days, sends the door seal check, then waits 5 and 7 days before the last two. You write each message once, with fields such as {{first_name}} and {{company}} for the parts that change.
+
+The rest of that person's follow-ups are canceled when they reply, unsubscribe or book a meeting. If a production manager is on vacation, their out-of-office reply pauses the schedule until the day after they're back. The Runs tab then shows who's waiting, which email comes next and how many people replied to each step:
+
+![The Runs tab of a workflow in Omniscient, with 9 emails sent and 3 replies at the top and four people below, each with their current step and next date](/assets/blog/product/workflow-runs.webp "Four people in a follow-up workflow, with the next step and date for each")
+
+Two settings fit the advice in this guide. Emails go out from your own mailbox between 9 and 5 in the reader's time zone, and a new mailbox begins at 20 a day, then adds 10 a day. You can also test up to 3 versions of an email, such as two first lines, and compare reply rates after 50 sends each. Outreach is part of the Starter plan, at $19 a month for the whole team.
 
 ## How to keep your cold emails out of spam
 

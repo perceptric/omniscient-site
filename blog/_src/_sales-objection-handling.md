@@ -167,9 +167,19 @@ Next, practice with a colleague for ten minutes. Ask them to play the store mana
 
 Counting helps as well. Say price came up in 18 of the last 30 deals you lost. That's 60%, which suggests a cause beyond how you answer. You might be talking to stores that are too small, or your entry plan might cost too much for them.
 
-To count reliably, you need a record of what people said. [Omniscient](/product/ask-ai/), an agentic CRM for B2B teams, keeps one for you. It saves facts from your calls with the customer's own words next to each one. You can ask why people said no this quarter, and get a [brief](/product/meetings/) before the next meeting that covers the concerns they raised last time. If you handle only a few deals a month, a shared page with dates and quotes will give you the same insight.
+To count reliably, you need a record of what people said. [Omniscient](/product/ask-ai/), an agentic CRM for B2B teams, can keep one for you, and it helps at three points.
 
-![Facts from past conversations in Omniscient, with the customer's own words](/assets/blog/product/facts-with-quotes.webp "What they still want to know, in their own words")
+**Before a call,** the one-page [brief](/product/meetings/) lists what's still open from last time. If the store manager said, "The last machine we bought has been sitting in the stockroom," you'd see that worry before you start talking about price. The sentence stays on the customer's record as an open question:
+
+![Facts on a customer in Omniscient, with an open question about single sign-on followed by the sentence the customer wrote](/assets/blog/product/facts-with-quotes.webp "An open question on a record, with the sentence the customer wrote")
+
+**When you write your answers down,** you can keep them in Knowledge, which holds the documents Otto, the AI agent, works from. Add a page called "Objections and answers" with a line for each of the eight objections above. When someone emails, "We already have a cleaning company," Otto's draft reply uses your answer, and you edit it before you send it.
+
+![The Knowledge page in Omniscient listing three shared documents, What we sell, How we write emails, and Objections and answers](/assets/blog/product/knowledge.webp "Objections and answers is one of the documents the team shares")
+
+**When you look for patterns,** add a select field called Main objection to your deals, with five or six choices, and group lost deals by it. You can also pick the Study closed deals skill, or ask, "Why did people say no this quarter? Quote them."
+
+The AI features cost $20 a month for each person who uses them, on top of a plan from $19 for the whole team. If you handle only a few deals a month, a shared page with dates and quotes will give you the same insight.
 
 ## Common mistakes when handling objections
 

@@ -113,9 +113,21 @@ You can get most of it for free:
 
 Be careful with revenue figures. Private companies often don't share theirs, so tools have to estimate, and a range as wide as "$10M to $50M" tells you very little. The number of employees is often a better detail to sort by.
 
-[Omniscient](/product/clean-data/) is one example of a CRM that fills these details in. When you save a company, its industry, size, and location are added. You can also create your own fields for details that matter in your business, such as the number of kitchens.
+[Omniscient](/product/clean-data/) is one example of a CRM that can fill these details in. It's built for B2B teams and has an AI agent, called Otto, that reads company websites and your emails.
 
-![A list of companies in Omniscient with their details in columns](/assets/blog/product/companies-list.webp "The companies list in Omniscient, with one column for each detail")
+For the coffee machine business, you'd start with the Employees field on your companies and add two of your own: "Kitchens", a number, and "Machine size", a select list. Each field can be set to Off, Suggest or Fill when empty. With Suggest, Otto shows the value it found below yours, and you accept it with the check mark. That's useful for headcount, where your figure may be a year old.
+
+![The Employees field of a company in Omniscient showing 420, with a suggestion of 450 under it and fields for Plan and Funding stage](/assets/blog/product/field-suggestion.webp "A suggested headcount next to the one on file")
+
+Then use the field. Filter Companies to those with 20 to 99 employees, sort by what they pay, and save the view as "Best-fit offices". Three other places use company size:
+
+- **New lists:** On every plan, you can describe your best group once, by job title, industry, size and place, and people who fit keep arriving in one list. With the AI add-on, you can also ask Otto for other lists, such as "Office managers at architecture firms in Ohio with 20 to 99 employees". It shows 8 people first so you can mark who fits, then finds the rest.
+- **Fit score:** Company size, industry, revenue and place all count toward the score each person gets, so an office of 60 ranks above an office of 6.
+- **Your own fields:** Nobody else can look up the number of kitchens, so type it in after a visit, and filter by it later.
+
+![The filter menu on the Companies table in Omniscient with a list of fields, including Relationship, ARR, Last touch, Plan and Employees](/assets/blog/product/filter-menu.webp "Employees is one of the fields you can filter companies by")
+
+The CRM, its custom fields and that first list are on the free plan, with 25 contacts in total. Field suggestions and searches typed to Otto take a paid plan, from $19 a month for the team, plus $20 for each person who uses them.
 
 ## How to use firmographic data in five steps
 
@@ -175,5 +187,5 @@ A: Try company websites, LinkedIn pages, public business registers and job ads. 
 ```
 
 ```cta
-Save a company, and get its industry, size and location filled in.
+Filter your companies by size, and find more like your best ones.
 ```

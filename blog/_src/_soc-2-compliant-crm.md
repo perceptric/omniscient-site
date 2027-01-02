@@ -17,7 +17,7 @@ If your CRM has a SOC 2 report, this is a quick step. If it doesn't, the questio
 
 This guide covers the 11 best CRMs that say they have SOC 2, with a link to the page where each company says so. You'll also learn how to request a report and which parts to read first.
 
-You may also be considering Omniscient, which **isn't on this list**. Its [security page](/security/) explains how it protects your data, but it doesn't list a SOC 2 report. If your customer needs one, choose from the 11 below.
+You may also be considering Omniscient, an agentic CRM for B2B sales teams. It **isn't on this list**, because its [security page](/security/) doesn't list a SOC 2 report. If your customer needs one, choose from the 11 below. If nobody has asked you for a report yet, [the section on whether you need one](#do-you-really-need-a-soc-2-compliant-crm) covers the security settings it does have.
 
 ## What is SOC 2?
 
@@ -551,6 +551,16 @@ It depends on who you sell to.
 
 If your customers are small businesses, you may not need one yet. Turn on two-step login, remove people when they leave, and avoid emailing customer lists as spreadsheets. These steps are free, and they reduce your risk whichever CRM you use.
 
+Some CRMs let an admin set those rules for the whole team. In Omniscient, they're in Settings, under Sign-in, on both paid plans. One switch makes two-step verification required for everyone, so a stolen password isn't enough to get in. Below it, you choose which ways of signing in to accept, such as Google, Microsoft or a passkey, and how many days pass before people have to sign in again:
+
+![Sign-in settings in Omniscient with two-step verification required for everyone, a list of accepted ways to sign in, a 7-day session and a verified domain](/assets/blog/product/sign-in-rules.webp "Two-step verification for everyone, set once by an admin")
+
+Starter and Growth both include single sign-on, which lets people log in with their company account from Okta, Entra or Google Workspace. They also include SCIM, which adds and removes people when your IT team changes that list. Say a rep leaves on Friday. IT removes her in Okta, and she loses access to the CRM too, without anyone having to remember.
+
+A questionnaire may also ask, "Can you show who accessed customer data?" The audit log lists sign-ins and security changes with the device, country and time, and you can download it. Roles and field permissions come with Starter and Growth as well, so you could hide deal amounts from a contractor.
+
+These settings answer some questions on a security form. They don't replace an auditor's report, so a customer that insists on SOC 2 will still turn Omniscient down.
+
 If you sell to large companies, banks or healthcare, choose a CRM with a Type II report. It won't win the deal by itself, but it can prevent a delay while the security team decides whether to make an exception.
 
 ## Which CRM is best for SOC 2 compliance?
@@ -577,9 +587,9 @@ A: Often, yes. You may have to sign an NDA first. Day AI, for example, shares it
 Q: What is the cheapest CRM with SOC 2?
 A: Among the prices listed here, Clarify has a free plan, HubSpot is free for two users, and Zoho CRM is free for three. Attio is free for three seats too, with a Type 1 report. If you want a paid plan, Close has one for a single person at $9 a month, Nutshell starts at $13 per user, and Zoho CRM Standard is $14. All three prices are for yearly billing.
 Q: Does Omniscient have a SOC 2 report?
-A: Its security page doesn't list one. It covers encryption, email privacy for each person, and the history of every change. If your customer needs a SOC 2 report, choose one of the 11 CRMs above.
+A: Its security page doesn't list one. It does have required two-step verification, single sign-on, SCIM, audit logs, and roles with field permissions, and the page says saved sign-ins are encrypted with AES-256. If your customer needs a SOC 2 report, choose one of the 11 CRMs above.
 ```
 
 ```cta
-If your customers don't ask for SOC 2, see how Omniscient finds and wins new ones. It's free to start.
+If your customers don't ask for SOC 2, start free in Omniscient with the CRM and 25 contacts. Sign-in rules for the whole team come with both paid plans.
 ```

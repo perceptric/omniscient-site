@@ -151,9 +151,19 @@ Five people at each of ten companies is too much for one person to remember, esp
 
 Keep everything about a company in one place, and agree that everyone checks it before they write. A shared document is fine for three companies or so. Beyond that, a CRM will save you time.
 
-[Omniscient](/product/omniscience/) is one option. It collects your team's emails, calls, and meetings on the company's page. You can see who supports you, who signs, and who's missing, for example when nobody from finance has joined a conversation yet. Here's a company's page:
+[Omniscient](/product/omniscience/) is one option. It's an agentic CRM for B2B teams, and each company has one page with its people, emails, meetings, notes and deals. Here's how the account plan for the frozen food maker would look in it.
 
-![The Lumen Health record in Omniscient with a brief at the top and facts from past conversations](/assets/blog/product/company-record.webp "A company page in Omniscient, with a brief and what people there have said")
+**Give each person a role on the deal.** You can mark people as Economic buyer, Decision maker, Champion, Influencer, User or Blocker. The plant manager is your Champion and the finance director is the Economic buyer. If the second name has no emails or meetings, you can see what to work on next.
+
+**Find the people you haven't met.** Open the company's website with the Chrome extension and pick a department, such as Finance. It lists people who work there with their work emails, marks the ones you already have, and saves the others with one click.
+
+![The Omniscient side panel beside a company website, with the Sales department picked and four people listed by title and work email, one of them already saved](/assets/blog/product/extension-find-people.webp "Pick a department on the company website to see who works there")
+
+**Read one page before you write.** The brief at the top of the company sums up what people there have told your team. Under it are facts such as a next step, a date or an open question, each in the customer's words. A colleague who's about to email the energy manager can see that the plant manager was promised a visit in May.
+
+![A company page in Omniscient with a $36,000 deal at Proposal, a short brief, and three facts with the quote each one came from](/assets/blog/product/company-record.webp "One page shows the open deal, the brief and what people there have said")
+
+The extension is on every plan, and its contacts come from your plan's allowance, which is 25 in total on the free one. Syncing email starts at $19 a month for the whole team, with 1 inbox, or 3 on Growth at $69. The brief is part of the AI add-on, at $20 for each person who uses it.
 
 ## Common mistakes in account-based selling
 

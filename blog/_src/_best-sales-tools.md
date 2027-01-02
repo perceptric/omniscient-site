@@ -68,31 +68,52 @@ Gong | gong.io | Coaching | [Custom, through sales](https://www.gong.io/pricing)
 ### 1. Omniscient
 
 - **Best for:** Small B2B teams that want to find customers, reach out and track deals in one place
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for everyone on the team, with 1 inbox connected and 100 new contacts a month. Growth is $69, with 3 inboxes, 1,000 contacts and LinkedIn. The AI agent is optional, at $20 a month a person
 
-[Omniscient](/) is a platform of AI agents for go-to-market (GTM) teams, with a CRM built in. Go-to-market means everyone who brings in customers, which in a small company is often one or two people doing all of it.
+[Omniscient](/) is an agentic CRM for B2B sales teams. A CRM is the shared record of every customer, conversation and deal, and "agentic" means an AI agent does part of the work in it. The agent is called Otto. It looks for new customers, drafts your emails, writes notes after calls and suggests changes to your deals.
 
-You start by describing your buyer in plain words, such as "heads of operations at logistics companies in the Midwest". Otto, its AI agent, returns a list of people, and you save the ones who fit. It then writes the emails and follow-ups for you to review, and they go out from your own mailbox.
+Most tools on this list do one job. Omniscient covers three that many small teams buy separately: a contact database, an outreach tool and the CRM.
+
+#### Building a list from one sentence
+
+Say you sell route planning software. You type "heads of operations at logistics companies in the Midwest with 200 to 2,000 employees". Otto searches 808 million professionals and shows 8 people, and you mark each as a good fit or not. Then you get the full list, with names, titles, companies and verified work emails, and save the people you'd like to contact.
 
 ![Otto in Omniscient answering a request for heads of operations at Midwest logistics companies with 48 leads and a button to save six of them](/assets/blog/product/otto-find-leads.webp "A lead list from one sentence")
 
-When someone replies, the conversation is already on their record. Emails and meetings sync from Gmail or Outlook, and before a call you get a one-page brief with who's coming, what's still open and what to ask.
+Without the AI add-on, you still get one lead list. You describe your ideal customer, and people who match arrive until the plan's contacts for the month are used.
+
+#### Sending the emails and the follow-ups
+
+Add the saved people to a workflow, which is a set of steps that runs on its own once you switch it on. A common first one is an email, a wait of 3 days, a LinkedIn request on the Growth plan, then a second email. Omniscient sends from your own mailbox on weekdays between 9 and 5 in each person's time zone. It stops for anyone who replies, books a meeting or unsubscribes.
+
+The Runs tab shows where each person is. In the example below, one follow-up was sent 9 times and got 3 replies.
+
+![The Runs tab of a workflow in Omniscient, with one email sent 9 times and answered 3 times, and four people with their current step and next date](/assets/blog/product/workflow-runs.webp "Who is in the workflow, what happens next and how many people replied")
+
+#### Getting ready for a call
+
+Emails and meetings sync from Gmail, Outlook or another mailbox, so a reply is already on the person's record. Up to a day before a meeting, Otto writes a one-page brief: why you're meeting, who's coming, what's still open and what to ask. It saves you from searching your inbox five minutes before the call.
 
 ![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A brief, ready before the call")
 
-Here are Omniscient's main features:
+#### Updating the deal after it
 
-- **Lead lists:** describe your buyer and search more than 800 million professionals
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email outreach:** unlimited emails from 1 inbox on Starter or 3 on Growth, with follow-ups that stop when someone replies
-- **LinkedIn steps:** connection requests and messages in the same workflow, with one sender on Growth
-- **Sorted replies:** interested, not interested and out of office
-- **Chrome extension:** save people from LinkedIn and Sales Navigator
-- **Pipeline board:** deals, custom fields and one timeline per customer
-- **Call notes:** written from Google Meet, Zoom and Teams transcripts, with no bot in the call
-- **Deal updates:** suggested changes, shown with the sentence they came from
-- **MCP and about 100 apps:** use it from Claude or ChatGPT, and connect tools like Slack
+After the call, Otto writes notes from the transcript that Google Meet, Zoom or Teams made, and no bot joins the meeting. It also suggests changes to the deal. If the CFO says he'll sign once he has the security answers, you might see a new close date and the next step "Send the security answers to Tom by Friday". Each has a check mark to accept it and an X to dismiss it.
+
+![A deal in Omniscient with two suggestions ringed, a close date of Dec 18 and a next step to send the security answers to Tom by Friday](/assets/blog/product/suggested-updates.webp "Suggested changes to a deal, from what was said on the call")
+
+Here are Omniscient's main features, with the plan each one needs:
+
+- **One lead list (every plan):** people who fit your ideal customer, up to 25 in total on Free, 100 a month on Starter and 1,000 on Growth
+- **More searches and 2 agents (AI add-on):** lists from a typed request, and agents that add 10 to 100 people a day
+- **Email outreach (Starter):** unlimited emails, with up to 3 versions of each to compare
+- **LinkedIn steps (Growth):** requests and messages from 1 account, sent for you or by hand
+- **Sorted replies (AI add-on):** interested, not interested, out of office and other
+- **Chrome extension (free):** save people from LinkedIn and Sales Navigator, and see a contact's record beside Gmail
+- **Pipelines and custom fields (free):** board, table, calendar and list views, with a win chance for each stage
+- **Industry setups (free):** ready stages and fields for 10 types of business, such as agencies, construction and software
+- **Forecast and reports (Starter):** targets by rep or team, and reply rates for each email
+- **MCP and about 100 apps (Starter):** use it from Claude or ChatGPT, and connect Slack, Aircall or Calendly. Connected apps answer lookups and take actions you confirm, with no background sync
 
 **Pros**
 
@@ -103,12 +124,13 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. You can connect an inbox on a 14-day trial, which needs a card, and then you'd pay for Starter or Growth.
 - **No phone dialer:** A team that sells by phone would need Aircall or another phone system.
 - **No newsletters:** HubSpot is a better fit if marketing emails are a big part of your work.
+- **A limit on inboxes:** Growth connects 3 for the whole team, so a team of eight can't sync everyone's email.
 - **A newer product:** It has a shorter track record than the large CRMs, so try it on real deals during the trial.
 
-Omniscient makes the most sense when you'd otherwise pay for a contact database, an email tool and a CRM. If you only need somewhere to store contacts, HubSpot's free plan or Pipedrive will do that with less to learn. Five people pay $169 a month on Growth with the AI agent for everyone.
+Omniscient makes the most sense when you'd otherwise pay for a contact database, an email tool and a CRM. A team of five spends $69 a month on Growth, or $169 if everyone uses the AI agent. If you only need somewhere to store contacts, HubSpot's free plan or Pipedrive will do that with less to learn. If you want to build very detailed lists yourself, look at Clay, and if your team spends the day on the phone, start with Aircall.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-tools&start=crm
@@ -449,7 +471,7 @@ Here are Fireflies' main features:
 
 - **Free fills up:** Storage is 400 minutes for the whole team, or about 13 half-hour calls.
 - **CRM connections need Pro:** On Free, you'd copy the notes yourself.
-- **Your CRM may do this too:** HubSpot Starter and Omniscient both write call notes.
+- **Your CRM may do this too:** HubSpot Starter writes call notes, and so does Omniscient with its AI add-on.
 
 Fireflies is an easy first purchase if you spend your day in meetings. Check first whether your CRM already takes notes, so you don't pay for the same job twice.
 
@@ -616,7 +638,7 @@ Duplicates are easy to miss, because tools add features after you've bought them
 |---|---|
 | Contact search | Apollo, ZoomInfo, Clay, lemlist, Omniscient, and Pipedrive from Premium |
 | Automated emails | Apollo, lemlist, Omniscient, Salesloft, Clay from Flex, and HubSpot from Professional |
-| Meeting notes | Fireflies, Gong, Salesloft, Omniscient, HubSpot from Starter, and Apollo within its minutes |
+| Meeting notes | Fireflies, Gong, Salesloft, Omniscient with its AI add-on, HubSpot from Starter, and Apollo within its minutes |
 | Booking links | Calendly, HubSpot, Fireflies, and Pipedrive from Growth |
 | Calling | Aircall, HubSpot from Starter, Apollo from Basic, and lemlist's Multichannel plan |
 
@@ -637,7 +659,7 @@ Some overlap is fine. If your team calls all day, for example, a full phone syst
 It depends on what's holding your sales back today:
 
 - **You need more people to talk to:** Try Apollo's free plan first. Choose Sales Navigator for large companies, and Clay for unusual lists.
-- **You want leads, outreach and deals together:** [Omniscient](/) covers the three in one tool.
+- **You want leads, outreach and deals together:** [Omniscient](/) finds the people, sends the emails and keeps the deal on one record.
 - **You have a small business and no budget yet:** HubSpot Free, with PandaDoc Free for proposals, is a very good start.
 - **You have leads but lose track of them:** Pipedrive or HubSpot will show you what needs attention.
 - **You sell by phone:** Aircall Professional, connected to your CRM.
@@ -656,7 +678,7 @@ These guides go deeper into each part:
 Q: What are the most important B2B sales tools?
 A: Most B2B teams need a CRM, a source of contact data and a way to send follow-ups. Add scheduling, call notes and documents when those jobs start taking up your time. Some tools cover several of these, so you may only need two or three.
 Q: What are the best sales tools for small business?
-A: HubSpot Free and PandaDoc Free are a good pair if customers already come to you. If you need to find new business customers, Apollo has a free plan, and Omniscient combines leads, outreach and a CRM from $19 a month for the whole team.
+A: HubSpot Free and PandaDoc Free are a good pair if customers already come to you. If you need to find new business customers, Apollo has a free plan, and Omniscient's $19 Starter plan gives the whole team one lead list with 100 new contacts a month, email outreach and a CRM.
 Q: Which sales productivity tools save the most time?
 A: Look at the jobs you repeat every day. For many reps, that's booking meetings, writing call notes and sending follow-ups, so Calendly, Fireflies and a tool with email sequences are good places to begin.
 Q: How much should a small sales team spend on tools?

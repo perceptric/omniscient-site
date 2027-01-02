@@ -60,7 +60,7 @@ Sending campaigns | {lemlist.com} {reply.io} {instantly.ai} | [~ Check how conta
 
 ```tools
 Tool | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | Agentic CRM | [From $19 a month for the whole team](/pricing/) | Finding, contacting and tracking buyers together
+Omniscient | tryomniscient.com | CRM with a contact database and outreach | [From $19 a month for the whole team](/pricing/) | Finding, contacting and tracking buyers together
 Unify | unifygtm.com | AI prospecting | [$0](https://www.unifygtm.com/pricing) | Reps who like working in a chat
 Snov.io | snov.io | Email finder and campaigns | [$36.75 a month, billed yearly](https://snov.io/pricing) | Several people sharing one plan
 lemlist | lemlist.com | Outreach platform | [$55 a month, billed yearly](https://www.lemlist.com/pricing) | Email, LinkedIn and calls
@@ -78,42 +78,69 @@ Instantly | instantly.ai | Cold email platform | [$37.60 a month, billed yearly]
 
 ### 1. Omniscient
 
-- **Best for:** Small B2B teams that want prospecting, follow-ups and a full CRM in one tool
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Small B2B teams that use Apollo for lists and sequences, and track the deals somewhere else
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 100 new contacts and 1 inbox. Growth is $69 with 1,000 contacts, 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
-[Omniscient](/) is an agentic CRM that finds buyers, contacts them and keeps every deal up to date. You describe who you're after in a sentence, such as "heads of operations at logistics companies in the Midwest". Otto, its AI agent, returns a list and tells you why each person fits.
+[Omniscient](/) is an agentic CRM for B2B teams: a contact database, an email and LinkedIn outreach tool, and a full CRM on the same records. An AI agent called Otto runs the searches, writes emails and suggests deal updates. Someone you find on Monday can be in a campaign on Tuesday and on a deal by Friday, with no export between tools.
 
-![Otto in Omniscient showing six of 48 heads of operations at Midwest logistics companies, with a button to save them](/assets/blog/product/otto-find-leads.webp "You choose who to save from the list")
+#### Lists from one sentence instead of filters
 
-From there, one workflow can use email, text and LinkedIn. It writes from your own mailbox and stops when the person replies or books a meeting. Replies are sorted into interested, not interested and out of office, so the good ones are easy to spot.
+In Apollo, you set filters for title, industry and headcount. Here you type the same thing: "Heads of operations at logistics companies in the Midwest with 200 to 2,000 employees". Otto shows its plan as a sentence, then 8 people to check. Mark each one Good fit or Not a fit, and press Looks right to get the full list of 25 to 500.
 
-This is also where it goes further than Apollo's deal list. Your email and calendar sync to each record, calls get notes, and Otto suggests changes to the deal for you to approve.
+![Otto in Omniscient showing six of 48 heads of operations at Midwest logistics companies, with a button to save them](/assets/blog/product/otto-find-leads.webp "The closest six matches from a list of 48")
 
-Here are Omniscient's main features:
+The list skips your current customers, anyone with an open deal and your Do not contact list. You can't filter by funding round or search intent, so keep Apollo or Clay if your campaigns depend on those.
 
-- **Lead lists:** search 808 million professionals in plain words
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Fit scores:** out of 100, with every reason shown
-- **Workflows:** email, text and LinkedIn steps, with A/B/C testing
-- **Unlimited outreach emails:** from up to 3 inboxes on Growth, and new ones warm up gradually
-- **Hiring signals and website visitors:** reasons to write today
-- **A full CRM:** pipeline board, email and calendar sync, and call notes
+Searches you type are part of the AI add-on. Every plan also has one list that runs without it: you describe your ideal customer once, and people who fit keep arriving until the month's contacts are used.
+
+#### A reason for each name
+
+Every person gets a fit score out of 100 against your ideal customer. Open it to see the rules one by one: the title matches, the seniority matches, the company is slightly larger than you wanted. That makes it quicker to drop the weak half of a list before you email anyone.
+
+![A fit score of 92 in the Omniscient side panel next to a LinkedIn profile, with title, seniority, industry, company size and place each checked](/assets/blog/product/extension-fit-score.webp "The score opens to show which rules matched")
+
+The same panel works like Apollo's extension. It saves someone from LinkedIn or Sales Navigator, up to 10 people at a time from a search page, and fills in the work email afterward.
+
+#### Sequences that run from the deal record
+
+A workflow holds the steps: an email, a wait, a follow-up, and on Growth a LinkedIn request or message. You can test up to three versions of an email and compare reply rates once each has gone out 50 times. Everything is sent from your own mailbox, at up to 100 emails a day from a work address by default.
+
+Say a head of operations answers, "We're reviewing vendors in March, can you send pricing?" The sequence stops for that person and the reply is marked Interested. The thread is already on their record, so you can open a deal from there with the email history attached.
+
+![The Runs tab of a workflow in Omniscient with 9 emails sent, 3 replies and the next step for each person](/assets/blog/product/workflow-runs.webp "Who's in the sequence, where they are in it and how many replied")
+
+#### The part that comes after the reply
+
+This is where it goes further than Apollo's deal tracking. Emails and meetings stay on the deal, call notes come from your Zoom, Google Meet or Teams transcript, and Otto suggests a new close date or next step with the buyer's sentence beside it. You can set stages, win chances and a monthly target for each rep.
+
+Here are Omniscient's main features for a team coming from Apollo:
+
+- **One list for your ideal customer (free):** filled from your plan's contacts, with no AI add-on
+- **Unlimited separate lists (AI add-on):** searches across 808 million professionals in plain words
+- **Verified work emails (Starter):** 100 a month, or 1,000 on Growth. People without a verified address don't count, and 1,000 more cost $30
+- **Mobile numbers (Starter):** each one uses 10 contacts
+- **Outreach (Starter):** unlimited emails, with opens, clicks and reply rates for each version
+- **More lead agents (AI add-on):** 2 that look for other buyers every day and add 10 to 100 people each
+- **Hiring signals (Growth):** companies with an open role you choose, each with a link to the job post
+- **Website visitors (Growth):** the companies on your pricing and demo pages
+- **Full CRM (free):** pipelines, custom fields and objects, and saved views
 
 **Pros**
 
-- **No charge for extra teammates:** Starter and Growth each have one price for the team, so a new hire doesn't raise it.
-- **The CRM is built in:** Leads, emails and deals share one record, so there's no export between tools.
-- **Missing emails are free:** If there's no verified address, it doesn't count.
+- **No charge for extra teammates:** Starter and Growth each have one price for the team, and only the people who use the AI agent add to it.
+- **The CRM is built in:** The first cold email and the signed deal sit on the same record.
+- **Unused contacts stay:** What you don't spend this month is still there next month, while Apollo's credits reset.
 
 **Cons**
 
 - **No phone dialer:** Apollo, or a calling tool, is better for long call lists.
 - **Fewer contacts:** Growth has 1,000 a month for the whole team, while Apollo Basic gives each person 2,500 credits. Heavy list builders should add up the extras.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **Three inboxes for the team:** A group of four can send from 3 mailboxes on Growth, so one person's emails would go out from a colleague's address.
+- **Strongest in the US:** For lists in Europe or Asia, check a sample of 25 first.
 
-A note on LinkedIn: its [rules on outside software](https://www.linkedin.com/help/linkedin/answer/a1341387) don't permit tools that act on the site for you, and accounts can be restricted. If your profile is important to you, leave those steps as tasks and send them by hand.
+A note on LinkedIn: its [rules on outside software](https://www.linkedin.com/help/linkedin/answer/a1341387) don't permit tools that act on the site for you, and accounts can be restricted. If your profile is important to you, set those steps to By hand. They'll wait in a To do list, and you send each one yourself.
 
-Choose Omniscient if you're tired of moving people from a database to a CRM and want the follow-up handled in between. If cold calls bring in most of your meetings, staying with Apollo is reasonable.
+Choose Omniscient if you're tired of moving people from a database to a CRM and want the follow-up handled in between. Four people pay $149 a month on Growth with the AI agent for everyone, or $179 with 1,000 extra contacts. If cold calls bring in most of your meetings, staying with Apollo is reasonable, and Cognism is worth a look for European mobiles.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=apollo-alternatives&start=crm
@@ -505,7 +532,7 @@ Here are Instantly's main features:
 - **Only 1,000 uploaded contacts on Growth:** The team of four in the example adds 1,200 a month.
 - **Two bills if you need leads:** The contact database is a separate plan.
 
-Instantly fits when email is your one channel and volume is your challenge. If you want fewer, more personal messages, lemlist or Omniscient will feel more natural.
+Instantly fits when email is your one channel and volume is your challenge. If you want fewer, more personal messages, lemlist will feel more natural, or Omniscient if you'd also like the replies to land on a deal.
 
 ## What would a team of four pay?
 
@@ -531,7 +558,7 @@ Before you cancel, test the data. Choose 50 people you already know, look them u
 
 ## Which Apollo alternative should you choose?
 
-- **One place for leads, outreach and deals:** [Omniscient](/).
+- **Lists, sequences and a full CRM on the same records:** [Omniscient](/).
 - **AI research and calls for a low monthly price:** Unify.
 - **A shared plan for email:** Snov.io.
 - **Email, LinkedIn and phone campaigns:** lemlist, or Reply.io if you also use WhatsApp.
@@ -554,7 +581,7 @@ These guides may help next:
 
 ```faq
 Q: What is the best Apollo alternative?
-A: Omniscient is the best fit if you want lead finding, outreach and a CRM together. Snov.io suits a small email budget, and Cognism is the one to test for European phone numbers.
+A: Omniscient is the best fit if you want to build a list from a sentence, email it from your own mailbox and track the deals in the same CRM. Snov.io suits a small email budget, and Cognism is the one to test for European phone numbers.
 Q: Is there a free Apollo alternative?
 A: Yes. Unify is free for up to 3 seats, Lusha gives you 40 credits a month, Hunter gives you 50, and Clay's free plan has 100 data credits. Apollo's own free plan has 75 credits a month, so compare them on the same list.
 Q: What's cheaper than Apollo?
@@ -566,5 +593,5 @@ A: Yes, you can export contacts to a CSV file and import them. Bring your do-not
 ```
 
 ```cta
-Find the right people, follow up on time and keep every deal in one place. Start free in Omniscient with the CRM and 25 contacts.
+Save people from LinkedIn with their work emails and put them on a pipeline. Start free in Omniscient with the CRM and 25 contacts.
 ```

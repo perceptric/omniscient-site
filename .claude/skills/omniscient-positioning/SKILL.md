@@ -31,7 +31,7 @@ Never shrink Omniscient to one feature ("answers with quotes", "a CRM that fills
 ## Facts you may state
 
 - **Omniscience:** every email, meeting, call and note lands on the right company, person and deal. Your team and your agents read from one shared memory.
-- **Ask Otto:** plain-word questions, answers with quotes and dates. Also in Slack and by voice.
+- **Ask Otto:** plain-word questions, answers with quotes and dates. Typed or by voice, in the app. Otto doesn't answer in Slack, which gets the daily digest and workflow alerts.
 - **Skills:** ready skills (find leads, research an account, prep a meeting, wrap up a call, review the pipeline), Workspace skills that owners and admins write, Personal skills. Pick one with /, or Otto picks one. Agent Skills (SKILL.md) format.
 - **Call intelligence:** notes, action items and transcripts from Zoom, Google Meet and Teams. Otto suggests stage, amount and next step changes with the quote behind each.
 - **Find leads:** describe the buyer and Otto builds a lead list with work emails, finds people at a company, or finds lookalike companies. Job changes are tracked.

@@ -158,11 +158,19 @@ Your customers, prices and competitors will change, so the playbook needs an own
 
 It also helps to check your pages against what customers are saying now. If your calls are recorded, listen to two or three before you rewrite a page.
 
-If your CRM reads your calls and emails, you can ask it as well. [Omniscient](/product/ask-ai/), an agentic CRM for B2B teams, does this. You can type a question like "what did customers say about price this month?" and get an answer with quotes and dates, which gives you real wording for your next update.
+If your CRM reads your calls and emails, you can keep the playbook in it and check it there too. [Omniscient](/product/ask-ai/) is an agentic CRM for B2B teams with an AI agent called Otto. Here's how the trailer rental company could use it for the page about the $80 price difference.
 
-You can also save your way of doing a job as a [skill](/product/skills/). A skill is a set of written instructions that Otto, Omniscient's built-in AI agent, follows when you ask for that job. If your playbook has a page on how a first email should sound, Otto can write from it too. If you only want a place to store the pages, a shared document will do that at no extra cost.
+**Store the page where Otto can read it.** Knowledge holds your team's documents, such as What we sell, How we write emails, and Objections and answers. You paste in "The other company is $80 cheaper", with the question to ask first and the limit on price. When a rep asks Otto to answer a caterer who mentions a lower quote, the draft uses your wording. The rep edits it and sends it.
 
-![The skills page in Omniscient, with skills to find leads, research an account and draft an email](/assets/blog/product/skills.webp "Ready skills for common sales jobs, next to the ones you write yourself")
+![The Knowledge page in Omniscient with shared documents called What we sell, How we write emails, and Objections and answers](/assets/blog/product/knowledge.webp "Playbook pages kept as Knowledge documents that the whole team shares")
+
+**Check the page against real conversations.** Type "What did customers say about price this month?" in Ask Otto. The answer comes from your emails, calls and notes, with the source of each point. If three caterers mentioned delivery fees and none mentioned the $80, you know which page to rewrite next.
+
+**Turn a step into a skill.** A [skill](/product/skills/) is a set of written steps that Otto follows when you pick it with /. Yours could be called "Site visit follow-up": list the trailer size, the power supply and the rental dates, then name anything still missing.
+
+![A workspace skill in Omniscient called Renewal check, with three numbered steps written in plain language](/assets/blog/product/skill-file.webp "A skill is a short list of steps, much like one page of a playbook")
+
+All of this is in the AI add-on, at $20 a month for each person who uses it, on a plan from $19 for the team. If you only want a place to store the pages, a shared document will do that at no extra cost.
 
 ## Common sales playbook mistakes
 

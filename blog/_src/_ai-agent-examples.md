@@ -37,9 +37,9 @@ In the examples below, say you're a tile wholesaler. You sell to builders, bathr
 
 You describe your ideal buyer once, and each day the agent looks for new companies and people who match. For the tile company, that could be bathroom shops within 150 miles that have opened a second location.
 
-**Products that do this:** [Apollo's Lead Discovery agent](https://www.apollo.io/ai/assistant) runs every weekday morning and sends you a list to approve. In [Omniscient](/product/prospecting/), agents search through the day and can add the people they find to your CRM.
+**Products that do this:** [Apollo's Lead Discovery agent](https://www.apollo.io/ai/assistant) runs every weekday morning and sends you a list to approve. In [Omniscient](/product/prospecting/), an agentic CRM, you type a search such as "Owners of bathroom showrooms in Ohio and Indiana with 5 to 50 employees" and mark the first 8 people Good fit or Not a fit. "Keep finding 24/7" then turns the search into an agent. You choose how many leads it finds, from 10 to 100 a day, and whether they wait for your approval or go straight into your CRM. Current customers, companies with an open deal and anyone on your Do not contact list are left out. Every plan, including the free one, has one lead list that follows your ideal customer. Typed searches and two more agents come with the AI add-on.
 
-![A lead list in Omniscient built from one sentence, with names, titles and companies](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from a one-sentence description")
+![A lead list in Omniscient built from one sentence, with names, titles and companies, and a button to save six people](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from a one-sentence description")
 
 **Where a person helps:** Review the first few lists closely. Reject the companies that don't fit and say why, since your feedback shapes the next results.
 
@@ -183,9 +183,17 @@ Whichever you choose, introduce it gradually:
 3. **Work out its accuracy.** If fewer than 90% of the results are right, improve the instructions and test again.
 4. **Then let it act without approval,** and only for the low-risk part of the job.
 
-Omniscient, for instance, lets you begin with questions about your pipeline. Its agent, Otto, reads your deals and tells you which ones need attention and why. Plans start at $19 a month for the whole team, and Otto is $20 a month for each person who uses it, with 1,000 AI credits for those questions.
+[Omniscient](/product/ask-ai/) lets you start at the top of that table, with two jobs that only your own team sees.
 
-![An answer from Otto in Omniscient listing this week's deals, with what needs attention for each](/assets/blog/product/otto-deals-this-week.webp "Otto in Omniscient, answering which deals need attention this week")
+The first is the meeting brief. Up to a day before a call, its agent, Otto, writes one page with why you're meeting, who's coming, where the deal stands, what's still open and a few questions to ask. For the tile wholesaler, an open item could be "Samples of the matte gray tile, promised to the architect for Friday", taken from an earlier email.
+
+![A prep brief by Otto for a meeting with Lumen Health, with sections for why this meeting, who is coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A brief you can check against what you already know about the customer")
+
+The second is a question about your pipeline. Ask "Which deals need my attention this week?" and Otto lists them with the amount, stage and close date, along with what each one is waiting for. If a number looks out of date, it offers the change on a card, and you press Confirm to save it. That makes it easy to count right and wrong answers during your two-week check.
+
+![Otto answering which deals need attention this week with three deals, their amounts and close dates, and a card to set an amount to 48,000 with a Confirm button](/assets/blog/product/otto-deals-this-week.webp "Each deal comes with a reason, and the change waits for Confirm")
+
+Plans start at $19 a month for the whole team, and Otto is $20 a month for each person who uses it. That includes 1,000 AI credits: a quick question takes 1 and a deep answer takes 20, while meeting briefs take none.
 
 ## Common problems with AI agents
 

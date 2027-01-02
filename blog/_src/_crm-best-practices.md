@@ -139,9 +139,19 @@ AI is good at data entry: writing up a call, filling in a field from an email or
 
 It can't replace clear rules. If your team doesn't agree on what "Quoted" means, AI will apply that confusion to every deal. Write your stage definitions first, then automate.
 
-[Omniscient](/product/agentic-crm/) is an agentic CRM that covers several of these habits. Emails and meetings are filed under the right customer. After a call, Otto, its built-in agent, suggests a new stage, amount or next step with the customer's words beside it. You can also [merge duplicates and undo it](/product/clean-data/) if a merge was wrong. Naming rules, stage definitions and the weekly meeting are still up to your team.
+[Omniscient](/product/agentic-crm/) is an agentic CRM for B2B teams that can help you keep several of these habits. Here's how they'd look for the scaffolding company.
 
-![Suggested updates on a deal in Omniscient: a new close date and next step, each with buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, taken from the conversation")
+**Stages and required fields (habits 3 and 4).** You name the stages New, Site visit, Quoted, Verbal yes and Won, and give each one a win chance. Then you can require a field before a deal moves in. Quoted could ask for Amount, for example, so nobody has to fill it in on day one and no quote goes without it.
+
+![The Stages panel in Omniscient with a name and a win chance for each stage, from Lead at 10 percent to Negotiation at 80 percent](/assets/blog/product/edit-stages.webp "Stage names and win chances, in one panel")
+
+**Logging and next steps (habits 7 to 9).** Emails and meetings go onto the right customer once a mailbox and its calendar are connected. The limit is one inbox for the whole team on Starter and three on Growth, so connect the people who write to customers most. After a call, Otto, its built-in agent, suggests changes to the stage, amount, close date or next step. If a site manager says, "Get us the revised price by Friday and we'll book the crew", the suggestion sets the next step, with that sentence next to it. You press the check mark to save it.
+
+![Suggested updates on a deal in Omniscient: a new close date and next step, each with a check mark to accept and an X to dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, taken from the conversation")
+
+**The monthly check.** Filter deals for a close date in the past and save the view, so that check is ready next month. Every field shows who changed it and when, and you can [merge duplicates](/product/clean-data/) with both histories kept on the record you keep.
+
+Starter is $19 a month for the whole team, Growth is $69, and Otto's suggestions are part of the AI add-on, at $20 a month for each person who uses it. Naming rules, stage definitions and the weekly meeting are still up to your team.
 
 If logging things by hand is your main problem, our guide to a [CRM with automatic data entry](/blog/crm-with-automatic-data-entry/) compares your options.
 

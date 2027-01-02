@@ -164,11 +164,21 @@ col: CRM | [= Paid, mostly]
 - Costs money every month
 ```
 
-**[Omniscient](/product/agentic-crm/)** is an agentic CRM for teams that sell to other businesses. Emails and meetings land on each customer's record without being logged by hand, and you can bring your companies and contacts over as a CSV file. It suggests stage and next step changes from what the customer wrote or said, and you can ask it a question from step 1 directly, such as "Which quotes haven't had an answer in two weeks?"
+**[Omniscient](/product/agentic-crm/)** is an agentic CRM for teams that sell to other businesses, and the sheet above fits into it almost column by column. You'd set it up by hand in three steps:
 
-![A CSV file being imported into Omniscient, with each column matched to a field](/assets/blog/product/import-csv.webp "Importing a CSV file into Omniscient, with each column matched to a field")
+1. **Stages:** Open the pipeline's stages and type Contacted, Talking and Quote sent. Won and Lost are already there. Give each stage a win chance, such as 50% for Quote sent.
+2. **Columns:** Value, next step, owner and close date become fields on the deal. Add two of your own: a select field called Came from, and a text field called Why.
+3. **Rows:** Save your contacts as a CSV file and import them. You'll see which field each column goes to before anything is added, and Undo import removes the whole file if it looks wrong.
 
-It starts at $19 a month for the whole team. For two people with a handful of open deals, the spreadsheet above costs little or nothing and does the job well.
+![The Stages panel in Omniscient with a win chance next to Lead, Discovery, Demo, Proposal and Negotiation, above Won at 100% and Lost at 0%](/assets/blog/product/edit-stages.webp "Stage names and win chances are typed in, so your own five stages fit")
+
+The $2,100 quote to Green Thumb then sits in the Quote sent column of the board. The top of the column adds up every open quote, and the weighted amount counts this one as $1,050, which is its value times the 50% chance. That's the same forecast as your formula, without the formula.
+
+Two parts of the weekly routine get shorter. Once an inbox is connected, Lydia's reply about the fabric samples is saved on her record and on the open deal, so you aren't copying notes from email. And on a Friday you can ask the built-in agent, Otto, "Which quotes haven't had an answer in two weeks?" and get the list with the last email for each one.
+
+![The Opportunities table in Omniscient with a row for each deal and columns for company, stage, amount, close date, owner and next meeting](/assets/blog/product/deals-table.webp "Each row is one deal, much like the sheet, with the stage and amount in columns")
+
+The board, your own fields and the CSV import are on the free plan. Connecting one inbox takes Starter, at $19 a month for the whole team, and Otto is $20 a month for each person who uses it. For two people with a handful of open deals, the spreadsheet above costs little or nothing and does the job well.
 
 Omniscient tracks deals with other businesses, so it isn't made for counting daily shop sales. A point-of-sale system or your online shop's own reports will suit that better. To compare more options, see the guide to [CRMs for startups](/blog/best-crm-for-startups/).
 

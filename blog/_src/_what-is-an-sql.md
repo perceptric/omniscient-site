@@ -124,9 +124,19 @@ Two habits make the handover smoother still:
 
 This is common on days with several calls in a row, and details are easy to lose by the afternoon. Software can help here.
 
-[Omniscient](/product/meetings/) is a CRM that can write up your calls from the transcript, including the next steps. Everything about a customer stays on one page, so whoever takes over can read it first or [ask a question about it](/product/ask-ai/):
+[Omniscient](/product/meetings/) is an agentic CRM for B2B teams, and with its AI add-on it can write most of that note for you. It uses the transcript from Google Meet, Zoom or Microsoft Teams, so no extra bot joins the call.
 
-![The Lumen Health record in Omniscient with a brief at the top and facts from past conversations, each with the customer's own words](/assets/blog/product/company-record.webp "A company record in Omniscient, with a brief and what the customer said")
+After the talk with Marisol, the meeting page would show a summary, a section called "What we learned" and the next steps for each side. The six openings by June, the three weeks of training and Leo's approval over $15,000 would all be there. The notes sit on the hotel group's page and on the deal, next to the emails, and the call on Thursday at 2 PM shows as the next meeting.
+
+![Call notes in Omniscient with a two-sentence summary, what was learned about timing and who signs, and next steps for both sides](/assets/blog/product/call-notes.webp "Notes from a call with a freight company, including who signs and what he wants first")
+
+To hand the lead over, change the owner on the deal. The new owner can read the page from the top, or [ask Otto](/product/ask-ai/), the built-in AI agent, "Who has to approve this, and above what amount?" The answer names the call it came from.
+
+If you aren't sure the lead is ready, pick the Qualify a deal skill. It checks the conversation against BANT, which stands for budget, authority, need and timing. Each point comes with a quote, and each gap comes with one question to ask. For the HR director from the examples above, the gap would be timing.
+
+![A company page in Omniscient with an open deal, a short brief, and facts labeled Next step, Timeline and Open question, each with a quote](/assets/blog/product/company-record.webp "A colleague taking over can read the brief, the deal and the quotes on one page")
+
+The add-on is $20 a month for each person who uses it, on a plan that starts at $19 for the whole team.
 
 A shared document also works for a small team, as long as everyone gets into the habit of opening it before a call.
 

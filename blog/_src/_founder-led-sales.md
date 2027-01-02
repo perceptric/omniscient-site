@@ -113,13 +113,21 @@ With four of the five in place, you can start looking for someone. If the third 
 
 You don't need a complex system. You do need one place where every conversation is stored, because a handover is slow when the history is spread across your inbox and your memory. A shared spreadsheet can work while you have only a few customers.
 
-A CRM that records conversations automatically saves you the data entry. [Omniscient](/for/founders/) is an agentic CRM that adds your emails and meetings to the right customer. It writes call notes too, and you can ask it questions: on Monday, "who's waiting for a reply?" and on Friday, "what did people say about the price this month?"
+A CRM that records conversations automatically saves you the data entry. [Omniscient](/for/founders/) is an agentic CRM for B2B teams that adds your emails and meetings to the right customer once you connect your inbox and calendar. Here's how it could fit the piano tuner software company.
 
-If you've written down how you handle a task, Omniscient also lets you save it as a [skill](/product/skills/) for Otto, its built-in agent, so it works the same way. When your first salesperson starts, they can read how each of the 15 customers came to buy.
+**Each morning.** A short email lists today's meetings, the emails you still have to answer and the deals that need attention, so you can start your Tuesday sales block without reading through your inbox first.
 
-![A morning overview in Omniscient of what needs attention today](/assets/blog/product/morning-digest.webp "The daily digest in Omniscient, showing what needs attention")
+![A daily digest from Omniscient showing 2 meetings, 3 emails to answer and 2 deals that need attention, with the details listed below](/assets/blog/product/morning-digest.webp "One email each weekday with what needs you today")
 
-Omniscient doesn't include a phone dialer, so another CRM will suit you better if you sell mainly by cold calling. You can compare several options in this list of [CRMs for founders](/blog/best-crm-for-founders/).
+**After each call.** With the AI add-on, its agent, Otto, writes notes from the Zoom, Google Meet or Microsoft Teams transcript. By Friday you can ask, "What did people say about the price this month?" and get the answers with the calls they came from. If three tuners said they'd rather pay once a year, you'll see all three quotes together, which makes step 5 much quicker.
+
+**Before the handover.** When you've worked out how you handle a job, you can save it as a [skill](/product/skills/), which is a set of plain steps Otto follows each time. You might write one called First call recap: list the tuner's current tool, how many pianos they look after, and what made them hesitate. Your first salesperson picks it with / and gets the same kind of recap you do.
+
+![A skill in Omniscient called Renewal check, shared with the workspace, with numbered steps written in plain sentences](/assets/blog/product/skill-file.webp "A skill is a short page of steps, like this one for checking a renewal")
+
+That person can also open each of your 15 customers and read how they came to buy, from the first email onward.
+
+The CRM is free to start, and connecting one inbox is part of Starter, at $19 a month for the whole team. If both founders sell from their own address, Growth connects up to three for $69. Otto is $20 a month for each person who uses it, so a founder selling alone would pay $39. Omniscient doesn't include a phone dialer, so another CRM will suit you better if you sell mainly by cold calling. You can compare several options in this list of [CRMs for founders](/blog/best-crm-for-founders/).
 
 ## Conclusion
 

@@ -328,11 +328,29 @@ In this example, meeting people at events and watching for company news bring th
 
 If Priya says "ask me in September", you need a way to remember it. Calendar reminders work for about ten people. Beyond that, use a list with dates or a CRM, and add the reply and the next date to the person's record as soon as it comes in.
 
-[Omniscient](/) is an agentic CRM for B2B teams where you can put a LinkedIn message [in a sequence next to your emails](/product/outreach/). You write the words yourself, since Omniscient doesn't write LinkedIn messages. On the day, the message can appear in your To do for you to send on LinkedIn, and the follow-ups stop when somebody replies.
+### Keep your templates and follow-ups in Omniscient
 
-It can also send the connection request or message from your own LinkedIn account. That's on the Growth plan, which is [$69 a month](/pricing/) for the whole team and includes one LinkedIn sender. It starts slowly and keeps a steady daily pace. LinkedIn's rule on automation applies here too, so consider that before you turn it on.
+[Omniscient](/) is an agentic CRM for B2B teams where you can save templates like these and plan when each one goes out. You write the words yourself, since Omniscient doesn't write LinkedIn messages.
 
-![A sequence in Omniscient that waits, checks for a reply and then goes on to the next step](/assets/blog/product/workflow.webp "A sequence that waits, checks for a reply and then moves to the next step")
+**Save the templates.** Open Settings, **Templates**, and press **New template**. Choose LinkedIn and paste the text, with a field in place of each bracket the CRM can fill. Template 11 could look like this:
+
+> I saw that {{company}} is opening in [town], {{first_name}}. New sites often leave the coffee until the last week. Would a list of what to ask for now be useful?
+
+The name and the company come from the person's record. You still fill in the town by hand, which is the detail that makes it personal.
+
+![The Templates page in Omniscient with a LinkedIn connection note and two email templates, each with fields such as first_name and company](/assets/blog/product/message-templates.webp "Templates your team wrote, with fields that fill in from the record")
+
+**Use one on LinkedIn.** Open the person's profile with the Chrome extension on and press **Templates** in the side panel. Each one appears with this person's name and company already in it. Pick one, change what you like and press **Insert** to put it in LinkedIn's message box. You press Send on LinkedIn yourself.
+
+![The Omniscient side panel next to Amara Okafor's LinkedIn profile, with three templates filled in with her name and an Insert button](/assets/blog/product/extension-templates.webp "Each template is filled in for the person whose profile is open")
+
+**Plan the follow-ups.** The schedule from templates 14 to 16 can be a [workflow](/product/outreach/): a message, a wait of 7 days, a check for a reply, then the next message. Each step appears in your To do on its day, and the workflow stops when somebody replies. After you send one, the panel offers the next person on the list.
+
+![The Omniscient side panel after a message to Diego Ruiz was sent, with a Next button for Jordan Blake and a They replied button](/assets/blog/product/extension-sent-next.webp "Once a message is sent, the next person is one click away")
+
+**Add the date someone gives you.** If Priya says "ask me in September", press **They replied** and save her answer with a note. Then set a date field, such as Next contact, to September 1. A saved view of People sorted by that field shows who's due.
+
+The CRM and the extension are free. Workflows with LinkedIn steps sent from your own account are on the Growth plan, which is [$69 a month](/pricing/) for the whole team and includes one LinkedIn sender. By default it sends up to 15 requests and 40 messages a day. LinkedIn's rule on automation applies here too, and to extensions that read profiles, so consider that before you turn anything on.
 
 If you only write to a few people a week, the reminders in your calendar are a simpler choice.
 
@@ -354,5 +372,5 @@ A: Use the same structure and change the details. If the part in brackets would 
 ```
 
 ```cta
-Keep people, replies and follow-up dates in one place. Try Omniscient free.
+Save your own LinkedIn templates in Omniscient, and insert them with the person's name already filled in.
 ```

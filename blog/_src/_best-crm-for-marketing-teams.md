@@ -61,7 +61,7 @@ Here are the best marketing CRMs:
 ```tools
 Tool | Domain | Sends campaigns | Shows what they earned | Starting price
 HubSpot | hubspot.com | Yes | Yes | [$20/seat/month](https://www.hubspot.com/products/marketing)
-Omniscient | tryomniscient.com | No | Yes, from email and calls | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | No | Yes, source and UTM tags stay on each person | [$19/month for the whole team](/pricing/)
 ActiveCampaign | activecampaign.com | Yes | With the pipeline add-on | [$15/month for 1,000 contacts](https://www.activecampaign.com/pricing)
 Brevo | brevo.com | Yes | Simple pipeline | [$0 for 300 emails a day](https://www.brevo.com/pricing/)
 Nutshell | nutshell.com | As an extra | Yes | [$13/user/month](https://www.nutshell.com/pricing)
@@ -115,54 +115,74 @@ HubSpot is the best all-in-one choice for marketing if you'll use most of it. Bu
 ### 2. Omniscient
 
 - **Best for:** Teams that already send campaigns and want to see which ones bring in customers
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for marketing and sales together. It connects 1 inbox. Growth is $69 with 3 inboxes and adds website visitors, LinkedIn and hiring searches. The AI agent, Otto, is $20 a month for each person who uses it
 
-[Omniscient](/for/marketing/) is an agentic CRM that covers the whole sale, from finding leads to closing deals. For marketing, it takes over when a lead arrives. Someone fills in a form or responds to a lead ad, they're given an owner, and that person gets a Slack alert. The first email can go out right away.
+[Omniscient](/for/marketing/) is an agentic CRM for B2B teams. It takes over when a lead arrives: it saves the person with their source, gives them an owner, and keeps later emails, calls and deals on the same record. Its AI agent, Otto, can then report on that data and find more companies like your best customers.
 
-From then on, emails and calls are saved on the deal. You can ask "Which lead sources turned into deals this quarter?" and see the answer alongside your pipeline:
+It doesn't send newsletters, so you'd keep your email tool and use Omniscient for everything after the sign-up.
 
-![The Omniscient pipeline with deals by stage and amount](/assets/blog/product/pipeline-board.webp "Deals by stage, with the amount each one is worth")
+#### Forms that remember the campaign
 
-It also helps you build a target list. Name your best customers and ask for similar companies. You can see which companies visited your website, including those that never filled in a form:
+Build a form with the fields you need, and share it as a page or embed it on your site. Each submission creates the person and their company. The channel and UTM tags (the labels at the end of a campaign link) stay on the person, including visits that came from an AI assistant such as ChatGPT.
 
-![Companies that visited the website, listed in Omniscient](/assets/blog/product/website-visitors.webp "Companies that visited your site, whether or not they filled in a form")
+![The New form window in Omniscient, with a title, a source, a list of fields to tick, button text and a thank-you message](/assets/blog/product/new-form.webp "Each form has its own source, so you know where a lead began")
 
-If one of your LinkedIn posts does well, the Chrome extension can save the people who commented and look up their work emails:
+Forms you already have in Typeform, Tally, Jotform or Webflow connect directly. Any other tool, such as your webinar software, can post sign-ups to a webhook address, or you can import them as a CSV.
 
-![People who commented on a LinkedIn post, listed in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "People who commented on a post, ready to save as contacts")
+#### An owner for every lead
 
-Here are Omniscient's main features:
+Say your webinar on classroom air quality brings in 212 sign-ups, and five reps will follow up. Choose "Take turns" and each rep gets an equal share, or "Fewest open opportunities" to give more to whoever has room. Tick "Account owner first", and a school your team already sells to goes to the rep who knows it.
 
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+![Lead assignment settings in Omniscient set to Take turns, with three people picked, and a website form with 128 submissions below](/assets/blog/product/lead-capture.webp "Decide who gets new leads once, and every form follows it")
+
+The owner gets an email naming the person and the form. If you'd like the alert in Slack too, or a first email sent from a connected inbox, add those as steps in a workflow.
+
+#### A report on what each campaign earned
+
+Since the source stays on the person and the deal sits on the same record, you can filter your deals by it. With the AI add-on, you can ask in a sentence: "Which sources brought in deals over $5,000 this quarter?" The Build a report skill turns that into a report you can keep.
+
+The reasons come from sales conversations. Ask "What did webinar leads say about price?", and Otto answers from the emails and call notes, with the source of each point. That's useful when you write the next campaign.
+
+#### Companies that visited and didn't sign up
+
+On Growth, a small script or a Google Tag Manager tag shows which companies came to your site, with pages viewed and number of visits. It names the company and never the individual. Pricing, demo and contact pages count most toward a Hot label.
+
+![The Visitors list in Omniscient with five companies, the pages each one viewed and the number of visits](/assets/blog/product/website-visitors.webp "Brightline Freight viewed 14 pages in 4 visits")
+
+Press "Find buyers" on one of them, and Otto looks for up to 3 people there who match your ideal customer.
+
+#### The next target list, based on your best customers
+
+Ask for "companies like our best customers", or describe them: "Facilities directors at school districts in Michigan". Current customers and companies with an open deal are left out. Otto does this with the AI add-on, and one lead list that follows your ideal customer runs on every plan. Save the list, export it as a CSV for your ad platform or email tool, or add it to a workflow so the emails go out from a rep's connected address.
+
+Here are Omniscient's main features for marketers, with the plan each one needs:
+
+- **Website forms and lead assignment (Starter):** hosted or embedded, with the source and UTM tags saved
+- **Workflows (Starter):** a first email, a wait, a Slack alert or a field change when a lead arrives
+- **Email versions (Starter):** up to three per step, with opens, clicks and reply rates compared
+- **Saved views and export (free):** filter people by source and download them as CSV, Excel or JSON
+- **Website visitors (Growth):** companies from the last 90 days, with the pages they read
+- **Chrome extension (free):** save the people who commented on your LinkedIn post, up to 10 per click
+- **A lead list (free):** people who fit your ideal customer, with 25 on the free plan, 100 a month on Starter and 1,000 a month on Growth
+- **Reports from a question (AI add-on):** sources, stages and amounts, without building a chart by hand
+- **Mailchimp, Klaviyo, Brevo and ActiveCampaign connections (Starter):** look something up or send a contact across, one request at a time
 
 **Pros**
 
-- **Connects sources to deals:** You can see which channels produced real sales opportunities.
-- **Leads reach a person quickly:** New ones get an owner and a Slack alert.
-- **Finds similar companies:** Your best customers become the starting point for the next campaign list.
+- **Source and sale on one record:** You can follow a lead from its UTM tag to the amount it closed for.
+- **Clear handover to sales:** Each new lead has one owner, and your assignment rule decides who.
+- **Anonymous visits become useful:** You see the companies behind them and can find a person to contact.
+- **Marketing and sales pay once:** Three marketers and five reps share the same $69 plan.
 
 **Cons**
 
 - **No newsletters or bulk campaigns:** You'll need to keep a separate email tool.
-- **Questions about your data cost extra:** Asking Otto which sources became deals needs the AI add-on, at $20 a month for each person who uses it.
+- **No background sync with that tool:** Opens and clicks in Mailchimp don't copy onto the record, so pass sign-ups over by form, webhook or CSV.
+- **Questions about your data cost extra:** Reports and answers from Otto need the AI add-on, though filters and views don't.
+- **Three inboxes for the reps:** Growth connects 3 mailboxes, for sync and outreach together. With five reps, two would work without email sync.
+- **No landing page builder:** You get a hosted form, but full campaign pages are made elsewhere.
 
-Omniscient suits teams whose campaigns already run well but whose results are unclear. Three people pay $129 a month on Growth, with the AI agent for everyone. If you need a tool to send your newsletter, choose Brevo or ActiveCampaign.
+Omniscient suits teams whose campaigns already run well but whose results are unclear. Three marketers and five reps pay $69 a month on Growth, or $129 when the three marketers use Otto. If you need a tool to send your newsletter, choose Brevo or ActiveCampaign, and if you want campaigns and deals in one place, HubSpot is the strongest option here.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-marketing-teams&start=crm
@@ -526,7 +546,7 @@ In return, ask sales for two things: a reply to every lead within a day, and a r
 
 HubSpot is the strongest all-in-one if you have the budget. Brevo is the best place to start for low-cost email, and ActiveCampaign is better when you need detailed automations. Nutshell is a sensible middle option for a small company. EngageBay is worth trying if you want campaigns, deals and support together on a small budget, and Keap suits a service business that also takes bookings and payments.
 
-If your campaigns already go out and you need to see what they earn, keep your email tool and consider adding [Omniscient](/).
+If your campaigns already go out and you need to see what they earn, keep your email tool and consider adding [Omniscient](/). Its forms save the source and UTM tags on each lead, so you can filter your won deals by campaign.
 
 As a first step, set up the four fields above in the CRM you have today. After a month, you'll know whether you need a new tool or just better data in the current one. Either way, the next time someone asks what a campaign brought in, you'll have an answer you can be proud of.
 
@@ -544,9 +564,9 @@ A: Brevo's free plan sends up to 300 emails a day and has a simple pipeline. Hub
 Q: Can marketing and sales use the same CRM?
 A: Yes, and it's usually a good idea. Marketing finds out which leads became customers, and sales can see what someone was interested in before the first call.
 Q: Do you still need an email marketing tool with Omniscient?
-A: Yes, for newsletters and bulk campaigns. Omniscient sends sales emails and follow-ups from your own mailbox, and shows you which sources turn into deals.
+A: Yes, for newsletters and bulk campaigns. Omniscient sends sales emails and follow-ups from your own mailbox, and keeps the source on each person, so you can see which ones turn into deals. Mailchimp, Brevo, Klaviyo and ActiveCampaign can be connected for lookups, without a background sync.
 ```
 
 ```cta
-See which campaigns turned into customers. Start free in Omniscient with the CRM and 25 contacts.
+See which campaigns turned into customers, with the source saved on every lead. Start free in Omniscient with the CRM and 25 contacts.
 ```

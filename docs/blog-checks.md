@@ -4,6 +4,11 @@ Each post marks a price or claim "check" when it couldn't be confirmed on the ve
 
 ## Omniscient (applies to every post)
 
+- January 2, 2027: every post's Omniscient section was rewritten from `docs/omniscient-facts.md`, which was checked against the app's code, the help docs and /pricing/. Still to confirm:
+  - **WhatsApp Business:** posts state it as live, from /product/whatsapp/ and the owner's note of December 28. The app's integrations doc says it waits on Meta's review.
+  - **Site pages that disagree with the app:** /product/clean-data/ and /security/ say a merge can be undone, /integrations/ shows a question answered in Slack and says Omniscient never posts on LinkedIn, and /product/mcp/ lists five tools. The app can't undo a merge, doesn't answer in Slack, sends LinkedIn steps on Growth and has more than 80 MCP tools.
+  - **Facebook and Instagram lead ads:** built, waiting on Meta's app review, so posts describe the webhook route.
+  - **Not settled, so posts make no claim:** whether call note connections count toward the inbox limit, a SOC 2 report, how far back WhatsApp chats go, and direct connections for Xero, NetSuite, Shopify, DocuSign, Google Forms, WordPress.com and Microsoft Bookings.
 - Positioning: posts describe Omniscient as an agentic CRM built on Omniscience, the context layer agents query, with Otto answering through skills (see .claude/skills/omniscient-positioning). Deal Room, proposals and Contract Management are gone from every post.
 - monday CRM (December 27, 2026): seats are sold in packs of 3, 5, 10, 15, 20, 25, 30, 40 and up (team size menu on monday.com/crm/pricing). Price a team of 4 as 5 seats, 6 to 9 as 10, 12 as 15 and 35 as 40.
 - December 27, 2026: /pricing/ now shows Basic $39, Pro $69 and Enterprise $339 a seat a month billed yearly ($47, $83 and $407 monthly), plus leads at $0.04, $0.03 and $0.02 each. The 14-day Pro trial needs no card and includes 300 leads (it was 100 earlier that day). No Free plan. All drafts and docs/blog-prices.md match it. Live posts published before then still show older prices, and three (ai-powered-crm-platforms, omniscient-vs-day-ai, omniscient-vs-lightfield) still say 100 leads.

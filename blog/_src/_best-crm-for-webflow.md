@@ -43,7 +43,7 @@ col: Zapier or something like it | [~ Attio, Nutshell, and most others]
 
 An embed is a bit of code you copy from one tool and paste into your page. For that you need an active Site plan or a paid Workspace in Webflow.
 
-If the design of your form matters to you, choose the first or the third option. HighLevel has a fourth way, a script that reads your own form, and you'll find it in its review.
+If the design of your form matters to you, choose the first or the third option. HighLevel has a fourth way, a script that reads your own form, and you'll find it in its review. Omniscient isn't an app inside Webflow, but it takes replies from your own form once you connect Webflow in its settings.
 
 ## What to look for in a CRM for Webflow
 
@@ -60,7 +60,7 @@ Here are all 14:
 Tool | Domain | How it connects | Five people a month | Best for
 HubSpot | hubspot.com | App in Webflow | [$100](https://www.hubspot.com/products/sales) | Most marketing teams
 Attio | attio.com | Zapier or a form tool | [$180](https://attio.com/pricing) | Software companies
-Omniscient | tryomniscient.com | Its own form or the API | [$69 on Growth](/pricing/) | Visitors who don't fill in the form
+Omniscient | tryomniscient.com | Direct, or its own form | [$69 on Growth](/pricing/) | Visitors who don't fill in the form
 Nutshell | nutshell.com | Zapier, included free | [$65](https://www.nutshell.com/pricing) | Keeping your own form
 Pipedrive | pipedrive.com | Its own form or Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | A clear sales board
 ActiveCampaign | activecampaign.com | App in Webflow | [By contacts](https://www.activecampaign.com/pricing) | Automatic emails
@@ -157,60 +157,76 @@ Attio is a great match for a small software company, especially if someone on th
 
 ### 3. Omniscient
 
-- **Best for:** Finding out which companies visited your site and left
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that want their Webflow form in the CRM, and the companies that visited without filling it in
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, including Webflow forms and 1 inbox. Growth is $69 and adds website visitors, 3 inboxes and LinkedIn. Each person who uses the AI agent is $20 more
 
-[Omniscient](/) is an agentic CRM for business-to-business sales. Most CRMs begin their work when someone fills in your form. If 100 people look at your demo page in a week and two of them fill it in, Omniscient can help you see which companies were among the other 98.
+[Omniscient](/) is an agentic CRM for business-to-business sales. It brings in leads from your website, finds new ones, and keeps emails, meetings and deals on one record for each customer. Its AI agent, Otto, researches companies, drafts emails and suggests deal updates.
 
-You can see which companies visited, how many pages they viewed, and how often they came back:
+With a Webflow site, you get two things from it. Your own Webflow form sends its replies straight in, and a tracking script shows which companies looked at your pages and left. The examples use the company from this guide, which sells stock-keeping software to breweries.
 
-![Companies that visited a website, listed in Omniscient](/assets/blog/product/website-visitors.webp "The companies that visited, with the pages they viewed and their number of visits")
+#### Keep the form you designed in Webflow
 
-It shows the company and not the individual visitor. If a brewery group has come back four times, the next step is to find the person who manages its stock. Otto, the AI agent, can look for them, or you can open the group's website and use the Chrome extension:
+Open **Settings, Capture**, find Connected forms and pick Webflow. Once you approve the connection, tick the forms you want, such as "Book a demo". Omniscient adds the webhook in Webflow itself, so there's no Zapier account and no code to paste, and your page looks the same as before.
 
-![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "Pick a department and you'll see who works there, with a button to save them")
+When a brewery manager fills it in, Omniscient creates the person and the company. The owner gets an email with the person's name and the form they used.
 
-Otto can also write the first email and the follow-ups. When traffic is low, you can search for buyers directly, such as "head brewers at breweries with 20 to 200 people."
+You decide who that owner is under **Assignment**. **Take turns** rotates between the people you pick, and **Fewest open opportunities** gives the lead to whoever has the most room. Tick **Account owner first**, and a new request from a brewery you already know goes to the person who looks after it.
 
-There's no Webflow app for your form. You can use Omniscient's website form, which alerts the person in charge when someone new comes in, or have a developer connect your native form to the API.
+![Capture settings in Omniscient with leads shared by taking turns, account owner first ticked, and a demo request form below](/assets/blog/product/lead-capture.webp "Three people take turns here, and a known company goes to its own account owner")
 
-Here are Omniscient's main features:
+#### See which companies visited and left
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+Growth includes a small script that you add to your Webflow site, directly or through Google Tag Manager. The Visitors page then lists companies with the number of pages and visits, for the last 90 days.
+
+![The Visitors page in Omniscient, with five companies, the pages each one viewed and the number of visits](/assets/blog/product/website-visitors.webp "One company viewed 14 pages over 4 visits, and it still hasn't filled in a form")
+
+Say a brewery group viewed your pricing page three times this week. It's marked **Hot**, because it came in the last 30 days and matches your ideal customer, and pricing, demo and contact pages rank first. The list shows the company and never the individual visitor. Press **Find buyers**, and you get up to 3 people there who might be the one looking.
+
+#### Get from a company to a name
+
+You can also open the brewery's own website. In the Chrome extension, pick **Operations**, and it lists people who work there with their work emails. Save the operations manager and add her to a workflow without leaving the page.
+
+![The Omniscient side panel on a company's website, with Sales picked, an email pattern and four people to save](/assets/blog/product/extension-find-people.webp "Pick a department, then save the people you'd like to write to")
+
+A workflow for these visitors could be one email about counting kegs, a 3-day wait and one follow-up. It goes out from your own mailbox and stops when she replies.
+
+#### Know which ad a customer came from
+
+The channel and UTM tags (the labels on the end of an ad's link) stay on the person. When a deal closes three months later, you can still see that it began with the "stock-guide" campaign. Visits from AI assistants such as ChatGPT are recorded as a source too.
+
+To compare campaigns, filter your won deals by source, or ask Otto, "Which campaigns brought in the customers we won this quarter?"
+
+Here are Omniscient's main features for a Webflow team:
+
+- **Webflow forms (Starter):** tick your existing forms, and each reply becomes a person and a company
+- **Lead assignment (Starter):** by turns or by workload, with the account owner first if you choose
+- **Website visitors (Growth):** company names, pages and visit counts, with the best matches on top
+- **Source and UTM tags (Starter):** kept on each person from first visit to closed deal
+- **Lead finding:** one list on every plan that follows your ideal customer, such as operations managers at breweries with 20 to 200 employees. Extra searches need the AI add-on
+- **Email workflows (Starter):** follow-ups after a demo request, with up to 3 versions compared
+- **Call notes (AI add-on):** a summary and next steps after each demo on Zoom, Meet or Teams
+- **Software and SaaS setup (free):** stages from Lead to Won, renewals, plans and yearly revenue, added in one step
+- **Forecast and targets (Starter):** what five people should close this quarter
 
 **Pros**
 
-- **Shows interest a form would miss:** You can see which companies looked at your pages without getting in touch.
-- **Takes you from company to contact:** You can [find the right person](/product/find-leads/) and email them from the same tool.
-- **A full CRM as well:** Emails, meetings and deals are kept with each customer, so you don't need a second system.
+- **Your form keeps its design:** Replies arrive from the Webflow form itself, so there's no embed in someone else's style.
+- **Shows interest a form would miss:** You can see a company that read the pricing page and didn't get in touch.
+- **One price for five people:** Growth is $69 a month in total, which is less than HubSpot, Copper or Salesforce in the chart above.
+- **New leads have an owner:** Assignment rules decide who replies, so a request doesn't wait in a shared inbox.
 
 **Cons**
 
-- **No Webflow app:** Connecting your native form takes a developer.
-- **The AI is an add-on:** Having Otto look for people and write emails is $20 a month for each person who uses it, so Growth comes to $169 if all five of you do.
+- **Visitors need Growth:** The $19 plan takes in your form, but it doesn't name the companies on your site.
+- **It can't name every visitor:** You see the company and not the person, so finding the right contact is still a step you take.
+- **The AI is an add-on:** With Otto for all five people, Growth comes to $169 a month.
 - **No newsletters:** For bulk marketing email, you'd add a tool such as ActiveCampaign.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-webflow&start=crm
 ```
 
-Omniscient makes sense if you spend money on traffic and most visitors leave without contacting you. Five people pay $69 a month on Growth. If you want a CRM with its own Webflow app for form replies, HubSpot has one, at $100 for five.
+Omniscient makes sense if you pay for traffic and most visitors leave without contacting you. Five people pay $69 a month on Growth, or $109 if two of them use Otto. If you only need form replies in a CRM with marketing tools beside it, HubSpot has an app inside Webflow, at $100 for five.
 
 ### 4. Nutshell
 
@@ -630,7 +646,7 @@ For most teams, it's HubSpot. The app works with your own form, and $100 a month
 
 If your customers need a few emails before they talk to you, choose ActiveCampaign. Software companies that want more flexibility will like Attio, and agencies that build sites for clients should look at monday CRM for projects or HighLevel for lead follow-up. On a small budget, Nutshell works with your own form and Bigin has one of the lowest prices for a team.
 
-If plenty of people visit and few of them get in touch, [Omniscient can show you which companies they're from](/). You can see it on your own traffic in the 14-day trial.
+If plenty of people visit and few of them get in touch, [Omniscient](/) can show you which companies they're from, and it takes in your Webflow form as well. Add the script during the 14-day trial, and check after a week how many of the companies you'd want as customers.
 
 A good next step is to send a test reply through your current form and see how long it takes to reach the right person. That will tell you exactly what your new CRM needs to improve. Good luck with it!
 
@@ -645,7 +661,7 @@ A: No. It saves your form replies and emails them to you. To give each lead to s
 Q: What is the best CRM for Webflow?
 A: HubSpot for most teams, because its app takes replies from your own form. ActiveCampaign has an app too, Nutshell includes a Webflow connection on every plan, and Attio works well with Zapier.
 Q: Can you connect Webflow to a CRM without Zapier?
-A: Yes. You can install an app (HubSpot or ActiveCampaign), embed the CRM's own form (such as Pipedrive, Close, Copper, Zoho CRM, or monday CRM), add HighLevel's tracking script, or have a developer use the API.
+A: Yes. You can install an app (HubSpot or ActiveCampaign), embed the CRM's own form (such as Pipedrive, Close, Copper, Zoho CRM, or monday CRM), connect your Webflow form in Omniscient's Capture settings, add HighLevel's tracking script, or have a developer use the API.
 Q: Do you need a paid Webflow plan to embed a form?
 A: Yes, you need an active Site plan or a paid Workspace to embed code. If you don't have one, you can link a button to a form that lives on another page.
 ```

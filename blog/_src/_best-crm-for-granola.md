@@ -15,7 +15,7 @@ Granola turns the rough notes you type on a call into a clean summary. If that s
 
 CRMs close that gap in different ways. Some save a note when you click a button, others pick notes up from a folder, and a few have an AI agent that reads the note and works from it.
 
-This guide compares the 12 best CRMs for Granola users so you can pick the one that fits your team. For each, you'll find how the note gets there, the main features, the pros and cons, and the price for a team of five. One of the 12, Omniscient, doesn't connect to Granola. It's included because it writes its own meeting notes, which suits teams that only take notes on customer calls.
+This guide compares the 12 best CRMs for Granola users so you can pick the one that fits your team. For each, you'll find how the note gets there, the main features, the pros and cons, and the price for a team of five. One of the 12, Omniscient, doesn't connect to Granola. It's included because it writes its own notes from Google Meet, Zoom and Teams transcripts, which suits teams that only take notes on customer calls.
 
 ## What to look for in a CRM for Granola
 
@@ -72,57 +72,80 @@ folk | folk.app | Copied by Zapier | [$24/user/month](https://www.folk.app/prici
 ### 1. Omniscient
 
 - **Best for:** B2B teams whose notes are nearly all from customer calls
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the whole team, which connects one person's inbox and calendar. Growth is $69 with 3 connected inboxes and LinkedIn. The AI agent writes the call notes, at $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM for the whole sale, from finding leads to closing deals. With Granola and a CRM, you move a note from one app to the other. Here, the note is written inside the CRM, from your Google Meet, Zoom or Teams call, and no bot joins the meeting.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It finds leads, emails them and tracks each deal, and its AI agent, Otto, writes notes from your customer calls straight onto the record. With Granola and a CRM, a note is written in one app and sent to another. Here, it starts on the deal.
 
-Otto, its AI agent, then suggests changes to the deal. Say you sell language classes to hotels, and a client tells you they'd like to begin on March 14 and that their regional manager has to approve it. Otto would suggest a new close date and next step based on what the client said:
+It has no direct connection to Granola. This guide includes it for teams that could do without a separate notetaker.
 
-![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
+#### How call notes work without Granola
 
-A colleague covering the account can ask what the client said about the budget and get the answer with the call it came from.
+Otto writes from the transcript that Google Meet, Zoom or Microsoft Teams creates, so no bot joins the meeting. You pick external meetings only, all meetings or none, which means internal calls can stay out of the CRM.
 
-You can also add your own notes from the Chrome extension while you're on someone's LinkedIn profile:
+After a call, open the meeting and read a summary, a list of what you learned, and next steps with names. On the deal, the same notes sit in the timeline between the emails that came before and after.
 
-![Notes about a person in the Omniscient side panel](/assets/blog/product/extension-notes.webp "Your notes on a person, next to their LinkedIn profile")
+![Call notes in Omniscient titled Brightline rollout planning, with what was learned and next steps for both sides](/assets/blog/product/call-notes.webp "The notes are saved on the meeting, the customer and the deal")
 
-Omniscient is for conversations with customers. If you use Granola for team meetings, interviews and webinars as well, you'd still need it for those.
+There's one real difference from Granola. Granola builds on the rough notes you type during the call, so your own emphasis shapes the summary. Otto works from what was said. If you want to add your view, write a note on the company or the deal. The Chrome extension has a Notes tab for this too, next to a person's LinkedIn profile.
 
-Here are Omniscient's main features:
+![The Notes tab in the Omniscient side panel, with a box to add a note and two dated notes about a person](/assets/blog/product/extension-notes.webp "Add what the transcript won't show, such as who really decides")
 
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### What changes on the deal
+
+Say you sell language classes to hotels. A client tells you, "We'd like to begin on March 14, and our regional manager has to approve it." Otto suggests these changes:
+
+- **Close date:** before March 14, when the classes begin
+- **Next step:** send the plan to the regional manager for approval
+
+Each suggestion shows the client's sentence, and you press the check mark to accept it or the X to dismiss it. You can also add the regional manager to the deal as the Decision maker, so a colleague can see who has the final say.
+
+On the deal below, the close date would move to December 18 and the next step would gain a deadline.
+
+![A deal in Omniscient with a suggested close date and a suggested next step, each with a check mark and an X beside it](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
+
+#### Asking about past calls
+
+A colleague covering the hotel account can ask, "What did the Seaview Hotel say about budget?" Otto answers from the calls, emails and notes, with the source of each point. You can ask in the app.
+
+Before the next meeting, a one-page brief is ready up to a day ahead. For this client, it would list the regional manager's approval as an open item and suggest asking how many staff will join the first class.
+
+#### Bringing in notes you already have
+
+Your Granola notes won't sync, and there are three ways to carry over the ones that matter:
+
+1. **Paste the summary** into a note on the deal. For a handful of open deals, this is the quickest.
+2. **Upload a transcript** as a .txt, .vtt or .srt file, and Otto writes fresh notes from it.
+3. **Use the API** if you have a developer and a long history to move.
+
+Start with open deals, because those are the notes your team will read again soonest.
+
+Here are Omniscient's main features for a team that takes notes on customer calls:
+
+- **Call notes (AI add-on):** from Google Meet, Zoom and Teams transcripts, with no credits used
+- **Deal updates (AI add-on):** stage, amount, close date and next step, suggested with a quote
+- **Fields Otto fills (AI add-on):** add Number of staff or Languages to a deal, and Otto suggests the value from a call
+- **Meeting briefs (AI add-on):** who's coming, where things stand and what to ask
+- **Wrap up a call (AI add-on):** a ready-made skill, or saved set of steps, for what to do once a meeting ends
+- **Notes page (free):** every note your team has typed, with its record, author and date
+- **Email and calendar sync (Starter):** the messages around each call, for 1 account or 3 on Growth
+- **Lead list (free):** HR directors at hotel groups, or whoever your ideal customer is, on one list. The AI add-on adds searches you type
+- **Outreach (Starter):** unlimited emails from a connected mailbox, paused when someone is out of office
 
 **Pros**
 
-- **Nothing to transfer:** Notes are on the deal as soon as they're written, so there's no folder or Zapier rule to maintain.
-- **Suggested deal updates:** [Calls lead to proposed changes](/product/meetings/) in the close date, amount and next step.
-- **Preparation for the next call:** You get a one-page brief that pulls together the history with that client.
-- **Leads and outreach too:** It [finds new buyers](/product/find-leads/) and emails them from your own mailbox.
+- **Nothing to transfer:** There's no folder, button or Zapier rule between the note and the deal.
+- **Calls lead to updates:** [Suggested changes](/product/meetings/) cover the close date, amount and next step, so the forecast follows the conversation.
+- **Your own notes still have a place:** You can type on any record, or from the browser panel.
+- **Leads and outreach too:** It [finds new buyers](/product/find-leads/), with 1,000 new contacts a month on Growth.
 
 **Cons**
 
-- **No Granola connection:** Notes you've already taken in Granola won't sync across.
-- **The note-taking is an add-on:** Call notes and deal updates come with the AI agent, at $20 a month for each person who uses it.
-- **Only for sales conversations:** It doesn't replace Granola for internal meetings.
+- **No Granola connection:** Notes you've already taken need to be pasted, uploaded or moved with the API.
+- **No live notepad for a call:** You don't type along and have the AI tidy it up, which is what many people like about Granola.
+- **Three connected accounts for five people:** Growth connects 3 inboxes with their calendars, and Starter 1. The other two would upload transcripts or read the shared records.
 - **Newer product:** It has a shorter track record than HubSpot or Salesforce.
 
-Omniscient fits teams that want call notes, deal updates and outreach in one system. If your team likes writing in Granola or uses it all week, choose Attio or HubSpot and keep both tools.
+Omniscient fits teams that want call notes, deal updates and outreach in one system. Five people pay $169 a month on Growth with the AI agent for everyone, and there's no Granola bill on top. If all five of you run customer calls, if your team likes writing in Granola, or if you use it all week for interviews and team meetings, choose Attio or HubSpot and keep both tools.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-granola&start=crm
@@ -533,7 +556,7 @@ Your budget has to cover both the CRM and Granola. Five people on Granola Busine
 
 Zoho CRM on Standard would be $140, made up of $70 for the CRM and $70 for Granola.
 
-Omniscient has the second-lowest total, $1 below HubSpot. That's Growth with the AI agent for everyone, and it comes with 1,000 new contacts a month and the email outreach to reach them. If you don't need new leads, Clarify with Granola costs less, and the other CRMs let you keep writing your notes the way you do now.
+Omniscient has the second-lowest total, $1 below HubSpot. That's Growth with the AI agent for everyone. It comes with 1,000 new contacts a month, and with sync and outreach for 3 of the five inboxes. If you don't need new leads, Clarify with Granola costs less, and the other CRMs let you keep writing your notes the way you do now.
 
 You may not need five Granola seats, either. If only three people talk to clients, start with three and add more when someone asks for it.
 
@@ -560,7 +583,7 @@ That puts the agreement in the transcript in plain words. It also gives the clie
 
 For most teams, Attio or HubSpot is the best CRM for Granola, because both can take notes from a folder and file them on the right record. Attio is lighter and works well for up to ten people. HubSpot is better if you want calls in your reports or share clients with marketing.
 
-Choose Clarify if you want the deal updated from the note, and Day AI if you want to ask questions across all your past notes. Investors should compare Affinity with 4Degrees. If almost all your notes are about customers, [Omniscient](/) can write them for you and suggest the deal changes. You can test it on real calls during the 14-day trial.
+Choose Clarify if you want the deal updated from the note, and Day AI if you want to ask questions across all your past notes. Investors should compare Affinity with 4Degrees. If almost all your notes are about customers, [Omniscient](/) can write them for you and suggest a new close date, amount or next step for each deal. You can test it on real calls during the 14-day trial.
 
 A simple next step is to connect one Granola folder to your top choice and send it three recent notes. If they land where a colleague would look, you've found a good match.
 

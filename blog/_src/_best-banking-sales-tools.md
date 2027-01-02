@@ -37,7 +37,7 @@ Before you book a demo, think about these questions:
 ```tools
 Tool | Domain | What it's for | Starting price | Best for
 RelPro | relpro.com | Business leads and loan data | [By quote](https://www.relpro.com/pricing) | Commercial bankers
-Omniscient | tryomniscient.com | Prospecting and follow-up | [From $19 a month for the whole team](/pricing/) | Small teams winning new business clients
+Omniscient | tryomniscient.com | Prospect lists, outreach and pipeline | [From $19 a month for the whole team](/pricing/) | Small teams winning new business clients
 IBISWorld | ibisworld.com | Industry research | [By quote](https://www.ibisworld.com/solutions/commercial-banking/) | Preparing for meetings
 360 View CRM | abrigo.com | Banking CRM | [By quote, on asset size](https://www.abrigo.com/software/banking-crm/) | Community banks and credit unions
 LinkedIn Sales Navigator | linkedin.com | People search and alerts | [About $90 a month, billed yearly](https://business.linkedin.com/sell/sales-navigator/compare-plans) | Introductions and job changes
@@ -85,38 +85,73 @@ If your bankers sell to established businesses, start here. Bring three companie
 ### 2. Omniscient
 
 - **Best for:** Small commercial teams, lenders and brokers who need to reach new business owners
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the team, including 1 connected inbox. Growth costs $69 and connects 3 inboxes plus LinkedIn. The AI agent is a $20 add-on for each banker who uses it
 
-[Omniscient](/) is an agentic CRM that finds companies, helps you write to them and keeps the relationship moving after they reply. A small team can use it for new business without waiting for a bank-wide project.
+[Omniscient](/) is an agentic CRM for teams that sell to businesses. It combines a database of business contacts, email outreach and a pipeline, and its AI agent, Otto, does part of the work in all three. For a commercial banker, that covers the stretch from choosing who to call in your county to the first few meetings.
 
-You could tell Otto, its AI agent, "Find owners and CFOs of dental groups and medical practices in Columbus with 20 to 100 employees." It looks up the people, checks their emails and drafts a note for you to read. Once someone answers, Otto prepares a page before the meeting and writes the follow-up when it's over.
+It works beside your bank's main systems. It holds business contacts and conversations, while balances, loans and applications stay in the core.
 
-![The people list in Omniscient, showing names, email addresses, job titles and companies](/assets/blog/product/people-list.webp "A prospect list shows who to talk to at each company")
+#### Find owners and CFOs in your county
 
-Here are Omniscient's main features:
+Type the companies you lend to, in plain words: "Owners, CFOs and practice administrators at dental groups and medical practices in Columbus, Ohio with 20 to 100 employees." Otto turns that into a search by title, industry, size and place. You check the first 8 people, press Looks right, and get the rest as a named list with work emails.
 
-- **2 prospecting agents:** they keep looking for companies that match, as part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, and 1,000 more cost $30
-- **Email outreach with follow-ups:** sent from your own mailbox
-- **Call notes:** from your meeting transcripts, with next steps
-- **Meeting briefs:** who's coming, what they've said and what's still open
-- **Roles, field permissions and audit logs:** so you decide who can see and change what
-- **LinkedIn steps:** you can send them by hand, which is wise, since LinkedIn [forbids automation it hasn't approved](https://www.linkedin.com/help/linkedin/answer/a1341387)
+Without the AI add-on, you still get one lead list on every plan. Describe the titles, industry, size and county once, and people who fit keep coming in until your monthly contacts are used. That may be enough for a banker who covers one industry.
+
+Your current customers are left out of a search when they're saved in Omniscient, so importing a list of business customers' names and websites first is worth the few minutes. A CSV file can hold up to 5,000 rows. Check with your compliance team before you upload it.
+
+![The people list in Omniscient, showing names, email addresses, job titles and companies](/assets/blog/product/people-list.webp "Saved prospects, with the title and company that tell you who to ask for")
+
+On Growth, you can also search by hiring. A request such as "manufacturers in Franklin County hiring machine operators in the last 30 days" finds companies that are adding people, which can mean they're also pricing equipment or a larger building. Each lead links to the job post.
+
+#### Send eight approved emails a week
+
+Save your compliance-approved message under Settings, Templates, with fields such as {{first_name}} and {{company}}. Then build a workflow: the first email, a five-day wait, and one follow-up in the same thread. Emails leave from the banker's own address on weekdays, and the follow-up is skipped for anyone who replies or books a meeting.
+
+![A workflow's email step in Omniscient, with the message text on the right and a green Approved label under it](/assets/blog/product/workflow-email-step.webp "The wording of each step is open to read and edit before the workflow goes live")
+
+LinkedIn steps can sit in the same workflow, and you can send those by hand from a To do list. That's the careful choice for a bank, since LinkedIn [forbids automation it hasn't approved](https://www.linkedin.com/help/linkedin/answer/a1341387).
+
+#### Move a relationship from first meeting to funded
+
+There's no ready-made setup for banks, so you build the pipeline by hand under Edit stages. A commercial team might use Identified, First meeting, Needs review, Term sheet out, Credit approval and Funded, each with its own win chance. Useful fields on the deal are Loan amount, Current bank, Loan maturity and Deposits expected.
+
+Say an owner tells you on a video call that her equipment loan at another bank matures in August. Otto writes the call notes from the meeting transcript and suggests a next step, such as "Send lease and loan comparison by Friday", with her sentence beside it. You press the check mark to save it, and add August 31 to Loan maturity. A saved view sorted by that field then shows who to call each spring.
+
+![A list of pipeline stages in Omniscient from Lead to Lost, each with a win chance, and an Add stage button](/assets/blog/product/edit-stages.webp "Rename these to your own steps, such as Needs review and Credit approval")
+
+#### Decide who can see and change what
+
+Your vendor risk team will ask about access. Paid plans include roles, permissions on single fields, single sign-on, two-step verification and an audit log of sign-ins and security changes. Each mailbox has its own sharing level too, so a banker can show colleagues that an owner was contacted without showing the message.
+
+![The audit log in Omniscient, listing each member's sign-ins with browser, country and time](/assets/blog/product/audit-log.webp "Sign-ins and security changes, with a button to download the log")
+
+Here are Omniscient's main features for a commercial banking team:
+
+- **One prospect list (free):** owners and finance leaders who match the industry, size and place you set
+- **Searches by sentence (AI add-on):** a separate list for dental groups, machine shops or any other industry
+- **New contacts (Starter):** 100 a month with a verified work email. Growth has 1,000, and 1,000 more cost $30
+- **2 more prospecting agents (AI add-on):** they keep looking for companies that match, and can wait for your approval
+- **Email outreach (Starter):** first messages and follow-ups from a banker's own mailbox
+- **Meeting briefs (AI add-on):** who's coming, where things stand and what to ask, up to a day ahead
+- **Call notes (AI add-on):** from Google Meet, Zoom or Teams transcripts, with next steps for each side
+- **Pipelines and custom fields (free):** one pipeline for loans and another for treasury services
+- **Roles, field permissions and audit logs (Starter):** control over what each person can open and edit
+- **Chrome extension (free):** save an owner from LinkedIn, or find people from a company's website
 
 **Pros**
 
-- **You can begin this week:** Contacts, outreach and the CRM come together.
-- **The price is public:** Five bankers on Growth, each with the AI agent, cost $169 a month.
-- **Follow-up gets easier:** You can see each morning who's waiting to hear from you.
+- **You can begin with one team:** Three bankers can search, write and track replies without connecting to the core system.
+- **The price is public:** Five bankers on Growth, each with the AI agent, cost $169 a month, and there's no yearly contract.
+- **Mornings are planned:** A weekday digest email lists the day's meetings, emails to answer and deals that need attention.
 
 **Cons**
 
-- **It doesn't connect to core banking systems:** Balances and loans stay where they are.
-- **No UCC or SBA loan data:** Use RelPro for that, or free public records.
-- **It isn't made for consumer banking:** Its contacts are people at companies.
-- **Your bank will need to review it:** Talk to your vendor risk team first, and keep account data out of it unless they've agreed.
+- **It doesn't connect to core banking systems:** It can't show a prospect's existing accounts or balances.
+- **No UCC or SBA loan data:** You won't see who a company borrows from now. RelPro covers that, and some public records are free.
+- **It isn't made for consumer banking:** Its contacts are people at companies, so it won't help with homebuyers or branch customers.
+- **Your bank will need to review it:** Keep account data out of it unless your vendor risk team has agreed.
 
-Omniscient fits a team of one to ten bankers with a growth goal and no prospecting system. A bank that wants tellers, lenders and service staff on the same record will be better off with 360 View CRM.
+Omniscient fits a team of one to ten bankers with a growth goal and no prospecting tool. Two bankers pay $109 a month on Growth with the AI agent for both. Teams that want to see loan filings before they call should start with RelPro. A bank that wants tellers, lenders and service staff on the same record will be better off with 360 View CRM.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-banking-sales-tools&start=crm
@@ -466,14 +501,14 @@ A first email might read like this:
 
 There's no rate in it, and it doesn't mention a loan filing, which could feel a little unsettling. Send it past your compliance team once, and you can reuse the approved version.
 
-![A meeting brief in Omniscient with the reason for the meeting, who's coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A short brief helps two colleagues walk in with the same plan")
+![A meeting brief in Omniscient with the reason for the meeting, who's coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "Otto's brief for a customer meeting. For a first visit to a metal shop, it would list the owner, what they've told you and what to ask")
 
 Then keep going. Many owners will tell you they're happy with their bank, and today they mean it. A friendly note every quarter puts you first in line when their banker leaves.
 
 ## Which banking sales tool should you choose?
 
 - **You need new commercial clients and want lending data:** RelPro Premium.
-- **You're a small team that needs contacts, outreach and follow-up:** [Omniscient](/).
+- **You're a small team that needs contacts, outreach and follow-up:** [Omniscient](/), at $109 a month for two bankers on Growth with the AI agent.
 - **You want one record for the whole bank:** 360 View CRM.
 - **Your customers only use one product:** FI Works.
 - **You often lower your rate to win:** Q2 Relationship Insights.
@@ -505,5 +540,5 @@ A: FDIC BankFind Suite and the SBA's lender reports are free and official. They 
 ```
 
 ```cta
-Find local business owners and reach out this week. Start free in Omniscient with the CRM and 25 contacts.
+Find owners and CFOs in your county, and keep every conversation with them on one record. Start free in Omniscient with the CRM and 25 contacts.
 ```

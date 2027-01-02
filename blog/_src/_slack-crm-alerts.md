@@ -114,19 +114,37 @@ Keep an eye on credits, since most workflow blocks use one each time they run. A
 
 ### Omniscient
 
-**Best for:** B2B teams that want to act on an alert and ask about the deal in the same Slack thread.
+**Best for:** B2B teams that want a few alerts and one daily summary in a single Slack channel.
 
-In [Omniscient](/integrations/), click Add to Slack in Settings, under Apps. Then create a [workflow](/product/workflows/). You choose what starts it (a new lead, a stage change or a schedule), add a wait or a condition if you need one, and finish with a Slack alert to the owner or a channel.
+[Omniscient](/integrations/) is an agentic CRM for B2B teams, which means it has an AI agent, called Otto, that works on the same deals as your team. An owner or admin connects Slack once: open Settings, go to Integrations, click Add to Slack and pick a channel, such as #sales. Omniscient posts its alerts and its daily summary there. Then you'd set up the three alerts for the sign company like this.
 
-![A workflow in Omniscient: an opportunity moves to Proposal, waits 3 days, then either notifies the owner or sends a follow-up](/assets/blog/product/workflow.webp "A workflow that waits three days, checks for a reply, then tells the owner")
+**1. New lead.** Add a form in Omniscient, or connect one from Typeform, Tally, Jotform or Webflow. Each entry gets an owner, either by taking turns or by who has the fewest open deals. A [workflow](/product/workflows/) that starts when a person is created then ends with a **Notify owner** step, which tells the owner in the app and posts your message in the Slack channel. The owner also gets an email about the new lead.
 
-The team also receives a digest each weekday morning, which suits updates that can wait a day.
+**2. Deal won or lost.** Start a second workflow when a deal moves to Won or Lost. End with the same Notify owner step and write the message yourself, for example "Riverside Medical signed. Please book the installation."
 
-![A morning digest email from Omniscient with today's meetings, the emails to answer and the deals that need attention](/assets/blog/product/morning-digest.webp "The weekday digest, with meetings, emails to answer and deals that need attention")
+**3. Quote with no answer.** Start when a deal moves to your quote stage, wait 14 days and check for a reply. If there isn't one, the last step notifies the owner. The workflow below has the same parts with a three-day wait, and it sends the customer a follow-up if they haven't replied:
 
-You can ask questions in the channel too. Type "@Omniscient who signs off on this one?" under an alert, and it answers with the email the name came from.
+![A workflow in Omniscient: an opportunity moves to Proposal, waits 3 days, then either notifies the owner or sends a follow-up](/assets/blog/product/workflow.webp "Change the wait to 14 days and notify the owner to get alert number three")
 
-Plans start at $19 a month for the whole team, and the AI agent that answers questions is $20 a month for each person who uses it. If you're happy with your current CRM, there's no need to switch for alerts alone, since the other tools here handle the basic ones well.
+#### Keep the rest in a digest
+
+Updates that can wait a day go in one message. In your notification settings, you connect the team digest to Slack, and it arrives each weekday morning.
+
+![Digest settings in Omniscient with an email digest option and a team digest connected to Slack](/assets/blog/product/slack-digest.webp "The team digest in Slack is switched on here")
+
+Each person can also get their own by email. It lists today's meetings, emails to answer and deals that need attention, so none of those needs a separate alert.
+
+![A morning digest email from Omniscient with two meetings, three emails to answer and two deals that need attention](/assets/blog/product/morning-digest.webp "Two meetings, three emails to answer and two deals to look at")
+
+#### Ask about the deal when an alert comes in
+
+When the Riverside Medical alert arrives, open the deal in Omniscient and ask Otto "Who signs off on this one?" The answer gives the name and the email it came from. "What did Carla say about facilities?" works the same way. This happens in Omniscient, since Otto doesn't answer inside Slack.
+
+![Otto in Omniscient answering what Brightline agreed to on the last call, with what's still open and a Confirm button](/assets/blog/product/otto-what-they-agreed.webp "Ask about the deal after an alert, and check the source")
+
+Workflows, forms and the team digest are on both paid plans: Starter at $19 a month for the whole team, and Growth at $69. Questions to Otto need the AI add-on, at $20 a month for each person who uses it. Five salespeople would pay $169 on Growth with the add-on for everyone.
+
+There are three limits to know about. Everything posts to one channel, so lost deals can't go to #sales while new leads go to #leads. The reply check in alert 3 only sees emails in connected inboxes, and Growth connects 3 for the whole team. Buttons inside the alert for creating a task or updating a deal, as HubSpot offers, aren't included. If you're happy with your current CRM, there's no need to switch for alerts alone, since the other tools here handle the basic ones well.
 
 ### Other CRMs
 
@@ -172,5 +190,5 @@ A: Send it to one person when only they can act on it. Use a channel when somebo
 ```
 
 ```cta
-Know when a deal moves, and ask about it in the same thread. Try Omniscient free.
+Know when a deal moves, and start each day with one summary in Slack. Try Omniscient free.
 ```

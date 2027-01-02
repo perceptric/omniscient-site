@@ -150,54 +150,76 @@ folk is an excellent choice if your work comes from relationships. If you mainly
 
 ### 3. Omniscient
 
-- **Best for:** Finding new business clients
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Small studios and partnerships on Macs that need more business clients
+- **Pricing:** [From $19 a month](/pricing/) for both of you, with 1 inbox and 100 new contacts. Growth is $69 a month with 3 inboxes, and the AI agent is $20 more for each of you who wants it
 
-[Omniscient](/) is an agentic CRM that covers the sale from finding buyers to closing the deal. It's useful for small companies that are good at their work but have little time to look for clients.
+[Omniscient](/) is an agentic CRM for B2B sales that runs in your browser. "Agentic" means it has an AI agent, called Otto, which looks for clients, drafts emails and writes notes from your calls. There's no Mac app, so it's on this list for what it does once it's open.
 
-You describe who you want to reach, for example "furniture brands in the Midwest with their own online shop, and whoever is in charge of marketing". Otto, its AI agent, returns a list of people with verified work emails, drafts a message for each one, and follows up if they don't answer.
+The examples below are for a two-person product photography studio that wants more furniture brands as clients.
 
-It also keeps track of your calls. After a long conversation, you can ask what the client agreed to:
+#### Running it on your Mac
 
-![Otto answering what a client agreed to on the last call, with a next step to confirm](/assets/blog/product/otto-what-they-agreed.webp "Ask what was agreed, and save the next step")
+You have two ways to open it. In Safari, choose Add to Dock, and Omniscient gets its own icon and window, which you can reach with Command-Tab. The steps are [further down this page](#how-to-put-any-crm-in-your-dock).
 
-There's no Mac app. You use it in a browser, and you can add it to your Dock like any other site. In Chrome, there's also an extension that saves people from LinkedIn with a note about how you met:
+The side panel for LinkedIn and Gmail is a Chrome extension. It works in Chrome, Edge, Arc and Brave, and it doesn't run in Safari. Many people will end up with the CRM in their Dock and one of those browsers for LinkedIn.
 
-![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Pick a list, add a note, and save")
+Google Workspace, Outlook and Microsoft 365 connect with a normal sign-in. Other mailboxes connect over IMAP, the standard most mail services support, with an app password.
 
-Here are Omniscient's main features:
+![Omniscient's Connect email window with a Fastmail address recognized and a field for the app password](/assets/blog/product/connect-other-email.webp "A mailbox outside Google and Microsoft connects with an app password")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### Finding brands to photograph for
+
+You describe the clients you want, and Omniscient keeps one lead list filled with people who fit. Every plan has this, and it uses your monthly contacts.
+
+With the AI add-on, you can also ask Otto for a list in a sentence, such as "heads of marketing at furniture brands in the Midwest with 20 to 200 employees". It shows 8 people first, and you say which ones fit. Then you get the full list with verified work emails, and you save the ones you want.
+
+You can also save someone while you read their LinkedIn profile. The panel has a box for a note, so "met at the furniture fair, unhappy with their catalog photos" is on the record before you forget it.
+
+![A LinkedIn profile next to the Omniscient side panel, with a list picked and a note about where you met](/assets/blog/product/extension-save-profile.webp "Pick a stage and a list, add a note, and press Save to Omniscient")
+
+Otto can draft the first email from your Knowledge, which is where you describe your services and prices. It goes out from your own address, and follow-ups stop when the brand replies.
+
+#### Following a project from inquiry to signature
+
+In Settings, you can turn on the Agency and consulting setup. Your pipeline then has Inquiry, Discovery call, Proposal sent, Negotiation and Signed. Deals get fields for Services and Start date, and there's a Projects object with Status, Health and Due date. So when a brand signs for 60 product shots, you can create the project and its deadline in the same place.
+
+If a client emails "we'd like to start on March 3 with the chairs", Otto suggests March 3 as the start date, with that sentence next to it. You press the check mark to accept it.
+
+#### Checking what a client agreed to
+
+After a call on Google Meet, Zoom or Teams, Otto writes notes from the transcript. Later, you can ask "what did they agree to on the last call?" and get the points in a few lines, with a next step ready to save.
+
+![Otto's answer about what a client agreed to on Monday's call, with a card to save the next step](/assets/blog/product/otto-what-they-agreed.webp "What was agreed, what's still open and a next step to confirm")
+
+For a studio, that settles questions such as whether retouching was included or how many products were in the first batch.
+
+Here are Omniscient's main features for a small studio on Macs, with the plan each one needs:
+
+- **One lead list (free):** people at the kind of company you describe, with work emails
+- **Extra client searches (AI add-on):** typed to Otto, by job title, industry, company size and place
+- **New contacts (Starter):** 100 work emails for the studio each month, and ten times that on Growth
+- **Email and calendar sync (Starter):** up to a year of history from Gmail, Outlook or an IMAP mailbox
+- **Agency setup (free):** stages, retainers and projects, which you can rename
+- **Email follow-ups (Starter):** sent from your address on a schedule you set
+- **Call notes (AI add-on):** written from the transcript, with no bot in the meeting
+- **Morning digest (Starter):** today's meetings and the emails to answer, in Apple Mail or any mail app
+- **Chrome extension (free):** saves people from LinkedIn and company websites
+- **CSV import (free):** up to 5,000 rows in a file, so an export from another CRM fits
 
 **Pros**
 
-- **It finds clients for you:** [Lead lists](/product/find-leads/) with verified emails are on both plans.
-- **It handles the outreach:** Otto [writes the messages and follows up](/product/outreach/) from your own mailbox.
-- **Answers about any client:** You can [ask what was said or agreed](/product/ask-ai/).
+- **It looks for clients as well as storing them:** That's rare among the CRMs here, and it's the reason to choose it.
+- **Ready for project work:** The agency setup covers the sale and the job that follows.
+- **Works with more than Gmail:** A Fastmail or custom-domain address can connect too.
 
 **Cons**
 
-- **No Mac app:** You'll need the browser or a Dock shortcut.
-- **The highest price in the chart:** Two people pay $109 a month on Growth with the AI agent, while three CRMs here are free for two. Starter is $19 without the AI.
+- **No Mac app:** Attio, folk, Daylite and Bigin all have one.
+- **The side panel doesn't work in Safari:** You'd need Chrome, Edge, Arc or Brave for LinkedIn.
+- **The highest price in the chart:** Two people pay $109 a month on Growth with the AI agent, while three CRMs here are free for two.
 - **For business clients only:** It finds people through their work, so it won't help much if you sell to families or couples.
 
-Omniscient is worth trying if you need more clients than you have now and they're businesses. If you have enough work and mainly want a good Mac app to organize it, choose Attio.
+Omniscient is worth trying if you have room for more clients and they're businesses. Two people can start with Starter and Otto for one of them, at $39 a month. If you have enough work and mainly want a good Mac app to organize it, choose Attio.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-mac&start=crm
@@ -518,7 +540,7 @@ Daylite is the one to try if you want everything in a Mac app, including email a
 
 If your work comes from people you know, folk is worth the $48 a month. For a business that runs on Gmail, look at Copper first, since it costs about half as much as Streak for two on their first paid plans. If you only need the basics, add Capsule to your Dock.
 
-If your main goal is to find more business clients, [Omniscient can help with that](/).
+If your main goal is to find more business clients, [Omniscient can help with that](/). You describe the kind of company you'd like to work with, and it lists the right people there with their work emails. It runs in the browser, and you can add it to your Dock from Safari.
 
 Attio and Capsule are both free to try with real clients, so an afternoon is enough to see which one feels right. Enjoy setting it up!
 

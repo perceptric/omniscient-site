@@ -15,7 +15,7 @@ Open your Sent folder and scroll back three weeks. Somewhere in there is an emai
 
 That's the problem a founder needs a CRM for. You don't have a team to manage or a forecast to defend. You have one inbox, and customers sit in it next to investors, job candidates, your lawyer and a man who wants to sell you office plants.
 
-So this list is for one person selling alone. We priced every tool for a single seat, looked at what it does with the private half of your inbox, and checked prices in December 2026. Omniscient is ours. We put it first for founders who sell by email and meetings. If you sell by phone, go straight to number 5, and if you have no budget at all, start at number 2.
+So this list is for one person selling alone. We priced every tool for a single seat, looked at what it does with the private half of your inbox, and checked prices in December 2026. Omniscient is first because it suits founders who sell by email and meetings and need more buyers. If you sell by phone, go straight to number 5, and if you have no budget at all, start at number 2.
 
 Already hiring salespeople? Read [best CRMs for startups](/blog/best-crm-for-startups/) instead. The answers change once a second person is involved.
 
@@ -49,7 +49,7 @@ Notice what's missing: dashboards, territories, scoring. You can buy those later
 
 | If this is you | Start with |
 |---|---|
-| I sell by email and video calls, and I need more buyers too | Omniscient |
+| I sell by email and video calls, and I need more buyers too | Omniscient, $19 a month or $39 with the AI agent |
 | I can't pay for anything yet | HubSpot or Attio |
 | I'm raising money and selling in the same week | Attio |
 | My customers come through people I know | folk, or Dex on a small budget |
@@ -64,15 +64,33 @@ Notice what's missing: dashboards, territories, scoring. You can buy those later
 
 **Best for:** founders who sell by email and meetings, and also have to find the next buyer themselves
 
-[Omniscient](/) is an agentic CRM, which means it has an agent inside, called Otto, that does part of the work. It's our product. When you connect Gmail or Outlook, it goes back through up to a year of email and puts each thread on the right person and company. So on the first evening you already have a history, including the hotels you forgot.
+[Omniscient](/) is an agentic CRM for companies that sell to other businesses. "Agentic" means it includes an AI agent, Otto, that finds buyers, drafts emails and suggests updates to your deals. The CRM itself holds your people, companies and pipeline, and fills in from your inbox and calendar.
 
-On weekday mornings you get an email like this one:
+#### What happens when you connect your inbox
+
+You sign in with Google or Microsoft and choose how far back to read, from one week to one year. Each thread is filed under the person who wrote it and their company. In the lost property example, every hotel you've emailed this year would be in the list, with the date you last spoke.
+
+Filter Emails by "Needs reply", and you get the people who are waiting for an answer from you. That does the Sent folder search for you, every day.
+
+#### The email you get each weekday morning
+
+It lists today's meetings, the emails to answer and the deals that need attention. The example below has 2 meetings, 3 emails to answer and 2 deals to look at.
 
 ![A morning digest email from Omniscient with two meetings today, three emails to answer and two deals that need attention](/assets/blog/product/morning-digest.webp "Two meetings, three people waiting, two deals to look at")
 
-If you only do what's in that email, you'll be ahead of where you are now. Otto can draft the replies too, and you send them from your own inbox.
+With the AI add-on, you can ask Otto for a draft of each reply. It uses the thread and the prices you saved under Knowledge. In this draft, it gives the price for 80 more seats and answers a security question from a second person at the same company.
 
-The other half of the job is finding people. You write one sentence ("operations managers at hotel groups in Spain with 5 to 20 hotels"), you get names with work emails, and a workflow writes to them from your mailbox and stops when somebody answers. That runs on the days you're fixing the product.
+![A drafted reply in Ask Otto with the price of 80 more seats, an answer about SAML and an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "Two questions answered in one draft, which you edit and send")
+
+#### How it finds your next buyers
+
+Type one sentence, such as "Operations managers at hotel groups in Spain with 50 to 500 employees". Otto checks 808 million professionals and shows you 8 people before it builds the list. Typing searches like this takes the AI add-on. On every plan, you also get one lead list that follows your ideal customer and brings in matching people by itself.
+
+The database is strongest in the United States, so look at those 8 closely when you sell elsewhere.
+
+Save the list to a workflow with two or three emails and a few days between them. They go out from your address on weekdays, and stop for anyone who answers, books a meeting or unsubscribes. The Runs page shows who's in it, what was sent and who replied.
+
+![The Runs page of a workflow, with 9 emails sent, 3 replies and four people at different steps](/assets/blog/product/workflow-runs.webp "Nine emails sent, three replies, and the next step for each person")
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-founders&start=crm
@@ -80,24 +98,26 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pros:**
 
-- [Finds buyers](/product/find-leads/) and [follows up with them](/product/outreach/) on the Starter plan
-- [Puts the people waiting on you at the top](/product/email-sync/)
-- A do-not-track list, plus a sharing setting for each inbox
-- Notes from Zoom, Google Meet and Teams calls, with no bot in the meeting (AI add-on)
+- **Buyers and follow-ups together:** You can [build a list](/product/find-leads/) and [email it](/product/outreach/) without exporting anything.
+- **People waiting for you are marked:** ["Needs reply"](/product/email-sync/) and the morning email both show who to answer first.
+- **Privacy for a founder's inbox:** There's a Do not track list, and each mailbox can share everything, only who and when, or nothing.
+- **Call notes without a bot:** They come from the Zoom, Google Meet or Teams transcript, with the AI add-on.
 
 **Cons:**
 
-- The free plan stops at 25 contacts, and connecting an inbox needs a card
-- No phone dialer, so callers should look at Close
-- Asking Otto about a customer, call notes and drafted follow-ups need the AI add-on
+- **Limited free plan:** It stops at 25 contacts, and connecting an inbox needs a card.
+- **No phone dialer:** If you sell by calling, look at Close.
+- **Otto costs extra:** Your first lead list is included, while typed searches, drafted replies, call notes and questions about a customer need the $20 add-on.
 
 **Price for one:**
 
-- Starter: [$19 a month](/pricing/) for the whole team, with email automation from 1 inbox and 100 new contacts a month
-- Growth: $69 a month, with 3 inboxes, LinkedIn messages and 1,000 new contacts a month
-- The AI agent: $20 a month for each person who uses it
+- Starter: [$19 a month](/pricing/) for the whole team, with one lead list, 1 connected inbox for sync and email automation, and 100 new contacts a month
+- Growth: $69 a month, with 3 connected inboxes for the team, LinkedIn messages and 1,000 new contacts a month
+- The AI agent: $20 a month for each person who uses it, so $39 on Starter or $89 on Growth
 - Extra contacts: $30 a month for 1,000
 - Free to start with 25 contacts and no card, and a 14-day trial when you add a card to connect your inbox
+
+Pick Omniscient if you need new buyers and you sell in writing. With no budget, start on HubSpot's free plan, and if you're raising money at the same time, try Attio.
 
 ### 2. HubSpot
 
@@ -469,13 +489,13 @@ Then check how your tool handles it. They differ more than you'd think:
 
 | Tool | What you can do | Watch out for |
 |---|---|---|
-| Omniscient | Put addresses and domains on a do-not-track list, and choose what teammates see from your inbox: everything, only who and when, or nothing | Choose the setting when you connect |
+| Omniscient | Put addresses and domains in the Do not track box, and choose what teammates see from your inbox: Share everything, Share who and when, or Keep private | Fill in the box before the first sync |
 | HubSpot | Add up to 500 addresses or domains to a never log list | It isn't retroactive, and subdomains need their own line |
 | Attio | Block addresses or domains for your own mailbox, on any plan | Teammates see subject lines by default. "Bridge round terms" is a subject line |
 | Pipedrive | Your synced inbox is private unless you share it | Shared emails show on the deal for anyone who can open it |
 | folk | Hide sensitive conversations | Only on Enterprise, from $80 a user |
 
-This is how it looks in Omniscient once a few people have joined:
+This is how it looks in Omniscient once a few people have joined. Each person who connects an inbox (1 on Starter, up to 3 on Growth) sets its sharing under Settings, Mail & calendar:
 
 ![Omniscient's Mail and calendar settings, where one teammate shares everything and another shares only who and when](/assets/blog/product/inbox-sharing.webp "Everyone decides for their own inbox")
 
@@ -501,7 +521,7 @@ Then use it for two weeks. If by the second Friday you're still opening your Sen
 
 If you have no money for this, take HubSpot's free plan, or Attio's if you're raising too. If you call people, Close Solo at $9 is hard to argue with. If all you want is a nudge every morning, Less Annoying CRM will do that for $15 and ask nothing else of you.
 
-If you sell by email and meetings and you also need a steady supply of new people to talk to, we'd pick [Omniscient](/), and yes, we make it. Finding buyers and following up both come with the $19 plan, and those are the two jobs that go first when you're busy.
+If you sell by email and meetings and you also need a steady supply of new people to talk to, choose [Omniscient](/). Starter is $19 a month, with one lead list for your ideal buyer, 100 new contacts a month and follow-ups sent from your own address. The AI agent adds typed searches and drafted replies for another $20.
 
 But do the Sent folder search before you do anything else. It's free, and one of those people probably still wants to buy.
 

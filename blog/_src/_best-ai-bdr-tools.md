@@ -52,7 +52,7 @@ Outbound business development has its own needs, so these are the questions to b
 
 ```tools
 Tool | Domain | How much it does alone | Starting price | Best for
-Omniscient | tryomniscient.com | Lists, outreach, follow-ups and sorted replies | [From $19 a month for the whole team](/pricing/) | Outbound with a CRM included
+Omniscient | tryomniscient.com | Lists, hiring signals, emails, follow-ups and sorted replies | [From $19 a month for the whole team](/pricing/) | Outbound with a CRM included
 Artisan | artisan.co | Search to booked meeting | [Custom](https://www.artisan.co/pricing) | Handing over outbound
 AiSDR | aisdr.com | Search to booked meeting | [$1.50 per person contacted](https://aisdr.com/pricing/) | Trying it without a contract
 Unify | unifygtm.com | Lists, research and drafts in a chat | [$0](https://www.unifygtm.com/pricing) | BDRs who like to steer
@@ -70,44 +70,74 @@ Alta | altahq.com | Search to booked meeting, with calls | [From $1,400 a month]
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams that want the whole outbound job and a CRM in the same place
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that want target lists, outreach and the CRM in one tool, and prefer to answer replies themselves
+- **Pricing:** [$69 a month on Growth](/pricing/) for the whole team, with 1,000 new contacts, 3 inboxes and 1 LinkedIn account. Starter is $19 with 100 contacts and 1 inbox. Every BDR who works with the AI agent adds $20
 
-[Omniscient](/) is an agentic CRM with an AI agent, Otto, that finds buyers, writes the outreach and follows up until they answer. You describe the buyer in a sentence, and Otto returns people with verified work emails. A saved search can keep running as an agent, adding new matches until it reaches your monthly number.
+[Omniscient](/) is an agentic CRM whose AI agent, Otto, does the early work of a BDR. It finds people at the companies you want, gives you a reason to contact them, writes the emails and sorts the answers. The accounts, the outreach and the deals that follow are all kept in the same CRM.
 
-Emails, texts and LinkedIn steps go into one workflow. The emails leave from your own mailbox, and the follow-ups stop when someone replies, books a meeting or unsubscribes. Replies are then sorted into interested, not interested and out of office, so you can start with the people who want to talk.
+It can work from your own account list or from a description, which matters in a new territory. Both routes are below, with the warehouse inspection example that this guide uses in its plan.
 
-Everyone you've contacted is kept in one list with their company, so two people on your team won't write to the same warehouse by accident:
+#### Three people at each of your 60 accounts
 
-![The People list in Omniscient, with each person's name, work email, job title and company](/assets/blog/product/people-list.webp "Each person sits beside their company, with a verified email")
+Import your 60 companies from a CSV file, then ask Otto for the "head of operations, safety manager and regional director" at one of them. You can also start from a search, such as "Safety managers at warehousing companies in Ohio and Michigan with 100 to 800 employees". You mark 8 people as Good fit or Not a fit, and the full list follows with work emails. These typed searches use the AI agent. Without it, every plan still has one lead list that follows your ideal customer.
 
-For accounts that have looked at your site, the website visitors view shows which companies came and how many pages they read. That's a good way to choose who to contact first in a new region.
+Everyone you save sits in one People list beside their company and owner, so two BDRs can see who already has the Toledo warehouse:
 
-![The website visitors list in Omniscient, showing five companies with pages viewed and visits](/assets/blog/product/website-visitors.webp "A company with 14 pages viewed is a good place to begin")
+![The People list in Omniscient, with each person's name, work email, job title and company, and a filter for the owner](/assets/blog/product/people-list.webp "Two people at the same company are easy to spot before you write to either of them")
 
-Here are Omniscient's main features:
+Current customers, companies with an open deal and anyone on your Do not contact list are left out of new searches.
 
-- **Lead search:** 808 million professionals, with filters for title, industry, size and location
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
-- **Market Signals:** companies hiring for roles that match what you sell
-- **Outreach workflows:** email, text and LinkedIn steps, with unlimited emails and three versions to test
-- **Mailbox protection:** domain checks, daily limits and a pause when too many emails bounce
-- **CRM:** pipeline, meeting briefs and a timeline for every customer
+#### A reason to write to each account
+
+Growth includes market signals, which are changes you can see in a company's job ads on its own site. For this product, you could ask for warehouses that posted a safety job in the last 30 days, or ones opening a new office. Each lead links to the job post, so you can read the source before you mention it in an email.
+
+The other signal is your own website. The Visitors page names the companies that came, with pages and visits, and "Find buyers" looks for up to 3 people at one of them:
+
+![The Visitors page in Omniscient, showing five companies with pages viewed and visits, led by Brightline Freight with 14 pages](/assets/blog/product/website-visitors.webp "A company with 14 pages viewed is a good place to begin")
+
+#### Outreach at a safe pace
+
+You add the list to a workflow with emails, waits and LinkedIn steps. Otto writes the emails for you to edit, and your team writes the LinkedIn notes. Three limits protect a small territory:
+
+- **At most 2 first emails a day to one company.** Three contacts at a warehouse won't all hear from you on the same morning.
+- **100 emails a day for a work mailbox.** A new mailbox starts at 20 and adds 10 a day.
+- **A pause at 3% bounces.** The mailbox stops before its reputation suffers.
+
+The Runs tab then shows who's in the workflow, which step they're on and when the next one goes out:
+
+![The Runs tab of a workflow in Omniscient, with 9 emails sent, 3 replied, and four people listed with their status, step and next step date](/assets/blog/product/workflow-runs.webp "Sent and replied counts at the top, and each person's next step below")
+
+#### The handover to the closer
+
+When a safety manager answers "We still do these on paper, can we talk next week?", the reply is marked Interested. If you turn it on, they get your booking link about 3 minutes later. The account executive opens the company and finds the emails, the job post and the person's own words, and Otto prepares a one-page brief before the call.
+
+Here are Omniscient's main features for outbound business development:
+
+- **Lead list for your ideal customer (every plan):** people who fit keep arriving until the month's contacts are used
+- **Typed searches (AI add-on):** 808 million professionals, by title, seniority, department, industry, size, revenue and place
+- **2 more lead agents (AI add-on):** 10 to 100 new people a day, saved on their own or after your approval
+- **Fit score (free):** out of 100 against your ideal customer, with each matching rule shown
+- **Market signals and website visitors (Growth):** reasons to write, with the source
+- **Email workflows (Starter):** unlimited emails, with up to three versions compared after 50 sends each
+- **LinkedIn steps (Growth):** sent from 1 account, or placed in a To do list for you to send
+- **Sorted replies (AI add-on):** Interested, Not interested, Out of office and Other
+- **Chrome extension (free):** up to 10 people saved per click from a LinkedIn or Sales Navigator search
 
 **Pros**
 
-- **Nothing to move later:** When an account becomes a deal, its history is already there.
-- **It keeps following up for you:** Nobody has to remember the third email.
-- **The price is easy to find:** One person pays $89 a month on Growth with the AI agent, and the data, sending and CRM are all in that.
+- **It accepts your account list:** You can find people at named companies as well as search by description.
+- **Nothing to move later:** When an account becomes a deal, its emails and contacts are already on it.
+- **A full month of a territory fits one plan:** 180 people use less than a fifth of Growth's 1,000 contacts.
+- **The price is published:** One person pays $89 a month on Growth with the AI agent, and the data, sending and CRM are all in that.
 
 **Cons**
 
-- **You write back yourself:** Otto sorts the replies, and a person answers them.
+- **You write back yourself:** Otto sorts the replies and can draft an answer, and a person sends it.
+- **A reply stops one person's follow-ups:** If the safety manager answers, the regional director stays in the workflow until you take them out, so check the account when a reply comes in.
 - **No phone dialer:** A BDR team that calls all day should look at RegieGO or Nooks.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **Strongest in the United States:** For a territory abroad, check a list of 25 people before you plan around it.
 
-Omniscient is first on this list because it takes a new account from the first search to a deal in your pipeline, at a price that's published on its website. It's a good match for a founder or a small team who want to hold the conversations themselves. If you'd like an agent to answer replies too, look at AiSDR or Artisan.
+Omniscient is first on this list because it takes a new account from the first search to a deal in your pipeline, at a price that's published on its website. Two BDRs pay $109 a month on Growth with the agent, and three pay $129. It's a good match for a founder or a small team who want to hold the conversations themselves. If you'd like an agent to answer replies too, look at AiSDR or Artisan.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-bdr-tools&start=crm
@@ -565,7 +595,7 @@ So the fair comparison includes your hours. If an $89 tool takes you six hours a
 
 ## Which AI BDR tool should you choose?
 
-- **You want lists, outreach and the CRM together:** [Omniscient](/).
+- **You want lists, outreach and the CRM together:** [Omniscient](/), if you're happy to answer the replies.
 - **You want an agent to answer replies too:** Artisan, or AiSDR if you'd like to begin without a sales call.
 - **You have a BDR who likes to work in a chat:** Unify.
 - **Your buyers answer the phone:** RegieGO for one to three people, Nooks for a large team.
@@ -600,5 +630,5 @@ A: It's usually better to contact the first 20 or 30 companies yourself. You'll 
 ```
 
 ```cta
-Tell Omniscient which companies you want to meet, and it will find the right people there. You can start free with 25 contacts and no card.
+Bring your 60 accounts to Omniscient, and it will find the operations, safety and regional leads at each one. You can start free with 25 contacts and no card.
 ```

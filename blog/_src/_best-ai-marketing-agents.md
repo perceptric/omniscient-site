@@ -115,60 +115,72 @@ Klaviyo is the first choice for an online store. A shop with 500 profiles can st
 
 ### 3. Omniscient
 
-- **Best for:** B2B teams that need to find and contact new companies
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams whose marketing starts with finding and contacting new companies
+- **Pricing:** [$69 a month on Growth](/pricing/) for the whole team, with 1,000 new contacts, 3 inboxes, LinkedIn and website visitors. Starter is $19, with 100 contacts and 1 inbox. A marketer who wants the AI agent adds $20
 
-[Omniscient](/) is an agentic CRM for selling to other businesses. It handles the part of B2B marketing that's closest to sales: finding the right companies, writing to someone at each one and keeping track of the answers.
+[Omniscient](/) is an agentic CRM for selling to other businesses. It handles the part of B2B marketing that's closest to sales: finding the right companies, writing to someone at each one and keeping track of the answers. Its AI agent, Otto, does the searching, the first drafts and the sorting.
 
-Say you have a trade show in March and want 80 good companies at your stand. You describe who you're looking for, and its agent, Otto, builds the list with verified work emails. It writes a message for each person, follows up until they reply and keeps the conversation on their record for sales to see. Leads from your website forms go to the same place.
+It isn't a newsletter or advertising tool, so think of it as the outbound half of your marketing. Here's how it handles three common jobs.
 
-![An email Otto wrote in Omniscient](/assets/blog/product/otto-email-draft.webp "A draft from Otto, based on what the customer asked")
+#### Filling a trade show stand
 
-The Chrome extension connects your posts to your list. It can save the people who comment on a LinkedIn post, and look up their work emails.
+Say you have a trade show in Chicago in March and want 80 good companies at your stand. [You describe who you're looking for](/product/find-leads/), such as "Operations directors at packaging manufacturers in Illinois, Indiana and Wisconsin with 100 to 1,000 employees". Otto shows 8 people to check, then builds a list with verified work emails. That's a search for one event. Every plan also has a standing lead list that follows your ideal customer all year.
 
-![People who commented on a LinkedIn post, listed in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "People who commented on a post, ready to save")
+Next comes the invitation. Otto drafts it from your Knowledge page about the event, you edit it, and you can send up to three versions to see which gets more replies. [The emails leave from your own mailbox](/product/outreach/), and the follow-ups stop once a person answers.
+
+![A workflow in Omniscient that waits 3 days, checks for a reply, and then either notifies the owner or sends a follow-up email](/assets/blog/product/workflow.webp "A wait, a check for a reply, and one of two next steps")
+
+When someone writes back "We'll be there on Tuesday", the reply is marked Interested. If you turn it on, they also get your booking link a few minutes later. Sales can see all of it on the company's page before the show opens.
+
+#### Turning a LinkedIn post into a list
+
+If your team posts on LinkedIn, the Chrome extension connects those posts to your CRM. Open a post, and the side panel lists the people who commented or reacted. You untick anyone you don't need, choose a list and press Save. Their work emails are then looked up.
+
+![A LinkedIn post with four comments, and the Omniscient side panel listing the same four people with a Save these 4 button](/assets/blog/product/extension-post-comments.webp "Four comments, four people to save. Marcus wrote that his team is looking now, so start with him")
+
+You can save up to 10 people per click, and anyone you already know is marked. This part is on the free plan.
+
+#### Knowing what a campaign brought in
+
+Every lead keeps its source. People who fill in a form on your website arrive with the channel and the UTM tags from your ad or email link, so you can filter deals by campaign later. Visits from AI assistants such as ChatGPT are recorded as a source too.
+
+On Growth, the Visitors page also names the companies that came to your site without filling in a form:
+
+![The Visitors page in Omniscient listing five companies with pages viewed and visits, and buttons for Hot and All](/assets/blog/product/website-visitors.webp "After a campaign, check which companies looked at several pages")
 
 **A good first task:** invite 80 companies to your next event, then see how many reply.
 
-Here are Omniscient's main features:
+Here are Omniscient's main features for marketing:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+- **Lead list for your ideal customer (every plan):** people who fit keep arriving until the month's contacts are used
+- **Typed searches and 2 more lead agents (AI add-on):** a separate list for each event or campaign, up to 500 people at a time
+- **Email outreach (Starter):** unlimited personal emails, with opens, clicks and replies reported
+- **LinkedIn steps (Growth):** requests and messages in your team's own words
+- **Website forms (Starter):** hosted or embedded, with leads shared out among the sales team
+- **Typeform, Tally, Jotform and Webflow (Starter):** answers from those forms create people and companies
+- **Market signals (Growth):** companies that are hiring, opening offices or replacing old software
+- **Reports from a question (AI add-on):** for example, "Which source brought the most deals this quarter?"
+- **Mailchimp, Klaviyo and Brevo (Starter):** a workflow step can send a person to your newsletter tool
 
 **Pros**
 
-- **Starts without a list:** [Otto finds the companies](/product/find-leads/) and the right people to contact.
-- **Outreach from your own mailbox:** [Follow-ups](/product/outreach/) are sent in your name and stop when someone replies.
-- **Shared with sales:** Both teams see the same messages, meetings and deals.
+- **Starts without a list:** You can plan an event campaign on Monday and have people to invite the same day.
+- **Shared with sales:** Both teams see the same messages, meetings and deals, so a warm reply doesn't have to be passed along by hand.
 - **Contacts included:** Growth brings 1,000 new contacts a month and Starter 100, and unused ones stay with you.
+- **Posts become contacts:** Saving commenters from LinkedIn gives your content a measurable result.
 
 **Cons**
 
-- **No newsletters or ads:** It isn't made for bulk marketing email or paid campaigns.
-- **No content tools:** You'll need something else for blog posts and landing pages.
+- **No newsletters or ads:** It isn't made for bulk marketing email or paid campaigns, so most teams keep Brevo or Mailchimp for those.
+- **No content tools:** You'll need something else for blog posts, social posts and landing pages.
 - **B2B only in practice:** It's designed for selling to companies, so consumer brands should look at Klaviyo or Brevo.
-- **The AI agent is a paid extra:** Otto costs $20 a month for each person who uses it, and LinkedIn automation needs the $69 Growth plan.
+- **A daily sending limit:** The default is 100 emails a day for a work mailbox, which suits an invitation to 80 companies better than one to 8,000.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-marketing-agents&start=crm
 ```
 
-Choose Omniscient if "marketing" at your company mostly means finding new business customers. One person pays $89 a month on Growth with the AI agent, with 1,000 new contacts and a LinkedIn sender included. You can start free with the CRM and 25 contacts, with no card. If you have a large audience to write to every week, HubSpot or Brevo is the better fit.
+Choose Omniscient if "marketing" at your company mostly means finding new business customers. One person pays $89 a month on Growth with the AI agent, and a marketer and a salesperson who both use it pay $109. You can start free with the CRM and 25 contacts, with no card. If you have a large audience to write to every week, HubSpot or Brevo is the better fit.
 
 ### 4. Brevo
 
@@ -486,7 +498,7 @@ Zapier is the right pick when your tools are fine but don't talk to each other. 
 Tool | Domain | Main job | Starts at | Best for
 HubSpot | hubspot.com | Campaigns and content | $0 | Website leads
 Klaviyo | klaviyo.com | Email and texts | $0 | Online shops
-Omniscient | tryomniscient.com | Finding and contacting companies | [From $19 a month for the whole team](/pricing/) | B2B teams without a list
+Omniscient | tryomniscient.com | Lead lists, email and LinkedIn outreach | [From $19 a month for the whole team](/pricing/) | B2B teams without a list
 Brevo | brevo.com | Newsletters | $0 | Local businesses
 Jasper | jasper.ai | On-brand content | $59 | Content teams
 ActiveCampaign | activecampaign.com | Automated follow-up | $15 for 1,000 contacts | Long buying decisions
@@ -544,7 +556,7 @@ Klaviyo is the best fit for online shops, and Brevo is a good low-cost choice fo
 
 For content, Jasper suits writers who need one brand voice, and Blaze suits an owner who also needs the plan. Customer.io is the pick for apps with product data to work from. Mailchimp makes sense if you want a familiar email tool and advice on what to send next.
 
-Notion and Zapier work well as a second tool, once you know where your time goes. And if your main goal is reaching new business customers, see how [prospecting works in Omniscient](/product/prospecting/).
+Notion and Zapier work well as a second tool, once you know where your time goes. And if your main goal is reaching new business customers, see how [prospecting works in Omniscient](/product/prospecting/), from the description of your buyer to the first reply.
 
 Start with one tool and one small task this week. By the end of the month, you'll have your own results to go on, and hopefully a few hours back.
 
@@ -565,5 +577,5 @@ A: They can take over drafts, sorting and reports. Deciding what to say, and who
 ```
 
 ```cta
-Planning an event or a launch? Ask Otto to find the companies worth inviting.
+Planning an event or a launch? Describe the companies you'd like there, and Otto will build the invitation list. You can start free with 25 contacts.
 ```

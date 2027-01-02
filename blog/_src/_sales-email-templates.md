@@ -397,11 +397,17 @@ A CRM | [+ A team with a pipeline] | Shared templates that are linked to the dea
 
 In Gmail, turn templates on from a computer in the advanced settings, and they'll appear under the three dots in a new message.
 
-**[Omniscient](/product/workflows/)** is an agentic CRM with templates the whole team shares. A workflow can send one, or leave it as a draft, when a deal changes stage. Its AI agent, Otto, can also draft follow-up emails such as number 10 from what was said in the meeting, so details like the 74 pieces can be in the draft already. Plans start at $19 a month for the whole team, and Otto is $20 a month for each person who uses it.
+**[Omniscient](/product/workflows/)** is an agentic CRM where the whole team shares one list of templates, under Settings. Jonah's studio would save the price answer, the meeting summary and the quote there, each with a name. You put a field where the details change, such as {{first_name}} or {{company}}, and it's filled in from the customer's record:
 
-![An email drafted by Otto in Omniscient that answers exactly what the customer asked, ready to open in Gmail](/assets/blog/product/otto-email-draft.webp "An email drafted by Otto in Omniscient, based on the conversation")
+![The Templates page in Omniscient with a LinkedIn connection note, an Intro after a demo email and a Proposal follow-up email, each with fields such as first_name and company](/assets/blog/product/message-templates.webp "Your own messages in one list, with fields for the name and the company")
 
-Omniscient isn't made for newsletters. If you want to send the same message to a large list, choose an email marketing tool.
+There are two ways to send one. In Gmail, the Chrome extension adds a Templates button, so you can insert template 5 into the email you're writing and add Astrid's details. In a [workflow](/product/workflows/), a template goes out at a set moment: when a deal moves to Proposal, wait three days, then send number 15 if there's no reply.
+
+Number 10, the summary after a meeting, is hard to cover with a template because every line is different. Here the AI agent, Otto, can write the draft. Ask it to "draft a summary of today's meeting for Astrid", and it uses the call's transcript for the 74 pieces, the May 20 fair and who approves the color. You correct the draft and send it. This one answers a question about price:
+
+![An email draft by Otto in Omniscient to Maya at Lumen Health with the price for 80 more seats and an answer for her IT director, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft with the exact figures the customer asked about, ready to open in Gmail")
+
+Plans start at $19 a month for the whole team, and Otto is $20 a month for each person who uses it. Omniscient isn't made for newsletters, so if you want to send the same message to a large list, choose an email marketing tool.
 
 ## Conclusion
 

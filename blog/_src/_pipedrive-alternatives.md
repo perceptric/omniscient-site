@@ -26,7 +26,7 @@ So before comparing CRMs, work out which kind of trouble you have. I count four,
 | Marketing or operations wants in | HubSpot, monday CRM, Capsule |
 | We're paying for more than we use, or bumping into limits | Zoho CRM, Less Annoying CRM, Attio, Streak |
 
-**If you only want one name for each: Omniscient, Close, HubSpot and Less Annoying CRM, in that order.** Omniscient is our own product. The rest I know from their websites and help pages, which I read in December 2026, and not from using them.
+**If you only want one name for each: Omniscient, Close, HubSpot and Less Annoying CRM, in that order.** The facts come from each company's website and help pages, read in December 2026.
 
 ## Five things to try before you leave
 
@@ -52,10 +52,10 @@ I'd compare one specific thing: follow-up emails that go out without anybody rem
 
 ![Monthly cost for eight people with automatic follow-up emails: Omniscient Starter $19 for the whole team, Clarify Starter $40, monday CRM Pro $280, Freshsales Pro $312, Nutshell Pro $336, Salesflare Pro $392, Streak Pro $392, Attio Pro $653, Close Growth $792 and HubSpot Professional $800](eight-people-2027.svg "Eight people on the first plan that sends follow-ups. Billed yearly, except HubSpot's and Omniscient's monthly prices")
 
-Three small print notes. Omniscient Starter sends from one inbox, and Growth, at $69, sends from three. monday CRM sells seats in steps, so eight people buy ten. And we left Pipedrive and Zoho off the chart, because we couldn't confirm their US prices. Put your last Pipedrive invoice next to it.
+Three small print notes. Omniscient Starter connects one inbox for the whole team, for email sync and follow-ups together, and Growth, at $69, connects three. monday CRM sells seats in steps, so eight people buy ten. Pipedrive and Zoho aren't on the chart, because their US prices couldn't be confirmed. Put your last Pipedrive invoice next to it.
 
 ```tools
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | Boards that need new deals
+Omniscient | tryomniscient.com | An agentic CRM with a pipeline board and a lead database | [From $19 a month for the whole team](/pricing/) | Boards that need new deals
 Salesflare | salesflare.com | A B2B CRM that fills itself in | [$29 per user a month, billed yearly](https://salesflare.com/pricing) | Reps who won't type
 Clarify | clarify.ai | An AI CRM priced for the workspace | [$0, unlimited seats](https://www.clarify.ai/pricing) | Growing teams with lots of meetings
 Close | close.com | A CRM with the phone built in | [$35 per user a month, billed yearly](https://www.close.com/pricing) | Selling by phone
@@ -76,17 +76,31 @@ These three are less about where a card sits and more about where it came from, 
 
 ### 1. Omniscient
 
-A tidy board with nothing in the first column is still a problem. That's the one we built [Omniscient](/) for.
+[Omniscient](/) is an agentic CRM with a pipeline board, a lead database and email outreach. An AI agent called Otto finds people to sell to, writes up your calls and suggests changes to your deals, so it covers both reasons a board goes stale: too few new cards, and old cards with old details.
 
-You tell it who buys from you: "facilities managers at warehouses in Ohio with more than 150 people". It comes back with [names and work emails](/product/find-leads/), writes to the ones you pick [from your own mailbox](/product/outreach/), and stops when somebody replies. The reply becomes a card on a board that will look very familiar.
+#### Fill the first column
 
-Then it keeps the card honest. It reads your emails as well as your calls, and when a buyer says something that changes the deal, it suggests the edit with their words next to it. You press the tick or the cross.
+You type who buys from you: "Facilities managers at warehouses in Ohio with more than 150 people". Otto shows 8 people to check, then builds a list of up to 500 with [names and work emails](/product/find-leads/). Save it, add it to a workflow, and the emails go out [from your own mailbox](/product/outreach/) with follow-ups until somebody replies.
 
-![A deal in Omniscient with two suggested changes ringed: a new close date and a clearer next step, each with a tick and a cross](/assets/blog/product/suggested-updates.webp "The deal, updated from what the customer said")
+![A list of 48 operations leaders found by Otto for a logistics search, with names, titles and companies](/assets/blog/product/otto-find-leads.webp "A full first column starts with a list like this one")
 
-Moving over is short work, because there's an [importer for Pipedrive](/integrations/). Organizations, people, pipelines, deals and notes come across. Activities, products and custom fields don't, so export those first.
+When a facilities manager writes back "We have 200 people on two shifts, can you come and look?", you open a deal for that company and set it to your first stage. Otto marks the reply as Interested and can send your booking link a few minutes later.
 
-**It won't suit you if** your reps make 60 calls a day. There's no dialer, and Close is right below. Nova also covers part of this inside Pipedrive, so if you have plenty of leads and only want call notes, stay put.
+#### Keep the cards you have up to date
+
+Otto reads synced emails and call transcripts. When a buyer says something that changes the deal, a suggestion appears under the field. The deal below has two: an earlier close date, and a next step that now includes a deadline. You press the check mark to save each one, or the X to dismiss it.
+
+![A deal in Omniscient with two suggested changes ringed: a new close date and a clearer next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two fields to confirm, based on what the customer said")
+
+The board also shows how many days a deal has been in its stage. And you can make a stage ask for certain fields first. For a vending company, that could mean no deal enters Proposal without a Location and a Machine count, both of which you'd add as custom fields.
+
+#### Bring your Pipedrive board with you
+
+Go to Settings, then Imports, pick Pipedrive and press Connect Pipedrive. Organizations, people, pipelines, deals and notes [come across](/integrations/), and each stage keeps its win chance. Activities, products and custom fields don't, so export those first.
+
+![The Imports page in Omniscient with Pipedrive selected and a Connect Pipedrive button](/assets/blog/product/import-pipedrive.webp "The import only reads Pipedrive, so your old account stays as it is")
+
+**It won't suit you if** your reps make 60 calls a day. There's no dialer, and Close is right below. Nova also covers part of this inside Pipedrive, so if you have plenty of leads and only want call notes, staying put is less work.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=pipedrive-alternatives&start=crm
@@ -94,23 +108,25 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 #### Pros
 
-- Fills the first column, where most CRMs start at the second
-- Email sync, follow-ups and the board are all on the first plan
-- Your stages come over from Pipedrive
+- New leads and the pipeline are in the same tool, so a good reply can become a deal the same day
+- Email sync, follow-ups and the forecast are all on the first paid plan
+- Suggested changes come from the customer's own words, which makes them quick to check
+- Your stages and win chances come over from Pipedrive
 
 #### Cons
 
-- Suggested updates and call notes need the AI add-on
+- Only 3 inboxes connect on Growth, so five of the eight people would have no email sync
+- One lead list is included, but typed searches, suggested updates and call notes need the AI add-on
 - Starter has 100 new contacts a month, and another 1,000 cost $30
 - No dialer and no newsletters
 
 #### Price and plans
 
-- **Starter:** $19 a month for the whole team, with 100 new contacts a month
-- **Growth:** $69, with 1,000 new contacts a month and LinkedIn steps
-- **AI add-on:** $20 for each person who uses it, with call notes and suggested updates
+- **Starter:** $19 a month for the whole team, with 1 inbox and 100 new contacts a month
+- **Growth:** $69, with 3 inboxes, 1,000 new contacts a month and LinkedIn steps
+- **AI add-on:** $20 for each person who uses it, so eight people on Growth pay $229 in total
 - **Teammates:** unlimited on both plans
-- Free to start with 25 contacts, no card
+- Free to start with the CRM and 25 contacts, no card
 
 ### 2. Salesflare
 
@@ -421,23 +437,23 @@ It's one of the better CRMs to leave. A global admin can export each type of rec
 
 Turn on rotting this week. Close the 24. If the board that's left looks healthy, you've saved yourself a project.
 
-If it looks thin, that's a different problem, and a nicer board won't fix it. Get more buyers into it, with [Omniscient](/) or with a phone and Close. If it looks fine and the installations are what's going wrong, look at monday or Capsule.
+If it looks thin, that's a different problem, and a nicer board won't fix it. Get more buyers into it. [Omniscient](/) can list facilities managers in your area and email them, and Close is the one for working through a list by phone. If it looks fine and the installations are what's going wrong, look at monday or Capsule.
 
 And whichever you choose, count the cards again in three months.
 
 ```faq
 Q: What is the best alternative to Pipedrive?
-A: For finding new customers as well as tracking deals, we'd say Omniscient, which is ours. Close is the better choice for phone sales, HubSpot for marketing and sales together, and Less Annoying CRM for small teams who want something simpler.
+A: For finding new customers as well as tracking deals, Omniscient is a good first choice. Close is the better choice for phone sales, HubSpot for marketing and sales together, and Less Annoying CRM for small teams who want something simpler.
 Q: Is there a free Pipedrive alternative?
 A: Yes. Zoho CRM is free for 3 users, Attio for 3, and HubSpot and Capsule for 2. Clarify's free plan has no seat limit, though its AI runs on 1,000 credits a month. Pipedrive has a 14-day trial.
 Q: Does Pipedrive limit how many deals I can have?
 A: Yes. Lite allows 2,500 leads and deals per seat, Growth 5,000, Premium 15,000 and Ultimate 20,000, up to 300,000 a company. Won and lost deals count until you archive them. Contacts aren't limited.
 Q: Which Pipedrive alternative is the easiest to move to?
-A: Nutshell and Close both move your data for free. Omniscient has a Pipedrive importer that brings organizations, people, pipelines, deals and notes. Less Annoying CRM is probably the quickest to learn.
+A: Nutshell and Close both move your data for free. Omniscient has a Pipedrive importer under Settings, Imports that brings organizations, people, pipelines, deals and notes. Less Annoying CRM is probably the quickest to learn.
 Q: Can I export my notes and activities from Pipedrive?
 A: Yes, but as separate files from your deals. A global admin finds them under Tools and apps, then Export data.
 ```
 
 ```cta
-More cards in the first column. Start free in Omniscient with the CRM and 25 contacts.
+Import your Pipedrive board and add new buyers to the first column. Start free in Omniscient with the CRM and 25 contacts.
 ```

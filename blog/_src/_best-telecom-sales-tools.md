@@ -83,39 +83,66 @@ Get this if you sell circuits to businesses every week. If you only look up an a
 
 ### 2. Omniscient
 
-- **Best for:** Advisors, resellers and business phone companies that sell to other companies
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Technology advisors, resellers and business phone companies that sell to other companies
+- **Pricing:** [Starter is $19 a month](/pricing/) for the whole team, with 1 inbox and 100 new contacts. Growth is $69 with 3 inboxes, 1,000 contacts and website visitors, and the AI agent is $20 for each person who uses it
 
-[Omniscient](/) is an agentic CRM. It holds your customers and deals like any CRM, and its AI agent, Otto, also finds new people to talk to and helps with the messages.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It holds your customers, sites and deals, and its AI agent, Otto, finds new people to talk to and drafts your emails. In telecom, where many prospects are locked into a contract when you first call, it's also where you keep the date each one becomes free to move.
 
-A telecom list usually starts with a place and a size. You might ask for IT managers and operations directors at companies in Tulsa with 50 to 500 staff, then add signals such as open roles at a new site. Omniscient finds the people with verified emails, and you approve each message before it goes out.
+#### Listing the IT leads in one service area
 
-The part that pays off later is the memory. When a prospect says, "We're locked in until next October," add the date as a field. A workflow can create a reminder six months ahead, so you call at the moment they're ready to compare. Do that with every "not yet," and next year's pipeline starts to fill itself.
+A telecom list usually starts with a place and a company size. With the AI add-on, you could ask Otto for "IT managers and operations directors at companies in Tulsa with 50 to 500 employees", choose 100 people, and check the first 8. Save the list as "Tulsa, fiber phase 2". Then compare the company addresses with your coverage map, since Omniscient can't tell you which buildings you can serve.
 
-![A workflow in Omniscient that waits a few days after a deal moves to Proposal, then checks for a reply](/assets/blog/product/workflow.webp "A workflow can wait after a proposal, check for a reply and let the owner know")
+On Growth you can search for companies that are opening offices, based on their job posts. A firm hiring for a second site will soon need internet and phones there, and the post tells you the city.
 
-Here are Omniscient's main features:
+If you always sell to the same buyer, you can do without typed searches. Each plan includes one lead list that follows your ideal customer, such as IT managers in Oklahoma, until your contacts for the month are used.
 
-- **People and company search:** more than 800 million professionals, by title, place, size and industry
-- **New contacts with verified emails:** 1,000 a month on Growth or 100 on Starter, and $30 for another 1,000
-- **Email sequences:** sent from your own Gmail or Outlook
-- **Custom fields and objects:** contract end dates, sites, circuits and carriers
-- **Website visitor tracking:** see which companies looked at your coverage or pricing page
-- **Workflows and reminders:** for renewals and quiet deals
+#### Saving the date when a contract ends
+
+When a prospect writes, "We're locked in until next October," that email holds the most useful fact in your pipeline. There's no telecom setup to install, so you'd add the fields yourself: Current carrier, Contract end, Number of lines, Bandwidth and Sites. With the add-on, Otto can suggest October for Contract end from the email, and you press the check mark.
+
+Then save a view of companies with Contract end in the next 180 days, sorted by date, and check it on the first of each month. Calling six months ahead leaves time for quotes and installation.
+
+![The filter menu in Omniscient open over a list of companies, with fields such as Relationship, Health, Last touch and Next meeting](/assets/blog/product/filter-menu.webp "Your own fields, such as Contract end or Current carrier, can be used as filters too")
+
+#### Tracking locations, circuits and a multi-site quote
+
+A dental group with nine offices is one customer and nine installs. Create a custom object called Locations, with Address, Service available, Circuit ID and Install date, and link each one to the company. You can add up to 50 custom objects, so circuits can have their own.
+
+On the deal, list what you're quoting as products: nine fiber lines and 60 phone users, each with a quantity, a price and a discount. The deal amount adds up from those lines, so changing 60 users to 75 updates the total.
+
+#### Following up after the proposal
+
+Carrier quotes often sit with a buyer for a while. A workflow can start when a deal moves to Proposal, wait three days and check for a reply. It tells you if the buyer has answered, and sends your follow-up in the same thread if they haven't.
+
+![A workflow in Omniscient that waits three days after a deal moves to Proposal, then checks for a reply](/assets/blog/product/workflow.webp "One workflow follows up on every quote you send")
+
+Here are Omniscient's main features for a telecom seller:
+
+- **Custom fields and objects (free):** contract end dates, locations, circuits and carriers
+- **One lead list for your usual buyer (free):** up to 25 contacts in total on Free, 100 a month on Starter or 1,000 on Growth
+- **Chrome extension (free):** find the IT lead on a tenant's own website
+- **Typed searches (AI add-on):** by title, place, size and industry, across 808 million professionals
+- **Email sequences (Starter):** sent from your own Gmail or Outlook
+- **Website visitors (Growth):** companies that looked at your coverage or pricing page, with up to 3 people to contact at each
+- **Forecast and targets (Starter):** by rep or team, each month or quarter
+- **Call notes (AI add-on):** from Google Meet, Zoom or Teams, or a phone recording you upload
+- **Aircall, Dialpad and Twilio connections (Starter):** with the add-on, Otto looks up a call there when you ask
 
 **Pros**
 
-- **Renewal dates don't get lost:** The date, the email it came from and the reminder sit together.
-- **List and outreach in one place:** You can go from an idea to a first email in an afternoon.
-- **Most tools start on the first plan:** Workflows, custom objects, the forecast and single sign-on are all in Starter.
+- **Contract dates become a monthly call list:** The date, the email it came from and the contact are on one record.
+- **Multi-site customers fit:** Each location has its own address, circuit and install date under one company.
+- **Line counts set the price:** Product lines turn users, circuits and discounts into the deal amount.
+- **Most tools start on the first plan:** The forecast, single sign-on, the API and outreach are all in Starter.
 
 **Cons**
 
-- **It can't check an address for service:** Pair it with a map or your own network data.
+- **It can't check an address for service:** Pair it with FiberLocator, a coverage map or your own network data.
 - **No phone line inside:** If calls are most of your day, add JustCall.
+- **No billing or provisioning:** Orders, usage and invoices stay in a system such as Rev.io.
 - **Business sales only:** It isn't meant for selling home internet door to door.
 
-Try it if you sell to companies and would like prospecting and the CRM to be one job. Large carriers with thousands of products will need something like Communications Cloud.
+Omniscient suits advisors and regional providers that sell to companies and want prospecting in the same place as their renewal dates. An advisor working alone pays $39 a month on Starter with Otto, and a team of five pays $169 on Growth. Large carriers with thousands of products will need something like Communications Cloud, and if most of your sales are residential, SalesRabbit is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-telecom-sales-tools&start=crm
@@ -420,7 +447,7 @@ Look at your installed customers and choose an office building where you already
 1. Ask your happy customer first: Would they mind if you mention them to the neighbors?
 2. List the other tenants: Use the lobby directory or an online map. Perhaps there are 30.
 3. Keep the ones that fit: If 12 have between 20 and 200 staff, that's plenty for a week.
-4. Find two people at each: The IT lead and whoever runs the office. Omniscient can find both, with emails.
+4. Find two people at each: The IT lead and whoever runs the office. On each tenant's website, Omniscient's Chrome extension lists people by department, with work emails.
 5. Send a note about their address: Be specific about speed, price and install time.
 ```
 
@@ -430,7 +457,9 @@ Here's a note you could adapt:
 
 That last sentence is doing useful work. Even a "no" gives you a date, and a date is a future lead.
 
-![Companies that visited a website, listed in Omniscient with the pages they looked at](/assets/blog/product/website-visitors.webp "After the emails go out, see which companies came to look at your pages")
+On Omniscient's Growth plan, you can also see which tenants looked you up after the emails went out. The Visitors page lists each company with its pages viewed and number of visits, so the law firm that opened your pricing page twice is the one to call first.
+
+![Companies that visited a website, listed in Omniscient with the pages they looked at](/assets/blog/product/website-visitors.webp "Companies are named, and individual readers aren't")
 
 ## Which telecom sales tools should you choose?
 

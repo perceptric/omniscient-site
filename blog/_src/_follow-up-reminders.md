@@ -131,9 +131,19 @@ A reminder only exists if you set it. The follow-ups that get missed are often t
 
 A CRM can help here, because it keeps each client's history and can show you who's waiting.
 
-[Omniscient](/product/email-sync/) is one option for B2B sales teams. It puts your emails and meetings on each client's record, and the emails that still need an answer sit at the top. You can also [set a rule](/product/workflows/) that alerts you when a quote has had no reply for three days. Its agent Otto also reads your meeting transcripts and suggests the next step on a deal. Plans start at $19 a month for the whole team, and Otto is $20 a month more for each person who uses it.
+[Omniscient](/product/email-sync/) is an agentic CRM for B2B sales teams that finds many of these follow-ups in your email, calendar and deals. For an insurance broker, three parts of it matter most.
 
-![A workflow in Omniscient that waits three days after a proposal and then notifies the owner or sends a reply](/assets/blog/product/workflow.webp "A workflow can take over the follow-ups you'd otherwise set by hand every time")
+**Emails waiting on you.** Each weekday morning, a digest arrives with today's meetings, the emails you still have to answer and the deals that need attention. If Ola asked for the two quotes yesterday, her message is on that list even if you never set a reminder.
+
+![A morning email from Omniscient headed Today: 2 meetings, 3 emails to answer, with the meetings and emails listed below](/assets/blog/product/morning-digest.webp "Meetings, emails to answer and deals that need attention, in one email")
+
+**Quotes with no reply.** You can [set a rule](/product/workflows/) that starts when a deal moves to your quote stage, waits three days and checks whether the client wrote back. If they did, you get a notification. If they didn't, it sends the short reminder you wrote.
+
+![A workflow in Omniscient that starts when a deal moves to Proposal, waits three days, then notifies the owner or replies in the same thread](/assets/blog/product/workflow.webp "A rule for the follow-ups you would otherwise set by hand every time")
+
+**Policies that end on different dates.** The financial advice setup in Omniscient adds Policies as their own records, with a saved view called "Policies renewing in 60 days". Marek's policy, which ends on March 31, would show up there at the end of January. You can then read his record, including the line about the new saw, before you call.
+
+If you hold your meetings online, its AI agent, Otto, also reads the transcript and suggests the next step on the deal. Plans start at $19 a month for the whole team, and Otto is $20 a month more for each person who uses it.
 
 With about 15 clients, you probably don't need a CRM for this. Google Tasks and a daily half hour cost less and work well. With 300 policies that end on different dates, a system that tracks them for you is worth paying for.
 

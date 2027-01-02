@@ -64,7 +64,7 @@ This table shows how each CRM handles renewals and what four people would pay on
 Tool | Domain | Renewals | Best for | Price for 4 people
 AgencyBloc | agencybloc.com | Part of the system | Health and life | [From $109/month](https://www.agencybloc.com/pricing/)
 AgencyZoom | agencyzoom.com | Automatic, from Growth | Home and auto | [$159.20/month](https://www.agencyzoom.com/pricing)
-Omniscient | tryomniscient.com | Your own date fields | Insuring businesses | [$149/month](/pricing/)
+Omniscient | tryomniscient.com | A Policies list with a renewal view | Insuring businesses | [$149/month](/pricing/)
 HubSpot | hubspot.com | Automatic series, on Professional | Automation | [$80/month](https://www.hubspot.com/products/sales)
 Momentum AMP | momentumamp.com | Part of the system | A new AMS | [$276/month](https://momentumamp.com/pricing)
 Better Agency | betteragency.io | Campaigns already written | Ready-made messages | [$277/month](https://www.betteragency.io/pricing)
@@ -150,55 +150,72 @@ AgencyZoom is a strong choice for a home and auto agency that likes its AMS and 
 
 ### 3. Omniscient
 
-- **Best for:** Agents who insure businesses
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Agents who insure businesses or sell group benefits
+- **Pricing:** [From $19 a month](/pricing/) for your whole office. Growth is $69, with 3 connected inboxes and LinkedIn from one account. Otto, the AI agent, is $20 a month for each agent who uses it
 
-[Omniscient](/) is an agentic CRM for selling to companies, which makes it relevant to agents who offer commercial cover or group benefits. You describe the clients you want, such as "owners of trucking companies in Tennessee with 10 to 50 people", and get [a list](/product/find-leads/) with verified work emails.
+[Omniscient](/) is an agentic CRM for selling to companies. It includes a database of business contacts, outreach by email and LinkedIn, and a pipeline for your quotes. An AI agent named Otto finds prospects, drafts emails and takes notes from your calls.
 
-Otto, its AI agent, then writes the first email and the follow-ups, which are sent from your own mailbox. Many owners will reply that they're covered until a certain month. Put that date in a field and contact them about three months before.
+That makes it relevant to agents who offer commercial cover or group benefits. It won't help with homeowners or families, because the people it finds are contacts at businesses.
 
-You also get [notes from your calls](/product/meetings/). If an owner mentions two new trucks and a leaking warehouse roof, both are on the record when you write the quote:
+#### Find businesses to insure
 
-![Notes from a call in Omniscient, with what was learned and what to do next](/assets/blog/product/call-notes.webp "What was learned on the call, and the next steps")
+Ask Otto for "Owners of trucking companies in Tennessee with 10 to 50 employees". It [builds the list](/product/find-leads/) with names, titles and verified work emails, after showing you 8 people to check. You could make one list for each kind of cover you know well, such as restaurants, contractors or dental practices.
 
-The Chrome extension helps when you find a business owner on LinkedIn. It saves them to the CRM and fills in their company, job title and work email.
+These lists by trade need the AI add-on. Every plan includes one list that follows a single ideal client, such as trucking company owners in your state.
 
-![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "Details are filled in when you save someone")
+To keep a second or third search going, turn it into an agent and choose how many people it finds, from 10 a day. With Starter's 100 contacts a month, it makes sense to pick the even monthly pace, so they don't run out in the first two weeks.
 
-Here are Omniscient's main features:
+#### Use policy dates to decide who to call
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+The financial advice setup is the closest match for an insurance office. It adds a Policies list and a saved view called "Policies renewing in 60 days", along with households and accounts. You'd then add fields for Carrier, Premium and Policy type, and change the view's filter to 90 days if you follow the plan at the end of this guide.
+
+![Workspace settings in Omniscient, where an industry setup adds pipelines, fields and words for a business](/assets/blog/product/industry-setup.webp "Choose the financial advice setup to get a Policies list")
+
+The same idea works for prospects. Many owners will reply, "We're covered until October." Put October in a date field called Current cover ends, and a saved view shows everyone whose date falls in the next three months. Call them from that list in July.
+
+#### Remember what an owner said about the business
+
+With [call notes](/product/meetings/) on, Otto writes up your Zoom, Teams or Google Meet calls. If an owner mentions two new trucks and a leaking warehouse roof, both are in the notes when you prepare the quote. Here's how notes look after a planning call with a freight company:
+
+![Call notes in Omniscient for a freight company, with a summary, what was learned and the next steps for each person](/assets/blog/product/call-notes.webp "Details that affect a quote are saved with the meeting")
+
+For phone calls, upload a recording or type a short note, since Omniscient doesn't make or record calls itself.
+
+#### Save an owner from LinkedIn
+
+When you find a business owner on LinkedIn, the Chrome extension saves them with their company, location and start date. It then looks up their work email, and anything you typed yourself stays as it was.
+
+![A saved person in the Omniscient side panel, with email, company, job title, location and school filled in](/assets/blog/product/extension-filled-in.webp "One click saves the person, and the work email follows")
+
+From the same panel, you can add them to a workflow. The first email goes out from your own address, and the follow-ups stop when they answer.
+
+Here are Omniscient's main features for insurance agents, with the plan each one needs:
+
+- **Separate pipelines (free):** one for new quotes and one for renewals, each with its own stages
+- **Policies and date views (free):** from the financial advice setup, with fields you can add
+- **Chrome extension (free):** save owners from LinkedIn and company websites
+- **Email and calendar sync (Starter):** each client's messages and meetings on one timeline, from 1 inbox or 3 on Growth
+- **Outreach emails (Starter):** unlimited, with an unsubscribe rule and a Do not contact list
+- **Website form (Starter):** quote requests that go to each agent in turn
+- **A lead list for your ideal client (free):** 25 contacts with verified work emails, 100 a month on Starter or 1,000 on Growth
+- **Typed searches, drafts and call notes (AI add-on):** for the agents who sell new business
 
 **Pros**
 
-- **Finds commercial prospects:** You can build a list of local businesses from one sentence.
-- **Outreach in the same tool:** Emails and follow-ups go out from your own address, and they stop when someone answers.
-- **Fields you define:** The carrier, premium and end date of a policy can all sit on the company's record.
+- **New commercial prospects from one sentence:** You can list local businesses by trade, size and state.
+- **A policies list to start from:** The setup includes a renewal view, so you only add your carrier and premium fields.
+- **Follow-ups that stop on time:** An owner who replies won't get the next reminder email.
+- **No charge for support staff:** Service staff can look up a client on the same plan price.
 
 **Cons**
 
-- **Not suited to personal lines:** It finds people at companies, so it won't help you reach homeowners, drivers or families.
-- **No insurance records:** Carriers, policies and commissions aren't built in, so you'd still need an AMS.
-- **More than a simple tool costs:** Four people pay $149 a month on Growth with the AI agent for everyone, compared with $60 for Less Annoying CRM, which is enough if you only need reminders.
+- **Not suited to personal lines:** It finds people at companies, so it won't help you reach drivers, homeowners or families.
+- **No AMS features:** Certificates, commissions and carrier downloads stay in your agency management system, and policy details have to be typed or imported.
+- **Three inboxes on Growth:** That covers sync and outreach for the whole office, so one agent in an office of four would add client emails as notes.
 - **No phone dialer:** Freshsales is a better choice if you mostly call leads.
+- **Higher cost with AI for everyone:** Four people pay $149 a month on Growth with Otto, compared with $60 for Less Annoying CRM, which is enough if you only need reminders.
 
-Omniscient makes sense if you want to insure more businesses. If only two of the four agents use the AI, the whole office pays $109 a month. For homes, cars and families, choose one of the other tools here.
+Omniscient makes sense if you want to insure more businesses. An office of four pays $69 a month on Growth, or $109 when two agents use Otto. For health, senior and group plans with commissions to track, look at AgencyBloc, and for home and auto, choose AgencyZoom.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-insurance&start=crm
@@ -622,7 +639,7 @@ Before you text or call people who aren't clients yet, check that you have their
 
 Start with AgencyBloc if you sell health or life insurance. For home and auto, choose AgencyZoom if you already have an AMS, or Momentum AMP if you need one. Small offices that need dependable reminders will do well with Less Annoying CRM. If you want renewals to run automatically, choose HubSpot and budget for Professional.
 
-If your goal is to insure more local businesses, try [Omniscient](/) and build your first list during the trial.
+If your goal is to insure more local businesses, try [Omniscient](/). Describe the trade, size and state, such as "owners of roofing companies in Georgia with 10 to 50 employees", and you can email the list from your own address the same day.
 
 Whichever you pick, begin with the clients who renew in the next 90 days. It's a small enough group to enter in an afternoon, and you'll see the benefit within the quarter.
 
@@ -643,5 +660,5 @@ A: Only if the vendor supports it and signs the right agreement with you. Less A
 ```
 
 ```cta
-Find local businesses to insure and the person who decides. Start free in Omniscient with the CRM and 25 contacts.
+Find local businesses to insure, with the owner's name and work email. Start free in Omniscient with the CRM and 25 contacts.
 ```

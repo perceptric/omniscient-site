@@ -44,7 +44,7 @@ What you talked about | [- Never] | Only your own notes, emails and calls have t
 
 ```tools
 Tool | Domain | Fills in | Starts at | Best for
-Omniscient | tryomniscient.com | Contacts, plus facts from your calls | [From $19 a month for the whole team](/pricing/) | Your own conversations
+Omniscient | tryomniscient.com | Titles and work emails, plus facts from your calls | [From $19 a month for the whole team](/pricing/) | Your own conversations
 Clay | clay.com | Anything you can describe | $0 | Hard-to-find details
 FullEnrich | fullenrich.com | Emails and mobiles | $29/month | Filling gaps in a list
 Apollo | apollo.io | Contacts and companies | $0 | Enriching and emailing
@@ -59,53 +59,69 @@ Clarify | clarify.ai | Contacts and companies | $0 | Startups
 
 ### 1. Omniscient
 
-- **Best for:** Adding what customers told you in emails and calls
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Small B2B teams that want contact details and the facts from their own conversations on the same record
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 100 new contacts a month. Growth is $69 with 1,000 contacts, 3 inboxes and LinkedIn. The AI agent that reads your emails and calls is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that fills in the usual details, such as job titles, companies and verified work emails. It also notices when people change jobs and [merges duplicate records](/product/clean-data/).
+[Omniscient](/product/clean-data/) is an agentic CRM that fills in contact and company details as part of keeping your records. Most of the other tools here send data to a CRM you already have. Omniscient is the CRM, so the details it finds go straight onto the person's record.
 
-It also goes a step further. Its AI agent, Otto, reads your synced emails and call transcripts for facts a database can't have, such as a budget date or a problem with the current supplier. It suggests an update and shows the customer's own words:
+It fills gaps in two ways. It looks up facts that are public, such as a job title and work email. Its AI agent, Otto, also reads what customers wrote or said to you, for facts no database has.
 
-![Records kept up to date in Omniscient](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
+#### Fill in a person from a name or a profile
 
-For new contacts, the Chrome extension saves someone from LinkedIn and adds their title, company and work email:
+Save someone from LinkedIn with the Chrome extension and the panel records their name, title, company, location and start date. Omniscient then looks up their current title, company, website and work email. Anything you typed yourself stays as you wrote it.
 
-![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "A new contact without the typing")
+![A saved LinkedIn profile next to the Omniscient panel, showing email, company, stage, job title, location, start date and school](/assets/blog/product/extension-filled-in.webp "Eight details on the record, none of them typed")
 
-Here are Omniscient's main features:
+Each email carries a grade of A, B, D or F for how safe it is to send to. If no verified email turns up, you keep the person and it doesn't use one of your monthly contacts. A mobile number uses 10.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### Add the facts customers told you
+
+For each field on a company or a deal, you choose how Otto treats it: Off, Suggest, or Fill when empty. It reads your synced emails, call transcripts and the company's website.
+
+Say you sell phone systems and add a field called Current supplier, with a second one called Contract ends. A customer writes, "We're with Vonage until the end of September." Otto suggests Vonage for the first field and September 30 for the second, and shows that sentence. You press the check mark, and a rep can now filter for contracts that end this autumn.
+
+![A company's fields in Omniscient, with Employees at 420 and a suggestion to change it to 450](/assets/blog/product/field-suggestion.webp "The saved value stays until you accept the new one")
+
+The same happens on deals, where Otto suggests the stage, amount, close date and next step.
+
+![A deal in Omniscient with a suggested earlier close date and a more exact next step](/assets/blog/product/suggested-updates.webp "Facts from a call, offered for the deal")
+
+#### Notice when a record goes out of date
+
+Saved people are checked for job changes once a month, so a contact who moves to another company shows up as a lead there and as a gap at the old one. In the extension, a yellow box appears when a profile no longer matches your record, for example "Title: VP Sales (was Sales Director)", with a button to update it.
+
+![The Omniscient panel beside a LinkedIn profile, with a Changed on LinkedIn box that shows a new title and the old one](/assets/blog/product/extension-changed.webp "A promotion, found while you're on the profile")
+
+#### Clean what you already have
+
+Import a CSV file of up to 5,000 rows, and matching records are merged, with only the blank fields filled. Inside the CRM, you can merge two records and keep both histories, edit a field on many people at once, and see who changed a value and when. The Clean up data skill finds records with missing or mismatched details and proposes the fixes.
+
+Here are Omniscient's main features for complete records:
+
+- **Contact lookup (Starter):** title, company, website and verified work email, 100 a month or 1,000 on Growth
+- **Extra contacts (Starter):** $30 a month for 1,000 more, and unused ones stay with you
+- **Chrome extension (free):** saves up to 10 people per click from a LinkedIn search
+- **People at a company (free):** open its website, choose a department, and see names, emails and the address pattern
+- **Fit score (free):** each person is scored out of 100 against your ideal customer, with a Yes, Close, No or Not known for each rule
+- **Fields filled by Otto (AI add-on):** from emails, calls and company websites
+- **New people (free):** one lead list that follows your ideal customer on every plan, and more searches typed to Otto with the AI add-on
+- **BuiltWith, Crunchbase and Similarweb connections (Starter):** Otto can look something up there when you ask
+- **API and webhooks (Starter):** send the completed records to your other systems
 
 **Pros**
 
-- **Facts from your own conversations:** Your records include what the customer needs along with their title.
-- **[Verified work emails](/product/find-leads/):** Each one is checked before it counts toward your monthly contacts.
-- **Nothing to upload or download:** The details go straight onto the record.
+- **Facts no vendor sells:** A supplier's name or a contract date comes from your own customer, with the quote to prove it.
+- **You only pay for a verified email:** A missing address costs nothing.
+- **No file to move:** The details land on the record where your team works, so nobody exports and uploads.
 
 **Cons**
 
-- **It's a CRM:** If you only want to complete a spreadsheet, choose Lusha or Clay.
-- **Mobile numbers use more:** Each one counts as ten of your verified contacts.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
-- **A higher price than data alone for one person:** Growth with the AI agent is $89 a month, while Apollo Basic is $49 and Lusha Starter is $37.45.
+- **It's a CRM:** If you only want to complete a spreadsheet, or fill in Salesforce, choose Clay, Lusha or ZoomInfo.
+- **Few company details:** You won't get funding history or a full technology profile for every account, as you would from Clay or People Data Labs.
+- **Mobile numbers add up:** At 10 contacts each, 50 numbers use half of Growth's monthly 1,000.
+- **Data is strongest in the United States:** Test 50 of your own contacts first if you sell in Europe, and compare Cognism and Dropcontact.
 
-Omniscient fits a small B2B team that wants complete records and a CRM that keeps them current. Three people pay $129 a month on Growth with the AI agent for everyone, and share 1,000 new contacts a month. Three on Apollo Basic pay $147, so Omniscient costs less at that size and comes with the CRM. Teams that sell by phone and need many mobile numbers should look at Cognism.
+Omniscient fits a small B2B team that wants complete records and a CRM to keep them in. Three people pay $129 a month on Growth with the AI agent for everyone, and share 1,000 new contacts. Three on Apollo Basic pay $147, so Omniscient costs less at that size. For one person who needs data alone, it's the other way around: $89 with the AI agent, against $49 for Apollo Basic and $37.45 for Lusha Starter.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-data-enrichment-tools&start=crm
@@ -512,5 +528,5 @@ A: Do it when a contact is added, and again before you contact them after a long
 ```
 
 ```cta
-Keep every contact's details up to date, with the facts from your own calls. Start free in Omniscient with the CRM and 25 contacts.
+Save a person from LinkedIn and get their title, company and work email on the record. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -13,7 +13,7 @@ summary: "Lightfield and Omniscient are two AI CRMs that do a lot of the same th
 
 Omniscient and Lightfield overlap more than most CRMs. Both take notes on your calls, suggest updates to your records, find new buyers and reach them by email and LinkedIn.
 
-The bigger difference is how you buy and set them up. Lightfield is sold through its sales team on a yearly plan, and its people move your old CRM over for you. Omniscient has public prices and a free trial, and you do the setup yourself.
+The bigger difference is how you buy and set them up. Lightfield is sold through its sales team on a yearly plan, and its people move your old CRM over for you. Omniscient has public prices, from $19 a month for the whole team, and a free trial. You do the setup yourself, by connecting an inbox and running an import.
 
 This comparison looks at what each one is good at, where the features differ and what a team of ten should expect to pay, so you can decide which is worth your time to try.
 
@@ -21,11 +21,11 @@ This comparison looks at what each one is good at, where the features differ and
 
 **Lightfield** is the better choice if you have a budget, a complicated old CRM, and you want a team to handle the move.
 
-**Omniscient** is the better choice if you're a smaller team that wants to see the price up front and start without a sales call.
+**Omniscient** is the better choice if you're a smaller team that wants to see the price up front and start without a sales call. It also suits you if you don't have a list of target companies yet, because every plan has a lead list that follows your description of an ideal customer.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that finds leads, sends your outreach, and helps keep your deals up to date | [From $19 a month for the whole team](/pricing/) | B2B teams that need to find new customers
+Omniscient | tryomniscient.com | An agentic CRM with a lead database, email and LinkedIn outreach, and notes and deal updates from calls | [From $19 a month for the whole team, with 1 connected inbox](/pricing/) | Small B2B teams that want to start on their own, this week
 Lightfield | lightfield.com | An AI-native CRM for enterprise sales that updates itself from every customer interaction, with agents for outbound and deal reviews | [Yearly plans through its sales team](https://lightfield.com/pricing) | Growing sales teams that want a CRM set up and moved for them
 ```
 
@@ -73,50 +73,56 @@ Together, these can replace a CRM, a call recorder, an outreach tool and an enri
 
 ## What is Omniscient?
 
-[Omniscient](/) is an agentic CRM built around one AI agent, Otto. It helps through the whole sale, from finding someone to email to closing the deal.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It keeps your companies, people, deals, emails and meetings together, and it has one AI agent, Otto, that works across all of them. Otto searches for people to contact, drafts emails, writes call notes and suggests changes to your deals.
 
 ![Omniscient homepage](tool:tryomniscient.com)
 
-You connect Gmail or Outlook and your calendar, and your emails and meetings start appearing on the right companies. Otto also writes your call notes and lists the next steps for each side:
+### What happens after you sign up
+
+You press Connect email, sign in with Google or Microsoft, and pick how far back to read, from 1 week to 1 year. The people you've emailed or met become contacts, and their work domains become companies. Say you sell document software to law firms. Every firm you've talked to this year would be in the CRM, with its emails and meetings on a timeline, before you've typed anything.
+
+For calls, Otto writes notes from the transcript that Google Meet, Zoom or Microsoft Teams makes, so nothing joins the call to record it. This call about a rollout became a summary, a list of what was learned, and next steps for each person:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a Google Meet call, with the next steps for each side")
 
-Here are Omniscient's main features:
+Otto then checks those notes against the deal and suggests changes to the stage, amount, close date or next step. You accept or dismiss each one. Lightfield suggests updates from calls in a similar way, and it also records the call, which Omniscient doesn't.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+### What you see in the browser
 
-The Chrome extension shows the same information in your browser. When you open a company's website or LinkedIn page, you'll see its record, your deals with it and the people you know there.
+The Chrome extension opens a panel next to the page you're on. On a company's website, it shows whether you know the company, who you've saved there and the open deals. Here, Verda has one saved contact and one open deal, and buttons to find more people by department:
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "What your team knows about a company, next to its page")
+![Verda's website with the Omniscient panel beside it, showing one saved contact, one open opportunity and buttons to find people by department](/assets/blog/product/extension-company.webp "What your team knows about a company, next to its page")
+
+Pick Operations, for example, and it lists people who work there with their work emails. That's useful when your only contact goes on leave or changes jobs.
+
+These are the main features and the plans they're on:
+
+- **Free plan:** the CRM with pipelines, custom fields and up to 50 custom objects, the Chrome extension and a lead list of 25 contacts
+- **Lead list (every plan):** follows your ideal customer and keeps adding people with verified work emails, up to 100 a month on Starter and 1,000 on Growth
+- **Other lead searches (AI add-on):** lists of 25 to 500 people from a sentence, and 2 agents that each add 10 to 100 people a day
+- **Email and calendar sync (Starter):** Gmail, Outlook or another mailbox over IMAP, 1 on Starter and 3 on Growth for the team
+- **Fit score:** each person gets a score out of 100 against your ideal customer, with the reasons
+- **Email outreach (Starter):** unlimited emails, which don't use credits, with follow-ups that stop on a reply
+- **LinkedIn steps (Growth):** requests and messages from 1 account
+- **Website visitors and hiring signals (Growth):** companies on your site, and companies advertising the roles you choose
+- **Call notes, meeting briefs and Ask Otto (AI add-on):** for each person who needs them
+- **Forecast, targets and outreach reports (Starter):** by rep or team
+- **Roles, field permissions and audit logs (Starter):** on both paid plans, along with single sign-on
 
 ### Pros
 
 - **Prices you can see:** Both plans are on the website with one price for the whole team, and you pay month by month.
 - **Free to start:** You get the CRM, the Chrome extension and 25 contacts without a card. Adding one to connect your inbox starts a 14-day trial.
-- **Leads from a description:** You don't need a list of target companies to begin, because Otto builds one from a sentence.
+- **Leads from a description:** You don't need a list of target companies to begin. You describe your ideal customer, and the lead list that comes with every plan finds people who fit.
 - **Unlimited outreach emails:** Sending doesn't use credits, and Growth adds 1,000 new contacts a month.
+- **Roles and audit logs early:** They're on the $19 plan, while Lightfield has custom roles and audit logs on Enterprise.
 
 ### Cons
 
 - **You do the setup:** There's an importer, but no team that rebuilds your old CRM for you.
+- **Three connected inboxes at most:** If all ten people in your team email customers, 7 of those mailboxes won't be synced. Lightfield captures email for everyone with a capture seat.
+- **No scores for a fixed list of accounts:** The fit score rates people against your ideal customer. It doesn't watch 200 named companies for funding or a new executive the way Lightfield does.
 - **Otto is charged per person:** Each teammate who asks Otto questions adds $20 a month, while Lightfield's viewer seats can ask questions in Chat.
-- **No bulk marketing email:** You'd need another tool for newsletters.
 - **A newer product:** Its track record is short, so use the trial on real deals before you commit.
 
 ## Omniscient vs Lightfield: side by side
@@ -126,12 +132,12 @@ The two are close on calls and outreach. Setup, account scoring and billing are 
 | | Lightfield | Omniscient |
 |---|---|---|
 | Getting started | Request a demo, and its team moves your data | Sign up free, then connect your inbox to start a 14-day trial |
-| Finding buyers | Scored accounts, list building, and new lookalike companies every week | Lead lists, with 100 new contacts a month on Starter or 1,000 on Growth |
-| Buying signals | New executives, job changes, team growth, tech changes, and funding | Companies hiring for certain roles, and companies visiting your website |
-| Outreach | Email and LinkedIn sequences | Unlimited emails, plus LinkedIn, with one sender included on Growth |
-| Calls | Recording, transcripts, and suggested updates | Notes, action items, key quotes, and suggested deal updates |
-| AI | Ask Lightfield, plus an assistant that works before you ask | Otto finds leads, drafts emails and answers questions, for $20 a month a person with 1,000 AI credits |
-| Next to another CRM | Two-way sync with Salesforce or HubSpot, on Enterprise | Imports from HubSpot, Salesforce, Attio, and Pipedrive |
+| Finding buyers | Scored accounts, list building, and new lookalike companies every week | One lead list for your ideal customer on every plan, with 100 new contacts a month on Starter or 1,000 on Growth. More searches and 2 agents with the AI add-on |
+| Buying signals | New executives, job changes, team growth, tech changes, and funding | Job changes for people you've saved, checked monthly. Hiring and website visitors on Growth. No funding data |
+| Outreach | Email and LinkedIn sequences | Unlimited emails from 1 inbox on Starter or 3 on Growth, plus LinkedIn from 1 account on Growth |
+| Calls | Recording, transcripts, and suggested updates | Notes, next steps and suggested deal updates from Meet, Zoom and Teams transcripts, with the AI add-on. No recording |
+| AI | Ask Lightfield, plus an assistant that works before you ask | Otto searches for leads, drafts emails and answers questions, for $20 a month a person with 1,000 AI credits |
+| Next to another CRM | Two-way sync with Salesforce or HubSpot, on Enterprise | One-time imports from HubSpot, Salesforce, Attio, and Pipedrive, with no two-way sync |
 | How you pay | Yearly, through sales, with credits for automations and sequences | A public price for the whole team, billed monthly, plus the AI for each person who uses it |
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=omniscient-vs-lightfield&start=crm)**
@@ -159,11 +165,17 @@ col: {tryomniscient.com} A description of a buyer | [+ Omniscient]
 
 With a list in hand, Lightfield is stronger, because it tells you who to contact first. If one of your 200 companies hires a new finance chief, you'll hear about it while the change is still a good reason to get in touch.
 
-Without a list, Omniscient gets you further. [Find leads](/product/find-leads/) turns one sentence into names with work emails. You can also ask for the right person at one company, or for companies similar to your best customer.
+Without a list, Omniscient gets you further. Tell it who buys from you, by job title, industry, company size and place, and a lead list follows that description on every plan. People who fit keep arriving until the plan's contacts are used, and you add the ones you want to the CRM or to an email workflow.
 
-You can also see which companies visit your website. Repeat visits are often a sign of interest, so they're a sensible place to start your outreach:
+The AI add-on lets you [find leads](/product/find-leads/) beyond that one list. You type a sentence, Otto shows 8 people first, and you mark each one Good fit or Not a fit, so the full list is closer to what you meant. This request for heads of operations at logistics companies found 48:
 
-![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "Companies visiting your website")
+![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "A list that started from one sentence")
+
+You can also ask for the right person at one company, or for companies similar to your best customer. "Keep finding 24/7" turns a search into an agent that brings you 10 to 100 more people a day and can hold them for your approval.
+
+On Growth, you can also see which companies visit your website, with the number of pages and visits. Repeat visits are often a sign of interest, so a company with 14 pages over 4 visits is a sensible place to start:
+
+![The Visitors page in Omniscient with five companies, their pages viewed and number of visits, led by Brightline Freight with 14 pages over four visits](/assets/blog/product/website-visitors.webp "Companies visiting your website")
 
 ### Asking the AI questions
 
@@ -177,7 +189,7 @@ Lightfield's assistant also sends a preparation email in the morning and drafts 
 
 ![The Lightfield workflow builder with a manual trigger and an agent request step, and an Add Step panel listing agent, record, utility and note steps](/assets/blog/lightfield-crm-review/lightfield-workflow.webp "Building a workflow. Image: Lightfield docs")
 
-In Omniscient, you ask Otto. If you want to know what a customer agreed to on the last call, the answer also includes what's still holding things up:
+In Omniscient, you ask Otto in the app, by typing or by voice. If you want to know what a customer agreed to on the last call, the answer also includes what's still holding things up, and a next step you can save with the Confirm button:
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "What was agreed, and what's still open")
 
@@ -185,7 +197,9 @@ Otto answers from [Omniscience](/product/omniscience/), the shared memory of you
 
 ![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact keeps the customer's own words")
 
-You can also give Otto [skills](/product/skills/) for jobs you repeat, and add your prices and product facts to [Knowledge](/product/knowledge/).
+For a question like the one about lost deals, there's a ready skill called Study closed deals. [Skills](/product/skills/) are written steps for a job. You pick one by typing / in the chat, and you can write your own in plain text. Your prices and product facts go in [Knowledge](/product/knowledge/), so a draft to a law firm with 80 people quotes the right amount.
+
+Omniscient has its own morning email too. Each weekday, it lists the day's meetings, the emails to answer and the deals that need attention. Briefs for those meetings are ready up to a day ahead.
 
 To compare the two fairly, choose a deal you know in detail and ask both tools about it. You'll be able to tell quickly which answer is more complete.
 
@@ -197,11 +211,13 @@ Both products send emails and LinkedIn messages.
 
 Lightfield's agents research each account and write drafts for you to approve. Its sequences use credits from a pool the whole team shares, so it's worth estimating your sending volume before you agree to a plan.
 
-In Omniscient, you add people to a [workflow](/product/workflows/), and the emails go out from your own mailbox. There's no limit on outreach emails, and the workflow stops when someone replies or books a meeting. The Growth plan includes one LinkedIn sender, and each extra one is $50 a month.
+In Omniscient, you add people to a [workflow](/product/workflows/), and the emails go out from your own mailbox. There's no monthly limit on outreach emails. Each work mailbox sends up to 100 a day by default, and a new one starts at 20 and builds up. The workflow stops when someone replies, unsubscribes or books a meeting. The Growth plan includes one LinkedIn sender, and each extra one is $50 a month.
 
-Workflows are useful for open deals as well. This one follows up on a proposal that hasn't had an answer in three days:
+Workflows are useful for open deals as well. This one starts when a deal moves to Proposal and waits three days. If the buyer replied, it tells the deal's owner, and if they didn't, it follows up in the same thread:
 
 ![An Omniscient workflow that starts when an opportunity moves to Proposal, waits three days, then tells the owner if the buyer replied or sends a reply in the same thread if they didn't](/assets/blog/product/workflow.webp "A follow-up for proposals without a reply")
+
+To compare the two on cost, count the emails and LinkedIn messages your team sends in a month. On Lightfield, that number affects your credits. On Omniscient, it affects how many mailboxes you need.
 
 ## How much do Lightfield and Omniscient cost?
 
@@ -215,7 +231,7 @@ Prices are from each vendor's site in December 2026.
 |---|---|---|
 | Plans | Growth for up to 20 seats, and Enterprise for 21 or more | Starter at $19 a month and Growth at $69, each for the whole team |
 | What you'll pay | Through sales | Listed on the website |
-| What's included | Some credits, and up to 750,000 records on Growth | Unlimited outreach emails, plus 100 new contacts a month on Starter or 1,000 on Growth |
+| What's included | Some credits, and up to 750,000 records on Growth | 500,000 records and unlimited outreach emails, plus 100 new contacts a month on Starter or 1,000 on Growth |
 | Adding a person | An extra capture seat is $200 a month | No extra charge, or $20 a month if they use the AI agent |
 | Billing | Yearly | Monthly |
 | Trial | Starts with a demo | Free with 25 contacts and no card, then 14 days once you add one |
@@ -234,14 +250,14 @@ Everyone else can use a viewer seat. They can still look at records and ask ques
 
 ### What a team of ten pays for Omniscient
 
-Everyone on the team can log in for one price. What changes the bill is how many people use the AI agent, which covers call notes, deal updates and questions to Otto. Here's Growth for that team of ten:
+Everyone on the team can log in for one price. What changes the bill is how many people use the AI agent, which covers call notes, deal updates and questions to Otto. Here's Growth for that team of ten, with 3 connected inboxes:
 
 | Who uses the AI agent | Growth plan | AI agent | Total a month |
 |---|---|---|---|
 | Five sellers | $69 | $100 | $169 |
 | All ten people | $69 | $200 | $269 |
 
-Extra contacts and LinkedIn senders cost more. Before you add the AI agent for all ten, check who would really use it, because the other five can still look things up in the CRM.
+Another 1,000 contacts cost $30 a month, and another LinkedIn sender costs $50. Before you add the AI agent for all ten, check who would really use it, because the other five can still look things up in the CRM. With five sellers, decide which 3 inboxes to connect, too.
 
 Here's how that team looks in both products, with one new hire at the end:
 
@@ -254,7 +270,7 @@ Five people who look things up | [+ Viewer seats] | [+ No extra charge without t
 A sixth seller | $200 a month past your included seats | [+ $20 a month with the AI agent]
 ```
 
-Each new salesperson who uses the AI agent adds $20 a month on Omniscient. On Lightfield, it's $200 once you're past the seats in your plan.
+Each new salesperson who uses the AI agent adds $20 a month on Omniscient. On Lightfield, it's $200 once you're past the seats in your plan, and that includes saving the person's email. On Omniscient, a sixth seller's inbox wouldn't be synced if you've already connected 3.
 
 ## How to move from Lightfield to Omniscient
 
@@ -265,13 +281,13 @@ This chart shows how getting started compares:
 If you're already on Lightfield, plan for the data export first. You'll need to ask your contact there for it, so an early request keeps the rest of the move on schedule:
 
 ```steps
-1. Connect your inbox: Add Gmail or Outlook and your calendar. Omniscient starts building records from your real conversations.
+1. Connect your inbox: Add the Gmail or Outlook mailboxes your sellers use most, up to 3, and their calendars. Omniscient builds records from up to a year of past conversations.
 2. Get your data from Lightfield: Ask your contact there for an export of your accounts, contacts and opportunities.
-3. Bring your records over: Import the files into Omniscient. It finds duplicates and merges them, and you can undo any merge.
+3. Bring your records over: Import the files into Omniscient. Duplicates are merged, and Undo import removes everything a file added.
 4. Add your Knowledge: Give Otto your pricing, playbook and product facts to use in answers and drafts.
 ```
 
-To import a file, attach it to a chat with Otto. It matches the columns, shows you the plan and then brings everything in.
+To import a file, attach it to a chat with Otto. It matches the columns and shows you the plan, and you can change any match before the data comes in. Files can have up to 5,000 rows, so split a longer list:
 
 It's easier to move one pipeline first, such as new business, and the rest once your team is comfortable. Check when your Lightfield contract ends as well, since it's billed by the year.
 
@@ -301,15 +317,15 @@ To read further, there's a full [Lightfield review](/blog/lightfield-crm-review/
 
 ```faq
 Q: What is the difference between Omniscient and Lightfield?
-A: The main difference is how you buy them. Lightfield is sold through its sales team on a yearly plan, and it moves your old CRM for you. Omniscient has public prices and a free trial, and you set it up yourself. Both take call notes, suggest updates and find buyers. On Omniscient, call notes come with the AI add-on, and one LinkedIn sender comes with the Growth plan.
+A: The main difference is how you buy them. Lightfield is sold through its sales team on a yearly plan, and it moves your old CRM for you. Omniscient has public prices and a free trial, and you set it up yourself. Both take call notes, suggest updates and find buyers. Lightfield also scores a list of target accounts, while every Omniscient plan has a lead list that follows your ideal customer.
 Q: Is Lightfield more expensive than Omniscient?
-A: You'd have to get a quote to know, because Lightfield doesn't show its plan prices. The one price it lists is an extra capture seat, at $200 a month, billed yearly. Omniscient is $19 or $69 a month for the whole team, plus $20 for each person who uses the AI agent, billed monthly.
+A: You'd have to get a quote to know, because Lightfield doesn't show its plan prices. The one price it lists is an extra capture seat, at $200 a month, billed yearly. Omniscient is $19 or $69 a month for the whole team, plus $20 for each person who uses the AI agent, billed monthly. Ten people on Growth pay $169 if five use the agent.
 Q: Can you try Omniscient for free?
-A: Yes. The CRM, the Chrome extension and 25 contacts are free, and you don't need a card. Connecting your inbox needs one, and your 14-day trial starts then. It helps to do that in a week when you have a few customer calls, so you can see the notes on real meetings. Lightfield starts with a demo instead.
+A: Yes. The CRM, the Chrome extension and a lead list of 25 contacts are free, and you don't need a card. Connecting your inbox needs one, and your 14-day trial starts then. It helps to do that in a week when you have a few customer calls, so you can see the notes on real meetings. Lightfield starts with a demo instead.
 Q: How do you move your data from Lightfield to Omniscient?
-A: Ask Lightfield for an export of your accounts, contacts and opportunities, then import the files. Omniscient merges duplicates, and you can undo a merge that isn't right. You can keep both running until you're happy with the result.
+A: Ask Lightfield for an export of your accounts, contacts and opportunities, then import the files. Omniscient matches the columns, merges duplicates and lets you undo a whole import. You can keep both running until you're happy with the result.
 Q: Which AI CRM is best for a small team that wants to start today?
-A: Omniscient is the easier one to start with, because there's no sales call. You can see the price, begin a trial and connect your inbox right away. If you'd rather have someone rebuild your old CRM for you, choose Lightfield.
+A: Omniscient is the easier one to start with, because there's no sales call. You can see the price, connect an inbox and have your past emails and meetings sorted by company the same day. If you'd rather have someone rebuild your old CRM for you, choose Lightfield.
 ```
 
 ```cta

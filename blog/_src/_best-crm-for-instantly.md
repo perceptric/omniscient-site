@@ -69,59 +69,73 @@ Salesforce | salesforce.com | Lead or contact, with Zapier | [$75](https://www.s
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams that prefer fewer emails to better-matched people
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that send a few thousand well-chosen emails a month, or that want a CRM to hold the deals Instantly starts
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 contacts and LinkedIn. Otto, the AI agent, adds $20 a month per person using it
 
-[Omniscient](/) is an agentic CRM with lead finding and email outreach built in. It does some of the same work as Instantly, so for certain teams it could replace both the sending tool and the CRM.
+[Omniscient](/) is an agentic CRM for B2B sales teams, which means it holds your contacts and deals and has an AI agent, called Otto, that does part of the work. Otto finds people to email, writes the sequence and sorts the replies.
 
-You describe who you want to reach. Otto, its AI agent, [finds matching people](/product/find-leads/) and [writes the campaign](/product/outreach/), which goes out from your own mailboxes. Replies are sorted for you, and interested people are already in your pipeline with no connection to set up.
+That leaves you with a choice. You can keep Instantly for sending and use Omniscient for the people who say yes, or you can do your outreach in Omniscient and have one tool. Both are covered below.
 
-Otto can also draft your answer to a reply:
+#### Keeping Instantly for the sending
 
-![An email drafted by Otto in Omniscient, ready for a person to read and send](/assets/blog/product/otto-email-draft.webp "A reply drafted by Otto")
+Instantly is one of the apps you can connect in Settings, under Integrations. Once it's connected, you can ask Otto to look something up in your Instantly account, and a change there goes through after you press Confirm. A workflow can also have a "Send to app" step. Say a deal moves to Won. The workflow starts on that stage change, and its next step passes the customer to Instantly so you can keep them out of future campaigns.
 
-You can add people one at a time as well. From a LinkedIn profile, the Chrome extension looks up a work email and adds the person to a workflow, which is the series of emails they'll receive:
+It isn't a background sync, so replies don't copy themselves onto records. For the three good replies you get in a month, adding each person by hand with their message as a note takes a few minutes. For more than that, Omniscient gives you a webhook address, and an automation that can post JSON to it will create the person and company.
 
-![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "Adding someone to an email workflow from the side panel")
+#### Doing the outreach in Omniscient
 
-Whether it suits you depends on how you send. If you use a few mailboxes and choose your list carefully, Omniscient can do the whole job. If you send six-figure numbers of emails a month for clients, Instantly is built for that volume.
+One lead list comes with every plan, and it works from your ideal customer: you describe the titles, industry, company size and place, and matching people keep arriving until your contacts are used. With the AI add-on, you can also ask Otto for separate lists in a sentence, such as "heads of operations at logistics companies in the Midwest with 200 to 2,000 employees". Otto searches 808 million professionals and shows 8 people first. You mark each one Good fit or Not a fit and press Looks right, and the full list follows with verified work emails. Current customers, companies with an open deal and anyone on Do not contact are left out.
 
-There's no ready-made connection between the two. A developer could send your good replies over through the [API](/developers/). If you're happy with Instantly and only need somewhere to manage replies, Close or HubSpot is a simpler answer.
+![A lead search in Omniscient for heads of operations at Midwest logistics companies, answered with 48 leads by name, title and company](/assets/blog/product/otto-find-leads.webp "One sentence returned 48 leads, with the closest matches listed first")
 
-Here are Omniscient's main features:
+You save the list and add it to a workflow, which is Omniscient's name for a sequence. A simple one for cold email sends a first message, waits 3 days, checks for a reply and sends a follow-up to everyone who hasn't answered. Each email can have up to 3 versions, and their reply rates are compared after 50 sends each.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+![An email step open in an Omniscient workflow, with a wait of 3 days and a branch for people who replied](/assets/blog/product/workflow-email-step.webp "The step on the right writes only to people who haven't replied")
+
+#### How much you can send
+
+The default limit is 100 emails a day from a work mailbox. With the 3 inboxes on Growth and about 21 sending days, that's up to 6,300 emails a month, follow-ups included. A new mailbox starts at 20 a day and adds 10 a day. One company gets at most 2 first emails a day, so a whole department doesn't hear from you at once.
+
+If you send 5,000 emails to get three good replies, a list of 1,000 closer matches with two follow-ups fits inside that limit. If you send for clients from dozens of mailboxes, it won't, and Instantly is the right tool for the sending.
+
+#### When someone replies
+
+The follow-ups stop, and the reply is labeled Interested, Not interested, Out of office or Other. An out-of-office message pauses the sequence until the day after the person is back. An interested reply can get your booking link about 3 minutes later, if you turn that on.
+
+The Runs tab shows where each person is, with sent and replied counts for every email.
+
+![The Runs tab of a workflow in Omniscient, with 9 emails sent, 3 replies, and the step each person is waiting on](/assets/blog/product/workflow-runs.webp "Sent and replied counts, and who's due the next email")
+
+From there, you create the deal on the same person's record. It sits on the pipeline board with its amount, close date and owner, and the cold email they answered is already in the timeline.
+
+Here are Omniscient's main features for a cold email team, with the plan each one needs:
+
+- **Email sequences (Starter):** unlimited outreach emails within each mailbox's daily limit, with opens and clicks
+- **Mailbox checks (Starter):** SPF, DKIM, DMARC and MX records, and a pause when 3% of emails bounce
+- **New contacts (Starter):** 100 verified work emails a month, or 1,000 on Growth, and another 1,000 for $30
+- **One ongoing lead list (free):** people who fit your ideal customer, until the plan's contacts are used
+- **Searches typed to Otto and 2 lead agents (AI add-on):** up to 500 people in a first list, or 10 to 100 new ones a day
+- **Sorted replies (AI add-on):** four labels, and your booking link for people who are interested
+- **LinkedIn steps (Growth):** requests and messages from 1 account, in the same workflow as the emails
+- **Who's hiring (Growth):** companies with open jobs in a role you name, each with a link to the post
+- **Pipeline (free):** your own stages, a win chance for each, and board, table and calendar views
+- **Instantly, lemlist and Smartlead connections (Starter):** look things up and send to them from a workflow
 
 **Pros**
 
-- **No handover to build:** Leads, emails, replies and deals are in the same system.
-- **Contacts come with the plan:** You get 1,000 new ones a month on Growth, so there may be no separate list to buy.
-- **Replies are sorted for you:** Out-of-office messages are kept apart from people who want to talk.
+- **The cold email stays with the deal:** Whoever takes the call can read the first message and the reply on the same record.
+- **Contacts come with the plan:** Growth includes 1,000 a month, and a person without a verified email doesn't count.
+- **You approve a sample first:** Eight people to check before the full list means a wrong job title costs you a minute.
+- **It works either way:** You can connect Instantly now and move the sending later.
 
 **Cons**
 
-- **Not made for mass sending:** Agencies that send very high volumes should stay with Instantly.
-- **No ready-made Instantly connection:** Using both together takes developer time.
-- **Sorted replies cost extra:** They come with the AI agent, at $20 a month for each person who uses it, on top of the plan.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **Three inboxes at most:** Growth connects 3 for sync and sending together, which rules out campaigns spread over many mailboxes.
+- **No background sync with Instantly:** Replies come over by hand, by workflow or through a webhook.
+- **The writing and sorting cost extra:** Both are part of the AI add-on, at $20 a month for each person who uses it.
+- **No phone dialer:** If your reps call every interested reply, Close has calling built in.
 
-Choose Omniscient if you'd rather write to 300 well-matched people than 5,000 possible ones. Three people pay $129 a month on Growth with the AI agent for everyone, and the outreach is included. If high volume works for your business, keep Instantly and pair it with one of the other CRMs here.
+Choose Omniscient if you'd like to write to fewer, better-matched people and keep the list, the emails and the deals together. Three people pay $129 a month on Growth with the AI agent for everyone, or $89 if only one of them uses it. If volume is what works for you, keep Instantly and use its own CRM, or pair it with Attio, which can create the person, the company and the deal from a reply.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-instantly&start=crm
@@ -606,7 +620,7 @@ The fourth step protects your existing relationships, because a cold email to a 
 
 If you're on Hypergrowth, start with the CRM you already have and give it two weeks. Choose Close if you follow up by phone, and HubSpot if you have older contacts there. On a small budget, Attio and Zoho CRM are free for three people, and Nutshell is $39 a month. HighLevel suits agencies that run campaigns for clients.
 
-If you'd like to send fewer emails to people who are a closer match, try [Omniscient](/). It finds the people, writes to them and tracks the deals in one place.
+If you'd like to send fewer emails to people who are a closer match, try [Omniscient](/). Otto builds the list from one sentence, the emails go out from up to 3 of your own mailboxes, and each reply is already on the person's record when you open a deal.
 
 Whichever you choose, set up the "interested" trigger first and test it with a colleague. Once your next good reply is assigned and answered the same day, the CRM is doing its job. Good luck with your campaigns!
 
@@ -625,7 +639,7 @@ A: It's better to send only the people who show interest. A CRM full of cold con
 Q: What is the best free CRM for Instantly?
 A: Attio, if there are three of you. It's free for three seats, and Instantly can create the person, the company and the deal from a reply. Zoho CRM is also free for three, and suits you if you want to keep new leads apart from deals.
 Q: Is Omniscient an Instantly alternative?
-A: For careful outreach from your own mailboxes, yes. For very high volumes over lots of mailboxes, stay with Instantly.
+A: For careful outreach, yes. Growth sends from 3 mailboxes at a default of 100 emails a day each, and includes 1,000 new contacts a month. For higher volumes over lots of mailboxes, stay with Instantly. You can also connect the two and keep Omniscient for the deals.
 ```
 
 ```cta

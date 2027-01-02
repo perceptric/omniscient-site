@@ -51,7 +51,7 @@ Here are the best CRMs for coaches, with the monthly price for one person:
 ```tools
 Tool | Domain | Best for | Booking page | Price for one coach
 Capsule | capsulecrm.com | A free and simple start | Not listed | [$0](https://capsulecrm.com/pricing/)
-Omniscient | tryomniscient.com | Finding clients and following up | No | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | Finding business clients and following up after calls | Calendly or Cal.com link | [From $19 a month for the whole team](/pricing/)
 Bigin | zoho.com | Bookings and forms on a free plan | Yes | [$0](https://www.bigin.com/pricing.html)
 Simply.Coach | simply.coach | Client records and coaching tools together | Yes | [$9/month](https://simply.coach/pricing/)
 HubSpot | hubspot.com | Coaches who write or speak | Yes | [$0 or $20/month](https://www.hubspot.com/products/sales)
@@ -107,55 +107,69 @@ Capsule is a good place to begin if you've never used a CRM. If you work alone, 
 ### 2. Omniscient
 
 - **Best for:** Business and executive coaches who want more clients
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for your practice, with 1 inbox connected and 100 new contacts a month. The AI agent is $20 more for one coach, so most people working alone would pay $39. Growth is $69, with 3 inboxes and LinkedIn
 
-[Omniscient](/) is an agentic CRM for people who sell to businesses. It finds potential clients, keeps your emails and meetings on one record per person, and helps you follow up.
+[Omniscient](/) is an agentic CRM for people who sell to businesses. It stores your enquiries, clients, emails and meetings, and its AI agent, Otto, finds potential clients, drafts your emails and writes up your calls. It helps a coach fill the calendar. Packages, worksheets and payments belong in a coaching platform.
 
-It reads the transcript from your Zoom, Google Meet or Teams call and writes the notes. They cover what the person said, what you learned and what you promised to do:
+#### Follow up on a first call the same day
 
-![Call notes in Omniscient with a summary, next steps and quotes](/assets/blog/product/call-notes.webp "Notes from a call, with next steps and quotes")
+Omniscient reads the transcript that Zoom, Google Meet or Teams makes, so no bot joins the conversation. Under Settings, Call notes, you choose which meetings get notes: external meetings only, all of them or none. Within the notes, you'll find a summary, what was learned, and next steps for each person.
 
-It then drafts a follow-up email from those notes, which you can edit and send.
+![Call notes in Omniscient from a Google Meet transcript, with a summary, three things learned and a list of next steps by name](/assets/blog/product/call-notes.webp "Notes from a planning call. A first coaching call would use the same three sections")
 
-It can also find new clients. You could ask for "heads of people at software companies with 100 to 500 employees" and get a list with verified work emails. If you post on LinkedIn, the Chrome extension can save up to 10 commenters in one click and look up their work emails:
+Say a head of people tells you that her managers avoid hard conversations, and she wants that to change before their May review. Ask Otto to "draft a follow-up to her about six sessions before May, under 100 words". The draft uses her own concern and the date. You edit it, then open it in Gmail and send it.
 
-![People who commented on a LinkedIn post, listed in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "People who commented on a post, ready to save")
+**A note on privacy:** leave transcripts switched off for the coaching sessions themselves. Use call notes for first calls and sales calls only. You can also add a client's address to the Do not track list if you'd rather keep their emails out of the CRM.
 
-One point on privacy: the notes come from the transcript your meeting tool makes, so leave transcripts switched off for coaching sessions. Use this for first calls and sales calls only.
+#### Keep enquiries moving with your own stages
 
-Here are Omniscient's main features:
+Rename the default pipeline to New enquiry, First call booked, First call done, Proposal sent and Client. With about ten enquiries a month, the board shows at a glance who's waiting on you. Add a field called Goal for what each person wants, and another called Finished on for past clients. A view sorted by Finished on tells you who to write to after three months, six months and a year.
 
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+If your clients write from private addresses such as gmail.com, turn on "Add people with personal addresses" in the sync settings. Those are left out at first, because the product is made for business contacts.
+
+![Sync settings in Omniscient, with options for who gets added, personal addresses, which meetings to track, how far back to read and a Do not track list](/assets/blog/product/sync-settings.webp "The personal addresses box matters if private clients email you")
+
+#### Find the people who hire coaches
+
+Companies often buy coaching through a head of people or a founder. Ask Otto for "Heads of people at software companies in the UK with 100 to 500 employees", check the first 8, and save the rest with their work emails. Starting with 25 is enough for one coach, because each reply deserves a personal answer.
+
+If you always coach the same kind of leader, you can skip the typed search and its add-on. Every plan has one lead list that follows a description you set, and it keeps going until your contacts are used: 25 on the free plan and 100 a month on Starter.
+
+If you post on LinkedIn, there's a second source. Open a post with the Chrome extension on, and save up to 10 of the people who commented with one click. Their current title, company and work email are looked up after you save them.
+
+![A LinkedIn post with four comments, and the same four people ticked in the Omniscient panel above a Save these 4 button](/assets/blog/product/extension-post-comments.webp "People who commented on a post, ready to save")
+
+#### Send a booking link to people who say yes
+
+You can connect Calendly or Cal.com. When someone answers an outreach email and the reply is sorted as Interested, a workflow can send your booking link about 3 minutes later. The follow-ups stop once they reply or book. This only covers people you wrote to first, so enquiries from your website still need your own answer.
+
+Here are Omniscient's main features for a coach, with the plan for each:
+
+- **Enquiry pipeline (free):** your own stages and fields, on a board, list or calendar
+- **Website form (Starter):** an enquiry becomes a contact, and you get an email about it
+- **Email and calendar sync (Starter):** up to a year of messages and meetings with each person
+- **Needs reply label (Starter):** emails where someone is waiting for you
+- **Call notes and follow-up drafts (AI add-on):** from first calls, in your own writing style when you describe it in Knowledge
+- **One client list (free):** people with the job title, industry, company size and place you coach
+- **Searches typed to Otto (AI add-on):** extra lists, such as founders this month and heads of people next
+- **Chrome extension (free):** save people from LinkedIn profiles, searches and comments
+- **Morning digest (Starter):** today's meetings and the emails to answer, each weekday
+- **Email templates (free):** your own words, with the person's name filled in
 
 **Pros**
 
-- **Follow-ups based on the call:** Drafts use what the person told you, which saves writing time after a busy day.
-- **Finds clients for you:** Both plans have lead lists with verified emails, and most CRMs here don't.
-- **Free to begin:** You can try the CRM and the Chrome extension with 25 contacts, and you don't need a card.
+- **Follow-ups based on the call:** Drafts use what the person told you, which saves writing time after a day of sessions.
+- **Finds clients for you:** A search by job title and company size gives you people to write to when referrals slow down.
+- **Free to begin:** You can use the CRM and the Chrome extension with 25 contacts, and you don't need a card.
 
 **Cons**
 
-- **No coaching admin:** There's no booking page, packages or payments.
+- **No coaching admin:** There's no booking page of its own, and no packages, contracts or payments.
 - **Made for selling to businesses:** The lead search won't help a life coach find private clients.
-- **Call notes cost extra:** They come with the AI add-on, at $20 a month for each person who uses it.
+- **Call notes cost extra:** They come with the AI add-on, which doubles the price of Starter for one person.
+- **More than you need for a full practice:** If your calendar is already booked by referrals, a simple list of contacts will do.
 
-Omniscient suits coaches who work with leaders or teams and want a steady flow of new conversations. One person pays $39 a month to find and email prospects on Starter, with the AI agent for call notes and follow-up drafts. Life coaches, and anyone just starting out, will be better served by Capsule or Bigin.
+Omniscient suits coaches who work with leaders or teams and want a steady flow of new conversations. One person pays $39 a month on Starter with the AI agent, or $89 on Growth. Life coaches, and anyone just starting out, will be better served by Capsule or Bigin. If invoices and session packages take up your evenings, choose HoneyBook.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-coaches&start=crm
@@ -625,7 +639,7 @@ The email repeats her own words, describes what the first month would look like 
 
 If you use AI for your drafts, be specific about what you want: "Use one thing they said, suggest one next step, and keep it under 80 words." Then read the draft and change whatever doesn't sound like you.
 
-![Otto drafting a follow-up email that uses the customer's own words](/assets/blog/product/otto-email-draft.webp "A follow-up draft in Omniscient, ready to edit")
+![Otto drafting a follow-up email that uses the customer's own words](/assets/blog/product/otto-email-draft.webp "A draft in Omniscient that answers what the customer asked. A coach could type 'use the goal she told me, suggest one next step, under 80 words'")
 
 ## How to stay in touch with past clients
 
@@ -650,7 +664,7 @@ If you're starting out, use Capsule or Bigin. Both are free, and Bigin has the b
 
 If you'd like sessions, contracts and invoices in the same tool as your client list, compare Simply.Coach with CoachAccountable. For selling packages with a contract and a payment link, look at HoneyBook.
 
-If your clients come through people you know, look at folk or Dex. If you coach leaders and want more first calls, with a follow-up drafted after each one, try [Omniscient](/).
+If your clients come through people you know, look at folk or Dex. If you coach leaders and want more first calls, try [Omniscient](/). It can list heads of people at companies the size you coach, and draft a follow-up from the notes of each first call.
 
 To get going, add your last ten enquiries to one of the free plans this week and set a reminder for each. You'll know fairly quickly whether it suits you, and a past enquiry or two may still be ready to talk. We wish you a full and happy practice.
 
@@ -672,5 +686,5 @@ A: A coaching platform runs the work, with sessions, packages, payments and work
 ```
 
 ```cta
-Find new clients and follow up while the call is still fresh. Start free in Omniscient with the CRM and 25 contacts.
+Find leaders to coach, and follow up with what they told you on the first call. Start free in Omniscient with the CRM and 25 contacts.
 ```

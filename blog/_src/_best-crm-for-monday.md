@@ -47,7 +47,7 @@ Prices and features come from each vendor's website, and connection details from
 
 ```tools
 Tool | Domain | Link to monday.com | Three people a month | Best for
-Omniscient | tryomniscient.com | Webhook or API | [$129 on Growth with AI](/pricing/) | Winning new clients
+Omniscient | tryomniscient.com | Workflow step, webhook or API | [$129 on Growth with AI](/pricing/) | Winning new clients
 monday CRM | monday.com | Same platform | [$51](https://mondaycrm.ai/pricing) | One login for everyone
 Pipedrive | pipedrive.com | Zapier, both ways | [See Pipedrive](https://www.pipedrive.com/en/pricing) | A board made for deals
 HubSpot | hubspot.com | Listed by monday.com, plus Zapier | [$60](https://www.hubspot.com/products/sales) | Leads from marketing
@@ -62,54 +62,76 @@ Streak | streak.com | Zapier, into Streak | [$207](https://www.streak.com/pricin
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams that deliver well but need more new clients
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that deliver their work in monday.com and need more new clients
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, sellers and delivery included. Growth is $69 with 3 inboxes and 1,000 contacts a month. Only the sellers who use the AI agent need its $20 add-on
 
-[Omniscient](/) is an agentic CRM, which means an AI agent does some of the sales work for you. The agent is called Otto. You describe who you'd like to sell to, and Otto finds matching people and writes the first emails.
+[Omniscient](/) is an agentic CRM for winning new business. "Agentic" means an AI agent, called Otto, does some of the sales work, such as finding people to contact and writing up calls. It would sit before monday.com: the sale happens in Omniscient, and the job moves to your board once it's won.
 
-The booth company could ask for "marketing managers at medical device companies in the Midwest". It would get a list of people with verified work emails, and the outreach would go out from the seller's own mailbox. Otto also writes up calls and suggests what to change on the deal.
+The examples follow the trade show booth company from earlier, with three sellers and nine people in delivery.
 
-There's no ready-made monday.com connection. Omniscient has its own workflows, and a developer can use the [API and webhooks](/developers/) to create a board item when a deal is won. (A webhook is an automatic message one app sends another.) If you don't have anyone to set that up, Pipedrive or Close will be easier.
+#### Finding companies that need a booth
 
-![A workflow in Omniscient with a trigger and the steps that follow it](/assets/blog/product/workflow.webp "A workflow that starts when a deal moves to Proposal")
+Each plan comes with a single lead list. You describe the companies you build for, and people who fit keep arriving with work emails until the plan's contacts are used.
 
-The Chrome extension opens beside the page you're on. When you visit a company's website, you can check whether anyone on your team has already been in touch:
+With the AI add-on, a seller can also ask Otto for a specific list, such as "marketing managers at medical device companies in the Midwest with 100 to 1,000 employees". Otto shows 8 people first, and the seller marks who fits. Then it builds the full list with verified work emails and leaves out current clients and open deals.
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "Your team's history with a company, beside its website")
+On Growth, Otto can search by hiring as well. "Medical device companies with an open job for an event manager" finds businesses that are adding to their events team, with a link to the job post. That gives your first email a reason: you noticed they're hiring for events, and you build booths.
 
-Here are Omniscient's main features:
+![Otto's answer to a lead search in Omniscient, with 48 people listed by name, title and company](/assets/blog/product/otto-find-leads.webp "A list from one sentence, ready to save and email")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+The emails go out from the seller's own mailbox, with follow-ups that stop when someone replies.
+
+#### Following a deal to a signed booth
+
+The Agency and consulting setup, in Settings, is a good match for project work. It gives you Inquiry, Discovery call, Proposal sent, Negotiation and Signed as stages, and you can rename them. Deals have Services and Start date. You'd add a few fields by hand, such as Booth size, Show name and Show date, because those are what your delivery team will ask for.
+
+After a call, Otto suggests updates. If the client says "our booth is 20 by 20 and the show opens on June 9", you'd see those values next to the fields with the sentence they came from. You press the check mark, and the details are ready for the handover.
+
+![A deal in Omniscient with its stage, amount, close date and next step, and two suggested changes to accept or dismiss](/assets/blog/product/deal-record.webp "The fields on the right are the ones you'd send to your board")
+
+#### Sending the won deal to your board
+
+monday.com is on Omniscient's list of connectable apps, and there are two ways to use it for the handover:
+
+- **A workflow step:** The workflow starts when a deal moves to Signed, and a "Send to app" step passes the client's name, booth size and dates to monday.com. You can add a step that notifies the deal's owner at the same time.
+- **A webhook:** This is a message Omniscient sends to an address you choose when something happens, such as a deal closing. It suits you if the handover already runs through Zapier or your own code.
+
+![The New webhook window in Omniscient, with events such as opportunity stage changed and opportunity closed](/assets/blog/product/new-webhook.webp "Opportunity closed is the event to use for a handover")
+
+The connection works when you ask or when a workflow runs. Changes on the board don't come back to the deal on their own. A seller can ask Otto "is the Hartwell booth on schedule?", and it looks up the answer in monday.com.
+
+Run a practice deal before you rely on it, as described in the steps further down.
+
+#### What your delivery team sees
+
+Nine people in delivery can log in at no extra cost, because the plan covers the whole team. They can read the call notes before they start a design, so "the client hates hanging signs" doesn't get lost between the sale and the build. A role can limit what they can change.
+
+Here are Omniscient's main features for a team on monday.com, with the plan each one needs:
+
+- **One lead list (free):** people at companies like the ones you build for
+- **Extra client searches (AI add-on):** typed to Otto, by role, industry, company size and place
+- **Who's hiring (Growth):** companies with open jobs in a role you name
+- **Email workflows (Starter):** outreach and follow-ups from 1 mailbox, or 3 on Growth
+- **monday.com step in a workflow (Starter):** sends a won deal's details to your board
+- **Webhooks (Starter):** up to 10 for each API key, with a choice of events
+- **Agency setup (free):** stages, services, start dates and a Projects object
+- **Suggested deal updates (AI add-on):** values from calls and emails, with the quote
+- **Call notes (AI add-on):** saved on the client, for sales and delivery to read
+- **Unlimited teammates (Starter):** roles decide who can see and edit what
 
 **Pros**
 
-- **Starts before the first conversation:** It [finds new clients](/product/find-leads/) and helps you write to them, so sales can grow without waiting for inquiries.
-- **Contacts are included:** The Growth plan comes with 1,000 new contacts a month for your sellers to share.
-- **Automation from the first plan:** Email [workflows](/product/workflows/) are part of Starter, so follow-ups don't require an upgrade.
+- **It starts before the first inquiry:** Your sellers get people to contact, where most tools here wait for leads to arrive.
+- **Delivery can log in without a seat:** Twelve people pay the same plan price as three.
+- **The details are collected during the sale:** Size, dates and requests are on the deal by the time it's signed.
 
 **Cons**
 
-- **The monday.com link needs a developer:** There's no app or ready-made Zap to switch on.
-- **The AI is an add-on:** Otto's drafts, call notes and deal suggestions are $20 a month for each person who uses them.
+- **The board doesn't report back by itself:** You'd ask Otto or open monday.com to see how a job is going.
+- **You set up the handover:** monday CRM passes a won deal to a board on the same platform, with less to configure.
 - **A higher price for a simple handover:** Three sellers pay $129 a month on Growth with the AI agent, compared with $51 for monday CRM on Standard.
 
-Choose Omniscient if your delivery team has capacity and your sellers need more people to contact. The $129 a month for three covers finding leads, outreach, call notes and deal suggestions, and your delivery team can log in at no extra cost. If you have enough clients and only want an easier handover, monday CRM does that for less.
+Choose Omniscient if your delivery team has capacity and your sellers need more people to contact. Three sellers pay $129 a month with the AI agent, and the nine people in delivery add nothing to that. If you have enough clients and only want an easier handover, monday CRM does that for less. If your sellers spend the day on existing deals, look at Pipedrive.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-monday&start=crm
@@ -497,7 +519,7 @@ You need more leads | [= Omniscient] | You need new people to talk to first
 
 If your boards work well and clients find you, monday CRM keeps everything in one place. If you're pursuing deals every day, Pipedrive is the stronger sales tool, and Close is better if you do it by phone. folk suits a studio that grows through referrals, and Insightly suits longer deals with several companies involved. Zoho CRM and Attio both let three people start for free.
 
-If your sellers need more people to contact, try [Omniscient](/). It finds companies that match your best clients and helps you write to them.
+If your sellers need more people to contact, try [Omniscient](/). You describe a good client, such as "marketing managers at medical device companies in the Midwest", and it returns people with work emails. When a deal is signed, a workflow step can send it to your board.
 
 Start with the handover, since it's the part your whole team will notice. Once the first won deal appears on the right board by itself, you can build on it. Good luck with the setup!
 

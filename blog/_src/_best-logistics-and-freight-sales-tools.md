@@ -59,39 +59,63 @@ Aircall | aircall.io | Phone system | [$30, 3 licenses minimum](https://aircall.
 ### 1. Omniscient
 
 - **Best for:** Freight and 3PL teams that need more shipper conversations and steady follow-up
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for your whole brokerage, including 1 inbox. Growth is $69, with 3 inboxes, LinkedIn and website visitors. A rep who uses the AI agent is $20 a month on top
 
-[Omniscient](/) is an agentic CRM that builds lists of buyers, contacts them, and keeps track of every deal that follows. Its AI agent, Otto, takes requests in everyday language, so you don't need to learn a filter panel first.
+[Omniscient](/) is an agentic CRM that builds lists of buyers, contacts them, and keeps track of every deal that follows. Its AI agent, Otto, takes requests in everyday language, so you don't need to learn a filter panel first. A freight broker or 3PL would use it to find transportation managers, win a first load, and remember which lanes each shipper asked about.
 
-You could ask for "transportation managers at packaged food companies in Illinois and Indiana with 200 to 2,000 employees". You check the names, and Otto drafts a short series of emails that go out from your own address. LinkedIn messages can be part of the same series, sent for you or left as tasks to do yourself.
+#### Listing the people who book freight
 
-It also shows which companies visit your website. If a shipper you emailed on Monday looks at your drayage page on Wednesday, that's a good person to call on Thursday.
+Ask for "transportation managers at packaged food companies in Illinois and Indiana with 200 to 2,000 employees". Otto replies with its plan in a sentence, then 8 people for you to mark as a good fit or not. In freight, job titles vary a lot. If "logistics coordinator" is too junior for you, say so at this step, and the full list will lean toward managers and directors.
 
-![The Visitors page in Omniscient listing five companies that came to the website, with pages viewed and number of visits for each](/assets/blog/product/website-visitors.webp "Companies that visited your site, with the number of pages they looked at")
+![Otto's answer to a search for heads of operations at logistics companies in the Midwest, with 48 leads found and six listed by name, title and company](/assets/blog/product/otto-find-leads.webp "A Midwest search, with the states and company size repeated in the answer so you can check them")
 
-Here are Omniscient's main features:
+#### Writing about one lane
 
-- **People search:** by title, industry, place, company size and revenue
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Outreach by email and LinkedIn:** follow-ups end when the shipper replies
-- **Website visitors:** the companies looking at your pages
-- **Custom fields:** add lanes, equipment type, bid month or commodity to each shipper
-- **Pipeline board:** from first call to first load
-- **Meeting briefs and notes:** from Google Meet, Zoom and Teams transcripts
+Put the people who ship on your best lane in one workflow. The first email could offer reefer capacity from Chicago to Atlanta on Tuesdays and Thursdays, and a follow-up 3 days later could ask which day is hardest to cover. You can test up to 3 versions of an email against each other, and reply rates are compared once each has gone out 50 times.
+
+Emails go out from your own address on weekdays, between 9 and 5 where the shipper is. They stop for anyone who replies. LinkedIn steps can be part of the same workflow, sent for you or left in a To do list.
+
+#### Calling the shippers who came to your website
+
+On Growth, the Visitors page lists companies that looked at your site, with the pages they viewed and how often they came. If a shipper you emailed on Monday looks at your drayage page on Wednesday, call on Thursday. When you don't know anyone there yet, "Find buyers" looks for up to 3 people at that company.
+
+![The Visitors page in Omniscient with five companies, led by Brightline Freight with 14 pages viewed over 4 visits](/assets/blog/product/website-visitors.webp "Companies that visited your site, with the number of pages they looked at")
+
+#### Keeping lanes, equipment and bid dates
+
+Omniscient has no freight setup, so you'd add a few fields to each company by hand: Lanes, Equipment, Commodity and Bid month. Lanes and Equipment work well as multi-select fields, so one shipper can have "Chicago to Atlanta" and "Laredo to Dallas" at once. Then save a view of every reefer shipper with a March bid, and open it in January.
+
+With the AI add-on, fields can also be set to Suggest. If a shipper writes "We run about 12 reefers a week out of Joliet", Otto can suggest values from that email for you to accept with a check mark.
+
+![The fields on a company in Omniscient, with Employees at 420 and a suggested value of 450 beside a check mark and an X](/assets/blog/product/field-suggestion.webp "A suggested value appears under the field. Lanes or weekly volume would look the same")
+
+Here are Omniscient's main features for freight sales, and the plan you'd need:
+
+- **One shipper list (every plan):** keeps finding people who match your ideal shipper until the plan's contacts are used
+- **Extra people searches (AI add-on):** typed to Otto, by title, industry, place, company size and revenue
+- **New contacts:** 100 a month on Starter, and 1,000 on Growth with another 1,000 for $30
+- **Email workflows (Starter):** up to 50 steps, with at most 2 first emails a day to one company
+- **LinkedIn steps (Growth):** 1 LinkedIn account included, more at $50 a month each
+- **Website visitors (Growth):** the companies looking at your lane and service pages
+- **Hiring signals (Growth with the AI add-on):** shippers advertising for a transportation manager or opening a warehouse
+- **Pipeline (free):** stages you name, such as First call, Lane quoted, Carrier packet, Test load and Weekly freight
+- **Meeting briefs and notes (AI add-on):** from Google Meet, Zoom and Teams transcripts
+- **Aircall and Dialpad (Starter):** connect either one so Otto can look calls up when you ask
 
 **Pros**
 
 - **Research and follow-up share a record:** The note about March bids stays next to the person who said it.
 - **You can shape it around lanes:** Custom fields let you filter shippers by route or trailer type once your team fills them in.
-- **Email volume isn't metered:** Outreach emails are unlimited, with safe daily limits for each address. Growth sends from up to 3 inboxes.
+- **Email volume isn't metered:** Outreach emails are unlimited, with a default limit of 100 a day for each work mailbox.
 
 **Cons**
 
 - **It has no shipping records:** It won't tell you which lanes a company runs or how many containers it imports. ShipperCRM, Panjiva and Datamyne are better for that.
 - **No lane rates or load management:** You'd price in DAT and run the load in a TMS.
 - **No phone dialer:** Brokers who make 80 calls a day will need a phone system beside it.
+- **Three sending inboxes at most:** A desk of six brokers would choose the three who do the most prospecting.
 
-Omniscient fits a team that knows its niche and wants to reach more of the right companies. If you're still working out who ships what, begin with a shipper directory and bring the best names here. Three reps pay $129 a month on Growth with the AI agent for everyone.
+Omniscient fits a team that knows its niche and wants to reach more of the right companies. If you're still working out who ships what, begin with a shipper directory and bring the best names here as a CSV. If lanes, quotes and carriers need to be built in from day one, Salesdash CRM is the better match. Three reps pay $129 a month on Growth with the AI agent for everyone.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-logistics-and-freight-sales-tools&start=crm
@@ -491,7 +515,7 @@ With the example margin of $266 a load, the largest stack pays for itself with f
 Start with the part of the sale where you get stuck:
 
 - **You're a broker with nobody to call:** ShipperCRM for one market, or Apollo's free plan if money is tight.
-- **You know your niche and need more conversations:** [Omniscient](/) for lists, emails and follow-up together.
+- **You know your niche and need more conversations:** [Omniscient](/) for finding transportation managers, emailing them about a lane and recording what they ship.
 - **You lose track of quotes and lanes:** Salesdash CRM.
 - **You're a forwarder looking for importers:** Trial Datamyne and see a Panjiva demo in the same week.
 - **You lose deals because quotes are slow:** DAT One for truckload, Tai for LTL, and Freightos for air and ocean.

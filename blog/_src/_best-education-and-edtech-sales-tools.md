@@ -52,39 +52,61 @@ Keystone Education Group | keg.com | Student leads | [Custom](https://www.keg.co
 ### 1. Omniscient
 
 - **Best for:** Edtech companies that need to find campus and district leaders, then stay in touch for months
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for your whole company, with 1 inbox. Growth costs $69, connects 3 inboxes and adds LinkedIn. Each person who uses the AI agent adds $20 a month
 
-[Omniscient](/) is an agentic CRM that finds the people you sell to, writes to them by email and LinkedIn, and keeps each conversation on the right account. The agent inside is called Otto, and it does much of the research and note-taking.
+[Omniscient](/) is an agentic CRM that finds the people you sell to, writes to them by email and LinkedIn, and keeps each conversation on the right account. Its AI agent is called Otto, and it does much of the research and note-taking. For a company that sells to colleges and districts, the long record matters most, because a first call in October may lead to a signature the next July.
 
-For a campus deal, you'd describe who you need: "directors of student success at public colleges in Ohio and Michigan". Otto brings back people who fit, with a verified work email where there is one. You check the list, save the good matches and approve the first emails. Replies stop the follow-ups.
+#### Finding three people on each campus
 
-The part that matters most in education comes later. A deal that starts in September may be signed the next June. By then you've met the dean twice, answered IT's security questions and been introduced to purchasing. All of that sits on one timeline, so nobody has to dig through old email.
+Ask for one role at a time: "directors of student success at public colleges in Ohio and Michigan", then "chief information officers" at the same kind of college. Otto looks by job title, seniority, department, place and headcount. It checks 8 people with you, then fills the list and adds a verified work email where it finds one.
 
-![A deal timeline in Omniscient showing an upcoming security review meeting, an email with questions and call notes written by Otto](/assets/blog/product/deal-timeline.webp "One deal's history, with the security questions and call notes together. The sample account is a freight company")
+Say you've chosen 60 colleges and want 3 people at each. That's 180 contacts, which fits within the 1,000 a month on Growth and takes about two months on Starter. Save them to a list named "Fall 2027 colleges", so the whole season stays together.
 
-Here are Omniscient's main features:
+#### Setting up a pipeline around the budget year
 
-- **People search:** more than 800 million professionals, filtered by title, place and size
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email campaigns:** drafts and follow-ups, sent from your own mailbox
-- **LinkedIn steps:** sent for you or left for you to do by hand. LinkedIn [doesn't allow unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so by hand is the safer choice for an account you care about
-- **Meeting notes:** from the transcripts Google Meet, Zoom and Teams make
-- **Custom fields:** budget month, contract end date, student system, cooperative contract
+There's no ready-made education setup, so you'd add the stages by hand: First meeting, Pilot, Budget request, Board approval and Signed. Useful fields on the deal are Budget month, Current system, Contract end date and Purchasing route. You can make Budget month required before a deal enters the Pilot stage, which prompts your reps to ask that question early.
+
+![Deals in Omniscient in Lead, Discovery, Demo and Proposal columns, with a $28,000 Admissions deal for Northstar Schools at the top of Lead](/assets/blog/product/pipeline-board.webp "Each card shows the school, the amount, the expected close date and the owner")
+
+#### Keeping a nine-month deal easy to follow
+
+By spring you've met the dean twice, answered IT's security questions and been introduced to purchasing. Each email and meeting lands on the deal's timeline, next to the notes. A new colleague can read it from the top, or ask Otto "What did IT ask about student data?" and get the answer with the email it came from.
+
+![The Activity tab of a deal in Omniscient with an upcoming security review, an email asking for questionnaire answers and call notes by Otto](/assets/blog/product/deal-timeline.webp "A security review, the email behind it and the notes from the last call, in one place")
+
+#### Waiting for the right month to write
+
+Terms and budget cycles decide when people read email. Save a view of deals where Budget month is March, and sort it by last contact. In February you can select those rows, add the people to a workflow and send a short note about the budget request. Otto drafts the text, you edit it, and the emails go out on weekdays from your own address.
+
+![The filter menu in Omniscient open over a list of companies, with fields such as Relationship, Health, Last touch and Next meeting to choose from](/assets/blog/product/filter-menu.webp "Any field can be a filter, including ones you add, such as Budget month")
+
+Here are Omniscient's main features for education sales, with the plan each starts on:
+
+- **One lead list (every plan):** set it to your main buyer, such as student success directors at public colleges, and matches arrive through the month
+- **Searches typed to Otto (AI add-on):** separate lists for CIOs, vice presidents or district leaders
+- **New contacts (Starter):** 100 with a verified work email each month, or 1,000 on Growth. Another 1,000 is $30
+- **Email workflows (Starter):** follow-ups that stop when someone replies, and pause for an out-of-office reply
+- **LinkedIn steps (Growth):** sent for you or by hand. LinkedIn [doesn't allow unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so by hand is the safer choice for an account you care about
+- **Meeting notes (AI add-on):** from the transcripts Google Meet, Zoom and Teams make
+- **Meeting briefs (AI add-on):** who's coming, where things stand and what to ask, up to a day before
+- **Custom fields and views (free):** filter by budget month, student system or contract end
+- **Job changes:** a monthly check that shows when a contact has moved to another college
 
 **Pros**
 
 - **The list and the follow-up are together:** You can go from a name to a conversation without exporting a file.
-- **It remembers slow deals:** Someone new on your team can read the whole story in a few minutes.
-- **The price is easy to plan:** Three people pay $129 a month on Growth, with the AI agent for everyone.
+- **Slow deals stay readable:** Someone new on your team can see why the dean said "not until the next budget".
+- **You'll know when a contact moves:** A director who liked your pilot may be at another college a year later.
+- **The price is easy to plan:** A team of three budgets $129 a month for Growth plus the AI agent for each of them.
 
 **Cons**
 
 - **It isn't a school database:** Enrollment, budgets, bonds and board minutes aren't in there. Use Burbio, Starbridge or IPEDS for those.
 - **Classroom teachers are hard to reach here:** MCH has far deeper K-12 lists.
 - **No RFP search or proposal writing:** Starbridge does both.
-- **It's for business contacts:** It isn't an admissions system, so it's the wrong place for student recruitment.
+- **It's for business contacts:** It isn't an admissions system, so student recruitment belongs in a tool such as Element451.
 
-Omniscient is a good base for a small or mid-sized edtech team that sells to leaders. If you mostly answer public bids, start with Starbridge and add a CRM after.
+Omniscient is a good base for a small or mid-sized edtech team that sells to leaders. A founder selling alone pays $89 a month on Growth with the AI agent. If you mostly answer public bids, start with Starbridge and add a CRM after. If you only need accurate college contacts once a year, a credit pack from HigherEd Direct is simpler.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-education-and-edtech-sales-tools&start=crm
@@ -410,7 +432,7 @@ Here's how that looks for a small edtech company. Say you sell advising software
 
 ```steps
 1. August, choose 60 colleges: Use IPEDS to find public colleges of the right size with a retention rate you can help improve. Sixty is enough for one person to know well.
-2. September, find three people at each: Look for a student success leader, an IT contact and a vice president. That's 180 people. A 200-credit pack from HigherEd Direct costs $149, or you can search in Omniscient.
+2. September, find three people at each: Look for a student success leader, an IT contact and a vice president. That's 180 people. A 200-credit pack from HigherEd Direct costs $149, or you can run one Omniscient search for each of the three job titles.
 3. October, ask for a conversation: Write to one person at a time, and mention something about their college. Avoid the first two weeks of term, when everyone is busy with students.
 4. January, run a small pilot: Agree on one result to measure, such as how many students book an advising appointment. Send the IT team your security answers now.
 5. March, help with the budget request: Give your contact a one-page summary with the price, the result and the contract route.
@@ -431,7 +453,7 @@ An October email could read like this:
 
 ## Which education sales tools should you choose?
 
-- **You're a new edtech company selling to colleges:** IPEDS to pick them, HigherEd Direct for the first contacts, and [Omniscient](/) to run the conversations.
+- **You're a new edtech company selling to colleges:** IPEDS to pick them, HigherEd Direct for the first contacts, and [Omniscient](/) to send the emails, record the meetings and filter deals by budget month.
 - **You sell to districts and depend on timing:** Burbio, or Starbridge if you also sell to colleges and answer RFPs.
 - **Teachers can start on their own:** MCH Strategic Data.
 - **It's your first year in education and you'd like help:** Agile Ed.

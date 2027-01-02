@@ -183,7 +183,7 @@ If those limits rule it out, these two are worth comparing:
 Tool | Domain | What it is | Starting price | Best for
 Twenty | twenty.com | An open-source CRM you can rent or host yourself | [$9 per user a month, billed yearly](https://twenty.com/pricing) | Teams with unusual data and someone who likes setup
 Attio | attio.com | A flexible CRM with no server to run | [$0 for 3 seats](https://attio.com/pricing) | Custom records without running anything yourself
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that need to find buyers too
+Omniscient | tryomniscient.com | A hosted agentic CRM with custom records, a lead database and outreach | [From $19 a month for the whole team](/pricing/) | B2B teams that need to find buyers too
 ```
 
 ### Attio
@@ -192,9 +192,54 @@ Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motio
 
 ### Omniscient
 
-[Omniscient](/) is an agentic CRM for teams that also need to find their next customers. You describe the companies you want, and it [finds the people](/product/find-leads/) and emails them from your own mailbox. It has [custom records](/product/data-model/) too. After a call, it [suggests deal updates](/product/calls-email-intelligence/) and shows the sentence from the call or email behind each one.
+[Omniscient](/) is an agentic CRM for B2B sales teams. You can shape its records much as you would in Twenty, and it also has a lead database, email outreach and an AI agent called Otto. It's a hosted product, so there's no server to run. It isn't open source, and you can't host it yourself.
 
-It isn't open source, and you can't host it yourself. Starter is $19 a month for the whole team and Growth is $69, and the AI agent is $20 for each person who uses it. Eight people who all use it on Growth would pay $229 a month, compared with $72 on Twenty Pro, and 3 of them could connect an inbox. A crane company that gets most of its work from the same thirty contractors has little use for lead finding, so Twenty is the better fit there.
+#### Building the crane company's records
+
+[Custom records](/product/data-model/) are on every plan, the free one included, with a limit of 50 types. For the crane company, you'd open Settings, then Data model, and create these three by hand:
+
+- **Sites:** Address, Ground conditions, and a link to the contractor
+- **Cranes:** Capacity, Status, and a link to the site where it's working
+- **Permits:** City, Expiry date, a file for the signed permit, and a link to the site
+
+Each field has a type, such as date, number, file or relation, and a relation is what links a permit to its site. A rollup field can add up totals from linked records, such as the value of every hire on one site.
+
+![Omniscient's data model settings with the Companies object open and its fields listed by name and data type](/assets/blog/product/company-fields.webp "Settings, Data model: each object has its own list of fields")
+
+You can see any record type as a table, a board, a calendar or a list. With permits on a calendar by expiry date, the ones that end in the same week sit next to each other, as they would in Twenty.
+
+![The Display menu in Omniscient with Table, Kanban, Calendar and List layouts, a grouping option and a list of fields to show](/assets/blog/product/display-menu.webp "Four ways to look at the same records")
+
+There's also a ready-made Construction setup, with stages from Invited to Awarded and fields such as Bid due and Insurance expires. It suits a company that bids on projects, so a crane hire team would rename a few stages.
+
+#### Keeping the records current
+
+Otto reads emails and calls for details that belong in your fields. You decide field by field whether it's Off, Suggest, or Fill when empty. Here, a company grew, so Otto suggests changing Employees from 420 to 450, and you press the check mark to accept.
+
+![A company's fields in Omniscient with Employees at 420 and a suggested value of 450, with a check mark and an X](/assets/blog/product/field-suggestion.webp "A suggested change, under the field it would update")
+
+It works on deals as well. If a contractor says "We'll need the 60-ton crane until the end of May", Otto can [suggest a new date](/product/calls-email-intelligence/) with that sentence beside it.
+
+#### Finding new contractors
+
+On every plan, you can describe the contractors you work for, and one lead list keeps adding people who fit, with verified work emails. Free covers 25 people in total and Starter 100 a month.
+
+The AI add-on lets you search for other groups too, such as "project directors at commercial construction companies in Denver with 50 to 500 employees". Otto [finds the people](/product/find-leads/), you check the first 8, and a workflow emails the list from your own mailbox.
+
+Here's which plan each part needs:
+
+- **Free:** custom records, pipelines, saved views, imports, and one lead list with 25 contacts
+- **Starter, $19 a month for the team:** 100 new contacts a month, email sync, workflows, the API, MCP for Claude and ChatGPT, roles, field permissions and single sign-on
+- **Growth, $69 a month for the team:** 1,000 new contacts a month and LinkedIn outreach
+- **AI add-on, $20 a month for each person who uses it:** extra lead searches in your own words, call notes and field suggestions
+
+#### Price and fit
+
+For eight people, [Starter](/pricing/) costs $19 a month, compared with $72 on Twenty Pro or $152 on Organization, which you'd need for custom roles. Growth with the AI agent for all eight is $229. If only the two people who sell use it, that's $109.
+
+The catch is inboxes. Starter connects 1 for the whole team and Growth connects 3, while each person on Twenty can connect several. Twenty is also the one to choose if your data has to stay on your own servers.
+
+A crane company that gets most of its work from the same thirty contractors has little use for lead finding, so Twenty is the better fit there. Omniscient makes more sense when the same team also has to win new contractors every month.
 
 ## Final verdict
 

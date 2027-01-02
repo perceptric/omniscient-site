@@ -131,9 +131,24 @@ All the steps above search your own contacts and email. If a coworker dealt with
 
 For contractors and suppliers, a shared spreadsheet with one row per person is usually enough. For customers, a CRM connected to everyone's email lets you search once and find a person no matter who wrote to them.
 
-[Omniscient](/) is an agentic CRM that does this for B2B sales teams. It connects to Gmail or Outlook and puts people and companies on [one shared record](/product/omniscience/). With its AI add-on, you can [ask in plain words](/product/ask-ai/), for example "who did we talk to about the Leipzig site last year?", and the answer comes with the email it's from, so you can check it.
+### Search every connected inbox at once
 
-![An answer from Omniscient with the source it came from](/assets/blog/product/otto-what-they-agreed.webp "Ask a question, and get the answer with its source")
+[Omniscient](/) is an agentic CRM that does this for B2B sales teams. It reads the inboxes you connect and puts each person, their company and their emails on [one shared record](/product/omniscience/). Starter connects 1 inbox and Growth connects 3, and everyone on the team can search the records.
+
+There are two ways to find someone:
+
+- **You know part of the name or company.** Type it in the search bar on the People screen. The table shows the email, title, company and owner, so you can see which colleague to ask.
+
+![The People table in Omniscient with a search box and columns for name, email, title, company and owner](/assets/blog/product/people-list.webp "One search box for the whole team's contacts")
+- **You only remember what it was about.** Go to [Ask Otto](/product/ask-ai/), the AI agent, and ask in your own words: "Who did we talk to about the Leipzig warehouse last year?" It looks through emails, call notes and records, and the answer names the email or call it came from, so you can open it and check.
+
+Say a colleague had those talks and has since moved to another job. You'd still find the contact's name, his phone number if it was saved, and the last thing he was promised. You can also ask about one conversation, as below.
+
+![Otto answering "What did Brightline agree to on the last call?" with two points, what's still open and a card to save the next step](/assets/blog/product/otto-what-they-agreed.webp "A question about a call, answered with who agreed to what and what's still open")
+
+Once you've found the person, add what you searched for. A custom field such as Topic, with "Leipzig warehouse" in it, turns into a filter on the People screen. That works like a label in Google Contacts, except that the whole team sees it.
+
+Email sync costs from $19 a month for the whole team, and Otto is $20 a month for each person who uses it. Privacy is set for each mailbox, so a colleague who shares only "who and when" shows that you were in touch, without the text of the emails.
 
 It's built for sales, so it would be more than you need for a list of repair companies. If your team often loses track of customers, compare a few options in our list of the [best AI CRMs](/blog/best-ai-crm/).
 
@@ -157,5 +172,5 @@ A: They're probably in Other contacts. Google saves the address when you email s
 ```
 
 ```cta
-Want your team to find any customer with one question? Try Omniscient free.
+Ask Omniscient "Who did we talk to about this last year?" and get the name with the email it came from.
 ```

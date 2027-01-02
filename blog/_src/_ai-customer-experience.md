@@ -111,13 +111,21 @@ Use a support tool made for it. HubSpot has a customer agent that answers from y
 
 ### For AI that helps your team
 
-Here you need one shared record of each customer. [Omniscient](/for/customer-success/) is a CRM that keeps emails, meetings and WhatsApp Business chats on the right customer. It writes a brief before each call, and it shows renewals coming up with a flag on accounts that have gone quiet. You can also ask what someone said about cargo bikes and get the quote with its date. Briefs and questions about customers come with its AI add-on, which is $20 a month for each person who uses it. The CRM itself starts at $19 a month for the whole team.
+Here you need one shared record of each customer. [Omniscient](/for/customer-success/) is an agentic CRM for B2B teams. It reads the emails and meetings from the mailboxes and calendars you connect and puts them on the right company, so all seven people at the bike company see the same history.
 
-![A customer brief in Omniscient with facts underneath: next step, timeline and an open question, each with the exact words the customer used](/assets/blog/product/facts-with-quotes.webp "Facts about a customer in Omniscient, each with the sentence it came from")
+Say the architecture firm writes, "We'd like three cargo bikes for site visits, if they can arrive before June." Otto, the AI agent in Omniscient, adds that to the firm's brief as a fact, with the customer's own sentence and when it was written. If Ines is on vacation, a colleague can open the record, or ask "What did the architecture firm say about cargo bikes?", and answer without asking the customer to explain again.
 
-Omniscient isn't a help desk, and it doesn't put a chatbot on your website. The bike company would still need one of the support tools above for repair questions.
+![A customer brief by Otto with three facts below it: a next step, a timeline and an open question, each with the exact words the customer used](/assets/blog/product/facts-with-quotes.webp "Each fact keeps the sentence it came from")
 
-![A prep brief in Omniscient before a customer meeting: why they're meeting, who's coming, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A meeting brief in Omniscient, with open items and questions to ask")
+Before a review call, Otto also prepares a page with who's coming, what's still open and what to ask. For the same firm, the open items might be a repair that took two weeks and the question about cargo bikes.
+
+![A prep brief in Omniscient before a customer meeting: why they are meeting, who is coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "Open items and questions, ready before the customer joins")
+
+To see who hasn't heard from you, sort your companies by Last touch, or open Pulse, a map of every account with the ones that need you listed beside it. For renewals, add a Renewal date field and filter for the months ahead.
+
+![The Pulse page in Omniscient with 14 accounts on a map and one account, Sundial Foods, listed under Needs you](/assets/blog/product/pulse-map.webp "Pulse lists the accounts that need attention beside the map")
+
+Starter is $19 a month for the whole team with one connected inbox, and Growth is $69 with three. If more than three of the seven write to customers, connect the busiest mailboxes first. Briefs and questions are part of the AI add-on, at $20 a month for each person who uses it. Omniscient isn't a help desk, and it doesn't put a chatbot on your website, so the bike company would still need one of the support tools above for repair questions.
 
 ## Conclusion
 

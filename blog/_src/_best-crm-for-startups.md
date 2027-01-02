@@ -21,7 +21,7 @@ The example is a startup that sells booking software to driving schools:
 - **8 people** after the Series A, 5 of them selling
 - **20 people** after the Series B, 12 of them selling
 
-Prices were checked in December 2026 and are per month on yearly billing unless we say otherwise. Omniscient is our product. It's first for teams that sell through email and meetings, and there are several places below where we send you to somebody else.
+Prices were checked in December 2026 and are per month on yearly billing unless noted. Omniscient comes first for teams that sell through email and meetings. Teams that sell by phone, or qualify for a large discount, will find a better match further down.
 
 Selling on your own for now? [Best CRMs for founders](/blog/best-crm-for-founders/) covers the price of one seat.
 
@@ -62,7 +62,7 @@ Year four | $800 | $653 | $229
 note: Attio's discount is for workspaces of up to 10 seats. HubSpot's $1,500 onboarding fee is not included. Omniscient is Growth with the AI agent for everyone, with 1,000 new contacts a month.
 ```
 
-Omniscient costs the most in year one and the least from year two, when the discounts shrink. Its price covers call notes, a forecast and new people to write to each month. If you only need the CRM and email outreach, Starter is $19 for the same eight people.
+Omniscient costs the most in year one and the least from year two, when the discounts shrink. Its price covers call notes, a forecast and 1,000 new people to write to each month. If only the five who sell use the AI agent, it's $169. If you only need the CRM and email outreach from one inbox, Starter is $19 for the same eight people.
 
 If you qualify, the first two years of HubSpot are very cheap, and there's no point pretending otherwise. Take it if HubSpot suits you. Just put the year three and four numbers in your model today, because by then you'll have three years of data in there and moving will feel like a renovation.
 
@@ -89,15 +89,36 @@ What decides most of your deals?
 
 **Best for:** startups that sell through email and meetings and want new reps useful in week one
 
-[Omniscient](/) is our agentic CRM. It finds buyers, writes to them, keeps the deals up to date and remembers every conversation, with an agent called Otto doing the typing.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It finds buyers, emails them, and keeps every conversation on the right company and deal. Otto, its AI agent, writes the call notes, suggests deal updates and answers questions about any customer.
 
-The remembering is the part that pays off when you hire. Your first rep starts on a Monday. The two founders have sold to forty driving schools, and most of what they know is in their email. In a normal CRM, the rep asks them. Here, the rep asks Otto:
+**What a new rep can look up.** Say your first rep starts on Monday, and the two founders have already sold to 40 driving schools. With the founder's inbox connected, up to a year of emails and meetings is on those schools' records. The rep can ask Otto what a customer agreed to, and the answer comes from the call itself:
 
 ![Otto answering what a customer agreed to on the last call, with the start date, what is holding up the signature and a suggested next step](/assets/blog/product/otto-what-they-agreed.webp "The question a new rep would have asked the founder")
 
-You can also write down how you do things, such as how to qualify a school or prepare a demo, as a [skill](/product/skills/). Otto then follows the same steps for everybody, including the person you hire next year.
+In this answer, the customer starts in January, and the CFO signs once he has a security questionnaire and a reference. Press Confirm, and that becomes the deal's next step.
 
-**As you grow:** you can start on Starter at $19 a month for the whole team and move to Growth, at $69, when you need more contacts or LinkedIn. Asking Otto about a customer, call notes and skills come with the AI add-on, at $20 a month for each person who uses it. People who only look don't add to the bill. Roles, single sign-on and audit logs are on both plans, which helps when a big customer asks for them.
+**Keeping the sales process the same for everyone.** You can write down how you qualify a school or prepare a demo as a [skill](/product/skills/), which is a page of plain text with numbered steps. A rep types / in Ask Otto, picks it, and gets the same checks you'd do. Ready ones include Find leads, Prep for a meeting, Qualify a deal and Review the pipeline.
+
+![The skills page in Omniscient with Find leads, Research an account, Draft an email, Prep for a meeting, Wrap up a call and Qualify a deal](/assets/blog/product/skills.webp "Ready-made skills, with your own listed first")
+
+**Finding the next schools.** Every plan has one list that follows your ideal customer, such as "Owners of driving schools in Texas and Florida". With the AI add-on, you can type more searches and mark the first 8 people as a good fit or not. The list goes into a workflow, and the follow-ups stop for anyone who replies.
+
+**As you grow:** the plan price stays flat, and the people who use Otto set the rest of the bill.
+
+- **3 people:** Starter with Otto for the first rep is $39 a month. It connects 1 inbox and finds 100 contacts a month.
+- **8 people:** Growth with Otto for the 5 who sell is $169. It adds LinkedIn, hiring signals and 1,000 contacts.
+- **20 people:** Growth with Otto for 12 sellers is $309. Roles, single sign-on and audit logs are already included. The limit to plan for is 3 connected inboxes.
+
+Here are Omniscient's main features for a growing startup:
+
+- **Software and SaaS setup (free):** a sales pipeline, a renewals pipeline, and fields for ARR and plan
+- **Email sync and sequences (Starter):** 1 inbox, or 3 on Growth, with up to 3 versions of each email to compare
+- **Forecast and targets (Starter):** by rep, month or quarter, for the board slide
+- **Call notes and deal updates (AI add-on):** from Zoom, Google Meet and Teams, each with the customer's words
+- **Claude, ChatGPT and Cursor (Starter):** engineers can look up customer feedback from the AI app they use
+- **API and webhooks (Starter):** send sign-ups from your product into the CRM
+
+![Otto's first setup screen in Omniscient, asking for the company website and name](/assets/blog/product/setup-with-otto.webp "Otto reads your website and suggests a pipeline and fields")
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-startups&start=crm
@@ -105,22 +126,23 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pros:**
 
-- [Lead lists and outreach](/product/find-leads/) in the same tool as the pipeline
+- [Lead finding](/product/find-leads/) on every plan, and outreach from Starter, in the same tool as the pipeline
 - [Call notes](/product/meetings/) from Zoom, Google Meet and Teams without a bot, with the AI add-on
-- New contacts to write to every month, 100 on Starter and 1,000 on Growth
-- Imports from HubSpot, Salesforce, Attio and Pipedrive
+- Single sign-on and audit logs at $19, before your first big customer asks for them
+- Imports from HubSpot, Salesforce, Attio and Pipedrive, including stages and notes
 
 **Cons:**
 
+- 3 connected inboxes at most, so with 5 sellers, two of them won't have theirs connected
 - The free plan stops at 25 contacts, and there's no published startup discount
 - No phone dialer
 - The AI agent is charged for each person who uses it
 
 **Pricing:**
 
-- Starter: [$19 a month](/pricing/) for the whole team, with 100 new contacts a month
-- Growth: $69 a month for the whole team with 1,000 and 3 inboxes, adds LinkedIn
-- AI add-on: $20 a month for each person, adds call notes and Ask Otto
+- Starter: [$19 a month](/pricing/) for the whole team, with 1 inbox and 100 new contacts a month
+- Growth: $69 a month for the whole team, with 3 inboxes, 1,000 new contacts and LinkedIn
+- AI add-on: $20 a month for each person, adds call notes, Ask Otto and more lead searches
 - Extra contacts: $30 a month for 1,000
 - Free to start with 25 contacts and no card
 
@@ -543,7 +565,7 @@ Move twenty records, look at them properly, and only then move the rest. And whi
 
 If you've raised and you expect to have a marketing team, apply to HubSpot for Startups before you buy anything. If your data has a strange shape, apply to Attio's program within your first 90 days. If your reps will call all day, get Close, and if the budget is nearly zero, Zoho CRM gives you the most for it.
 
-If you sell through email and meetings, we'd choose [Omniscient](/). The next five people you hire weren't there for the first forty customers, and with everything in one memory, they can catch up without booking an hour with the founder. Try it with your newest rep and see what they ask it first.
+If you sell through email and meetings, choose [Omniscient](/). Connect the founder's inbox with a year of history, and the next five people you hire can read how the first forty customers were won. Give Otto to the sellers only, and check that 3 connected inboxes are enough for the next year.
 
 ```faq
 Q: What is the best free CRM for a startup?
@@ -559,5 +581,5 @@ A: For eight people, most teams on this list land between about $150 and $800 a 
 ```
 
 ```cta
-Give your next hire a CRM that already knows your customers. Free for 14 days, no card needed.
+Give your next hire a CRM with every customer's history in it. Start free with 25 contacts, no card needed.
 ```

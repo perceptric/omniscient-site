@@ -142,11 +142,27 @@ Contact details usually survive a handover. Context is easier to lose, such as "
 
 ### Where Omniscient fits
 
-[Omniscient](/) is an agentic CRM that keeps calls, emails and meetings from every role on the same customer record. Before a first meeting, the new owner gets [a brief](/product/meetings/) with the background, and [workflows](/product/workflows/) can assign each new lead to the right person. There are separate guides to how it works for [sales](/for/sales/) and for [customer success](/for/customer-success/).
+[Omniscient](/) is an agentic CRM, where "agentic" means an AI agent, called Otto, does part of the work. For the hospital in this guide, all five people would work on one company record. Here's what each role would use it for.
 
-![The team in Omniscient, with each member and their role](/assets/blog/product/members.webp "The team page in Omniscient, where each member has a role")
+**SDR:** Finds people to contact and books the first meeting. They could type "Kitchen and facilities managers at hospitals in Georgia with 500 to 5,000 employees", check the first 8 people, and save the rest to a list. After the first talk, they add a note: "They keep losing trolleys, last supplier missed several deadlines."
 
-Meeting briefs and call notes come with the AI add-on, so you can give it only to the roles that need them. Omniscient has no phone dialer, so a team of SDRs who call all day will be better served by a CRM with calling built in.
+**AE:** Takes over the deal by changing its owner. Before the week 2 meeting, they read [a brief](/product/meetings/) with who's coming, what's been said and what's still open. The AE doesn't have to ask the kitchen manager to start again.
+
+![A meeting brief in Omniscient with why you're meeting, who's coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "What an AE reads before the first meeting on a deal they've taken over")
+
+**SE:** Opens the company and looks for the technical points. Facts on the record come with the customer's words, such as an open question about single sign-on, so the SE can prepare an exact answer.
+
+![A company record in Omniscient with a brief and three facts, including an open question about single sign-on with Okta](/assets/blog/product/company-record.webp "One record for every role, with the customer's own words")
+
+**CSM and AM:** See the whole history from the sale, then track what comes next. In the Software and SaaS setup, companies have Health and Renewal date fields, and a saved view lists renewals in the next 90 days. Renewals can have their own pipeline with Upcoming, In talks and Renewed.
+
+**Sales manager and RevOps:** See every deal by stage, with its owner and amount. The forecast is by rep or team for each month or quarter. RevOps can also make a field required at a stage, so a deal can't reach Won without "Who we promised what".
+
+![The pipeline board in Omniscient with deals in Lead, Discovery, Demo and Proposal, each with an amount, a close date and an owner](/assets/blog/product/pipeline-board.webp "Each deal shows its owner, so a handover is easy to see")
+
+A handover can also run as a [workflow](/product/workflows/). When a deal moves to Won, it notifies the owner in the app and in Slack and updates a field such as "Customer since". There are separate guides to how it works for [sales](/for/sales/) and for [customer success](/for/customer-success/).
+
+Growth is $69 a month for the whole team, however many people log in, and it connects 3 inboxes. That's the limit to plan around: with five roles, you'd connect the SDR, the AE and the AM, and the others would read along and add notes. Meeting briefs and call notes come with the AI add-on at $20 a month for each person, so you can give it only to the roles that need them. Omniscient has no phone dialer, so a team of SDRs who call all day will be better served by a CRM with calling built in.
 
 ## Conclusion
 

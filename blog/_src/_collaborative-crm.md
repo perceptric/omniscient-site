@@ -78,7 +78,7 @@ These five solve the same problem in different ways. The right one depends mostl
 
 ```tools
 Tool | Domain | Best feature | Starting price | Best for
-Omniscient | tryomniscient.com | Emails and meetings saved on one timeline automatically | [From $19 a month for the whole team](/pricing/) | Small B2B teams that want less data entry
+Omniscient | tryomniscient.com | Synced emails and meetings on one timeline per customer | [From $19 a month for the whole team](/pricing/) | Small B2B teams that want less data entry
 HubSpot | hubspot.com | Mentions on any record, every plan | [Free plan](https://www.hubspot.com/pricing/sales) | Marketing, sales and service together
 Salesforce | salesforce.com | Slack working with the CRM | [$25/user/month](https://www.salesforce.com/sales/pricing/) | Large companies on Slack
 Streak | streak.com | Shared pipelines inside Gmail | [$49/user/month billed annually](https://www.streak.com/pricing) | Teams that work in Gmail
@@ -88,27 +88,63 @@ Zoho CRM | zoho.com | Portals for outside people | [Free, then $14/user/month bi
 ### 1. Omniscient
 
 - **Best for:** Small B2B teams whose shared records are often out of date
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [Starter is $19 a month](/pricing/) for the whole team with 1 connected inbox, and Growth is $69 with 3. Otto, its AI agent, is $20 a month on top for each teammate who asks it questions
 
-[Omniscient](/) is an agentic CRM for B2B teams, which means it includes an AI agent, called Otto, that helps with the work. A shared CRM only helps if people add to it, and that's difficult for teams such as operations that have other work to do. Omniscient reduces the effort by saving emails, meetings and WhatsApp Business chats on the right customer automatically. The result is one timeline per customer that anyone on the team can read before they call.
+[Omniscient](/) is an agentic CRM for B2B teams, which means it includes an AI agent, called Otto, that helps with the work. A shared CRM only helps if people add to it, and that's difficult for teams such as operations that have other work to do. Omniscient reduces the effort by filing emails and meetings from connected inboxes on the right customer, so people only type what email doesn't show.
 
-You can also ask Otto what a customer said and see the email or call behind the answer.
+#### One timeline for each customer
 
-![A company record in Omniscient with a short brief, facts quoted from emails, the next meeting and the activity timeline](/assets/blog/product/company-record.webp "A shared company record in Omniscient, with a brief and the emails each fact came from")
+Connect the mailboxes that talk to customers most, such as the sales lead's and the customer service lead's. Each email and meeting with the olive oil importer then lands on her company page, in date order, next to notes from your colleagues. At the top, Otto writes a short brief with facts in the customer's own words. Anyone who logs in can read it before they call.
+
+![A company record in Omniscient with a short brief, facts quoted from emails, the next meeting and the activity tabs](/assets/blog/product/company-record.webp "A shared company record, with a brief and the words each fact came from")
+
+#### WhatsApp chats on the same record
+
+If the olive oil importer prefers WhatsApp, you can [connect one WhatsApp Business number](/product/whatsapp/) for the whole team on Starter or Growth. Her chat is matched by phone number and sits next to her emails and meetings, and a colleague can reply from her record. When 24 hours have passed since her last message, WhatsApp asks for an approved template, which you pick there. It needs the WhatsApp Business Platform, so a personal number can't connect this way.
+
+#### A quick note from operations or finance
+
+Operations doesn't need its inbox connected to take part. Someone opens the customer, goes to the Notes tab and types "Container held at customs. Paperwork missing. New date Thursday". Finance adds "January invoice 12 days late, reminder on hold". All notes are also in one list with the record, the author and the date, so sales can read the week's updates in a minute.
+
+![The Notes list in Omniscient with five notes, each with its record, author and date](/assets/blog/product/notes-list.webp "Notes from four teammates, with the customer each one belongs to")
+
+Finance might prefer a field to a note. You can add a select field to Companies named Payment status, with Current, Late and On hold, and show it in every team's view. Each change is kept in the field's history with the person and the time.
+
+#### A clear owner, and limits on who sees what
+
+Each company has one owner, which covers the second agreement above. Roles and field permissions on the paid plans decide who can see or edit a field, such as margins. Each connected mailbox has its own setting too: Share everything, Share who and when, or Keep private.
+
+#### Answers without asking a colleague
+
+With the AI add-on, you can ask "What did we promise her about the delayed container?" in the app. Otto answers from emails, calls and notes, with the source. It can also open beside a record, where "Summarize this account" is one click:
+
+![Otto open beside a company record in Omniscient, with buttons to summarize the account or ask what to do next](/assets/blog/product/otto-beside-record.webp "Ask about a customer without leaving the page")
+
+Here are Omniscient's main features for working together:
+
+- **Shared timeline (free, with sync from Starter):** emails, meetings, notes and files on each customer
+- **WhatsApp Business (Starter):** one-to-one chats from one shared number, on the customer's record
+- **Unlimited teammates (Starter):** one price for the team, however many people log in
+- **Custom fields and field history (free):** your own fields, with who changed what and when
+- **Roles and field permissions (Starter):** limits on who can see or change a field
+- **Saved views (free):** one table for each team, such as "Late invoices" for finance
+- **Team digest in Slack (Starter):** meetings, emails to answer and deals that need attention, at 8 AM
+- **Ask Otto (AI add-on):** questions about a customer, answered with the source
 
 **Pros**
 
-- **Less manual logging:** The timeline builds up from email and calendar sync.
-- **Privacy per person:** Each user decides whether the team sees everything in their mailbox or only who they wrote to and when.
-- **Covers sales as well:** Lead finding, outreach and the pipeline board are in the same product, on both plans.
+- **Less manual logging:** The timeline builds up from email and calendar sync for the inboxes you connect.
+- **Everyone can log in:** The price covers all 24 people at the freight company, so operations and finance don't add to the bill.
+- **Privacy per mailbox:** Each owner decides whether the team sees everything or only who they wrote to and when.
 
 **Cons**
 
-- **The AI is charged per person:** All 24 people at the freight company can log in for $19 a month on Starter or $69 on Growth, and each one who asks Otto questions adds $20.
+- **Three inboxes at most:** Growth connects 3 mailboxes for the whole team. With 24 people, most would add notes by hand.
+- **The AI is charged per person:** Each teammate who asks Otto questions adds $20 a month.
 - **It isn't a help desk:** Service teams that handle hundreds of tickets a day with response times will want a support tool beside it.
-- **The free plan is small:** It stops at 25 contacts, and connecting an inbox needs a paid plan after a 14-day trial. HubSpot and Zoho CRM have free plans too.
+- **The free plan is small:** It includes 25 new contacts in total, and connecting an inbox needs a paid plan after a 14-day trial. HubSpot and Zoho CRM have free plans too.
 
-**Verdict:** Choose it if your main problem is that nobody has time to update the record. If your service team is the largest user, HubSpot is a better match.
+**Verdict:** Choose it if a few people handle most customer emails and everyone else needs to read along and add notes. The 24-person freight company would pay $69 a month on Growth, or $189 with Otto for its six salespeople. If all your teams need their own inbox connected, or your service team is the largest user, HubSpot is a better match.
 
 ### 2. HubSpot
 

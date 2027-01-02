@@ -84,59 +84,67 @@ What does your startup want next?
 ### 1. Omniscient
 
 - **Best for:** B2B founders who want a flexible CRM without running it as a second job
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with the forecast and 1 connected inbox. Growth is $69 and adds LinkedIn and 2 more inboxes, and the AI agent is $20 a month for each person who uses it
 
-[Omniscient](/product/agentic-crm/) is an agentic CRM that finds leads, emails them and tracks the deals that follow. Setup is where it differs most from Salesforce. You enter your website address, and Otto, the built-in AI agent, reads the site and sets up your pipeline, your fields and the words your business uses:
+[Omniscient](/product/agentic-crm/) is an agentic CRM that finds leads, emails them and tracks the deals that follow. "Agentic" means it includes an AI agent, Otto, that does part of the work an admin or a sales assistant would do.
 
-![Otto's first question in Omniscient, asking for a company website so it can set up the pipeline, fields and words for the business](/assets/blog/product/setup-with-otto.webp "Setup starts with your website address")
+For a startup leaving Salesforce, the biggest differences are the setup, which starts from your website, and the price, which doesn't rise with each new hire.
 
-After that, records fill in from your email, calendar and calls. If a customer says they need security answers by Friday, Otto suggests a new next step and a new close date:
+#### A pipeline built from your website
+
+You enter your website address, and Otto reads the site and picks the setup that matches your business. A software startup gets the stages Lead, Discovery, Demo, Proposal, Negotiation and Won, plus a Renewals pipeline and views such as "Commit this quarter".
+
+![Otto's first question in Omniscient, asking for a company website so it can set up the pipeline, fields and words for the business](/assets/blog/product/setup-with-otto.webp "Two fields to fill in before your pipeline is ready")
+
+You can change all of it in Settings, under Data model. Press New field, choose a type such as date, currency or select, and it appears on every company. If you run paid pilots, you could add a Pilots object with a start date, an end date and a success measure, then link each pilot to its deal.
+
+![The Data model page for Companies in Omniscient, with a New field button and fields such as Relationship, Health, ARR and Plan with their types](/assets/blog/product/data-model.webp "Custom fields sit next to the standard ones, and each has a type")
+
+#### Deal details filled in after each call
+
+Connect a founder's inbox and calendar, and emails and meetings are filed under the right company and deal. Otto writes call notes from the transcript Zoom, Google Meet or Teams makes. If the buyer says they need security answers by Friday, it suggests a new next step and a new close date, and you press the check mark to save each one:
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A suggested close date and next step, taken from the conversation")
 
-You keep some of the flexibility you had in Salesforce, because you can add objects, fields, stages and workflows without code. The board looks like this:
+This also keeps the forecast honest. It multiplies each amount by the stage's win chance, so a close date that moved last week is counted in the right quarter when an investor asks.
 
-![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board")
+#### Finding the first customers
 
-Adding a person takes very little typing. Open their LinkedIn profile, press save in the Chrome extension, and their details and work email are filled in:
+A new startup often has an empty pipeline and no list to import. You can type "Heads of security at fintech companies in New York with 50 to 300 employees", and [Otto finds people who match](/product/find-leads/), with verified work emails. Save them, and a workflow sends the first email and the follow-ups from the founder's own address.
 
-![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Add someone without filling in a form")
+For one person at a time, use the free Chrome extension. Open their LinkedIn profile, add a note about how you met, and press Save to Omniscient. Their current title, company and work email are filled in for you.
 
-Here are Omniscient's main features:
+![A LinkedIn profile open next to the Omniscient side panel, with a stage, a list and a note about meeting at a logistics expo, ready to save](/assets/blog/product/extension-save-profile.webp "Someone you met at an event, saved with the reason you want to talk")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+Here are Omniscient's main features for a startup, with the plan each one needs:
+
+- **CRM with custom objects (free):** up to 50 objects, several pipelines, saved views and imports
+- **Forecast and targets (Starter):** by rep or team, each month or quarter
+- **Email and calendar sync (Starter):** 1 inbox, or 3 on Growth, with up to a year of history
+- **Email outreach (Starter):** unlimited emails, with follow-ups and up to 3 versions to compare
+- **New contacts (Starter):** 100 a month to start, and 1,000 a month on Growth
+- **Roles, single sign-on and audit log (Starter):** ready for your first security review
+- **API, webhooks and MCP (Starter):** connect your product, or use the CRM from Claude or Cursor
+- **First lead list (every plan):** built from the ideal customer you describe, and topped up as new people match
+- **More lead searches, call notes and deal reviews (AI add-on):** for each person who uses Otto
+- **LinkedIn automation and website visitors (Growth):** 1 LinkedIn sender, and the companies that viewed your site
 
 **Pros**
 
-- **Setup without an admin:** You can add [objects and fields](/product/data-model/) yourself after Otto creates the first version.
-- **Outreach on both plans:** [Finding leads](/product/find-leads/) and [emailing them](/product/workflows/) start on Starter.
-- **Records that show their source:** [Deal updates](/product/meetings/) and [answers](/product/ask-ai/) come with the quote behind them.
-- **A shared playbook:** [Skills](/product/skills/) help new reps handle common jobs the same way as everyone else.
-- **A Salesforce importer:** It brings in [accounts, people, opportunities and notes](/integrations/), and also imports from HubSpot, Attio and Pipedrive.
+- **Setup without an admin:** Otto creates the first version, and you can add [objects and fields](/product/data-model/) yourself after that.
+- **A forecast for $19:** It's on the first paid plan for the whole team, where Salesforce starts it on Pro Suite.
+- **Records that show their source:** [Deal updates](/product/meetings/) and [answers](/product/ask-ai/) come with the customer's own sentence.
+- **A shared playbook:** [Skills](/product/skills/), such as Qualify a deal, score each deal the same way, so your second rep works like your first.
+- **A Salesforce importer:** It brings in [accounts, people, opportunities and notes](/integrations/), and leads and contacts become one list.
 
 **Cons**
 
-- **The AI agent is an add-on:** Call notes, deal updates and answers from Otto cost $20 a month for each person who uses them.
+- **Three connected inboxes at most:** A team of five on Growth would pick the three people who email customers most.
+- **The AI agent is an add-on:** Typed lead searches, call notes and deal updates cost $20 a month for each person who uses them.
 - **No phone dialer:** A calling team should choose Close.
 - **Some Salesforce data stays behind:** Files, tasks and custom objects aren't imported.
 
-Omniscient is a good fit if you want to run prospecting and deals from one place and have nobody to manage a CRM. Five people pay $169 a month on Growth with the AI agent for everyone, and that includes the forecast, LinkedIn outreach and single sign-on. If you only need the CRM, the forecast and email outreach, Starter is $19 for the whole team. The [full price list is here](/pricing/), and you can start free with 25 contacts and no card.
+Omniscient is a good fit if you want to run prospecting and deals from one place and have nobody to manage a CRM. Five people pay $169 a month on Growth with the AI agent for everyone, or $109 if only two of them use it. If you only need the CRM, the forecast and email outreach, Starter is $19 for the whole team. The [full price list is here](/pricing/), and you can start free with 25 contacts and no card. Attio is the better choice if an engineer wants to design the data model, and HubSpot if marketing will share the CRM.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=salesforce-alternatives-for-startups&start=crm
@@ -643,7 +651,7 @@ This table shows the lowest paid price for each:
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | Sets itself up and finds leads | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | Not rated | Pipeline set up from your website, and a lead database | [From $19 a month for the whole team](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Marketing and sales on one CRM | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Pipedrive | pipedrive.com | 4.5/5 | A pipeline anyone can read | [See pricing](https://www.pipedrive.com/en/pricing)
 Attio | attio.com | Not rated | Objects you shape yourself | [$40/month for the workspace and first user](https://attio.com/pricing)
@@ -660,7 +668,7 @@ Twenty | twenty.com | Not rated | Open source, free to self-host | [$9/user/mont
 
 And here's how some of the first paid plans look next to Salesforce:
 
-![Price per seat a month on yearly billing, on each alternative's first paid plan: Freshsales Growth $9, Twenty Pro $9, monday CRM Basic $12 from 3 seats, Omniscient Starter $19 for the whole team on monthly billing, Copper Basic $23, Salesflare Growth $29 and Attio Plus $35 for each user after the first. Outlined for comparison: Salesforce Starter Suite at $25 and Salesforce Pro Suite at $100. Not shown: HubSpot, Close, folk and Nutshell, which price their first plan in other ways, and Pipedrive and Zoho CRM.](seat-prices.svg)
+![Price of one seat a month on yearly billing, on each alternative's first paid plan: Freshsales Growth $9, Twenty Pro $9, monday CRM Basic $12 from 3 seats, Omniscient Starter $19 for the whole team on monthly billing, Copper Basic $23, Salesflare Growth $29 and Attio Plus $35 for each user after the first. Outlined for comparison: Salesforce Starter Suite at $25 and Salesforce Pro Suite at $100. Not shown: HubSpot, Close, folk and Nutshell, which price their first plan in other ways, and Pipedrive and Zoho CRM.](seat-prices.svg)
 
 ## When should a startup stay on Salesforce?
 
@@ -744,7 +752,7 @@ The best alternative is one your team can run without an admin. These are good p
 - **A simple pipeline:** Pipedrive
 - **Phone sales:** Close
 - **The lowest starting price:** Freshsales, or Twenty if you have a developer
-- **An affordable forecast:** Omniscient Starter for the whole team, or Zoho CRM at $14 a user
+- **An affordable forecast:** Omniscient Starter at $19 a month for the whole team, or Zoho CRM at $14 a user
 - **Custom objects:** Attio
 - **Finding leads and managing deals in one place:** [Omniscient](/), which you can [try for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=salesforce-alternatives-for-startups&start=crm) with a few of your real deals
 
@@ -760,7 +768,7 @@ Q: How do Salesforce alternatives keep CRM data up to date?
 A: They connect to Gmail or Outlook and your calendar, then save each email and meeting to the right customer. Some also read your call notes and suggest a new stage, amount or next step.
 
 Q: How much can a startup save by leaving Salesforce?
-A: It depends on what you need. Five people pay $500 a month for Pro Suite, billed yearly. For a forecast, Omniscient Starter is $19 for the whole team, Zoho CRM Standard is $70 and Freshsales Enterprise is $295. Omniscient's lead lists are part of that price, and call notes come with its AI add-on.
+A: It depends on what you need. Five people pay $500 a month for Pro Suite, billed yearly. For a forecast, Omniscient Starter is $19 for the whole team, Zoho CRM Standard is $70 and Freshsales Enterprise is $295. Omniscient's price includes 100 new contacts a month and one lead list that follows your ideal customer. Typed searches and call notes come with its AI add-on, at $20 for each person who uses it.
 
 Q: What features should a Salesforce alternative have?
 A: Email and calendar sync, a visual pipeline, custom fields and objects, a Salesforce import and a forecast. Lead finding and call notes are also worth having, because they take up a lot of time in a small team.
@@ -770,5 +778,5 @@ A: Omniscient suits B2B startups that want to find leads, contact them and track
 ```
 
 ```cta
-Bring your Salesforce data over and start free in Omniscient.
+Import your Salesforce accounts, people and deals, and start free in Omniscient.
 ```

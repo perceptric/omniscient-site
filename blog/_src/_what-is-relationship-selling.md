@@ -112,9 +112,19 @@ A customer who rarely calls | [~ This month] | Check whether something is bother
 A contact who changes companies | [+ This week] | Congratulate them, and meet whoever takes over
 ```
 
-A CRM can take on more of this work. [Omniscient](/product/omniscience/) puts emails and meetings on the right customer's record by itself, so you can read what you last talked about before a visit. It can [tell you](/product/prospecting/) when a contact moves to another company, which is a natural reason to get in touch. You can also [ask](/product/ask-ai/) which customers you haven't spoken to for a while.
+A CRM can take on more of this work. [Omniscient](/product/omniscience/) is an agentic CRM for B2B teams, and it can hold the contact plan for all 200 customers.
 
-![A company record in Omniscient with facts from past conversations and the people who work there](/assets/blog/product/company-record.webp "A company record in Omniscient, with facts from past conversations")
+**Put the rhythm on the record.** Add a select field called "Stay in touch" with Monthly, Quarterly and Twice a year. Filter Companies to Monthly, sort by Last touch with the oldest first, and save the view. Last touch comes from your synced emails and meetings, so the top of the list is always whoever has waited longest.
+
+**Keep the small details where the next person will look.** After a visit to the hotel, write a note such as "Lobby closes for renovation in May. Lilies go out on Thursdays." It stays on the hotel's page next to the emails, so a colleague who covers for you can read it before calling.
+
+![The Notes tab on a company in Omniscient, with a box to write a note and one saved note about budget and a requirement, under a short brief](/assets/blog/product/company-notes.webp "Notes sit on the company page, below the open deal and the next meeting")
+
+**Hear about moves.** Saved contacts are checked once a month, so you can [see when the events manager joins another hotel](/product/prospecting/). That's two calls to make: one to congratulate them, and one to meet whoever takes over.
+
+**Look back before you call.** With the AI add-on, you can [ask Otto](/product/ask-ai/), the built-in AI agent, "Which customers mentioned an event or a renovation this spring?" Each name comes with the email or call it was mentioned in.
+
+Fields, views and notes are on the free plan. Email sync starts at $19 a month for the team, with 1 inbox, and the AI add-on is another $20 a month for each person who uses it.
 
 A tool can remind you of the details. Deciding what would help each customer is still up to you.
 

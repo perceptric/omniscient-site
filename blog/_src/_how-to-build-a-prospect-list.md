@@ -140,11 +140,22 @@ Here's a rough estimate for doing it all by hand, with 50 companies and two peop
 
 That's about a day and a half. If you contact ten companies a day, you'll have a full week of first messages, plus the follow-ups after that.
 
-Software can shorten the search. With [Omniscient](/product/find-leads/), a CRM with lead finding built in, you describe who you want in a sentence and get a list of people with their job titles, companies, and work emails:
+Software can shorten the search. [Omniscient](/product/find-leads/) is an agentic CRM with lead finding built in, and its AI agent, Otto, searches 808 million professionals by job title, industry, company size and place. For the forklift company, it would go like this:
 
-![Otto returning a list of people who match a description, with names, job titles, companies and work emails](/assets/blog/product/otto-find-leads.webp "A list of matching people in Omniscient, based on a one-sentence description")
+1. Type your sentence from step 1 with a job title added: "Warehouse managers at food and drink companies near Columbus, Ohio, with 30 to 200 employees."
+2. Choose how many people you want. The smallest list is 25, and 100 covers two people at each of your 50 companies.
+3. Mark the first 8 people Good fit or Not a fit, then press Looks right to get the rest.
+4. Leave out anyone you don't want, and save the others to a list with a name.
 
-You then save the ones you like. People you already have are marked, so you won't contact an existing customer as if they were new.
+![Otto returning 48 heads of operations at Midwest logistics companies, with six names, job titles and companies and a Save 6 button](/assets/blog/product/otto-find-leads.webp "A list of matching people, based on a one-sentence description")
+
+You get names, job titles, companies and verified work emails, which covers steps 2 to 4 of this guide. Current customers, companies with an open deal and anyone on your Do not contact list are left out, so you won't contact an existing customer as if they were new.
+
+Step 6, sorting the list, gets easier with the fit score. Each person is scored out of 100 against your ideal customer, and you can open the score to see why. A manager at a 250-person company might match on title, industry and place, with company size marked Close.
+
+![A LinkedIn profile with the Omniscient side panel showing a fit score of 92, with title, seniority, industry and place matched and company size marked close](/assets/blog/product/extension-fit-score.webp "The reasons behind a score, one line for each rule")
+
+Every plan includes one lead list that follows your ideal customer. You describe the job titles, industry, company size and place once, and matching people keep arriving until the plan's contacts are used: 25 in total on the free plan, or 100 a month on Starter, at $19 a month for the whole team. Typing searches to Otto, as in the steps above, is part of the AI add-on, at $20 a month for each person who uses it on a paid plan. The database is strongest in the United States, so check a small list first if you sell somewhere else.
 
 It's still worth spending a few minutes on the reason column yourself, since that's what makes a message feel personal. And if 50 local companies is all you need, building the list by hand works perfectly well.
 

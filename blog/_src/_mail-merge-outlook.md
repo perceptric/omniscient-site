@@ -173,11 +173,18 @@ Gmail has mail merge built in on several paid Google plans, including Business S
 
 ### A CRM
 
-A CRM makes sense once you're doing this every month and you'd like to track the replies. [Omniscient](/product/outreach/) is one option. It sends from the Gmail or Microsoft 365 mailbox you already use, fills in names from the contact's record, and ends the follow-ups when that person replies.
+A CRM makes sense once you're doing this every month and you'd like to track the replies. [Omniscient](/product/outreach/) is one option, and you can start from the same Excel sheet:
 
-It's built for sales follow-ups, so it isn't the right tool for a monthly newsletter. [HubSpot](/blog/hubspot-crm-review/) is a better place to look for that.
+1. **Bring in the list.** Save the sheet as a CSV file and import it. Each column is matched to a field, such as Full name or Company, and you can correct a match before you start.
+2. **Connect Outlook.** Sign in with Microsoft once, and emails go out from your own address.
+3. **Write the email in a workflow.** Put {{first_name}} and {{company}} where Word would have merge fields. Then add a wait of, say, four days and a second email.
+4. **Add the people from your list.** Up to 2,000 can go in at once.
 
-![The People list in Omniscient, with each contact's email address, job title and company in columns](/assets/blog/product/people-list.webp "The People list in Omniscient, with the contact details an email can use")
+The difference from Word comes after you send. When a fitter answers, the reply is saved on their record and the second email is canceled for them. Everyone who hasn't answered still gets it. The workflow counts who was sent each email and who replied, so there's no list to check by hand:
+
+![The Runs tab of a workflow in Omniscient, showing 9 emails sent and 3 replies, and the next step and date for each person still in it](/assets/blog/product/workflow-runs.webp "Sent and replied counts, with the people who are still waiting for the next email")
+
+It's slower than a merge on purpose. A work mailbox sends 100 outreach emails a day by default, so 140 invitations would take two days. That suits sales follow-ups, and it makes Omniscient the wrong tool for a monthly newsletter, where [HubSpot](/blog/hubspot-crm-review/) is a better place to look. Sending from one Outlook mailbox is on the Starter plan, at $19 a month for the whole team.
 
 For a single invitation to 140 fitters, Word does the job, and there's nothing more to buy.
 

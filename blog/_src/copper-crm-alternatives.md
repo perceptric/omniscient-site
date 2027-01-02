@@ -63,7 +63,7 @@ The other common reason is Outlook. Copper is made for Google, so it's hard to s
 
 ## The 11 best Copper CRM alternatives
 
-This table compares all eleven. Prices are in US dollars, billed yearly, except Omniscient, which bills monthly:
+This table compares all eleven. Prices are in dollars and billed yearly, except Omniscient, which bills monthly:
 
 ```tools
 Tool | Domain | Best for | How it works with Gmail | Starting price
@@ -85,7 +85,7 @@ You can also start from what your team needs most:
 ```tree
 # Where to look first when leaving Copper
 What does your team need most?
-  Finding customers and running deals in one place: Omniscient
+  Stage totals plus lists of new clients: Omniscient
   A free plan to start: HubSpot, Zoho CRM, Attio, Streak
   A clearer sales process: How does your team sell?
     A visual pipeline board: Pipedrive
@@ -98,63 +98,72 @@ What does your team need most?
 
 ### 1. Omniscient
 
-- **Best for:** Teams that want to find new clients and track deals together
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Client-service teams that want stage totals, a way to find new clients, and email synced from Google or Microsoft
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, including the pipeline board and 1 synced inbox. Growth is $69, with 3 inboxes and LinkedIn messages, and each person who uses the AI agent adds $20
 
-[Omniscient](/) is an agentic CRM that covers the whole sales process, from finding buyers to closing deals. Like Copper, it fills in from your email and calendar. When a buyer replies on Sunday night, their email is matched to their company and ready for you on Monday:
+[Omniscient](/) is an agentic CRM for B2B teams. Like Copper, it fills in contacts from your email and calendar, and it has a side panel for Gmail. It also finds people who could become clients and emails them, with help from an AI agent called Otto.
+
+#### Your inbox, matched to clients
+
+Connect a Gmail or Outlook mailbox, pick up to a year of history, and new mail arrives every few minutes. When a client replies on Sunday night, their email is matched to their company and ready for you on Monday. Personal addresses and shared ones such as info@ are left out unless you turn them on.
 
 ![The Emails table in Omniscient showing the latest threads, whether the last message was sent or received, and the company each belongs to](/assets/blog/product/emails-list.webp "Every sales thread, matched to its company")
 
-It has a pipeline board with a total for each stage, which is the part Copper Basic leaves out:
+Starter connects 1 inbox for the team and Growth connects 3. A team of seven would pick the three people who email clients most, and everyone else can still open the shared records.
+
+#### Won, lost and stage totals on every plan
+
+Copper Basic leaves out won and lost deals and a total for each stage. Here they're on the free plan too. Each lane shows how many deals it holds and what they add up to, and each stage has a win chance, so a $40,000 proposal at 60% counts as $24,000 in your weighted total.
 
 ![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board, with a total for each stage")
 
-Its AI agent, Otto, helps with new business. You describe a good client in one sentence, and it finds similar people with their work emails. Your follow-ups then go out from your own mailbox.
+If you run an agency or a consultancy, open Settings, General and press "Set up an industry". The agency setup adds Clients with a Monthly retainer field, the stages Inquiry, Discovery call, Proposal sent, Negotiation and Signed, and a Projects object with Status, Health and Due date. A view called Retainers ending in 60 days comes with it.
 
-Otto also writes the notes after a video call. What the client needs is saved on their record in their own words, so anyone on the team can check what was said:
+#### A side panel for Gmail
 
-![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact keeps the customer's own words")
-
-If you like working beside your inbox, the Chrome extension adds a side panel to Gmail. Open an email and you'll see the people in it, with their deals, notes, and past meetings one click away:
+If you like working beside your inbox, the Chrome extension will feel familiar. Open an email and you'll see the people in it, who's saved and who's new. Click a client for their past emails, meetings and deals, change the deal's stage, or insert one of your team's templates into your reply.
 
 ![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "A side panel for Gmail, like the one you know from Copper")
 
-Here are Omniscient's main features:
+#### What the client said, kept word for word
 
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+With the AI add-on, Otto writes notes after a Google Meet, Zoom or Teams call and adds a short brief to the client's page. A project lead who wasn't on the sales call can read what was promised and check the sentence behind it.
+
+![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact keeps the customer's own words")
+
+#### New clients that look like your best ones
+
+Copper keeps track of the relationships you have. To find more, tell Otto "Marketing directors at outdoor and sports brands in Colorado with 50 to 500 employees", or ask for companies like your best clients. You check 8 people, then [save the list with verified work emails](/product/find-leads/). That's with the AI add-on. On every plan, you can describe your ideal client once and have matching people added to one list.
+
+[A workflow](/product/workflows/) sends the first email from your own address and follows up if there's no answer. It stops when the person replies or books a meeting.
+
+Here are Omniscient's main features for a team leaving Copper:
+
+- **Pipelines (free):** won and lost tracking, stage totals, and as many pipelines as you need
+- **Chrome extension (free):** a side panel for Gmail, LinkedIn and company websites
+- **Custom fields and record types (free):** [up to 50 objects](/product/data-model/), such as Projects or Vendors
+- **Duplicate merging and bulk edits (free):** [clean up an export](/product/clean-data/) after it's imported
+- **Email and calendar sync (Starter):** [Google, Microsoft 365 or any IMAP mailbox](/product/email-sync/)
+- **Follow-up sequences (Starter):** unlimited emails, while Copper's email series starts on Business
+- **One list of possible clients (free):** it follows your ideal client, with 25 contacts in total, 100 a month on Starter or 1,000 on Growth
+- **Call notes and deal suggestions (AI add-on):** [written from the call's transcript](/product/meetings/)
+- **Ask Otto (AI add-on):** [questions about any client](/product/ask-ai/), with the email or call the answer came from
 
 **Pros**
 
-- **Works with Google and Microsoft:** [Gmail and Outlook both sync](/product/email-sync/), and emails waiting for an answer move to the top.
-- **Finds clients as well as storing them:** You can [build a lead list from a sentence](/product/find-leads/) and [send follow-ups automatically](/product/workflows/).
-- **Cleaner records:** It [merges duplicates and fills in company details](/product/clean-data/).
-- **Fits your process:** You can [add your own fields and record types](/product/data-model/).
-- **Useful help after meetings:** You get [notes and deal updates](/product/meetings/), [answers with the quote behind them](/product/ask-ai/), and [ready-made skills like account research](/product/skills/).
-- **AI for the people who want it:** Otto [is an add-on](/pricing/) at $20 a month for each person, with 1,000 AI credits.
+- **Deal tracking isn't an upgrade:** Totals, won and lost are on every plan, where Copper keeps them for its $59 Professional plan.
+- **Works with Google and Microsoft:** A freelancer on Outlook can use the same CRM as the rest of a Gmail team.
+- **Finds clients as well as storing them:** Lists and follow-ups run on the same records as your current clients.
+- **AI for the people who want it:** Otto [is an add-on](/pricing/), so two account managers can use it while five colleagues don't.
 
 **Cons**
 
-- **The pipeline has its own tab:** If you want to work your deals inside Gmail, Copper or Streak will feel more natural.
+- **The pipeline has its own tab:** You can edit one deal from the Gmail panel, but the full board opens in Omniscient. Copper and Streak keep more of it in your inbox.
+- **Three inboxes at most:** Copper syncs Gmail for every seat, and seven people on Growth would share 3 connections.
+- **Simple projects:** A project has a status, an owner and a due date, without the step-by-step planning that Copper or monday CRM offers.
 - **LinkedIn steps need Growth:** Starter is $19 and has the pipeline board, while automatic LinkedIn messages begin on the $69 plan.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-Omniscient is a good choice if you want a full pipeline and a steady way to find new clients. Seven people pay $209 a month on Growth with the AI agent for everyone, about half of the $413 they'd pay on Copper Professional, and that covers lead finding and call notes. If staying inside Gmail matters more to you, choose Salesflare or Streak.
+Omniscient is a good choice if you want a full pipeline and a steady way to find new clients. Seven people pay $209 a month on Growth with the AI agent for everyone, about half of the $413 they'd pay on Copper Professional, and that covers lead finding and call notes. If everyone needs their own inbox synced or wants to stay inside Gmail, choose Salesflare or Streak.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=copper-crm-alternatives&start=crm
@@ -622,7 +631,7 @@ It helps to run both CRMs for about two weeks, so you can check everything befor
 
 You may not have to do this alone. Nutshell will move your data for free, Streak helps on every paid plan, and folk's team does it from Premium.
 
-With Omniscient, you attach your Copper export to a chat with Otto, and it matches the columns for you. It can then suggest updates to your deals as conversations move on, like a new close date:
+With Omniscient, you attach your Copper export as a CSV file, up to 5,000 rows at a time, and Otto shows which field each column will go to. If something looks wrong afterward, Undo import removes it all. Once your inbox is connected, Otto can suggest updates to those deals as conversations move on, like a new close date:
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A new close date and next step, straight from the conversation")
 
@@ -630,7 +639,7 @@ With Omniscient, you attach your Copper export to a chat with Otto, and it match
 
 If you want to stay in Gmail, choose Salesflare or Streak. Salesflare costs less and works in Outlook too, while Streak keeps everything inside Gmail.
 
-If you need projects, monday CRM is the best fit. And if you don't mind a separate tab and want a CRM that also helps you find new clients, try [Omniscient](/). You can [start free with 25 contacts](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=copper-crm-alternatives&start=crm).
+If you need projects, monday CRM is the best fit. And if you don't mind a separate tab and want stage totals plus lists of new clients to email, try [Omniscient](/). You can [start free with 25 contacts](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=copper-crm-alternatives&start=crm).
 
 A good next step is to pick two and connect the busiest inbox on your team to each. After a week, you'll see which one keeps your clients organized with the least effort. We hope the new CRM feels as comfortable as Copper did.
 
@@ -643,15 +652,15 @@ If you'd like to read more, these two posts are related:
 Q: What is a Copper CRM alternative?
 A: It's a sales CRM you can use in place of Copper. People often look for one when they need to mark deals as won or lost, which starts on Copper Professional, or when they go over the 2,500 contacts on Basic.
 Q: How do Copper CRM alternatives work with Gmail?
-A: Streak runs completely inside Gmail. Salesflare, HubSpot and Zoho CRM add a sidebar or an extension. Others, like Omniscient and Attio, sync your email in the background and have their own tab.
+A: Streak runs completely inside Gmail. Salesflare, HubSpot and Zoho CRM add a sidebar or an extension. Others, like Omniscient and Attio, sync your email in the background and have their own tab. Omniscient also has a Chrome side panel that shows the people in an open email and their deals.
 Q: Is there a cheaper alternative to Copper Professional?
-A: Yes. Zoho CRM starts at $14 a user a month on Standard, and Salesflare tracks deals from $29. Copper Professional is $59. Those three prices are for yearly billing. Omniscient starts at $19 a month for the whole team, with a pipeline board and lead lists.
+A: Yes. Zoho CRM starts at $14 a user a month on Standard, and Salesflare tracks deals from $29. Copper Professional is $59. Those three prices are for yearly billing. Omniscient starts at $19 a month for the whole team, with a pipeline board, won and lost tracking and one synced inbox. That includes one lead list, and the AI agent is $20 more for each person who uses it.
 Q: What features should you look for in a Copper CRM alternative?
 A: Look for a pipeline with deal values and totals, email and calendar sync, templates, automated follow-up and reports. If you use Copper's projects, check that there's a place for those too.
 Q: Which CRM should you use if you need more than a Gmail CRM?
-A: Omniscient is a good fit, since it also finds new clients and emails them for you. It runs in its own tab, so if you want everything inside Gmail, Streak is a better choice.
+A: Omniscient is a good fit, since it also builds lists of new clients from a sentence and sends follow-ups from your own mailbox. The pipeline runs in its own tab, so if you want everything inside Gmail, Streak is a better choice.
 ```
 
 ```cta
-Bring your deals over and see them on one clear board. Start free in Omniscient, no credit card needed.
+Import your Copper deals and see the total for each stage. Start free in Omniscient, no credit card needed.
 ```

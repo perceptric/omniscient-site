@@ -39,7 +39,7 @@ These are the first published prices. "Custom" means the vendor gives you a quot
 ```tools
 Tool | Domain | The job | Starting price | Best for
 ConstructConnect | constructconnect.com | Project leads | [$117 a month per market and seat](https://www.constructconnect.com/pricing) | Finding commercial projects out for bid
-Omniscient | tryomniscient.com | Contacts, outreach and CRM | [From $19 a month for the whole team](/pricing/) | Meeting GCs, owners and architects before the bid
+Omniscient | tryomniscient.com | Finds estimators and owners, tracks bids | [From $19 a month for the whole team](/pricing/) | Meeting GCs, owners and architects before the bid
 PlanHub | planhub.com | Bid network | [$1,999 a year](https://planhub.com/pricing-subcontractors/) | Subcontractors who want open bid lists nearby
 Dodge | construction.com | Project leads | [Custom](https://www.construction.com/find-projects-first/) | Suppliers and firms that sell during design
 BuildingConnected | buildingconnected.com | Bid invitations | [Custom](https://construction.autodesk.com/pricing/) | Subs who get invites from many GCs
@@ -86,38 +86,66 @@ ConstructConnect is a strong first purchase for a trade contractor in a busy met
 ### 2. Omniscient
 
 - **Best for:** Building relationships with GCs, owners and architects, so you're invited before the list goes out
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for your whole company, with 1 mailbox connected. Growth is $69, with 3 mailboxes and LinkedIn. Each person who uses the AI agent adds $20 a month
 
-[Omniscient](/) is an agentic CRM that finds business contacts, writes to them by email and LinkedIn, and keeps the whole conversation on one record. "Agentic" means it has an AI agent, named Otto, that does part of the work.
+[Omniscient](/) is an agentic CRM for companies that sell to other companies. "Agentic" means it has an AI agent, named Otto, that finds contacts, drafts emails and suggests updates to your bids. In construction, it helps with the people behind the projects: chief estimators, preconstruction managers, developers and facilities directors.
 
-It won't show you projects. It helps with the people behind them. You could ask Otto for "preconstruction managers and chief estimators at general contractors in Colorado with 50 to 500 employees", save the ones who fit, and send a short introduction from your own mailbox. Architects can do the same with developers, school districts and hospital facilities teams.
+It won't show you projects out for bid. You'd use it next to a project database, or to reach GCs who haven't invited you yet.
 
-When you find a company through a project database, its Chrome extension helps you go one step further. Open the GC's website, choose a department, and you'll see people who work there with their work emails.
+#### Build a list of GCs that hire your trade
 
-![Omniscient's Chrome extension beside a company website, showing departments to choose from, the email pattern and four people with work emails](/assets/blog/product/extension-find-people.webp "Finding the right person from a company's own website")
+Ask for "Preconstruction managers and chief estimators at general contractors in Colorado with 50 to 500 employees". Otto shows how it understood the request, you check 8 people, and the rest arrive as a named list with work emails. A concrete subcontractor could make one list for medical builders and another for warehouse builders, then write to each with a matching past project.
 
-Here are Omniscient's main features:
+Architects can use the same search for "Facilities directors at school districts and hospitals in Oregon". Typed searches come with the AI add-on. If estimators in one state are all you need, the lead list on every plan covers that: you set the titles, company size and place, and new matches arrive until the month's contacts are used.
 
-- **Lead search:** describe the role, company type and area in a sentence
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email outreach:** follow-ups that stop when someone answers
-- **LinkedIn steps:** done for you or by hand. LinkedIn [doesn't permit unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so doing them yourself is safer
-- **Custom objects and fields:** track projects, bid dates and prequalification
-- **Pipeline board:** one card for each bid or relationship
+#### Find the estimator behind a project listing
+
+A project database often gives you a company name without a person. Open that GC's website, and the Omniscient panel beside it lets you choose a department. It lists people who work there with their emails, and you save the ones you want.
+
+![Omniscient's Chrome extension beside a company website, showing departments to choose from, the email pattern and four people with work emails](/assets/blog/product/extension-find-people.webp "On a GC's website, Operations would be the department to try first")
+
+Add the people you save to a workflow with two or three short emails. They go out from your mailbox on weekdays, and the next one is canceled when somebody answers.
+
+#### Track bid due dates and walkthroughs
+
+Go to Settings, General, press Set up an industry, and choose Construction. Your pipeline then has the stages Invited, Estimating, Bid submitted, Shortlisted and Awarded. Each bid has fields for Bid due, Delivery method, Walkthrough and Margin. Companies get Trades, Prequalified and Insurance expires.
+
+Say a GC invites you to price a clinic slab. You create a bid with Bid due on March 14 and Walkthrough on March 3, and link the GC and the architect. The "Bids due this week" view puts it in front of your estimator, and "Insurance expiring in 30 days" shows which certificates to renew before someone asks.
+
+![Settings in Omniscient showing the workspace, and an Industry section with a Set up an industry button](/assets/blog/product/industry-setup.webp "Construction is one of the choices behind the Set up an industry button")
+
+#### Learn why you lost
+
+After the award, write the reason on the bid. Over a few months, you can ask Otto, "Which GCs have given us work this year, and which ones only asked for a price?" The answer comes from your bids, emails and notes, and it tells you who to keep bidding for. The example here shows notes from a call with a customer, including what decided the deal.
+
+![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each person](/assets/blog/product/call-notes.webp "A debrief call with a GC would be written up in the same layout")
+
+Here are the main features for a construction sales team, and the plan for each:
+
+- **One contact list (free):** for instance, chief estimators at GCs of a certain size in your state
+- **Extra searches (AI add-on):** separate lists of developers, architects or facilities directors, typed as a sentence
+- **New contacts (Starter):** 100 each month with a verified work email, 1,000 on Growth, and $30 for 1,000 more
+- **Construction setup (free):** bid stages, project records, and views for bids due and insurance dates
+- **Projects (free):** Contract value, Change orders, Retainage and Percent complete, which you fill in yourself
+- **Email outreach (Starter):** introductions and follow-ups that stop when someone answers
+- **LinkedIn steps (Growth):** sent for you or by hand. LinkedIn [doesn't permit unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so doing them yourself is safer
+- **Chrome extension (free):** save a project executive from LinkedIn with a note about where you met
+- **Follow-up drafts (AI add-on):** a reply written from the email thread and the bid, for you to edit and send
 
 **Pros**
 
 - **It reaches people who haven't posted a job yet:** You can introduce yourself before there's anything to bid.
-- **History stays with the GC:** Every email about past bids is there when you call again.
-- **You can shape it for construction:** A project can be its own record, linked to several GCs.
+- **History stays with the GC:** Every email about past bids is on the company's record when you call again.
+- **Bid fields from the start:** The Construction setup means you don't have to design a bid log yourself.
 
 **Cons**
 
 - **No project or permit listings:** Pair it with ConstructConnect, PlanHub or Shovels.
 - **No takeoff, estimates or bid documents:** That work stays in STACK, JobTread or your spreadsheet.
 - **No phone dialer:** Calls to job sites and offices happen on your own phone.
+- **Small trade firms can be missing:** A five-person builder may have no staff listed online, so a call to the office works better.
 
-Omniscient fits a commercial contractor, supplier or design firm that wants to choose who it works with. If your phone rings enough already and you mainly need plans, begin with a project database. Two people pay $109 a month for the Growth plan with the AI agent for both.
+Omniscient fits a commercial contractor, supplier or design firm that wants to choose who it works with. A two-person sales team pays $109 a month for Growth and two AI add-ons. If you mainly need plans to price, begin with ConstructConnect or PlanHub. If you have plenty of bids and only need to follow them up, Followup CRM has a free plan for up to 3 users.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-construction-sales-tools&start=crm
@@ -453,7 +481,7 @@ For step 4, a short email is plenty:
 
 > Hi Marcus, we're a 40-person concrete crew in Aurora, and we just finished the slab for the Peoria Street clinic. I saw you're bidding two medical projects this spring. Who's the best person to send our prequalification package to?
 
-A pipeline board helps you see these conversations next to your open bids. The stages could be Met, Prequalified, Invited, Bid sent and Won.
+A pipeline board helps you see these conversations next to your open bids. The stages could be Met, Prequalified, Invited, Bid sent and Won. In Omniscient, the Construction setup gives you Invited, Estimating, Bid submitted, Shortlisted and Awarded, and you can add Met and Prequalified in front of them with Add stage. The board below uses software stages, and it works the same way with yours. In Omniscient, the Construction setup gives you Invited, Estimating, Bid submitted, Shortlisted and Awarded, and you can add Met and Prequalified in front of them with Add stage. The board below uses software stages, and it works the same way with yours. In Omniscient, the Construction setup gives you Invited, Estimating, Bid submitted, Shortlisted and Awarded, and you can add Met and Prequalified in front of them with Add stage. The board below uses software stages, and it works the same way with yours. In Omniscient, the Construction setup gives you Invited, Estimating, Bid submitted, Shortlisted and Awarded, and you can add Met and Prequalified in front of them with Add stage. The board below uses software stages, and it works the same way with yours.
 
 ![A pipeline board in Omniscient with deals sorted into Lead, Discovery, Demo and Proposal columns, each with an amount, date and owner](/assets/blog/product/pipeline-board.webp "Stages can be renamed to match how you bid")
 
@@ -463,9 +491,9 @@ The sample numbers here are only for the math, so use your own hours and wages. 
 
 - **You're a subcontractor who needs more to bid:** Try PlanHub if you work close to home, or ConstructConnect Starter for one month.
 - **You're a GC who wants negotiated work:** Mercator.ai where it has coverage, or Dodge elsewhere.
-- **You're an architect or engineer:** Use zoning data in Shovels or planning projects in Dodge, and contact owners through [Omniscient](/).
+- **You're an architect or engineer:** Use zoning data in Shovels or planning projects in Dodge, and use [Omniscient](/) to find the owner's facilities or development director.
 - **You're a supplier:** Dodge for specifications, or ConstructConnect Professional for plan holder lists.
-- **You know who you want to work for, but they don't know you:** Omniscient helps you find the right person and stay in touch.
+- **You know who you want to work for, but they don't know you:** Omniscient finds their chief estimator or preconstruction manager, sends the introduction, and keeps each bid on that GC's record.
 - **You have plenty of invitations and too few hours:** STACK, with BuildingConnected to keep the dates straight.
 - **You bid a lot and rarely hear back:** Followup CRM's free plan is a kind place to begin.
 - **You build homes or remodel:** JobTread will cover most of what you need.
@@ -493,5 +521,5 @@ A: Start from your win rate. If you win one in six and need two new jobs a month
 ```
 
 ```cta
-Meet the GCs, owners and architects you'd like to work with. Start free in Omniscient with the CRM and 25 contacts.
+Find the GCs, owners and architects you'd like to work with, and track every bid due date. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -543,6 +543,14 @@ Zoho CRM fits a growing team that wants marketing, support and sales from one ve
 
 [Omniscient](/) isn't an option for this requirement either. Its app and database run in Canada, according to its [privacy policy](/privacy/), so if you need EU storage, choose one of the twelve above.
 
+It could still suit an EU company whose customers don't ask where data is kept, and who wants to leave HubSpot over price. Omniscient is a sales CRM with email sync, outreach and a contact database, at $19 a month for the whole team on Starter or $69 on Growth. An AI agent called Otto writes call notes and suggests deal updates for another $20 a month for each person who uses it.
+
+Take the five-person staffing agency from earlier. Its recruiting setup would add the stages Sourced, Screened, Submitted, Interview, Offer and Placed, with records for clients and open roles. You'd press Connect HubSpot on the Imports page, and the companies, people, deals and notes come across. HubSpot itself is only read, so you can compare the two side by side.
+
+![Omniscient's Imports page with HubSpot picked, a Connect HubSpot button and two finished imports](/assets/blog/product/import-hubspot.webp "Bringing companies, deals and notes over from HubSpot")
+
+There are two limits to weigh. Growth connects 3 inboxes, so two of the five recruiters' mailboxes wouldn't be synced. The contact database is also strongest in the United States, so check a short list of Dutch hospitals before you count on it for new clients.
+
 ## What to ask an EU CRM vendor before you sign
 
 You can copy these questions into an email. A vendor with European customers should be able to answer them quickly.

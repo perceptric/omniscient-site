@@ -167,7 +167,17 @@ Small questions often bring short replies, and those need a fast answer while th
 
 Prepare before you send a batch. Have the photos or checklist ready and keep some time free in the afternoon to respond. If you're emailing only a few people a week, your normal inbox is enough to keep track.
 
-With larger numbers, a tool that sorts replies helps. In [Omniscient](/product/outreach/), an agentic CRM with email outreach, replies come into one list, marked Interested or Not interested. Follow-ups stop for anyone who has written back, so nobody gets a reminder after they've answered.
+With larger numbers, a tool that sorts replies helps. [Omniscient](/product/outreach/) is an agentic CRM with email outreach, and it can help with the minutes after someone answers.
+
+Say you send 80 schools the Skylark email that ends with "Would photos of a roof like yours be useful?" Replies from everyone you wrote to come into one list, each marked Interested, Not interested, Out of office or Other. You open the Interested ones first and answer "Yes, send them" the same day. Follow-ups stop for anyone who has written back, so nobody gets a reminder after they've answered.
+
+To reply faster, write the answers before you send the batch and save them as templates. You could have "Roof photos, schools" and "Price for one building", each with a field such as {{first_name}} that fills in from the record. If you work in Gmail, the Chrome extension puts your templates beside the message you're writing.
+
+![Gmail with an open email, a Templates panel listing three saved messages for Amara Okafor, and a new message window](/assets/blog/product/extension-gmail-templates.webp "Your own templates, ready while you write the reply")
+
+If your CTA asks for a call, you can have an interested reply answered with your booking link about three minutes later, in words you wrote yourself. It works with Calendly, Google Calendar, Cal.com, HubSpot Meetings and Zoom Scheduler. That way, the link arrives after the person has said yes, as recommended above.
+
+Outreach starts on the Starter plan, at $19 a month for the whole team. Reply sorting is part of the AI add-on, at $20 a month for each person who uses it.
 
 ## Conclusion
 

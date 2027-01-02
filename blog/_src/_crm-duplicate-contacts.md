@@ -13,7 +13,7 @@ summary: "Which record to keep, how to merge it in four CRMs, and what a merge c
 
 When one customer has several records in your CRM, nobody sees the full history. A rep can open the empty record and send an introduction to someone who has been buying from you for months.
 
-This guide will help you decide which record to keep, merge it in HubSpot, Pipedrive, Attio or Omniscient, and stop most new duplicates before they start. Merging a pair takes about a minute. Allow a second minute to check it first, because you can't undo a merge in HubSpot, Pipedrive or Attio.
+This guide will help you decide which record to keep, merge it in HubSpot, Pipedrive, Attio or Omniscient, and stop most new duplicates before they start. Merging a pair takes about a minute. Allow a second minute to check it first, because you can't undo a merge in any of these four CRMs.
 
 **To merge duplicate contacts, open the record you want to keep, choose Merge, pick the duplicate and check which value wins in each field. Keep the record with the most history, such as the one with the emails on it. Before you confirm, copy anything that only exists on the other record, because many CRMs can't split two contacts again.**
 
@@ -60,7 +60,7 @@ Three problems are easy to miss, because the merge screen may not warn you about
 
 ## How to merge contacts in four CRMs
 
-The steps are similar in each CRM. What differs is how it finds duplicates, which values win and whether you can go back.
+The steps are similar in each CRM. What differs is how each one finds duplicates and which values win.
 
 ```graphic
 kind: table
@@ -69,7 +69,7 @@ CRM | Finds the pairs | Can you undo it?
 {hubspot.com} HubSpot | Yes, on higher plans | [- No]
 {pipedrive.com} Pipedrive | Yes, same name plus one match | [- No]
 {attio.com} Attio | Asks when it spots a match | [- No, it makes a new record]
-{tryomniscient.com} Omniscient | Matches new records as they arrive | [+ Yes, Undo]
+{tryomniscient.com} Omniscient | Matches imports and synced mail as they arrive | [- No]
 ```
 
 ### HubSpot
@@ -105,12 +105,28 @@ Pipedrive looks for the same name plus one other match: phone, email or organiza
 
 ### Omniscient
 
-1. Open the record and choose Merge a duplicate.
-2. Pick the other record. Its emails, meetings, contacts and notes move over.
+Omniscient is an agentic CRM for B2B sales teams. It adds people and companies from your inbox and calendar, and it finds new ones to sell to, so matching records is part of how it works.
 
-Omniscient matches new records by email and website as they arrive, so the same person usually isn't added twice. Each merge is listed in the record's history with [an Undo button](/product/clean-data/), which gives you a way back if you join the wrong two people. A contact who writes from a private address may still end up with a second record, so it's worth checking your main accounts now and then.
+1. Open the record you want to keep. For Dana, that's the one from email sync.
+2. Click the three dots in the top right corner and choose Merge a duplicate.
+3. Search for the other record by name, or by domain for a company, and select it.
+4. Press Merge. The emails, meetings, notes and deals from the duplicate move to the record you opened.
 
-![A list of people in Omniscient with job titles, companies and contact details](/assets/blog/product/people-list.webp "The people list in Omniscient, where you can look for records that belong together")
+The record you opened wins. Values already on it stay, and its blank fields can take the duplicate's values. In the coffee example, Dana's spelling stays right, the mobile number from the trade show record comes across, and so does the open deal. You'd repeat the steps for the third record.
+
+![The Merge into Lumen Health window in Omniscient, with a search box for the duplicate and the line "Its history moves here, and values set on Lumen Health stay"](/assets/blog/product/merge-duplicate.webp "The window names the record you're keeping, so check that line before you press Merge")
+
+A merge [can't be undone](/product/clean-data/) here either. If two records have different values in the same field, copy the one you'd lose into a note first. Field history shows who changed a value and when, which helps you decide which record is more current.
+
+**Fewer duplicates to begin with.** Omniscient matches people by email address and companies by website. When you import a spreadsheet, the plan shows how many people and companies are new before you start. Anyone you already have only gets their blank fields filled. If the file turns out to be wrong, Undo import removes what it added.
+
+![An import plan in Omniscient for a file of 6 rows, listing 6 new companies and 6 new people, with each column matched to a field](/assets/blog/product/import-csv.webp "The count of new people tells you whether the file matched the records you have")
+
+A buyer who writes from a private address can still end up with a second record. To look for those, open People, sort by name and scan for pairs, or search for a company and check who's listed under it.
+
+![The People list in Omniscient with name, email, title and company for each person](/assets/blog/product/people-list.webp "Name, email and company side by side make a repeated person easier to spot")
+
+Merging, imports and field history are on every plan, including Free. Email sync starts at [$19 a month for the whole team](/pricing/). With the AI add-on, at $20 a month for each person who uses it, you can also ask Otto, the built-in agent, to run the Clean up data skill and list records that look alike.
 
 ### Other CRMs
 
@@ -150,7 +166,7 @@ Your 20 biggest customers are a good place to start. Search for each company, re
 
 ```faq
 Q: Can you undo a contact merge?
-A: You can't in HubSpot or Pipedrive. Attio turns the two originals into one new record, so treat it as final. In Omniscient, you can undo a merge from the record's history. With any CRM, export your contacts before a large round of merging.
+A: You can't in HubSpot, Pipedrive or Omniscient. Attio turns the two originals into one new record, so treat it as final. With any CRM, export your contacts before a large round of merging.
 Q: What happens to emails and deals when you merge contacts?
 A: They normally move to the record you keep, along with notes and meetings. Fields need more care, because only one value can win in most of them.
 Q: Why does a CRM create duplicate contacts?
@@ -162,5 +178,5 @@ A: Once a month is a good pace for a small team. Check again after every import,
 ```
 
 ```cta
-Bring your contacts over and merge duplicates on the way in. Try Omniscient free.
+Import your contacts, see how many are new and merge the rest. Try Omniscient free.
 ```

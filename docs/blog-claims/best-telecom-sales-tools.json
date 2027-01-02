@@ -1,168 +1,222 @@
 {
- "evidence_scope": "Vendor sites, USAC open data and guidance, tryomniscient.com/pricing",
- "checked": "2026-12-31",
- "claims": [
-  {
-   "id": "om-contacts",
-   "claim": "A mobile number uses 10 contacts",
-   "status": "supported",
-   "evidence": "docs/omniscient-description.md, from tryomniscient.com/pricing read December 30, 2026"
-  },
-  {
-   "id": "om-features",
-   "claim": "Search of 808 million (more than 800 million) professionals, hiring signals, website visitors, email from your own mailbox with follow-ups that stop on a reply, custom objects and fields, lists, fit scores, workflows, one timeline, Chrome extension, meeting briefs, notes from Google Meet, Zoom and Teams transcripts",
-   "status": "supported",
-   "evidence": "docs/omniscient-description.md"
-  },
-  {
-   "id": "om-gaps",
-   "claim": "Omniscient has no phone dialer, quoting, event booking, document sharing portal or newsletters, and no industry-specific data",
-   "status": "supported",
-   "evidence": "docs/omniscient-description.md and .claude/skills/omniscient-positioning/SKILL.md"
-  },
-  {
-   "id": "linkedin-rule",
-   "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
-   "status": "supported",
-   "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, in the shared fact sheets)"
-  },
-  {
-   "id": "count",
-   "claim": "The list has 11 tools",
-   "status": "math",
-   "evidence": "11 numbered reviews"
-  },
-  {
-   "id": "fl",
-   "claim": "FiberLocator: Starter is a free plan with address search, anonymous network routes and broadband data; Standard $4,600 first user a year with metro and long haul, connected buildings, carrier contacts and fiber distance report; Pro $15,000 with map downloads; snapshots are one-time map views made with an analyst",
-   "status": "supported",
-   "evidence": "https://www.fiberlocator.com/get-fiberlocator/ and https://www.fiberlocator.com/snapshots/ (read December 31, 2026)"
-  },
-  {
-   "id": "fl-math",
-   "claim": "Standard is about $383 a month",
-   "status": "math",
-   "evidence": "$4,600 / 12 = $383.33"
-  },
-  {
-   "id": "erate",
-   "claim": "E-Rate: applicants post FCC Form 470 for at least 28 days; price of eligible services gets the greatest weight; gifts restricted; free ($0) open data with contacts, services, attachments and an API",
-   "status": "supported",
-   "evidence": "https://www.usac.org/e-rate/applicant-process/competitive-bidding/ and https://opendata.usac.org/ (read December 31, 2026)"
-  },
-  {
-   "id": "erate-lcp",
-   "claim": "Providers can't charge applicants above the lowest corresponding price",
-   "status": "supported",
-   "evidence": "https://www.usac.org/e-rate/service-providers/step-2-responding-to-bids/lowest-corresponding-price/ (read December 31, 2026)"
-  },
-  {
-   "id": "erate-spin",
-   "claim": "Service providers obtain a 498 ID, also called a SPIN",
-   "status": "supported",
-   "evidence": "https://www.usac.org/e-rate/service-providers/ (read December 31, 2026)"
-  },
-  {
-   "id": "erate-counts",
-   "claim": "Funding year 2026 Category 1 Form 470 applications: 10,109 (more than 10,000); by certified month from July 2025: 75, 212, 418, 1,289, 1,268, 1,771, 2,286, 2,099, 644; Texas 683",
-   "status": "supported",
-   "evidence": "https://opendata.usac.org/resource/jt8s-3q52.json (official open data API, distinct application numbers, queried December 31, 2026; read December 31, 2026)"
-  },
-  {
-   "id": "erate-share",
-   "claim": "About 86% arrived between October and February, with more than 2,000 in January and in February",
-   "status": "math",
-   "evidence": "(1,289 + 1,268 + 1,771 + 2,286 + 2,099) / 10,109 = 8,713 / 10,109 = 86.2%"
-  },
-  {
-   "id": "bid-example",
-   "claim": "60 requests in reach, 20 bids, 4 wins at $900 a month for three years is $129,600",
-   "status": "example",
-   "evidence": "Worded as 'say' and 'if'; 4 x $900 x 36 = $129,600"
-  },
-  {
-   "id": "building-example",
-   "claim": "30 tenants, 12 with 20 to 200 staff, two people at each, 400 Main, two weeks to install",
-   "status": "example",
-   "evidence": "Worded as 'perhaps' and 'if', and a sample email"
-  },
-  {
-   "id": "geotel",
-   "claim": "GeoTel TeleTracker: more than 15 telecom datasets including fiber routes, lit buildings, data centers and cell towers; over 25 years; browser based, saved views, image exports; request a demo, no price",
-   "status": "supported",
-   "evidence": "https://www.geo-tel.com/ and https://www.geo-tel.com/products/teletracker/ (read December 31, 2026)"
-  },
-  {
-   "id": "telarus",
-   "claim": "Telarus: technology services distributor; no cost to join ($0), commissions; 400+ suppliers; CableFinder, GeoQuote across 80+ additional providers, Service Map, Supplier Matrix Pro, sales engineering",
-   "status": "supported",
-   "evidence": "https://www.telarus.com/tools/sales-applications/ and https://www.telarus.com/become-advisor/ (read December 31, 2026)"
-  },
-  {
-   "id": "hg",
-   "claim": "HG Insights: technology installs, IT spend, intent, contacts, Sales Copilot, Data Studio, Market Analyzer; Starter, Growth and Enterprise plans, individual modules, no dollar price",
-   "status": "supported",
-   "evidence": "https://hginsights.com/product/pricing-guide/ and https://hginsights.com/ (read December 31, 2026)"
-  },
-  {
-   "id": "vetro",
-   "claim": "VETRO: FiberMap, AddressBook, Z-Manager for demand and pre-registrations, VETRO Mobile with offline mode; service availability for sales and marketing; demo by request",
-   "status": "supported",
-   "evidence": "https://vetro.com/ and https://vetro.com/broadband-marketing-and-sales/ (read December 31, 2026)"
-  },
-  {
-   "id": "salesrabbit",
-   "claim": "SalesRabbit: Team $59 billed monthly; Pro $49 billed annually or $75 monthly; Enterprise custom; telecom and fiber page; mover leads and digital contracts are add-ons",
-   "status": "supported",
-   "evidence": "https://www.salesrabbit.com/pricing and https://www.salesrabbit.com/industries/telecom-fiber (read December 31, 2026)"
-  },
-  {
-   "id": "sr-math",
-   "claim": "Eight reps on Team pay $472 a month",
-   "status": "math",
-   "evidence": "8 x $59 = $472"
-  },
-  {
-   "id": "justcall",
-   "claim": "JustCall: Team $29, Pro $49, Pro Plus $89 a user a month billed annually, minimum 2; unlimited calling and AI transcription under a fair usage policy; 500 SMS segments on Team, 1,000 on Pro; power dialer and bulk SMS from Pro; real-time assist and call scoring on Pro Plus; 100+ integrations",
-   "status": "supported",
-   "evidence": "https://justcall.io/pricing/ (read December 31, 2026)"
-  },
-  {
-   "id": "sfcomm",
-   "claim": "Salesforce Communications Cloud: Growth starting at $300, Advanced $450, Sales Max and Service Max $800 a user a month billed annually; data model, consoles and TMF APIs on Growth; asset-based ordering and contracts on Advanced; Agentforce add-on or in Max; free 30-day trial",
-   "status": "supported",
-   "evidence": "https://www.salesforce.com/communications/pricing/ (read December 31, 2026)"
-  },
-  {
-   "id": "sf-math",
-   "claim": "10 reps on Advanced cost $4,500 a month",
-   "status": "math",
-   "evidence": "10 x $450 = $4,500"
-  },
-  {
-   "id": "revio",
-   "claim": "Rev.io: usage, subscription and hybrid billing, telecom tax engines, CRM with opportunities that convert to service orders, portal, CommerceHub, onboarding with data migration; not ideal for simple flat-rate billing by its own list; demo by request",
-   "status": "supported",
-   "evidence": "https://www.rev.io/products/telecom-billing and https://www.rev.io/products/psa/customer-relationship-management (read December 31, 2026)"
-  },
-  {
-   "id": "sizes",
-   "claim": "50 to 500 staff in Tulsa, 500 staff, 200 sites, three internet plans, three to six months before a contract ends",
-   "status": "example",
-   "evidence": "Sample sizes and general guidance"
-  },
-  {
-   "id": "omni-plans-2027",
-   "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
-   "status": "supported",
-   "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
-  },
-  {
-   "id": "omni-team-2027",
-   "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
-   "status": "math",
-   "evidence": "$69 + $20 x people"
-  }
- ]
+  "evidence_scope": "Vendor sites, USAC open data and guidance, tryomniscient.com/pricing",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "om-contacts",
+      "claim": "A mobile number uses 10 contacts",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md, from tryomniscient.com/pricing read December 30, 2026"
+    },
+    {
+      "id": "om-features",
+      "claim": "Search of 808 million (more than 800 million) professionals, hiring signals, website visitors, email from your own mailbox with follow-ups that stop on a reply, custom objects and fields, lists, fit scores, workflows, one timeline, Chrome extension, meeting briefs, notes from Google Meet, Zoom and Teams transcripts",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md"
+    },
+    {
+      "id": "om-gaps",
+      "claim": "Omniscient has no phone dialer, quoting, event booking, document sharing portal or newsletters, and no industry-specific data",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "linkedin-rule",
+      "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, in the shared fact sheets)"
+    },
+    {
+      "id": "count",
+      "claim": "The list has 11 tools",
+      "status": "math",
+      "evidence": "11 numbered reviews"
+    },
+    {
+      "id": "fl",
+      "claim": "FiberLocator: Starter is a free plan with address search, anonymous network routes and broadband data; Standard $4,600 first user a year with metro and long haul, connected buildings, carrier contacts and fiber distance report; Pro $15,000 with map downloads; snapshots are one-time map views made with an analyst",
+      "status": "supported",
+      "evidence": "https://www.fiberlocator.com/get-fiberlocator/ and https://www.fiberlocator.com/snapshots/ (read December 31, 2026)"
+    },
+    {
+      "id": "fl-math",
+      "claim": "Standard is about $383 a month",
+      "status": "math",
+      "evidence": "$4,600 / 12 = $383.33"
+    },
+    {
+      "id": "erate",
+      "claim": "E-Rate: applicants post FCC Form 470 for at least 28 days; price of eligible services gets the greatest weight; gifts restricted; free ($0) open data with contacts, services, attachments and an API",
+      "status": "supported",
+      "evidence": "https://www.usac.org/e-rate/applicant-process/competitive-bidding/ and https://opendata.usac.org/ (read December 31, 2026)"
+    },
+    {
+      "id": "erate-lcp",
+      "claim": "Providers can't charge applicants above the lowest corresponding price",
+      "status": "supported",
+      "evidence": "https://www.usac.org/e-rate/service-providers/step-2-responding-to-bids/lowest-corresponding-price/ (read December 31, 2026)"
+    },
+    {
+      "id": "erate-spin",
+      "claim": "Service providers obtain a 498 ID, also called a SPIN",
+      "status": "supported",
+      "evidence": "https://www.usac.org/e-rate/service-providers/ (read December 31, 2026)"
+    },
+    {
+      "id": "erate-counts",
+      "claim": "Funding year 2026 Category 1 Form 470 applications: 10,109 (more than 10,000); by certified month from July 2025: 75, 212, 418, 1,289, 1,268, 1,771, 2,286, 2,099, 644; Texas 683",
+      "status": "supported",
+      "evidence": "https://opendata.usac.org/resource/jt8s-3q52.json (official open data API, distinct application numbers, queried December 31, 2026; read December 31, 2026)"
+    },
+    {
+      "id": "erate-share",
+      "claim": "About 86% arrived between October and February, with more than 2,000 in January and in February",
+      "status": "math",
+      "evidence": "(1,289 + 1,268 + 1,771 + 2,286 + 2,099) / 10,109 = 8,713 / 10,109 = 86.2%"
+    },
+    {
+      "id": "bid-example",
+      "claim": "60 requests in reach, 20 bids, 4 wins at $900 a month for three years is $129,600",
+      "status": "example",
+      "evidence": "Worded as 'say' and 'if'; 4 x $900 x 36 = $129,600"
+    },
+    {
+      "id": "building-example",
+      "claim": "30 tenants, 12 with 20 to 200 staff, two people at each, 400 Main, two weeks to install",
+      "status": "example",
+      "evidence": "Worded as 'perhaps' and 'if', and a sample email"
+    },
+    {
+      "id": "geotel",
+      "claim": "GeoTel TeleTracker: more than 15 telecom datasets including fiber routes, lit buildings, data centers and cell towers; over 25 years; browser based, saved views, image exports; request a demo, no price",
+      "status": "supported",
+      "evidence": "https://www.geo-tel.com/ and https://www.geo-tel.com/products/teletracker/ (read December 31, 2026)"
+    },
+    {
+      "id": "telarus",
+      "claim": "Telarus: technology services distributor; no cost to join ($0), commissions; 400+ suppliers; CableFinder, GeoQuote across 80+ additional providers, Service Map, Supplier Matrix Pro, sales engineering",
+      "status": "supported",
+      "evidence": "https://www.telarus.com/tools/sales-applications/ and https://www.telarus.com/become-advisor/ (read December 31, 2026)"
+    },
+    {
+      "id": "hg",
+      "claim": "HG Insights: technology installs, IT spend, intent, contacts, Sales Copilot, Data Studio, Market Analyzer; Starter, Growth and Enterprise plans, individual modules, no dollar price",
+      "status": "supported",
+      "evidence": "https://hginsights.com/product/pricing-guide/ and https://hginsights.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "vetro",
+      "claim": "VETRO: FiberMap, AddressBook, Z-Manager for demand and pre-registrations, VETRO Mobile with offline mode; service availability for sales and marketing; demo by request",
+      "status": "supported",
+      "evidence": "https://vetro.com/ and https://vetro.com/broadband-marketing-and-sales/ (read December 31, 2026)"
+    },
+    {
+      "id": "salesrabbit",
+      "claim": "SalesRabbit: Team $59 billed monthly; Pro $49 billed annually or $75 monthly; Enterprise custom; telecom and fiber page; mover leads and digital contracts are add-ons",
+      "status": "supported",
+      "evidence": "https://www.salesrabbit.com/pricing and https://www.salesrabbit.com/industries/telecom-fiber (read December 31, 2026)"
+    },
+    {
+      "id": "sr-math",
+      "claim": "Eight reps on Team pay $472 a month",
+      "status": "math",
+      "evidence": "8 x $59 = $472"
+    },
+    {
+      "id": "justcall",
+      "claim": "JustCall: Team $29, Pro $49, Pro Plus $89 a user a month billed annually, minimum 2; unlimited calling and AI transcription under a fair usage policy; 500 SMS segments on Team, 1,000 on Pro; power dialer and bulk SMS from Pro; real-time assist and call scoring on Pro Plus; 100+ integrations",
+      "status": "supported",
+      "evidence": "https://justcall.io/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "sfcomm",
+      "claim": "Salesforce Communications Cloud: Growth starting at $300, Advanced $450, Sales Max and Service Max $800 a user a month billed annually; data model, consoles and TMF APIs on Growth; asset-based ordering and contracts on Advanced; Agentforce add-on or in Max; free 30-day trial",
+      "status": "supported",
+      "evidence": "https://www.salesforce.com/communications/pricing/ (read December 31, 2026)"
+    },
+    {
+      "id": "sf-math",
+      "claim": "10 reps on Advanced cost $4,500 a month",
+      "status": "math",
+      "evidence": "10 x $450 = $4,500"
+    },
+    {
+      "id": "revio",
+      "claim": "Rev.io: usage, subscription and hybrid billing, telecom tax engines, CRM with opportunities that convert to service orders, portal, CommerceHub, onboarding with data migration; not ideal for simple flat-rate billing by its own list; demo by request",
+      "status": "supported",
+      "evidence": "https://www.rev.io/products/telecom-billing and https://www.rev.io/products/psa/customer-relationship-management (read December 31, 2026)"
+    },
+    {
+      "id": "sizes",
+      "claim": "50 to 500 staff in Tulsa, 500 staff, 200 sites, three internet plans, three to six months before a contract ends",
+      "status": "example",
+      "evidence": "Sample sizes and general guidance"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    },
+    {
+      "id": "omni-ex-1",
+      "claim": "A view of contracts ending in the next 180 days, and a quote for nine fiber lines and 60 phone users, later 75",
+      "status": "example",
+      "evidence": "An example for the math, worded as 'say'"
+    },
+    {
+      "id": "omni-facts-0",
+      "claim": "Otto searches 808 million professionals",
+      "status": "supported",
+      "evidence": "docs/omniscient-facts.md, section 3 (read January 2, 2027)"
+    },
+    {
+      "id": "omni-facts-3",
+      "claim": "A lead list can grow to 10,000",
+      "status": "supported",
+      "evidence": "docs/omniscient-facts.md, section 3 (read January 2, 2027)"
+    },
+    {
+      "id": "omni-facts-6",
+      "claim": "Fit score out of 100: 75 and up strong, 50 to 74 good, under 50 weak",
+      "status": "supported",
+      "evidence": "docs/omniscient-facts.md, section 3 (read January 2, 2027)"
+    },
+    {
+      "id": "omni-facts-12",
+      "claim": "Up to 50 custom objects",
+      "status": "supported",
+      "evidence": "docs/omniscient-facts.md, section 7 (read January 2, 2027)"
+    },
+    {
+      "id": "omni-facts-30",
+      "claim": "The MCP server has 80+ tools",
+      "status": "supported",
+      "evidence": "docs/omniscient-facts.md, section 12 (read January 2, 2027)"
+    },
+    {
+      "id": "omni-facts-32",
+      "claim": "A CSV import takes up to 4 MB, 5,000 rows and 150 columns",
+      "status": "supported",
+      "evidence": "docs/omniscient-facts.md, section 13 (read January 2, 2027)"
+    },
+    {
+      "id": "omni-facts-37",
+      "claim": "Omniscient: Starter $19, Growth $69 for the whole team; Otto $20 a person; 1,000 more contacts $30; another LinkedIn sender $50; 100 or 1,000 contacts a month, 25 free; 14-day trial; a mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "docs/omniscient-facts.md, section 2 (read January 2, 2027)"
+    },
+    {
+      "id": "omni-facts-team",
+      "claim": "Omniscient team prices. Growth with Otto for everyone: 1 people $89, 2 people $109, 3 people $129, 4 people $149, 5 people $169, 6 people $189, 7 people $209, 8 people $229, 9 people $249, 10 people $269, 11 people $289, 12 people $309, 13 people $329, 14 people $349, 15 people $369, 16 people $389, 17 people $409, 18 people $429, 19 people $449, 20 people $469, 21 people $489, 22 people $509, 23 people $529, 24 people $549, 25 people $569, 26 people $589, 27 people $609, 28 people $629, 29 people $649, 30 people $669. Starter with Otto for everyone: 1 people $39, 2 people $59, 3 people $79, 4 people $99, 5 people $119, 6 people $139, 7 people $159, 8 people $179, 9 people $199, 10 people $219, 11 people $239, 12 people $259, 13 people $279, 14 people $299, 15 people $319, 16 people $339, 17 people $359, 18 people $379, 19 people $399, 20 people $419. Otto alone: 1 people $20, 2 people $40, 3 people $60, 4 people $80, 5 people $100, 6 people $120, 7 people $140, 8 people $160, 9 people $180, 10 people $200, 11 people $220, 12 people $240, 13 people $260, 14 people $280, 15 people $300, 16 people $320, 17 people $340, 18 people $360, 19 people $380, 20 people $400, 21 people $420, 22 people $440, 23 people $460, 24 people $480, 25 people $500, 26 people $520, 27 people $540, 28 people $560, 29 people $580, 30 people $600",
+      "status": "math",
+      "evidence": "$69 + $20 x people on Growth, $19 + $20 x people on Starter"
+    }
+  ]
 }

@@ -41,7 +41,7 @@ Here's the short version. Prices are for one person each month on yearly billing
 ```tools
 Tool | Domain | Best for | Type of firm | Price | Watch out for
 Lawmatics | lawmatics.com | Client intake and follow-up | Consumer | [Custom](https://www.lawmatics.com/pricing) | Three-user minimum
-Omniscient | tryomniscient.com | Winning corporate clients | Business | [From $19 a month for the whole team](/pricing/) | No legal intake tools
+Omniscient | tryomniscient.com | Winning corporate clients | Business | [$19 a month for the whole firm](/pricing/) | No conflict search or billing
 MyCase | mycase.com | Intake and cases together | Consumer | [$100 with CRM](https://www.mycase.com/pricing/) | No CRM on Basic
 Law Ruler | lawruler.com | Firms that call and text leads | Consumer | [Custom](https://www.lawruler.com/pricing/) | Setup fee
 Lead Docket | filevine.com | Injury firms with many leads | Consumer | [Custom](https://www.filevine.com/pricing/) | Part of a larger platform
@@ -99,51 +99,71 @@ Lawmatics is the first one to look at if you get a steady number of calls and fo
 
 ### 2. Omniscient
 
-- **Best for:** Business law firms that want to win corporate clients
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Business law firms that want to win and keep corporate clients
+- **Pricing:** [From $19 a month](/pricing/) for the whole firm, with 1 connected inbox, or $69 on Growth with 3 inboxes and LinkedIn. The AI agent adds $20 a month for each lawyer who uses it
 
-[Omniscient](/) is an agentic CRM that finds companies you'd like to work with, helps you write to them, and keeps a record of every conversation. "Agentic" means it includes an AI agent, called Otto, that does some of the work when you ask.
+[Omniscient](/) is an agentic CRM for companies and firms that sell to other businesses. "Agentic" means it includes an AI agent, called Otto, that finds people you'd like to meet, drafts emails and prepares you for meetings. The CRM keeps every conversation on the client's record.
 
-Say you run a six-lawyer employment practice. You could ask for "heads of HR at manufacturers with 200 to 1,000 employees in Ohio" and get a list of people with their work emails. You choose who's worth contacting, and Otto drafts a note that goes out from your own address.
+For a law firm, it covers the time before a matter opens: who you'd like as a client, who introduced you, and what a general counsel said last spring. Once you're engaged, the work moves to your practice management system.
 
-![A request in plain words in Omniscient, with a list of matching people, their job titles and companies](/assets/blog/product/otto-find-leads.webp "You read the list and decide who to contact")
+#### An intake pipeline for a law firm
 
-For partners who win work through people they know, the record-keeping may be even more useful. Emails and meetings are saved to the right person and company. Before lunch with a general counsel, you get a one-page brief with who's coming, what was said last time and what you still owe them.
+The legal setup, found under Settings and then General, adds five stages: Inquiry, Conflict check, Consult, Engagement sent and Engaged. Clients get fields for Referral source and Conflict check. A Matters list records Practice area, Fee type, Responsible lawyer, Opposing party and Key deadline.
 
-![A meeting brief in Omniscient with who is coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A partner can read this on the way to the meeting")
+It also adds two saved views: "Conflict checks to run" and "Deadlines in the next 30 days". The first one is a list of inquiries waiting for a check, which your team then runs in the firm's own system and marks as done. These are intake facts only, so case files and documents stay elsewhere.
 
-A law firm's inbox holds privileged conversations, so take care with email sync. Each person chooses how much the rest of the team can see: everything, or only who they spoke with and when. Before you connect any mailbox, it's wise to ask whoever looks after ethics and IT at your firm which accounts are suitable. A separate address for business development is another option.
+![Settings in Omniscient with the Industry section, where a firm can add pipelines, fields and words for its type of business](/assets/blog/product/industry-setup.webp "The legal setup is one of ten you can add here")
 
-![Mailbox settings in Omniscient, where one teammate shares everything and another shares only who and when](/assets/blog/product/inbox-sharing.webp "Each lawyer decides what colleagues can see")
+#### Introductions to companies you'd like to advise
 
-Here are Omniscient's main features:
+Say you run a six-lawyer employment practice. You could ask for "Heads of HR at manufacturers in Ohio with 200 to 1,000 employees". Otto shows you 8 people to check, then finds the rest, with work emails for the ones it can verify. You'd need the AI add-on for searches like this. One lead list, kept to a single type of client, is part of every plan.
 
-- **Lead lists:** describe your ideal client in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Chrome extension:** save people from LinkedIn, Gmail and company websites
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Custom fields:** record practice area, referral source or the result of a conflict check
-- **Pipeline board:** follow each opportunity from first meeting to signed engagement
-- **Meeting briefs and call notes:** from Google Meet, Zoom and Teams transcripts
-- **Roles and field permissions:** choose who can see and change what
+On Growth, you can narrow this to companies with a reason to call. A manufacturer posting many jobs in a new state will need to follow that state's employment rules, for example, and the lead links to the job post. You choose who's worth contacting, and your note goes out from your own address.
+
+#### Lunch with a general counsel, prepared
+
+Partners often meet a client months after the last conversation. Up to a day before, Otto writes a page with who's coming, where things stand, what you still need to send and questions to ask.
+
+![A meeting brief in Omniscient with details about two participants, open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A partner can read this on the way to the meeting")
+
+If another partner knows the client better, the company's timeline shows it: every synced email, meeting and note, with the name of the colleague involved.
+
+#### Who in the firm can read what
+
+A law firm's inbox holds privileged conversations, so take care with email sync. The firm can connect 1 mailbox on Starter or 3 on Growth, and each owner picks "Share everything", "Share who and when" or "Keep private" for it. The Do not track box keeps whole domains out, such as a client in active litigation or the other side's counsel.
+
+![Mailbox settings in Omniscient, where one teammate shares everything and another shares only who and when](/assets/blog/product/inbox-sharing.webp "Each mailbox has its own sharing level")
+
+Before you connect any mailbox, ask whoever looks after ethics and IT at your firm which accounts are suitable. A separate address for business development is another option.
+
+Here are Omniscient's main features for law firms, with the plan each one needs:
+
+- **Legal setup (free):** the intake stages, matter fields and two views above
+- **Referral source on each client (free):** filter by it to see which accountants and lawyers send you work
+- **Email and calendar sync (Starter):** Outlook, Gmail and other mailboxes, with sharing set per mailbox
+- **Website form (Starter):** an inquiry form that assigns each new request to a lawyer in turn
+- **Outreach emails (Starter):** sent from your own address, with unsubscribes and a Do not contact list respected
+- **Roles, field permissions and audit log (Starter):** hide fields such as Opposing party from people who don't need them
+- **Meeting briefs and call notes (AI add-on):** notes cover external meetings, all meetings or none, as you choose
+- **One lead list (free):** one type of corporate client, with 25 people on the free plan, 100 a month on Starter and 1,000 a month on Growth
+- **Typed searches and Ask Otto (AI add-on):** lists for each practice area, and answers such as "Who last spoke to Meridian Bank?"
 
 **Pros**
 
+- **Legal terms from the start:** Engagement sent and Responsible lawyer are already there, which few general CRMs offer.
 - **Reaches companies you don't know yet:** Most CRMs here only work with the people you add.
-- **Partners do less typing:** Emails and meetings are logged for them, which is often the reason a CRM gets used or abandoned.
-- **One price for the whole firm:** Partners, associates and assistants can all have a login. With the AI agent for five of them, Growth comes to $169 a month.
-- **A record you can check:** When Otto notes a date or a request, you can see the email it came from.
+- **Less typing for partners:** Emails and meetings are logged from connected mailboxes, which is often the reason a CRM gets used.
+- **One price for the whole firm:** Partners, associates and assistants can all log in. With the AI agent for five of them, Growth comes to $169 a month.
 
 **Cons**
 
-- **No conflict check:** You'll run that in your firm's own system before you take on a matter.
-- **No matters, trust accounting or invoices:** You'll keep your practice management system alongside it.
-- **Not made for consumer intake:** A firm that gets calls from individuals should choose a legal intake tool from this list.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **No conflict search:** The stage reminds you to run a check, but you'd run it in your firm's own system before you take on a matter.
+- **No documents, trust accounting or invoices:** You'll keep your practice management system alongside it.
+- **Three connected mailboxes at most:** That limit is for the whole firm on Growth, so larger partnerships should look at InterAction+.
+- **Not made for consumer intake:** It has no text reminders or phone system, so a firm that gets calls from individuals should choose a legal intake tool from this list.
+- **Email sync needs a paid plan:** The free plan has the CRM, the extension and 25 contacts, and a 14-day trial with a card adds your inbox.
 
-Omniscient makes sense when you know which companies you'd like as clients and need a steady way to reach them. If you practice family, criminal or injury law, Lawmatics, Law Ruler or Lead Docket will suit you much better. Please also read the short section on [outreach rules](#check-the-bar-rules-before-you-contact-people) before your first campaign. You can see [what the price includes here](/pricing/).
+Omniscient makes sense when you know which companies you'd like as clients and need a steady way to reach them. A firm of five pays $69 a month on Growth, or $109 if two partners use Otto. If you practice family, criminal or injury law, Lawmatics, Law Ruler or Lead Docket will suit you much better. Please also read the short section on [outreach rules](#check-the-bar-rules-before-you-contact-people) before your first campaign.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-law-firms&start=crm
@@ -494,7 +514,7 @@ Here are InterAction+'s main features:
 - **A lot of system for a small firm:** With three partners, you can ask each other who knows whom.
 - **No consumer intake focus:** It isn't the tool for booking consultations with individuals.
 
-InterAction+ is worth a demo once your firm has enough partners that nobody can remember everyone's contacts. A smaller practice can start with Omniscient or Capsule.
+InterAction+ is worth a demo once your firm has enough partners that nobody can remember everyone's contacts. A smaller practice can start with Omniscient, where emails from up to 3 connected inboxes share one timeline, or with Capsule.
 
 ### 13. HubSpot
 
@@ -621,7 +641,7 @@ Think about how your last ten clients found you, and start there:
 - **Heavy ad spending on injury cases:** Lead Docket shows what each client cost to win. Compare it with Litify if you have a large intake team.
 - **You want one system for leads, cases and billing:** Compare MyCase Pro with PracticePanther Business and Lawcus Elite. Add Smokeball if you draft many standard documents, or CosmoLex if you want full accounting too.
 - **Several practice areas and a few dozen people:** Actionstep, for its conflict search and accounting.
-- **Companies you'd like to meet:** [Omniscient](/) finds the right people and keeps your outreach organized.
+- **Companies you'd like to meet:** [Omniscient](/) finds people such as heads of HR or general counsel by company size and state, and emails them from your own address.
 - **Referrals, on a small budget:** Capsule is enough for a well-kept list.
 - **Dozens of partners with their own contacts:** Ask for an InterAction+ demo.
 - **Readers of your articles and guides:** HubSpot is free to begin with.
@@ -639,7 +659,7 @@ These guides may help with the next step:
 Q: What is a law firm CRM?
 A: It's software that keeps track of people before and between matters. It records who contacted you, who referred them, what was said and what happens next. Case management software takes over once they've hired you.
 Q: What is the best CRM for lawyers?
-A: For firms that represent individuals, Lawmatics is a strong first choice because it's built around intake. For firms that represent companies, Omniscient helps you find and stay in touch with corporate clients. MyCase is a good pick if you want a CRM and case management together.
+A: For firms that represent individuals, Lawmatics is a strong first choice because it's built around intake. For firms that represent companies, Omniscient finds contacts at the companies you'd like to advise and keeps the firm's conversations with them on one record. MyCase is a good pick if you want a CRM and case management together.
 Q: Do small law firms need a CRM?
 A: If you get more than a few inquiries a week, or you've ever forgotten to call someone back, it will help. With fewer than that, a shared spreadsheet with a next-contact date can work well for now.
 Q: Can a CRM run conflict checks?

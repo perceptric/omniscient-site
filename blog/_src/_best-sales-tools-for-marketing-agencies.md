@@ -58,39 +58,65 @@ HighLevel | gohighlevel.com | CRM and funnels to resell | [$97 per account, bill
 
 ### 1. Omniscient
 
-- **Best for:** Agencies that want new business to keep moving during busy client weeks
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Agencies with a clear niche that want new business to keep moving during busy client weeks
+- **Pricing:** [Starter is $19 a month](/pricing/) for the whole agency, with 1 inbox and 100 new contacts. Growth is $69 with 3 inboxes, 1,000 contacts and LinkedIn, and the AI agent is $20 for each person who uses it
 
-[Omniscient](/) is an agentic CRM for finding clients and managing the relationship from the first message on. You describe the client you'd like, and its AI agent, Otto, does the searching and the follow-up with your approval.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It finds potential clients, sends your outreach and holds every client, pitch and project in one database. Its AI agent, Otto, does the searching and the first drafts, and you add the part that needs a marketer: the specific thing you noticed about the prospect's ads or website.
 
-Suppose your agency runs paid ads for skincare brands. You could ask for heads of marketing at US beauty companies with 20 to 200 employees. Otto finds them and drafts the emails. You add the one line only you could write, about their ads or their site.
+#### Searching for one niche at a time
 
-The Chrome extension is handy for agency work, because you spend so much time on prospects' websites anyway. Open it on any company's site to save the company and see who works there.
+Say your agency runs paid ads for skincare brands. Ask Otto for "Heads of marketing at US beauty companies with 20 to 200 employees", choose 50 people, and check the 8 it shows first. Mark a cosmetics packaging supplier as Not a fit, press Looks right, and the list adjusts to brands. Save it as "Skincare, October". You can run a new search for each month's niche with the AI add-on. If your niche doesn't change, the one lead list in every plan follows it without the add-on.
+
+On Growth you can add timing. A search for "beauty brands hiring a paid social manager in the last 30 days" gives you companies with budget and an empty seat, each with its job post. An agency can offer to run the channel while they recruit.
+
+#### Finding the contact while you audit the site
+
+You'll often start from a prospect's website. With the Chrome extension open, press Marketing in the side panel and it lists people in that department, their work emails and the company's email pattern. Save the head of growth, then add a note such as "Landing page loads in 6 seconds on mobile, ads still point to the summer sale." That note is the opening line of your email.
 
 ![Omniscient's Chrome extension open beside a company's website, with four people at the company and buttons to save them](/assets/blog/product/extension-find-people.webp "Find the right person while you're looking at a prospect's site")
 
-Here are Omniscient's main features:
+#### Retainers, projects and renewals in the agency setup
 
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
-- **Email and LinkedIn outreach:** follow-ups stop once someone replies
-- **Website visitors:** see which companies looked at your case studies
-- **Meeting briefs:** who's coming and what's still open
-- **Claude, ChatGPT and other AI tools:** connect through MCP
+Under Settings, General, "Set up an industry" includes Agency and consulting. It adds the stages Inquiry, Discovery call, Proposal sent, Negotiation and Signed, with Services and Start date on each deal. Clients get a Monthly retainer and a Lifetime value, and a Projects object tracks Status, Health and Due date.
+
+When a client replies, "Let's start in March at $3,000 a month," Otto suggests March 1 as the Start date and $3,000 as the Monthly retainer, with that sentence next to each one. You press the check mark to save. Later, the "Retainers ending in 60 days" view tells you who to talk to about renewal, and "Projects at risk" shows which accounts need attention first.
+
+![A pipeline board in Omniscient with deals in Lead, Discovery, Demo and Proposal, each with a company, an amount, a date and an owner](/assets/blog/product/pipeline-board.webp "The agency setup changes the column names to Inquiry, Discovery call and Proposal sent")
+
+#### Outreach with your own follow-ups
+
+A workflow sends the audit note, waits three days, then sends a second idea in the same thread. You can test up to three versions of the first email, for example one that opens with the slow page and one that opens with a competitor's ad. Reply rates are compared after 50 sends each. Anyone who answers, unsubscribes or books a call leaves the workflow.
+
+![A workflow in Omniscient with an email step open, showing the message with a first name field, a box for asking Otto to change it and a Rewrite button](/assets/blog/product/workflow-email-step.webp "Each follow-up can be edited by hand or rewritten by Otto")
+
+Here are Omniscient's main features for a marketing agency:
+
+- **Agency and consulting setup (free):** stages, retainer fields, projects and three saved views
+- **Chrome extension (free):** contacts from company websites, LinkedIn and Sales Navigator
+- **One lead list for your ideal client (free):** it keeps filling until the plan's contacts are used
+- **Two more prospecting agents (AI add-on):** 10 to 100 new people a day each, saved after you approve them
+- **Website visitors (Growth):** the companies that read your case studies, with up to 3 people to contact at each
+- **LinkedIn steps (Growth):** sent from your account or by hand, in the same workflow as the emails
+- **Source on every lead (Starter):** the form, channel and UTM tags stay on the person, so you can compare referrals with paid traffic
+- **Meeting briefs and call notes (AI add-on):** who's coming, what's open, and a summary afterward
+- **Google Ads, Mailchimp and Klaviyo connections (Starter):** with the add-on, Otto looks up a campaign when you ask
+- **Claude and ChatGPT connection (Starter):** read a client's history from the AI app where you write your copy
 
 **Pros**
 
-- **New business carries on in busy months:** Outreach continues while your team is finishing a launch.
-- **Referrals and cold leads share one board:** You can see which source brings better clients.
-- **It fits a small team's budget:** Two people pay $109 a month on Growth with the AI agent for both, and 1,000 new contacts are included.
+- **Pitches continue during client launches:** Searches and follow-ups run on weekdays while your team is finishing other work.
+- **Your audit notes stay with the contact:** The detail you spotted on a site is there when the prospect replies three weeks later.
+- **Retainer end dates have a view:** You can begin a renewal conversation two months early.
+- **1,000 contacts on Growth:** At 50 new prospects a week, that's more than four months of outreach from one month's allowance, and unused contacts stay.
 
 **Cons**
 
 - **It doesn't audit marketing:** You'd find the talking point with Semrush, Insites or your own eyes.
-- **Proposals and invoices live elsewhere:** Pair it with a proposal tool and your accounting app.
+- **Proposals and invoices live elsewhere:** Pair it with Better Proposals and your accounting app.
 - **You can't resell it under your logo:** HighLevel is made for that.
+- **No newsletters or bulk campaigns:** The sending is one-to-one outreach, so client email marketing needs its own platform.
 
-Omniscient suits an agency with a clear niche and nobody whose full-time job is sales. If you mainly want software to sell on to clients, HighLevel is the better choice.
+Omniscient suits an agency where nobody's full-time job is sales. Two people pay $109 a month on Growth with the AI agent for both, and a third person who only checks the pipeline adds nothing. If you pitch national advertisers, Winmo knows more about their budgets. If you want software to sell on to clients, HighLevel is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-tools-for-marketing-agencies&start=crm
@@ -309,7 +335,7 @@ Here are Apollo's main features:
 - **Two people can't share one seat:** Each user needs their own.
 - **You do the work:** Lists and messages need regular attention.
 
-Apollo is a sensible first database. Agencies that would like more of the work done for them can compare it with Omniscient.
+Apollo is a sensible first database. Agencies that would rather type "heads of marketing at US beauty companies" and get a checked list with a first draft can compare it with Omniscient.
 
 ### 9. Loom
 
@@ -434,7 +460,7 @@ Wait about four days, and send one more useful detail, such as how a competitor 
 
 A yearly retainer is a big step for someone who met you last week. Offer something with a clear end, such as fixing the booking page for $1,200. Once they've seen how you work, the longer talk is easier.
 
-Before that call, read back over what they've told you. Omniscient puts it on one page:
+Before that call, read back over what they've told you. Omniscient writes a one-page brief up to a day ahead, with why you're meeting, who's coming, what's still open and what to ask. If the client mentioned a product launch in their second email, it's there to bring up:
 
 ![A meeting brief in Omniscient with the reason for the meeting, who's coming, open items and questions to ask](/assets/blog/product/meeting-prep.webp "Why you're meeting, who's coming, and what to ask")
 

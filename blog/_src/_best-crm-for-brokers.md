@@ -49,7 +49,7 @@ Here are the best CRMs for brokers, with the cost for six people:
 Tool | Domain | Matching buyers to a listing | Best for | Price for 6 people
 Attio | attio.com | Linked records, on Pro | Your own setup | [$495/month](https://attio.com/pricing)
 Pipedrive | pipedrive.com | Labels and filters | Phone and car | [See Pipedrive](https://www.pipedrive.com/en/pricing)
-Omniscient | tryomniscient.com | Linked records, and it finds new buyers | The missing buyer | [$189/month](/pricing/)
+Omniscient | tryomniscient.com | Linked records you set up, plus a buyer search | The missing buyer | [$189/month](/pricing/)
 DealRelations | dealrelations.com | Buyer wish lists | Selling small companies | [Up to $594/month](https://www.dealrelations.com/pages/pricing)
 Affinity | affinity.co | By who knows whom | Selling companies | [$1,000/month](https://www.affinity.co/pricing)
 AscendixRE | ascendix.com | Map search and saved needs | Commercial property | [$474/month](https://ascendix.com/ascendixre-pricing/)
@@ -141,57 +141,67 @@ Pipedrive is the quickest start on this list and works well for an office with f
 ### 3. Omniscient
 
 - **Best for:** Finding buyers and sellers you don't know yet
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the whole office, which covers 1 connected inbox. Growth is $69 with 3 inboxes and LinkedIn, and brokers who use the AI agent add $20 a month each
 
-[Omniscient](/) is an agentic CRM that covers the sale from finding customers to closing the deal. For brokers, the most useful part is finding new people when your own network has no match.
+[Omniscient](/) is an agentic CRM for business-to-business sales. It combines a contact database, email outreach and a CRM you can shape yourself. "Agentic" refers to Otto, the AI agent inside it, which searches for people, drafts emails and writes up calls. For a broker, its main use is finding a buyer when nobody in your own network fits the listing.
 
-Say you have a campground to sell. Likely buyers include companies that already own three to ten of them. You describe that to Otto, its AI agent, and get a [list of people](/product/find-leads/) with verified work emails. Otto writes a first email with [follow-ups](/product/outreach/) that stop when they answer.
+#### Find buyers for a listing nobody has asked about
 
-![Otto finding 48 people who match a description, with six ready to save](/assets/blog/product/otto-find-leads.webp "Describe the buyer in plain words to get a list")
+Say you have a 60-pitch campground to sell at $1.8 million. Likely buyers are companies that already own several parks. Ask Otto for "Owners, CEOs and acquisition managers at campground and RV park operators in the Southeast", then mark 8 sample people as Good fit or Not a fit. You get a [list with work emails](/product/find-leads/), named after the listing.
 
-It works for finding sellers as well. You could look for owners of small manufacturers in Ohio and ask whether they've considered selling.
+Add the list to a workflow with a short teaser, leaving out the property's name. Two [follow-ups](/product/outreach/) go to those who haven't answered, and Otto sorts each reply into Interested, Not interested, Out of office or Other. The search works in the other direction too, such as "Owners of machine shops in Ohio with 10 to 50 employees" when a buyer is waiting for one.
 
-You can create the four lists here too. Custom objects are included, so a listing can have its own page with the seller and buyers linked to it.
+A new search for each listing comes with the AI add-on. Every plan also has one lead list that follows a fixed description, which works well for finding sellers, since the kind of owner you look for stays the same all year.
 
-The Chrome extension shows a buyer's record next to their LinkedIn profile, so you can check past emails, meetings and notes before you write:
+![Otto finding 48 people who match a description, with six ready to save](/assets/blog/product/otto-find-leads.webp "Each result has a name, title and company, so you can remove a poor match before saving")
+
+#### Give every listing its own page
+
+Create a Listings object in Settings, Data model, with fields for Type, Asking price, Location, Size and Seller. Then add a Matches object that links one listing to one buyer, with an Answer field: Shown, Interested, Passed or Offer. This takes some setup by hand, and it gives you all four lists described earlier.
+
+Once it's done, you can open a listing to see every buyer you showed it to, or open a buyer to see what they turned down. If one passes on a 40-pitch park and asks for 60, put "60 or more pitches" in a field called Looking for. A filter finds them when the right park arrives. Filters can be combined, up to 30 in a view.
+
+![The filter menu open on a Companies table in Omniscient, with a search box and a list of fields to filter by](/assets/blog/product/filter-menu.webp "Your own fields, such as Budget and Looking for, appear in this menu too")
+
+Brokers of homes and buildings can start from the Real estate setup instead. It comes with Properties, buyer stages from New lead to Closed, listing stages from Appointment to Sold, and the views "Ready buyers" and "Active listings".
+
+#### Write down what a buyer really wants
+
+Otto writes notes from a Google Meet, Zoom or Teams transcript. If a buyer says, "We could close by June if the seller carries 20%," that sentence stays with the note, and you can later ask, "Which buyers mentioned seller financing?" If you meet on site, you can upload a recording of up to 500 MB, as long as everyone agreed to it.
+
+#### Check a buyer before you message them
+
+Open a buyer's LinkedIn profile with the Chrome extension on. The panel shows their fit score, Otto's short summary, your past emails and meetings, and any open deal. You can then insert one of your own templates into the LinkedIn message box and press Send yourself.
 
 ![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "What you know about a buyer, next to their profile")
 
-Here are Omniscient's main features:
+Here are Omniscient's main features for a brokerage, and the plan each one needs:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+- **One lead list (free):** a standing description, such as owners of small manufacturers in your state
+- **Searches per listing (AI add-on):** by title, industry, company size, revenue and place
+- **New contacts (Starter):** 100 with verified emails each month, or 1,000 on Growth
+- **Custom objects (free):** listings, matches, lanes or loans, up to 50 kinds of record
+- **Separate pipelines (free):** one for winning listings and one for closing buyers
+- **Email outreach (Starter):** sent from a broker's own address, with at most 2 first emails a day to one company
+- **Call notes (AI add-on):** [written from the transcript](/product/meetings/) or from a recording you upload
+- **Field permissions (Starter):** hide a seller's name or asking price from parts of the office
+- **LinkedIn automation (Growth):** requests and messages from 1 account, in your own words
+- **Website forms (Starter):** buyer inquiries create a person and go to the next broker in turn
 
 **Pros**
 
-- **Reaches beyond your network:** You can find both buyers and owners from a description.
-- **Listing records are included:** Custom objects come with both plans. Six people on Growth with the AI agent pay $306 a month less than on Attio Pro, where Attio starts them.
-- **Outreach is included:** Emails go out from your own mailbox, with automatic follow-ups.
-- **Buyer requests are written down:** [Call notes](/product/meetings/) capture details such as the size someone is waiting for.
+- **Reaches beyond your network:** You can describe a buyer and email them the same week.
+- **Listing records on every plan:** Six people on Growth with the AI agent pay $306 a month less than on Attio Pro, where Attio starts custom records.
+- **Both sides in one system:** Sellers, buyers and listings link to each other, so you can look up a match from any of the three.
 
 **Cons**
 
+- **Matching is set up by hand:** Nothing suggests buyers for a listing by itself. DealRelations has buyer wish lists ready.
 - **No listing pages or data rooms:** You'll need other tools to publish listings and share documents.
 - **Business contacts only:** It won't help you find families who need a home loan.
-- **No phone dialer:** Calls are made outside the CRM.
-- **Otto costs extra:** Searches, drafts and call notes by the AI agent add $20 a month for each broker who uses it.
+- **Three inboxes for the office:** Six brokers can share the records, but only three can have their mailbox connected on Growth.
 
-Choose Omniscient if you have good listings and not enough people to contact. Six people pay $189 a month on Growth, with the AI agent for everyone. If you already have plenty of buyers and only need to organize them, Attio or Pipedrive is the better option.
+Choose Omniscient if you have good listings and not enough people to contact. Six people pay $189 a month on Growth when everyone has the AI agent, or $109 if only two brokers use it. If you already have plenty of buyers and only need to organize them, Attio or Pipedrive is the better option.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-brokers&start=crm
@@ -634,7 +644,7 @@ Attio on Pro is the best choice if you want sellers, buyers and listings properl
 
 A specialist can save you the setup. DealRelations is made for business brokers, AscendixRE and ClientLook for commercial property, Follow Up Boss for homes, Salesdash for freight and BNTouch for mortgages. The tradeoff is that they're harder to adapt if you move into another kind of deal.
 
-If you have a strong listing and need more people to contact, try [Omniscient](/). Describe the buyer you're looking for, and review the list it returns.
+If you have a strong listing and need more people to contact, try [Omniscient](/). Describe the buyer in a sentence, such as "acquisition managers at RV park operators in the Southeast", and review the first 8 people before you take the full list.
 
 As a next step, take three current listings and set them up in the trial of your first choice. If you can answer "who else might want this?" within a minute, you've found the right tool. Good luck with the next match!
 
@@ -655,5 +665,5 @@ A: Start with the ones who match on type, size, place and budget. Ten good calls
 ```
 
 ```cta
-Find new buyers for your next listing. Start free in Omniscient with the CRM and 25 contacts.
+Find new buyers for your next listing, and keep a record of everyone who saw it. Start free in Omniscient with the CRM and 25 contacts.
 ```

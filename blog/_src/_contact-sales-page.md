@@ -216,9 +216,19 @@ A good page only helps if someone answers quickly. When requests land in a share
 
 Decide two things on the day you publish the page: who owns each request, and by when they answer. Then send a test request during a normal afternoon and another late on a Friday. You'll see how long a buyer would wait, and whether anything gets lost.
 
-You can automate the handover. In [Omniscient](/), a CRM for B2B sales teams, a form can start a [workflow](/product/workflows/). It adds the person, assigns the request to the next teammate in line, posts an alert in Slack and sends the first email from that teammate's own mailbox. The emails stop once the person replies. This makes sense when several people share a steady flow of requests. If you get four a month, an email alert and a named owner are enough.
+You can automate the handover. [Omniscient](/) is an agentic CRM for B2B sales teams, and it includes the form as well as what happens after it. For the climbing gym software, you'd set it up like this:
 
-![A workflow in Omniscient with a trigger, a wait and a different path for people who reply](/assets/blog/product/workflow.webp "A workflow in Omniscient: a trigger, a wait, then a check for a reply")
+1. **Build the form.** Work email is always there. You tick Name, Company and "How can we help?", and leave Phone optional. Then you write the button and the thank-you text, such as "Thanks. Nadia will reply by tomorrow at noon."
+2. **Put it on your page.** Embed it, or link to the hosted version. If you already have a form in Typeform, Tally, Jotform or Webflow, you can connect that one instead.
+3. **Choose who gets each request.** "Take turns" goes through the teammates you pick, and "Fewest open opportunities" gives it to the person with the most room. Tick "Account owner first", and a gym you already know goes to the person who knows it.
+
+![The New form window in Omniscient with checkboxes for name, company, phone and How can we help, a button label and a thank-you message](/assets/blog/product/new-form.webp "The fields, the button and the thank-you text are all yours to write")
+
+When a gym sends the form, Omniscient creates the person and the company, and the owner gets an email with the name and the form. The page or campaign that brought them in is saved as the source.
+
+![Lead capture settings in Omniscient, with owners set to Take turns, three teammates picked, Account owner first ticked, and a Website demo request form with 128 submissions](/assets/blog/product/lead-capture.webp "Who owns each new request, decided before it arrives")
+
+From there, a [workflow](/product/workflows/) can post an alert in Slack and send the first email from a mailbox you've connected. The emails stop once the person replies. This makes sense when several people share a steady flow of requests, and it's part of the Starter plan at $19 a month for the whole team, with one connected inbox. Growth is $69 and connects three, so up to three teammates can answer from their own address. If you get four a month, an email alert and a named owner are enough.
 
 ## Conclusion
 

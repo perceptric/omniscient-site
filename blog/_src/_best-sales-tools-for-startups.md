@@ -53,39 +53,66 @@ n8n | n8n.io | Automations and AI agents | [€20 a month](https://n8n.io/pricin
 
 ### 1. Omniscient
 
-- **Best for:** Small teams that have a good product and want more people to show it to
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Startups with a working product, a founder who sells, and too few people to show it to
+- **Pricing:** [Starter is $19 a month](/pricing/) for the whole startup, with 1 inbox and 100 new contacts. Growth is $69 with 3 inboxes and 1,000 contacts, and the AI agent adds $20 for each person who uses it
 
-[Omniscient](/) is an agentic CRM for small sales teams. An AI agent named Otto works inside it. You ask Otto for things in a chat, such as a list of possible customers, a reply to an email or a plan for tomorrow's call.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It combines a contact database, email and LinkedIn outreach, and a pipeline, and an AI agent named Otto works across all of them. A founder can use it alone, then hand the same records to the first sales hire.
 
-Setup is short enough for a busy week. You enter your website address, and Otto reads it and suggests a pipeline and fields that suit your product. You can change anything you don't like.
+#### Setting up a SaaS pipeline in one sitting
+
+Enter your website address, and Otto reads it and suggests a setup. For a software startup, that's usually Software and SaaS: Lead, Discovery, Demo, Proposal, Negotiation and Won, plus a renewals pipeline and fields for ARR, Plan and Renewal date. Each stage has a win chance you can edit, so the weighted total tells you what the open deals may bring in.
+
+If customers live in a spreadsheet or in HubSpot, Attio, Pipedrive or Salesforce, import them. The import reads the old CRM and leaves it as it was.
 
 ![Otto in Omniscient asks for a company website and says it will build a CRM in about two minutes](/assets/blog/product/setup-with-otto.webp "Your website is enough to get a first version of your pipeline")
 
-For a first sales hire, the history is the helpful part. When a founder's emails and call notes are already on each company's page, the new person can read how a customer was won. They can also ask Otto what was agreed and see the email it came from.
+#### Testing who your buyer is
 
-Here are Omniscient's main features:
+Early on, you may have two guesses. Say you built scheduling software for clinics, and the buyer could be the practice manager or the head of operations. With the AI add-on, ask Otto for 50 of each: "Practice managers at US clinics with 20 to 100 employees", then the same search for operations leaders.
 
-- **Two AI agents:** that keep looking for people who fit your product, with the AI add-on
-- **Lead search:** more than 800 million professionals, and 1,000 new contacts a month on Growth or 100 on Starter
-- **Email sequences:** sent from your own address, stopping when someone replies
-- **Call notes:** from Google Meet, Zoom and Teams transcripts
-- **AI credits:** 1,000 a month for each person with the add-on, for Otto's research and drafts
-- **Imports:** from HubSpot, Attio, Pipedrive, Salesforce or a CSV file
+Put each list in its own workflow and compare replies. If 6 practice managers answer and 1 operations lead does, you've learned who to hire a rep for, from 100 emails. Once you know, describe that person as your ideal customer. Every plan, the free one included, has one lead list that follows it.
+
+![The Runs page of a workflow in Omniscient, with 9 emails sent, 3 replies and four people listed with their status and next step](/assets/blog/product/workflow-runs.webp "Sent and replied counts for each email step")
+
+#### Giving the first rep the founder's history
+
+Connect the founder's inbox and choose how far back to read, up to one year. Every customer thread and meeting then lands on the right company. A rep who starts on Monday can open an account and ask Otto, "Why did they choose us, and what did we promise?" The answer shows the email or call it came from.
+
+The founder's knowledge can be written down too. Put your pricing, your best answers to objections and a sample email in Knowledge, and Otto's drafts for the new rep will use them.
+
+![The Knowledge page in Omniscient with one open document that lists a product, three plans and its buyers, beside documents on emails and objections](/assets/blog/product/knowledge.webp "Three short documents: what you sell, how you write, and your answers to objections")
+
+#### Running demos without writing notes
+
+Turn on transcripts in Google Meet, Zoom or Teams, and Otto writes the notes after each demo. If a buyer says, "We'd need this before our second clinic opens in May," the deal gets a suggested close date with that sentence beside it. You accept it with the check mark. For a founder who's also building the product, those quotes double as feature requests you can search later.
+
+Here are Omniscient's main features for a startup:
+
+- **CRM with the SaaS setup (free):** pipelines, ARR and renewal fields, board and table views
+- **One lead list (free):** people who match your ideal customer, 25 in total until you move to a paid plan
+- **Chrome extension (free):** save people from LinkedIn and company websites
+- **Email sequences (Starter):** sent from your own address, with up to 3 versions to test
+- **Website form (Starter):** demo requests become a person, a company and an email to the owner
+- **Typed searches and two more agents (AI add-on):** for a second buyer or a new market
+- **Call notes, briefs and drafts (AI add-on):** with 1,000 AI credits a month for each person
+- **Website visitors (Growth):** which companies read your pricing page
+- **API, webhooks and MCP (Starter):** send sign-ups from your product, or work from Claude, ChatGPT or Cursor
 
 **Pros**
 
-- **Fewer tools to buy:** Contact data, sending, notes and the CRM come together.
-- **Useful for one person:** A founder can have a first list and a first draft on the same day.
+- **One subscription covers the first sales setup:** Contact data, sending, notes and the CRM come together for $89 a month with one founder on Growth.
+- **A new hire starts with context:** They can read how each customer was won before their first call.
+- **Cheap tests of your market:** On Starter, 100 contacts a month is enough to compare two kinds of buyer.
 - **Free to start:** You can set up the CRM and save 25 contacts without a card.
 
 **Cons**
 
 - **The AI is an extra cost:** Each person who uses Otto adds $20 a month. Attio and HubSpot have roomier free plans, which are kinder to a team with no income yet.
+- **The free plan doesn't send or sync email:** Connecting an inbox starts a 14-day trial and needs a card.
 - **No practice calls or course builder:** Hyperbound and Notion on this list cover those.
-- **No ads or landing pages:** HubSpot is the better home if marketing brings your leads.
+- **No ads, landing pages or newsletters:** HubSpot is the better home if marketing brings your leads.
 
-Omniscient is a good choice if your main worry is having too few conversations. If you already have more leads than you can answer, start with a free CRM. A note on LinkedIn: its rules [don't permit unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so a founder may want to send those messages personally.
+Omniscient is a good choice if your main worry is having too few conversations. A founder alone pays $39 a month on Starter with Otto, and a team of three pays $129 on Growth. If you already have more leads than you can answer, start with HubSpot's or Attio's free plan. A note on LinkedIn: its rules [don't permit unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so a founder may want to send those messages personally.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-tools-for-startups&start=crm
@@ -399,9 +426,9 @@ Then add three recordings: a call that went well, one that went badly and one wi
 
 It helps to agree on what "ready" means before they start. "Can give the demo without notes and explain our price calmly" is a fair target for the first month. A sales target can wait until you know how long your deals take.
 
-If your call notes are in the CRM, the new person can see what was said before their first conversation with a customer.
+If your call notes are in the CRM, the new person can see what was said before their first conversation with a customer. In Omniscient, each meeting page has a short summary, what was learned and who does what next. The notes below name the person who signs, what he's waiting for and the competitor the customer also looked at.
 
-![Call notes in Omniscient with the transcript, what was learned and the next steps from the meeting](/assets/blog/product/call-notes.webp "The next steps are written down, so a new rep can carry on from there")
+![Call notes in Omniscient for a rollout planning meeting, with a summary, three things learned and the next steps for each person](/assets/blog/product/call-notes.webp "The next steps are written down, so a new rep can carry on from there")
 
 ## What would this cost a team of three?
 
@@ -420,7 +447,7 @@ If money is very tight, you can start for nothing with Attio Free, Notion Free, 
 
 ## Which sales tools should your startup choose?
 
-- **You need more people to talk to:** Begin with [Omniscient](/).
+- **You need more people to talk to:** Begin with [Omniscient](/), and compare two kinds of buyer with a list of 50 each.
 - **You're before your first sale:** Attio Free, Cal.com and Fathom cost nothing.
 - **Your content brings in leads:** HubSpot will connect it to your sales.
 - **You're hiring your first rep this quarter:** Record calls with Fathom now, and write the playbook in Notion.
@@ -444,7 +471,7 @@ A: It's everything that helps a person on your team sell well: a short playbook,
 Q: What is the best sales CRM for startups?
 A: Omniscient suits startups that need to find customers, Attio suits those with an unusual process, and HubSpot suits those with plenty of website leads. All three are free to start. Omniscient's free version holds 25 contacts, and connecting an inbox starts a 14-day trial.
 Q: Which AI agents are useful for startups?
-A: Agents that find possible customers, prepare you for calls and draft replies save the most time early on. Omniscient has these built in, and n8n lets a technical founder build others. Read what an agent writes before it goes out.
+A: Agents that find possible customers, prepare you for calls and draft replies save the most time early on. Omniscient's AI add-on has these built in at $20 a month for each person, and n8n lets a technical founder build others. Read what an agent writes before it goes out.
 Q: When should a startup hire its first salesperson?
 A: A good sign is when a founder has sold to several similar customers and can explain why they bought. Then there's something to teach. Hiring earlier means asking the new person to work that out alone.
 Q: How much should a startup spend on sales tools?

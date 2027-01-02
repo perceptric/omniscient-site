@@ -15,7 +15,7 @@ If your customers message you on WhatsApp, a lot of useful history sits on one p
 
 This guide helps you choose between four ways to set it up. You'll see what to prepare, the steps for each tool, what happens to your old chats, and the WhatsApp rules and fees that apply whichever CRM you use.
 
-**To sync WhatsApp with a CRM, you need a WhatsApp Business number and a CRM that connects to WhatsApp's official business platform. You sign in with Meta from the CRM's settings, choose the number, and new chats show up on the matching contact. Omniscient, HubSpot and Pipedrive all do this. A personal WhatsApp number can't be connected.**
+**To sync WhatsApp with a CRM, you need a WhatsApp Business number and a CRM that connects to WhatsApp's official business platform. You sign in with Meta from the CRM's settings, choose the number, and new chats show up on the matching contact. Omniscient, HubSpot and Pipedrive all do this. A personal WhatsApp number can't be connected this way.**
 
 ## What you need first
 
@@ -33,7 +33,7 @@ kind: table
 # WhatsApp in four CRMs and tools
 > From each company's own pages, December 27, 2026
 Setup | Where chats show up | Old chats | Good to know
-{tryomniscient.com} Omniscient | On the person, next to emails and meetings | [+ Brought in] | [= One number for the team]
+{tryomniscient.com} Omniscient | On the person and company, next to emails and meetings | [+ Brought in] | [= One number for the team, on Starter and Growth]
 {hubspot.com} HubSpot | In the shared inbox and on the contact | [- Not brought in] | [~ Leaves the phone app]
 {pipedrive.com} Pipedrive | Sales Inbox, and on people and deals | [+ Up to 180 days] | [~ Beta, Growth plan and up]
 {zapier.com} Zapier | Wherever you send them | [- Not brought in] | [= For other CRMs]
@@ -41,20 +41,34 @@ Setup | Where chats show up | Old chats | Good to know
 
 ## 1. Omniscient
 
-Omniscient is an agentic CRM for B2B sales teams. It keeps emails and meetings on each customer's record, and [WhatsApp chats](/product/whatsapp/) go to the same place.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It keeps a customer's emails, meetings, notes and deals on one record, and [WhatsApp chats](/product/whatsapp/) go to the same place. It suits teams that sell mostly by email and in meetings, with WhatsApp for the quick questions in between.
 
 ```steps
-1. Open the WhatsApp settings: Choose to connect WhatsApp Business.
-2. Sign in with Meta: Use the login for your company's business account.
-3. Pick your account and number: One number serves the whole team.
-4. Send a test: Write to the number from another phone and check that the chat appears on the right record.
+1. Find WhatsApp Business: Open Settings, then Integrations, and search for it.
+2. Sign in with Meta: Use the login for your company's Meta business account.
+3. Pick the number: One business number serves the whole team.
+4. Send a test: Write to that number from a phone that's saved on a contact, and check that the chat appears on that person's record.
 ```
 
-Your old chats come over when you connect, so earlier conversations are there from the first day. After that, each new chat lands on the person with that phone number, and everyone on your team can see it. You can reply from the record, and the message goes out from your business number. When a new number writes in, Omniscient adds a new person with their WhatsApp name, and you can link them to a company.
+![The Integrations page in Omniscient with a search box and a list of apps, including Gmail, Google Calendar, HubSpot and Salesforce](/assets/blog/product/integrations.webp "Connections start from this page, where you search for the app you need")
 
-![A record in Omniscient with emails, meetings and other conversations in order](/assets/blog/product/deal-timeline.webp "WhatsApp chats join the emails and meetings on the record")
+#### What happens to each chat
 
-This setup suits teams that sell by email and meetings and use WhatsApp alongside them. Omniscient doesn't make or record phone calls. If you handle thousands of chats a day with bots and queues, a dedicated chat tool is a better choice.
+Your old chats come over when you connect. After that, each message is matched by phone number and shown on the right person and company. Say a café owner writes, "Two more crates from May 1, same price?" The message appears on the café's record, next to last week's email about delivery times and the meeting on Thursday. Anyone on your team can read it and answer from that record, and the reply goes out from your business number.
+
+If the number isn't in your CRM yet, Omniscient adds a new person for it. You then link that person to a company and open a deal. Once 24 hours have passed without a message from the customer, WhatsApp requires an approved template, and you pick one on the record.
+
+After you agree on something, move the deal's stage and type the next step, such as "Confirm two extra crates for May 1". With the AI add-on, you can ask Otto, the built-in AI agent, what a customer agreed to across your conversations, and see where the answer came from.
+
+![Otto answering a question about what a customer agreed to, with the open points and an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "A question about what was agreed, with the next step ready to save")
+
+#### If you use a personal number
+
+A personal number can't be connected this way, so keep the important parts by hand. Save the person with their phone number and country code, then paste the key message into Notes: "Two more crates a week from May 1, at the current price. Agreed on WhatsApp, April 12." To bring in older contacts, import a spreadsheet of names, phone numbers and a "Last chat" column as a CSV, up to 5,000 rows a file.
+
+![Notes on a company record in Omniscient, with a box to write a note and one saved note about a confirmed budget](/assets/blog/product/company-notes.webp "The fallback for personal numbers: what was agreed, saved as a note")
+
+The WhatsApp connection comes with [Starter, at $19 a month](/pricing/), and Growth, at $69, for the whole team. Otto is $20 a month for each person who uses it, and you don't need it for the chats. Omniscient doesn't send bulk WhatsApp messages, and it doesn't make or record phone calls. If you handle thousands of chats a day with bots and queues, a dedicated chat tool is a better choice.
 
 ## 2. HubSpot
 
@@ -131,7 +145,7 @@ Pipedrive's page explains that you pay [per message delivered](https://support.p
 3. If we leave this CRM one day, what happens to the number and the chats?
 4. Who on the team can read the messages?
 
-The sections above answer the first two for HubSpot and Pipedrive. Omniscient brings your old chats over, but its website doesn't say how far back they go or whether the phone app keeps working. Ask its team about both before you connect your main number, and get the answers in writing.
+The sections above answer the first two for HubSpot and Pipedrive. Omniscient brings your old chats over, so ask its team how far back they go and whether the phone app keeps working. Get the answers in writing before you connect your main number.
 
 If you'd like a lower-risk start, connect a new number for the first month and put it on your website. You'll learn how the setup works with a small group of customers while your main number stays as it is.
 
@@ -145,7 +159,7 @@ It's also a good idea to export important chats before you connect anything. Wha
 
 ## Conclusion
 
-Start with the CRM you already have. HubSpot and Pipedrive offer their own connections, so check that you're on the right plan and that their approach to old chats and the phone app works for you. If your CRM has no connection, try Zapier for a month and see how many chats come through. If you're choosing a new CRM, look for one with WhatsApp built in.
+Start with the CRM you already have. Omniscient, HubSpot and Pipedrive have their own connections, so check that you're on the right plan and that their approach to old chats and the phone app works for you. If your CRM has no connection, try Zapier for a month and see how many chats come through. If you're choosing a new CRM, look for one with WhatsApp built in.
 
 Your first step can be a small one: add country codes to the phone numbers of your most active customers today. That makes the matching work from the moment you connect. Good luck with the setup.
 
@@ -163,5 +177,5 @@ A: You can only send an approved template until the customer writes again. Then 
 ```
 
 ```cta
-Put WhatsApp chats next to the emails and meetings. Try Omniscient free.
+Put WhatsApp chats next to the emails, meetings and deals. Try Omniscient free.
 ```

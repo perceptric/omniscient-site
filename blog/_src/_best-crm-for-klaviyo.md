@@ -57,7 +57,7 @@ Here are the options, with the price for three people:
 Tool | Domain | What crosses over | Three people a month | Best for
 Klaviyo by itself | klaviyo.com | Nothing to connect | [From $20, by list size](https://www.klaviyo.com/pricing) | Selling to shoppers only
 HubSpot | hubspot.com | Contacts, both ways | [$60](https://www.hubspot.com/products/sales) | A growing wholesale side
-Omniscient | tryomniscient.com | Nothing directly | [$129](/pricing/) | Finding new stockists
+Omniscient | tryomniscient.com | Look-ups and workflow sends | [$129](/pricing/) | Finding new stockists
 Pipedrive | pipedrive.com | Trade sign-ups become deals | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Trade shows
 Nutshell | nutshell.com | New CRM contacts join a list | [$39](https://www.nutshell.com/pricing) | A trade newsletter
 Attio | attio.com | New profiles become records | [$0](https://attio.com/pricing) | Many kinds of contacts
@@ -153,55 +153,76 @@ HubSpot is the best choice if you expect wholesale to become a major part of you
 
 ### 3. Omniscient
 
-- **Best for:** Brands that want to find new wholesale buyers
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Brands that sell to shoppers through Klaviyo and want more hotels, shops and gift companies to stock their products
+- **Pricing:** [From $19 a month](/pricing/) for the whole brand, with 1 inbox connected. Growth costs $69 with 3 inboxes and LinkedIn. Each person who works with the AI agent adds $20 a month
 
-[Omniscient](/) is an agentic CRM for the whole sale, and it starts earlier than the others here by finding the buyers. You could describe "small hotel groups in Oregon, and the person who buys supplies for the rooms". Otto, its AI agent, returns a list of people with work emails. It can also write your first email and the follow-ups, which go out from your own mailbox.
+[Omniscient](/) is an agentic CRM for selling to other businesses. It holds your companies, contacts and deals, and it has an AI agent, called Otto, that finds new buyers, drafts emails and writes up calls. For a brand with a wholesale side, it covers the slow, personal selling that Klaviyo wasn't made for.
 
-Once someone replies, you can ask for a draft in plain words, and Otto writes one based on what the customer asked:
+The examples below follow the soap maker from the introduction, who'd like more small hotel groups as customers.
 
-![An email drafted by Otto in Omniscient, ready to be changed and sent](/assets/blog/product/otto-email-draft.webp "Ask Otto for a reply, then open the draft in Gmail")
+#### Finding the person who buys for a hotel group
 
-You can also research one company at a time. Open a hotel's website, and the Chrome extension can show you who works there:
+You describe who buys from you, and Omniscient keeps one lead list filled with people who fit. That list comes with every plan, and it runs until your contacts for the month are used.
 
-![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "People who work at the company you're viewing, with their emails")
+For separate searches, the AI add-on lets you ask Otto in a sentence, such as "purchasing managers and owners at hotel companies in Oregon with 20 to 200 employees". It searches by job title, industry, company size and place, then shows 8 people for you to check. Once you press Looks right, you get the full list with verified work emails. You pick how many to start with, from 25 to 500.
 
-There's no ready-made link with Klaviyo. That's workable for many brands, because the two hold different people: shoppers in Klaviyo and business buyers in Omniscient. If you want new stockists on your trade newsletter, a developer could use the API, or you could add them by hand each month.
+You can also work from one website at a time. Open a hotel group's site with the Chrome extension on, pick a department such as Operations or Finance, and you'll see who works there, their work emails and the company's email pattern.
 
-Here are Omniscient's main features:
+![The Omniscient side panel on a company's website, with the Sales department picked and four people listed with their work emails](/assets/blog/product/extension-find-people.webp "Pick a department, and the panel lists the people in it")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+Your first email and the follow-ups go out from your own address, which suits a wholesale offer better than a designed newsletter. They stop when the buyer answers.
+
+#### Taking trade inquiries from your website
+
+Shops that find you on their own can fill in a form. In Omniscient, you press New form, name it "Stock our soap", and tick the fields you want. You can paste it into your site or link to a hosted page.
+
+![The New form window in Omniscient, with fields for work email, name, company and a question, and a thank-you message](/assets/blog/product/new-form.webp "A trade form with four fields and your own thank-you message")
+
+Each answer creates the person and the company, and the owner gets an email naming both. Because the form isn't a Klaviyo form, shoppers and stockists never end up on the same list.
+
+#### Following a wholesale order from samples to the first delivery
+
+A new pipeline has Lead, Discovery, Demo, Proposal and Negotiation as its stages. You'd rename them for wholesale, such as Inquiry, Samples sent, Price agreed, First order and Reorder. Each one has a win chance, so a $4,000 order at 60% counts as $2,400 in your weighted total.
+
+![The Stages panel in Omniscient, where each pipeline stage has a name and a win chance](/assets/blog/product/edit-stages.webp "Rename the stages to match how a wholesale order moves")
+
+You'd also add a few fields by hand, such as Bars per order, Bar size and Next reorder date. Then a saved view can list every stockist whose reorder date falls this month. There's no ready-made setup for wholesale brands, so allow an hour for this.
+
+When the hotel owner emails "we'd take 900 bars every three months if you can do a 30-gram size", Otto suggests a next step for the deal, with her sentence beside it. You press the check mark to save it.
+
+#### What the Klaviyo connection does
+
+Klaviyo is on Omniscient's list of apps. After you connect it, Otto can look things up there when you ask, and it makes a change after you press Confirm. A workflow can also send to Klaviyo as one of its steps. For example, when a deal moves to First order, the workflow could pass the buyer to your trade newsletter list.
+
+It doesn't sync in the background. Orders, clicks and shopper profiles stay in Klaviyo, and unsubscribes there don't change a record in Omniscient on their own.
+
+Here are Omniscient's main features for a brand with wholesale customers, with the plan each one needs:
+
+- **One list of matching buyers (free):** it follows the kind of stockist you describe
+- **Extra buyer searches (AI add-on):** typed to Otto, by role, industry, company size and place
+- **New contacts (Starter):** 100 with verified work emails each month, or 1,000 on Growth
+- **Find people on a website (free):** who works at a shop or hotel group, by department
+- **Trade forms (Starter):** a hosted page or an embed, with new inquiries shared between your sellers
+- **Email follow-ups (Starter):** sent from your own mailbox, and stopped by a reply
+- **Reply drafts (AI add-on):** written from the thread and your price list in Knowledge
+- **Products on a deal (free):** price, quantity and discount, which set the order's amount
+- **Custom fields and saved views (free):** reorder dates, sizes and anything else you track
+- **Klaviyo connection (Starter):** look-ups on request, and a step in a workflow
 
 **Pros**
 
-- **Finds new stockists:** You can [search for businesses by description](/product/find-leads/) and get contacts with work emails.
-- **Outreach in the same tool:** The AI agent [writes the emails and follow-ups](/product/outreach/), which stop when someone answers.
-- **Everyone can have a login:** A plan covers the whole team, so you only pay for the AI agent for whoever handles wholesale. With one such person, Growth comes to $89 a month.
+- **It looks for stockists:** You can search for hotels, spas or gift shops in one state, then move to the next.
+- **Trade and retail stay apart:** A separate form and database keep 4,000 shoppers out of your wholesale pipeline.
+- **The whole brand can log in:** With one person using Otto, Growth comes to $89 a month however many colleagues need to see the orders.
 
 **Cons**
 
-- **No Klaviyo connection:** Moving contacts between the two is manual or needs a developer.
-- **No newsletters or cart emails:** You'll still need Klaviyo for marketing.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
-- **A high price for a simple list:** At $129 a month for three people with the AI agent, it costs more than seven of the CRMs here.
+- **The Klaviyo link isn't a sync:** HubSpot is better if you want contacts copied in both directions.
+- **No newsletters or cart emails:** Klaviyo keeps that job, so you'd pay for both.
+- **Wholesale stages are set up by hand:** The industry setups cover 10 types of business, and wholesale isn't one of them.
+- **A higher price than a simple CRM:** At $129 a month for three people with the AI agent, it costs more than seven of the CRMs here.
 
-Choose Omniscient if your main need is more wholesale customers, and expect to pay $129 a month for three people. If you already have enough stockists and only need to organize them, Nutshell at $39 or Attio's free plan makes more sense.
+Choose Omniscient if the goal for the year is more stockists. Three people pay $129 a month if all of them use Otto, or $69 if they only need the CRM, the outreach and the contacts. If you already have enough trade customers and want them organized, Nutshell at $39 or Attio's free plan makes more sense.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-klaviyo&start=crm
@@ -557,7 +578,7 @@ If you also sell to businesses, Attio is a good place to start because it's free
 
 The way you work can also decide it. Pick monday CRM to follow samples and orders in tables, Close to sell by phone, or Streak to stay in Gmail. Salesforce is for bigger brands with complicated accounts.
 
-If you need more wholesale buyers, [Omniscient](/) can help you find them. You can start free with 25 contacts.
+If you need more wholesale buyers, [Omniscient](/) can help you find them. Ask for the kind of business and the place, such as "spa owners in Vermont", and you get names with work emails to write to. You can start free with the CRM and 25 contacts.
 
 Before you choose, set up the trade form and list first. It works with whichever CRM you pick, and it gives you a few real inquiries to test with. Best of luck with your first wholesale orders!
 

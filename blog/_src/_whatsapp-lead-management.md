@@ -122,11 +122,35 @@ At that point, connect your number to a shared system. The right choice depends 
 
 **Already in HubSpot or Pipedrive.** Both connect to WhatsApp Business on some of their plans. It makes sense to check what your plan includes before you pay for another tool.
 
-**Selling to companies by email, in meetings and on WhatsApp.** [Omniscient](/) is an agentic CRM made for this. A [new number that writes in](/product/whatsapp/) becomes a new person with their WhatsApp name, and the chat stays on that person's record, beside the emails. You can link them to a company and add a deal with a stage and an owner. You can also ask in plain words what they said about the roof.
+**Selling to companies by email, in meetings and on WhatsApp.** [Omniscient](/) is an agentic CRM for B2B sales teams. You [connect your WhatsApp Business number](/product/whatsapp/) by signing in with Meta, and one number serves the whole team. Each chat then shows on the right person and company, matched by phone number, next to their emails and meetings. It works well when a chat is where a lead starts, and the offer and the site visit happen elsewhere.
 
-It starts at $19 a month for the whole team, and the AI agent that answers your questions is $20 for each person who uses it. You need a WhatsApp Business number, and Omniscient doesn't make calls. If you run a shop that gets hundreds of quick questions a day, a chat tool is a better fit.
+### How to run your lead table in Omniscient
 
-![A pipeline in Omniscient with deals in stages](/assets/blog/product/pipeline-board.webp "A pipeline in Omniscient, with a stage and an owner for every deal")
+The four things from your table each have a place in the CRM. You set up the stages by hand once: open the pipeline, edit its stages, and name them New, Talking, Visit planned and Offer sent. Won and Lost are already there. Each stage has a win chance, so an offer can count for more in your forecast than a new chat.
+
+![The Stages panel in Omniscient, with a name and a win chance for each stage, and Won and Lost at the end](/assets/blog/product/edit-stages.webp "Rename these to your own stages and set how likely each one is to become a sale")
+
+| In your table | In Omniscient |
+|---|---|
+| Name | A person and a company, such as Brandt farm. A number that's new to the CRM becomes a person for you |
+| What they want | The chat on their record, plus fields you add, such as "Roof size" and "Town" |
+| Owner | The owner of the deal |
+| Stage | The column on the board |
+| Next date | The Next step field, and a date field called "Next date" |
+
+When the farm writes about its 400 m² barn roof, its number appears as a new person with the chat on the record. You link that person to a company called Brandt farm, open a deal in New, and reply from the record with the next of your three questions. Lina and Pavel can read the same chat, so nobody asks the farm for its town twice. If 24 hours pass without a message from the farm, you pick one of your approved templates to write again.
+
+Once a visit is agreed, Kwame drags the card to Visit planned and types "Visit on Tuesday at 10" as the next step. A saved view sorted by "Next date" then shows what's due today at the top, as your table did.
+
+![Omniscient's pipeline board, with the company, amount, date and owner on each card and a total at the top of each stage](/assets/blog/product/pipeline-board.webp "Every lead has a stage and an owner, and each column shows what it's worth")
+
+The offer usually goes out by email. If Kwame's inbox is connected, the farm's answer is saved on the deal. A workflow can email the farm again 3 days after the deal moves to Offer sent, and it stops if they reply by email. Workflows send emails and LinkedIn steps, so WhatsApp messages are ones you write yourself.
+
+![A workflow in Omniscient that starts when a deal reaches a stage, waits 3 days, and sends an email only if there was no reply](/assets/blog/product/workflow.webp "The same follow-up, set to start when a deal reaches the Proposal stage")
+
+With the AI add-on, you can ask Otto "Which offers haven't had an answer this week?" for the Friday review.
+
+The WhatsApp connection, email sync and workflows start with [Starter, at $19 a month](/pricing/) for the whole team, with 1 connected inbox. Otto is $20 a month for each person who uses it. Omniscient doesn't make calls, and a personal WhatsApp number can't be connected this way. If you run a shop that gets hundreds of quick questions a day, a chat tool is a better fit.
 
 ## How to Move Your Chats Into a System
 
@@ -162,5 +186,5 @@ A: Within the hour if you can. A short message that says when you'll send a full
 ```
 
 ```cta
-Give every WhatsApp lead an owner and a stage. Try Omniscient free.
+Give every WhatsApp lead an owner, a stage and a next date. Try Omniscient free.
 ```

@@ -53,40 +53,64 @@ HubSpot | hubspot.com | CRM and marketing | [$0 for up to 2 users](https://www.h
 
 ### 1. Omniscient
 
-- **Best for:** Small MSPs and IT consultancies that want to find, contact and follow new companies from one place
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Small MSPs and IT consultancies that want more first meetings, and a record of when each prospect's current IT contract ends
+- **Pricing:** [Starter is $19 a month](/pricing/) for the whole company, with 1 inbox and 100 new contacts. Growth is $69 with 3 inboxes, 1,000 contacts and hiring signals, and the AI agent is $20 for each person who uses it
 
-[Omniscient](/) is an agentic CRM for B2B sales teams, which means it has an AI agent inside that does part of the selling work. The agent is called Otto. For an IT services firm, it covers the front half of the sale: finding companies, writing to them, and remembering what was said.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It has a contact database, outreach by email and LinkedIn, and a pipeline for your deals, and its AI agent, Otto, does part of the work in each. For an IT services firm, it covers the front half of the sale, from picking the companies to agreeing on a start date. Tickets and agreements stay in your PSA (professional services automation software).
 
-You describe the client you want in ordinary words, such as "office managers and owners at accounting firms in Ohio with 20 to 80 employees". Otto returns a list of people, and you save the ones who fit. It can also show you companies that are hiring for roles that match what you sell. A business advertising for its first IT support person is a good example, since that's the moment it's deciding whether to hire or outsource.
+#### Finding companies about to choose between hiring and outsourcing
 
-Otto then drafts the emails and follow-ups, and they go out from your own mailbox. If you add LinkedIn steps, you can have them sent for you or do them by hand. LinkedIn [doesn't permit unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so sending those steps yourself is the safer choice.
+A business that advertises for its first IT support person is deciding whether to build a team or hire a firm like yours. On Growth, you can ask Otto for "Companies in Ohio with 20 to 80 employees hiring their first IT support specialist". Each result links to the job post, so your opening line can mention it.
+
+You can search by role as well: "Owners and office managers at accounting firms in Ohio with 20 to 80 employees". Otto shows 8 people first. Say two of them run one-person practices, so you mark them Not a fit, and the full list of 100 follows without your current clients in it. If you want a steady supply, "Keep finding 24/7" adds 10 a day. Both kinds of search come with the AI add-on. On Starter without it, you'd describe your ideal client once and get up to 100 matching people a month in one list.
+
+#### Recording the current provider and the contract end date
+
+Most prospects already have someone. When an office manager writes back, "We're with another provider until next September," that reply is worth saving properly.
+
+There's no MSP setup to install, so you'd add these fields yourself in Settings, under Data model: Current provider, Contract end (a date), Users, Endpoints and Microsoft 365 plan. With the AI add-on, set Contract end to Suggest, and Otto will propose September from that email for you to accept. Then save a view of companies with a contract ending in the next 90 days, sorted by date. Anyone on that list is worth a call this month.
+
+![The Fields page for Companies in Omniscient, with each field, its data type such as Select, Number or Date, and a New field button](/assets/blog/product/company-fields.webp "Contract end, Users and Current provider would be added here")
+
+#### Following up on a managed services proposal
+
+Say you quote 25 users at $125 each, or $3,125 a month. Add it as a product line on the deal with a quantity of 25, and the deal amount fills in from the line. When you move the deal to Proposal, a workflow waits three days, checks for a reply, and then does one of two things. It tells you the owner has answered, or it sends your next email in the same thread.
 
 ![A workflow in Omniscient that waits three days after a deal reaches Proposal, then alerts the owner if the buyer replied or sends a follow-up in the same thread](/assets/blog/product/workflow.webp "A follow-up that checks for a reply first")
 
-Here are Omniscient's main features:
+#### Remembering what came up in the assessment call
 
-- **Lead lists:** search more than 800 million professionals by role, company size, industry and place
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Hiring signals on Growth:** companies advertising for roles that relate to your service
-- **Email outreach:** unlimited emails, with follow-ups that stop when someone replies
-- **Pipeline and custom fields:** add your own, such as contract end date, user count or current provider
-- **Meeting notes:** written from Google Meet, Zoom and Teams transcripts
+If you walk a client through the results of a network scan on Teams, Otto writes the notes from the transcript: what you learned, and who does what next. Later, anyone on the team can ask a question about the account and get the answer with its source. A brief on each company also lists open questions in the client's own words, such as the sign-on question below.
+
+![A customer brief in Omniscient with a next step, a timeline and an open question about SAML sign-on with Okta, each with the exact words from an email](/assets/blog/product/facts-with-quotes.webp "Technical requirements stay attached to the sentence they came from")
+
+Here are Omniscient's main features for an MSP:
+
+- **Custom fields and saved views (free):** contract end, users, endpoints and current provider
+- **Chrome extension (free):** find the owner or office manager on a company's own website
+- **One lead list (free):** people who match the client you describe, by role, company size, industry and place
+- **More lists and typed searches (AI add-on):** a separate one for accountants, clinics or manufacturers
+- **Hiring searches (Growth with the AI add-on):** companies recruiting for roles your service could replace or support
+- **Email outreach (Starter):** unlimited emails from your mailbox, with up to 3 versions of each to compare
+- **LinkedIn steps (Growth):** LinkedIn [doesn't permit unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so sending them by hand from the To do list is the safer choice
+- **BuiltWith connection (Starter):** with the add-on, ask Otto what a prospect's website runs on
+- **Zendesk, Freshdesk and Jira connections (Starter):** Otto looks up a client's tickets when you ask, and tickets don't copy themselves over
 
 **Pros**
 
-- **Hiring news gives you an opening line:** You can write about a job ad the company has just posted.
-- **Renewal dates have a home:** A custom field for the current provider's contract end tells you when to write again.
-- **One bill for three jobs:** Contact data, outreach and the CRM come with the same plan.
+- **Job ads give you an opening line:** You can write about a post the company published this month, with the link in front of you.
+- **Renewal timing becomes a list:** A date field and a saved view show whose provider contract ends next.
+- **Per-user pricing fits the deal:** Quantity times price sets the amount, so a change from 25 to 32 users takes one edit.
+- **Technicians can read the record:** Extra logins don't change the $19 or $69, so an engineer can check the history before an assessment.
 
 **Cons**
 
-- **No PSA features:** Tickets, agreements and billing stay in your PSA, so a won client is set up there separately.
+- **No PSA features:** Agreements, dispatch and billing stay in your PSA, so a won client is set up there separately.
 - **No quoting or e-signatures:** You'd add Quoter, Zomentum or QuoteWerks from this list.
 - **No security scanning:** Assessments need a tool such as ConnectSecure.
-- **No phone dialer:** If most of your first conversations happen by phone, pair it with a dialer.
+- **No phone dialer:** If most of your first conversations happen by phone, pair it with PhoneBurner.
 
-Omniscient suits an MSP that has a good service and too few first meetings. If you get plenty of leads and lose time on quotes, start with a quoting tool. Two people pay $109 a month on Growth, with the AI agent for both.
+Omniscient suits an MSP that has a good service and too few first meetings. An owner and one salesperson pay $109 a month on Growth if both use Otto, or $89 if only one does. If you get plenty of leads and lose time on quotes, start with a quoting tool, and if growth should come from the clients you have, ScalePad CS is the closer match.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-tools-for-it-services-and-msps&start=crm
@@ -238,7 +262,7 @@ Here are Apollo's main features:
 - **Phone numbers use more credits:** Each one costs 8.
 - **Unused credits expire:** A slow month doesn't carry over to the next.
 
-Apollo is a sensible first step if you aren't sure outbound will work for you. When you want your notes, renewal dates and outreach on one record, compare it with Omniscient.
+Apollo is a sensible first step if you aren't sure outbound will work for you. When you want call notes, each prospect's contract end date and the emails you've sent on one record, compare it with Omniscient.
 
 ### 7. LinkedIn Sales Navigator
 
@@ -454,7 +478,7 @@ For more help with each step, these guides are a good next read:
 Q: How do MSPs get leads?
 A: Most combine referrals with one steady outbound habit, such as writing to ten local companies a day. Security assessments, partnerships with accountants or phone installers, and helpful webinars also bring MSP leads. Choose one industry first, because your message gets easier to write.
 Q: What are the best AI tools for MSP sales?
-A: Omniscient uses an AI agent to find companies, draft outreach and write meeting notes. Zomentum has an AI writer for proposals, and ScalePad CS has a copilot that helps prepare client reviews. Read anything AI writes before a client sees it, especially technical claims.
+A: Omniscient's AI agent builds a list from a sentence such as "owners of accounting firms in Ohio with 20 to 80 employees", drafts the outreach and writes meeting notes. Zomentum has an AI writer for proposals, and ScalePad CS has a copilot that helps prepare client reviews. Read anything AI writes before a client sees it, especially technical claims.
 Q: Do IT services companies need a CRM if they have a PSA?
 A: Often, yes. A PSA is built around tickets, agreements and billing for current clients. A CRM keeps track of people who haven't bought yet, including when to contact them again. If your PSA has a sales pipeline that your team really uses, you may not need another tool.
 Q: How much should an MSP spend on sales tools?

@@ -56,40 +56,69 @@ Crunchbase | crunchbase.com | Startup data | [$49 a month](https://www.crunchbas
 
 ### 1. Omniscient
 
-- **Best for:** Firms that want to pick their next clients and follow up without a sales hire
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Firms that want more business clients in one niche, and have a partner who can spend an hour or two a week on it
+- **Pricing:** [From $19 a month](/pricing/) for the whole firm, with 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes and 1,000 contacts, and the AI agent adds $20 for each person who uses it
 
-[Omniscient](/) is an agentic CRM with a lead finder and email outreach in the same place. You describe the business you'd like to serve, and its AI agent, Otto, looks for the owners and finance leaders who match.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It keeps your clients, prospects and proposals in one database, and its AI agent, Otto, finds new businesses to contact, writes the first emails and takes notes on your calls. For an accounting firm, it covers the time between "we'd like more dental practices" and a signed engagement. The accounting work itself stays in your practice management software.
 
-Say you do the books for eight dental practices and enjoy the work. You could ask for owners of dental practices in your state with 10 to 50 employees. Look through the list, keep 40 you'd be happy to work with, and let Otto draft a short email for you to edit. If someone answers, the reminders stop, and their message appears on their record.
+#### Finding business owners in the niche you already serve
 
-It's also good at the part accountants tell themselves they'll do later. A proposal goes out on Tuesday, a deadline lands on Wednesday, and two weeks pass. A workflow can wait three days, check for a reply and send a friendly note in the same thread.
+Say you do the books for eight dental practices and you'd like more of them. In Ask Otto, you'd type "Owners of dental practices in North Carolina with 10 to 50 employees". Otto repeats the plan in one sentence, you choose how many people you want (25 is the smallest list), and it shows 8 to check first. Mark each one Good fit or Not a fit, press Looks right, and the rest follow.
 
-![A workflow in Omniscient that waits three days after a proposal, checks for a reply, then notifies the owner or sends an email](/assets/blog/product/workflow.webp "A follow-up that starts when a deal moves to Proposal")
+The full list has names, titles, companies and verified work emails. Current clients and companies with an open deal are left out, so you won't send an introduction to a practice whose books you already do. You save the list under a name such as "NC dental, August".
 
-Here are Omniscient's main features:
+Typed searches like this one come with the AI add-on. Every plan, free included, has one standing lead list: you describe your ideal client once, and matching owners keep arriving until the month's contacts are used. For a firm with a single niche, that may be all you need.
 
-- **Find businesses by description:** industry, size, place and job title
-- **Verified work emails:** 100 new contacts a month on Starter or 1,000 on Growth
-- **Hiring signals on Growth:** see companies advertising for a bookkeeper or controller
-- **Outreach by email and LinkedIn:** LinkedIn [restricts automation tools](https://www.linkedin.com/help/linkedin/answer/a1341387), so you can choose to send those steps yourself
-- **Gmail and Outlook sync:** past emails and meetings land on the right person
-- **Workflows:** reminders and messages based on a stage or date
+![A lead search in Omniscient for heads of operations at Midwest logistics companies, answered with 48 people and a Save 6 button](/assets/blog/product/otto-find-leads.webp "A search for logistics companies. An accounting firm would type its own niche, place and company size")
+
+#### Spotting companies that need finance help now
+
+On Growth, Otto can also search by open jobs. Ask for "companies with 20 to 100 employees in Charlotte hiring their first controller", and each lead comes with a link to the job post. That gives you a clear reason to write: a company about to pay a full salary may want to compare it with a monthly engagement.
+
+If you'd like this to keep running, press "Keep finding 24/7" and set it to 10 leads a day. New names wait for your approval before they're saved.
+
+#### Following up on proposals during tax season
+
+Omniscient has no setup made for accountants. The closest is Agency and consulting, which you add in Settings under "Set up an industry". Its stages are Inquiry, Discovery call, Proposal sent, Negotiation and Signed, and each client record has Client type, Monthly retainer and Lifetime value. You'd then add your own fields by hand, such as Fiscal year end, Current software and Service (bookkeeping, tax, audit or advisory).
+
+Now say you send a $1,200 a month bookkeeping proposal on March 10, five days before a filing deadline. You move the deal to Proposal sent, and a workflow waits three days and checks for a reply. If the owner has answered, you get a notification. If not, your follow-up goes out in the same email thread while you finish returns.
+
+![A workflow in Omniscient that starts when a deal moves to Proposal, waits three days, checks for a reply, then notifies the owner or sends an email](/assets/blog/product/workflow.webp "One rule follows up on every proposal, including the ones sent in March")
+
+#### Keeping discovery calls on the client's record
+
+Otto writes notes from the transcript that Google Meet, Zoom or Microsoft Teams makes. It also suggests changes to the deal. If the owner says, "We close our year in June and we'd want you started by then," Otto suggests the new close date with that sentence beside it. You press the check mark to save it.
+
+![A deal in Omniscient with a suggested close date and a suggested next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Suggested changes sit under the current value until you accept or dismiss them")
+
+Here are Omniscient's main features for an accounting firm:
+
+- **Pipelines and custom fields (free):** one pipeline for recurring bookkeeping and another for one-off audit or tax work
+- **One lead list for your ideal client (free):** 25 people in total on Free, 100 a month on Starter and 1,000 on Growth
+- **Chrome extension (free):** save a CFO from LinkedIn, or find finance staff on a company's own website
+- **Gmail and Outlook sync (Starter):** up to one year of past email and meetings, matched to the right client
+- **Email outreach (Starter):** follow-ups from your own address that stop when someone replies, unsubscribes or books a meeting
+- **Website form (Starter):** a "Request a quote" form that creates the person and the company
+- **Hiring searches (Growth, with the AI add-on):** companies advertising for a bookkeeper, controller or CFO
+- **LinkedIn steps (Growth):** LinkedIn [restricts automation tools](https://www.linkedin.com/help/linkedin/answer/a1341387), so you can also send each one by hand from a To do list
+- **Call notes and briefs (AI add-on):** who's coming, what's open and what to ask, before each discovery call
+- **QuickBooks and Stripe connections (Starter):** with the AI add-on, Otto looks up a customer or an invoice when you ask
 
 **Pros**
 
-- **You choose the niche:** That's hard to do with referrals alone.
-- **A real reason to write:** A company hiring its first bookkeeper may be glad to hear about an outsourced one.
-- **One person can run it:** A partner could manage it in an hour or two a week.
+- **You choose the niche:** You can ask for one industry, one state and one company size, which is hard to do with referrals alone.
+- **A dated reason to write:** A job post for a first bookkeeper tells you what the company needs this month.
+- **Busy season is covered:** Proposal follow-ups and reply checks carry on through March and April.
+- **Partners don't raise the plan price:** Both paid plans cover everyone at the firm, and only Otto is charged per person.
 
 **Cons**
 
 - **No proposals, signatures or invoices:** Ignition or Anchor covers those.
-- **It doesn't manage the work:** Return deadlines and client documents belong in practice management software.
-- **It isn't for finding individual taxpayers:** The search is for people at businesses.
-- **Cold email takes patience:** Plan on a few months before you judge it.
+- **No work tracking:** Return deadlines, client documents and time sheets belong in practice management software.
+- **Connected accounting apps don't sync in the background:** Otto reads QuickBooks when you ask, and invoices don't copy themselves onto client records.
+- **Searches find people at businesses:** It can't build a list of individual taxpayers.
 
-Omniscient makes sense if you want more business clients of a certain type. If you mainly prepare personal returns, put your money into your website and reviews.
+Omniscient makes sense if you want more business clients of a certain type and can handle the work. A firm of five with two partners using Otto pays $109 a month on Growth, or $59 on Starter if 100 new contacts a month is enough. If you mainly prepare personal returns, put your money into your website and reviews, and if you audit benefit plans, begin with Form 5500 Search.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-tools-for-accounting-firms&start=crm
@@ -436,7 +465,7 @@ Here's the plan for a three-person firm that wants 10 monthly bookkeeping client
 ```steps
 1. May, look at who you have: Mark the clients who pay on time, send documents early and are pleasant to work with. See what they have in common.
 2. June, choose one type of business: Dentists, contractors or online shops, for example. Write a page on your website for them, with the questions they ask you.
-3. July to September, contact 20 a week: Find owners in Omniscient, or partners on Alignable and LinkedIn. That's about 240 businesses in 12 weeks.
+3. July to September, contact 20 a week: Save a list of owners in Omniscient and add 20 a week to a workflow, or find partners on Alignable and LinkedIn. That's about 240 businesses in 12 weeks.
 4. October, send proposals: Offer three packages and ask which feels closest. Follow up after three days.
 5. December, bring them in: Clean up the books before year-end, so January starts calmly for both of you.
 ```
@@ -479,7 +508,7 @@ More that may help:
 Q: How do accountants get new clients?
 A: Most start with referrals from clients, attorneys and bankers. Firms that want to grow on purpose also choose one type of business, write to owners directly, and make sure their website answers that group's questions.
 Q: What is the best lead generation tool for accountants?
-A: It depends on the service. Omniscient fits firms looking for business clients in a niche, Form 5500 Search fits plan auditors, and Alignable fits small local practices. For personal tax returns, your website and reviews come first.
+A: It depends on the service. Omniscient fits firms that want business clients in a niche, since you can search for owners by industry, state and company size, Form 5500 Search fits plan auditors, and Alignable fits small local practices. For personal tax returns, your website and reviews come first.
 Q: Can CPAs send cold emails?
 A: Generally yes in the US, as long as the message is truthful, follows email law and meets your state board's rules. Circular 230 also asks tax practitioners to identify a solicitation clearly. Check with your state board if you're unsure.
 Q: When should an accounting firm look for new clients?

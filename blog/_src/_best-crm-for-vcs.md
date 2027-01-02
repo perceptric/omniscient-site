@@ -60,7 +60,7 @@ Here are the best CRMs for venture capital:
 Tool | Domain | Best for | Creates records from your inbox | Price for 5 people
 Affinity | affinity.co | Warm introductions | Yes | [$10,000/year](https://www.affinity.co/pricing)
 Attio | attio.com | Newer funds | Yes | [$2,160/year](https://attio.com/pricing)
-Omniscient | tryomniscient.com | Finding companies, and remembering them | Yes | [$2,028/year](/pricing/)
+Omniscient | tryomniscient.com | Finding companies, and remembering them | Yes, from up to 3 inboxes | [$2,028/year](/pricing/)
 4Degrees | 4degrees.ai | Introductions, with an open price | Yes | [From $7,500/year](https://www.4degrees.ai/pricing)
 folk | folk.app | Angels and syndicates | Not listed | [$2,880/year](https://www.folk.app/pricing)
 Edda | edda.co | Deals and portfolio together | From decks and forms | [Custom](https://edda.co/pricing)
@@ -150,52 +150,70 @@ Attio is a strong starting point for a new fund. Five people pay $2,160 a year o
 ### 3. Omniscient
 
 - **Best for:** Funds that search for founders before they raise
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [$69 a month on Growth](/pricing/) for the whole fund, with 3 inboxes, or $169 when five people use the AI agent. Starter is $19 with 1 inbox
 
-[Omniscient](/) is an agentic CRM that finds people, contacts them and keeps every conversation in one shared memory. For a fund, that covers both sourcing and looking back at past discussions.
+[Omniscient](/) is an agentic CRM that finds people, contacts them and keeps every conversation in one shared record. It was made for B2B sales teams, so a fund would treat each company as a deal and change the stages. Its AI agent, Otto, answers questions about past conversations, writes meeting notes and searches for founders.
 
-You can ask its AI agent, Otto, a question such as "What did we tell her last spring?" The answer comes with the email or call it's based on. Here's how one looks:
+#### Keep founder emails and meetings on one page
+
+When a founder emails a partner whose inbox is connected, Omniscient saves the founder, matches their domain to a company and keeps the thread there. Calls and meetings from the calendar are added too. Growth connects 3 inboxes, so a fund of five would pick the partners who receive the most pitches.
+
+You can then ask, "What did we tell her last spring?" The answer comes with the email or call it's based on. Here's how one looks for a customer call:
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Ask what was said on a call, and get it in a few lines")
 
-To source companies, you describe who you're looking for, such as "founders of logistics software companies in Spain with under 20 people". You get a list with work emails. You can also name three companies you admire and search for similar ones.
+#### Save why you passed, and what would change it
 
-If you find someone on LinkedIn, the Chrome extension saves them from their profile and looks up their work email. Omniscient then tracks job changes.
+You'd add these fields to a deal by hand: Introduced by, Round, Passed because, Would invest if, and Look again on. In the pipeline, use stages such as New, First call, Partner meeting, Diligence, Term sheet and Invested, plus one for Passed.
 
-![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Saving someone takes one click")
+Stages can require fields. Ask for Passed because and Look again on before a company enters Passed, and every no comes with its reason. Then save a view of passed companies with Look again on set to this month. For a farm robot company passed on in spring, the entry might read "Would invest if: ten paying farms by October".
 
-Here are Omniscient's main features:
+![The fields of the Companies object in Omniscient's data model, with the type of each field and a New field button](/assets/blog/product/company-fields.webp "Each new field gets a type, such as a date for Look again on or a person for Introduced by")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### Search for founders by theme
+
+Every plan has one list that follows a single profile. With the AI add-on, you can type as many themes as you like: "Founders and CEOs of logistics software companies in the United States with under 20 employees", then the same for dental software. You can also ask for companies like one you've already backed.
+
+The search uses job title, industry, size, revenue and place. It can't filter by funding round, so check the stage yourself on the company's site or in Crunchbase, which can be connected for lookups.
+
+When you find someone on LinkedIn, the Chrome extension saves them with their current role, past jobs and school, and looks up a work email.
+
+![A LinkedIn profile open next to the Omniscient side panel, ready to save with a stage, a list and a note](/assets/blog/product/extension-save-profile.webp "Save a founder with the list and note you'll want in a year")
+
+#### See when someone you know changes jobs
+
+Omniscient checks the people you've saved once a month. If an engineering leader you met at a large company is now "Founder" somewhere new, her record shows it. For a seed fund, that can be an early sign of a company that hasn't announced a round.
+
+#### Walk into a founder meeting prepared
+
+Up to a day before, Otto writes a one-page brief: why you're meeting, who's coming, what was said last time and which questions are still open. After the call, the notes come from the Zoom, Google Meet or Teams transcript, with no bot in the room.
+
+Here are Omniscient's main features for a fund, with the plan each one needs:
+
+- **Founder finding (free):** one list for one profile, with 25 contacts on Free, 100 a month on Starter or 1,000 on Growth
+- **Custom fields and record types (free):** Funds, Co-investors, Introductions or Portfolio companies
+- **Required fields for each stage (free):** so a pass always has a reason
+- **Email and calendar sync (Starter):** up to a year of history, with three privacy levels for each mailbox
+- **Website form (Starter):** a pitch form that creates the founder and the company
+- **Hiring signals (Growth):** companies with a growing team, a first hire in a role or a new leader
+- **Meeting briefs, call notes and Ask Otto (AI add-on):** preparation, notes and answers with sources
+- **Claude, ChatGPT and Cursor (Starter):** draft an investment memo from the records in the AI app you use
 
 **Pros**
 
 - **Sourcing and history together:** You can find founders, write to them and keep the conversation in one tool.
-- **Job changes are tracked:** You'll know when someone you saved moves, which can be an early sign of a new company.
+- **Job changes are tracked:** A move by someone you saved can be an early sign of a new company.
 - **Answers include their source:** You can read the original email or call before you rely on it.
+- **A low yearly price:** Five people pay $2,028 a year with the AI agent, against $10,000 for Affinity.
 
 **Cons**
 
-- **Not made for venture funds:** You'd set up your own stages and fields, such as a reason for passing.
-- **No portfolio features:** There are no cap tables, company metrics or investor portal.
+- **Not made for venture funds:** You'd set up the stages and fields above yourself.
+- **No search by funding round:** You can look for a type of company, and you'd check its last raise elsewhere.
+- **Three inboxes at most:** In a fund of five, two people's founder emails won't be saved.
+- **No portfolio features:** Cap tables, company metrics and investor reports need other software.
 
-Omniscient fits a fund that wants to reach founders early and keep a searchable record of every conversation. Five people pay $2,028 a year on Growth with the AI agent for everyone, billed monthly. That's a little less than Attio Plus. If introductions are your main source of deals, choose Affinity, and if your fund has three people or fewer, Attio is free.
+Omniscient fits a fund that wants to reach founders early and keep a searchable record of every conversation. Five people pay $169 a month on Growth with the AI agent for everyone, or $109 if only two partners use it. If introductions are your main source of deals, choose Affinity. If your fund has three people or fewer and doesn't need lead search, Attio is free.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-vcs&start=crm
@@ -598,7 +616,7 @@ A large platform idea | [- No] | Because the founders disagreed on the plan
 
 "Because" gives you the context when you meet the founder again. "Unless" tells you what to watch for. If the farm robot company signs its tenth customer, you'll want to get in touch before other investors do.
 
-Set a reminder for each date, and review the notes once a month. It's easier to keep up if it's part of something you already check. Omniscient sends a morning email like this one:
+Set a reminder for each date, and review the notes once a month. It's easier to keep up if it's part of something you already check. In Omniscient, a saved view can show every passed company whose Look again on date falls this month. A separate morning email covers the day itself, with your meetings, emails to answer and deals that need attention:
 
 ![A morning digest email from Omniscient: two meetings today, three emails to answer and two deals that need attention](/assets/blog/product/morning-digest.webp "Today's meetings, replies and deals in one email")
 
@@ -666,5 +684,5 @@ A: Usually not in much depth. Most funds use a separate portfolio tool for compa
 ```
 
 ```cta
-Keep track of every founder you'd like to meet again. Start free in Omniscient with the CRM and 25 contacts.
+Save every founder with the reason you passed and the date to look again. Start free in Omniscient with 25 contacts.
 ```

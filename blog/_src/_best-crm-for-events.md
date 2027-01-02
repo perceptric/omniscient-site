@@ -49,7 +49,7 @@ This table shows how each CRM helps before and after an event, with the starting
 
 ```tools
 Tool | Domain | Before the event | After the event | Starting price
-Omniscient | tryomniscient.com | Finds sponsors and clients | Drafts follow-ups from what was said | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | Finds sponsors by job title, industry and place | Drafts follow-ups from your calls and emails | [$19/month for the whole team](/pricing/)
 monday CRM | monday.com | Boards you shape yourself | Boards for follow-up tasks | [$36/month for 3 seats](https://monday.com/crm/pricing)
 Planning Pod | planningpod.com | Lead pipeline, holds and floor plans | Regular emails to past clients | [Custom](https://planningpod.com/event-crm)
 HubSpot | hubspot.com | Pages, forms, and chat | Email templates and tracking | [$0 for 2 users](https://www.hubspot.com/products/sales)
@@ -65,54 +65,71 @@ Zoho CRM | zoho.com | Its own event app | Its own survey app | [$0 for 3 users, 
 
 ### 1. Omniscient
 
-- **Best for:** Teams that depend on sponsors and repeat clients
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Event teams that sell to sponsors, exhibitors and corporate clients
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 connected inbox. Growth is $69 with LinkedIn and 3 inboxes. The AI agent, Otto, adds $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that finds potential buyers, contacts them and keeps the full history with each company. For event teams, that history is important, because sponsors agree to many small details by phone and email long before the day.
+[Omniscient](/) is an agentic CRM for teams that sell to other companies. It saves the emails and meetings from your connected inboxes under each company, and its AI agent, Otto, can search all of it, draft messages and find new people to contact.
 
-Your emails and meetings are saved to the right company. Omniscient also writes notes from Zoom, Google Meet and Teams calls. You can then ask Otto, its AI agent, "What did we promise the brewery?" and get the answer with the call or email it came from.
+For event teams, that means one record per sponsor or client that holds what they bought, what you promised by phone and who decides about next year.
 
-After the event, Otto can draft follow-ups based on what you discussed. You can edit each one before you send it.
+#### Check what you promised a sponsor
 
-![Otto drafting a follow-up email that uses what was said in a conversation](/assets/blog/product/otto-email-draft.webp "A follow-up draft that refers to the conversation")
+Sponsors agree to many small details long before the day. Say a brewery asks for a spot by the main stage during a Zoom call in March. Otto writes the call notes from the transcript, and in June anyone on your team can type "What did we promise the brewery?" and get the list, with the call or email behind each point.
 
-It also helps you find new sponsors. Describe who you'd like to reach, such as marketing managers at drinks brands in your region, and you'll get a list with verified work emails. If you met people at a trade show, the Chrome extension can save up to 10 at a time from a LinkedIn search.
+The example below asks the same kind of question about a freight company. Otto lists what was agreed, points out what's still missing, and offers to save the next step.
 
-![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Saving several people from one search")
+![A question to Otto about what Brightline agreed to on the last call, answered with the agreed points, the open items and a next step to confirm](/assets/blog/product/otto-what-they-agreed.webp "Ask about a sponsor in the same way before you build the stand")
 
-Here are Omniscient's main features:
+#### Follow up within two days of the event
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Website visitors:** see which companies are looking at your site
+Save the people you met from their LinkedIn profiles with the Chrome extension, and add a note and a list while you remember them. The note in this example says where they met and what the person wants.
+
+![The Omniscient panel beside a LinkedIn profile, with a lifecycle stage, a list and a note that says Met at the logistics expo](/assets/blog/product/extension-save-profile.webp "Save someone you met, with a note about the conversation")
+
+When you write to them in Gmail, a Templates button lists your team's own messages with the name already filled in. One could be called "After an event", with a line you finish by hand. If you use Otto, you can also ask for a draft that refers to your note.
+
+![A Templates menu in Gmail with three messages, including one called After an event, next to a new message to Amara Okafor](/assets/blog/product/extension-gmail-templates.webp "Your own thank-you message, filled in with the person's name")
+
+#### Keep sponsors and packages organized
+
+There isn't a ready-made setup for events, so you'd build one by hand. It usually takes a pipeline called Sponsors with the stages Contacted, Package sent, Verbal yes, Signed and Paid, and a second one for corporate bookings. A custom object called Events can then link every sponsor to the festivals they supported.
+
+Add your packages as products, such as "Main stage, $12,000" and "Food court stand, $1,500". When you put two stands on a deal, the amount fills in as $3,000. On each company, a select field called Budget month lets you save a view of everyone who decides in October.
+
+#### Find new sponsors for the next date
+
+You could ask for "Marketing managers at craft breweries and soft drink brands in Oregon and Washington". Otto shows 8 people to check, then builds the list with verified work emails. This search needs the AI add-on, while one standing list for your usual sponsor comes with every plan and adds matching people until your contacts for the month are used. Add them to a workflow, and your sponsor email goes out from your own address, followed by a reminder a week later for anyone who hasn't answered.
+
+Sponsors who came back last year stay off the list, because current customers and companies with an open deal are left out of new searches.
+
+Here are Omniscient's main features for event teams, with the plan each one needs:
+
+- **Several pipelines (free):** sponsors, corporate events and exhibitors, each with its own stages
+- **Products and discounts (free):** sponsorship packages that set the deal's amount
+- **Chrome extension (free):** save up to 10 people at a time from a LinkedIn search or a post about your event
+- **Email and calendar sync (Starter):** up to a year of Gmail or Outlook history, sorted by company
+- **Outreach workflows (Starter):** unlimited emails from 1 inbox, or 3 on Growth, which stop when a sponsor replies
+- **Website form (Starter):** a sponsor or booking enquiry form that assigns each request to a teammate
+- **Eventbrite connection (Starter):** Otto can look things up there when you ask, though attendees don't sync by themselves
+- **A sponsor lead list (free):** 25 contacts in total, or 100 a month on Starter and 1,000 on Growth
+- **Call notes and Ask Otto (AI add-on):** summaries of sponsor calls, and answers from them later
 
 **Pros**
 
-- **One record per sponsor:** Emails and meetings are collected for you, so a colleague can take over a relationship without a long handover.
-- **Finds new sponsors:** Lead lists and email outreach come with both plans, starting at $19 a month.
-- **Promises are easy to check:** Answers point to the call or email where something was agreed.
-- **Follow-ups stop on a reply:** You can contact many sponsors at once without sending an awkward reminder.
+- **Promises with a source:** You can open the call or email where a sponsor's extra was agreed.
+- **Quick follow-ups after an event:** Notes, templates and drafts are ready during the week your team is most tired.
+- **Amounts that add up:** Packages and quantities set the value of each deal, so the sponsor total is easy to trust.
+- **One price for seasonal teams:** You can add five helpers in festival season without paying for five more users.
 
 **Cons**
 
-- **No event planning tools:** Ticketing, floor plans and run sheets need separate software.
-- **No newsletters:** It doesn't send bulk marketing email to attendees.
-- **The free plan is small:** It holds 25 contacts. Connecting an inbox needs a card, which starts a 14-day free trial.
+- **No event planning tools:** Ticketing, floor plans, run sheets and supplier schedules need separate software.
+- **No email to attendees:** Outreach goes to one person at a time, so you'd keep Mailchimp or your ticketing tool for announcements.
+- **Three connected inboxes for the team:** On Growth, 3 mailboxes feed the CRM, so choose the people who talk to sponsors most. On Starter, it's 1.
+- **Setup by hand:** You create the sponsor stages and fields yourself, where Planning Pod and Tripleseat have event terms from the start.
+- **A paid plan for email:** The free plan holds 25 contacts without inbox sync, and connecting an inbox starts a 14-day trial that needs a card.
 
-Omniscient is a strong choice if most of your income comes from companies that could book you again. On Growth, with the AI agent for everyone, five people pay $169 a month. If organizing the event is the harder part of your work, look at monday CRM first.
+Omniscient is a strong choice if most of your income comes from companies that could book you again. Five people pay $69 a month on Growth, or $169 when everyone uses Otto. If organizing the event is the harder part of your work, look at monday CRM first, and if you run a venue with private bookings, compare Tripleseat.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-events&start=crm
@@ -550,7 +567,7 @@ Sponsors often decide well before you'd think to call. To reach them in time, ke
 - **Who decides about next year,** and when they set the budget
 - **One result they'd like to share,** such as the number of visitors to their stand
 
-![A company record in Omniscient with contacts, past conversations and deals](/assets/blog/product/company-record.webp "One page per sponsor, with contacts, conversations and deals")
+![The Lumen Health company record in Omniscient, with a brief, three facts with quotes, the next meeting, two contacts and an open deal](/assets/blog/product/company-record.webp "One page per sponsor, with contacts, conversations and deals")
 
 About two weeks after the event, send a short summary that includes that result. Then set a reminder for a month before their budget is decided, and call them. Any CRM on this list can do this, so the habit matters more than the tool.
 
@@ -558,7 +575,7 @@ About two weeks after the event, send a short summary that includes that result.
 
 Choose monday CRM if planning the event is your biggest challenge, or ask Planning Pod for a demo if you also want floor plans and guest lists there. HubSpot is the best fit when you promote your own events to a large audience. Venues with a few bookings a month should compare Nutshell and Pipedrive, and those with private events every week should look at Tripleseat. A two-person business can start with Capsule for free, or pay for HoneyBook to have contracts and deposits handled too.
 
-If you depend on sponsors and clients who return each year, try [Omniscient](/). Connect your inbox, look up last year's sponsors, and see who you haven't spoken to recently.
+If you depend on sponsors and clients who return each year, try [Omniscient](/). Connect the inbox that handles sponsors, and up to a year of its emails is sorted by company. Sort by Last touch to see who you haven't spoken to since the event, then ask its AI agent what each one was promised.
 
 Before you decide, add your five most important sponsors or clients to the CRM and note when each one sets a budget. Even that short list can bring in your next booking. Here's to a well-attended season!
 

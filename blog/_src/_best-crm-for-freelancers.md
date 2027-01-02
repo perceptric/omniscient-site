@@ -68,7 +68,7 @@ Nimble | nimble.com | Yes | Finds emails | [$358.80/year](https://www.nimble.com
 Streak | streak.com | Yes | Not listed | [$588/year](https://www.streak.com/pricing)
 ```
 
-Paid prices are for the cheapest plan that fits one person, with yearly billing where it's offered. Omniscient's is 12 months of Starter, without the AI agent. Streak has free email tools, but its pipelines need the paid plan shown. "Not listed" means the vendor's page didn't mention the feature when it was read in December 2026.
+Paid prices are for the cheapest plan that fits one person, with yearly billing where it's offered. Omniscient's is 12 months of Starter, billed monthly, without the AI agent. With it, the year comes to $468. Streak has free email tools, but its pipelines need the paid plan shown. "Not listed" means the vendor's page didn't mention the feature when it was read in December 2026.
 
 ### 1. Bigin
 
@@ -145,51 +145,68 @@ Choose Capsule if you'd like something plainer than Bigin. The free plan is enou
 
 ### 3. Omniscient
 
-- **Best for:** Freelancers who want to choose their next clients
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Freelancers who work for companies and want to choose their next clients
+- **Pricing:** [From $19 a month](/pricing/), or $228 for a year of Starter. The AI agent is $20 a month more, and Growth is $69 a month with LinkedIn outreach and 1,000 new contacts
 
-[Omniscient](/) is an agentic CRM that finds potential clients, helps you contact them and tracks the deals that follow. Most tools on this list focus on people who already know you or who contact you first.
+[Omniscient](/) is an agentic CRM. It tracks your clients and quotes like the other tools here, and it also helps you find companies to work for and sends them your emails. The AI agent, Otto, does the searching and the first drafts.
 
-You describe who you'd like to work with in plain words. A freelance web designer could ask for "marketing managers at furniture brands with 20 to 100 people". You get a list with names, companies and verified work emails:
+Most tools on this list organize people who already know you. This one is for the months when you need to write to people who don't.
 
-![Otto finding companies and contacts that match a request](/assets/blog/product/otto-find-leads.webp "A lead list built from a plain description")
+#### Find a client from a company's website
 
-Otto, its AI agent, can write the first email and the follow-ups. They go out from your own mailbox and stop once someone replies.
+You come across a furniture brand with product pages you could improve. Open its site, click the Chrome extension and press Marketing. You'll see people who work there, with their titles and work emails, and you can save the one who's likely to hire you. The extension is on every plan, and saved people with a verified email count toward your monthly contacts.
 
-You can also start from a company. If you come across a business you'd like to help, open its website, and the Chrome extension shows who works there and how to reach them:
+![The side panel beside a company website, with department buttons and four people who work there, one already saved](/assets/blog/product/extension-find-people.webp "From a company you like to a person you can write to")
 
-![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "People at a company, with their work emails")
+#### Build a list when you need more than one
 
-After that, it works as a regular CRM. Your emails and meetings are filed under the right person, and your quotes sit on a pipeline board.
+Every plan has one lead list. Describe your ideal client by job title, industry, size and place, and people who fit keep arriving, up to 25 in total for free or 100 a month on Starter.
 
-Here are Omniscient's main features:
+With the AI add-on, you can ask Otto for as many different lists as you like. A web designer could type "Marketing managers at furniture brands in the United States with 20 to 100 employees" and choose 25 people. Otto shows 8 to check, and you mark each one as a good fit or not before it finds the others.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
+![A request for heads of operations in Ask Otto, followed by 48 matching people and a button to save five of them](/assets/blog/product/otto-find-leads.webp "The same search works for marketing managers or any other job title")
+
+A list of 25 is plenty for one person. It uses a quarter of Starter's 100 monthly contacts, and unused contacts stay for later.
+
+#### Send three emails without having to remember them
+
+Write a short sequence once: an introduction with one relevant project, a follow-up after four days and a last note after two weeks. Omniscient sends each one from your own address, and the sequence ends for anyone who replies. If someone's out of office, it waits until the day after they're back.
+
+Replies are sorted into Interested, Not interested, Out of office and Other, so you can answer the interested ones first, between two pieces of client work.
+
+#### Keep every quote on one board
+
+Use the agency and consulting setup for your stages: Inquiry, Discovery call, Proposal sent, Negotiation and Signed. Each card shows the amount and the close date. Say you have three quotes at $1,200, $2,500 and $800 in Proposal sent. The column total reads $4,500, and you can see which quote has been there longest.
+
+![The Opportunities board in Omniscient, with cards in stage columns and a count and total at the top of each column](/assets/blog/product/pipeline-board.webp "Each column adds up the quotes inside it")
+
+For "check back in June", add a date field called Write again on. The calendar view then shows who to write to each week.
+
+Here are Omniscient's main features for one person, with the plan each one needs:
+
+- **Quote pipeline (free):** stages, amounts and dates on a board, table, list or calendar
+- **Chrome extension (free):** save people from LinkedIn, Gmail and company websites
+- **Email and calendar sync (Starter):** up to a year of Gmail, Outlook or other mail, filed under each client, from 1 connected inbox
+- **Outreach emails (Starter):** unlimited, from your own address, with an unsubscribe rule
+- **One lead list (free):** 25 contacts with verified work emails, or 100 a month on Starter, with extra ones at $30 for 1,000
+- **Website form (Starter):** project enquiries from your portfolio site become contacts
+- **Typed searches and drafts (AI add-on):** extra lead lists in plain words, and emails written from your notes and past threads
+- **Call notes (AI add-on):** a summary of each client call, with what you both agreed to do
 
 **Pros**
 
-- **Search, outreach and CRM together:** Starter covers all three for $19 a month, so you don't need separate tools.
-- **New contacts every month:** You get 100 on Starter, and unused ones stay with you.
-- **Free to start:** You can use the CRM and 25 contacts without a card.
+- **You can start from any company:** One click on a website gives you names and work emails, even on the free plan.
+- **Follow-ups during busy weeks:** The second and third emails go out while you're working on a project.
+- **Contacts carry over:** If you only search every other month, you don't lose the ones you haven't used.
 
 **Cons**
 
-- **Costs more than the free tools:** Starter adds up to $228 a year, against $0 for four other tools in the table.
-- **The AI agent is extra:** Having Otto write your emails and reply to questions adds $20 a month, or $240 a year.
-- **No newsletters:** You'd need another tool for bulk email.
+- **More expensive than the free tools:** Starter comes to $228 a year, against $0 for four other tools in the table.
+- **Typed searches and drafts are extra:** Starter has one lead list. Adding Otto brings the year to $468, which only makes sense if you plan to use it every month.
+- **No invoices, contracts or time tracking:** Moxie, HoneyBook and Bonsai handle those, and Omniscient doesn't.
+- **Business clients only:** The contacts are people at work, so it won't help you find couples, families or other private customers.
 
-Omniscient makes sense if you do larger projects and want to approach clients yourself. If one new client is worth $5,000, a single project covers the yearly cost. If three regular clients already keep you busy, you don't need it, and Bigin's free plan is a better choice.
+Omniscient makes sense if you do larger projects and want to approach clients yourself. You'd pay $19 a month for one lead list and outreach, or $39 with Otto. If one new client is worth $5,000, a single project covers the yearly cost either way. If three regular clients already keep you busy, you don't need it, and Bigin's free plan is a better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-freelancers&start=crm
@@ -630,7 +647,7 @@ Then put the June date in your CRM and follow up when it arrives. Keeping that p
 - If your work comes from people you know, **Dex** is a good fit.
 - If you want contracts, time tracking and invoices with it, choose **Moxie**, or **HoneyBook** if clients book you by proposal.
 - If you want one price and phone support, choose **Less Annoying CRM**.
-- If you'd like to find and contact new clients yourself, try [**Omniscient**](/).
+- If you'd like to find and contact new clients yourself, try [**Omniscient**](/). It gives you names and work emails at companies you pick, and sends your follow-ups from $19 a month.
 
 Whichever you pick, add your past clients first, then write to three of them before you spend time on settings. It's the part most likely to bring in work, and it gives you a real reason to use your new tool. We hope your next few months fill up nicely.
 
@@ -646,5 +663,5 @@ A: Every three months is a good start for the ones you'd like to work with again
 ```
 
 ```cta
-Describe the clients you'd like to work with, and get a list of people to write to.
+Describe the clients you'd like to work with, and get a list of people with work emails. Start free in Omniscient with 25 contacts.
 ```

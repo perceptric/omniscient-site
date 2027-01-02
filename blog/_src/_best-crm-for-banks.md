@@ -36,7 +36,7 @@ Price works differently in this market, too. Some banking CRMs charge by asset s
 Tool | Domain | Best for | Pricing | Watch out for
 Abrigo 360 View CRM | abrigo.com | Community banks and credit unions | [Quote, by asset size](https://www.abrigo.com/software/banking-crm/) | Months to set up
 Salesforce Financial Services Cloud | salesforce.com | Regional banks with a CRM team | [From $325/user/month](https://www.salesforce.com/financial-services/pricing/) | Cost for branch staff
-Omniscient | tryomniscient.com | Finding new business customers | [From $19 a month for the whole team](/pricing/) | No core connection
+Omniscient | tryomniscient.com | Finding and emailing new business customers | [From $19 a month for the whole team](/pricing/) | No core connection
 CRMNEXT | businessnext.us | Credit unions that want ready workflows | [Ask in a demo](https://businessnext.us/crmnext/) | No price on its product page
 VeriTouch | veripark.com | Banks that want a finished banking CRM on Microsoft | [Ask in a demo](https://www.veripark.com/products/veritouch) | You also depend on Dynamics 365
 Total Expert | totalexpert.com | Mortgage and consumer lending teams | [Ask in a demo](https://www.totalexpert.com/industry/banking) | Built around loan officers
@@ -131,39 +131,59 @@ Choose it if you have several business lines with different processes and people
 ### 3. Omniscient
 
 - **Best for:** Commercial banking and treasury sales teams that need new business customers
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the sales team, with 1 mailbox connected. Growth is $69 and connects 3, with LinkedIn and hiring signals. Each banker who uses the AI agent adds $20 a month
 
-[Omniscient](/) is an agentic CRM that finds business prospects, contacts them by email and LinkedIn, and keeps the conversations in one place. "Agentic" means it has an AI agent, called Otto, that does some of the work for you.
+[Omniscient](/) is an agentic CRM for teams that sell to businesses. It finds prospects, contacts them by email and LinkedIn, and keeps the conversations in one place. "Agentic" means it has an AI agent, called Otto, that runs searches, drafts emails and suggests updates for a banker to accept.
 
-It fits one part of a bank: the bankers who go out and win commercial or treasury clients. (Treasury services help a business handle its payments and cash.) Say you want to meet finance leaders at wholesale companies with 50 to 300 employees in your three counties. You describe them in a sentence, and Otto builds a list with verified work emails.
+It fits one part of a bank: the people who go out and win commercial or treasury clients. (Treasury services help a business handle its payments and cash.) Tellers, service staff and loan processors would stay in your main system.
+
+#### Read this before anyone connects a mailbox
+
+Omniscient isn't a banking platform. It has no listed connection to a core banking system, and it makes no claim to meet bank regulations. Your vendor, security and legal reviews should come first.
+
+After approval, keep it to business contact details and sales conversations. Account numbers, balances, loan files and borrowers' financial statements should stay in your bank's own systems. It also helps to add your core provider, regulators and law firm to the Do not track list, so mail with those addresses is never read into the CRM.
+
+#### Build a prospect list for three counties
+
+Ask for "CFOs and controllers at wholesale distributors in Lancaster, York and Berks counties with 50 to 300 employees". Otto states its search back to you, shows 8 people to check, and then builds the list with verified work emails. Each person's fit score explains itself: title, seniority, industry, size and place are marked Yes, Close, No or Not known.
 
 ![A list of matching people in Omniscient after a request in plain words, with names, titles and companies](/assets/blog/product/otto-find-leads.webp "Describe the business customers you want, and pick who to contact")
 
-You can then write to them from your own mailbox, with follow-ups that stop when someone replies. Prospect emails and meetings are saved to the right person and company.
+Bankers who type their own searches need the AI add-on. The rest of the team can still use the one lead list that comes with every plan, which follows a single description of your ideal business customer and fills up to the plan's contact limit.
 
-**Please read this part before you try it.** Omniscient isn't a banking platform. It has no listed connection to a core banking system, and it makes no claim to meet bank regulations. Your bank's vendor, security and legal reviews should come first, before anyone connects a work mailbox. After approval, keep it to business contact details and sales conversations. Account numbers, balances, loan files and borrowers' financial statements should stay in your bank's own systems.
+From there, two or three emails go out from the banker's own address. With the AI add-on, each reply is sorted as Interested, Not interested or Out of office, so a banker with 100 open prospects can start with the five who want to talk.
 
-![Email settings in Omniscient, where each teammate chooses how much of an inbox the team can see](/assets/blog/product/inbox-sharing.webp "Each person chooses what the team can see from their inbox")
+#### Track a treasury prospect to signature
 
-Here are Omniscient's main features:
+The banking stages in this guide (first meeting, financials received, underwriting, credit approval, commitment and closed) can be typed in under Edit stages, each with a win chance. A second pipeline for treasury services might use Needs analysis, Proposal, Implementation and Live.
 
-- **Lead lists:** describe a buyer in plain words and get people with work emails
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop on a reply
-- **LinkedIn steps:** connection requests and messages, with one sender on Growth
-- **Chrome extension:** find people from a company's website and save them
-- **Email and calendar sync:** Gmail and Outlook
-- **Pipeline board and custom fields:** set your own stages
-- **Meeting briefs and call notes:** from Zoom, Google Meet and Teams transcripts
-- **Access and history:** roles, field permissions, single sign-on and audit logs
-- **Email privacy:** full threads, only who and when, or nothing shared with the team
+Say a controller tells you on a Teams call that checks still go out by hand and their card contract ends in October. Otto's notes list both points and suggest a next step, such as "Send positive pay and card pricing by Friday". Before the second meeting, a one-page brief puts those points in front of the treasury colleague who's joining you.
+
+![Call notes in Omniscient from a meeting transcript, with a short summary, three things learned and next steps for each person](/assets/blog/product/call-notes.webp "Notes come from the meeting's own transcript, and no bot joins the call")
+
+#### Limit who can see and change a record
+
+Each person who connects an inbox picks what colleagues can see: full threads, only who and when, or nothing. Admins on Starter and Growth can set roles, hide or lock single fields, require two-step verification, and allow only certain ways to sign in, such as Microsoft or your bank's single sign-on.
+
+![Sign-in settings in Omniscient, with two-step verification required for everyone, a list of allowed sign-in methods, session length and single sign-on](/assets/blog/product/sign-in-rules.webp "Settings your security team will want to see during the review")
+
+Here are Omniscient's main features for commercial bankers:
+
+- **One prospect list (free):** finance leaders who match the industry, size and counties you set
+- **Prospect searches (AI add-on):** typed to Otto, with a separate list for each banker's territory
+- **New contacts (Starter):** 100 people a month with a verified work email, and 1,000 on Growth
+- **Hiring signals (Growth):** companies adding staff or opening offices, each linked to the job post
+- **Email outreach (Starter):** from a banker's own address, 100 a day by default for a work mailbox
+- **Meeting briefs and call notes (AI add-on):** from Zoom, Google Meet and Teams transcripts
+- **Pipelines and custom fields (free):** commercial loans and treasury on separate boards
+- **Access and history (Starter):** roles, field permissions, single sign-on and audit logs
+- **Email privacy (Starter):** three sharing levels for each mailbox
+- **Exports (free):** CSV, Excel or JSON, for the exit plan in a vendor review
 
 **Pros**
 
-- **Starts with new customers:** You don't need an existing list, because new contacts come with every plan.
-- **Prospecting in one place:** The list, the outreach and the replies are together.
-- **An easy budget to work out:** Five bankers cost $169 a month on Growth when all of them have the AI agent, and you can add colleagues without paying for more logins.
+- **Starts with new customers:** Bankers get names and work emails at companies that don't bank with you yet, from the first day.
+- **An easy budget to work out:** Five bankers cost $169 a month on Growth when all of them have the AI agent.
 - **You can check what it says:** A saved fact shows the sentence it came from.
 
 **Cons**
@@ -171,9 +191,9 @@ Here are Omniscient's main features:
 - **No core banking connection listed:** Balances, accounts and households won't appear.
 - **No SOC 2 report listed:** That's an outside auditor's report on how a company protects data. The [security page](/security/) doesn't mention one, so ask about it at the start of your review.
 - **No loan processing or branch referral program:** It covers the sales conversation before an application.
-- **No built-in phone dialer:** Bankers who mainly call will need another tool.
+- **Three mailboxes for the team:** A group of ten commercial bankers couldn't all sync their email on Growth.
 
-Omniscient is worth a look if your bank already has its customer records in order and five or ten bankers need more first meetings. If you need one CRM for the bank, choose one of the banking specialists here. Once your review is finished, a few bankers can look around the CRM without a card. Connecting a mailbox needs one and starts a 14-day trial.
+Omniscient is worth a look if your bank already has its customer records in order and five or ten bankers need more first meetings. Ten people pay $269 a month with the AI agent for each of them. If you need one CRM for the whole bank, choose Abrigo 360 View or CRMNEXT instead. Once your review is finished, a few bankers can look around the free plan without a card. Connecting a mailbox needs one and starts a 14-day trial.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-banks&start=crm
@@ -621,7 +641,7 @@ Start with the team that has the problem:
 - **You're a large institution with strict processes:** Add Pega to your list beside Salesforce.
 - **Your advisory team wins deals through introductions:** See Affinity.
 - **A small lending team has a tight budget:** Try Zoho CRM's free plan with sample data.
-- **Commercial or treasury bankers need new prospects:** Consider [Omniscient](/) beside your main system, once your vendor review is done.
+- **Commercial or treasury bankers need new prospects:** Consider [Omniscient](/) beside your main system, once your vendor review is done. It can list CFOs and controllers in your counties and send the first emails. It can list CFOs and controllers in your counties and send the first emails. It can list CFOs and controllers in your counties and send the first emails.
 - **Marketing needs forms and campaigns:** HubSpot can cover that stage.
 
 Then choose two or three vendors and give them the same task. For example, ask each one to show a business owner with a personal household, a guarantor and an open loan request, then send a referral from a branch. Then ask your bankers which one they'd be happy to use.
@@ -639,7 +659,7 @@ A: It's software that keeps customer relationships in one place for a bank or cr
 Q: What is the best CRM for credit unions?
 A: Abrigo 360 View CRM and CRMNEXT are good places to start, because both are made for credit unions as well as banks. VeriTouch and Total Expert also serve credit unions. Ask each vendor about your exact core and for a reference with a similar number of members.
 Q: What is the best commercial banking CRM?
-A: For relationship managers with complex business groups, compare Salesforce Financial Services Cloud and Creatio Bank.AI. If the loan process is the main issue, look at nCino. A team that only needs more business prospects could use Omniscient beside the bank's main CRM.
+A: For relationship managers with complex business groups, compare Salesforce Financial Services Cloud and Creatio Bank.AI. If the loan process is the main issue, look at nCino. A team that only needs more business prospects could use Omniscient beside the bank's main CRM, with no account data in it.
 Q: Does a CRM replace a core banking system?
 A: No. The core holds accounts, balances and transactions. The CRM uses some of that information to help staff look after the relationship.
 Q: How much does a CRM for banks cost?
@@ -647,5 +667,5 @@ A: Published prices here run from $0 for the small free plans from HubSpot and Z
 ```
 
 ```cta
-Help your commercial bankers find their next business customer. Start free in Omniscient with the CRM and 25 contacts.
+Help your commercial bankers meet CFOs and owners in their own counties. Start free in Omniscient with the CRM and 25 contacts.
 ```

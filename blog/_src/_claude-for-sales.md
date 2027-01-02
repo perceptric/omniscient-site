@@ -156,27 +156,41 @@ So look at your CRM first. If your team keeps it up to date, stay with it and co
 
 ### Omniscient
 
-**[Omniscient](/)** is an agentic CRM for B2B teams that keeps those records up to date by itself. Emails and meetings are saved on the right customer automatically. After a call, it writes the notes, picks out what was promised and suggests updates to the deal. You also get a brief before each meeting. There's a morning digest too, and you can connect Claude to it for wider questions.
+**[Omniscient](/)** is an agentic CRM for B2B sales teams. It files emails and meetings on the right customer, and its AI agent, Otto, writes briefs, call notes and suggested deal changes from them. It covers most of the weekly routine in this guide without a prompt, and you can connect Claude to it for wider questions.
 
-![Meeting prep in Omniscient with the people, the open questions and what was agreed](/assets/blog/product/meeting-prep.webp "Meeting prep in Omniscient, made from the emails and meetings already on the record")
+#### The morning brief
 
-Its Chrome extension shows your past emails and meetings with someone beside their LinkedIn profile, which is handy just before you write to them.
+Each weekday, one email lists today's meetings, the emails to answer and the deals that need attention. A team version can go to Slack at 8 AM. You don't write or schedule anything, although you also can't change what it covers the way you can with a Claude prompt.
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Past emails and meetings in the Omniscient extension")
+![A morning digest email from Omniscient with 2 meetings today, 3 emails to answer and 2 deals that need attention](/assets/blog/product/morning-digest.webp "The morning email, with the day's meetings and the replies waiting on you")
 
-Here are Omniscient's main features:
+For each meeting, Otto also prepares a page up to a day ahead. It says why you're meeting, who's coming, where the deal stands and what's still open. For the packaging team, that page would mention that the last sample went out nine days late, as long as someone wrote it in an email or said it on a call.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API and about 100 apps:** use your CRM from Claude, ChatGPT or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+![Meeting prep in Omniscient with the reason for the meeting, two attendees, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A brief made from the emails and meetings already on the record")
 
-Omniscient starts at $19 a month for the whole team, and the meeting features in this guide come with its AI add-on, at $20 a month for each person who uses it. A team of four would pay $149 a month on the Growth plan with the add-on for everyone and up to 3 inboxes connected. That's worth considering if your records are incomplete and you also want lead finding and outreach in the same place. If your CRM is in good shape, or you mainly want help with writing, Claude on its own may be enough, and you won't have to move your data.
+#### After each call
+
+Otto writes the notes from the transcript that Google Meet, Zoom or Teams makes, and suggests deal changes with the buyer's sentence beside them. If a customer says, "Send the new label quote by Tuesday and we'll order 20,000", you'd see that as the suggested next step. You press the check mark to save it, which replaces pasting notes and typing the result into the CRM.
+
+#### The Friday review
+
+Type / in Ask Otto and pick Review the pipeline, or ask "Which deals have had no reply in two weeks?" If you prefer Claude for this, paste `https://app.tryomniscient.com/api/mcp` as a connector, sign in and press Allow. Claude can then read the same deals on its own Friday schedule.
+
+![The Connect Claude to Northwind screen in Omniscient, listing what Claude may read, update and add, with an Allow button](/assets/blog/product/connect-claude.webp "Claude works from the same records once you press Allow")
+
+Here are Omniscient's main features for this routine:
+
+- **Email and calendar sync (Starter):** up to a year of Gmail or Outlook history, from 1 inbox on Starter or 3 on Growth
+- **Morning digest (Starter):** by email to each person, and to Slack for the team
+- **Meeting briefs and call notes (AI add-on):** for external meetings only, or for all of them
+- **Skills (AI add-on):** the plain-text steps you'd write for Claude, shared with the whole team
+- **Lead finding (free):** one list for your ideal customer, such as purchasing managers at US food companies with 50 to 500 employees. Otto searches for others with the AI add-on
+- **Claude connection (Starter):** more than 80 tools, with switches for reading and changing records
+- **Chrome extension (free):** past emails and meetings with someone beside their LinkedIn profile
+
+Omniscient starts at [$19 a month for the whole team](/pricing/), and the briefs, notes and skills come with its AI add-on, at $20 a month for each person who uses it. A team of four would pay $149 a month on Growth with the add-on for everyone. Growth connects 3 inboxes, so the fourth person's email wouldn't be synced.
+
+It's worth considering if your records are incomplete and you also want lead finding and outreach in the same place. If your CRM is in good shape, or you mainly want help with writing, Claude on its own may be enough, and you won't have to move your data.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=claude-for-sales&start=crm

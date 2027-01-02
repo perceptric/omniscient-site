@@ -88,40 +88,67 @@ Avoma is a good first coaching tool for a team of 3 to 25. Eight reps with call 
 
 ### 2. Omniscient
 
-- **Best for:** Managers of small B2B teams who also sell, and who need the CRM kept up to date
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Managers of small B2B teams who also sell, and want deal records that are current before the weekly meeting
+- **Pricing:** [Starter is $19 a month](/pricing/) for the whole team, with 1 inbox connected. Growth is $69 and raises that to 3 inboxes and 1,000 new contacts. The AI agent is $20 for each rep or manager who uses it
 
-[Omniscient](/) is an agentic CRM that finds leads, sends outreach and keeps deals current with the help of an AI agent called Otto. For a manager, the useful part is that you can ask it questions about the team's deals in plain words.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It holds the pipeline, the forecast and the history of each account, and it also finds leads and sends outreach. Its AI agent, Otto, reads your team's connected emails and meetings. A manager can ask it about any deal in plain words and see where the answer came from.
 
-Type "Which deals need my attention this week?" and Otto answers with the deals, their dates, and what each buyer is waiting for. The answer comes from the team's synced emails and meetings, so you don't have to message three people first.
+#### Preparing the Monday pipeline review
+
+Type "Which deals need my attention this week?" in Ask Otto. The answer lists each deal with its amount, stage and close date, and the thing the buyer is waiting for. In the example below, one deal needs a security questionnaire, and another needs pricing before a board meeting. Otto also noticed that the buyer's email points to a larger amount and offers to change it. You press Confirm, or leave it for the rep.
 
 ![Otto in Omniscient answering "Which deals need my attention this week?" with three deals, what each buyer is waiting for, and a suggested change to one amount](/assets/blog/product/otto-deals-this-week.webp "The Monday question, answered from emails and meetings")
 
-It also takes some typing away from your reps. After a call, it writes notes from the transcript and suggests a new amount, date or next step, with the buyer's words beside it. The rep accepts or skips each one. For outreach, you can see what was sent, answered and bounced for each rep.
+You can send a version to the whole team as well. A digest goes to Slack at 8 AM on weekdays with the day's meetings, the emails to answer and the deals that need attention.
 
-Here are Omniscient's main features:
+#### Keeping records current without asking reps to type
 
-- **Ask Otto:** questions about any customer or deal, with the source shown
-- **Suggested deal updates:** from calls and emails
-- **Outreach reports:** by workflow, mailbox and rep
-- **Lead lists and outreach:** verified contacts, email and LinkedIn steps
-- **Meeting briefs:** one page before each call
-- **Skills:** save your way of doing a job, so new reps can follow it
+After a Zoom, Meet or Teams call, Otto writes the notes and suggests changes to stage, amount, close date and next step. Say a buyer tells your rep, "Our CFO is away, so let's plan to sign on the 18th." The deal shows a suggested close date of the 18th, and that sentence is beside it. The rep clicks the check mark, or the X if it's wrong.
+
+For the forecast, this means a close date usually has a reason you can read. Field history shows who changed it and when, so a deal that has moved three times is easy to spot.
+
+![A $96,000 deal in Omniscient with a suggested close date of December 18 and a suggested next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "The rep accepts or dismisses each suggested change")
+
+#### Checking a deal against MEDDPICC or BANT
+
+Type / in Ask Otto and choose Qualify a deal. It scores the deal on MEDDPICC, BANT or SPICED (three common checklists for judging whether a deal is real), quotes the evidence for each point, and gives one question for each gap. You might bring that page to a one-on-one: "You have the champion, and there's nothing yet about budget. Here's the question to ask."
+
+You can also write your own skill in plain sentences, such as "Read every deal in Negotiation and list those with no meeting booked in the next 14 days." Saved for the workspace, it gives each rep the same check before they see you.
+
+![A skill called Renewal check in Omniscient, shared with the workspace, with three numbered steps and a rule about confirming changes](/assets/blog/product/skill-file.webp "A skill is a short list of steps the whole team can use")
+
+#### Comparing outreach by rep
+
+Outreach reports show what was sent, answered and bounced by workflow, mailbox and rep. If one rep's emails get replies from 6 in 100 people and another's from 2, compare the messages before you ask for more volume. An A/B/C test can settle it, since it compares up to three versions after 50 sends each.
+
+Here are Omniscient's main features for a sales manager:
+
+- **Forecast and targets (Starter):** by rep or team, each month or quarter
+- **Stage rules (free):** require Amount or a next step before a deal can move to Proposal
+- **Saved views (free):** one each for deals closing this month, deals with no next meeting, and each rep's pipeline
+- **Lead assignment (Starter):** new form leads take turns, or go to the rep with the fewest open opportunities
+- **Ask Otto (AI add-on):** questions about a customer or a deal, answered with the source
+- **Reports from a question (AI add-on):** "Win rate by source this quarter"
+- **Call notes and briefs (AI add-on):** before and after each customer meeting
+- **One lead list (free):** people who match the team's ideal customer, up to the plan's contacts
+- **More lists (AI add-on):** a separate search for a rep whose pipeline is thin
+- **Roles and permissions (Starter):** decide who can edit, export or delete
 
 **Pros**
 
-- **Fewer update meetings:** You can read where a deal stands before you talk to the rep.
-- **Records stay fuller:** Emails and meetings are saved without anyone logging them.
+- **Fewer update meetings:** You can read where a deal stands before you talk to the rep, and spend the time on what to do next.
+- **Evidence beside each change:** A new amount or date comes with the buyer's sentence.
+- **Your process can be written down:** Skills and stage rules give a new rep the same steps as everyone else.
 - **It helps with new business too:** On Growth, your reps share 1,000 new contacts a month.
 
 **Cons**
 
 - **No call scoring or coaching view:** You'd use Avoma, Gong or Ambition for that.
-- **No call recorder or dialer:** It reads transcripts from Google Meet, Zoom, Teams or a notetaker you connect.
+- **No call recorder or dialer:** It reads transcripts from Google Meet, Zoom or Teams, or a recording you upload.
+- **Three inboxes for the whole team:** With more than three reps, some mailboxes won't sync, so Otto knows less about those reps' deals.
 - **No commissions or contests:** QuotaPath and Spinify cover those.
-- **The AI agent is priced per person:** Each rep who wants call notes and deal updates adds $20 a month. A manager who only wants a dashboard will find Databox a closer match.
 
-Choose Omniscient if you lead 2 to 10 people and your real problem is out-of-date records and too few new conversations. Eight reps and you cost $249 a month on Growth, with the AI agent for all nine. If you have a CRM you're happy with and want to coach better calls, begin with Avoma.
+Choose Omniscient if you lead 2 to 10 people and your main problem is out-of-date records and too few new conversations. Eight reps and you cost $249 a month on Growth with the AI agent for all nine, or $89 if only you use it. If you have a CRM you're happy with and want to coach better calls, begin with Avoma. If you only want a dashboard, Databox is a closer match.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-tools-for-sales-managers&start=crm
@@ -454,7 +481,7 @@ These may help too:
 Q: What tools do sales managers use?
 A: Most use a CRM first, because it holds the deals. After that, common choices are a call recorder with coaching features, a dashboard, and software for commissions. Larger teams add practice and one-on-one tools.
 Q: What are the best AI tools for sales managers?
-A: Avoma and Gong score and search calls, Hyperbound lets reps practice with an AI buyer, and Ambition prepares a brief before each one-on-one. Omniscient answers questions about deals and suggests record updates from calls and emails.
+A: Avoma and Gong score and search calls, Hyperbound lets reps practice with an AI buyer, and Ambition prepares a brief before each one-on-one. Omniscient answers questions such as "Which deals need my attention this week?" and suggests a new close date or next step when a buyer mentions one.
 Q: How many reps can one manager coach?
 A: It depends on how much selling you do yourself. With eight reps and 30 minutes each, one-on-ones take four hours a week. If you can't find that time, meet every two weeks or ask a senior rep to help with newer people.
 Q: Are there free tools for sales managers?

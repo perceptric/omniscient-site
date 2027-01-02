@@ -146,7 +146,18 @@ For step 3, contact people by text or phone, since your emails may not reach the
 
 A small office can do all of this by hand: set up the records once, then check bounces after each large mailing.
 
-If you send sales emails regularly, software can take over some of the checks. [Omniscient](/product/outreach/) is an agentic CRM for B2B teams. It checks SPF, DKIM and DMARC on your sending domain, grades addresses before you write to them, starts new mailboxes slowly, and pauses when bounces go up. Choosing the right people and writing something useful is still your part, and those two things affect spam reports the most.
+If you send sales emails regularly, software can take over some of the checks. [Omniscient](/product/outreach/) is an agentic CRM for B2B teams that sends outreach one email at a time from your own mailbox. Here's how it handles four of the fixes above:
+
+- **Your domain (fix 1):** It checks your SPF, DKIM, DMARC and MX records, so you can see which one is missing before you send.
+- **Addresses that bounce (fix 3):** Each email address carries a grade of A, B, D or F for how safe it is to send to. You can take the D and F addresses off a list first. If 3% of a mailbox's emails bounce, that mailbox pauses.
+- **Volume (fix 4):** A new mailbox starts at 20 emails a day and adds 10 each day. A work mailbox on Google or Microsoft sends up to 100 a day by default, and a free Gmail address sends 50.
+- **Spacing:** Emails go out Monday to Friday, 9 to 5 in the recipient's time zone, with at most two first emails a day to the same company.
+
+As an example, say you want to write to 380 accounting prospects. A work mailbox at 100 a day needs four days. A new mailbox sends 20, then 30, then 40, and reaches 380 on the eighth day. You add everyone at once, and the Runs page shows who has been sent an email, who's waiting and who replied.
+
+![The Runs page of a workflow in Omniscient, with 9 emails sent, 3 replies and four people listed with their status and next step](/assets/blog/product/workflow-runs.webp "Sent and replied counts, and when each person gets the next email")
+
+Choosing the right people and writing something useful is still your part, and those two things affect spam reports the most. Email outreach starts on the Starter plan, at $19 a month for the whole team, with one connected inbox.
 
 Omniscient doesn't send bulk marketing email. For newsletters, use a newsletter tool and connect it to your domain, so the emails are signed as you.
 

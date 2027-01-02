@@ -106,55 +106,75 @@ Affinity is the first one to consider if your bank has the budget. Six people pa
 
 ### 2. Omniscient
 
-- **Best for:** Boutiques that need to stay in touch with hundreds of owners
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Boutiques that keep in touch with hundreds of business owners over several years
+- **Pricing:** [From $19 a month](/pricing/) for the whole firm. Growth is $69, with 3 connected inboxes, LinkedIn and 1,000 new contacts a month. Each banker who uses the AI agent adds $20 a month
 
-[Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. For a bank, it's strongest in the years before a mandate. Your team connects Gmail or Outlook, and up to a year of emails and meetings is added to the right owner's record. New ones are added as they happen, so a banker can check who last spoke to an owner before getting in touch.
+[Omniscient](/) is an agentic CRM for firms that sell to other companies. It reads email and calendar from your connected accounts to keep each relationship up to date, finds new people to approach, and tracks deals through your own stages. Its AI agent, Otto, answers questions about anyone in it and writes your call notes.
 
-It also writes up your video calls and keeps the details. If an owner mentions that his daughter might take over the business, that's on his record before your next call. You can also ask its AI agent, Otto, about anyone you cover. Here's what one of its briefs looks like:
+For a bank, it's most useful in the years before a mandate, when 700 owners each need an occasional, well-informed call.
 
-![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact comes with the words behind it")
+#### See who last spoke to an owner
 
-It can find new owners too. Describe the kind of company you've advised before, and you'll get people at similar ones with their work emails. The Chrome extension opens beside a company's website and shows your history with it:
+Up to three bankers can connect Gmail or Outlook on Growth, and a year of their emails and meetings can be added to the right owner and company. Colleagues without a connected inbox add a note after they speak to someone. Every record shows a Last touch date, a Next meeting date and an owner at your firm. Sort your coverage list by Last touch, and the people nobody has spoken to since spring are at the top.
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "Your history with a company, next to its page")
+![The People list in Omniscient, with each person's name, email, title and company](/assets/blog/product/people-list.webp "Each person on a coverage list, next to their title and company")
 
-Each person chooses how much of their inbox the team can see. That setting protects personal correspondence, but it isn't a formal information barrier between deal teams.
+Before you call, open the company and check the timeline. If a colleague emailed the same owner on Tuesday, you'll see it there, which helps you avoid two approaches from one bank.
 
-Here are Omniscient's main features:
+#### Keep what an owner said about selling
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+Say an owner mentions on a video call, "My daughter might take over, but we'll decide after the 2028 season." Otto adds the point to the call notes and can suggest 2028 for a field such as Possible sale date. The quote stays beside it, so the next banker to call knows exactly what was said.
+
+On a company's record, its brief lists facts this way. The one below shows a next step, a timeline and a requirement, each with the customer's own sentence.
+
+![Otto's brief on Lumen Health with three facts below it, each with a quote and the time it was said](/assets/blog/product/facts-with-quotes.webp "Each fact comes with the sentence behind it")
+
+#### Run a buyer list for each mandate
+
+There's no ready-made setup for banking, so you'd create your records by hand. One way is a pipeline for mandates, with the stages Coverage, Pitch, Mandate signed, Marketing, Offers and Closed, and a second one for the process.
+
+In that second pipeline, each buyer is a card that moves through Teaser sent, NDA signed, Information memo, First offer and Final offer. Add a select field called Reason passed, with options such as Too small, Wrong region and Timing. Eighteen months later, you can filter every buyer who passed on size and show them a larger company.
+
+![The Opportunities table in Omniscient, with company, stage, amount, close date, owner and next meeting for 13 deals](/assets/blog/product/deals-table.webp "The same table could list 120 buyers by stage, offer and banker")
+
+#### Find owners like the ones you've advised
+
+Ask for "Founders and owners of packaging companies in the Midwest with 50 to 300 employees", or for companies like your past clients. Otto checks titles, industry, size, revenue and place, then [finds people](/product/find-leads/) with work emails. These requests to Otto need the AI add-on, and one lead list for the owners you usually advise comes with every plan. Revenue is a useful filter here, since it lets you skip companies below your minimum deal size.
+
+#### Limit who can see what
+
+Roles and field permissions let you hide fields such as Offer from people who don't need them, and the audit log records sign-ins and security changes. Whoever connects a mailbox also decides how much of it the team can read. These settings protect sensitive details, but they aren't formal information barriers between deal teams.
+
+![The audit log in Omniscient, listing four sign-ins with the browser, country and time of each](/assets/blog/product/audit-log.webp "Who signed in, from which device and when")
+
+Here are Omniscient's main features for a boutique, with the plan each one needs:
+
+- **Custom pipelines and fields (free):** mandates, buyer lists and coverage, each with its own stages
+- **Chrome extension (free):** your firm's history with a company, shown beside its website or LinkedIn page
+- **Email and calendar sync (Starter):** contact with owners is recorded from 1 banker's account, or 3 on Growth
+- **Custom objects (free):** up to 50 record types, such as Buyers, Funds or Lenders
+- **Roles, field permissions, SSO and audit log (Starter):** on both paid plans
+- **Ask Otto (AI add-on):** questions such as "Which owners mentioned retirement this year?", answered with sources
+- **Briefs and call notes (AI add-on):** before and after meetings on Zoom, Teams or Google Meet
+- **A lead list of owners (free):** people who match your usual mandate, 25 in all on the free plan, 100 a month on Starter and 1,000 on Growth
+- **Job change checks (Starter):** saved people are checked each month, so you see when a CFO moves
 
 **Pros**
 
-- **Coverage and sourcing together:** It finds owners and keeps up with them in the same place.
-- **Answers with sources:** Each one comes with the quote and the date, so a banker can check it before a meeting.
-- **Custom records:** You can set up your own record types for mandates or buyers.
+- **Coverage that stays current:** For connected bankers, Last touch updates from email and calendar, so they don't have to log each message.
+- **Exact words, years later:** An owner's comment about selling is saved with its date and source.
+- **Sourcing in the same system:** You can go from an industry and a revenue range to a list of owners.
+- **A low yearly cost:** The Growth plan for the whole firm is $828 a year before any AI add-ons.
 
 **Cons**
 
-- **No formal deal walls:** Roles, field permissions and audit logs are on both plans, but it isn't designed around information barriers.
+- **No formal deal walls:** Roles and permissions are on both plans, but it isn't designed around information barriers. Affinity Enterprise and DealCloud are.
+- **Three connected inboxes:** Growth reads 3 mailboxes for the whole firm. In a boutique of six, half the team's emails would have to be noted by hand, while Affinity is designed to capture everyone's.
 - **No SOC 2 report listed:** SOC 2 is an outside auditor's report on how a company protects customer data. Omniscient's [security page](/security/) doesn't mention one, so ask about it before your compliance team starts its review.
-- **Not made for banking:** You'd set up the mandate and buyer records yourself.
-- **Shorter track record:** It's newer than most tools here, so test it with real owners first.
+- **Not made for banking:** You'd set up mandates, buyers and offer stages yourself, which 4Degrees and Navatar include.
+- **Shorter track record:** It's newer than most tools here, so test it with 50 real owners first.
 
-Choose Omniscient if your main difficulty is staying in touch with 700 owners. Six people pay $2,268 a year for Growth with the AI agent for everyone, which is billed monthly at $189. If two of your teams must not see each other's deals, look at Affinity's Enterprise plan or DealCloud.
+Choose Omniscient if your main difficulty is staying in touch with 700 owners. Six people pay $2,268 a year for Growth with the AI agent for everyone, which is billed monthly at $189. If two of your teams must not see each other's deals, look at Affinity's Enterprise plan or DealCloud, and if you want buyer lists ready-made, compare 4Degrees.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-investment-banking&start=crm
@@ -567,7 +587,7 @@ Here are HubSpot's main features:
 - **Automatic follow-ups are expensive:** Sequences need Professional, at $90 to $100 a seat plus $1,500 for onboarding.
 - **Built for sales and marketing:** You'd have to build coverage lists and buyer tracking yourself.
 
-HubSpot is a good addition for firms with something worth publishing. Six people pay $1,440 a year on Starter. If all of your work comes from personal relationships, much of it would go unused, and Affinity or Omniscient would suit you better.
+HubSpot is a good addition for firms with something worth publishing. Six people pay $1,440 a year on Starter. If all of your work comes from personal relationships, much of it would go unused, and Affinity or Omniscient would suit you better, since both record contact with owners from email. In Omniscient, that covers up to 3 connected inboxes.
 
 ## How do you check your bank's coverage?
 
@@ -600,12 +620,12 @@ The buyer sees that you listened, and you go into the owner meeting knowing ther
 
 Put the reason on the buyer's record and link it to the deal. Here's what a deal record can look like:
 
-![A deal record in Omniscient with stage, people and next steps](/assets/blog/product/deal-record.webp "One deal, with the people, the stage and the next step")
+![The Brightline Freight deal record in Omniscient, with its stage, amount, people, next step and a timeline of meetings and emails](/assets/blog/product/deal-record.webp "One deal, with the people, the stage and the next step")
 
 ## Which CRM is best for your bank?
 
 - **You want a tool made for dealmakers:** Affinity
-- **You need to stay in touch with hundreds of owners:** Omniscient
+- **You need to stay in touch with hundreds of owners:** Omniscient, which sorts them by last contact
 - **You want a banking CRM at a lower starting price:** 4Degrees
 - **Compliance is part of the decision:** DealCloud
 - **You have several offices and a systems team:** Salesforce, or Navatar if you want it set up for M&A
@@ -630,7 +650,7 @@ These posts go further into the pricing and features of three tools above:
 Q: What is an investment banking CRM?
 A: It's a system that keeps track of the owners you cover, your mandates, and the buyers and lenders on each deal. It holds many years of relationship history, and it should help you keep deals confidential.
 Q: What CRM do investment banks use?
-A: Affinity, 4Degrees and DealCloud are made for dealmaking firms. Navatar and SS&C Tier1 are built on Salesforce, which also has its own version for financial services. Smaller boutiques can also do well with flexible tools such as Attio or Omniscient.
+A: Affinity, 4Degrees and DealCloud are made for dealmaking firms. Navatar and SS&C Tier1 are built on Salesforce, which also has its own version for financial services. Smaller boutiques can also do well with flexible tools such as Attio or Omniscient, where you add your own stages for teasers, NDAs and offers.
 Q: Do M&A advisors need information barriers in a CRM?
 A: If two of your teams could work on deals that conflict, yes. Ask each company if access can be limited deal by deal, if every view is logged, and which plan that's on.
 Q: Can a small M&A firm use a normal CRM?

@@ -154,9 +154,17 @@ The notes in step four are easy to skip, but much of the value comes from them. 
 
 Record each person's name and company, a link to the conversation, what they said and when to write again. A spreadsheet handles this well for up to about 30 people.
 
-Beyond that, a CRM makes it easier. In [Omniscient](/), you can add the studio and look up its owner's [work email](/product/find-leads/). Your emails and meetings with them then land on their record. Omniscient doesn't connect to X, so you'd add the public conversation by hand. The Starter plan is $19 a month for the whole team, with 100 new contacts a month. If your team mainly needs to answer X messages together, a social inbox tool will suit you better.
+Beyond that, a CRM makes it easier. [Omniscient](/) is an agentic CRM, and its free Chrome extension works on any company's website. Lena would use it after her chat with Sam:
 
-![Finding people with Omniscient](/assets/blog/product/otto-find-leads.webp "Omniscient can build a list of similar companies once you know who buys from you")
+1. **Open the studio's website.** Save the company from the side panel, pick "Leaders" and press Search people. It lists people who work there with their [work emails](/product/find-leads/), and you save Sam.
+2. **Add the conversation.** Omniscient doesn't connect to X, so paste the link into a note and write one line: "Asked about Steam reports. Launch in May."
+3. **Set the date.** Add a date field called Write again on, set it to the first week of June, and keep a view of people sorted by that date. Opening it takes the two minutes from step four of your routine.
+
+![A robotics company website with the Omniscient side panel listing four people in sales with their job titles, work emails and Save buttons](/assets/blog/product/extension-find-people.webp "People at a company and their work emails, next to its website")
+
+From the first email on, the messages and meetings with Sam are saved on his record. Once a few studios have become clients, you can also describe them as your ideal customer, such as founders of game studios with 5 to 50 employees in Austin and Seattle. Every plan includes one lead list that follows that description and brings in people who fit, with their work emails.
+
+The extension, the fields and the lead list are free, with 25 new contacts in total. Email sync takes the Starter plan, at $19 a month for the whole team, with 100 new contacts a month. If your team mainly needs to answer X messages together, a social inbox tool will suit you better.
 
 ## Conclusion
 

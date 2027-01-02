@@ -52,39 +52,65 @@ Calendly | calendly.com | Booking | [$0](https://calendly.com/pricing) | Ending 
 
 ### 1. Omniscient
 
-- **Best for:** Reps who find their own buyers and hate updating the CRM
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Reps who find their own buyers, and work somewhere small enough to help choose the CRM
+- **Pricing:** [Starter is $19 a month](/pricing/) with 1 inbox and 100 new contacts, and Growth is $69 with 3 inboxes and 1,000. Both cover the whole team, and the AI agent adds $20 for each person who uses it
 
-[Omniscient](/) is an agentic CRM that finds people to sell to, writes to them from your own mailbox and records what happens. Its AI agent is called Otto, and you talk to it in plain sentences.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It finds people to sell to, emails them from your own mailbox, and records what happens next on a contact and a deal. The AI agent inside is called Otto. You type what you need in a sentence, and it comes back with a list, a draft or a suggested change to a deal.
 
-A morning might go like this. An email tells you who you're meeting and which replies are waiting. You open a one-page brief before the first call. Afterward, Otto writes the notes from the Zoom, Meet or Teams transcript and suggests a new next step, with the buyer's own words beside it. You click the check mark, and the CRM is up to date.
+#### Starting the day with the right three things
+
+A morning email arrives each weekday with today's meetings, the emails waiting for your answer and the deals that need attention. In the one below, a proposal walkthrough is at 3 PM and a customer has asked about pricing for 80 more seats. That's enough to decide what to do first, before you open the pipeline.
 
 ![A morning email from Omniscient that says today has 2 meetings and 3 emails to answer, with 2 deals that need attention](/assets/blog/product/morning-digest.webp "The day ahead in one email, before you open anything else")
 
+Each meeting also has a one-page brief, with who's coming, where the deal stands and questions to ask.
+
+#### Saving a list while you browse LinkedIn
+
+Run a search on LinkedIn or Sales Navigator with the Chrome extension open. It lists the people on the page, marks the ones your team already has, and saves up to 10 with one click. It then looks up each person's work email and shows a fit score out of 100 with the reasons: title, seniority, industry, company size and place.
+
+Say you sell to sales leaders at software companies. You save 9 people, sort by score and write to those at 75 and up today. The extension and the scores are on the free plan, which covers 25 contacts in total.
+
+![A LinkedIn search for sales leaders beside the Omniscient side panel, with nine of ten people ticked and one marked as already saved](/assets/blog/product/extension-search-list.webp "Nine new people, and one your team already has")
+
+If you'd rather skip LinkedIn, describe your buyer to Otto: "VPs of sales at US software companies with 50 to 300 employees". It builds the list with verified work emails. That takes the AI add-on, while one list that follows your ideal customer comes with each plan, including the free one.
+
+#### Following up after a call
+
+When a Zoom, Meet or Teams call ends, Otto writes notes from the transcript. If the buyer said, "Can you send pricing for 80 more seats by Friday?", the deal gets a suggested next step with that quote, and you click the check mark. Then ask for "a reply to Maya with the pricing for 80 more seats". Otto takes the price from your team's Knowledge documents, and the draft opens in Gmail for you to edit and send.
+
+![An email draft by Otto to Lumen Health with the price of 80 more seats, an answer about SAML and an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "The draft answers the price question and a second one from a colleague")
+
+#### Keeping cold follow-ups going
+
+Put your new list in a workflow with a first email, a wait of three days and a second email in the same thread. It sends on weekdays between 9 and 5 in the other person's time zone. When someone replies, they leave the workflow and you take over. An out-of-office reply pauses it until the day after they're back.
+
 Here are Omniscient's main features for a rep:
 
-- **Lead search in plain words:** with 1,000 new contacts a month on Growth, or 100 on Starter
-- **Email sequences:** that stop when someone replies
-- **LinkedIn steps:** the message is prepared and you press send, which is wise because LinkedIn [doesn't allow unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387)
-- **Meeting briefs and notes:** before and after each call
-- **Follow-up drafts:** written in your tone
-- **Chrome extension:** save people from LinkedIn and see your history with them
-- **Fit scores:** a number with reasons, so you know who to contact first
+- **Chrome extension (free):** save people, read past emails and change a deal's stage or next step beside a LinkedIn profile
+- **Pipeline (free):** your deals as a board, table or calendar, with days in stage
+- **New contacts:** 100 a month on Starter or 1,000 on Growth, shared with your teammates
+- **Email sequences (Starter):** unlimited emails from a connected inbox
+- **Templates:** your own messages, with {{first_name}} and {{company}} filled in
+- **LinkedIn steps (Growth):** the message is prepared and you press Send, which is wise because LinkedIn [doesn't allow unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387)
+- **Call notes and drafts (AI add-on):** after each online meeting
+- **Claude and ChatGPT connection (Starter):** ask "What's next on my open deals?" from the AI app you already use
 
 **Pros**
 
-- **Much less typing:** Emails, meetings and suggested updates land on the right deal.
-- **One tool for four or five jobs:** You won't be copying names between tabs.
-- **Answers come with proof:** You can click through to the email or call.
+- **Less typing after calls:** Notes and the next step are suggested, and you accept them with a click.
+- **A reason behind each fit score:** You can see that someone matches on title and misses on company size.
+- **Answers come with proof:** When Otto says the board meets on the 16th, you can open the email that says so.
+- **The extension is free to use:** You can save people from LinkedIn before asking your manager for a budget.
 
 **Cons**
 
 - **Your company may already have a CRM:** Moving is a team decision, and one rep on a separate system can cause confusion.
 - **No dialer:** If you make 60 calls a day, you'll want a calling tool too.
-- **It needs a transcript for call notes:** Your meeting tool or a notetaker has to provide one.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **It needs a transcript for call notes:** Turn on transcripts in Meet, Zoom or Teams, or upload a recording.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Email sync and outreach start on Starter, with 14 free days once you add a card.
 
-Omniscient is a great fit for a rep at a small company, where you can help choose the CRM. If your company runs on Salesforce or HubSpot and won't change, build your own set from the tools below.
+Omniscient fits a rep at a small company where the CRM is still open for discussion. One rep with the AI agent pays $39 a month on Starter or $89 on Growth. If your company runs on Salesforce or HubSpot and won't change, build your own set from the tools below: Granola for notes, Apollo for contacts and Claude for writing.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-tools-for-sales-reps&start=crm
@@ -423,7 +449,7 @@ Now read the result like this:
 
 Small improvements count. If your win rate went from 25% to 30%, you'd need about 67 first meetings in place of 80. That's one fewer every week for the same quota.
 
-If you want to see what you already know about someone while you're on LinkedIn, a browser extension helps with step five too:
+If you want to see what you already know about someone while you're on LinkedIn, a browser extension helps with step five too. Omniscient's panel shows Otto's brief at the top, such as "wants 40 seats live by March and asked for the security pack on Tuesday", with past emails, meetings and notes in the tabs below it:
 
 ![A person's record in the Omniscient side panel beside their profile, with a brief by Otto, contact details, and tabs for activity and notes](/assets/blog/product/extension-record.webp "Past conversations beside the profile, so your message can pick up where the last one stopped")
 
@@ -432,7 +458,7 @@ If you want to see what you already know about someone while you're on LinkedIn,
 - **You have no budget at all:** Claude, Granola, Hyperbound, Wispr Flow and Calendly all have free plans. Together they cover preparation, notes, practice and booking.
 - **You're an SDR:** Apollo or [Omniscient](/) for people, and Hyperbound for confidence.
 - **You're an account executive with bigger deals:** Sales Navigator, Granola and Claude.
-- **You work at a small company with no real CRM:** Omniscient, since it replaces several tools here.
+- **You work at a small company with no real CRM:** Omniscient, since the lead list, the sequences, the call notes and the pipeline come in one subscription.
 - **You sell in person:** Wispr Flow for notes, and take a look at our [best sales tools](/blog/best-sales-tools/) guide for route planners.
 - **Most of your replies come by LinkedIn:** Kondo.
 

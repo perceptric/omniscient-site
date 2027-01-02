@@ -144,15 +144,41 @@ An AI chat app is the lowest-cost way to test your questions on a small list. Yo
 
 ### Omniscient
 
-**[Omniscient](/)** is an agentic CRM for B2B teams, so lead finding, outreach and deals are in the same product. You describe your buyer in a sentence, and it [searches 808 million professionals](/product/find-leads/). It shows a few sample leads first, so you can adjust the description before you run the full search.
+**[Omniscient](/)** is an agentic CRM for B2B teams, so lead finding, outreach and deals are in the same product. Its AI agent, Otto, handles steps 2, 4 and 5 of this guide: the long list, the sample check and the work emails. Here's how the translation agency would use it.
 
-Each person comes with a reason they match, and each work email gets a grade before you send. People you already know are marked. You can also save a search as an agent that keeps looking every day and adds new people as it finds them. For timing, Omniscient shows job changes and hiring at your accounts.
+#### Build the list from one sentence
 
-![A lead list in Omniscient built from one sentence, with names, titles and companies and a button to save them](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from a one-sentence description")
+Type "Heads of regulatory affairs and quality at medical device companies with 30 to 500 employees in Massachusetts and Minnesota". Otto searches [808 million professionals](/product/find-leads/) by title, department, industry, company size, revenue and place. It repeats its plan in a sentence, so you can correct it before it starts.
 
-Starter costs $19 a month for the whole team, with 100 new contacts a month. Growth is $69, with 1,000 contacts and one LinkedIn sender. Another 1,000 contacts are $30 a month on either plan, and another LinkedIn sender is $50 on Growth. LinkedIn steps can go out from your own account or wait for you to send by hand. The agents that search every day come with the AI add-on, which is $20 a month for each person who uses it.
+You choose a list of 25, 50, 100, 250 or 500 people. Otto finds 8 first, and you mark each one Good fit or Not a fit. If a distributor shows up among the 8, mark it Not a fit and add "no distributors" before you press Looks right.
 
-It's a good fit if you want new leads and your pipeline in one system. A very specific search, such as "companies with a news page that mentions Japan", still needs the website-reading step above. There's also no plan for contact data alone. If you're happy with your current CRM, a separate database is a simpler choice, and Apollo's free plan is a good place to begin.
+![A lead list in Omniscient built from one sentence, with six names, titles and companies shown and a button to save them](/assets/blog/product/otto-find-leads.webp "One sentence in, and a list with names, titles and companies out")
+
+Current customers, companies with an open deal and anyone on your Do not contact list are left out. Each work email has a grade (A, B, D or F) for how safe it is to send to.
+
+#### Find companies with a reason to buy now
+
+On Growth, Otto can search open jobs on employers' own job boards. "Medical device companies that posted a regulatory affairs role in the last 30 days" gives you companies that may be preparing for a new market, and each lead links to the job post. You can mention that post in the first line of your email.
+
+To keep the list growing, press Keep finding 24/7. You set 10 to 100 leads a day and choose whether they're saved on their own or wait for your approval.
+
+#### Check how well each person fits
+
+Each saved person gets a fit score out of 100, from fixed rules such as title, seniority, industry, company size and place. You can open the score to see which rules matched. Here, the title and industry fit, and the company is slightly outside the size this team wants:
+
+![A LinkedIn profile with the Omniscient panel showing a fit score of 92 and five rules, four matched and one marked close](/assets/blog/product/extension-fit-score.webp "A score you can check, with the reason for each part")
+
+#### Write to them and answer replies
+
+Save the 80 people who fit as a list and add it to a workflow: a first email, a wait of four days, then a follow-up. A work mailbox sends up to 100 emails a day by default, between 9 and 5 in the recipient's time zone. Anyone who replies or books a meeting stops getting follow-ups, and replies are sorted into Interested, Not interested, Out of office and Other.
+
+![A workflow in Omniscient that waits three days, checks for a reply, then notifies the owner or sends an email in the same thread](/assets/blog/product/workflow.webp "A follow-up that only goes to people who haven't replied")
+
+For inbound leads, a form on your site creates the person and company, and assigns an owner by taking turns or by who has the fewest open deals.
+
+**What it costs:** Starter is $19 a month for the whole team, with 1 connected inbox and 100 new contacts a month. Growth is $69, with 3 inboxes, 1,000 contacts and one LinkedIn sender. Another 1,000 contacts are $30. Every plan, the free one included, comes with one lead list that follows your ideal customer and fills up to the plan's contacts. Searches you type to Otto, like the one above, need the add-on at $20 a month for each person who uses it, which also brings two more agents.
+
+It's a good fit if you want new leads and your pipeline in one system. A very specific search, such as "companies with a news page that mentions Japan", still needs the website-reading step above, because Otto's filters cover jobs, industry and size. There's also no plan for contact data alone. If you're happy with your current CRM, a separate database is a simpler choice, and Apollo's free plan is a good place to begin.
 
 ## Three habits that keep your results accurate
 

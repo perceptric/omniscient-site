@@ -65,58 +65,68 @@ What do you want from the connection?
 ### 1. Omniscient
 
 - **Best for:** Giving Claude or ChatGPT a CRM that stays up to date
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** MCP is on both paid plans, starting with [Starter at $19 a month](/pricing/) for the whole team. Growth is $69 with 3 inboxes and 1,000 new contacts. Otto, the built-in AI agent, is $20 a month for each person who uses it, and you don't need it to connect Claude
 
-Omniscient is an agentic CRM, which means an AI agent does part of the sales work. To [connect it](/product/mcp/), you paste one address into Claude, ChatGPT, or Cursor. An owner or admin approves the connection and chooses read only, or read and write. It can be turned off at any time.
+Omniscient is an agentic CRM for B2B sales teams, which means an AI agent can do part of the sales work in it. Its [MCP server](/product/mcp/) gives the same records to Claude, ChatGPT or Cursor, with more than 80 tools for reading and changing them.
 
-The server has five tools: search, open a record, list records, update a record, and add a note. It has no delete tool.
+MCP works best when the CRM holds real conversations. That's the main reason to look at Omniscient here: your emails and meetings are on the customer's page before you ask the first question.
 
-The quality of the answers comes from the records behind them. [Emails and meetings are saved](/product/email-sync/) to the right customer automatically, and [the important facts are kept](/product/omniscience/) with the quote they came from. This is what your AI app gets to read:
+#### Connect it with one address
+
+Copy the address from Settings and add it in Claude as a custom connector. Claude sends you to Omniscient, where an owner or admin signs in and presses Allow.
+
+![The MCP server section in Omniscient's settings, with the address to copy into Claude, ChatGPT or Cursor](/assets/blog/product/mcp-address.webp "The one address you need, with a copy button")
+
+The approve page lists what the app may do. Reading records is always on, and you decide whether it can also add and update them. Reading email and sending email are separate switches, and both start off. For a first week, turn off updates as well, so Claude can only look things up.
+
+![The approve page for connecting Claude to a workspace in Omniscient, listing search and read, add and update records, and add notes, with an Allow button](/assets/blog/product/connect-claude.webp "What Claude may do, before you press Allow")
+
+#### Ask about a real account
+
+[Email sync](/product/email-sync/) reads up to a year of Gmail or Outlook messages and files each thread under the right person, company and deal. Calendar meetings go to the same place. So "Find Lumen Health and tell me what we know" can return the open expansion deal and the next meeting, plus the latest messages if you turned on email reading.
+
+If you use Otto, the record also has a brief with facts, such as "Board meets on the 16th", each with [the customer's own words](/product/omniscience/). That covers the third test later in this guide, where you ask what a company requested and where the answer came from.
 
 ![The Lumen Health record in Omniscient with a brief at the top and three facts ringed, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "What Claude or ChatGPT reads when you ask about this company")
 
-Omniscient also has its own agent, Otto, which finds leads for you. You can also [ask Otto the same kinds of questions](/product/ask-ai/) without a second AI app, and it drafts your follow-ups.
+#### Update the pipeline from the chat
 
-The Chrome extension gives you the same records in a side panel while you browse. You can search your CRM, add a note, or save someone new, which gives your AI app more to work with:
+After a call, you can type: "Move Lumen Health to Negotiation, set the amount to $48,000 and add a note that Daniel needs SAML confirmed." Claude changes the stage and the amount, then adds the note under your name. In Omniscient, the field history shows the old value, the new one and when it changed.
 
-![The People tab of the Omniscient side panel, listing people in the CRM](/assets/blog/product/extension-people-tab.webp "Your CRM in a side panel")
+It works for lists as well. Paste 60 people from a trade show and ask Claude to add them as contacts, since up to 100 records can be updated in one request. If something is deleted by mistake, it goes to Trash and can be restored for 30 days.
 
-Here are Omniscient's main features:
+#### Ask inside the CRM when you don't have Claude open
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+[Ask Otto](/product/ask-ai/) answers the same kinds of questions in the app. In this example, the question was "Which deals need my attention this week?" The answer names three deals, says what each one is waiting for, and ends with a suggested amount and a Confirm button.
+
+![Otto listing three deals that close in the next two weeks, with a card to set the Lumen Health amount to $48,000 and a Confirm button](/assets/blog/product/otto-deals-this-week.webp "The same records, without a second AI app")
+
+Here are Omniscient's main features for working with AI apps:
+
+- **MCP server (Starter):** more than 80 tools, with up to 600 calls a minute and 20 emails an hour
+- **Separate permissions (Starter):** changing records, reading email and sending email are each turned on or off
+- **Email and calendar sync (Starter):** Gmail, Outlook and other mailboxes, with 1 inbox on Starter and 3 on Growth
+- **API and webhooks (Starter):** 600 requests a minute for each key, and events such as opportunity.stage_changed
+- **Custom objects and fields (free):** up to 50 kinds of records beyond companies, people and deals
+- **Lead list (free):** people who fit your ideal customer, with verified work emails, until your plan's contacts are used
+- **Call notes (AI add-on):** written from Google Meet, Zoom or Teams transcripts and saved on the deal
+- **Roles and audit logs (Starter):** who may see or edit each field, and a record of sign-ins and security changes
 
 **Pros**
 
-- **MCP on both plans:** You can connect an AI app on Starter, at $19 a month for the whole team.
-- **Records that fill in automatically:** Emails and meetings are saved for you, so there's more for the AI to read.
-- **No delete tool:** An AI app can't remove a record, whichever access level you choose.
-- **Open to developers:** There's [an API and webhooks](/developers/) if you want to build something yourself.
+- **The conversations are there to read:** Synced emails and meetings give Claude more than a stage and an amount.
+- **MCP at $19 for the whole team:** Starter includes it, with no charge for each person who connects.
+- **Email access is opt-in:** An AI app can use your records without reading a single message.
+- **Deletes can be undone:** Records removed through the connection wait in Trash for 30 days.
 
 **Cons**
 
 - **Approval is needed:** An owner or admin has to approve each connection, so a rep can't set it up alone.
-- **A short list of tools:** The five tools cover records and notes. HubSpot does more with reports and marketing emails.
-- **Call notes cost extra:** Notes and deal updates from calls need the AI add-on, at $20 a month for each person. Without it, your AI app reads synced emails, meetings and your own notes.
+- **You paste the address yourself:** HubSpot and Attio are in Claude's directory, which saves a step.
+- **No MCP on the free plan:** HubSpot and Attio include it for $0.
+- **Call notes cost extra:** Without the AI add-on, your AI app reads synced emails, meetings and the notes you type.
 
-On Growth, with the AI agent for everyone, five people pay $169 a month and share 1,000 new contacts. Another 1,000 contacts cost $30. You can start free with 25 contacts and no card, and a 14-day trial begins when you add a card to connect your inbox. [The full price list is here](/pricing/).
-
-Choose Omniscient if your AI app often can't find anything about a customer, because emails and meetings are saved without any typing. If you want AI to work on marketing data as well, HubSpot is the better choice.
+Choose Omniscient if your AI app often can't find anything about a customer, because emails and meetings are filed without typing. Five people pay $19 a month on Starter with one synced inbox, or $169 on Growth when all five use Otto. Another 1,000 contacts cost $30. If you want AI to work on marketing data as well, HubSpot is the better choice, and Close gives you the finest control over what an AI app may do. [The full price list is here](/pricing/).
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-mcp-crm&start=crm
@@ -620,7 +630,7 @@ This table shows all 14 side by side:
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | - | Fills itself in, read only or read and write | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | - | Emails and meetings on each record, with 80+ tools | [From $19 a month for the whole team](/pricing/)
 HubSpot | hubspot.com | - | Sales, marketing and service data | $0
 Attio | attio.com | - | Custom records and SQL on Ultra | $0
 Pipedrive | pipedrive.com | - | Every action in the change log | See Pipedrive's site
@@ -640,7 +650,7 @@ The next one shows what AI can do in each:
 
 | CRM | What AI can change | How you connect |
 |---|---|---|
-| Omniscient | Read only, or read, update and add notes | Server address |
+| Omniscient | Read only, or create, update and move to Trash. Email is a separate switch | Server address |
 | HubSpot | Create and update, no delete | Directory |
 | Attio | Create and update | Directory |
 | Pipedrive | Create and update | Directory |
@@ -681,7 +691,7 @@ If you already use one of these CRMs, connect it first and see how far it gets y
 
 If you're starting fresh, decide what matters most. Close is the best choice for control, and HubSpot is best for marketing data. Clarify suits a big team on a small budget, and Streak suits a team that works in Gmail.
 
-If you want records that fill in from your email and meetings, so your AI app has more to read, choose [Omniscient](/). You can [start for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-mcp-crm&start=crm).
+If you want records that fill in from your email and meetings, so your AI app has more to read, choose [Omniscient](/). Its server has more than 80 tools, and MCP starts on the $19 plan. You can [start for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-mcp-crm&start=crm) with the CRM itself.
 
 A good first step this week is to connect one CRM and ask it about your next meeting. We hope the answer saves you some preparation.
 
@@ -691,15 +701,15 @@ You can read more in the [best AI CRMs](/blog/best-ai-crm/) and in the guide to 
 Q: Which CRMs have an MCP server?
 A: All 14 CRMs in this guide have an official one, including Omniscient, HubSpot, Attio, Pipedrive, Zoho CRM and Salesforce. So do monday CRM and Nutshell.
 Q: Is MCP free with a CRM?
-A: Usually. HubSpot, Attio, Pipedrive, Close and folk include it in every plan, and so does Omniscient. Pipedrive has a usage limit, Streak has it on paid plans, and Capsule has it from Growth. You may also need a paid plan for your AI app.
+A: Usually. HubSpot, Attio, Pipedrive, Close and folk include it in every plan. Omniscient has it on both paid plans, from $19 a month for the whole team. Pipedrive has a usage limit, Streak has it on paid plans, and Capsule has it from Growth. You may also need a paid plan for your AI app.
 Q: Which MCP CRM works best with Claude?
 A: HubSpot, Attio, Pipedrive, Zoho CRM, Close, Clarify, Day AI and Capsule are all in Claude's directory, so those are the fastest to connect. With Omniscient, folk and Nimble, you paste in an address, which is one extra step.
 Q: Can an AI app delete CRM records through MCP?
-A: Only if the CRM offers it and you allow it. Close has it on its highest access level. Zoho CRM and Nimble can delete too, and both keep the record in a bin so you can restore it. HubSpot, Capsule and Omniscient don't have a delete tool.
+A: Only if the CRM offers it and you allow it. Close has it on its highest access level. Zoho CRM and Nimble can delete too, and both keep the record in a bin so you can restore it. In Omniscient, a connection with write access can move a record to Trash, where it can be restored for 30 days, and a read-only connection can't. HubSpot and Capsule don't have a delete tool.
 Q: Is MCP better than a CRM with built-in AI?
 A: They're good at different things. Built-in AI works in the background on your emails and calls. MCP helps when you want to use that data in Claude or ChatGPT, for example while you're writing or planning.
 ```
 
 ```cta
-Give Claude and ChatGPT customer records that stay up to date. Start free in Omniscient with the CRM and 25 contacts.
+Give Claude and ChatGPT customer records that include your emails and meetings. Start free in Omniscient with the CRM and 25 contacts.
 ```

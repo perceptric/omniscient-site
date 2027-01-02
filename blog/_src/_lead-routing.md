@@ -97,7 +97,7 @@ Your current CRM may already do this, though often on a middle or higher plan. T
 
 | Tool | How it routes | Price for routing |
 |---|---|---|
-| [Omniscient](/product/workflows/) | Sets the owner in turn or by territory, then alerts them and can send a first email | From $19 a month for the whole team |
+| [Omniscient](/product/workflows/) | Existing owner first, then in turn or to whoever has the fewest open deals | From $19 a month for the whole team |
 | [Pipedrive](https://support.pipedrive.com/en/article/automatic-assignment) | Rules send leads or deals to a person, a team in turn, or the existing owner | Professional and higher plans. [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing) |
 | [HubSpot](https://knowledge.hubspot.com/workflows/assign-and-rotate-record-owners-using-workflows) | A workflow action rotates records between people or a team | $90 to $100 per seat a month on Professional, plus $1,500 for onboarding |
 | [Calendly](https://calendly.com/pricing) | Qualifies people in a form, then shows the right person's calendar | $16 per seat a month on Teams, billed yearly |
@@ -113,20 +113,46 @@ You're also choosing a CRM | [= Omniscient] | {tryomniscient.com} Routing, outre
 
 ### Omniscient
 
-[Omniscient](/) is an agentic CRM where routing is part of a workflow. A website form, a webhook, or a Facebook or Instagram lead ad starts it. The workflow then sets the owner in turn or by territory, sends them a Slack alert, and can send a first email from their own mailbox. If the company is already in the CRM, the new lead is matched to it and duplicates are merged.
+[Omniscient](/) is an agentic CRM for B2B teams, so the lead, the first reply and the deal that follows are in one product. Its routing covers three of the methods in the table above: existing owner, round robin and load. It doesn't route by territory or company size.
+
+#### How a lead gets its owner
+
+In Settings, Capture, you choose Take turns or Fewest open opportunities and tick the people who take part. If someone is on vacation, untick them. Account owner first is a separate checkbox, and it's rule 1 from the example: a lead from a company you already know goes to the person who owns it.
+
+![Lead assignment in Omniscient set to Take turns with three of four people picked and Account owner first ticked, above a form and a webhook](/assets/blog/product/lead-capture.webp "Three people take turns, and existing accounts go to their owner")
+
+#### Where the lead comes from
+
+You can build a form in Omniscient and embed it on your site, with the fields you need: work email, state and number of employees. Forms from Typeform, Tally, Jotform and Webflow connect directly, and anything else can post to a webhook address. Each entry creates the person and the company, and the source and campaign tags stay on the person.
+
+![The New form window in Omniscient with a source, a list of fields to tick, a button label and a thank-you message](/assets/blog/product/new-form.webp "Keep the form to the fields that help the owner")
+
+#### What happens in the first minutes
+
+The new owner gets an email with the person's name and the form. To add the alert and the first reply, you'd build a workflow that starts when a person is created. It notifies the owner in the app and in Slack, then sends a short email from the owner's connected mailbox. If the buyer answers, the remaining steps stop.
+
+#### Rules 3, 4 and 5 by hand
+
+For Nadia's larger companies and the three regions, the manager would do the sorting. Save a view of this week's leads with State and Employees showing, tick the rows for one region, and change the owner for all of them at once:
+
+![The People table in Omniscient with three rows ticked and a bar of bulk actions above them](/assets/blog/product/bulk-edit.webp "Tick several leads and edit them together")
+
+That's workable at 130 leads a month, and slow at 500.
 
 **Pros**
 
-- **The first reply is included:** One workflow assigns the lead, alerts the owner and emails the buyer.
-- **No upgrade for routing:** Workflows and website forms come with both plans. Seven people pay $209 a month on Growth with the AI agent for everyone, compared with at least $630 on HubSpot Professional. Growth connects up to 3 inboxes.
+- **The owner check comes first:** A returning customer's request reaches the person who knows the account.
+- **No upgrade for routing:** Assignment, workflows and website forms come with both paid plans. Seven people pay $209 a month on Growth with the AI agent for everyone, compared with at least $630 on HubSpot Professional.
+- **The first reply is included:** One workflow alerts the owner and emails the buyer.
 
 **Cons**
 
-- **Made for simpler rules:** A large team with many product lines will need a more advanced routing engine.
+- **No territory or size rules:** You'd assign those leads by hand, while Pipedrive can apply all five rules from the example.
+- **Three inboxes at most:** Growth connects 3, so only three of the seven reps could have a first email sent from their own address.
 - **More than you need for routing alone:** Starter's price is lower than the $112 a month Calendly charges for seven seats, but setting up a CRM only makes sense if you'll use the rest of it as well.
 - **Shorter track record:** It's newer than Pipedrive and HubSpot.
 
-Choose it if you're looking for a CRM and want inbound leads, outreach and deals together. If you're happy with your current CRM, routing alone isn't a good reason to switch.
+Choose it if you're looking for a CRM, your reps all sell the same thing, and you want inbound leads and deals together. If you route by region or company size, Pipedrive or HubSpot is the better choice. If you're happy with your current CRM, routing alone isn't a good reason to switch.
 
 ### Pipedrive
 

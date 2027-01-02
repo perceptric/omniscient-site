@@ -183,11 +183,19 @@ Three habits make them easier to use:
 
 If your calls happen on Zoom, Google Meet or Teams, software can write most of the note for you.
 
-[Omniscient](/product/calls-email-intelligence/) is an agentic CRM for the whole sales motion. For calls, it reads the transcript those apps create and saves a summary, action items and the buyer's key quotes on the deal. It also suggests the next step and any change to the stage or amount. It works with notetakers such as Fathom and Fireflies, and you can upload a recording. Call notes come with its AI add-on, at [$20 a month for each person who uses it](/pricing/), on top of a plan from $19 for the whole team.
+[Omniscient](/product/calls-email-intelligence/) is an agentic CRM that writes the note from the transcript those apps make, so no bot joins the call. You choose whether it covers all meetings, external ones only or none. If you already use Fathom or Fireflies, the summary email it sends you is matched to the right meeting.
 
-![Call notes on a deal in Omniscient: a short summary, what we learned and next steps with names](/assets/blog/product/call-notes.webp "Call notes saved on the deal in Omniscient")
+The note follows much of the template above. For the call with Dev, you'd find the insurer and the May 1 renewal under "What we learned", and the three actions under "Next steps" with a name on each. This is the same layout for another call:
 
-It doesn't have a phone dialer, so it won't capture an ordinary phone call by itself. If you spend most of your day calling mobile numbers, a CRM with calling built in, such as Close, is a better fit. The template on this page works for phone calls too.
+![Notes from a call called Brightline rollout planning in Omniscient, with a two-sentence summary, three points under What we learned and three next steps with a name on each](/assets/blog/product/call-notes.webp "A summary, what was learned and next steps with a name on each")
+
+It also saves you from typing the next step twice. After the call, the deal shows suggested changes, such as Close date to May 1 and Next step to "Send the insurer letter example by Thursday", each with the sentence Dev said. You press the check mark to save one or the X to skip it.
+
+![A deal in Omniscient where a new close date and a more exact next step are suggested under the current values, with a check mark and an X beside each](/assets/blog/product/suggested-updates.webp "The next step gets its own field, as in habit 1 above")
+
+Call notes come with the AI add-on, at [$20 a month for each person who uses it](/pricing/), on top of a plan from $19 for the whole team.
+
+Omniscient doesn't have a phone dialer, so it won't capture an ordinary phone call by itself. You can upload a recording of up to 500 MB if everyone agreed to it. If you spend most of your day calling mobile numbers, a CRM with calling built in, such as Close, is a better fit. The template on this page works for phone calls too.
 
 Even with automatic notes, add "could stop it" and "ask next time" yourself. A summary covers what was said, and those two lines depend on your own judgment about what wasn't.
 

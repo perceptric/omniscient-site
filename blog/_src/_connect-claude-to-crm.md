@@ -85,7 +85,7 @@ These are the addresses for two CRMs in this guide:
 - **Omniscient:** `https://app.tryomniscient.com/api/mcp`
 - **folk:** `https://mcp.folk.app/mcp`
 
-In Omniscient, an owner or admin of your workspace approves the connection and picks read only, or read and write. In folk, Claude gets the same access that you have.
+In Omniscient, an owner or admin of your workspace signs in, checks a short list of what Claude may do and presses Allow. They can pick read only, or read and write. In folk, Claude gets the same access that you have.
 
 You can test either one with a question you know the answer to, such as when you last spoke to a certain customer.
 
@@ -151,27 +151,34 @@ For longer questions, HubSpot suggests using Claude's latest models. It also hel
 
 Claude helps when you open it and ask. If you want something to happen after every call, or as soon as an email arrives, set it up in the CRM. Most of the CRMs in this guide have workflows or AI features for this, and the plan they start on varies.
 
-[Omniscient](/) is one example. It's an agentic CRM for B2B teams, which means it has a built-in agent that does some of the work for you. It writes notes from your Google Meet, Zoom and Teams transcripts and suggests what to change on the deal. The suggestions are ringed in this screenshot:
+### How this works in Omniscient
 
-![A deal in Omniscient with suggested updates to the close date and next step ringed, each with buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "Suggested updates on a deal in Omniscient after a call")
+[Omniscient](/) is one example. It's an agentic CRM for B2B sales teams, which means it has a built-in AI agent, Otto, that works on your records without a prompt. Claude can then read the results. Here's how the two share the weekly routine above.
 
-This also improves what Claude can tell you, because it has current records to read. For a quick fact about one person, the Omniscient Chrome extension shows their record next to their LinkedIn profile or email, so you don't need to open a chat.
+**After each call, Otto does the writing.** It takes the transcript that Google Meet, Zoom or Teams makes and writes the notes on the deal. Say the buyer mentions that the CFO needs a security questionnaire by Friday. Otto suggests a next step and a new close date, and you press the check mark on each one:
 
-![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "The Omniscient Chrome extension beside a LinkedIn profile")
+![A $96,000 deal in Omniscient with two suggestions ringed, a close date of December 18 and a next step to send the security answers to Tom by Friday](/assets/blog/product/suggested-updates.webp "Two suggestions on the deal after a call, with no note to paste")
 
-Here are Omniscient's main features:
+**On Monday, Claude reads the results.** Your question about deals that close this month now returns "Send the security answers to Tom by Friday" as the next step, because the field was filled in. To connect it, paste the address from earlier and approve this screen:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+![The Connect Claude to Northwind screen in Omniscient, listing search and read, add and update records, and add notes, with Cancel and Allow buttons](/assets/blog/product/connect-claude.webp "The approval screen an owner or admin sees")
 
-It's a good fit if you want lead finding, outreach and deals in one place. There are a few reasons to choose something else. Omniscient has no built-in phone dialer, so Close suits teams that call all day. It doesn't send newsletters or other bulk marketing email, which HubSpot does. And because it isn't in Claude's directory, you add it with the server address above.
+**On Wednesday, a workflow sends the reminders.** In place of asking Claude for deals with no reply, you set a rule once. When a deal moves to Proposal, it waits three days, checks for a reply and sends a short email in the same thread if there isn't one.
+
+![The Runs tab of an Omniscient workflow called Follow up on proposals, with 9 emails sent, 3 replies and four people at different steps](/assets/blog/product/workflow-runs.webp "Nine follow-ups sent and three replies, with each person's next step")
+
+Here are Omniscient's main features for a team that uses Claude:
+
+- **Claude connection (Starter):** more than 80 tools, and up to 100 records updated at once
+- **Email and calendar sync (Starter):** up to a year of history, from 1 inbox on Starter or 3 on Growth
+- **Workflows (Starter):** emails, waits, branches, field updates and Slack alerts, with up to 50 steps
+- **Call notes, briefs and deal updates (AI add-on):** for external meetings only, or for all of them
+- **Lead finding (free):** people who fit your ideal customer arrive in one list, up to your plan's contacts. Searching for other buyers in a sentence needs the AI add-on
+- **Chrome extension (free):** a person's record beside their LinkedIn profile, for a quick fact without opening a chat
+
+Omniscient is [$19 a month for the whole team](/pricing/) on Starter and $69 on Growth, plus $20 a month for each person who uses Otto. It's a good fit if you want lead finding, outreach and deals in one place.
+
+There are a few reasons to choose something else. Omniscient has no built-in phone dialer, so Close suits teams that call all day. It doesn't send newsletters or other bulk marketing email, which HubSpot does. And because it isn't in Claude's directory, you add it with the server address above.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=connect-claude-to-crm&start=crm
@@ -191,7 +198,7 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 Connecting Claude to your CRM takes only a few minutes for one person. Search the directory first, use a custom connector if your CRM isn't there, and let each person sign in with their own account. Keep Claude on read only for the first week, and add changes one type at a time.
 
-The quality of the answers depends on what's in the CRM. If yours is often out of date, look for one that records emails and meetings on its own. Omniscient does that, and it [connects to Claude](/product/mcp/) on every plan. If you're still choosing a CRM, [what an AI CRM is](/blog/what-is-an-ai-crm/) is a helpful place to start.
+The quality of the answers depends on what's in the CRM. If yours is often out of date, look for one that records emails and meetings on its own. Omniscient reads new mail every few minutes and files it on the right customer, and it [connects to Claude](/product/mcp/) on both paid plans, from $19 a month for the whole team. If you're still choosing a CRM, [what an AI CRM is](/blog/what-is-an-ai-crm/) is a helpful place to start.
 
 Once you're connected, try the Monday question from the routine above. It only reads your data, and it'll quickly show you how useful this can be for your team.
 
@@ -199,9 +206,9 @@ Once you're connected, try the Monday question from the routine above. It only r
 Q: Can Claude connect to your CRM?
 A: Yes, if your CRM is in Claude's Connectors Directory or has an MCP server. HubSpot, Attio, Pipedrive, Close, Clarify and Day AI are in the directory. You can add folk and Omniscient with their server address.
 Q: Is the Claude connection to a CRM free?
-A: Claude allows one custom connector on its Free plan. Some CRMs ask for a paid Claude plan, including HubSpot. On the CRM side, HubSpot, Attio, Pipedrive, Close, folk and Omniscient include the connection in every plan.
+A: Claude allows one custom connector on its Free plan. Some CRMs ask for a paid Claude plan, including HubSpot. On the CRM side, HubSpot, Attio, Pipedrive, Close and folk include the connection in every plan. Omniscient includes it in Starter and Growth.
 Q: Can Claude update deals in a CRM?
-A: Yes, if you give it write access. Set write tools to Always ask, so Claude shows you the change before it saves. In Omniscient, you can also choose a read-only connection.
+A: Yes, if you give it write access. Set write tools to Always ask, so Claude shows you the change before it saves. In Omniscient, you can also choose a read-only connection when you approve it.
 Q: Can a whole team use one connection?
 A: An owner adds the connector once for a Team or Enterprise plan, then each person signs in with their own CRM login. This keeps everyone inside their own permissions.
 Q: Does Claude work with Salesforce or Zoho CRM?
@@ -209,5 +216,5 @@ A: Search Claude's directory for the name first. If it isn't there, check the ve
 ```
 
 ```cta
-Give Claude a CRM that's always up to date. Start free in Omniscient with the CRM and 25 contacts.
+Give Claude a CRM where emails, meetings and next steps are already filled in. Start free in Omniscient with the CRM and 25 contacts.
 ```

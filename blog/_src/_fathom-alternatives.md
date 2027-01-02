@@ -18,7 +18,7 @@ This guide compares 12 Fathom alternatives for that next stage. For each one, yo
 If you'd like a short answer:
 
 - **tl;dv** if you want a similar recorder with CRM field mapping on a lower plan
-- **Omniscient** if you want your calls to run the deal: notes, updates, follow-ups and the CRM
+- **Omniscient** if you want each call to end with notes, suggested deal changes and a drafted follow-up in one CRM
 - **Fireflies** if your notes have to reach lots of other apps
 
 ## What does Fathom do well?
@@ -49,7 +49,7 @@ Say six of your ten calls ended with you copying notes into the CRM and writing 
 
 ```tools
 tl;dv | tldv.io | Recorder with CRM field mapping and consent tools | Free, then $18 a seat/mo billed yearly | Growing teams that still want a recorder
-Omniscient | tryomniscient.com | CRM that updates deals and drafts follow-ups | From $19/mo for the whole team, plus $20 for each person who uses the AI | Sellers who want less to do after a call
+Omniscient | tryomniscient.com | CRM with call notes, suggested deal changes and drafted follow-ups | From $19/mo for the whole team, plus $20 for each person who uses the AI | Sellers who type up every call in a CRM
 Fireflies | fireflies.ai | Note taker with many connections | Free, then $10 a seat/mo billed yearly | Teams with lots of apps
 Grain | grain.com | Recorder made for clips and team learning | Free, then $15/mo billed yearly | Sharing customer moments
 Granola | granola.ai | Notepad that needs no bot | Free, then $14 a user/mo | People who take their own notes
@@ -95,40 +95,64 @@ tl;dv is the simplest move for a team that has outgrown the three-person CRM lim
 
 ### 2. Omniscient
 
-- **Best for:** founders and salespeople who spend longer on the admin after a call than on the call.
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** founders and salespeople who copy Fathom notes into a CRM, change the deal and write the recap after every call
+- **Pricing:** [From $19 a month](/pricing/) for your whole team. Call notes, deal updates and drafts come from the AI agent, which is another $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that takes what was said on a call and moves the deal forward with it. You can keep Fathom as your recorder, since the two connect, or use the transcript that Google Meet, Zoom or Teams makes for you.
+[Omniscient](/) is an agentic CRM for B2B sales teams. A CRM is the shared record of your customers and deals, and "agentic" means an AI agent, called Otto, does part of the work in it. For someone leaving Fathom, the relevant part is what happens after you hang up: Otto writes the notes, suggests changes to the deal and drafts your follow-up email.
 
-After the call, the summary and action items are on the deal. If the buyer gave you a new date, it's waiting as a suggestion with their exact words. You say yes, and the deal is right for everyone. A follow-up email is drafted, and if nothing comes back, a workflow can send the next one and stop when they reply.
+It doesn't record calls. It reads the transcript that Google Meet, Zoom or Microsoft Teams makes, so no bot joins. You can also keep Fathom as the recorder, because Omniscient matches Fathom's summary emails to the right meeting.
 
-![A deal in Omniscient called Brightline Freight, Platform rollout, where a new close date and a clearer next step are waiting to be accepted](/assets/blog/product/suggested-updates.webp "The deal, a moment after the call, with two changes to approve")
+#### Notes that are already on the deal
 
-On weekday mornings, a short email shows your meetings, the messages waiting for an answer and the deals that need you. Because the CRM and outreach are in the same product, you can also find new buyers, contact them by email, text or LinkedIn, and see all their replies sorted in one place.
+In the call notes settings, you choose external meetings only, all meetings or none. After a call, the Notes tab of that meeting holds a summary, what you learned and the next steps for each side. In the notes below, the buyer's rollout starts with Chicago in January, the CFO signs once a security questionnaire is answered, and each next step starts with the person who took it on.
 
-![A morning email from Omniscient that says today has 2 meetings and 3 emails to answer, with 2 deals that need attention, followed by the names and times](/assets/blog/product/morning-digest.webp "Your day in one email, before the first call")
+![Call notes in Omniscient for a Brightline rollout planning meeting, with a summary, what was learned and next steps for Jordan and Sofia](/assets/blog/product/call-notes.webp "Notes written from a Google Meet transcript, with a name on each next step")
 
-Here are Omniscient's main features:
+The same notes show on the company and the open deal, so there's nothing to copy across. If a call happened somewhere else, upload its transcript or a recording of up to 500 MB from the meeting's page.
 
-- **Notes and action items** saved on the right deal
-- **Suggested updates with quotes** from calls and emails
-- **Drafted follow-ups** and workflows that stop on a reply
-- **Meeting briefs and a morning summary**
-- **Lead finding and outreach** on both plans, with LinkedIn on Growth
-- **Imports** from other CRMs or a file
+#### Deal fields that change with one click
+
+Fathom keeps field sync for its Business plan. Here, Otto compares what was said with the deal and puts a suggestion under any field that looks out of date. Say the buyer tells you, "We'd like this signed by the 18th, once Tom has your security answers." You'd see a new close date of December 18 and a more exact next step, each with the sentence it came from. Press the check mark to save a suggestion or the X to drop it.
+
+![A Brightline Freight deal in Omniscient at $96,000 in Negotiation, with a suggested close date of Dec 18 and a suggested next step under the current ones](/assets/blog/product/suggested-updates.webp "Two suggestions after the call, each with a check mark and an X")
+
+#### The follow-up email and the one after it
+
+Ask Otto for "a recap to Sofia with the two things we owe her", and it writes the email from the call notes, the thread and your Knowledge, which is where your team keeps its prices and product facts. You edit the draft and send it from Omniscient or your own inbox.
+
+If you'd like a second nudge, build a workflow that starts when a meeting ends with notes, waits three days and sends an email you wrote. It stops for anyone who replies or books another meeting.
+
+#### A one-page brief before the next call
+
+Up to a day ahead, each meeting gets a prep brief. It covers why you're meeting, who's coming, where the deal stands, what's still open and a few questions to ask. That replaces scrolling through old Fathom summaries to remember what you promised.
+
+![A prep brief in Omniscient for a Lumen Health expansion review, with who is coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "The brief for a second call, built from earlier emails and notes")
+
+Here are Omniscient's main features for a team leaving Fathom:
+
+- **Call notes (AI add-on):** from Meet, Zoom or Teams transcripts, and they don't use AI credits
+- **Deal suggestions (AI add-on):** stage, amount, close date and next step, each with the customer's words
+- **Meeting briefs (AI add-on):** one page for each upcoming meeting
+- **Ask Otto (AI add-on):** questions such as "What did Brightline agree to on the last call?"
+- **Morning digest (Starter):** one weekday email with today's meetings, emails to answer and deals that need attention
+- **Email and calendar sync (Starter):** Gmail, Outlook or another mailbox, up to a year back, for 1 inbox on Starter or 3 on Growth
+- **Workflows (Starter):** follow-ups that start from a meeting, a reply or a stage change
+- **Lead finding (free):** one list of new people who match your ideal customer, with 100 contacts a month on Starter or 1,000 on Growth
 
 **Pros**
 
-- **The deal looks after itself more:** you approve, it files.
-- **Works with Fathom:** your team can keep recording the way they do now.
-- **No limit on who has CRM access:** the whole team can log in on either plan, and you pay for the AI only for the people who use it.
+- **Logins for everyone:** Teammates are unlimited on both paid plans, so anyone can open a deal and read its call notes.
+- **Fields updated from the call:** You approve a close date or next step with a check mark, where you'd otherwise type it.
+- **Fathom can stay:** Its summary emails are matched to the meeting, so the team keeps the recorder it knows.
 
 **Cons**
 
-- **No recorder of its own:** clips and playlists stay in Fathom or another recorder.
-- **You'd be choosing a CRM too:** it's a bigger decision than a notetaker.
+- **No recordings or clips:** Video, playlists and call scores stay in Fathom or another recorder.
+- **The notes cost extra:** Each person who wants them needs the $20 AI add-on, while Fathom's free plan already writes summaries.
+- **Three inboxes at most on Growth:** A team of four would connect three mailboxes, and the fourth person's emails wouldn't sync.
+- **It replaces your CRM:** You'd import your deals and learn a new pipeline, which takes longer than swapping notetakers.
 
-Choose Omniscient if most of your ten calls ended in typing. If you only want better recordings, tl;dv or Grain is a smaller step.
+Choose Omniscient if most of your last ten calls ended with you typing in a CRM. Four people pay $149 a month on Growth with the AI for everyone, or $99 on Starter. If you're happy with your CRM and only want another recorder, tl;dv is the smaller step, and Grain is better for sharing clips.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=fathom-alternatives&start=crm
@@ -340,7 +364,7 @@ Here are Sybill's main features:
 - **Field updates are expensive:** $90 a seat compared with $25 on Fathom Business.
 - **Less useful for the wider company:** it's made for sellers.
 
-Sybill is worth trying if email writing eats your afternoons. Price it beside Omniscient, which drafts follow-ups and includes the CRM.
+Sybill is worth trying if email writing eats your afternoons. Price it beside Omniscient, which drafts the recap from the call notes and has the deal, pipeline and contacts in the same place.
 
 ### 10. Read AI
 
@@ -458,7 +482,7 @@ Bluedot Business | $128 | Video with no bot
 Omniscient Growth with AI | $149 | Billed monthly, with the CRM, lead lists and outreach
 ```
 
-Omniscient costs the most here because it replaces the CRM as well. If you'd keep paying for a CRM beside a notetaker, add the two together before you compare.
+Omniscient costs the most here because it replaces the CRM as well. Four people on Starter with the AI pay $99, with outreach from one inbox and 100 new contacts a month. If you'd keep paying for a CRM beside a notetaker, add the two together before you compare.
 
 ## How to move from Fathom without losing anything
 
@@ -474,7 +498,7 @@ Then take one minute for consent. Rules vary by country and state, so check the 
 ## Which Fathom alternative should you choose?
 
 - **You like Fathom and need the CRM for more people:** tl;dv.
-- **You're tired of typing after calls:** Omniscient, with Fathom as the recorder if you like it.
+- **You retype every call into a CRM:** Omniscient, with Fathom as the recorder if you like it.
 - **Your CRM isn't on Fathom's list:** Fireflies.
 - **The whole company learns from customers:** Grain.
 - **You'd rather have no bot:** Granola for text, or Bluedot for video.
@@ -496,11 +520,11 @@ You might also find these useful:
 
 ```faq
 Q: What is the best Fathom alternative?
-A: tl;dv is the closest swap, and it maps notes to CRM fields on a lower plan than Fathom does. Omniscient is the better pick for salespeople who want each call to update the deal and lead to a follow-up. Granola and Bluedot are best if you don't want a bot.
+A: tl;dv is the closest swap, and it maps notes to CRM fields on a lower plan than Fathom does. Omniscient is the better pick for salespeople who want a new close date or next step suggested on the deal after each call, with a follow-up drafted. Granola and Bluedot are best if you don't want a bot.
 Q: Is there a free alternative to Fathom?
 A: tl;dv, Fireflies, Grain, Granola, MeetGeek, Sybill, Read AI and Circleback all have free plans you can keep using. Fellow and Bluedot give you five free notes or meetings to try. Fathom's own free plan is among the most generous, so check the limits on history and AI notes before you move.
 Q: Can you use Fathom with Omniscient?
-A: Yes. Fathom records the call, and Omniscient turns the conversation into notes, deal updates and a follow-up draft. Your team can keep the recorder it knows.
+A: Yes. Fathom records the call and emails its summary, and Omniscient matches that email to the meeting, the person and the open deal. You can also connect Fathom in Integrations, so Otto can look something up there when you ask. Past recordings stay in Fathom, since the connection doesn't copy them over.
 Q: Does Fathom limit CRM access?
 A: On Free, Premium and Team, up to three people from the same company can sync with the CRM. Business removes that limit and adds updates to individual fields.
 Q: Which Fathom alternatives have call coaching?
@@ -508,5 +532,5 @@ A: Grain, tl;dv and Fireflies have coaching or conversation reports on their Bus
 ```
 
 ```cta
-Let your calls keep your deals up to date and your follow-ups ready. Start free in Omniscient with the CRM and 25 contacts.
+Get call notes, suggested deal changes and a drafted follow-up after each customer call. Start free in Omniscient with the CRM and 25 contacts.
 ```

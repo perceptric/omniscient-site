@@ -18,7 +18,7 @@ So this guide to Fireflies alternatives starts with the limit. Find yours in the
 In a hurry? These three cover most situations:
 
 - **Fathom** if you want free recordings without a storage cap
-- **Omniscient** if you want the call to update the deal and prepare the follow-up
+- **Omniscient** if you want each call to suggest the new stage, date or next step on the deal and draft the follow-up
 - **Granola** if you'd like to be done with bots
 
 ## What is Fireflies good at?
@@ -49,7 +49,7 @@ Keep it if your team relies on a connection that others don't have, or if Busine
 
 ```tools
 Fathom | fathom.ai | Recorder with unlimited free recordings | Free, then $16/mo billed yearly | Leaving storage limits behind
-Omniscient | tryomniscient.com | CRM that turns calls into deal updates | [From $19 a month for the whole team](/pricing/) | Sales teams that want less admin
+Omniscient | tryomniscient.com | CRM that suggests deal changes from each call | [From $19 a month for the whole team](/pricing/), plus $20 for each person who uses the AI | Teams whose notes never change the deal
 Granola | granola.ai | Notepad that works without a bot | Free, then $14 a user/mo | Private or sensitive conversations
 tl;dv | tldv.io | Recorder with on-screen consent | Free, then $18 a seat/mo billed yearly | European teams
 Avoma | avoma.com | Sales notes with coaching add-ons | $19 a recorder seat/mo billed yearly | Few recorders, many readers
@@ -96,40 +96,65 @@ If storage is your only complaint, try Fathom and stop there. If you use a less 
 
 ### 2. Omniscient
 
-- **Best for:** salespeople who copy Fireflies notes into a CRM and then write the follow-up by hand.
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** sales teams whose Fireflies summaries reach the CRM but leave the stage, amount and next step unchanged
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, or $69 on Growth. The AI agent, which writes the notes, is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that turns a call into notes, a deal update and a follow-up email. With Fireflies, a summary arrives in your CRM and someone still has to act on it. Here the acting is the point.
+[Omniscient](/) is an agentic CRM, which means it's the place your contacts, emails and deals live, with an AI agent called Otto doing part of the work. It reads the transcript of each call and turns it into three things: notes on the meeting, suggested changes to the deal and a drafted reply.
 
-Say a customer tells you on a call that they need 80 more seats priced by Friday. Omniscient reads the transcript from Google Meet, Zoom or Teams, saves the request with the customer's own words, and suggests the new next step. Ask Otto, its assistant, for a reply, and a draft is ready to open in your inbox.
+That makes it a different kind of switch from the others on this list. Fireflies sends its notes to a CRM, and someone then decides what they mean for the deal. In Omniscient, that second step comes with the notes.
 
-![Otto in Omniscient with a drafted reply to Maya at Lumen Health, giving the price for 80 more seats and answering a colleague's login question](/assets/blog/product/otto-email-draft.webp "The follow-up, drafted from what was said")
+#### Notes without a bot, for the calls you choose
 
-You don't have to give up Fireflies to use it. The two connect, so you could keep Fireflies as the recorder and let Omniscient look after the deals. And because outreach is part of it, the same product can find new customers, email or text them, add LinkedIn steps and stop when they reply.
+Omniscient uses the transcript that Google Meet, Zoom or Microsoft Teams already makes, so there's no Fred to admit to the meeting. In Settings, each person picks "Notes for external meetings only", "Notes for all meetings" or "No call notes". A team of five with a daily standup would usually pick the first, so only customer calls are written up.
 
-![Call notes in Omniscient after a rollout meeting, with what was learned and a list of next steps for Jordan and Sofia](/assets/blog/product/call-notes.webp "Each promise has a name beside it, on your side and theirs")
+![The Which calls get notes setting in Omniscient, with Notes for external meetings only selected and options for all meetings or no call notes](/assets/blog/product/call-notes-settings.webp "Customer calls get notes, and the daily standup doesn't")
 
-Here are Omniscient's main features:
+Writing notes doesn't use AI credits, so a week with 20 calls costs the same as a week with two. If you have older recordings on your computer, upload the transcript (.txt, .vtt or .srt) or a recording of up to 500 MB, and the notes are written from that.
 
-- **Notes with next steps, owners and quotes** from call transcripts
-- **Suggested changes to the deal**, waiting for your yes
-- **Follow-up drafts** in your own tone
-- **A brief before each meeting**
-- **Lead lists and outreach** with sorted replies
-- **A CRM with email and calendar sync**
+#### What the customer agreed to, saved as the next step
+
+Ask Otto, "What did Brightline agree to on the last call?" and it answers from the call notes: start with Chicago in January, then share the driver list. It also says what's still missing, which here is a security questionnaire and one reference. Below the answer is a card that says what it would change on the deal. Press Confirm, and the next step is saved for the whole team.
+
+![Otto answering what Brightline agreed to on the last call, with a card to set Next step to Send the security answers and a logistics reference by Friday and a Confirm button](/assets/blog/product/otto-what-they-agreed.webp "An answer from the call, with the deal change ready to confirm")
+
+You don't have to ask each time. After a call, suggestions for the stage, amount, close date and next step also wait on the deal itself, each with the sentence it came from.
+
+#### One timeline for calls and emails
+
+A Fireflies library is organized by meeting. In Omniscient, the deal's Activity tab puts the call notes between the emails that came before and after them. If a teammate takes over the account, they can read the December 7 rollout call, the security question that followed by email and the next meeting, all in order.
+
+![The Activity tab of a deal in Omniscient, with an upcoming meeting, an email about security questions and call notes from a rollout planning meeting](/assets/blog/product/deal-timeline.webp "The call notes sit next to the emails about the same deal")
+
+#### How it works if you keep Fireflies
+
+You can leave Fireflies running. Its summary emails are matched to the right meeting in Omniscient, and you can connect the app so Otto can look something up there when you ask. The connection doesn't copy your past library across, so old recordings stay where they are.
+
+Here are Omniscient's main features for a Fireflies team:
+
+- **Call notes (AI add-on):** a summary, what was learned and next steps for both sides
+- **Suggested deal updates (AI add-on):** a check mark or an X beside each new value
+- **Drafted replies (AI add-on):** written from the thread, the record and your product facts, for you to edit and send
+- **Meeting briefs (AI add-on):** who's coming, open items and questions to ask, up to a day before
+- **Team digest in Slack (Starter):** today's meetings, emails to answer and deals that need attention, each weekday at 8 AM
+- **Email and calendar sync (Starter):** each thread and meeting on the right person, company and deal, for 1 inbox or 3 on Growth
+- **Workflows (Starter):** for example, notify the deal owner when a meeting was missed
+- **Lead lists and outreach:** one list that follows your ideal customer on every plan, with 100 new contacts a month on Starter and 1,000 on Growth
 
 **Pros**
 
-- **The work after the call gets smaller:** you review and send.
-- **No bot from Omniscient in the meeting:** it uses your meeting app's transcript.
-- **Call notes don't use credits:** a busy week won't run them out.
+- **The deal changes too:** A new date or amount from the call is suggested on the field it belongs to.
+- **Notes outside the credit limit:** Writing them uses none of your 1,000 monthly AI credits, so you won't be choosing which meetings are worth it.
+- **No extra guest in the meeting:** Customers see only the people on the call.
 
 **Cons**
 
-- **It isn't a video library:** keep a recorder if you replay calls.
-- **Priced as a CRM:** five people pay $169 a month on Growth with the AI agent, which writes the notes. That makes sense when it takes over from your current CRM.
+- **Nothing to play back:** You get text. Keep Fireflies, or choose Fathom or Grain, if you replay calls.
+- **Transcripts come from your meeting app:** If your Meet, Zoom or Teams plan doesn't make them, you'd upload one yourself.
+- **Connections work on request:** Omniscient links to about 100 apps, but it won't pass every note to a long list of tools the way Fireflies does.
+- **Not every inbox syncs:** With five reps on Growth, three can connect their mailboxes. The other two still see the shared records.
+- **The price covers a CRM:** Five people pay $169 a month on Growth with AI for everyone, which only adds up if it replaces the CRM you have.
 
-Choose Omniscient when notes were never the real problem and the follow-up was. If you need recordings of internal meetings, choose one of the others.
+Choose Omniscient if your notes are fine and the deals behind them are out of date. Anyone who mostly records internal meetings will get more from Fellow, and Fathom is the better pick if storage was the only problem.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=fireflies-alternatives&start=crm
@@ -441,7 +466,7 @@ Here's the monthly cost for five people on yearly billing. Each price is for the
 
 ![Monthly cost for five people with CRM sync on yearly billing: MeetGeek Pro $50, Granola $70, Circleback $75, Read AI $75, Fellow $75, tl;dv $90, Avoma $95, Otter $100, Fathom $125, Grain $145, Sybill $150, and Omniscient $169 on Growth with the AI agent and the CRM included. Fireflies Pro is $50](/assets/blog/fireflies-alternatives/five-people.svg "Omniscient is the CRM as well, so compare it with your note taker and CRM together")
 
-Granola's price is the same on monthly billing. Avoma's is for five people who record, and anyone who only reads is free. Omniscient takes the place of the CRM too, so add what you pay for yours before you compare.
+Granola's price is the same on monthly billing. Avoma's is for five people who record, and anyone who only reads is free. Omniscient takes the place of the CRM too, so add what you pay for yours before you compare. On its Starter plan, the same five people pay $119 with the AI for everyone.
 
 ## How to switch from Fireflies in one week
 
@@ -485,17 +510,17 @@ More to read:
 
 ```faq
 Q: What is the best alternative to Fireflies?
-A: Fathom is the simplest swap, with unlimited recordings on its free plan. For sales teams, Omniscient goes further, because the call updates the deal and prepares the follow-up in the same CRM. Granola is the one to pick if you want no bot.
+A: Fathom is the simplest swap, with unlimited recordings on its free plan. For sales teams, Omniscient goes further, because it suggests the new stage, amount, date or next step on the deal and drafts the follow-up in the same CRM. Granola is the one to pick if you want no bot.
 Q: Is there a free Fireflies AI alternative?
 A: Fathom and tl;dv both record without a monthly cap for free. Fathom suits longer-term use, since free recordings on tl;dv are kept for up to three months. Circleback, Grain, Sybill, Fellow, Otter, MeetGeek, Read AI and Granola also have free plans with limits.
 Q: Which Fireflies alternatives work without a bot?
-A: Granola never sends one. Omniscient reads your meeting app's own transcript. Fathom, tl;dv, Avoma, Circleback, Grain and Fellow let you choose between a bot and recording without one.
+A: Granola never sends one. Omniscient reads the transcript from Google Meet, Zoom or Teams, so nothing joins the call. Fathom, tl;dv, Avoma, Circleback, Grain and Fellow let you choose between a bot and recording without one.
 Q: Can you use Omniscient with Fireflies?
-A: Yes. Fireflies can stay as your recorder while Omniscient keeps the deals up to date from the conversation. It's a good way to try it without changing how your team joins calls.
+A: Yes. Fireflies can stay as your recorder, and its summary emails are matched to the right meeting in Omniscient. Otto then suggests deal changes for you to approve. You can also connect Fireflies so Otto can look things up in it when you ask, though past recordings aren't copied over.
 Q: Can you export your Fireflies recordings?
 A: Fireflies lets you download transcripts, summaries and recordings on its paid plans. Save the ones linked to open deals first. Circleback can import past Fireflies meetings for you.
 ```
 
 ```cta
-Turn your next call into an updated deal and a follow-up ready to send. Start free in Omniscient with the CRM and 25 contacts.
+Turn your next call into notes, a suggested deal change and a drafted reply. Start free in Omniscient with the CRM and 25 contacts.
 ```

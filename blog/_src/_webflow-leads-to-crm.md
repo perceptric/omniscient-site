@@ -136,13 +136,31 @@ Answer these four questions before you switch the connection on:
 3. **How will you record the source?** Fill in a field with "website", so you can see later which channels bring in customers.
 4. **What happens if nobody responds?** Set a reminder for the owner after one working day.
 
-Some CRMs can handle most of this for you. In [Omniscient](/), one [workflow](/product/workflows/) can cover the owner, the first email and the alert. It starts from a form or a webhook, assigns the lead to the next person in line, posts in Slack and sends the first email from that person's own mailbox.
+Some CRMs can handle most of this for you, and the next part shows one example.
 
-Omniscient doesn't have an app in Webflow's marketplace, so you'd connect the two with a webhook and probably need a developer's help. Plans start at $19 a month for the whole team, with emails sent from 1 inbox, and Growth is $69 with 3 inboxes. If you want an app you can install inside Webflow, HubSpot is the easier choice.
+### How to do this in Omniscient
 
-![A workflow in Omniscient with a trigger, waits and emails](/assets/blog/product/workflow.webp "A workflow in Omniscient, from the trigger to the follow-up")
+[Omniscient](/) is an agentic CRM for B2B sales teams. It stores people, companies and deals, sends follow-ups, and has an AI agent called Otto. Webflow is one of the form tools that connects to its lead capture directly, so you keep your own form and its design. Here's the padel court request from start to finish:
 
-![A deal board in Omniscient](/assets/blog/product/pipeline-board.webp "A pipeline board shows the stage and owner of each quote request")
+```steps
+1. Add your fields: In Settings, Data model, add Courts and City to People, with the same names as in your form.
+2. Connect Webflow: Open Settings, then Capture. Press the plus sign beside Connected forms, choose Webflow, tick the quote form and press Add.
+3. Choose who gets the lead: Set Owners to Take turns or Fewest open opportunities, and pick the people who answer quotes. Tick Account owner first if a club you already know should go to its usual contact.
+4. Write the first email: Make a workflow that starts when a deal is created. Add a Send email step with the person's first name filled in, then a wait of 1 day.
+5. Turn it on: Send a test entry from your phone and check that the person, the company and the deal are there.
+```
+
+![Omniscient's capture settings, with owners set to Take turns, a website demo request form, and a list of webhook addresses that receive leads](/assets/blog/product/lead-capture.webp "Website requests are shared out between the people you pick here")
+
+When Ana Duarte asks for 4 courts in Porto, she becomes a person, her club becomes a company, and a deal opens in the first stage of your pipeline. The next colleague in line owns it and gets an email with her name and the form she used. The source and any UTM tags stay on her record, so you can later see whether your clubs come from search, ads or an AI assistant. The [workflow](/product/workflows/) sends the first email from your connected inbox, and it stops when she answers. If she hasn't after a day, it can notify the owner in the app and in Slack.
+
+![Omniscient's pipeline board, where every card shows the company, amount, date and owner, and each stage shows its total](/assets/blog/product/pipeline-board.webp "Each quote request becomes a card with an owner and an amount")
+
+If you'd rather not use a Webflow form at all, you can build one in Omniscient and paste its embed code into a Code Embed element, as in option 3.
+
+![The New form window in Omniscient with tick boxes for each field, a Required setting, a button label and a thank-you message](/assets/blog/product/new-form.webp "Omniscient's own form, for pages where you don't need Webflow's design")
+
+Forms, workflows and owner rules come with [Starter, at $19 a month](/pricing/) for the whole team, with emails sent from 1 inbox. Growth is $69 with 3 inboxes. Otto is $20 a month for each person who uses it, and none of the steps above need it. Omniscient's setup happens in Omniscient, so if you want an app that you install from Webflow's own marketplace, HubSpot is the easier choice.
 
 ## Test the connection before you rely on it
 

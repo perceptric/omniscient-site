@@ -94,36 +94,68 @@ CallRail is one of the first tools to buy if you pay for any advertising. If nea
 
 ### 2. Omniscient
 
-- **Best for:** Employment, commercial, tax and other firms that serve companies
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Employment, commercial, tax and other firms whose clients are companies
+- **Pricing:** [Starter is $19 a month](/pricing/) for the whole firm, with 1 inbox connected. Growth is $69 with 3 inboxes, 1,000 new contacts and website visitors, and the AI agent is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that finds companies and contacts, helps you write to them, and keeps track of every conversation. For a firm that serves businesses, it covers the slow part of winning work: knowing whom to meet, and staying in touch.
+[Omniscient](/) is an agentic CRM for B2B sales teams, with a ready setup for legal intake. It keeps your contacts, inquiries and client relationships in one place, and its AI agent, Otto, finds companies to meet, drafts your emails and prepares you for consultations. Your case system still holds the matter itself: documents, court dates and time.
 
-You describe the client you'd like in a sentence, such as "HR directors at manufacturers in Ohio with 100 to 500 staff." You get a list with verified work emails, and decide who's worth a personal note. It also shows which companies visit your website. If a freight company has read your page on driver classification four times, that's a friendly reason for a partner to get in touch.
+#### An intake pipeline with a conflict check in it
+
+In Settings, under General, press "Set up an industry" and pick Legal. The pipeline gets five stages: Inquiry, Conflict check, Consult, Engagement sent and Engaged. Clients have a Referral source and a Conflict check field, and matters have Practice area, Fee type, Responsible lawyer, Opposing party and Key deadline.
+
+Say a distributor emails about a supplier dispute. You create the matter at Inquiry, type the supplier's name under Opposing party, and move it to Conflict check. A saved view called "Conflict checks to run" lists everything waiting at that step. Omniscient stores the result, and your firm runs the check itself in its own conflicts system. A second view shows deadlines in the next 30 days.
+
+![Settings in Omniscient with a Set up an industry button, the installed industry and switches for each object in the sidebar](/assets/blog/product/industry-setup.webp "Choosing Legal here adds the intake stages, the matter fields and two saved views")
+
+#### Seeing which companies read your practice pages
+
+Growth can show which companies visit your website, using a script or a Google Tag Manager tag. You see the company, the pages and the number of visits, for the last 90 days. It never names the individual reader.
+
+If a freight company has opened your page on driver classification four times this month, press "Find buyers", and you'll get up to 3 people there, such as the head of HR. A partner can then decide whether an introduction is appropriate under your state's rules.
 
 ![Companies that visited a website in Omniscient, with pages viewed and number of visits](/assets/blog/product/website-visitors.webp "Which companies are reading your pages, and how often")
 
-Here are Omniscient's main features:
+#### Building a list for one practice area
 
-- **Lead lists:** 1,000 new contacts a month on Growth, or 100 on Starter
-- **Email outreach:** from your own mailbox, with follow-ups that stop on a reply
-- **Website visitors:** company names, pages and visits
-- **Meeting briefs:** who's coming and what's still open
-- **Relationship history:** emails and meetings saved by themselves
+Every plan includes one lead list that follows the client you describe, which suits a firm with one main practice. With the AI add-on, each practice group can search in its own words: "HR directors at manufacturers in Ohio with 100 to 500 employees". Otto shows 8 people to check, then the full list with verified work emails. An employment partner could take 25 names a month and write each one a short, personal note about a change in the law.
+
+Before anything is sent, anyone your firm shouldn't contact can go on the Do not contact list. Lead searches leave those people out.
+
+#### Preparing for the consultation
+
+Each meeting on a connected calendar gets a brief before it starts: why you're meeting, who's coming, where things stand, and what to ask. For a first consult, that puts the client's original email, the referral source and the open questions on one page.
+
+Your privacy setting decides what colleagues see. Each lawyer can share full threads, share only who and when, or keep the mailbox private.
+
+![Inbox sharing in Omniscient, where each teammate's mailbox is set to share everything or only who and when](/assets/blog/product/inbox-sharing.webp "Each lawyer decides how much of a mailbox colleagues can read")
+
+Here are Omniscient's main features for a business law firm:
+
+- **Legal setup (free):** intake stages, matter fields and two saved views, all editable
+- **Chrome extension (free):** save a general counsel from LinkedIn with a note on how you met
+- **One lead list (free):** HR directors or general counsel who match your ideal client, with work emails
+- **Website form (Starter):** a consultation request form that assigns each inquiry to a lawyer in turn
+- **Email outreach (Starter):** a note and a follow-up from your own mailbox, ending when the person answers
+- **Website visitors (Growth):** company names, pages and visits
+- **Roles and field permissions (Starter):** for example, hide Opposing party from anyone outside the matter team
+- **Ask Otto (AI add-on):** "Which consults this month came from accountants?", answered from your records
+- **Booking link on interested replies (AI add-on):** your Calendly link goes out about 3 minutes after someone says yes
 
 **Pros**
 
-- **It finds clients who aren't searching:** Companies often need help before they look for it.
-- **Partners don't have to log anything:** Emails and meetings are recorded for them.
-- **One bill for finding and following up:** Two people pay $109 a month on Growth, with the AI agent for both.
+- **Intake starts from a legal template:** You edit stages and fields that already use the words your firm does.
+- **It finds clients who aren't searching:** Many companies need employment or tax advice before they look for it.
+- **Partners do less logging:** Emails and meetings from a connected mailbox appear on the client's record.
+- **Privacy is set by each lawyer:** A sensitive mailbox can stay private while the rest of the firm shares.
 
 **Cons**
 
-- **No legal intake:** There are no conflict checks, engagement letters or matter records.
-- **Not for consumer cases:** Injury or family clients won't be in a business contact list.
+- **Intake facts only:** There are no case files, court calendars, engagement letters or trust accounting.
+- **Conflict checks are recorded, and run elsewhere:** The field stores the outcome, so you still need your conflicts system.
+- **Limited help with consumer cases:** Injury or family clients won't be in a business contact list.
 - **Its security page lists no SOC 2 report:** Ask your IT person first if a client requires one.
 
-Omniscient fits a firm with a clear kind of business client and a partner who'll send thoughtful notes. Keep matters in your case system. If your clients are individuals, Lawmatics is the better choice.
+Omniscient fits a firm with a clear kind of business client and a partner who'll send thoughtful notes. Two lawyers pay $109 a month on Growth with Otto for both, or $59 on Starter if website visitors aren't needed. If your clients are individuals, Lawmatics is the better choice, and if they find you by phone, begin with CallRail or Smith.ai.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-tools-for-law-firms&start=crm
@@ -397,7 +429,7 @@ Here are Sales Navigator's main features:
 - **No email addresses:** You'll contact people on LinkedIn or find emails elsewhere.
 - **It needs regular attention:** A license nobody opens won't bring in work.
 
-Sales Navigator is good for one or two partners who enjoy staying in touch. For finding emails and sending follow-ups as well, compare it with Omniscient. Firms that serve individuals can skip it.
+Sales Navigator is good for one or two partners who enjoy staying in touch. Omniscient's Chrome extension works beside it: you can save up to 10 people from a search with one click, then get their work emails and send a follow-up. Firms that serve individuals can skip it.
 
 ## How many clients are you losing to missed calls?
 

@@ -42,7 +42,7 @@ Here are the best personal CRMs, with the price for one person:
 Tool | Domain | Made for | Knows when you last emailed | Price for one person
 Dex | getdex.com | Personal use | Yes | [$12/month](https://getdex.com/pricing)
 Capsule | capsulecrm.com | Small companies | From Growth | [$0](https://capsulecrm.com/pricing/)
-Omniscient | tryomniscient.com | Sales and founders | Yes | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | Sales and founders | Yes, from Starter | [From $19 a month for the whole team](/pricing/)
 Mesh | me.sh | Personal use | Yes | [$0](https://me.sh/pricing)
 Monica | monicahq.com | Friends and family | If you note it | [$0 if you host it](https://www.monicahq.com/en/pricing/)
 Covve | covve.com | Personal use | If you note it | [$0 to download](https://apps.apple.com/us/app/covve-personal-crm-contacts/id958935377)
@@ -130,52 +130,68 @@ Capsule is a good first step if you're not sure a personal CRM is for you. Once 
 ### 3. Omniscient
 
 - **Best for:** People who sell, raise money or hire through their network
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** One person pays [$19 a month on Starter](/pricing/), with one inbox and its calendar connected. The free plan has 25 contacts and no email sync. The AI agent is another $20 a month, and Growth, at $69, adds LinkedIn steps
 
-[Omniscient](/) is an agentic CRM for sales, with lead lists, outreach and deal tracking. It isn't designed for birthdays or family, so it's here for one kind of reader. It becomes relevant when your network is how you earn a living, for example if you're a founder raising money or a consultant who works on referrals.
+[Omniscient](/) is an agentic CRM for B2B sales. It keeps each person you deal with, every email and meeting you've had with them, and any deal between you. "Agentic" means it also has an AI agent, Otto, which can brief you before a meeting or find new people to contact.
 
-When you connect Gmail or Outlook, up to a year of emails and meetings is sorted onto the right people. You can then see when you last spoke with each of them:
+It isn't designed for birthdays or family, so it's here for one kind of reader: someone whose network is how they earn a living. That could be a consultant who works on referrals or a founder raising money. The examples below use a consultant with 60 people to stay in touch with.
 
-![A list of people in Omniscient with company, role and last contact](/assets/blog/product/people-list.webp "Sort by last contact to see who you haven't spoken to lately")
+#### Start with the last year of your inbox
 
-The Chrome extension shows the same history while you're on someone's LinkedIn profile, so you can check your last conversation before you write:
+Press Connect email, sign in with Google or Microsoft, and choose how far back to read, up to a year. Everyone you've emailed or met becomes a person, linked to the company they work for. You don't type the 60 names.
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Your past emails and meetings, next to their profile")
+Two settings matter for a personal network. Addresses such as gmail.com are left out unless you turn them on, which you may want if old colleagues write from home. A Do not track list keeps out people who have no place in a CRM, such as your doctor or your family.
 
-If you work with a team, you choose how much of your email they can see, and you can keep it private.
+![The People table in Omniscient with name, email, title and company for people such as Maya Patel, Sofia Ramirez and Daniel Okafor](/assets/blog/product/people-list.webp "People from your inbox, with their job and company filled in")
 
-Here are Omniscient's main features:
+#### See who you haven't spoken to lately
 
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Custom objects and fields:** track whatever your business needs
-- **Pipeline board:** drag deals from the first call to won
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+Add a select field called Stay in touch, with options such as Every quarter and Twice a year, and set it for your 60 people. Then save a view that filters by that field and sorts by the last time you were in contact. The names at the top are the ones to write to. Ten minutes with that view each Friday is enough to choose two or three people.
+
+You set up this field and view yourself, since there's no ready-made one for personal networks.
+
+#### Check the history before you write
+
+Open someone's LinkedIn profile with the Chrome extension on, and the panel shows your last emails, your meetings and any open deal. You can read what you talked about in the spring before you ask how it went. If their title has changed since you saved them, the panel shows the old one and the new one, so you'll know about a promotion before you write.
+
+![Recent emails and meetings with Amara Okafor in the Omniscient side panel, next to her LinkedIn profile](/assets/blog/product/extension-activity.webp "Your past emails and meetings, next to their profile")
+
+#### Prepare for a catch-up
+
+With the AI add-on, you get a one-page brief up to a day before a meeting. It says who's coming, where things stand, what's still open and a few questions to ask. For a coffee with a former client, the open item might be the introduction you promised in your last email.
+
+![A prep brief in Omniscient for a Lumen Health meeting, with why you're meeting, who's coming, open items and questions to ask](/assets/blog/product/meeting-prep.webp "One page to read before you meet")
+
+#### Keep personal conversations private
+
+If you share the workspace with a partner or an assistant, each mailbox has its own setting. Share everything shows full emails, Share who and when shows only that you were in touch, and Keep private shows nothing.
+
+Here are Omniscient's main features for managing a network:
+
+- **People and companies (free):** your own fields, notes, lists and saved views
+- **Chrome extension (free):** save someone from LinkedIn with a note about where you met
+- **Email and calendar sync (Starter):** Gmail, Outlook or another mailbox, such as Fastmail
+- **Job changes:** saved people are checked once a month for a new company or title
+- **Duplicates and Trash (free):** merge two entries for one person, and restore deleted ones for 30 days
+- **Pipeline (free):** a board for the conversations that turn into projects, rounds or hires
+- **Ask Otto (AI add-on):** questions such as "Who introduced me to Priya?", answered with the email it came from
+- **Claude and ChatGPT (Starter):** look people up from the AI app you already use
 
 **Pros**
 
-- **Your history is filled in:** Up to a year of email and meetings appears without manual entry.
-- **Shows job changes:** The extension points out when a title on LinkedIn differs from your record.
-- **Helps your network grow:** You can search for new people as well as keep up with the ones you know.
+- **Your history is filled in:** Up to a year of email and meetings appears without typing.
+- **Useful at the moment you write:** The last conversation is beside the LinkedIn profile or the Gmail thread.
+- **One place for people and deals:** When a catch-up becomes a project, you can track its amount and close date on the same record.
+- **Helps your network grow:** Every plan has a lead list that brings new people who match the customers you describe.
 
 **Cons**
 
-- **Expensive for one person:** Growth with the AI agent is $89 a month. Starter is $19, without the AI.
-- **Too much for personal use:** Forecasts, lead lists and outreach don't help you keep up with friends.
+- **Made for work:** It has no fields for birthdays or family unless you add them, and Dex or Monica handles those better.
+- **The free plan doesn't read email:** You'd have to add and update people by hand, or pay $19 a month.
+- **Some of your contacts may be missing at first:** People who write from personal addresses stay out until you change the setting.
+- **More than most people need:** Forecasts and outreach don't help you keep up with friends.
 
-Consider Omniscient if your contacts are also your customers, investors or partners. For everyone else, Dex is cheaper and a much better fit.
+Consider Omniscient if your contacts are also your customers, investors or partners. You'd pay $19 a month for the history alone, or $39 with the AI agent for briefs and questions. For everyone else, Dex is cheaper and a much better fit, and Mesh is free for a smaller circle.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-personal-crm&start=crm
@@ -593,7 +609,7 @@ When March comes, you can send a message like this:
 
 It takes about 20 seconds to write, and it shows her that you listened.
 
-Some tools save details like these for you. In Omniscient, each one is kept with the exact words and the date, so you can see where it came from:
+Some tools save details like these for you. In Omniscient, the AI agent reads your work emails and call notes and keeps each fact on the record with the exact words and the date. If a client writes "The board meets on the 16th", that line is there when you prepare your next message, as in the picture below. A detail from a dinner still needs a note from you.
 
 ![Facts about a person kept with the exact words and the date](/assets/blog/product/facts-with-quotes.webp "Small details, with the words they came from")
 
@@ -611,7 +627,7 @@ Some tools save details like these for you. In Omniscient, each one is kept with
 
 For most people, it's Dex. It's made for personal relationships and costs $12 a month billed yearly.
 
-If you want a free option, choose Mesh for reminders and a history that fills itself in, or Capsule for writing your own notes. Monica is the one to pick for family details, and Covve for a short weekly list. Less Annoying CRM suits anyone who'd like a daily reminder by email. And if your network is a central part of your business, you can give [Omniscient](/) a try.
+If you want a free option, choose Mesh for reminders and a history that fills itself in, or Capsule for writing your own notes. Monica is the one to pick for family details, and Covve for a short weekly list. Less Annoying CRM suits anyone who'd like a daily reminder by email. And if your network is how you find clients, investors or hires, [Omniscient](/) sorts your past emails and meetings by person and shows who you haven't spoken to lately.
 
 You can start before you've picked a tool. Think of one person you've been meaning to contact, and send them a message today. They'll probably be glad to hear from you.
 

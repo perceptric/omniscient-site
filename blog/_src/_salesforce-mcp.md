@@ -169,41 +169,65 @@ What do you want most from it?
 
 ### 1. Omniscient
 
-[Omniscient](/) is an agentic CRM for B2B teams that covers lead finding, outreach and deals. To connect it, you paste one address into [Claude, ChatGPT or Cursor](/product/mcp/). An owner or admin approves it and picks read only, or read and write. The tools are search, open a record, list, update and add a note.
+[Omniscient](/) is an agentic CRM for B2B sales teams. A CRM stores your customers and deals. "Agentic" means it also has an AI agent, Otto, that finds new customers, writes up calls and suggests deal updates. You can use Otto inside the CRM, connect Claude or ChatGPT to the same records, or do both.
 
-It saves your emails and meetings on the right record automatically, which gives an AI app more to work with. It also suggests the next step after a call, and you can ask Otto, its built-in agent, questions without leaving the CRM.
+For the eight reps selling kitchen equipment, that covers the four requests in the table above without Enterprise Edition, Flex Credits or a registered agent.
 
-![Otto in Omniscient answering which deals need attention this week, with three deals, the reason for each, and a change waiting for a click on Confirm](/assets/blog/product/otto-deals-this-week.webp "The same kind of question in Omniscient, asked to Otto, its built-in agent")
+#### Connecting Claude, ChatGPT or Cursor
 
-The Chrome extension shows a person's record beside LinkedIn or Gmail, for the times when you only need a quick look.
+The setup has one address and no keys to pass between admins. Copy `https://app.tryomniscient.com/api/mcp` from the Developers section in Settings, paste it in [Claude, ChatGPT or Cursor](/product/mcp/), sign in and press Allow. Switches decide what the connection may read and what it may change. For the same careful first month as with `dispatch_readonly`, you'd allow reading and leave changes off.
 
-![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "Everything you know about someone, next to their profile")
+![The MCP server address in Omniscient's settings, with a copy button and the line "Add this address to Claude, ChatGPT or Cursor"](/assets/blog/product/mcp-address.webp "The only thing to copy. There's no consumer key or secret")
 
-Here are Omniscient's main features:
+The server has more than 80 tools, and it handles up to 600 calls a minute. A rep could ask Claude, "Which restaurant groups have a deal over $20,000 and no meeting booked?" and then, "Set the next step on those five to Book a site visit." One request can change up to 100 records, so it's wise to ask for the list first. Claude can also draft an email and send it through Omniscient, up to 20 an hour.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+#### The Friday pipeline review, inside the CRM
+
+Otto answers the same kind of question without a second app. Ask "Which deals need my attention this week?" and it names each deal with its amount, stage and close date, and says what the buyer is waiting for. If an email shows that a number has changed, Otto offers the change on a card. You press Confirm to save it.
+
+![Otto in Omniscient answering which deals need attention this week, with three deals, the reason for each, and a change waiting for a click on Confirm](/assets/blog/product/otto-deals-this-week.webp "The pipeline question, answered from emails and calls, with one amount to update")
+
+#### Records that don't depend on logging
+
+The thin answers described under common problems come from missing records. Omniscient reads your connected Gmail or Outlook inboxes, up to a year back, and your calendar. When the buyer at Harlow Hotels writes that the board approved two kitchens, the email is saved on the buyer, the hotel and the open deal.
+
+Calls are covered too. Otto writes notes from the transcript that Zoom, Google Meet or Teams makes, with what was learned and the next steps for each side. It then suggests the new stage, amount or close date with the sentence it came from.
+
+![Call notes in Omniscient for a rollout meeting, with a summary, three things learned and next steps for each person](/assets/blog/product/call-notes.webp "Notes from one call, which Claude and Otto can both read later")
+
+#### Finding more customers like the ones you have
+
+Salesforce stores the restaurants you already know. Omniscient can also find new ones, and that's part of every plan. You describe your ideal customer once, for example heads of operations at restaurant groups with 50 to 500 employees in Illinois. People who fit keep arriving with verified work emails, up to 100 a month on Starter and 1,000 on Growth.
+
+With the AI add-on, each rep can also type other searches to Otto, such as "Heads of food service at hotel groups in Wisconsin". It searches 808 million professionals, and you check 8 people before the list of 25 to 500 follows. Whichever way they're found, people can go into a workflow that sends an email, waits three days and sends a follow-up to anyone who hasn't replied.
+
+Here are Omniscient's main features for a team comparing MCP servers, with the plan each one needs:
+
+- **MCP server (Starter):** 80+ tools for Claude, ChatGPT and Cursor, with separate permission to read and to change
+- **Email and calendar sync (Starter):** 1 inbox for the team, or 3 on Growth
+- **Ask Otto (AI add-on):** questions in the app, answered with the email or call they came from
+- **Skills (AI add-on):** saved steps such as "Prep for a meeting" and "Review the pipeline", picked by typing /
+- **Call notes and briefs (AI add-on):** no bot joins the call
+- **Pipelines (free):** your own stages, a win chance for each, and fields that are required before a deal moves on
+- **Chrome extension (free):** a person's record, deals and notes beside LinkedIn or Gmail
+- **Outreach (Starter):** unlimited emails, with LinkedIn steps on Growth
+- **Import from Salesforce (free):** accounts, contacts, leads, opportunities and notes
 
 **Pros**
 
-- **Quick to connect:** One address and one approval are enough, with no consumer keys to share.
-- **MCP on both plans:** It comes with Starter, at $19 a month for the whole team, as well as with Growth.
-- **Less logging by hand:** Emails and meetings reach the record without a rep entering them.
+- **One person can set it up:** There's an address and an approval, compared with two admins, a consumer key and a secret.
+- **MCP on both paid plans:** It comes with Starter, at $19 a month for the whole team, as well as with Growth.
+- **More for the AI to read:** Emails, meetings and call notes reach the record without a rep typing them in.
+- **Answers you can check:** Otto shows the sentence behind a suggested change, so a rep can judge it in a few seconds.
 
 **Cons**
 
 - **Less depth than Salesforce:** It has no quoting, order management or B2B store.
-- **Limits on the free start:** You can begin with the CRM and 25 contacts, but connecting an inbox needs a card. The built-in AI agent, which writes call notes and suggests deal updates, is $20 a month for each person.
+- **Three inboxes at most:** Growth connects 3 for sync and sending together, so five of the eight reps would share records without their own mailbox connected.
+- **The built-in agent costs extra:** Otto is $20 a month for each person who uses it, with 1,000 AI credits. A quick question takes 1 credit and a deep answer takes 20.
 - **A shorter track record:** It's a newer product, which may matter if your company has strict buying rules.
 
-Choose Omniscient if you're a smaller B2B team that wants one CRM for finding leads and closing deals. Stay with Salesforce if you rely on complex quoting or many departments share the system. Eight people pay $229 a month on Growth with the AI agent for everyone, with up to 3 inboxes connected.
+Choose Omniscient if you're a smaller B2B team that wants one CRM for finding leads and closing deals. Stay with Salesforce if you rely on complex quoting or many departments share the system, and look at Attio below if you mostly want to design your own record types. Eight people pay [$69 a month on Growth](/pricing/), or $229 with Otto for everyone. That compares with $1,560 a month for eight on Salesforce Core.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=salesforce-mcp&start=crm

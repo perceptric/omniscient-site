@@ -15,7 +15,7 @@ Every sales team has a Friday at 4:50 pm. Someone reminds everyone to update the
 
 That isn't laziness. Typing up a conversation you've already had is the dullest job in sales, so people do it fast and badly. A CRM with automatic data entry takes that job over. How much of it, though, depends on the tool, and quite often on the plan.
 
-So for each of these 13, we read the vendor's own pages with one question in mind: what does it write down by itself, and what is still yours to type? Omniscient is ours. It's first because it covers new people, emails, calls and deal fields together, and shows you the sentence behind each change to a deal.
+So for each of these 13, we read the vendor's own pages with one question in mind: what does it write down by itself, and what is still yours to type? Omniscient is ours. It's first because it covers new people, emails, video calls and deal fields together, and shows you the sentence behind each change it suggests to a deal.
 
 ## The short version
 
@@ -64,29 +64,77 @@ A tip for reading any vendor's page, ours included: "updates your CRM" can mean 
 
 ### 1. Omniscient
 
-[Omniscient](/) is an AI CRM that finds customers, writes to them and keeps the record up to date while you talk to them.
+- **Best for:** B2B teams whose deals change after every call, and whose CRM doesn't
+- **Pricing:** [Starter is $19 a month and Growth is $69](/pricing/), each for the whole team. Everyone who uses the AI agent adds $20
 
-Connect Gmail or Outlook and your calendar, and each email and meeting [goes to the right person and company](/product/email-sync/). You can bring in up to a year of old email too. Save a company, and its industry, size and location fill in, with the source shown.
+[Omniscient](/) is an agentic CRM for B2B sales teams, such as five people selling dock doors to warehouses. "Agentic" means it comes with an AI agent, called Otto. The CRM files emails, meetings and new people, and Otto fills in what was said: the notes, the next step, and the fields on the deal.
 
-Calls are the part we care about most. After a call on Zoom, Google Meet or Teams, [the summary, action items and quotes are on the deal](/product/meetings/). Then it suggests changes, like these:
+Here's what that would look like for the visit to Tidewater.
 
-![An Omniscient opportunity for Brightline Freight with two suggestions, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "The deal, updated from what the customer said")
+#### Carla and her emails
 
-You click the check or the X. We like it this way. When a forecast is wrong, you want to be able to ask who said the 18th, and here the answer is a sentence from the customer.
+Connect Gmail, Outlook or another mailbox, and pick how far back to read, from a week to a year. Carla is added as a person, and Tidewater Cold Storage as her company. Every email with her, old or new, [is saved on both](/product/email-sync/), and so is Tuesday's visit if it was in your calendar.
 
-For the fields only you care about, such as "number of dock doors", [you write a rule once](/pricing/) and it's filled in from calls and emails. And when you'd rather ask than look, [ask Omniscient](/product/ask-ai/) what Carla said about the frames.
+You don't need to sort any of it. Each thread in the list already has its company, and you can see who wrote last:
 
-**You still type:** what happened on a site visit, unless you record it and upload the file. New people are added for you when they turn up in your email, and your sync settings decide who gets in. They also come in from forms, WhatsApp and the Chrome extension.
+![A list of email threads in Omniscient, each marked Sent or Received and matched to a company such as Lumen Health or Brightline Freight](/assets/blog/product/emails-list.webp "Each thread is matched to a company when it arrives")
 
-**Plan:** email, meetings and company details are on Starter, the first plan. Call notes, deal suggestions, fields filled by rules and Ask Omniscient need the AI add-on.
+Newsletters and private messages are easy to keep out. Shared addresses such as info@ are skipped unless you turn them on, and a Do not track list takes any address or domain you don't want in there.
 
-**Price:** [Starter is $19 a month and Growth is $69](/pricing/), each for the whole team, and the AI add-on is $20 for each person who uses it. Filling in the missing details of someone you already have uses one contact. Starter has 100 new contacts a month, and Growth has 1,000. You can start free with 25 contacts and no card.
+#### The call about the quote
+
+Say you go through the quote with Carla on Google Meet two days later. [Otto writes the notes](/product/meetings/) from the transcript Meet makes, so no bot joins the call. Zoom and Teams work the same way. You get a short summary, what you learned and the next steps for each side:
+
+![Notes from a planning call in Omniscient, with a two-line summary, three things learned and next steps for Jordan and Sofia](/assets/blog/product/call-notes.webp "Notes from a call, with each person's next steps")
+
+If you recorded the visit on your phone, you can upload the file, up to 500 MB, and get the same kind of notes from it.
+
+#### The deal itself
+
+After the call, Otto compares what was said with what's on the deal. Carla's "we need them in before June" becomes a suggested close date, and "$38,400 for all six" becomes a suggested amount. Each one shows the sentence it came from. Click the check mark to save it or the X to skip it:
+
+![An Omniscient opportunity for Brightline Freight with two suggestions, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A new close date and next step, waiting for a yes or no")
+
+This helps in a forecast meeting. If someone asks why the deal moved to June, the answer is one click away, in Carla's words.
+
+#### The fields only your business has
+
+A door company needs "Number of dock doors" and "Door size", which no CRM has on day one. Add them as your own fields, then choose how Otto treats each one: Off, Suggest, or Fill when empty. Set the door count to Fill when empty, and the six from Carla's email goes in without a click. Keep Suggest for anything you'd want to check first:
+
+![A suggested change to the Employees field in Omniscient, from 420 to 450, with a check mark and an X](/assets/blog/product/field-suggestion.webp "A suggested value under the one you have now")
+
+**You still type:** the rust under door 4. A site visit with no recording needs a note from you, and so does a phone call.
+
+Here are Omniscient's main features for cutting down on typing:
+
+- **Email and calendar sync (Starter):** people, companies, emails and meetings, from 1 inbox or 3 on Growth
+- **WhatsApp Business (Starter):** [chats matched to people by phone number](/product/whatsapp/)
+- **Website forms (Starter):** each submission creates the person and their company
+- **Chrome extension (every plan):** saves a LinkedIn profile, then looks up the work email
+- **Field history (every plan):** who changed a value, and when
+- **Duplicate merging (every plan):** two records for Carla become one, with both histories
+- **Call notes and meeting briefs (AI add-on):** from Google Meet, Zoom and Teams
+- **Suggested deal changes (AI add-on):** stage, amount, close date and next step
+- **Custom fields filled from emails and calls (AI add-on):** each one on Suggest or Fill when empty
+
+**Pros**
+
+- **It reaches the deal:** Many tools stop at contacts and emails. This one suggests the amount and the date too.
+- **You can check every suggestion:** The customer's sentence is beside it.
+- **Your own fields are covered:** "Number of dock doors" gets the same treatment as a close date.
+
+**Cons**
+
+- **Three connected inboxes on Growth:** With five people selling, two of them won't have their email synced, so choose the three who write to customers most.
+- **The best parts cost extra:** Call notes, deal suggestions and filled fields all need the AI add-on.
+- **No dialer:** If most of your selling happens on the phone, Salesflare or Pipedrive will suit you better.
+- **A yes or no after each call:** Somebody has to go through the suggestions, or the deal stays as it was.
+
+Choose Omniscient if your contacts are in good shape and your deals aren't. Five people pay $169 a month on Growth with Otto for everyone. If only two of them run calls, give the add-on to those two and pay $109. A team that only wants people and companies filled in can start with Attio for free.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-with-automatic-data-entry&start=crm
 ```
-
-**Not for you if:** most of your selling happens on the phone. There's no dialer, so Salesflare or Pipedrive will suit you better.
 
 ### 2. Attio
 
@@ -108,7 +156,7 @@ Read our [Attio review](/blog/attio-review/).
 
 ### 3. Clarify
 
-[Clarify](https://www.clarify.ai) is the one we'd show the dock door company first after our own, for a simple reason: [its iPhone app records a visit](https://www.clarify.ai/meeting-recording). You put the phone on the table at Tidewater (after asking Carla), and the conversation lands on the record like any video call. On a computer, it records without a bot joining.
+[Clarify](https://www.clarify.ai) is a strong second choice for the dock door company, for a simple reason: [its iPhone app records a visit](https://www.clarify.ai/meeting-recording). You put the phone on the table at Tidewater (after asking Carla), and the conversation lands on the record like any video call. On a computer, it records without a bot joining.
 
 New contacts are filled in when they arrive, with title, company size, industry and location. After a call, the summary and next steps go on the deal, and Clarify says its assistant updates the deal as well.
 
@@ -276,13 +324,13 @@ Contacts and emails are cheap now. The written-up call is what you pay for. This
 
 Two more to add yourself: Pipedrive has notes on every plan (see [Pipedrive's pricing](https://www.pipedrive.com/en/pricing)), and Lightfield gives you a quote.
 
-Now compare that with the ten hours a week. At $30 an hour, typing costs our dock door company $300 a week, or about $1,300 a month. Even the longest bar is less. The short bars aren't automatically the bargain, though. Clarify's $40 runs out of credits, and HubSpot's $100 buys 25 bot meetings a month from April. Omniscient is in the middle, at $169. For that you also get the suggested deal changes, plus 1,000 new contacts a month for the team.
+Now compare that with the ten hours a week. At $30 an hour, typing costs our dock door company $300 a week, or about $1,300 a month. Even the longest bar is less. The short bars aren't automatically the bargain, though. Clarify's $40 runs out of credits, and HubSpot's $100 buys 25 bot meetings a month from April. Omniscient is in the middle, at $169. For that you also get suggested changes to each deal, your own fields filled in, and 1,000 new contacts a month for the team.
 
 ## All 13 side by side
 
 ```tools
 Tool | Domain | Best at filling in | Still yours | Starting price
-Omniscient | tryomniscient.com | Deal changes, with the quote | Notes from site visits | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | Deal changes, with the quote | Notes from visits and phone calls | [From $19 a month for the whole team](/pricing/)
 Attio | attio.com | People and companies | Deal fields | [Free for 3 people](https://attio.com/pricing)
 Clarify | clarify.ai | Visits, from a phone | Checking its work | [Free with 1,000 credits](https://www.clarify.ai/pricing)
 Day AI | day.ai | Everything, by your rules | Writing the rules | [$60/agent/month](https://day.ai/pricing)
@@ -321,13 +369,13 @@ Carla gets a clear summary. Your CRM gets the amount, the date, the next step an
 
 Start with where your information gets lost. If it's the people, choose Attio. If it's visits and you want them recorded, choose Clarify. If you already pay for HubSpot, turn on contact creation and the notetaker before you buy anything.
 
-If it's what customers said, and the deal that didn't get updated afterwards, we'd choose [Omniscient](/). You talk to the customer. It writes down what they said and shows you what should change.
+If it's what customers said, and the deal that didn't get updated afterwards, choose [Omniscient](/). After a video call, it writes the notes and suggests a new amount, date or next step, and you accept the ones that are right.
 
 ```faq
 Q: What is a CRM with automatic data entry?
 A: It's a CRM that reads your email, calendar and calls, and uses them to fill in contacts, activity, notes and sometimes deal fields. You check its work instead of typing everything yourself.
 Q: Which CRM creates contacts from email automatically?
-A: Omniscient does, and your sync settings decide who gets in. Attio does it by default for people you've emailed or met. HubSpot can do it on every plan once you turn on a setting. Copper and Streak suggest new people and let you choose.
+A: Omniscient does once you connect an inbox on Starter or Growth, and your sync settings decide who gets in. Attio does it by default for people you've emailed or met. HubSpot can do it on every plan once you turn on a setting. Copper and Streak suggest new people and let you choose.
 Q: Can a CRM update deals from call notes?
 A: Yes. Omniscient and Pipedrive suggest changes that you can accept. HubSpot lets an admin choose, field by field, whether a change waits or saves on its own.
 Q: What can't a CRM fill in by itself?
@@ -337,5 +385,5 @@ A: Start with approvals on. After a few weeks, you'll know which fields it gets 
 ```
 
 ```cta
-Let your calls and emails fill in the CRM. Start free in Omniscient with the CRM and 25 contacts.
+See your next call written up on the deal. Start free in Omniscient with the CRM and 25 contacts, then connect your inbox when you're ready.
 ```

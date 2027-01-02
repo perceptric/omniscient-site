@@ -56,7 +56,7 @@ Of the tools in the chart, Lusha costs the least for 500 emails, since both reps
 ## The 14 best LinkedIn Sales Navigator alternatives
 
 ```tools
-Omniscient | tryomniscient.com | An agentic CRM that finds buyers and contacts them | [From $19 a month for the whole team](/pricing/) | Finding, contacting and tracking buyers in one place
+Omniscient | tryomniscient.com | An agentic CRM with its own database, job change alerts and outreach | [From $19 a month for the whole team](/pricing/) | Going from a search to an email and a deal
 Apollo | apollo.io | Contact database with sequences and a dialer | [$0](https://www.apollo.io/pricing), or $49 per seat a month billed yearly | Starting for free
 ZoomInfo | zoominfo.com | Business data with buying signals | From [$3,000 a year](https://www.zoominfo.com/pricing) | Larger teams that need many seats
 Cognism | cognism.com | Contact database with phone-checked mobiles | [Custom](https://www.cognism.com/pricing) | Calling buyers in Europe
@@ -74,46 +74,78 @@ RocketReach | rocketreach.co | Lookup tool for emails and phone numbers | [$399 
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams that want to go from a search to a conversation in one tool
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B reps who build lists in Sales Navigator and then have to find the emails and contact people in other tools
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, or $69 on Growth with 1,000 new contacts and LinkedIn. One lead list is included, and the AI agent for more searches adds $20 a month a person
 
-[Omniscient](/) is an agentic CRM that finds your next customers, contacts them by email, text and LinkedIn, and keeps every conversation with the deal. "Agentic" means there's an AI agent inside, called Otto, that does part of the work for you.
+[Omniscient](/) is an agentic CRM with its own database of professionals. A CRM keeps track of the people you sell to and the deals you have with them. "Agentic" means an AI agent, called Otto, does part of the work: he searches for buyers, helps write the emails and suggests updates to your deals.
 
-You search by describing the buyer. For the freezer example, you'd type "maintenance managers at food manufacturers in Ohio and Indiana with 100 to 1,000 employees". Otto searches 808 million professionals and returns people who fit, with work emails. You can save that search as an agent, and it keeps adding new matches, which does a similar job to a saved search in Sales Navigator.
+For a Sales Navigator user, it covers the steps that come after the search. You get a work email with each person, a way to contact them, and a record of what they said.
+
+#### Search by describing the buyer
+
+Sales Navigator has more than 50 filters to set. In Omniscient, every plan has one lead list: you describe your ideal customer, and people who fit keep arriving with work emails until the plan's contacts are used.
+
+With the AI add-on, you can run as many other searches as you like, each written as a sentence. For the freezer example, that's "maintenance managers at food manufacturers in Ohio and Indiana with 100 to 1,000 employees". Otto shows how he understood it, then searches 808 million professionals by job title, seniority, department, industry, company size, revenue and place.
+
+You pick 25, 50, 100, 250 or 500 people. Eight come back first, and you mark each one Good fit or Not a fit, so the full list starts from the right kind of person. A finished list looks like this one for logistics, with 48 matches:
 
 ![A request in Omniscient for heads of operations at Midwest logistics companies, answered with 48 leads and their titles](/assets/blog/product/otto-find-leads.webp "Describe the buyer in a sentence, then save the people who fit")
 
-From there, you add people to [a workflow](/product/outreach/). It sends your emails from your own mailbox, adds LinkedIn steps, and stops for anyone who replies. Answers are sorted into interested, not interested and out of office, so you know who to write back to first.
+Two reps who each want 250 contacts a month would use half of Growth's 1,000. Someone without a verified email doesn't count toward it.
 
-Omniscient also helps with timing. It tracks job changes after you save someone, shows companies that are hiring for roles related to what you sell, and lists companies that visit your website.
+#### Keep a saved search running
+
+The list that comes with your plan already works like one saved search, since new matches keep arriving. To do the same with a search you typed, press "Keep finding 24/7". The agent looks for 10 to 100 new matches a day and saves them, or holds them for your approval. Two agents come with the add-on, so each freezer rep could run one for their own states. New matches can go straight into an email sequence.
+
+#### Know when to get in touch
+
+Sales Navigator's alerts are one of its best parts. Omniscient has three signals of its own:
+
+- **Job changes:** It checks the people you've saved monthly and shows when someone has a new title or company.
+- **Hiring (Growth):** You can ask for companies with an open job for a maintenance technician posted in the last 30 days. Each result links to the job post.
+- **Website visitors (Growth):** A small script on your site names the companies that looked at it, with the pages they viewed. It names companies only, never the individual people.
+
+![The Visitors list in Omniscient with five companies, the number of pages each one viewed and how many times it visited](/assets/blog/product/website-visitors.webp "Brightline Freight viewed 14 pages over four visits, which is a good reason to write")
+
+If you find a company on that list interesting, "Find buyers" looks up to three people there who match your usual customer.
+
+#### Keep using LinkedIn beside your CRM
+
+The Chrome extension works on LinkedIn and on Sales Navigator, so you can keep a seat and still have the details in your CRM. Open a profile, and the panel shows whether you've saved the person, what you've discussed and whether anything has changed. In this example, the contact has been promoted since she was saved:
 
 ![The Omniscient side panel beside a LinkedIn profile, showing that the person's title changed from Sales Director to VP Sales, with a button to update it](/assets/blog/product/extension-changed.webp "The panel tells you when a title has changed since you saved the person")
 
-Here are Omniscient's main features:
+#### Write to them and track the answer
 
-- **Lead lists:** search in plain words, or with filters such as title, seniority, industry and location
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Lead-finding agents:** 2 agents that look for new people around the clock, part of the AI add-on
-- **Lookalike companies:** name your best customers and get similar ones
-- **Workflows:** email, text and LinkedIn steps, with follow-ups that stop on a reply
-- **Sorted replies:** all in one inbox
-- **Job changes, hiring and website visitors:** reasons to get in touch
-- **CRM:** pipeline board, custom fields, and Gmail or Outlook sync
-- **Chrome extension:** save people while you're on their LinkedIn profile
+Add the list to [a workflow](/product/outreach/), and each person gets an email from your own mailbox on a weekday, during their working hours. On Growth, the same workflow can include a LinkedIn connection request and a message. It stops for anyone who replies. If a plant director answers, you open a deal, and the emails and meetings that follow are saved on it.
+
+Here are Omniscient's main features for replacing Sales Navigator, with the plan each one needs:
+
+- **One lead list (free):** follows your ideal customer and keeps filling
+- **Typed searches (AI add-on):** up to 500 people at a time, and up to 10,000 on one list
+- **Companies like your best customers (AI add-on):** name a few, and get similar ones
+- **Fit score (free):** out of 100, with a reason for each part, such as title or company size
+- **New contacts:** 100 a month on Starter and 1,000 on Growth, each with a verified work email
+- **Mobile numbers:** each one counts as 10 contacts
+- **Chrome extension (free):** saves one profile, or up to 10 people from a search
+- **Email outreach (Starter):** unlimited emails from 1 inbox, or 3 on Growth
+- **LinkedIn automation (Growth):** from one account, at 15 requests and 40 messages a day by default
+- **Pipeline (free):** a board with amounts, close dates and owners
 
 **Pros**
 
-- **Emails are part of the price:** Growth has 1,000 new contacts a month, and an address that can't be verified isn't counted.
-- **One tool for the whole process:** You search, write, follow up and track the deal without exporting a list.
+- **Emails are part of the price:** Each new contact comes with a verified work email, which Sales Navigator rarely shows.
+- **The list doesn't have to be exported:** You search, write, follow up and track the deal in one product.
 - **Costs less than Core on monthly billing:** One person pays $89 for Growth with the AI agent, compared with $119.99.
 
 **Cons**
 
-- **No InMail:** To message strangers inside LinkedIn, you'd still need Sales Navigator.
-- **Mobile numbers use more contacts:** Each one counts as 10.
+- **No InMail or introductions:** To message strangers inside LinkedIn, or see which colleague knows a buyer, you'd still need Sales Navigator.
+- **Fewer filters:** You can't search by funding round or by what someone posted lately.
+- **Strongest in the United States:** For buyers in other countries, run a small list first and check how many fit.
 - **No phone dialer:** Reps who call all day will want Apollo or a separate phone tool.
 
-Choose Omniscient if you use Sales Navigator to build lists that you then contact somewhere else. Two reps pay $109 a month on Growth with the AI agent. If warm introductions are your main way in, keep a Sales Navigator seat for that.
+Choose Omniscient if you use Sales Navigator to build lists that you then contact somewhere else. Two reps pay $109 a month on Growth with the AI agent. If warm introductions are your main way in, keep a Sales Navigator seat for that. If you already have a CRM you like, Apollo or Lusha is enough for the contact details.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=linkedin-sales-navigator-alternatives&start=crm
@@ -244,7 +276,7 @@ Here are Lusha's main features:
 - **Exports cost credits too:** Sending a contact to your CRM uses another one.
 - **A big step to Premium:** It's $399.90 a month, or $299.95 billed yearly.
 
-Lusha is good value when you need a modest number of emails. If you'd rather give it a description and get a finished list to contact, Omniscient or Apollo will save you more time.
+Lusha is good value when you need a modest number of emails. If you'd rather give it a description and get a finished list to contact, Omniscient or Apollo will save you more time. In Omniscient, you'd type the job title, industry, place and company size in one sentence.
 
 ### 6. Seamless.AI
 
@@ -582,7 +614,7 @@ Whichever you choose, begin with your 30 known buyers. If you'd like to go furth
 
 ```faq
 Q: What is the best alternative to LinkedIn Sales Navigator?
-A: Omniscient is the best choice if you want to find buyers, contact them and track deals in one tool. Apollo is a good place to start for free, Cognism suits teams that call in Europe, and ZoomInfo fits larger teams.
+A: Omniscient is the best choice if you want to search by job title, get work emails, contact people and track the deals in one tool. Apollo is a good place to start for free, Cognism suits teams that call in Europe, and ZoomInfo fits larger teams.
 Q: Is there a free alternative to Sales Navigator?
 A: Yes. Apollo, Lusha, LeadIQ, Clay, Kaspr, Wiza and Hunter have free plans with a small number of credits. Free LinkedIn search also works for looking up a few people at a time.
 Q: Does Sales Navigator give you email addresses?
@@ -594,5 +626,5 @@ A: Yes, and it often works well. You can follow key accounts and ask for introdu
 ```
 
 ```cta
-Describe your buyer, get people with verified work emails, and follow up from the same place. Start free in Omniscient with the CRM and 25 contacts.
+Describe your buyer in a sentence, get people with verified work emails, and follow up from your own mailbox. Start free in Omniscient with the CRM and 25 contacts.
 ```

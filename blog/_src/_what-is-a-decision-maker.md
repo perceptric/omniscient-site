@@ -132,9 +132,17 @@ You can still help him make the case:
 
 For each company, record who signs, who recommends and who'll use the product. A few fields in any CRM or a shared spreadsheet are enough, as long as they're updated after each conversation.
 
-[Omniscient](/product/omniscience/) can fill in some of this from your conversations. When Tim says that Karen has to approve the purchase, it can note her role along with the quote, and it shows when nobody who signs has been part of the deal yet. You'll also hear about it when a contact [changes jobs](/product/prospecting/). Omniscient starts at $19 a month for the whole team, and the AI agent that notes these roles is $20 a month for each person who uses it. If you only have a few deals open, a simple spreadsheet may be enough.
+[Omniscient](/product/omniscience/) is an agentic CRM with a place for this on every deal. You give each person a role, so Karen becomes the Decision maker, Tim the Influencer and the employees Users. You can also add a field called Signs the order and make it required before a deal moves to Proposal. That way, nobody sends a price before they know whose approval it needs.
 
-![A deal record in Omniscient showing the people involved and what's known about the deal](/assets/blog/product/deal-record.webp "A deal in Omniscient, with the people involved and what's known so far")
+Its AI agent, Otto, helps you notice what you were told. When Tim writes, "Karen has to approve anything over $10,000," that sentence is kept as a fact on the record. In the deal below, the brief already says who supports the project and who signs:
+
+![A deal in Omniscient with a brief that names Sofia as the champion and says the CFO, Tom, is waiting for a questionnaire before he signs, with two people on the deal](/assets/blog/product/deal-record.webp "Who supports the deal and who signs, at the top of the record")
+
+If you don't know who decides yet, open the company's website with the Chrome extension on and pick a department, such as Finance. You get names, job titles and work emails, and you can ask Tim, "Is Karen the right person to include?"
+
+![A company website with the Omniscient side panel, with departments such as Leaders, Operations and Finance to pick from and four people listed under Sales](/assets/blog/product/extension-find-people.webp "Pick a department to see who works there")
+
+Saved contacts are checked each month for [job changes](/product/prospecting/), so you'd also see it when Karen moves to another company. Roles, fields and the extension are free. Plans with email sync start at $19 a month for the whole team, and Otto is $20 a month for each person who uses it. If you only have a few deals open, a simple spreadsheet may be enough.
 
 ## Conclusion
 

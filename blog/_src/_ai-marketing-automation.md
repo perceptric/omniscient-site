@@ -135,13 +135,33 @@ For the paint company, ActiveCampaign or Brevo would be the first two to try, si
 
 ### Where Omniscient fits
 
-[Omniscient](/for/marketing/) isn't in the table because it doesn't send newsletters or other bulk marketing emails. It's an agentic CRM for B2B sales teams, and it covers what happens after a customer answers.
+[Omniscient](/for/marketing/) isn't in the table because it doesn't send newsletters or other bulk marketing emails. It's an agentic CRM for B2B sales teams, which means it holds the customer records and deals, and an AI agent called Otto helps keep them current. It covers what happens after a customer answers one of your campaigns.
 
-Suppose Pedro replies, "We have a 9,000 square foot floor coming up." That's a possible deal, and someone should be responsible for it. Omniscient assigns it an owner, keeps the emails on Pedro's record, sends follow-ups from the rep's own mailbox and stops when he answers. Entries from your website forms arrive in the same place.
+#### When a reply turns into a deal
 
-![A workflow in Omniscient that waits, checks for a reply and then notifies the owner or sends a follow-up](/assets/blog/product/workflow.webp "A follow-up workflow in Omniscient, which stops when the person replies")
+Suppose Pedro replies, "We have a 9,000 square foot floor coming up in May." That's larger than a reorder, so it needs a salesperson. If the reply arrives in an inbox connected to Omniscient, the email is saved on Pedro and his company. The rep opens a deal with the product, the amount and a close date, and the thread stays next to it.
 
-You'd use it alongside one of the four tools above. If your orders are small and rarely need a salesperson, the marketing tool alone may be enough.
+Otto can suggest the details from Pedro's own words, such as a close date in May with that sentence beside it. The rep presses the check mark to save the change. Here's the same thing on another deal, with a new close date and a next step waiting for an answer:
+
+![A deal in Omniscient with a suggested close date of December 18 and a suggested next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggested changes, each waiting for the rep to accept or dismiss it")
+
+#### When someone fills in a form on your site
+
+You can build a form in Omniscient and embed it, or connect one from Typeform, Tally, Jotform or Webflow. For the paint company, the fields could be work email, company, "What surface is it?" and "How many square feet?". Each entry creates the person and the company, and it goes to a rep by taking turns or to whoever has the fewest open deals. The rep gets an email with the person's name and the form.
+
+![The form builder in Omniscient with a title, a source, a list of fields to tick and a thank-you message](/assets/blog/product/new-form.webp "You choose the fields, the source and the message people see afterward")
+
+The channel and campaign tags (UTM tags) stay on the person, so you can filter the people who came from your primer campaign and see how many became deals.
+
+#### When a quote needs a follow-up
+
+A workflow can start when a deal moves to Proposal. It waits three days, checks for a reply, and then either notifies the owner or sends a short email in the same thread from the rep's mailbox. It stops when Pedro answers.
+
+![A workflow in Omniscient that starts when a deal moves to Proposal, waits three days, checks for a reply and then notifies the owner or sends an email](/assets/blog/product/workflow.webp "A follow-up for open quotes, which stops when the customer replies")
+
+You'd use it alongside one of the four tools above. ActiveCampaign, Klaviyo, Brevo and HubSpot can all be connected, so Otto can look something up there when you ask, or a workflow step can send data to them. The connection works on request and doesn't copy contacts across in the background.
+
+Starter is $19 a month for the whole team with 1 connected inbox, and Growth is $69 with 3. Otto costs $20 more for each person who uses it. If your orders are small and rarely need a salesperson, the marketing tool alone may be enough.
 
 ## How to start
 

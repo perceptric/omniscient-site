@@ -46,7 +46,7 @@ Offer a discount | [~ Person] | It changes the deal, so keep it with you
 
 ```tools
 Tool | Domain | What it automates | Starting price | Best for
-Omniscient | tryomniscient.com | Finding leads, outreach, follow-ups and deal updates | [From $19 a month for the whole team](/pricing/) | The whole process in one CRM
+Omniscient | tryomniscient.com | Lead lists, outreach, follow-ups, assignment and deal updates | [From $19 a month for the whole team](/pricing/) | The whole process in one CRM
 HubSpot Sales Hub | hubspot.com | Sequences, workflows and prospecting | [$20/seat a month](https://www.hubspot.com/pricing/sales) | Sales and marketing together
 Close | close.com | Calls, texts and email follow-up | [$99/seat a month, billed yearly](https://www.close.com/pricing) | Inside sales by phone
 Apollo | apollo.io | Lead data and outbound email | [$49/seat a month, billed yearly](https://www.apollo.io/pricing) | High-volume prospecting
@@ -65,41 +65,71 @@ Gong | gong.io | Call notes, CRM fields and coaching | [Custom](https://www.gong
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want outreach, follow-up and deal updates handled in one CRM
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** Workflows start on [Starter, at $19 a month](/pricing/) for the whole team with 1 inbox. Growth is $69 with 3 inboxes and LinkedIn steps. The AI parts need Otto, at $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that automates the sales process from finding a buyer to keeping the deal record current. Its AI agent, Otto, finds leads, writes campaigns, sorts replies and prepares you for meetings. Around it, there's a workflow builder for everything that should happen the same way each time.
+[Omniscient](/) is an agentic CRM that automates the sales process from finding a buyer to keeping the deal record current. It has a workflow builder for the steps that follow a rule, and an AI agent, called Otto, for the steps that need reading or writing.
 
-A workflow can start from a new lead, a stage change, a booked meeting, an incoming email, a form or a schedule. From there you add the steps: send an email or a text, wait, check for a reply, change the owner or post in Slack. Here's one that follows up on proposals:
+That's the same split as the table above. "Wait three days, then remind the owner" is a workflow step. "Pull next steps out of a call" is a job for Otto.
 
-![A workflow in Omniscient that starts when an opportunity moves to Proposal, waits three days, then checks for a reply](/assets/blog/product/workflow.webp "If the buyer hasn't answered after three days, a follow-up goes out in the same thread")
+#### Rules: a workflow for every proposal
 
-The AI covers the parts a rule can't. After a call, Otto reads the transcript from Google Meet, Zoom or Teams, drafts the follow-up and suggests updates to the deal with the customer's words beside them. You click to confirm. Each morning, a short digest shows today's meetings and the emails that are waiting for you.
+You press New workflow and choose what starts it. The options include a person being added, a record or field changing, a deal entering a stage, a meeting being booked or missed, an email arriving, and a schedule. Then you add up to 50 steps, such as send an email, wait, branch, update a field, notify the owner or send to another app.
 
-![The morning digest in Omniscient, listing two meetings, three emails to answer and two deals that need attention](/assets/blog/product/morning-digest.webp "The day's meetings and unanswered emails, ready before you start")
+This one follows up on proposals. It starts when a deal enters Proposal, waits 3 days and checks for a reply. If the buyer answered, the owner is told. If not, an email goes out in the same thread.
 
-Here are Omniscient's main features:
+![A workflow in Omniscient that starts when an opportunity moves to Proposal, waits 3 days, then branches on whether the buyer replied](/assets/blog/product/workflow.webp "If the buyer hasn't answered after three days, a follow-up goes out in the same thread")
 
-- **Workflows:** email, text, LinkedIn, wait, branch, owner and Slack steps
-- **Automatic stop:** outreach ends when someone replies, books or unsubscribes
-- **Lead assignment:** new leads shared between reps in turn
-- **Otto:** lead lists, campaign drafts, sorted replies and meeting briefs
-- **Deal updates:** suggested from calls and emails, with the quote
-- **Webhooks and about 100 apps:** for sending updates to your other tools
-- **AI credits:** 1,000 a month for each person with the AI add-on. An AI step in a workflow uses 10
+The Runs tab shows whether it's working. Here, 9 follow-ups brought 3 replies, and four buyers are still in progress with the date of their next step:
+
+![The Runs tab for the Follow up on proposals workflow in Omniscient, with 9 sent, 3 replied and four people waiting or running](/assets/blog/product/workflow-runs.webp "You can stop or remove one person without touching the others")
+
+#### New inquiries, assigned at once
+
+Leads from your website form can be shared in turn between the reps you pick, or given to whoever has the fewest open opportunities. Tick "Account owner first", and a new contact at an existing customer goes to the person who already looks after that customer.
+
+![Lead assignment settings in Omniscient, with owners set to Take turns, three of four people picked, and Account owner first ticked](/assets/blog/product/lead-capture.webp "Three reps take turns, and existing customers go to their own rep")
+
+The owner gets an email naming the person and the form. You could add a workflow that sends the lead a short reply and notifies the owner again if nobody has answered by the next day.
+
+#### AI: the steps that need reading
+
+After a call on Google Meet, Zoom or Teams, Otto writes notes from the transcript and suggests changes to the deal. If a buyer says "legal needs two weeks", you'll see a later close date with that sentence beside it, and a check mark to save it. It also sorts outreach replies by interest, so a workflow's answers arrive already grouped.
+
+Otto can work inside a workflow too. An AI step uses 10 credits, and each person on the add-on has 1,000 a month.
+
+#### A daily list of what's waiting
+
+Each weekday, a digest arrives by email with today's meetings, the messages to answer and the deals that need attention. A team version posts to Slack at 8 AM.
+
+![The morning digest in Omniscient, listing two meetings, three emails to answer and two deals that need attention](/assets/blog/product/morning-digest.webp "Buyers who are waiting for an answer are on the list before you start")
+
+Here are Omniscient's main features for sales automation:
+
+- **Workflow builder (Starter):** up to 50 steps, and up to 2,000 people added at once
+- **Automatic stop (Starter):** outreach ends for a person who replies, books or unsubscribes, and pauses for an out-of-office reply
+- **LinkedIn steps (Growth):** connection requests and messages beside your emails
+- **Lead assignment (Starter):** in turn, or by fewest open opportunities
+- **Required fields (free):** a deal can't enter a stage until, for example, Amount is filled in
+- **Lead list for your ideal customer (every plan):** people who fit arrive on their own, 100 contacts a month on Starter or 1,000 on Growth
+- **2 more lead agents (AI add-on):** for other kinds of buyers, and they can put people straight into a workflow
+- **Notes, briefs and deal suggestions (AI add-on):** before and after each meeting
+- **Webhooks and about 100 apps (Starter):** a step can post to Slack, add a row in Google Sheets or create an item in Asana
 
 **Pros**
 
-- **Fewer gaps between tools:** The lead, the emails and the deal are in one record, so a workflow can use all of them.
+- **The trigger and the data are in one place:** A workflow can react to a stage change, a reply or a missed meeting without a connector between tools.
 - **You can check the AI:** Suggested updates come with the line they're based on.
-- **The price is easy to plan:** Five people pay $169 a month on Growth, with the AI agent for everyone.
+- **Careful sending:** Weekday hours, a daily limit per mailbox and a stop at 3% bounces are set from the start.
+- **The price is easy to plan:** Five people pay $169 a month on Growth with the AI agent for everyone, or $109 if two of them use it.
 
 **Cons**
 
 - **No phone dialer:** Calling teams will be happier with Close.
-- **Your team writes the workflow templates:** Otto can draft campaigns, but the emails in a workflow come from templates you approve.
+- **App steps go one way:** A workflow can send to another app, but invoices or tickets there don't sync back in the background.
+- **Three inboxes on Growth:** A team of five can automate email from three of its mailboxes.
 - **No quotes or invoices:** You'll still need a separate tool for those.
 
-Omniscient comes first here because it covers the widest stretch of the process at one published price: new leads, outreach, follow-ups, meeting notes and deal updates. Choose it if you're a small or growing B2B team and you'd rather not connect four products. If your sales happen mostly by phone, keep reading.
+Omniscient comes first here because it covers the widest stretch of the process at one published price: new leads, outreach, follow-ups, meeting notes and deal updates. Choose it if you're a small or growing B2B team and you'd rather not connect four products. If you already like your CRM, Zapier can close a single gap for less. If your sales happen mostly by phone, look at Close.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-sales-automation-tools&start=crm
@@ -535,7 +565,7 @@ A few costs sit outside it. HubSpot Professional has a one-time onboarding fee o
 
 ## Which AI sales automation tool should you choose?
 
-- **You want one system from first contact to signed deal:** [Omniscient](/).
+- **You want one system from first contact to signed deal:** [Omniscient](/), with workflows from $19 a month for the team.
 - **New leads come from marketing:** HubSpot.
 - **Your team lives on the phone:** Close.
 - **You need more people to contact:** Apollo.
@@ -562,7 +592,7 @@ For the process behind the automation, these can help:
 Q: What is AI sales automation?
 A: It's software that does sales tasks for your team. Rules handle steps that are always the same, such as reminders, and AI handles steps that need reading or writing, such as sorting replies or summing up a call.
 Q: What's the best AI sales automation software for a small team?
-A: Omniscient suits a small B2B team that wants outreach, follow-ups and a CRM together. Starter is $19 a month for the whole team, and the AI agent is $20 more for each person who uses it. If you already have a CRM you like, Zapier can automate a single gap.
+A: Omniscient suits a small B2B team that wants outreach, follow-ups and a CRM together. Workflows, outreach from 1 inbox and lead assignment come with Starter, at $19 a month for the whole team. The AI agent is $20 more for each person who uses it. If you already have a CRM you like, Zapier can automate a single gap.
 Q: Is there free sales automation software?
 A: Yes, enough to get started. Zapier includes 100 tasks a month, Apollo allows 2 sequences and 2 workflows, and Clay has a free plan for research. Most teams move to a paid plan once the automation is used every day.
 Q: Which sales tasks should stay with a person?
@@ -572,5 +602,5 @@ A: Sometimes, and that's fine if the message is useful and a real person answers
 ```
 
 ```cta
-Build your first follow-up workflow in Omniscient, and let the reminders look after themselves. It's free to start.
+Build one workflow in Omniscient that follows up three days after a proposal. The CRM is free to set up, and connecting your inbox starts a 14-day trial.
 ```

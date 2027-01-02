@@ -160,7 +160,7 @@ If your team already works well in Attio, there's little reason to switch for th
 If you're still choosing a CRM, these four connect to AI apps as well:
 
 ```tools
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM with a contact database, outreach and deals, and more than 80 MCP tools | [From $19 a month for the whole team](/pricing/) | B2B teams that also want to find and email new customers
 HubSpot | hubspot.com | A CRM with marketing, sales and service tools on one database | [Free for two users, then from $20 per seat a month](https://www.hubspot.com/pricing/sales) | Teams that send a lot of marketing email
 Close | close.com | A sales CRM with calling built in | [Essentials is $35 per user a month, billed yearly](https://www.close.com/pricing) | Teams that sell by phone
 folk | folk.app | A light CRM for contacts and relationships | [From $24 per user a month, billed yearly](https://www.folk.app/pricing) | Agencies and small teams
@@ -168,37 +168,59 @@ folk | folk.app | A light CRM for contacts and relationships | [From $24 per use
 
 ### Omniscient
 
-**[Omniscient](/)** is an agentic CRM for B2B teams, with lead finding, email outreach and deals in one product. It [connects to Claude, ChatGPT and Cursor](/product/mcp/) as read only or as read and write, and an owner or admin approves the connection. From the chat, the AI can search and list records, open one, update it and add a note.
+**[Omniscient](/)** is an agentic CRM for B2B sales teams. It combines a contact database, email and LinkedIn outreach, and a CRM, and its own AI agent, Otto, works inside the product. If you'd rather stay in the AI app you know, it also [connects to Claude, ChatGPT and Cursor](/product/mcp/), with more than 80 tools.
 
-![Suggested updates on a deal in Omniscient: a new close date and next step, each with buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "Suggested deal updates in Omniscient after a call")
+#### How to connect it
 
-Here are Omniscient's main features:
+The address is `https://app.tryomniscient.com/api/mcp`. You'll find it in Omniscient's settings, next to a copy button. Paste it into your AI app as a custom connector, sign in and press Allow.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+![The MCP server address in Omniscient's settings, https://app.tryomniscient.com/api/mcp, with a button to copy it](/assets/blog/product/mcp-address.webp "One address works for Claude, ChatGPT and Cursor")
 
-![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "The Omniscient Chrome extension showing a record beside LinkedIn")
+The approval screen has switches for what the connection may read and change. You could let Claude read companies, people and deals for the first week, and allow updates once the answers look right.
+
+#### What you can do from the chat
+
+Three of the prompts you'd use with Attio look like this in Omniscient:
+
+- **Look something up:** "What did Lumen Health ask for in the last two weeks?" The AI opens the company, reads its emails and meetings, and answers.
+- **Update a deal:** "Set the amount on the Lumen Health expansion to $48,000 and add a note that they want 80 more seats."
+- **Clean up in bulk:** "Find the deals in Proposal with no next step, and suggest one for each." It can update up to 100 records at once.
+
+The server takes up to 600 calls a minute and sends up to 20 emails an hour, so sending a follow-up from the chat is possible too. Attio's connection reads email without sending it.
+
+#### What the AI finds when it looks
+
+An answer from MCP is only as good as the record behind it. Omniscient files emails and meetings on each company, and Otto's brief pulls out the next step, dates and open questions with the customer's own sentence.
+
+![The Lumen Health record in Omniscient with a brief and three facts: send pricing for 80 more seats by Friday, the board meets on the 16th, and a question about sign-on with Okta](/assets/blog/product/company-record.webp "Claude reads the same record your team sees, including the quotes")
+
+With the AI add-on, Otto also suggests deal changes from what was said, so the fields Claude reads are more likely to be current. Below, a new close date and next step are waiting for a check mark.
+
+![Suggested updates on a $96,000 Brightline Freight deal in Omniscient: a close date of December 18 and a next step to send the security answers by Friday](/assets/blog/product/suggested-updates.webp "Two suggestions, each with a check mark and an X")
+
+Here are Omniscient's main features for someone who works from an AI app:
+
+- **MCP server (Starter):** companies, people, deals, notes and emails, with access you can limit
+- **Email and calendar sync (Starter):** up to a year of history, from 1 inbox on Starter or 3 on Growth
+- **Email outreach (Starter):** sequences that stop when someone replies, books a meeting or unsubscribes
+- **Lead finding (free):** one list for your ideal customer on every plan, and searches of up to 500 people typed to Otto with the AI add-on
+- **Ask Otto and Skills (AI add-on):** the same kind of chat inside the CRM
+- **Custom objects (free):** up to 50, such as Partners or Investors
+- **Chrome extension (free):** a person's record beside their LinkedIn profile
 
 **Pros**
 
-- **Choice of access:** You can start with a read-only connection and allow changes later.
-- **Covers the work before a deal:** Lead lists and email outreach are on both plans, so you may not need a separate database or email tool.
-- **Deal updates come with evidence:** Each suggested change shows the customer's words from the call.
+- **Access you can narrow:** Separate switches for reading and changing records let you start small.
+- **Email from the chat:** The AI can send a follow-up from your mailbox, which Attio's connection doesn't do.
+- **New customers included:** A lead database and outreach are part of the product, so your AI app isn't limited to people you already know.
 
 **Cons**
 
-- **Fewer MCP tools than Attio:** The AI can't create fields, views or objects from a chat.
-- **Free use is limited:** You can start free with the CRM and 25 contacts, but connecting an inbox needs a paid plan. Attio is free for up to three people, with email sync.
-- **The AI is an add-on:** Otto, its AI agent, costs $20 a month for each person who uses it, with 1,000 AI credits. That covers call notes and suggested deal updates.
+- **MCP needs a paid plan:** The free plan covers the CRM and 25 contacts. Attio is free for up to three people, with MCP and email sync.
+- **Three inboxes at most:** Growth syncs 3 mailboxes for the whole team, so some conversations may be missing from the answers if more people email customers.
+- **The built-in AI costs extra:** Otto is $20 a month for each person who uses it, and that's where call notes and suggested updates come from.
 
-Choose Omniscient if you want lead finding, call notes and your CRM in one place. Stay with Attio if you'd like the AI to help shape your data model, or if a free plan matters most.
+Choose Omniscient if you want to find customers, email them and ask about them in one place. MCP is included from $19 a month for the whole team, so five people pay $69 on Growth without Otto. Stay with Attio if a free plan matters most, or if your records need the flexible structure you've already built.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=attio-mcp&start=crm
@@ -280,5 +302,5 @@ A: No. It can find and read emails that are synced to Attio, and your AI app can
 ```
 
 ```cta
-Find leads, write to them and keep your deals up to date in one CRM. Start free in Omniscient with the CRM and 25 contacts.
+Ask Claude or ChatGPT about your own deals. Start free in Omniscient with the CRM and 25 contacts, then add MCP with Starter.
 ```

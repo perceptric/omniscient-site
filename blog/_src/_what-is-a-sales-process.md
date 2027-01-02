@@ -160,9 +160,21 @@ A process only helps if people use it after the first week. These four habits ma
 - **Leave some room.** Everyone has to find out who signs, but they can ask in their own way.
 - **Keep data entry short.** If every call means 20 minutes of forms, people will understandably start to skip them. Ask only for details you'll use.
 
-Some CRMs can take on part of that data entry. In [Omniscient](/product/skills/), you can write down how your team does a job, such as wrapping up a call or preparing for a meeting. This is called a skill, and Otto, the built-in AI agent, follows it. Otto also reads your call notes and suggests what to update on the deal.
+Some CRMs can hold the process for you and take on part of the data entry. In [Omniscient](/product/skills/), an agentic CRM for B2B teams, the time-tracking example would be set up like this:
 
-![Omniscient's skills library with Find leads, Research an account and Draft an email](/assets/blog/product/skills.webp "Each skill is one job, done the way your team likes it")
+- **Steps become stages.** Open Edit stages and name them Connect, Qualify, Discover, Present, Agree and Hand over. Each one gets a win chance, which the forecast uses.
+- **Findings become fields.** Add "Team size" as a number, "Hours lost a week" as a number, and "Partner saw the demo on" as a date.
+- **"Move on when" becomes a rule.** A stage can require fields before a deal moves in. If Agree requires the demo date, nobody can move the 18-person firm there until someone has filled in the day the partner saw the demo.
+
+![The Stages panel in Omniscient with seven named stages, a win chance for five of them, and an Add stage button](/assets/blog/product/edit-stages.webp "Name the stages after your own steps, and give each one a win chance")
+
+With the AI add-on, Otto, the built-in AI agent, helps to fill those fields in. After a discovery call, it reads the notes and suggests changes, such as a next step of "Demo with the partner on Thursday", with the sentence that was said. You accept or dismiss each one.
+
+Otto can also follow a step as you'd write it for a colleague. That's called a skill. For the handover, you could write "List who will use it every day, the start date and anything support should know", save it for the workspace, and pick it with / when a deal is signed.
+
+![A skill in Omniscient for checking a renewal, with numbered steps in plain text and a Use in chat button](/assets/blog/product/skill-file.webp "This skill covers renewals, and a handover skill would be written the same way")
+
+The stages, fields and required fields are on the free plan. Otto needs a paid plan, from $19 a month for the team, plus $20 for each person who uses it.
 
 With three deals and one salesperson, you don't need that yet. A document you both refer to will serve you well.
 

@@ -117,11 +117,21 @@ Privacy rules vary by country, so check the ones that apply where your customers
 
 Copying leads by hand takes time and leads to missed messages. Ideally, your form creates the contact record, gives it an owner and tells that person, all without anyone retyping anything.
 
-Check whether your CRM can do this. In [Omniscient](/solutions/inbound/), an agentic CRM for B2B teams, leads from website forms and from Facebook and Instagram ads create the contact automatically. It fills in company details and merges duplicates. A workflow can then assign an owner, alert them in Slack and send a first email from the owner's own mailbox. The source stays on the record, so you can compare channels later.
+Check whether your CRM can do this. [Omniscient](/solutions/inbound/), an agentic CRM for B2B teams, has a form builder that fits the shorter sauna form above, say for a builder who sells to hotels and gyms:
 
-For people you find on LinkedIn, the [Chrome extension](/product/chrome-extension/) saves them with a click.
+1. Press the plus sign next to Forms and tick Name and "How can we help?". Rename the second one "What are you planning?". Work email is always on.
+2. Change the button to "Get my price", and write the thank-you message: "Ida will call you by noon tomorrow."
+3. Set the source to "Website" or the name of the page, then embed the form or share its own link.
 
-![A workflow in Omniscient with a trigger, a wait and an alert to the owner](/assets/blog/product/workflow.webp "A workflow in Omniscient that waits after a trigger, then alerts the owner")
+![The New form window in Omniscient with boxes to tick for name, company, job title, phone and How can we help, plus the button text and the thank-you message](/assets/blog/product/new-form.webp "The button text and the thank-you message are part of the form settings")
+
+When a hotel manager fills it in, Omniscient creates the person and the hotel, picks an owner and emails that owner the lead's name and the form. Owners can take turns, or the lead goes to whoever has the fewest open deals. The source and any campaign tags from the link stay on the person, so in six months you can filter your customers by where they came from.
+
+If you already have a form in Typeform, Tally, Jotform or Webflow, you can connect it and keep it. Anything else, including a tool that passes on Facebook or Instagram lead ads, can send leads to a webhook address, which is a link Omniscient gives you for that purpose.
+
+For people you find on LinkedIn, the [Chrome extension](/product/chrome-extension/) saves a profile with the name, title and company, and up to 10 people at a time from a search. It's free. The website forms are part of the Starter plan, at $19 a month for the whole team.
+
+![The Capture settings in Omniscient with the rule for who owns new leads, a website demo form with 128 submissions and a webhook that has received 342 leads](/assets/blog/product/lead-capture.webp "Who owns new leads, and the forms and webhooks they come from")
 
 Omniscient doesn't send bulk marketing email. If your plan is to capture thousands of newsletter subscribers and email them all, a marketing platform such as HubSpot is a better match.
 

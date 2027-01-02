@@ -57,7 +57,7 @@ For web data, the other three tools are Octoparse, Bardeen and Outscraper. If yo
 Tool | Domain | The job it takes over | Starting price | How usage is counted
 Browse AI | browse.ai | Web data without code | [$0](https://www.browse.ai/pricing) | Pages and rows
 Apify | apify.com | Web data in large amounts | [$0](https://apify.com/pricing) | Usage in dollars
-Omniscient | tryomniscient.com | Finding and contacting leads | [From $19 a month for the whole team](/pricing/) | One team price and new contacts
+Omniscient | tryomniscient.com | Finding leads and emailing them | [From $19 a month for the whole team](/pricing/) | One team price and new contacts
 Octoparse | octoparse.com | Web data from templates | [$0](https://www.octoparse.com/pricing) | Rows and saved tasks
 Bardeen | bardeen.ai | Small lists with AI checks | [$10 a month](https://www.bardeen.ai/pricing) | Rows
 Evaboot | evaboot.com | Sales Navigator exports | [$9 a month](https://evaboot.com/pricing) | Leads
@@ -135,44 +135,67 @@ Apify is the strongest option for volume. Beginners can use it, but plan some ti
 ### 3. Omniscient
 
 - **Best for:** B2B sales teams that collect data mainly to find and contact customers
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 100 new contacts. Growth is $69 with 1,000 contacts, 3 inboxes and LinkedIn, and the AI agent adds $20 a month for each person who uses it
 
 [Omniscient](/) is an agentic CRM that finds leads, writes to them and keeps track of the deals that follow. It isn't a web scraper, so it won't pull prices from a shop or posts from Instagram.
 
-It fits here because many PhantomBuster workflows exist to answer one question: who should we contact this week? In Omniscient, you ask that directly. Describe the buyer, and Otto, its AI agent, returns people from a search across 800 million professionals. There's no profile to open and no file to clean.
+It fits here because many PhantomBuster workflows chain four jobs together: export a search, look up emails, clean the file and load it into a sending tool. Omniscient does those four in one app, and the people are already saved as contacts when you finish.
 
-![Otto finding 48 heads of operations at Midwest logistics companies, with six names listed and a Save 6 button](/assets/blog/product/otto-find-leads.webp "Ask for the people you want and save the ones who fit")
+#### Ask for the list, and skip the export
 
-You can also start from a company's website. The Chrome extension shows people who work there by department, with work emails, and you save the ones you want.
+Say you sell booking software to conference venues. Type "Event managers at conference centers in Florida and Georgia with 20 to 200 employees", and Otto, the AI agent, [searches 808 million professionals](/product/find-leads/) by job title, industry, size and place.
 
-![Four people in sales at Verda beside the company's website, with their emails and buttons to save them](/assets/blog/product/extension-find-people.webp "Find the right person from a company's own site")
+You choose 25, 50, 100, 250 or 500 people. Otto shows 8 first, you mark each one Good fit or Not a fit, and the full list follows. Here's the same search for logistics companies, which found 48 people:
 
-From there, a workflow sends emails from your mailbox. It can add LinkedIn steps too, sent automatically or by you.
+![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six names listed and a Save 6 button](/assets/blog/product/otto-find-leads.webp "The search runs on a contact database, so there's no profile to open and no cookie to refresh")
 
-Here are Omniscient's main features:
+If you'd have scheduled a Phantom to run every morning, press "Keep finding 24/7" on a search you like. It becomes an agent that adds 10 to 100 people a day, and you can have it wait for your approval. The add-on includes 2 of these.
 
-- **Lead lists from a description:** filter by role, industry, size and place
-- **Lead-finding agents:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email outreach:** unlimited sends, with follow-ups that stop on a reply
-- **Website visitors:** see which companies look at your site
-- **CRM:** contacts, companies and a deal board
-- **MCP, API and about 100 apps:** for connecting other tools
+#### Save people while you browse LinkedIn
+
+The free [Chrome extension](/product/chrome-extension/) works on the page you have open. On a search, a company's People tab or a post's comments, it lists up to 10 people and saves the ones you tick. Anyone already in your CRM is marked, as Rina is here:
+
+![Ten sales leaders from a LinkedIn search in the Omniscient side panel, with nine ticked, one marked In Omniscient and a Save these 9 button](/assets/blog/product/extension-search-list.webp "Nine new people and one you already have, from a single page of results")
+
+After saving, it looks up each person's current title, company and work email. It never opens profiles or moves to the next page for you. That keeps it slower than a Phantom that reads 1,000 profiles, and it's a better match for picking 30 good people than for copying a whole search. LinkedIn's rules, covered above, still apply.
+
+#### Find the right person from a website
+
+Open a venue's own site, choose a department such as Sales or Operations, and press Search people. You get names, titles and work emails, along with the company's email pattern.
+
+![Four people in sales at Verda beside the company's website, with their emails, the email pattern and buttons to save them](/assets/blog/product/extension-find-people.webp "Who works there, and how the company writes its email addresses")
+
+#### Write to them without moving the file
+
+Add the saved list to a workflow. The first email goes out from your own mailbox, a follow-up waits a few days, and a LinkedIn step can go in between. The sequence ends for anyone who replies, books a meeting or unsubscribes. Growth sends LinkedIn steps from 1 account, at 15 connection requests and 40 messages a day by default.
+
+Here are Omniscient's main features for a PhantomBuster user, with the plan each one needs:
+
+- **One ongoing lead list (free):** describe your ideal customer once, and matching people arrive until the month's contacts are used
+- **Searches you type to Otto (AI add-on):** a separate list for each campaign, by title, seniority, industry, size, revenue and place
+- **Verified work emails (Starter):** 100 a month, or 1,000 on Growth, and another 1,000 cost $30
+- **Chrome extension (free):** saves people from LinkedIn, Sales Navigator and company websites
+- **Hiring signals (Growth):** companies with open jobs, each linked to the job post
+- **Website visitors (Growth):** the companies on your site, and up to 3 buyers at each
+- **Email workflows (Starter):** unlimited sends, branches, and up to 3 versions of each email
+- **CRM (free):** people, companies, deals, custom fields and a pipeline board
+- **Webhook address (Starter):** lets a scraper such as Browse AI or Apify post new leads in as JSON
 
 **Pros**
 
-- **The whole job in one place:** You go from a description to a reply without passing files between tools.
+- **Four steps become one:** The search, the emails, the list and the first message share the same records.
 - **You pay for contacts you can use:** If no email is verified, you keep the person and it doesn't count.
-- **Nothing to restart:** You aren't managing slots, hours or cookies to get a list.
+- **Nothing to keep running:** There are no slots or monthly hours to plan around, and an agent doesn't depend on your LinkedIn session.
+- **Your existing customers are left out:** Otto skips companies you already sell to or have an open deal with.
 
 **Cons**
 
-- **No scraping of websites or social networks:** You'd keep Browse AI or Apify for that.
-- **The AI agent is charged per person:** Otto adds $20 a month for each one who uses it, and PhantomBuster has unlimited users.
+- **No scraping of websites or social networks:** You'd keep Browse AI or Apify for that, and send the results in by CSV or webhook.
+- **Strongest in the United States:** Check a small list first if your market is in another country.
+- **The AI agent is charged per person:** Otto adds $20 a month for each one who uses it, while PhantomBuster has unlimited users.
 - **You take on a CRM:** It's more than you need if you only want a spreadsheet.
-- **A newer product:** Start with the 25 free contacts and see how well they match your market before you move everything.
 
-Omniscient is a good choice if your exports always end up in a sales campaign. For research projects, journalism, price tracking or social media data, choose one of the scrapers.
+Omniscient is a good choice if your exports always end up in a sales campaign. Growth is $69 a month with one lead list that follows your ideal customer. Someone who runs a different search for each campaign would add the AI agent, which makes it $89. For research projects, journalism, price tracking or social media data, choose one of the scrapers.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=phantombuster-alternatives&start=crm
@@ -478,10 +501,10 @@ kind: table
 Tool | What you'd use | Monthly cost
 PhantomBuster Grow | 17 of 80 hours, and 600 of 2,500 email credits | $159
 {evaboot.com} Evaboot | 1,000 leads for $49, plus Sales Navigator Core at $119.99 | $168.99
-{tryomniscient.com} Omniscient | Growth, with 1,000 new contacts a month | $69
+{tryomniscient.com} Omniscient | Growth, with 1,000 new contacts and one ongoing lead list | $69
 ```
 
-PhantomBuster Start has just enough hours for this list. Its 500 email credits run out before you reach 600, though, and that's what moves you to Grow. If 500 emails are enough, Start costs $69, the same as Omniscient's Growth plan. Otto, the AI agent in Omniscient, is another $20 a month for each person who uses it. PhantomBuster can also work from a regular LinkedIn search, so Sales Navigator isn't counted in its row.
+PhantomBuster Start has just enough hours for this list. Its 500 email credits run out before you reach 600, though, and that's what moves you to Grow. If 500 emails are enough, Start costs $69, the same as Omniscient's Growth plan. Growth fills one list from your ideal customer, and typing new searches to Otto, the AI agent, is another $20 a month for each person who uses it. People without a verified email don't count toward its 1,000 contacts. PhantomBuster can also work from a regular LinkedIn search, so Sales Navigator isn't counted in its row.
 
 Numbers like these only compare price. Before you choose, search for 20 venues you know well in each tool and see how many managers it gets right. The one that knows your market will save you more than the one with the lowest bill.
 
@@ -508,12 +531,12 @@ Then look at your plan. If you're down to a handful of automations, Start may be
 - **You want AI to sort a short list:** Bardeen.
 - **You export Sales Navigator searches:** Evaboot.
 - **You have a list with gaps in it:** Clay, or Captain Data if you're building software.
-- **You're looking for customers to contact:** Omniscient.
+- **You're looking for customers to contact:** Omniscient, which builds the list from a sentence and emails it from your mailbox.
 - **You automate LinkedIn:** Linked Helper, with LinkedIn's rules in mind.
 - **You move data between apps:** Zapier if you're new to it, or n8n if someone is technical.
 - **You do four or more of these each week:** staying with PhantomBuster is probably easier.
 
-For the team selling to conference venues, two tools would cover the work: Browse AI to watch the venue directories, and Omniscient to find the managers and write to them. If you're still deciding who belongs on your list, [this guide to an ideal customer profile](/blog/ideal-customer-profile/) is a good place to begin. For the next steps, see [what sales prospecting involves](/blog/what-is-sales-prospecting/) and [the best GTM tools](/blog/best-gtm-tools/). When people start to reply, [a sales pipeline](/blog/what-is-a-sales-pipeline/) helps you keep track of each deal.
+For the team selling to conference venues, two tools would cover the work: Browse AI to watch the venue directories, and Omniscient to find the managers and write to them. Browse AI's results can go in as a CSV file, and the extension finds the people at each venue from its website. If you're still deciding who belongs on your list, [this guide to an ideal customer profile](/blog/ideal-customer-profile/) is a good place to begin. For the next steps, see [what sales prospecting involves](/blog/what-is-sales-prospecting/) and [the best GTM tools](/blog/best-gtm-tools/). When people start to reply, [a sales pipeline](/blog/what-is-a-sales-pipeline/) helps you keep track of each deal.
 
 ```faq
 Q: What is the best alternative to PhantomBuster?
@@ -529,5 +552,5 @@ A: Billed monthly, Start is $69, Grow is $159 and Scale is $439. Billed yearly, 
 ```
 
 ```cta
-Describe your next customer, get their work email, and write to them from one place. Start free in Omniscient with the CRM and 25 contacts.
+Describe your next customer, get a verified work email, and write from your own mailbox. Start free in Omniscient with the CRM and 25 contacts.
 ```

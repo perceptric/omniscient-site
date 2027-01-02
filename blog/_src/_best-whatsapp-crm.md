@@ -71,7 +71,7 @@ The table shows which number each tool uses and what four people would pay:
 Tool | Domain | Number it uses | Four people a month | Best for
 Kommo | kommo.com | Business | [$100](https://www.kommo.com/pricing/) | Selling in chats
 respond.io | respond.io | Business | [$79](https://respond.io/pricing) | Lots of chats at once
-Omniscient | tryomniscient.com | Business | [$149](/pricing/) | Sales that also happen by email and on calls
+Omniscient | tryomniscient.com | Business | [$149](/pricing/) | Long B2B sales across email, meetings and chat
 Zoho CRM | zoho.com | Business | [$56](https://www.zoho.com/crm/zohocrm-pricing.html) | Automatic updates
 NetHunt CRM | nethunt.com | Business or personal | [$136](https://nethunt.com/pricing) | Teams in Gmail
 SleekFlow | sleekflow.io | Business | [$64](https://sleekflow.io/pricing) | Selling in several chat apps
@@ -160,62 +160,73 @@ respond.io is the strongest option here for a high volume of chats. Your team of
 
 ### 3. Omniscient
 
-- **Best for:** B2B sales that move between email, calls and WhatsApp
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B sales that move between email, meetings and WhatsApp
+- **Pricing:** [From $19 a month](/pricing/) for the whole team, with your WhatsApp Business number and 1 inbox. Growth is $69 with 3 inboxes and LinkedIn. Otto, the AI agent, is $20 a month per person who wants it
 
-[Omniscient](/) is an agentic CRM that keeps every conversation with a customer in one shared memory. That's useful for longer sales. With a hotel chain, for example, you might email the architect, meet the buyer on Zoom, and then get a WhatsApp message from the site manager.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It keeps companies, people and deals in one place, puts your emails, meetings and WhatsApp chats on the right record, and has an AI agent, Otto, that answers questions and helps you find new buyers.
 
-You connect your [WhatsApp Business number](/product/whatsapp/), and each chat is matched to the right person by phone number, next to their emails and meetings. A deal then shows its full history:
+It's here for longer sales. For the tile company, a hotel project might start with an email to the architect, continue in a Zoom call with the buyer, and end with a WhatsApp message from the site manager. All three belong on the same deal.
 
-![A deal in Omniscient with its history of conversations](/assets/blog/product/deal-timeline.webp "Meetings, emails, and call notes on one deal")
+#### Connect your WhatsApp number
 
-You can answer WhatsApp messages from the person's page. After 24 hours, you choose one of your approved templates. Your old chats are also brought in when you connect.
+Someone on your team signs in with Meta and picks one business number for everyone. Your [WhatsApp chats](/product/whatsapp/) then show on the right person and company, matched by phone number, next to their emails and meetings. Old chats come over when you connect.
 
-You can also [ask questions](/product/ask-ai/) such as "What did we promise the Lisbon hotel?" and get an answer with the words it came from.
+If a builder writes from a number you don't have yet, a new person is created. You then add the company name and open a deal, such as "Bathroom tiles, 200 sq m".
 
-The Chrome extension shows the same record beside a LinkedIn profile:
+#### Answer from the customer's record
 
-![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "Read up on someone before you message them")
+When the site manager asks "Will the grey tile arrive by June 4?", whoever is free opens their record, reads the last emails, and replies right there. The customer sees your business number, whichever of the four of you answers.
 
-Here are Omniscient's main features:
+The 24-hour rule from earlier in this guide applies here too. Once a day has passed since the customer's last message, you pick one of your approved templates from the same place, for example "Your samples are ready to pick up". Messages go to one person at a time.
 
-- **WhatsApp Business:** chats on the right person, replies from their page, and your approved templates
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Website visitors:** see which companies are looking at your site
+#### See the whole project on one deal
+
+Each deal has a timeline of its emails, meetings and notes. If the architect agreed to a price in March, it's a short scroll away while you answer the site manager. In the deal below, you can see the next meeting, an email from the same morning and the notes from an earlier call.
+
+![A deal timeline in Omniscient with an upcoming meeting, an email received 3 hours ago and a December 7 meeting with call notes](/assets/blog/product/deal-timeline.webp "What was said by email and in meetings, on one deal")
+
+#### Ask what was agreed
+
+With the AI add-on, type "What did we agree with the hotel in Lisbon on our last call?". Otto answers with the source. In the example below, it lists the start date, a document to share and what the signature depends on, then offers to save the next step.
+
+![Otto answering what Brightline agreed to on the last call, with three points and a Confirm button to save the next step](/assets/blog/product/otto-what-they-agreed.webp "An answer from the last call, with a next step to confirm")
+
+#### Share new inquiries between salespeople
+
+Some customers would rather fill in a form than start a chat. An Omniscient form on your website creates the person and their company, and the owner gets an email. Your salespeople can take turns, so one person doesn't get every project.
+
+![Lead capture settings in Omniscient with owners taking turns between three people and a website form with 128 submissions](/assets/blog/product/lead-capture.webp "Website requests go to each salesperson in turn")
+
+Here are Omniscient's main features for the tile company, with where each one starts:
+
+- **WhatsApp Business (Starter):** one number for the team, with replies and approved templates on the person's record
+- **Email and calendar sync (Starter):** Gmail, Outlook or another mailbox, going back up to a year
+- **Email follow-ups (Starter):** a reminder after samples are sent, which stops when the customer replies
+- **Deals with products (free):** price, quantity and discount set the deal amount
+- **Notes and files (free):** drawings and sample photos on the right company
+- **One lead list (free):** new people who match your ideal customer, such as interior architects at hotel design firms
+- **New contacts for that list:** 100 a month on Starter or 1,000 on Growth, after a first 25 on Free
+- **Call notes and typed lead searches (AI add-on):** notes come from Zoom, Google Meet and Teams transcripts
 
 **Pros**
 
-- **Every channel on one record:** Emails, meetings and WhatsApp chats appear together, so you don't have to piece the story together.
+- **One record for three channels:** Emails, meetings and WhatsApp chats are on the same customer, so anyone can pick up a project.
 - **Old chats come over:** You start with your history, which Pipedrive and HubSpot don't offer.
-- **New contacts are added:** A new number that writes in becomes a person in the CRM.
-- **Finds customers as well:** It can [build a list of buyers](/product/find-leads/), such as architects in Porto.
+- **New numbers are saved:** Someone who writes for the first time becomes a person in the CRM.
+- **Finds customers as well:** Every plan [brings in new buyers](/product/find-leads/) that match your description, with verified work emails.
 
 **Cons**
 
 - **No bulk WhatsApp messages or chatbot:** Kommo and respond.io have both.
-- **Business number required:** A personal WhatsApp number won't work.
+- **Business number required:** It uses the WhatsApp Business Platform, so a personal number can't connect this way.
 - **The highest price in the chart:** Four people pay $149 a month on Growth with the AI agent for everyone, which is a lot if you only need WhatsApp chats.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **WhatsApp isn't on the free plan:** Connecting a number starts on Starter, at $19 a month for the team.
+
+Omniscient suits teams that use WhatsApp as one of several ways to talk to a customer. Four people pay $149 a month with the AI agent, compared with $100 for Kommo's Base plan, and that includes lead finding, email follow-ups and call notes. Without the agent, all four share Growth for $69. If nearly all your selling is in chat, Kommo is a better fit, and respond.io is better for a high volume of messages.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-whatsapp-crm&start=crm
 ```
-
-Omniscient suits teams that use WhatsApp as one of several ways to talk to a customer. Four people pay $149 a month, compared with $100 for Kommo's Base plan, and that covers email, LinkedIn and the AI agent too. If nearly all your selling is in chat, Kommo is a better fit, and respond.io is better for a high volume of messages.
 
 ### 4. Zoho CRM
 
@@ -558,7 +569,7 @@ If you have more messages than your team can easily handle, choose respond.io. f
 
 Bigin costs the least for a small team that wants a shared business number. SleekFlow is a good match if you sell in several chat apps, and Rasayel adds WhatsApp to a CRM you already use.
 
-If your customers also email you and meet you on calls, [Omniscient brings WhatsApp together with the rest](/product/whatsapp/).
+If your customers also email you and meet you on calls, Omniscient puts [WhatsApp chats, emails and meetings on the same record](/product/whatsapp/). You answer from there, and the next person to help that customer sees all of it.
 
 These guides may help you decide:
 
@@ -577,9 +588,9 @@ A: With a few of them. folk saves your own direct chats, and NetHunt can connect
 Q: What is the 24-hour rule?
 A: After a customer's last message, you can answer freely for 24 hours. After that, you need a template that WhatsApp has approved.
 Q: Does Omniscient send bulk WhatsApp messages?
-A: No. You can answer chats and send approved templates one at a time. If you want to run campaigns on WhatsApp, look at Kommo or respond.io.
+A: No. You can answer chats from a person's record, and send an approved template to one person at a time once 24 hours have passed. If you want to run campaigns on WhatsApp, look at Kommo or respond.io.
 ```
 
 ```cta
-Put WhatsApp, email and meetings on one page, so anyone on your team can answer.
+Put WhatsApp, email and meetings on each customer's record, so anyone on your team can answer.
 ```

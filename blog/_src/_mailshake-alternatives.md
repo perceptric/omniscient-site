@@ -51,7 +51,7 @@ Mixmax and Outreach aren't in the chart. Mixmax's price depends on how many peop
 ## The 12 best Mailshake alternatives at a glance
 
 ```tools
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that want outreach and the CRM in one place
+Omniscient | tryomniscient.com | An agentic CRM with lead lists, email sequences and a pipeline | [From $19 a month for the whole team](/pricing/) | Up to three senders who need a deal record after the reply
 Instantly | instantly.ai | Cold email at volume, with unlimited sending accounts | $47 a month for the workspace | Agencies and high volume senders
 Woodpecker | woodpecker.co | Cold email with free verification and unlimited contacts | $39 a month for the team | A careful sender at a low price
 Salesforge | salesforge.ai | Email and LinkedIn sequences with unlimited mailboxes | $48 a month for one user | LinkedIn and email without seat fees
@@ -67,58 +67,72 @@ Outreach | outreach.io | Sales engagement software for larger teams | Custom | B
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams that want the leads, the outreach and the deals in one CRM
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams of up to three senders that need a CRM for the replies as well as the emails
+- **Pricing:** [From $19 a month](/pricing/) for your whole team with 1 connected inbox, or $69 with 3 inboxes, LinkedIn and 1,000 new contacts. Otto, the AI agent, costs $20 a month per person who uses him
 
-[Omniscient](/product/outreach/) is an agentic CRM with outreach built in. You describe your buyer, get a list of people with work emails, and add them to a workflow. The emails go out from your own mailbox and stop when someone answers. Replies are sorted as Interested, Not interested or Out of office.
+[Omniscient](/product/outreach/) is an agentic CRM with outreach built in. It finds people to contact, sends email and LinkedIn sequences, and keeps every customer and deal on record. Every plan has one lead list that fills with people who match your ideal customer. The AI agent, Otto, runs any other search you type, drafts emails and sorts the replies.
 
-The main difference from Mailshake is what happens next. The person who replied already has a record in the CRM, with the whole conversation on it, and their meetings and deals are added to the same place. You can also ask Otto, the built-in AI agent, what a buyer said months ago.
+Mailshake's Lead Catcher lets you mark a lead as won or lost. In Omniscient, a lead becomes a deal with a value, a stage and a history, so the work after the reply has a place to go.
 
-The same type of workflow can also follow up later in the sale, for example after you send a quote:
+#### Build the sequence from your own templates
 
-![A workflow in Omniscient: a deal moves to Proposal, the workflow waits three days, checks for a reply, then alerts the owner or sends an email](/assets/blog/product/workflow.webp "A workflow that follows up after a proposal")
+Your team's messages live under Settings, Templates, marked as LinkedIn or email. Each one can use fields such as {{first_name}} and {{company}}, which fill in for the person you're writing to. If you have campaigns in Mailshake that work well, paste the text in here first.
 
-LinkedIn connection requests and messages can be sent from your own account, using words your team wrote. You can also keep those steps as reminders and send them by hand, which is the more careful option given LinkedIn's rules.
+![The Templates page in Omniscient with a LinkedIn connection note and two email templates that use first name and company fields](/assets/blog/product/message-templates.webp "A LinkedIn note and two emails, ready to use in a sequence")
 
-To add someone you find on LinkedIn, use the Chrome extension. It looks up their work email and can put them straight into a workflow:
+Then build a workflow. The translation agency in this guide would add 600 people from a list, send the first email, wait three days, check for a reply and send the next one, until it has sent four. You can write up to three versions of an email, and the reply rates are compared after each has gone to 50 people.
 
-![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "Adding a person to a workflow from the side panel")
+#### Send from three mailboxes at a steady pace
 
-Here are Omniscient's main features:
+The agency's 2,400 emails a month are 120 a workday. Growth connects three inboxes, one for each rep, so each would send about 40 a day. That's well within the default limit of 100 for a work mailbox. Emails go out Monday to Friday, from 9 to 5 in each recipient's time zone, with at most two first emails a day to the same company.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+The Runs tab shows how it's going. You can see who's in the sequence, which step each person is on, when the next one is due and how many people replied.
+
+![The Runs tab of an Omniscient workflow, showing 9 emails sent, 3 replies and four people with their status, step and next date](/assets/blog/product/workflow-runs.webp "Nine emails sent, three replies, and four people still in the sequence")
+
+#### Follow a reply to a signed client
+
+Say a regulatory manager at a device maker answers, "We need our manuals in German and French by June. What would that cost?" The sequence stops for her, and the reply opens with her company, the people copied in and the deal beside it. You answer from the same screen, or ask Otto for a draft that uses your price list.
+
+![An email thread in Omniscient with its company, opportunity and people shown above the messages, and a Reply button](/assets/blog/product/email-thread.webp "The message, the client and the deal, with Reply at the top")
+
+The Agency and consulting setup fits this business. Its stages are Inquiry, Discovery call, Proposal sent, Negotiation and Signed, and a deal has fields for Services and Start date. A second workflow can follow up when a deal sits in Proposal sent.
+
+#### Add people you find on LinkedIn
+
+With the Chrome extension open beside a profile, save the person, then choose a workflow. Omniscient looks up the work email, and the sequence starts from there.
+
+![A LinkedIn profile with the Omniscient side panel open on Add to workflow, listing three workflows with a plus sign beside each](/assets/blog/product/extension-workflow.webp "Choose one of your workflows, and the person is added")
+
+On Growth, a workflow can also send connection requests and messages from your own LinkedIn account, in words your team wrote. You can keep those steps in a to-do list and send them by hand, which is the more careful option given LinkedIn's rules.
+
+Here are Omniscient's main features for a team leaving Mailshake, with the plan each one needs:
+
+- **Email sequences (Starter):** unlimited emails, with branches for people who reply
+- **Opens, clicks and replies (Starter):** reported for each step and each version
+- **Domain checks (Starter):** SPF, DKIM, DMARC and MX, with a mailbox paused when 3% of its emails bounce
+- **Lead finding (free):** one list with verified work emails that follows your ideal customer, and more lists with the AI add-on
+- **Sorted replies (AI add-on):** interested, not interested, out of office and other
+- **Booking link replies (AI add-on):** your Calendly or Google Calendar link, sent about three minutes after an interested reply
+- **LinkedIn automation (Growth):** one sender included, and $50 a month for each extra
+- **Pipelines (free):** your own stages, win chances and required fields
+- **Chrome extension (free):** LinkedIn, Gmail and company websites
 
 **Pros**
 
-- **No handover between tools:** A reply, the meeting and the deal are all on one record.
+- **A CRM behind the sequence:** The reply, the meeting and the deal are all on one record, with no export.
 - **Contacts are included:** Growth comes with 1,000 new ones a month, which is more than the 600 prospects the agency needs.
-- **Unlimited outreach emails:** Growth sends from 3 inboxes, one for each rep here, and each one has a safe daily limit.
-- **LinkedIn beside email:** With a sender for each of the three reps, Growth and the AI agent come to $229 a month, compared with $327 on lemlist's Multichannel plan.
+- **LinkedIn beside email:** With a sender for each of the three reps, Growth and the AI agent come to $229 a month, compared with $327 for lemlist with LinkedIn.
 - **Free to start:** You can use the CRM and 25 contacts without a card. Connecting an inbox needs one, and then you have 14 free days.
 
 **Cons**
 
 - **Higher cost for email alone:** Three people pay $129 a month on Growth with the AI agent for everyone, compared with $61 at Mailshake.
+- **Three inboxes is the limit:** A fourth rep couldn't send from their own address. Mailshake sells extra mailboxes at $12 each.
 - **LinkedIn risk:** Automatic sending carries the same account risk as it does with Salesforge and lemlist.
 - **No phone dialer:** Mailshake's Sales Engagement plan and Close both have one.
 
-Omniscient is worth the extra money if your team also needs a CRM and a source of leads, since you'd otherwise pay for those separately. If you have both already and only want to send emails, Instantly or Mailshake will do the job for less.
+Omniscient is worth the extra money if your team also needs a CRM and a source of leads, since you'd otherwise pay for those separately. If you have both already and only want to send emails, Instantly or Mailshake will do the job for less. For more than three senders, look at Instantly or QuickMail.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=mailshake-alternatives&start=crm
@@ -537,7 +551,7 @@ If they go into a CRM your team already likes, you only need a sending tool:
 - **Several channels for a short list:** lemlist
 - **Sending from Gmail:** Mixmax
 
-If replies tend to stay in someone's inbox, a cheaper sender won't solve that. Look at a CRM with outreach instead, such as Omniscient for email and lead finding, or Close for phone sales.
+If replies tend to stay in someone's inbox, a cheaper sender won't solve that. Look at a CRM with outreach instead, such as Omniscient, where a reply is saved on the person, company and deal, or Close for phone sales.
 
 And if you're happy with Mailshake apart from small things, staying is reasonable. $61 a month is a good price for three people.
 
@@ -545,7 +559,7 @@ If you do switch, start with your unsubscribe list and one small campaign. Two w
 
 ```faq
 Q: What is the best Mailshake alternative?
-A: Omniscient is best if you want leads, outreach and the CRM in one place. Woodpecker and Instantly are best for plain cold email at a low price, and Salesforge has a flat price for email plus LinkedIn.
+A: Omniscient is best if you want lead lists and sequences with a CRM that tracks each reply as a deal. Woodpecker and Instantly are best for plain cold email at a low price, and Salesforge has a flat price for email plus LinkedIn.
 Q: Does Mailshake have LinkedIn automation?
 A: Not yet. Its page says LinkedIn Automation is coming soon, as an add-on for $19 a month per LinkedIn account. That was the case in December 2026.
 Q: Does Mailshake have a free trial?
@@ -557,5 +571,5 @@ A: Divide your emails per workday by about 40. For 120 a day, that's three mailb
 ```
 
 ```cta
-Keep your outreach, replies and deals in one place. Start free in Omniscient with the CRM and 25 contacts.
+Send sequences from your own mailbox, and turn each good reply into a deal. Start free in Omniscient with the CRM and 25 contacts.
 ```

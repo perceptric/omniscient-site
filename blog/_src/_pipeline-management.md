@@ -170,9 +170,19 @@ A spreadsheet is fine for one seller with 20 or 30 deals. Add a column for the n
 
 It gets harder once several people share the sheet, because someone has to type in every reply and call. A CRM (customer relationship management software) keeps that history with the deal.
 
-[Omniscient](/product/agentic-crm/) is an agentic CRM that covers the whole sales motion, from finding leads to closing deals. For pipeline work, emails and calls land on the right deal, and its agent, Otto, suggests a next step or a new close date based on what the buyer said. Before a review, you can ask which deals need attention, or which ones over $10,000 have no next step, and get a list. The pipeline board is in [both plans](/pricing/), which start at $19 a month for the whole team. Otto's answers and suggested updates are an add-on, at $20 a month for each person who uses them.
+[Omniscient](/product/agentic-crm/) is an agentic CRM, which means an AI agent called Otto does part of the upkeep. Here's how the coffee company would run the four jobs in it.
 
-![Asking Omniscient which deals need attention this week, with three deals, the reason for each and an update to confirm](/assets/blog/product/otto-deals-this-week.webp "Omniscient lists the deals that need attention, with the reason for each")
+**Set up the board once.** You type your own stages, First visit, Tasting booked, Quote sent and Terms agreed, and give each one a win chance. You can also make a field required for a stage. If Quote sent requires a decision date, a seller can't move a deal there until the buyer has given one, which keeps out the quotes nobody is reading.
+
+![The pipeline board in Omniscient with Lead, Discovery, Demo and Proposal columns, each with a deal count and a total, and cards showing amount, close date and owner](/assets/blog/product/pipeline-board.webp "Each column shows how many deals it holds and what they add up to")
+
+**Keep it true and moving.** Every deal shows how many days it has been in its stage, and emails and meetings from connected inboxes appear on its timeline. Say a buyer writes, "We can sign after the office move in June." Otto suggests a later close date and a new next step with that sentence beside them, and the seller presses the check mark or the X.
+
+**Prepare the review.** Before the meeting, ask "Which quotes haven't had a reply in six weeks?" or "Which deals over $10,000 have no next step?" You get the deals with the reason for each, so the 30 minutes can go to the three that need help:
+
+![Otto in Omniscient answering which deals need attention this week with three deals, what each customer is waiting for and a suggested new amount to confirm](/assets/blog/product/otto-deals-this-week.webp "Three deals with the reason for each, and an amount to update")
+
+The board, your own stages and required fields are on the free plan. Syncing an inbox and the forecast start on [Starter](/pricing/), at $19 a month for the whole team, and Growth connects three inboxes for $69. Otto's answers and suggestions are $20 a month for each person who uses them.
 
 Omniscient doesn't have a phone dialer. If your team sells mostly by phone, look at Close, which has calling built in. To compare more options, see our guide to [the best CRMs for startups](/blog/best-crm-for-startups/).
 

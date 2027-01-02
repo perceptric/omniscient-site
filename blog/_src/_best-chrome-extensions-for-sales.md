@@ -39,66 +39,72 @@ Pick the one or two moments that cost you the most time, and start with a tool f
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams that want customer history beside the page they're on
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B sellers who work on LinkedIn, in Gmail and on company websites, and want one panel that saves people and shows what the team already knows
+- **Pricing:** The extension is free with 25 contacts and no card. [Starter is $19 a month](/pricing/) for the whole team with 1 inbox and 100 new contacts a month, and Growth is $69 with 3 inboxes and 1,000. Otto, the AI agent, adds $20 a month for each teammate who uses it
 
-[Omniscient](/) is an agentic CRM, and its extension puts the CRM in Chrome's side panel. When you open someone's profile, it shows whether your team already knows them, who spoke to them last, and any open deal. That helps you avoid introducing yourself to a person your colleague met in May.
+[Omniscient](/product/chrome-extension/) is an agentic CRM for B2B teams, and its Chrome extension opens as a side panel next to the page you're on. The panel reads and writes to the CRM directly. A person you save on LinkedIn at 10:00 is on the team's People list straight away, with the stage, list and note you gave them.
 
-If the person is new, you can save them with their company and work email, or save up to ten people at once from a search. For LinkedIn messages, you can work through a list and send each one yourself. On the Growth plan, a workflow can also send them from your own account.
+The panel changes with the page. On a profile it shows one person, on a search it shows a list, in Gmail it shows everyone in the email, and on a company's website it shows who works there.
 
-This is the kind of company record behind the panel:
+#### On a LinkedIn profile: save the person, or see what you already know
 
-![A company in Omniscient, with everything about it](/assets/blog/product/company-record.webp "The record behind the panel: people, deals and the latest email")
+Open a profile and the panel says whether the person is in Omniscient. If they're new, you pick a lifecycle stage such as New or Qualified, choose a list, type a note and press Save to Omniscient. The name, title, company, location, start date, past jobs and school are saved with them.
 
-In Gmail, it lists everyone in the email you're reading. You can open their record or save the new ones, and your team's templates are there when you write:
+![A sales leader's LinkedIn profile with the Omniscient panel marked Not in Omniscient, showing stages, a list, a note about a logistics expo and a save button](/assets/blog/product/extension-save-profile.webp "A new person, with the stage, list and note set before you save")
 
-![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "Everyone in the email, next to your inbox")
+If they're already saved, you get the history in place of the form: the open deal, recent emails and calls, and your team's notes. Say you're about to message a VP of Sales and the Activity tab shows that a colleague sent her pricing for 40 seats on December 18. You'd write about that quote, or leave the message to your colleague.
 
-Here are Omniscient's main features:
+#### On a LinkedIn or Sales Navigator search: save up to 10 people at once
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Website visitors:** see which companies are looking at your site
+The panel lists the people on the page with a checkbox next to each. Anyone already in your CRM carries an "In Omniscient" tag and starts unticked, so a page of ten might become nine to save. It does the same with a company's People tab and with the people who commented on a post.
+
+![A LinkedIn search for sales leaders next to the Omniscient panel, with nine people ticked, one marked In Omniscient and a Save these 9 button](/assets/blog/product/extension-search-list.webp "Nine new people go to a list in one click")
+
+After you save, Omniscient looks up each person's current title, company, website and work email. It also gives a fit score out of 100 against the customer you described, with the reasons listed: title, seniority, industry, company size and place. That tells you which of the nine to write to first.
+
+#### On a company's website: find who works there
+
+Visit a robotics company's site, choose Sales, and press Search people. The panel returns names, job titles and work emails, plus the pattern the company uses for its addresses, such as first name @ company. Press Save beside the ones you want, or add everyone you saved to a workflow.
+
+![A robotics company's website with the Omniscient panel listing four people in sales, their work emails and the company's email pattern](/assets/blog/product/extension-find-people.webp "Pick a department, and the panel lists the people in it")
+
+#### In Gmail: see who's in the thread and insert a template
+
+With an email open, the panel lists everyone on it. In the example below, Amara is already saved and Paul, her CFO, is new, so one click adds him before the call he's joining. While you write, a Templates button inserts a message your team wrote, with the first name and company filled in.
+
+![An open Gmail message with the Omniscient panel listing two people, one tagged In Omniscient and one with a Save button](/assets/blog/product/extension-gmail.webp "The new person on a thread is easy to spot and save")
+
+Here are the extension's main features, and the parts of Omniscient behind it:
+
+- **Save from LinkedIn and Sales Navigator (free):** profiles, searches, company People tabs, "People also viewed", and a post's commenters and reactions
+- **Deal editing beside a profile (free):** change the stage, amount, close date, next step and owner without opening the CRM
+- **Work emails (free, up to 25):** then 100 a month on Starter or 1,000 on Growth. Someone without a verified email isn't counted
+- **Message box for LinkedIn (free):** Insert puts your own words or a team template in the open chat, and you press Send
+- **Add to workflow (Starter):** start an email sequence from the panel, from 1 inbox on Starter or 3 on Growth for the whole team
+- **Automatic LinkedIn steps (Growth):** connection requests and messages from 1 connected account, sent by the workflow and not by the extension
+- **A lead list in the web app (free):** describe your ideal customer once, and people who fit keep arriving with work emails until your plan's contacts are used
+- **Otto's brief on a person (AI add-on):** a few lines on where things stand, at the top of the panel
+- **Changed on LinkedIn (free):** the panel points out when a saved person's title is different on their profile, with a button to update it
+
+**Pros**
+
+- **One panel for four places:** LinkedIn, Sales Navigator, Gmail and company websites are covered, where many teams would install a separate tool for each.
+- **Duplicates are marked before you save:** You can see who's already in the CRM in a page of results.
+- **Free to use with your first 25 contacts:** There's no card needed to save people, take notes and edit deals.
+- **Runs in other browsers:** It also works in Edge, Arc and Brave.
+
+**Cons**
+
+- **It needs the Omniscient CRM:** The panel saves only to Omniscient, so it won't help a team that stays on HubSpot or Salesforce.
+- **Installed from a file:** It isn't in the Chrome Web Store yet. You download it from your settings and load it yourself, which a company's IT team may need to approve first.
+- **No open alerts in the browser:** Opens and clicks are recorded for workflow emails on paid plans. For a notification each time someone opens a message, HubSpot Sales does that for free.
+- **A contact limit:** Each person with a verified email uses one of your monthly contacts, and a mobile number uses 10.
+
+Pick Omniscient if several people in your team contact the same companies and you're also choosing a CRM. Three people pay $19 a month on Starter for the whole team, or $129 on Growth with the AI agent for each of them. If you're happy with your CRM and only need email addresses, Hunter or Apollo is the simpler install.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-chrome-extensions-for-sales&start=crm
 ```
-
-**Pros**
-
-- **Context before you write:** [The panel shows](/product/chrome-extension/) past emails, meetings and deals for the person in front of you.
-- **Contacts arrive complete:** People are saved with a job title, company and work email where one can be found.
-- **Works beyond Chrome:** It also runs in Edge, Arc and Brave.
-
-**Cons**
-
-- **Only useful with the CRM:** The extension has no purpose if your team doesn't use Omniscient.
-- **No open notifications in the panel:** If you want an alert for each open, HubSpot Sales does that for free.
-- **Automatic LinkedIn messages need Growth:** That plan is $69 a month for the team. On Starter, you send each message yourself.
-
-**Pricing (one price for the whole team, billed monthly):**
-
-- Starter: $19/month, with 1 inbox and 100 new contacts a month
-- Growth: $69/month, with 3 inboxes, 1,000 new contacts a month and 1 LinkedIn sender
-- AI agent: $20/month for each person who uses it
-- Extra contacts: $30/month for 1,000
-- Extra LinkedIn senders: $50/month each, on Growth
-- Free to start: the CRM, the extension and 25 contacts, with no card. Connecting an inbox needs a card and starts a 14-day trial
-
-Consider Omniscient if several people in your team talk to the same companies and you're also looking for a CRM. If you're happy with your current one, install that CRM's own extension instead.
 
 ### 2. HubSpot Sales
 
@@ -504,7 +510,7 @@ Wappalyzer is ideal for agencies and software companies that sell to online busi
 
 ```tools
 Tool | Domain | Helps you with | Starts at | Best for
-Omniscient | tryomniscient.com | Customer history | [From $19 a month for the whole team](/pricing/) | Teams selling to companies
+Omniscient | tryomniscient.com | Saving people and seeing past contact | [$0 for 25 contacts, then $19 for the whole team](/pricing/) | Teams selling to companies
 HubSpot Sales | hubspot.com | Email tracking | $0 | A free start
 Mixmax | mixmax.com | Booking meetings | $0 | Gmail senders
 Streak | streak.com | Deals in the inbox | $0 | Working in Gmail
@@ -545,7 +551,7 @@ When you install an extension, Chrome tells you what it can access. Some ask to 
 
 The regular review matters because extensions can be sold. A tool you trusted last year may now belong to a different company.
 
-LinkedIn needs extra care. Its rules cover browser extensions that copy data or act for you, so read [LinkedIn's guidance](https://www.linkedin.com/help/linkedin/answer/a1341387) before you use any extension there, including Omniscient's. Avoid tools that click through pages by themselves.
+LinkedIn needs extra care. Its rules cover browser extensions that copy data or act for you, so read [LinkedIn's guidance](https://www.linkedin.com/help/linkedin/answer/a1341387) before you use any extension there, including Omniscient's, which reads the page you have open when you use the panel. Avoid tools that click through pages by themselves.
 
 ## Which Chrome extension should you choose?
 
@@ -553,7 +559,7 @@ HubSpot Sales is the best place to start, because it's free and works in Gmail a
 
 The others solve one problem each. Loom helps you explain a quote, Text Blaze saves typing, and Wappalyzer tells you what software a company uses.
 
-If colleagues often contact the same customer without knowing it, look at [Omniscient's extension](/product/chrome-extension/) and the CRM behind it.
+If colleagues often contact the same customer without knowing it, look at [Omniscient's extension](/product/chrome-extension/). It shows past emails, calls and open deals next to a LinkedIn profile or a Gmail thread, and the CRM behind it is free for 25 contacts.
 
 Today, try removing the extensions you no longer use, then add one that helps with your slowest task. A tidy browser runs faster, and you'll notice the difference that one good tool makes.
 
@@ -574,5 +580,5 @@ A: They can, especially those that run on every page. Setting them to work only 
 ```
 
 ```cta
-See your team's history with a customer before you write to them. Start free in Omniscient with the CRM and 25 contacts.
+Open a LinkedIn profile and see your team's past emails, calls and deals beside it. Start free in Omniscient with the extension, the CRM and 25 contacts.
 ```

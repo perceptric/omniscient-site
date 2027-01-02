@@ -562,9 +562,22 @@ Is it on Google Play? | [- If not, skip it] | Avoid recorders from unknown websi
 
 A recording is useful only if someone can find the right part later. Few people will play back a forty-minute call to check what was promised six weeks ago.
 
-If you sell to other companies, a CRM can turn the recording into notes. With Omniscient, you upload the file, and Otto, its AI agent, writes down what was agreed on that customer's page, along with the exact words. This is part of its AI add-on, at $20 a month for each person who uses it, on top of a plan that starts at $19 a month for the whole team. Omniscient doesn't record calls, so you'd still need one of the apps above. You can [see how call notes work](/product/calls-email-intelligence/):
+If you sell to other companies, a CRM can turn the recording into notes. One option is Omniscient, an agentic CRM for B2B sales. Its AI agent, Otto, reads a recording or a transcript and writes the notes on that customer's page. It doesn't record calls, so you'd still need one of the apps above.
 
-![What Omniscient writes down after a call](/assets/blog/product/call-notes.webp "Notes and next steps from a call")
+Here's how it works with a recording from your phone:
+
+1. **Get the file off your phone.** Share the recording from your recorder app to your computer. If the app gives you a transcript, save that too.
+2. **Upload it to Omniscient.** It takes recordings of up to 500 MB, and transcripts as .txt, .vtt or .srt files.
+3. **Read the notes.** You get a short summary, a list of what you learned, and next steps for each side.
+4. **Accept or skip the deal changes.** If the customer said "We'll take 40 units if you can deliver by March 3", the deal shows a suggested amount or close date with that sentence beside it. The check mark saves it, and the X drops it.
+
+![Call notes in Omniscient with a summary, three things learned and next steps with a person's name on each](/assets/blog/product/call-notes.webp "A 30-minute call becomes a few lines, with a name beside every next step")
+
+Six weeks later, you don't need to find the file. Type "What did Brightline agree to on the last call?" and Otto answers from the notes:
+
+![Otto in Omniscient answering what Brightline agreed to on the last call, with the rollout dates and what's still open, and a Confirm button to save the next step](/assets/blog/product/otto-what-they-agreed.webp "The answer lists what was agreed, what isn't signed yet and what to send")
+
+[Call notes](/product/calls-email-intelligence/) are part of Omniscient's AI add-on, at $20 a month for each person who uses it. That's added to Starter, at $19 a month for the whole team, so one salesperson pays $39. It's worth it if you have several customer calls a week. Check that one of your recordings is clear on both sides first, since the notes depend on the sound.
 
 For personal calls, or a handful of business calls a month, a clear file name with the date and the person is enough.
 
@@ -593,5 +606,5 @@ A: Cube ACR says it can on phones that support it. Test it first, and ask the ot
 ```
 
 ```cta
-Upload a customer call and see what was promised. Start free in Omniscient with the CRM and 25 contacts.
+Keep each customer's calls, emails and next steps on one page. Omniscient's CRM and 25 contacts are free, and notes from recordings come with the AI add-on.
 ```

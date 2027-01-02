@@ -50,7 +50,7 @@ Hunter can't find many of your people | {fullenrich.com} FullEnrich | Checks 20+
 Too many uncertain emails | {anymailfinder.com} Anymail Finder | Charges only for verified results
 No phone numbers | {apollo.io} Apollo or {uplead.com} UpLead | Both include mobile numbers
 You want to work from LinkedIn | {skrapp.io} Skrapp or {getprospect.com} GetProspect | Read LinkedIn's rules first
-Replies and deals are scattered | {tryomniscient.com} Omniscient | Finds leads, emails them and keeps the record
+Replies and deals are scattered | {tryomniscient.com} Omniscient | Saves each reply on the person, company and deal
 You need warm-up and campaigns too | {snov.io} Snov.io | Unlimited seats, like Hunter
 You check as many emails as you find | {tomba.io} Tomba | Verifications are counted separately
 ```
@@ -61,7 +61,7 @@ Prices are for monthly billing unless the table says otherwise:
 
 ```tools
 Tool | Domain | What it adds to Hunter's basics | Starting price | Best for
-Omniscient | tryomniscient.com | An AI agent and a full CRM | [From $19 a month for the whole team](/pricing/) | Finding leads and following them to a deal
+Omniscient | tryomniscient.com | A CRM with deals, and replies saved on each record | [From $19 a month for the whole team](/pricing/) | Finding leads and following them to a deal
 Anymail Finder | anymailfinder.com | Credit back when a verified email bounces | [$29](https://anymailfinder.com/pricing) | Fewer bounces
 Snov.io | snov.io | Warm-up and a simple CRM | [$0, then $49](https://snov.io/pricing) | Running campaigns as a team
 Apollo | apollo.io | Phone numbers and a dialer | [$0, then $49/seat, billed yearly](https://www.apollo.io/pricing) | Email and calls together
@@ -79,46 +79,66 @@ UpLead | uplead.com | An email and mobile number in one credit | [$99, or $74 bi
 
 ### 1. Omniscient
 
-- **Best for:** Small B2B teams that want finding, emailing and deal tracking in one tool
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** small B2B teams that look up emails in Hunter, send from it and then track the replies somewhere else
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, or $69 on Growth, which has 1,000 contacts a month and 3 inboxes. One lead list is included, and the AI agent for more searches is $20 a month for each person who wants it
 
-[Omniscient](/) is an agentic CRM, a customer database with an AI agent that helps with the work around each deal. The agent is called Otto. You tell it who you sell to, and it brings back people who fit, along with their companies and verified work emails.
+[Omniscient](/) is an agentic CRM: a shared record of your customers and deals, with an AI agent named Otto that does some of the work in it. Like Hunter, it finds work emails and sends email sequences. What it adds is the part after the reply, where a contact becomes a deal with a value, an owner and a next step.
 
-If you use Hunter's Discover to find companies and then look up people one by one, this [can cover both steps](/product/find-leads/). For a single company, the Chrome extension shows its people and address pattern beside its website, much as Hunter's does. It works on LinkedIn too, where it saves someone when you click. LinkedIn restricts unauthorized extensions, so read its rules before you use that part.
+#### Look up people from a company's website
 
-The bigger difference comes after you press send. Say a hotel manager answers, "we've just signed a contract, ask me in June". In Omniscient, that reply is saved on the manager's record. Whoever writes in June sees it:
+If you use Hunter's Chrome extension, this will feel familiar. Go to a company's site and open the Omniscient side panel. Pick a department, such as Sales or Finance, and press Search people. It lists who works there with their work emails, and it shows the company's email pattern, for example {first}@ followed by the domain.
 
-![A person's record in the Omniscient side panel beside their profile, with a brief by Otto, contact details, and tabs for activity and notes](/assets/blog/product/extension-record.webp "Past conversations and details, beside the person's profile")
+![The Omniscient side panel on Verda's website with Sales selected, an email pattern and four people with job titles and work emails, one already saved](/assets/blog/product/extension-find-people.webp "Four people in sales, and the one you already know is marked")
 
-Follow-ups are built as a [workflow](/product/outreach/). It can wait a few days, check for an answer, and then either send the next email or tell the person in charge:
+Press Save beside the person you want, and they're added with their title and company. Anyone you've saved before is marked "In Omniscient", so a colleague doesn't contact them twice. Each saved email gets a grade of A, B, D or F for how safe it is to send to.
 
-![An Omniscient workflow that waits three days, checks for a reply, then notifies the owner or sends another email in the same thread](/assets/blog/product/workflow.webp "A follow-up that depends on whether they replied")
+#### Start with a job title when you don't have a company
 
-Here are Omniscient's main features:
+Hunter's Discover finds companies, and you then look up people in each one. Omniscient has one lead list on every plan that finds both: you set the titles, industry, size and place you sell to, and matching people arrive with their companies. With the AI add-on, [you can type any other search](/product/find-leads/) as well. Say you sell booking software to hotels. Type "general managers at independent hotels in Florida with 50 to 200 employees", choose how many you want, and check the 8 people Otto shows you first. The full list comes with names, titles, companies and verified work emails.
 
-- **Lead lists from a description:** drawn from 808 million professionals
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
+Someone without a verified email doesn't count toward your monthly contacts, which is close to how Hunter charges. Contacts you haven't used stay with you, while Hunter's credits reset each month.
+
+#### Work from LinkedIn too
+
+Hunter doesn't connect to LinkedIn. The Omniscient extension saves the profile you're looking at when you click, then looks up the person's current title, company and work email. It also gives a fit score, with a line for each reason: in the example below, the title, seniority, industry and place match, and the company size is close.
+
+![A LinkedIn profile beside the Omniscient panel, with a strong fit score and reasons for title, seniority, industry, company size and place](/assets/blog/product/extension-fit-score.webp "Five reasons behind the score, so you can decide who to email first")
+
+LinkedIn restricts unauthorized extensions, so read its rules before you use this part.
+
+#### Keep the reply with the person
+
+Follow-ups are built as a [workflow](/product/outreach/) that waits a few days, checks for an answer and then sends the next email or tells the owner. Say a hotel manager answers, "We've just signed a contract, ask me in June." The follow-ups stop, and the reply stays on the manager's record. Whoever opens that record in June sees the message, the company and any past deal.
+
+![The Runs tab of an Omniscient workflow, with one email step sent 9 times and answered 3 times, and a list of people with their current step and next date](/assets/blog/product/workflow-runs.webp "Who's in the sequence, which step they're on and when the next one goes out")
+
+Here are Omniscient's main features for someone who uses Hunter today:
+
+- **Chrome extension (free):** company websites, LinkedIn and Gmail
+- **New contacts:** 25 in total on Free, 100 a month on Starter and 1,000 on Growth, with 1,000 more for $30
 - **Mobile numbers:** each one counts as 10 contacts
-- **Email campaigns:** unlimited, from your own mailboxes
-- **Sorted replies:** interested, not interested and out of office
-- **CRM:** pipeline board, custom fields, and Gmail or Outlook sync
-- **Meeting notes:** made from Zoom, Google Meet and Teams transcripts
-- **Website visitors:** see which companies visit your site
+- **Email sequences (Starter):** unlimited emails from 1 inbox, or 3 on Growth, with domain checks for SPF, DKIM and DMARC
+- **Lead finding (free):** one list for your ideal customer, with typed searches of up to 500 people in the AI add-on
+- **Sorted replies (AI add-on):** interested, not interested, out of office and other
+- **Pipeline (free):** deals with an amount, a close date and your own stages
+- **Gmail and Outlook sync (Starter):** up to a year of past email on the right people, for the inboxes you connect
+- **API and webhooks (Starter):** 600 requests a minute, if you call Hunter's API from your own tools today
 
 **Pros**
 
 - **One bill for three jobs:** You don't have to connect a finder, a sender and a CRM.
-- **Contacts don't expire:** Unused ones stay with you.
-- **Nothing to copy across:** Emails and meetings are added to the right person by themselves.
+- **Contacts don't expire:** What you don't use this month stays for the next one.
+- **The whole team is included:** Like Hunter, it doesn't charge for each person who logs in.
+- **Duplicates are easier to avoid:** People you already have are marked on websites, in LinkedIn searches and in Gmail.
 
 **Cons**
 
 - **A higher price for email lookups:** Finding 1,500 emails a month costs $99 on Growth with extra contacts, and Hunter's Starter is $49 for everyone.
 - **A small free allowance:** You can save 25 contacts without a card, while Hunter gives you 50 credits a month.
-- **Sources aren't part of the picture:** Each email has a safety grade from A to F. The product pages don't mention a link to where it was found, which Hunter gives you.
+- **No source link:** Each email has a safety grade, but the product pages don't mention a link to where it was found, which Hunter gives you.
 - **No phone dialer:** Teams that call all day will prefer Apollo.
 
-Omniscient makes sense if you're paying for Hunter and a CRM, or about to. If your CRM is working well and you only need more addresses, choose one of the simpler finders on this page.
+Omniscient makes sense if you're paying for Hunter and a CRM, or about to. Three people pay $69 a month on Growth, or $129 if all three use the AI. If your CRM is working well and you only need more addresses, Tomba or Anymail Finder will cost less to run.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=hunter-alternatives&start=crm
@@ -551,7 +571,7 @@ Here's the smallest plan elsewhere that covers the same work:
 
 Apollo's figure is for three seats. Omniscient's is Growth for the whole team, which has 1,000 contacts and 3 inboxes, plus 1,000 extra contacts for $30. Both cover finding the 1,500 emails, so ask each of them how they'd handle checking a list from somewhere else. The chart keeps to seven tools. Wiza and UpLead need a quote for three people, Dropcontact charges in euros, and GetProspect's allowance needs confirming. The others count users, phone numbers or checks in ways that are harder to line up, so price them for your own list.
 
-The chart gives an honest answer: if this is all the team does, Hunter is hard to beat. The higher prices only make sense when they replace something else. Omniscient's $99 includes a CRM and unlimited campaigns, and Apollo's $195 includes a dialer. Add up everything you pay for today, and compare that total.
+The chart gives an honest answer: if this is all the team does, Hunter is hard to beat. The higher prices only make sense when they replace something else. Omniscient's $99 includes a CRM with deals and email sync, plus unlimited outreach emails from 3 inboxes, and Apollo's $195 includes a dialer. Add up everything you pay for today, and compare that total.
 
 ## How to switch from Hunter without losing work
 
@@ -577,7 +597,7 @@ It's normal for this to feel slow in the first week. Running both tools for one 
 - **You're in Europe and get asked about privacy:** Dropcontact.
 - **You want warm-up and campaigns included:** Snov.io.
 - **You need phone numbers:** Apollo or Lusha for a team that calls often, UpLead for a short list of valuable leads, or GetProspect for a few numbers a month.
-- **You want leads, emails and deals in one place:** Omniscient.
+- **You want to find people, email them and track the deal that follows:** Omniscient.
 - **You like Hunter and verify a lot:** Tomba.
 - **You work from LinkedIn:** Skrapp for one or two people, GetProspect for more, or Wiza for one person who looks people up all day.
 - **You look up emails by name and share the account:** Stay with Hunter.
@@ -588,7 +608,7 @@ If you're comparing the sales tools around it too, [the best sales tools](/blog/
 
 ```faq
 Q: What is the best Hunter.io alternative?
-A: It depends on what you're missing. Omniscient adds outreach and a CRM to the contacts, Tomba is the most similar, Anymail Finder is best for avoiding bounces, and Apollo adds phone numbers.
+A: It depends on what you're missing. Omniscient adds a CRM, so a reply becomes a deal with an owner and a next step, Tomba is the most similar, Anymail Finder is best for avoiding bounces, and Apollo adds phone numbers.
 Q: Is there a free alternative to Hunter?
 A: Yes. Snov.io, GetProspect and Skrapp each have a free plan with 50 credits or emails, the same number as Hunter. Prospeo's has 100. Apollo's gives you 900 credits over a year, and Tomba's has 25 searches a month.
 Q: Which Hunter alternative works with LinkedIn?
@@ -600,5 +620,5 @@ A: Export them first. Hunter lets you download your saved leads as a CSV file, w
 ```
 
 ```cta
-Find new customers, email them and keep every conversation in one place. Start free in Omniscient with the CRM and 25 contacts.
+Look up work emails from any company's website and keep every reply on the right record. Start free in Omniscient with the CRM and 25 contacts.
 ```

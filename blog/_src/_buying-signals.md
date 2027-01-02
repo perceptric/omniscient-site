@@ -170,13 +170,19 @@ Signals are easy to forget. A question about training that stands out on Tuesday
 
 After each call, write one line about anything the customer asked that relates to life after the purchase. Keep it on their record in your CRM, next to their emails and website visits. A question about brackets may not mean much alone. Together with a new person in copy and three visits in a week, it points clearly to an active project.
 
-[Omniscient](/product/prospecting/) is a CRM that can collect many of these signals for you. It shows which saved contacts have changed jobs, and which companies are hiring for roles that match what you sell. It also lists the companies that visited your website:
+[Omniscient](/product/prospecting/) is an agentic CRM that can collect many of these signals for you. Here's where each kind shows up, using the meeting room screens as the example.
 
-![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "The Visitors page in Omniscient, with the companies that visited and how many pages they viewed")
+**Website visits.** On the Growth plan, a small script on your site names the companies that visit, with the pages they viewed and how often they came. It doesn't name the person. A company is marked Hot when it visited in the last 30 days and matches your ideal customer, and visits to pricing, demo and contact pages rank first. "Find buyers" then looks for up to three people who work there.
 
-With the AI add-on, Omniscient also goes through your calls and emails and suggests updates to the deal, like a new date or a next step. Each suggestion comes with the customer's own words, so you can check what was said.
+![The Visitors page in Omniscient with a Hot filter and five companies, where Brightline Freight has viewed 14 pages in 4 visits](/assets/blog/product/website-visitors.webp "Fourteen pages in four visits is a reason to look at the account")
 
-![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A suggested close date and next step for a deal in Omniscient")
+**Company news.** With Growth and the AI add-on, you can search by open jobs on employers' own job boards. You could ask for "companies in Chicago hiring their first facilities manager" and get leads with a link to each job post. People you've already saved are checked every month, so you can see when a contact moves to a new company.
+
+**Calls and emails.** With the AI add-on, Omniscient reads your calls and emails and suggests updates to the deal. If a customer says, "We'd need the screens up before the board visits on the 18th," it suggests a new close date with that sentence beside it. You press the check mark to save the change or the X to dismiss it.
+
+![A deal in Omniscient with a suggested close date of December 18 and a suggested next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Something the buyer said, turned into a date and a next step")
+
+Omniscient doesn't add up points for you, so you'd still use the scoring above to choose your three calls. Growth is $69 a month for the whole team, and the AI add-on is $20 a month for each person who uses it.
 
 If you only have a handful of accounts, a notebook works well too. Set aside a few minutes each Friday to read back through it.
 

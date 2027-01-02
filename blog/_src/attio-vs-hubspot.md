@@ -19,13 +19,13 @@ If you're deciding between Attio and HubSpot, start with where your customers co
 
 **The short answer: choose HubSpot if your leads come from marketing, and choose Attio if you want to design your own CRM.**
 
-This comparison covers the main features of both, where they differ and what a team of six would pay in the first year. Omniscient is included near the end as a third option, for teams that also need help finding new customers.
+This comparison covers the main features of both, where they differ and what a team of six would pay in the first year. Near the end you'll also find Omniscient, a CRM that searches for new buyers and emails them, for teams that are short of people to talk to.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Attio | attio.com | A flexible CRM with email sync, sequences on Pro and AI on credits | [Free for up to 3 users, Plus from $40 a month for the workspace and first user, billed yearly](https://attio.com/pricing) | Teams that want to design their own CRM
 HubSpot | hubspot.com | A customer platform with marketing, sales and service hubs on one CRM | [Free for up to 2 users, Sales Hub Starter from $20 per seat a month](https://www.hubspot.com/pricing/sales) | Teams whose leads come from marketing
-Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them, and keeps your deals up to date | [From $19 a month for the whole team](/pricing/) | B2B teams that want help finding customers
+Omniscient | tryomniscient.com | An agentic CRM with a lead database, email and LinkedIn outreach, and deal updates suggested from your calls | [From $19 a month for the whole team, with 1 connected inbox](/pricing/) | B2B teams that have to find their own customers
 ```
 
 ## Attio vs HubSpot at a glance
@@ -265,49 +265,67 @@ Whichever way you're going, invite your team with the same email addresses befor
 
 ## Is there another option?
 
-If you also need new customers, or your notes are always behind, [Omniscient](/) is a third CRM to compare. It's an agentic CRM, which means an AI agent, called Otto, does part of the sales work.
+Attio organizes the customers you have, and HubSpot catches the people who visit your site. If you also need to go out and find buyers, [Omniscient](/) is a third CRM to compare. It's an agentic CRM for B2B sales, meaning an AI agent, called Otto, does part of the work: it builds lead lists, drafts emails, writes call notes and suggests changes to your deals.
 
 ![Omniscient homepage](tool:tryomniscient.com)
 
-Here are Omniscient's main features:
+### Finding buyers who haven't heard of you
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+Every plan, the free one included, has one lead list that follows your ideal customer. You describe who buys from you once, and people who fit keep arriving with their work emails until the plan's contacts are used. With the AI add-on, you can also ask for other lists, the way you'd ask a colleague: "Heads of operations at Midwest logistics companies". Otto searches 808 million professionals by job title, seniority, department, industry, company size, revenue and place. It shows its plan as a sentence, you pick a list size from 25 to 500, and it brings back 8 people first. You mark each one Good fit or Not a fit, and then the rest of the list follows.
 
-The Chrome extension is included. When you open someone's LinkedIn profile, their deals, emails, and notes appear beside it:
+![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "48 people for one sentence, before anyone is saved to the CRM")
 
-![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "What your team knows, next to their profile")
+Your current customers, companies with an open deal and anyone on your Do not contact list are left out for you. You get a named list with verified work emails, ready to add to an email workflow.
 
-To find leads, you describe the people you want to reach. Otto returns a list, and you choose who to save:
+### Follow-ups that start with a deal stage
 
-![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "Otto's list of buyers, before anyone is saved")
+A [workflow](/product/workflows/) in Omniscient is a set of steps that runs for each person or deal. Say you send a quote and move the deal to Proposal. The workflow below waits three days and checks whether the buyer replied. If they did, the deal's owner gets a notification, and if they didn't, a short email goes out in the same thread.
 
-Otto also writes up your video calls and suggests what to change on the deal, with the buyer's own words next to each suggestion:
+![An Omniscient workflow that starts when an opportunity moves to Proposal, waits three days, and then either tells the owner about a reply or sends an email in the same thread](/assets/blog/product/workflow.webp "One follow-up rule for every proposal, sent from the rep's own mailbox")
 
-![An Omniscient opportunity with Otto's brief, a timeline of meetings and emails, and fields such as amount, close date and next step on the right](/assets/blog/product/deal-record.webp "Everything about one deal on one page")
+This works on Starter. HubSpot sequences need Professional, and Attio's need Pro. Omniscient also stops the emails for anyone who replies, unsubscribes or books a meeting. On Growth, you can add LinkedIn connection requests and messages to the same workflow, sent from your own account at up to 15 requests and 40 messages a day.
 
-Emails, calls, and notes go into [Omniscience](/product/omniscience/), a memory the whole team shares. Otto also follows [skills](/product/skills/), which are set steps for each job, so two people who ask the same question get the same kind of answer.
+### Deals that update from the conversation
 
-[Omniscient has two plans](/pricing/), each with one monthly price for the whole team. Starter is $19, and Growth is $69 with LinkedIn steps and more contacts. Otto is an add-on, at $20 a month for each person who uses it. Six people on Growth, all using Otto, pay $189 a month. Growth connects up to 3 inboxes.
+After a video call, Otto writes notes from the transcript that Google Meet, Zoom or Microsoft Teams makes. It then suggests changes to the stage, amount, close date or next step, each with the sentence it came from. On the deal below, the close date is Dec 22 and Otto suggests Dec 18. You press the check mark to save that, or the X to leave the date alone.
 
-For automated follow-ups, it has the lowest price of the three: $189 for six people, compared with $495 on Attio Pro and $540 to $600 on HubSpot Professional. That figure covers call notes too. If you don't need follow-ups or AI, HubSpot Starter is from $120 and Omniscient's own Starter plan is $19. Omniscient has no phone dialer and no bulk marketing email, and it's the newest of the three.
+![A $96,000 Brightline Freight deal in Omniscient with a suggested close date of Dec 18 and a suggested next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggestions from Otto, ringed under the current close date and next step")
 
-You can bring your companies, contacts, deals, and notes over from either CRM. It's free to start with the CRM and 25 contacts, without a card. Connecting an inbox needs one, and a 14-day free trial begins then.
+All of this feeds [Omniscience](/product/omniscience/), the memory your team shares. You can ask "What did Brightline agree to on the last call?" and get the answer with its source, without opening the transcript:
+
+![Otto answering what Brightline agreed to on the last call, with a Chicago start in January, a driver list to share, and an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "An answer from the call, and the next step ready to save")
+
+### The record next to LinkedIn and Gmail
+
+Omniscient's Chrome extension comes with every plan, including the free one. It opens a panel beside the page you're on, so you can check someone's deals, emails and notes while you read their LinkedIn profile. You can also save up to 10 people with one click from a LinkedIn search.
+
+![A person's record in the Omniscient side panel beside their LinkedIn profile, with a brief by Otto, contact details, and tabs for activity and notes](/assets/blog/product/extension-record.webp "What your team already knows, beside the profile")
+
+Here are Omniscient's main features for a team comparing it with Attio and HubSpot:
+
+- **A lead list for your ideal customer (every plan):** new people with verified work emails, 25 in total on Free, 100 a month on Starter and 1,000 on Growth
+- **More lead searches (AI add-on):** any list you type to Otto, plus 2 agents that bring you 10 to 100 new people a day
+- **Email outreach (Starter):** unlimited emails, with up to 3 versions of each one to compare
+- **Custom objects (free):** up to 50, where Attio asks for Pro and HubSpot for Enterprise
+- **Pipelines (free):** as many as you need, with a win chance for each stage and fields a deal must have before it moves on
+- **Website forms (Starter):** a hosted or embedded form that creates the person and the company, and assigns an owner
+- **Website visitors (Growth):** the names of companies on your site, with the pages they viewed
+- **Claude, ChatGPT and Cursor (Starter):** read and update your CRM from the AI app you already use
+
+### What Omniscient costs, and who should skip it
+
+[Omniscient has two paid plans](/pricing/), each with one monthly price for the whole team. Starter is $19 with 1 connected inbox. Growth is $69 with 3 inboxes, LinkedIn sending from 1 account and 10 times the contacts. Otto is an add-on at $20 a month for each person who uses it, so six people on Growth pay $189 if everyone has it, or $109 if only two do.
+
+For a team that wants automated follow-ups, that's the lowest bill of the three: $189 with call notes, next to $495 on Attio Pro and $540 to $600 on HubSpot Professional. If you need neither follow-ups nor AI, HubSpot Starter is from $120 for six.
+
+There are limits to weigh against the price:
+
+- **Three inboxes for the whole team:** A team of six can sync and send from 3 of its mailboxes on Growth, while Attio and HubSpot let each user connect their own.
+- **No phone dialer:** HubSpot is the better choice for a team that calls all day.
+- **No marketing email:** Newsletters and campaigns need another tool, or HubSpot.
+- **A shorter track record:** It's the newest of the three, so there are fewer reviews to read.
+
+You can bring companies, people, deals and notes over from either CRM through Settings, Imports. The CRM, the extension and a first lead list of 25 contacts are free without a card. Connecting an inbox asks for one and starts a 14-day free trial.
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=attio-vs-hubspot&start=crm)**
 
@@ -318,12 +336,12 @@ You can bring your companies, contacts, deals, and notes over from either CRM. I
 How does your team usually sell?
   Forms, ads and email campaigns: HubSpot (hubspot.com) | Marketing and sales on one record
   Email to people you know: Attio (attio.com) | Objects you design, sequences on Pro
-  From finding leads to closing deals in one CRM: Omniscient (tryomniscient.com) | Lead lists and outreach on both plans
+  Lead lists and cold outreach: Omniscient (tryomniscient.com) | Finds the buyers and emails them, from $19 a month
 ```
 
 - **Choose Attio** if you track more than companies and deals, and you mostly email people you already know. Six people pay $495 a month for the plan with sequences.
 - **Choose HubSpot** if many of your leads come from your website, or your team sells by phone. Budget $540 to $600 a month for six people on Professional, plus onboarding.
-- **Choose Omniscient** if you need more people to talk to and want less manual record keeping, at $189 a month for six with the AI agent.
+- **Choose Omniscient** if you have to find your own buyers and want deals updated from your calls. Six people pay $189 a month on Growth with the AI agent for everyone, and 3 of them can connect an inbox.
 
 Attio is the more flexible CRM, and HubSpot is the more complete platform. If you aren't doing any marketing yet, Attio is the simpler place to start. If your website already brings in leads, HubSpot will show your reps where each one came from.
 
@@ -344,9 +362,9 @@ A: Yes. Attio is free for up to 3 users with email and calendar sync, and new wo
 Q: Is Attio or HubSpot better for startups?
 A: Attio suits startups that want to design their own records, and HubSpot suits those whose leads come from marketing. Both have startup programs. Attio takes 80% off yearly Pro in the first year and 30% in the second. That's for venture-backed startups with up to 10 seats that apply within 90 days of opening their workspace.
 Q: What should you use if you need more than Attio or HubSpot?
-A: Omniscient is worth a look if you also need to find customers. Otto finds leads, writes up your calls and suggests deal updates. The agent costs $20 a month for each person who uses it, with 1,000 AI credits. If you depend on marketing campaigns, HubSpot is still the better choice.
+A: Omniscient is worth a look if you also have to find customers. Every plan has a lead list that follows your ideal customer, and a workflow can write to those people from your own mailbox from $19 a month for the team. For $20 more a month for each person who uses it, Otto also builds other lists, writes call notes and suggests changes to the deal. If you depend on marketing campaigns, HubSpot is still the better choice.
 ```
 
 ```cta
-Find new customers and keep every record up to date. Start free in Omniscient with the CRM and 25 contacts.
+Describe your next customer in a sentence, and keep every deal up to date after the call. Start free in Omniscient with the CRM and 25 contacts.
 ```

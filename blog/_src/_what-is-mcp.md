@@ -122,17 +122,27 @@ The answers can only be as good as the data in the CRM. If your team rarely logs
 
 ### Omniscient
 
-[Omniscient has an MCP connector](/product/mcp/) that works with Claude, ChatGPT, Cursor and other apps that support the standard. You paste in one address, and an owner or admin signs in and approves it. You can choose read only, or read and write, and turn the connection off at any time. After that, you can look up deals and customers, add notes and update deals from the chat.
+Here's what the six steps above look like with one CRM. [Omniscient](/product/mcp/) is an agentic CRM for B2B sales teams: it stores your customers, emails, meetings and deals, and it has an AI agent of its own, called Otto. Its MCP server works with Claude, ChatGPT and Cursor.
 
-Emails and meetings are [saved to each customer's record](/product/omniscience/) automatically, along with the notes from your calls, which gives the AI more to work with.
+**Copy the address.** It's in Omniscient's settings under Developers: `https://app.tryomniscient.com/api/mcp`. Every customer uses the same one, because signing in is what decides whose records you reach.
 
-![A company record in Omniscient with a brief, key facts and recent activity](/assets/blog/product/company-record.webp "A company record in Omniscient, with recent activity and key facts")
+![The MCP server section in Omniscient's settings, showing the address with a copy button](/assets/blog/product/mcp-address.webp "Step 2 in practice: the address you paste into your AI app")
 
-If you'd rather stay inside the CRM, Omniscient's own agent, Otto, answers the same kinds of questions.
+**Paste it, sign in and press Allow.** In Claude, that's under Connectors. Omniscient then shows a page that lists what Claude will be able to do. You choose what it may read and what it may change, so you can begin with reading only.
 
-![Asking Otto in Omniscient about this week's deals and getting an answer with details](/assets/blog/product/otto-deals-this-week.webp "A question about this week's deals, answered by Otto in Omniscient")
+![The approval page for connecting Claude to Omniscient, with search and read, add and update records, and add notes, and an Allow button](/assets/blog/product/connect-claude.webp "Step 4 in practice: you see the permissions before you allow them")
 
-The connector is on both plans, and Starter is $19 a month for the whole team. If you already use a CRM you like, check whether it has an official MCP connector of its own before you think about switching.
+**Ask about a customer you know.** The organ repair company could type "What did St. Anne's say last time?" Claude looks up the church in Omniscient and reads its notes, emails and meetings. After the visit, "Add a note to St. Anne's: replaced the seal, check again in spring" saves that note on the church's record, where the other three people can read it too. "Which churches got a quote and haven't replied?" works the same way, as long as each quote is a deal in the CRM.
+
+The server has more than 80 tools, so it can also add a person, move a deal to another stage or draft an email. Those are the actions to keep behind a confirmation in your AI app.
+
+**What it has to read.** Emails and meetings from a connected Gmail or Outlook inbox are [saved on each customer's record](/product/omniscience/), going back up to a year. A record also has a brief with facts such as the next step, each with the customer's own words. That's the information an AI app gets when you ask about that customer.
+
+![A company record in Omniscient with a brief, three facts with the customer's words, and the next meeting](/assets/blog/product/company-record.webp "One customer's record, which both Claude and Otto can read")
+
+The MCP server comes with [Starter, at $19 a month](/pricing/) for the whole team, and with Growth, at $69. Starter connects 1 inbox and Growth connects 3. If you'd rather ask inside the CRM, Otto answers the same kinds of questions for $20 a month for each person who uses it. You don't need Otto to use the MCP server.
+
+If you already use a CRM you like, check whether it has an official MCP connector of its own before you think about switching.
 
 ## Conclusion
 

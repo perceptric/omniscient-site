@@ -29,7 +29,7 @@ Four things are worth checking first:
 One more thing before you start: tell people when a call is recorded or transcribed. Consent rules differ from place to place. [US federal law](https://www.law.cornell.edu/uscode/text/18/2511) lets one person on the call agree, while [California](https://california.public.law/codes/penal_code_section_632) asks for everyone's consent in a confidential conversation. A friendly line at the start is enough for most calls: "We use a note taker so we can listen properly. Is that all right with you?"
 
 ```tools
-Omniscient | tryomniscient.com | CRM that writes call notes and updates the deal | [From $19 a month for the whole team](/pricing/) | Sellers who want notes, follow-ups and the CRM together
+Omniscient | tryomniscient.com | CRM that writes call notes and suggests deal updates | [From $19 a month for the whole team](/pricing/) | Sellers who want notes, follow-ups and the CRM together
 Fathom | fathom.ai | Meeting recorder with a generous free plan | Free, then $16/mo billed yearly | One salesperson starting for free
 Fireflies | fireflies.ai | Note taker with many app connections | Free, then $10 a seat/mo billed yearly | Teams with lots of other tools
 Granola | granola.ai | Notepad that improves your own notes | Free, then $14 a user/mo | People who like to type a little
@@ -47,41 +47,69 @@ Fellow | fellow.ai | Agendas and notes for the whole company | Free, then $7 a u
 
 ### 1. Omniscient
 
-- **Best for:** salespeople and small teams who want every call to end with an updated deal and a follow-up ready to send.
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Salespeople and small teams who want every call to end with an updated deal and a follow-up ready to send
+- **Pricing:** Call notes come with the AI agent, at $20 a month for each person who uses it, added to [Starter at $19 or Growth at $69](/pricing/) for the whole team. One seller pays $39 a month on Starter
 
-[Omniscient](/) is an agentic CRM that writes your meeting notes and keeps the deal up to date for you. "Agentic" means the software does the work, such as filling in a next step, and asks for your okay.
+[Omniscient](/) is an agentic CRM that writes your meeting notes and suggests the changes to make on the deal. "Agentic" means it includes an AI agent, called Otto, that does part of the work and brings it to you to check.
 
-After a call on Google Meet, Zoom or Teams, it reads the transcript your meeting app made. No bot joins. You get a short summary, the action items with an owner and a date, and the buyer's own words, all saved on the deal. If the buyer said the budget meeting is on the 16th, you'll see that quote beside a suggested close date, and one click accepts it.
+It differs from most tools in this guide because it's the CRM itself. The notes are saved on the person, the company and the open deal, so there's no sync to set up and no second app to search.
 
-![Notes from a rollout planning call in Omniscient, with a summary, what was learned and next steps for each person, taken from a Google Meet transcript](/assets/blog/product/call-notes.webp "Notes with an owner beside every next step")
+#### How a call becomes notes
 
-It also helps on both sides of the call. A one-page brief arrives before the meeting with who's coming, what's still open and good questions to ask. Afterwards there's a follow-up email drafted in your tone. And because it's the CRM and the outreach tool too, the people you meet can come from its own lead lists and email workflows.
+No bot joins the meeting. Otto reads the transcript that Google Meet, Zoom or Microsoft Teams makes, so you turn transcripts on in your meeting app first. In Omniscient's settings, you choose whether it covers external meetings only, all meetings or none.
 
-Here are Omniscient's main features:
+![The "Which calls get notes" settings in Omniscient, with Notes for external meetings only selected, and options for all meetings or no call notes](/assets/blog/product/call-notes-settings.webp "With the recommended setting, internal meetings get no notes")
 
-- **Call notes** from Google Meet, Zoom and Teams transcripts, or from a recording you upload
-- **Deal updates** for stage, amount and next step, each with the quote behind it
-- **Meeting briefs** to read before you join
-- **Ask Otto**, an assistant that answers "what did they agree to?" and shows the source
-- **Outreach** with email, text and LinkedIn steps, and follow-ups that stop when someone replies
-- **Lead finding** with 1,000 new contacts a month on Growth, or 100 on Starter
+The notes have a short summary, a list of what you learned, and next steps with a name on each. In this rollout call, they record who signs, what he's waiting for and which competitor the buyer looked at:
+
+![Notes from a rollout planning call in Omniscient, with a summary, what was learned and next steps for each person, taken from a Google Meet transcript](/assets/blog/product/call-notes.webp "Notes from a 30-minute call, with an owner beside every next step")
+
+For a call recorded elsewhere, upload a transcript or a recording of up to 500 MB. Summary emails from Fathom, Fireflies, Otter, tl;dv and Read.ai are matched to the right meeting too, so you can keep a recorder you already like.
+
+#### The deal changes, with the buyer's sentence
+
+The next step is the one that usually takes your time after a call: moving what was said into the CRM. Say the buyer tells you, "Send the pricing by Friday and we'll take it to the board on the 16th." The deal then shows a suggested next step and a suggested date, each with that quote. Press the check mark to save one, or the X if the AI misheard.
+
+Here are two suggestions of that kind on a real deal page:
+
+![A deal in Omniscient with two suggestions ringed, a close date of Dec 18 and a more exact next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two fields to check, where you'd otherwise type them")
+
+With six calls a week, that's a few clicks after each one. You can also type /Qualify a deal, and Otto scores the deal on MEDDPICC, BANT or SPICED, which are checklists for how likely a deal is to close. Each point has a quote, and each gap has a question for your next call.
+
+#### Before and after the meeting
+
+Up to a day ahead, you get a one-page brief with why you're meeting, who's coming, where things stand, open items and questions to ask. It draws on past emails as well as past calls, so it knows that Daniel asked about sign-on by email this morning.
 
 ![A prep brief in Omniscient for an expansion review with Lumen Health: why the meeting is happening, who's coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "Everything to know before you join, on one page")
 
+Afterward, ask for "a follow-up that confirms what we agreed", edit the draft and send it from your own mailbox. Weeks later you can ask, "Who has to sign at Brightline?" and get the answer with the call it came from.
+
+Here are Omniscient's main features for sales calls:
+
+- **Call notes (AI add-on):** from Google Meet, Zoom and Teams transcripts, or from a file you upload
+- **Suggested deal updates (AI add-on):** stage, amount, close date and next step, each with the quote behind it
+- **Meeting briefs (AI add-on):** ready up to a day before you join
+- **Ask Otto (AI add-on):** questions across calls and emails, typed or by voice
+- **Follow-up drafts (AI add-on):** written from the call, the thread and your own product notes
+- **Calendar sync (Starter):** each meeting is matched to the person, company and deal
+- **Pipeline (free):** your own stages and fields, with a win chance for each stage
+- **Lead list and email outreach:** the list is on every plan and follows your ideal customer, and outreach starts on Starter
+
 **Pros**
 
-- **The deal is updated for you:** notes, next step and amount sit in the same place as the rest of the customer's history.
-- **No extra guest in the call:** it works from the transcript your meeting app already creates.
-- **Follow-up is part of it:** drafts and reply sorting come with the same AI add-on as the notes, and email outreach is in both plans.
-- **Notes don't use AI credits:** neither do the briefs.
+- **The CRM is updated as part of the notes:** You check two or three suggested fields, and there's nothing to copy across.
+- **No extra guest in the call:** It works from the transcript your meeting app already creates, which helps with buyers who ask bots to leave.
+- **Emails count too:** The brief and the answers use the whole conversation, so a price agreed by email isn't missing.
+- **Notes don't use AI credits:** Neither do the briefs, so a week full of calls costs the same.
 
 **Cons**
 
-- **It doesn't record video:** turn on transcripts in Meet, Zoom or Teams, or connect a recorder such as Fathom or Fireflies.
-- **Notes cost extra:** they're part of the AI add-on, at $20 a month for each person, so a plan alone won't give you call notes.
+- **It doesn't record video:** There's no recording to replay or clip. Fathom, Fireflies or Grain cover that.
+- **It depends on a transcript:** If transcripts aren't available on your Meet, Zoom or Teams plan, you'd need a recorder or an upload for each call.
+- **No coaching reports:** There are no call scores or talk-time charts for a manager. Avoma sells coaching as an add-on.
+- **Notes cost extra:** They're part of the AI add-on, so a plan alone won't give you call notes.
 
-Choose Omniscient if the slow part of your day is what comes after the call. If you only want a recording and a recap, a free plan from one of the tools below will do.
+Choose Omniscient if the slow part of your day is what comes after the call, and you'd like the notes to live in the CRM. Three sellers pay $79 a month on Starter with the agent for each of them, or $129 on Growth. If you only want a recording and a recap, a free plan from one of the tools below will do. If your team is staying on its current CRM, pick a note taker that syncs to it, such as Sybill or Fireflies.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-note-takers-for-sales&start=crm
@@ -440,7 +468,7 @@ Say you have six calls a week, and tidying up each one takes 15 minutes. That's 
 
 ## Which AI note taker should you choose?
 
-- **You want the notes, the CRM and the follow-up in one place:** Omniscient.
+- **You want the notes, the CRM and the follow-up in one place:** Omniscient, at $39 a month for one seller.
 - **You need a free recorder today:** Fathom.
 - **Your notes must reach several apps:** Fireflies.
 - **You enjoy writing your own notes:** Granola.
@@ -453,7 +481,7 @@ Say you have six calls a week, and tidying up each one takes 15 minutes. That's 
 - **You search old emails as often as old calls:** Read AI.
 - **The whole company needs better meetings:** Fellow.
 
-You can also pair two. A recorder such as Fathom or Fireflies captures the video, and Omniscient turns the conversation into deal updates.
+You can also pair two. A recorder such as Fathom or Fireflies captures the video. Its summary email is matched to the meeting in Omniscient, or you upload the transcript, and Otto suggests the deal updates from it.
 
 These guides can help with the next step:
 
@@ -464,11 +492,11 @@ These guides can help with the next step:
 
 ```faq
 Q: What is the best AI meeting assistant for sales?
-A: Omniscient if you want call notes to update your deals and lead to a follow-up, since the CRM and outreach are in the same product. Fathom is a lovely free choice if you mainly need recordings and summaries. The right one depends on whether your slow part is the notes themselves or what comes after them.
+A: Omniscient if you want call notes to turn into suggested deal updates and a follow-up draft, since the CRM and outreach are in the same product. Fathom is a lovely free choice if you mainly need recordings and summaries. The right one depends on whether your slow part is the notes themselves or what comes after them.
 Q: Which AI meeting assistant works with Google Meet?
 A: All 12 in this guide do. Omniscient reads the transcript Google Meet creates, while Fathom, Fireflies and tl;dv record the call themselves. Fireflies and tl;dv can also capture Meet without sending a bot.
 Q: Is there a good AI meeting assistant for Zoom that's free?
-A: Yes. Fathom's free plan has unlimited recordings and transcripts for Zoom, and tl;dv has the same with AI notes for 10 meetings. Omniscient can summarize Zoom calls too, though its notes are part of a paid add-on.
+A: Yes. Fathom's free plan has unlimited recordings and transcripts for Zoom, and tl;dv has the same with AI notes for 10 meetings. Omniscient writes notes from Zoom's own transcript too, though they're part of the AI add-on at $20 a month for each person.
 Q: Do you have to tell people that AI is taking notes?
 A: It's kind to, and in many places it's required. Rules depend on where you and the other person are, so check both. If someone prefers not to be recorded, switch it off and take a few notes by hand.
 Q: What is the best AI meeting assistant for teams?
@@ -476,5 +504,5 @@ A: For a sales team, compare Omniscient, Fathom Business and Avoma, because they
 ```
 
 ```cta
-Finish your next call with the notes written and the deal updated. Start free in Omniscient with the CRM and 25 contacts.
+Finish your next call with the notes on the deal and the next step ready to save. Omniscient's CRM and 25 contacts are free, and the AI add-on is $20 a month.
 ```

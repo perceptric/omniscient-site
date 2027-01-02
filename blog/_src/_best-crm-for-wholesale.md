@@ -65,7 +65,7 @@ Here's how the 14 compare. "Finds new shops" means the tool can search for busin
 
 ```tools
 Tool | Domain | Finds new shops | Best part for wholesale | Starting price
-Omniscient | tryomniscient.com | Yes, with buyer emails | Finds shops and spots the quiet ones | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | Yes, with buyer emails | Finds shops and sorts accounts by last contact | [From $19 a month for the whole team](/pricing/)
 Pipedrive | pipedrive.com | As an extra | Clear stages | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 SimplyDepo | simplydepo.com | Yes, by area and type | Orders and visits in the shop | [$69/rep/month](https://simplydepo.com/pricing/)
 Capsule | capsulecrm.com | Not listed | Xero and QuickBooks | [$0 for 2 users](https://capsulecrm.com/pricing/)
@@ -84,57 +84,73 @@ HubSpot | hubspot.com | Not listed | Shops and shoppers together | [$0 for 2 use
 ### 1. Omniscient
 
 - **Best for:** Brands that want to get into more shops
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [Free with 25 contacts](/pricing/), or $19 a month for the whole team on Starter with 1 inbox. Growth is $69 with 3 inboxes and 1,000 new contacts, and each person who uses the AI agent adds $20
 
-[Omniscient](/) is an agentic CRM that finds new buyers, contacts them and keeps the history with each one. For a wholesale brand, the lead search is the main draw. You can describe the kind of shop you want, or start from one that already sells well for you, and get a list of similar companies with people to contact and their verified work emails.
+[Omniscient](/) is an agentic CRM that finds new buyers, contacts them and keeps the history with each one. For a wholesale brand, it holds your stockists, samples and conversations, and searches for more shops and distributors like them. Its AI agent, Otto, runs the searches, drafts emails and answers questions about your accounts.
 
-![Otto finding companies that match a description, with the person to contact at each](/assets/blog/product/otto-find-leads.webp "A lead list built from a one-sentence description")
+Orders, stock and invoices stay in the tools you use now.
 
-If you come across a promising shop yourself, open its website and the Chrome extension looks for the right person there.
+#### Find buyers at shops and distributors
+
+Describe the accounts you want: "Grocery and specialty food buyers at retailers in Oregon and Washington with 10 to 500 employees." Every plan has one list that follows a description like that, and adds people with verified work emails until the plan's contacts are used.
+
+With the AI add-on, you can type more searches, such as one for gift shops and one for food distributors. You can also ask for companies like your best stockist. A single-location deli may have little online information, so check the first 8 people before you take a full list.
+
+![Otto answering a search with a list of people, each with a job title and company, and a Save button](/assets/blog/product/otto-find-leads.webp "A lead list built from a one-sentence description")
+
+For a shop you come across yourself, open its website and the Chrome extension looks for people who work there and their work emails.
 
 ![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "Finding a contact from a company's website")
 
-It helps with existing stockists too. Omniscient saves your emails with each shop and flags accounts that have gone quiet. You can also ask Otto, its AI agent, a question such as "Who got samples in September and hasn't ordered?" That depends on you keeping sample and order dates in fields on each shop.
+#### Know who has samples and who's due to reorder
 
-Otto can also draft an email to each of them, using what you've discussed before:
+There's no ready setup for wholesale, so add a few fields to your companies by hand: Shop type, Products stocked, Samples sent on, Last order and Order cycle in weeks. Then keep two pipelines. One is for new shops, with Contacted, Samples sent, First order and Regular. The other is for reorders.
+
+Now the questions become saved views. "Samples sent more than two weeks ago, no first order" is your call list for the week. Say you sent 30 samples in September and 11 shops ordered: the view shows the other 19, with the date of your last contact.
+
+![The filter menu in Omniscient, listing company fields such as relationship, last touch and next meeting](/assets/blog/product/filter-menu.webp "Filter by any field, including ones you add, such as Last order")
+
+You update Last order yourself, or your order tool can send it in through the API. Omniscient doesn't read orders from a store in the background.
+
+#### Notice a shop that has stopped writing
+
+The Last touch column shows the last email or meeting with each company, from the inboxes you connect. Sort by it, and the shops you haven't heard from come first. The Pulse screen shows every account on a map, with the ones that need attention listed beside it.
+
+With the AI add-on, ask Otto, "Which regulars haven't ordered in 10 weeks?" It reads the dates you keep and the emails you've exchanged. Then ask for a note to each one, based on your history:
 
 ![Otto drafting a personal note to a customer from their history](/assets/blog/product/otto-email-draft.webp "A draft email based on the customer's history")
 
-Here are Omniscient's main features:
+#### Follow up after a trade show
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+Import the show's contacts as a CSV file, or save them from LinkedIn. Add them to a workflow with an email that mentions the show, a five-day wait and an offer to send samples. It sends from your own mailbox on weekdays and stops when the buyer replies.
+
+Here are Omniscient's main features for wholesale, with the plan each one needs:
+
+- **Shop finding (free):** one list for one type of account, with 25 contacts on Free, 100 a month on Starter or 1,000 on Growth
+- **Fields, pipelines and saved views (free):** samples, order cycles and reorders
+- **CSV import (free):** up to 5,000 rows a file, with duplicates merged
+- **Email sync (Starter):** up to a year of conversations with each buyer
+- **[WhatsApp Business](/product/whatsapp/) (Starter):** one number for the brand, with each buyer's chat on the shop's record
+- **Email workflows (Starter):** sample follow-ups and trade show emails
+- **Stockist form (Starter):** a "Become a stockist" form on your website that creates the shop and the buyer
+- **QuickBooks and Stripe (Starter):** look up an invoice when you need it, with no background sync
+- **More searches, drafts and Ask Otto (AI add-on):** extra lists, and answers about any shop
 
 **Pros**
 
 - **Finds shops like your best ones:** You can start a search from an existing stockist, which is quicker than building a list by hand.
-- **Outreach from your own mailbox:** Follow-ups stop when a buyer replies.
-- **Fields for wholesale details:** You can add sample dates, reorder cycles and stocked products.
-- **Quiet accounts are flagged:** You can see which regulars have stopped writing and get in touch sooner.
+- **Fields for wholesale details:** Sample dates and order cycles can be filtered and sorted.
+- **Two salespeople fit on one plan:** Growth connects 3 inboxes, so both can send and sync their own email.
+- **Good value without the AI:** Starter covers the CRM, 100 new contacts and follow-up emails for $19.
 
 **Cons**
 
-- **No stock, order forms or invoices:** You'll keep a separate tool for operations.
+- **No stock, order forms or invoices:** SimplyDepo, Prospect CRM or your order system would handle those.
 - **Small independents can be hard to find:** Business databases often have less information on very small shops, so check coverage for your market.
-- **More than a basic CRM costs:** Two people pay $109 a month on Growth with the AI agent for both, compared with $36 on Capsule Starter.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **Order dates need upkeep:** Reorder views are only as good as the dates you enter or send in.
+- **No bulk newsletter:** News to all 140 stockists at once is a job for Brevo or a similar tool.
 
-Choose Omniscient if your goal is to grow from 140 shops to 300. Plans start at $19 a month for the whole team, and it's free to start with 25 contacts. Use those to search for your type of shop and look at the quality of the results. If you're happy with your current stockists, Capsule or Pipedrive will be enough.
+Choose Omniscient if your goal is to grow from 140 shops to 300. Two people pay $69 a month on Growth, or $109 when both use the AI agent. Use the 25 free contacts to see whether it finds your type of shop. If you're happy with your current stockists, Capsule at $36 for two people, or Pipedrive, will be enough.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-wholesale&start=crm
@@ -253,7 +269,7 @@ Here are Capsule's main features:
 - **Email sync starts on Growth:** On Free and Starter, your Gmail and Outlook emails aren't logged for you.
 - **No lead finding listed:** You'll bring your own list of shops.
 
-Capsule is a sensible first CRM for a small brand moving on from paper or a spreadsheet. Two people pay nothing on Free, $36 a month on Starter or $72 on Growth. If you need new stockists more than better records, start with Omniscient.
+Capsule is a sensible first CRM for a small brand moving on from paper or a spreadsheet. Two people pay nothing on Free, $36 a month on Starter or $72 on Growth. If you need new stockists more than better records, start with Omniscient, which finds 25 matching contacts on its free plan.
 
 ### 5. Zoho CRM
 
@@ -653,7 +669,7 @@ The email works because either answer helps you. If she says yes, you have a rea
 
 For a short list of shops that you'd like to keep organized, choose Capsule, which may be free at your size. For a clear view of where each sample is, choose Pipedrive. If stock is your biggest problem, start with Zoho, or with Prospect CRM once you have a stock system and a team of four. If your reps write orders in the shop, look at SimplyDepo.
 
-If you want to be in many more shops this time next year, look at [Omniscient](/). It finds them, helps you write to them and flags regulars who go quiet.
+If you want to be in many more shops this time next year, look at [Omniscient](/). It finds their buyers, sends your sample follow-ups and shows which regulars you haven't heard from.
 
 A good first step is to enter ten shops today, starting with the ones that have your samples. You'll have a call list for the week, and the rest of your contacts can follow. Happy selling!
 
@@ -675,5 +691,5 @@ A: Look at your best shops and search for more like them. Trade shows, distribut
 ```
 
 ```cta
-Find more shops like your best ones. Start free in Omniscient with the CRM and 25 contacts.
+Describe the shops you'd like to sell to and get your first 25 contacts free in Omniscient.
 ```

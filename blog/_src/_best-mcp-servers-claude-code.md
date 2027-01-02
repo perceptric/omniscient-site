@@ -61,7 +61,7 @@ Here's the full list, with where each server runs and how you sign in:
 Tool | Domain | Best for | Where it runs | How you sign in
 GitHub | github.com | Issues and pull requests | Cloud | Access token
 Context7 | context7.com | Up-to-date library docs | Cloud | None to start
-Omniscient | tryomniscient.com | What customers need | Cloud | Browser
+Omniscient | tryomniscient.com | What customers asked for, and when | Cloud | Browser
 Playwright | playwright.dev | Clicking through your app | Your machine | None
 Chrome DevTools | developer.chrome.com | Slow pages | Your machine | None
 Sentry | sentry.io | Production errors | Cloud | Browser
@@ -155,53 +155,73 @@ Context7 is the best first server if you use libraries that change often, becaus
 ### 3. Omniscient
 
 - **Best for:** Developers at companies that sell to other businesses
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** MCP and the API are on [both paid plans](/pricing/), from $19 a month for the whole team, so a developer's access costs nothing extra. Otto, the CRM's AI agent, is an optional $20 a month for each person who uses it
 
-Omniscient is an agentic CRM for B2B sales teams that finds leads, runs outreach and keeps deals up to date. It's a different kind of tool from the others here. It won't help you write or test code. It can tell you who a feature is for and why they need it.
+Omniscient is an agentic CRM for B2B sales teams. It holds the company's customers, deals, emails and meeting notes, and "agentic" means an AI agent does part of the sales work in it. It won't help you write or test code. Its [MCP server](/product/mcp/) gives Claude Code the customer side of a feature: who asked, what they said and when they need it.
 
-Suppose you receive a ticket that only says "improve export". Your sales team may already know which customer asked and what they need. With [Omniscient's MCP server](/product/mcp/), Claude can look up that account and read its record from your terminal. If the customer needs a CSV for an audit on the 18th, that changes what you build and when.
+#### Add it to Claude Code
+
+Run this in your terminal, then type `/mcp` inside Claude Code to sign in through your browser:
 
 ```
 claude mcp add --transport http omniscient https://app.tryomniscient.com/api/mcp
 ```
 
-An owner or admin has to approve the connection. Ask for read-only access, since you only need to look things up.
+An owner or admin of the workspace has to approve the connection. On the approve page, they can turn off adding and updating records, which leaves you with read access only. Reading and sending email are separate switches, and both start off. For looking up what a customer needs, read-only is enough.
 
-In the CRM itself, your team can see facts from calls with the customer's own words. It's useful to read before you start a large feature:
+![The page that approves a Claude connection in Omniscient, with the three things it may do and an Allow button](/assets/blog/product/connect-claude.webp "Your admin sees this page once, when you connect")
 
-![Quotes from a customer's calls and emails in Omniscient](/assets/blog/product/facts-with-quotes.webp "What the customer said, in their own words")
+#### Find out what a vague ticket means
 
-Your sales team sees the same records next to their inbox, through the Chrome extension:
+Suppose your grooming app gets a ticket that only says "improve export". You could ask Claude:
 
-![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "Who's in this email, and who you already know")
+> "Search Omniscient for customers who mentioned export in the last three months. Who are they, what did they ask for, and is there a date?"
 
-Here are Omniscient's main features:
+Claude searches the notes and meetings and opens the matching companies. Say it finds a chain of 14 salons that needs its appointments as a CSV for an audit on the 18th, on a deal worth $24,000. Now you know the format and the deadline, and you can leave the PDF version for later.
 
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
+The answer is as detailed as the record. When the sales team uses Otto, each company has a brief with facts taken from emails and calls, such as a next step, a timeline or an open question, with the customer's sentence under each one. In this example, a customer asks whether SAML sign-on with Okta is available, which is the wording you'd want before you start on single sign-on.
+
+![Three facts about a customer in Omniscient, including an open question about SAML single sign-on with Okta, each with a quote from an email](/assets/blog/product/facts-with-quotes.webp "The requirement in the customer's own words")
+
+#### Tell sales when it ships
+
+If your connection may add records, you can finish the job from the terminal: "Add a note to the grooming chain that CSV export is live, with the filter for date ranges." The note appears on the company's timeline under your name, so the account's owner can tell the customer that day.
+
+#### Send events to your own code
+
+The API and webhooks help when you want data to move without a chat. A webhook posts to an address of yours when something happens in the CRM, such as `opportunity.closed`. Your app could use that event to create the new customer's workspace. The REST API takes 600 requests a minute for each key, and each key can have up to 10 webhooks.
+
+![The New webhook window in Omniscient with an address field and events such as contact.created, opportunity.stage_changed and opportunity.closed](/assets/blog/product/new-webhook.webp "Pick the events your app needs to hear about")
+
+Here are Omniscient's main features for a development team:
+
+- **MCP server (Starter):** more than 80 tools, with up to 600 calls a minute
+- **REST API (Starter):** companies, people, deals and your own record types
+- **Webhooks (Starter):** contact, deal, meeting and record events
+- **Email and calendar sync (Starter):** conversations from Gmail or Outlook, filed under the right customer
+- **Call notes (AI add-on):** what was asked for on a call, written from the Google Meet, Zoom or Teams transcript
+- **Connected apps (Starter):** a workflow can send a request on to Linear, Jira or Slack
+- **Custom objects (free):** a Feature requests object, for example, linked to the companies that asked. You set up its fields by hand
 
 **Pros**
 
 - **Customer context in your terminal:** You can find out who asked for a feature without waiting for a meeting.
-- **Read-only access:** You can look up accounts with no risk of changing sales data.
-- **No extra cost for MCP:** Both plans include it, and the API too.
+- **Real read-only access:** With updates turned off, the connection has no tools for changing sales data.
+- **No charge per developer:** Starter and Growth cover unlimited teammates.
+- **More than MCP:** The API and webhooks are on the same plan, so you can automate the parts you repeat.
 
 **Cons**
 
 - **Not a developer tool:** It has nothing to offer a side project or a consumer app.
 - **Your company has to use it:** It only works if sales keeps its customers there.
-- **Call notes cost extra:** The notes and quotes from calls need the AI add-on, at $20 a month for each person who uses it.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **Quotes from calls cost extra:** The notes and facts need the AI add-on. Without it, Claude reads what the team typed, plus meetings and emails if they're allowed.
+- **You can't approve it yourself:** Unless you're an owner or admin, you'll need one of them for the first connection.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-mcp-servers-claude-code&start=crm
 ```
 
-Add it if your sales team uses Omniscient or is choosing a CRM. If they use a different one, check whether it has an MCP server, because HubSpot, Attio, Close and Pipedrive do.
+Add it if your sales team uses Omniscient or is choosing a CRM. A company of ten pays $19 a month on Starter for everyone, developers included. If sales uses a different CRM, check whether it has an MCP server, because HubSpot, Attio, Close and Pipedrive do.
 
 ### 4. Playwright
 
@@ -587,7 +607,7 @@ Context7 is the best first choice if you work with libraries that change often. 
 
 After that, choose by task: DBHub for databases, Stripe for payments, Chrome DevTools for speed, and Notion or Slack for team knowledge.
 
-If you build features for business customers and want more context on what they need, [Omniscient keeps that in one CRM](/) that you can query from the terminal.
+If you build features for business customers and want more context on what they need, [Omniscient keeps that in one CRM](/) that you can query from the terminal. Ask who requested a feature and when they need it, and Claude reads the deal, the notes and the meetings.
 
 For the business side of AI tools, these guides may be useful:
 

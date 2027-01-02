@@ -167,11 +167,19 @@ Once a week, take ten minutes and ask these four questions about your deals:
 3. Does the amount come from a real quote?
 4. Could they still sign by the date we wrote down?
 
-With five deals, a spreadsheet is fine for this. With fifty, a CRM will save you time. It's software that keeps your customers and deals in one place, and many show a pipeline board with one column for each stage. Here's how that looks in [Omniscient](/product/ask-ai/), where the total value sits at the top of each column:
+With five deals, a spreadsheet is fine for this. With fifty, a CRM will save you time. It's software that keeps your customers and deals in one place, and many show a pipeline board with one column for each stage. Here's how that looks in [Omniscient](/product/ask-ai/), an agentic CRM for B2B teams, where the total value sits at the top of each column:
 
-![The pipeline board in Omniscient with deals in columns and the value of each](/assets/blog/product/pipeline-board.webp "Add up the column totals in the pipeline board, and you have the top half of the formula")
+![The pipeline board in Omniscient with two deals in each column and totals of $37,000 in Lead, $172,000 in Discovery, $27,000 in Demo and $78,000 in Proposal](/assets/blog/product/pipeline-board.webp "The four totals here add up to $314,000 in open deals")
 
-The board and a forecast come with both Omniscient plans, which start at $19 a month for the whole team. With the AI add-on, it can also suggest a new stage or amount after a call, and answer questions such as "Which deals should close this month?" If you only need a simple board and don't want those extras, a more basic CRM will be enough.
+For the awning company, you'd filter the board to close dates up to March 31. The shopping center that decides in summer drops out, the totals add up to $150,000, and you divide by the $60,000 that's left to sell. Save the filter as a view called "Closes this quarter", and the number is ready each Friday.
+
+The board can also do the weighted version. Open Edit stages and type your own win chance next to each one: 15 for First visit booked, 35 for Quote sent and 80 for Agreed. Omniscient multiplies each deal's amount by the chance of its stage, which gives the $52,000 from the table above. Set an $80,000 target for the quarter, and the forecast shows the two side by side.
+
+![The Stages panel in Omniscient with win chances of 10, 25, 40, 60 and 80 percent beside the stages from Lead to Negotiation](/assets/blog/product/edit-stages.webp "Type your own win chance for each stage, based on last year's deals")
+
+The four weekly questions have a place too. Sort the deals by next meeting to find those with nothing planned, and make Amount required before a deal moves to Quote sent. With the AI add-on, you can ask "Which deals closing this month haven't had a reply in two weeks?" and read the list.
+
+The board and the win chances are free. The forecast and targets come with both paid plans, which start at $19 a month for the whole team, and the add-on is $20 a month per person. If you only need a simple board, a more basic CRM will be enough.
 
 ## Final thoughts
 

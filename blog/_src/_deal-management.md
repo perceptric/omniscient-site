@@ -158,13 +158,35 @@ When you compare tools, check for these basics:
 
 ### Omniscient
 
-[Omniscient](/product/agentic-crm/) is an agentic CRM for B2B teams, and it covers most of that list. Emails and meetings are saved on the deal's timeline, and you can add custom fields for whatever your business tracks. It finds new leads and sends outreach too, so the whole sale can stay in one system.
+[Omniscient](/product/agentic-crm/) is an agentic CRM for B2B teams. It keeps the deal page for you from synced emails and meetings, and an AI agent called Otto suggests the changes. Here's how the $140,000 Alder Dairy deal would look in it.
 
-It also writes notes from your calls. After each one, it suggests what to change on the deal, such as a new amount, date or next step, and shows the sentence each suggestion is based on. A deal review then tells you what's going well, what's missing and what to do next. In the example above, that could draw your attention to Marc before April.
+#### The deal page
 
-![A deal in Omniscient with its stages, a short summary of where it stands, the next meeting and the activity timeline](/assets/blog/product/deal-brief.webp "A deal page in Omniscient, with a summary built from emails and calls")
+Create the opportunity "Alder Dairy, roof solar" with an amount of $140,000 and a close date of April 30. Otto writes a short brief at the top, such as who supports the project and what it's waiting for. Below it are the next meeting and a timeline of every email, meeting and note, so a colleague can make the next call from one page.
 
-Omniscient starts at $19 a month for the whole team, with the pipeline board and email sync. Call notes, deal updates and deal reviews come with the AI add-on, which is $20 a month for each person who uses it.
+![A deal in Omniscient with its stages, a short summary of where it stands, the next meeting and the activity timeline](/assets/blog/product/deal-brief.webp "A deal page with a summary built from emails and calls")
+
+You'd add two fields by hand, Payback time as a number and Roof type as a select. The stages can be yours as well: Survey, Price agreed, With the bank, Contract. A stage can require a field, so nobody moves a deal to "With the bank" before Payback time is filled in.
+
+#### The people with a say
+
+Give each person on the deal a role. Ellen is the Champion, Marc is the Economic buyer and Piotr could be a Blocker until you've visited the roof. The record also shows when each of them was last in touch. If Marc has no emails and no meetings by the end of March, you have your answer to "what would lose this deal?"
+
+#### The updates after each call
+
+Otto writes notes from your video calls, using the transcript from Google Meet, Zoom or Teams. For a roof visit, you type the note yourself. After a call where Ellen says "the bank needs until the 24th", Otto suggests a new next step and close date with that sentence beside each one. You press the check mark or the X.
+
+![A deal in Omniscient with a suggested close date and a suggested next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A new date and next step, suggested after a call")
+
+#### The weekly review
+
+Ask, "Which deals need my attention this week?" Otto lists them with the reason, such as a question that's still waiting for an answer. For one large deal, a deal review says what's going well, what's missing and what to do next. In this example, it could draw your attention to Marc before April.
+
+![Otto listing three deals that need attention this week, each with its amount, stage, close date and what it's waiting for](/assets/blog/product/otto-deals-this-week.webp "A starting point for the weekly review")
+
+When a deal ends, a select field named Lost reason gives you the short list, and a text field next to it holds the detail. After 20 or 30 deals, the Study closed deals skill reads them together and looks for what they have in common.
+
+Omniscient starts at $19 a month for the whole team, with the pipeline board and email sync for 1 inbox. Growth is $69 with 3 inboxes. Call notes, deal updates and deal reviews come with the AI add-on, which is $20 a month for each person who uses it.
 
 Some teams will need something different. If your quotes have hundreds of parts and discount rules, add quoting software beside your CRM. If your team sells by phone all day, look at a CRM with a built-in dialer, such as Close.
 

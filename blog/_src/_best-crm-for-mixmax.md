@@ -68,56 +68,74 @@ Microsoft Dynamics 365 Sales | dynamics.microsoft.com | Sequences and logging, b
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams that want sequences and a CRM in one tool
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that want email sequences, lead finding and a CRM in one tool
+- **Pricing:** [From $19 a month](/pricing/) for your whole team with 1 mailbox. A team of three would usually want Growth, at $69 with 3 mailboxes. The AI agent is $20 a month for whoever uses it
 
-[Omniscient](/) is an agentic CRM that combines customer records, email sequences and your inbox. You connect Gmail or Outlook, and each email is placed with the right company, so there's nothing to log:
+[Omniscient](/) is an agentic CRM that includes its own email sequences, so it takes the place of Mixmax and a CRM together. Its AI agent, Otto, drafts emails, sorts replies and finds new people to write to. The two products don't connect, since they do much of the same work.
 
-![Emails in Omniscient, each next to the company it belongs to](/assets/blog/product/emails-list.webp "Every email is filed with its company")
+Here's how the things you do in Mixmax today would work.
 
-Otto, its AI agent, can write replies for you. It also drafts a follow-up in your tone right after a call. If you're away, a colleague can read the full history and carry on the conversation.
+#### Logging email without thinking about it
 
-The Chrome extension puts your team's templates inside Gmail while you write:
+In Mixmax, you check that your messages reach the CRM. In Omniscient, the mailbox is connected to the CRM itself. You sign in with Google or Microsoft and choose how far back to read, up to a year. New mail arrives every few minutes and is placed with the right person, company and open deal.
 
-![A list of the team's email templates open over a message being written in Gmail](/assets/blog/product/extension-gmail-templates.webp "Your team's templates, inside Gmail")
+![The Emails page in Omniscient, with each thread's company, people and date](/assets/blog/product/emails-list.webp "Each thread is matched to a company, including the colleagues who were copied in")
 
-There are clear differences from Mixmax. Omniscient doesn't have polls or clickable buttons for the body of an email. The extension shows who's in a conversation, but campaigns and the pipeline are in Omniscient itself, so you'd work in two tabs. The two products don't connect, since they do much of the same work.
+Newsletters and shared addresses such as info@ stay out, and a Do not track list covers anyone else you name. So the history holds customer conversations and very little noise.
 
-Here are Omniscient's main features:
+If you're away when Cobalt Analytics asks about a demo, a colleague can open the thread and answer it. You choose for your own mailbox whether the team sees full messages, only who and when, or nothing.
 
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### Building a sequence
+
+Say you sell to trade show exhibitors, and you want to write to 200 of them after an event. You'd add the saved list to a workflow with these steps: a first email, a wait of 3 days, a check for a reply, and a second email in the same thread for people who haven't answered. Fields such as {{first_name}} fill in from the record.
+
+![A workflow in Omniscient with the second email open for editing, and steps for a 3-day wait and a reply check](/assets/blog/product/workflow-email-step.webp "The follow-up is written once and goes only to people who haven't replied")
+
+You can test up to 3 versions of an email. Sending stays within a daily limit, which starts at 100 for a Google Workspace mailbox, so 200 first emails would take two days. They go out on weekdays between 9 and 5 in each person's time zone.
+
+A sequence can also start from the deal. When an opportunity moves to Proposal, the follow-up begins on its own, which is the part Mixmax needs Attio or a rule for.
+
+#### Working in Gmail
+
+The Chrome extension adds two things to Gmail. One is a panel that lists everyone in the open email and shows who's in your CRM. The other is a Templates button, which puts one of your team's messages into the email you're writing, with the person's name and company filled in.
+
+![A list of three team templates open over a message in Gmail, each filled in with the person's name and company](/assets/blog/product/extension-gmail-templates.webp "Pick a template while you write, without leaving Gmail")
+
+This is also where Mixmax is stronger. It has polls and buttons inside the email, and its sequences run from Gmail. In Omniscient, sequences and the pipeline are in the web app, so you'd work in two tabs.
+
+#### Sorting the answers
+
+Replies are labeled Interested, Not interested, Out of office or Other. For an out-of-office message, the sequence pauses until the day after the person returns. For an interested one, Otto can send your booking link about 3 minutes later and draft an answer to anything else they asked.
+
+Then you move the deal on the same record. If the person wrote "we'd need 40 licenses by April", Otto suggests the next step and the close date with that sentence beside them.
+
+Here are Omniscient's main features for a team leaving Mixmax, with the plan each one needs:
+
+- **Email sequences (Starter):** unlimited emails, with opens, clicks and replies for each step
+- **Gmail and Outlook sync (Starter):** 1 mailbox, or 3 on Growth, for history and sending together
+- **Gmail panel and templates (free):** part of the Chrome extension
+- **A/B/C tests (Starter):** reply rates compared after 50 sends of each version
+- **Booking link for interested replies (AI add-on):** Calendly, Google Calendar, Cal.com and others
+- **Reply drafts (AI add-on):** written from the thread and your Knowledge documents
+- **LinkedIn steps (Growth):** in the same sequence as the emails, from 1 account
+- **One lead list (free):** people who fit your ideal customer, with 100 contacts a month on Starter or 1,000 on Growth
+- **Call notes (AI add-on):** from the transcript of a Meet, Zoom or Teams call
 
 **Pros**
 
-- **Nothing to connect:** [Sequences](/product/outreach/) and deals share the same records from the start.
-- **Supports Gmail and Outlook:** Teams that use both can work in one system.
-- **Finds leads as well:** On Growth, the team gets 1,000 new contacts a month.
-- **Call notes:** With the AI add-on, [meetings are written up](/product/meetings/) with suggested changes to the deal.
+- **No logging to set up:** The sequence, the replies and the deal share one record.
+- **Works with Gmail and Outlook:** Mixmax is made for Gmail, so mixed teams often need two tools.
+- **Stage changes start sequences:** A follow-up begins when a deal reaches Proposal, with no Zapier account.
+- **New people to write to:** Growth adds 1,000 contacts a month to what you already have.
 
 **Cons**
 
-- **No interactive emails:** You can't add polls or buttons.
+- **No interactive emails:** You can't add polls or buttons to a message.
+- **Less work inside Gmail:** You'd switch tabs for sequences and the pipeline.
+- **It stops at three mailboxes:** A fourth person who emails customers couldn't connect theirs.
 - **Costs more than Mixmax with a free CRM:** Three people pay $129 a month on Growth with the AI agent for everyone, compared with $87 for Mixmax and Attio's free plan.
-- **Less work inside Gmail:** You'll switch to Omniscient for campaigns and pipeline.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-Omniscient makes sense if you'd like one tool in place of two, and you'd also use its lead finding and call notes. At $129 a month for three, it costs $18 less than Mixmax with HubSpot Starter, and less than half of Mixmax with Copper Professional, at $264. If your team values how Mixmax works inside Gmail, keep it and add HubSpot.
+Omniscient makes sense if you'd like one tool in place of two and would use its lead finding and call notes. At $129 a month for three, it costs $18 less than Mixmax with HubSpot Starter, and less than half of Mixmax with Copper Professional, at $264. If your team values how Mixmax works inside Gmail, keep it and add HubSpot.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-mixmax&start=crm
@@ -533,7 +551,7 @@ HubSpot is the best CRM for most Mixmax users. The customer's details appear bes
 
 If your company uses Salesforce, connect Mixmax to it so reps can update records from Gmail. Attio is the best free option for three people and can start your sequences. If you run projects after the sale, compare monday CRM with Insightly. Zoho CRM is worth a look when the budget is small, and Streak when your team wants the pipeline inside Gmail.
 
-To replace both tools with one, [take a look at Omniscient](/) and bring a real email thread to the trial. You'll see how it files the conversation and what Otto drafts in reply.
+To replace both tools with one, [take a look at Omniscient](/) and bring a real email thread to the trial. You'll see it on the right company and deal a few minutes after you connect your mailbox, and you can ask Otto to draft the reply.
 
 Whichever you choose, start with one rep's inbox for a week and review what gets logged. A small adjustment at that point will save the whole team time later.
 

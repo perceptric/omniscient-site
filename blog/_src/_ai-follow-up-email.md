@@ -160,9 +160,17 @@ Start a new email, choose the Copilot icon and then Draft. If you make the same 
 
 With a chat app, you move the call notes to the AI and the email back again. A CRM that already holds your calls and emails removes that step.
 
-[Omniscient](/product/meetings/) is an agentic CRM that takes the transcripts from Zoom, Google Meet and Teams and writes up notes and next steps. Otto, its built-in agent, then drafts the follow-up in your tone, and you [send it from your own inbox](/product/email-sync/). Call notes and follow-up drafts come with the AI add-on, at $20 a month for each person who uses it. The CRM underneath starts at $19 a month for the whole team.
+[Omniscient](/product/meetings/) is an agentic CRM that writes your call notes and drafts the follow-up from them. It uses the transcript that Zoom, Google Meet or Microsoft Teams makes, so no extra participant joins the call. If you record calls another way, you can upload a transcript or a recording of up to 500 MB.
 
-![Otto, the agent in Omniscient, with an email draft that answers a customer's pricing question and a colleague's question about single sign-on](/assets/blog/product/otto-email-draft.webp "A follow-up draft in Omniscient that answers the customer's questions")
+After the call with Priya at the Halden brewery, the meeting page would have a short summary, what you learned and the next steps for each side. "Friday stock counts take most of the afternoon" belongs under what you learned, and "Send the list of supported scanners" goes under your next steps. That's the same material you'd paste into a chat app, already filed on her company and deal.
+
+![Call notes in Omniscient from a Google Meet transcript, with a summary, three points under What we learned and next steps for Jordan and Sofia](/assets/blog/product/call-notes.webp "Notes like these replace the transcript you would paste into a chat app")
+
+Then you ask Otto, its built-in agent, "Draft a follow-up to Priya and suggest a 30-minute call with Karl." Otto reads the notes, the earlier emails and your Knowledge, where you can save a page called How we write emails so the draft sounds like your team. If your product facts are in Knowledge as well, it can check which scanners you support there. You run your two-minute check, edit the text and [send it from your own inbox](/product/email-sync/).
+
+![An email draft by Otto that answers a customer question about pricing for 80 more seats and a colleague question about single sign-on](/assets/blog/product/otto-email-draft.webp "A draft that answers both open questions, ready to edit and open in Gmail")
+
+Call notes and follow-up drafts come with the AI add-on, at $20 a month for each person who uses it. The CRM underneath starts at $19 a month for the whole team, so one person pays $39 in total.
 
 It makes sense for teams that want their calls, emails and deals in one CRM. If you have two sales calls a week, a chat app and a good prompt will cost less and do the job well.
 

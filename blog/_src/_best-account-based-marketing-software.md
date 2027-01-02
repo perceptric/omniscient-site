@@ -41,7 +41,7 @@ HubSpot's figure is $800 a month for Marketing Hub Professional plus $3,000 for 
 Tool | Domain | What it's for | Starting price | Best for
 HubSpot | hubspot.com | CRM and marketing with ABM tools | [$800 a month](https://www.hubspot.com/pricing/marketing) | Starting ABM inside a CRM you know
 ZenABM | zenabm.com | Tracks which companies respond to ads | [$0](https://zenabm.com/pricing) | Teams that run LinkedIn ads
-Omniscient | tryomniscient.com | CRM with email and LinkedIn outreach | [From $19 a month for the whole team](/pricing/) | Small teams doing outreach to chosen accounts
+Omniscient | tryomniscient.com | CRM that finds people at target accounts and runs email and LinkedIn outreach | [From $19 a month for the whole team](/pricing/) | Small teams doing outreach to chosen accounts
 Factors.ai | factors.ai | Account tracking, alerts and ad audiences | [$199 a month](https://www.factors.ai/pricing) | Learning which visitors are target accounts
 Demandbase | demandbase.com | Full ABM platform | [Custom, through sales](https://www.demandbase.com/pricing/) | Larger marketing and sales teams
 6sense | 6sense.com | Account scoring and ads | [See pricing](https://6sense.com/pricing/) | Deciding which accounts come first
@@ -118,41 +118,75 @@ Pick ZenABM if LinkedIn is your main ad channel. If you don't run ads and don't 
 ### 3. Omniscient
 
 - **Best for:** Small teams that contact a short list of accounts by email and LinkedIn
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** Growth, the plan with LinkedIn, website visitors and hiring signals, is [$69 a month for the team](/pricing/). Starter is $19 without those three. The AI agent adds $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM for finding customers, contacting them and keeping track of each deal. It has no advertising, no personalized web pages and no campaign reports for a marketing department. If those are what you mean by ABM, one of the other tools will suit you better.
+[Omniscient](/) is an agentic CRM for B2B sales teams, with a lead database and email and LinkedIn outreach in the same tool. "Agentic" means it includes an AI agent, called Otto, that finds people at your chosen companies, drafts emails and keeps track of what each account says.
 
-Many small teams do account-based work by hand, though, and that's where it helps. You pick your companies, and Otto, its AI agent, finds the right people at each one and gets their verified work emails.
+It covers the sales half of ABM: choosing companies, finding the buying group, writing to them and recording what happens. It has no advertising, no personalized web pages and no campaign reports for a marketing department. If those are what you mean by ABM, one of the other tools will suit you better.
 
-![Otto in Omniscient answering a request for heads of operations at Midwest logistics companies, with 48 leads found and a button to save six of them](/assets/blog/product/otto-find-leads.webp "Describe the people you need at your target accounts in a sentence")
+#### A target list with a priority on it
 
-You then write to them by email and LinkedIn, with drafts you can edit. LinkedIn steps can be sent automatically or by hand. Sending them by hand is the safer choice, since [LinkedIn doesn't allow unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387).
+If you already have your 30 companies, import them from a CSV file, and Otto shows which field each column goes to before you start. You can add a field of your own, such as "ABM tier", with the options "Top 5" and "Other 25", and save a view for each. These are set up by hand in a few minutes.
 
-Everything you learn about an account stays on its page, with the email each fact came from:
+If you're still choosing, ask for companies like your best customers. Every person you save gets a fit score out of 100 against your ideal customer, based on title, seniority, department, industry, company size, revenue and place. A score of 75 or more is a strong fit, and you can see which points matched.
 
-![A company page in Omniscient for Lumen Health, with an open deal, a short brief from Otto, and next steps that quote the emails they came from](/assets/blog/product/company-record.webp "Anyone on the team can open the account and catch up")
+#### The buying group at each account
 
-Here are Omniscient's main features:
+An ABM plan usually needs several people per company. Say you sell warehouse software. Ask Otto for "operations, finance and IT leaders at Prairie Line Logistics", and it searches for people at that one company. For a wider search, describe the group in a sentence, as here:
 
-- **Finding people:** 1,000 new contacts a month on Growth, with verified work emails
-- **Email and LinkedIn sequences:** they stop when someone replies
-- **Website visitors:** see when a target company comes to your site
-- **Market Signals:** companies hiring for roles that relate to what you sell
-- **Company pages:** contacts, emails, meetings and deals together
+![Otto in Omniscient answering a request for heads of operations at Midwest logistics companies, with 48 leads found and a Save 6 button](/assets/blog/product/otto-find-leads.webp "A search for one role across many accounts. You can also ask for several roles at one company")
+
+Without the AI agent, you can still look up people at one account from the Chrome extension on its website or LinkedIn page. You save the ones you want, and each comes with a verified work email where one can be found. Once a deal is open, give people a role on it: Economic buyer, Decision maker, Champion, Influencer, User or Blocker. Filling in those roles shows who you still need to meet.
+
+#### Signs that an account is ready to talk
+
+Growth has two of them. The first is website visitors. You add a script or a Google Tag Manager tag to your site, and the Visitors page names the companies that came by, with pages viewed and visits. It names companies, never the individual people.
+
+![The Visitors page in Omniscient listing five companies, with Brightline Freight at 14 pages viewed and 4 visits](/assets/blog/product/website-visitors.webp "A target account with 14 page views is a good one to write to first")
+
+If one of your 30 accounts appears, press "Find buyers" to get up to 3 people who work there. The second sign is hiring, read from job boards on employers' own sites. A search such as "logistics companies in Ohio that posted a warehouse manager job in the last 30 days" gives you a reason to write, with a link to the job post.
+
+#### Email and LinkedIn to the whole group
+
+Put the 120 people from your 30 accounts on a list and add them to a workflow. A simple one could be an email on day 1, a LinkedIn connection request on day 3 and a second email on day 7. Omniscient sends at most 2 first emails a day to one company, so four colleagues don't all hear from you on the same morning.
+
+Otto can write the emails for you to edit, and your team writes the LinkedIn text. LinkedIn steps are sent from your account or wait in a To do list for you to send by hand. By hand is the safer choice, since [LinkedIn doesn't allow unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387).
+
+#### One page for everything an account has said
+
+Replies, meetings and notes from everyone at a company collect on its page. Otto's brief at the top lists facts such as the next step and the timeline, each with the person's own words:
+
+![A company page in Omniscient for Lumen Health, with an open deal, a short brief from Otto, and three facts that quote the emails they came from](/assets/blog/product/company-record.webp "Marketing and sales can read the same account page before they plan the next step")
+
+For the week 11 review, filter your companies by tier and count the ones with a reply, a meeting or an open deal.
+
+Here are Omniscient's main features for ABM:
+
+- **Lead list for your ideal customer (every plan):** new people who fit, up to 1,000 contacts a month on Growth
+- **People at chosen companies (AI add-on):** found by role and department when you ask Otto
+- **Website visitors (Growth):** companies, pages and visit counts, kept for 90 days, with a Hot label for recent visitors that fit
+- **Market signals (Growth):** open jobs, new leaders, new offices and growing teams
+- **Email and LinkedIn workflows (Growth):** they stop for a person who replies, unsubscribes or books a meeting
+- **Chrome extension (free):** save people from a company's LinkedIn People tab, up to 10 per click
+- **Custom fields and saved views (free):** tiers, industries or any label your plan uses
+- **Meeting briefs and call notes (AI add-on):** before and after each account meeting
+- **Team digest in Slack (Starter):** the day's meetings and the deals that need attention, at 8 AM
 
 **Pros**
 
-- **A price a small team can plan for:** Three people on Growth, all using the AI agent, cost $129 a month.
-- **Less time spent on research:** You describe who you need, and check the names it finds.
+- **A price a small team can plan for:** Three people on Growth, all using the AI agent, cost $129 a month, and there's no yearly contract.
+- **Contacts and outreach together:** The list, the emails and the replies are in one tool, so you aren't moving files between a database and a sender.
+- **A real reason to write:** A job post or a visit to your pricing page gives the first email something specific to mention.
 - **You can look around for free:** The CRM and 25 contacts need no card. A 14-day trial starts once you add one to connect your inbox.
 
 **Cons**
 
-- **No ads:** You can't warm up an account with advertising before you write.
-- **No page personalization or ABM dashboards:** Marketing teams will miss them.
-- **Suited to short lists:** A program with thousands of accounts and several channels needs a platform such as Demandbase.
+- **No ads:** You can't warm up an account with advertising before you write, so pair it with ZenABM or a LinkedIn campaign if you want both.
+- **No page personalization or ABM dashboards:** You count replies and meetings by account from saved views.
+- **No search intent:** It can't tell you which companies are researching your topic around the web, which 6sense and Demandbase do.
+- **Suited to short lists:** With 3 inboxes and 1 LinkedIn account on Growth, a program with thousands of accounts needs a larger platform.
 
-Choose it when your ABM program is a few people and a list of companies to talk to. If you have an ad budget and a marketing team, start with one of the ABM ad platforms in this guide.
+Choose Omniscient when your ABM program is a few people and a list of companies to talk to. Three people pay $129 a month on Growth with the AI agent, or $1,548 for the year. If you have an ad budget and a marketing team, start with one of the ABM ad platforms in this guide, and if you already pay for HubSpot Professional, use its ABM tools first.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-account-based-marketing-software&start=crm
@@ -478,7 +512,7 @@ LinkedIn needs [at least 300 members in an audience](https://www.linkedin.com/he
 
 - **You have HubSpot Professional:** Use its ABM tools this quarter. You're already paying for them.
 - **You run LinkedIn ads:** Add ZenABM and see which companies respond.
-- **You're a small sales-led team:** Omniscient, for the contacts, outreach and CRM together.
+- **You're a small sales-led team:** Omniscient, for the people at each account, the email and LinkedIn steps, and a record of every reply, at $129 a month for three people.
 - **You have hundreds of accounts and two departments:** Compare Demandbase and 6sense in the same month, with the same list.
 - **Ads are your main plan:** N.Rich if you like paying for engagement, AdRoll ABM for the range of places, and Vector to reach chosen people.
 - **You want to know who's on your website:** Factors.ai, starting with Lite.
@@ -508,5 +542,5 @@ A: Give it a full quarter before you judge it, and longer if your customers usua
 ```
 
 ```cta
-Pick your accounts, find the right people and write to them from one place. Start free in Omniscient with the CRM and 25 contacts.
+Import your target accounts, find the people who buy at each one and keep every reply on the account's page. Omniscient's CRM and your first 25 contacts are free.
 ```

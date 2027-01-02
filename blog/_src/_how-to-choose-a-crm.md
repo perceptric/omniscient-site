@@ -125,13 +125,43 @@ Pay particular attention to the first and third. Prices often depend on the plan
 
 ## Where Omniscient fits
 
-[Omniscient](/) belongs in the third group. It puts emails and meetings on the right customer's record, and it suggests updates to your deals after a call. You can [ask it questions](/product/ask-ai/), such as Wednesday's one about the school, and see the quote behind the answer. It also finds new customers and handles follow-up emails.
+[Omniscient](/) belongs in the third group. It's an agentic CRM for B2B teams, which means it has an AI agent, called Otto, that does some of the work. Here's how you'd put it through the same test week, and how it does on the pool company's five must-haves.
 
-There are [two plans](/pricing/), and each is one monthly price for the whole team. Starter is $19 and covers the pipeline board, lead lists and email outreach. Growth is $69 and adds LinkedIn steps and more contacts. Call notes, deal updates and questions about customers come with the AI agent, at $20 a month for each person who uses it. For the pool company's six people, Growth with the agent for everyone is $189 a month. The 14-day free trial begins when you add a card, which leaves enough time for the test week.
+### Monday: set it up
+
+Otto asks for your website and suggests a pipeline, fields and words for your business. For a pool installer, the closest of the 10 ready setups is Home services, with the stages Inquiry, Estimate scheduled, Estimate sent, Booked, Done and Paid. You can rename or add stages, such as "Permit".
+
+![Otto in Omniscient asking for a company website and name to build the CRM](/assets/blog/product/setup-with-otto.webp "Setup starts with your website")
+
+Next, connect one inbox and import 30 customers from a CSV. Otto shows which field each column goes to before you start, and Undo import removes everything if it looks wrong.
+
+### Tuesday to Thursday: use it
+
+- **Everybody's emails and calls on one page:** Synced emails, meetings and notes are on each customer's timeline. A complaint sent to Sara's connected inbox is visible before anyone else calls.
+- **Who's waiting:** Threads that need an answer are marked "Needs reply", and a morning email lists today's meetings, emails to answer and deals that need attention.
+- **Logging:** Emails and meetings file themselves. Otto writes notes from online calls, and someone types a short note after a site visit.
+- **All open deals:** The board shows every deal by stage with its owner, so Leo's are there when he's ill.
+
+![The morning digest email from Omniscient with two meetings today, three emails to answer and two deals that need attention](/assets/blog/product/morning-digest.webp "One email each weekday morning with who's waiting for an answer")
+
+For Wednesday's search, [ask Otto](/product/ask-ai/), "What did the school say about the price?" and check that the answer comes with the email behind it. For Thursday's handover, give a colleague one deal and let them read its brief and timeline:
+
+![A deal timeline in Omniscient with an upcoming meeting, an email from the customer and the notes from the last call](/assets/blog/product/deal-timeline.webp "What a colleague sees when they take over a deal")
+
+### The fifth must-have: the price for six people
+
+There are [two paid plans](/pricing/), and each is one monthly price for the whole team:
+
+| For the pool company | A month | What they'd get |
+|---|---|---|
+| Starter | $19 | The pipeline, email outreach and 1 connected inbox |
+| Growth | $69 | 3 connected inboxes, LinkedIn steps and 1,000 new contacts |
+| Growth, with Otto for two people | $109 | Call notes, deal updates and answers for those two |
+| Growth, with Otto for all six | $189 | The same for everyone |
+
+The inbox limit is the one to check first. Six people who all email customers would have three inboxes connected, so the other three would add notes by hand. The 14-day free trial begins when you add a card, which leaves enough time for the test week.
 
 It's a good match if typing and missed follow-ups are high on your list. It has no phone dialer and no bulk marketing email, and it's a newer product with a shorter track record than the large platforms. If you only need a contact list and a deal board, compare Starter with the simple CRMs in the first group. If you need a complicated setup across several departments with its own administrator, one of those platforms will suit you better.
-
-![Otto in Omniscient helping to set up the CRM by asking what the company does](/assets/blog/product/setup-with-otto.webp "Setting up Omniscient with Otto, its built-in agent")
 
 ## Conclusion
 

@@ -135,52 +135,75 @@ HubSpot fits nonprofits that grow through content and email. Four people on Star
 ### 3. Omniscient
 
 - **Best for:** Nonprofits that depend on partners and a few major donors
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the whole organization on Starter, which syncs 1 inbox. Growth is $69 and syncs 3, and each person who uses the AI agent adds $20
 
-[Omniscient](/) is an agentic CRM built for B2B sales teams. In a nonprofit, it fits one part of the work: looking after companies and foundations through email and meetings. It doesn't take donations, produce receipts or send newsletters, and its pricing page doesn't list a nonprofit discount.
+[Omniscient](/) is an agentic CRM: a shared record of your supporters and every conversation with them, plus an AI agent called Otto that does part of the admin. It was built for B2B sales teams, and it also has a setup made for nonprofits. That makes it useful for grants, corporate partners and major gifts.
 
-If 40 partners provide most of your funding, the details of those relationships sit in your inbox and calendar. Omniscient saves that history to the right record automatically. You can ask its AI agent, Otto, what was agreed with a foundation last spring, and the answer links to the email or call it came from. You also get a brief before each meeting:
+It doesn't take online donations, produce tax receipts or send newsletters. You'd keep your giving page and your email newsletter tool, and use Omniscient for the relationships that need a personal conversation.
 
-![A brief before a meeting in Omniscient, with past conversations and open questions](/assets/blog/product/meeting-prep.webp "Who's coming, where things stand, and what to ask them")
+#### A pipeline that already speaks fundraising
 
-It can help you find new partners too. You could ask for "family-owned companies near Pittsburgh with 50 to 200 people" and get names and work emails to start with.
+Go to Settings, then General, and press "Set up an industry". Choosing Nonprofit gives you a gifts pipeline with six stages: Identified, Cultivating, Ask planned, Asked, Pledged and Received.
 
-When you're reading about a possible sponsor, the Chrome extension shows whether someone on your team already knows them:
+![The General page in Omniscient's settings, with the workspace name and a Set up an industry button](/assets/blog/product/industry-setup.webp "Pick your type of organization under Settings, General")
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "The people and deals you already have with a company, right next to its website")
+The setup also adds the fields a fundraiser looks for. Supporters have a Supporter type, Giving capacity and Last gift, organizations have an Application deadline, and each gift has a Gift type, a Fund and a Thanked field. A campaign has a Goal and a Raised total that adds up its linked gifts. You can rename or remove any of it later.
 
-Here are Omniscient's main features:
+Three saved views come ready to open. "Thank-yous to send" finds gifts you haven't acknowledged, "Lapsed supporters" finds people who used to give, and "Grant deadlines" puts the next applications in date order.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
+#### The whole history of a funder, for whoever takes over
+
+Connect the development director's Gmail or Outlook inbox and choose how far back to read, up to one year. Past emails and meetings are matched to the right person and organization, and new mail arrives every few minutes.
+
+Say a foundation officer writes, "Our board meets on March 12, so please send the budget by the 5th." With the AI add-on, that sentence appears on the foundation's record as a fact, with the date she said it. A new colleague can read it a year later. They can also ask Otto "What did we promise the foundation last spring?" and get an answer that links to the email.
+
+![Otto's brief on a customer, with a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "For a funder, the same facts would be the board date, the document they want and the question they asked")
+
+#### A one-page brief before each funder meeting
+
+Otto prepares a brief up to a day before a meeting. It says why you're meeting, who's coming, what was discussed and what's still open, and it suggests questions to ask. For a sponsor's yearly review, that means the amount they gave, the report you still have to send and who approves the next gift.
+
+![A meeting brief in Omniscient with the reason for the meeting, who's coming, open items and questions to ask](/assets/blog/product/meeting-prep.webp "The reason for the meeting, the people in it and the items still open")
+
+After a call on Zoom, Google Meet or Teams, Otto writes the notes from that app's transcript. No bot joins, which helps when a donor is talking about something personal.
+
+#### New corporate partners near you
+
+You can describe the sponsor you want in one sentence: "Community relations managers at manufacturers near Pittsburgh with 200 to 2,000 employees." Otto searches 808 million professionals and shows 8 people to check first. You mark each one Good fit or Not a fit, then it builds the rest of the list with verified work emails. Typed searches like this need the AI add-on. Without it, every plan has one list that keeps finding people who match the sponsor you describe.
+
+Save the list, and you can write to those people from your own mailbox in a workflow. Follow-ups stop for anyone who replies. Use this for companies and foundations, because the database holds work contacts and says nothing about who donates.
+
+Here are Omniscient's main features for a nonprofit, with the plan each one starts on:
+
+- **Nonprofit setup (free):** stages, supporter and grant fields, and the three views above
+- **Custom fields and record types (free):** add your own, such as Volunteers, Programs or Board members
+- **Saved views (free):** boards, tables, calendars and lists of grants, filtered by fund, owner or deadline
+- **Chrome extension (free):** save a sponsor from LinkedIn or the company's website, and see who already knows them
+- **Email and calendar sync (Starter):** up to a year of history, from 1 inbox on Starter or 3 on Growth
+- **Website forms (Starter):** a "Become a partner" form that creates the person and the organization
+- **Partner finding (free):** one list of people who match your ideal sponsor, with 25 contacts in total on Free, 100 a month on Starter and 1,000 on Growth
+- **Briefs, call notes and Ask Otto (AI add-on):** meeting preparation, written notes and answers with their source
+- **Import (free):** from HubSpot, Salesforce, Attio, Pipedrive or a CSV file of up to 5,000 rows
 
 **Pros**
 
-- **Less typing:** Emails and meetings are saved to the right person automatically.
-- **Finds similar supporters:** You can search for companies like the ones that already fund you.
-- **Everyone can have a login:** Each plan is one price for the whole team, so board members and volunteers don't add to the bill.
+- **Nonprofit stages from the start:** Grants, pledges and thank-yous have their own fields, so you aren't renaming a sales pipeline.
+- **Board members and volunteers can log in:** Starter and Growth have unlimited teammates, so giving ten more people access costs nothing extra.
+- **A record that outlasts staff changes:** Emails, meetings and promises stay with the funder when a fundraiser leaves.
+- **Partner search included:** You can look for new sponsors by industry, company size and place from the same system.
 
 **Cons**
 
-- **No donation tools:** You'll need separate software for gifts and receipts.
-- **Briefs and answers cost extra:** Otto is $20 a month for each person who uses it. Four people on Growth with the AI agent for everyone pay $149 a month.
-- **No listed nonprofit discount:** Salesforce, HubSpot, Zoho and Capsule all offer free licenses, credits or money off.
-- **Shorter track record:** It's a newer product, so try it with a few real partners first.
+- **No donation tools:** Online gifts, receipts and recurring payments need separate software.
+- **No listed nonprofit discount:** Salesforce, HubSpot, Zoho and Capsule offer free licenses, credits or money off.
+- **Three inboxes at most:** If four people write to funders, one of them has to log their conversations by hand, even on Growth.
+- **A new product:** It has a shorter track record than Salesforce or Bloomerang, so try it with a few partners first.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-nonprofits&start=crm
 ```
 
-Omniscient is worth considering for corporate partnerships and major donors, next to the tool that handles your gifts. Starter is $19 a month for the whole team, and one person using Otto on top of that makes it $39. If most of your income is small donations, another option on this list will serve you better.
+Omniscient is a good choice if 20 to 50 funders and companies provide most of your income. Starter is $19 a month for everyone, or $39 if one fundraiser uses Otto. Four people on Growth with the AI agent for each pay $149. Choose Little Green Light or Bloomerang if most of your income comes from small gifts, and Capsule if you want a low-cost grant pipeline with a nonprofit discount.
 
 ### 4. Little Green Light
 
@@ -465,7 +488,7 @@ Attio is a strong option if someone on your team likes this kind of project and 
 
 A grant follows steps much like a sale: you find it, talk to the funder, apply, and wait for a decision. That means you can track it on a pipeline, which is a board with a column for each step:
 
-![A pipeline board in Omniscient with stages from first talk to won](/assets/blog/product/pipeline-board.webp "Each card is one conversation, and you move it along as things happen")
+![A pipeline board in Omniscient with a column for each stage and a card for each deal, showing its amount, date and owner](/assets/blog/product/pipeline-board.webp "Each card shows an amount, a date and an owner. For a grant, those are the request, the deadline and the person writing it")
 
 These five columns work for most nonprofits:
 
@@ -510,7 +533,7 @@ For everyone else, it depends on how you raise money:
 - For the easiest handover between people, choose **Less Annoying CRM**.
 - For grants with deadlines and reports, choose **Capsule** and ask for the 30%.
 - For growth through stories and newsletters, look at **HubSpot** or **Brevo**.
-- For a small group of partners who provide most of your funding, try [**Omniscient**](/).
+- For a small group of partners who provide most of your funding, try [**Omniscient**](/) and switch on its Nonprofit setup.
 
 A good first step is to pick your ten most important relationships and add them to a trial account, with the last thing you promised each one. If a colleague is about to leave, sit down with them now and record what they know. Your supporters will notice the difference, and so will the person who takes over.
 
@@ -526,5 +549,5 @@ A: Less Annoying CRM is the easiest to learn. If you need something free, HubSpo
 ```
 
 ```cta
-Keep every promise to your partners in one place. Start free in Omniscient with the CRM and 25 contacts.
+Keep every gift, grant deadline and thank-you on one board. Start free in Omniscient with the Nonprofit setup and 25 contacts.
 ```

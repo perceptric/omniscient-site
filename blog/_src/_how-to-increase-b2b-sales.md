@@ -139,16 +139,20 @@ Choose two and keep them up for a month before you add more. With only two chang
 
 Several of these methods depend on remembering who's waiting for an answer, which quotes are open and who hasn't heard from you in a while. A spreadsheet and a weekly reminder can cover that when you have a small number of deals. Beyond that, a CRM makes it easier.
 
-[Omniscient](/) is an agentic CRM that runs the whole sales motion, and it supports several of the 15 methods directly:
+[Omniscient](/) is an agentic CRM for B2B teams that covers finding leads, outreach and deals, and its AI agent is called Otto. It supports several of the 15 methods directly. Here's what that means for the fire door company:
 
-- **Follow-up (1 and 5):** it shows emails [waiting for a reply](/product/email-sync/) and flags [deals that have gone quiet](/for/founders/).
-- **New leads (2):** each one gets an owner and a first email [as soon as it comes in](/solutions/inbound/).
-- **Outreach (12):** it [finds companies](/product/prospecting/) similar to your best customers and [sends follow-ups](/product/outreach/) that stop when someone replies.
-- **Data entry (15):** it writes notes from your calls.
+- **Open quotes (1):** Filter your deals for the Quoted stage and sort them by close date, and every quote that's still open is in one list. A workflow can [send a reminder](/product/outreach/) three days after each new quote, and it stops when the builder replies.
+- **New leads (2):** A request from your website form [goes to the next teammate in line](/solutions/inbound/), who gets an email with the person's name. A first reply can go out from a connected mailbox.
+- **Next steps (5):** After a call, Otto suggests the next step on the deal. If the builder said, "Call me when the frames are in, around the 12th", you see that sentence beside the suggestion and press the check mark to save it.
+- **Lost deals (10):** The Study closed deals skill looks through your won and lost deals and sums up what they have in common.
+- **New companies (12):** You can [search for companies](/product/prospecting/) like your best customers, or type "Project managers at commercial builders in Ohio with 50 to 200 employees".
+- **Data entry (15):** Emails and meetings [go onto the right record](/product/email-sync/), and Otto writes notes from your Zoom, Google Meet and Microsoft Teams calls.
 
-![Otto in Omniscient listing the deals that need attention this week](/assets/blog/product/otto-deals-this-week.webp "Otto, Omniscient's built-in agent, listing the deals that need attention this week")
+For the first and fifth methods, a good weekly habit is to [ask Otto](/for/founders/), "Which deals need my attention this week?" It lists them with the amount, the close date and what each buyer is waiting for, so you know who to write to first.
 
-It doesn't have a phone dialer or bulk marketing email, so a team that relies on either will need another tool for it.
+![Otto in Omniscient listing three deals that need attention this week, with amounts from $36,000 to $96,000, close dates and what each buyer needs](/assets/blog/product/otto-deals-this-week.webp "A short list for your weekly follow-up session")
+
+Starter is $19 a month for the whole team with one connected inbox, Growth is $69 with three, and everything Otto does is part of the AI add-on, at $20 a month for each person who uses it. Omniscient doesn't have a phone dialer or bulk marketing email, so a team that relies on either will need another tool for it.
 
 ## Conclusion
 

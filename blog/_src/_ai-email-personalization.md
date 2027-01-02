@@ -160,9 +160,15 @@ That saves you roughly four hours. Most of the time that's left goes into checki
 
 **Gmail's mail merge.** On the paid Google plans that include it, any column in your Google Sheet can become a tag in the email. Add a column called Opener, then insert @opener where the first line goes. Tags don't work in the subject line, so choose one subject that suits the whole list. Gmail also adds an unsubscribe link at the bottom automatically.
 
-**Your CRM.** A CRM already holds what people have told you, which suits follow-ups especially well. In [Omniscient](/product/outreach/), an agentic CRM, you describe who you want to reach, and its AI agent Otto writes the emails. For people you've already talked to, Otto drafts from [the history on their record](/product/email-sync/). Sending is part of both plans, which start at $19 a month for the whole team. Otto's writing is part of the AI add-on, at $20 a month for each person who uses it.
+**Your CRM.** A CRM already holds what people have told you, which suits follow-ups especially well. [Omniscient](/product/outreach/) is an agentic CRM for B2B teams, and its AI agent, Otto, writes emails from [the history on each record](/product/email-sync/).
 
-![Otto in Omniscient writing a reply that uses the customer's own request: pricing for more seats and an answer about single sign-on](/assets/blog/product/otto-email-draft.webp "Otto drafting a reply from the customer's own questions")
+Say a restaurant owner wrote to you in the fall, "Friday nights are too loud for the couples near the bar, but we can't close for the work." You ask Otto, "Draft a follow-up to her about the panels, and mention that we can fit them on a Monday." It reads that thread, the deal and your Knowledge, which is where your team keeps documents such as What we sell and How we write emails. The opening line can then use her own sentence about Friday nights, so you have a true fact with a source you can check. You edit the draft and press Open in Gmail, or send it from Omniscient.
+
+![Otto drafting a reply to Maya at Lumen Health with the price of 80 more seats and an answer about single sign-on, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "This draft answers two questions the customer asked by email")
+
+For people you haven't spoken to, Otto can write the outreach email too, with fields such as {{first_name}} and {{company}} filled in from each record. Those fields alone are the first level of personalization, so for a cold list you'd still collect the review quotes yourself, as in steps 1 to 4.
+
+Sending is part of both plans, which start at $19 a month for the whole team. Otto's writing is part of the AI add-on, at $20 a month for each person who uses it.
 
 If your main job is a monthly newsletter to thousands of people, an email marketing tool is a better choice than any of these. Omniscient doesn't send bulk marketing email, and simple audience groups will usually help you more than individual openers.
 

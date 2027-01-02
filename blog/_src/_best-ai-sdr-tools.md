@@ -50,7 +50,7 @@ These are the best AI SDR tools:
 
 ```tools
 Tool | Domain | How much it does alone | Starting price | Best for
-Omniscient | tryomniscient.com | Finds, writes, and sorts replies | [From $19 a month for the whole team](/pricing/) | Outreach and a CRM in one
+Omniscient | tryomniscient.com | Finds people, drafts emails and sorts replies. You answer | [From $19 a month for the whole team](/pricing/) | Outreach and a CRM in one
 Salesforge's Agent Frank | salesforge.ai | All of it, or with you | [$48/month](https://www.salesforge.ai/pricing), plus Frank from $499 | Handing over the whole job
 11x | 11x.ai | Research and writing. Your reps call | [Ask for a price](https://www.11x.ai/) | Larger teams
 AiSDR | aisdr.com | All of it, or drafts for you to approve | [$1.50 per person](https://aisdr.com/pricing/) | A small, low-risk test
@@ -66,51 +66,69 @@ Clay | clay.com | Whatever you build | [$0](https://www.clay.com/pricing) | Cust
 
 ### 1. Omniscient
 
-- **Best for:** Small B2B teams that want outreach and a CRM in one place
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Small B2B teams that want an AI to find people, write first emails and sort replies, with a CRM for what comes next
+- **Pricing:** For one person running outreach, [$39 a month on Starter or $89 on Growth](/pricing/), with the AI agent included. Starter brings 100 new contacts and sends from 1 inbox. Growth brings 1,000 and sends from 3, plus LinkedIn. Without the agent, they're $19 and $69
 
-[Omniscient](/) is an agentic CRM with outreach included. You describe who you want to reach, and Otto, its AI agent, finds them:
+[Omniscient](/) is an agentic CRM with outreach included. Its AI agent, Otto, does the repeatable part of an SDR's job: it finds people who match your buyer, drafts the emails and sorts what comes back. You check the list and the drafts, and you answer the people who are interested.
 
-![Otto finds a list of people to contact](/assets/blog/product/otto-find-leads.webp "Describe who you want in a sentence, and get a list")
+So it sits in the middle of this list. It does more alone than a plain email sender, and less than an agent that replies and books by itself.
 
-You then [send emails](/product/outreach/) from your own mailbox, and follow-ups stop when someone answers. Each reply is saved with the rest of that customer's history.
+#### Finding the right 1,000 people
 
-That matters most for people who aren't ready yet. If 1,000 emails bring 30 replies and 4 calls, the other 26 may include several who asked you to try again next year. You can ask Otto which companies told you to come back in spring.
+Every plan comes with one lead list that follows your ideal customer. Say you sell delivery software to bakeries. You'd set the titles, industry, company size and place, and people who fit keep arriving with verified work emails until the month's contacts are used.
 
-When you find someone on LinkedIn, the Chrome extension gives them a fit score out of 100 with the reasons behind it:
+The AI agent adds searches you type. You could ask for "Owners and operations managers at bakery companies in Texas with 20 to 200 employees". Otto shows its plan and 8 people, you mark each one Good fit or Not a fit, and it builds a list of up to 500 at a time:
 
-![A person saved from LinkedIn in the Omniscient side panel, with a fit score and the reasons behind it](/assets/blog/product/extension-fit-score.webp "A score, and the reasons behind it")
+![Otto in Omniscient answering a request for heads of operations at Midwest logistics companies, with 48 leads found, six listed by name, title and company](/assets/blog/product/otto-find-leads.webp "Describe who you want in a sentence, and get a list")
 
-Here are Omniscient's main features:
+It skips your customers, companies with an open deal and everyone on your Do not contact list. That takes care of step 2 in the reputation advice below for anyone who's already in the CRM.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Website visitors:** see which companies are looking at your site
+When you find someone on LinkedIn yourself, the Chrome extension saves them and shows a fit score out of 100, with a line for each rule:
+
+![A person saved from LinkedIn in the Omniscient side panel, with a fit score of 92 and checks beside title, seniority, industry and place](/assets/blog/product/extension-fit-score.webp "A score, and the reasons behind it")
+
+#### Sending without hurting your address
+
+You [send from your own mailbox](/product/outreach/), and Omniscient sets limits for you. A new mailbox starts at 20 emails a day and adds 10 more each day, up to 100 for a work address. Emails go out on weekdays between 9 and 5 in the recipient's time zone. If 3% of them bounce, that mailbox pauses.
+
+It also checks your SPF, DKIM and DMARC records. These are settings on your domain that tell Gmail and Outlook the email is really from you.
+
+You can try up to three versions of the first email, for example one about route planning and one about the driver app. After 50 sends each, you compare the reply rates.
+
+#### Keeping the people who said "not now"
+
+Otto sorts replies into Interested, Not interested, Out of office and Other. In the example later in this guide, 1,000 emails bring 30 replies and 4 calls, which leaves 26 people who answered without booking.
+
+Those answers stay on each person's record. In spring, you can ask Otto "Who told us to come back this year?" and get names with the sentence each one wrote. You can then add that group to a new workflow.
+
+Everyone still receiving emails is listed on the Runs tab, where you can stop or remove a person:
+
+![The Runs tab of a workflow in Omniscient, with sent and replied counts, and four people with their status and the date of their next step](/assets/blog/product/workflow-runs.webp "See who gets the next follow-up, and when")
+
+Here are Omniscient's main features for SDR work:
+
+- **Lead list for your ideal customer (every plan):** 25 contacts in total on Free, 100 a month on Starter and 1,000 on Growth
+- **Typed searches and 2 lead agents (AI add-on):** as many different lists as you like, from 808 million professionals
+- **Extra contacts:** $30 a month for 1,000 more, and unused ones stay
+- **Email outreach (Starter):** unlimited emails with follow-ups, opens, clicks and reply rates
+- **LinkedIn steps (Growth):** by default 15 requests and 40 messages a day, in your own words
+- **Booking link (Starter):** sent about 3 minutes after an interested reply, if you turn it on
+- **Hiring signals (Growth):** companies recruiting for a role that relates to your product
+- **Pipeline (free) and meeting briefs (AI add-on):** the deal and the prep for the call, once someone says yes
 
 **Pros**
 
 - **Leads, emails and CRM together:** You don't need a second tool to track the deals that follow.
 - **[Verified email addresses](/product/find-leads/):** Fewer emails bounce, which protects your sending reputation.
-- **Replies are sorted:** You can start with the people who are interested.
+- **Sending rules are set for you:** The slow start, weekday hours and bounce limit are on from the first day.
+- **Old replies stay useful:** "Ask me in spring" is a record you can search for in spring.
 
 **Cons**
 
+- **You answer the replies:** Otto drafts one when you ask, and doesn't hold the conversation as Agent Frank or Floworks can.
 - **No phone calls:** It doesn't make calls or include a dialer.
-- **The AI agent costs extra:** Otto is $20 a month for each person who uses it, on top of the $19 or $69 plan.
-- **Not for very high volume:** If you plan to send 100,000 emails a month, choose a dedicated sending tool.
+- **Not for very high volume:** With 3 inboxes at 100 emails a day, Growth suits focused lists. If you plan to send 100,000 emails a month, choose a dedicated sending tool.
+- **The writing and sorting cost extra:** Without the $20 add-on, you get the lead list and the sending, and you write the emails and sort the replies yourself.
 
 Omniscient fits a small team that writes to a focused list and wants to keep every conversation. Three people pay $129 a month on Growth with the AI agent for everyone, which is less than Apollo Basic at $147 or Apollo Professional at $237. For volume, Instantly is the stronger tool, and Agent Frank is better if you want to hand over everything.
 
@@ -508,7 +526,7 @@ They show up | 3 | ...
 They buy | [+ 1] | ...
 ```
 
-On Omniscient, Growth is $69 a month and includes 1,000 new contacts, so it covers all of them. The AI agent adds $20 for the person running the campaign. That's $89 for three meetings, or about $30 each, before you count your own time.
+On Omniscient, Growth is $69 a month and includes 1,000 new contacts, so it covers all of them. At 100 emails a day, one work mailbox sends the first 1,000 emails in about ten working days. The AI agent adds $20 for the person running the campaign. That's $89 for three meetings, or about $30 each, before you count your own time.
 
 Compare that with what a customer is worth. At a few thousand dollars, the return is strong. At $60, one sale doesn't cover the month, and you'd do better with a cheaper way to reach people.
 
@@ -560,7 +578,7 @@ It depends on how much you want to hand over:
 - **Enough to test cold email:** Instantly
 - **The search and the first draft:** Apollo
 - **Finding the right moment:** lemlist
-- **Outreach and the CRM together:** Omniscient
+- **Outreach and the CRM together:** Omniscient, from $39 a month for one person with the AI agent
 - **Work that stays in Salesforce:** Agentforce
 - **A process you design yourself:** Clay
 
@@ -582,9 +600,9 @@ Q: Will an AI SDR get my emails marked as spam?
 A: It can, if it sends too many from a new address. Use a separate domain, start with about 20 emails a day, and write to people who have a reason to care.
 
 Q: Can an AI SDR send LinkedIn messages?
-A: Several tools offer it, including lemlist on its Multichannel plan and Omniscient on Growth, which comes with one LinkedIn sender. LinkedIn's rules don't allow unauthorized software that automates activity on its website, and it can restrict accounts, so read them before you decide.
+A: Several tools offer it, including lemlist, if you choose Multichannel, and Omniscient on Growth, where one LinkedIn account sends up to 15 requests and 40 messages a day by default, or leaves each step for you to send by hand. LinkedIn's rules don't allow unauthorized software that automates activity on its website, and it can restrict accounts, so read them before you decide.
 ```
 
 ```cta
-Find your next buyers, write to them and keep every reply. Start free in Omniscient with the CRM and 25 contacts.
+Describe your buyer, check who arrives, and send from your own address. Omniscient's CRM and your first 25 contacts are free.
 ```

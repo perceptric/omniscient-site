@@ -126,13 +126,35 @@ Two requirements are worth adding to any list:
 
 ### Omniscient
 
-[Omniscient](/) is an agentic CRM for B2B teams that covers both points. Emails and meetings are saved to the customer's record automatically, so Ben can see what was promised in March. You can add your own fields, such as machine model or [contract end](/product/data-model/). It can also [show which renewals are coming up and prepare a brief](/solutions/expansion/), so Ines knows what a customer has been saying before she calls.
+[Omniscient](/) is an agentic CRM for B2B teams. It saves emails and meetings on the customer's record, lets you add your own record types, and has an AI agent, called Otto, that answers questions about what's in there. Here's how the espresso company's one-page strategy would look in it.
 
-![A company's record in Omniscient with its history and key facts](/assets/blog/product/company-record.webp "A company's record in Omniscient, with its history and key facts")
+#### The four fields, on a Machines record
 
-![A meeting brief in Omniscient with why you're meeting, who's coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A brief to read before a customer meeting")
+There's no ready setup for equipment service, so you'd build this part by hand in Settings, Data model. Press New object, name it Machines, and add Model, Installation date and [Contract end](/product/data-model/). Link it to Companies, so an office with three machines has three records. Repairs can be a second object with a date, a problem and a link to the machine.
 
-For a team of seven, it costs $209 a month on Growth with the AI agent for everyone, which covers meeting notes and briefs. If you only need the customer records, email sync and a pipeline, Starter is $19 for the whole team. It's a good match for teams that also want to find new customers and contact them from the same system. There are four limits to know about: Growth connects up to 3 inboxes, it doesn't send bulk marketing email, it has no built-in phone dialer, and it's newer than most big CRMs.
+The Companies object already has fields such as Owner and Relationship. You'd add one more, a checkbox called Priority, for the 30 offices that come first.
+
+![The fields on Companies in Omniscient, with their data types and a New field button](/assets/blog/product/data-model.webp "The fields you keep, and nothing else")
+
+#### Ben's view when a machine breaks
+
+Ben searches for the office and opens it. He sees the linked machines and their repairs, then the emails and meetings below. At the top, Otto's brief lists facts with the customer's own words. If someone wrote "the grinder has jammed twice since March", that sentence is there, and the customer doesn't have to explain it again.
+
+![A company's record in Omniscient with a brief, three quoted facts and the next meeting](/assets/blog/product/company-record.webp "A customer's history and key facts on one page")
+
+#### Ines's list of contracts that end soon
+
+On Machines, filter Contract end to the next 60 days, sort by date and save the view as "Contracts ending in 60 days". Ines opens it each Monday. Then, for each renewal meeting, Otto prepares a brief up to a day ahead with who's coming, open items and questions to ask.
+
+![A meeting brief in Omniscient with why you're meeting, who's coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A brief to read before a renewal conversation")
+
+If you'd like renewals to have their own stages, add a second pipeline named Renewals with Upcoming, In talks and Renewed. The share that reaches Renewed gives you the second of your three numbers.
+
+#### What it costs for seven people
+
+Starter is $19 a month for the whole team, which covers the records, the views, the pipelines and 1 connected inbox. Growth is $69 with 3 inboxes, so you'd connect Ben, Ines and the person who answers new inquiries. With the AI agent for everyone, Growth comes to $209 a month. If only Ben and Ines use it, that's $109.
+
+There are four limits to know about: Growth connects up to 3 inboxes, it doesn't send bulk marketing email, it has no built-in phone dialer, and it's newer than most big CRMs. It also has no scheduling for technicians, so a service company with a full repair calendar would keep a field service tool beside it.
 
 ## Common CRM strategy mistakes
 

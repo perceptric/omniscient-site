@@ -35,7 +35,7 @@ It's a weaker choice if you manage a larger sales team and need targets and deta
 Tool | Domain | What it is | Starting price | Best for
 Nimble | nimble.com | A contact manager for Google and Microsoft | [$29.90 per seat a month, billed yearly](https://www.nimble.com/pricing/) | Work that comes through relationships
 folk | folk.app | A light CRM for contacts and groups | [$24 per user a month, billed yearly](https://www.folk.app/pricing) | Relationship work with WhatsApp
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | Finding new buyers
+Omniscient | tryomniscient.com | An agentic CRM with a database of 808 million professionals and email outreach | [From $19 a month for the whole team](/pricing/) | Finding new buyers
 Dex | getdex.com | A personal CRM for your network | [$12 a month, billed yearly](https://getdex.com/pricing) | One person keeping in touch
 ```
 
@@ -183,9 +183,44 @@ Dex is a personal CRM for one person. It's $12 a month billed yearly, and it rem
 
 ### Omniscient
 
-Omniscient is an agentic CRM for B2B teams that need new buyers. You describe who you want to reach, and it [finds matching people](/product/find-leads/), emails them from your own mailbox and stops when they reply. The Growth plan is $69 a month for the whole team with 1,000 new contacts, and its AI agent is another $20 for each person who uses it.
+Omniscient is an agentic CRM for B2B teams that need new buyers. It has a lead database, email and LinkedIn outreach, and a pipeline, and its AI agent, Otto, does part of the work. Nimble helps you save someone once you've found their page. Omniscient also does the finding.
 
-For one person, Growth costs more than twice as much as Nimble, and it doesn't send newsletters. For a literary agency with a limited number of editors to know, Nimble is the better choice.
+#### Building a list from a description
+
+Say a three-person agency places technical writers with software companies. You enter the buyer's job titles, industry, company size and place once, and one lead list keeps filling with people who fit. Every plan has it, the free one included.
+
+If you want other lists too, the AI add-on lets you ask Otto. For example, you type "heads of documentation at software companies with 100 to 1,000 employees", and Otto [finds matching people](/product/find-leads/) among 808 million professionals. You check 8 of them, and the full list follows with verified work emails. This search for operations leaders returned 48:
+
+![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company](/assets/blog/product/otto-find-leads.webp "A list of new people from one description")
+
+Nimble includes 25 contact credits per person a month. Omniscient Starter includes 100 new contacts a month for the whole team, and Growth includes 1,000. Unused ones stay, and someone without a verified email doesn't count.
+
+#### Saving people while you browse
+
+Like Prospector, Omniscient's Chrome extension works beside LinkedIn, Gmail and company websites. After you save someone, it fills in their title, company, website and work email, and keeps anything you typed yourself.
+
+![A saved person in the Omniscient side panel with their work email, job title, company, location and school filled in](/assets/blog/product/extension-filled-in.webp "A person saved from LinkedIn, with the details filled in")
+
+It also compares their current job title with the one you saved. If a contact has been promoted, the panel shows a "Changed on LinkedIn" note and a button to update the record, which is a good moment to get back in touch.
+
+![The Omniscient side panel noting that a contact's title changed from Sales Director to VP Sales, with an Update from LinkedIn button](/assets/blog/product/extension-changed.webp "A promotion, noticed while you're on the profile")
+
+#### Writing to the list
+
+You add the saved people to a workflow, which sends from your own mailbox and stops when they reply. Three versions of an email can run side by side, so you can see which one gets more answers. On Growth, LinkedIn requests and messages can be part of the same workflow.
+
+Here's what you get on each plan:
+
+- **Free:** the CRM, the Chrome extension and one lead list with 25 contacts in total
+- **Starter, $19 a month for the team:** 100 contacts a month for your lead list, 1 connected inbox, email workflows, forms, the forecast, and a connection to Claude and ChatGPT
+- **Growth, $69 a month for the team:** 1,000 contacts a month, 3 inboxes, LinkedIn from 1 account, and website visitors
+- **AI add-on, $20 a month for each person who uses it:** as many searches as you like in plain words, 2 more lead agents, drafts, call notes and deal suggestions
+
+#### Price and fit
+
+Three people on [Starter](/pricing/) where one of them uses Otto pay $39 a month, and on Growth it's $89. Nimble costs them $89.70, billed yearly.
+
+Nimble does some things better. It has an Outlook add-in, reminders to contact someone every month or quarter, and newsletters as an extra. Omniscient syncs Outlook mail, but its side panel works beside Gmail. It doesn't send newsletters, and Starter connects only 1 inbox for the three of them. For the literary agency, with a limited number of editors to know, Nimble is the better choice.
 
 If you manage a team of salespeople, [Close](/blog/close-crm-review/) and [Pipedrive](/blog/pipedrive-review/) have more of the reports and tools you'd need.
 
@@ -222,5 +257,5 @@ A: Larger sales teams that need manager reports and calling, and teams that need
 ```
 
 ```cta
-Reach buyers you haven't met yet, and follow up from one CRM. Start free in Omniscient with the CRM and 25 contacts.
+Build a list of buyers you haven't met yet, and follow up from one CRM. Start free in Omniscient with the CRM and 25 contacts.
 ```

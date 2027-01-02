@@ -120,43 +120,64 @@ HigherGov is the first paid tool to try for most small contractors. Use the tria
 
 ### 3. Omniscient
 
-- **Best for:** Meeting prime contractors, subcontractors and commercial customers
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Contractors who know which awards they want to support, and need to reach the primes and partners behind them
+- **Pricing:** [Starter costs $19 a month](/pricing/) for the whole team, with 1 inbox and 100 new contacts. Growth is $69 with 3 inboxes and 1,000 contacts, and the AI agent is $20 for each person who uses it
 
-[Omniscient](/) is an agentic CRM, which means a CRM with AI agents that find people and help you write to them. It doesn't list government bids. Its place in this stack is the relationship work that happens around a bid.
+[Omniscient](/) is an agentic CRM for B2B sales teams, which means a customer database with an AI agent, Otto, that finds people and helps you write to them. It doesn't list government bids. In this stack it does the relationship work around a bid: the right contact at each prime, the introduction, and a record of every teaming conversation until the award.
 
-Say USAspending shows that 15 companies hold the kind of contract you'd like to support. You still need a name at each one. You can ask Otto, the AI agent, for "small business liaison officers and program directors at" those companies, save the right people, and send each a short introduction from your own mailbox. Follow-ups stop when someone answers.
+#### Finding the right person at each prime
 
-![A LinkedIn profile with Omniscient's side panel, showing a stage, a list, and a note about meeting the person at an expo](/assets/blog/product/extension-save-profile.webp "Save someone you met at an industry day, with a note on what you discussed")
+Say USAspending shows that 15 companies hold the kind of contract you'd like to support. You still need a name at each one. Ask Otto for "Small business liaison officers and program directors at" those companies, and you'll get people with titles and verified work emails. It shows 8 first so you can correct the search, for example by leaving out anyone who works only on commercial programs. Searching a set of named companies this way needs the AI add-on.
 
-Government relationships can take a year or more to pay off, so the history matters. Emails and meetings from Gmail or Outlook land on each person's record, and you get a one-page brief before the next call.
+You can also do this from the prime's own website with the free Chrome extension. Pick a department such as Leaders or Operations in the side panel, and it lists people there with their emails.
+
+#### Recording who you met at an industry day
+
+After an event, open each person's LinkedIn profile with the extension beside it. You choose a stage and a list, type a note such as "Needs a HUBZone partner for the Fort Liberty recompete, drawdown in October", and press Save to Omniscient. It looks up the work email and adds it to the record.
+
+![A LinkedIn profile with Omniscient's side panel, showing the Qualified stage, a list, a note about meeting at an expo and a Save to Omniscient button](/assets/blog/product/extension-save-profile.webp "Save someone you met at an industry day, with a note on what you discussed")
+
+#### A pipeline that matches the bid cycle
+
+There isn't a ready setup for government contracting, so you'd build this part by hand. In the Stages panel, rename the stages to Forecast, Sources sought, Teaming, Bid and Award, and give each one a win chance, such as 10% for Forecast and 50% for Bid.
+
+Next, add fields to the deal: Agency, NAICS code, Set-aside, Solicitation number, Response due and Prime. If you track contract vehicles, create a custom object for them and link each deal to one. You can then save a view called "Responses due in 30 days", sorted by date, and open it in your Monday meeting.
+
+![The Stages panel in Omniscient, where each stage has a name and a win chance, from Lead at 10 percent to Negotiation at 80 percent](/assets/blog/product/edit-stages.webp "Rename these to Forecast, Sources sought, Teaming, Bid and Award")
+
+#### Staying in touch for a year or more
+
+Federal relationships take a long time, so what was said last spring matters. Gmail or Outlook emails and calendar meetings land on the person, the company and the open deal. Before a teaming call, Otto's brief lists who's coming, where things stand and what's still open. If the liaison officer has asked for your capability statement twice, that shows up under open items.
 
 ![A prep brief in Omniscient listing why a meeting is happening, who's coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A brief to read before a teaming call")
 
-Here are Omniscient's main features:
+Here are Omniscient's main features for government contractors:
 
-- **People search:** by title, company, industry and location
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email outreach with follow-ups:** from your own mailbox
-- **LinkedIn steps:** sent for you or by hand
-- **Pipeline:** rename the stages to Forecast, Teaming, Bid and Award
-- **Custom objects:** for contract vehicles, agencies or teaming agreements
-- **Meeting notes:** from Google Meet, Zoom and Teams transcripts
+- **Stages, fields and custom objects (free):** for agencies, set-asides, vehicles and teaming agreements
+- **Chrome extension (free):** save people from LinkedIn, Sales Navigator and company websites
+- **One lead list for your ideal partner or customer (free):** for example, small business liaisons at defense contractors, refilled until your contacts are used
+- **Searches typed to Otto (AI add-on):** by title, company, industry, size and location
+- **Email outreach (Starter):** a short introduction and follow-ups from your own mailbox, ending when someone answers
+- **LinkedIn steps (Growth):** connection requests and messages, sent for you or by hand
+- **Meeting notes (AI add-on):** from Google Meet, Zoom and Teams transcripts, with next steps for each side
+- **Roles and audit log (Starter):** decide who can see or edit each field, and check who signed in
+- **CSV import (free):** bring in a list of awardees you exported from a federal site, up to 5,000 rows a file
 
 **Pros**
 
-- **It fills the gap after the research:** You go from a list of primes to real conversations.
-- **Works for commercial sales too:** Many contractors sell to private companies as well, and one tool can cover both.
-- **A clear price:** Two people pay $109 a month on Growth, with the AI agent for both.
+- **It picks up where the award data ends:** You go from 15 company names to a person, an email and an open conversation at each.
+- **The pipeline can use your own terms:** Set-aside, NAICS and Response due become fields you can filter and sort by.
+- **One system for commercial work too:** A second pipeline can hold private-sector deals with their own stages.
+- **A low price for a small contractor:** The year costs $1,308 for two people on Growth who both use the AI agent.
 
 **Cons**
 
 - **No bid search:** You'll need SAM.gov or another tool on this list beside it.
-- **No past award data:** It won't tell you a contract's value or end date.
+- **No past award data:** It won't tell you a contract's value or end date, so you'd type those in from USAspending.
 - **No proposal writing or compliance checks:** GovDash and Unanet do that work.
 - **Not a place for CUI:** Keep it for business contacts and general follow-up, and store controlled information in an approved system.
 
-Choose Omniscient if you find plenty of opportunities and don't know the right people. If you're still working out which agencies buy what you sell, start with the free databases. And when you write to government employees, keep it short and follow the instructions in the notice, since contact is often limited once a solicitation is open.
+Choose Omniscient if you find plenty of opportunities and don't know the right people. A two-person team can begin on Starter with Otto for $59 a month. If you're still working out which agencies buy what you sell, start with the free databases, and if you need bid alerts more than contacts, HigherGov comes first. When you write to government employees, keep it short and follow the instructions in the notice, since contact is often limited once a solicitation is open.
 
 ```try
 Find your next teaming partner | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-tools-for-government-contractors&start=crm
@@ -434,7 +455,7 @@ A first email might read like this:
 >
 > If you're building a team for the next one, could I send a one-page capability statement?
 
-If you write to 30 people and five agree to talk, that's a strong start. One teaming agreement from five calls would be worth the month's work. Keep a note of the contract's end date for the others, and write again when it's closer.
+If you write to 30 people and five agree to talk, that's a strong start. One teaming agreement from five calls would be worth the month's work. Keep a note of the contract's end date for the others, and write again when it's closer. In Omniscient, that's a date field called Contract end, and a saved view sorted by it puts the nearest recompete at the top.
 
 This is what one person would pay for a year of the tools with public prices:
 
@@ -474,5 +495,5 @@ A: Yes, for relationships and a small pipeline. Rename the stages, add fields fo
 ```
 
 ```cta
-Know which primes you want to work with? Find the right people there and start the conversation in Omniscient. It's free to start.
+Know which primes you want to work with? Ask Otto for the small business liaison at each one, and send the introduction from your own mailbox. It's free to start.
 ```

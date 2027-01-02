@@ -147,9 +147,20 @@ With ten customers, a spreadsheet works well. Add a column each for the total, t
 
 As your list grows, it helps to store the figure on the deal itself so you can sort and compare without copying. Many CRMs, which are tools for keeping track of customers, let you add a field for it.
 
-In Omniscient, for example, you can [add your own fields](/product/data-model/), such as contract length and yearly value. It also reads your call transcripts. If a customer says they'd like a second wall, you get [a suggested new amount](/product/meetings/) with the sentence it came from. If you only want a place to store the yearly value, a basic CRM or the spreadsheet above is enough.
+In Omniscient, an agentic CRM for B2B teams, you can [add those as your own fields](/product/data-model/) on the deal and let a formula do the sum. For the living wall company, it takes four fields:
 
-![A deal record in Omniscient with the amount, stage and details at the side](/assets/blog/product/deal-record.webp "A deal record in Omniscient, with the amount, the next step and room for your own fields")
+- **Amount**, which every deal already has. For the law firm, it's $33,000.
+- **One-time fees**, a currency field, with $3,000 for the installation.
+- **Contract years**, a number field, set to 3.
+- **ACV**, a formula field: amount minus one-time fees, divided by contract years. It shows $10,000.
+
+Change the contract to two years and the ACV changes with it. In the table view, sort by ACV from high to low, and the hotel at $12,000 moves above the law firm even though its contract is smaller. Save that view and your team can open it any time. If you make One-time fees and Contract years required at the Proposal stage, no deal gets there with the figures missing.
+
+![A deal in Omniscient with its amount, close date, win chance and next step at the side, and a suggested close date waiting to be accepted](/assets/blog/product/deal-record.webp "The fields on the right belong to the deal, and your own, such as contract years, join them there")
+
+The amount can change during a conversation, so it helps to catch that as well. With the AI add-on, Otto, the built-in agent, reads your [call notes](/product/meetings/) and emails. If the hotel says it would like a second wall, Otto suggests a new amount with that sentence beside it. You press the check mark, and the ACV follows.
+
+Custom fields, formulas and saved views are on the free plan. Otto is $20 a month for each person who uses it, on a paid plan from $19 for the team. If you only want a place to store the yearly value, the spreadsheet above is enough.
 
 Wherever you keep it, record the type of customer as well. In this example, that's how you'd learn that the hotel pays more than twice what the dentist does.
 

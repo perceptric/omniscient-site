@@ -57,7 +57,7 @@ This table shows how each CRM links to accounting software, along with the price
 ```tools
 Tool | Domain | Accounting link | Best for | Price for 6 people
 Capsule | capsulecrm.com | QuickBooks and Xero | A small firm that wants invoices beside contacts | [$108/month](https://capsulecrm.com/pricing/)
-Omniscient | tryomniscient.com | QuickBooks, as a connected app | Email history and new clients | [$189/month](/pricing/)
+Omniscient | tryomniscient.com | QuickBooks, for lookups on request | Email history and new clients | [$189/month](/pricing/)
 Financial Cents | financial-cents.com | QuickBooks Online | Client records and deadlines together | [$294/month](https://financial-cents.com/pricing/)
 Zoho CRM | zoho.com | Zoho Books | Getting everything from one company | [$84/month](https://www.zoho.com/crm/zohocrm-pricing.html)
 Less Annoying CRM | lessannoyingcrm.com | Lists a QuickBooks sync | Teams that want very simple software | [$90/month](https://www.lessannoyingcrm.com/pricing)
@@ -106,59 +106,76 @@ Here are Capsule's main features:
 - **Limited free plan:** It holds 250 contacts and one pipeline.
 - **No tax deadlines:** You'll still need a separate system for due dates.
 
-Choose Capsule if you want an affordable CRM that shows invoices and client history together. Six people pay $108 a month on Starter or $216 on Growth. If shared email history is your main need, compare the Growth price with Omniscient's, which is $189 for six with its AI agent for everyone.
+Choose Capsule if you want an affordable CRM that shows invoices and client history together. Six people pay $108 a month on Starter or $216 on Growth. If shared email history is your main need, compare the Growth price with Omniscient's, which is $189 for six with its AI agent for everyone and connects 3 inboxes.
 
 ### 2. Omniscient
 
 - **Best for:** Firms whose client history is in email, and firms that want to grow
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the whole firm, which connects 1 inbox. Growth is $69 and connects 3, and it adds LinkedIn. Partners or staff who use the AI agent add $20 a month each
 
-[Omniscient](/) is an agentic CRM that builds client records from your inbox. It connects to Gmail or Outlook and places up to a year of past emails and meetings with the right clients. When a colleague is away, someone else can open the record and see what was agreed. Emails that still need an answer rise to the top, which helps you catch new inquiries in a busy week.
+[Omniscient](/) is an agentic CRM that builds client records from your email and calendar. It reads the inboxes you connect, creates a person and a company for each client, and files every message and meeting under them. Its AI agent, Otto, answers questions about those records, drafts replies, and finds new clients when you ask.
 
-![An email list in Omniscient showing conversations saved to the right companies](/assets/blog/product/emails-list.webp "Conversations saved to the client they belong to")
+For an accounting firm, that covers inquiries, engagements and client conversations. Returns, filing deadlines and documents stay in your tax and practice software.
 
-If you use Gmail, the Chrome extension lists the people in the email you're reading. Clicking a name opens their full record.
+#### See what was agreed with a client
 
-![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "Client details beside an open email")
+Connect the inboxes that talk to clients most: 1 on Starter or 3 on Growth. You choose how far back to read, up to a year. When a colleague is away in March, anyone in the firm can open the client's company and read the thread where the fee was agreed.
 
-It can also help you find new clients. You could ask for "owners of dental practices in Ohio with 10 to 50 employees", get a list with verified work emails, and write to them from your own mailbox. The follow-ups stop when someone replies.
+Omniscient also marks threads that wait on you as "Needs reply", and sorts incoming mail into Lead, Customer, Pitch, Notification or Other. In tax season, that puts a new inquiry and a worried client ahead of the software newsletters.
 
-You can also ask a question such as "What did we agree with the bakery about fees?" and get an answer from past emails and calls.
+![The Emails page in Omniscient, listing conversations with the company, the people involved and the date of the last message](/assets/blog/product/emails-list.webp "Conversations filed under the client they belong to")
 
-Here are Omniscient's main features:
+For sensitive mail, each mailbox has its own setting. A payroll specialist can pick "Share who and when", so the firm sees that a client wrote without reading the message.
 
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### Track a new engagement from inquiry to signed letter
+
+The Agency and consulting setup, under Settings, General, is the closest to an accounting firm. It creates the stages Inquiry, Discovery call, Proposal sent, Negotiation and Signed, along with fields for Services, Start date, Client type and Monthly retainer. You could rename Proposal sent to Engagement letter sent.
+
+Say a bakery owner writes, "Let's go ahead with monthly bookkeeping at $650, starting in April." Otto suggests setting the deal's Amount to $650 and its next step to "Send engagement letter", with her sentence next to each. You press the check mark on the ones that are right. The screen below shows two such suggestions on another deal.
+
+![A deal in Omniscient with two suggestions outlined, a new close date and a longer next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Suggested changes wait beside the field until someone accepts them")
+
+A field named Year end, added by hand, lets you sort clients by their busy month. It won't track the due date of each filing.
+
+#### Ask about a client before you call
+
+Otto can answer "What did we agree with the bakery about fees?" or "Which clients asked about payroll this quarter?" It searches emails, notes and calls, then shows where each answer came from. If you work in Gmail, the Chrome extension lists everyone in an open email, and a click on a name shows past messages and open deals.
+
+![The Omniscient side panel next to an open email in Gmail, with one person already saved and another ready to save](/assets/blog/product/extension-gmail.webp "Paul, who was copied in, can be saved with one click")
+
+#### Find more clients like your best ones
+
+If dental practices are your best clients, ask for "Owners and office managers of dental practices in Ohio with 10 to 50 employees". You check 8 people, save the full list, and add it to a workflow. The first email and the follow-ups come from your own address, and they stop when someone replies. A good time to start is after April, when you have room for the calls.
+
+A firm that focuses on one profession may not need the add-on for this. Each plan has one lead list that follows the client you describe, and it keeps adding people until your contacts for the month are used.
+
+Here are Omniscient's main features for an accounting firm, with the plan each one needs:
+
+- **Email and calendar sync (Starter):** Gmail, Outlook or IMAP, 1 inbox for the firm on Starter and 3 on Growth
+- **Needs reply label (Starter):** threads where the client is waiting for your answer
+- **Engagement pipeline (free):** inquiry to signed, with your own stages and fields
+- **Custom fields (free):** Year end, Entity type, Software used, Referred by
+- **One client list (free):** owners in the profession, place and company size you choose
+- **More client searches (AI add-on):** typed to Otto, such as law firms one month and builders the next
+- **New contacts (Starter):** 100 business owners with verified emails each month, or 1,000 on Growth
+- **Meeting briefs (AI add-on):** open items and questions on one page before a planning call
+- **QuickBooks, FreshBooks and Zoho Books (Starter):** connected apps where Otto looks things up when you ask
+- **Website forms (Starter):** each inquiry creates a client record and emails the person it's assigned to
 
 **Pros**
 
-- **Shared history across six inboxes:** Your team can see past conversations without forwarding emails to each other.
-- **Finds new clients:** Lead lists are part of both plans, which helps if you want to specialize in one field.
-- **Works with your other apps:** It connects to QuickBooks and about 100 other tools.
+- **Client history survives a day off:** Everyone in the firm can read shared threads without forwarding them.
+- **Finds new clients:** You can build a list in one profession and write to it from your own address.
+- **Small details reach the record:** A fee or start date mentioned in an email shows up as a suggestion to accept.
 
 **Cons**
 
-- **No client portal:** You'll need a separate, secure place to exchange documents.
-- **No return deadlines:** It doesn't track when each filing is due.
-- **Costs more than most tools here:** On Growth, with the AI agent for everyone, six people pay $189 a month. Capsule Starter is $108.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **No client portal:** You'll need a separate, secure place to exchange tax documents.
+- **No return deadlines:** It doesn't track when each filing is due. Financial Cents does.
+- **Invoices don't appear on client records:** QuickBooks is there to look things up in, and it doesn't sync in the background. Capsule shows invoices beside the contact.
+- **Three inboxes for six people:** On Growth, half the firm would rely on shared records from the other half's mail.
 
-Omniscient is a good fit if your client history is spread over several inboxes or you want more clients in a certain field. At $189 a month for six, it costs less than Capsule Growth or Copper Professional. If you mainly want invoices beside contacts, Capsule does that for less.
+Omniscient is a good fit if client history is buried in two or three busy inboxes, or you want more clients in one field. Six people pay $189 a month on Growth with the AI agent for everyone, or $109 if only the two partners use it. That's more than Capsule Starter at $108, and less than Copper Professional. Choose Capsule if you mainly want invoices beside contacts, or Financial Cents if deadlines are the harder problem.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-accountants&start=crm
@@ -542,7 +559,7 @@ Capsule is the best choice for most small firms. It works with QuickBooks and Xe
 
 If you want deadlines and client records in one system, choose Financial Cents. If your day revolves around QuickBooks, Method has the closest connection to it.
 
-If your client history is buried in email, or you'd like to grow in one field, try [Omniscient](/). Start with one inbox and check whether any inquiries are still waiting for a reply.
+If your client history is buried in email, or you'd like to grow in one field, try [Omniscient](/). Connect the inbox that gets the most inquiries, then open the threads marked "Needs reply" to see who's still waiting.
 
 Pick two from this list and enter the same five clients in each. After a week, ask your team which one they'd rather keep open, because that's the one that will stay up to date. Wishing you a smooth tax season!
 
@@ -554,7 +571,7 @@ These guides may help with your decision:
 
 ```faq
 Q: What is the best CRM for a small accounting firm?
-A: Capsule is a great place to start. It connects to QuickBooks and Xero, and it's $18 a user. If most of your client history is in email, or you want help finding new clients, take a look at Omniscient.
+A: Capsule is a great place to start. It connects to QuickBooks and Xero, and it's $18 a user. If most of your client history is in email, or you want to build a list of, say, dental practices to write to, take a look at Omniscient.
 Q: Do accountants need a CRM and practice management software?
 A: It depends on the problem you're solving. Practice management looks after deadlines, documents and billing. A CRM looks after inquiries, conversations and follow-ups. If you struggle with both, you may want one of each, or a tool such as Financial Cents that covers client records and deadlines.
 Q: Is there a free CRM for bookkeepers?

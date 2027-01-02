@@ -43,7 +43,7 @@ The prices are the lowest paid or free starting point on each company's site:
 ```tools
 Tool | Domain | Kind of leads | Starting price | Best for
 HubSpot | hubspot.com | Inbound | [$0](https://www.hubspot.com/pricing/sales) | Forms, chat and a CRM together
-Omniscient | tryomniscient.com | Outbound | [From $19 a month for the whole team](/pricing/) | Small B2B teams that go and find buyers
+Omniscient | tryomniscient.com | Outbound, visitors and forms | [From $19 a month for the whole team](/pricing/) | Small B2B teams that go and find buyers
 Apollo | apollo.io | Outbound | [$0](https://www.apollo.io/pricing) | Trying outbound for free
 Leadfeeder | leadfeeder.com | Website visitors | [€0](https://www.leadfeeder.com/pricing/) | B2B sites with steady traffic
 Leadpages | leadpages.com | Inbound | [$29 a month](https://www.leadpages.com/pricing) | Landing pages for ads
@@ -91,41 +91,71 @@ HubSpot is the best first choice if visitors already come to your site. If your 
 ### 2. Omniscient
 
 - **Best for:** Small B2B teams that want to choose their customers and write to them
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the whole team, with 100 new contacts and 1 inbox. Growth is $69 with 1,000 contacts, 3 inboxes and LinkedIn. The AI agent adds $20 for each person who uses it
 
-[Omniscient](/) is an agentic CRM that finds potential business customers, contacts them and keeps the conversations in one place. "Agentic" means an AI agent does part of the work. You tell the agent, Otto, who you sell to, and it returns people who match along with their verified work emails.
+[Omniscient](/) is an agentic CRM for B2B sales teams. "Agentic" means an AI agent called Otto does part of the work, such as finding people who match your buyer and drafting the emails to them. It sits on the outbound side of lead generation, and it also collects the leads who come in through your own forms.
+
+For a small team, it takes the place of a contact database, a cold email tool and a CRM. The name, the emails and the deal are on one record from the first search.
+
+#### Turn a description of your buyer into a list
+
+Every plan comes with one lead list that follows your ideal customer. You set the job titles, industry, company size and place, and people who fit keep arriving with verified work emails until your contacts are used: 25 in total on the free plan, 100 a month on Starter or 1,000 on Growth. You add the ones you want to People or to a workflow.
+
+With the AI add-on, you can also run a separate search for each kind of buyer. In Ask Otto, you type who you want to reach. Someone who installs car chargers could write "Facility managers at companies in Ohio with 200 to 2,000 employees". Otto shows its plan as a sentence, and you pick how many people you want, from 25 to 500. It finds 8 first, and you mark each one Good fit or Not a fit, so a wrong industry or title is fixed before you have 200 of them.
+
+The example below asks for operations leaders instead. It found 48, and you can leave out anyone you don't want before you save the rest to a named list.
 
 ![Otto in Omniscient finding 48 heads of operations at Midwest logistics companies, with six people listed and a button to save them](/assets/blog/product/otto-find-leads.webp "One sentence about the buyer, and a list to review")
 
-Otto can also write the emails and follow-ups, which are sent from your own mailbox. When somebody answers, the follow-ups stop. On the Growth plan, you can add LinkedIn messages to the same workflow and choose whether to send those by hand. LinkedIn's rules don't allow unauthorized automation, so doing that step yourself is the careful option.
+If you want a search to go on by itself, press Keep finding 24/7. It becomes an agent that brings 10 to 100 people a day, and you choose whether they're saved on their own or wait for your approval.
 
-Omniscient can show you companies that visit your website as well, which gives you a warmer group to write to first:
+#### Write to the list from your own mailbox
+
+Add the list to a workflow, which is a set of steps each person goes through. For those facility managers, it might be an email on Monday, a LinkedIn connection request on day 3 and a second email on day 7. You can write up to 3 versions of an email and compare their reply rates after 50 sends each, which tells you whether "parking" or "energy costs" gets more answers.
+
+The emails go out on weekdays between 9 and 5 in the recipient's time zone. Someone who replies, unsubscribes or books a meeting gets no more of them. The LinkedIn steps can send by themselves on Growth, or wait in a To do list for you to send by hand. LinkedIn's own rules don't allow unauthorized automation, so sending by hand is the careful option.
+
+![A workflow in Omniscient that waits 3 days after a proposal, then notifies the owner if the person replied or sends another email if they didn't](/assets/blog/product/workflow.webp "Each person takes the branch that matches what they did")
+
+#### See which companies are reading your site
+
+Growth includes a script, or a Google Tag Manager tag, that names the companies on your website. It doesn't name individual people. In this view, Brightline Freight has read 14 pages in 4 visits. Press Find buyers and Otto looks for up to 3 people who work there, so a company that never filled in your form can still get an email this week.
 
 ![The website visitors page in Omniscient with five companies, where Brightline Freight has viewed 14 pages in 4 visits](/assets/blog/product/website-visitors.webp "Repeat visitors are a sensible place to begin")
 
-Here are Omniscient's main features for lead generation:
+#### Catch the leads who write first
 
-- **Lead search:** 808 million professionals, by title, industry, company size and place
-- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Campaigns:** unlimited emails, with replies sorted by interest
-- **Market Signals:** companies hiring for roles related to what you sell
-- **Website visitors:** which companies are looking at your site
-- **CRM:** contacts, deals, and synced email and calendar
+You can build a form in Omniscient and put it on your site, or connect one you already have in Typeform, Tally, Jotform or Webflow. A submission creates the person and their company, and gives them an owner. With Take turns, the first lead goes to one rep and the next lead to another. The owner gets an email with the person's name and the form they used.
+
+![The New form window in Omniscient, with fields for work email, name, company and How can we help, plus a button label and a thank-you message](/assets/blog/product/new-form.webp "Tick the questions you want to ask, and mark the ones that are required")
+
+Here are Omniscient's main features for lead generation, with the plan each one starts on:
+
+- **One ongoing lead list (free):** people who match your ideal customer, added until the plan's contacts run out
+- **Typed lead searches (AI add-on):** 808 million professionals, by title, seniority, industry, company size, revenue and place
+- **New contacts (Starter):** 100 a month with verified work emails, or 1,000 on Growth. Another 1,000 is $30
+- **Chrome extension (free):** save a LinkedIn profile, or up to 10 people from a LinkedIn search in one click
+- **Email outreach (Starter):** unlimited emails, with opens, clicks and replies counted
+- **LinkedIn automation (Growth):** requests and messages from 1 account, and $50 a month for each extra one
+- **Market signals (Growth):** companies with open jobs for a role you name, each with a link to the job post
+- **Forms (Starter):** hosted or embedded, with the channel and UTM tags saved on the person
+- **CRM (free):** people, companies, deals, and several pipelines with their own stages
 
 **Pros**
 
-- **You can start without traffic:** A company with a new website can still build a list this week.
-- **The lead stays in one place:** The search, the emails and the deal share a record, so nobody has to import a file.
-- **Contacts you don't use remain yours:** A slow month doesn't waste them.
+- **You can start without traffic:** A company with a new website can still build a list and send the first emails this week.
+- **Inbound and outbound share a record:** If a person on your list later fills in your form, you see both on one page.
+- **Unused contacts carry over:** If you only use 600 of 1,000 this month, the other 400 are still there next month.
+- **The price doesn't grow with logins:** Starter and Growth cover the whole team, and you add Otto for the people who need it.
 
 **Cons**
 
-- **It covers one side of lead generation:** Landing pages, popups and live chat aren't among its features, so you'd use another tool for those.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
-- **No marketing newsletters:** A company that depends on a large email list will want HubSpot or an email marketing tool.
+- **No landing pages, popups or live chat:** You'd use Leadpages, OptinMonster or Tidio for those and send the leads in.
+- **A second kind of buyer needs the AI add-on:** Every plan has one lead list. Searching for facility managers and property developers separately means adding Otto, at $20 a month a person.
+- **Strongest in the United States:** If your buyers are in another country, check a list of 25 before you plan around it.
+- **No newsletters:** A company that depends on a large email list will want HubSpot or an email marketing tool.
 
-Choose Omniscient if you sell to businesses and can describe the ones you want. Three people pay $129 a month on Growth, with the AI agent for everyone. If you sell to consumers, or your main problem is a website that doesn't convert, one of the inbound tools will help you more.
+Choose Omniscient if you sell to businesses and can describe the ones you want. A team of three pays $129 a month on Growth when all of them use Otto. If you sell to consumers, or plenty of people visit your site and few of them write, HubSpot or Leadpages will help you more. For the largest contact database and a dedicated data team, look at ZoomInfo.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-lead-generation-tools&start=crm
@@ -445,7 +475,7 @@ It's normal for the first month to be uneven. The aim is to learn which step nee
 ## Which lead generation platform should you choose?
 
 - **You have visitors and few inquiries:** HubSpot for free forms and chat, or Leadpages if the traffic comes from ads.
-- **You have few visitors and sell to businesses:** [Omniscient](/) to find people, contact them and track the replies.
+- **You have few visitors and sell to businesses:** [Omniscient](/) to get a list of buyers who fit, email them and track the replies on one record.
 - **You'd like to test outbound for free:** Apollo.
 - **Companies visit your site and never write:** Leadfeeder's free plan.
 - **Your leads need sorting first:** Typeform.
@@ -473,11 +503,11 @@ A: For outbound, look at Omniscient, Apollo, Instantly and ZoomInfo. Leadfeeder 
 Q: Are there free lead generation tools?
 A: Yes. HubSpot, Apollo, Leadfeeder, Typeform, Calendly and Tidio all have free plans. Check the monthly limit on each, since Typeform's allows 10 responses and Tidio's allows 50 conversations.
 Q: What's the difference between a lead generation platform and a CRM?
-A: A lead generation platform helps you find people or collect their details. A CRM keeps the record afterward, with every conversation and deal. HubSpot and Omniscient do some of both.
+A: A lead generation platform helps you find people or collect their details. A CRM keeps the record afterward, with every conversation and deal. HubSpot and Omniscient do some of both. In Omniscient, for example, a person you find in a lead search becomes a CRM record as soon as you save the list.
 Q: Is it legal to email people who haven't contacted you?
 A: It depends on the country and on whether you're writing to a business or a private person. Many places require a clear sender, an honest subject and an easy way to opt out. Check the rules where your recipients live before you begin.
 ```
 
 ```cta
-Tell Omniscient who you sell to and get your first list of buyers. It's free to start, and you don't need a card.
+Find your next buyers and keep every reply on their record. Omniscient is free to start with the CRM and 25 contacts, and you don't need a card.
 ```

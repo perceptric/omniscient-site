@@ -39,56 +39,72 @@ How many people will you contact?
 ### 1. Omniscient
 
 - **Best for:** Outreach to businesses you want as customers
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** Tracking from your inbox starts on [Starter, at $19 a month](/pricing/) for the whole team with 1 inbox. Growth is $69 with 3 inboxes and LinkedIn. The AI agent is $20 a month for each person who uses it, and you can track outreach without it
 
-[Omniscient](/) is an agentic CRM for B2B sales. It covers the steps around tracking as well: finding companies, writing to them and managing the deals that follow.
+[Omniscient](/) is an agentic CRM for B2B sales that sends your outreach and records what happens to it. "Agentic" means it has an AI agent, called Otto, which can find people to contact, draft emails and answer questions about the replies.
 
-Say you want 100 more shops to stock your product. You describe the shops that already sell it, and its agent, Otto, finds similar ones with work emails. A workflow sends your messages, and every reply is recorded on the shop's page. If an owner asks you to come back in June after a renovation, that's saved there too.
+In a spreadsheet, you type the date you wrote, what they said and when to follow up. Here, the first two are filled from your inbox, and the follow-ups are sent for you. The examples below use the company that wants shops to stock its hot sauce.
 
-![A list of people in Omniscient](/assets/blog/product/people-list.webp "Who they are, and when you last spoke")
+#### See who you've contacted, and where each one stands
 
-You can check from LinkedIn, too. The Chrome extension shows your past emails with someone beside their profile.
+Add your shops to a workflow with three emails: an introduction, a follow-up after 5 days and a last note 10 days later. The Runs page becomes your tracker. It lists each person with the date they started, their current step and when the next message goes out. Above that, it counts how many emails were sent and how many people replied.
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Your past emails and meetings, next to their profile")
+![The Runs page of an Omniscient workflow, with 9 emails sent, 3 replies and a row for each person with their start date, step and next date](/assets/blog/product/workflow-runs.webp "The Contacted, Next step and When columns of a tracker, filled in by the workflow")
 
-Here are Omniscient's main features:
+If Ben at Corner Deli replies, his follow-ups stop and his answer is saved on his record. The same happens if he unsubscribes or books a meeting.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### Keep what they said, in their words
+
+Every email between you and a shop is on its page, next to your notes. When Ben writes "After our renovation", you don't need to copy that anywhere. Add a date field named Follow up on, set it to June 10, and save a view sorted by that date. It does the work of the "When" column in the sheet further down this page.
+
+Inside Gmail or on LinkedIn, the Chrome extension shows the same history. The panel below has the open deal and the last few emails and meetings with one person, so you can check before you write again.
+
+![The Activity tab of the Omniscient side panel, with an open deal and the latest emails and meetings beside a LinkedIn profile](/assets/blog/product/extension-activity.webp "Your past emails and meetings, next to their profile")
+
+#### Sort the replies and find the good ones
+
+With the AI add-on, each reply is labeled Interested, Not interested, Out of office or Other. You can also ask Otto questions a spreadsheet can't answer, such as "Which shops said they already have a supplier?" or "Which shops had an email in March and no reply yet?". The answer comes with the emails it was taken from.
+
+An interested shop can then become a deal on the pipeline. You could rename the stages to Sample sent, Trial order and Stocked, and set the amount to what a first order is worth.
+
+![The pipeline board in Omniscient with deals in Lead, Discovery, Demo and Proposal columns, each showing the company, amount, date and owner](/assets/blog/product/pipeline-board.webp "The standard stages, which you can rename to fit your outreach")
+
+#### Find more shops like the ones that agreed
+
+Every plan has one lead list that follows the customer you describe. Set it to owners and buyers at specialty food shops in your state, and people who fit arrive with verified work emails until your contacts are used. You add the ones you like to the same workflow.
+
+Small corner shops often have no public work email, so look at the first 25 names before you count on it. It tends to work better for chains, distributors and offices.
+
+Here are Omniscient's main features for tracking outreach:
+
+- **Email sync (Starter):** sent and received messages from Gmail, Outlook or another mailbox, going back up to a year
+- **Email workflows (Starter):** up to 50 steps, which end for a person when they answer
+- **Opens, clicks and replies (Starter):** counted for each email, with up to 3 versions compared
+- **Lists and saved views (free):** filter by date, owner, stage or your own fields, and share the view
+- **CSV import and export (free):** bring in your sheet, up to 5,000 rows a file, and take it out again as CSV or Excel
+- **New contacts (free):** 25 in total on the free plan, 100 a month on Starter and 1,000 on Growth
+- **LinkedIn steps (Growth):** requests and messages in the same sequence, from 1 account
+- **Ask Otto (AI add-on):** questions about who replied and what they said, with the source
 
 **Pros**
 
-- **Updates itself:** [Email sync](/product/email-sync/) records messages and meetings, so there's no status column to maintain.
-- **Finds the next contacts:** [Lead lists](/product/find-leads/) come with 100 new contacts a month on Starter and 1,000 on Growth.
-- **Answers questions:** You can [ask Otto](/product/ask-ai/) who hasn't replied yet or what someone said about price.
+- **No status column to maintain:** [Email sync](/product/email-sync/) records each message and reply on the right record.
+- **Follow-ups go out on time:** You don't have to remember day 5 for every shop on the list.
+- **Nobody gets two first emails:** A teammate can see earlier messages before they write to the same shop.
+- **Your sheet comes with you:** The import shows where each column will go, and Undo import removes it all.
 
 **Cons**
 
 - **More than a short project needs:** For 60 podcasts, a sheet or Notion is a better choice.
-- **A small free plan:** You get the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a card, which starts a 14-day free trial.
-- **The AI is a separate charge:** Starter is $19 a month for the whole team, and asking Otto adds $20 for each person who uses it.
+- **Tracking from an inbox isn't free:** The free plan has the CRM and 25 contacts. Connecting a mailbox needs a card, which starts a 14-day free trial.
 - **Focused on businesses:** It won't help you find journalists or volunteers as easily as companies.
+- **Three mailboxes at most:** If five people write from their own addresses, Growth can track only three of them.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-outreach-trackers&start=crm
 ```
 
-Choose Omniscient if the people you contact could become long-term customers. One person pays $89 a month on Growth with the AI agent, which covers the contacts, the sending, one LinkedIn sender and call notes. For press, events or partnerships, folk and Streak are a more natural fit.
+Choose Omniscient if the people you contact could become long-term customers. One person pays $19 a month to send and track, or $89 on Growth with the AI agent, 1,000 new contacts and LinkedIn. For press, events or partnerships, folk and Streak are a more natural fit, and BuzzStream is made for journalists.
 
 ### 2. Google Sheets
 
@@ -424,7 +440,7 @@ HubSpot is the best next step if a sheet takes too much time and you have no bud
 
 ```tools
 Tool | Domain | Who updates it? | Starts at | Best for
-Omniscient | tryomniscient.com | Your inbox | [From $19 a month for the whole team](/pricing/) | Winning business customers
+Omniscient | tryomniscient.com | Your inbox and its workflows | [From $19 a month for the whole team](/pricing/) | Winning business customers
 Google Sheets | workspace.google.com | You | $0 | Your first 100 contacts
 Notion | notion.com | You | $0 | Detailed pitches
 Airtable | airtable.com | You | $0 | Linked lists and projects
@@ -475,7 +491,7 @@ Change one thing at a time. If you rewrite the email and the offer together, you
 
 Start with Google Sheets, or with Notion if you need space for pitches and files. Airtable is a better base when the same people appear in several projects. When keeping it up to date takes too long, HubSpot is a good free step, and Streak or folk will suit regular outreach better. Choose Woodpecker for longer lists and monday CRM when outreach belongs to a bigger project. If you pitch journalists all year, look at BuzzStream, and if you write from Outlook, add Yesware to your sheet.
 
-If your outreach is meant to bring in business customers, see how [Omniscient finds, contacts and tracks them](/product/outreach/).
+If your outreach is meant to bring in business customers, see how [Omniscient finds, contacts and tracks them](/product/outreach/). Sent emails and replies go onto each shop's page, so the "Contacted" and "What they said" columns fill from your inbox.
 
 Copy the seven columns today and add the last ten people you wrote to. You may find one or two replies waiting for an answer, and that's a great place to begin.
 

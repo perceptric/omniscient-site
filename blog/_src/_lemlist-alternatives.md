@@ -63,7 +63,7 @@ The chart shows a selection. The other tools have their two-rep price in their o
 ## The 14 best lemlist alternatives
 
 ```tools
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that want outreach and the CRM together
+Omniscient | tryomniscient.com | An agentic CRM with email and LinkedIn steps in one sequence | [From $19 a month for the whole team](/pricing/) | B2B teams that want outreach and the CRM together
 Instantly | instantly.ai | Cold email with unlimited sending accounts | $47 a month | Email only, at volume
 Reply.io | reply.io | Email, LinkedIn, calls and texts in one sequence | $99 per user a month | Every channel in one price
 La Growth Machine | lagrowthmachine.com | LinkedIn-led outreach with email and call steps | $69 a month per sender | Teams that get replies on LinkedIn
@@ -81,54 +81,66 @@ HubSpot | hubspot.com | CRM with sales and marketing tools | $90 to $100 per sea
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams that want to find leads, contact them and manage the deals in one place
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** small B2B teams that reach buyers by email and LinkedIn and need a CRM for the ones who answer
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, for email from 1 inbox. LinkedIn steps start on Growth, at $69 a month with 3 inboxes, and each person who uses the AI agent adds $20
 
-[Omniscient](/) is an agentic CRM with outreach built in. You describe the buyer you want, and Otto, its AI agent, returns people who fit with their work emails. [A workflow](/product/outreach/) then writes to them from your own mailbox and stops when they answer.
+[Omniscient](/) is an agentic CRM. That's a customer database with an AI agent, called Otto, that finds buyers, helps write your emails and suggests updates to your deals. Email and LinkedIn outreach run in the same product, so a clinic you contact on Monday has one record for the emails, the LinkedIn messages and the deal that may follow.
 
-![Otto in Omniscient returning people who match a description, with names, titles, companies and work emails](/assets/blog/product/otto-find-leads.webp "Describe the buyer, get names and work emails")
+#### Email and LinkedIn in one sequence
 
-LinkedIn can be a step in the same workflow. Omniscient sends the connection request and message from your own LinkedIn account, starting slowly and keeping a steady daily pace. You can also keep that step in your To do list and send it yourself.
+You build a campaign as [a workflow](/product/outreach/). For the dental clinics in the price example, it could have six steps: a first email, a two-day wait, a LinkedIn connection request, a branch that checks whether the person accepted, a message to those who did, and a second email to those who didn't. Everything stops for a person who replies, unsubscribes or books a meeting.
 
-Where it differs most from lemlist is after the reply. If a clinic answers "we're renovating, try us in September", the message is saved on that clinic's record with the contact and the full thread. Whoever follows up later can see why.
+On Growth, the LinkedIn steps can go out from your own account. The default pace is 15 connection requests and 40 messages a day, with at most 80 requests a week. Your team writes the LinkedIn text, and a connection note can have up to 200 characters.
 
-Like lemlist, it has a Chrome extension for LinkedIn. It saves up to 10 people from a search in one click and looks up their work emails.
+#### Send LinkedIn steps yourself, without losing your place
 
-![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Save up to 10 people from a search in one click")
+Because LinkedIn doesn't permit automation tools, you may prefer to send by hand. In that case, each step waits for you in the Chrome extension. The panel says how many are due. Press Start, and it opens the first person's profile.
 
-Here are Omniscient's main features:
+![The Omniscient side panel next to a LinkedIn feed, with 3 to send, the names of three people and a Start button](/assets/blog/product/extension-to-send.webp "Today's LinkedIn steps, listed next to your feed")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+On the profile, press Insert to put your team's message into LinkedIn's message box. Read it, change anything you like and press Send on LinkedIn. The step is marked as sent, and the next person is one click away. Sending by hand works on Starter as well as Growth.
+
+![A LinkedIn message to Diego Ruiz inserted in the message box, with the Omniscient panel saying Now press Send on LinkedIn and two more people under Up next](/assets/blog/product/extension-insert.webp "The message is filled in, and you press Send")
+
+#### Find the clinics, or save them from LinkedIn
+
+One lead list comes with every plan: describe the clinics and job titles you sell to, and matching people keep arriving until the month's contacts are used. For a second kind of buyer, use the AI add-on. Ask Otto for "practice managers at dental clinics in Illinois with 10 to 50 employees" and he builds a list with verified work emails, starting with 8 people for you to check. You can also run your own search on LinkedIn and save up to 10 people a click. Anyone you already have is marked.
+
+![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save and one marked as already in the CRM](/assets/blog/product/extension-search-list.webp "Nine new people to save, and one you already know")
+
+Growth has 1,000 new contacts a month for the team. That covers the 150 clinics in the example with room for two or three people at each.
+
+#### A record for the clinic after it replies
+
+Say a practice manager answers, "We're renovating, try us in September." The message is saved on the manager, on the clinic and on the deal. In September, you can ask Otto, "Which clinics told us to come back this month?" and he answers from your emails and notes, with the source next to each one.
+
+Here are Omniscient's main features for a lemlist user, with the plan each one needs:
+
+- **Email outreach (Starter):** unlimited emails from your own mailboxes, in the recipient's working hours
+- **A/B/C tests (Starter):** up to three versions of an email, compared after 50 sends each
+- **LinkedIn automation (Growth):** one sender included, and $50 a month for each extra one
+- **Chrome extension (free):** LinkedIn, Sales Navigator, Gmail and company websites
+- **Lead finding (free):** one list that follows your ideal customer
+- **Extra searches and 2 lead agents (AI add-on):** one-time lists, or 10 to 100 new people a day
+- **Sorted replies (AI add-on):** interested people first, with your booking link sent a few minutes later if you turn that on
+- **Hiring signals (Growth):** companies advertising a role you choose, with a link to the job post
+- **Pipeline and forecast (Starter):** stages, win chances and targets by rep
+- **Email and calendar sync (Starter):** for 1 connected inbox, or 3 on Growth
 
 **Pros**
 
-- **Contacts are included:** Growth has 1,000 new ones a month for the team, which easily covers the 150 clinics.
-- **Outreach and CRM together:** Replies and deals are kept on the same record, with nothing to sync.
-- **Lower price than lemlist with LinkedIn:** Two reps pay $109 a month on Growth with the AI agent, or $159 if both send on LinkedIn. lemlist's Multichannel plan is $218, and all of these are billed monthly.
+- **Contacts are included:** You can find and email people without buying credits first, up to 1,000 a month on Growth.
+- **Two ways to use LinkedIn:** Each step can be automatic or sent by you, so a rep with a valuable network can stay careful.
+- **Lower price than lemlist with LinkedIn:** Two reps pay $109 a month on Growth with the AI agent, or $159 if both automate LinkedIn. The same two pay lemlist $218, and all of these are billed monthly.
 
 **Cons**
 
-- **No phone dialer:** Reps who call will need another tool, or a CRM such as Close.
-- **LinkedIn costs more than with a sender alone:** Salesforge covers email and LinkedIn for $96, without the CRM. Omniscient's $19 Starter plan is for email only, from 1 inbox.
+- **No calls or texts:** lemlist has both. Reps who call will need another tool, or a CRM such as Close.
+- **LinkedIn automation costs more than with a sender alone:** Salesforge covers email and LinkedIn for $96, without the CRM.
+- **No AI for LinkedIn messages:** Otto helps with emails, while your team writes each LinkedIn note and message.
 - **Shorter track record:** It's a newer product than most tools on this list.
 
-Omniscient suits a small B2B team that would otherwise buy a lead database, an outreach tool and a CRM. If you're happy with your CRM and only need to send a lot of email, Instantly is the better choice, since it lets you connect as many sending accounts as you like.
+Omniscient suits a small B2B team that would otherwise buy a lead database, an outreach tool and a CRM. If you're happy with your CRM and only need to send a lot of email, Instantly is the better choice, since it lets you connect as many sending accounts as you like. For calls and texts in the same campaign, choose Reply.io.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=lemlist-alternatives&start=crm
@@ -602,14 +614,14 @@ While you rebuild, leave out any step that never brought a reply. A shorter camp
 - **Email and LinkedIn:** Salesforge, or La Growth Machine if LinkedIn comes first.
 - **Email, LinkedIn, calls and texts:** Reply.io.
 - **You need contacts first:** Apollo, starting with the free plan, or Snov.io if you mainly need email addresses.
-- **You want outreach and a CRM together:** Omniscient, or NetHunt if your team wants to stay in Gmail.
+- **You want email and LinkedIn steps with a CRM behind them:** Omniscient, or NetHunt if your team wants to stay in Gmail.
 - **You already have HubSpot Professional:** HubSpot sequences.
 
 For the two reps selling to dental clinics, sales take months and depend on following up at the right time, so a CRM with outreach in it is the better fit. Whichever you pick, start with one campaign and compare its replies with your last one from lemlist. Good luck with the switch!
 
 ```faq
 Q: What is the best lemlist alternative?
-A: Reply.io if you use every channel, Salesforge if you want email and LinkedIn together, Instantly if you only send email, Close if you call, and Omniscient if you want outreach and the CRM in one place.
+A: Reply.io if you use every channel, Salesforge if you want email and LinkedIn together, Instantly if you only send email, Close if you call, and Omniscient if you want email and LinkedIn steps with the deals in the same CRM.
 Q: Is there a cheaper alternative to lemlist?
 A: For email, Smartlead and Woodpecker both start at $39 a month and Instantly at $47, against lemlist's $69. For email plus LinkedIn, Salesforge Growth is $96 a month for the whole team, while lemlist Multichannel is $109 per user. All of these are monthly billing prices.
 Q: Is there a free lemlist alternative?
@@ -621,5 +633,5 @@ A: Yes. Its pricing page lists a free trial of 14 days.
 ```
 
 ```cta
-Find your next buyers, contact them and manage every reply in one place. Start free in Omniscient with the CRM and 25 contacts.
+Run email and LinkedIn steps together, with every reply on the right record. Start free in Omniscient with the CRM and 25 contacts.
 ```

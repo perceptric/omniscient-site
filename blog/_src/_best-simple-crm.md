@@ -34,7 +34,7 @@ Here's each CRM with its starting price, billed yearly where there's a choice, a
 
 ```tools
 Tool | Domain | Best for | Starting price | You'll miss
-Omniscient | tryomniscient.com | Asking instead of clicking | [From $19 a month for the whole team](/pricing/) | A roomier free plan
+Omniscient | tryomniscient.com | Asking instead of clicking | [From $19 a month for the whole team](/pricing/) | Email sync on the free plan
 Less Annoying CRM | lessannoyingcrm.com | The easiest setup | [$15/user/month](https://www.lessannoyingcrm.com/pricing) | Automated follow-ups
 Pipedrive | pipedrive.com | Seeing deals on one board | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Email sync on Lite
 Capsule | capsulecrm.com | An uncluttered layout | [$0 for 2 users](https://capsulecrm.com/pricing/) | Email logging on Starter
@@ -49,56 +49,76 @@ Clarify | clarify.ai | Not paying per person | [$0 with 1,000 credits](https://w
 
 ### 1. Omniscient
 
-- **Best for:** People who'd rather ask for something than learn menus
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** People who'd rather type a request than learn menus
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with email sync for 1 inbox. Growth is $69 with sync for 3. The AI agent you type requests to is $20 a month per person
 
-[Omniscient](/) is an agentic CRM with an AI agent called Otto that you talk to in plain language. If you type "find event planners in Austin", you get a list of people with their work emails. Your own emails are saved to the right customer automatically, so there's nothing to log.
+[Omniscient](/) is an agentic CRM: a shared list of your customers and deals, with an AI agent called Otto that you can ask for things in plain words. It belongs to the second kind of simple CRM from the start of this guide, the kind that does part of the work.
 
-You can ask for an email as well. Otto writes a draft based on your past conversations, and you edit it before it goes out:
+There are more screens here than in Less Annoying CRM. You can ignore most of them. A small team can work from People, Opportunities (its name for deals) and Ask Otto.
 
-![A follow-up email drafted by Otto in Omniscient after a short request, ready to edit and send](/assets/blog/product/otto-email-draft.webp "A follow-up draft, ready to edit")
+#### Getting started
 
-You can also ask questions about any customer or deal, such as "who haven't we answered this week?".
+Otto asks for your website and company name, then suggests a pipeline and fields that suit your business. An agency, for example, gets stages such as Inquiry, Proposal sent and Signed, plus a Monthly retainer field. Remove anything you don't need.
 
-Adding people from LinkedIn takes one step. You open their profile, press save in the Chrome extension, and Omniscient looks up their work email.
+![The first screen in Omniscient, where Otto asks for a company website and name, with a Start button](/assets/blog/product/setup-with-otto.webp "Setup starts with your website and your company name")
 
-![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Save someone from LinkedIn in one click")
+Next, connect your inbox and choose how far back to read, up to a year. People you've emailed and met appear with their companies, and the last message from each is on their page. If you have a spreadsheet instead, drop it in as a CSV. Otto shows where each column will go, and Undo import takes it all out again if something looks wrong.
 
-Here are Omniscient's main features:
+#### Asking for what you need
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+These are requests you can type as they are:
+
+- "Who haven't we answered this week?"
+- "What did Maya say about the budget?"
+- "Set the Lumen Health deal to $48,000"
+- "Find event planners in Austin at companies with 10 to 50 people"
+
+Typing requests like these needs the AI add-on. Without it, you still have one list of new people that follows your ideal customer, and you use menus and filters for the rest.
+
+Questions come back with the email or note behind the answer. A change appears as a card with a Confirm button, so you can read it before it's saved.
+
+You can ask for an email as well. For "draft a follow-up to Maya", Otto reads your earlier messages and writes the reply. You edit it, and send it from Gmail or from Omniscient.
+
+![A reply to Maya at Lumen Health written by Otto, with a price for 80 more seats and buttons to open it in Gmail or copy it](/assets/blog/product/otto-email-draft.webp "A short request, and a reply you can edit")
+
+#### Adding someone new
+
+Open a person's LinkedIn profile and press Save in the Chrome extension. Their name, job title and company are filled in, and Omniscient looks up their work email. Add a note such as "Met at the trade show, call in March" while you still remember it. The extension is on the free plan.
+
+![A LinkedIn profile next to the Omniscient side panel, with a stage, a list and a note about moving off spreadsheets](/assets/blog/product/extension-save-profile.webp "Save the person and add a note about how you met")
+
+#### Coming back after two weeks away
+
+If you don't open the CRM for two weeks, emails and meetings from a connected inbox keep arriving on the right records. Each weekday, a short email tells you which meetings you have, which messages to answer and which deals need attention. That one email may be all you read on a busy day.
+
+![A morning email from Omniscient with 2 meetings, 3 emails to answer and 2 deals that need attention, with names and times](/assets/blog/product/morning-digest.webp "The day's meetings and replies, without opening the CRM")
+
+Here are Omniscient's main features for a small team, with where each one starts:
+
+- **People, companies and deals (free):** with a board you drag deals across
+- **Notes, files and a timeline (free):** everything about one customer on one page
+- **Undo for mistakes (free):** deleted records can be restored for 30 days, and duplicates can be merged
+- **Email and calendar sync (Starter):** Gmail, Outlook or another mailbox
+- **Follow-up emails (Starter):** sent for you until the person replies
+- **Questions, drafts and changes in plain words (AI add-on):** typed in the app or asked by voice
+- **Call notes (AI add-on):** from Google Meet, Zoom or Teams transcripts
+- **A list of new people to contact (free):** you describe your customers once, and it adds 25 people in total on Free, 100 a month on Starter or 1,000 on Growth
 
 **Pros**
 
-- **Plain-language requests:** You can describe the people you're looking for instead of setting up filters.
-- **Records that fill themselves in:** Emails and contacts are saved for you.
-- **New customers as well as old ones:** Your team gets 1,000 new contacts a month on Growth, or 100 on Starter.
-- **Everyone can join:** Teammates are unlimited on both plans, so adding a colleague doesn't raise the price unless they use the AI.
+- **Requests instead of filters:** You can describe who you're looking for and skip the search form.
+- **Records that fill in:** Synced emails and meetings are saved to the right customer for you.
+- **New customers as well as old ones:** Most simple CRMs hold the people you know, and this one can find more on every plan.
+- **One price for the team:** A new colleague costs nothing extra unless they use the AI agent.
 
 **Cons**
 
-- **Many features to grow into:** It covers the whole sales process, which is more than a basic contact list needs.
-- **The AI raises the bill:** Three people pay $129 a month on Growth with the AI agent for everyone. Of the CRMs in the chart below, only Streak costs more.
-- **The free plan is small:** It stops at 25 contacts, and several CRMs here have more room for one or two people.
-- **No phone dialer or project boards:** You'd need other tools for those.
+- **More to look at than a basic contact list:** Workflows, lead lists and reports are in the menu even if you never use them.
+- **Plain-word requests cost extra:** Three people would pay $129 a month on Growth if all of them use the AI agent. Of the CRMs in the chart below, only Streak costs more.
+- **No email sync on the free plan:** It has the CRM, the extension and 25 new contacts. Your inbox needs Starter, after 14 free days.
+- **Manual extension setup:** You install it from a downloaded file, since it isn't in the Chrome Web Store yet.
 
-Omniscient is simple in the sense that it does much of the work for you, and it's a good fit if you also want more customers. If you only need a place to keep names and phone numbers, Less Annoying CRM is easier to learn. You can see [what Omniscient includes here](/pricing/).
+Choose Omniscient if your last CRM went out of date and you'd also like more customers. One person on Starter with the AI agent pays $39 a month, and [the pricing page](/pricing/) shows what each plan includes. If you only need a place for names and phone numbers, Less Annoying CRM is easier to learn and costs less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-simple-crm&start=crm
@@ -392,7 +412,7 @@ Here are Salesflare's main features:
 - **No free plan:** You'll pay from the end of the trial.
 - **Made for B2B sales:** It's less useful if you sell to the public.
 
-Salesflare is a great pick if you've stopped updating a CRM in the past. Three people [pay $87 a month](https://salesflare.com/pricing). If you'd also like the CRM to find new leads, compare it with Omniscient.
+Salesflare is a great pick if you've stopped updating a CRM in the past. Three people [pay $87 a month](https://salesflare.com/pricing). If you'd also like the CRM to find new leads, compare it with Omniscient, which includes 100 new contacts a month on Starter.
 
 ### 10. Nimble
 
@@ -493,7 +513,7 @@ If your coworker has to ask where to click more than twice, the CRM will probabl
 
 Less Annoying CRM is the simplest choice overall. It does the basics well, it's affordable, and you can call someone when you need help.
 
-If your main problem is that nobody has time to update the CRM, choose one that fills itself in. Salesflare does that well, and [Omniscient](/) does too while also finding new customers for you.
+If your main problem is that nobody has time to update the CRM, choose one that fills itself in. Salesflare does that well. [Omniscient](/) also files your emails and meetings for you, and you can ask it for new customers in a sentence, such as "event planners in Austin".
 
 Whichever way you're leaning, run the 20-minute test on two of them this week. You'll know quite soon which one feels comfortable.
 
@@ -509,7 +529,7 @@ A: Less Annoying CRM is the easiest to learn, since it has one plan and very few
 Q: Is there a simple free CRM?
 A: Yes. Bigin is free for one person, Capsule is free for two and Clarify is free for a whole team with 1,000 credits a month.
 Q: Can a simple CRM still use AI?
-A: Yes, and AI can make a CRM simpler to use. In Omniscient, for example, you ask for a list of people in plain words, and your emails and contacts are saved for you.
+A: Yes, and AI can make a CRM simpler to use. In Omniscient, for example, you can type "Who haven't we answered this week?" and get names, or "Set the amount to $4,000" and press Confirm.
 Q: What is the difference between a simple CRM and a spreadsheet?
 A: A spreadsheet only stores what you type. A CRM also keeps your emails, reminds you about the next step and lets several people work on the same customer.
 ```

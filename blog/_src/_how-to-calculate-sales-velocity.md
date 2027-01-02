@@ -166,9 +166,21 @@ If your result looks surprising, check these first:
 
 The last one is common because updating records is easy to postpone. A spreadsheet works if you fill it in regularly, and it only needs the name, value, start date and end date of each deal, plus whether you won.
 
-A CRM can take over part of that work. [Omniscient](/product/meetings/), for example, adds synced emails and meetings to the customer's timeline as they happen. It can also suggest a new stage or amount after a call. You can scroll back through a deal to see where contact stopped:
+A CRM can take over part of that work. [Omniscient](/product/meetings/) is an agentic CRM for B2B teams that keeps the deals and the conversations behind them together. It doesn't show sales velocity as a ready-made number, but it holds the figures you need. For the photo booth company, you could collect them like this:
 
-![The timeline of a deal in Omniscient with emails, calls and meetings in order](/assets/blog/product/deal-timeline.webp "A deal timeline in Omniscient, which makes long gaps between contacts easy to spot")
+- **Number of deals:** open your deals as a board, where each stage shows its total. Each deal shows how many days it has been in its stage, which helps you find the old ones to close before you count.
+- **Average deal value and win rate:** filter for deals marked Won or Lost with a close date in the past quarter.
+- **Sales cycle:** export that view as CSV or Excel, then subtract the date of the first conversation, which you'll find on the deal's timeline, from the close date.
+
+![The Opportunities table in Omniscient with columns for company, stage, amount, close date, owner and next meeting](/assets/blog/product/deals-table.webp "Stage, amount and close date in one table, ready to filter and export")
+
+Your win rate stays more accurate too. When a customer writes, "We've gone with another supplier", that email is on the deal, so you can move it to Lost the same day. With the AI add-on, Omniscient also suggests a new stage, amount or close date after a call, with the sentence it came from.
+
+To find the delay in a slow deal, scroll through its timeline. Emails and meetings are in order, so a gap of 12 days between the quote and the next message is easy to see:
+
+![The timeline of a deal in Omniscient with an upcoming meeting, an email received 3 hours ago and a meeting from December 7 with call notes](/assets/blog/product/deal-timeline.webp "Dates on each email and meeting make long gaps easy to spot")
+
+Starter, which connects your inbox and calendar, is $19 a month for the whole team. The AI add-on is $20 a month for each person who uses it.
 
 ## Final thoughts
 

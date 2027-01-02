@@ -56,45 +56,71 @@ Midaxo | midaxo.com | M&A | [Custom](https://www.midaxo.com/) | Teams buying com
 
 ### 1. Omniscient
 
-- **Best for:** B2B sales teams that want every deal kept current from their emails and calls
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B sales teams that want each deal's people, dates and next step taken from their emails and calls
+- **Pricing:** [From $19 a month](/pricing/) however many people open your deals, with email sync from 1 inbox. Growth is $69 with 3 inboxes and LinkedIn. Otto, the AI agent behind the briefs and suggestions, is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that keeps a deal's people, conversations and next steps on one page. It reads your synced emails and the transcripts from Google Meet, Zoom and Teams. Otto, its AI agent, then writes a short brief of where the deal stands.
+[Omniscient](/product/agentic-crm/) is an agentic CRM that puts everything about a deal on one page. At the top you see the stage, how many days it's been there, the amount, the close date and the next meeting. Below that are the emails, meetings, notes and files in date order.
 
-What makes the brief useful is that you can check it. Each fact comes with the buyer's own words, so you know whether "pricing by Friday" was a firm request or a passing remark.
+"Agentic" means an AI agent does part of the upkeep. Otto reads your synced emails and call transcripts, writes a short brief on the deal, and suggests changes when a buyer says something new.
 
-![A brief by Otto in Omniscient with three facts: a next step, a timeline and an open question, each with a quote from the buyer](/assets/blog/product/facts-with-quotes.webp "A next step, a date and an open question, with the sentence behind each one")
+#### Who decides, and what they said they need
 
-You can also ask about a deal in plain words. In this example, Otto lists what the buyer agreed to, points out what's still open and offers to save the next step. Nothing changes until you confirm it.
+Each person on a deal gets a role: Economic buyer, Decision maker, Champion, Influencer, User or Blocker. On the deal below, a $96,000 rollout in its twelfth day of Negotiation, the brief says that Sofia is the champion and that Tom, the CFO, is waiting for a security questionnaire before he signs.
 
-![Otto answering what a buyer agreed to on the last call, then suggesting an update to the next step with a Confirm button](/assets/blog/product/otto-what-they-agreed.webp "The answer covers what was agreed and what the seller still owes")
+![A deal page in Omniscient for a $96,000 platform rollout, with the stage path, a brief by Otto, the next meeting and the activity below](/assets/blog/product/deal-brief.webp "The stage, the brief and the next meeting, before you scroll")
 
-Before a meeting, you get a one-page brief on who's coming and what they said last time. If the buyer goes silent after a proposal, a workflow can wait a few days, check for a reply and send your follow-up.
+The brief opens into a list of facts. Each one is a next step, a timeline or an open question, with the buyer's own sentence under it. That way, you can tell if "pricing by Friday" was a firm request or a passing remark.
 
-Here are Omniscient's main features:
+![A brief on Lumen Health with three facts labeled Next step, Timeline and Open question, each above a quote from the customer](/assets/blog/product/facts-with-quotes.webp "The sentence behind each fact, and when it was said")
 
-- **Deal pages:** people, emails, meetings, notes, tasks and files together
-- **Pipeline board:** drag deals between stages, or view them as a table or calendar
-- **Deal briefs with quotes:** what's agreed, what's open and when
-- **Suggested updates:** amount, close date and next step, for you to approve
-- **Meeting briefs and call notes:** from the transcripts your meeting app makes
-- **Workflows:** email, text and LinkedIn follow-ups that stop on a reply
-- **Custom objects and fields:** track what your deals need
-- **MCP:** ask about a deal from Claude or ChatGPT
+#### What happens next, on what date
+
+Say you sell scheduling software to dental clinics for $48,000 a year, like the example later in this guide. On a call, the operations lead says, "Legal needs the contract by February 5." Otto suggests setting the next step to "Send the contract to legal by February 5", with that sentence beside it. You press the check mark to save it or the X to dismiss it.
+
+If you aren't sure what was agreed, ask. "What did Brightline agree to on the last call?" gives the agreed points and what the buyer is still waiting for, then offers to save the next step.
+
+![Otto's answer about a buyer's last call, with a Confirm button to set the next step to sending security answers and a logistics reference by Friday](/assets/blog/product/otto-what-they-agreed.webp "What was agreed, what's still open, and the next step to save")
+
+#### What could stop it
+
+The Qualify a deal skill checks a deal against MEDDPICC, BANT or SPICED, which are lists of what you should know before you count on a sale. Each point comes with a quote, and each gap with one question to ask. For the dental group, a gap might be the budget owner, with the question "Who signs off on spending above $40,000?"
+
+You can also make the pipeline ask for you. A stage can require fields before a deal moves in, so nothing reaches Proposal without an amount and an economic buyer.
+
+#### Which price you offered
+
+On the Products tab, you add each item with its price, quantity and discount, and the total becomes the deal's amount. Field history shows who changed an amount and when. That answers "which price did we offer?", although the quote document itself is made in another tool.
+
+#### When the buyer goes silent
+
+A workflow can start when a deal enters Proposal, wait three days and check for a reply. If there is one, the owner is notified. If there isn't, your follow-up goes out in the same thread, from the rep's connected mailbox.
+
+Here are Omniscient's main features for managing deals:
+
+- **Several pipelines (free):** each with its own stages and a win chance per stage, for example New business and Renewals
+- **Views (free):** board, table, sheet, calendar and list, with totals and a weighted amount (the amount times the win chance)
+- **Your own fields (free):** such as Go-live date, Competitor or Security review, with formulas and linked records
+- **Email and calendar sync (Starter):** from 1 inbox on Starter and 3 on Growth for the whole team
+- **Forecast and targets (Starter):** by rep or team, each month or quarter
+- **Meeting briefs and call notes (AI add-on):** from Google Meet, Zoom or Teams transcripts
+- **Ask Otto (AI add-on):** "Which deals need my attention this week?", with the reason for each one
+- **Claude and ChatGPT (Starter):** ask about a deal, or update it, from the AI app you already use
 
 **Pros**
 
-- **The record stays current:** Updates are suggested from real conversations, so there's less to type on Friday afternoon.
-- **Evidence beside each fact:** A manager or a teammate covering for you can see why the close date moved.
-- **It helps you find the next deal too:** Lead lists and email outreach are on both plans.
+- **You can check each suggestion:** A manager, or a teammate covering for you, can see which sentence moved the close date.
+- **Less typing after a call:** The stage, amount, date and next step are offered to you, and you accept the ones that are right.
+- **One price for everyone who needs to look:** Finance and support can open a deal without another paid seat.
+- **The next deal starts here too:** You can build a list of similar companies and email them from the same records.
 
 **Cons**
 
 - **No shared page for buyers:** Add Dock or GetAccept if you want the customer to see a joint plan.
-- **No quote builder or e-signature:** Connect a document tool for that part.
-- **Briefs and updates cost extra:** They're part of the AI agent, at $20 a month for each person who uses it.
+- **No quotes, approvals or signatures:** PandaDoc and Dropbox Sign can be connected to look something up or send on request, and DealHub is made for complex discounts.
+- **Briefs and suggestions cost extra:** They're part of the AI add-on, at $20 a month for each person who uses it.
+- **Three inboxes at most:** Deals run from a fourth person's mailbox won't have their emails on the page.
 
-Omniscient is a strong choice for a small or mid-sized B2B team that sells through emails and video calls. Five people pay $169 a month on Growth, with the AI agent for everyone. If your hardest problem is approving complex prices, begin with DealHub instead.
+Omniscient is a strong choice for a small or mid-sized B2B team that sells through emails and video calls. Five people pay $169 a month on Growth with the AI agent for everyone, or $69 without it. If your hardest problem is approving complex prices, begin with DealHub, and if your buyer needs one page to share with colleagues, begin with Dock.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-deal-management-software&start=crm
@@ -429,7 +455,7 @@ You can keep this plan in a deal room, in your CRM's tasks or in a shared docume
 
 ## Which deal management software should you choose?
 
-- **Your deals live in emails and calls:** [Omniscient](/) keeps the record current for you.
+- **Your deals live in emails and calls:** [Omniscient](/) reads them and suggests the next step, amount and close date, with the buyer's sentence beside each one.
 - **Your leads come from marketing:** HubSpot.
 - **Your contact has to convince colleagues:** Dock, or GetAccept if you want signatures too.
 - **Your deals go silent without anyone noticing:** Pipedrive.
@@ -462,5 +488,5 @@ A: It's a private web page for one sale, where the buyer can find the proposal, 
 ```
 
 ```cta
-Keep every deal current with the buyer's own words beside each update. Start free in Omniscient with the CRM and 25 contacts.
+Put one live deal in Omniscient and see who decides, what happens next and what could stop it. Start free with the CRM and 25 contacts.
 ```

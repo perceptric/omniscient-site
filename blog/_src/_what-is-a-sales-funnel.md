@@ -149,7 +149,15 @@ More visitors feels like progress, so this is a tempting first move. But if you 
 
 Someone who fills in your form at 4 PM is thinking about the problem at 4 PM. By Thursday, they may have solved it or found another company that answered sooner.
 
-A shared rule can solve much of this, such as naming who answers the form each day, including over lunch. Software can also handle the first response. In [Omniscient](/product/workflows/), for example, you can set up a workflow that assigns each new lead to a rep, alerts them in Slack, and sends the first email right away, so no one has to keep checking a shared inbox.
+A shared rule can solve much of this, such as naming who answers the form each day, including over lunch. Software can also handle the first response. Here's how the safety training company could set that up in [Omniscient](/product/workflows/), an agentic CRM for B2B sales teams. A CRM is the shared record of your customers and deals, and "agentic" means an AI agent called Otto does part of the work in it.
+
+1. **Build the form.** You pick the fields, such as work email, name, company and "How can we help?", and place the form on your scaffold training page. Each submission creates the person and their company, with the form saved as the source.
+2. **Choose who gets each lead.** Set Assignment to "Take turns" and tick your salespeople. The next request goes to the next person, and they get an email naming the lead and the form. "Account owner first" sends a builder you already work with back to the person who knows them.
+3. **Send the first email from a workflow.** It starts when a new person is created, sends the message you wrote, waits two days and sends a second one. The follow-up stops once the person replies or books a meeting.
+
+![Omniscient's lead capture settings with owners set to Take turns, three of four teammates selected, Account owner first ticked, and a website demo request form with 128 submissions](/assets/blog/product/lead-capture.webp "New form leads are shared between the three people with a dark outline")
+
+Workflow emails go out on weekdays from 9 to 5 in the recipient's time zone by default. A builder who writes at 4 PM can hear back the same afternoon, and one who writes at 9 PM hears back the next working morning. Forms and workflows are on both plans, from $19 a month for the whole team with 1 connected inbox.
 
 ### Forgetting about people once they've paid
 
@@ -183,5 +191,5 @@ A: No, a spreadsheet with five numbers will do. A CRM makes the counting easier,
 ```
 
 ```cta
-Get every new lead to the right person right away, with the first email already sent.
+Give every website lead an owner and a first email, from one form.
 ```

@@ -105,56 +105,83 @@ HubSpot is the best place for most two-person teams to start, because it's free 
 
 ### 2. Omniscient
 
-- **Best for:** B2B teams that reach buyers by email and want lead finding and a CRM in one tool
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that reach buyers by email and want the contacts, the outreach and the CRM on one bill
+- **Pricing:** [From $19 a month](/pricing/) for both of you, with 100 verified contacts a month. Growth is $69 with 1,000 contacts. The AI agent is $20 a month per user
 
-[Omniscient](/) is an agentic CRM that finds leads itself, so there's nothing to bring in from another tool. You describe who you sell to, such as "heads of operations at logistics companies in the Midwest". Otto, its AI agent, then [builds the list](/product/find-leads/), and each result explains why that person matches:
+[Omniscient](/) is an agentic CRM that comes with its own supply of contacts. You describe a buyer and get people with verified work emails, who you can save, email and track as deals. It also has an AI agent, called Otto, for extra searches and email drafts. For a team that buys Lusha credits mainly for email addresses, it could do both jobs.
 
-![Otto looking for heads of operations and finding 48 people in Omniscient](/assets/blog/product/otto-find-leads.webp "A lead list built from a one-sentence description")
+It can't do everything Lusha does, and phone numbers are the biggest difference. The comparison below should help you decide whether to replace Lusha or keep it.
 
-You can email those people from [your own mailbox](/product/outreach/), and the replies and deals are kept in the same place.
+#### Searching for a list
 
-There's a browser extension too, similar to Lusha's. When you save someone from LinkedIn, it fills in their title, company and work email:
+In Lusha, you set filters. In Omniscient, you describe your ideal customer once, and a lead list keeps filling with people who fit until your contacts are used. Every plan has one of these lists.
 
-![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "A contact saved from LinkedIn, with the details filled in")
+If you sell to several kinds of buyer, the AI add-on lets you type a new search to Otto for each, such as "heads of operations at logistics companies in the Midwest with 200 to 2,000 employees". Otto shows how it understood you, and you pick 25, 50, 100, 250 or 500 people. Then it finds 8 for you to mark Good fit or Not a fit before the full list is built.
 
-Whether it can replace Lusha depends on how you sell. For email, it may: two people on Growth, each with the AI agent, pay $109 a month and get 1,000 new contacts between them. For phone sales, Lusha is the better source. A mobile number uses 10 of your Omniscient contacts, and there's no dialer. An existing Lusha list can be imported as a file, though there's no direct connection.
+![Otto's answer to a search for heads of operations at Midwest logistics companies, with 48 leads found and six shown](/assets/blog/product/otto-find-leads.webp "Otto repeats the search in its own words, then lists the matches")
 
-Here are Omniscient's main features:
+It searches by job title, seniority, department, industry, company size, revenue and place. It doesn't filter by funding round or search intent, so Lusha's buying signals have no direct match. On Growth, you can search by hiring instead. "Freight companies with an open job for a dispatcher" returns leads with a link to each job post.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### Getting one person's details from LinkedIn
+
+This is the part that feels most like Lusha's extension. On a LinkedIn profile, you press Save to Omniscient, and the side panel fills in the current title, company, website and work email.
+
+![A LinkedIn profile next to the Omniscient side panel, with the person's work email, company, job title and location filled in](/assets/blog/product/extension-filled-in.webp "The work email appears on the record a moment after you save")
+
+The difference is what you have afterwards. The person is already in your CRM, so there's no export and no second credit. If a colleague saved them last month, you'll see the existing record with its emails, notes and deals.
+
+On a company's own website, you can pick a department and see who works there, along with the company's email pattern.
+
+#### What a contact costs in each tool
+
+| | Lusha, smallest Pro plan | Omniscient Growth |
+|---|---|---|
+| Monthly allowance | 600 credits | 1,000 contacts |
+| A person with a work email | 1 credit | 1 contact |
+| A mobile number | 5 credits | 10 contacts |
+| Sending one person to the CRM | 1 credit | Nothing to send |
+| No verified email found | Check with Lusha | Not counted |
+
+So 300 people with emails use 300 contacts in Omniscient. In Lusha, they use 300 credits, plus up to 300 more if you send each one to your CRM. For 100 mobile numbers, it's the other way around: 1,000 contacts in Omniscient, which is a full month on Growth, and 500 credits in Lusha.
+
+#### Emailing the list and tracking the answers
+
+You add the saved list to a workflow, and the emails go out from your own mailbox at a default of 100 a day. The follow-ups stop when someone replies. You then open a deal on that person's record, where the first email and the reply are already in the timeline.
+
+![The pipeline board in Omniscient, with deals in Lead, Discovery, Demo and Proposal and the total value of each stage](/assets/blog/product/pipeline-board.webp "Leads that answer become deals on the same system")
+
+#### Bringing in the contacts you've bought
+
+There's no direct Lusha connection. You export your Lusha list as a CSV file and import it, with up to 5,000 rows in each file. Otto shows which field each column goes to before it starts, and people you already have only get their blank fields filled. If something looks wrong, Undo import takes it all back out.
+
+Here are Omniscient's main features for a team that buys contact data, with the plan each one needs:
+
+- **Work emails (Starter):** 100 a month for the team, or 1,000 on Growth, and unused ones stay
+- **More contacts (Starter):** another 1,000 for $30
+- **One lead list (free):** it follows your ideal customer and uses the plan's contacts
+- **As many other lists as you like (AI add-on):** typed to Otto, with up to 500 people at a time
+- **Agents that keep searching (AI add-on):** 10 to 100 new leads a day that match your description
+- **Chrome extension (free):** LinkedIn, Sales Navigator, Gmail and company websites
+- **Email grades (Starter):** A, B, D or F for how safe an address is to write to
+- **Job changes (Starter):** saved people are checked every month
+- **Email workflows (Starter):** up to 3 versions of each email, with reply rates
+- **Pipeline (free):** stages, amounts, close dates and win chances
 
 **Pros**
 
-- **One tool for three jobs:** Finding people, emailing them and tracking the deal happen in the same place.
-- **Contacts are part of the plan:** You don't buy a separate database, and you can add another 1,000 for $30 a month when you need more.
-- **Unverified emails aren't charged:** If an address can't be verified, it doesn't count against your contacts.
-- **A reason for each match:** You can see why someone is on the list before you write to them.
+- **No export step:** A contact you find is a CRM record from the start.
+- **Unverified emails aren't charged:** If an address can't be confirmed, your allowance stays the same.
+- **You check a sample first:** Eight people show you whether the search is right before you use up a few hundred contacts.
+- **One allowance for everyone:** The contacts belong to the team, so a third colleague doesn't need a seat.
 
 **Cons**
 
-- **No phone dialer:** You'd need another tool to make calls.
-- **No Lusha connection:** Contacts you've already bought have to come in as a file.
-- **Mobile numbers use more contacts:** At 10 contacts each, a call list would use up your allowance quickly.
-- **A higher price than a simple CRM:** With the AI agent, two people pay $109 a month on Growth, compared with $58 on Salesflare Growth or $36 on Capsule Starter. Omniscient's own Starter plan is $19 for you both, with 100 new contacts a month.
+- **Expensive for phone numbers:** At 10 contacts each, 100 mobiles use a month of Growth, and there's no dialer to call them with.
+- **No Lusha connection:** Your existing contacts come in as a file.
+- **Strongest in the United States:** For other countries, try a small list first and check the results.
+- **A higher price than a simple CRM:** With the AI agent, two people pay $109 a month on Growth, compared with $58 on Salesflare Growth or $36 on Capsule Starter.
 
-Omniscient is a good fit if you mostly start conversations by email and want its contacts to take the place of a separate database. If your sales depend on phone calls, Lusha with Close is a stronger combination.
+Omniscient is a good fit if you mostly start conversations by email and want its contacts to take the place of a separate database. Two people can begin on Starter for $19 a month, or $59 with Otto for both. If your sales depend on phone calls, keep Lusha and pair it with Close.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-lusha&start=crm
@@ -616,7 +643,7 @@ HubSpot is the best CRM for most small teams using Lusha. The free plan covers t
 
 Capsule is a good alternative if you want something simpler. Choose Close if you plan to call most of the numbers you buy, and Zoho CRM if your leads come through your website. Recruiting agencies should look at Bullhorn first. Salesforce is best kept for companies that already use it.
 
-If you mostly write emails, you may not need two tools. [Omniscient](/) is free to start with 25 contacts, so you can look up a few people you'd normally find in Lusha and compare the results.
+If you mostly write emails, you may not need two tools. [Omniscient](/) is free to start with 25 contacts. Open the LinkedIn profiles of 10 people you've already bought in Lusha, save them with the Chrome extension, and compare the work emails you get.
 
 Start with ten contacts in your top choice and follow them from export to first conversation. You'll soon know if the process works for your team.
 
@@ -639,5 +666,5 @@ A: Lusha is made for finding contacts and keeping their details fresh. Most peop
 ```
 
 ```cta
-Describe who you sell to, and get your first 25 contacts free in Omniscient.
+Save people from LinkedIn with their work emails. Your first 25 contacts are free in Omniscient.
 ```

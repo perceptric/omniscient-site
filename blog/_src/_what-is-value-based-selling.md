@@ -136,9 +136,19 @@ Try to change what's included before you change the price. Lowering the price fo
 
 The figures in the table came up at different points in a conversation. Write them down as you hear them, along with who said each one. If you have to fill gaps with industry averages later, your half page will be less convincing.
 
-[Omniscient](/product/meetings/), an agentic CRM, can help with this. It writes notes from your calls with the exact quotes, so you can open the deal and see "about $900 a month" next to who said it and when. You can also [ask a question](/product/ask-ai/), such as "what did they say the old door costs them?" If you only run a few of these calculations a year, a spreadsheet and careful notes will do the job.
+[Omniscient](/product/meetings/) is an agentic CRM for B2B teams, and it can keep both the figures and where they came from.
 
-![Facts from calls and emails in Omniscient, each with a quote and a date](/assets/blog/product/facts-with-quotes.webp "Facts from calls and emails in Omniscient, with the quote behind each")
+**The sentence behind each number.** With the AI add-on, Otto, the built-in AI agent, reads your emails and call transcripts and saves facts with the customer's own words. When the warehouse manager says "the meter shows about $900 a month for that door", it's kept on the company with when it was said. In your half page for the finance director, you can then write where the $10,800 came from.
+
+![Three facts in Omniscient about a customer's next step, timeline and open question, each with the original quote and the time it was said](/assets/blog/product/facts-with-quotes.webp "Each fact keeps the quote, so you can show where a figure came from")
+
+**The sum on the deal.** Add two currency fields, "Yearly cost today" and "Expected yearly saving", and a formula field called "Payback in months": the amount divided by the saving, times 12. With $14,000 and $10,000, it shows 16.8. If you change the saving to $8,000 to be more careful, it becomes 21. If you make both fields required before the proposal stage, every deal that gets there has a value next to its price.
+
+![A deal page in Omniscient with the amount, close date, win chance and next step in a column on the right, and recent emails and meetings on the left](/assets/blog/product/deal-record.webp "Fields such as the yearly cost sit with the amount, and the conversations are beside them")
+
+Before you write to the finance director, you can [ask Otto](/product/ask-ai/) "What did they say the old door costs them?" The answer lists the electricity, the ice and the lost pallets, with the call or email for each.
+
+Custom fields and formulas are on the free plan. The add-on is $20 a month for each person who uses it, on a paid plan from $19 for the team. If you only run a few of these calculations a year, a spreadsheet and careful notes will do the job.
 
 ## Conclusion
 

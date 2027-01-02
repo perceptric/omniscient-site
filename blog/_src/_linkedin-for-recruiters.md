@@ -181,9 +181,31 @@ Any role, once you've made a hire | [+ Referrals] | Ask new hires in week two wh
 
 LinkedIn holds your messages, but you still need one place that shows who's at which stage and who's waiting to hear from you.
 
-For hiring, that's usually an applicant tracking system, or a spreadsheet if you only hire a few people a year. A sales CRM isn't built for this, and that includes Omniscient.
+For an employer like the vet group, that's usually an applicant tracking system, or a spreadsheet if you only hire a few people a year. A sales CRM isn't the right tool for your own hiring.
 
-Recruiting **agencies** are a different case, because half of the work is selling: winning clients, following up and keeping the ones you have. That half fits well in a CRM. [Omniscient](/) keeps [client emails, calls and next steps](/for/agencies/) on one record, so you can see which client needs a follow-up while you're busy with candidates. It starts at $19 a month for the whole agency, and its AI agent is $20 more for each person who uses it. You'd still keep the candidates themselves in your recruiting software.
+Recruiting **agencies** are a different case, because half of the work is selling: winning clients, following up and keeping the ones you have. That half fits well in a CRM.
+
+### A setup for a recruiting agency
+
+[Omniscient](/) is an agentic CRM for B2B teams with a ready-made setup [for recruiting](/for/agencies/). You open Settings, General, press **Set up an industry** and choose Recruiting. It adds:
+
+- **Stages:** Sourced, Screened, Submitted, Interview, Offer and Placed
+- **People:** candidates and hiring managers, with Availability and Desired salary
+- **Clients:** with your Terms and Fee rate
+- **Roles:** the jobs you're filling for each client
+- **Saved views:** Candidates, Hiring managers and Open roles
+
+![The Industry section of Omniscient's general settings, with a Set up an industry button and one industry already set up](/assets/blog/product/industry-setup.webp "The Set up an industry button adds the recruiting stages, fields and views")
+
+Say an agency fills vet jobs for clinic groups at a 20% fee. Each open job is a Role linked to the clinic group, and each candidate you put forward is a card on the board. When the clinic's manager emails "Can we meet Dr. Hale on Tuesday?", the message is filed on the client's record. You then move the card from Submitted to Interview.
+
+To save a candidate while you're on LinkedIn, open the profile with the Chrome extension on. You can add a list, such as "Small animal vets", and a note with the notice period. LinkedIn's rules on outside tools apply to any extension that reads a profile, so check them before your team uses it every day.
+
+![The Omniscient side panel next to a LinkedIn profile, with fields for stage, list and note and a Save to Omniscient button](/assets/blog/product/extension-save-profile.webp "A profile can be saved with a list and a note, such as a notice period")
+
+To win more clients, Otto, its AI agent, can search for companies that are hiring. A request such as "Practice managers at veterinary groups with open vet jobs from the last 30 days" gives you people to call and a link to each job post. That hiring search needs the Growth plan and the AI add-on. Every plan, the free one included, has one lead list that follows the kind of client you describe, such as practice managers at veterinary groups in Ohio.
+
+The CRM, the recruiting setup and the extension are free. Starter is $19 a month for the whole agency and adds email sync for 1 inbox. Growth is $69 with 3 inboxes, and Otto is $20 a month for each person who uses it. Omniscient doesn't post jobs or collect applications, so keep your recruiting software for those.
 
 ## Conclusion
 
@@ -205,5 +227,5 @@ A: LinkedIn lists 150 credits a month for Recruiter and 30 for Recruiter Lite, a
 ```
 
 ```cta
-Run a recruiting agency? Keep every client, call and next step in one place. Try Omniscient free.
+Run a recruiting agency? Set up roles, candidates and clients in Omniscient, from Sourced to Placed, for free.
 ```

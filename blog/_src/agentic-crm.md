@@ -58,7 +58,7 @@ Knowing the layers helps during a trial. If the results are poor, you can work o
 
 An agent can only use the conversations it can see. The CRM therefore connects to your email, calendar and call notes, and matches each item to the right customer.
 
-Here's how that looks in Omniscient. The Company column is filled in for every email, without anyone filing them by hand:
+Here's how that looks in Omniscient, after someone connects a Gmail or Outlook inbox. New mail arrives every few minutes, and each thread is matched to a company by the sender's work domain. "Pricing for 80 more seats" goes to Lumen Health because it came from a lumenhealth address:
 
 ![The Emails table in Omniscient showing the latest threads, whether the last message was sent or received, and the company each belongs to](/assets/blog/product/emails-list.webp "Every thread is matched to a company")
 
@@ -68,13 +68,13 @@ To test this layer, ask a customer to email you from a personal address. Then ch
 
 If two people write up the same call, one may send a full page and the other a single line. That makes it hard for anyone else to compare deals.
 
-A skill solves this by giving the agent written instructions for one job, so the result follows the same format whoever asks. In Omniscient, skills sit in a library, and you can read what each one does before you run it:
+A skill solves this by giving the agent written instructions for one job, so the result follows the same format whoever asks. In Omniscient, you type / in the chat and pick a skill such as Qualify a deal or Wrap up a call. The Skills page lists them all, and you can read the steps in each one or write your own in plain text:
 
 ![Omniscient's skills library with Find leads, Research an account and Draft an email](/assets/blog/product/skills.webp "Three of the ready-made skills: Find leads, Research an account and Draft an email")
 
 ### 3. Agents: the layer that does the work
 
-The agent picks a skill, reads the memory and completes the job. In this example, a rep asked for a reply with the price of 80 more seats, and the agent drafted the whole email:
+The agent picks a skill, reads the memory and completes the job. In this example, a rep typed "Draft a reply to Maya with the pricing for 80 more seats". The agent found the price, then added an answer to a sign-on question that a colleague had asked in another thread:
 
 ![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "The Draft an email skill at work. The email waits until the rep sends it.")
 
@@ -84,7 +84,7 @@ Read each draft before you send it. Agents can misread a thread or miss context 
 
 The last layer is your own judgment. The agent makes a suggestion and shows the reason, and you decide what to do with it.
 
-Here, Otto, the agent in Omniscient, suggests doubling the size of a deal. The buyer's words are shown above the change:
+Otto, the agent in Omniscient, puts its suggestions on the deal itself, each with a check mark and an X. Here it suggests doubling the amount from $18,000 to $36,000, with the buyer's words above the change:
 
 ```graphic
 kind: quote
@@ -114,7 +114,7 @@ Here's what that means at each step:
 6. Review: Every morning, the agent flags the deals that need attention and tells you why.
 ```
 
-The daily review is useful because it turns a full pipeline into a short list. In Omniscient, it arrives as a morning email with your meetings, the replies waiting on you and the deals that need attention:
+The daily review is useful because it turns a full pipeline into a short list. In Omniscient, it arrives as one email each weekday morning. It lists today's meetings with their times, the emails to answer and the deals that need attention, and a team version can go to Slack at 8 AM:
 
 ![A morning digest email from Omniscient: two meetings today, three emails to answer and two deals that need attention](/assets/blog/product/morning-digest.webp "A daily digest from Omniscient")
 
@@ -168,7 +168,7 @@ Each of these tools has a different strength. Here's how they compare at a glanc
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | Helps from the first lead to the closed deal | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | Not rated | One agent for finding leads, call notes and deal updates | [From $19 a month for the whole team](/pricing/)
 Attio | attio.com | Not rated | Custom agents from plain words | [$40/month with the first user, billed annually](https://attio.com/pricing)
 Day AI | day.ai | Not rated | Named agents with set roles | [$60/month for the first agent, billed annually](https://day.ai/pricing)
 Lightfield | lightfield.com | Not rated | Agents for outbound and deal risk | [Custom pricing, billed annually](https://lightfield.com/pricing)
@@ -182,59 +182,75 @@ Prices were read on each vendor's own site in December 2026.
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams that want one agent to help from the first lead to the closed deal
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that want one agent to find leads, write up calls and suggest deal updates
+- **Pricing:** [From $19 a month](/pricing/) for the whole team, without the agent. Growth is $69 a month, and Otto, the agent, adds $20 a month for each person who uses it
 
-Omniscient is an agentic CRM that combines lead finding, email outreach and deal management. Its built-in agent, Otto, can help before you have any deals. You describe your buyer in a sentence, and Otto searches 808M professionals for people who match. You can also [keep that search running](/product/prospecting/) so new leads arrive as they're found.
+Omniscient is an agentic CRM for B2B sales teams. It combines a lead database, email and LinkedIn outreach, and a CRM, and its built-in agent, Otto, works across all of them. You talk to Otto in a chat, and you also see its work on your records: a brief on each company, notes on each call and suggested changes on each deal.
 
-Once meetings start, Otto handles the write-up. You get a summary, what was learned and the next steps for each side, short enough to read between two calls:
+The four layers from earlier all come with the product, so you don't design an agent before you use one. Here's what Otto does from the first lead to an open deal, for a company that sells route planning software to freight firms.
 
-![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a 30-minute Google Meet call")
+#### Finding people to sell to
 
-Otto then suggests changes to the deal. In this example, a new close date and a new next step appear right under the fields they'd update:
+You type one sentence, such as "Find heads of operations at logistics companies in the Midwest with 200 to 2,000 employees". Otto searches 808 million professionals by job title, seniority, industry, company size, revenue and place. It shows its plan first, then 8 people to check, and you mark each one Good fit or Not a fit before the full list follows.
 
-![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "The deal, updated from what the customer said")
+![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "One sentence in, 48 leads out, with the plan Otto followed above them")
 
-For people you find yourself, there's a Chrome extension. It saves contacts from LinkedIn, Gmail and company websites, looks up their work email, and scores how well they fit your ideal customer.
+Every plan includes one lead list that follows your ideal customer, and it needs no add-on. Typing searches to Otto, as above, is part of the AI add-on.
 
-![A person saved from LinkedIn in the Omniscient side panel, with a fit score and the reasons behind it](/assets/blog/product/extension-fit-score.webp "A fit score out of 100, with the reasons behind it")
+Current customers, companies with an open deal and anyone on your Do not contact list are left out. Press "Keep finding 24/7", and the same search becomes an agent that [brings new leads](/product/prospecting/) every day, from 10 to 100. The add-on comes with two of these agents.
 
-Here are Omniscient's main features:
+#### Following up until they reply
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive or a file
-- **MCP, API and about 100 apps:** use your CRM from Claude, ChatGPT or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
-- **Skills:** ready-made ones for common jobs, and you can write your own
+Saved people go into a [workflow](/product/workflows/), which is a set of steps that runs by itself. A simple one sends an email, waits three days and sends a second one in the same thread. It stops for anyone who replies, books a meeting or unsubscribes. Otto then sorts the replies into Interested, Not interested, Out of office and Other, so you can answer the interested ones first.
+
+![The Runs tab of an Omniscient workflow called Follow up on proposals, with 9 emails sent, 3 replies and four people still in it](/assets/blog/product/workflow-runs.webp "Each person's current step, with the sent and replied counts above")
+
+Starter sends from 1 inbox and Growth from 3, with no cap on emails for the plan. Each work mailbox sends 100 a day by default, which helps keep your address out of spam folders.
+
+#### Turning a call into notes and next steps
+
+Otto reads the transcript that Google Meet, Zoom or Microsoft Teams makes, so no bot joins the call. The [notes](/product/meetings/) hold a summary, what was learned, and the next steps for each side.
+
+![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a 30-minute Google Meet call, short enough to read between two meetings")
+
+In this call, the buyer said that the CFO signs once he has a security questionnaire. That sentence matters a week later, when someone asks Otto "What's holding up Brightline?" and gets it back as the answer.
+
+#### Updating the deal from what was said
+
+After the call, Otto suggests changes to the stage, amount, close date or next step. Here it read that the questionnaire is due by Friday, so it suggests a new close date and a clearer next step under the two fields they'd change. Press the check mark to save one, or the X to dismiss it.
+
+![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a close date of December 18 and a next step to send the security answers to Tom by Friday, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggested changes on a $96,000 deal, each waiting for a yes or no")
+
+You can set each field to Off, Suggest, or Fill when empty. That way Otto might fill a company's industry by itself, while the amount always waits for a person. Field history shows who changed a value and when.
+
+Here are Omniscient's main features for a team choosing an agentic CRM:
+
+- **One lead list (free):** describe your ideal customer once, and people who fit keep arriving with verified work emails: 25 in total on Free, 100 a month on Starter and 1,000 on Growth
+- **More searches and 2 extra lead agents (AI add-on):** typed to Otto, 25 to 500 people at a time, for other kinds of buyers
+- **Call notes, meeting briefs and deal updates (AI add-on):** notes and briefs don't use up your 1,000 monthly AI credits
+- **Ask Otto (AI add-on):** questions over emails, calls, notes and records, typed or by voice
+- **Skills and Knowledge (AI add-on):** written steps for each job, and documents such as What we sell that Otto uses in drafts
+- **LinkedIn automation (Growth):** connection requests and messages in your team's own words, from 1 account
+- **Market signals and website visitors (Growth):** companies hiring for a role you care about, and companies that looked at your pricing page
+- **Email and calendar sync (Starter):** up to a year of Gmail or Outlook history on the right records
+- **Chrome extension (free):** saves people from LinkedIn and Gmail, looks up their work email and scores their fit out of 100
+- **MCP (Starter):** read and update the CRM from [Claude, ChatGPT or Cursor](/product/mcp/)
 
 **Pros**
 
-- **Covers the start of the sale too:** It [finds leads](/product/find-leads/) and [follows up with them](/product/workflows/) until they reply.
-- **Changes come with a source:** [Suggested deal updates](/product/agentic-crm/) and [answers](/product/ask-ai/) show the customer's own words.
-- **Uses the meeting tools you have:** [Call notes](/product/meetings/) work with Zoom, Google Meet and Teams, so you don't need a separate recorder.
-- **Open to other AI apps:** You can [work with your CRM from Claude or ChatGPT](/product/mcp/) on either plan.
-- **You choose who gets the agent:** Otto is [$20 a month for each person who uses it](/pricing/), with 1,000 AI credits. Teammates who only need the CRM don't add to the bill.
+- **Prospecting and deals in one agent:** Otto [finds leads](/product/find-leads/) as well as reading your calls, so you don't pay for a separate contact database.
+- **A quote behind each suggestion:** [Deal updates](/product/agentic-crm/) and [answers](/product/ask-ai/) show the customer's own sentence, which makes a wrong one quick to spot.
+- **No recorder to buy:** Notes come from the transcripts your meeting app already makes.
+- **AI paid by person:** If two of five people use Otto, Growth is [$109 a month](/pricing/), and the other three still work in the CRM.
 
 **Cons**
 
-- **The agent costs extra:** Five people who all use Otto pay $169 a month on Growth, while Day AI starts at $60 for one shared agent.
+- **The agent is an add-on:** The $19 and $69 plans include one lead list, and come without Otto's searches, notes and deal updates. Five people who all use it pay $169 a month on Growth, while Day AI starts at $60 for one shared agent.
+- **Three inboxes at most:** Growth connects 3 mailboxes for the whole team, so a team of eight can't give Otto everyone's email to read.
 - **No phone dialer:** It's built around email and meetings, so a team that calls all day should look at Close.
 - **Newer product:** It has a shorter track record than HubSpot or Salesforce, so use the 14-day trial on real deals.
 
-Choose Omniscient if you'd like one agent to cover both prospecting and deals. If you only need help with one part, such as writing up calls in a CRM you already like, a smaller change will be easier.
+Choose Omniscient if prospecting and deals are both on your list, and your team sells by email and meetings. Attio is better if you'd like to design agents yourself, and Day AI costs less if you have one job to hand over. For a CRM you already like, adding a call note tool will be easier than moving.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=agentic-crm&start=crm
@@ -457,7 +473,7 @@ During the trial, count how many suggestions you accept and how many you skip. I
 
 If you're already on HubSpot or Salesforce, look at their agents first, since you'd avoid moving your data. Attio is the best match if you want to build your own agents. With only one or two jobs to hand over, Day AI is a low-cost place to start.
 
-Pick [Omniscient](/) if you want [lead finding](/product/find-leads/), call notes and deal updates from one agent, with [one shared memory](/product/omniscience/) and [skills](/product/skills/) for the whole team.
+Pick [Omniscient](/) if you want one agent that [builds lead lists](/product/find-leads/) from a sentence, writes up your calls and suggests deal updates with the buyer's quote. Everyone's questions draw on [one shared memory](/product/omniscience/) of emails and calls, and the same [skills](/product/skills/). Two people who both use the agent pay $59 a month on Starter.
 
 For your first test, choose a recent call that hasn't been written up yet and see what each tool makes of it. If you'd accept most of the result, you've found a good candidate.
 
@@ -473,7 +489,7 @@ A: It depends on the vendor. Omniscient charges $20 a month for each person who 
 Q: What features should an agentic CRM have?
 A: It should save your emails, meetings and calls to the right records, and have agents that find leads, prep meetings and suggest updates. Each change should show its source, be easy to review and be easy to undo.
 Q: Which agentic CRM is best for teams that need more than AI features?
-A: Omniscient is a good match for B2B teams that want help across the whole sale. Its agent, Otto, finds leads, writes outreach, writes up calls and suggests deal updates. Large teams already on Salesforce may find Agentforce easier to add.
+A: Omniscient is a good match for B2B teams that want prospecting, outreach and a CRM together. Its agent, Otto, searches 808 million professionals for leads, writes emails, writes up calls from the transcript and suggests deal updates. Large teams already on Salesforce may find Agentforce easier to add.
 ```
 
 ```cta

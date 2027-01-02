@@ -654,32 +654,40 @@ Tell your own team why you record as well. People are more open when they know r
 
 One job remains after the recording is saved. Suppose you agreed to send a safety sheet, a colleague named Martin needs a two-year price, and the customer decides in May. Someone has to put those details on the deal and act on them.
 
-Omniscient can handle that step. It isn't in the list above because it doesn't record calls, so you'd use it next to one of these tools. Connect Zoom, Google Meet or a notetaker, or upload a file. Otto, its AI agent, then adds those points to the deal with the customer's exact words and drafts the follow-up email. Six people would pay $189 a month on top of the recording tool, on Growth with the AI agent for everyone. That price also covers the CRM, lead finding and email outreach from up to 3 inboxes:
+Your options are to type them in by hand, to use the CRM sync that comes with your recorder, or to use a CRM that reads the transcript itself.
 
-![Omniscient shows what a customer said and when](/assets/blog/product/facts-with-quotes.webp "What was said, next to what it means for the deal")
+### How to move those promises onto the deal in Omniscient
 
-You can check past conversations from LinkedIn too. The Chrome extension shows earlier meetings and emails beside a person's profile:
+Omniscient is an agentic CRM: it holds your customers and deals, and an AI agent called Otto does part of the record keeping. It isn't in the list above because it has no dialer and no recording bot. You'd use it after one of these tools, with its AI add-on, which is $20 a month for each person who uses it.
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "The history with one person, in one place")
+**1. Bring the call in.** In Settings, Call notes, choose notes for external meetings only, for all meetings, or for none. Otto then writes notes from the transcript that Google Meet, Zoom or Microsoft Teams makes. If you record with Fireflies, Fathom or tl;dv, the summary email they send you is matched to the right meeting. For a phone call from Aircall, Dialpad or Close, upload the recording (up to 500 MB) or the transcript as a .txt, .vtt or .srt file.
 
-Here are Omniscient's main features:
+**2. Read the notes.** Each call gets a short summary, a list of what was learned, and next steps for each side. For the call above, the next steps would be to send the safety sheet and to send Martin a two-year price, and the May decision would be under what was learned.
 
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Website visitors:** see which companies are looking at your site
+![Notes from a call with Brightline in Omniscient, with a summary, three things learned and next steps for the rep and the customer](/assets/blog/product/call-notes.webp "One call in three parts: the summary, what was learned and who does what next")
+
+**3. Accept the changes to the deal.** Otto suggests new values for the stage, amount, close date and next step, each with the sentence it came from. Say the customer told you, "We'll decide in May, once Martin has the two-year price." Next step gets the suggestion "Send Martin the two-year price", and Close date gets one in May. Press the check mark to save a suggestion, or the X to dismiss it. You can also give Martin the role Decision maker on the deal, so anyone who opens it knows he has to approve.
+
+![A deal in Omniscient with a suggested close date and a suggested next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggestions after a call, beside the values already on the deal")
+
+**4. Send the follow-up.** Ask Otto to "draft a follow-up with the safety sheet and the two-year price for Martin". It writes the email from the call notes, the deal and your price list in Knowledge, where your team keeps its product facts. You edit it, attach the sheet and send it.
+
+**5. Check what was said before the next call.** A week later, ask "What did we promise on the last call?" and Otto answers from the notes. If you're on the customer's LinkedIn profile, the Chrome extension lists the same meetings and emails beside it, along with the open deal and its next step.
+
+![A LinkedIn profile with the Omniscient panel open on Activity, showing an open deal, two emails and a rollout call with their dates](/assets/blog/product/extension-activity.webp "Calls, emails and the open deal, listed beside the person's profile")
+
+For the weekly review above, recordings still live in your recording tool. Omniscient has no scoring of reps and no clip library, so keep Gong, Grain or Jiminny for coaching. It also doesn't copy calls over in the background from a connected phone system, which is why the upload in step 1 matters for phone teams.
+
+These are the parts a team that records its calls would use most:
+
+- **Call notes and meeting briefs (AI add-on):** notes after each call, and a one-page brief up to a day before the next one
+- **Qualify a deal (AI add-on):** scores a deal on MEDDPICC, BANT or SPICED, three common checklists for judging a deal, with a quote for each point and a question for each gap
+- **Suggested deal updates (AI add-on):** stage, amount, close date and next step, with the customer's words
+- **Pipeline (free):** your own stages, required fields and a win chance for each stage
+- **Email and calendar sync (Starter):** up to a year of past mail and meetings, from 1 inbox on Starter or 3 on Growth for the whole team
+- **Follow-up workflows (Starter):** for example, an email three days after a deal moves to Proposal, which stops when the customer replies
+
+Six people pay $189 a month for Growth with the AI add-on for everyone, on top of the recording tool. If only two of them run customer calls, it's $109, because the add-on is counted by person. If your current CRM already receives call summaries from your recorder and people keep it updated, you can leave this step as it is.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-call-recording-software&start=crm
@@ -691,7 +699,7 @@ For video calls, Fireflies is the easiest place to start, and Grain is the bette
 
 Consider Gong once you have around thirty sellers and someone to run it. Jiminny is a good one to compare for coaching, and Chorus makes sense if you already use ZoomInfo.
 
-If the recordings are fine but promises still get missed, see how [Omniscient reads calls](/product/calls-email-intelligence/) and updates the deal.
+If you're happy with your recordings and want the promises on the deal as well, [Omniscient reads the transcript](/product/calls-email-intelligence/), suggests the next step and close date with the customer's sentence beside them, and saves what you accept.
 
 Pick one tool, record a week of real calls, and hold your first 20-minute review on Friday. Even one lesson a month adds up, and your team will hear the improvement in their own calls.
 
@@ -712,5 +720,5 @@ A: Only as long as you use them. A year is enough for many teams, and some custo
 ```
 
 ```cta
-Turn what was said on a call into the next step on the deal. Start free in Omniscient with the CRM and 25 contacts.
+Bring a call transcript into Omniscient and get the next step, the close date and a follow-up draft from it. Start free with the CRM and 25 contacts.
 ```

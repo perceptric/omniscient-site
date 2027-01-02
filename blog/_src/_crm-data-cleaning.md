@@ -156,29 +156,32 @@ If a number keeps rising, ask your team what makes the data hard to enter. A req
 
 Much of the mess comes from people typing in updates at the end of a busy day. If your CRM can capture emails, meetings and contact details for you, there's less to correct later.
 
-[Omniscient](/product/clean-data/) is an agentic CRM that does much of this automatically. Emails and meetings are saved on the right person and company, and new records are matched by email and website to avoid duplicates. Company details fill in with their source. Every field keeps a history, so you can see the earlier value and undo a change, including a merge.
+[Omniscient](/product/clean-data/) is an agentic CRM for B2B teams. It saves emails and meetings on the right person and company, and it has its own tools for each step of this cleanup. Here's how the elevator company could use them.
 
-After calls, Otto, its built-in agent, suggests a new stage, amount or next step and shows the buyer's words behind it.
+**Old deals.** Open Opportunities, press the filter button and choose Close date before today. Save that as a view called Past close date, so it's one click next week. You can then tick several rows and edit them together, which helps when 71 deals need to be marked as lost.
 
-![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "Suggested updates on a deal, ready to accept or dismiss")
+![The filter menu in Omniscient open over a list of companies, with fields such as Relationship, Health, Open pipeline, Last touch and Next meeting](/assets/blog/product/filter-menu.webp "You can filter by any field, including your own")
 
-The Chrome extension helps with new contacts. When you save someone from LinkedIn, it fills in their title, company and work email in the same format each time.
+**Duplicates.** New people and companies from your inbox are matched by email address and website, so the same customer isn't added twice. When you find an old pair, open the record you want to keep, choose "Merge a duplicate" and search for the other one. Its emails, notes and deals move across, and the values on the record you kept stay as they are.
 
-![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "A person saved from LinkedIn, with the details filled in")
+![A Merge into Lumen Health window in Omniscient with a search box for the duplicate and a line saying its history moves here](/assets/blog/product/merge-duplicate.webp "The duplicate joins the record you have open")
 
-Here are Omniscient's main features:
+**Fields.** Building type can be a select field with your six options, which stops "htl" and "Hotels" from coming back. Each field that Otto, the built-in AI agent, can fill has three settings: Off, Suggest, or Fill when empty. With Suggest on for Contract end date, an old email saying "our contract runs to June 30" becomes a suggestion with a check mark and an X.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+**New contacts.** When you save someone from LinkedIn with the Chrome extension, it looks up their current title, company, website and work email. Anything you typed yourself stays.
 
-The clean-up tools are in both of Omniscient's plans, which start at $19 a month for the whole team. Otto's suggestions come with the AI add-on, at $20 a month for each person who uses it.
+![A saved person in the Omniscient side panel with their email, company, job title and location filled in and a fit score of 92](/assets/blog/product/extension-filled-in.webp "A person saved from LinkedIn, with the details filled in")
+
+Here are the features that matter most for clean records, with the plan each one needs:
+
+- **Email grades (Starter):** A, B, D or F for each address, so you can see which ones may bounce
+- **Bulk edit and saved views (free):** change many records at once, and keep your weekly checks one click away
+- **Field history (free):** the earlier value, who changed it and when
+- **Trash (free):** deleted records can be restored for 30 days
+- **CSV import (free):** up to 5,000 rows a file, with an Undo import button, so 3,140 contacts fit in one file
+- **Clean up data skill (AI add-on):** Otto works through a cleanup you describe and shows each change on a card to confirm
+
+Paid plans start at $19 a month for the whole team, and the AI add-on is $20 a month for each person who uses it.
 
 It's a good fit for B2B teams that want one system for finding leads and managing deals. It's a newer product with a shorter track record, and it has no phone dialer. If you like your current CRM and only need cleaner records, its own data tools or a separate enrichment tool will take less effort than switching. You'll also still need someone to decide which old deals to close.
 

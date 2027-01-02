@@ -164,7 +164,7 @@ col: Consider another tool if
 Name | Domain | What it is | Starting price | Best for
 Streak | streak.com | A CRM inside Gmail | [$49 per user a month, billed yearly](https://www.streak.com/pricing) | Gmail teams whose deals happen by email
 Copper | copper.com | A CRM for Google Workspace with a Gmail sidebar | [$23 per seat a month, billed yearly](https://www.copper.com/pricing) | Google teams that want the CRM in its own window too
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that also need to find buyers
+Omniscient | tryomniscient.com | An agentic CRM for Gmail and Outlook, with a lead database and a Gmail side panel | [From $19 a month for the whole team](/pricing/) | B2B teams that also need to find buyers
 Salesflare | salesflare.com | A sales CRM that fills itself in from your inbox | [$29 per user a month, billed yearly](https://salesflare.com/pricing) | Small teams with both Gmail and Outlook
 ```
 
@@ -178,11 +178,47 @@ Salesflare works in both Gmail and Outlook, and it fills in contact details auto
 
 ### Omniscient
 
-[Omniscient](/) [syncs with Gmail and Outlook](/product/email-sync/), finds leads with work emails, and sends the outreach from your own mailbox. It also writes up your calls and suggests changes to the deal. Call notes and deal updates are part of an AI add-on, at $20 a month for each person who uses it.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It [syncs with Gmail and Outlook](/product/email-sync/), has a lead database, and sends outreach from your own mailbox. An AI agent called Otto drafts replies, writes call notes and suggests changes to your deals. It runs in its own web app, with a Chrome side panel that opens next to Gmail.
 
-![A deal in Omniscient with a short brief, the next meeting and the activity below](/assets/blog/product/deal-brief.webp "A deal in Omniscient, in its own app rather than in the inbox")
+#### What you'd still do inside Gmail
 
-It's a separate app, and that's the main trade-off. A Chrome extension shows a contact's record beside Gmail, but you manage the pipeline in Omniscient itself. If your team has given up on a CRM before because it meant opening another window, Streak is the safer choice. On price, Streak Pro costs less for one or two people. From three people, Omniscient is the cheaper one, at $129 a month on Growth with the AI agent for everyone, compared with $147 for three seats of Streak Pro.
+Open an email, and the panel lists everyone in the thread, including the people who were copied in. Each one is marked as saved or new. In this email, Amara is already in the CRM, and her CFO, Paul, can be added with one click.
+
+![The Omniscient side panel next to an open email in Gmail, listing Amara Okafor as saved and Paul Hale with a Save button](/assets/blog/product/extension-gmail.webp "Who's in the email, and who's new to the CRM")
+
+Click Amara to see past emails, meetings, notes and open deals. You can change the deal's stage, amount, close date or next step from the panel. While you write, a Templates button opens the messages your team has saved and fills in the person's name and company.
+
+![The Templates menu open beside a new message in Gmail, with three team templates filled in for Amara Okafor](/assets/blog/product/extension-gmail-templates.webp "Team templates, filled in for the person you're writing to")
+
+#### What moves to another window
+
+Streak keeps the whole pipeline in Gmail. In Omniscient, the board and the table of deals open in the web app. For the speakers' bureau, you'd create the stages Request, Speakers suggested, On hold and Booked by hand, and add fields for the event date and the fee. Each request then shows its stage, amount, close date, owner and next meeting.
+
+![A table of 13 deals in Omniscient with the company, stage, amount, close date, owner and next meeting for each](/assets/blog/product/deals-table.webp "The pipeline opens in Omniscient, outside the inbox")
+
+#### What you'd gain
+
+The bureau could look for new clients as well as answer requests. Every plan has one lead list that follows the client you describe, such as event directors at mid-size companies, until the plan's contacts are used.
+
+The AI add-on is for extra searches. In Ask Otto, you'd type "conference managers at trade associations in the United States with 20 to 200 employees". Otto shows 8 people to check, then builds the list with verified work emails. A workflow writes to them from your Gmail address and stops when they reply.
+
+These are the features that matter most for a team coming from Streak:
+
+- **Gmail, Outlook and IMAP (Starter):** up to a year of past mail, which helps if someone on the team uses Outlook
+- **Automations (Starter):** on the first paid plan, where Streak has them from Pro+
+- **Teammates who only look (Starter):** no seat to buy, since the price covers the whole team
+- **A lead list (every plan):** 25 new contacts in total on Free, 100 a month on Starter and 1,000 on Growth
+- **Replies drafted by Otto (AI add-on):** written from the thread, the deal and your own price list
+- **Call notes (AI add-on):** from Google Meet, Zoom or Teams transcripts
+- **AI credits (AI add-on):** 1,000 a month for each person, and a quick question takes 1
+
+#### Price and fit
+
+On price, Streak Pro costs less for one or two people if everyone wants the AI. From three people, [Omniscient](/pricing/) is the cheaper one, at $129 a month on Growth with the AI agent for everyone, compared with $147 for three seats of Streak Pro. Without the AI agent, Starter is $19 a month for the whole team.
+
+Count your inboxes before you decide. Starter connects 1 for the team and Growth connects 3, so one of the bureau's four people would have to go without. The extension also has to be installed from a downloaded file, because it isn't in the Chrome Web Store yet.
+
+If your team has given up on a CRM before because it meant opening another window, Streak is the safer choice. Omniscient fits better if you also need to find buyers, or if some people only need to see the pipeline.
 
 ## How to test Streak
 

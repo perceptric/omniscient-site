@@ -43,47 +43,63 @@ If most of your problem deals are missing a next step, look for reminders. If th
 ### 1. Omniscient
 
 - **Best for:** B2B teams whose pipeline is out of date because nobody has time to update it
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** The pipeline itself is free. [Starter is $19 a month](/pricing/) for the whole team with one synced inbox and a forecast, and Growth is $69 with three inboxes. Otto, which suggests deal updates, is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that covers the sale from finding leads to closing deals. Its pipeline works like the others here: a board where you drag deals from one stage to the next.
+[Omniscient](/) is an agentic CRM for B2B sales teams, with a deal board, synced email and a built-in lead list. "Agentic" means it has an AI agent, called Otto, that does part of the admin. It reads your emails and call notes, then suggests what should change on each deal.
 
-The difference is that its agent, Otto, reads your emails and meeting notes and suggests updates. If a buyer asks for a quote for 40 people, Otto can suggest a new stage and amount and show you the sentence behind it. You can also ask which deals are stuck and what was last said in each one.
+For a team of five, that helps with the two things a pipeline usually lacks: fields that match the last conversation, and a next step on every deal.
 
-![The pipeline board in Omniscient](/assets/blog/product/pipeline-board.webp "Each deal, with a short summary underneath")
+#### A board with stages you can trust
 
-You can also change a deal from your browser. The Chrome extension shows it next to a LinkedIn profile, with the stage and amount ready to edit.
+Each pipeline has its own stages, and each stage has a win chance. The standard set runs from Lead at 10% to Negotiation at 80%. You can rename them after what the buyer did, such as "They reviewed the price", as the guide below suggests. A stage can also require fields, so a deal can't enter Proposal until Amount and Close date are filled in.
 
-![A deal being edited in the Omniscient side panel, next to a LinkedIn profile](/assets/blog/product/extension-edit-deal.webp "Change a deal without leaving the page")
+![The Stages panel in Omniscient, with Lead at 10%, Discovery at 25%, Demo at 40%, Proposal at 60% and Negotiation at 80%](/assets/blog/product/edit-stages.webp "Rename a stage, move it or change its win chance")
 
-Here are Omniscient's main features:
+On the board, every card shows the company, amount, close date and owner, and each column adds up its deals. You can also see how many days a deal has been in its stage. The weighted amount multiplies each deal by its win chance, so a $30,000 deal at 80% counts as $24,000.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+![The pipeline board in Omniscient with totals above the Lead, Discovery, Demo and Proposal columns and two deals in each](/assets/blog/product/pipeline-board.webp "Discovery holds the most value here, at $172,000")
+
+#### Deal changes suggested from emails and calls
+
+Say a buyer writes, "We'd need it for 40 people, and the budget is signed off." With the AI add-on, Otto can suggest a new amount and a later stage, with that sentence beside each change. You press the check mark to save it or the X to skip it.
+
+In this deal, the close date says December 22 and the conversation points to December 18. The next step has a suggestion too, with a deadline added.
+
+![A deal in Omniscient with a suggested close date of December 18 and a suggested next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two fields that no longer match what the buyer said")
+
+#### A short list for the Monday review
+
+Type "Which deals need my attention this week?" in Ask Otto. The answer below names three deals, with the amount, stage and close date of each, and what the buyer is waiting for. That covers the first three steps of the weekly review at the end of this guide. For the $30,000 deal that's been silent for seven weeks, you could ask "What did they last say?" and get the sentence with its date.
+
+![Otto's answer about deals that need attention, listing Brightline Freight, Orbital Energy and Lumen Health with what each one is waiting for](/assets/blog/product/otto-deals-this-week.webp "Three deals, and the reason each one is on the list")
+
+#### New deals for the first column
+
+Every plan includes one lead list that follows your ideal customer. You describe the titles, industry, company size and place, and people who fit arrive with verified work emails until your contacts are used. Add the good ones to an email workflow, and open a deal when someone is interested.
+
+Here are Omniscient's main features for pipeline management:
+
+- **Several pipelines (free):** new business and renewals, for example, each with its own stages
+- **Views (free):** board, table, calendar and list, with up to 30 filters and 5 sorts saved and shared
+- **Roles on a deal (free):** Economic buyer, Decision maker, Champion, Influencer, User and Blocker
+- **Products (free):** price, quantity and discount lines that add up to the deal's amount
+- **Email and calendar sync (Starter):** messages and meetings on the person, company and open deal
+- **Forecast and targets (Starter):** by rep or team, for the month or the quarter
+- **Stage workflows (Starter):** a deal that moves to Proposal can wait 3 days and then follow up by email
+- **Qualify a deal (AI add-on):** a score on MEDDPICC, BANT or SPICED, with a question for each gap
+- **Chrome extension (free):** change a deal's stage, amount, close date or owner beside Gmail or LinkedIn
 
 **Pros**
 
-- **Updates from real conversations:** [Suggested changes](/product/calls-email-intelligence/) come from emails and calls, so the board relies less on memory.
-- **Questions in plain words:** You can [ask Otto](/product/ask-ai/) about any deal and get an answer with its source.
-- **Fills the pipeline as well:** Lead lists and outreach come with both plans.
+- **Less relies on memory:** [Suggested changes](/product/calls-email-intelligence/) come with the buyer's sentence, so you can check them in seconds.
+- **The forecast starts at $19:** HubSpot's starts on Professional, at $450 or more for five people.
+- **A full board for free:** Pipelines, required fields and custom stages don't need a paid plan.
+- **Clear reasons in the review:** You can [ask Otto](/product/ask-ai/) about any deal and see where the answer came from.
 
 **Cons**
 
-- **Suggested updates cost extra:** They're part of the AI add-on, at $20 a month for each person who uses it. On Growth, that makes $169 for five people, which is more than Freshsales, monday CRM or HubSpot in the chart below.
+- **Suggested updates cost extra:** They're part of the AI add-on. On Growth, that makes $169 for five people, which is more than Freshsales, monday CRM or HubSpot in the chart below.
+- **Three inboxes at most:** In a team of five, two people's emails won't reach the deals unless a connected colleague is copied in.
 - **No phone dialer:** Teams that call all day should choose Close.
 - **More than a small pipeline needs:** With about ten deals a year, a simpler tool or a spreadsheet is enough.
 
@@ -91,7 +107,7 @@ Here are Omniscient's main features:
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-pipeline-management-software&start=crm
 ```
 
-Choose Omniscient if you want the CRM to help find deals and keep them current. Five people pay $169 a month on Growth with the AI agent for everyone, which covers suggested updates, call notes and a forecast. That's less than HubSpot Professional, where the forecast starts, at $450 or more for five. It's worth the price if your team has many calls and emails to keep up with. If you only want a board, Omniscient's Starter plan is $19 for the whole team, and monday CRM is a good choice at $60. You can start free with 25 contacts, and the 14-day trial begins when you add a card to connect your inbox.
+Choose Omniscient if your board is out of date because updating it takes time nobody has. Five people pay $169 a month on Growth when everyone uses Otto, or $109 when two of them do. If you only want a board, Starter is $19 for the whole team, and monday CRM is a good choice at $60 when projects follow the sale. For a clear, simple board with alerts for stuck deals, look at Pipedrive.
 
 ### 2. Pipedrive
 
@@ -522,7 +538,7 @@ Pipedrive is the best starting point if you want a clear board and nothing extra
 
 If your process has rules, Zoho CRM can hold everyone to the same steps. Attio lets you design the board yourself, and Freshsales has the lowest total for a team of five, at $45 a month. Salesforce is for companies that expect to add more teams later.
 
-If the main problem is that nobody has time to update the CRM, see how [Omniscient suggests deal updates](/product/calls-email-intelligence/) from your conversations.
+If the main problem is that nobody has time to update the CRM, see how [Omniscient suggests deal updates](/product/calls-email-intelligence/) from your conversations. It reads an email or a call, proposes a new stage, amount or date with the buyer's sentence beside it, and you press the check mark.
 
 Pick two tools and enter the same ten real deals in each. After a week, you'll know which one your team opens without being asked, and that's a good sign it's the right one.
 

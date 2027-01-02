@@ -122,7 +122,21 @@ If your sending grows, there's one more number to know: **5,000 a day to persona
 
 A CRM keeps your customers, deals and conversations in one place, and many can send email through your own mailbox. Those emails count toward your Gmail limit. Before you choose one, ask whether it knows your daily limit and whether it leaves room for your normal mail.
 
-[Omniscient](/product/outreach/) is an agentic CRM for B2B sales teams. Each mailbox has its own daily limit, new mailboxes start slowly, and sending pauses if too many emails bounce. It suits sales emails and follow-ups to people you'd like an answer from. It doesn't send bulk marketing email, so a monthly newsletter needs another tool. [HubSpot](/blog/hubspot-crm-review/) is a good option if you want marketing email and a CRM together.
+[Omniscient](/product/outreach/) is an agentic CRM for B2B sales teams that sends outreach from your own Gmail or Google Workspace mailbox, one person at a time. You press Connect email and sign in with Google. From then on, each mailbox has its own daily limit for outreach, well below Google's caps:
+
+| Mailbox | Omniscient's default per day | Google's cap |
+|---|---|---|
+| Free Gmail address | 50 emails | 500 recipients |
+| Google Workspace | 100 emails | 2,000 emails |
+| New mailbox | 20 emails, plus 10 more each day | Depends on the account |
+
+![The Connect email window in Omniscient with a work address recognized as Google and a Continue with Google button](/assets/blog/product/connect-google.webp "Outreach goes out from the mailbox you connect here")
+
+That leaves most of your allowance for normal mail. Say you wanted to write to the wine importer's 620 customers as personal sales emails. From one Workspace mailbox at 100 a day, the list would take seven sending days, because emails go out Monday to Friday between 9 and 5 in each person's time zone. If 3% of them bounce, the mailbox pauses so you can check the addresses.
+
+You can add the whole list at once, and Omniscient holds the rest until the next day. Follow-ups stop for anyone who replies. Starter is $19 a month for the whole team with one connected inbox, and Growth is $69 with three.
+
+It suits sales emails and follow-ups to people you'd like an answer from. It doesn't send bulk marketing email, so a monthly newsletter needs another tool. [HubSpot](/blog/hubspot-crm-review/) is a good option if you want marketing email and a CRM together.
 
 ## Conclusion
 

@@ -146,10 +146,24 @@ If you'd like to be found, use the words people would search for in your headlin
 ## When another directory works better
 
 - **You need verified details.** Use the official company register, the hospital's own site or a trade association's member list.
-- **You need phone numbers and emails for a few hundred companies.** LinkedIn only shows those to a person's connections, so a contact database is a better fit. [Omniscient](/) is a CRM with [lead finding built in](/product/find-leads/): you describe who you're looking for, and get names with work emails that have been graded. It's made for B2B sales teams, so it's more than you need for a single conference.
+- **You need phone numbers and emails for a few hundred companies.** LinkedIn only shows those to a person's connections, so a contact database is a better fit. [Omniscient](/), a CRM for B2B sales teams, has [one built in](/product/find-leads/), and there's an example below. It's more than you need for a single conference.
 - **The people you need aren't active on LinkedIn.** Some experts have a sparse or old profile. In that case, ask someone in the field for a recommendation.
 
-![A list of people with work emails, titles and companies in Omniscient](/assets/blog/product/people-list.webp "People with their work emails, titles and companies in one shared list")
+### How a search in a contact database works
+
+A database search starts with the same sentence you'd type on LinkedIn, and it ends with a list you can export. In Omniscient, you'd ask Otto, its AI agent, for "Heads of biomedical engineering at hospitals in France with more than 500 employees". It searches 808 million professionals by job title, department, industry, company size and place.
+
+Otto first repeats the search back to you as a sentence, so you can correct it. You pick how many people you want, from 25 to 500, and check 8 of them before the full list is built. In the result below, one sentence about logistics companies led to 48 names, each with a title and an employer.
+
+![A search in Omniscient for heads of operations at logistics companies in the Midwest, answered with 48 leads by name, title and company](/assets/blog/product/otto-find-leads.webp "One sentence in, and a list of names, titles and companies out")
+
+People are saved with a work email where one could be verified, and emails carry a grade of A, B, D or F for how safe they are to send to. You can export the list as a CSV or Excel file. A mobile number is available for some people and uses 10 of your monthly contacts.
+
+For a single company, the Chrome extension is quicker. Open the company's website, pick a department such as Engineering, and it lists people who work there with the pattern their email addresses follow.
+
+![The Omniscient side panel on a company website, with the Sales department picked, an email pattern and four people with work emails](/assets/blog/product/extension-find-people.webp "People in one department, next to the company's own website")
+
+The database is strongest in the United States, so for a French hospital group, check a small list against the hospitals' own sites first. Searches typed to Otto need the AI add-on, at $20 a month for each person who uses it. Without it, every plan includes the extension and one list that keeps filling with people who match the titles, industry, company size and place you set. That list has 25 contacts in total on the free plan and 100 a month on Starter, at $19 for the whole team.
 
 ## Conclusion
 
@@ -169,5 +183,5 @@ A: LinkedIn doesn't permit unauthorized tools that copy data from its site. Writ
 ```
 
 ```cta
-Describe who you're looking for and get a list with work emails. Try Omniscient free.
+Need emails as well as names? Describe who you're looking for and check the first 8 people in Omniscient.
 ```

@@ -90,15 +90,22 @@ There are two sensible ways to set this up.
 | Calendly | Standard, $10 per seat | $20 |
 | Total | | $129 a month |
 
-**[Omniscient](/)** is an agentic CRM for B2B teams. It finds clinics, emails them, keeps the pipeline and writes notes from Google Meet, Zoom and Teams calls. Because all of that happens in one place, each reply is saved on the right clinic without a connection to maintain.
+**[Omniscient](/)** is an agentic CRM for B2B teams. It finds clinics, emails them, keeps the pipeline and writes notes from Google Meet, Zoom and Teams calls. Here's what the two founders would do with each part:
 
-![A lead list in Omniscient built from one sentence, with names, titles and companies](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from a one-sentence description")
+- **Set up the CRM:** Choose Software and SaaS as your industry, and the stages are ready: Lead, Discovery, Demo, Proposal, Negotiation and Won. A second pipeline tracks renewals, and each clinic gets fields for its plan, yearly value and renewal date.
+- **Find clinics:** Type "Practice managers at veterinary clinics in Ohio and Indiana with 10 to 50 employees". You check 8 people first, then save the full list. Typed searches like this come with the AI agent in the price above, and the plan itself also has one lead list that follows your ideal customer.
+- **Email them:** Add the list to a workflow with two or three emails from a founder's mailbox. When a practice manager answers, their follow-ups end and the reply is on the clinic's record, so the other founder can see it.
+- **Keep the deal current:** If a manager says, "We can start in September, after our software contract ends," Otto, the AI agent, suggests a new close date with that sentence. You press the check mark to save it.
+
+![A lead list in Omniscient with 48 heads of operations at logistics companies, listed by name, title and company, from a one-sentence request](/assets/blog/product/otto-find-leads.webp "A lead list from one sentence. For clinics, the title would be practice manager")
+
+![Call notes in Omniscient with a summary, what was learned about the rollout and the decision, and next steps for each person](/assets/blog/product/call-notes.webp "Notes from a call, so the founder who was not on it can pick up the next step")
 
 **Pros**
 
 - **Lower cost:** It's $57 a month less than option A for two sellers.
 - **More contacts included:** Growth comes with 1,000 new contacts a month, and unused ones stay with you.
-- **One shared history:** Emails, meetings and call notes are on the same record, so either founder can take over a conversation.
+- **One shared history:** Emails, meetings and call notes are on the same record, so either founder can take over a conversation. Growth connects three inboxes, which covers both founders with one to spare.
 
 **Cons**
 

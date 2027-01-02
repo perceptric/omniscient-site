@@ -136,31 +136,53 @@ The last instruction improves accuracy, because it gives the AI a place for unce
 
 ## How to build a lead list in Omniscient
 
-[Omniscient](/product/find-leads/) is an agentic CRM for B2B teams, with lead finding built in. You type your sentence, and Otto, its built-in agent, searches a database of 808 million professionals. It shows a few sample leads first, each with the reason they match, so you can adjust your description before you run the full search.
+[Omniscient](/product/find-leads/) is an agentic CRM for B2B teams, with lead finding built in. You type your sentence, and Otto, its built-in agent, searches a database of 808 million professionals. Here's the dust collection example, step by step.
 
-![Otto finds heads of operations at Midwest logistics companies and lists the matches with a button to save them](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from one sentence")
+### 1. Type the sentence and read the plan
 
-People already in your CRM are marked, which covers part of step 4. When you save someone, their work email comes with a grade from A to F. You can also name a few of your best customers and ask for similar companies, which helps when it's hard to describe what they have in common.
+In Ask Otto, type "Owners and heads of production at furniture and cabinet makers with 15 to 150 employees in Ohio, Indiana and Michigan". Otto answers with its plan as a sentence, so you can see how it understood you. It filters on job title, seniority, department, industry, company size, revenue and place.
 
-You can build part of a list by hand as well. The Chrome extension saves up to 10 people at a time from a LinkedIn or Sales Navigator search and looks up their work emails.
+Keep in mind that "builds in its own workshop" isn't one of those filters. Otto narrows the industry for you, and you remove the showrooms in the next step.
 
-![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "LinkedIn search results, ready to save to Omniscient")
+![Otto answering a request for heads of operations at Midwest logistics companies with a plan, 48 leads and a button to save them](/assets/blog/product/otto-find-leads.webp "Otto says what it looked for, then lists the matches")
 
-Here are Omniscient's main features:
+### 2. Mark the first 8
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+Pick a list size of 25, 50, 100, 250 or 500. Otto finds 8 people to check first, and you mark each one Good fit or Not a fit. If two are showrooms and one is a school, mark them Not a fit and change the sentence. Once the 8 look right, press Looks right and the full list follows.
+
+### 3. Save the people you want
+
+Take out anyone who doesn't belong and save the rest to a list named "Cabinet shops, Jan 2027". Omniscient leaves out your current customers, companies with an open deal and anyone on Do not contact, which covers much of step 4. Each saved email carries a grade: A, B, D or F. Sort by it and hold back the D and F addresses, since those are the likely bounces.
+
+If you already have names in a spreadsheet, import the CSV. Otto shows which field each column goes to before you start, and people you already have only get their blank fields filled.
+
+![The import plan for a CSV of six contacts in Omniscient, with each column matched to a person or company field](/assets/blog/product/import-csv.webp "A spreadsheet of leads, matched to fields before the import starts")
+
+### 4. Choose the best 20
+
+Every person has a fit score out of 100, based on fixed rules: title, seniority, industry, department, company size, revenue and place. A score of 75 or more is strong, 50 to 74 is good, and under 50 is weak. Sort by score for a starting order, then add your own signs, such as "hired this year".
+
+For signs the score doesn't cover, the Sort and score records skill takes your points table as plain text and applies it to up to 500 records. On Growth, you can also search for companies with open production jobs, which is the first sign in the table above.
+
+### 5. Add people from LinkedIn
+
+Some shop owners are easier to find by hand. Run a LinkedIn or Sales Navigator search, open the Chrome extension, and tick the people you want, up to 10 per click. Anyone you already have is marked "In Omniscient". After you save them, it looks up their current title, company and work email.
+
+![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save and one already in the CRM](/assets/blog/product/extension-search-list.webp "LinkedIn search results, with the person you already have left out")
+
+### What it costs and who it suits
+
+Here's what each plan gives you for lead lists:
+
+- **Free:** the CRM, the Chrome extension and one lead list that follows your ideal customer, with 25 verified work emails in total
+- **Starter, $19 a month for the whole team:** the same list with 100 new contacts a month, and email outreach from 1 inbox
+- **Growth, $69 a month for the whole team:** the same list with 1,000 new contacts a month, 3 inboxes, hiring searches and 1 LinkedIn sender
+- **AI add-on, $20 a month for each person who uses it:** the searches you type to Otto, as many different lists as you like, and two more agents that keep finding 10 to 100 leads a day
+- **Extra contacts, $30 a month:** 1,000 more on either plan, and unused ones stay
+
+People without a verified email don't count toward the limit. The 170 cabinet makers in this guide would fit in one month of Growth. On Starter they'd take two months, or one month with extra contacts.
 
 Omniscient is a good choice if you want to find leads, email them and manage the deals in one place. It's less helpful for very small local businesses, such as a two-person shop with only a Facebook page, because they may not appear in a database of professionals. For those, a map search and a phone call work better. If you're happy with your CRM and only need contact data, a separate lead database will be simpler.
-
-Omniscient starts at $19 a month for the whole team, with 100 new contacts a month. Growth is $69 and has 1,000, and you can add another 1,000 to either plan for $30. Otto and the two agents that keep looking for leads are an add-on, at $20 a month for each person who uses them.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=ai-lead-list&start=crm

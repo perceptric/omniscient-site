@@ -172,9 +172,15 @@ Keep the review about the process, so people feel comfortable sharing what went 
 
 Most CRMs (customer relationship management software) can work out your win rate if your team closes its lost deals and records a reason. Two habits help with that. Keep the list of loss reasons to five or six, with a line for what the buyer said. Close deals that have gone quiet, so each loss is counted in the right period.
 
-[Omniscient](/product/ask-ai/) is an agentic CRM that helps with the reasons behind the number. It keeps emails and calls on the deal, so when you review a loss you can ask what the buyer said about price or switching and get the quote with its date. You can also [ask for a report in a sentence](/pricing/), such as win rate by source for the last twelve months. A report by source depends on your team filling in the source for each deal.
+[Omniscient](/product/ask-ai/) is an agentic CRM that helps with the number and with the reasons behind it. For the fire alarm company, you'd add three fields to your deals by hand: Source, with the four choices from the table above, Loss reason, with No decision, Competitor and Not a fit, and a text field for what the buyer said.
 
-![A table of companies in Omniscient with owner, relationship and yearly value](/assets/blog/product/companies-list.webp "Company records in Omniscient, with fields you can sort and split by")
+Every finished deal then has a Won or Lost stage, a close date and a source. Filter the table to deals that closed in the last twelve months and group it by Source to count 9 wins out of 16 for referrals. With the AI add-on, you can [ask for the report in a sentence](/pricing/): "Win rate by source for the last twelve months."
+
+![The Opportunities table in Omniscient with the stage, amount, close date and owner of each deal, including two marked Won and one marked Lost](/assets/blog/product/deals-table.webp "Won and lost deals stay in the same table, with their amount and close date")
+
+For the monthly loss review, open one of the three lost deals and ask the built-in agent, Otto, "What did Joan say about switching, and when did she last reply?" You get her sentence with the email it came from, which answers two lines of the review sheet. To look at all 60 losses together, pick the Study closed deals skill. Skills are saved instructions you open by typing /.
+
+A report by source is only as good as the source field, so make it required before a deal moves to your second stage. The table, fields and filters are free. Saving emails from one inbox costs $19 a month for the whole team, and the AI add-on is $20 a month for each person who uses it.
 
 If you have fewer than 50 finished deals a year, a spreadsheet with the formulas above will give you everything you need at no extra cost.
 

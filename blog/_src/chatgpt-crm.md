@@ -41,7 +41,7 @@ Your CRM still holds the data. ChatGPT gives you another way to reach it.
 
 ## Which CRMs work with ChatGPT?
 
-All six CRMs in this guide have an official connection, and it's included on every plan. They differ in how you add the connection and in what ChatGPT can change:
+All six CRMs in this guide have an official connection, and it's included on every plan of the first five and on both paid plans of Omniscient. They differ in how you add the connection and in what ChatGPT can change:
 
 | CRM | How you connect | What ChatGPT can change | CRM plan you need |
 |---|---|---|---|
@@ -50,7 +50,7 @@ All six CRMs in this guide have an official connection, and it's included on eve
 | Pipedrive | Plugin directory or server address | Create and update records | Any plan |
 | Close | Plugin directory | You choose: read, write or delete | Any plan |
 | folk | Server address | Create and update records | Any plan |
-| Omniscient | Server address | You choose: read only, or read and write | Included with both plans |
+| Omniscient | Server address | You choose: read only, or read and write | Starter or Growth |
 
 If you use a different CRM, search for it in ChatGPT's plugin directory first. If it isn't there, look for "MCP" in your CRM's help center, since some CRMs offer a server address without a plugin.
 
@@ -125,38 +125,50 @@ The connection is included in [every folk plan](https://www.folk.app/pricing), s
 
 ### Omniscient
 
-Omniscient is an agentic CRM for B2B sales teams, which means it has a built-in AI agent that helps with the work. It connects to ChatGPT through one address, and the connection comes with both plans:
+Omniscient is an agentic CRM for B2B sales teams. It combines a contact database, email and LinkedIn outreach, and a CRM that files your emails and meetings on the right customer. It has its own AI agent, Otto, and it connects to ChatGPT through one address. The connection comes with Starter and Growth:
 
 ```steps
 1. Turn on developer mode: It's the same ChatGPT setting as for Pipedrive and folk.
 2. Paste the address: Add a new connector and enter https://app.tryomniscient.com/api/mcp.
-3. Sign in: An owner or admin of your workspace signs in and approves the connection.
+3. Sign in: An owner or admin of your workspace signs in, checks what the connection may do and presses Allow.
 4. Choose access: Pick read only, or read and write. You can turn it off at any time.
 ```
 
-After that, ChatGPT can search your CRM, open and list records, update a record and add a note.
+You can copy the address from Omniscient's settings, where it's listed as the MCP server. MCP is the standard that lets an AI app use other tools.
 
-The quality of the answers depends on what's in the record. In Omniscient, a record can hold what customers said in their own words, which gives ChatGPT more to work with than a status field:
+![The MCP server section in Omniscient's settings with the address https://app.tryomniscient.com/api/mcp and a copy button](/assets/blog/product/mcp-address.webp "The address to paste into ChatGPT")
 
-![The Lumen Health record in Omniscient with a brief at the top and three facts, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "A company record in Omniscient")
+#### What you can ask for
 
-There's also a Chrome extension, which shows the same record next to someone's LinkedIn profile or email. It's handy when you want to check a customer's history without writing a prompt.
+ChatGPT gets more than 80 tools, so it can search, open and update records, add notes, read emails and prepare one to send. Say you have a call with Lumen Health, a clinic group that wants more seats. You could type:
 
-![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "Everything you know about someone, next to their profile")
+> Using Omniscient, tell me what Lumen Health asked for in the last month, who was involved, and what we still need to send them.
 
-Here are Omniscient's main features:
+ChatGPT opens the company's record and answers from it. Here's what it finds there: a request for pricing by Friday, a board meeting on the 16th and an open question about sign-on with Okta, each with the customer's own sentence.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API and about 100 apps:** use your CRM from Claude, ChatGPT or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+![The Lumen Health record in Omniscient with a brief at the top and three facts, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "The record ChatGPT reads, with the customer's sentence under each fact")
 
-There are two limits to plan for. It isn't in ChatGPT's plugin directory, so setup takes a few more steps than HubSpot or Attio, and the free version only holds 25 contacts, so most teams will need a paid plan. Starter is $19 a month for the whole team. If you already have a CRM your team likes, connecting that one is usually simpler than moving.
+Follow with "Set the amount on their deal to $48,000 and add a note about the board date", and ChatGPT changes the deal in Omniscient. It can update up to 100 records at once, and it can send up to 20 emails an hour.
+
+#### When to use the built-in agent instead
+
+Some jobs are quicker without switching apps. Otto answers the same kind of question inside the CRM, and you can type a search for people who aren't in your records yet. In the example below, someone asked what a customer agreed to, and Otto answered and offered to save the next step.
+
+![Otto answering what Brightline agreed to on the last call, with a card to set the next step and a Confirm button](/assets/blog/product/otto-what-they-agreed.webp "The answer and the change to the deal appear in the same chat")
+
+Here are Omniscient's main features for someone who works from ChatGPT:
+
+- **ChatGPT, Claude and Cursor connection (Starter):** one address, up to 600 calls a minute
+- **Email and calendar sync (Starter):** up to a year of Gmail or Outlook history, from 1 inbox on Starter or 3 on Growth
+- **Email outreach (Starter):** follow-ups that stop when someone replies, books a meeting or unsubscribes
+- **Lead finding (free):** one list that follows your ideal customer, with 100 new contacts a month on Starter and 1,000 on Growth. The AI add-on lets you type other searches to Otto
+- **Call notes and deal updates (AI add-on):** from Google Meet, Zoom or Teams transcripts
+- **Pipeline, custom fields and views (free):** several pipelines, each with its own stages
+- **Chrome extension (free):** a person's record beside their LinkedIn profile or Gmail message
+
+There are limits to plan for. Omniscient isn't in ChatGPT's plugin directory, so setup takes a few more steps than HubSpot or Attio. The free version holds 25 contacts and doesn't include the ChatGPT connection. Growth syncs 3 inboxes at most, so ChatGPT won't see everyone's email on a larger team.
+
+Starter is [$19 a month for the whole team](/pricing/), and Otto adds $20 a month for each person who uses it. If you already have a CRM your team likes, connecting that one is usually easier than moving.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=chatgpt-crm&start=crm
@@ -244,9 +256,9 @@ ChatGPT works when you ask it something. Unless you set that up yourself, it won
 | A follow-up three days after each demo | A workflow in your CRM |
 | Changing hundreds of records | Your CRM's import or bulk edit |
 
-Call notes are a good example. You could paste a transcript into ChatGPT after every call, but it's an easy step to skip on a busy day. A CRM that writes the notes for you is more reliable. Omniscient does this from Google Meet, Zoom and Teams transcripts, and suggests updates for the deal as well:
+Call notes are a good example. You could paste a transcript into ChatGPT after every call, but it's an easy step to skip on a busy day. A CRM that writes the notes for you is more reliable. With Omniscient's AI add-on, Otto writes them from the transcript that Google Meet, Zoom or Teams makes. In this one, it recorded that the CFO wants a security questionnaire before he signs, and listed three next steps with a name beside each. It suggests the matching next step on the deal as well:
 
-![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes that are ready without a prompt")
+![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a 30-minute call, written without a prompt")
 
 The two work well together. The CRM keeps the record of what happened, and ChatGPT helps you ask questions about it. For more on the CRM side, see the guide to [AI CRMs](/blog/what-is-an-ai-crm/).
 
@@ -262,9 +274,9 @@ If something isn't working, one of these is a likely cause:
 
 ## Should you connect ChatGPT to your CRM?
 
-For most teams, yes. Setup is short, it's included on every plan of these six CRMs, and asking questions in plain words makes your records easier to use. Try read-only questions for the first week. Once you trust the answers, let ChatGPT start adding notes.
+For most teams, yes. Setup is short, there's no extra fee for the connection on any of these six CRMs, and asking questions in plain words makes your records easier to use. Try read-only questions for the first week. Once you trust the answers, let ChatGPT start adding notes.
 
-If the answers come back thin, the CRM may not have enough information in it. In that case, look for one that saves emails and meetings automatically. [Omniscient](/) does that, and it [works with ChatGPT, Claude and Cursor](/product/mcp/) too. It [starts at $19 a month](/pricing/) for the whole team, with 100 new contacts a month.
+If the answers come back thin, the CRM may not have enough information in it. In that case, look for one that saves emails and meetings automatically. In [Omniscient](/), you connect a Gmail or Outlook inbox and pick up to a year of history, and past threads are filed under each customer before you ask ChatGPT your first question. It [works with ChatGPT, Claude and Cursor](/product/mcp/) from [$19 a month](/pricing/) for the whole team, with 1 inbox connected.
 
 Your next step can be as small as the first prompt on the list. Connect your CRM, ask it about one customer you know well, and compare the answer with what you remember. Enjoy trying it out.
 
@@ -282,5 +294,5 @@ A: HubSpot says connector data isn't used for training on ChatGPT Business, Ente
 ```
 
 ```cta
-Use your CRM from ChatGPT, with emails and meetings already saved. Start free in Omniscient with the CRM and 25 contacts.
+Ask ChatGPT about your customers, with emails and meetings already on each record. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -82,38 +82,63 @@ Zymewire belongs at the top if business development is someone's full-time job. 
 ### 2. Omniscient
 
 - **Best for:** Small CROs, lab suppliers and software companies that need contacts, outreach and a CRM together
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the whole company, including 1 inbox. Growth is $69, and it adds LinkedIn, hiring signals and 2 more inboxes. Otto, the AI agent, is $20 a month for each user
 
-[Omniscient](/) is an agentic CRM for business sales. It finds people who match your description, helps you write to them, and keeps every reply, meeting and quote on one record.
+[Omniscient](/) is an agentic CRM for business sales. It finds people who match your description, helps you write to them, and keeps every reply, meeting and quote on one record. An AI agent called Otto does much of the searching, drafting and note-taking. It's for teams that sell services, instruments or software to biotechs, and it isn't built for pharma reps who visit doctors.
 
-Suppose you run bioanalysis for early drug programs. You could ask Otto, Omniscient's AI agent, for heads of preclinical development at biotech companies in Massachusetts with 10 to 100 staff. You'd get names, titles and verified work emails. From there you can write each person a short note, and follow-ups end when somebody answers.
+#### Finding heads of preclinical at small biotechs
 
-Science sales are slow, and that's where the CRM side helps. A director may say, "Talk to us after our tox study reads out in June." You can set the reminder, add fields for therapy area and stage, and find the whole history when June comes.
+Say you run bioanalysis for early drug programs. Ask Otto for "heads of preclinical development at biotech companies in Massachusetts with 10 to 100 employees". You'll see 8 people to check before the full list, with names, titles and verified work emails. Titles vary at small biotechs, so mark a "VP of Research" as a Good fit if that person usually signs for your work.
+
+Otto can't filter by drug type or trial phase. If you've already picked companies from BioPharmGuy or NIH RePORTER, import them as a CSV with therapy area and grant number as fields, then look for people at each one.
 
 ![A request in Omniscient for heads of operations at companies of a certain size, with a list of matching leads below](/assets/blog/product/otto-find-leads.webp "Describe the role, the company size and the place, then choose who to keep")
 
-Here are Omniscient's main features:
+#### Noticing a company that's getting ready for trials
 
-- **Lead search in plain words:** by title, industry, headcount, revenue and location
+On Growth, search open jobs on employers' own job boards: "biotechs in California hiring their first head of clinical operations", or "job posts from the last 30 days that mention LC-MS". Each lead comes with a link to the post. A first clinical hire often means a study is being planned, so it's a fair reason to ask what support they'll need.
+
+#### Coming back when the data is ready
+
+Science sales are slow. A director may say, "Talk to us after our tox study reads out in June." After a video call, Otto writes that into the notes and suggests a next step with the month in it. You save it, set the close date to July, and filter deals by close date when summer comes.
+
+![Notes in Omniscient from a planning call, with a short summary, a What we learned list and a next step for each person](/assets/blog/product/call-notes.webp "Study dates and who decides would sit under What we learned")
+
+#### Tracking programs and studies
+
+There's no life sciences setup, so you'd create one from custom objects. Add Programs with Therapy area, Modality, Stage and Next milestone, and link each one to its company. Add Studies with Assay, Species and Report due date. A biotech with three programs then has three records, and each quote is tied to the right one.
+
+For the pipeline, stages such as Scoping call, Protocol draft, Quoted, Approved and Study running are close to how this work is sold. Ask Otto "Which quoted studies have a milestone before September?" to get the list with the last email from each.
+
+![The fields on an object in Omniscient, with their data types and a New field button](/assets/blog/product/data-model.webp "Each object has its own fields, so a program can hold therapy area and next milestone")
+
+Here are Omniscient's main features for selling to life sciences companies, and the plan each needs:
+
+- **One lead list (every plan):** describe your ideal biotech and the job title you sell to, and matches keep arriving
+- **Searches in plain words (AI add-on):** more lists, by title, industry, headcount, revenue and location
 - **New contacts every month:** 1,000 on Growth or 100 on Starter, and another 1,000 for $30
-- **Email sequences from your own mailbox:** with LinkedIn steps if you'd like them, keeping in mind that LinkedIn [forbids unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387)
-- **Custom objects:** track programs, studies or quotes beside each company
-- **Call notes and meeting briefs:** from Google Meet, Zoom or Teams transcripts
-- **Hiring signals:** a biotech recruiting its first clinical operations lead is getting ready for something
+- **Email sequences (Starter):** from your own mailbox, Monday to Friday in the recipient's time zone
+- **LinkedIn steps (Growth):** if you'd like them, keeping in mind that LinkedIn [forbids unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387). You can send each one by hand
+- **Custom objects (free):** up to 50 kinds of record, such as programs, studies or compounds
+- **Call notes and meeting briefs (AI add-on):** from Google Meet, Zoom or Teams transcripts
+- **Hiring signals (Growth with the AI add-on):** roles, techniques and tools named in job posts
+- **Job changes:** a monthly check that shows when a scientist you know moves to another biotech
 
 **Pros**
 
 - **Three jobs in one plan:** You won't need a separate database, email tool and CRM.
-- **It suits careful outreach:** Small lists and personal notes work well with scientists.
+- **It suits careful outreach:** You can write to 20 people with a personal line each, and still have follow-ups that stop on a reply.
+- **Contacts stay useful when they move:** A director who joins a new company may bring you a second customer.
 - **The price is on the page:** A team of 5 pays $169 a month on Growth, with the AI agent for everyone.
 
 **Cons**
 
 - **No pipeline or trial data:** It can't filter by drug type or phase, so pair it with a grant search or BioPharmGuy.
 - **Not a tool for pharma reps:** It has no sample records, approved content library or prescriber data.
-- **No sales phone built in:** Calls happen in another app.
+- **No sales phone built in:** Calls happen in another app, and Aircall or Dialpad can be connected for lookups.
+- **Outside the United States, test first:** The contact data is strongest there, so try 25 people before you plan a European campaign.
 
-Choose it if your customers are companies and you want to get started this month. A field force that visits doctors should look at Veeva or Salesforce Life Sciences Cloud.
+Choose it if your customers are companies and you want to get started this month. One person selling pays $89 a month on Growth with the AI agent. If you need news about each biotech's programs and trials, Zymewire is made for that. A field force that visits doctors should look at Veeva or Salesforce Life Sciences Cloud.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-pharma-and-life-sciences-sales-tools&start=crm
@@ -426,7 +451,7 @@ Let's say you run a small lab near Boston that does bioanalysis.
 ```steps
 1. Search for the grants: In RePORTER, choose Massachusetts, fiscal year 2026 and the SBIR codes R43 and R44. That gives 124 projects at 99 organizations.
 2. Read the aims: Keep the ones that will need your kind of work in the next year. Perhaps 40 of the 99 do.
-3. Find two people at each: The project lead is named. Look for whoever runs preclinical or clinical operations too. That's 80 people, well inside the 1,000 new contacts a month on Omniscient's Growth plan.
+3. Find two people at each: The project lead is named. Look for whoever runs preclinical or clinical operations too, for example by asking Omniscient for "heads of preclinical development" at those companies. That's 80 people, well inside the 1,000 new contacts a month on its Growth plan.
 4. Write about their project: Mention the aim you can help with, one example of similar work and a simple question.
 5. Follow the milestones: Note when the next phase could start, and check in a month before it.
 ```
@@ -437,7 +462,9 @@ A first email could look like this:
 
 > Hi Dr. Lindgren, I read the summary of your SBIR project on inhaled peptides. Aim 2 mentions plasma levels in two species. We've done that assay for three other peptide programs, usually in about four weeks. Would it help to see how we handled stability?
 
-![A note in Omniscient with what was learned on a call and the next steps for each person](/assets/blog/product/call-notes.webp "After a science call, the details and the next steps are written down for you")
+After the first call, compare what you heard with the aims in the grant. If your meetings are on a connected calendar, Omniscient's brief for the next one lists what's still open, so you can answer the assay question before you talk about price.
+
+![A prep brief in Omniscient with why the meeting is happening, who is coming, open items and questions to ask](/assets/blog/product/meeting-prep.webp "Open items from the first science call carry over to the second")
 
 ### A few rules for teams that promote medicines
 
@@ -450,7 +477,7 @@ These are US federal rules, and other countries and states have their own. Your 
 ## Which life sciences sales tools should you choose?
 
 - **You run business development at a CRO or CDMO:** Zymewire for early signals.
-- **You're a small supplier with one or two people selling:** [Omniscient](/), plus a BioPharmGuy list and NIH RePORTER.
+- **You're a small supplier with one or two people selling:** [Omniscient](/) for the contacts, emails and study pipeline, plus a BioPharmGuy list and NIH RePORTER.
 - **You'd like large drug companies to find you:** Scientist.com.
 - **You're licensing out a program:** Inpart.
 - **You have a medicine on the market and a field team:** Veeva Vault CRM, or Life Sciences Cloud if Salesforce is already your home.

@@ -15,7 +15,7 @@ Quo, which was called OpenPhone until it changed its name, keeps your team's cal
 
 With the two connected, each call and text is saved on the right customer, and the person's name appears when they ring. Anyone on the team can pick up the conversation without asking around.
 
-This guide compares the 11 best CRMs for Quo users. You'll see what each one saves from your calls, the main features, the pros and cons, and the price for a team of three. Nine have a direct Quo connection and one connects through Zapier. The last, Omniscient, doesn't connect at all, and its section explains which teams it still suits.
+This guide compares the 11 best CRMs for Quo users. You'll see what each one saves from your calls, the main features, the pros and cons, and the price for a team of three. Nine have a direct Quo connection and one connects through Zapier. The last, Omniscient, has no direct Quo connection, and its section explains which teams it still suits.
 
 ## What to look for in a CRM for Quo
 
@@ -149,55 +149,72 @@ Pipedrive is a strong choice if you spend as much time following up on quotes as
 
 ### 3. Omniscient
 
-- **Best for:** B2B teams that sell in video meetings and by email
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that take the first call in Quo and then sell through video meetings and email
+- **Pricing:** [From $19 a month](/pricing/) for your whole team with 1 connected inbox, or $69 on Growth with 3 inboxes and LinkedIn. Otto, the AI agent, is another $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM for the whole sale, from finding leads to closing deals. It has no phone line and no Quo connection. If most of your day is calls and texts, any of the other ten CRMs will suit you better.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It keeps your companies, people and deals in one record, and its AI agent, Otto, finds new buyers, writes up meetings and suggests updates to your deals.
 
-It's worth considering if Quo only handles first contact. In many B2B companies, someone calls with a question, and the sale then moves to video meetings and email.
+It has no direct Quo connection and no phone line of its own. Your calls, texts and voicemails stay in Quo, so this CRM only suits you if the phone is the first step of a longer sale. If most of your day is calls and texts, any of the other ten tools will fit better.
 
-Omniscient writes notes from Zoom, Google Meet and Teams meetings and suggests what to change on the deal. If an important conversation happened by phone, you can upload the recording and get notes from that too.
+The examples below are for a company that sells door access systems to property managers. A building manager calls on the Quo number, a site review follows on Zoom, and the quote goes out by email.
 
-![Notes and next steps on a deal after a meeting in Omniscient](/assets/blog/product/deal-timeline.webp "Meetings, emails and call notes on one deal")
+#### Turn a recorded phone call into notes on the deal
 
-It also finds new customers. You describe who you're looking for, such as "property managers with more than five buildings in Tampa", and get a list with work emails. When you open someone's LinkedIn profile, your history with them appears beside it.
+When a call matters, you can add it to the customer's record by hand. Open the meeting in Omniscient and upload the recording, up to 500 MB, or a transcript saved as a .txt, .vtt or .srt file. Otto writes a summary, a list of what you learned and the next steps for each side.
 
-![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "Your history with someone, next to their profile")
+Say the manager tells you on the phone, "We have 12 doors, and the owner has to approve anything over $20,000." The notes keep the door count and the approval limit. Whoever runs the site review can read both before it starts, without listening to the call.
 
-Here are Omniscient's main features:
+Zoom, Google Meet and Microsoft Teams calls take less work, because Otto reads the transcript the meeting tool makes. The notes below came from a Google Meet transcript:
 
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+![Notes from a rollout planning call in Omniscient, with a summary, what was learned and next steps for each person](/assets/blog/product/call-notes.webp "A half-hour call, written up with a next step for each person")
+
+#### Update the deal from what the customer said
+
+After the call, Otto suggests changes to the stage, amount, close date and next step. Each one shows the sentence it came from. If the property manager says, "We need the new readers in before the tenants move in on June 1," you'll see a new close date with that quote beside it. Press the check mark to save it, or the X to dismiss it.
+
+![A deal in Omniscient with a suggested close date and a suggested next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggested changes, waiting beside the current values")
+
+#### Keep the email half of the conversation
+
+Connect Gmail or Outlook, and choose how far back to read, from one week to one year. Emails and calendar meetings are then filed under the right person, company and deal. Starter connects 1 inbox for the team and Growth connects 3, so pick the addresses that send quotes.
+
+On a deal, the **Activity** tab lists those emails and meetings in date order with the call notes between them. A note you type after a Quo call goes on the same record.
+
+![The Activity tab of a deal in Omniscient, with an upcoming meeting, an email and call notes](/assets/blog/product/deal-timeline.webp "Meetings, emails and call notes on one deal, newest first")
+
+#### Find the next property managers to call
+
+Type "Property managers at real estate companies with 20 to 200 employees in Tampa", and Otto searches 808 million professionals by job title, industry, size and place. It shows 8 people first. You mark each one **Good fit** or **Not a fit**, and then it builds a list of 25 to 500 with verified work emails. Searches like this are part of the AI add-on. Without it, every plan still has one lead list that follows the ideal customer you describe.
+
+Verified mobile numbers can be looked up too, and each one uses 10 of your monthly contacts. That's worth knowing if you plan to call people from Quo, since 1,000 contacts on Growth would cover 100 mobile numbers.
+
+Here are Omniscient's main features for a team that also uses Quo:
+
+- **Uploaded recordings and transcripts (AI add-on):** notes and next steps from a call you saved elsewhere
+- **Meeting notes (AI add-on):** from Zoom, Google Meet and Teams transcripts, with no bot in the call
+- **Meeting briefs (AI add-on):** who's coming, where the deal stands and what to ask, up to a day ahead
+- **Email and calendar sync (Starter):** up to a year of history from 1 inbox, or 3 on Growth
+- **Follow-up workflows (Starter):** emails that stop when someone replies, books a meeting or unsubscribes
+- **New contacts (Starter):** 100 building and property managers a month with verified work emails, or 1,000 on Growth
+- **Pipeline (free):** your own stages, a win chance for each one, and board, table and calendar views
+- **Chrome extension (free):** saves people from LinkedIn and shows their record beside Gmail
+- **CSV import (free):** up to 5,000 contacts a file, which is the way to bring your phone contacts over
 
 **Pros**
 
-- **Meetings become updates:** [Notes and suggested deal changes](/product/meetings/) save reps from typing up calls.
-- **Accepts uploaded recordings:** A phone call can still be added to the deal.
-- **Lead finding on both plans:** You can [build a list of new customers](/product/find-leads/), with 1,000 new contacts a month on Growth.
+- **A saved phone call still counts:** You can upload the recording and get the same kind of notes as a video meeting.
+- **Quotes behind each suggestion:** You can check a new date or amount against the customer's own words.
+- **One price for the CRM:** All three people can log in on a $19 or $69 plan, and only those who use Otto need the add-on.
+- **New buyers as well as records:** You can search for companies to call and email from the same place.
 
 **Cons**
 
-- **No Quo connection:** Calls and texts won't be logged automatically.
-- **No phone line:** You can't call from it, and texts are only a step in an outreach sequence.
-- **Meeting notes raise the bill:** They need the AI agent. With it, three people on Growth pay $129 a month, more than the other general CRMs in the table.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **No Quo connection:** Calls, texts and voicemails aren't logged, so you'd add the important ones yourself.
+- **No dialer:** You can't click a number and call from it, as you can with HubSpot, Attio or Salesforce.
+- **Notes need the add-on:** With Otto for all three people, Growth is $129 a month.
+- **Three inboxes at most:** That covers a team of three on Growth, but a larger team would have to choose.
 
-Omniscient isn't suited to a local service business like the pool company in this guide. It's a better match for a B2B team that books meetings and wants more of them.
+Omniscient suits a B2B team that books meetings from its calls and wants more of them. Three people pay $129 a month on Growth with Otto for everyone, or $89 if one person uses it. For a local service business such as the pool company in this guide, monday CRM or Housecall Pro is the better choice. For full call and text history on each contact, pick HubSpot or Attio.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-quo&start=crm
@@ -529,7 +546,7 @@ If you record calls, tell people at the start. The rules depend on where you and
 
 HubSpot is the best CRM for Quo for most small teams, thanks to its two-way contacts and click-to-call. If there are exactly three of you, Attio offers a similar connection for free. For calls that turn into visits, monday CRM is the better choice, and Housecall Pro is the step up when you have a full crew to schedule.
 
-Choose Pipedrive if you follow up on a lot of quotes, HighLevel if you run an agency, JobTread if you build or remodel, and Nutshell if you'd like the setup done for you. If the phone is only the first step and you sell through meetings, consider [Omniscient](/).
+Choose Pipedrive if you follow up on a lot of quotes, HighLevel if you run an agency, JobTread if you build or remodel, and Nutshell if you'd like the setup done for you. If the phone is only the first step and you sell through meetings, consider [Omniscient](/), which writes notes from Zoom, Meet and Teams calls and from recordings you upload.
 
 Once you've picked one, connect your main line only and make a few test calls this week. It's a small start, and it will show you quickly whether your team has what it needs.
 
@@ -550,5 +567,5 @@ A: Attio and Zoho CRM are both free for three people, and HubSpot is free for tw
 ```
 
 ```cta
-Turn your next meeting into notes and find your next customers. Start free in Omniscient with the CRM and 25 contacts.
+Get notes, next steps and suggested deal updates from your next Zoom, Meet or Teams call. Start free in Omniscient with the CRM and 25 contacts.
 ```

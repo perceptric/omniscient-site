@@ -78,7 +78,7 @@ A listing in Pipedrive's Marketplace doesn't mean LinkedIn has approved the exte
 2. Does anything run on LinkedIn without a click from the user?
 3. Has a customer's account been restricted, and what happened next?
 
-A vendor with a clear answer to each one is a safer choice. If the replies are vague, logging people by hand is the lower-risk option. The same check applies to the extension of any CRM, including Omniscient's, which saves the person you're viewing when you click.
+A vendor with a clear answer to each one is a safer choice. If the replies are vague, logging people by hand is the lower-risk option. The same check applies to the extension of any CRM, including Omniscient's, which saves the people on the page in front of you when you click.
 
 ## Log LinkedIn conversations by hand
 
@@ -142,11 +142,25 @@ Pipedrive works well if you like its visual pipeline and your LinkedIn needs sto
 
 If your team works in Sales Navigator all day, choose a CRM from LinkedIn's partner list and check which plan the link needs. [HubSpot](/blog/hubspot-crm-review/) and [Salesforce](/blog/salesforce-review/) are both on it.
 
-[Omniscient](/) is worth a look if logging takes up too much of your week. It's an agentic CRM that saves emails and meetings to the right record. It also writes call notes and suggests the new stage and next step after a call. For LinkedIn, it can put [steps in your To do](/product/outreach/) so you send each message yourself on the right day. It can also send requests and messages from your own account and bring the replies into your inbox.
+[Omniscient](/) is an agentic CRM with its own LinkedIn extension and LinkedIn steps in its workflows. It's worth a look if logging takes up too much of your week.
 
-It has limits here too. It doesn't read profiles in the background, it isn't on LinkedIn's partner list, and LinkedIn's rules on automation apply to its automatic steps. If you're already happy with Pipedrive, the setup in this guide will probably cover what you need.
+### How Omniscient handles the LinkedIn work
 
-![A deal timeline in Omniscient with an upcoming meeting, a synced email and the notes from a call](/assets/blog/product/deal-timeline.webp "A deal timeline in Omniscient, with emails and meetings saved to the deal")
+**Saving the person.** Open a profile with the Chrome extension on, and the side panel shows their name, title, company and start date. You pick a stage and a list, type the note, and press Save to Omniscient. For the translation agency, that note could be the head of legal ops explaining that their current agency loses the numbering. It then looks up the work email and company website, which saves you from pasting links into fields. You can also save up to 10 people at once from a LinkedIn or Sales Navigator search.
+
+![A LinkedIn profile beside the Omniscient side panel, with a stage, a list, a note and a Save to Omniscient button](/assets/blog/product/extension-save-profile.webp "The stage, list and note are saved with the person, in one click")
+
+**Writing to them.** [A workflow](/product/outreach/) can hold both channels: an email on day 1, a connection request on day 4, and a message once they accept. You choose how the LinkedIn steps are sent. By hand, each one waits in a To do list, and Insert puts your team's text into the open message box so you can read it and press Send. On Growth, Omniscient can send them from your own account, by default up to 15 requests and 40 messages a day. The workflow stops for anyone who replies.
+
+![A list of 3 LinkedIn messages to send in the Omniscient side panel, with names, titles and a Start button](/assets/blog/product/extension-to-send.webp "Today's LinkedIn messages, which you go through and send yourself")
+
+**Seeing the deal.** Once you move to email or a call, those land on the deal too, as long as the inbox is connected. Starter connects 1 inbox for the team and Growth connects 3. With the AI add-on, Otto writes up the call and suggests the next step, such as "Send a sample with the numbering kept".
+
+![A deal timeline in Omniscient with an upcoming meeting, a synced email and the notes from a call](/assets/blog/product/deal-timeline.webp "What happens after LinkedIn: the meeting, the email and the call notes on one deal")
+
+The extension and the CRM are free with 25 new contacts. Emails from a workflow need [Starter, at $19 a month](/pricing/) for the whole team. Automatic LinkedIn sending needs Growth, at $69 with 1 account, and Otto is $20 a month for each person who uses it. The agency's four people would pay $69, or $109 if the two who sell use Otto.
+
+It has limits here too. It saves only what's on the page when you click, it isn't on LinkedIn's Sales Navigator partner list, and LinkedIn's rules on automation apply to its automatic steps. The extension is installed from a downloaded file, because it isn't in the Chrome Web Store yet. If you're already happy with Pipedrive, the setup in this guide will probably cover what you need.
 
 ## Conclusion
 
@@ -166,5 +180,5 @@ A: Not through the lead form sync. Some Marketplace extensions say they do this.
 ```
 
 ```cta
-Save emails and meetings to the right deal automatically. Try Omniscient free.
+Save people from LinkedIn and keep their emails and meetings on the same deal. Try Omniscient free.
 ```

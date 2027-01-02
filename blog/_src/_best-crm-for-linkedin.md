@@ -70,57 +70,75 @@ Capsule | capsulecrm.com | Pulls details | Not listed | [$0 for 2 users](https:/
 ### 1. Omniscient
 
 - **Best for:** Teams that find customers on LinkedIn and close them by email or on a call
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, and the Chrome extension is free. Growth, at $69, adds automatic LinkedIn sending from 1 account. Otto, the AI agent, costs each user $20 a month
 
-[Omniscient](/) is an agentic CRM that covers the whole sale, from the first lead to the closed deal. On LinkedIn, you open a profile, click the [Chrome extension](/product/chrome-extension/) and save the person. It looks up their work email as it does.
+[Omniscient](/) is an agentic CRM for B2B sales teams, with a side panel that opens next to LinkedIn and Sales Navigator. The panel saves people, finds their work email and shows what your team already knows about them. An AI agent, called Otto, writes outreach emails and call notes, and suggests changes to your deals.
 
-If your team already knows them, their record opens beside the page instead. You'll see past emails and meetings before you write, so nobody introduces themselves to an existing contact.
+Here's what each part of that looks like while you're on LinkedIn. The examples use the two-person cybersecurity firm from the routine further down.
 
-You can also save people from a search on LinkedIn or Sales Navigator, up to 10 per click:
+#### Saving one person, or ten
 
-![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Save up to 10 people from a search in one click")
+Open a profile and press Save to Omniscient. The panel copies the name, title, company, location, start date, past jobs and school. You can pick a stage and a list, and type a note such as "posted about old admin accounts". After you save, it looks up the person's work email.
 
-There are two ways to message them. Omniscient can line up the LinkedIn messages for you to send by hand. It can also send connection requests and messages from your LinkedIn account, combined with your emails. That second option belongs in the "It acts for you" row above, so review LinkedIn's rules before you turn it on.
+On a search page, it lists everyone in view, so you can tick the people you want. It saves up to 10 per click, and anyone you already have is marked "In Omniscient". The same works for a company's People tab and for the people who commented on or reacted to a post.
 
-Everyone you save is kept in one list with their company, job title and last contact:
+![Ten people from a LinkedIn search in the Omniscient side panel, with nine ticked and one marked In Omniscient](/assets/blog/product/extension-search-list.webp "Nine new people to save, and one your team already has")
 
-![A list of people in Omniscient with their companies, job titles and last contact](/assets/blog/product/people-list.webp "Saved people, with their company and the last time you spoke")
+Each of these is your own click. The extension doesn't scroll or visit profiles for you.
 
-Here are Omniscient's main features:
+#### Knowing who's worth a message
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+Every saved person gets a fit score out of 100, based on the ideal customer you've described. Job title counts most, followed by seniority and industry. You can open the score to see why.
+
+![A fit score of 92 in the Omniscient side panel, with matches for title, seniority, industry and place, and a company size that's close](/assets/blog/product/extension-fit-score.webp "The score lists each rule it checked and how the person matched")
+
+Say your firm sells to IT directors at companies with 51 to 200 people. A director at a company of 230 would show "close" for size and still score well. A student who liked the same post would score under 50, and you could leave them out.
+
+#### Seeing what your colleague already said
+
+If the person is in your CRM, the panel shows their record beside the profile. It has past emails and meetings, open deals and notes. When your business partner has already sent that IT director a price, you'll see it before you introduce yourself. You can also change the deal from there, including its stage, amount, close date and next step.
+
+![A LinkedIn profile next to the Omniscient side panel, which shows an open deal at Proposal and the latest emails and meetings](/assets/blog/product/extension-activity.webp "The open deal and the last few conversations, next to the profile")
+
+#### Sending the message
+
+There are two ways, and they carry different levels of risk.
+
+- **By hand:** You write in the panel or pick one of your team's templates, and press Insert. The text goes into LinkedIn's message box, where you can change it and press Send yourself. If a workflow has several messages waiting, the panel lists the people and takes you from one to the next.
+- **Automatically, on Growth:** A workflow sends requests and messages from your LinkedIn account, along with your emails. The defaults are 15 requests and 40 messages a day, and never more than 80 requests in a week. This belongs in the "It acts for you" row above, so read LinkedIn's rules before you turn it on.
+
+![A message placed in LinkedIn's chat box from the Omniscient side panel, with a note to press Send on LinkedIn](/assets/blog/product/extension-insert.webp "Insert fills in the message, and you press Send on LinkedIn")
+
+Once someone writes "sounds interesting, let's talk in January", you'd save the reply, open a deal and set its next step. From then on, you can continue by email, and that conversation is added to the same record.
+
+Here are Omniscient's main features for LinkedIn selling, with the plan each one needs:
+
+- **Chrome extension (free):** profiles, searches, People tabs and post comments, up to 10 people per click
+- **Work emails (free):** 25 in total on the free plan, 100 a month on Starter and 1,000 on Growth
+- **Fit score with reasons (free):** 75 and up is strong, and under 50 is weak
+- **LinkedIn automation (Growth):** 1 account included, and $50 a month for each extra one
+- **Email workflows (Starter):** follow-ups from your own mailbox that stop at a reply
+- **Job changes (Starter):** saved people are checked monthly, so you hear when a contact moves
+- **Email and calendar sync (Starter):** 1 inbox, or 3 on Growth, matched to the people you saved
+- **One lead list (free):** people who fit your ideal customer, found for you outside LinkedIn
+- **More lead lists (AI add-on):** searches typed to Otto in a sentence
+- **Call notes (AI add-on):** from Google Meet, Zoom or Teams transcripts, with no bot in the call
 
 **Pros**
 
-- **Work emails included:** You can move a conversation to email without a separate lookup tool.
-- **Shared team history:** The extension shows what your coworkers already know about a person.
-- **A choice about sending:** You decide whether LinkedIn messages go out by hand or automatically.
-- **The full sale in one plan:** Growth has leads, email outreach, a pipeline board and one LinkedIn sender, at $69 a month for the whole team.
+- **A work email with the profile:** You can move a conversation off LinkedIn without paying for a separate lookup tool.
+- **Duplicates are marked before you save:** Your partner's contacts show as "In Omniscient" in the search list.
+- **You choose how messages go out:** Each LinkedIn step can be sent by hand or automatically.
+- **A useful free plan:** The extension and the CRM cost nothing, with 25 work emails to try it on.
 
 **Cons**
 
-- **Partial LinkedIn inbox:** It brings in replies and doesn't copy your whole message history.
-- **The AI agent is charged per person:** Otto is $20 a month for each teammate who uses it, on top of the plan.
-- **Extra LinkedIn senders cost more:** Each one beyond the sender in Growth is $50 a month.
-- **Manual extension install:** It isn't in the Chrome Web Store yet, so adding it takes a few extra steps.
+- **Partial LinkedIn inbox:** It brings in replies and doesn't copy your whole message history. Clarify saves more of it.
+- **LinkedIn templates are yours to write:** Otto writes emails, and it doesn't write LinkedIn messages.
+- **Extra LinkedIn senders add up:** Three accounts on Growth cost $169 a month before the AI agent.
+- **Manual extension install:** It isn't in the Chrome Web Store yet, so you add it from a downloaded file.
 
-Omniscient fits best if LinkedIn is a main source of new customers. Two people pay [$109 a month](/pricing/) on Growth with the AI agent for both. If you mostly want to stay in touch with people you know, Dex is cheaper and designed for that.
+Omniscient fits best if LinkedIn is a main source of new customers and the sale then moves to email or a call. A two-person firm pays [$109 a month](/pricing/) on Growth when both use Otto. If you mostly want to stay in touch with people you know, Dex is cheaper and designed for that.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-linkedin&start=crm
@@ -484,9 +502,9 @@ Yes, although the file contains less than it used to.
 
 For that reason, importing every connection isn't worth the effort. Choose the 50 people you'd most like to work with and save them properly.
 
-You can also start from the other direction and have the CRM find people who fit a description. This is how it looks in Omniscient:
+You can also start from the other direction and have the CRM find people who fit a description. In Omniscient, every plan has one lead list that follows your ideal customer. With the AI add-on, you can also type a search to Otto, its AI agent, and check 8 people before the full list is built:
 
-![Leads found by Otto with their company, role and the reason each one fits](/assets/blog/product/otto-find-leads.webp "People who match a description, with the reason each one fits")
+![A search for heads of operations at Midwest logistics companies in Omniscient, with 48 leads listed by name, title and company](/assets/blog/product/otto-find-leads.webp "A description of 200 to 2,000-person logistics companies, answered with 48 people")
 
 ## A 20-minute LinkedIn routine
 
@@ -514,7 +532,7 @@ The right choice depends on how you use LinkedIn:
 - **To save LinkedIn chats in the CRM:** Clarify
 - **To use an official LinkedIn connection:** HubSpot with Sales Navigator
 - **To start without a budget:** Capsule
-- **To find customers and close them:** [Omniscient](/), which saves the person, finds their work email and follows up until there's a deal
+- **To find customers and close them:** [Omniscient](/), which saves up to 10 people per click with their work emails, then follows up by email until they reply
 
 Try your first choice with the 20-minute routine for two weeks. By then you'll know whether it fits your day, and you'll have a list of people who are expecting to hear from you.
 

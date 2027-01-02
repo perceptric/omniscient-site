@@ -222,7 +222,16 @@ search | No reply | They may still join. Have another task ready in case they do
 
 You can automate part of it. If people book through Calendly, open the meeting's details on the Calendar page after the start time and select **Mark no-show**. Calendly's Automations can then send your no-show email, and that person won't receive the thank-you message meant for people who attended. Automations aren't on every plan, so check yours first. You'll still need to mark each no-show by hand.
 
-A CRM can help with reminders and keep the history in one place. In [Omniscient](/product/workflows/), an agentic CRM, a workflow can start when a meeting is booked and send an email your team wrote, so the "one restaurant or all three?" question goes out every time. Following up on the no-show itself is still a job for you.
+A CRM can cover the same ground and keep the history in one place. In [Omniscient](/product/workflows/), an agentic CRM, Ruben could build two workflows, each with emails he wrote himself:
+
+- **When a meeting is booked:** send the "one restaurant or all three?" question to Lucia. Her answer is saved on her record, next to the meeting it belongs to.
+- **When a meeting is missed:** Ruben marks the meeting as a no-show, and the workflow sends template 2 with two new times. Then it waits 9 days and sends template 12.
+
+The second email only goes out if it's still needed, because the workflow ends for anyone who replies or books a new meeting. That means a chef who rebooks on day two never receives the final note.
+
+![The Workflows page in Omniscient with a Demo no-show follow-up and a Follow up on proposals workflow marked Live, and a New lead from the website workflow marked Draft](/assets/blog/product/workflows-list.webp "A no-show follow-up running beside other sales follow-ups")
+
+It works with meetings from your Google or Microsoft calendar, including the ones people book through Calendly. You'd need the Starter plan, at $19 a month for the whole team with one inbox connected. Marking the no-show is still a step you do by hand, as it is in Calendly.
 
 Templates 2 and 12 are the safest ones to automate, since they change very little from person to person. Write the others yourself, because they depend on what you know about the buyer.
 

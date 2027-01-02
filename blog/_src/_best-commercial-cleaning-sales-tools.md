@@ -38,7 +38,7 @@ The price is the lowest published one, before any short-term discount.
 ```tools
 Tool | Domain | The job | Starting price | Best for
 CleanGuru | cleanguru.com | Bids and proposals | [$79 a month](https://www.cleanguru.com/plans-pricing/) | Pricing a walkthrough with confidence
-Omniscient | tryomniscient.com | Contacts, outreach and CRM | [From $19 a month for the whole team](/pricing/) | Reaching property and office managers
+Omniscient | tryomniscient.com | Finds managers, emails them, tracks contract dates | [From $19 a month for the whole team](/pricing/) | Reaching property and office managers
 Route Exchange | getroute.com | Subcontract work | [$0](https://exchange.getroute.com/pricing) | Filling evenings with work from larger cleaning firms
 Convex | convex.com | Property data | [Custom](https://www.convex.com/solutions-facilities-janitorial-industry) | Sales teams with a big territory
 Google Business Profile | google.com | Local search | [$0](https://business.google.com/us/business-profile/) | Being found by offices nearby
@@ -85,39 +85,65 @@ CleanGuru is the first tool to buy if you lose sleep over pricing. A company wit
 
 ### 2. Omniscient
 
-- **Best for:** Reaching the people who choose cleaners, and remembering when to go back
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Reaching the people who choose cleaners, and knowing when each contract ends
+- **Pricing:** [From $19 a month](/pricing/) for everyone at your company, with 1 inbox connected. Growth is $69, with 3 inboxes and LinkedIn. Add $20 a month for each person who uses the AI agent
 
-[Omniscient](/) is an agentic CRM that builds a list of the right contacts, sends the first emails and follow-ups, and keeps track of every reply. Its AI agent, Otto, does the searching and the record keeping.
+[Omniscient](/) is an agentic CRM, which is a shared list of contacts and deals with an AI agent built in. The agent is called Otto. For a cleaning company, it finds property and facilities managers, emails them from your address, and keeps each bid, walkthrough and contract date on the right building.
 
-You could ask for "property managers and facilities managers at companies with offices in Tampa, 50 to 300 employees". Pick the people who fit, and it finds verified work emails and writes a first draft for each one. When someone says "we're under contract until September", you save the date on their record and set a reminder for July.
+It handles the sale only. Once you've won the building, you'd price, schedule and inspect it somewhere else.
 
-![A list of people in Omniscient with their work email, job title and company](/assets/blog/product/people-list.webp "Each contact is linked to its company, so two people at one building stay together")
+#### Find the person who hires the cleaner
 
-Here are Omniscient's main features:
+Ask Otto for "Property managers, facilities managers and office managers at companies in Tampa with 50 to 300 employees". It shows 8 people to check. Mark a residential property manager as Not a fit and a medical office manager as Good fit, and the full list of 25 to 500 people follows your choices. Everyone saved comes with a verified work email.
 
-- **Lead finding:** describe the job title, city and company size
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email from your own mailbox:** with follow-ups that stop at the first reply
-- **LinkedIn steps:** automatic or by hand. LinkedIn's rules [don't allow unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so by hand is the careful choice
-- **Website visitors:** see which companies looked at your site
-- **Custom fields:** contract end date, square feet, nights a week
-- **Reminders and automations:** start a follow-up when a bid reaches a certain stage
+That kind of typed search comes with the AI add-on. If you only need one list, every plan has it: set the job titles, city and company size you clean for, and new matches keep arriving. On Starter, that's up to 100 managers a month for $19.
+
+If you already have a building in mind, open the tenant's website with the Chrome extension on. Pick Operations, and the panel lists people who work there. The example below shows the same panel with Sales picked.
+
+![A company's website with the Omniscient panel beside it, showing department buttons, the company's email pattern and four people with work emails](/assets/blog/product/extension-find-people.webp "For a cleaning bid, Operations is usually the department to pick")
+
+#### Keep track of the contract end date
+
+Most managers will tell you they already have a cleaner. What you want from that reply is a date. In Settings, Data model, add four fields to Companies: Current cleaner, Contract ends, Square feet and Nights a week.
+
+Say a manager writes back, "We're with someone until the end of September." You set Contract ends to September 30. Then you save a view of companies sorted by that date and check it each Monday, so you call in July, about two months before. A field can also be set to Suggest, and Otto will propose the date from the email for you to accept.
+
+![The bottom of a company record in Omniscient, where Otto suggests changing Employees from 420 to 450, with a check mark and an X](/assets/blog/product/field-suggestion.webp "A suggested value waits beside the field. Contract ends would work the same way")
+
+#### Follow up after the walkthrough
+
+Cleaning has no ready-made industry setup for office contracts, so rename the default stages to match how you sell: Contacted, Walkthrough booked, Bid sent, Negotiating and Won. You can require the Amount field before a deal enters Bid sent, which keeps the board's totals honest.
+
+Then build a workflow that starts when a bid moves to Bid sent. It waits 3 days, checks for a reply, and sends a short email in the same thread if there isn't one. If the manager has replied, you get a notification.
+
+![A workflow in Omniscient that waits 3 days after a deal reaches Proposal, then notifies the owner if they replied or sends an email if they didn't](/assets/blog/product/workflow.webp "Here the trigger is a stage called Proposal. Yours could be Bid sent")
+
+Here are the main features a cleaning company would use, with the plan for each:
+
+- **One lead list (free):** managers who match your job titles, city and company size, added until the plan's contacts are used
+- **More lists on request (AI add-on):** for example, one for medical offices and one for property managers
+- **New contacts (Starter):** 100 a month with a verified work email, 1,000 on Growth, and another 1,000 for $30
+- **Email from your own mailbox (Starter):** up to 100 a day by default, with follow-ups that end at the first reply
+- **Custom fields (free):** Contract ends, Square feet, Nights a week, Current cleaner
+- **Saved views (free):** contracts ending soonest, or bids with no reply
+- **Website forms (Starter):** a quote request creates the person, the company and an owner on your team
+- **Website visitors (Growth):** the names of companies that looked at your site, with the pages they opened
+- **LinkedIn steps (Growth for automatic sending):** LinkedIn's rules [don't allow unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so sending them by hand is the careful choice
 
 **Pros**
 
 - **The list belongs to you:** You aren't buying a lead that five other cleaners received.
-- **It's good at the long wait:** A date eight months away won't be forgotten.
-- **Little typing:** Emails and meetings appear on the right record by themselves.
+- **Contract dates are searchable:** One sorted view tells you who to call this month.
+- **Little typing:** With an inbox connected, emails and walkthrough appointments appear on the right company by themselves.
 
 **Cons**
 
-- **It can't price a building:** Use CleanGuru or your own spreadsheet.
-- **No crew schedules, inspections or invoices:** It ends where the cleaning begins.
-- **Very small local businesses can be harder to find:** A family dental office may have no staff listed online, so a visit works better.
-- **No built-in phone dialer:** Pair it with a phone system if you call all day.
+- **It can't price a building:** Use CleanGuru or your own spreadsheet to turn square feet into hours.
+- **No crew schedules, inspections or invoices:** You'd keep Swept or a similar tool for the cleaning itself.
+- **Small local businesses are harder to find:** A family dental office may have no staff listed online, so a visit works better.
+- **No built-in phone dialer:** If you call all day, Aircall is the better tool for that part.
 
-Omniscient suits a cleaning company that wants mid-sized offices, property managers and multi-site clients. If you mostly clean small shops on one street, start with a free Google profile and your own two feet.
+Omniscient suits a cleaning company that wants mid-sized offices, property managers and multi-site clients. An owner working alone pays $39 a month on Starter with the AI agent, or $89 on Growth. If you mostly clean small shops on one street, a free Google Business Profile and visits in person will do more for you. Pipedrive is a simpler choice if leads already come in and you only need a pipeline.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-commercial-cleaning-sales-tools&start=crm
@@ -449,7 +475,7 @@ So here's a four-week plan that starts with your own map:
 ```steps
 1. Mark your current buildings: Draw a circle of about ten minutes around each one. Those circles are your best sales area.
 2. List 40 buildings inside them: Use Badger Maps, Convex or a walk around the block. Skip anything too big or too small for your crew.
-3. Find one name for each: Look for the office, property or practice manager. Omniscient can help with larger companies, and a friendly question at the front desk works for the rest.
+3. Find one name for each: Look for the office, property or practice manager. For a larger company, open its website with Omniscient's Chrome extension and pick Operations to see names and work emails. A friendly question at the front desk works for the rest.
 4. Contact ten a week: Send an email, then visit or call three days later. Mention the building you already clean nearby.
 5. Ask for the end date: If they're under contract, save the month and come back two months before.
 ```
@@ -466,7 +492,7 @@ One note if you also sell supplies. Most business-to-business sales calls are ex
 
 - **You're brand new:** Google Business Profile, Calendly's free plan and Route Exchange's free plan. The total is $0.
 - **You have leads but dread the pricing:** CleanGuru.
-- **You want offices and property managers you choose yourself:** [Omniscient](/) for the contacts and follow-up.
+- **You want offices and property managers you choose yourself:** [Omniscient](/) to build the list, send the emails and keep each contract end date.
 - **You like to sell in person:** Badger Maps, or Convex once you have a team.
 - **You want public buildings:** Euna OpenBids for your county, plus SAM.gov for federal ones.
 - **You're after whole buildings:** Reonomy to find the owner.
@@ -490,9 +516,9 @@ A: CleanGuru is a good first choice because it turns square feet and tasks into 
 Q: How long does it take to win a cleaning contract?
 A: It depends mostly on the current contract. A building with an unhappy manager may switch in a couple of weeks, while a happy one may wait until renewal. That's why saving the end date matters so much.
 Q: Do you need a CRM for a small cleaning company?
-A: Up to about 20 open conversations, a spreadsheet is fine. Once you start missing contract dates or forgetting proposals, a CRM like Omniscient or Pipedrive will pay for itself with one saved contract.
+A: Up to about 20 open conversations, a spreadsheet is fine. Once you start missing contract dates or forgetting proposals, a CRM such as Omniscient or Pipedrive can pay for itself with one saved contract. In either one, add a contract end date field and sort by it.
 ```
 
 ```cta
-Find the managers near the buildings you already clean. Start free in Omniscient with the CRM and 25 contacts.
+Find the managers near the buildings you already clean, and save the date each contract ends. Start free in Omniscient with the CRM and 25 contacts.
 ```

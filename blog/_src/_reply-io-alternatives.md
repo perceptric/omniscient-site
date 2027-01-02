@@ -57,7 +57,7 @@ Tool | LinkedIn | Calls | Texts
 {mailshake.com} Mailshake | [~ By hand] | [+ Built in] | [- Not listed]
 {outreach.io} Outreach | [= Included, ask how] | [+ Built in] | [+ Yes]
 {salesloft.com} Salesloft | [= Ask] | [~ Add-on] | [~ Add-on]
-{tryomniscient.com} Omniscient | [+ Automatic or by hand] | [- No] | [+ Yes]
+{tryomniscient.com} Omniscient | [+ Automatic or by hand] | [- No] | [- No]
 ```
 
 Automatic LinkedIn steps carry a risk with any tool. LinkedIn [doesn't permit unauthorized software](https://www.linkedin.com/help/linkedin/answer/a1341387) that acts for you, and it can restrict an account. If a rep has spent ten years building their network, let them send those messages by hand.
@@ -66,7 +66,7 @@ Automatic LinkedIn steps carry a risk with any tool. LinkedIn [doesn't permit un
 
 ```tools
 Tool | Domain | What it is | Starting price for several channels | Best for
-Omniscient | tryomniscient.com | Agentic CRM with outreach | [From $19 a month for the whole team](/pricing/) | Outreach tied to deals
+Omniscient | tryomniscient.com | Agentic CRM with email and LinkedIn outreach | [From $19 a month for the whole team](/pricing/) | Outreach tied to deals
 lemlist | lemlist.com | Multichannel outreach | [$109/user a month](https://www.lemlist.com/pricing) | The closest match
 La Growth Machine | lagrowthmachine.com | LinkedIn-first outreach | [€60 a month per sender](https://lagrowthmachine.com/pricing/) | Selling mainly through LinkedIn
 Klenty | klenty.com | Sales engagement platform | [$100 a month, billed yearly](https://www.klenty.com/sales-engagement-platform/pricing/) | Teams that call a lot
@@ -83,36 +83,72 @@ Salesloft | salesloft.com | Sales engagement platform | [Custom](https://www.sal
 ### 1. Omniscient
 
 - **Best for:** Small B2B teams that want their messages, meetings and deals together
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with email only. Growth is $69 and adds LinkedIn from 1 account, 3 inboxes and 1,000 new contacts, and the AI agent is $20 a month for each rep who uses it
 
-[Omniscient](/) is an agentic CRM that finds prospects, runs outreach and keeps track of deals. Its AI agent, Otto, can build a list from a plain description and draft the first message. Then a workflow sends the emails and texts and waits between steps.
+[Omniscient](/) is an agentic CRM that finds prospects, runs outreach and keeps track of deals. It covers two of Reply.io's channels, email and LinkedIn, and it replaces your contact database and CRM at the same time. Calls and texts aren't included.
 
-For LinkedIn, you can let the steps run by themselves or do them by hand. By hand, each message waits in a short list with the words filled in. You open the person's profile, read it, and send:
+#### Email and LinkedIn in one workflow
 
-![The Omniscient browser extension open beside a LinkedIn feed, with three people listed under 3 to send and a Start button](/assets/blog/product/extension-to-send.webp "Today's LinkedIn messages are lined up, and you send each one yourself")
+A sequence is called a workflow here. For the three reps selling cleaning to delivery and bus companies, it might look like this:
 
-Here are Omniscient's main features:
+```steps
+1. Day 1: An email to the fleet manager, in up to 3 versions so you can compare reply rates.
+2. Day 3: A LinkedIn connection request with a note of up to 200 characters.
+3. Day 5: If they accepted, a LinkedIn message. If not, a second email in the same thread.
+4. Day 9: A last short email, and a notification to the rep who owns the account.
+```
 
-- **Workflows:** emails, texts, LinkedIn steps and waits
-- **Prospect search:** 808 million professionals
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **LinkedIn accounts:** one sender on Growth, and $50 a month for another
-- **Sorted replies:** each with an owner and a label
-- **Notes from meetings:** written from Zoom, Google Meet and Teams transcripts
+Anyone who replies, books a meeting or unsubscribes leaves the workflow at that point. It also sends at most 2 first emails a day to one company, which keeps three colleagues at the same bus depot from hearing from you at once.
+
+![The start of an Omniscient workflow, with a trigger, a 3-day wait and a branch that checks for a reply before sending the next email](/assets/blog/product/workflow.webp "Waits and branches work the same way for outreach and for deal follow-ups")
+
+#### LinkedIn, automatic or by hand
+
+You can let LinkedIn steps send from your account, at 15 requests and 40 messages a day by default and never more than 80 requests a week. Or you can keep them by hand. Then each message waits in a list beside LinkedIn with the words filled in, and you open the profile, press Insert and send it yourself:
+
+![The Omniscient side panel beside a LinkedIn feed, with three people listed under 3 to send and a Start button](/assets/blog/product/extension-to-send.webp "Today's LinkedIn messages are lined up, and you send each one yourself")
+
+Your team writes the LinkedIn text, using fields such as first name and company. Otto, the AI agent, can write the emails.
+
+#### New people without a second subscription
+
+Reply.io's 50 live data credits won't cover 600 new people a month. On Growth, you type "Fleet managers at bus and delivery companies in New Jersey with 50 to 1,000 employees", and [Otto builds the list](/product/find-leads/) with verified work emails. The 1,000 contacts a month leave room for the three reps to grow, and unused ones carry over.
+
+#### Replies, sorted and tied to a deal
+
+Each reply is labeled Interested, Not interested, Out of office or Other. An interested one can get the rep's Calendly or Google Calendar booking link about 3 minutes later. Out-of-office replies pause the workflow until the day after the person returns.
+
+The Runs tab shows where everyone is. In this one, nine emails went out, three people answered and four are waiting on a later step.
+
+![The Runs tab in Omniscient, with 9 emails sent and 3 replies for one step, and four people with their status and next step date](/assets/blog/product/workflow-runs.webp "Sent and replied counts for each email, and each person's next step")
+
+Here are Omniscient's main features for a Reply.io user, with the plan each one needs:
+
+- **Email workflows (Starter):** unlimited emails, up to 50 steps, with opens, clicks and reply rates
+- **LinkedIn sending (Growth):** 1 account included, and $50 a month for each one you add
+- **A prospect list for your ideal customer (every plan):** it keeps filling until your contacts for the month are used
+- **Prospect searches you type (AI add-on):** 808 million professionals, by title, industry, size and place
+- **Reply sorting and email writing (AI add-on):** drafts use your own product facts and tone
+- **Mailbox protection (Starter):** SPF, DKIM and DMARC checks, and a pause when 3% of emails bounce
+- **Pipeline and forecast (Starter):** your own stages, win chances and targets by rep
+- **Call notes (AI add-on):** written from Zoom, Google Meet and Teams transcripts
+- **Aircall and Dialpad connections (Starter):** Otto can look up calls there when you ask
 
 **Pros**
 
-- **You choose how careful to be on LinkedIn:** One rep can automate while another sends by hand.
-- **The CRM is included:** A reply, a meeting and a deal end up on one record.
+- **You choose how careful to be on LinkedIn:** Steps can send by themselves or wait for the rep to send them.
+- **The CRM is included:** A reply, a meeting and a deal end up on one record, so there's no second system to sync.
 - **A new rep doesn't raise the plan price:** Teammates are unlimited on both plans, and you only add $20 if they want the AI agent.
+- **Contact data is part of the plan:** 1,000 verified contacts a month would be a separate purchase with Reply.io.
 
 **Cons**
 
-- **No phone dialer:** This matters if calling is a main channel. Klenty and Close are better for that.
+- **No calls or texts:** Two of Reply.io's four channels are missing. Klenty and Close are better if your reps use them.
+- **Three inboxes for the whole team:** Reply.io includes at least 5 mailboxes for each user on Multichannel.
 - **Extra LinkedIn accounts add up:** Growth includes one sender, so three reps with their own accounts would pay $229 a month with the AI agent.
 - **A newer name:** Outreach and Salesloft have a much longer record with large companies.
 
-Three people pay $129 a month on Growth, with the AI agent for each and one LinkedIn sender. Omniscient fits teams that sell with email, LinkedIn and video calls. If your reps make 50 calls a day, choose another tool from this list.
+Three people pay $129 a month on Growth, with the AI agent for each and one LinkedIn sender. Omniscient fits teams that sell with email, LinkedIn and video calls. If your reps make 50 calls a day, choose Klenty or Close, and if you need texts in the same sequence, lemlist is the closest match.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=reply-io-alternatives&start=crm
@@ -482,7 +518,7 @@ Suppose three reps sell cleaning services to delivery and bus companies. Togethe
 
 ![Monthly price for three reps: QuickMail $49, Salesforge $96, Saleshandy $99, Mailshake $99, Omniscient $129, Apollo $195, Klenty with dialers $200, Reply.io $297, Close $327, lemlist $327](/assets/blog/reply-io-alternatives/three-reps.svg "Billed monthly, except Klenty, which is billed yearly")
 
-Omniscient's price is the Growth plan with the AI agent for all three, and it includes one LinkedIn sender. La Growth Machine would be €360 on Pro, or €180 on Basic without call steps. Outreach and Salesloft only give quotes.
+Omniscient's price is the Growth plan with the AI agent for all three. It includes one LinkedIn sender and 1,000 new contacts a month, which covers the 600 people in this example. La Growth Machine would be €360 on Pro, or €180 on Basic without call steps. Outreach and Salesloft only give quotes.
 
 The cheapest option isn't always the right one, because the channels differ. QuickMail and Salesforge have no calls, and Close has no LinkedIn. QuickMail's $49 also covers 1,000 contacts, so these reps would need Growth at $99 once their list passes that. So the next question is which channels these reps really need.
 
@@ -529,7 +565,7 @@ If a feature isn't in the trial, ask for a live demo and bring your own list. It
 - **Your reps call every day:** Klenty, Mailshake if you call within North America, or Close if you need a CRM too.
 - **You want email and LinkedIn for a whole team at one price:** QuickMail or Salesforge.
 - **You're short of phone numbers and emails:** Apollo, or Saleshandy for one team price.
-- **You want replies and deals in one CRM, and don't need a dialer:** Omniscient.
+- **You want email, LinkedIn and deals in one CRM, and don't need calls or texts:** Omniscient.
 - **You have a large team and managers:** Outreach or Salesloft.
 
 If two tools look equal, choose the one your reps finish the test with. A tool people like to open will be used on a busy Thursday as well.
@@ -538,7 +574,7 @@ For the next step, see [how to build a sales cadence](/blog/how-to-build-a-sales
 
 ```faq
 Q: What is the best Reply.io alternative?
-A: Omniscient is the best choice if you want outreach and a CRM together. lemlist is the closest match, with email, LinkedIn, calls and texts in one sequence, and Klenty is stronger for teams that call a lot.
+A: Omniscient is the best choice if you want email and LinkedIn outreach, contact data and a CRM together. lemlist is the closest match, with email, LinkedIn, calls and texts in one sequence, and Klenty is stronger for teams that call a lot.
 Q: Is there a cheaper alternative to Reply.io?
 A: Yes, depending on your channels. QuickMail starts at $49 a month for a whole team, and Salesforge Growth is $96 a month for a whole team with email and LinkedIn. Klenty starts at $100 a month billed yearly, with unlimited users. Reply.io's Multichannel plan is $99 for each user.
 Q: Does Reply.io have a free plan?
@@ -550,5 +586,5 @@ A: For three reps, plan on about five weeks. That covers a 10-day test, then one
 ```
 
 ```cta
-Bring your emails, LinkedIn messages and deals together in one place. Start free in Omniscient with the CRM and 25 contacts.
+Run email and LinkedIn steps from the same CRM that holds your deals. Start free in Omniscient with the CRM and 25 contacts.
 ```

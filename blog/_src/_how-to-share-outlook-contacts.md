@@ -139,9 +139,19 @@ A shared folder belongs to a mailbox, so it can disappear when that mailbox is r
 
 In the property office example, it helps to do three things before May. Export the colleague's contacts, import them into a mailbox that will stay, and ask her to add notes to the twenty people the office works with most. This takes an hour or so and needs no extra software.
 
-If your contacts are customers, and several people sell to them, a CRM can keep that history for you. [Omniscient](/) is an agentic CRM for teams that sell to other businesses. It connects to [Outlook and Gmail](/product/email-sync/), and the people each of you writes to are kept on one shared record with their emails and meetings. When someone leaves, the history stays with the team.
+If your contacts are customers, and several people sell to them, a CRM can keep that history for you. [Omniscient](/) is an agentic CRM for teams that sell to other businesses. It [connects to Outlook](/product/email-sync/), and it saves the people you write to as shared records with their company, emails and meetings.
 
-![A person's record in Omniscient's people list](/assets/blog/product/people-list.webp "Everyone's contacts in one list")
+To set it up, press **Connect email**, type the work address and choose **Continue with Microsoft**. You then pick how far back to read, from 1 week to 1 year.
+
+![Omniscient's Connect email window with a work address recognized as Microsoft and a Continue with Microsoft button](/assets/blog/product/connect-microsoft.webp "Microsoft's own sign-in is the next step, in any version of Outlook")
+
+Say a colleague is leaving in May. Connect her mailbox in April and read back a full year. Everyone she emailed or met for work is then a person in the CRM, with the threads on their record. Colleagues can read those threads if her mailbox is set to **Share everything**. Before her last day, filter People by owner, tick everyone who's hers and use bulk edit to give them a new owner. The next person to call can read what was last agreed, which an exported CSV doesn't show.
+
+![The People table in Omniscient with three people ticked and a bar of bulk actions above them](/assets/blog/product/bulk-edit.webp "Tick several people to change a field, such as the owner, for all of them")
+
+For contacts she saved but never emailed, export the CSV as described above and add it under Settings, Imports. The plan shows which column goes to which field, and people who are already there only get their blank fields filled.
+
+Starter is $19 a month for the whole team and connects 1 inbox. Growth is $69 and connects 3, so a bigger office would pick the mailboxes that talk to customers most.
 
 For an office that mainly needs a contractor list, a shared folder and a careful handover are enough. If you'd like to compare CRMs, start with [CRMs that fill themselves in](/blog/crm-with-automatic-data-entry/), because they keep contacts up to date without extra typing.
 
@@ -165,5 +175,5 @@ A: The export wizard in classic Outlook works on whole folders. For a single per
 ```
 
 ```cta
-Want your team's contacts and emails on one record? Try Omniscient free.
+Connect an Outlook mailbox to Omniscient and keep up to a year of customer emails on shared records.
 ```

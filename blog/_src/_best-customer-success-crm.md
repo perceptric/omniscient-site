@@ -48,7 +48,7 @@ Here are the best CRMs for customer success:
 
 ```tools
 Tool | Domain | Notices a quiet account | Health score | Starting price
-Omniscient | tryomniscient.com | Yes, from email and calls | Your own field | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | Yes, by last email or meeting | Your own field | [From $19 a month for the whole team](/pricing/)
 HubSpot | hubspot.com | With rules you set | Yes, on Professional | [$20/seat/month](https://www.hubspot.com/products/service)
 Vitally | vitally.io | With score alerts | Yes, from usage and more | [Through sales](https://www.vitally.io/pricing)
 Attio | attio.com | With a workflow | You build it | [$0 for 3 seats](https://attio.com/pricing)
@@ -66,58 +66,71 @@ Copper | copper.com | Not listed | Not listed | [$23/seat/month](https://www.cop
 
 ### 1. Omniscient
 
-- **Best for:** Teams that want early warning when an account goes quiet
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that look after up to a few hundred accounts and share the customer's history with sales
+- **Pricing:** [From $19 a month](/pricing/) for the team, teammates who only look up accounts included, with 1 inbox connected. Growth is $69 with 3 inboxes. The AI agent adds $20 a month for each person who uses it, such as your account managers
 
-[Omniscient](/for/customer-success/) is an agentic CRM that covers the whole customer relationship, from the first sale to the renewal. It reads the emails and calls you already have with customers. If an account that used to write every week hasn't answered in three weeks, it's flagged for you. Renewals due in the next 90 days are listed too:
+[Omniscient](/for/customer-success/) is an agentic CRM that keeps one record for each company, from the first sales email to the latest renewal. It reads synced emails, calendar meetings and call transcripts, so most of the record is filled in by the conversations you already have. Its AI agent, Otto, answers questions about them and prepares your calls.
 
-![A morning digest in Omniscient listing accounts that need attention today](/assets/blog/product/morning-digest.webp "A daily digest of the accounts that need attention")
+For a team of three with 180 customers, that covers four of the daily jobs: seeing which renewals are coming, noticing who has gone silent, knowing what sales promised, and preparing each call.
 
-It also checks for job changes every two weeks. When your main contact leaves, you'll know to build a relationship with someone new. You can stay in touch with the person who left, since they may want your product at their next company.
+#### See the next 90 days of renewals
 
-The full history is on one page, from the first sales email to last week's call:
+In Settings, choose "Set up an industry" and pick Software and SaaS. It adds ARR (yearly recurring revenue), Plan, Health and Renewal date to your companies, and a Renewals pipeline with three stages: Upcoming, In talks and Renewed. Two saved views come with it: Renewals in the next 90 days and Customers at risk.
 
-![A company record in Omniscient with its people, conversations and open deals](/assets/blog/product/company-record.webp "A customer's people, conversations and open deals in one place")
+On the first of the month, you open the renewals view, sort by date and give each account an owner. If you don't sell software, you can add a Renewal date field by hand and save the same view.
 
-You can ask about that history as well. A question like "What did sales promise them about reports?" returns the sentence, who said it and when.
+#### Notice an account that has gone silent
 
-In LinkedIn or Gmail, the Chrome extension shows the customer's record beside the page and lets you add a note:
+Every company has a Last touch field with the date of the latest email or meeting. Make a view of customers whose last touch is more than 30 days ago, and sort it by ARR. The largest account you haven't spoken to is then the first row.
 
-![Notes about a person in the Omniscient side panel](/assets/blog/product/extension-notes.webp "Notes can be added without leaving the page")
+Pulse shows the same thing as a map, with each account as a dot and the ones that need you listed on the right:
 
-Here are Omniscient's main features:
+![The Pulse page in Omniscient, with 14 accounts on a map, $664k in value, and one account, Sundial Foods, under Needs you](/assets/blog/product/pulse-map.webp "One account out of 14 needs a call")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+Omniscient can only see the mailboxes you connect, which is 3 on Growth. For this to work, connect the inboxes your customers write to.
+
+#### Check a renewal before you call
+
+A skill is a set of steps you write once in plain text for Otto to follow. The one below is called Renewal check. It reads the company's ARR, plan, health and renewal date, then the last 30 days of emails and meetings, and answers in three lines: how the renewal looks, what could go wrong and the next step.
+
+![A skill named Renewal check in Omniscient, with three written steps that read the account's fields and the last 30 days of conversation](/assets/blog/product/skill-file.webp "Your renewal routine, written once and used on every account")
+
+You run it by typing / in the chat and choosing its name. Because it's plain text, you can add your own rule, such as "say if the buyer has changed since last year". Saved contacts are also checked for job changes every month, so you can find out that your main contact has left before day 90.
+
+#### Find what sales promised
+
+Ask "What did we promise Lumen Health about reports?" Otto searches the emails, calls and notes, and answers with the sentence and where it came from. The company page also keeps a list of facts, each above the customer's own words.
+
+![A customer record for Lumen Health, with an open expansion deal, a brief, three facts with quotes and the next meeting](/assets/blog/product/company-record.webp "A next step, a date and an open question, each with the email it came from")
+
+Otto writes a one-page brief up to a day before each meeting as well, with open items and questions to ask. After the call, the notes go on the company's timeline.
+
+Here are Omniscient's main features for customer success:
+
+- **Company records (free):** people, emails, meetings, notes, files and deals in date order
+- **Your own fields (free):** a number field for the three-point score further down, or a Health field with Good, Watch and At risk
+- **Roles on a deal (free):** mark the champion, the economic buyer and the users, so you know whom to call if one leaves
+- **Email and calendar sync (Starter):** up to a year of history from Gmail, Outlook or IMAP
+- **Workflows (Starter):** for example, tell the owner when Health changes to At risk, in the app and in Slack
+- **Call notes and meeting briefs (AI add-on):** from Google Meet, Zoom or Teams transcripts
+- **Morning digest:** one email each weekday with today's meetings, emails to answer and deals that need attention
+- **Zendesk, Intercom, Freshdesk, Stripe and about 100 other apps (Starter):** Otto can look up a ticket or an invoice when you ask
 
 **Pros**
 
-- **Quiet accounts are flagged:** You don't have to remember who hasn't written lately.
-- **Job change alerts:** You find out when a key contact moves, before the renewal conversation.
-- **Shared history with sales:** Promises made during the sale stay visible, with the exact words.
+- **Sales and success share one record:** You can read what was agreed before the contract without asking for a handover document.
+- **Everyone can look up an account:** Teammates are unlimited on both paid plans, so support can check a customer without another seat.
+- **Renewals have a pipeline of their own:** They don't get mixed up with new sales in your forecast.
+- **Your routine is editable:** The renewal check, the fields and the views are all yours to change.
 
 **Cons**
 
-- **No built-in usage tracking:** You'd have to send product data in through the API.
-- **No support tickets:** Teams that handle support need another tool for that.
-- **Questions to Otto cost extra:** The AI agent is $20 a month for each person who uses it, with 1,000 AI credits. Questions use those credits.
+- **No product usage tracking:** You'd send usage numbers to a field through the API. Vitally and Planhat do this from the start.
+- **No ticket inbox:** Connected help desks can be searched, but tickets don't copy themselves onto the company's record.
+- **Three inboxes at most:** A success team of five that all email customers can connect three of those mailboxes.
+- **Otto costs extra:** Briefs, call notes and questions are $20 a month for each person who uses them.
 
-Omniscient fits teams whose renewals depend on relationships and conversations. Three people pay $129 a month on Growth with the AI agent for everyone. If your work centers on support tickets, HubSpot is the better choice. If it depends on usage data, look at a dedicated platform such as Vitally.
+Omniscient fits teams whose renewals depend on relationships and conversations. Three people pay $129 a month on Growth with the AI agent for everyone. If your work centers on support tickets, HubSpot is the better choice. If it depends on how people use your product, look at Vitally or Gainsight.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-customer-success-crm&start=crm
@@ -553,7 +566,7 @@ HubSpot Professional is the best choice if you handle support and customer succe
 
 For health scores built on product usage, start with Vitally. Planhat is worth a demo if several teams share each customer, and Gainsight is made for large success teams.
 
-If your renewals depend on conversations and you'd like earlier warning when one goes quiet, consider [Omniscient](/).
+If your renewals depend on conversations, consider [Omniscient](/). It has a Renewals in the next 90 days view, a last contact date on every customer, and the emails and calls behind each account.
 
 You can start before you choose. Score your ten largest accounts with the three questions above, then call anyone with two points or fewer. Those calls may save a renewal this quarter, and they'll show you exactly what your next CRM needs to do.
 
@@ -575,5 +588,5 @@ A: Yes, if you can. Customers remember what they were promised before they signe
 ```
 
 ```cta
-Find out which customers have gone quiet while you can still call them. Start free in Omniscient with the CRM and 25 contacts.
+List your renewals for the next 90 days and see when you last spoke to each customer. Start free in Omniscient with the CRM and 25 contacts.
 ```

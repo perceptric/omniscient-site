@@ -64,7 +64,7 @@ Prices are for one LinkedIn account with monthly billing, so you can compare the
 
 ```tools
 Tool | Domain | Who sends | One account, monthly | Best for
-Omniscient | tryomniscient.com | The tool or you | [$69 on Growth](/pricing/) | LinkedIn, email and a CRM together
+Omniscient | tryomniscient.com | The tool or you | [$69 on Growth](/pricing/) | LinkedIn, email and a CRM in one workflow
 Waalaxy | waalaxy.com | The tool | [$19](https://www.waalaxy.com/pricing) | A first campaign on a small budget
 HeyReach | heyreach.io | The tool | [$79](https://www.heyreach.io/pricing) | Agencies with many accounts
 Expandi | expandi.io | The tool | [$99](https://expandi.io/pricing/) | Teams that want fine control
@@ -83,44 +83,76 @@ Apollo | apollo.io | You | [$0](https://www.apollo.io/pricing) | Manual steps in
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want LinkedIn steps, email and a CRM in one place
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** LinkedIn automation starts on [Growth, at $69 a month](/pricing/) for the whole team, with 1 LinkedIn account and 3 inboxes. Each extra LinkedIn account is $50 a month, and the AI agent is $20 a month for each person who uses it. Starter, at $19, has email only
 
-[Omniscient](/) is an agentic CRM that finds customers, contacts them by email and LinkedIn, and keeps every conversation with the deal. "Agentic" means it has an AI agent, called Otto, that does some of the work.
+[Omniscient](/) is an agentic CRM that finds B2B customers, contacts them by email and LinkedIn, and keeps every conversation with the deal. "Agentic" means it has an AI agent, called Otto, that does some of the work, such as building lead lists and sorting replies.
 
-You describe who you sell to, and Otto returns people with verified work emails. Then you add them to [a workflow](/product/outreach/), which can send an email, wait two days and follow with a LinkedIn request. It stops when they reply. LinkedIn automation covers connection requests and messages, which is a shorter list than the specialists above offer.
+On LinkedIn, it does two things: connection requests and messages. Each one is a step in [a workflow](/product/outreach/), and you decide whether the step sends by itself or waits for you.
 
-You choose how each LinkedIn step is sent. Omniscient can send it from your connected account, and the rules at the top of this guide apply if you do. Or the step waits in your To do list with the message written, and you send it on LinkedIn yourself.
+#### Put LinkedIn and email in one sequence
+
+Take the 200 operations managers from the plan further down this page. In Omniscient, you'd save them as a list and add it to a workflow such as this one:
+
+1. **Day 1:** an email from your own mailbox about stock counts.
+2. **Day 3:** a connection request, with a note of up to 200 characters.
+3. **Branch:** if they accept, a LinkedIn message two days later. If they don't, a second email.
+4. **Stop:** as soon as they reply, unsubscribe or book a meeting.
+
+Your team writes the LinkedIn text, as a template with fields such as {{first_name}} and {{company}}. Otto can write the emails, though it doesn't write LinkedIn messages.
+
+![The templates page in Omniscient with a LinkedIn connection note that uses first name and company fields, and two email templates below it](/assets/blog/product/message-templates.webp "A connection note with the name and company filled in for each person")
+
+#### Automatic sending, with fixed limits
+
+You connect your own LinkedIn account, and Omniscient sends up to 15 requests and 40 messages a day by default. It won't go over 80 requests a week. At 15 a day, your 200 requests would take about 14 working days. You can lower the limits, and the four-week plan below uses 10 a day.
+
+This is automation under LinkedIn's rules, so everything at the top of this guide applies. The limits slow the pace, and they can't promise that your account is safe.
+
+#### Sending by hand from a To do list
+
+If you'd rather press Send yourself, the LinkedIn step waits in a To do list while the emails go out as planned. Open LinkedIn with the Chrome extension on, and the panel shows who's next. Here, three people are waiting, and Start opens the first profile.
 
 ![The Omniscient panel beside LinkedIn with three messages to send, to Diego Ruiz, Jordan Blake and Rina Sato, and a Start button](/assets/blog/product/extension-to-send.webp "LinkedIn steps waiting for you to send")
 
-The panel in this picture is the browser extension. It puts your prepared message into the chat, and you press Send. LinkedIn's rules name extensions too, so if you want to stay fully clear of them, copy the text from your To do list in Omniscient and leave the extension off.
+Press Insert, and your prepared message goes into the open chat. You read it, change anything you like and send it on LinkedIn. The step is then marked as sent, and a Next button takes you to the following person.
 
 ![A prepared LinkedIn message in the Omniscient panel and in the open chat, with the note Now press Send on LinkedIn](/assets/blog/product/extension-insert.webp "The message is ready, and you press Send")
 
-Here are Omniscient's main features:
+LinkedIn's rules name extensions too. If you want to stay fully clear of them, copy the text from your To do list in Omniscient and leave the extension off.
 
-- **LinkedIn requests and messages:** automatic, or kept in your To do list
-- **Email in the same workflow:** unlimited emails from your own mailboxes
-- **Lead lists:** describe your buyer and search more than 800 million professionals
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Smart stop and sorted replies:** interested, not interested and out of office
-- **CRM:** pipeline board, custom fields and one timeline for each customer
-- **Chrome extension:** save people from LinkedIn and Sales Navigator, up to 10 at a time
+#### What happens when someone answers
+
+A LinkedIn reply ends the workflow for that person, and the conversation stays on their record with the earlier emails. From there, you can open a deal, set the stage and amount, and see the next meeting. The Runs page shows everyone in the workflow, the step they're on and the date of the next one, so you can check the pace against your plan.
+
+![The Runs page of an Omniscient workflow, listing four people with the date they started, their current step and when the next step happens](/assets/blog/product/workflow-runs.webp "Who's waiting, who's next, and how many emails were answered")
+
+Here are Omniscient's main features for LinkedIn outreach:
+
+- **LinkedIn requests and messages (Growth):** sent from your account, or kept in your To do list
+- **Branches (Starter):** a different next step for people who replied, accepted or stayed silent
+- **Email steps (Starter):** unlimited emails, with up to 3 versions of each one compared
+- **New contacts (Starter):** 100 a month with verified work emails, or 1,000 on Growth
+- **Chrome extension (free):** save people from LinkedIn and Sales Navigator, up to 10 per click
+- **Lead list (free):** one list that follows your ideal customer, so you can start without a LinkedIn search
+- **Other lead searches (AI add-on):** describe a different buyer and search 808 million professionals
+- **Sorted replies (AI add-on):** Interested, Not interested, Out of office and Other
+- **CRM (free):** several pipelines, custom fields and one timeline for each customer
 
 **Pros**
 
-- **You can keep LinkedIn manual:** The rest of the workflow still runs, and only the LinkedIn step waits for you.
+- **You can keep LinkedIn manual:** The emails still go out on time, and only the LinkedIn step waits for you.
 - **Contacts come with the plan:** Growth has 1,000 new contacts a month, so you don't need a separate database.
+- **One sequence covers two channels:** A person who answers your email isn't sent the LinkedIn message afterward.
 - **The reply has somewhere to go:** It's saved on the person's record next to emails, meetings and the deal.
 
 **Cons**
 
-- **Fewer LinkedIn actions:** InMail, voice notes and automatic post likes aren't on its feature list.
-- **More than you need for LinkedIn alone:** LinkedIn automation starts on Growth, at $69 a month for the whole team. Waalaxy and Linked Helper cost far less for one account.
-- **Less suited to client accounts:** HeyReach has whitelabel and free seats, which Omniscient doesn't list.
+- **Fewer LinkedIn actions:** InMail, voice notes, profile visits and post likes aren't among its steps.
+- **More than you need for LinkedIn alone:** The LinkedIn steps start at $69 a month. Waalaxy and Linked Helper cost far less for one account.
+- **Extra accounts add up:** Five LinkedIn accounts cost $269 a month on Growth, so an agency with many client accounts should compare HeyReach.
 - **A newer product:** Its track record is shorter than most names here.
 
-Omniscient makes sense when LinkedIn is one of several ways you reach people and you also need a place to manage deals. If you're happy with your CRM and only want LinkedIn requests sent, a specialist is the better buy.
+Omniscient makes sense when LinkedIn is one of several ways you reach people and you also need a place to manage deals. A team of three with 1 LinkedIn account pays $69 a month on Growth, or $129 if all three use Otto. If you're happy with your CRM and only want LinkedIn requests sent, Waalaxy suits one person, and Expandi gives a sales team more LinkedIn actions.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-linkedin-automation-tools&start=crm
@@ -482,7 +514,7 @@ Here are Apollo's main features:
 - **Credits expire:** Unused ones don't carry over to the next month.
 - **Free is small:** Two sequences will be enough for a test and not much more.
 
-Apollo is a sensible start if you'd like structure without handing over your LinkedIn account. If you want the same approach with the deals in a CRM too, Omniscient's To do option works in a similar way.
+Apollo is a sensible start if you'd like structure without handing over your LinkedIn account. If you want the same approach with the deals in a CRM too, Omniscient's To do list works in a similar way: the workflow sends the emails, and each LinkedIn message waits for you to send it.
 
 ## How to reach 200 people on LinkedIn at a careful pace
 

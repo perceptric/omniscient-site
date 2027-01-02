@@ -136,33 +136,47 @@ Last year's won total is an especially good test. Your finance team already know
 
 ## Moving from Salesforce to Omniscient
 
-[Omniscient](/integrations/) is an agentic CRM for the whole sales motion, and it can import from Salesforce. Go to Settings, then Imports, choose Salesforce and connect your account.
+[Omniscient](/integrations/) is an agentic CRM for B2B sales teams. It has companies, people and deals like Salesforce, plus a lead database, email and LinkedIn outreach, and an AI agent called Otto for call notes and deal updates. Here's how the main steps of this guide work in it, using the medical device distributor as the example.
 
-Accounts become companies, contacts and unconverted leads become people, and opportunities keep their owner. Notes made with the classic tool are included. Files, tasks and custom objects aren't, so export those separately.
+#### Build the fields and stages you kept (weeks 5 and 6)
 
-![The Imports page in Omniscient with Salesforce selected, a Connect Salesforce button and finished imports below it](/assets/blog/product/import-salesforce.webp "The Imports page in Omniscient, with Salesforce selected")
+Open Settings, Data model, choose an object and press New field. The distributor would add its single Region field to Companies as a select, so a rep picks a value from a list and a fourth spelling can't appear. Field types also include currency, date, multi-select, formula and rollup, which is a total from linked records.
 
-You can run the import while Salesforce is still in use, which suits the rehearsal in week 7. Connecting your inboxes then adds up to a year of email to the right accounts.
+![The fields of the Companies object in Omniscient's data model, each with its type, and a New field button](/assets/blog/product/data-model.webp "The fields that passed your audit are added here, one by one")
 
-Your reps can also use a Chrome extension that shows deals next to LinkedIn and Gmail. They can update the stage or amount from there.
+Custom objects work the same way, and you can have up to 50. If you decide that the installed devices belong in the CRM, make a Devices object with Serial number, Model, Install date and a relation to the clinic. You'd then load those records from a CSV. Each pipeline stage gets a win chance, and it can require fields, such as Amount, before a deal moves in.
 
-![A deal being edited in the Omniscient side panel, next to a LinkedIn profile](/assets/blog/product/extension-edit-deal.webp "A deal open for editing in the Omniscient side panel")
+#### Rehearse the import (week 7)
 
-Here are Omniscient's main features:
+Go to Settings, then Imports, choose Salesforce and press Connect Salesforce. The import only reads your old account, so the team can keep working there. Accounts become companies, contacts and unconverted leads become people, and opportunities keep their stage and owner. People who appear twice are merged, and a field that already has a value isn't overwritten.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API and about 100 apps:** use your CRM from Claude, ChatGPT or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+![The Imports page in Omniscient with Salesforce selected, a Connect Salesforce button and two finished imports with their record counts](/assets/blog/product/import-salesforce.webp "Finished imports show how many accounts, opportunities and notes arrived, for the check against Salesforce")
 
-Omniscient is a good match for a team of five to fifty that uses Salesforce mainly for contacts and a pipeline, and would like lead lists, call notes and deal updates without a dedicated admin. Starter is $19 a month and Growth is $69, for the whole team. Call notes and deal updates come with the AI add-on, at $20 a month for each person who uses it.
+Notes made with the classic tool are included. Files, tasks and custom objects aren't, so export those separately. Because unconverted leads come along, sort them before you connect. The other way is to bring the 2,600 leads you're keeping as a CSV, which fits well under the limit of 5,000 rows a file. An import from a file can be removed again with Undo import.
 
-Salesforce remains the better choice if you have several divisions, partner portals or complex approval chains, because Omniscient doesn't offer those. You can compare more options in this guide to [Salesforce alternatives for startups](/blog/salesforce-alternatives-for-startups/).
+#### Let the history fill in (weeks 8 to 11)
+
+Each connected Gmail or Outlook inbox adds up to a year of email to the right people and accounts. When a clinic's purchasing manager asks about a delivery date, the rep sees that question on the clinic's record next to the deal. Growth connects 3 inboxes for the whole team, so a company of 24 would pick the three that handle the most customer email.
+
+With the AI add-on, Otto also keeps deals current after each call. If the clinic says, "We'll need the board's approval on the 12th", it suggests the close date and the next step, with that sentence beside them. The rep accepts each one with a check mark.
+
+![A deal in Omniscient with a suggested close date and a suggested next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two fields a rep would have typed by hand in Salesforce")
+
+Here's what else a team leaving Salesforce tends to ask about, with the plan each part needs:
+
+- **Roles and field permissions (Starter):** who can see or change each field
+- **SSO, SCIM and audit logs (Starter):** sign-in through your company account, and a record of security changes
+- **Forecast and targets (Starter):** by rep or team, each month or quarter
+- **Field history (free):** who changed a value and when
+- **Workflows (Starter):** up to 50 steps each, for the few automations you decide to rebuild
+- **API and webhooks (Starter):** for accounting or phone systems that were joined to Salesforce
+- **Lead list (every plan):** it follows one ideal customer, such as practice managers at orthopedic clinics in Ohio with over 50 employees, and brings up to 100 people a month on Starter or 1,000 on Growth
+- **Searches typed to Otto (AI add-on):** extra lists for other regions or kinds of clinic
+- **Chrome extension (free):** change a deal's stage or amount beside LinkedIn or Gmail
+
+Omniscient is a good match for a team that uses Salesforce mainly for contacts and a pipeline, and would like lead lists, call notes and deal updates without a dedicated admin. [Starter is $19 a month and Growth is $69](/pricing/), for the whole team. Otto is $20 a month on top for each person who uses it, so 24 people on Growth, with ten of them using Otto, pay $269.
+
+Salesforce remains the better choice if you have several divisions, partner portals or complex approval chains, because Omniscient doesn't offer those. The same is true if all 24 people need their own inbox synced. You can compare more options in this guide to [Salesforce alternatives for startups](/blog/salesforce-alternatives-for-startups/).
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=salesforce-migration&start=crm

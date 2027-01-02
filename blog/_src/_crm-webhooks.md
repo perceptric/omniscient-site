@@ -164,27 +164,59 @@ You also don't need one for anything that can wait until the next morning. If a 
 
 ### Omniscient
 
-[Omniscient](/) is an agentic CRM for B2B teams, and it offers both options. Workflows cover the common jobs without code, such as a Slack alert, a change of owner, an email from a template or a step that waits for a reply. For other tools, there are [webhooks](/developers/). You choose the events, such as a stage change, a new contact or a booked meeting, and you can see whether each one was delivered.
+[Omniscient](/) is an agentic CRM for B2B teams, which means it keeps your companies, people and deals and has an AI agent, Otto, that helps to keep them current. It gives you both options from this guide: workflows that run inside the CRM, and [webhooks](/developers/) for the tools outside it. Both are on the paid plans.
 
-![A workflow in Omniscient with a trigger and the steps that follow](/assets/blog/product/workflow.webp "A workflow in Omniscient, which handles many of the jobs people use webhooks for")
+#### Jobs a workflow can do without a webhook
 
-You can also add people to a workflow from your browser. The Chrome extension saves them from LinkedIn and puts them into a workflow in the same panel.
+In the aquarium company's case, the first webhook in the list tells people when a deal is won. In Omniscient you could build that as a workflow:
 
-![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "Adding a person to a workflow from the Omniscient extension")
+1. Open Workflows and start a new one with the trigger "When an opportunity moves to Won".
+2. Add a **Notify owner** step, so the person who owns the deal gets a message in the app and in Slack.
+3. Add a **Make a record** step that creates a Project, with the company and the installation date. Projects is a custom object you'd add by hand first, with fields such as Floor check and Installation date.
+4. Add a **Send to app** step to make a card in Trello, Asana or monday.com, after you've connected that app.
 
-Here are Omniscient's main features:
+A workflow can also wait and check before it acts. The one below starts when a deal moves to Proposal, waits 3 days and looks for a reply. If there is one, it notifies the owner. If there isn't, it sends a follow-up in the same email thread.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API and about 100 apps:** use your CRM from Claude, ChatGPT or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+![A workflow in Omniscient that starts when an opportunity moves to Proposal, waits 3 days and branches on whether the person replied](/assets/blog/product/workflow.webp "A trigger, a wait and a branch, built without an address or a receiver")
 
-Webhooks, the API and workflows come with both plans, which start at $19 a month for the whole team. It suits a team that wants most of its automation without code and a webhook now and then. If you plan to build a large custom system around your CRM, compare it with Attio and HubSpot, which offer developers more to build with.
+#### Setting up a webhook
+
+For a tool that isn't in the app list, such as your own warehouse system, open the Developers part of Settings and press the plus next to Webhooks. You paste the https address and pick the events. There are nine to choose from:
+
+- **People:** `contact.created` and `contact.updated`
+- **Deals:** `opportunity.created`, `opportunity.stage_changed` and `opportunity.closed`
+- **Meetings:** `meeting.booked`
+- **Your own objects:** `record.created` and `record.updated`
+- **Workflow rules:** `rule.fired`
+
+![The New webhook window in Omniscient with an address field, nine events to pick from and an Add webhook button](/assets/blog/product/new-webhook.webp "One address, and only the events your receiver needs")
+
+For the deposit invoice, `opportunity.closed` is the event to pick. It's safest to have your receiver read the deal from the API and check that it was won before it makes an invoice, since a closed deal can also be a lost one. The API allows 600 requests a minute for each key.
+
+#### Checking that messages arrive
+
+Each webhook has its own row in Settings. It shows the address, the events, when the last message went out and the answer your server gave. A green 200 means it was received. You can switch one off while you repair the receiver, and each API key can have up to 10 webhooks.
+
+![The Webhooks list in Omniscient with one address, its three events, a green 200 status and a switch](/assets/blog/product/webhooks.webp "The last answer from your server, next to each address")
+
+If your server is down or doesn't answer within 10 seconds, Omniscient tries again after 1 minute, then 5, 30 and 120 minutes, and keeps going for about 24 hours. A receiver that was offline for one night still gets its won deals in the morning. The `Omniscient-Delivery` header holds an id that stays the same on every retry, so you can skip a message you've already handled.
+
+Each message is also signed, which lets your receiver confirm that it came from Omniscient. You check the `Omniscient-Signature` header against the secret you're shown once, when you add the webhook. "Send test" sends a `ping` event, so you can try all of this before a real deal closes.
+
+#### Sending leads the other way
+
+Webhooks can also bring information in. Under Lead capture, Omniscient gives you an address that accepts JSON, so a quote form on your website can post a new inquiry to it. The person and company are created, and the lead goes to the next teammate in turn. Typeform, Tally, Jotform and Webflow forms connect directly.
+
+Here are the Omniscient features that matter most for this kind of automation:
+
+- **Workflows (Starter):** up to 50 steps, started by a field change, a stage change, a meeting, an email or a schedule
+- **Outgoing webhooks (Starter):** nine events, up to 10 webhooks for each key
+- **REST API (Starter):** companies, people, deals, notes and custom records
+- **About 100 apps (Starter):** look things up on request, or use one as a workflow step. They don't sync in the background, so an invoice made in QuickBooks won't copy itself onto the deal
+- **Custom objects (free):** up to 50, such as Projects or Site visits
+- **MCP (Starter):** read and update the CRM from Claude, ChatGPT or Cursor
+
+Starter is $19 a month for the whole team and includes everything in this section. Otto's answers and call notes are an add-on, at $20 a month for each person who uses them. It suits a team that wants most of its automation without code and a webhook now and then. If you plan to build a large custom system around your CRM, compare it with Attio and HubSpot, which offer developers more to build with.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-webhooks&start=crm

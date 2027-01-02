@@ -58,7 +58,7 @@ Tool | Email | LinkedIn | Phone
 ## The 11 best sales outreach tools
 
 ```tools
-Omniscient | tryomniscient.com | Lead lists, outreach and a CRM | [From $19 a month for the whole team](/pricing/) | Email and LinkedIn with the deals attached
+Omniscient | tryomniscient.com | CRM with lead lists, email and LinkedIn sequences | [From $19 a month for the whole team](/pricing/) | Up to three senders who also need a list and a CRM
 Reply.io | reply.io | Email, LinkedIn, calls and texts in one sequence | [$89 per user a month](https://reply.io/pricing/) | Using all three channels
 lemlist | lemlist.com | Personalized outreach on several channels | [$55 a month per team](https://www.lemlist.com/pricing) | Creative, personal campaigns
 Apollo | apollo.io | Contact database with outreach | [$0, then $49 per seat a month](https://www.apollo.io/pricing) | Teams that still need a list
@@ -75,42 +75,74 @@ Prices are for yearly billing unless the table says otherwise.
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams that want to find people, write to them and track the deals in one place
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that want the contact list, the email and LinkedIn steps, and the deals in one product
+- **Pricing:** [From $19 a month](/pricing/) for the team with 1 sending inbox. Growth is $69 with 3 inboxes and 1 LinkedIn sender, and the AI agent is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM, which means a customer database with an AI agent that does part of the sales work. The agent is called Otto. You tell it who you sell to, and it builds a list of people with verified work emails, drafts the campaign and sorts the answers.
+[Omniscient](/) is an agentic CRM, which means a customer database with an AI agent, Otto, that does part of the sales work. It covers outreach from the first step to the last: finding people, writing to them, sorting the answers and tracking the deals.
 
-![Otto in Omniscient answering a request for heads of operations at Midwest logistics companies with 48 leads](/assets/blog/product/otto-find-leads.webp "Describe who you sell to, and save the people who fit")
+Email and LinkedIn run inside one sequence, called a workflow. Calls happen on your own phone, so this suits teams that open conversations in writing. The examples here use a company that sells safety training to freight firms.
 
-Emails go out from your own mailboxes, and LinkedIn steps sit in the same workflow. You decide how each LinkedIn step is sent. Omniscient can do it for you from your account, or it can put the message in a short list for you to send yourself. The follow-ups end when someone replies, books a meeting or unsubscribes.
+#### Build the list first
 
-![The Omniscient side panel next to LinkedIn, with three people waiting for a message and a Start button](/assets/blog/product/extension-to-send.webp "LinkedIn steps you've chosen to send by hand")
+Each plan includes one lead list that follows your ideal customer. Describe who buys your training once, and people who fit keep arriving until the month's contacts are used.
 
-It's first here because it covers the whole job, from finding people to following up and closing the deal. Emails, texts and LinkedIn steps run in one workflow, and the conversation, the person and the deal share one record, so nothing has to be copied into a CRM. Calls are made from your own phone app.
+For other groups, the AI add-on lets you type a search. Write "Heads of operations at freight companies in Ohio with 200 to 2,000 employees", and Otto looks through 808 million professionals. You check 8 people, mark who fits, and then choose how many to save. Your current customers, companies with an open deal and anyone on your Do not contact list are left out for you.
 
-Here are Omniscient's main features:
+![Otto in Omniscient with 48 leads for heads of operations at Midwest logistics companies, and a button to save six of them](/assets/blog/product/otto-find-leads.webp "A search in one sentence, with the region and company size it understood")
 
-- **Lead lists:** search 808 million professionals by describing your buyer
-- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email campaigns:** unlimited emails from 1 inbox on Starter or 3 on Growth, with a safe daily limit for each
-- **LinkedIn steps:** connection requests and messages, automatic or by hand
-- **Sorted replies:** interested, not interested and out of office
-- **A/B/C testing:** up to three versions of an email
-- **Pipeline board and timeline:** each deal with its emails, meetings and notes
-- **Website visitors and hiring signals:** companies that may have a reason to talk now
+To keep a typed search running as well, press "Keep finding 24/7" and pick a daily number from 10 to 100. New people can wait for your approval or go straight into a sequence.
+
+#### Put email and LinkedIn in one order
+
+Here's a sequence you could build for those freight companies:
+
+1. Day 1: an email about a new driver safety rule
+2. Day 3: a LinkedIn connection request with a note of up to 200 characters
+3. Day 6: a second email in the same thread, if there's no reply
+4. Day 12: a LinkedIn message, if they accepted
+
+Each step is a block you click to edit. In the email step below, the message greets people by first name, and Otto can rewrite it when you type what should change. Your team writes the LinkedIn text itself.
+
+![An email step open in an Omniscient workflow, with the message text, a first name field and a What should change box](/assets/blog/product/workflow-email-step.webp "The steps on the left and the message you're editing on the right")
+
+When someone replies, books a meeting or unsubscribes, both channels stop for that person. If a person's auto-reply says they're away until the 14th, the next step waits until the day after.
+
+#### Choose how LinkedIn steps are sent
+
+LinkedIn doesn't allow automation tools, so this is a real choice. By hand, each step waits in a list. You press Start in the Chrome extension, it opens the first profile, and Insert places your text in the message box. You read it and press Send.
+
+![The Omniscient side panel beside LinkedIn with Diego Ruiz, Jordan Blake and Rina Sato under 3 to send, and a Start button](/assets/blog/product/extension-to-send.webp "Three messages to send by hand, one after the other")
+
+On Growth, the steps can also send from your own account, with defaults of 15 requests and 40 messages a day and a ceiling of 80 requests a week. That's enough for about 75 new people in a five-day week.
+
+#### Work through the replies
+
+With the AI add-on, answers land in the Inbox sorted into Interested, Not interested, Out of office and Other. Someone who writes "Yes, can we talk next week?" can get your Calendly or Google Calendar link about 3 minutes later. Once the meeting is booked, you open a deal on the same record and the whole email history is already there.
+
+Here are Omniscient's main features for outreach, with the plan each one starts on:
+
+- **Email sequences (Starter):** unlimited emails, with a daily limit per mailbox that protects your address
+- **Warm-up by volume (Starter):** a new mailbox starts at 20 emails a day and adds 10 a day
+- **Version testing (Starter):** up to three subjects and messages for one step, compared by reply rate
+- **LinkedIn by hand or automatic:** automatic sending needs Growth, with more senders at $50 a month each
+- **New contacts:** 100 a month on Starter and 1,000 on Growth, and unused ones carry over
+- **Hiring searches (Growth):** freight firms with open driver or safety jobs, each with a link to the job post
+- **One lead list (free):** people who match your ideal customer, with 25 contacts in total on Free
+- **2 more lead agents (AI add-on):** for other kinds of buyers
+- **Pipeline (free):** deals by stage, with amounts, next steps and owners
 
 **Pros**
 
-- **The list, the outreach and the CRM share a price:** A small team can skip two other subscriptions.
-- **Your LinkedIn steps can stay manual:** You choose the safer option without losing the reminders.
-- **Contacts you don't use stay with you:** They're also shared by the whole team.
+- **Three products in one price:** The contact data, the sending and the CRM come together, so a small team can skip two other bills.
+- **Manual LinkedIn steps with the text ready:** You keep your account safer and still follow the plan.
+- **Good leads aren't contacted twice:** Customers and open deals are left out of a new list before you see it.
+- **Unused contacts stay with you:** A slow month doesn't waste them, and the whole team shares them.
 
 **Cons**
 
 - **No dialer:** A team that sells mainly by phone should pick Close, Klenty or Reply.io.
-- **Mobile numbers use more of your allowance:** Each one counts as 10 contacts, so Growth's 1,000 contacts would be 100 mobile numbers.
-- **Three inboxes on Growth:** That suits a small team. If you spread campaigns over many addresses, choose Instantly.
+- **Three inboxes and one LinkedIn sender on Growth:** Four reps who each run their own outreach won't all fit, and Instantly suits campaigns spread over many addresses.
+- **Mobile numbers use up contacts quickly:** One number takes 10, so Growth's 1,000 would be 100 mobile numbers.
 - **A newer product:** It hasn't been around as long as most tools on this list.
 
 Omniscient fits a team that would otherwise buy a contact database, an outreach tool and a CRM. Four reps pay $149 a month on Growth with the AI agent for everyone, and share 1,000 new contacts. If you already have a CRM that everyone likes, a tool that only does outreach will be easier to add.
@@ -449,7 +481,7 @@ Say you sell safety training to freight companies, and four reps each run their 
 
 ![Monthly cost for four reps: Salesforge Growth $96, Klenty Multi-Channel $100, Instantly Hypergrowth $107, Omniscient $149, Apollo Basic $196, lemlist Multichannel $348, Reply.io Multichannel $356, Mixmax $356, Close Growth $396, Outplay Pro $417](/assets/blog/best-sales-outreach-tools/four-reps.svg "Yearly billing, except Salesforge, Instantly and Omniscient, which are billed monthly. Omniscient is Growth with the AI agent for everyone. Call charges and extra contacts come on top")
 
-La Growth Machine isn't in the chart because it bills in euros. The cheapest tools leave something for you to add. Salesforge, Klenty and Instantly's sending plan don't come with contacts, while Apollo and Omniscient do. Outplay costs the most for four people, but the same $417 would cover ten. Add the price of a CRM too, if you don't have one.
+La Growth Machine isn't in the chart because it bills in euros. The cheapest tools leave something for you to add. Salesforge, Klenty and Instantly's sending plan don't come with contacts, while Apollo and Omniscient do. Omniscient connects 3 inboxes and 1 LinkedIn sender at this price, so one of the four reps would work on replies and deals. Outplay costs the most for four people, but the same $417 would cover ten. Add the price of a CRM too, if you don't have one.
 
 ## How many people can your team contact?
 
@@ -476,8 +508,8 @@ If four hours of calls sounds like too much, lower the 40 to 25. It's fine to st
 ## Which sales outreach tool should you choose?
 
 - **You use email, LinkedIn and phone every day:** Reply.io. If you have six or more reps, compare it with Klenty and Outplay.
-- **You want outreach and the CRM together:** Omniscient for email and LinkedIn, or Close for phone.
-- **You don't have a list yet:** Apollo or Omniscient.
+- **You want outreach and the CRM together:** Omniscient if up to three people send email and LinkedIn steps, or Close for phone.
+- **You don't have a list yet:** Apollo, where you set filters, or Omniscient, where you describe the buyer in a sentence.
 - **Email does most of the work:** Instantly for volume, or lemlist's Email plan for personal campaigns.
 - **Your team works in Gmail all day:** Mixmax.
 - **LinkedIn does most of the work:** La Growth Machine, or Salesforge for a flat price.
@@ -491,13 +523,13 @@ Q: What is a sales outreach tool?
 A: It's software that contacts possible customers through steps you plan, such as emails, LinkedIn messages and calls. It follows up on time and stops when a person answers.
 
 Q: What is the best sales outreach tool for a small team?
-A: Omniscient gives you the contact list, the outreach and the CRM in one product. Reply.io is a good choice if you also need a phone dialer, and Salesforge or Instantly keeps the cost low if you already have both.
+A: Omniscient, if you need the contact list, the email and LinkedIn steps, and the CRM together. Growth is $69 a month for the team, with 1,000 new contacts and 3 inboxes. Reply.io is a good choice if you also need a phone dialer, and Salesforge or Instantly keeps the cost low if you already have both.
 
 Q: Are there free outreach tools?
 A: Apollo has a free plan with two sequences and a limited number of credits. Outplay is free for one user who sends emails by hand, and Mixmax is free for 50 recipients a month. Most of the others offer a 14-day trial, which is long enough to run one small campaign.
 
 Q: What's the difference between outreach software and a CRM?
-A: Outreach software starts the conversations, and a CRM keeps track of them and of your deals. Omniscient and Close do both, so there's only one place to look.
+A: Outreach software starts the conversations, and a CRM keeps track of them and of your deals. Omniscient and Close do both. In Omniscient, a reply to your first email and the deal that follows are on the same person's record.
 
 Q: Can AI outreach tools send messages without me?
 A: Some can, including Reply.io's Jason and Salesforge's Agent Frank. It's wise to approve the messages yourself at first, since a wrong claim about your product goes out under your name.

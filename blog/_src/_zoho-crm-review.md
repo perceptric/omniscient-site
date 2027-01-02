@@ -165,7 +165,7 @@ If the setup looks like more than your team can take on, these are worth compari
 Tool | Domain | What it is | Price | Best for
 Zoho CRM | zoho.com | A wide CRM in a large family of business apps | [From $14 a user a month, billed yearly](https://www.zoho.com/crm/zohocrm-pricing.html) | Teams with someone to run it
 Pipedrive | pipedrive.com | A pipeline board with a forecast | [See pricing](https://www.pipedrive.com/en/pricing) | Reps who want a simple tool
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams without an admin
+Omniscient | tryomniscient.com | An agentic CRM that writes call notes, suggests deal updates and finds leads | [From $19 a month for the whole team](/pricing/) | B2B teams without an admin
 Less Annoying CRM | lessannoyingcrm.com | Contacts, tasks and pipelines at one price | [$15 a user a month](https://www.lessannoyingcrm.com/pricing) | Very small teams
 ```
 
@@ -179,37 +179,51 @@ Less Annoying CRM has one plan with everything included, and free phone support.
 
 ### Omniscient
 
-[Omniscient](/) takes the opposite approach to Zoho: there's less to configure, and its AI agent does more of the daily work. You connect your email and calendar, and each message is matched to the right customer. It also suggests a new stage, amount or next step after a Zoom, Google Meet or Teams call, with the customer's words beside each one.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It has a pipeline, email and calendar sync, a lead database and outreach, along with an AI agent called Otto that writes call notes and suggests changes to deals. Zoho gives you more settings to shape the process yourself. Omniscient has fewer, and Otto takes on more of the daily updating.
 
-![A deal in Omniscient with a suggested close date and next step, each waiting for a yes or no](/assets/blog/product/suggested-updates.webp "A new close date and next step, taken from the conversation")
+#### Setup for a team without an admin
 
-A Chrome extension saves people from LinkedIn and fills in their title, company and work email.
+Omniscient has ready setups for 10 kinds of business, such as software, agencies and construction. For a software company, that gives you the stages Lead, Discovery, Demo, Proposal, Negotiation and Won, a separate renewals pipeline, and fields such as Plan and Renewal date. To change a stage or its win chance, you edit this one panel and press Save:
 
-![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "A new contact with the details filled in")
+![The Stages panel in Omniscient with a name and win chance for each stage, from Lead at 10 percent to Negotiation at 80 percent](/assets/blog/product/edit-stages.webp "All of a pipeline's stages and win chances, in one panel")
 
-Here are Omniscient's main features:
+A stage can also require fields. If you require Amount for Proposal, nobody can move a deal there with an empty amount. That covers simple checks. It isn't a replacement for Blueprint, which can guide a deal through a whole process.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### Notes and updates after each demo
 
-On price, it falls between two Zoho editions. Nine people would pay $249 a month on Growth with the AI agent for everyone, compared with $207 on Zoho Professional or $360 on Enterprise. Zoho's free edition also goes further than Omniscient's, which has 25 contacts. Growth connects up to 3 inboxes, which is a real limit for nine people. Omniscient also doesn't handle purchase orders or enforce required steps the way Blueprint does.
+Say a nine-person software team runs thirty demos a week. Each one needs a write-up and three or four field changes. With the AI add-on, Otto writes the notes from the Zoom, Google Meet or Teams transcript, then places its suggestions on the deal:
 
-For the wine importer, Zoho CRM is the better choice, because it needs a fixed credit check, purchase orders and regions. A nine-person software team with thirty demos a week would get more from Omniscient, since call notes and deal updates take up most of its admin time.
+![A deal in Omniscient with a suggested close date and next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A new close date and next step, taken from the conversation")
+
+Each suggestion keeps the customer's sentence. If a buyer says "Legal needs two more weeks", you can see why the close date would move. Pressing the check mark saves it, so the forecast is based on what customers said.
+
+The same transcript can be used to check a deal. The Qualify a deal skill scores it on BANT (budget, authority, need and timeline) or MEDDPICC, a longer checklist, and gives you one question for each gap.
+
+#### Bringing your data from Zoho
+
+There's no one-click Zoho import, so you'd export your leads, contacts and deals as CSV files. Otto reads the columns and shows where each one will go, such as Job title to the person and Company to the company. You can change any match before you start, and Undo import removes everything if it isn't right. A file can have up to 5,000 rows, so a longer export has to be split.
+
+![An import plan in Omniscient for a contacts file, with each column matched to a person or company field](/assets/blog/product/import-csv.webp "Each column and the field it will fill, before the import starts")
+
+If you use Zoho Books or Zoho Desk, both can be connected. Otto can look something up in them when you ask, and a workflow can send data there. Invoices and tickets don't copy themselves onto your records.
+
+Here are Omniscient's main features for a Zoho buyer, and the plan each one starts on:
+
+- **Custom fields and objects (free):** up to 50 record types, where Zoho Standard allows 10 custom fields for each
+- **Email sync (Starter):** Gmail, Outlook or IMAP, from 1 inbox, or 3 on Growth
+- **Forecast and targets (Starter):** by rep or by team, so four regions can be four teams
+- **Roles and field permissions (Starter):** hide a field such as Margin from reps
+- **A lead list (every plan):** people who fit the customer you describe, 25 in total on Free, 100 a month on Starter and 1,000 on Growth
+- **Chrome extension (free):** saves people from LinkedIn with their title, company and work email
+- **Extra lead searches, call notes and briefs (AI add-on):** for each person who uses Otto
+
+#### Price and fit
+
+On price, it falls between two Zoho editions. Nine people would pay [$249 a month on Growth](/pricing/) with the AI agent for everyone, compared with $207 on Zoho Professional or $360 on Enterprise. If only five of the nine run demos and use Otto, it's $169.
+
+Growth connects up to 3 inboxes, which is a real limit for nine people who all email customers. Omniscient doesn't handle purchase orders, it has no built-in calling, and it doesn't send newsletters. Zoho's free edition also goes further for three people, since Omniscient's stops at 25 contacts.
+
+For the wine importer, Zoho CRM is the better choice, because it needs a fixed credit check, purchase orders and regions. The nine-person software team would get more from Omniscient, since call notes and deal updates take up most of its admin time.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=zoho-crm-review&start=crm
@@ -231,7 +245,7 @@ Zoho has a lot to explore, so a clear plan will help you reach a decision.
 
 Zoho CRM offers more for its price than most of its competitors, and you can leave whenever you want. It's an especially good choice for teams with fixed processes, for businesses that already use Zoho apps, and for three people who need a free CRM.
 
-Look elsewhere if nobody can own the setup, or if you want software that keeps records up to date for you. Pipedrive and Less Annoying CRM are easier to run, and Omniscient does more of the data entry.
+Look elsewhere if nobody can own the setup, or if you want software that keeps records up to date for you. Pipedrive and Less Annoying CRM are easier to run. Omniscient files your emails on the right deal and suggests the new amount, date or next step after a call.
 
 If Zoho still sounds right, make your feature list, price the edition that covers it, and start there. An hour of planning now will save your team a lot of time later.
 

@@ -163,9 +163,23 @@ For the third message, ask what Martin said. A question such as "Has he had a ch
 
 For many people, the slow part is remembering what was said. If your demos are on Zoom, Google Meet or Teams, turn on the transcript and work from that.
 
-[Omniscient](/product/meetings/) is an agentic CRM that handles several of these steps. After the demo, the summary and action items are on the deal, and its agent, Otto, drafts the follow-up from what was said. It also suggests a new stage and next step, with the quote beside each.
+[Omniscient](/product/meetings/) is an agentic CRM for B2B sales teams, and its AI agent, Otto, handles the notes and the first draft. Here's how that works for a demo.
 
-![Call notes in Omniscient: a short summary of the meeting, what was learned and the next steps with an owner for each](/assets/blog/product/call-notes.webp "Call notes in Omniscient after a meeting, with next steps and an owner for each")
+**1. Get the notes.** Connect your calendar and choose which calls get notes: external meetings only, all meetings or none. Otto works from the transcript that Zoom, Google Meet or Teams makes, so no bot joins the demo. If you recorded it elsewhere, you can upload the transcript or a recording of up to 500 MB. The notes have a summary, what was learned, and next steps with an owner for each. That covers three of the four questions above: what interested them, who else is involved and what you promised.
+
+![Call notes in Omniscient: a short summary of the meeting, what was learned and the next steps with an owner for each](/assets/blog/product/call-notes.webp "The promises you made are listed under Next steps, with your name on them")
+
+**2. Ask for the draft.** Type something specific, such as "Draft a follow-up to Joanne and Dev. Start with the Monday timesheets, answer the question about gloves, and ask for 20 minutes with Martin on Thursday or Friday." Otto reads the notes, past emails and your Knowledge, which is where your team keeps its prices and product facts. In the draft below, it gives the price for 80 more seats and answers a colleague's sign-on question in its own paragraph, by name. That's the same pattern as the glove answer in the Fernhill email.
+
+![An email draft by Otto to Lumen Health with a price for 80 more seats, an answer for a colleague named Daniel and an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "The price, then the open question, next to the name of the person who asked")
+
+You edit the draft and send it from Omniscient, or press **Open in Gmail**.
+
+**3. Update the deal.** Otto also suggests changes to the stage, amount, close date and next step, each with the sentence it came from. If Joanne said, "Martin signs off, and he's back on Thursday," the suggestion for the next step would carry that quote. You press the check mark to save it or the X to dismiss it.
+
+**4. Plan the later messages.** For the two-to-three-week schedule above, you can build a workflow that starts when a deal moves to a stage you name, such as Demo done. It waits 3 days, checks for a reply and sends the next email only if there isn't one. It stops when the buyer answers or books a meeting. Write those emails yourself and keep each one specific to the deal.
+
+Email and calendar sync start at $19 a month for the whole team, with 1 inbox. Notes, drafts and suggestions are part of the AI add-on, at $20 a month for each person who uses it.
 
 A transcript won't show that someone looked unsure during the meeting, so write the message to a person like Dev yourself. If you only give a couple of demos a month, a notebook and the four questions above will serve you well.
 
@@ -189,5 +203,5 @@ A: Send the recap to everyone, with each person's question answered by name. If 
 ```
 
 ```cta
-Get the notes, the next steps and a follow-up draft after every demo.
+Get call notes, next steps and a follow-up draft from your demo's transcript with Omniscient.
 ```

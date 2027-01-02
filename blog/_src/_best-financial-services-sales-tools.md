@@ -94,38 +94,62 @@ FINNY is worth trying if prospecting keeps falling off your list. If you expect 
 ### 2. Omniscient
 
 - **Best for:** Advisors who grow through business owners, accountants, attorneys and company retirement plans
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the whole practice, with 1 inbox. Growth is $69 and connects 3 inboxes plus LinkedIn. Each advisor or assistant who uses the AI agent is $20 a month more
 
-[Omniscient](/) is an agentic CRM that finds people by their job and company, contacts them by email and LinkedIn, and remembers every conversation. An AI agent called Otto handles much of the searching and drafting.
+[Omniscient](/) is an agentic CRM that finds people by their job and company, contacts them by email and LinkedIn, and keeps every conversation on one record. An AI agent called Otto handles much of the searching, drafting and note-taking. For an advisor, it covers both ends of the practice: building a circle of referral partners, and tracking each household from a first meeting to funded accounts.
 
-For financial services prospecting, its strength is the professional side. You could ask for "partners at accounting firms in Denver with 5 to 50 employees", or "HR directors at manufacturers in Ohio with 100 to 300 people" if you advise on 401(k) plans. You choose who to contact, and the emails go out from your own mailbox with a follow-up that stops when someone replies.
+#### Finding accountants, attorneys and plan sponsors
 
-Referral partners need regular contact over years, and that's where a CRM helps. Before you meet an accountant again, Otto prepares a page on what you discussed last time and what's still open.
+Type "partners at accounting firms in Denver with 5 to 50 employees". If you advise on 401(k) plans, try "HR directors at manufacturers in Ohio with 100 to 300 employees". Otto shows its plan in one sentence and 8 people to check. Once you've marked who fits, it builds the list with verified work emails, and you save the ones you'd like to meet.
 
-![A meeting brief in Omniscient showing who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A brief like this helps before a second meeting with a partner")
+Say you pick 30 CPAs. Each one gets a short first email from your own mailbox and a follow-up a week later, which stops as soon as they reply. Otto can draft both, and your compliance team can review the text before you switch the workflow on.
 
-Here are Omniscient's main features:
+#### A ready setup for households
 
-- **Lead search:** by title, company, size and place, with 1,000 new contacts a month on Growth
-- **Email and LinkedIn follow-up:** you can send LinkedIn steps by hand, which is the safer way, since LinkedIn [restricts unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387)
-- **One timeline per person:** emails, meetings and notes together
-- **Custom fields:** specialty, clients referred, last lunch or review date
-- **Meeting notes:** from Google Meet, Zoom or Teams transcripts
-- **Chrome extension:** save an attorney from LinkedIn or a firm's website
+In Settings, General, "Set up an industry" has a Financial advice option. It adds five stages: Prospect, Discovery meeting, Plan presented, Paperwork and Funded. You also get records for Households, Accounts and Policies, with fields such as Assets, Service tier and Next review.
+
+Three saved views come with it: Reviews in the next 30 days, Policies renewing in 60 days and Households by assets. Your team types the asset figures in, because Omniscient doesn't read balances from a custodian.
+
+![The General page in Omniscient's settings, with an Industry section and a Set up an industry button](/assets/blog/product/industry-setup.webp "Set up an industry is where you would choose Financial advice")
+
+#### Remembering what a partner told you
+
+Referral partners need regular contact over years. Before you meet an accountant again, Otto prepares a page with what you discussed last time, what's still open and questions to ask. If she mentioned in March that two clients were selling their businesses, that line is there in June.
+
+![A meeting brief in Omniscient showing why the meeting is happening, who is coming, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A brief like this helps before a second meeting with a partner")
+
+#### Seeing which partners haven't heard from you
+
+Add fields to People for Specialty and Clients referred, then save a view of partners sorted by last contact. The ones at the top are due for a call. You can also ask Otto "Which accountants haven't we spoken to since September?" and get the names with the date of the last email or meeting.
+
+Here are Omniscient's main features for an advisory practice:
+
+- **One lead list (every plan):** keeps bringing people who match one description, such as CPAs at small Denver firms
+- **Extra searches (AI add-on):** separate lists for attorneys or HR directors, typed as a sentence
+- **New contacts:** 100 a month on Starter and 1,000 on Growth, each with a verified work email
+- **Email follow-up (Starter):** sent on weekdays between 9 and 5 in the partner's time zone
+- **LinkedIn steps (Growth):** you can send them by hand, which is the safer way, since LinkedIn [restricts unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387)
+- **Mailbox privacy (Starter):** share full threads with your team, only who and when, or keep it private
+- **Meeting notes (AI add-on):** from Google Meet, Zoom or Teams transcripts, with no bot in the meeting
+- **Chrome extension (free):** save an attorney from LinkedIn or find people on a firm's website
+- **Audit log and field history (Starter):** who signed in, and who changed a field and when
+
+![The Mail and calendar settings in Omniscient, where one teammate shares everything and another shares only who and when](/assets/blog/product/inbox-sharing.webp "Each connected mailbox has its own sharing level, which helps when client emails are sensitive")
 
 **Pros**
 
-- **It reaches the people who refer:** COI contacts are in business data, which wealth databases aren't built around.
-- **Nobody is forgotten:** You can see which partners haven't heard from you in 60 days.
+- **It reaches the people who refer:** Accountants and attorneys are in business contact data, which wealth databases aren't built around.
+- **Households have their own record:** The Financial advice setup adds assets, service tier and review dates without custom work.
+- **Partners stay in view:** You can sort them by last contact and see who you haven't spoken to this quarter.
 - **A flat price:** One person pays $1,068 a year on Growth with the AI agent, however many clients you win.
 
 **Cons**
 
-- **No household or wealth data:** It won't tell you someone's net worth or that they've inherited. Use FINNY or WealthFeed for that.
-- **No custodian or planning connections:** Account balances stay in your portfolio system.
+- **No wealth data:** It won't tell you someone's net worth or that they've inherited. Use FINNY or WealthFeed for that.
+- **No custodian or planning connections:** Account balances stay in your portfolio system, and the Assets field is filled in by hand.
 - **It isn't a compliance archive:** Ask your compliance team before you connect a mailbox, and keep your firm's approved archiving tool.
 
-Omniscient suits an advisor who builds a practice through partners and business owners. If your clients are mostly retirees who find you as individuals, start with a wealth-focused tool.
+Omniscient suits an advisor who builds a practice through partners and business owners. An advisor and an assistant pay $89 a month on Growth if only the advisor uses Otto. If your clients are mostly retirees who find you as individuals, start with FINNY or WealthFeed. If you want note archiving for compliance on every plan, Wealthbox is the closer fit.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-financial-services-sales-tools&start=crm
@@ -430,7 +454,7 @@ Ask your compliance team to approve the checklist and the email once, then you c
 - **You have no time for marketing:** FINNY, with approval switched on.
 - **You like writing to people yourself:** WealthFeed for life events.
 - **You know many people already:** Aidentified, then ask for one introduction a week.
-- **You'd rather work with accountants, attorneys and business owners:** [Omniscient](/).
+- **You'd rather work with accountants, attorneys and business owners:** [Omniscient](/) finds them by title and city, and shows who you haven't spoken to lately.
 - **You can answer a new lead within minutes:** Talk to SmartAsset AMP.
 - **Your leads go cold:** Snappy Kraken for a regular email, and Wealthbox for reminders.
 - **Meetings fill your week:** Jump, so the notes are finished when you are.

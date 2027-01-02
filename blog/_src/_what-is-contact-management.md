@@ -101,15 +101,19 @@ People change jobs and phone numbers, so even a careful list needs some attentio
 - **Set aside ten minutes a week.** Look at whom you spoke to, and check that each person has a note.
 - **Automate what you can.** Manual updates often stop during busy periods, so it helps to have software record emails and meetings for you.
 
-[Omniscient](/product/email-sync/) is an agentic CRM that handles much of the last point. Connect your inbox and calendar, and the people you write to and meet are added with their conversation history. You can [merge duplicates](/product/clean-data/) in it, and it fills in missing details as well.
+[Omniscient](/product/email-sync/) is an agentic CRM for B2B teams that handles much of the last point. You connect a Gmail, Outlook or other inbox and choose how far back to read, from one week to one year. The people you've emailed or met are added to People, and their work domain becomes a company.
 
-It starts at $19 a month for the whole team. With the AI add-on, at $20 a month for each person who uses it, you also get notes after calls, and you can ask a question such as "Who's Anne from the brewery?" and [get an answer](/product/ask-ai/) from past emails and meetings.
+For the label seller above, Anne Doyle would appear with her email address, linked to Low Tide Brewing, and her brother would be listed under the same company. Shared addresses such as info@ are left out, and a Do not track list keeps out anyone you name, such as your dentist. The facts Anne told you go into fields and notes. You could add a text field called "Best time to reach" with "Phone, after 2 PM", and a select field called "Group" with the four groups from step 4.
 
-![A list of people in Omniscient with their company, job title and contact details](/assets/blog/product/people-list.webp "Contacts in Omniscient, with each person's company, title and details")
+![A list of people in Omniscient with a column each for email, job title and company, and an owner filter above](/assets/blog/product/people-list.webp "Each row is one person, linked to the company they work for")
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Earlier emails and meetings with one contact")
+Before you call her, you can read what happened last. In the web app, that's the timeline on her record. On her LinkedIn profile, the Chrome extension shows the same history in a side panel:
 
-It's designed for B2B teams that want to find leads and manage deals too. If all you want is an organized address book, a contact app or a spreadsheet will be simpler.
+![The Omniscient side panel beside a LinkedIn profile, with an open opportunity and a list of emails and meetings with that person](/assets/blog/product/extension-activity.webp "Earlier emails and meetings with one contact, newest first")
+
+When two records turn out to be the same person, you can [merge them](/product/clean-data/) and keep both histories. Check first, because a merge can't be undone.
+
+Plans with email sync start at $19 a month for the whole team, with 1 connected inbox. With the AI add-on, at $20 for each person who uses it, you can also ask "What was Anne at the brewery promised?" and [get an answer](/product/ask-ai/) with the email it came from. Omniscient is designed for teams that find leads and manage deals too. If all you want is an organized address book, a contact app or a spreadsheet will be simpler.
 
 ## Common contact management mistakes
 

@@ -50,54 +50,72 @@ Pipedrive | pipedrive.com | Meetings and deals on one board | [See Pipedrive](ht
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want help before and after every customer meeting
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the whole team, including 1 connected Google account for email and calendar. Growth is $69 with 3 connected accounts and LinkedIn. Briefs and notes need the AI agent, which is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that connects your calendar, emails and calls. Calendar sync goes back up to a year. You also get a one-page brief before each call, with who's coming, what they said last time and what's still open.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It reads your Google Calendar and Gmail, and puts each meeting on the right person, company and deal. Its AI agent, Otto, writes a brief before the call, notes from the Google Meet transcript after it, and a draft of the follow-up.
 
-![A meeting brief in Omniscient showing who's coming, what they said last time and the open questions](/assets/blog/product/meeting-prep.webp "A one-page brief before the call")
+#### What it does with your calendar
 
-For notes, it uses the transcript that Google Meet already creates, so no bot joins the call. When the meeting ends, the summary and action items are saved to the deal. Otto, its AI agent, also drafts your follow-up email and suggests updates to the deal.
+You press Connect email, sign in with Google and pick how far back to read, from one week to one year. Gmail and Google Calendar come in together. Starter connects one person this way, and Growth connects three. You then choose which meetings count: all of them, or external meetings only.
 
-![Call notes saved in Omniscient after a meeting, with a summary, action items and the customer's own words](/assets/blog/product/call-notes.webp "Notes after the call, without typing anything")
+Say you have a 10 AM call tomorrow with two people from a hospital group, and one of them is new. The new person is added with their work email and linked to the same company, so you don't have to create the contact first. The meeting then shows on both people, the company and the open deal.
 
-The Chrome extension is useful if you check someone's LinkedIn profile before a call. It shows your past emails and meetings with them next to the page:
+Personal appointments stay out if you pick External meetings only. For anyone else you'd like to leave out, such as your accountant or a family address, there's a Do not track box.
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Your last conversations, next to their profile")
+![Omniscient's sync settings with a choice of who gets added, external meetings only, how far back to read and a Do not track box](/assets/blog/product/sync-settings.webp "Calendar is set to external meetings, with three months of history")
 
-Here are Omniscient's main features:
+The Meetings page lists everything ahead of you. Its columns include the company, the deal, the attendees and whether Otto has prepared a brief, and saved views such as Next 7 days and Need notes sit at the top.
 
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+![The Meetings page in Omniscient with upcoming calls, a Join button for the next one and columns for company, opportunity and attendees](/assets/blog/product/meetings-list.webp "Next week's calls, each next to the deal it belongs to")
+
+#### A brief up to a day before
+
+The brief is one page, and it opens from the meeting. It has the same five parts each time: why you're meeting, who's coming, where things stand, open items and questions to ask.
+
+For a health company that's adding 80 seats, the brief below says that one guest owns the budget and likes to see numbers first. It also shows two things still waiting on you, so you can answer them before the call.
+
+![A prep brief in Omniscient for an expansion review, with the reason for the meeting, two guests, open items and three questions](/assets/blog/product/meeting-prep.webp "Read it in two minutes before you join the call")
+
+#### Notes from Google Meet, with no bot
+
+If transcripts are on in Google Meet, Omniscient reads the one Google makes. Your guests don't see an extra participant. Within the notes you'll find a short summary, what you learned and the next steps, with a name on each step.
+
+Otto then suggests deal changes. If the customer says, "We can start with the Chicago office in January", you'd see a start date or next step with that sentence next to it. Press the check mark to save it, or the X to leave the field alone.
+
+![Notes from a Google Meet call in Omniscient, with a summary, three things learned and next steps for both sides](/assets/blog/product/call-notes.webp "Notes marked with their source, a Google Meet transcript")
+
+#### What happens after the call
+
+Ask for "a follow-up to Sofia with the security answers and the Chicago dates", and you get an email draft to edit and send. Workflows can start from your calendar as well. One might run when a meeting is booked and notify the owner in Slack. Another could start when a meeting is missed and email the person a new time.
+
+Here are Omniscient's main features for a team that works from Google Calendar:
+
+- **Google Calendar and Gmail sync (Starter):** up to a year of past meetings and emails, then updates every few minutes
+- **Meeting briefs (AI add-on):** one page, up to a day ahead
+- **Notes from Meet, Zoom and Teams (AI add-on):** for external meetings, every meeting or none
+- **Uploads (AI add-on):** a transcript, or a recording up to 500 MB, for calls that had no transcript
+- **Deal updates (AI add-on):** stage, amount, close date and next step, each with a quote
+- **Morning digest (Starter):** today's meetings and the emails to answer, sent on weekdays
+- **Booking link in replies (Starter):** your Google Calendar or Calendly link, sent about 3 minutes after an interested reply
+- **Calendar view (free):** deals and records shown by date, such as close dates this month
+- **Ask Otto (AI add-on):** "Which of last week's meetings have no next step?", answered from your records
 
 **Pros**
 
-- **Briefs written for you:** The guests, past conversations and open questions are on one page, so you don't have to search old threads.
+- **New guests are added for you:** First calls with new leads appear in the CRM, even if the person wasn't a contact yet.
+- **Briefs save searching:** The guests, past conversations and open questions are on one page.
 - **No bot in the meeting:** Customers don't see an extra participant join.
-- **Follow-ups drafted right away:** The email is ready while the conversation is still fresh.
 - **Works beyond Google Meet:** Notes also come from Zoom and Teams calls.
 
 **Cons**
 
-- **Briefs and notes are an add-on:** They come with the AI agent, at $20 a month for each person who uses it, on top of a plan.
-- **Depends on Meet transcripts:** Your Google Workspace plan has to include them.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **Briefs and notes are an add-on:** The $19 plan syncs your calendar, and everything Otto writes is extra.
+- **Three accounts at most:** On a team of more than 3 who all meet customers, some calendars can't be connected. Those teammates can still log in and read the shared records.
+- **Depends on Meet transcripts:** Your Google Workspace plan has to include them, and someone has to turn them on.
+- **No video recordings:** You get written notes, so choose Clarify or Attio Pro if you want to watch a call again.
+- **A panel for Gmail, but not for Calendar:** The Chrome extension works beside Gmail, LinkedIn and websites. Copper and Streak show records inside Google Calendar.
 
-Omniscient suits teams with several customer calls a day, where writing notes and follow-ups takes up real time. Two people would pay $109 a month on Growth with the AI agent for both, and you can see [what each plan covers here](/pricing/). If you only want your events copied to a contact, Less Annoying CRM does that for far less.
+Omniscient suits teams with several customer calls a day, where writing notes and follow-ups takes up real time. Two people would pay $109 a month on Growth with the AI agent for both, and you can see [what each plan covers here](/pricing/). If you only want your events copied to a contact, Less Annoying CRM does that for less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-google-calendar&start=crm
@@ -531,7 +549,7 @@ The right choice depends on what you want to happen around your meetings:
 - **Past meetings imported for free:** Attio brings in your history.
 - **Meet recordings and Gemini notes saved to the deal:** Streak adds them for you.
 - **A booking link for new leads:** HubSpot includes one at no cost.
-- **Preparation, notes and follow-ups:** [Omniscient](/) covers all three.
+- **Preparation, notes and follow-ups:** [Omniscient](/) writes a one-page brief up to a day before, notes from the Meet transcript, and a follow-up email for you to edit.
 
 Connect one calendar to your top choice and look back at last week's meetings. If the right people and dates are there, you've found a CRM you can rely on.
 
@@ -547,7 +565,7 @@ A: No, but you can connect one. Copper, Clarify, Streak and NetHunt show custome
 Q: Which free CRM syncs with Google Calendar?
 A: Attio, HubSpot, Clarify and Capsule all connect to Google Calendar on their free plans. Attio and Capsule bring in past events, while HubSpot starts from the day you connect.
 Q: Can a CRM take notes in Google Meet?
-A: Yes. Omniscient reads the transcript that Google Meet creates, so there's no bot. Attio, Clarify and HubSpot can record the call themselves. Clarify does this on its free plan, HubSpot from Starter and Attio on Pro. Streak saves the notes and recordings that Google makes.
+A: Yes. Omniscient reads the transcript that Google Meet creates, so there's no bot, and writes a summary with next steps as part of its AI add-on. Attio, Clarify and HubSpot can record the call themselves. Clarify does this on its free plan, HubSpot from Starter and Attio on Pro. Streak saves the notes and recordings that Google makes.
 Q: Why are Google Calendar meetings missing from a CRM?
 A: Usually because the event has no guest email, it's on a second calendar, it's private, or the person isn't a contact yet. Check those four first.
 ```

@@ -153,54 +153,71 @@ HubSpot is a strong choice for a company with a marketing team and a budget to m
 ### 3. Omniscient
 
 - **Best for:** Finding business customers who don't follow you yet
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [$69 a month on Growth](/pricing/) for the whole team, or $129 when all three of you use the AI agent. Starter is $19 with 1 inbox and 100 new contacts
 
-[Omniscient](/) is an agentic CRM for selling to businesses. It helps you find buyers who haven't contacted you yet. In the sign workshop example, a bar owner with five locations could be worth far more than a single order, and there may be hundreds of similar owners who never see your posts.
+[Omniscient](/) is an agentic CRM for selling to businesses. It finds buyers, emails them from your address and keeps each conversation on a record, with an AI agent called Otto doing the searching and drafting.
 
-You ask Otto, the AI agent, for "owners of cocktail bars with more than one location in Colorado". It returns a list of people with their work emails, and it can write to each one and follow up:
+It isn't a social inbox. You can connect a WhatsApp Business number, but Instagram DMs, comments and TikTok messages need another tool. Its place is the larger orders: in the sign workshop example, a bar owner with five locations could be worth far more than a single order, and may never see your posts.
+
+#### Find the businesses your posts don't reach
+
+You ask Otto for "Owners of cocktail bars and restaurants in Colorado with 10 to 200 employees". It searches by job title, industry, company size and place, and shows 8 people first. Once you've marked who fits, it builds the rest of the list with verified work emails.
+
+A search like that is part of the AI add-on. If bars are your only target, the list that comes with every plan will do: describe them once, and new matches keep coming until you've used the plan's contacts.
 
 ![A list of people Otto found, with their job titles and companies, ready to save](/assets/blog/product/otto-find-leads.webp "Describe who you want to sell to, then save the people who fit")
 
-It's also useful on LinkedIn. When you or someone in your industry posts about bar design, the people commenting may be potential customers, and the Chrome extension can save them:
+Put them in a workflow with a photo link to your best sign, a wait of five days and one follow-up. It sends from your own mailbox and stops when someone answers.
+
+#### Save the people who comment on LinkedIn posts
+
+LinkedIn is the one social network it works with closely. When you, or someone in your industry, posts about bar design, the people who comment may be future customers. Open the post with the Chrome extension on, and it lists the commenters or the people who reacted. You tick up to 10 and save them in one click.
 
 ![People who commented on a LinkedIn post, ready to save in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "Commenters on a LinkedIn post, listed in the side panel")
 
-If you run ads on Facebook or Instagram, the forms people fill in can come straight into Omniscient. It doesn't show Instagram DMs, comments or anything from TikTok.
+It then looks up each person's company, title and work email, and shows a fit score out of 100 against the customer you described. A hotel designer in Denver could score 80, and a student could score 20, so you know who to write to first.
 
-Here are Omniscient's main features:
+#### Catch leads from ads and your link in bio
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+Leads from a Facebook or Instagram ad form can arrive in Omniscient through a connector tool, such as Zapier, which sends each entry to the webhook address you get in Settings. For the link in your bio, make a short form with three questions: name, work email and what the sign should say. It has its own page, so you don't need a website.
+
+![The form builder in Omniscient, with a title, a source, the fields to ask for, a button and a thank-you message](/assets/blog/product/new-form.webp "Set the source to Instagram, and you can count those leads later")
+
+Each submission creates the person and, when they give one, the company. It's then assigned to one of the three of you, and that person gets an email. Since the source stays on the record, you can filter for Instagram at the end of the month and see which of those leads placed an order.
+
+#### Turn a big inquiry into a tracked order
+
+When a bar asks for five signs, add a deal with an amount and a close date. The custom work needs a few fields of its own, which you add by hand: Size, Colors, Installation date and Artwork approved. Useful stages are Asked, Quote sent, Drawing approved, Deposit paid and Installed.
+
+![A pipeline board in Omniscient with a card for each deal and a total above each stage](/assets/blog/product/pipeline-board.webp "For a workshop, each card would be one sign order")
+
+Here are Omniscient's main features for a business that gets leads on social media, with the plan each one needs:
+
+- **Website and link-in-bio forms (Starter):** a hosted page or an embed, with its own source
+- **[WhatsApp Business](/product/whatsapp/) (Starter):** one number for the workshop, with each chat and your replies on the customer's record
+- **Lead assignment (Starter):** in turn, or to whoever has the fewest open orders
+- **Chrome extension (free):** save LinkedIn profiles, search results, commenters and reactions
+- **Email outreach (Starter):** unlimited emails from 1 inbox, or 3 on Growth
+- **LinkedIn requests and messages (Growth):** sent from 1 account, with text your team writes
+- **Lead finding (free):** one list for one kind of buyer, with 25 contacts on Free, 100 a month on Starter or 1,000 on Growth
+- **More searches and email drafts (AI add-on):** separate lists for bars, hotels and shops, and first drafts to edit
+- **Typeform, Tally and Jotform (Starter):** send answers from forms you already use
 
 **Pros**
 
 - **Finds new business buyers:** [Lead lists](/product/find-leads/) match your description and include work emails.
-- **Writes the outreach:** Otto drafts [the first email and the follow-ups](/product/outreach/), so a small team can keep up with it.
-- **Ad forms arrive directly:** Facebook and Instagram lead ads come in without Zapier.
+- **Drafts the outreach:** Otto writes [the first email and the follow-ups](/product/outreach/) for you to edit, so a small team can keep up with it.
+- **LinkedIn posts become lists:** Commenters and reactions can be saved with their job and company.
+- **Sources stay on each contact:** You can see which orders began with an ad, a form or LinkedIn.
 
 **Cons**
 
-- **No social inbox:** You can't read or answer Instagram DMs and comments.
+- **No social inbox:** Instagram DMs, comments and TikTok messages need a tool such as Kommo.
 - **No publishing:** You'll need another tool to plan and schedule posts.
 - **One of the higher prices in the chart above:** Three people pay $129 a month on Growth when they all use the AI agent. Without it, Growth is $69.
-- **Business sales only:** It won't help you sell one-off orders to individual consumers.
+- **Business sales only:** Its lead search won't help you sell one-off orders to individual consumers.
 
-Omniscient is a good choice if you want orders from bars, hotels and shops. If your customers are individuals who message you, choose Kommo. Some teams could use both, with Kommo for messages and Omniscient's $19 Starter plan for larger accounts.
+Omniscient is a good choice if you want orders from bars, hotels and shops. If your customers are individuals who message you, choose Kommo, at $75 for three people. Some teams could use both, with Kommo for messages and Omniscient's $19 Starter plan for larger accounts.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-social-media&start=crm
@@ -646,7 +663,7 @@ Kommo is the best choice for DMs and comments. If your leads come from ad forms,
 
 Bitrix24 is a good middle ground if you want comments, DMs and order tracking for one team price. Choose Agorapulse if comments are the main job, Brevo or EngageBay if you'd like to build an email list, and folk or Nimble if you reach out to people yourself.
 
-If you'd also like to reach businesses that haven't found you yet, [ask Otto to find them](/product/ask-ai/).
+If you'd also like to reach businesses that haven't found you yet, use Omniscient next to your chat tool. You can [ask Otto](/product/ask-ai/) for "restaurant owners in Denver" and email the ones who fit.
 
 Pick the tool that matches your busiest channel and run its trial during a normal week of posting. You'll soon see how many leads you were missing.
 
@@ -667,5 +684,5 @@ A: As fast as you can, and the same day at the latest. If you can't be on your p
 ```
 
 ```cta
-Find the bars, hotels and shops that don't follow you yet. Start free in Omniscient with the CRM and 25 contacts.
+Keep every large order, from the first question to the installation, in one CRM. Start free in Omniscient with 25 contacts.
 ```

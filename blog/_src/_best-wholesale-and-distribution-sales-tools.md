@@ -55,33 +55,54 @@ White Cup | whitecupsolutions.com | CRM and reporting | [Based on your revenue](
 
 ### 1. Omniscient
 
-- **Best for:** Finding new buyers and staying in touch until they order
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Brands and distributors that want to open new accounts, and keep in touch with each buyer until the first order
+- **Pricing:** [Starter is $19 a month](/pricing/) for the whole team, with 1 inbox and 100 new contacts. Growth is $69 with 3 inboxes, 1,000 contacts and website visitors, and the AI agent is $20 for each person who uses it
 
-[Omniscient](/) is an agentic CRM, which means a CRM with AI agents that look for new customers with you. You describe who you'd like to sell to, such as "owners of independent kitchen stores in Oregon and Washington" or "purchasing managers at HVAC contractors near Tampa." It comes back with companies and the person to contact at each.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It keeps a record of each store or trade customer, finds new ones, and sends your emails from your own mailbox. "Agentic" means it has an AI agent, called Otto, that looks for buyers, drafts messages and suggests updates to records. Orders and stock stay in your order platform or ERP.
 
-You save the ones you like, then set up a few emails from your own mailbox. When a store owner replies, the follow-ups stop, and the conversation is saved on the store's record for whoever takes over the account.
+#### Finding shops and trade buyers
 
-![Omniscient's company list with an owner and a Customer, Prospect or Partner label for each company](/assets/blog/product/companies-list.webp "See your customers, prospects and partners in one list")
+You get one standing lead list on every plan, free included, and it follows the buyer you describe. A tea company might describe "owners and buyers at gourmet food and gift shops in Oregon and Washington", and people who fit keep arriving, each with a verified work email. Starter's 100 contacts a month covers a plan such as 32 new shops a month with room to spare.
 
-Omniscient also shows which companies have been looking at your website. If a store reads your wholesale page three times this week, that's a friendly reason to get in touch.
+The AI add-on lets you search for other kinds of buyer as well. A distributor could ask Otto for "Purchasing managers at HVAC contractors in Tampa with 20 to 200 employees" on Monday, and plant managers on Tuesday. It shows 8 people first, so you can rule out the wrong type before the full list. Companies you already sell to are left out.
+
+#### Tracking samples and opening orders
+
+There's no wholesale setup to install, so you'd shape the pipeline by hand. Rename the stages to Contacted, Sample sent, Opening order and Reordering. Then add fields to your companies, such as Store type, Territory, Terms, Opening order and Sample sent on.
+
+Say you mail six tins to a shop in Bend on March 3. You move the deal to Sample sent, and a workflow waits seven days and sends your note asking how the tins are selling. If the owner replies first, the note isn't sent, and her answer is saved on the shop's record.
+
+![Omniscient's company list with a domain, an owner and a Customer, Prospect or Partner label for each company](/assets/blog/product/companies-list.webp "Add columns for Store type, Territory or Terms beside the ones shown here")
+
+#### Seeing which stores read your wholesale page
+
+On Growth, a script on your website names the companies that visit, with the pages and the number of visits. If a kitchen store opens your wholesale page three times this week, press "Find buyers" to get up to 3 people there. That's a friendly reason to offer a sample. You see the company's name, and the individual reader stays anonymous.
 
 ![Omniscient's visitor list with the companies on a website, the pages viewed and the number of visits](/assets/blog/product/website-visitors.webp "Companies that have been reading your site")
 
-Here are Omniscient's main features:
+#### Handing an account to another rep
 
-- **Lead search in plain words:** by business type, role, size and place
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email sequences:** sent from Gmail or Outlook
-- **Website visitors:** the companies on your site, and who to contact there
-- **Pipelines you can rename:** one for new accounts and another for larger tenders
-- **Custom fields:** territory, store type or sample sent
-- **Meeting notes:** from calls on Zoom, Meet or Teams
+A new rep can open a store's page and read each email, meeting and note since the first contact. With the add-on, Otto's brief at the top lists facts in the buyer's own words, for example "We reset the shelves in September, so samples should come in July." That's the kind of detail that's easy to lose when a territory changes hands.
+
+![A person's record in the Omniscient side panel next to a profile, with a short brief by Otto, contact details and tabs for activity and notes](/assets/blog/product/extension-record.webp "The same history opens in the browser, beside the buyer's profile")
+
+Here are Omniscient's main features for wholesale teams:
+
+- **Lead list for your ideal stockist (free):** up to 25 contacts in total before you pay
+- **Custom fields and views (free):** territory, store type, terms or sample date
+- **Several pipelines (free):** one for new accounts and another for larger tenders
+- **Chrome extension (free):** find the buyer on a store's website or LinkedIn
+- **Email sequences (Starter):** sent from Gmail or Outlook, and ended by a reply
+- **Website form (Starter):** a "Become a stockist" form that assigns each request to a rep
+- **CSV import (free):** bring in a stockist list or trade show scans, up to 5,000 rows a file
+- **Typed searches and two more agents (AI add-on):** for a second region or type of buyer
+- **Website visitors (Growth):** the companies on your site, and who to contact there
 
 **Pros**
 
-- **New accounts get real attention:** Finding, writing and following up happen in one place.
-- **Suits both kinds of company:** You can look for shops, restaurants, contractors or plant managers.
+- **The lead list comes on every plan:** A small brand can test one region before it pays for the AI agent.
+- **Samples get a follow-up:** The note goes out a week after you mail the box, including during a trade show.
+- **Suits shops and trade buyers:** You can look for gift stores, restaurants, contractors or plant managers by job title.
 - **An easy price to plan for:** Three reps cost $129 a month on Growth, with the AI agent for all of them.
 
 **Cons**
@@ -91,7 +112,7 @@ Here are Omniscient's main features:
 - **No route planning:** Reps who visit ten stores a day will want Map My Customers or Skynamo.
 - **No reorder suggestions:** It doesn't read your order history the way Proton does.
 
-Pick Omniscient if your growth depends on opening new accounts. If you already have more customers than you can look after, start with Proton or White Cup.
+Pick Omniscient if your growth depends on opening new accounts. A brand with one seller can run on Starter at $19 a month, or $39 with Otto. If you already have more customers than you can look after, start with Proton or White Cup, and if you want retail buyers to browse your products, look at RangeMe.
 
 ```try
 Find your next wholesale customers | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-wholesale-and-distribution-sales-tools&start=crm
@@ -444,7 +465,7 @@ The offer to swap slow sellers takes away the biggest worry for a small store. O
 
 ![Bar chart of monthly prices for one user: Omniscient Starter $19, SparkLayer Starter $49, Brandboom Basic $50, Map My Customers $99](/assets/blog/best-wholesale-and-distribution-sales-tools/one-user.svg)
 
-A small brand could use Omniscient to find shops and SparkLayer Starter to take their orders for $68 a month, with both on their Starter plans. Omniscient's AI agent would add $20. A distributor may pay more, but it often has a larger account base to grow.
+A small brand could use Omniscient to find shops and SparkLayer Starter to take their orders for $68 a month, with both on their Starter plans. Starter's 100 contacts a month covers the 32 shops in the example above. Omniscient's AI agent would add $20, for typed searches and drafted emails. A distributor may pay more, but it often has a larger account base to grow.
 
 ## Which tools should you start with?
 
@@ -468,7 +489,7 @@ You may also like:
 Q: How do you find wholesale leads?
 A: Start by describing your best current accounts, then search for similar businesses by type and place. Contact databases, map listings, trade shows, retail buyer platforms and referrals all work.
 Q: What are the best sales tools for distributors?
-A: Proton and White Cup are made for distributors and use your order history. Map My Customers helps outside reps plan visits, and Omniscient helps you find and contact new accounts.
+A: Proton and White Cup are made for distributors and use your order history. Map My Customers helps outside reps plan visits, and Omniscient finds the owner or purchasing manager at new accounts and emails them from your mailbox.
 Q: How much does wholesale sales software cost?
 A: SparkLayer has a free plan on Shopify and paid plans from $49 a month. Omniscient starts at $19 a month for the whole team, Brandboom at $50 a user and Map My Customers at $99 a user. Most tools for larger distributors are priced by quote.
 Q: Is it worth buying a list of wholesale leads?

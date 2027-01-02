@@ -34,7 +34,7 @@ Here's how they compare:
 
 ```tools
 Tool | Domain | Best for | Starting price | Free view-only seats listed?
-Omniscient | tryomniscient.com | Finding new clients | [From $19 a month for the whole team](/pricing/) | Not needed, teammates are unlimited
+Omniscient | tryomniscient.com | Finding new clients, with agency stages ready | [From $19 a month for the whole team](/pricing/) | Not needed, teammates are unlimited
 folk | folk.app | Referrals and relationships | [$24/user/month](https://www.folk.app/pricing) | No
 Attio | attio.com | Unusual mixes of work | [$0 for 3 seats](https://attio.com/pricing) | No
 HubSpot | hubspot.com | Agencies that set up HubSpot for clients | [$0 for 2 users](https://www.hubspot.com/products/sales) | Yes, on paid plans
@@ -50,62 +50,83 @@ Nimble | nimble.com | One simple plan | [$29.90/user/month](https://www.nimble.c
 ### 1. Omniscient
 
 - **Best for:** Agencies that want to find new clients and manage them in the same CRM
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the whole agency, designers and writers included, with 1 inbox connected. Growth is $69, with 3 inboxes and LinkedIn, and account leads who use the AI agent add $20 a month each
 
-[Omniscient](/for/agencies/) is an agentic CRM that covers the whole sales process, from finding a client to closing the deal and keeping the account. Its built-in AI agent, Otto, does much of the routine work. You describe your ideal client, such as "marketing directors at outdoor brands with 50 to 300 people", and Otto returns a list of matching people. Choose the ones you want to contact, and it drafts a short email to each, sent from your own address.
+[Omniscient](/for/agencies/) is an agentic CRM with a setup made for agencies. The CRM holds your clients, pitches, projects and emails. "Agentic" means an AI agent, called Otto, works inside it: it finds brands to pitch, drafts emails, writes up calls and suggests changes to your deals.
 
-Current clients are in the same system. Emails are saved to the right company and person, and calls become notes. If an account lead goes on leave, their colleagues can read the history.
+It covers winning the client and keeping the account. The design, writing or campaign work itself stays in your project management tool.
 
-![A company record in Omniscient with its people, deals, emails and recent activity in one view](/assets/blog/product/company-record.webp "A client record with people, deals and emails together")
+#### Start with agency stages and a retainer field
 
-There's also a Chrome extension for researching one company at a time. Open a brand's website or LinkedIn page, and it shows whether the company is already in your CRM. It can then find the right person there, with their work email.
+In Settings, General, press Set up an industry and choose Agency and consulting. Your pipeline gets the stages Inquiry, Discovery call, Proposal sent, Negotiation and Signed. Each client has a Client type, Monthly retainer and Lifetime value, and each deal has Services and a Start date. A Projects object tracks Status, Health and Due date.
 
-![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "Finding a contact from a company page")
+![The General page in Omniscient's settings, with a Set up an industry button next to the current setup](/assets/blog/product/industry-setup.webp "Agency and consulting is one of the ten setups behind this button")
 
-Here are Omniscient's main features:
+Three saved views come with it, and they suit a Monday meeting: "Active projects", "Projects at risk" and "Retainers ending in 60 days". The last one lists the clients to speak to before their contract runs out. If you'd like to start at 90 days, change the filter on that view.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### Find brands to pitch when referrals slow down
+
+Describe your ideal client to Otto: "Marketing directors at outdoor brands with 50 to 300 people in the US." You check 8 people, mark who fits, and get up to 500 with verified work emails. Your current clients and anyone with an open pitch are left out, so you won't send a cold email to a client by mistake.
+
+Typed searches need the AI add-on. Every plan also has one lead list that runs without it. You describe your ideal client once, and matching people arrive until the plan's contacts are used, which suits an agency with a single niche.
+
+If you run paid social for ecommerce, hiring is a useful signal. On Growth, you can ask for "consumer brands hiring a paid social manager in the last 30 days", because a company with an open role may want help before it's filled.
+
+For one brand at a time, open its website with the Chrome extension on and pick Marketing. The panel lists people there with their work emails.
+
+![The Omniscient panel beside a company's website, with department buttons and four people found in Sales](/assets/blog/product/extension-find-people.webp "Pick Marketing to find the person who would hire an agency")
+
+#### Turn what a client says into an updated deal
+
+Say a client replies, "Let's start the retainer in March at $4,000 a month." Otto suggests March 1 for Start date and $4,000 for Monthly retainer on the deal, with that sentence next to each. You press the check mark, and the account lead doesn't have to type it in later.
+
+Calls work the same way. Otto writes notes from the Google Meet, Zoom or Teams transcript, with a summary and next steps for both sides, so a strategist who missed the call can read what the client asked for.
+
+![Notes from a planning call in Omniscient, with a summary, what was learned and next steps listed by person](/assets/blog/product/call-notes.webp "Next steps are listed by name, for your team and for the client")
+
+#### Let a colleague cover an account
+
+Each client has one page with its people, open deals, emails, meetings and notes. Otto's brief at the top says where things stand, and each fact keeps the client's own words. When an account lead is on leave, a colleague can read that page before the weekly call.
+
+![A company page in Omniscient with an open deal, Otto's brief, three facts with the customer's quotes and the next meeting](/assets/blog/product/company-record.webp "One client on one page, with the quote behind each fact")
+
+Here are Omniscient's main features for an agency, with the plan each one starts on:
+
+- **Agency and consulting setup (free):** clients, pitches, projects and retainers, with everything open to edit
+- **One lead list (free):** marketing leads at the kind of brand you describe, by size, industry and place
+- **Searches typed to Otto (AI add-on):** a fresh list for each niche or campaign idea
+- **New contacts (Starter):** 100 people a month with verified emails. Growth raises that to 1,000
+- **Outreach (Starter):** up to 3 versions of a pitch email, with reply rates compared after 50 sends of each
+- **LinkedIn steps (Growth):** connection requests and messages in the words your team writes
+- **Email sync (Starter):** up to a year of client conversations from Gmail or Outlook
+- **Call notes and briefs (AI add-on):** before and after each client meeting
+- **Website forms (Starter):** a project inquiry creates the person and company, and takes turns between your account leads
+- **Slack, Asana, ClickUp and monday.com (Starter):** connected apps that a workflow can send a signed project to
 
 **Pros**
 
-- **Finds new clients:** You can [build a lead list](/product/find-leads/) from a one-sentence description, which helps when referrals slow down.
-- **Contacts are included:** Growth comes with 1,000 new contacts a month, so you may not need a separate lead database.
-- **Client emails are saved for you:** [Email sync](/product/email-sync/) works with Gmail and Outlook and goes back up to a year.
-- **Outreach comes from your address:** Replies reach your own inbox, and follow-ups stop once someone answers.
+- **Finds new clients:** You can [build a lead list](/product/find-leads/) from a one-sentence description and email it from your own address.
+- **Retainers have their own view:** The 60-day list is there from the first day, without building a report.
+- **Client emails are saved for you:** [Email sync](/product/email-sync/) works with Gmail and Outlook and files threads by client.
+- **Creative staff cost nothing extra:** A designer who only looks up a client's feedback can log in on the same plan.
 
 **Cons**
 
-- **No delivery tools:** It has no project boards, time tracking or invoices, so you'll need another tool to run the work.
-- **The AI is priced per person:** Otto is $20 a month for each person who uses it. A designer who only looks things up doesn't need it.
+- **No delivery tools:** There's no time tracking, resourcing or invoicing, so you'll need another tool to run the work.
+- **Three inboxes on Growth:** An agency with five account leads would connect the three who email clients most.
 - **LinkedIn needs Growth:** Starter covers the CRM and email outreach, and LinkedIn automation begins at $69.
 
 Choose Omniscient if winning new clients is your main problem this year and you already have a project management tool. If nearly all your work arrives through introductions, folk is a closer match. If you want sales and delivery in one place, look at monday CRM.
 
 #### Omniscient pricing
 
-There are [two plans](/pricing/), and you can add the AI agent to either one:
+There are [two paid plans](/pricing/), and each price covers everyone at the agency:
 
-- **Price:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
-- **New contacts:** 100 a month on Starter and 1,000 on Growth
-- **Extras:** $30 a month for 1,000 more contacts, and $50 a month for another LinkedIn sender on Growth
+- **Starter, $19 a month:** 1 connected inbox, 100 new contacts a month, the agency setup and email outreach
+- **Growth, $69 a month:** 3 connected inboxes, 1,000 new contacts, 1 LinkedIn sender, website visitors and hiring signals
+- **Extras:** $20 a month for each person who uses Otto, $30 for 1,000 more contacts, and $50 for another LinkedIn sender on Growth
 
-Three people pay $129 a month on Growth, with the AI agent for everyone. If all eight people at an agency use the agent, it's $229.
+Three people pay $129 a month on Growth with Otto for each of them. If all eight people at an agency use the agent, it's $229. If only the two who pitch use it, the same agency of eight pays $109.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-agencies&start=crm
@@ -507,7 +528,7 @@ Start with where your work comes from:
 - **Mostly referrals:** folk makes it easy to stay in touch with groups of people.
 - **Sales that turn straight into projects:** monday CRM handles both, and Capsule does the same for smaller studios.
 - **A small budget:** Attio is free for three people.
-- **Not enough new clients:** [Omniscient](/for/agencies/) finds prospects, helps you contact them and tracks the deals.
+- **Not enough new clients:** [Omniscient](/for/agencies/) lists marketing leads at the brands you describe, emails them from your address, and tracks each pitch from Inquiry to Signed.
 
 Shortlist two, then add five real clients and one live pitch to each during the trial. You'll soon see which one your team is comfortable using.
 
@@ -521,7 +542,7 @@ We hope this helps you find a CRM that keeps the next project in view.
 
 ```faq
 Q: What is the best CRM for an agency?
-A: It depends on where your work comes from. Omniscient suits agencies that need new clients, folk suits those that grow through introductions, and monday CRM is a good fit if you want sales and projects together.
+A: It depends on where your work comes from. Omniscient suits agencies that need new clients and want to see which retainers end in the next 60 days, folk suits those that grow through introductions, and monday CRM is a good fit if you want sales and projects together.
 Q: Do agencies need a CRM or a project management tool?
 A: Many agencies will want both. The CRM is for people, pitches and renewals, and the project tool is for the work itself. monday CRM and Capsule cover both in a simple way.
 Q: How should an agency track retainers?
@@ -531,5 +552,5 @@ A: For three people who sell, between $51 and $177 a month on the plans compared
 ```
 
 ```cta
-Find your next clients and manage every account in one place. Start free in Omniscient with the CRM and 25 contacts.
+Find brands to pitch, and see which retainers end next. Start free in Omniscient with the agency setup and 25 contacts.
 ```

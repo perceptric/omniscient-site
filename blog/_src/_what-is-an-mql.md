@@ -157,11 +157,17 @@ A spreadsheet is fine to start with. Make one row per person and one column per 
 
 It becomes harder to manage when your emails are in one tool, your webinar list is in another, and your call notes are somewhere else. At that point, a CRM helps by keeping everything about a person in one place.
 
-In [Omniscient](/solutions/inbound/), for example, each person gets a fit score based on your best customers. You can set up a workflow that gives a new lead to the right salesperson and alerts them in Slack. You can also see which companies have been looking at your website:
+[Omniscient](/solutions/inbound/) is an agentic CRM for B2B teams, and it treats fit and interest as two separate things, much like the table above.
 
-![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "Companies that visited your website, with pages and visits for each")
+**Fit is scored for you.** You describe your ideal customer once. For the vet software, that's people who run clinics or schedules at veterinary companies of a certain size. Each person then gets a score out of 100. Job title counts most at 35 points, seniority and industry bring 20 each, and department, company size, revenue and place make up the rest. A score of 75 or more is a strong fit, 50 to 74 is good, and under 50 is weak. You can open it to see why, so if Tom scores 62, the list shows which rules he met and which he didn't.
 
-That covers part of the "interest" side, especially for companies that read a lot and never fill in a form. If you mainly need bulk marketing email with scoring attached, look at a marketing tool instead, because Omniscient doesn't send newsletters.
+![A LinkedIn profile with the Omniscient side panel open, showing a fit score of 92 and a reason for each rule, where company size is marked as close](/assets/blog/product/extension-fit-score.webp "Each rule has its own answer, so sales can see why someone scored 92")
+
+**Interest comes from your website and inbox.** On the Growth plan, the Visitors page names the companies that came to your site, with pages viewed and visits. A company is marked Hot when it visited in the last 30 days and matches your ideal customer. It names companies and not people, so you'd use "Find buyers" to get up to three contacts there.
+
+![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "The company at the top viewed 14 pages in four visits without needing to fill in a form")
+
+Omniscient doesn't add points for a guide or a webinar. You'd keep that in a field of your own, such as "Last action", and filter for people with a strong fit and a recent action. It doesn't send newsletters either, so if you need bulk marketing email with scoring attached, a marketing tool is the better choice. Growth is $69 a month for the whole team.
 
 ## Conclusion
 

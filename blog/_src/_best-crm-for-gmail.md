@@ -63,59 +63,71 @@ Clarify | clarify.ai | Background sync with Gmail, Calendar and Meet | [$0](http
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want to find new customers and keep their CRM up to date while they work in Gmail
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 Gmail inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 a month for each person who uses it
 
-[Omniscient](/product/email-sync/) is an agentic CRM. That means it has a built-in AI agent, called Otto, which finds leads, writes outreach and helps keep your records current.
+[Omniscient](/product/email-sync/) is an agentic CRM for B2B sales teams. It reads the emails and meetings in your Google account and files them under the right person, company and deal. "Agentic" means it also has an AI agent, called Otto, which drafts your replies, builds lists of new people to contact and suggests changes to your deals.
 
-You sign in with Google and choose how far back to go, up to a year. Past emails and meetings are matched to the right people and companies, and new ones are added as they arrive. Emails that need an answer move to the top.
+You'll work with it in two places: the web app, where your pipeline is, and a side panel that opens next to Gmail.
 
-The Chrome extension brings those records into Gmail. When you open an email, it lists everyone in it and shows who's already in your CRM. You can open a person to see past emails, meetings, notes and deals, save someone new, or insert one of your team's templates while you write.
+#### How the Gmail sync works
+
+You press Connect email, sign in with Google and pick how far back to read, from one week to one year. After that, new mail arrives every few minutes. Starter connects 1 inbox for the team and Growth connects 3, and everyone else still sees the shared records.
+
+![Omniscient's Connect email window with a work address recognized as Google and a Continue with Google button](/assets/blog/product/connect-google.webp "A work address is recognized as Google, and the next step is Google's own sign-in")
+
+Say a buyer named Maya at Lumen Health answers your pricing email. Omniscient saves Maya as a person, matches the lumenhealth address to the Lumen Health company, and puts the thread on the open deal. If Maya copies in a colleague you've never met, that person is added too. Newsletters and shared addresses such as info@ stay out, and a Do not track list keeps out anyone else you name, such as your lawyer.
+
+Incoming mail also gets a label: Lead, Customer, Pitch, Notification or Other. Threads waiting on you are marked "Needs reply", so you can start the day with those.
+
+#### What you see inside Gmail
+
+Open an email with the Chrome extension on, and the panel lists everyone in the thread and shows who's already in your CRM. Click Maya to read past emails, meetings, notes and open deals. You can move the deal to a new stage from the same panel, save the new colleague, or insert one of your team's templates into the reply.
 
 ![The Omniscient side panel next to an open email in Gmail, listing the two people in it, one saved and one new](/assets/blog/product/extension-gmail.webp "Everyone in the email, next to your inbox")
 
-Otto can also draft a reply from your past conversations, so you don't have to search old threads for a price. You edit the draft, then send it from Gmail.
+#### Replies drafted from the conversation
 
-![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A reply based on what you've already talked about")
+Ask Otto to "draft a follow-up to Maya with the pricing for 80 more seats". It reads the thread, the deal and your Knowledge, which is where your team keeps its prices and product facts. The draft below answers the price question and the sign-on question from a second thread. You edit it, then press Open in Gmail and send it from your own address.
 
-Omniscient helps with finding new people to email as well. You describe who you want to reach, and Otto builds a list from 808 million professionals, with verified work emails. It then writes the campaign, which goes out from your own Gmail address until someone replies, books a meeting or unsubscribes. The same extension works on LinkedIn, where you can save up to 10 people from a search in one click.
+![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A reply that uses the thread, the deal and your price list")
 
-Privacy is set by each person. You can share full threads, only the fact that you were in touch, or nothing at all.
+#### New people to email, from the same address
 
-![Inbox sharing settings in Omniscient, where each person chooses how much of their email the team can see](/assets/blog/product/inbox-sharing.webp "Everyone connects their own inbox and sets their own privacy")
+Type "heads of operations at Midwest logistics companies with 200 to 2,000 employees", and Otto searches 808 million professionals. It shows 8 people first, so you can mark who fits before it builds the full list with verified work emails. Save the list, add it to a workflow, and the emails go out from your Gmail address, Monday to Friday between 9 and 5 in each person's time zone.
 
-Here are Omniscient's main features:
+The default is 100 emails a day for a Google Workspace mailbox and 50 for a free Gmail address, so a long list goes out over several days. Follow-ups stop for anyone who replies, books a meeting or unsubscribes.
 
-- **Gmail sync:** up to a year of past emails, matched to the right people and companies
-- **Calendar sync:** your meetings are saved to the right person and deal automatically
-- **Chrome extension:** see and save people from Gmail, LinkedIn, Sales Navigator, and company websites
-- **Email templates:** your team's own messages, ready to use while you write in Gmail
-- **Inbox privacy:** each person picks what the team can see
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **Email outreach:** unlimited emails from your own mailboxes, with daily limits and bounce protection
-- **Sorted replies:** interested, not interested, and out of office
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs, not just contacts and deals
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **MCP and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack and Notion
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **A/B/C testing, opens, and clicks:** try up to three versions of an email
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast:** see what's likely to close
+#### Who can read your inbox
+
+Privacy is set mailbox by mailbox. "Share everything" lets teammates read full threads, "Share who and when" shows only that you were in touch, and "Keep private" shows nothing.
+
+![Inbox sharing settings in Omniscient, where each person chooses how much of their email the team can see](/assets/blog/product/inbox-sharing.webp "One person shares everything, and another shares only who and when")
+
+Here are Omniscient's main features for a Gmail team, with the plan each one starts on:
+
+- **Gmail and Google Calendar sync (Starter):** up to a year of past mail and meetings, matched to people, companies and deals
+- **Chrome extension (free):** records, notes, deals and templates beside Gmail, LinkedIn and company websites
+- **Outreach from your mailbox (Starter):** unlimited emails from 1 inbox, or 3 on Growth, with up to 3 versions of each email to compare
+- **New contacts (Starter):** 100 people with verified work emails a month, or 1,000 on Growth
+- **Pipeline (free):** several pipelines, a win chance for each stage, and board, table, calendar and list views
+- **LinkedIn steps (Growth):** connection requests and messages in the same workflow as your emails, from 1 account
+- **Call notes and meeting briefs (AI add-on):** from Google Meet transcripts, with no bot in the call
+- **Ask Otto (AI add-on):** questions such as "What did Maya say about the budget?", answered with the email it came from
+- **Claude, ChatGPT and Cursor (Starter):** read and update the CRM from the AI app you already use
 
 **Pros**
 
 - **A full record from the start:** Up to a year of past Gmail messages is matched to the right people, so you aren't starting with an empty CRM.
-- **Customer history beside the email:** The extension shows who's in a thread and what you've discussed, without leaving Gmail.
+- **Deal changes without leaving Gmail:** The panel edits the stage, amount, close date and next step, which makes it easier to update a deal while you read the email about it.
 - **Lead finding included:** You can build a list and email it from your own address, with 100 new contacts a month on Starter or 1,000 on Growth.
-- **Personal control over privacy:** Each teammate decides how much of their inbox the others can see.
+- **Personal control over privacy:** Whoever owns a mailbox picks one of three sharing levels for it.
 
 **Cons**
 
-- **The pipeline is in a separate app:** You can see a person's deals in the Gmail panel, but the board itself opens in Omniscient.
+- **The pipeline is in a separate app:** You can edit one deal from the Gmail panel, but the full board opens in Omniscient.
 - **Drafted replies cost extra:** Otto writes them as part of the AI add-on, at $20 a month for each person who uses it.
 - **Manual extension setup:** It isn't in the Chrome Web Store yet, so installing it takes a few extra steps.
+- **Three inboxes at most:** Growth connects 3 Gmail accounts, so a team of five would pick the three that talk to customers most.
 
 Omniscient suits B2B teams that need new leads as well as a tidy record of the customers they have. Five people pay $69 a month on Growth, or $169 with the AI agent for everyone. If you'd like the whole pipeline inside Gmail, Streak or Copper will fit you better.
 

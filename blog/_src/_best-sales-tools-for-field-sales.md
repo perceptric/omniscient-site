@@ -94,38 +94,64 @@ Badger Maps is a good first choice for reps with 100 accounts or more. Five user
 
 ### 2. Omniscient
 
-- **Best for:** B2B teams that need the right companies to visit, and a fast follow-up after
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that book visits ahead, and want the follow-up sent the same day
+- **Pricing:** [Starter is $19 a month](/pricing/) for every rep together, with 1 inbox connected. Growth is $69 with 3 inboxes and 1,000 new contacts, and the AI agent is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that finds leads, writes outreach and keeps deals up to date. It covers the parts of field sales that happen before you leave and after you're back.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It stores your accounts, contacts and deals, and its AI agent, Otto, finds new people to visit and drafts your emails. In field sales, it does the work before you leave and after you're back. It has no map, so a tool such as Badger Maps still plans the driving.
 
-Before a trip, describe who you'd like to meet, such as "facilities managers at food plants around Columbus." You get names and verified work emails, so you can book two or three visits before you drive anywhere. On the morning of each one, there's a one-page brief with who's coming and what's still open.
+#### Filling a trip with booked visits
 
-Afterward, tell Otto, its AI agent, what the customer asked for, and it drafts the follow-up email. Buyers tend to remember the supplier who sends the price the same afternoon.
+Say you sell cleaning equipment and you'll be in Columbus in three weeks. Ask Otto for "Facilities managers at food manufacturers near Columbus, Ohio with 100 to 1,000 employees", choose 50 people, and mark the first 8 as Good fit or Not a fit. Save the full list as "Columbus, March". A search for each trip is part of the AI add-on. If you cover one territory and one type of buyer, the lead list included in every plan can follow that description for you.
 
-![A follow-up email drafted by Otto in Omniscient, answering a customer's question about pricing](/assets/blog/product/otto-email-draft.webp "The follow-up is drafted, and you check it before it goes")
+Then add the list to a workflow with two emails that offer a visit on March 16 or 17. Emails go out between 9 and 5 in each person's own time zone, and anyone who replies or books a meeting leaves the sequence. Three yeses in one town can turn a speculative drive into a planned day.
 
-Here are Omniscient's main features:
+![A lead search in Omniscient for heads of operations at Midwest logistics companies, with 48 people found and six ready to save](/assets/blog/product/otto-find-leads.webp "The same kind of search works for facilities managers around one city")
 
-- **Lead lists:** describe a buyer in a sentence, with 1,000 new contacts a month on Growth
-- **Email and LinkedIn outreach:** with follow-ups that stop on a reply
-- **Meeting briefs:** history, people and open questions
-- **Follow-up drafts:** written from the customer's own emails
-- **Deals and history:** emails and meetings saved by themselves
+If you already have the company's name, the Chrome extension is faster. Open the plant's website, press Operations in the side panel, and you'll get people who work there with their work emails. This part is on the free plan.
+
+![A company website with the Omniscient panel beside it, showing departments to pick from, the email pattern and four people with their addresses](/assets/blog/product/extension-find-people.webp "Find the right person at a company you plan to drive past")
+
+#### Reading a brief in the parking lot
+
+With the AI add-on, each meeting on your calendar gets a one-page brief up to a day ahead. It says why you're going, who you'll meet, where the deal stands, what's still open and what to ask. For a returning account, that includes the price question the plant manager emailed in January, so you can answer it before he repeats it.
+
+You'll also get a morning email each weekday with that day's meetings, the emails waiting for an answer and the deals that need attention.
+
+![A morning email from Omniscient with 2 meetings, 3 emails to answer and 2 deals that need attention](/assets/blog/product/morning-digest.webp "The day's visits and the replies people are waiting for")
+
+#### Sending the quote details the same afternoon
+
+Visits don't produce a transcript, so you add the facts yourself. Type a note on the account, such as "Wants two floor scrubbers, needs delivery before the April audit, has a service contract until June." Then ask Otto to "draft a follow-up to Dan with the price for two scrubbers and an April delivery". It uses your note, the earlier emails and the price list in Knowledge, which is where your team keeps its product facts.
+
+You check the draft and press Open in Gmail, or send it from Omniscient. If you dictate a recording of your own recap in the car, you can upload that too, and Otto writes notes from it.
+
+Here are Omniscient's main features for a field team:
+
+- **One standing lead list (free):** your usual buyer in your usual area
+- **A search for each trip (AI add-on):** by job title, industry, company size and place, from 808 million professionals
+- **Territory fields and views (free):** add Region, Last visit and Visit frequency to companies, and save a view for each rep
+- **Calendar view (free):** deals or companies laid out by date, such as the next planned visit
+- **Chrome extension (free):** contacts from a company's website or LinkedIn
+- **Email outreach (Starter):** visit requests and follow-ups from your own address
+- **Calendar sync (Starter):** each visit lands on the person, the company and the open deal
+- **LinkedIn steps (Growth):** LinkedIn's [rules](https://www.linkedin.com/help/linkedin/answer/a1341387) don't allow automation it hasn't approved, so you may prefer to send those by hand from the To do list
+- **Products on a deal (free):** quantity, price and discount for the two scrubbers, which set the deal amount
 
 **Pros**
 
-- **Fewer cold visits:** People expect you, since you wrote to them first.
-- **The plan price covers every rep:** Finding, emailing and tracking customers cost the same as the team grows, and only the AI agent is charged per person.
-- **Follow-ups go out sooner:** You start from a draft when you're tired from driving.
+- **Visits are agreed in advance:** People expect you, since you wrote to them first and offered two dates.
+- **Quick follow-ups:** You start from a draft that already has the price, which helps at the end of a day on the road.
+- **Every rep is covered by the plan price:** Ten reps on Growth still pay $69 a month between them before the AI add-on.
 
 **Cons**
 
 - **No map or route planning:** Pair it with Badger Maps or your phone's own map.
-- **Its site doesn't list offline use:** Plan to have a connection.
+- **Its site doesn't list offline use:** Plan to have a connection when you open an account.
+- **Visit notes are typed or uploaded:** Notes write themselves only for online meetings, so Rilla or Siro suits in-person call coaching better.
 - **It's for selling to businesses:** Homeowner data and door logging aren't part of it.
+- **Three mailboxes at most:** A field team of eight has to decide whose email and calendar connect.
 
-Omniscient suits a team that sells to companies and spends part of each week at a desk. If your reps knock on doors in neighborhoods, choose SalesRabbit or RepCard. LinkedIn's [rules](https://www.linkedin.com/help/linkedin/answer/a1341387) don't allow automation it hasn't approved, so you may prefer to do those steps by hand.
+Omniscient suits a team that sells to companies and spends part of each week at a desk. Five reps pay $69 a month on Growth, or $169 if each of them uses Otto. If your reps knock on doors in neighborhoods, choose SalesRabbit or RepCard. If they take store orders, Repsly and Skynamo are made for that.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-tools-for-field-sales&start=crm
@@ -522,7 +548,7 @@ Respect a "no soliciting" sign, and check local rules, since some towns ask door
 ## Which field sales tool should you choose?
 
 - **You visit many business accounts:** Badger Maps for a small team, or Map My Customers for a larger one.
-- **You need more companies to visit:** [Omniscient](/) to find and email them, with a map app beside it.
+- **You need more companies to visit:** [Omniscient](/) to list the facilities or operations managers in one city and email them two visit dates, with a map app beside it.
 - **You sell door to door:** SalesRabbit for territories, or RepCard for contests and training.
 - **You find new business in person with five or more reps:** SPOTIO.
 - **Visit notes are missing:** Leadbeam.

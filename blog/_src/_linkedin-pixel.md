@@ -160,13 +160,23 @@ The tag can't fill in the last column. It knows that a demo was booked, but it c
 
 The tag finds interest, and your team does the rest. When a demo request comes in, try to reply the same day and note the ad that brought it on the deal. Any CRM can store that.
 
-[Omniscient](/) is an agentic CRM, so once the deal is there, emails and calls with that person collect on it automatically. That way, you can look back in three months and see which ads led to customers.
+### How to do this in Omniscient
 
-It also has [its own way to identify visitors](/product/prospecting/). It matches some website visits to **companies**, so you can see, for example, that a firm came back four times this week. It's part of the Growth plan, at $69 a month for the whole team.
+[Omniscient](/) is an agentic CRM: it stores your people, companies and deals, and it has an AI agent called Otto for jobs such as writing call notes. These features pick up where the Insight Tag stops.
 
-This feature does a different job from the Insight Tag. It doesn't build LinkedIn audiences or count your ad conversions, so if you advertise on LinkedIn, you'll still want the tag.
+**Keep the ad on the lead.** In the capture settings, press the plus sign beside Forms and make a "Book a demo" form with Work email, Name, Company and "How can we help?". Embed it on your demo page, and end your ad's link with tags such as `utm_source=linkedin` and `utm_campaign=handbook-audit`. When an HR manager fills it in, Omniscient creates the person and the company, and the source and campaign stay on the person. In three months, you can filter your people by source and open the deals of everyone who came from that campaign.
 
-![Companies that visited a website, listed in Omniscient with pages viewed and number of visits](/assets/blog/product/website-visitors.webp "Website visits matched to companies in Omniscient, with the pages each one viewed")
+![The New form window in Omniscient with a title, a source, tick boxes for work email, name, company and a question, and a thank-you message](/assets/blog/product/new-form.webp "The form for a demo page, with a Source that's saved on every person who fills it in")
+
+**Give each request an owner.** On the same page, set Owners to "Take turns" and pick the salespeople who handle demos. The next request goes to the next person, who gets an email naming the lead and the form. That makes a same-day reply much easier.
+
+![Omniscient's capture settings with owners set to Take turns, three people selected, and a website demo request form with 128 submissions](/assets/blog/product/lead-capture.webp "Demo requests shared out between three people, with a count for each form")
+
+**See which companies visited.** You add a second small script to your site, either directly or through Google Tag Manager. The Visitors screen then lists the companies it could identify, with the pages viewed and the number of visits. A company is marked Hot when it came in the last 30 days and matches your ideal customer, and visits to pricing and demo pages rank first. Press "Find buyers" on a company, and it finds up to 3 people there, such as the head of HR.
+
+![The Visitors screen in Omniscient with five companies, including Brightline Freight with 14 pages viewed in 4 visits](/assets/blog/product/website-visitors.webp "Companies that visited the site, which you can compare with the accounts your LinkedIn ads target")
+
+It names companies and never the individual visitors. It also doesn't build LinkedIn audiences or send conversions to Campaign Manager, so you'd still need the Insight Tag for your ads. Forms come with [Starter, at $19 a month](/pricing/) for the whole team, and [website visitors](/product/prospecting/) need Growth, at $69.
 
 ## If you only have 20 minutes
 
@@ -193,5 +203,5 @@ A: LinkedIn says it loads alongside the rest of the page and shouldn't slow it d
 ```
 
 ```cta
-See which ads turn into customers, with every email and call on the deal. Try Omniscient free.
+See which ads turn into customers, with the source on each person and their emails on the deal. Try Omniscient free.
 ```

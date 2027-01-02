@@ -94,7 +94,7 @@ How much of this happens automatically depends on your CRM.
 
 **HubSpot** can suggest updates to deal properties from call transcripts through [deal progression](https://knowledge.hubspot.com/records/move-deals-forward-with-deal-progression), and it can take your sales method into account. It's a public beta on the Professional and Enterprise subscriptions of Sales Hub and Service Hub, and custom properties use credits. Sales Hub Professional costs $90 to $100 a seat a month, depending on how you pay, plus $1,500 once for onboarding. It makes sense if your team already works in one of those plans.
 
-**Omniscient** fills in [budget, decision maker and timing](/product/meetings/) after a call, with the buyer's words behind each one. You can also add your own fields, such as a 0 to 2 for each letter, and write down the rule for filling them.
+**Omniscient** suggests [deal updates](/product/meetings/) after a call, such as the next step and the close date, with the buyer's words behind each one. You can add your own fields too, such as a 0 to 2 for each letter, and choose whether its AI agent, Otto, suggests a value or fills the field when it's empty.
 
 ![A deal in Omniscient with a suggested close date and next step, each with accept and dismiss buttons](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
@@ -102,23 +102,39 @@ If you'd prefer not to add fields, you can ask a question instead. "Which deals 
 
 ### Omniscient in brief
 
-Omniscient is an agentic CRM for B2B teams that covers lead finding, outreach and deals in one product. The BANT details above are one part of it. Its Chrome extension also shows the deal beside a LinkedIn profile, so you can update a budget or next step while the conversation is fresh.
+Omniscient is an agentic CRM for B2B teams that covers lead finding, outreach and deals in one product. Here's how the IT support company would set up its eight-point score there.
 
-![A deal being edited in the Omniscient side panel, next to a LinkedIn profile](/assets/blog/product/extension-edit-deal.webp "Changing a deal from the side panel")
+#### 1. Add five fields to the deal
 
-Here are Omniscient's main features:
+Open Settings, then Data model, then Opportunities. Press New field and add four number fields: Budget, Authority, Need and Timing. Add a fifth as a formula that adds them up, and call it BANT total. In the description of each field, write the rule from the scale above, such as "2 = the buyer named a number or an approved budget".
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+![Settings in Omniscient with the list of fields on Companies, their data types and a New field button](/assets/blog/product/company-fields.webp "Fields are added in Settings, and each object, such as companies or deals, has its own list")
 
-Scoring calls needs the AI agent, which is $20 a month for each person who uses it, on top of Starter at $19 or Growth at $69 for the whole team. One person on Starter would pay $39, which is less than a HubSpot Professional seat, and the lead lists and email outreach come with it. If you only want scores, a chat app and five fields in the CRM you already have may be all you need. Teams that sell by phone should also know that it has no built-in dialer.
+#### 2. Score the call with the Qualify a deal skill
+
+Otto writes the call notes from the transcript that Google Meet, Zoom or Teams makes. Then you open the deal, type / and pick Qualify a deal. It scores the deal on BANT, MEDDPICC or SPICED, backs each point with a quote and gives one question for each gap.
+
+For the dental group, Budget would come with "we've got about two grand a month for this" and Timing with "Our current guy's contract ends April 30". For the architects, it would show no quote for budget or timing and suggest a question for each.
+
+![The skill menu in Omniscient after typing a slash, with Find leads, Research an account, Prep for a meeting and Qualify a deal in the list](/assets/blog/product/skill-picker.webp "Type / to pick a skill. Qualify a deal is the one for BANT")
+
+#### 3. Sort the week by total
+
+On Opportunities, save a table view with the five fields showing, sorted by BANT total from high to low. Name it "First calls this week". The dental group sits at the top with 8, and the law firm is near the bottom with 2. Otto can answer from the same data: "Which deals from last week's calls have a budget and a date?" returns a list with the quotes.
+
+If you learn something new on LinkedIn or in an email, the Chrome extension lets you change the deal right there. The panel has the stage, amount, close date, next step and owner.
+
+![A deal being edited in the Omniscient side panel next to a LinkedIn profile, with the stage, amount, close date, next step and owner](/assets/blog/product/extension-edit-deal.webp "Changing a deal without leaving the profile")
+
+Here's what the setup uses, and the plan for each part:
+
+- **Custom fields and formulas (free):** the four scores and the total on each deal
+- **Saved views (free):** deals sorted by total, shared with the team
+- **Call notes (AI add-on):** from Google Meet, Zoom and Teams transcripts, or an uploaded recording
+- **Qualify a deal (AI add-on):** the score, the quotes and the questions to ask
+- **Deal updates (AI add-on):** a suggested next step and close date after each call
+
+The AI add-on is $20 a month for each person who uses it, on top of Starter at $19 or Growth at $69 for the whole team. One person on Starter would pay $39, which is less than a HubSpot Professional seat, and the lead lists and email outreach come with it. If you only want scores, a chat app and five fields in the CRM you already have may be all you need. Teams that sell by phone should also know that it has no built-in dialer, so phone calls would need a transcript or recording from another tool.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=bant-from-calls&start=crm

@@ -122,9 +122,22 @@ It's useful to know who signs. Spend time with the rest of the group as well, si
 
 With six people on their side and several colleagues on yours, details get lost easily. The maintenance lead may have asked about Sunday repairs on a call you didn't join, and he'll expect you to know. A shared document works for one deal at a time, if everyone keeps it up to date.
 
-A CRM is easier when you have several deals like this. [Omniscient](/product/omniscience/) puts emails and meetings on the deal, whoever on your team took part. It shows who your champion is and who has the final say, along with what they said, and it points out when someone is missing, such as finance. A [brief before each meeting](/product/meetings/) lists who's coming and what they asked last time.
+A CRM is easier when you have several deals like this. [Omniscient](/product/omniscience/) is an agentic CRM where each person on a deal can have a role: Economic buyer, Decision maker, Champion, Influencer, User or Blocker. The nursing home group would look like this:
 
-![A deal in Omniscient with a brief on who is involved and what's still open](/assets/blog/product/deal-brief.webp "A deal brief in Omniscient, with who's involved and what's still open")
+- The head nurse at Elm House is the Champion, and the night staff are Users.
+- The maintenance lead is an Influencer, since his approval of the repair contract counts.
+- The finance manager is the Economic buyer, and the managing director is the Decision maker.
+- The head of the other home is the Blocker.
+
+Emails and meetings from connected inboxes are saved on the deal, so the question about Sunday repairs is there even if you weren't on the call. The deal's brief, written by the AI agent, Otto, says who's in favor and who's waiting for something:
+
+![A deal brief in Omniscient naming Sofia as the champion and Tom, the CFO, as the person waiting for a security questionnaire before he signs](/assets/blog/product/deal-brief.webp "The champion, the person who signs, and what he is waiting for")
+
+Before you bring everyone together, the [meeting brief](/product/meetings/) lists who's coming and what each of them asked last time. Pick the Qualify a deal skill as well, and it points out a role nobody fills yet, such as finance, with a question to ask your champion.
+
+![A prep brief in Omniscient listing two attendees, what each one cares about, the open items and questions such as Who else signs off after the board](/assets/blog/product/meeting-prep.webp "Each attendee with the thing they care about, before the meeting")
+
+Roles are on the free plan. Email sync starts at $19 a month for the whole team, and the briefs and skills are $20 a month for each person who uses them.
 
 ## Conclusion
 

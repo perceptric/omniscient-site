@@ -124,11 +124,20 @@ When you move a customer, introduce the new person on a call with all three of y
 
 You can plan territories in a spreadsheet. The day-to-day part is easier in a CRM, because every customer needs an owner and every new lead has to reach the right person.
 
-In a CRM, the owner is a field on each company. In [Omniscient](/product/workflows/), you can set up a workflow that gives new leads an owner by a rule you choose and tells that person in Slack. You can also filter the list of companies by owner to see how many each person has. Because emails and meetings are saved on the company's record, a customer who moves from Carl to Dev doesn't have to explain everything again.
+In a CRM, the owner is a field on each company. Here's how the playground example could be set up in [Omniscient](/product/workflows/), an agentic CRM for B2B teams:
+
+1. **Add two fields to Companies.** "Territory" is a list with City, Coast and Inland. "Visit group" is a list with A, B and C.
+2. **Fill them in for many companies together.** Filter for the towns on the coast, select them all, and set Territory to Coast and the owner to Carl in one edit.
+3. **Save a view for each person.** Carl's view shows his companies with group A first, sorted by Last touch. If a large town hasn't heard from him in months, it's at the top.
+4. **Check the balance.** Filter by owner and by group to count them. Bea should have 24 A customers, Carl 20 and Dev 16.
+
+![The Companies table in Omniscient with an owner filter at the top and columns for domain, owner, relationship and yearly revenue](/assets/blog/product/companies-list.webp "Filter by owner to see which companies each person looks after")
+
+New leads from a website form can go to your team in turns, or to whoever has the fewest open deals. Tick "Account owner first", and a school that Bea already owns goes to her. Neither option reads a map, so when a company is new, check its address and change the owner if it belongs to someone else.
+
+When a customer moves from Carl to Dev, change the owner on the record. The emails, meetings and notes stay on it, so the customer doesn't have to explain everything again. The CRM, fields and views are on the free plan, and forms and email sync start at $19 a month for the whole team.
 
 A CRM handles who owns what. If your team spends most of the week on the road and needs route planning on a map, look at a tool built for field sales as well.
-
-![A list of companies in Omniscient with columns for details and owner](/assets/blog/product/companies-list.webp "A company list in Omniscient, with the owner of each company")
 
 ## Common mistakes
 
@@ -162,5 +171,5 @@ A: Two or three people need at least a simple rule for who takes which customer.
 ```
 
 ```cta
-Give every new lead the right owner as soon as it arrives.
+Give every company an owner, and see who looks after what in one list.
 ```

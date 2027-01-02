@@ -93,9 +93,18 @@ The hiring detail matters because it suggests they're dealing with the problem t
 
 About fifty companies is enough to start with. For each one, find the person who has the problem and the person who pays for the solution. At a small restaurant group, that's often the operations manager and the owner.
 
-You can build the list by hand with LinkedIn and Google Maps, which costs nothing but takes time. A tool with lead finding can shorten the job. In [Omniscient](/product/find-leads/), for example, you type the sentence from step 1 and get a list of people with their work emails, then choose which ones to save.
+You can build the list by hand with LinkedIn and Google Maps, which costs nothing but takes time. A tool with lead finding can shorten the job. [Omniscient](/product/find-leads/), an agentic CRM for B2B teams, has one built in. On every plan, you describe your ideal customer once, by job title, industry, company size and place. People who fit then keep arriving in one list with verified work emails, until your plan's contacts are used.
 
-![Otto returning a list of people who match a description, with names, job titles, companies and work emails](/assets/blog/product/otto-find-leads.webp "Type one sentence and get a list of people")
+With the AI add-on, you can also type the sentence from step 1 and get a separate list for it:
+
+1. **Type it in Ask Otto.** Otto is the AI agent. For the shift app, you'd write "Operations managers and owners at restaurant groups in Texas with 50 to 500 employees that are hiring floor staff". Size goes by employees, so turn "3 to 10 locations" into a headcount.
+2. **Check 8 people first.** Mark each one Good fit or Not a fit. If Otto shows you a manager at a single café, say so, and the full search leaves out others like it.
+3. **Get the list.** You choose how many people you want, from 25 to 500. Each comes with a job title, a company and a verified work email. Companies you already sell to or have an open deal with are left out.
+4. **Save the ones you want** to a named list, such as "Texas restaurants, January".
+
+![Otto answering a search for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a button to save them](/assets/blog/product/otto-find-leads.webp "One sentence returned 48 people here, and you save the ones you want")
+
+The hiring part links each lead to its job post, which gives you the detail for step 3 as well. It's on the Growth plan, at $69 a month for the whole team with 1,000 new contacts. Starter is $19 with 100 contacts a month, and the free plan has 25 in total. The add-on for typed searches is $20 more a month for each person who uses it, on Starter or Growth. Coverage is strongest in the United States, so try a small list first if you sell elsewhere.
 
 ### Step 3: Find one thing about each company
 
@@ -123,7 +132,7 @@ It opens with her situation, explains the offer in one sentence, and ends with a
 
 Record who replied, what they said, and when to try again. A note such as "ask again in May, contract ends in June" tells you exactly when a second message will be welcome.
 
-Keep these notes in your CRM or one shared spreadsheet, so you and your colleagues can find them months later.
+Keep these notes in your CRM or one shared spreadsheet, so you and your colleagues can find them months later. In Omniscient, replies to your emails are saved on the person's record. You'd add a date field called "Ask again on" for the May reminder and sort your list by it.
 
 ## How many prospects do you need?
 

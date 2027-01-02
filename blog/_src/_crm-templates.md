@@ -136,9 +136,19 @@ A tidy sheet makes the move much easier, because many CRMs can import CSV files.
 
 A free plan is a reasonable next step for a small team. Attio's covers up to 3 users, which would fit the sign shop. HubSpot's covers up to 2.
 
-**[Omniscient](/)** is an agentic CRM for B2B teams, and it goes further than storing contacts. It saves emails and meetings on the customer's record automatically, sends follow-ups when a deal stays in "Quoted", and builds lists of new companies to contact. It's free to start with the CRM and 25 contacts, and paid plans begin at $19 a month for the whole team. That's worthwhile if you want to find customers and manage deals in one place, and more than you need if a shared contact list is enough.
+**[Omniscient](/)** is an agentic CRM for B2B teams. It holds the same three things as your sheets, and it fills in much of the log for you. Here's what happens to each sheet when the sign shop moves:
 
-![A pipeline board in Omniscient with deals in columns by stage, each with its value and owner](/assets/blog/product/pipeline-board.webp "The same information as the Deals sheet, shown as a pipeline board in Omniscient")
+- **People** becomes the People and Companies pages. You import the CSV in the steps above, and Omniscient shows which field each column goes to before it starts.
+- **Deals** becomes a board. You rename the stages to New, Site visit, Quoted, Won and Lost, and "Sign above the door" shows up as a card under Quoted with $1,850 and Ray's name on it.
+- **Log** becomes the timeline on each record. Once a mailbox and its calendar are connected, new emails and meetings are added to the right customer every few minutes.
+
+![A pipeline board in Omniscient with deals in columns by stage, each with its company, value, close date and owner](/assets/blog/product/pipeline-board.webp "The same information as the Deals sheet, shown as a pipeline board")
+
+You can also set a rule for quotes. A workflow starts when a deal moves to Quoted, waits three days and checks for a reply. If the cafe hasn't answered, it sends the reminder you wrote in the same email thread. If they have, it tells Ray.
+
+![A workflow in Omniscient that starts when a deal reaches the Proposal stage, waits 3 days, checks for a reply and then notifies the owner or sends an email](/assets/blog/product/workflow.webp "The next-step date from your sheet, turned into a rule")
+
+The free plan covers the CRM and 25 new contacts with verified emails. Connecting one mailbox and sending follow-ups is part of Starter, at $19 a month for the whole team. To connect both Ray's and Ines's, you'd need Growth, at $69 with up to three. That's worthwhile if you want to find customers and manage deals in one place, and more than you need if a shared contact list is enough.
 
 To compare more options, see [our guide to CRMs for founders](/blog/best-crm-for-founders/), which covers small teams. If data entry is your main problem, start with [CRMs with automatic data entry](/blog/crm-with-automatic-data-entry/).
 

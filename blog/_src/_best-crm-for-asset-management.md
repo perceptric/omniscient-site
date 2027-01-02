@@ -55,7 +55,7 @@ Prices in this table are for 11 people on the plan that suits a fund best, bille
 ```tools
 Tool | Domain | Collects email and meetings | Fund structure | Price for 11 people
 Affinity | affinity.co | Yes | Made for it | [From $22,000/year](https://www.affinity.co/pricing)
-Omniscient | tryomniscient.com | Yes | You add it | [$289/month on Growth with AI](/pricing/)
+Omniscient | tryomniscient.com | Yes, from 3 inboxes | You add it | [$289/month on Growth with AI](/pricing/)
 Satuit | satuit.com | Yes, from Outlook and Gmail | Made for it | [Listed from $150, 3 users minimum](https://satuit.com/pricing/)
 Salesforce | salesforce.com | With setup | Anything, with an admin | [$1,100/month on Pro Suite](https://www.salesforce.com/sales/pricing/)
 DealCloud | intapp.com | Yes, from Outlook | Made for it | [Ask for a quote](https://www.intapp.com/dealcloud/)
@@ -109,57 +109,72 @@ Affinity is the strongest choice when introductions bring in most of your commit
 ### 2. Omniscient
 
 - **Best for:** Smaller firms with most of their history in email
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the firm, with 1 inbox connected. Growth is $69 and connects 3 inboxes. Each person who uses the AI agent adds $20 a month
 
-[Omniscient](/) is an agentic CRM that builds its records from your email, calendar and calls. For an investment firm, its value is in finding out what was said and when. Each email and meeting is saved to the right person and company, so an investor's record reads as one timeline:
+[Omniscient](/) is an agentic CRM that builds its records from your email, calendar and call transcripts. "Agentic" means it has an AI agent, Otto, which answers questions about those records, prepares you for meetings and suggests updates. It's made for B2B sales teams, and an investment firm can shape it into a record of allocators, consultants and commitments.
 
-![A timeline of a relationship in Omniscient with emails, calls and changes over time](/assets/blog/product/deal-timeline.webp "Emails, calls and changes for one relationship, in order")
+There's no ready-made setup for funds. You or a colleague would add the structure by hand, which is covered below.
 
-You can ask Otto, its AI agent, a question such as "What did we tell them about fees?" The answer comes with the email or call behind it, so you can check the wording before you reply. Otto also prepares a one-page brief ahead of each meeting.
+#### Read a relationship as one timeline
 
-Omniscient isn't set up for funds when you sign up. You'd add your own objects for funds, mandates and commitments, then link them to each allocator. The [data model](/product/data-model/) allows this.
+Each email and meeting is saved to the right person, their organization and any open deal. When a pension fund's investment officer changes, the new officer's emails join the same organization, so the history from before stays in view. This is what a timeline looks like, with a call summary in place:
 
-![The Companies object in Omniscient with a list of its fields and their types](/assets/blog/product/data-model.webp "You choose the fields, such as fund size or mandate")
+![An activity timeline in Omniscient with an upcoming meeting, a received email and a past meeting that has call notes from Otto](/assets/blog/product/deal-timeline.webp "Emails, meetings and call notes for one relationship, newest first")
 
-The Chrome extension helps with conference preparation. When you open someone's LinkedIn profile, the side panel shows your past emails and meetings with them.
+The first sync reads up to a year of mail. Conversations older than that have to come in through a CSV file or as notes and files on the record.
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Past activity with a contact, beside the page you're viewing")
+#### Add mandates, commitments and committee dates
 
-Some gaps are important for this industry. The inbox sync goes back up to a year, so older history has to be imported. There are no relationship scores, fund accounting or investor portal. If your suppliers must provide a SOC 2 report (an outside audit of how a company handles security), note that Omniscient's security page doesn't list one.
+In Settings, [Data model](/product/data-model/), create objects named Funds, Mandates and Commitments, then link each one to an allocator. You can have up to 50 custom objects. A consultant who advises six pension funds can be linked to all six with a relation field.
 
-Here are Omniscient's main features:
+On the fundraising pipeline, stages such as Introduced, First meeting, Due diligence, Committee and Committed fit better than sales stages. Useful fields are Committee date, Papers due, Minimum ticket, Maximum ticket and Current manager. A rollup field on Funds can add up the commitments linked to it, so you see the total raised without a spreadsheet.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+![The Companies object in Omniscient's data model, with fields such as Relationship, Employees and Funding stage and the type of each one](/assets/blog/product/company-fields.webp "Rename Companies to suit your firm, and add fields such as Minimum ticket with New field")
+
+Say an allocator's committee meets on June 18 and needs papers three weeks before. You set Papers due to May 28, and a calendar view of that field shows every deadline for the raise by month.
+
+#### Check what you told an investor about fees
+
+Ask Otto, "What did we tell the endowment about fees in the spring?" The answer comes with the email or call it was taken from, so you can read the exact wording before you reply. That's important when a side letter or a fee discount is involved.
+
+A day ahead of a meeting, Otto writes a one-page brief: why you're meeting, who's coming, where things stand, open items, and questions to ask. The example below is for a customer account, and an allocator's brief follows the same order.
+
+![A prep brief in Omniscient with the reason for a meeting, two attendees, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "An allocator brief would list the CIO, the consultant and what the committee still needs")
+
+#### Prepare for a conference on LinkedIn
+
+With the Chrome extension on, open the profile of someone you're about to meet. The panel shows past emails, meetings, notes and open deals with them, and you can add a note right after the conversation. If you don't know them yet, save the profile to a list such as "Autumn conference, family offices".
+
+![A LinkedIn profile beside the Omniscient panel, with an open opportunity and a list of recent emails and meetings](/assets/blog/product/extension-activity.webp "The latest emails and meetings with one person, next to their profile")
+
+Here are Omniscient's main features for an investment firm, with the plan you need:
+
+- **Email and calendar sync (Starter):** Gmail, Outlook or IMAP, with "Share who and when" for private mailboxes
+- **Custom objects and relations (free):** funds, mandates, commitments and the consultants behind them
+- **Ask Otto (AI add-on):** answers from emails, calls and notes, with the source shown
+- **Meeting briefs and call notes (AI add-on):** from Meet, Zoom or Teams transcripts, or an uploaded recording
+- **One lead list (free):** for example, chief investment officers at endowments of a set size and place
+- **Allocator searches (AI add-on):** typed to Otto, such as "Family office principals in New England"
+- **Job changes (AI add-on):** a monthly check that shows when a contact moves to another institution
+- **Roles, field permissions, SSO and audit logs (Starter):** limits on who can read a field such as Ticket size
+- **Field history (free):** who changed a value and when
+- **Targets and forecast (Starter):** expected commitments for the quarter, weighted by stage
 
 **Pros**
 
-- **Answers show their source:** Each reply links to the original email or call, which matters when fees or terms are involved.
-- **Your own structure:** You can add objects for funds and mandates without paying extra.
-- **Meeting briefs:** A one-page summary replaces the search through old threads before each meeting.
-- **Helps you find allocators:** You can describe the investors you want to meet and get a list of people with work emails.
+- **Answers show their source:** You can open the original email or call, which matters when fees or terms are involved.
+- **Your own structure:** Funds, mandates and commitments can each be a record type, on every plan.
+- **Meeting briefs:** One page replaces a search through old threads before each allocator meeting.
+- **Cost for the firm:** Assistants and analysts can look things up without adding to the plan price.
 
 **Cons**
 
-- **No relationship scoring:** It won't tell you which colleague has the warmest connection.
-- **One year of inbox history:** Fundraising often runs longer than that, so plan an import.
+- **No relationship scoring:** It won't tell you which colleague has the warmest connection to a CIO.
+- **Three inboxes and one year of history:** A firm of 11 would choose which three mailboxes to sync, and older threads need an import.
+- **No fund accounting or investor portal:** Statements, capital calls and reporting stay in other systems.
+- **No SOC 2 report listed:** This is an outside audit of how a company handles security. If your suppliers must have one, note that Omniscient's security page doesn't mention it.
 
-Omniscient is a good fit for a small firm that wants its conversations organized and easy to search. Eleven people pay $289 a month on Growth, with the AI agent for everyone. If you need relationship scores, choose Affinity. If compliance requires detailed supplier paperwork, look at Salesforce or Dynamics.
+Omniscient is a good fit for a small firm where two or three people hold most of the allocator conversations. Eleven people pay $289 a month on Growth with the AI agent for everyone, or $129 if only three of them use it. If all 11 need their own mail synced or you need relationship scores, choose Affinity. If compliance requires detailed supplier paperwork, look at Salesforce or Dynamics.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-asset-management&start=crm
@@ -549,7 +564,7 @@ Then send the answers to every vendor on your shortlist. You may be able to rule
 
 If you raise money through introductions and can spend $22,000 a year or more, choose Affinity. If you want funds, consultants and share classes built in, look at Satuit, or DealCloud if you also run deals. If you're a large, regulated firm, look at Dynamics when you already use Microsoft, and Salesforce when you need a more complex setup. Attio suits a team with someone who enjoys designing the system.
 
-If you're closer to 11 people with 400 allocators, and most of what you know is in email, try [Omniscient](/). Connect one inbox, open an investor you know well, and check whether the history is right.
+If you're closer to 11 people with 400 allocators, and most of what you know sits in two or three inboxes, try [Omniscient](/). Connect one inbox, open an investor you know well, and check whether the history is right.
 
 Whichever tools reach your shortlist, test each one with the same three investors. You'll see quickly which gives you the clearest picture. Best wishes with the raise.
 
@@ -571,5 +586,5 @@ A: Yes. Make one record for each allocator, one pipeline for the fund you're rai
 ```
 
 ```cta
-Keep each investor's emails and meetings on one page. Start free in Omniscient with the CRM and 25 contacts.
+Keep each allocator's emails, meetings and committee date on one page. Start free in Omniscient with the CRM and 25 contacts.
 ```

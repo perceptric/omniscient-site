@@ -43,7 +43,7 @@ Here are the best CRMs for sales teams, with the monthly price for 12 people:
 
 ```tools
 Tool | Domain | Strongest for | Check first | Price for 12 people
-Omniscient | tryomniscient.com | Teams that sell by email and meetings | No phone dialer | [$309/month](/pricing/)
+Omniscient | tryomniscient.com | Teams that sell by email and meetings | No dialer, 3 inboxes | [$309/month](/pricing/)
 HubSpot | hubspot.com | Sales and marketing together | Onboarding fee | [$1,080 to $1,200/month](https://www.hubspot.com/products/sales)
 Pipedrive | pipedrive.com | Getting reps to use it | Limits per plan | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Salesforce | salesforce.com | Complex sales processes | Needs an admin | [$1,200/month](https://www.salesforce.com/sales/pricing/)
@@ -64,55 +64,78 @@ Each price is for the plan that suits a team this size. For most tools, that's t
 ### 1. Omniscient
 
 - **Best for:** B2B teams that sell by email and meetings and struggle to keep the CRM current
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [$309 a month for 12 people](/pricing/) on Growth with the AI agent for everyone. That's $69 for the team plus $20 for each person who uses the agent. Starter is $19 for the team
 
-[Omniscient](/) is an agentic CRM for the whole sales motion, from finding leads to closing deals. Emails and meetings are matched to the right company, person and deal, so a rep doesn't have to log them one by one.
+[Omniscient](/) is an agentic CRM for the whole sales process, from finding leads to closing deals. An AI agent, Otto, reads the emails and call transcripts your team connects, and suggests what should change on each deal.
 
-Its AI agent, Otto, writes up each call and suggests what should change on the deal. If a customer says "we want to be done by the 18th", the rep sees a new close date with that sentence beside it:
+Here's what each group in a team of 12 gets from it, and where the limits are.
 
-![Suggested updates to deals in Omniscient](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested next to the old ones")
+#### Reps confirm updates in place of typing them
 
-Otto also drafts the follow-up email. Managers can read what customers said without asking the rep for a summary, and finance gets a forecast that includes each rep's progress against their target.
+After a call on Zoom, Google Meet or Teams, Otto writes the notes and compares them with the deal. If a customer said "We want to be done by the 18th", the rep sees a suggested close date with that sentence next to it. A check mark saves it, and an X dismisses it. The same happens for stage, amount and next step.
 
-The Chrome extension lets a rep update a deal while looking at someone's LinkedIn profile:
+![A deal in Omniscient with a suggested close date and a suggested next step beside the current values](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested next to the old ones")
+
+No bot joins the call, because the notes come from the transcript the meeting app makes. Otto can then draft the follow-up email from the same conversation, ready for the rep to edit.
+
+#### Managers see what each deal is waiting for
+
+Ask Otto, "Which deals close this month and have no next meeting?", and you get a list with the reason each one is there. The Review the pipeline skill gives the same structure every week, so Monday's meeting starts from facts.
+
+Managers can also make stages stricter. For example, you can require an Amount and a Decision maker before a deal enters Proposal. Each card shows how many days it has been in its stage, which makes a stuck deal easy to spot.
+
+![One deal in Omniscient with its stage path, days in the current stage, Otto's brief and the next meeting](/assets/blog/product/deal-brief.webp "The stage, the days in it, the brief and the next meeting, without asking the rep")
+
+#### Finance gets a weighted forecast
+
+Every stage has a win chance. A $96,000 deal in a stage with an 80% chance counts as $76,800 in the weighted total. You set targets by rep or by team, each month or quarter, and the forecast shows progress against them. Deals can be in several currencies, converted at European Central Bank rates. The forecast is included from Starter at $19.
+
+![The Opportunities table in Omniscient, with the stage, amount, close date, owner and next meeting of each deal](/assets/blog/product/deals-table.webp "Every open deal as a table, which finance can export to Excel")
+
+#### Updates from LinkedIn, and new leads for the team
+
+With the Chrome extension, a rep can change a deal's stage, amount, close date, next step and owner beside the buyer's LinkedIn profile. They can also save up to 10 people per click from a search.
 
 ![A deal being edited in the Omniscient side panel, next to a LinkedIn profile](/assets/blog/product/extension-edit-deal.webp "Stage, amount, close date, and next step, right next to the profile")
 
-You can find new customers in the same place. Describe who you're looking for, and you get names with verified work emails. Growth comes with 1,000 new contacts a month for the team, and another 1,000 is $30.
+For new business, a rep with the AI add-on types "VPs of operations at hotel groups with 500 to 5,000 employees in Florida" and gets people with verified work emails. Current customers and companies with an open deal are left out. The team shares 1,000 new contacts a month on Growth, which is about 110 for each of nine reps. One list that follows your ideal customer is included without the add-on, so new names arrive even if nobody types a search.
 
-Here are Omniscient's main features:
+#### New inbound leads go to the right rep
 
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
+Leads from a website form can take turns between reps or go to whoever has the fewest open deals. Tick Account owner first, and a lead from an existing customer goes to the rep who already knows them. The owner gets an email straight away.
+
+Here are Omniscient's main features for a growing team, with the plan each one needs:
+
+- **Forecast and targets (Starter):** weighted totals and progress by rep or team
+- **Roles and field permissions (Starter):** decide who can see or edit fields such as discount
+- **SSO, SCIM and audit log (Starter):** one company sign-in, and accounts added or removed from Okta or Microsoft Entra
+- **Required fields and win chances (free):** set per stage, in as many pipelines as you need
+- **Lead finding (free):** one list for your ideal customer, with more searches and 2 agents in the AI add-on
+- **Email sequences and A/B/C tests (Starter):** unlimited emails, with reply rates for up to 3 versions
+- **Call notes, briefs and deal updates (AI add-on):** each suggestion comes with the customer's sentence
+- **Deal qualification (AI add-on):** scores a deal on MEDDPICC, BANT or SPICED, three common checklists for whether a deal is real
+- **Team digest in Slack (Starter):** meetings and deals that need attention, at 8 AM
+- **Import (free):** companies, people, deals, stages and notes from HubSpot, Salesforce, Attio or Pipedrive
 
 **Pros**
 
-- **Less data entry for reps:** Emails and meetings are filed automatically, and deal updates arrive as suggestions.
-- **Updates you can check:** Each suggested change shows the customer's own words, so a rep can confirm it quickly.
-- **Prospecting is part of the plan:** Finding leads and emailing them doesn't need a second tool.
+- **Updates you can check:** Each suggested change shows the customer's own words, so a rep can confirm it in seconds.
+- **The forecast isn't held back:** It's on the $19 plan, while several CRMs here keep it for a higher one.
+- **New hires don't raise the plan price:** Unlimited logins are included, and only people who use Otto add $20.
+- **Prospecting is part of the plan:** Reps can build a list and email it without a second tool.
 
 **Cons**
 
-- **One LinkedIn sender for the team:** Growth includes one, and each extra one is $50 a month, which adds up if all 12 people send.
+- **3 connected inboxes for the whole team:** With nine reps, six mailboxes won't sync. This is the biggest limit for a team of 12, and HubSpot or Attio handle it better.
+- **One LinkedIn sender included:** Each extra one is $50 a month, so nine reps would add $400.
 - **No phone dialer:** Reps who call through lists all day will be better served by Close.
-- **AI credits have a limit:** Questions to Otto use them, and the AI add-on comes with 1,000 a month for each person.
+- **AI credits have a limit:** Each Otto user gets 1,000 a month. A quick question takes 1 and a deep answer 20. Call notes take none.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-sales-teams&start=crm
 ```
 
-Omniscient is a good match if your team lives in email and meetings and the CRM is usually out of date. At $309 a month for 12 people, it's also one of the cheapest options here. Only Zoho CRM costs less, at $276, and it's worth a look if price matters most.
+Omniscient is a good match if your team sells through meetings and deals are usually out of date by Friday. Twelve people pay $309 a month, and only Zoho CRM costs less here, at $276. Check the inbox limit first: it works best when a few people handle most of the email, or when call notes matter more to you than email sync. If every rep's mailbox has to be connected, choose HubSpot.
 
 ### 2. HubSpot
 
@@ -622,7 +645,7 @@ Before you start | [= Everyone] | Deals are up to date, so nobody has to read th
 5 minutes | [+ Asking for help] | Each rep names one thing they need from someone else
 ```
 
-In Omniscient, you can ask Otto for that list before the meeting:
+In Omniscient, you can ask Otto "Which opportunities need attention this week?" before the meeting. The answer names each deal with its amount, stage and days until it closes, then says what it's waiting for. Here, one buyer needs security answers, one wants a January billing start and one needs pricing before a board meeting:
 
 ![The deals that need attention this week, listed by Otto](/assets/blog/product/otto-deals-this-week.webp "Three deals, and what each one is waiting for")
 
@@ -645,13 +668,13 @@ It depends on how you sell:
 - **In Outlook and Teams, with IT support:** Dynamics 365 Sales
 - **From Gmail all day:** Copper, or Salesflare for a lower price
 - **To the same customers again and again:** SugarAI, for its account signals
-- **By email and meetings, with a CRM that falls behind:** [**Omniscient**](/), for its automatic capture and suggested deal updates
+- **By email and meetings, with a CRM that falls behind:** [**Omniscient**](/), for its call notes and the deal updates it suggests from them
 
 Start two trials with three of your reps, and use their own deals. After two weeks you'll know which one helps them, and we hope it makes the whole team's week a little easier.
 
 ```faq
 Q: What is the best CRM for a sales team?
-A: It depends on how your team sells. Close is a strong choice for phone sales, HubSpot works well when sales and marketing share customers, and Omniscient suits teams that sell by email and meetings and want less data entry.
+A: It depends on how your team sells. Close is a strong choice for phone sales, HubSpot works well when sales and marketing share customers, and Omniscient suits teams that sell by email and meetings and want deal updates suggested from their calls.
 Q: How much does a CRM cost for a 12-person sales team?
 A: On the plans compared here, the listed prices range from $276 a month with Zoho CRM to $1,260 a month with Dynamics 365 Sales. Phone calls and onboarding can add to that.
 Q: How do you get sales reps to use the CRM?
@@ -661,5 +684,5 @@ A: Look at the deals with no reply for two weeks, your three biggest deals, and 
 ```
 
 ```cta
-Let your CRM keep up with your calls and emails, so your team has more time to sell.
+Get notes and suggested deal updates after every call. Start free in Omniscient with the CRM and 25 contacts.
 ```

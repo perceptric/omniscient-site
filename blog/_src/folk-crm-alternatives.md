@@ -77,7 +77,7 @@ Here are all 13 with their Capterra rating, where one was available, and their s
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | Finds new people and tracks the deals | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | Not rated | Lead lists, outreach and deals in one CRM | [From $19 a month for the whole team](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Free CRM with marketing tools | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Attio | attio.com | Not rated | Your own objects and fields | [$40/month for the first user, then $35/user/month billed annually](https://attio.com/pricing)
 Pipedrive | pipedrive.com | 4.5/5 | Drag-and-drop pipeline | [See pricing](https://www.pipedrive.com/en/pricing)
@@ -97,7 +97,7 @@ If one need stands out for your team, this chart will point you to the right sec
 ```tree
 # Which folk alternative fits you?
 What do you need next?
-  New people and deals in one CRM: Omniscient
+  Lists of new buyers and deals in one CRM: Omniscient
   More from LinkedIn and email: Which part?
     A LinkedIn sidebar and campaigns: Salesflare
     Prospects saved as you browse: Nimble, Copper
@@ -114,57 +114,72 @@ What do you need next?
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams that need to meet new buyers as well as track deals
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that have outgrown folk's groups and need new buyers, outreach and deals together
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, however many people join, or $69 on Growth with LinkedIn. The AI agent adds $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM, which means it has an AI agent, called Otto, that carries out sales tasks for you. It keeps your contacts and conversations together as folk does, and it can also find people you haven't met.
+[Omniscient](/) is an agentic CRM, which means it keeps your contacts, conversations and deals in one place and has an AI agent, called Otto, that carries out sales tasks in it. Otto builds lists of people to contact, drafts emails, writes call notes and suggests changes to deals.
 
-You describe who you're looking for in plain words. A request for "heads of operations at logistics companies in the Midwest" returns a list with work emails:
+You'll recognize a lot from folk: lists of people, a browser panel for LinkedIn, and emails filed under each contact. The two additions are a lead database and a pipeline that's on every plan.
 
-![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "One sentence in, 48 leads out")
+#### Save people from LinkedIn in groups of ten
 
-If you use folkX today, the Chrome extension covers similar ground. It saves the person you're viewing on LinkedIn, or up to 10 people at a time from a search:
+Run a search on LinkedIn or Sales Navigator, open the side panel, and it lists the 10 people on that page. Anyone already in your CRM is marked, so you don't save them twice. In this search for sales leaders, one of the ten is already there and the button reads "Save these 9".
 
-![People just saved from a LinkedIn search in the Omniscient side panel](/assets/blog/product/extension-saved-list.webp "Saved from a LinkedIn search, with work emails looked up for you")
+![The Omniscient side panel next to a LinkedIn search for sales leaders, with nine people ticked, one marked In Omniscient, and a Save these 9 button](/assets/blog/product/extension-search-list.webp "One click saves the nine new people on the page")
 
-Emails and meetings are then saved to each person's record. Otto uses that history to draft your follow-ups:
+Pick a list first, and it does the job of a folk group. Omniscient then looks up each person's current title, company, website and work email. It also gives them a fit score out of 100 against the customer you said you want, so you know whom to write to first.
 
-![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A follow-up drafted by Otto, ready to edit and send")
+#### See the whole relationship beside a profile
 
-Here are Omniscient's main features:
+Before you message someone, open their LinkedIn profile. The panel shows their stage, fit score, notes, past emails and meetings, and any open deal. With the AI add-on, it starts with a short brief. For the contact below, it says she wants 40 seats live by March and asked for a security pack on Tuesday.
 
-- **[Lead lists](/product/find-leads/):** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **[Chrome extension](/product/chrome-extension/):** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **[Email outreach](/product/workflows/):** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **[Email and calendar sync](/product/email-sync/):** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **[Clean data](/product/clean-data/):** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **[Call notes and meeting briefs](/product/meetings/):** from Zoom, Google Meet, and Teams, with no bot in the call
-- **[Ask Otto and deal updates](/product/ask-ai/):** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
-- **[Skills](/product/skills/):** teach Otto how your team likes things done
+![A LinkedIn profile with the Omniscient side panel showing a strong fit score, a brief by Otto, a message box and the contact's details](/assets/blog/product/extension-record.webp "What you've discussed so far, next to the profile you're reading")
+
+On folk Standard, interactions go back 30 days. Omniscient reads up to a year of past Gmail or Outlook mail when you connect, so the timeline covers conversations from before you switched. Starter connects one inbox for the team and Growth three.
+
+#### Find people who aren't in your network
+
+You get one lead list for your ideal customer on any plan. You set the job titles, industry, size and place once, and matching people keep arriving until the plan's contacts are used. With the AI add-on, you can search for anyone else too. Type a request such as "heads of operations at logistics companies in the Midwest with 200 to 2,000 employees". Otto shows how it understood you, then gives you 8 people to check before it builds the full list. You can ask for up to 500 at once. The search below found 48.
+
+![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "Job title, industry, region and company size in one sentence")
+
+If you need a steady supply, press "Keep finding 24/7". An agent then looks for 10 to 100 matching people a day and either saves them or waits for your approval.
+
+#### Turn a reply into a deal
+
+Add the list to a workflow, and each person gets an email from your own mailbox, then a follow-up if they don't answer. With the AI add-on, replies are sorted into Interested, Not interested, Out of office and Other. When someone's interested, open a deal and drag it across the board as it moves from Lead to Proposal. Each column shows how many deals it holds and what they're worth.
+
+![The pipeline board in Omniscient with deals in Lead, Discovery, Demo and Proposal, each with its company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "Every deal has its own page, value and owner, on any plan")
+
+Here are Omniscient's main features for a folk team, with the plan each one starts on:
+
+- **[Chrome extension](/product/chrome-extension/) (free):** save people from LinkedIn, Gmail and company websites, and edit their deals from the panel
+- **Pipelines (free):** as many as you need, with required fields and a win chance per stage
+- **[Lead lists](/product/find-leads/) (free):** one list built from your ideal customer, plus any search you can describe in a sentence with the AI add-on
+- **New contacts:** 100 a month on Starter or 1,000 on Growth, each with a verified work email
+- **[Email outreach](/product/workflows/) (Starter):** unlimited emails, with up to three versions to compare
+- **LinkedIn automation (Growth):** connection requests and messages from one account
+- **Custom objects (Starter):** up to 50, for things like events, investors or partners
+- **[Call notes and briefs](/product/meetings/) (AI add-on):** from Zoom, Google Meet and Teams transcripts, with no bot in the call
+- **[Clean data](/product/clean-data/) (free):** merge duplicates and keep both histories
+- **Claude, ChatGPT and Cursor (Starter):** read and update the CRM from the AI app you use
 
 **Pros**
 
-- **Deals, sequences and lead lists from $19 a month:** Starter has all three for the whole team. folk keeps the first two for Premium and doesn't have the third.
+- **Deals, sequences and custom objects from $19 a month:** Starter has all three for the whole team. folk keeps them for Premium, at $48 a person.
 - **Costs less than folk Premium:** Four people pay $149 a month on Growth with the AI agent for everyone, compared with $192.
-- **Room for your own structure:** Custom objects and fields come with both plans.
+- **A longer memory:** Up to a year of email comes in when you connect, next to 30 days of interactions on folk Standard.
+- **New contacts included:** You can search for people by job title and place, which folk doesn't offer.
 
 **Cons**
 
-- **LinkedIn needs Growth:** Sending connection requests and messages starts on the $69 plan, with one sender for the team.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **Three inboxes at most:** Growth connects three for the whole team, so in a team of four, one person's email wouldn't sync. folk syncs at least one account for each member.
+- **LinkedIn automation needs Growth:** On Starter, each LinkedIn step waits in a to-do list, and you press Send yourself.
+- **A small free plan:** It has 25 contacts in total, and connecting your inbox takes a card after which you have 14 free days.
+- **A longer install for the extension:** It isn't in the Chrome Web Store yet, so you add it from a downloaded file. folkX is quicker to set up.
 - **No phone dialer:** Teams that sell by phone should look at Close.
 
-Omniscient is a good fit if you've contacted most of the people you know and need a steady flow of new ones. If you're happy with your network and only want deals at a lower price than Premium, Starter will do, and Nimble is worth a look too.
+Omniscient is a good fit if you've contacted most of the people you know and need a steady flow of new ones. Four people who only want deals and follow-ups can start at $19 a month in total. If you're happy with your network and like folk's feel, Nimble is closer to it, and Dex is enough for staying in touch.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=folk-crm-alternatives&start=crm
@@ -712,7 +727,7 @@ Keep folk running for a couple of weeks while you check everything. If you're st
 
 Here's a short summary by need:
 
-- **You need new people to talk to:** Omniscient
+- **You need new people to contact, and deals to follow:** Omniscient
 - **You like folk and want deals for less:** Nimble
 - **You want a clear pipeline:** Pipedrive, or Less Annoying CRM on a smaller budget
 - **You work in Gmail:** Streak, or Copper if there's client work after the deal
@@ -724,7 +739,7 @@ Here's a short summary by need:
 
 Choose two and use them with your real contacts for a week. Small differences, such as how quickly you can save someone from LinkedIn, are much easier to judge with your own work.
 
-If Omniscient is on your list, [start for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=folk-crm-alternatives&start=crm) with a small test. Export one folk group, attach the CSV to a chat with Otto if you have the AI add-on, and check how the columns were matched before you import it:
+If Omniscient is on your list, [start for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=folk-crm-alternatives&start=crm) with a small test. Export one folk group, attach the CSV to a chat with Otto if you have the AI add-on, and check how the columns were matched before you import it. A file can have up to 5,000 rows, and Undo import removes everything it added:
 
 ![Otto's import plan for a CSV of contacts, with each column of the file matched to a field: Full name, Email, Job title and Company](/assets/blog/product/import-csv.webp "Otto matches each column in a CSV before anything is imported")
 
@@ -734,13 +749,13 @@ If you're a founder who does the selling, our list of the [best CRMs for founder
 Q: What is a folk CRM alternative?
 A: It's a CRM that keeps your contacts and conversations in one place, as folk does, and usually tracks deals too. People tend to look for one when they want deals and reports without paying for folk Premium, or when they need to find new leads.
 Q: How do folk CRM alternatives capture contacts and conversations?
-A: They connect to your inbox and calendar and match each email and meeting to the right person. Salesflare, Copper and Nimble can add people from LinkedIn too. Omniscient has a Chrome extension that saves the profile you're looking at, and it can merge duplicates, which you can undo.
+A: They connect to your inbox and calendar and match each email and meeting to the right person. Salesflare, Copper and Nimble can add people from LinkedIn too. Omniscient has a Chrome extension that saves the profile you're looking at, or up to 10 people from a search, and its email sync adds the people you write to.
 Q: Why should a sales team use a folk CRM alternative?
 A: So everyone can see which deals are open and what they're worth. Less Annoying CRM does that for $15 a user, Pipedrive adds a forecast view on Growth, and Clarify covers the whole team for one price.
 Q: What features should a folk CRM alternative have?
 A: Look for email and calendar sync, a way to save people from LinkedIn, pipelines and automatic follow-ups. Also ask how far back the history goes. Omniscient, for example, brings in up to a year of past emails.
 Q: Which tool should you choose if you need more than a relationship CRM?
-A: Omniscient fits B2B teams that want to find new people and track deals in the same place. If you sell mostly by phone, choose Close. If you only want to keep up with your network, Dex is enough.
+A: Omniscient fits B2B teams that want to search for new people, email them and track the deals in the same place. If you sell mostly by phone, choose Close. If you only want to keep up with your network, Dex is enough.
 ```
 
 ```cta

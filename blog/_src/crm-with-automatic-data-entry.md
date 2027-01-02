@@ -91,19 +91,38 @@ What should it fill in for you?
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want contacts, emails, calls and deals all kept up to date
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the team with 1 inbox synced, or $69 on Growth with 3. Otto, the AI agent that writes notes and fills in fields, is $20 more for each person who uses it
 
-Omniscient is an agentic CRM that fills in records from your inbox, your calendar and your calls. When someone new emails you, they're added with their company, and meetings are saved on the right deal. It also writes call notes from Zoom, Google Meet and Teams.
+Omniscient is an agentic CRM that fills in customer records from your inbox, calendar and video calls. The sync handles people, companies, emails and meetings. An AI agent called Otto handles the parts that take some reading, such as call notes, deal changes and your own custom fields.
 
-Each fact on a customer's page has the customer's own words under it, so you can check it in a few seconds:
+#### New contacts from your inbox
 
-![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact shows the words it came from")
+Connect Gmail, Outlook or another mailbox, and choose how much history to bring in, up to a year. When someone new emails you, they're added as a person with their company. Later emails and meetings go on the same record and on the open deal.
 
-It works with your own fields, too. On this company record, Relationship, Health, ARR and Plan were all added by hand:
+Four settings decide what gets in:
+
+- **Who gets added:** anyone who emails you, for example, with a separate switch for personal addresses such as gmail.com
+- **Which meetings:** all of them, or only those with people outside your company
+- **How far back:** from one week to one year
+- **Do not track:** addresses and domains to leave out, such as your lawyer or your bank
+
+![Sync settings in Omniscient with a menu for who gets added, external meetings only, 3 months of history and a Do not track box](/assets/blog/product/sync-settings.webp "Decide who becomes a contact before the first sync")
+
+#### Facts about each customer, with the source
+
+Otto reads the emails and call notes on a company and keeps a short brief at the top of its page. Under the brief are the facts behind it. In this one, Lumen Health is growing from 120 to 200 seats and its board meets on the 16th. The customer's own words are under each fact:
+
+![Otto's brief on Lumen Health with a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact shows the words it came from")
+
+If a rep is away, whoever covers for them can read this in a minute and know that pricing is due by Friday.
+
+#### Your own fields
+
+Every team tracks something the CRM doesn't come with. On this company record, Relationship, Health, ARR (yearly recurring revenue) and Plan were added as custom fields:
 
 ![The fields on the Companies object in Omniscient, some standard and some custom, such as Relationship, Health, ARR and Plan](/assets/blog/product/data-model.webp "Standard and custom fields on a company")
 
-Otto, the built-in AI agent, can suggest values for those fields. If a buyer mentions another tool they're considering, it's picked up like this:
+You choose how Otto treats each field. Off leaves it to you, Suggest shows a value to accept or skip, and Fill when empty saves it if nothing is there yet. Say you add a field called Competitor and set it to Suggest. An email like this would give you two updates to check:
 
 ```graphic
 kind: quote
@@ -114,45 +133,41 @@ set: Competitor | - | Pipedrive
 set: Next step | - | Send a comparison by Thursday
 ```
 
-New leads need very little typing. When you save someone from LinkedIn with the Chrome extension, their title, company and work email are filled in for you:
+#### Leads you find on LinkedIn
 
-![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "A saved lead with their details filled in")
+Copying a profile by hand means a name, a title, a company and then a hunt for the email address. With the Chrome extension, you press Save on the profile instead. Omniscient then looks up the person's current title, company and work email. It also scores how well they fit your ideal customer:
 
-Here are Omniscient's main features:
+![A LinkedIn profile beside the Omniscient side panel, with a saved person's work email, company, job title, location and a fit score of 92](/assets/blog/product/extension-filled-in.webp "A saved lead with their details filled in")
 
-- **[Email and calendar sync](/product/email-sync/):** works with Gmail and Outlook, and goes back up to a year
-- **[Chrome extension](/product/chrome-extension/):** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Pipeline board:** drag deals from the first call to won
-- **[Custom objects and fields](/product/data-model/):** track whatever your business needs
-- **[Clean data](/product/clean-data/):** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **[Call notes and meeting briefs](/product/meetings/):** from Zoom, Google Meet, and Teams, with no bot in the call
-- **[Ask Otto and deal updates](/product/ask-ai/):** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
-- **[Skills](/product/skills/):** teach Otto how your team does a job
+To add several people, open a LinkedIn search and save up to 10 with each click. The extension is on every plan, and each new person with a verified email uses one of your plan's contacts.
+
+Here are Omniscient's main features for data entry, and the plan each one needs:
+
+- **[Email and calendar sync](/product/email-sync/):** on Starter for 1 inbox and on Growth for 3
+- **[Chrome extension](/product/chrome-extension/):** on every plan, for LinkedIn, Gmail and company websites
+- **Website forms:** on Starter, with a new person and company from each one
+- **[Custom fields and objects](/product/data-model/):** on every plan, with up to 50 kinds of record of your own
+- **[Merging and field history](/product/clean-data/):** on every plan, so you can join duplicates and see who changed a value
+- **Imports:** on every plan, from HubSpot, Salesforce, Attio, Pipedrive or a CSV file
+- **[Call notes](/product/meetings/):** with the AI add-on, from Zoom, Google Meet and Teams transcripts
+- **[Suggested deal updates](/product/ask-ai/):** with the AI add-on, for stage, amount, close date and next step
+- **Changes by request:** with the AI add-on, you can type "set the amount to $48,000" and press Confirm
 
 **Pros**
 
-- **Sources you can check:** Facts and suggested updates show the quote they came from.
-- **Covers custom fields:** The fields you create can be filled in along with the standard ones.
+- **Sources you can check:** Facts and suggested deal updates show the customer's words.
+- **Control over each field:** One field can fill itself in while another waits for a yes.
 - **Complete leads from LinkedIn:** Saving a person also brings in their job details and work email.
-- **History from before you signed up:** Email and calendar sync can go back up to a year, so records don't start empty.
+- **History from before you signed up:** Records can start with up to a year of emails and meetings.
 
 **Cons**
 
-- **Call notes cost extra:** Notes, deal updates and fields filled by Otto are part of the AI add-on, at $20 a month for each person who uses it.
+- **Only 3 inboxes on Growth:** If all five of your reps email customers, two inboxes stay out of the sync.
+- **Call notes cost extra:** Notes, deal updates and fields filled by Otto are part of the AI add-on.
 - **Cheaper call notes elsewhere:** HubSpot, Clarify and Day AI all include them for less.
-- **Phone calls and visits need a note:** It works from email and video meetings, so you'll add the rest yourself.
+- **Phone calls and visits need a note:** You can upload a recording if you have one. Otherwise, you'll add the details yourself.
 
-Omniscient is a good fit if you want one system to handle new leads, emails, calls and deal updates. Five people pay $169 a month on Growth with the AI agent for everyone. If you only need call notes, Clarify will save you a lot of money.
+Omniscient is a good fit if you want one system to handle new leads, emails, calls and deal updates. Five people pay $169 a month on Growth with Otto for everyone. If you only need call notes, Clarify will save you a lot of money.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-with-automatic-data-entry&start=crm
@@ -642,9 +657,9 @@ Affinity is a strong choice for a fund that sources deals through relationships.
 
 ## What automatic data entry looks like in practice
 
-To see how the pieces fit together, here's one deal followed through Omniscient. Otto's part of it comes with the AI add-on.
+To see how the pieces fit together, here's one week followed through Omniscient. Email sync is on Starter and Growth, and the last two steps use Otto, which comes with the AI add-on.
 
-**The first email comes in.** It's saved under the person and their company. This list shows the company for each thread and whether the latest message was sent or received:
+**The first email comes in.** Say Aisha at Cobalt Analytics writes to ask for a demo next week. Her email is saved on her record and on Cobalt's. This list shows the company for each thread and whether the latest message was sent or received:
 
 ![The Emails table in Omniscient showing the latest threads, whether the last message was sent or received, and the company each belongs to](/assets/blog/product/emails-list.webp "Each thread, with its company and who wrote last")
 
@@ -652,17 +667,17 @@ To see how the pieces fit together, here's one deal followed through Omniscient.
 
 ![Omniscient's Mail and calendar settings with a connected inbox and two teammates ringed, one sharing everything and one sharing only who and when](/assets/blog/product/inbox-sharing.webp "Two teammates, two different settings")
 
-**You have a call.** Otto writes the notes, with the next steps for each side at the bottom:
+**You have a call.** After it ends, Otto writes the notes from the transcript. This one was with Brightline Freight, and the next steps at the bottom say who does what, such as sending the security answers by Friday:
 
 ![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Call notes, with next steps for each side")
 
-**The deal gets updated.** The new close date and next step appear as suggestions. Click the check mark to accept them:
+**The deal gets updated.** The same call leads to two suggestions on the Brightline deal, a new close date and a new next step. Click the check mark to accept one, or the X to skip it:
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "The deal, updated from what the customer said")
 
-After that, everything is in one shared memory, called [Omniscience](/product/omniscience/), so you can ask about it months later.
+Emails, notes and deals all feed one shared memory, called [Omniscience](/product/omniscience/). In March, you could ask Otto "Which city did Brightline want to start with?" and get Chicago, with the call it came from.
 
-If you visit the customer in person, you'll still need to write a line or two. That's true of most CRMs, although Pipedrive and Clarify can record some in-person meetings.
+If you visit the customer in person, you'll still need to write a line or two, or upload a recording. That's true of most CRMs, although Pipedrive and Clarify can record some in-person meetings.
 
 ## How to test it
 
@@ -691,11 +706,11 @@ Start with the task that takes the most time. For many teams, it's call notes. H
 - **Omniscient Growth:** $169 a month, with the AI agent for everyone
 - **Attio Pro:** $416 a month
 
-Omniscient is the second most expensive of the five, after Attio Pro. Its price also covers suggested deal updates, meeting briefs, a forecast, and 1,000 new contacts a month for the team, so it's better value if you'd use those and poor value if you wouldn't.
+Omniscient is the second most expensive of the five, after Attio Pro. Its price also covers suggested deal updates, a brief before each meeting, a sales forecast and 1,000 new contacts a month for the team, so it's better value if you'd use those and poor value if you wouldn't.
 
 There are two more things to check:
 
-- **Who approves changes?** Pipedrive and Omniscient ask you first, while Clarify applies them automatically. Starting with approvals is safer until you know how accurate the updates are.
+- **Who approves changes?** Pipedrive and Omniscient ask you before they change a deal, while Clarify applies them automatically. Starting with approvals is safer until you know how accurate the updates are.
 - **Can you see the source?** When a field looks wrong, you'll want to find the email or call it came from.
 
 ## Which should you pick?
@@ -722,9 +737,9 @@ A: It depends on how much you type today. If five reps each spend half an hour a
 Q: What features should you look for?
 A: Email and calendar sync, control over who becomes a contact, call notes, enrichment and duplicate merging. It also helps to see the source behind each value, and to approve changes to a deal before they're saved.
 Q: Which CRM is best if you need more than automatic data entry?
-A: Omniscient is a good option for B2B teams, because it also finds leads, sends outreach and answers questions about your customers. If you want to keep Salesforce or HubSpot, look at Coffee. If you run a fund, look at Affinity.
+A: Omniscient is a good option for B2B teams. It also finds people who fit your ideal customer, sends email and LinkedIn outreach, and answers questions such as "Who hasn't replied since Monday?" If you want to keep Salesforce or HubSpot, look at Coffee. If you run a fund, look at Affinity.
 ```
 
 ```cta
-Connect your busiest inbox today and see what's filled in tomorrow morning. Start free in Omniscient with the CRM and 25 contacts.
+Connect your busiest inbox today and see what's filled in tomorrow morning. Start with the free CRM and 25 contacts in Omniscient, and add your inbox with a 14-day trial.
 ```

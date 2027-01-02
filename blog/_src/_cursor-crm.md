@@ -135,7 +135,7 @@ The last rule protects your customers' privacy. An agent that has just read fort
 
 ## How Much Access to Give It
 
-Start with read only if your CRM offers it. In [Omniscient](/product/mcp/), you choose read only, or read and write, when an owner or admin approves the connection. Close has three levels: read, write safe, and one that can also edit and delete.
+Start with read only if your CRM offers it. In [Omniscient](/product/mcp/), the approval page shows what the connection may do, such as "Search and read companies, people and opportunities" or "Add and update records". You can leave it on read only and switch on changes later. Close has three levels: read, write safe, and one that can also edit and delete.
 
 All five uses above work with read access. Try that for the first two weeks, and add writing only if you find you need it.
 
@@ -153,39 +153,60 @@ If you already have a CRM with an MCP server, stay with it and see how far it ge
 
 ### Omniscient
 
-[Omniscient](/) is an agentic CRM for B2B teams. It connects to your Gmail or Outlook and your calendar, puts each conversation on the right company, and keeps facts next to the sentence they came from. When you ask from Cursor who complained about timezones, the agent can find the original wording.
+[Omniscient](/) is an agentic CRM for B2B teams. It reads your email and calendar, files each conversation under the right company and deal, and has an AI agent called Otto for call notes and drafts. Its MCP server has more than 80 tools, so Cursor can search the CRM, read a thread and, if you allow it, change a record.
 
-![A company record in Omniscient with a brief and three facts, each with the customer's own sentence and how long ago they said it](/assets/blog/product/company-record.webp "Each fact keeps the sentence it came from, so you can quote it in a pull request")
+For a founder in an editor, the useful part is that customer conversations are already in there, with the original wording. You don't have to log a message first to be able to ask about it.
 
-When you're working in a browser, the Chrome extension shows the same people, deals and notes in a side panel.
+#### Connecting it to Cursor
 
-![The People tab of the Omniscient side panel, listing people in the CRM](/assets/blog/product/extension-people-tab.webp "Your CRM in a side panel")
+Put `https://app.tryomniscient.com/api/mcp` in the config file from earlier, or copy the address from Settings, under Developers. Restart Cursor and sign in. An approval page opens in your browser with the list of things the connection may do, and you press Allow.
 
-Here are Omniscient's main features:
+![The MCP server address in Omniscient's developer settings, with a copy button next to it](/assets/blog/product/mcp-address.webp "The address to paste into mcp.json")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+Switches decide what the connection can read and what it can change. For the first two weeks, leave the writing switches off. Cursor can then answer all five prompts in this guide and can't edit a record. With writing on, it can update up to 100 records at once and send up to 20 emails an hour, so turn on only the parts you need.
+
+#### Finding who a bug affects
+
+Your connected inbox is read from 1 week to 1 year back, and new mail arrives every few minutes. Say a clinic wrote in October, "Our patient arrived at nine, but the calendar said ten." The email sits on that clinic's record with its date. When you ask Cursor who described the timezone bug in other words, it can search by meaning and return the clinic, the date and the sentence.
+
+#### Reading what a customer needs before you build
+
+Each company also has a brief by Otto, with facts such as next step, timeline and open question. In the record below, Lumen Health asked, "We use Okta for everything. Is SAML available on the Enterprise plan?" If you were about to write the single sign-on code, that sentence tells you which provider to test first.
+
+![The Lumen Health record in Omniscient with a brief and three facts, each with the customer's own sentence and how long ago they said it](/assets/blog/product/company-record.webp "The open question names Okta, so you can quote it in the pull request")
+
+#### Telling people it shipped
+
+Ask Cursor to draft the email to each clinic that wanted the feature, and read the drafts yourself. You can also add those people to a list in Omniscient and send from a workflow. Each email then goes out from your own address in their working hours, and you see who replied in the Inbox.
+
+To add one person who isn't saved yet, open their LinkedIn profile or their clinic's website with the Chrome extension on. The panel's People tab also lists the customers you already have, with a search box.
+
+![The People tab of the Omniscient side panel in Chrome, with a search box and eight saved people](/assets/blog/product/extension-people-tab.webp "Saved people in the browser, for when you aren't in the editor")
+
+Here are Omniscient's main features for a technical founder:
+
+- **MCP server (Starter):** more than 80 tools for Cursor, Claude and ChatGPT, at up to 600 calls a minute
+- **API and webhooks (Starter):** REST at 600 requests a minute for each key, and events such as `opportunity.stage_changed`
+- **Email and calendar sync (Starter):** Gmail, Outlook or IMAP, with 1 inbox on Starter and 3 on Growth
+- **Custom objects (free):** up to 50 objects, so you could add Feature requests and link each one to a clinic
+- **Issue trackers (Starter):** Linear and Jira can be connected, and a workflow step can send something to them
+- **Call notes (AI add-on):** written from Google Meet, Zoom or Teams transcripts, with no bot in the call
+- **New contacts (Starter):** 100 people with verified work emails a month, or 1,000 on Growth
 
 **Pros**
 
-- **Conversations are saved for you:** Email sync comes with both plans, so two busy founders don't need to log messages by hand.
-- **Read-only connection:** You can let the agent search without letting it change anything.
+- **Emails are there to search:** Two busy founders don't need to log messages by hand, because connected inboxes are read every few minutes.
+- **Switches for reading and changing:** You can let the agent search without letting it edit anything.
 - **Sign in with a login or a key:** Both work in Cursor.
 
 **Cons**
 
 - **Closed source:** You can use the API and webhooks, but you can't change the CRM's code or host it yourself.
 - **Call notes cost extra:** They need the AI add-on, at $20 a month for each person. Starter is $19 a month for the whole team, while Twenty's cloud version starts at $9 a seat.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **One inbox on Starter:** If you and your co-founder both email customers, you'd need Growth to connect both addresses.
+- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. MCP and email sync need a paid plan, and the 14-day trial asks for a card.
 
-It's a good fit for founders who want customer history to collect itself and who also need to find new leads. Two people pay $109 a month on Growth with the AI agent for both, which covers call notes and 1,000 new contacts a month.
+It's a good fit for founders who want customer emails searchable from Cursor and who also need to find new customers. Two people pay $109 a month on Growth with the AI agent for both, which covers two inboxes, call notes and 1,000 new contacts a month. If you'd rather own the code, look at Twenty next.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=cursor-crm&start=crm
@@ -228,5 +249,5 @@ A: It can write most of the code. Give it your CRM's API documentation and let i
 ```
 
 ```cta
-Give your agent customer notes worth reading. Try Omniscient with your own inbox.
+Connect one inbox to Omniscient, paste one address into Cursor, and ask who reported that bug.
 ```

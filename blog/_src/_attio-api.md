@@ -174,27 +174,42 @@ Attio's API is a good fit for a team with a developer. It's on every plan, it co
 
 ### Omniscient
 
-[Omniscient](/) is an agentic CRM for B2B teams, and its [API](/developers/) covers less ground than Attio's. It handles companies, people, deals, notes and your own record types, with the same four calls for each, plus webhooks. There's no SQL and no app SDK, so Attio is the better choice if you want to build your own tools on top of a CRM.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It combines a contact database, email and LinkedIn outreach, and a CRM, with an AI agent called Otto that suggests deal updates from emails and calls. For a developer, the useful question is how many of the six projects above you'd still have to build.
 
-Omniscient may leave you with less to build. It files emails and meetings on the right record, finds leads and suggests deal updates. If your list of projects is mostly about removing data entry, see what a CRM does by default before you write code.
+#### Projects that need no code
 
-![The Companies object in Omniscient with a list of its fields and their types](/assets/blog/product/data-model.webp "The Companies object in Omniscient, with its fields and their types")
+- **A website form:** Go to Settings, Capture and press the plus sign next to Forms. You pick the fields, a source and a thank-you message, then paste the embed on your site or link to the hosted page. Each submission creates the person and the company.
+- **Assigning new inquiries:** On the same page, "Take turns" gives each new lead to the next rep. "Account owner first" sends a known company to the rep who already has it.
+- **A Friday export:** Save a view of open deals, then choose Import / Export and download it as CSV, Excel or JSON. Someone still has to click it each week.
+- **A check for missing details:** Save a view of deals with an empty Next step, and share it with the team.
 
-If your script would only add new people, the Chrome extension may cover it. It saves them from LinkedIn and fills in the company and work email.
+![Lead capture settings in Omniscient, with owners set to Take turns, a website form with 128 submissions and a webhook address for other tools](/assets/blog/product/lead-capture.webp "A form, a webhook address and the rule for who gets each new lead")
 
-![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "A contact saved from LinkedIn with the work email and job details added")
+If you'd like to keep your own form, the Webhooks section gives you an address. Your site can post JSON to it, so there's no create-or-update logic to write.
 
-Here are Omniscient's main features:
+#### Projects that use webhooks and the API
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+For the won-deal alert, you add a webhook with the address of your own server and pick its events. `opportunity.closed` fires when a deal closes, and `opportunity.stage_changed` covers each move before that. Your server then tells the warehouse what to pack. You can have up to 10 webhooks for each API key.
+
+![The New webhook window in Omniscient with an address field and events such as contact.created, opportunity.stage_changed, opportunity.closed and meeting.booked](/assets/blog/product/new-webhook.webp "Pick the events your server should hear about")
+
+For product usage and order history, you'd add fields first and then fill them through the REST [API](/developers/). The pod company would open Data model in Settings, choose Companies and press New field twice: "Pods rented" as a number and "Contract ends" as a date. A nightly script updates both, at up to 600 requests a minute for each key.
+
+![The Companies object in Omniscient with a New field button and a list of fields such as Domain, Health, ARR and Plan with their data types](/assets/blog/product/data-model.webp "Fields your script can fill, next to the standard ones")
+
+Here are Omniscient's main features for a team with a developer:
+
+- **REST API and webhooks (Starter):** companies, people, deals, notes and your own record types
+- **MCP server (Starter):** more than 80 tools for Claude, ChatGPT or Cursor, which can replace small one-off scripts
+- **Custom objects and fields (free):** up to 50 objects, with formula, rollup and relation fields
+- **Forms and lead assignment (Starter):** hosted or embedded, with the source and campaign tags kept on each person
+- **Email and calendar sync (Starter):** past threads and meetings filed on the right record, from 1 inbox on Starter or 3 on Growth
+- **Webhook step in workflows (Starter):** send data to your server as part of a follow-up
+- **Roles, SSO and audit logs (Starter):** control over who may change what
+
+There are limits to weigh. Attio allows 100 reads and 25 writes a second, which is far more than 600 requests a minute, so a large sync will run slower in Omniscient. It also has no SQL and no app SDK. Attio is the better choice if you want to build your own tools on top of a CRM.
+
+Omniscient suits a team whose project list is mostly forms, alerts and data entry. The API comes with [Starter at $19 a month](/pricing/) for the whole team, and Otto adds $20 a month for each person who uses it.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=attio-api&start=crm
@@ -220,5 +235,5 @@ A: Use a key if it's for your own workspace. Use OAuth if you're building an app
 ```
 
 ```cta
-See what Omniscient fills in from your inbox before you build it yourself.
+Set up your website form, lead assignment and webhooks in Omniscient, and see what's left to build.
 ```

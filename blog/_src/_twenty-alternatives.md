@@ -21,7 +21,7 @@ This guide compares 11 options and helps you work out which one fits your reason
 - **Zoho CRM** if you need custom records on a small budget
 - **Salesflare** or **Clarify** if your team doesn't keep records up to date
 - **Close** if you sell by phone
-- **Omniscient** if you need more buyers in your pipeline
+- **Omniscient** if you need more buyers in your pipeline and want to keep custom records
 
 All 11 are hosted CRMs, so none of them replaces Twenty's open-source code. If that's why you chose it, moving from your own server to Twenty's cloud may be the better step. Twenty has a guide for that move.
 
@@ -49,7 +49,7 @@ What's the main problem?
 
 ```tools
 Tool | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | Finding buyers, with custom records
+Omniscient | tryomniscient.com | An agentic CRM with custom records, an API and a lead database | [From $19 a month for the whole team](/pricing/) | Finding buyers, with custom records
 Attio | attio.com | A flexible CRM in the cloud | [$0 for 3 seats](https://attio.com/pricing) | Flexibility without hosting
 Zoho CRM | zoho.com | A large CRM with many features | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html) | Custom records on a budget
 folk | folk.app | A light CRM for relationships | [$24 per user a month, billed yearly](https://www.folk.app/pricing) | Partnerships and networks
@@ -75,51 +75,65 @@ Before you compare further, list the record types your team really uses. If it's
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want custom records and help finding buyers
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with the API, MCP and 1 inbox. Growth is $69 with 3 inboxes, LinkedIn and 1,000 new contacts, and the AI agent is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM for B2B teams that covers a sale from finding leads to closing the deal. It lets you [create your own record types](/product/data-model/) at no extra cost, as Twenty does, and it adds lead finding and email outreach to the same system.
+[Omniscient](/) is an agentic CRM for B2B teams that covers a sale from finding leads to closing the deal. It lets you [create your own record types](/product/data-model/) at no extra cost, as Twenty does. It adds a contact database, email outreach and an AI agent called Otto, which you'd otherwise build or buy around Twenty.
 
-The inspection company could ask for "operations managers at wind farm owners in Texas and Iowa". Otto, the built-in agent, [builds the list](/product/find-leads/) with verified work emails, and [outreach](/product/outreach/) goes out from your own mailbox. Farms and turbines can stay as record types of their own:
+It's a hosted product with closed source code. There's no server to update, and there's also no way to run it on your own.
 
-![The fields on a company record in Omniscient](/assets/blog/product/data-model.webp "The fields of a record type in Omniscient")
+#### Your Twenty model, rebuilt by hand
 
-There's an [API and an MCP server](/developers/) on both plans, so your developers can still build on top of it. The Chrome extension shows people, deals and notes in a side panel while you browse:
+Record types are called objects here, and you can have up to 50. The turbine inspection company would open Settings, then Data model, press New object and make two: Wind farms and Turbines. Wind farms could get a Location, a Number of turbines and a relation to the company that owns it. Turbines could have a Last inspected date and a Blade condition with set choices.
 
-![The People tab of the Omniscient side panel, listing people in the CRM](/assets/blog/product/extension-people-tab.webp "Your CRM in a side panel")
+![The Data model page in Omniscient, with the fields on Companies, their data types and a New field button](/assets/blog/product/data-model.webp "Companies, people and your own objects are all edited on a page like this")
 
-Here are Omniscient's main features:
+A rollup field adds up linked records, so each farm can show how many turbines are due for inspection. Save a view called "Inspections due this month", sort it by date, and share it with the team. Each object can be seen as a table, board, calendar or list.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+Plan an hour or two for this, since there's no import for Twenty's data model. Companies, people and deals come in from CSV files of up to 5,000 rows each.
+
+#### Wind farm owners you haven't met
+
+Type "Operations managers at wind farm owners in Texas and Iowa", and Otto [builds the list](/product/find-leads/) from 808 million professionals, with verified work emails. In a narrow market, ask for 25 people first. Here's what an answer looks like for a broader one, with 48 people found:
+
+![Otto's answer to a search for heads of operations at Midwest logistics companies, with names, titles, companies and a Save button](/assets/blog/product/otto-find-leads.webp "Names, titles and companies, ready to save as records")
+
+Save the list and add it to a workflow, and [emails go out](/product/outreach/) from your own mailbox on weekdays. A follow-up is sent if nobody answers, and it stops when they do.
+
+#### An API and webhooks for your developers
+
+If you chose Twenty because a developer could build on it, you keep much of that. Both paid plans have a [REST API](/developers/) with 600 requests a minute, and webhooks that tell your own software when something happens. You could listen for a closed opportunity, for example, and create the inspection job in your scheduling system.
+
+![The New webhook window in Omniscient, with an address field and events such as contact.created, opportunity.stage_changed and meeting.booked](/assets/blog/product/new-webhook.webp "Pick the events your own system should hear about")
+
+There's also an MCP server, which lets an AI app use the CRM's tools. Add its address in Claude, ChatGPT or Cursor, sign in and press Allow. Then you can ask for "turbines last inspected before June, grouped by owner" from the app you already have open.
+
+Here are Omniscient's main features for a Twenty user, with the plan each one needs:
+
+- **Custom objects and fields (free):** up to 50 objects, with relations, formulas and rollups
+- **Views (free):** table, board, calendar and list, with up to 30 filters, and export as CSV, Excel or JSON
+- **API, webhooks and MCP (Starter):** 80+ tools for AI apps, with switches for what each may read or change
+- **Gmail, Outlook and calendar sync (Starter):** up to a year of past email
+- **Email workflows (Starter):** unlimited emails, waits, branches and field updates
+- **Verified contacts (Starter):** 100 a month to begin with, and 1,000 once you're on Growth
+- **One lead list for your ideal customer (every plan):** up to 25 people in total on the free plan, then your monthly contacts
+- **Typed searches, call notes and deal suggestions (AI add-on):** for each person who uses Otto
+- **Roles, field permissions and audit log (Starter):** decide who can see or edit what
 
 **Pros**
 
+- **Custom records from the free plan:** You can rebuild your model before paying, and Starter covers the whole team for $19. On Attio, six people pay $495 a month for custom records.
 - **Buyers and outreach built in:** Growth has 1,000 new contacts a month, so you can fill a new pipeline from the CRM itself.
-- **Custom records from $19 a month:** You can rebuild your Twenty model on Starter, and that price covers the whole team. On Attio, six people pay $495 a month for custom records.
-- **Open to developers:** The API and MCP server are on both plans.
+- **Nothing to maintain:** It's hosted, so your developer has no server to look after or versions to update.
+- **Open to developers:** The API, webhooks and MCP server are on both paid plans.
 
 **Cons**
 
 - **Closed source:** You can't host it yourself or change the code.
 - **The AI costs more than Twenty Pro:** With Growth and the AI agent for everyone, six people pay $189 a month, compared with $54.
+- **Three inboxes at most:** Half of a six-person team would have no email sync.
 - **No phone dialer:** Teams that sell by phone should look at Close.
 
-Six people can start on Starter at $19 a month in total. Growth adds LinkedIn and more contacts for $69, which is reasonable if you'd otherwise buy a contact database and an email tool as well. If you must keep your data on your own servers, stay with Twenty.
+Six people can start on Starter at $19 a month in total. Growth adds LinkedIn and more contacts for $69, which is reasonable if you'd otherwise buy a contact database and an email tool as well. If you must keep your data on your own servers, stay with Twenty. If you like designing the data model and don't need leads, Attio is the closest in feel.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=twenty-alternatives&start=crm
@@ -477,7 +491,7 @@ Workflows can't be exported, so write a one-sentence description of each before 
 
 For the turbine company, staying with Twenty and moving to its cloud is the best first step. It costs $54 a month for six people, the data model already fits, and there's no server to maintain.
 
-Switching makes sense when you need something more. If you want new wind farm owners to talk to, compare Omniscient's free version with Attio's free plan, and import the same twenty companies into each.
+Switching makes sense when you need something more. If you want new wind farm owners to talk to, compare Omniscient's free version with Attio's free plan. Import the same twenty companies into each, and rebuild your wind farm record in both to see which one you prefer working with.
 
 If your team has stopped updating the CRM, choose a tool that captures email and calls by itself, such as Salesflare or Clarify. That will help more than another flexible system. Take your time with the trial, and involve the people who'll use it every day.
 
@@ -487,7 +501,7 @@ A: Attio is the best fit for most people who like Twenty's flexibility and don't
 Q: Is there anything cheaper than Twenty?
 A: For three people or more, Omniscient's Starter plan is, at $19 a month for the whole team. Clarify can be for bigger teams, because its $40 Starter plan covers unlimited seats. Freshsales also starts at $9 per user a month billed yearly. If you host Twenty's Pro version yourself, the software is free.
 Q: Which alternatives include custom objects?
-A: Omniscient has them on both plans, Zoho CRM from Standard, folk from Premium, Attio from Pro, Freshsales on Enterprise and Close on Scale. Clarify Starter allows two.
+A: Omniscient has them on every plan, including the free one, Zoho CRM from Standard, folk from Premium, Attio from Pro, Freshsales on Enterprise and Close on Scale. Clarify Starter allows two.
 Q: Can you export everything from Twenty?
 A: You can export each record type to CSV, or use the API for very large workspaces. The export includes only visible columns and filtered records, so check your view first.
 Q: Is it better to self-host Twenty or use its cloud?
@@ -495,5 +509,5 @@ A: Use the cloud unless you already look after servers or must keep the data you
 ```
 
 ```cta
-Keep your own record types and find new buyers in the same CRM. Start free in Omniscient with the CRM and 25 contacts.
+Rebuild your custom records and find new buyers in the same CRM. Start free in Omniscient with up to 50 objects and 25 contacts.
 ```

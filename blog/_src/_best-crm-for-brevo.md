@@ -40,7 +40,7 @@ This table sums up what Brevo and Zapier say on their own pages:
 kind: table
 # How each CRM connects to Brevo
 CRM | The link | What to know
-{tryomniscient.com} Omniscient | [~ File or API] | No ready-made Brevo connection
+{tryomniscient.com} Omniscient | [~ On request] | Lookups and workflow steps, no live sync
 {brevo.com} Brevo Sales | [+ Built in] | Same contacts, nothing to connect
 {hubspot.com} HubSpot | [+ Two-way] | Brevo's Enterprise team sets it up
 {pipedrive.com} Pipedrive | [+ Two-way] | Through Zapier, Make, or n8n
@@ -59,7 +59,7 @@ The prices below are for a training company with three people and 4,000 contacts
 
 ```tools
 Tool | Domain | Best for | How it links to Brevo | Three people a month
-Omniscient | tryomniscient.com | Finding new customers | File, API or webhooks | [$129](/pricing/)
+Omniscient | tryomniscient.com | Finding new customers | Lookups and workflow steps | [$129](/pricing/)
 Brevo Sales | brevo.com | A short list of deals | Part of Brevo | [$0 to start](https://www.brevo.com/pricing/see-all-features/)
 HubSpot | hubspot.com | Keeping both in sync | Two-way sync | [$60](https://www.hubspot.com/products/sales)
 Pipedrive | pipedrive.com | Emails when a deal moves | Zapier, Make or n8n | [See Pipedrive](https://www.pipedrive.com/en/pricing)
@@ -75,55 +75,76 @@ Odoo | odoo.com | CRM with invoices and stock | Paid connector | [$183 on Custom
 ### 1. Omniscient
 
 - **Best for:** B2B teams that need new customers while Brevo looks after their existing list
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the whole team, with 100 new contacts a month and 1 connected inbox. Growth is $69 with 1,000 contacts, 3 inboxes and LinkedIn. Otto, the AI agent, is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that covers a sale from the first contact to the closed deal. It complements Brevo because it reaches people who aren't on your newsletter list yet.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It finds people who match your ideal customer, emails them one at a time from your own mailbox, and tracks each deal to the end. Its AI agent, Otto, does much of the searching, drafting and note-taking.
 
-You start by describing your buyer. A training company might ask for "HR managers at manufacturers in Ohio with 200 to 1,000 people". Otto, its AI agent, returns a list of matching people. You can then email them individually from your own address, with follow-ups that stop when someone replies.
+Brevo and Omniscient reach different people. Brevo sends your newsletter to the 4,000 contacts who signed up, and Omniscient writes to training buyers who haven't heard of you yet.
 
-![A list of people that Otto found from one sentence, with their names, job titles, and companies](/assets/blog/product/otto-find-leads.webp "A list of buyers built from a one-sentence description")
+#### How it connects to Brevo
 
-Keep your newsletter in Brevo, because Omniscient isn't built to send one message to 4,000 people at once.
+Brevo is one of the apps you can connect in Settings, under Integrations. There are three useful ways to use it:
 
-There's also no ready-made connection between the two. You'd import your contacts from a file, or have a developer use the API and webhooks. If you want newsletter clicks to reach your CRM automatically, Pipedrive or Attio is easier to set up.
+- **Look someone up:** Before a call, ask Otto, "Is the HR manager at Dayton Metals on our Brevo newsletter list?" You get the answer in the chat, next to the deal.
+- **Make a change:** Ask for a contact to be added to a Brevo list, check what Otto shows you, and press Confirm.
+- **Send from a workflow:** Add a Send to app step that runs when a deal moves to Lost. The person goes to Brevo, where your newsletter keeps them in touch.
 
-The Chrome extension gives you another source of leads. When people comment on a LinkedIn post, you can save them from the page and look up their work emails:
+Newsletter opens and clicks don't copy themselves onto records, because this isn't a background sync. If you want a deal created when someone clicks on your prices, Pipedrive or Attio is easier to set up.
 
-![People who commented on a LinkedIn post, listed in the Omniscient side panel and ready to save](/assets/blog/product/extension-post-comments.webp "People who commented on a post, ready to save")
+To move people over, export them from Brevo as a CSV file. A file can hold 5,000 rows, so all 4,000 would fit, though it's better to bring only the companies you'd like to call.
 
-Here are Omniscient's main features:
+#### Finding training buyers by description
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Website visitors:** see which companies are looking at your site
+On every plan, you can describe your ideal customer once and get a lead list that keeps growing until the plan's contacts are used. For any other group, the AI add-on lets you type who you want, such as "HR managers and heads of learning at manufacturers in Ohio with 200 to 1,000 employees". Otto shows 8 people first. You mark who fits, and it builds a list of 25, 50, 100, 250 or 500 with verified work emails.
+
+On Growth, you can narrow that to companies with a reason to buy now. "Manufacturers in Ohio hiring a safety training manager" searches open jobs on employers' own job boards, and each result links to the job post. That gives your first line something real to mention.
+
+![A lead search in Omniscient for heads of operations at Midwest logistics companies, with 48 people found and a button to save them](/assets/blog/product/otto-find-leads.webp "A list of buyers built from a one-sentence description")
+
+LinkedIn is another source. When people comment on a post about onboarding or safety training, the Chrome extension lists them so you can save them together, then looks up their work emails.
+
+![Four people who commented on a LinkedIn post, ticked in the Omniscient side panel with a Save these 4 button](/assets/blog/product/extension-post-comments.webp "Commenters on a post, ready to save to a list")
+
+#### Writing to them one at a time
+
+Add the list to a workflow with a first email and one or two follow-ups. The emails come from your own address, and replies land in your inbox. You can test up to 3 versions of an email, and the reply rates are compared after each has been sent 50 times.
+
+![An email step in an Omniscient workflow, with the message on the right and fields for the first name and the sender's name](/assets/blog/product/workflow-email-step.webp "One email step, with the person's first name filled in for each send")
+
+A Google or Microsoft work mailbox sends up to 100 emails a day by default, on weekdays between 9 and 5 where the recipient is. That pace suits personal emails. For one message to 4,000 people at once, you'd keep using Brevo.
+
+#### Respecting unsubscribes in both tools
+
+Someone who leaves your newsletter shouldn't get a sales email the next day. Omniscient has a Do not contact list, and anyone on it is left out of lead searches. Add your Brevo unsubscribes there before the first workflow goes out, and repeat it each month, since the two lists don't update each other. Anyone who unsubscribes from an Omniscient email is stopped there straight away.
+
+Here are Omniscient's main features for a team that sends its newsletter with Brevo:
+
+- **Brevo connection (Starter):** Send to app steps in workflows, with lookups and confirmed changes through the AI add-on
+- **One lead list (free):** follows your ideal customer by job title, industry, company size and place, and fills up as your contacts allow
+- **Typed searches (AI add-on):** extra lists for other buyers, such as one for manufacturers and one for clinics
+- **Agents that find leads (AI add-on):** 2 more agents that bring 10 to 100 new people a day and can wait for your approval
+- **Outreach emails (Starter):** unlimited, with follow-ups that end on a reply, an unsubscribe or a booked meeting
+- **Website visitors (Growth):** the companies that viewed your course pages, with pages and visit counts
+- **Website forms (Starter):** a form for course inquiries that creates the person and company, and gives them an owner
+- **Email and calendar sync (Starter):** customer threads and meetings filed under the right company and deal
+- **Pipeline (free):** stages you name yourself, such as Inquiry, Needs call, Quote sent and Dates agreed
+- **Call notes (AI add-on):** from Zoom, Google Meet and Teams, with suggested changes to the amount and close date
 
 **Pros**
 
-- **Finds people outside your list:** [A short description](/product/find-leads/) is enough to build a list of possible buyers.
-- **Personal outreach:** [Follow-ups go out from your own mailbox](/product/outreach/), so replies come straight back to you.
-- **Automatic history:** Emails and meetings are matched to the right contact and deal.
+- **Reaches people outside your list:** [A one-sentence search](/product/find-leads/) covers 808 million professionals, with work emails checked before you send.
+- **Replies come to you:** [Outreach uses your own mailbox](/product/outreach/), so a buyer's answer reaches the person who wrote to them.
+- **Website interest without a click:** On Growth, you can see that a manufacturer read your pricing page even if nobody there is on your newsletter.
+- **One price for the team:** All three of you share the plan, and only those who use Otto pay for it.
 
 **Cons**
 
-- **No direct Brevo connection:** Moving data takes a file import or some developer time.
+- **No live Brevo sync:** Opens and clicks have to be looked up, and unsubscribes have to be added to each tool.
 - **No newsletters:** You'll still need Brevo for messages to your whole list.
-- **A higher price than most here:** Three people pay $129 a month on Growth with the AI agent for everyone. Starter is $19 for the whole team if you only need a place to keep your deals and email from one inbox.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **A higher price than most here:** Three people pay $129 a month on Growth with the AI agent for everyone, or $79 on Starter, which connects only 1 of your 3 inboxes.
+- **A small free plan:** You get the CRM, the Chrome extension and 25 contacts in total. An inbox can be connected for 14 days free, and then it needs a paid plan.
 
-Omniscient is a good partner for Brevo when your newsletter performs well but you don't have enough new conversations. The $129 for three people comes with 1,000 new contacts a month to share. That's $42 more than Salesflare, so it makes the most sense if you'll use the lead lists and outreach. If your main goal is a live sync with your Brevo list, pick another tool here.
+Omniscient is a good partner for Brevo when your newsletter performs well but you don't have enough new conversations. The $129 for three people comes with 1,000 new contacts a month to share. That's $42 more than Salesflare, so it makes the most sense if you'll use the lead lists and outreach. If you want contacts to sync both ways, choose HubSpot on Brevo's Enterprise plan or Pipedrive through Zapier.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-brevo&start=crm
@@ -518,7 +539,7 @@ Set up unsubscribes from day one too. Someone who leaves your newsletter shouldn
 
 If one person handles a few deals, use the CRM inside Brevo. Small teams should connect Pipedrive, or choose Attio to keep costs at zero. Bigin is a low-cost choice with a phone included, and monday CRM suits teams that deliver projects after the sale. If you're on Brevo Professional or Enterprise, HubSpot and Salesforce are worth the setup.
 
-If you don't have enough new people to talk to, a sync won't change that. In that case, try [Omniscient](/) alongside Brevo for two weeks and see who it finds.
+If you don't have enough new people to talk to, a sync won't change that. In that case, try [Omniscient](/) alongside Brevo for its 14-day trial. Build one list, such as "HR managers at manufacturers in Ohio", send it a short email and count the replies.
 
 Whichever you pick, start with one rule and one list, and build from there. Once the first price-page click turns into a good conversation, you'll know what to add next.
 
@@ -535,7 +556,7 @@ A: HubSpot and Salesforce both sync two ways, but they're made for Brevo's bigge
 Q: Can you use Brevo and HubSpot together?
 A: Yes. Contacts sync both ways, and Brevo can use your HubSpot companies, deals and email subscriptions. Decide which of the two sends your newsletter, so nobody gets it twice.
 Q: Does Omniscient replace Brevo?
-A: No. Omniscient finds new customers and emails them one at a time from your own mailbox. Keep Brevo for newsletters, texts and shop emails.
+A: No. Omniscient finds new customers and emails them one at a time from your own mailbox, up to about 100 a day. Keep Brevo for newsletters, texts and shop emails. You can connect the two, so a lost deal can go back to a Brevo list.
 ```
 
 ```cta

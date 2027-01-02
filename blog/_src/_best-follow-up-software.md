@@ -42,52 +42,66 @@ If you've set reminders before and often skipped them, choose a tool that sends 
 
 ### 1. Omniscient
 
-- **Best for:** B2B sellers who want follow-ups based on the real conversation
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B sellers whose quotes take several emails and meetings before a yes
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with automatic follow-ups from 1 inbox. Growth is $69 with 3 inboxes and LinkedIn. An AI agent that drafts follow-ups is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM for companies that sell to other businesses. Its workflows send follow-ups from your own mailbox and stop when someone replies.
+[Omniscient](/product/outreach/) is an agentic CRM for B2B sales teams, and it does both jobs described above. Its workflows send the follow-ups you wrote, and its reminders show you which ones to write yourself.
 
-Its agent, Otto, also reads your emails and call notes and drafts follow-ups from them. Say a facilities manager liked your proposal but was worried about noise during installation. Otto's draft can answer that concern, which gives them a real reason to write back.
+It keeps the conversation next to the deal, so you can see what the customer asked before you write again. Its AI agent, Otto, uses that same history when it drafts an email for you.
 
-![Otto writes a follow-up in Omniscient](/assets/blog/product/otto-email-draft.webp "A follow-up based on what the customer asked")
+#### Follow up on every quote automatically
 
-For quick follow-ups you write yourself, the Chrome extension puts your team's templates inside Gmail.
+You set this up once. Create a workflow that starts when a deal moves to Proposal, which is the moment a quote goes out. Add a wait of three days, a check for a reply, and an email in the same thread. To match the schedule later in this guide, add an email at day 10 that offers a smaller first step, and one at day 21 that closes the quote.
 
-![A list of the team's email templates open over a message being written in Gmail](/assets/blog/product/extension-gmail-templates.webp "Your team's templates, inside Gmail")
+![A follow-up workflow in Omniscient: a deal moves to Proposal, three days pass, and a reply decides between a notification and a second email](/assets/blog/product/workflow.webp "Every quote gets its day 3 follow-up, unless the customer has answered")
 
-Here are Omniscient's main features:
+The emails leave from your connected mailbox, on weekdays between 9 and 5 where the customer is. They stop when the person replies, books a meeting or unsubscribes. If the customer is on vacation and sends an automatic reply, the follow-ups pause until the day after they return.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### Send a follow-up about what they asked
+
+Some quotes deserve their own email. Say you install office partitions, and a facilities manager liked your proposal but asked about noise during the work. Ask Otto to "draft a follow-up about the noise, and offer weekend installation". It reads the thread and your call notes, and writes a short email you can edit.
+
+In the draft below, a customer had asked for a price for 80 more seats, and her colleague had asked about signing in. The reply answers both of them.
+
+![An email draft by Otto that gives the price for 80 more seats and answers a colleague's question, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "Two open questions answered in one follow-up")
+
+#### Reuse your best emails in Gmail
+
+If you write most follow-ups yourself, save the five emails from this guide as templates. With the Chrome extension on, a Templates button appears while you write in Gmail. You pick "Proposal follow-up", and the customer's first name and company are filled in.
+
+![A list of three templates for one contact, open over a new message in Gmail](/assets/blog/product/extension-gmail-templates.webp "Choose a template, adjust a line and press Send")
+
+#### See who's waiting each morning
+
+Incoming emails that need an answer are labeled "Needs reply". Each weekday, the morning digest puts them in one email with the day's meetings and the deals that need attention, so you can start with the oldest.
+
+![Omniscient's morning digest with 2 meetings, 3 emails to answer and 2 deals that need attention](/assets/blog/product/morning-digest.webp "Three people waiting for an answer, listed before you open your inbox")
+
+For a longer pause, such as "come back to us after Easter", add the date to the deal's next step. Omniscient has no snooze button for a single email, so Gmail or Boomerang is handier for that.
+
+Here are Omniscient's main features for following up:
+
+- **Follow-up workflows (Starter):** started by a stage change, a missed meeting, a reply or a schedule
+- **Opens and clicks (Starter):** for the emails your workflows send
+- **Three versions of an email (Starter):** compare which one gets more replies after 50 sends each
+- **Pipeline (free):** days in stage on every deal, so you can see which quote has waited longest
+- **LinkedIn steps (Growth):** a message between two emails, from 1 connected account
+- **A lead list (free):** new people who match your ideal customer, 25 in total on the free plan, 100 a month on Starter or 1,000 on Growth
+- **Call notes (AI add-on):** what was promised on a call, ready for the follow-up
+- **Deals that need attention (AI add-on):** ask Otto which ones, and get the reason for each
 
 **Pros**
 
-- **Specific drafts:** [Otto works from past conversations](/product/ask-ai/), so a follow-up can mention what matters to that customer.
-- **Automatic follow-ups on the first plan:** [Outreach](/product/outreach/) from one inbox is part of Starter, and it ends when someone answers.
-- **Dates are kept:** If a customer asks you to return after Easter, it's on their record for the team to see.
-- **Finds new customers too:** You can build lead lists on either plan.
+- **Follow-ups start from the deal:** Move a card to Proposal and the schedule begins, with no list to keep.
+- **Automatic sending on the first paid plan:** Salesflare, Jobber and HubSpot keep it for a higher one.
+- **Drafts are about this customer:** Otto works from your past conversations, so the email can mention the concern they raised.
 
 **Cons**
 
-- **Made for B2B:** If your customers are homeowners, a simpler tool is a better match.
-- **Drafts from Otto cost extra:** The AI agent that writes follow-ups from your calls adds $20 a month for each person who uses it.
+- **Made for B2B:** If your customers are homeowners, Jobber or another simple tool is a better match.
+- **Drafts from Otto cost extra:** They're part of the AI add-on, at $20 a month for each person who uses it.
 - **No phone dialer:** Choose Close if you follow up by phone.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **Your inbox needs a paid plan:** The free plan has the CRM, the Chrome extension and 25 contacts. Connecting a mailbox starts a 14-day trial, and the whole team can connect 1 on Starter or 3 on Growth.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-follow-up-software&start=crm
@@ -427,7 +441,7 @@ Close is the best choice if a call is how you usually win the job. One person ca
 
 ```tools
 Tool | Domain | Reminds or sends? | Starts at | Best for
-Omniscient | tryomniscient.com | Sends, with drafts from your calls | [From $19 a month for the whole team](/pricing/) | B2B sales
+Omniscient | tryomniscient.com | Sends, and lists emails to answer | [From $19 a month for the whole team](/pricing/) | B2B sales
 Gmail | gmail.com | Reminds | $0 | A few quotes a week
 Boomerang | boomeranggmail.com | Reminds, if there's no reply | $0 | Gmail and Outlook reminders
 Less Annoying CRM | lessannoyingcrm.com | Reminds | $15 | One list each morning
@@ -477,7 +491,7 @@ If someone gives you a later date, respect it. Set a reminder for that day and w
 
 Try Gmail Snooze this week, because it's free and may be all you need. If you're on Outlook, or only want a reminder when there's no reply, look at Boomerang. FollowUpThen works with any other email app. If you want a clear daily list, choose Less Annoying CRM. Mixmax is the simplest way to send follow-ups automatically, and Streak adds a pipeline. Salesflare notices silent conversations for you, and Close is the best fit for phone calls. For home service work, Jobber puts the quote, the follow-up and the job in one system.
 
-If you sell to businesses and want each follow-up to reflect the conversation, see how [outreach works in Omniscient](/product/outreach/).
+If you sell to businesses, look at how [outreach works in Omniscient](/product/outreach/). Moving a deal to Proposal can start the day 3, day 10 and day 21 emails, and Otto can draft one that answers a specific question.
 
 Whichever tool you pick, start with the quotes you've already sent. Choose five that have gone silent and send each one a short, helpful message today. Someone may well have been meaning to get back to you.
 
@@ -498,5 +512,5 @@ A: About three days is a good starting point. It gives the customer time to read
 ```
 
 ```cta
-Give every customer a follow-up that fits the conversation. Start free in Omniscient with the CRM and 25 contacts.
+Set up a follow-up that goes out three days after each quote and stops when the customer replies. Start with Omniscient's free CRM and 25 contacts.
 ```

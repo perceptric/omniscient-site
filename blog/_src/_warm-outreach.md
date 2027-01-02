@@ -147,15 +147,37 @@ A CRM becomes useful when the list grows, or when several people contact the sam
 
 ### Omniscient
 
-[Omniscient](/product/ask-ai/) is an agentic CRM for B2B teams that can help you find these people. It connects to your email and calls, so you can ask, "Who asked for a price this year and never answered?" It returns the names along with what they said. It also shows you [when a contact changes jobs](/product/prospecting/), which gives you a natural reason to write.
+[Omniscient](/product/ask-ai/) is an agentic CRM for B2B teams. It reads the email in your connected inbox, and its AI agent, Otto, can search those emails for people who already know you. Here's how the sign maker would use it for the list of 60.
 
-![A job title that changed on LinkedIn, shown in the Omniscient side panel with a button to update the record](/assets/blog/product/extension-changed.webp "The Chrome extension shows when a contact's title has changed")
+#### Find the warm names
 
-You can then add a small group to an [outreach workflow](/product/outreach/) that sends from your own mailbox. Follow-ups stop as soon as someone replies.
+Connect your mailbox and choose one year of history. Then ask Otto, "Who asked for a price this year and never answered?" It returns the names with what each person said, such as Lena and her bakery sign in May. "Which customers haven't we written to in six months?" gives you the past customers.
 
-![Emails in Omniscient sorted by who is waiting for an answer](/assets/blog/product/emails-list.webp "Customer emails in Omniscient, each with its company")
+The history goes back one year at most. For the quotes before that, import them from a spreadsheet, or search your sent mail by hand.
 
-Email outreach is part of both plans, which start at $19 a month for the whole team. Asking questions about your customers needs the AI add-on, at $20 a month for each person who uses it. It has no built-in phone dialer, so a team that mostly calls its warm contacts will need another tool for that. It suits teams that sell to other businesses and want outreach and deals in one place. If you write to a few people a month, the spreadsheet is enough.
+Save the people you pick to a list called "Warm, January", and add a text field to People named Connection. That's the second column of your spreadsheet, and now it stays on the person's record.
+
+![The Emails page in Omniscient with a subject, a company, the people and a date on each row](/assets/blog/product/emails-list.webp "Past emails by company, a good place to look for old quotes")
+
+#### Notice a reason to write
+
+Saved people are [checked once a month for job changes](/product/prospecting/). You can also see a change yourself: open someone's LinkedIn profile, and the Chrome extension compares it with your record. In the example below, a Sales Director has become VP Sales. One click updates the record, and you have a reason to write, as with Marcus at Fenwick's.
+
+![The Omniscient side panel on a LinkedIn profile, showing a title that changed from Sales Director to VP Sales and a button to update the record](/assets/blog/product/extension-changed.webp "A new title is a natural reason to get in touch")
+
+On Growth, website visitors show which companies looked at your site and which pages they opened. It names the company, so you'd still choose which person to write to.
+
+#### Write, and follow up twice
+
+Open a contact and ask for "a short note to Lena about the bakery sign quote from May, asking if it's still open". Otto drafts it from the old thread, and you edit it until it sounds like you. For messages you reuse, save your own as templates with fields such as {{first_name}}:
+
+![The Templates page in Omniscient with a connection note for LinkedIn and two email templates that use name and company fields](/assets/blog/product/message-templates.webp "Your own messages, saved with fields for the name and company")
+
+To handle the two follow-ups, add this week's 15 people to an [outreach workflow](/product/outreach/): your message, a wait of 7 days, a second note, a wait of 14 days and a last one. It sends from your own mailbox, and it stops as soon as someone replies. Write to your warmest few by hand, since a personal detail matters most there.
+
+Email outreach is part of both paid plans: Starter is $19 a month for the whole team with 1 inbox, and Growth is $69 with 3. Asking questions and drafting need the AI add-on, at $20 a month for each person who uses it, so one person on Starter pays $39.
+
+It has no built-in phone dialer, so a team that mostly calls its warm contacts will need another tool for that. It suits teams that sell to other businesses and want outreach and deals in one place. If you write to a few people a month, the spreadsheet is enough.
 
 ## Conclusion
 

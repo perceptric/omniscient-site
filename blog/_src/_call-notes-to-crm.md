@@ -120,25 +120,42 @@ You can update the fields while you check the note, which takes about 20 seconds
 
 ## How It Works in Omniscient
 
-[Omniscient](/product/meetings/) is an agentic CRM that handles both the note and the fields. You connect Zoom, Google Meet or Teams once. After a call, the summary, action items and the buyer's key quotes are on the deal. If you already use Fireflies, Fathom, Otter, tl;dv or Read.ai, it works with those, and you can upload a recording too.
+[Omniscient](/product/meetings/) is an agentic CRM that handles both the note and the fields. Its AI agent, Otto, reads the transcript your meeting app makes, writes the note and suggests changes to the deal. Here's the Hallman Storage call, from setup to a finished record.
 
-![Call notes in Omniscient with what we learned, who signs, and next steps with names](/assets/blog/product/call-notes.webp "Call notes on the customer's record, with next steps and who owns them")
+### Choose which calls get notes
 
-It then suggests changes to the stage, amount or next step, with the quote behind each one. The Chrome extension shows past meetings next to a person's LinkedIn profile or email, so the notes are easy to find later.
+In Settings, Call notes, you connect Google Meet, Zoom or Teams once. Then you pick one of three options: notes for external meetings only, for all meetings, or no call notes. The first is the recommended one, because it keeps internal meetings off customer records.
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Your past emails and meetings, next to their profile")
+![Call notes settings in Omniscient with three choices, external meetings only, all meetings or no call notes](/assets/blog/product/call-notes-settings.webp "External meetings only is the recommended setting")
 
-Here are Omniscient's main features:
+If you already use Otter, Fireflies, Fathom, tl;dv or Read.ai, the summary emails they send are matched to the right meeting. You can also upload a transcript (.txt, .vtt or .srt) or a recording of up to 500 MB, which helps with calls from before you signed up.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+### Get the note on the deal
+
+Because Greg's work email is on the calendar invite, the meeting is linked to Greg, Hallman Storage and the open deal. After the call, its page has a short summary, what you learned and next steps for each side. For this call, "Weight calculation by Friday" would be your next step, and "Roofing contractor's name by Thursday" would be Greg's.
+
+The screenshot below shows the same layout for another customer. Who signs is under "What we learned", and each next step starts with a name.
+
+![Call notes in Omniscient with a summary, what was learned, who signs, and next steps with names](/assets/blog/product/call-notes.webp "Call notes with who signs and who does what next")
+
+The note also appears on the deal's timeline, between the emails before and after the call. A colleague who takes over can read the deal in order from one page.
+
+![A deal timeline in Omniscient with an upcoming meeting, an email and a past meeting with Otto's call notes](/assets/blog/product/deal-timeline.webp "The call sits between the emails, in date order")
+
+### Accept or dismiss the field changes
+
+Otto suggests new values for the stage, amount, close date and next step, each with the sentence it came from. For Hallman Storage, it might suggest an amount of $200,000 with "Somewhere around 200 is fine if it pays back in seven years" beside it. You decide whether that's firm enough, then press the check mark or the X.
+
+Later, you can ask "Who decides at Hallman Storage, and who haven't we met?" and get Greg's brother in the answer, with the call it came from.
+
+Here are the features that matter most for call notes:
+
+- **Notes from transcripts (AI add-on):** Google Meet, Zoom and Teams, with no bot in the call
+- **Suggested deal changes (AI add-on):** stage, amount, close date and next step, each with a quote
+- **Meeting briefs (AI add-on):** the open items from the last call, ready up to a day before the next one
+- **Wrap up a call (AI add-on):** a skill that prepares the recap, the deal changes and a follow-up email
+- **Calendar sync (Starter):** meetings filed on the person, the company and the deal
+- **Chrome extension (free):** past meetings and notes beside a LinkedIn profile or a Gmail message
 
 **Pros**
 
@@ -148,8 +165,9 @@ Here are Omniscient's main features:
 
 **Cons**
 
-- **Notes don't come on their own:** They need the AI add-on, at $20 a month for each person, on top of a plan for the whole CRM. That's more than you need if you only want notes.
+- **Notes are a paid add-on:** They need the AI agent, at $20 a month for each person, on top of a plan for the whole CRM. That's more than you need if you only want notes.
 - **It relies on a transcript:** Someone still has to turn on transcription in the meeting app or upload a recording.
+- **Three connected mailboxes at most:** Growth links 3 email and calendar accounts for the whole team, and Starter links 1.
 - **No phone dialer:** If your team mostly makes cold calls by phone, a calling CRM such as Close is a better match.
 
 Choose Omniscient if you hold your sales calls on Zoom, Google Meet or Teams and want the notes, deal updates and outreach in one CRM. If you like the CRM you have, a separate notetaker costs less effort than moving. For two salespeople, it comes to $109 a month on Growth with the AI agent for both.

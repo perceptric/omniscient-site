@@ -142,11 +142,23 @@ Add these notes by hand. LinkedIn doesn't allow unauthorized extensions and bots
 
 LinkedIn tells you about people: where they work, who they know and what has changed. A CRM keeps the history of the deal, including what was said, what you promised and what comes next. You'll usually want both.
 
-[Omniscient](/) is an agentic CRM for B2B teams that covers the second part. Emails and call notes are added to the right deal, and you get [a brief before each meeting](/product/meetings/). Once you've saved a person, it can [track their job changes](/product/find-leads/) from its own data, which gives you another chance to notice that a contact has moved.
+[Omniscient](/) is an agentic CRM for B2B teams that covers the second part. Here's what it does at the stages in this guide, using Rob's elevator deals.
 
-![A deal record in Omniscient with the stage, next meeting, people and a suggested next step](/assets/blog/product/deal-record.webp "Who's in the deal, what's next, and what changed")
+**Before the first call.** Otto, its AI agent, writes [a one-page brief](/product/meetings/) up to a day ahead. It says why you're meeting, who's coming, where things stand, which items are open and what to ask. Read it next to the buyer's profile, and you have both sides: what Priya has told you, and what she's done before.
 
-It won't show you what buyers post on LinkedIn, so the weekly checklist is still worth doing. Call notes and meeting briefs come with the Pro plan. If you have about five deals at a time, a notebook and the checklist may be all you need.
+**Mid-deal.** Each person on a deal can have a role: Economic buyer, Decision maker, Champion, Influencer, User or Blocker. If Marlow Estates has a champion in Priya and no economic buyer, you know whom to look for on LinkedIn. With the Chrome extension open beside the finance director's profile, you can save him with a note and then give him his role.
+
+**While the deal is open.** The deal page shows the stage and how many days it's been there, the next meeting and every email and call in order. When a buyer says something that changes the plan, Otto suggests an update. In the deal below, it has suggested an earlier close date and a next step, and you press the check mark to accept each one.
+
+![The Brightline Freight deal in Omniscient with its stage, a brief, the next meeting, and two suggested changes with check marks](/assets/blog/product/deal-record.webp "Stage, next meeting and timeline on the left, suggested changes on the right")
+
+**When your contact leaves.** Saved people are checked once a month for a new company or title, from a contact database and not from LinkedIn. That gives you a second way to notice that [a contact has moved](/product/find-leads/). If you open the person's profile yourself with the extension on, the panel also points out a title that differs from your record.
+
+![The Omniscient side panel next to a LinkedIn profile, showing that the title has changed from Sales Director to VP Sales](/assets/blog/product/extension-changed.webp "A changed title, with one button to update the record")
+
+It won't show you what buyers post on LinkedIn, so the weekly checklist is still worth doing. LinkedIn's rule on unapproved extensions also applies to any that reads a profile, so you may prefer to type those notes.
+
+The CRM and the extension are free, and email sync starts at $19 a month for the whole team. Briefs, call notes and suggested updates come with the AI add-on, at $20 a month for each person who uses it. If you have about five deals at a time, a notebook and the checklist may be all you need.
 
 ## Do you need Sales Navigator?
 
@@ -172,5 +184,5 @@ A: Say who you help and what you do for them in the first line, in plain words. 
 ```
 
 ```cta
-See who's in each deal, what they said and what to do next. Try Omniscient free.
+Give each person on a deal a role in Omniscient, and get a one-page brief before the next call.
 ```

@@ -47,7 +47,7 @@ Prices in this table are per month for three people, using yearly billing where 
 ```tools
 Tool | Domain | Best for | Projects too | Price for 3 people
 Capsule | capsulecrm.com | A small studio that wants clients and projects together | Yes, on Growth | [$54/month](https://capsulecrm.com/pricing/)
-Omniscient | tryomniscient.com | Finding clients and staying in touch | No | [$129/month](/pricing/)
+Omniscient | tryomniscient.com | Finding business clients and following up by email | A list with due dates | [$129/month](/pricing/)
 Attio | attio.com | Studios that want a clean, flexible design | You build it | [$0](https://attio.com/pricing)
 HoneyBook | honeybook.com | Proposals, contracts and payments in one link | Yes | [$109/month](https://www.honeybook.com/pricing)
 folk | folk.app | Work that comes through referrals | No | [$72/month](https://www.folk.app/pricing)
@@ -97,59 +97,79 @@ Here are Capsule's main features:
 - **Email logging needs Growth too:** On lower plans, your Gmail and Outlook emails aren't saved automatically.
 - **Small free plan:** It holds 250 contacts.
 
-Capsule is the best all-round choice for a small studio. Budget $108 a month for three people, since that includes project boards and email sync. It doesn't find new clients for you, so if your main problem is a lack of enquiries, start with Omniscient.
+Capsule is the best all-round choice for a small studio. Budget $108 a month for three people, since that includes project boards and email sync. It doesn't find new clients for you, so if your main problem is a lack of enquiries, start with Omniscient, which builds lists of potential clients and emails them for you.
 
 ### 2. Omniscient
 
-- **Best for:** Studios that need more business clients, or a steadier flow of them
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Studios that work for companies and want a steadier flow of projects
+- **Pricing:** [From $19 a month](/pricing/) for your whole studio, with 1 connected inbox. Growth costs $69 and adds LinkedIn and 2 more inboxes. The AI agent is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that finds potential clients, writes to them and keeps the history of each relationship. You describe who you'd like to work with in a sentence, such as "marketing managers at small hotels in Portugal", and get a list of people with verified work emails.
+[Omniscient](/) is an agentic CRM for studios and other companies that sell to businesses. Its AI agent, Otto, finds people who might hire you and writes the first email, and the CRM keeps the history of every client, enquiry and project.
 
-Otto, its AI agent, writes the first email and the follow-ups. You look them over before the first one goes out. They're sent from your own mailbox and stop when someone replies. That keeps your outreach going while you're busy with a project.
+The main use for a studio is outreach that continues during a busy month. You choose the kind of client and approve the wording, and the emails then go out on a schedule from your own address.
 
-You can also start from a company you've noticed yourself. Open its website, click the Chrome extension, and it looks for people who work there:
+#### Find companies that match your portfolio
 
-![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "Finding a contact from a company's website")
+Say your best work is for small hotels. You'd type "Marketing managers at independent hotels in Portugal with 20 to 200 employees", and Otto would look for people by job title, industry, company size and place. You check the first 8 and mark who fits, then choose how many more to find, up to 500.
 
-It's helpful for past clients too. Up to a year of emails is added to the right people, so you can see when you last spoke. Otto can also draft a note based on those conversations:
+These searches are part of the AI add-on. If you only look for one kind of client, every plan includes a lead list for that: set the job titles, industry, size and place once, and new matches keep coming in.
 
-![Otto drafting a personal email to a past client](/assets/blog/product/otto-email-draft.webp "A draft email that uses past conversations")
+Otto can also look for "companies like our best clients", based on the clients already in your CRM. Coverage is strongest in the United States, so try a list of 25 first if your clients are elsewhere.
 
-Here are Omniscient's main features:
+#### Contact a brand whose work you noticed
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+When you come across a company with packaging or a website you'd like to improve, open its site and click the Chrome extension. Pick a department, such as Marketing, and it lists people who work there with their work emails. In the example below, the Sales team at Verda was chosen, and four people came up.
+
+![The Omniscient side panel next to the website of Verda, showing department buttons, the company's email pattern and four people with Save buttons](/assets/blog/product/extension-find-people.webp "Four people at one company, found from its website")
+
+Save the right person, and you can add them to a workflow from the same panel.
+
+#### Send a sequence you've read and approved
+
+A workflow for a studio might have three emails: one that shows a relevant project, one a week later with a second image link, and a last note in a month. You can write them yourself or ask Otto for a first version. In each email step, a box lets you say what should change, such as "make it shorter and mention the Porto hotel".
+
+![An email step in a workflow, with the message text, a box asking Otto what should change and a Rewrite button](/assets/blog/product/workflow-email-step.webp "You edit the words here, then approve the step")
+
+The emails stop for anyone who replies, books a meeting or unsubscribes. By default, they go out Monday to Friday, between 9 and 5 in the recipient's time zone.
+
+#### Track enquiries, retainers and due dates
+
+The agency and consulting setup, under Settings and then General, adds the stages Inquiry, Discovery call, Proposal sent, Negotiation and Signed. Deals get fields for Services and Start date, and clients get Monthly retainer. You could put "Brand identity", "Packaging" and "Website" under Services, then filter your board by one of them to see how much of each is coming.
+
+There's also a Projects list with Status, Health and Due date. That tells you which jobs are running late, though the design work itself stays in your usual project tool.
+
+![Settings in Omniscient with a Set up an industry button, which adds the pipelines, fields and words for a type of business](/assets/blog/product/industry-setup.webp "Press Set up an industry and pick agency and consulting")
+
+#### Write to past clients with something specific
+
+Once you connect your inbox (1 on Starter, or up to 3 for the studio on Growth), up to a year of messages is filed under the right clients. You can sort by Last touch to see who you haven't spoken to, then ask Otto for "a short note to Rui about photos for the new terrace". It reads the past thread before it drafts, and you send the message from Omniscient or Gmail.
+
+Here are Omniscient's main features for a studio, and the plan each one needs:
+
+- **Studio pipeline and projects (free):** the agency setup, with fields and stages you can rename
+- **Chrome extension (free):** save people from LinkedIn, Gmail and company websites
+- **Outreach emails (Starter):** unlimited emails from 1 inbox, with replies sorted by interest
+- **Website form (Starter):** an enquiry form for your site that creates the person and company for you
+- **A lead list for your ideal client (free):** 25 contacts with a verified work email, then 100 a month on Starter or 1,000 on Growth
+- **LinkedIn steps (Growth):** connection requests and messages from one account, in your own words
+- **Typed searches and 2 more agents (AI add-on):** other kinds of client, with agents that keep looking, at 10 to 100 people a day
+- **Call notes (AI add-on):** a summary of each client call, from the Zoom, Meet or Teams transcript
 
 **Pros**
 
-- **Brings in new clients:** Lead lists and email outreach are on both plans, and Growth adds 1,000 new contacts a month.
-- **Works while you're on a project:** Follow-ups go out on schedule, so busy months don't stop your outreach.
-- **One price for the studio:** Growth is $69 a month however many of you log in. If one person handles new business, adding Otto for them brings it to $89.
+- **Outreach during busy months:** Follow-ups are already written and scheduled, so they don't depend on a free afternoon.
+- **Starts from any website:** You can go from a brand you admire to a named contact in a few clicks.
+- **Ready-made studio stages:** Proposal sent and Monthly retainer are there from the start.
+- **One price for the studio:** Growth is $69 a month however many of you log in, or $89 when one person uses Otto.
 
 **Cons**
 
-- **No project tools:** Invoices, mood boards and project plans need separate software.
+- **No project or file tools:** Mood boards, proofs, time tracking and invoices need separate software.
 - **Costs more than a simple CRM:** With Otto for all three people, the bill is $129 a month, compared with $54 on Capsule Starter.
-- **Made for business clients:** It isn't suited to wedding or family photography.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **Made for business clients:** Wedding, family and portrait photographers won't find their customers in a database of professionals.
+- **The free plan has no email sync:** You get the CRM, the extension and 25 contacts, and connecting an inbox starts a 14-day trial with a card.
 
-Choose Omniscient if quiet months are your biggest problem and you work for companies. Three people pay $129 a month on Growth with the AI agent for everyone, and plans start at $19. If you have enough work and need to organize it, Capsule is the better choice.
+Choose Omniscient if quiet months are your biggest problem and you work for companies. Three people pay $129 a month on Growth with Otto for everyone, or $39 on Starter if only one of you uses it. If you already have enough work and want to organize it, Capsule is the better choice, and HoneyBook is stronger for contracts and payments.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-designers&start=crm
@@ -561,7 +581,7 @@ Add a "budget" field to your CRM and bring it up in your first reply. You could 
 
 Then add a stage called "not now". A restaurant that can't afford you before it opens may be ready six months later, and the stage reminds you to check.
 
-![A pipeline board in Omniscient with deals in stages](/assets/blog/product/pipeline-board.webp "A pipeline board. Your stages can be as simple as enquiry, quote, yes and not now")
+![The Opportunities board in Omniscient, with deals in Lead, Discovery, Demo and Proposal columns and a total above each](/assets/blog/product/pipeline-board.webp "A pipeline board. Your stages can be as simple as enquiry, quote, yes and not now")
 
 ## Which CRM is best for designers?
 
@@ -569,7 +589,7 @@ Capsule is the best choice for most small studios, because it covers both client
 
 If contracts and invoices take up most of your time, choose HoneyBook when there are one or two of you, Dubsado for a team of three with a fixed process, or Bonsai if you bill by the hour.
 
-If you're happy with your work but unsure where the next project will come from, try [Omniscient](/). It finds potential clients and keeps in touch with them while you're working.
+If you're happy with your work but unsure where the next project will come from, try [Omniscient](/). You describe the client you want, such as "marketing managers at independent hotels", and it finds them, sends the emails you approved and stops when someone replies.
 
 Whichever you pick, begin by adding ten past clients and a date to contact each one. That short list could lead to your next project, and it takes less than an hour. Enjoy the work it brings in!
 
@@ -585,7 +605,7 @@ A: Once you have about 30 past clients and contacts, it helps. Before that, a si
 Q: What is the best free CRM for creative studios?
 A: Attio is free for up to three seats, so it covers a small studio. Capsule and HubSpot are free for two users.
 Q: What is the best CRM for photographers?
-A: If you want bookings, contracts and payments together, HoneyBook is a good place to start, and it connects to Pic-Time galleries. If you want more business clients, Capsule or Omniscient is a better fit.
+A: If you want bookings, contracts and payments together, HoneyBook is a good place to start, and it connects to Pic-Time galleries. If you want more business clients, Capsule or Omniscient is a better fit. Capsule organizes clients and projects, while Omniscient also finds companies to contact.
 Q: How do designers get steady clients?
 A: Mostly by staying in touch with people who already liked their work. Five short messages a week, sent during busy months too, usually bring better results than a big effort when work runs out.
 ```

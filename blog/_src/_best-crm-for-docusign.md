@@ -36,7 +36,7 @@ Here's what each CRM's DocuSign connection covers, with the lowest price, billed
 
 ```tools
 Tool | Domain | Start an envelope from the deal | Signed copy in the CRM | Starting price
-Omniscient | tryomniscient.com | No | By hand | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | With the API and webhooks | Uploaded to the deal | [From $19 a month for the whole team](/pricing/)
 Pipedrive | pipedrive.com | Yes | Yes | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Attio | attio.com | Yes, with templates | Activity only | [$0 for 3 seats](https://attio.com/pricing)
 Copper | copper.com | Yes, with templates | Yes | [$23/seat/month, DocuSign from $59](https://www.copper.com/pricing)
@@ -52,53 +52,86 @@ Salesforce | salesforce.com | Yes, with DocuSign's apps | Data written back | [$
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want more deals, and a clear view of who has to approve each one
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the whole team, which connects one inbox and includes the API and webhooks. Growth is $69 and connects 3, with LinkedIn included. The AI agent costs $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that covers finding customers, outreach and managing deals. It doesn't have a ready-made DocuSign connection. You'd send envelopes from DocuSign as you do today, or have a developer link the two with the [API and webhooks](/developers/).
+[Omniscient](/) is an agentic CRM for B2B sales teams. It covers the work that leads up to a contract: finding customers, writing to them and keeping track of who decides, what they want and what's still open. Its AI agent, Otto, reads your emails and call transcripts to fill in much of that.
 
-Where it helps is the stage before the contract. A contract can stall when there's an approver you didn't know about, such as someone in finance. Omniscient reads your emails and call transcripts and shows who decides, when they need it, and which questions are still open:
+The contract itself stays in DocuSign. You'd send envelopes from there as you do today.
 
-![A deal brief in Omniscient with the decision maker, the timing and the questions that are still open](/assets/blog/product/deal-brief.webp "Who decides, when they need it and what's still open")
+#### Finding out who signs before you prepare the contract
 
-It also helps you find your next customers. You describe who you sell to, get a list of people with verified work emails, and send your outreach from your own mailbox.
+A contract often waits because someone you haven't met has to approve it. In Omniscient, each person on a deal has a role: Economic buyer, Decision maker, Champion, Influencer, User or Blocker. You set the roles yourself, and Otto's brief points out who's waiting on what.
 
-When someone new joins an email thread, such as a contact from legal, the Chrome extension lists everyone in the message, and you can save them from Gmail.
+Say you lease forklifts, and a warehouse manager writes, "Looks good to me. Our finance director will want to see the maintenance terms before anything gets signed." You'd add the finance director as the Economic buyer, and Otto would suggest a next step of sending the maintenance terms, with that sentence beside it.
 
-![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "Everyone in the email, next to your inbox")
+In the deal below, the brief says that Sofia is the champion, and that Tom, the CFO, wants a security questionnaire answered before he signs. That tells you what to send before the envelope goes out.
 
-Here are Omniscient's main features:
+![A deal in Omniscient at the Negotiation stage, with Otto's brief naming the champion and the CFO who signs, and the next meeting below it](/assets/blog/product/deal-brief.webp "Who signs, and what he's waiting for")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+The Qualify a deal skill goes further. It checks a deal against MEDDPICC, a list of points that includes the decision process and the paperwork, and gives you one question to ask for each gap.
+
+#### Having every contract detail ready on the deal
+
+Your DocuSign template needs the same details each time. You can make each of them a field on the deal, and add them by hand in Settings, under Data model:
+
+- **Start date** (date)
+- **Lease term in months** (number)
+- **Monthly price** (currency)
+- **Signer** (person)
+- **Signed on** (date)
+
+Then set the stage you use for contracts to require Start date, Monthly price and Signer. A deal can't move there until they're filled in, so nobody prepares an envelope with a gap in it. Products on a deal hold the price, quantity and discount, and they add up to the amount.
+
+Suggestions help with the filling in. On the deal below, a close date and a next step are waiting for a check mark.
+
+![A deal in Omniscient with suggested changes to the close date and next step on the right, and the stages across the top](/assets/blog/product/suggested-updates.webp "Dates from the conversation, ready to accept before the contract goes out")
+
+#### Linking Omniscient and DocuSign
+
+Check the Integrations page in Settings during your trial for the current list of apps. For a link built to fit your process, a developer can use the [API and webhooks](/developers/):
+
+1. A deal moves to your contract stage, and Omniscient sends an opportunity.stage_changed event to an address you choose.
+2. Your developer's code starts the envelope in DocuSign with the fields from the deal.
+3. When everyone has signed, the code fills in Signed on and moves the deal to Won through the API.
+
+![The New webhook window in Omniscient, with an address field and events such as opportunity.stage_changed and opportunity.closed](/assets/blog/product/new-webhook.webp "Pick the events that should reach your DocuSign setup")
+
+Without a developer, the manual version takes a minute or two for each deal. Upload the signed PDF to the deal's files, fill in Signed on and move it to Won. That's fine for three contracts a month and too slow for 30.
+
+#### Finding the next customers
+
+Describe who you lease to, and one lead list on every plan keeps adding people who fit. To search for a second group, use the AI add-on and type "Operations directors at warehouses and distribution companies in Texas with 100 to 1,000 employees", and Otto finds people with verified work emails. You check 8 first, save the list and add it to a workflow that emails them from your own mailbox.
+
+When someone new joins a thread, such as a contact from legal, they're saved to the right company too. The Chrome extension shows everyone in an open Gmail message, so you can save the new person while you read.
+
+Here are Omniscient's main features for a team that signs in DocuSign:
+
+- **Roles on a deal (free):** who decides, who supports you and who might object, next to the people themselves
+- **Required fields for a stage (free):** the details your contract needs, filled in before the deal moves
+- **Otto's brief (AI add-on):** who's involved, what's agreed and what's open, with the customer's words
+- **Qualify a deal (AI add-on):** MEDDPICC, BANT or SPICED, with a question for each missing point
+- **Files (free):** signed copies and terms on the deal and the company
+- **Webhooks and API (Starter):** up to 10 webhooks for each API key, with events for new, moved and closed deals
+- **Email and calendar sync (Starter):** negotiation threads on the deal, from 1 connected inbox or 3 on Growth
+- **Lead list (free):** one list that follows your ideal customer. Free has 25 contacts in total, Starter 100 a month and Growth 1,000
+- **Weighted pipeline and forecast (Starter):** each deal's amount multiplied by its stage's win chance
 
 **Pros**
 
-- **Shows who's involved in the decision:** You can see who signs and who approves before you prepare the contract.
-- **Adds new deals:** Lead lists and email outreach come with both plans.
-- **Keeps the history together:** Emails and meetings are saved to the right deal.
+- **Shows who's involved in the decision:** You can see who approves and who signs before you prepare the contract.
+- **Contract details are complete:** Required fields stop a deal from moving forward with a missing date or price.
+- **Terms are easy to trace:** Ask "What did they say about maintenance?" and you'll get the email it came from.
+- **Adds new deals:** Contacts and outreach come with both paid plans.
 
 **Cons**
 
-- **No ready-made DocuSign connection:** You can't start an envelope from a deal without custom development.
-- **Signed copies are added by hand:** They won't appear on the record automatically.
-- **The approver details need the add-on:** Otto finds them in your emails and calls, and it costs $20 a month for each person who uses it.
+- **Starting an envelope takes development:** You can't count on a one-click send from the deal the way you can in Pipedrive.
+- **Signed copies are added by hand:** Someone has to upload each PDF unless your developer automates it.
+- **Up to 3 inboxes on Growth:** If legal or finance emails the customer from a fourth mailbox, those messages won't reach the deal.
+- **Approver details need the add-on:** Otto finds them in emails and calls, for $20 a month per person.
+- **A shorter track record:** It's newer than HubSpot and Salesforce, and fewer companies have reviewed it.
 
-Omniscient suits a team whose bigger challenge is finding customers and getting decisions made. If your main need is to prepare 30 contracts a month, choose Pipedrive or HubSpot, which both work with DocuSign directly.
+Omniscient suits a team whose bigger challenge is finding customers and getting decisions made. Three people pay $129 a month on Growth with the AI agent for each of them, or $69 without it. If your main need is to prepare 30 contracts a month, choose Pipedrive or HubSpot, which both work with DocuSign directly.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-docusign&start=crm
@@ -501,7 +534,7 @@ If a contract has been waiting for a few days, offer to help with whatever is ho
 
 This is more useful than a general check-in, because it gives the customer an easy next step. It also helps to keep the people involved and the next step on the deal, as in this example:
 
-![A deal record in Omniscient with its stage, amount, next step and the people involved](/assets/blog/product/deal-record.webp "The next step and the people involved, on one page")
+![A deal record in Omniscient with its stage, amount and next step, and the company and people listed below them](/assets/blog/product/deal-record.webp "The next step and the people involved, on one page")
 
 ## Which CRM is best for DocuSign?
 
@@ -513,7 +546,7 @@ Your current tools and the number of contracts you send should guide the decisio
 - **A signed quote is your contract:** Zoho CRM.
 - **A project starts after the signature:** monday CRM.
 - **Google Workspace and Drive:** Copper, on Professional.
-- **You need more customers first:** [Omniscient](/). You'd still send the envelope from DocuSign.
+- **You need more customers first:** [Omniscient](/). It finds people who fit your ideal customer and shows who has to approve each deal. You'd still send the envelope from DocuSign.
 
 Whichever one you choose, send yourself a test contract during the trial and follow it all the way to signed. It only takes about ten minutes, and you'll see exactly what your customers and your team will see.
 

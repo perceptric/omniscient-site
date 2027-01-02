@@ -53,7 +53,7 @@ Compare the two Agentforce rows. The same chats cost nearly seven times as much 
 ```tools
 Zendesk | zendesk.com | Support desk with AI agents | $55 per seat a month for Suite Team, billed yearly | Support teams with lots of tickets
 Freshdesk | freshworks.com | Support desk with an AI agent add-on | $19 per seat a month billed yearly | Small support teams
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that want sales handled end to end
+Omniscient | tryomniscient.com | A CRM with agents that find leads, write outreach and suggest deal updates | [From $19 a month for the whole team](/pricing/) | B2B teams that want sales agents and a CRM together
 Agent Frank | salesforge.ai | An AI sales rep for cold outreach | From $499 a month, billed quarterly | Outbound at volume
 11x | 11x.ai | AI agents for outbound and inbound calls | By quote | Larger sales teams
 Fin | fin.ai | AI support agent that works with your current help desk | $0.99 per outcome, $49 a month at least | Keeping your support tool
@@ -136,53 +136,67 @@ These three are for companies that sell to other businesses. They aren't built f
 
 ### 3. Omniscient
 
-- **Best for:** B2B teams that want agents to handle sales from the first lead to the closed deal
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that want agents for finding leads, outreach and deal updates, in the same place as the CRM
+- **Pricing:** [From $19 a month](/pricing/) for the whole team, before any AI. The agents are an add-on at $20 for each person who uses them, and Growth, with 3 inboxes and LinkedIn, is $69
 
-[Omniscient](/) is an agentic CRM for B2B teams, which means AI agents do part of the sales work inside it. You describe a customer, such as "tour operators in Spain that run group trips", and a prospecting agent finds matching people, writes the emails and adds them to a workflow. When replies come in, they're sorted by interest.
+[Omniscient](/) is an agentic CRM for B2B sales teams. That means the customer records and the AI agents come as one product, so there's no agent builder to configure and no second system to connect. The agent is called Otto, and it covers four sales jobs: finding people, writing to them, sorting replies and keeping deals current.
 
-Otto, its built-in agent, also keeps deals up to date. It reads your emails and call notes, suggests changes, and shows the sentence each one came from. If a buyer says they'd like to start after Easter, you'll see a suggested close date with that quote:
+It doesn't answer customers' questions on your website. Compare it with the sales half of Agentforce, and use one of the support agents in this guide for the rest.
 
-![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
+#### An agent that looks for leads every day
 
-The Chrome extension shows a customer's record beside LinkedIn and Gmail, so the history is there while you write:
+You describe a buyer in one sentence, such as "Owners of tour companies in Colorado and Utah that run group trips". Otto shows 8 people first, and you mark each one Good fit or Not a fit. When the sample looks right, it builds the rest of the list with verified work emails.
 
-![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "Everything you know about someone, next to their profile")
+![A lead search in Ask Otto for heads of operations at Midwest logistics companies, with 48 people found and a Save button](/assets/blog/product/otto-find-leads.webp "One sentence in, and a list of 48 people with their titles and companies")
 
-Here are Omniscient's main features:
+Press "Keep finding 24/7" to turn that search into an agent. You choose between 10 and 100 new people a day, and whether they're saved on their own or wait for your approval. Two of these agents come with the add-on. If you only sell to one kind of buyer, every plan already has one list that follows your ideal customer without it.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### Outreach that stops when someone answers
+
+Each new lead can go straight into a workflow: an email, a three-day wait, then a follow-up if there's no reply. Say your camper van company sells to those tour operators. One answers, "We'd need 12 vans for June", so the follow-ups stop, the reply is marked Interested, and your booking link can go out about three minutes later.
+
+![A workflow in Omniscient that waits 3 days after a proposal, then notifies the owner if there's a reply or sends a follow-up if there isn't](/assets/blog/product/workflow.webp "You can see every step the agent will take before it goes live")
+
+#### Deal updates you check one by one
+
+On the call with that tour operator, the buyer says "The owner signs off on anything over $20,000, and he's back on May 6". Otto writes the call notes, then suggests May 6 as the timeline and "Get sign-off from the owner" as the next step. Each suggestion carries the sentence it came from, and you accept it with a check mark or dismiss it with an X.
+
+![A deal in Omniscient with a suggested close date and a suggested next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A new close date and next step, waiting for a person to accept them")
+
+#### Your own instructions, written as plain text
+
+Agentforce lets you build agents for your own processes. The closest thing here is a skill, which is a saved set of steps in plain words. You could write one called Group booking check that reads the deal, lists what's missing for a quote, and says who to ask. Anyone on the team runs it by typing / in Ask Otto.
+
+![A skill in Omniscient called Renewal check, with three written steps and a rule about confirming changes](/assets/blog/product/skill-file.webp "A skill is a short list of steps that Otto follows")
+
+Skills work on your sales records and the apps you've connected. They can't run a public chatbot or an internal IT desk, so a wide range of custom agents calls for Copilot Studio.
+
+Here are Omniscient's main features for a team comparing it with Agentforce:
+
+- **Ideal customer list (free):** people who match keep arriving, with 25 contacts in total, 100 a month on Starter and 1,000 on Growth
+- **More lead agents (AI add-on):** 2 that look for other kinds of buyers, and a search for people doesn't draw on your credits
+- **AI credits (AI add-on):** 1,000 for each person a month. A quick question takes 1, an AI step in a workflow 10 and a deep answer 20
+- **Email writing and reply sorting (AI add-on):** first emails, follow-ups, and replies marked Interested, Not interested, Out of office or Other
+- **LinkedIn steps (Growth):** connection requests and messages from 1 account, in the same workflow as email
+- **Call notes (AI add-on):** from Google Meet, Zoom or Microsoft Teams transcripts
+- **Pipeline and custom fields (free):** several pipelines, each with its own stages and win chances
+- **Salesforce import (free):** accounts, people, opportunities with their stages, and notes
+- **MCP and API (Starter):** use the same records from Claude, ChatGPT or your own code
 
 **Pros**
 
-- **One add-on for all the AI:** The $20 a person covers every agent, so you don't buy them one by one.
-- **Nothing to build:** The agents already know their jobs, and you describe the buyer in plain words.
-- **CRM included:** Leads, replies and deals are kept on the same records.
+- **One price for all the sales agents:** The $20 a person covers lead finding, writing, reply sorting and call notes, where Agentforce bills by conversation, action or employee.
+- **Ready without a builder:** You describe the buyer and approve a sample of 8, and the lead agent can start the same day.
+- **The evidence is on screen:** Suggested deal changes come with the customer's sentence, so a manager can see why a close date moved.
 
 **Cons**
 
-- **No customer support agent:** It won't answer questions on your website.
-- **The agents aren't in the base plan:** Each teammate who uses them adds $20 a month and gets 1,000 AI credits. Quick questions to Otto take 1 credit and deep answers take 20.
-- **No phone dialer:** Teams that sell by phone will need another tool.
-- **Shorter track record:** It's much newer than Salesforce, HubSpot or Zoho.
+- **No customer support agent:** It has no website chatbot or ticket desk, and that's what many Agentforce buyers need.
+- **Credits can run out:** Fifty deep answers use the month's 1,000 credits for one person, so save those for bigger questions.
+- **No phone agent or dialer:** 11x handles inbound calls by AI, and Omniscient doesn't make or take calls.
+- **Shorter track record:** It's much newer than Salesforce, HubSpot or Zoho, and a large company may want a longer history.
 
-Omniscient suits a B2B team that wants Agentforce-style help with sales and doesn't have Salesforce. Five people pay $169 a month on Growth, with the AI agent for everyone. For support questions, choose Zendesk or Freshdesk.
+Omniscient suits a B2B team that wants agents for sales and isn't already running on Salesforce. Five people pay $169 a month on Growth with the AI agent for everyone, or $109 if only two of them use it. For support questions, choose Zendesk or Freshdesk.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=agentforce-alternatives&start=crm
@@ -480,14 +494,14 @@ Then take 50 real messages from last month, give them to each agent during the t
 - **You already use HubSpot, Zoho or monday:** Start with the agents in that tool.
 - **A custom agent, with IT support:** Microsoft Copilot Studio.
 - **Everyday office work, without IT support:** Lindy.
-- **B2B sales:** Omniscient if you want the agents and the CRM together, or 11x if inbound calls are the priority.
+- **B2B sales:** Omniscient if you want agents that find leads, email them and update deals inside one CRM, or 11x if inbound calls are the priority.
 - **You're on Salesforce:** Try the free start, and compare Flex Credits with per-conversation pricing before you move.
 
 If you'd like to understand the sales side better, this guide explains [what makes a CRM agentic](/blog/agentic-crm/). Start with one job, measure it for a month, and add the next one when the first is working well.
 
 ```faq
 Q: What is the best Agentforce alternative?
-A: Zendesk or Freshdesk for customer support, Fin if you want to keep the help desk you have, HubSpot if your CRM is already there, Microsoft Copilot Studio for building your own, and Omniscient for B2B sales.
+A: Zendesk or Freshdesk for customer support, Fin if you want to keep the help desk you have, HubSpot if your CRM is already there, Microsoft Copilot Studio for building your own, and Omniscient for B2B sales teams that want lead finding, outreach and deal updates with the CRM included.
 Q: How much does Agentforce cost?
 A: Salesforce lists $2 per conversation, or $500 per 100,000 Flex Credits, where a standard action uses 20 credits. Add-ons for employees start at $150 a user a month. That's from its pricing page in December 2026.
 Q: Is there a free alternative to Agentforce?

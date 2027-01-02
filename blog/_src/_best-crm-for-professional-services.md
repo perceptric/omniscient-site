@@ -35,7 +35,7 @@ Here are the best CRMs for professional services firms:
 
 ```tools
 Tool | Domain | Best for | Records activity automatically | Price for 10 people
-Omniscient | tryomniscient.com | Firms that don't log their contacts | Yes | [$269/month](/pricing/)
+Omniscient | tryomniscient.com | Firms that don't log their contacts | Yes, from up to 3 inboxes | [$269/month](/pricing/)
 Affinity | affinity.co | Firms that win work by introduction | Yes | [$20,000/year](https://www.affinity.co/pricing)
 InterAction+ | lexisnexis.com | Law firms | Yes | [Custom](https://www.lexisnexis.com/en-us/products/interaction/default.page)
 Unanet CRM | unanet.com | Architects, engineers and builders | Emails, calls and meetings | [Custom](https://unanet.com/crm-aec/crm-overview)
@@ -56,53 +56,73 @@ And here are the monthly prices of eight general CRMs from the table next to eac
 ### 1. Omniscient
 
 - **Best for:** Firms whose partners have many contacts and little time to record them
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [$69 a month on Growth](/pricing/) for the whole firm, with 3 connected inboxes. Starter is $19 with 1 inbox, and the AI agent is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that builds client histories from email and calendar. Each partner connects their account once. It goes back up to a year and files every email and meeting under the right client.
+[Omniscient](/) is an agentic CRM that builds client histories from email and calendar. Every client gets a page with past messages, meetings, notes and open work. An AI agent called Otto reads that history to answer questions, prepare meetings and suggest updates.
 
-You can ask questions in plain words, such as "Who here has spoken to the city's building department?" Its AI agent, Otto, replies with names, dates and the emails behind them, so you can find an introduction before you bid.
+For a services firm, the benefit is that a partner doesn't have to log a call for the rest of the firm to know about it. The main limit is that Growth connects 3 inboxes, so you'd choose the partners who know the most clients.
 
-Each person decides what the rest of the firm can see from their inbox. It can be the full emails, only the fact that they spoke, or nothing, and certain people and companies can be left out completely:
+#### Turn a partner's inbox into client records
 
-![Settings in Omniscient that control what each person shares from their inbox](/assets/blog/product/inbox-sharing.webp "Inbox sharing settings, chosen by each person")
+A partner presses Connect email, signs in to Google or Microsoft, and chooses how far back to read, up to one year. People they've emailed or met become contacts, and each work domain becomes a company. New mail and meetings are added every few minutes.
 
-Before a partner writes to an old contact, the Chrome extension shows what the firm has discussed with them, next to their LinkedIn profile:
+Say a partner at a structural engineering firm has emailed the same hospital's facilities director for months. The firm now has the director's name, every thread, the last meeting date and any open proposal on one page. Nobody had to fill in a form.
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "The firm's history with one person")
+![A company record in Omniscient with a brief, the next meeting, the people there, an open deal and recent activity](/assets/blog/product/company-record.webp "One client page with the people, the open work and the latest messages")
 
-Here are Omniscient's main features:
+#### Let partners decide what colleagues can read
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Website visitors:** see which companies are looking at your site
+Partners often ask about privacy first. Each mailbox has three settings: Share everything, Share who and when, or Keep private. With the second one, colleagues can see that the partner met the client last Tuesday, but the message itself stays with the partner.
+
+There's also a Do not track list for addresses or whole domains. A partner can add a family member, a personal lawyer or a confidential client, and those emails never reach the CRM.
+
+![Inbox sharing settings in Omniscient, with a different sharing level for each person's mailbox](/assets/blog/product/inbox-sharing.webp "Each partner sets their own level, and can change it later")
+
+#### Find out who knows whom before a bid
+
+With the AI add-on, anyone can ask, "Who here has spoken to the city's building department this year?" Otto answers with names, dates and the emails or meetings behind them, within what each person has shared. If a colleague met the deputy director in March, you can ask for an introduction before the bid goes in.
+
+The Chrome extension shows the same history beside a LinkedIn profile, so a partner can check what was last discussed before writing to an old contact.
+
+![Past emails, a meeting and an open deal with one person in the Omniscient side panel, beside their LinkedIn profile](/assets/blog/product/extension-activity.webp "The last emails and the last meeting, next to the person's profile")
+
+#### Set up your pipeline for the kind of work you do
+
+In Settings, General, "Set up an industry" has an Agency and consulting option. Its stages are Inquiry, Discovery call, Proposal sent, Negotiation and Signed. It also adds fields for Services and Monthly retainer, a Projects list with Status and Due date, and a view of retainers ending in 60 days.
+
+Law firms can choose Legal, which covers intake from Inquiry and Conflict check to Engaged. Engineers and architects don't have their own setup. You'd start with the consulting one and add fields such as Tender due, Lead partner and Referred by.
+
+#### Win the follow-up after a client meeting
+
+Otto writes notes from the transcript that Zoom, Google Meet or Teams makes, and no bot joins the call. If a client says, "We can approve up to $60,000 before June", it suggests the amount and the timeline on the deal, with that sentence beside them. You press the check mark to accept.
+
+Here are Omniscient's main features for a services firm, with the plan each one needs:
+
+- **Email and calendar sync (Starter):** Gmail, Google Workspace, Outlook, Microsoft 365 and other mailboxes over IMAP
+- **Industry setups (free):** Agency and consulting, Legal, Construction and 7 others
+- **Custom fields and record types (free):** Tenders, Matters, Projects or Referral sources
+- **Referral tracking (free):** a Referred by field on each deal, and a view sorted by it
+- **Roles and field permissions (Starter):** choose who can see fields such as fees
+- **SSO and audit log (Starter):** sign-in through Okta, Microsoft Entra or Google Workspace, and a record of who signed in
+- **Meeting briefs and call notes (AI add-on):** one page before a client meeting and written notes after it
+- **Ask Otto (AI add-on):** questions about any client, in the app
+- **New client finding (free):** one list that follows your ideal client, with 25 contacts on Free, 100 a month on Starter or 1,000 on Growth
 
 **Pros**
 
-- **Histories without data entry:** Client records build up from email and calendar.
-- **Privacy set by each person:** Partners control their own inbox, which makes it easier for them to agree.
-- **Answers across the firm:** Anyone can ask who has spoken to a contact and see the source.
-- **Helps with new business:** It can find and contact new clients as well.
+- **Histories without data entry:** Emails and meetings land on the client's page from the inboxes you connect.
+- **Privacy set by each partner:** The owner of a mailbox chooses what's shared, which makes it easier to say yes.
+- **Everyone can read the records:** Logins are unlimited on paid plans, so juniors and support staff don't add to the bill.
+- **Consulting and legal stages included:** Two common types of firm can start without building a pipeline.
 
 **Cons**
 
-- **No project or billing tools:** Timesheets and invoices need separate software.
-- **The AI agent is charged per person:** Otto is $20 a month for each partner or colleague who uses it, on top of the plan.
-- **Shorter track record:** It's a newer product than Salesforce or Dynamics 365, so try it with a few real clients first.
+- **Three inboxes at most:** A firm of ten can sync the three busiest partners. If all ten need their email captured, Affinity or Copper is the better choice.
+- **No time tracking or invoicing:** Hours and bills stay in your practice management software. QuickBooks and FreshBooks connect for lookups, with no background sync.
+- **The AI agent is charged per person:** Ten people using Otto add $200 a month to the plan.
+- **Few public reviews so far:** It's newer than Salesforce or Dynamics 365, so start with a few real clients.
 
-Omniscient is a good fit if your main problem is that client knowledge never gets written down. Ten people pay $269 a month with the AI agent for everyone, compared with $180 on Capsule Starter and $590 on Copper Professional. If you want one system for clients, projects and billing, look at Scoro or at practice management software instead.
+Omniscient is a good fit if two or three partners hold most of the client relationships and little of it is written down. Ten people pay $69 a month on Growth, $129 if three of them use the AI agent, or $269 if all ten do. Choose Copper if everyone works in Gmail and needs their mail tracked, and Scoro if you want clients, projects and billing in one system.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-professional-services&start=crm
@@ -178,7 +198,7 @@ Here are InterAction+'s main features:
 - **Made for law only:** Engineers, architects and consultants should choose a different tool.
 - **More than a small practice may need:** A firm with a few lawyers and one practice group could use a simpler CRM.
 
-InterAction+ belongs on the shortlist of any law firm where practice groups share clients. In your demo, ask for the total cost in the first year with setup included. A smaller firm that mainly wants its emails and meetings recorded can look at Omniscient or Copper first.
+InterAction+ belongs on the shortlist of any law firm where practice groups share clients. In your demo, ask for the total cost in the first year with setup included. A smaller firm that mainly wants its emails and meetings recorded can look at Omniscient if up to three inboxes are enough, or at Copper if everyone uses Gmail.
 
 ### 4. Unanet CRM
 
@@ -526,9 +546,9 @@ A CRM can fail in a professional firm when senior people don't have time to upda
 
 The fourth step often makes the difference. Once partners see that it can help them win work, they have a reason to look at it again.
 
-A one-page brief before a client meeting is another good way to show the benefit:
+A one-page brief before a client meeting is another good way to show the benefit. In Omniscient, the AI agent writes it from past emails and meetings, up to a day ahead:
 
-![A brief before a client meeting in Omniscient, with history and open questions](/assets/blog/product/meeting-prep.webp "A one-page brief before a client meeting")
+![A brief before a client meeting in Omniscient, with history and open questions](/assets/blog/product/meeting-prep.webp "Why you're meeting, who's coming, what's still open and three questions to ask")
 
 ## How to keep track of referrals
 
@@ -555,7 +575,7 @@ If you run a law firm with several practice groups, ask for a demo of InterActio
 
 Large firms with their own IT team should look at Salesforce, or at Dynamics 365 if they use Microsoft. If you win high-value work through introductions, get a quote from Affinity. If keeping costs low matters most, choose Capsule.
 
-If your partners know many people and little of it is recorded, try [Omniscient](/).
+If two or three partners know most of your clients and little of it is recorded, try [Omniscient](/). Connect their inboxes first, and the rest of the firm can read what they choose to share.
 
 A good first step is to ask one willing partner to connect their inbox during a trial. After a week, look at what the CRM found and share one useful result with the rest of the firm. That's often enough to start the right conversation, and we hope it helps you win the next bid.
 
@@ -573,7 +593,7 @@ A: Often because the senior people don't have time to enter anything. A tool tha
 Q: Does a professional services CRM include time tracking?
 A: Often not. Time, projects and billing are usually handled by practice management or PSA software. Scoro is an exception, because it combines them with a CRM. You can connect the two, or pass over the key details when you win a job.
 Q: Can partners keep some contacts private?
-A: In many CRMs, yes. In Omniscient, each person chooses what the team can see from their inbox. Whichever one you choose, look at the settings before you start and show them to the partners on day one.
+A: In many CRMs, yes. In Omniscient, the owner of each connected inbox picks "Share everything", "Share who and when" or "Keep private", and can list clients that should never be tracked. Whichever one you choose, look at the settings before you start and show them to the partners on day one.
 ```
 
 ```cta

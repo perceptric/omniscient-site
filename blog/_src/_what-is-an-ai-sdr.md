@@ -130,17 +130,47 @@ The first group saves the most time and carries more risk if the targeting is of
 
 ### Omniscient
 
-[Omniscient](/product/prospecting/) belongs to the second group. It's an agentic CRM, so finding leads, contacting them and managing the deals that follow happen in the same product. You describe who you're looking for, and it finds matching people with work emails and marks anyone who's already in your CRM.
+[Omniscient](/product/prospecting/) belongs to the second group. It's an agentic CRM for B2B teams, and its AI agent, Otto, does the searching, drafting and sorting while your team decides who gets contacted. Here's the floor scale company's week in it.
 
-Its agent, Otto, can write the emails and follow-ups for your team to review, or you can use your own templates. Emails [go out from your own mailbox](/product/outreach/), and follow-ups stop when someone replies or books a meeting. LinkedIn messages can go out from your own account in the same workflow, or wait in your to-do list for you to send. When a buyer answers, their earlier emails are on the same record.
+#### Monday: 60 companies to check
 
-![Otto in Omniscient finding leads that match a description](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from a one-sentence description")
+You type "Warehouse and operations managers at shipping companies with 10 to 100 employees in Texas and Oklahoma". Otto shows 8 people first. You mark each one Good fit or Not a fit, press Looks right, and it builds the list with work emails.
 
-![An Omniscient workflow that starts when a deal moves to Proposal, waits three days, then tells the owner if the buyer replied or sends a reply if they didn't](/assets/blog/product/workflow.webp "A follow-up in Omniscient that checks for a reply before it does anything")
+Current customers, companies with an open deal and anyone on Do not contact are left out. That takes care of some of the 15 names the salesperson removed by hand in the example, and she'd still take out the companies that are too small.
 
-The Growth plan is $69 a month for the whole team, with 1,000 new contacts a month and one LinkedIn sender. Each extra sender is $50 a month. Otto is an add-on, at $20 a month for each person who uses it.
+![Otto in Omniscient answering a request for operations leaders at Midwest logistics companies with a plan, 48 leads and a Save button](/assets/blog/product/otto-find-leads.webp "A lead list built from one sentence, before anyone is contacted")
 
-It's a sensible choice if you want prospecting and your CRM together. It doesn't make phone calls and has no built-in dialer, so a team that sells mainly by phone should look elsewhere. It's also a newer product with a shorter track record than most large CRMs, and its AI agent is charged on top of the plan.
+To keep it going, press Keep finding 24/7. You set 10 to 100 leads a day, and choose whether new people wait for your approval or are saved right away. For a careful trial, choose approval.
+
+#### Your rules, in writing
+
+Otto reads your Knowledge, which holds documents such as What we sell, How we write emails, and Objections and answers. This is where the one page of rules from step 2 goes: "No compliments. Under 80 words. Ask one question. Only mention facts you can link to."
+
+![The Knowledge page in Omniscient with a document named What we sell, next to How we write emails and Objections and answers](/assets/blog/product/knowledge.webp "The documents Otto uses when it writes")
+
+Otto can then write the emails and follow-ups for you to review, or you use your own templates. Your team always writes the LinkedIn text.
+
+#### Sending at a slow, steady pace
+
+Emails [go out from your own mailbox](/product/outreach/), Monday to Friday, 9 to 5 in the recipient's time zone. A new mailbox starts at 20 emails a day and adds 10 a day, which is close to step 4 above.
+
+LinkedIn requests and messages can be steps in the same workflow. They wait for you to send them by hand, or on Growth, they go out from your own account.
+
+#### Replies that go to a person
+
+Follow-ups stop when someone replies or books a meeting. Otto sorts the replies, so the interested ones are easy to find, and your salesperson writes the answer. The Runs tab shows how many emails were sent and answered, so you can work out the 7% from step 5.
+
+![The Runs tab in Omniscient with 9 emails sent, 3 replies, and four people with their current step and next step](/assets/blog/product/workflow-runs.webp "Emails sent, replies received and who's next")
+
+Because this is also the CRM, a complaint from Tuesday is on the same record. Before Wednesday's emails go out, you can ask Otto which companies on the list have an open problem.
+
+#### What it costs
+
+Every plan includes one lead list that follows your ideal customer, without the AI add-on. You describe who buys from you, and people who fit keep arriving with verified work emails until the plan's contacts are used: 25 in total on Free, 100 a month on Starter and 1,000 a month on Growth.
+
+Starter is $19 a month for the whole team with 1 inbox. Growth is $69 with 3 inboxes and one LinkedIn sender, and each extra sender is $50. The add-on is $20 a month for each person who uses it. It covers the searches you type to Otto, 2 more agents, email writing and reply sorting. For one salesperson, that's $39 on Starter or $89 on Growth.
+
+It's a sensible choice if you want prospecting and your CRM together. It doesn't make phone calls and has no built-in dialer, so a team that sells mainly by phone should look elsewhere. A person answers the buyers' questions, which takes more of your time than a tool from the first group. It's also a newer product with a shorter track record than most large CRMs.
 
 ## Conclusion
 

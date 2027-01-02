@@ -20,7 +20,7 @@ This guide compares the 13 best CRMs for founders on those points. For each one,
 If you'd like a quick answer:
 
 - **HubSpot** is the best place to start for free
-- **Omniscient** fits founders who sell by email and need new customers
+- **Omniscient** fits founders who sell by email and need new customers, because it finds people by job title and company and emails them for you
 - **Close** is the best value if you sell by phone
 - **folk** works well if your customers come from introductions
 
@@ -60,7 +60,7 @@ This table shows what one paid seat costs in each tool, since that's most likely
 
 ```tools
 Tool | Domain | Rating | Best for | Starting price
-Omniscient | tryomniscient.com | Not rated | Finding customers and following up by email | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | Not rated | Finding customers and following up by email | [$19/month for the whole team, billed monthly](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Starting for free | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Attio | attio.com | Not rated | Fundraising and selling at the same time | [$40/month, then $35/user/month billed annually](https://attio.com/pricing)
 Pipedrive | pipedrive.com | 4.5/5 | Seeing every deal on a board | [See pricing](https://www.pipedrive.com/en/pricing)
@@ -92,60 +92,77 @@ How do most of your deals start?
 
 ### 1. Omniscient
 
-- **Best for:** Founders who sell through email and meetings and need more customers
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Founders who sell to businesses by email and video call, and still have to find most of their buyers
+- **Pricing:** [From $19 a month](/pricing/), with 1 connected inbox. Growth is $69 with LinkedIn and 3 inboxes, and the AI agent is $20 a month for each person who uses it. Teammates you hire later can log in at no extra cost
 
-[Omniscient](/) is an agentic CRM that helps you find customers, contact them and manage the deals that follow. You describe who you want to sell to, and you get people with verified work emails. A workflow then writes to them from your own mailbox and follows up, so outreach continues in weeks when the product needs your full attention.
+[Omniscient](/) is an agentic CRM for B2B sales. It combines a database of potential buyers, email and LinkedIn outreach, and a CRM that fills in from your inbox and calls. An AI agent called Otto works across all three.
 
-Each weekday morning, it sends a short email with your meetings, the people waiting for a reply and the deals that need attention. If you have ten minutes for sales, it shows you where to spend them:
+For a founder, it takes care of the jobs that are easy to drop in a product week: finding the next 50 people to contact, following up, and writing down what a buyer said.
 
-![A morning digest email from Omniscient: two meetings today, three emails to answer and two deals that need attention](/assets/blog/product/morning-digest.webp "Your sales day in one email")
+#### A CRM set up from your website
 
-The built-in agent, Otto, can draft the reply as well. This one answers a question about price and another about security:
+When you sign up, you type your website address, and Otto reads the site to choose a pipeline, fields and wording for your kind of business. A software company gets the stages Lead, Discovery, Demo, Proposal, Negotiation and Won, along with a Renewals pipeline for later. It takes about two minutes, and you can edit all of it.
 
-![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A follow-up drafted by Otto, ready to edit and send")
+![The Omniscient welcome screen, where Otto asks for a company website and name before building the CRM](/assets/blog/product/setup-with-otto.webp "Enter your website, and the pipeline and fields are chosen for you")
 
-If you post on LinkedIn, the Chrome extension can save the people who comment, up to 10 at a time, and look up their work emails. They already know your work, which makes a first message easier to write:
+Once you connect Gmail or Outlook, up to a year of past email is sorted by person and company. That gives you a list of everyone you've already talked to about the product, which is a good first list to work from.
 
-![People who commented on a LinkedIn post, listed in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "People who commented on a post, saved as leads")
+#### Your next 50 buyers
 
-Here are Omniscient's main features:
+Say you've built scheduling software for private clinics. You'd type "Operations managers at clinics in Texas with 50 to 200 employees" and pick 50 people. Otto shows 8 first so you can correct it, for example by marking a dental lab as Not a fit, and then finds the rest with verified work emails.
 
-- **[Lead lists](/product/find-leads/):** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **[Chrome extension](/product/chrome-extension/):** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **[Email outreach](/product/workflows/):** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **[Email and calendar sync](/product/email-sync/):** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **[MCP, API, and about 100 apps](/product/mcp/):** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **[Call notes and meeting briefs](/product/meetings/):** from Zoom, Google Meet, and Teams, with no bot in the call
-- **[Ask Otto and deal updates](/product/ask-ai/):** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
-- **Morning digest:** your meetings, replies, and deals in one email each weekday
-- **Inbox privacy:** share everything, only who and when, or nothing
+You type these searches with the AI add-on. Without it, each plan still has one lead list: describe your ideal customer once, and people who fit keep arriving until your contacts are used.
+
+Press "Keep finding 24/7", and the same search becomes an agent that brings in 10 to 100 new people a day. You can set it to wait for your approval, which helps while you're still learning who buys.
+
+![Ask Otto with a search for heads of operations at Midwest logistics companies and a list of 48 leads below it](/assets/blog/product/otto-find-leads.webp "A search for another market, with titles and companies to check")
+
+Put the list into a workflow, and your email goes out from your own address on weekdays. You can write up to three versions of it, and Omniscient compares their reply rates after 50 sends of each. For an early company, that's a quick way to learn which problem buyers care about most.
+
+#### Ten minutes of sales each morning
+
+Each weekday you get one email with today's meetings, the messages waiting for your answer and the deals that need attention. In this one, there are 2 meetings and 3 emails to answer, so you'd know where to spend the time before you open your code editor.
+
+![A morning digest email from Omniscient with counts for meetings, emails to answer and deals that need attention, and a list under each](/assets/blog/product/morning-digest.webp "Who to meet and who to answer, in one email")
+
+#### Notes and deal updates from your demos
+
+After a demo on Google Meet, Zoom or Teams, Otto writes a summary with next steps for both sides. It also suggests changes to the deal. If the buyer says, "We could start a $6,000 pilot in February", you'd see the amount and the date as suggestions beside those fields, each with a check mark and an X.
+
+![A deal in Omniscient with a suggested close date and a suggested next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggestions from a call, ready to accept or reject")
+
+#### Claude, ChatGPT and Cursor can use it too
+
+If you already work in Claude or Cursor, paste in Omniscient's MCP address and press Allow. (MCP is a standard that lets an AI app use other tools.) You can then type "Which trial customers haven't replied since last week?" where you already work, and the answer comes from your CRM.
+
+Here are Omniscient's main features for founders, with the plan each one needs:
+
+- **Pipeline and records (free):** board, table, calendar and list views, with your own fields
+- **[Chrome extension](/product/chrome-extension/) (free):** save people from LinkedIn, Gmail or a company's website
+- **[Email and calendar sync](/product/email-sync/) (Starter):** with a Do not track list for investors, lawyers and family. Starter connects 1 inbox and Growth 3
+- **[Outreach workflows](/product/workflows/) (Starter):** emails, waits and branches, which stop when someone replies or books
+- **One [lead list](/product/find-leads/) (free):** it follows your ideal customer, with 25 contacts in total, 100 a month on Starter or 1,000 on Growth
+- **[MCP and API](/product/mcp/) (Starter):** use the CRM from Claude, ChatGPT, Cursor or your own code
+- **LinkedIn outreach (Growth):** requests and messages from your account, within daily limits
+- **Website visitors (Growth):** the companies that viewed your pricing or demo page
+- **[Ask Otto](/product/ask-ai/) (AI add-on):** more lead searches in your own words, 2 more agents, answers, drafts and deal updates
+- **[Call notes and briefs](/product/meetings/) (AI add-on):** with no bot in the meeting
 
 **Pros**
 
-- **Leads and outreach in one plan:** You can build a list, email it and track the deals from $19 a month.
-- **A clear start to the day:** The morning email shows who to answer first.
-- **Inbox privacy settings:** You choose what teammates see, and a do not track list keeps investors out.
-- **A useful history for your first hire:** A new salesperson can read what was said before they joined.
+- **Three tools in one bill:** The buyer database, outreach and CRM cost one founder $19 a month on Starter, or $39 with Otto.
+- **Quick setup:** Otto chooses the pipeline from your website, so you can start on the same evening.
+- **Inbox privacy settings:** The Do not track list keeps investors out before anyone else joins.
+- **No extra cost for your first hire:** A salesperson can log in on the same plan, and adding Otto for them is $20. To connect their inbox as well as yours, you'd move to Growth.
 
 **Cons**
 
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
-- **The AI agent costs extra:** Otto adds $20 a month for each person who uses it, so one founder on Growth pays $89 with it.
+- **A small free plan:** You get the CRM, the Chrome extension and 25 contacts. Connecting your inbox starts a 14-day trial and needs a card.
+- **The best parts for a busy founder cost extra:** Searches typed to Otto, drafts and call notes need the AI add-on, so Growth comes to $89 a month for one person.
 - **No phone dialer:** If you sell by calling, Close is a better fit.
-- **More than you need for a few deals:** With only two or three open, a free CRM is enough.
+- **A newer product:** It has fewer reviews and a shorter track record than HubSpot or Pipedrive.
 
-Choose Omniscient if finding customers is the main thing holding you back. If you can't pay for software yet, start with HubSpot or Clarify and come back to this once you have some revenue.
+Choose Omniscient if finding customers is the main thing holding you back. One founder pays $19 on Starter, $39 with Otto, or $89 on Growth with LinkedIn and 1,000 contacts a month. If you can't pay for software yet, start with HubSpot or Clarify, and choose Attio if you're tracking investors as well as customers.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-founders&start=crm
@@ -512,7 +529,7 @@ Here are Clarify's main features:
 - **One campaign at a time on Free:** That limits outreach.
 - **Automation is priced for larger companies:** Workflows start on Growth, from $1,000 a month.
 
-Clarify is the best free option if calls are how you sell. If you depend more on email sequences, look at Omniscient or Salesflare Pro.
+Clarify is the best free option if calls are how you sell. If you depend more on email sequences, look at Omniscient, which sends unlimited outreach emails from $19 a month, or Salesflare Pro.
 
 ### 11. Twenty
 
@@ -656,7 +673,7 @@ Then check that your CRM has these four settings:
 - **Control for the inbox owner:** Only the person who connected the inbox can share more of it.
 - **AI that follows the same rules:** Otherwise, a private email could appear in an answer to a teammate's question.
 
-Here's how it looks in Omniscient. One teammate shares everything, and the other shares only who they talked to and when:
+In Omniscient, you find these under Settings, then Mail & calendar. Put `@fundname.com` in the Do not track box before your first sync, and mail from that fund never enters the CRM. Then choose Share everything, Share who and when, or Keep private. In this example, one teammate shares everything, and the other shares only who they talked to and when:
 
 ![Omniscient's Mail and calendar settings with a connected inbox and two teammates ringed, one sharing everything and one sharing only who and when](/assets/blog/product/inbox-sharing.webp "Each person picks what the team sees")
 
@@ -676,7 +693,7 @@ On the first day, ask them to read five deals from start to finish and tell you 
 
 ![A deal's activity in Omniscient: an upcoming meeting, an email from the customer and a past call with Otto's notes](/assets/blog/product/deal-timeline.webp "What a new rep reads first: the meeting, the email and the call notes")
 
-They'll also need to know how you price and what you're willing to promise, so start writing that down now. In Omniscient, it goes in [Knowledge](/product/knowledge/), and Otto uses it when drafting emails. Your rep can also run the same [skills](/product/skills/) you use to research an account or prepare for a meeting.
+They'll also need to know how you price and what you're willing to promise, so start writing that down now. In Omniscient, it goes in [Knowledge](/product/knowledge/), as documents such as "What we sell" and "Objections and answers", and Otto uses them when it drafts an email. Your rep can also type / in Ask Otto and pick the same [skills](/product/skills/) you use, such as Research an account or Prep for a meeting.
 
 If you plan to hire several people, our list of the [best CRMs for startups](/blog/best-crm-for-startups/) shows how the bill grows with each one.
 
@@ -701,7 +718,7 @@ Close has the largest jump, from $9 to $70. Solo is for one person only, so both
 
 ## Which CRM should you choose?
 
-- **You sell by email and need more customers:** [Omniscient](/). You can [start free with 25 contacts](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-founders&start=crm)
+- **You sell by email and need more customers:** [Omniscient](/), at $19 a month with one lead list, or $39 with the AI agent's searches and drafts. You can [start free with 25 contacts](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-founders&start=crm)
 - **You need a free tool:** HubSpot, or Clarify if you take many video calls
 - **You sell by phone:** Close
 - **Your customers come from people you know:** folk
@@ -723,13 +740,13 @@ Set aside a few minutes a day for that week. If you're still opening it by Frida
 Q: What is a CRM for founders?
 A: It's a sales tool that keeps your deals, contacts and conversations in one place and fills in records from your email, calendar and calls. The most helpful ones also show you who needs an answer today.
 Q: How does a CRM capture deals from a founder's inbox?
-A: It connects to Gmail or Outlook and your calendar, then matches each email and meeting to the right person, company and deal. You can keep people out as well. In Omniscient, there's a do not track list for investors and personal contacts.
+A: It connects to Gmail or Outlook and your calendar, then matches each email and meeting to the right person, company and deal. You can keep people out as well. In Omniscient, you add an investor's address or whole domain to the Do not track list, and none of their mail is read into the CRM.
 Q: Do founders need a CRM, or is an inbox enough?
 A: Your inbox is fine if you have fewer than ten customers and answer everyone the same day. Once you're managing buyers, investors and a product, a CRM helps you spot the people who are still waiting.
 Q: What features should a CRM for founders have?
 A: Look for email and calendar sync, a simple pipeline, follow-up reminders, privacy settings for your inbox and a fair price for one seat. Lead lists and call notes are useful extras.
 Q: Which CRM is best for founders who need more than a pipeline?
-A: Omniscient is a good fit for founders who sell by email, because it also finds leads and follows up. If you sell mostly by phone, choose Close. If you sell through your network, choose folk.
+A: Omniscient is a good fit for founders who sell by email, because it also builds lists of buyers from a sentence and sends the follow-ups from your own address. If you sell mostly by phone, choose Close. If you sell through your network, choose folk.
 ```
 
 ```cta

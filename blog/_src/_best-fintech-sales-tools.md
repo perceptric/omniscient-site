@@ -58,37 +58,65 @@ Close | close.com | Calling and CRM | [$9 a month](https://www.close.com/pricing
 ### 1. Omniscient
 
 - **Best for:** Small fintech teams that need to find buyers, write to them and keep a six-person deal straight
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for your whole company with 1 inbox connected, or $69 on Growth with 3 inboxes, LinkedIn and hiring signals. Otto, its AI agent, is $20 a month per person, for those who use it
 
-[Omniscient](/) is an agentic CRM for B2B sales, which means there's an AI agent inside that does part of the work. The agent is called Otto. You tell it who you sell to, and it finds the people, drafts the first emails and keeps the CRM up to date from your inbox and meetings.
+[Omniscient](/) is an agentic CRM for B2B sales, which means there's an AI agent inside that does part of the work. The agent is called Otto. You tell it who you sell to, and it finds the people, drafts the first emails and suggests changes to your deals after each call or reply. That covers the two slow parts of selling to a bank: finding the right person, and remembering what each of them asked for.
 
-A bank deal shows why that's useful. You might ask for heads of digital banking and chief operating officers at banks in Ohio, Indiana and Kentucky. Otto returns a list with verified work emails, and you choose who to keep. When a reply arrives, the follow-ups to that person stop.
+#### From an FDIC list to people you can email
 
-Then the deal grows. Risk, IT and compliance join, and each of them asks something different by email. Omniscient puts those messages and meetings on one timeline, so whoever writes next can see what's already been answered.
+Say BankFind gives you 121 banks with $1 billion to $10 billion in assets. Import that file as a CSV and keep Asset size, Charter type and FDIC certificate as fields on each company. Then ask Otto for "heads of digital banking and chief operating officers at banks in Ohio, Indiana and Kentucky", and save the people who work at the banks on your list.
+
+![An import plan in Omniscient that shows six new companies, six new people and the field each column in the file will go to](/assets/blog/product/import-csv.webp "Each column in the file is matched to a field before the import starts")
+
+Otto can't filter by asset size or core processor, since it searches by title, seniority, department, industry, company size, revenue and place. That's why starting from the bank list works better than starting from the people search.
+
+#### Mapping the people who have to agree
+
+Omniscient lets you give each contact a role on the deal. For a $40,000 account-opening project, the head of digital banking may be your Champion, the COO the Economic buyer, and the third-party risk manager a possible Blocker. A deal without an Economic buyer is a clear reason to ask, "Who else needs to approve this?"
+
+![A deal in Omniscient with its stage, amount, people, next step and a timeline of meetings and emails](/assets/blog/product/deal-record.webp "The people on the deal, its next step and its history share one page")
+
+#### Adding a vendor review stage
+
+There's no banking setup, so you'd build the pipeline by hand: First call, Demo, Vendor review, Contract and Live. Each stage gets a win chance, for example 60% in Vendor review. A $40,000 deal there counts as $24,000 in the weighted total, which gives you a more careful forecast than the full amount.
+
+You can also require fields before a deal moves. If Review contact and Go-live quarter have to be filled in before Vendor review, nobody starts that stage without knowing who runs it.
+
+![The Stages panel in Omniscient, with win chances from 10 percent at Lead to 80 percent at Negotiation and a button to add a stage](/assets/blog/product/edit-stages.webp "Add a Vendor review stage and give it the win chance your past deals suggest")
+
+#### Keeping answers for risk, IT and compliance
+
+Risk, IT and compliance each ask something different by email. Every thread and meeting lands on the same timeline, so whoever writes next can check what's been answered. Ask Otto "Which security questions from the bank are still open?" and it replies with the emails they came from.
 
 ![A deal timeline in Omniscient with an upcoming security review, a questionnaire email and call notes from Otto](/assets/blog/product/deal-timeline.webp "The security review, the email behind it and the last call, on one timeline")
 
-Here are Omniscient's main features:
+Here are Omniscient's main features for fintech sales, with the plan each one needs:
 
-- **Search by description:** job title, seniority, industry, size, revenue and place, across more than 800 million professionals
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email and LinkedIn steps:** LinkedIn [doesn't allow unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so you can keep those steps to send by hand
-- **Custom fields:** add asset size, core processor and charter type to each company
-- **Meeting notes:** written from Google Meet, Zoom or Teams transcripts, with no bot in the call
-- **Hiring signals and website visitors:** see who's recruiting a fraud analyst, or reading your security page
+- **One lead list (every plan):** follows your main buyer, such as heads of digital banking at Ohio banks
+- **More searches by description (AI add-on):** across 808 million professionals, with 8 people to check before each full list
+- **New contacts (Starter):** 100 a month with a verified work email. Growth has 1,000, and another 1,000 is $30
+- **Email workflows (Starter):** up to 50 steps, with at most 2 first emails a day to one company
+- **LinkedIn steps (Growth):** LinkedIn [doesn't allow unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so you can keep those steps to send by hand
+- **Hiring signals (Growth with the AI add-on):** banks and lenders recruiting a fraud analyst, with the job post linked
+- **Website visitors (Growth):** the institutions reading your security page, by company name
+- **Meeting notes (AI add-on):** from Google Meet, Zoom or Teams transcripts, with no bot in the call
+- **Security settings (Starter):** single sign-on, two-step verification, field permissions and an audit log
+- **Claude and ChatGPT (Starter):** connect either one to search and update the CRM from a chat
 
 **Pros**
 
 - **People as well as institutions:** The public bank lists stop at the company, and this gives you someone to write to.
-- **Several contacts per deal:** Everyone at the bank stays linked to the same record.
+- **Several contacts per deal:** Everyone at the bank stays linked to the same record, each with a role.
+- **A careful sending pace:** At most 2 first emails a day go to one company, so a bank's whole leadership team doesn't hear from you on the same morning.
 
 **Cons**
 
 - **No banking data of its own:** It can't tell you a bank's core processor or loan growth. FI Navigator can.
 - **No security questionnaires or trust center:** You'll want Vanta or Conveyor beside it.
 - **No phone dialer:** A team that calls merchants all day will be happier in Close.
+- **Connected apps are for lookups:** Stripe can be connected so Otto can look a customer up, but payments don't copy themselves onto the company's record.
 
-Choose Omniscient if you know which institutions or businesses you want and need to reach the right people there. If your first question is still "which banks run this system?", begin with FI Navigator or the free lists below.
+Choose Omniscient if you know which institutions or businesses you want and need to reach the right people there. Three people pay $129 a month on Growth with the AI agent for each. If your first question is still "which banks run this system?", begin with FI Navigator or the free lists below.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-fintech-sales-tools&start=crm
@@ -480,11 +508,13 @@ Put these six folders together now, even if some are thin. The depth of a review
 
 It also helps to ask one question on the first good call: "What would your vendor management team need from us, and when should they join?"
 
-![A meeting brief in Omniscient with who's coming, what's still open and questions to ask](/assets/blog/product/meeting-prep.webp "A short brief helps when risk and IT join the call for the first time")
+If your first call is on a connected calendar, Omniscient's AI add-on writes a one-page brief up to a day before. Read the "Who's coming" part first, since a new name from risk or IT tells you which of the six folders to have open.
+
+![A meeting brief in Omniscient with who is coming, what is still open and questions to ask](/assets/blog/product/meeting-prep.webp "A short brief helps when risk and IT join the call for the first time")
 
 ## Which fintech sales tools should you choose?
 
-- **You sell to banks and have a small budget:** BankFind, the NCUA list and [Omniscient](/) for the contacts and follow-up. That's $89 a month for one person on Growth with the AI agent.
+- **You sell to banks and have a small budget:** Import the BankFind and NCUA lists into [Omniscient](/), then use it to find the contacts and follow up. That's $89 a month for one person on Growth with the AI agent.
 - **Your product depends on the bank's core system:** FI Navigator.
 - **Credit unions are your main market:** Callahan Peer Suite.
 - **You sell to online merchants:** BuiltWith for the list, and Close if you call.

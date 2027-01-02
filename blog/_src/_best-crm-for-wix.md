@@ -35,13 +35,13 @@ How many new requests do you get in a month?
     We forget to call back: Less Annoying CRM, Freshsales
     Nobody knows who's doing what: monday CRM
     It all happens in Gmail: Streak
-  We want more business customers: Omniscient
+  Enough, but too few business customers: Omniscient
 ```
 
 ## What to look for in a CRM for Wix
 
 - **It works on a phone:** You'll mostly use it between jobs, so the mobile version has to be easy to read and update.
-- **It connects to your Wix form:** Every tool here except Omniscient connects to Wix through Zapier, a service that passes information from one app to another. A rule could say "new form in Wix, new contact in the CRM." Check which plan includes it, because some CRMs keep it for a higher one. The Wix App Market also has apps that link to HubSpot, Zoho CRM and monday.com.
+- **It connects to your Wix form:** Most tools here connect to Wix through Zapier, a service that passes information from one app to another. A rule could say "new form in Wix, new contact in the CRM." Omniscient has its own form for your page. Check which plan includes it, because some CRMs keep it for a higher one. The Wix App Market also has apps that link to HubSpot, Zoho CRM and monday.com.
 - **You can learn it in an evening:** Small teams rarely have time for training, and a CRM that's hard to learn stays empty.
 - **It can remind you a year from now:** Pianos need tuning again, and so do boilers, chimneys and gardens. Past customers are often your easiest source of work.
 
@@ -53,7 +53,7 @@ Here's the list, with the price for three people. Yearly billing is used where i
 Tool | Domain | How your form gets in | Three people a month | Best for
 Less Annoying CRM | lessannoyingcrm.com | Zapier | [$45](https://www.lessannoyingcrm.com/pricing) | Keeping it easy
 Freshsales | freshsales.io | Zapier | [$27](https://www.freshworks.com/crm/pricing/) | Calling people back
-Omniscient | tryomniscient.com | API | [From $19 a month for the whole team](/pricing/) | Finding schools and hotels
+Omniscient | tryomniscient.com | Its own form | [From $19 a month for the whole team](/pricing/) | Finding schools and hotels
 Zoho CRM | zoho.com | Zapier | [$0, or $42 on Standard](https://www.zoho.com/crm/zohocrm-pricing.html) | No budget
 ServiceM8 | servicem8.com | Zapier | [$29](https://www.servicem8.com/us/pricing) | Jobs, quotes, and invoices
 Bigin | bigin.com | Zapier | [$21](https://www.bigin.com/pricing.html) | A simple, low-cost board
@@ -148,60 +148,76 @@ Freshsales is excellent value if you spend a lot of time calling customers. Thre
 
 ### 3. Omniscient
 
-- **Best for:** Getting more schools, hotels, and venues
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Local service teams that want regular work from schools, hotels and venues
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes and 1,000 contacts. The AI agent is $20 a month a person, and one person is enough for a team of three
 
-[Omniscient](/) is an agentic CRM for selling to other businesses. For a local service, it's useful when you want larger, regular customers. A home has one piano to tune each year, while a music school might have fourteen.
+[Omniscient](/) is an agentic CRM, which means a shared record of customers and jobs with an AI agent, Otto, doing part of the work. It's made mainly for selling to other businesses: Otto finds people at organizations you describe, drafts the emails and reminds you what each one said.
 
-Schools and hotels rarely fill in a website form, because they usually have an arrangement already. You'd need to contact them first. You can ask for "music schools, theaters, and hotels in Ohio with 10 to 200 people", and Otto, the AI agent, finds them and the person to talk to. It also drafts the email. This example was written for a software customer:
+For a team that tunes pianos, that helps with the larger customers. A home has one piano to tune each year, while a music school might have fourteen, and schools rarely fill in a website form because they already have an arrangement.
 
-![A short outreach email drafted by Otto](/assets/blog/product/otto-email-draft.webp "You ask for an email, and Otto writes it with what it knows about the customer")
+#### Find schools, theaters and hotels near you
 
-If they don't answer, a follow-up goes out a few days later while you're at work.
+In Ask Otto, type "Facilities managers and music directors at schools, theaters and hotels in Ohio with 10 to 200 employees". Otto shows its plan, then 8 people to check. Mark a school two hours away as **Not a fit**, press **Looks right**, and it builds the list with verified work emails.
 
-When you come across a place yourself, open its website, and the Chrome extension helps you find someone there:
+Save it as "Ohio venues". One list of 50 is plenty to begin with, because you can only take on so many new pianos in a month. Separate searches like this come with the AI add-on. Without it, one lead list follows the kind of customer you describe, on every plan.
 
-![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "The people who work at a company, right next to its website")
+If you already have a theater in mind, open its website in Chrome. The side panel lists people by department, with a **Save** button next to each one:
 
-You'd only need the AI agent for one person, and you can keep a cheaper CRM for home visits. There's no ready-made Wix connection. A developer could link your form to the API, or you can add business requests by hand.
+![The Omniscient side panel next to a company's website, with departments to choose from and four people with work emails](/assets/blog/product/extension-find-people.webp "Open a venue's website and pick a department such as Operations")
 
-Here are Omniscient's main features:
+#### Send a short email, then one follow-up
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+Tell Otto what to mention, such as "Ask who looks after their pianos, and offer a free check of one of them before the school year starts." You edit the draft and put it in a workflow with a 5-day wait and a second email. Each one is sent from your own address on weekdays, while you're out on jobs.
+
+If a school replies, the follow-up is canceled for that person and the answer shows under Interested, Not interested or Other in your Inbox.
+
+#### Set up jobs and yearly reminders
+
+Go to **Settings, General** and press **Set up an industry**. Choose Home services, and you get stages from **Inquiry**, **Estimate scheduled** and **Estimate sent** to **Booked**, **Done** and **Paid**. It also adds Jobs, with a service and a scheduled date, and Properties, with a **Next service due** date.
+
+![The Industry section of Omniscient's general settings, with a Set up an industry button and switches for what shows in the sidebar](/assets/blog/product/industry-setup.webp "Press Set up an industry and choose Home services. This workspace uses Software and SaaS")
+
+Each music school becomes a property, and each piano can have a job of its own. After you tune one in March, set **Next service due** to next March. The saved view called **Service due** then lists everyone you should call, and **Jobs this week** shows who's going where. This part is on the free plan.
+
+#### Get requests from your Wix site
+
+Wix is one of the apps you can connect, so Otto can look things up there when you ask. New Wix form entries don't copy themselves over, though. For those, use Omniscient's own form, which you can embed on your Wix page or link to from a button:
+
+![The New form window in Omniscient, with name, company and a question ticked, and a thank-you message below](/assets/blog/product/new-form.webp "Change the question to something like 'What kind of piano is it, and where?'")
+
+Each answer creates the person and emails whoever is next in turn. Keep your Wix form if you prefer it, and have a developer send its entries to the webhook address Omniscient gives you.
+
+Here are Omniscient's main features for a local service team:
+
+- **Home services setup (free):** job stages, service dates, properties and service plans
+- **Lead finding:** one list that follows your ideal customer on every plan, or a list each for schools, hotels and theaters with the AI add-on
+- **New contacts:** 100 a month on Starter, or 1,000 on Growth
+- **Email drafts (AI add-on):** first emails and replies in your own tone
+- **Email workflows (Starter):** follow-ups that stop when someone answers
+- **Website form (Starter):** with turns for who takes each request
+- **Calendar sync (Starter):** visits with customers shown on their record
+- **Morning digest (Starter):** the day's appointments and the emails to answer, sent on weekdays
+- **Chrome extension (free):** people and past emails beside a venue's website or Gmail
 
 **Pros**
 
-- **You choose who to approach:** You can [search for the kind of customer you want](/product/find-leads/) by location, type and size.
-- **Help with the first email:** Otto writes a draft, which is useful if you've never contacted businesses before.
-- **One AI user is enough:** One person can look for customers with Otto, and the rest of the team can log in without raising the price.
+- **You choose who to approach:** You can search by town, type of place and size, and leave out anyone who's too far away.
+- **Yearly work has its own list:** The Service due view tells you which customers are ready for another visit.
+- **One AI user is enough:** One person can look for new customers, and the other two log in without raising the price.
+- **Job stages are ready to use:** You don't have to design a board before you start.
 
 **Cons**
 
-- **It can't find private homes:** The search covers people at companies.
-- **No ready link to Wix forms:** You'd need a developer, or you'd type requests in.
-- **A higher price than a simple CRM:** Growth with the AI agent for one person is $89 a month, about twice what three people pay for Less Annoying CRM.
+- **It can't find private homes:** The search covers people at companies and organizations.
+- **Wix form entries don't sync:** You'd switch to Omniscient's form or ask a developer for help. Most tools here do this with Zapier.
+- **A higher price than a simple CRM:** Growth with Otto for one person is $89 a month, about twice what three people pay for Less Annoying CRM.
+- **No invoices or card payments:** ServiceM8 and Housecall Pro cover those as well as the schedule.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-wix&start=crm
 ```
 
-Omniscient is a good addition when you want steady work from schools, hotels or offices. It costs $89 a month on Growth with the AI agent for one person. If home visits already keep your team busy, you don't need it, and Less Annoying CRM will serve you better.
+Omniscient is a good addition when you want steady work from schools, hotels or offices. Three people pay $89 a month on Growth with the AI agent for one of them, or $39 on Starter. If home visits already keep your team busy, you don't need it, and Less Annoying CRM will serve you better.
 
 ### 4. Zoho CRM
 
@@ -638,7 +654,7 @@ Some teams need something more specific:
 - **You look after a list of business clients:** Capsule links each person to their company.
 - **You'd like to email past customers every season:** Brevo can do that alongside any CRM here.
 
-When you'd like more business customers, [Omniscient can help you find them](/). You can start with 25 contacts, and you don't need a card.
+When you'd like more business customers, [Omniscient](/) can list the people who run schools, hotels and theaters in your area. The free plan includes one lead list with 25 contacts, along with the job stages and service dates.
 
 Whichever you choose, start by adding the customers you've visited in the last year and setting a reminder for each one. That could fill a good part of next year's calendar, and we hope it does.
 

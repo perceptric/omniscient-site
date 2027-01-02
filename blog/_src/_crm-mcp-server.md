@@ -46,7 +46,7 @@ Many CRMs are listed in the Claude or ChatGPT directory, so you can connect by n
 
 | CRM | Server address | Included in |
 |---|---|---|
-| Omniscient | `https://app.tryomniscient.com/api/mcp` | Both plans |
+| Omniscient | `https://app.tryomniscient.com/api/mcp` | Starter and Growth |
 | Attio | `https://mcp.attio.com/mcp` | Every plan |
 | Pipedrive | `https://mcp.pipedrive.ai/mcp` | Every plan, with token limits |
 | Close | `https://mcp.close.com/mcp` | Every plan |
@@ -66,7 +66,7 @@ The servers here cover similar basics: search, open a record, create, update and
 ```graphic
 kind: rows
 # Where CRM servers differ
-Omniscient | [= Five tools] | Search, open, list, update and add a note. Read only if you prefer
+Omniscient | [= 80+ tools] | Records, notes and email, with switches for what the AI may read or change
 HubSpot | [= Marketing too] | Also marketing emails, landing pages and reports. No delete
 Attio | [= Your own data model] | Custom records, plus SQL on the Ultra plan
 Pipedrive | [= Named by action] | Get, add, update and search for each type of record
@@ -75,7 +75,7 @@ Close | [= Three access levels] | Read, write safe, or write destructive
 
 A longer list of tools isn't always an advantage. An AI app has to choose among them, and Pipedrive notes that Claude may not load every tool by default. If you only need lookups and notes, a short list is also easier to review.
 
-The server can only work with what your CRM contains. If a deal has a stage, an amount and a date, that's all the AI can report. If the CRM also holds the emails and call notes, the AI can explain why the deal is stuck. Here's an example of a fuller record, where each fact is stored with the customer's own words:
+The server can only work with what your CRM contains. If a deal has a stage, an amount and a date, that's all the AI can report. If the CRM also holds the emails and call notes, the AI can explain why the deal is stuck. Here's an example of a fuller record in Omniscient. It lists a next step, a board meeting on the 16th and an open question about sign-on, each with the customer's own words. Ask "What is Lumen Health waiting for?" and the AI can quote the email:
 
 ![The Lumen Health record in Omniscient with a brief and three facts ringed, each with the customer's own words behind it](/assets/blog/product/company-record.webp "A company record in Omniscient, with the source behind each fact")
 
@@ -98,7 +98,7 @@ col: Use MCP | [= A new question each time]
 + A rep connects it by signing in
 ```
 
-They work well together. The API keeps the CRM current in the background, and MCP lets people ask about it. Omniscient includes both, with [an API and webhooks](/developers/) that accept 600 requests a minute per key.
+They work well together. The API keeps the CRM current in the background, and MCP lets people ask about it. Omniscient includes both. Its [REST API](/developers/) takes 600 requests a minute per key, and webhooks send events such as `opportunity.stage_changed` to your own system. For example, a nightly script could write each customer's order total to a field, and a rep could ask Claude about it in the morning.
 
 For a task that has to run every night without a person, use the API or a workflow in the CRM. A chat only acts when someone asks it to.
 
@@ -108,7 +108,7 @@ The steps are similar in every AI app:
 
 ```steps
 1. Check the plan: Look up which of your CRM plans include MCP and whether usage is limited.
-2. Ask who approves it: In HubSpot, a Super Admin may have to. In Omniscient, an owner or admin does.
+2. Ask who approves it: In HubSpot, a Super Admin may have to. In Omniscient, an owner or admin signs in and presses Allow.
 3. Add it to the AI app: Choose your CRM from the directory, or paste its address as a custom connector.
 4. Sign in as yourself: Use your own CRM login, and pick the lowest access level that does the job.
 5. Test with a read: Ask which workspace you're connected to, then look up a customer you know well.
@@ -139,7 +139,7 @@ Go through these eight points before you turn it on:
 | Log | You can see what the AI changed, and for whom |
 | Off switch | You know how to disconnect in both apps |
 
-Look closely at the logs, because vendors handle them differently. HubSpot records the user and the connector for each change. Pipedrive saves actions in its change log. Omniscient keeps a history for each field, with who changed it and when. Ask to see this during a trial.
+Look closely at the logs, because vendors handle them differently. HubSpot records the user and the connector for each change. Pipedrive saves actions in its change log. Omniscient keeps a history for each field, with who changed it and when, plus an audit log of sign-ins and security changes on its paid plans. Ask to see this during a trial.
 
 ### Watch for hidden instructions
 
@@ -165,40 +165,60 @@ If the counts are wrong, ask why. The server may return only the first page of r
 
 ## Omniscient's MCP server
 
-[Omniscient](/) is an agentic CRM that covers a B2B team's sales work from finding leads to closing deals. [Its MCP server](/product/mcp/) comes with both plans and works with Claude, ChatGPT and Cursor.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It combines a contact database, email and LinkedIn outreach, and a CRM that files emails and meetings on the right customer. [Its MCP server](/product/mcp/) comes with Starter and Growth and works with Claude, ChatGPT and Cursor.
 
-An owner or admin approves the connection and chooses read only, or read and write. The server has five tools: search, open a record, list, update and add a note. Because emails and meetings are saved on the right record as they happen, an AI app can answer questions about what a customer said as well as what stage a deal is in.
+### Connecting an AI app
 
-There's also a Chrome extension, which is quicker than a chat when you only want to look someone up. It shows your CRM in a side panel next to the page you're on.
+You copy one address from Omniscient's settings and paste it into the AI app as a custom connector.
 
-![The People tab of the Omniscient side panel, listing people in the CRM](/assets/blog/product/extension-people-tab.webp "Your CRM in a side panel")
+![The MCP server section in Omniscient's settings with the address https://app.tryomniscient.com/api/mcp and a copy button](/assets/blog/product/mcp-address.webp "The address is the same for Claude, ChatGPT and Cursor")
 
-Here are Omniscient's main features:
+The app then sends an owner or admin to Omniscient to sign in and approve the connection. The screen names the app and lists what it may do. Switches set what the connection may read and what it may change, so a first group can start with reading only.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+![The Connect Claude to Northwind screen in Omniscient, listing search and read, add and update records, and add notes, with Cancel and Allow buttons](/assets/blog/product/connect-claude.webp "An admin reads this list before pressing Allow")
+
+### What it can do
+
+The server has more than 80 tools. In practice, you'd use it in three ways:
+
+- **Look up:** "Which deals in Negotiation have no meeting booked?" The AI lists the deals, with the company, amount and last contact.
+- **Change:** "Move the Orbital Energy deal to Won and add a note that billing starts in January." For larger jobs, one request can update up to 100 records.
+- **Write to a customer:** "Draft a reply to Maya about the 80 extra seats, and show it to me before sending." It sends up to 20 emails an hour.
+
+The limit is 600 calls a minute. Apply the rule from the security section here too: since this server can send email, keep approval on for every change.
+
+### Connecting your own systems
+
+For work that runs without a person, use the API and webhooks. A webhook sends an event to your address when something happens, such as a new contact or a deal that changes stage. Each delivery shows its status, so you can see whether your system received it.
+
+![A webhook in Omniscient that sends contact.created, opportunity.created and opportunity.stage_changed events, with a 200 status and the time of the last delivery](/assets/blog/product/webhooks.webp "Events go to your own system, with the last delivery's status beside the address")
+
+Here are Omniscient's main features for a team planning an MCP rollout:
+
+- **MCP server (Starter):** read-only or read-and-write connections for Claude, ChatGPT and Cursor
+- **Roles and field permissions (Starter):** limits on who can see or edit what
+- **SSO, SCIM and audit logs (Starter):** sign-in through Okta, Microsoft Entra or Google Workspace
+- **Field history and Trash (free):** who changed a field, and 30 days to restore a deleted record
+- **Email and calendar sync (Starter):** up to a year of history for the AI to read, from 1 inbox on Starter or 3 on Growth
+- **Lead finding (free):** one list that follows your ideal customer, with 100 new contacts a month on Starter and 1,000 on Growth
+- **Otto, the built-in agent (AI add-on):** call notes, suggested deal updates, lead searches you type and questions about any customer
+- **Email outreach (Starter):** follow-ups from your own address that stop when someone replies
 
 **Pros**
 
 - **On the starting plan:** The MCP server comes with Starter, at $19 a month for the whole team.
-- **Read-only connections:** You can start with lookups and allow changes later.
-- **A short list of tools:** With five of them, an admin can review what the AI may do in a few minutes.
-- **Changes are easy to trace:** Each field keeps a history of who changed it and when.
+- **Read-only connections:** You can start with lookups, and turn on changes once the answers match your records.
+- **Admin controls included:** SSO, roles and audit logs come with Starter, so a small company doesn't need a larger plan for its security checklist.
+- **Changes are easy to trace:** Open a deal's amount and you can see its past values, with who changed them and when.
 
 **Cons**
 
-- **Fewer actions than HubSpot:** The server doesn't work with marketing emails or landing pages, because Omniscient has no bulk marketing tools.
-- **Its own AI agent costs extra:** Asking Otto inside the CRM needs an add-on, at $20 a month for each person who uses it.
+- **No marketing tools:** The server can't build newsletters or landing pages, because Omniscient doesn't have them. HubSpot's can.
+- **Three inboxes at most:** The AI only reads synced mail, and Growth connects 3 mailboxes for the whole team.
+- **Its own AI agent costs extra:** Asking Otto inside the CRM needs an add-on, at [$20 a month](/pricing/) for each person who uses it.
 - **No phone dialer:** Teams that sell mainly by phone will be better served by Close.
 
-Choose it if you want AI apps to read real customer conversations and you'd like lead finding and outreach in the same CRM. If you already run your marketing or support in another CRM, that CRM's own server is the simpler choice. A team of five pays $69 a month on Growth, or $169 with the AI agent for everyone. Growth connects up to 3 inboxes.
+Choose it if you want AI apps to read real customer conversations and you'd like lead finding and outreach in the same CRM. If you already run your marketing or support in another CRM, that CRM's own server is the simpler choice. A team of five pays $69 a month on Growth, or $169 with the AI agent for everyone.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-mcp-server&start=crm
@@ -218,11 +238,11 @@ A: No. If your CRM vendor runs the server, you choose it from a directory or pas
 Q: Is a CRM MCP server the same as an API?
 A: No. An API lets programs exchange data in a fixed way. An MCP server tells an AI app which actions are available, so it can choose one that fits your question. Many MCP servers use the CRM's API behind the scenes.
 Q: Does a CRM MCP server cost extra?
-A: Attio, Pipedrive, Close and folk include it in every plan, and so does Omniscient. Pipedrive sets token limits by plan. You may also need a paid plan for your AI app.
+A: Attio, Pipedrive, Close and folk include it in every plan. Omniscient includes it in both paid plans, from $19 a month for the whole team. Pipedrive sets token limits by plan. You may also need a paid plan for your AI app.
 Q: Can you limit an AI app to read-only access?
-A: Often, yes. Omniscient and Close let you choose it when you connect. In Claude, you can also block a connector's write tools, even if the CRM would allow them.
+A: Often, yes. Close lets you pick a Read level when you connect, and Omniscient has switches for reading and changing records. In Claude, you can also block a connector's write tools, even if the CRM would allow them.
 ```
 
 ```cta
-Bring a CRM that keeps itself current into Claude, ChatGPT or Cursor.
+Ask Claude, ChatGPT or Cursor about your deals, with your emails and meetings already on each record in Omniscient.
 ```

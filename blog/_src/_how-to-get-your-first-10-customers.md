@@ -141,11 +141,21 @@ You could have around 100 conversations in three months, and by number 30 the de
 
 After 20 calls, read all your notes in one sitting. The same phrases tend to come up again and again. Use them on your website, because they describe the problem the way your buyers do.
 
-A spreadsheet will do for this stage. If you'd prefer to have it done automatically, [Omniscient](/for/founders/) is an agentic CRM that keeps the emails and calls for each person, along with what they said. You can ask "what do museums complain about most?" and get an answer with quotes. It can also [find the next hundred people](/product/prospecting/) and keep track of [your follow-ups](/product/outreach/).
+A spreadsheet will do for this stage. If you'd prefer to have it done automatically, [Omniscient](/for/founders/) is an agentic CRM for B2B teams that keeps the emails and calls for each person and helps you find the next ones. Here's what it could do for the museum loans tool.
 
-![Otto in Omniscient drafting an email to a customer](/assets/blog/product/otto-email-draft.webp "Otto, Omniscient's built-in agent, drafting an email to a customer")
+**Set up the CRM from your website.** You type in your web address, and Otto, the AI agent, reads your site and suggests the pipeline and fields. You can change the stages afterward to something like Wrote, Talked, Trial offer and Customer.
 
-It's a paid product with a free trial, so while you're still on your first few conversations, the spreadsheet is the cheaper choice.
+![The first screen of Omniscient, where Otto asks for a company website and name before building the CRM, with a Start button](/assets/blog/product/setup-with-otto.webp "Your website is the starting point for the first setup")
+
+**Build the list of 100.** You ask for "Registrars and collections managers at museums in Ohio with 5 to 30 employees". Otto shows 8 people first, and you mark who fits before it [finds the rest](/product/prospecting/). If your state only has 60 matches, widen the search to the states around it.
+
+![A search in Omniscient for heads of operations at Midwest logistics companies, with 48 leads and the first six listed with title and company](/assets/blog/product/otto-find-leads.webp "A list built from one sentence, here for logistics companies")
+
+**Write to ten a day.** You write the email yourself, as in step 4, and [your follow-ups](/product/outreach/) go out from your own mailbox until the person replies.
+
+**Learn from the calls.** After 20 conversations, ask, "What do museums complain about most?" The answer comes from your call notes and emails, with the sources, so you can copy the exact phrases onto your website.
+
+The free plan includes the CRM and 25 contacts with verified work emails, which is enough for your first conversations. Those 25 can come from a lead list that follows your ideal customer, so you can describe your museums once and add the people who fit. Sending emails needs Starter, at $19 a month for the whole team with 100 new contacts a month. Otto, who runs the searches you type, writes call notes and answers questions, is $20 a month for each person who uses it. That's $39 a month for one founder, so the spreadsheet is still the cheaper choice while you're on your first few calls.
 
 ## What can wait until later
 

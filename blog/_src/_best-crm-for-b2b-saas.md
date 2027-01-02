@@ -15,7 +15,7 @@ In most businesses, you win a customer once. In SaaS you win the same one over a
 
 Most CRMs were built for the first kind. They're very good until the deal says "Won", and then the record goes quiet until someone in finance asks why Harlow Machining cancelled. Somebody knew, usually. They'd stopped logging in back in September.
 
-So we picked these 13 by what they do about trials, product usage, renewals and extra seats. Omniscient is ours, and it's first because reading customer conversations is where we think most of the warning signs are. It doesn't read your product data by itself, though. If that's what you need most, start with Attio or Clarify.
+So we picked these 13 by what they do about trials, product usage, renewals and extra seats. Omniscient comes first for teams that sell by demo and email, because it reads customer conversations and has a renewals pipeline from the start. Product usage reaches it through your own API calls. If usage is what you need most, start with Attio or Clarify.
 
 ## The short version
 
@@ -60,7 +60,7 @@ Seats used | [+ Extra seats] | At 90% of what they pay for
 Renews on | [= Renewal] | 90 days before
 ```
 
-"The one key thing" is whatever your happy customers did in their first week. For our tool-tracking company, it's scanning the first drawer of drill bits. A shop that has done that is worth a phone call. A shop that hasn't needs help, and a discount won't fix it.
+"The one key thing" is whatever your happy customers did in their first week. For the tool-tracking company, it's scanning the first drawer of drill bits. A shop that has done that is worth a phone call. A shop that hasn't needs help, and a discount won't fix it.
 
 ```tree
 # Which CRM fits your SaaS?
@@ -79,27 +79,72 @@ How do most customers start?
 
 ### 1. Omniscient
 
-[Omniscient](/) is an AI CRM that finds customers, follows up with them and keeps the whole history of each account. Your email, calendar and call notes land on the right customer, and Otto, its AI agent, reads them.
+- **Best for:** SaaS teams that book demos and want renewals in the same CRM
+- **Pricing:** [From $19 a month](/pricing/) for the whole team, with 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 contacts, LinkedIn and website visitors. Otto, the AI agent, is a $20 monthly add-on per user
 
-That matters most in the second year. The person who renews a customer is often not the person who sold to them. When a shop owner says "we were promised the old price", you ask Omniscient, and it shows you the sentence, who wrote it and when.
+[Omniscient](/) is an agentic CRM for teams that sell to other businesses. It holds your accounts, deals, renewals, emails and meetings. An AI agent called Otto works inside it: it reads the conversations, suggests updates to records, and finds new companies to contact.
 
-This is a customer who wants to go from 120 to 200 seats. The three things to know before you reply each have the customer's own words under them:
+For the tool-tracking company in this guide, two parts matter most. One is a renewals pipeline that comes ready to use. The other is being able to find out what a customer was told months ago.
+
+#### See 17 renewals a month before they arrive
+
+Pick Software and SaaS under Settings, General. You get a second pipeline for renewals with the stages Upcoming, In talks and Renewed, plus Renewal date, ARR, Plan and Health on every company. The saved view "Renewals in the next 90 days" would show about 50 of the 210 machine shops at any time. "Customers at risk" narrows that to the ones whose health has dropped.
+
+Pulse gives the same picture as a map. Every account is a dot, and the ones that need you are listed beside it with their value.
+
+![The Pulse page in Omniscient with 14 accounts as dots on a map, one account in the Needs you list, and totals for value and open deals](/assets/blog/product/pulse-map.webp "One account, Sundial Foods, is waiting for attention")
+
+#### Find the exact words from the first sale
+
+Say a shop owner writes, "You told us the price was fixed for two years." You ask Otto, "What did we tell them about price increases?" It shows the sentence, who wrote it and the date, from an email or a call. Customer success can settle the question without looking for the rep who made the sale.
+
+The record below belongs to a customer who wants to go from 120 to 200 seats. Three things to know before you reply each have the customer's own words under them:
 
 ![A customer record in Omniscient with a brief from Otto and three facts: send pricing for 80 more seats, the board meets on the 16th, and single sign-on with Okta is still an open question](/assets/blog/product/company-record.webp "An expansion deal, with the reasons attached")
 
-**Trials:** a signup can arrive through a webhook (a message your app sends) and start a workflow. The lead gets an owner, the owner gets a Slack alert, and the first email leaves from the owner's own mailbox. It stops when the person replies.
+#### Follow up with each of 60 trials
 
-**Usage:** you add fields such as plan, seats and last login, and [your engineers fill them in through the API](/developers/). Omniscient doesn't connect to your product by itself.
+Your app can send each signup to a webhook address (a link that accepts data from other software). That creates the person and the company, and gives the lead an owner. A workflow then notifies the owner in Slack, sends a first email from a connected mailbox, waits two days, and sends a second. It stops as soon as the person replies or books a call.
 
-**Renewals and extra seats:** [it flags customers who have gone quiet or lost a key contact](/for/customer-success/), and a workflow can remind the owner before a renewal date. It checks job changes every two weeks, so you hear when your champion leaves, and where they went.
+Each step shows how many emails were sent and answered, so you can tell whether the day 2 email is worth keeping.
+
+![The Runs tab of a workflow in Omniscient, with 9 emails sent and 3 replies, and four people with their current and next step](/assets/blog/product/workflow-runs.webp "Each person in the workflow, and when their next step is due")
+
+#### Put seats and logins on the account
+
+Add fields for Seats paid, Seats used and Active this month, and [have your engineers fill them in through the API](/developers/) every night. Then save a view of accounts using at least 90% of their seats, which is your list for the extra-seats email at the end of this guide. Segment, PostHog and BigQuery can be connected as well, and Otto will look things up there when you ask. They won't fill these fields on their own.
+
+With the AI add-on, saved people are also checked each month for [job changes](/for/customer-success/), so you can see when your main contact has left a customer and where they went.
+
+Here are Omniscient's main features for a SaaS team, with the plan for each:
+
+- **SaaS setup (free):** new business and renewal pipelines, ARR, Plan, Health and Renewal date
+- **Workflows and trial emails (Starter):** up to 50 steps, with branches for people who replied
+- **API and webhooks (Starter):** 600 requests a minute for each key
+- **Email sync (Starter):** up to a year of customer threads, from 1 inbox or 3 on Growth
+- **Call notes and Ask Otto (AI add-on):** what each customer said, with the source
+- **One lead list (free):** plant managers at machine shops in the states you sell to, for example
+- **More lists by sentence (AI add-on):** such as "owners of machine shops in Michigan with 20 to 200 employees"
+- **Website visitors (Growth):** which companies looked at your pricing page
+
+**Pros**
+
+- **Renewals are set up from the start:** The pipeline, the date field and the 90-day view come with the SaaS setup, on every plan.
+- **Customer success can see the sale:** The price, the promise and the person who made it stay on the account.
+- **Open to product data:** The API and custom fields work on Starter, so usage numbers don't need a higher plan.
+
+**Cons**
+
+- **Usage needs an engineer:** It has no built-in product tracking, so a script has to send the numbers in.
+- **Three inboxes on Growth:** Two of the five people here would work from shared records.
+- **AI answers cost extra:** Call notes and Ask Otto come with the $20 add-on.
+- **No phone dialer or newsletter tool:** Trial calls and product news happen elsewhere.
+
+The founder, two reps and two success managers pay $169 a month on Growth if all five use the AI agent. Choose Attio if customers sign up by themselves, or Close if you phone every trial.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-b2b-saas&start=crm
 ```
-
-**Watch out for:** call notes and asking about customers are part of the AI add-on, at $20 a month for each person who uses it. There's no phone dialer, and it won't send your product newsletter.
-
-**Price:** [Starter is $19 a month and Growth is $69](/pricing/), and each is one price for the whole team. Starter comes with 100 new contacts a month, and Growth has 1,000 and LinkedIn. It's free to start with 25 contacts and no card.
 
 ### 2. Attio
 
@@ -289,7 +334,7 @@ Put that next to the $4,800 customer. Omniscient's bar is its Growth plan with t
 
 ```tools
 Tool | Domain | Where usage comes from | Best SaaS trick | Starting price
-Omniscient | tryomniscient.com | Your API calls | Spots customers who went quiet | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | Your API calls | A renewals pipeline with a 90-day view | [From $19 a month for the whole team](/pricing/)
 Attio | attio.com | Segment, PostHog, sync tools, API | Records for users and workspaces | [Free for 3 people](https://attio.com/pricing)
 HubSpot | hubspot.com | Custom events, on Professional | Health scores | [Free for 2 people](https://www.hubspot.com/products/sales)
 Clarify | clarify.ai | PostHog, Amplitude, Segment | A login for everyone | [Free with 1,000 credits](https://www.clarify.ai/pricing)
@@ -330,12 +375,12 @@ It isn't pushy, because it's true and it's useful to Dana. But you can only writ
 
 If people sign up by themselves and usage tells you who to call, choose Attio, and give someone the job of looking after it. If marketing brings your customers, choose HubSpot and budget for Professional. If your trials need a phone call, choose Close.
 
-If you sell through demos and email, we'd choose [Omniscient](/). Usage tells you that a customer went quiet. The conversations tell you why, and that's the part you can still do something about.
+If you sell through demos and email, choose [Omniscient](/). Usage tells you that a customer went quiet. Their emails and calls tell you why, and you can ask Otto for both before the renewal call.
 
 ```faq
 Q: What is the best CRM for B2B SaaS?
 A: It depends on how customers start. Omniscient suits teams that sell through demos and email, Attio suits products people sign up for by themselves, and HubSpot suits companies whose buyers come from content.
-Q: How do I get product usage into my CRM?
+Q: How do you get product usage into a CRM?
 A: Three ways: an event tool such as Segment or PostHog, a sync from your data warehouse, or a small script that calls the CRM's API once a day. With a few hundred customers, the script is enough.
 Q: Can a CRM track MRR and renewals?
 A: Yes. Pipedrive works out MRR and ARR from recurring products on its Growth plan and up. In most others, you add a renewal date and an amount to each customer and set a reminder.
@@ -346,5 +391,5 @@ A: When you can't name every trial from memory. For most founders, that's somewh
 ```
 
 ```cta
-See which customers have gone quiet, and why. Start free in Omniscient with the CRM and 25 contacts.
+See which customers renew in the next 90 days, and what each one was promised. Start free in Omniscient with the CRM and 25 contacts.
 ```

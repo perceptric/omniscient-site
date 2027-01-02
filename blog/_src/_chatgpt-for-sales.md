@@ -173,27 +173,38 @@ Most of these prompts rely on copying: notes go in, a draft comes out, and then 
 
 The first is to connect ChatGPT to your current CRM, if it has an app for that. Go to **Settings, Plugins** and look for its name. The call notes prompt could then end with "and update the deal", as long as the app allows it.
 
-The second is a CRM with an AI agent built in. [Omniscient](/) is one example. Its agent, Otto, works from the emails and call notes already on the record, drafts the follow-up and suggests changes to the deal, so there's nothing to paste. You can also connect Omniscient to ChatGPT and keep using the chat you know. For call practice and long research reports, ChatGPT itself remains the better choice.
+The second is a CRM with an AI agent built in, so the notes and emails are already there when you ask.
 
-![Otto drafting a follow-up email from a real conversation in Omniscient](/assets/blog/product/otto-email-draft.webp "Otto drafts a follow-up from the previous conversation")
+### Doing these jobs in Omniscient
 
-Omniscient has a Chrome extension too. It saves people from LinkedIn and fills in their company and work email, so you don't have to copy profiles into a chat.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It files your emails and meetings on the right customer, and its AI agent, Otto, reads them. Here's how three of the nine jobs change when there's nothing to paste.
 
-![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "A person saved from LinkedIn, with the details filled in")
+**Notes and follow-up (use case 5).** Otto writes the notes from the transcript that Google Meet, Zoom or Teams makes. Say a property manager tells the bike shelter company, "The budget covers two sites, so please send the drawings by the 14th." The next step "Send the drawings by the 14th" appears as a suggestion on the deal, with that sentence beside it. You press the check mark to save it.
 
-Here are Omniscient's main features:
+For the email, you type "Draft a reply with the price for two shelters". Otto uses the thread, the deal and your Knowledge documents, where the team keeps its prices and product facts. In the example below, it answered a pricing question and added a technical answer for a second person.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A follow-up from one line of instructions, ready to edit and open in Gmail")
 
-Call notes, drafted follow-ups and deal updates start on Pro, so check the price of that plan if those are your reason to switch. If you're happy with your CRM and it connects to ChatGPT, you may not need to change anything.
+**Sorting a long list (use case 2).** The Sort and score records skill goes through up to 500 records against what you ask for. A skill is a saved set of steps, and you pick one by typing / in the chat.
+
+![The skill picker in Omniscient, with skills such as Find leads, Research an account, Draft an email, Prep for a meeting and Qualify a deal](/assets/blog/product/skill-picker.webp "Type / and choose a skill, in place of pasting a saved prompt")
+
+**Finding out why you lose (use case 7).** The Study closed deals skill reads the emails and notes on won and lost deals and looks for patterns. It can only use what was recorded, so connect the inboxes that hold those conversations first.
+
+There's also a Chrome extension for research. It saves someone from LinkedIn and looks up their title, company and work email, so you don't copy profiles into a chat.
+
+![A saved person in the Omniscient side panel with a work email, job title and location filled in](/assets/blog/product/extension-filled-in.webp "A person saved from LinkedIn, with the details filled in")
+
+Here are Omniscient's main features for a team that already uses ChatGPT:
+
+- **Drafts and call notes (AI add-on):** from your own threads and transcripts
+- **Skills (AI add-on):** ready ones, plus your own written in plain text for the whole team
+- **Lead finding (free):** one list of people who fit your ideal customer, such as facilities managers at US property companies with 100 to 1,000 employees. Further searches are typed to Otto, with the AI add-on
+- **Email sync and outreach (Starter):** from 1 inbox on Starter or 3 on Growth
+- **ChatGPT connection (Starter):** [ask about your CRM](/product/mcp/) from the chat you know
+- **Pipeline and Chrome extension (free):** deals, records and up to 25 new contacts
+
+Starter is [$19 a month for the whole team](/pricing/), and Otto is $20 a month for each person who uses it, which comes with 1,000 AI credits. One salesperson pays $39. For call practice and long research reports, ChatGPT itself remains the better choice. If you're happy with your CRM and it connects to ChatGPT, you may not need to change anything.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=chatgpt-for-sales&start=crm

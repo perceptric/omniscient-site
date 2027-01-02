@@ -151,11 +151,29 @@ It's time to consider a change if you notice two or more of these:
 - A client is contacted twice in one day by different people.
 - The ten-minute Friday review takes an hour.
 
-[Omniscient](/) is one option at that point. It's an agentic CRM that syncs Gmail or Outlook and your calendar, so emails and meetings are saved to the right person and deal. It also [writes notes from Zoom, Google Meet and Teams calls](/product/meetings/) and suggests the next step. You can import your list as a CSV and recreate your properties as [custom fields](/product/data-model/).
+[Omniscient](/) is one option at that point. It's an agentic CRM, which means it stores your companies, people and deals as Notion does, and it also has an AI agent, Otto, that does part of the upkeep.
 
-![A pipeline board in Omniscient](/assets/blog/product/pipeline-board.webp "A pipeline board in Omniscient")
+### How the same setup works in Omniscient
 
-It starts at $19 a month for the whole team, and the AI agent is $20 for each person who uses it. It makes sense once missed follow-ups or time spent on logging cost you more than the subscription. It also won't replace Notion for project documents, and many teams could sensibly keep both: Notion for the work, and a CRM for sales.
+**Your three tables are already there.** Companies, People and Opportunities (deals) are linked from the start. To bring your Notion tables over, export each one as a CSV and add it under Imports. Before anything is saved, you see which field each column will go to, and Undo import removes it all if the result isn't right. A file can hold up to 5,000 rows, so forty furniture brands fit easily.
+
+![An import plan in Omniscient for contacts.csv, with the full name, email, job title and company columns each matched to a field](/assets/blog/product/import-csv.webp "Each Notion column is matched to a field before the import starts")
+
+If you added properties such as "Video type" or "Shoot date", you recreate them as [custom fields](/product/data-model/) first. You also set the deal stages by hand. For a video studio, Lead, Brief received, Quote sent and Won would be enough, each with its own win chance.
+
+**The "Last contact" date fills itself in.** You connect Gmail or Outlook and your calendar, and choose how far back to read, up to a year. When a chair company emails to postpone a shoot, the email is saved on the person, the company and the open deal, and Last touch changes to that day. Your colleague can open the company and read why it was postponed.
+
+![The activity on a deal in Omniscient, with an upcoming meeting, an email from the customer and Otto's notes from a call](/assets/blog/product/deal-timeline.webp "The emails and calls on one deal, which in Notion you'd have to copy over")
+
+**Next steps come as suggestions.** With the AI add-on, Otto [writes up your Zoom, Google Meet and Teams calls](/product/meetings/). If the client says "send us two dates in May", it suggests "Send two dates in May" as the deal's next step, with that sentence beside it. You press the check mark to save it or the X to skip it.
+
+**The board and the follow-up view are ready to use.** Deals open as a board, and the same data can be a table, calendar or list. Save a view sorted by Last touch, and you have the "people you haven't contacted" list without writing a formula.
+
+![Omniscient's pipeline board with Lead, Discovery, Demo and Proposal columns, a total for each, and the amount, date and owner on every card](/assets/blog/product/pipeline-board.webp "The deal board, with the value of each stage at the top")
+
+The CRM with custom fields and boards is free. So is a lead list that finds up to 25 people who fit your ideal customer, such as marketing managers at furniture brands. Email sync needs [Starter, at $19 a month](/pricing/) for the whole team, and it connects 1 inbox. If both people at the studio email clients, you'd need Growth at $69, which connects 3. The AI add-on is another $20 a month for whoever uses Otto. For two people on yearly billing, Notion's Plus plan costs $20 a month, so the move makes sense once typing and missed follow-ups cost you more than the difference.
+
+Omniscient won't replace Notion for briefs, scripts and project pages. Many teams keep both: Notion for the work, and a CRM for sales. You can connect the two, so that Otto can look up a Notion page when you ask, though the pages don't sync in the background.
 
 If you'd like to compare other tools for very small teams, see our guide to the [best CRMs for founders](/blog/best-crm-for-founders/).
 
@@ -179,5 +197,5 @@ A: A database automation on a paid plan can send an email from your Gmail accoun
 ```
 
 ```cta
-See your deals fill in from your emails and calls. Try Omniscient free.
+Import your Notion tables and let your emails and meetings land on the right deal. Try Omniscient free.
 ```

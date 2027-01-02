@@ -50,7 +50,7 @@ Here are the 14 agents, with the job each one is best at:
 Tool | Domain | The job | Starting price | Best for
 Apollo | apollo.io | Finding people and writing to them | [$0](https://www.apollo.io/pricing) | Small outbound teams
 HubSpot's prospecting agent | hubspot.com | Watching companies for buying signals | [$20 a seat](https://www.hubspot.com/products/sales), plus $1 per lead | Teams on HubSpot
-Omniscient | tryomniscient.com | Finding leads, then helping with the deal | [From $19 a month for the whole team](/pricing/) | Small teams that want an agent and a CRM together
+Omniscient | tryomniscient.com | Building lead lists, drafting outreach and suggesting deal updates | [From $19 a month for the whole team](/pricing/) | Small teams that want an agent and a CRM together
 AiSDR | aisdr.com | Outreach by email and LinkedIn | [$1.50 per person contacted](https://aisdr.com/pricing/) | A small first test
 11x | 11x.ai | Answering new leads by voice or chat | [Ask for a price](https://www.11x.ai/) | Lots of inbound leads
 Artisan | artisan.co | Running outbound campaigns | [Ask for a price](https://www.artisan.co/pricing) | A proven pitch and a large market
@@ -142,55 +142,71 @@ If your team is on HubSpot, try this agent before you buy a separate tool. Three
 
 ### 3. Omniscient
 
-- **Best for:** Small B2B teams that want help from the first email to the signed deal
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Small B2B teams that want one agent for finding leads and looking after open deals
+- **Pricing:** The agent costs $20 a month for each person who uses it, and it works on top of a team plan: [Starter at $19 or Growth at $69](/pricing/). Growth adds LinkedIn, 3 inboxes and 1,000 new contacts a month
 
-[Omniscient](/) is an agentic CRM. Its built-in agent, Otto, works on the same records your team uses, so it can help at every stage of a sale.
+[Omniscient](/) is an agentic CRM, which means it's a customer database with an AI sales agent built in. The agent is called Otto. It works on the same people, companies and deals that your team sees, so it knows who's already a customer before it suggests anyone new.
 
-For new business, you describe who you'd like to meet in one sentence, such as "Office managers in Columbus at companies with 50 to 200 people." Otto finds them with verified work emails and drafts the outreach. Replies are sorted into interested, not interested and out of office.
+Otto has two kinds of work. It carries out jobs you give it, such as building a lead list, and it prepares suggestions as new emails and calls come in. Here's how both look for the office cleaning company used as an example in this guide.
 
-Otto also works on your open deals. It reads your emails and meeting notes, and you can ask which deals need attention:
+#### Finding offices that need a cleaner
 
-![A list of deals that need attention this week, from Otto](/assets/blog/product/otto-deals-this-week.webp "Ask which deals need you this week, and get the reason for each one")
+Every plan has one lead list that fills with people who match your ideal customer. Otto adds searches you type yourself, such as "Office managers in Columbus at companies with 50 to 200 people". It shows 8 people to mark as Good fit or Not a fit, and then finds the rest with verified work emails. It leaves out your customers and companies with an open deal without being told, and you can add partners and suppliers to the Do not contact list.
 
-In this example, it also found an amount that didn't match the customer's last email and suggested a new one. When Otto states a fact about a customer, you can see [the sentence it came from](/product/omniscience/).
+To keep the search running, press "Keep finding 24/7". You set how many people it adds, from 10 to 100 a day, and whether each one waits for your approval. New people can go straight into a workflow if you allow it.
 
-You can add people from LinkedIn too. Open a profile and choose a workflow in the Chrome extension:
+#### Writing to them, and sorting the answers
 
-![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "Add someone to a workflow from their profile")
+Otto writes the first email and the follow-ups, and you edit them before the workflow goes live. Emails leave from your own mailbox on weekdays from 9 to 5 in the recipient's time zone. Someone who replies, unsubscribes or books a meeting gets no more of them.
 
-Here are Omniscient's main features:
+When you meet a good prospect on LinkedIn, you can add them to the same outreach from their profile:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+![The Omniscient side panel beside a LinkedIn profile, with a fit score of 92 and three workflows to add the person to, such as Event follow up](/assets/blog/product/extension-workflow.webp "Pick a workflow, and the person gets its first step")
+
+Replies are sorted as Interested, Not interested, Out of office or Other. An out-of-office reply pauses the follow-ups until the day after the person is back.
+
+#### Looking after open deals
+
+Ask "Which deals need my attention this week?" and Otto reads the emails, meetings and deal fields, then answers with a short list:
+
+![Otto in Omniscient listing three deals with amounts and close dates and what each buyer is waiting for, then offering to change one amount to 48,000](/assets/blog/product/otto-deals-this-week.webp "Each deal comes with the reason it's on the list")
+
+It noticed that Maya's last email asked for 80 more seats, which doesn't match the $36,000 on the deal, so it offers $48,000 with a Confirm button. When Otto states a fact about a customer, you can see [the sentence it came from](/product/omniscience/).
+
+#### How much it does on its own
+
+This is the setting to look at first. For each field on a record, you choose Off, Suggest, or Fill when empty. A cleaning company might let Otto fill in the number of employees, and ask for a suggestion on price and start date. A suggestion waits under the current value, like the 450 employees here:
+
+![A company record in Omniscient where the Employees field says 420 and a suggestion of 450 waits below it with a check mark and an X](/assets/blog/product/field-suggestion.webp "You decide field by field what Otto may fill and what it only suggests")
+
+Messages are different. Otto drafts replies to customers, and a person sends them. That fits the "You check" rows in the table further down.
+
+Here are Omniscient's main features as a sales agent:
+
+- **Lead list for your ideal customer (every plan):** a steady supply of up to 100 people a month on Starter or 1,000 on Growth
+- **Typed searches and 2 more lead agents (AI add-on):** from 808 million professionals
+- **Outreach emails (AI add-on):** written from your product notes, with up to three versions to compare
+- **LinkedIn steps (Growth):** sent from your account or by hand, with text your team writes
+- **Call notes and briefs (AI add-on):** from Google Meet, Zoom and Teams transcripts
+- **Suggested deal updates (AI add-on):** each with the customer's sentence
+- **Skills (AI add-on):** saved instructions for a job, such as "Research an account", that anyone can run with /
+- **Ask Otto by voice (AI add-on):** say a quick question between meetings instead of typing it
+- **Website visitors and hiring signals (Growth):** companies with a reason to hear from you
+- **MCP (Starter):** let Claude or ChatGPT read and update the same records
 
 **Pros**
 
 - **Agent and CRM in one product:** They share the same records, so there's no sync to maintain between them.
-- **Covers both ends of the sale:** It finds new people and helps with open deals, for the same $20 a person.
+- **Two jobs for one fee:** The same $20 covers finding new people and helping with open deals.
+- **Freedom set field by field:** You can widen what Otto does alone as you come to trust it.
 - **Facts come with a source:** You can check an answer against the customer's own words.
 
 **Cons**
 
 - **No phone calls:** It doesn't make or answer them, so phone teams need another tool.
-- **Replaces your CRM:** It isn't an add-on for the one you already use.
-- **The agent is an add-on:** Otto costs $20 a month for each person who uses it, with 1,000 AI credits. A team that asks questions all day may need more.
-- **Newer product:** It has a shorter track record than Salesforce or HubSpot, so try it on live deals during the trial.
+- **Replaces your CRM:** It imports from HubSpot, Salesforce, Attio and Pipedrive, and it isn't an add-on for the one you already use.
+- **It won't answer leads by itself:** An interested person can get your booking link, and everything else waits for you. AiSDR and 11x can hold the conversation.
+- **Long answers use more credits:** Each person has 1,000 a month. A deep answer takes 20, so 50 of them would use the whole amount.
 
 Choose Omniscient if you sell mostly by email and video calls and you're ready to pick a new CRM. On Growth, with the AI agent for everyone, five people pay $169 a month. That's $76 less than five seats of Apollo Basic, and it includes the CRM and deal help. If you need leads answered by phone at night, 11x is built for that. Teams that are settled on Salesforce or HubSpot should start with the agents those products offer.
 
@@ -634,7 +650,7 @@ Match the agent to the job that takes up the most time today:
 
 - **Finding people to write to:** Apollo
 - **Spotting when a company is ready to buy, on HubSpot:** HubSpot's prospecting agent
-- **Finding leads and managing the deal in one CRM:** Omniscient
+- **Finding leads and managing the deal in one CRM:** Omniscient, at $39 a month for one person with the agent
 - **Trying automated outreach on a small list:** AiSDR
 - **Running outbound at a larger scale:** Artisan
 - **Answering leads by phone at night:** 11x
@@ -659,7 +675,7 @@ Q: How much does an AI sales agent cost?
 A: You can start for $0 with Apollo, Clay, RegieGO, or Agentforce. AiSDR charges $1.50 per person contacted, Jason AI starts at $500 a month and Amplemarket at $600. HubSpot's prospecting agent costs $1 per lead it recommends, on top of a paid seat. Omniscient starts at $19 a month for the whole team, and its AI agent is $20 more for each person who uses it. 11x, Artisan, Qualified, Outreach, and Gong give you a quote.
 
 Q: Can an AI sales agent make phone calls?
-A: Some can. 11x answers new leads by voice and can call them back. RegieGO and Amplemarket have dialers, but your reps do the talking. Omniscient doesn't make or answer calls, and works with your emails, meetings, and CRM.
+A: Some can. 11x answers new leads by voice and can call them back. RegieGO and Amplemarket have dialers, but your reps do the talking. Omniscient doesn't make or answer calls. It writes notes from the transcript of a Google Meet, Zoom or Teams meeting, or from a recording you upload.
 
 Q: Is it safe to let an AI agent email customers?
 A: Start by reading every draft, and tell it who to leave alone. Once you've stopped making changes, you can let it do more by itself.
@@ -669,5 +685,5 @@ A: An SDR is a salesperson who finds new leads and books meetings. An AI SDR doe
 ```
 
 ```cta
-Find new leads and keep every deal moving with Otto. Start free in Omniscient with the CRM and 25 contacts.
+Give Otto one small job, such as finding 25 office managers in your city, and check its work. Omniscient's CRM and your first 25 contacts are free.
 ```

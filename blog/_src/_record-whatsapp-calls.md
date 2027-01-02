@@ -142,9 +142,27 @@ If a recording stays on one person's phone, nobody else can use it when they're 
 - Note that the customer agreed, and when.
 - Delete it on the date you chose.
 
-A CRM is a good place for the summary. [Omniscient](/), for example, keeps [WhatsApp chats](/product/whatsapp/) from your WhatsApp Business number on the customer's record. A written summary like the one above then sits next to your emails and [meeting notes](/product/meetings/), where the whole team can see it. Omniscient doesn't record WhatsApp calls and has no phone built in, so if you need the recording itself, choose a tool like respond.io.
+A CRM is a good place for the summary, because it's the one place your whole team looks up a customer.
 
-![A company record in Omniscient](/assets/blog/product/company-record.webp "A company record in Omniscient, where the team can find what was agreed")
+### How to do this in Omniscient
+
+[Omniscient](/) is an agentic CRM for B2B sales teams. It keeps emails, meetings, notes and files on one record for each customer, and it has an AI agent called Otto. It can store what was said on a call in three ways, depending on how you made the record.
+
+**A written summary.** If your [WhatsApp Business number is connected](/product/whatsapp/), the message you send after the call is already on the customer's record with the rest of the chat. If you call from a personal number, open the record, go to Notes and paste the message you sent: "14 windows, measured May 6. White frames. Deposit of 30%." Add the line "Marisol confirmed by chat", so the agreement is part of the note.
+
+![The Notes tab on a company record in Omniscient, with a box to write a note and one saved note](/assets/blog/product/company-notes.webp "Paste the summary here, and it stays with the customer's emails and meetings")
+
+**A recording you already have.** With the AI add-on, you can upload the file, up to 500 MB, and Otto writes the notes: a summary, what was learned, and the next steps for each side. The colleague who measures the windows can read those in a minute, instead of playing the whole call.
+
+![Call notes in Omniscient with a short summary, a list of what was learned and next steps for each person](/assets/blog/product/call-notes.webp "A call as a summary and next steps, which is quicker to check than a recording")
+
+**A call you moved to Meet or Teams.** If you turn on transcription there, Otto writes the [meeting notes](/product/meetings/) from that transcript, so nothing has to be uploaded and no bot joins the call. It can also suggest a change to the deal, such as setting the next step to "Send the deposit invoice", next to the sentence it came from. In the settings, you choose whether it writes notes for every meeting, for meetings with people outside your company, or for none.
+
+![Omniscient's settings for which calls get notes: external meetings only, all meetings, or no call notes](/assets/blog/product/call-notes-settings.webp "External meetings only is the recommended choice, so internal calls stay out")
+
+Later, anyone on the team can ask, "What did Marisol agree to about the deposit?" and Otto answers with the source.
+
+Notes on a record are free, and the WhatsApp connection comes with Starter and Growth. Uploads and call notes need [Starter, at $19 a month](/pricing/) for the whole team, plus Otto at $20 a month for each person who uses it. Omniscient has no phone and doesn't record calls of any kind, so you still need one of the four ways above to make the recording. If you call on WhatsApp every day, a tool like respond.io is the better starting point.
 
 ## Conclusion
 
@@ -162,7 +180,7 @@ A: Screen recorders don't always pick up the other side of a call. It depends on
 Q: Can you record WhatsApp video calls?
 A: A screen recording shows what's on your screen, so the picture is usually the easy part. The sound needs a test, and you need permission just the same.
 Q: Does Omniscient record WhatsApp calls?
-A: No. It saves WhatsApp Business chats on the customer's record. It doesn't record WhatsApp calls and has no dialer.
+A: No. It has no dialer and doesn't record calls. You can paste a written summary into the customer's notes, or upload a recording of up to 500 MB and get notes from it with the AI add-on.
 ```
 
 ```cta

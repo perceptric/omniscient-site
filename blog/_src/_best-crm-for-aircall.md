@@ -32,7 +32,7 @@ Start here, because it narrows the list fastest. This comes from the integration
 | monday CRM | Yes, Aircall's app | Not checked | Not checked |
 | HubSpot | Yes, Aircall's app | With Zapier | Not checked |
 | Pipedrive, Salesforce | Yes, Aircall's app | Yes, RingCentral's app | Not checked |
-| Omniscient | No | No | No |
+| Omniscient | Lookups when you ask, no call logging | No | No |
 
 Zapier is a tool that passes information between two apps. When a call ends in one, it can create a note in the other. It works well for simple steps, but it's an extra account to pay for and maintain.
 
@@ -59,7 +59,7 @@ This table compares how each CRM handles phone calls, with the lowest price that
 Tool | Domain | Logs phone calls | AI summary of phone calls | Starting price
 Nutshell | nutshell.com | Yes | Yes, with a monthly limit | [$13/user/month](https://www.nutshell.com/pricing)
 Close | close.com | Yes, own phone | As a paid extra | [$35/user/month for teams, plus calls](https://www.close.com/pricing)
-Omniscient | tryomniscient.com | No, online meetings only | Online meetings only | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | Online meetings, or calls you upload | From a transcript or recording you upload | [From $19 a month for the whole team](/pricing/)
 Copper | copper.com | Yes | Not listed | [$59/seat/month](https://www.copper.com/pricing)
 Zoho CRM | zoho.com | Yes, with Aircall's app | From Aircall | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html)
 Capsule | capsulecrm.com | Yes | Not listed | [$0 for 2 users](https://capsulecrm.com/pricing/)
@@ -152,59 +152,76 @@ Choose Close if selling by phone takes up most of your day. Six users pay $210 a
 
 ### 3. Omniscient
 
-- **Best for:** Teams whose important calls happen on Zoom, Google Meet or Teams
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Teams that keep Aircall for short calls and hold their larger sales conversations on Zoom, Google Meet or Teams
+- **Pricing:** [From $19 a month](/pricing/) for the whole team, with one connected inbox and its calendar for video meetings. Growth is $69 with 3 connected inboxes and LinkedIn, and the AI agent is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM for B2B teams that sell through email and online meetings. It doesn't connect to Aircall or RingCentral, and it has no dialer. If customers reach you on a phone number, one of the CRMs that connects to your phone system will serve you better.
+[Omniscient](/) is an agentic CRM for B2B sales teams that sell through email and online meetings. Its AI agent, Otto, finds people to contact, writes notes from video calls and suggests changes to deals. It has no dialer of its own, so your phone system stays where it is.
 
-It's included because many teams have both kinds of call. Short questions come in by phone, while larger purchases are discussed on video. Omniscient is made for the second kind.
+It connects to Aircall for lookups, which is a lighter link than the one Nutshell or Copper offers. RingCentral has no direct connection.
 
-It reads the transcript that Zoom, Google Meet or Teams already creates, so there's no bot in the meeting. You get notes, action items and what the customer said:
+#### What the Aircall connection does
 
-![Call notes in Omniscient with a summary, action items and quotes](/assets/blog/product/call-notes.webp "Notes from a Google Meet call, with the next steps at the bottom")
+You connect Aircall once in Settings, under Integrations. Then you can ask Otto about it in the same chat you use for the CRM. Before calling a café back, try "Did anyone speak to Harbor Coffee on Aircall this week?" Otto looks it up and answers. A workflow can also use a Send to app step to pass details to Aircall, for example when a new customer is won.
 
-You can then ask Otto, its AI agent, to write the follow-up email:
+Calls aren't copied onto the customer's record by themselves, and the record doesn't open when the phone rings. If six people answer the phone all day, that matters, and a CRM with automatic logging will save them more time.
 
-![Otto drafting a follow-up email after a call](/assets/blog/product/otto-email-draft.webp "A follow-up draft with details from the call")
+#### Getting a phone call onto the record
 
-Before a call, the Chrome extension shows your team's history with someone beside their LinkedIn profile.
+There are two ways to keep a call that matters, such as a half-hour conversation about replacing eight machines:
 
-![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "A contact's record beside the page you're viewing")
+1. **Upload it:** Add the recording, up to 500 MB, or the transcript as a .txt, .vtt or .srt file. Otto writes the notes from it.
+2. **Send it through the API:** A developer can have your phone system post each finished call to Omniscient. The [API](/developers/) takes 600 requests a minute and comes with Starter and Growth.
 
-If you have a developer, they could send phone calls into Omniscient through the [API](/developers/).
+Uploading suits a few important calls a week. For fifty repair calls a day, you'd want the API or a different CRM.
 
-Here are Omniscient's main features:
+#### Notes from your video calls
 
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Website visitors:** see which companies are looking at your site
+This part needs no upload. Omniscient reads the transcript that Zoom, Google Meet or Teams creates, so no extra participant joins. You choose whether it covers external meetings only, all meetings or none.
+
+Each set of notes has a short summary, what you learned, and next steps with a name on each. In the call below, the customer's CFO will sign once a security questionnaire is answered, and the notes list who has to send it and by when.
+
+![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each person](/assets/blog/product/call-notes.webp "Notes from a video call, with each next step under a person's name")
+
+Otto then suggests changes to the deal. If a hotel buyer says, "We'd take four machines in May if the service contract is included", you'd see a suggested amount, close date and next step. Each one shows the sentence it came from, and you accept it with a check mark.
+
+#### Knowing what was said before you dial
+
+Say the same café called about a repair last week and emailed about a new machine yesterday. Open the company, and the email thread, past meetings and notes are on one timeline, with the open deal above them. You can also ask Otto, "What did they say about the lease?", and the answer links to the email or notes it came from.
+
+![A deal timeline in Omniscient with an upcoming meeting, an email from the customer and Otto's call notes below it](/assets/blog/product/deal-timeline.webp "Meetings, emails and call notes in the order they happened")
+
+If you start from LinkedIn, the Chrome extension shows the same history beside the person's profile. A mobile number can be looked up there too, and it uses 10 of your monthly contacts.
+
+![A person's record in the Omniscient side panel next to their LinkedIn profile, with a short summary, a message box and contact details](/assets/blog/product/extension-record.webp "Who you're about to call, and what they last asked for")
+
+Here are the main features for a team that uses Omniscient next to Aircall:
+
+- **Aircall lookups (AI add-on):** ask about calls in the Ask Otto chat, and confirm any change before it's made
+- **Call notes (AI add-on):** written from Zoom, Google Meet and Teams transcripts, or from a recording you upload
+- **Meeting briefs (AI add-on):** one page with who's coming, where the deal stands and questions to ask
+- **Follow-up drafts (AI add-on):** an email based on the call, which you edit and send from your own address
+- **Email and calendar sync (Starter):** 1 mailbox on Starter or 3 on Growth, from Gmail, Outlook or IMAP
+- **Pipeline (free):** separate pipelines for new machines and service contracts, each with its own stages
+- **Lead list (free):** people who match the customer you describe, such as office managers at 50 to 200 person companies in Denver. Extra searches typed to Otto need the AI add-on
+- **Email outreach (Starter):** up to 100 emails a day from a work mailbox by default, stopping when someone replies
+- **API and webhooks (Starter):** the route for logging phone calls with a developer's help
 
 **Pros**
 
-- **Meeting notes without a bot:** Your customers don't see an extra participant in the call.
-- **Records fill in from email:** Messages and meetings are saved to the right customer for you.
-- **Finds new customers too:** Lead lists and email outreach are in both plans.
+- **Video meetings without a bot:** Your customers don't see an extra participant in the call.
+- **Notes lead to deal changes:** The amount, close date and next step are suggested with the customer's words next to them.
+- **Email history fills itself in:** Messages and meetings go to the right customer, going back up to a year.
+- **New customers as well:** Starter has 100 new contacts a month with verified work emails, and Growth has 1,000.
 
 **Cons**
 
-- **No phone connection:** Aircall, RingCentral and Ringover aren't supported.
-- **No built-in phone:** Reps can't call from the CRM.
-- **Call notes cost extra:** They're part of the AI add-on, so each person who wants them adds $20 a month.
+- **Phone calls aren't logged by themselves:** The Aircall connection answers questions, and it doesn't copy calls to records.
+- **No RingCentral connection:** You'd need the API or an upload for it, and the same goes for Ringover, which isn't in the app list.
+- **No dialer or caller pop-up:** Reps can't call from the CRM or see a record when the phone rings.
+- **Three inboxes at most:** Growth connects 3 mailboxes for the whole team, so with six people on the phones, half of them wouldn't have their email synced.
+- **Call notes cost extra:** Each person who wants them needs the AI add-on, which is $20 a month on top of the plan.
 
-Omniscient works well for teams that sell over video and email. Six people pay $189 a month on Growth, with the AI agent for everyone. If your phone rings throughout the day, choose Nutshell to keep your current system or Close to replace it.
+Omniscient works well for teams whose larger sales happen on video and by email. Six people pay $189 a month on Growth with the AI agent for everyone, or $109 if only two of them need it. If your phone rings throughout the day, choose Nutshell to keep your current system or Close to replace it.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-aircall&start=crm
@@ -567,7 +584,7 @@ Nutshell is the best choice for most small teams. It works with both systems, lo
 
 Copper is a good option for companies on Google Workspace with RingCentral or Ringover. If your team makes outbound calls all day, Close could replace your phone system.
 
-If your most important conversations are on video, consider [Omniscient](/) for those and keep your phone system for everything else.
+If your most important conversations are on video, consider [Omniscient](/) for those and keep your phone system for everything else. It writes notes from Zoom, Google Meet and Teams transcripts, and you can upload the recording of a longer phone call to get the same notes.
 
 As a next step, start a trial with your first choice and run the six test calls above. By the end of the hour, you'll know what gets saved and what you'd still have to type. Enjoy the extra time between calls!
 

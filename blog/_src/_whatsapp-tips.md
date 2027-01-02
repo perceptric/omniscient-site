@@ -120,9 +120,25 @@ This tip usually makes the biggest difference to a team. When a rep is on vacati
 If you work alone, the phone is enough. From two people on, connect your business number to a system you share:
 
 - **[Kommo](https://www.kommo.com/unified-inbox/)** brings your chats into one shared inbox. It suits teams that spend most of the day in chat.
-- **[Omniscient](/)** is an agentic CRM that puts [WhatsApp Business chats](/product/whatsapp/) on the customer's record, next to emails and meetings. A colleague can open the record, read the last messages and answer from the company number. It suits B2B teams that also sell by email and in meetings. It works with business numbers only, and it doesn't make phone calls.
+- **[Omniscient](/)** is an agentic CRM that puts [WhatsApp Business chats](/product/whatsapp/) on the customer's record, next to emails and meetings. It suits B2B teams that also sell by email and in meetings.
 
-![A company record in Omniscient](/assets/blog/product/company-record.webp "A company record in Omniscient, where a colleague can see the history before answering")
+### How to do this in Omniscient
+
+Open Settings, then Integrations, search for WhatsApp Business, sign in with Meta and pick the number your team sells from. One number serves everyone, and your old chats come over when you connect.
+
+![Omniscient's Integrations page, with a search box and a list of apps that can be connected](/assets/blog/product/integrations.webp "Tip 2 and tip 12 together: a business number, connected for the whole team")
+
+From then on, each chat is matched by phone number and shown on the right person and company. When the customer writes "Is it ready?" and you're on vacation, your colleague opens the record and reads your earlier messages about the 2.5-ton Toyota, the email with the price and the deal's next step, "Confirm delivery on the 14th". They answer from that same record, and the customer sees the reply from your company's number.
+
+![A company record in Omniscient with the open deal, its next step, a brief with three facts, and the next meeting](/assets/blog/product/company-record.webp "What a colleague sees before answering: the deal, the next step and what the customer asked for")
+
+The rule from tip 8 applies here too. After 24 hours without a message from the customer, you pick one of your approved templates on the record. A number you haven't saved before becomes a new person, so a first inquiry isn't lost in someone's phone.
+
+For a customer who only writes to your personal number, paste the summary from tip 11 into their Notes: "One Toyota, 2.5 tons, delivered on the 14th, 12-month warranty".
+
+![The Notes tab on a company record in Omniscient, with a box for a new note and an Add note button](/assets/blog/product/company-notes.webp "The chat summary from tip 11, saved by hand when the chat was on a personal number")
+
+The connection comes with [Starter, at $19 a month](/pricing/), and Growth, at $69, for the whole team. Omniscient doesn't make phone calls or send bulk WhatsApp messages. If most of your day is chat, Kommo is the better fit.
 
 ## Which Tips to Start With
 

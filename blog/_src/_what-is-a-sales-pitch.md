@@ -150,6 +150,8 @@ Use each one about 20 times and count how many people kept talking. Keep the bet
 
 A sample this small won't give you a precise result, but it can show you a clear difference. Pay attention to the questions people ask as well, because they tell you which part caught their interest.
 
+If you're testing the email pitch, software can do the counting. An email step in an [Omniscient](/product/workflows/) workflow takes up to three versions, each with its own subject and body. You might open one with the noise near table six and another with the $140 spent on paper towels. Once each version has gone to 50 people, you can compare the reply rates.
+
 ## How long should a sales pitch be?
 
 Shorter than most people expect. Here's a rough guide:
@@ -180,9 +182,15 @@ Many come from listening to customers. When you explain something in passing and
 
 Notes also made the meeting example possible. The seller could open with the two tables and the $140 because both had been written down after the earlier conversation.
 
-If note-taking is hard to keep up with, software can help. [Omniscient](/product/meetings/), an agentic CRM for B2B teams, writes notes from Zoom, Google Meet, and Teams calls. Before the next meeting, you get a short brief on what the customer told you last time.
+If note-taking is hard to keep up with, software can help. Omniscient is an agentic CRM for B2B teams, and with its AI add-on it covers both halves of this job: the [notes after a call and the brief before the next one](/product/meetings/).
 
-![Call notes in Omniscient with the main points and next steps](/assets/blog/product/call-notes.webp "What you learned on the call, and who does what next")
+The notes are written from the transcript that Zoom, Google Meet or Microsoft Teams makes. They hold a short summary, what you learned, and the next steps for each side. For a visit in person, you can upload a recording of up to 500 MB instead, as long as the other person knows you're recording. After your talk with Sofia, "What we learned" would say that guests avoid tables five and six, and that paper towels cost about $140 a month.
+
+![Call notes in Omniscient from a rollout planning call, with a summary, three points under What we learned and three next steps with a name on each](/assets/blog/product/call-notes.webp "Notes from a call with a freight company, sorted into what was learned and who does what next")
+
+Up to a day before you meet her again, you get a one-page brief. It says why you're meeting, who's coming, where things stand and what to ask. Those are the facts that opened the meeting pitch above, so you can read them on the way in and start with her two points.
+
+![A prep brief in Omniscient listing why the meeting is happening, who is coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "The brief lists open items and questions, which you can use to plan your opening line")
 
 If you only have a few conversations a week, a notebook works well too. What matters is reviewing your notes before you go in.
 

@@ -25,8 +25,8 @@ Go-to-market tools fall into seven main kinds. Many products cover more than one
 kind: table
 # The seven kinds of GTM tools
 Kind | What it does for you | Examples in this guide
-Data and enrichment | Finds people and companies, and fills in missing details | Clay, Apollo, ZoomInfo
-Signals | Tells you when a company has a reason to talk | Common Room, Unify, RB2B
+Data and enrichment | Finds people and companies, and fills in missing details | Clay, Apollo, ZoomInfo, Omniscient
+Signals | Tells you when a company has a reason to talk | Common Room, Unify, RB2B, Omniscient
 Outbound | Sends emails and follow-ups, and lines up calls | Unify, Apollo, Instantly, Outreach, Omniscient
 Inbound | Sorts and books the people who come to you | Default
 CRM | Keeps every contact, conversation and deal | HubSpot, Attio, Omniscient
@@ -54,7 +54,7 @@ Here's how the 14 compare. Prices are per month unless the table says otherwise:
 
 ```tools
 Tool | Domain | Main job | Starting price | Best for
-Omniscient | tryomniscient.com | AI agents, outbound and CRM | [From $19 a month for the whole team](/pricing/) | Small B2B teams that want one tool
+Omniscient | tryomniscient.com | Lead data, signals, outbound and CRM | [From $19 a month for the whole team](/pricing/) | Small B2B teams that want one tool
 Clay | clay.com | Data and enrichment | [$0](https://www.clay.com/pricing) | GTM engineers
 Apollo | apollo.io | Contact data and outbound | [$0](https://www.apollo.io/pricing) | Starting outbound on a budget
 Common Room | commonroom.io | Signals | [$2,500, billed yearly](https://www.commonroom.io/pricing/) | Companies with users and a community
@@ -72,46 +72,69 @@ n8n | n8n.io | Automation | [€20, billed yearly](https://n8n.io/pricing/) | Te
 
 ### 1. Omniscient
 
-- **Best for:** Small B2B teams that want prospecting, outreach and a CRM together
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Small B2B teams that want signals, prospecting, outreach and a CRM in one tool
+- **Pricing:** [From $19 a month](/pricing/) for the team, which covers the CRM, 1 inbox and 100 new contacts a month. Growth is $69 and adds the signals, LinkedIn, 3 inboxes and 1,000 contacts. Each person who uses the AI agent adds $20
 
-[Omniscient](/) is a platform of AI agents for go-to-market (GTM) teams, with a CRM built in. You tell Otto, its main agent, who you sell to in one sentence. It comes back with a list of people and their verified work emails, then drafts a campaign for them.
+[Omniscient](/product/agentic-crm/) is a platform of AI agents for go-to-market (GTM) teams, with a CRM built in. In the table of seven kinds above, it covers data, signals, outbound and the CRM. You give instructions in plain words to Otto, its main agent, and the results are saved on records the whole team shares.
+
+The practical difference is that there's nothing to connect. A signal, the person you found because of it, the email you sent and the deal that followed are all on one record.
+
+#### Signals: who has a reason to talk
+
+Growth has two. The first is hiring. Say you sell shift-planning software to warehouses, as in the workflow later in this guide. With the AI agent, you ask for "Warehouse operators in Ohio hiring a shift supervisor". Otto reads open jobs on employers' own job boards and returns people to contact, each with a link to the job post, so your first email can mention it. You can also search for a first hire in a role, a new office or a growing team.
+
+The second is your own website. A small script shows which companies visited, which pages they read and how often. Companies that match your ideal customer and came in the last 30 days are marked Hot.
+
+![Five companies in Omniscient's website visitors list, with pages viewed and number of visits for each](/assets/blog/product/website-visitors.webp "Brightline Freight viewed 14 pages in 4 visits, which makes it a good place to start")
+
+#### Data: the people at those companies
+
+From a visiting company, press Find buyers to get up to 3 people there. For companies that haven't shown a signal, every plan has one lead list that follows your ideal customer, and people who fit keep arriving until your contacts are used.
+
+With the AI add-on, you can also type any search you like. In the example below, Otto reads "logistics companies in the Midwest" as freight, trucking and warehousing firms in five states, tells you so, and finds 48 operations leaders.
 
 ![A request for heads of operations at Midwest logistics companies in Omniscient, with 48 leads found and six listed by name, title and company](/assets/blog/product/otto-find-leads.webp "Describe the buyer, then choose who to save")
 
-The emails go out from your own mailbox, and LinkedIn messages can be part of the same sequence. When someone answers, the follow-ups stop and the reply is sorted as interested, not interested or out of office. The conversation is saved on that person's record, so the next teammate can see what was said.
+Keep finding 24/7 turns a search into an agent. You set 10 to 100 leads a day and choose whether it saves them on its own or waits for your approval. Two of these agents come with the add-on.
 
-For signals, Omniscient shows which companies are hiring for roles related to what you sell. It also lists the companies that visit your website:
+#### Outbound: emails and LinkedIn in one workflow
 
-![Five companies in Omniscient's website visitors list, with pages viewed and number of visits for each](/assets/blog/product/website-visitors.webp "Companies that came back several times are a good place to start")
+Add the list to a workflow with your emails, waits and, on Growth, LinkedIn steps. Otto can draft the emails from what you sell, and your team writes the LinkedIn text. Emails go out from your own mailbox, up to 100 a day for a work address. When someone answers, the follow-ups stop, and the reply is sorted as Interested, Not interested, Out of office or Other.
 
-Here are Omniscient's main features:
+#### CRM: what happened next
 
-- **Lead lists:** describe your buyer and search 808 million professionals
-- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Market Signals:** companies hiring for roles that match what you sell
-- **Website visitors:** see which companies are looking at your site
-- **Email outreach:** unlimited emails, with follow-ups that stop when someone replies
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **CRM:** a pipeline board, custom objects, and email and calendar sync
-- **Call notes:** from Zoom, Google Meet and Teams transcripts, with no bot in the call
-- **MCP, API and about 100 apps:** use your data from Claude, ChatGPT or Cursor (MCP is a standard way for AI apps to connect to other tools)
+An interested person becomes a deal on your pipeline, with an amount, a stage and a next step. Add a field called Signal to your deals, with options such as Hiring and Website visit. Three months later, you can filter the won deals by it and see which signal brought in more of them.
+
+If your team works in Claude, ChatGPT or Cursor, you can connect Omniscient through MCP, a standard way for AI apps to use other tools. It has more than 80 tools, so you can search records, update a deal or draft an email from there.
+
+![The permission screen for connecting Claude to Omniscient, which lists reading records, adding and updating records, and adding notes, with an Allow button](/assets/blog/product/connect-claude.webp "Approve what Claude may read and change in the CRM")
+
+Here are Omniscient's main features for a GTM team:
+
+- **A lead list for your ideal customer (free):** 25 contacts in total, then 100 a month on Starter or 1,000 on Growth
+- **Typed searches and 2 more agents (AI add-on):** lists of 25 to 500 people from 808 million professionals
+- **Hiring signals and website visitors (Growth):** the two reasons to write this week
+- **Fit score (free):** each person is scored out of 100 against your ideal customer, with the reasons shown
+- **Email outreach (Starter):** unlimited emails and up to three versions of each one
+- **LinkedIn automation (Growth):** 1 sender included, and $50 a month for each one more
+- **Website forms (Starter):** a submission creates the person and company, and goes to the next rep in turn
+- **Call notes (AI add-on):** from Zoom, Google Meet and Teams transcripts, with no bot in the call
+- **API and webhooks (Starter):** events such as contact.created and opportunity.stage_changed for n8n or your own code
 
 **Pros**
 
-- **One tool covers several jobs:** Lead data, outreach and the CRM come together, so there's no sync to build between them.
-- **Little setup knowledge needed:** You describe what you want in plain words, which suits a founder without a GTM engineer.
+- **Four kinds of tool on one bill:** Lead data, signals, outreach and the CRM come together, so there's no sync to build between them.
+- **No GTM engineer needed:** You type what you want and check the first results, which suits a founder or a first sales hire.
 - **Adding people is cheap:** Growth is $69 for the whole team, and only those who use the AI agent add to the bill.
 
 **Cons**
 
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
-- **No phone dialer:** Teams that sell mainly by phone will need another tool.
-- **Signals and LinkedIn need Growth:** Starter, at $19, covers email from one inbox and has no market signals, website visitors or LinkedIn automation.
+- **Less control over research:** You can't build a table where each column looks up a new question, as you can in Clay.
+- **Signals and LinkedIn need Growth:** Starter covers email from one inbox and has no market signals, website visitors or LinkedIn automation.
+- **Three sending inboxes at most:** That's about 300 emails a day. Instantly is made for far more.
 - **A newer product:** HubSpot has been around much longer, so use the trial on real prospects.
 
-Choose Omniscient if you're a small team selling to businesses by email, LinkedIn and video calls. Five people pay $169 a month on Growth with the AI agent for everyone. If you want deep custom research, Clay gives you more control, and if most of your buyers arrive through a demo form, Default is built for that. You can read more about [the CRM side here](/product/agentic-crm/).
+Choose Omniscient if you're a small team selling to businesses by email, LinkedIn and video calls. A team of five pays $169 a month for Growth and the AI agent for everyone, or $109 if two of them run the prospecting. If you want deep custom research, Clay gives you more control, and if most of your buyers arrive through a demo form, Default is built for that. Omniscient has no dialer, so a team that sells mainly by phone should compare Outreach.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-gtm-tools&start=crm
@@ -149,7 +172,7 @@ Here are Clay's main features:
 - **CRM sync costs more:** It starts on Growth, at $446 a month billed yearly or $495 monthly.
 - **It needs a builder:** Someone has to design the tables and workflows, and keep them running.
 
-Clay is a strong choice if you have a person who can own it and a specific idea about which companies to look for. If you'd rather type a request and get a list to review, Omniscient or Unify will take less setup.
+Clay is a strong choice if you have a person who can own it and a specific idea about which companies to look for. If you'd rather type a request such as "heads of operations at Ohio freight companies" and get a list to review, Omniscient or Unify will take less setup.
 
 ### 3. Apollo
 
@@ -569,7 +592,7 @@ If an AI agent drafts your emails, read the first 20 yourself. You'll spot uncle
 
 **5. Save the result in one place.** Record the signal, the reply and the next step on the person's CRM record. In three months, that tells you which signal brought in customers.
 
-Most tools let you draw these rules as a workflow. This example handles a proposal, and the pattern is the same: something happens, you wait, then the next step depends on whether they replied.
+Most tools let you draw these rules as a workflow. This example from Omniscient handles a proposal, and the pattern is the same: something happens, you wait, then the next step depends on whether they replied. For the warehouse campaign, you'd change the start to "a person is added", add the people from your short list, and make the email above the first step.
 
 ![An Omniscient workflow that starts when a deal moves to Proposal, waits 3 days, then notifies the owner if there was a reply or sends an email if there wasn't](/assets/blog/product/workflow.webp "A trigger, a wait and a check for a reply")
 
@@ -594,7 +617,7 @@ Add a second signal once the first has brought in a few good conversations. That
 
 Start from the part of your work that needs the most help:
 
-- **You need customers and don't have a CRM:** [Omniscient](/) covers the list, the outreach and the records.
+- **You need customers and don't have a CRM:** [Omniscient](/) builds the list, sends the emails from your mailbox and keeps the deals.
 - **You have a GTM engineer:** Clay for data, with n8n to connect the rest.
 - **You want to try outbound for free:** Apollo or Unify, both with a free plan.
 - **People come to you through content:** HubSpot, and Default once demo requests become hard to handle.
@@ -620,7 +643,7 @@ A: GTM tools are software for go-to-market work: finding buyers, contacting them
 Q: What is a GTM agent?
 A: It's an AI agent that takes on part of your go-to-market work. You give it a goal, such as finding companies that match your best customers, and it plans the steps and brings back results. Most teams start by approving each list and message.
 Q: What are the best AI GTM tools for a small team?
-A: Omniscient if you want lead data, outreach and a CRM together, Apollo if you want to begin for free, and Unify if you already have a CRM. Clay is excellent too when someone on the team likes to build.
+A: Omniscient if you want hiring signals, lead data, outreach and a CRM for one team price, Apollo if you want to begin for free, and Unify if you already have a CRM. Clay is excellent too when someone on the team likes to build.
 Q: What's the difference between a CRM and a GTM platform?
 A: A CRM keeps your contacts, conversations and deals. A GTM platform also helps you find buyers and reach them. Some products do both, so check which jobs are included in the plan you're considering.
 Q: How many GTM tools do you need?
@@ -628,5 +651,5 @@ A: One or two is enough to begin. You need a way to find and contact people, and
 ```
 
 ```cta
-Find your next customers and keep every conversation in Omniscient. Start free with the CRM and 25 contacts.
+Describe your ideal customer in Omniscient and get a first list with verified work emails. Start free with the CRM and 25 contacts.
 ```

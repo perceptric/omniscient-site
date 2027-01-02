@@ -142,11 +142,31 @@ Sales Navigator is LinkedIn's paid search tool for sellers. It can filter compan
 
 ### Omniscient
 
-**[Omniscient](/)** is an agentic CRM with company data built in. When you save a company, its [industry, size and location fill in](/product/clean-data/), and every value shows its source. You can also start from the size: ask for "software companies in Berlin with 20 to 100 people" and [get a list](/product/find-leads/).
+**[Omniscient](/)** is an agentic CRM, which is a shared customer record with an AI agent, called Otto, built in. It can show a company's size while you're on its website, fill it in on your records, and search for new companies by size. Here's how the first aid trainer could use each one.
 
-![Asking Omniscient for a list of leads by role, place and company size](/assets/blog/product/otto-find-leads.webp "Describe the company size you want in Omniscient, and it builds the list")
+#### Check one company from its website
 
-Plans start at $19 a month for the whole team, with 100 new contacts a month. It suits teams that want company data, outreach and deals in one system. If you only need to check a few companies a month, the free sources above are enough.
+Open the company's site with the Chrome extension on. The side panel shows its industry, number of people and location, along with anyone you already know there. In the example below, a robotics company has 85 people, so it's clearly over the trainer's limit of 50. The extension is part of the free plan.
+
+![A robotics company's website with the Omniscient side panel open, showing 85 people, the industry, the location and one saved contact](/assets/blog/product/extension-company.webp "The employee count beside the company's own website")
+
+#### Keep the number current on saved companies
+
+Each company in the CRM has an Employees field. When Otto finds a newer figure in an email, a call or on the company's site, it can suggest the change next to the old one. Here, a record says 420 and the suggestion says 450. You press the check mark to save it or the X to dismiss it.
+
+![The Employees field on a company in Omniscient with 420 saved and 450 suggested, with a check mark and an X](/assets/blog/product/field-suggestion.webp "A newer employee count, waiting for a yes or no")
+
+The field's history shows who changed it and when, which covers the "month" part of the advice above. For the source, you can add a text field named Size source and type "team page, Dec 2026".
+
+#### Sort a list of 80 companies
+
+Import the 80 companies from a CSV, add a filter for Employees over 50, and save it as a view called "Over 50 people". The 13 that are too close to call can have their own view for 45 to 60 people, so you know which ones to phone.
+
+You can also start from the size. Ask Otto for "HR managers at manufacturers in Kentucky with 50 to 200 employees" and it [builds a list](/product/find-leads/) of people at companies in that range. It shows 8 first, so you can check the sizes before the full list.
+
+![Otto in Omniscient answering a request for operations leaders at logistics companies with 200 to 2,000 employees, with 48 leads found](/assets/blog/product/otto-find-leads.webp "Company size is part of the sentence you type")
+
+The CRM and the extension are free, with 25 new contacts in total. Paid plans start at $19 a month for the whole team, with 100 new contacts a month. Every plan has one lead list for your ideal customer, where company size is one of the settings. Otto's suggestions and the searches you type are $20 more for each person who uses it. If you only need to check a few companies a month, the free sources above are enough.
 
 Company size is an estimate for most private firms, and that applies to every tool, Omniscient included. Use the figure to filter your list, and check the companies that matter most by hand.
 

@@ -141,56 +141,73 @@ Choose Freshdesk if you want solid ticketing at a fair price and don't need sale
 
 ### 3. Omniscient
 
-- **Best for:** Account managers who look after a smaller number of large customers
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Account managers who each look after a smaller number of business customers
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 connected inbox. Growth is $69 with 3 inboxes. The AI agent, which writes the answers and briefs below, costs $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM for B2B teams. It isn't a help desk, and it has no tickets or live chat. It's here for a different kind of service: looking after perhaps 100 business customers who each expect you to know their account well.
+[Omniscient](/) is an agentic CRM for B2B teams. It keeps synced emails, meetings, notes and deals on the customer's record, and its AI agent, Otto, reads that history to answer questions, prepare you for calls and draft replies.
 
-For that work, the full history matters more than a queue. You can ask its AI agent, Otto, a question such as "what did we agree on the last call?" It looks through your emails and calls and gives an answer with its source:
+It isn't a help desk, so there are no tickets, queues or live chat. It's included here for account managers with perhaps 30 to 100 customers each, where good service means remembering what was promised and replying to the right person.
 
-![Otto answering what was agreed with a customer, with the source for each point](/assets/blog/product/otto-what-they-agreed.webp "What was agreed with a customer, and what's still open")
+#### Answers from a customer's full history
 
-Before each meeting, you also get a one-page brief on who's coming, what they need and which questions are still open:
+Say a customer calls and asks when their second site goes live. You'd open Ask Otto and type "What did Brightline agree to on the last call?" The answer below gives the start month, the order of the three cities and the two things the customer is still waiting for. It also offers to save the next step, which you accept with Confirm.
 
-![A brief in Omniscient before a call, with the customer's history and open questions](/assets/blog/product/meeting-prep.webp "A brief to read before a customer call")
+![Otto answering what Brightline agreed to on the last call, with the rollout dates, the open items and a Confirm button for the next step](/assets/blog/product/otto-what-they-agreed.webp "An answer from the call, with the next step ready to save")
 
-If you work from Gmail, the Chrome extension shows who's in an email and opens their history next to it.
+This works across emails, calls and notes, and each answer names its source, so you can read the original before you repeat it to the customer.
 
-![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "The people in an email, with their records beside it")
+#### Emails that need an answer
 
-Here are Omniscient's main features:
+Omniscient sorts incoming mail as Lead, Customer, Pitch, Notification or Other, and marks threads waiting on your side with "Needs reply". Filter for Customer and Needs reply, and you have the day's list of people to write to.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+This works for the mailboxes you connect, up to 1 on Starter and 3 on Growth for the whole team. Each thread opens with its company, its deal and everyone involved at the top. From there, you can ask Otto to draft the reply. It uses the thread and your Knowledge, which is where your team saves documents such as product facts and standard answers.
+
+![An email thread open in Omniscient, with the company, the opportunity and three people listed above the messages](/assets/blog/product/email-thread.webp "The company, deal and people sit above the conversation")
+
+#### Accounts that need a call
+
+Every company has a Health field, a Last touch date and a Next meeting date. To find customers you haven't spoken to recently, filter Companies by Relationship "Customer", then sort by Last touch. Save that as a shared view, and the whole team can work from it.
+
+Pulse shows the same accounts on one map and lists the ones that need attention at the side. In this example, there are 14 accounts, and Sundial Foods is the one to call.
+
+![The Pulse map in Omniscient with 14 accounts as dots and Sundial Foods listed under Needs you](/assets/blog/product/pulse-map.webp "Fourteen accounts, with the one that needs a call listed on the right")
+
+#### A short brief before each review
+
+Before a quarterly review, Otto writes a one-page brief: why you're meeting, who's coming, where things stand, open items and questions to ask. If a colleague normally runs that account, you can step in with the facts you need.
+
+![A prep brief for a customer meeting, with who is coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A brief for a customer review, ready to read before the call")
+
+#### If you already have a help desk
+
+Zendesk, Intercom, Freshdesk, Front, Gorgias and Zoho Desk can be connected. You could ask Otto to look up a customer's open tickets before a renewal call, for example. Tickets don't copy themselves onto the company record, so your support team would still work in the help desk.
+
+Here are Omniscient's main features for customer teams, with the plan each one needs:
+
+- **Shared customer records (free):** one timeline of emails, meetings, notes and files, with your own fields
+- **Saved views (free):** table, board, calendar and list, with filters such as "Customers not contacted this quarter"
+- **Email and calendar sync (Starter):** Gmail, Outlook and other mailboxes, with up to a year of history, from 1 inbox or 3 on Growth
+- **Workflows (Starter):** notify the owner in the app and in Slack when a customer's Health changes, for example
+- **Website forms (Starter):** each submission creates the person and company, and the owner gets an email
+- **Ask Otto (AI add-on):** sourced answers, typed or by voice
+- **Call notes (AI add-on):** a summary and next steps from Zoom, Google Meet or Teams transcripts
+- **New customers (free):** a lead list that follows your ideal customer, with 25 contacts in total, 100 a month on Starter or 1,000 on Growth
 
 **Pros**
 
-- **Easy handovers:** Emails, meetings and notes are on one timeline, so a new account manager can take over with the full history.
-- **Less preparation:** Briefs and call notes are written for you.
-- **Answers with sources:** You can open the email or call behind each point before you repeat it to a customer.
-- **Finds new customers too:** Lead lists and email outreach are on both plans.
+- **Easier handovers:** A new account manager can read the synced emails and every meeting note on day one.
+- **Answers you can check:** Otto names the email or call behind each point.
+- **Free access for the rest of the team:** Everyone can log in for the plan price, and only the people who use Otto need the add-on.
+- **Works beside your help desk:** You can look up tickets from six common support tools without leaving the chat.
 
 **Cons**
 
-- **No help desk tools:** There are no tickets, live chat or knowledge base.
-- **Higher price for a team:** At $169 a month for five, on Growth with the AI agent for everyone, it's the highest price in the table above. Answers and briefs need that agent, so the $19 Starter plan alone won't cover this kind of work.
+- **No help desk tools:** There are no tickets, reply-time targets, live chat or public help center.
+- **Three connected inboxes at most:** Growth reads 3 mailboxes for the whole team, so in a team of five, two people would add notes about their emails by hand.
+- **No phone line:** You'd need a separate tool for calls, and call notes only cover online meetings or files you upload.
+- **Most of the service value is in the add-on:** Answers, briefs and drafts bring five people on Growth to $169 a month, which is the highest price in the table above.
 
-Consider Omniscient if you manage long relationships with business customers and want new ones as well. For an online shop, or any team that handles a high number of short requests, choose one of the help desks here.
+Omniscient suits a team that looks after long business relationships and wants to win new ones too. Five people pay $69 a month on Growth, $169 if everyone uses Otto, or $119 on Starter with Otto for all. For an online shop or any team with a high number of short requests, Freshdesk or Zendesk will serve you far better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-customer-service&start=crm
@@ -581,7 +598,7 @@ If support and sales look after the same customers, HubSpot is the best place to
 
 For a growing support department with chat and phone, compare Zendesk. If you'd like something that works like normal email, try Help Scout, and if most questions come through chat, look at Intercom.
 
-If you have fewer customers and each one expects you to know their whole history, take a look at [Omniscient](/).
+If you have fewer customers and each one expects you to know their whole history, take a look at [Omniscient](/). You can ask it "What's still open with this customer?" before a call and get an answer from the emails and meeting notes. It has no tickets, so it works best beside a help desk or for teams that don't need one.
 
 A practical next step is to connect one support address to your top two choices and handle a week of real requests in each. You'll soon see which one your team finds easier. We hope this helps you give your customers quicker, better answers.
 
@@ -603,5 +620,5 @@ A: Yes, it works well for simple questions that come up often. Freshdesk include
 ```
 
 ```cta
-See every customer's full history before you reply. Start free in Omniscient with the CRM and 25 contacts.
+See every email, meeting and note with a customer before you reply. Start free in Omniscient with the CRM and 25 contacts.
 ```

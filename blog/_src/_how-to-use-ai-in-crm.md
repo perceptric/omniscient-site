@@ -46,7 +46,7 @@ A summary can hide important details, so ask for the customer's own words.
 
 A summary may say she's "interested". The quote may say "not before the roof is paid for". The second one tells you when to follow up and what the decision depends on.
 
-![A customer brief in Omniscient with facts underneath: next step, timeline and an open question, each with the exact words the customer used](/assets/blog/product/facts-with-quotes.webp "Facts about a customer in Omniscient, each with the sentence it came from")
+![A customer brief in Omniscient with three facts under it, a next step, a timeline and an open question, each with the exact words the customer used](/assets/blog/product/facts-with-quotes.webp "Facts about a customer in Omniscient, each with the sentence it came from")
 
 **Check:** open the email or call the quote came from. Do this the first few times, until you know how accurate the assistant is.
 
@@ -82,7 +82,7 @@ The limits at the end help the draft sound natural. Keep a short list of phrases
 
 You then accept or reject each suggestion. It keeps the deal current with much less typing, and the sentence behind each change makes it quick to review.
 
-![Suggested updates on a deal in Omniscient, each with the current value, the new value and buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
+![A deal in Omniscient with a suggested close date and a suggested next step under the current ones, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A new close date and next step, each waiting for a check mark or an X")
 
 **Check:** the close date. If a customer says "ideally by summer", the AI may turn that into June 1.
 
@@ -154,13 +154,24 @@ The prompts above need small changes from one assistant to another. Here's what 
 | HubSpot | [Breeze Assistant](https://knowledge.hubspot.com/ai/use-breeze-assistant) | Summarizes records and prepares you for meetings | All plans |
 | Close | [Chloe](https://help.close.com/feature-guide/chloe/chat) | Answers questions about your leads and drafts emails and texts | All plans |
 | Attio | Ask Attio | Answers questions about the records in your workspace | All plans, with monthly credits |
-| [Omniscient](/product/ask-ai/) | Otto | Answers from emails, calls and notes, with the quote and date | An add-on to either plan, at $20 a month for each person who uses it |
+| [Omniscient](/product/ask-ai/) | Otto | Answers from emails, calls and notes with the source, suggests deal changes, drafts replies, finds new leads | An add-on to Starter or Growth, at $20 a month for each person who uses it |
 
-Omniscient's assistant suits use cases 1, 2 and 6 particularly well. It shows the quote and date behind an answer, says when it doesn't know, and can make changes such as moving a deal to the next stage. Common jobs are also saved as skills, so you can type "/" and pick "Prep a meeting" without writing a prompt. The main drawback is that Otto costs extra. It's $20 a month for each person, with 1,000 AI credits, on top of a plan that starts at $19 for the whole team. HubSpot and Attio include an assistant on their free plans.
+In Omniscient, most of these jobs already exist as skills, which are saved instructions for the assistant. You type / in Ask Otto and pick one, so you don't have to keep the prompts in a document:
+
+- **Prep for a meeting** covers use case 1. It writes a one-page brief with why you're meeting, who's coming, what's open and what to ask Gloria.
+- **Draft an email** covers number 5. The draft uses the thread, the deal and your own price list, and you edit it before you send it.
+- **Find leads** covers number 9 for companies you don't know yet. "Property managers at companies with 50 to 200 employees in Chicago" returns 8 people to check, then the full list. Without the add-on, every plan still has one lead list that follows your ideal customer.
+- **Review the pipeline** and **Study closed deals** cover 7 and 11, and **Clean up data** covers 10.
+
+![The skill menu in Omniscient after typing a slash, with Renewal check and Weekly pipeline review under Your skills and Find leads, Research an account and Draft an email under System skills](/assets/blog/product/skill-picker.webp "Typing / opens the list, with your own skills above the ready-made ones")
+
+Use case 6 runs without a prompt. Say Gloria says on a Google Meet call, "We can sign once the roof is paid for in May." After the call, the deal shows a suggested next step and a later close date, with that sentence beside them, and you press the check mark or the X.
+
+The main drawback is that Otto costs extra. It's $20 a month for each person, with 1,000 AI credits, on top of a plan that starts at $19 for the whole team. A quick question takes 1 credit and a deep answer takes 20. HubSpot and Attio include an assistant on their free plans, so they're a cheaper place to try the prompts above.
 
 If your CRM already has an assistant, try these twelve prompts there before you consider moving. If it can show you its sources, it may already cover what you need.
 
-If you use an AI app such as Claude or ChatGPT, check whether your CRM can connect to it. Omniscient can, and you can then ask from there.
+If you use an AI app such as Claude or ChatGPT, check whether your CRM can connect to it. Omniscient can, on both paid plans: you paste its address into Claude, sign in, press Allow and choose what Claude may read or change. You can then type "What did Gloria at Harbour Court say about the second elevator?" in Claude and get the answer from your CRM.
 
 ## Conclusion
 

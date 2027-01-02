@@ -160,11 +160,19 @@ Most errors come from the data behind the forecast. Check these four first:
 
 Outdated amounts are simple to correct, as long as someone remembers to do it. A CRM, which is software that keeps your customers and deals in one place, can help with that part.
 
-[Omniscient](/product/meetings/), an agentic CRM for B2B teams, reads the notes from your calls and suggests a new amount, close date or next step for the deal. Each suggestion shows what the customer said, so you can check where it came from.
+[Omniscient](/product/meetings/) is an agentic CRM for B2B teams, and it can do the sums from methods 2 and 3 on your live deals.
 
-![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A suggested close date in Omniscient, based on what the customer said on a call")
+**By stage.** Open Edit stages and type your own rates: 20 for Inspection booked, 40 for Quote sent and 75 for Agreeing on terms. The forecast multiplies each deal's amount by the rate of its stage. With the 26 elevator deals above, it shows the same $105,000, and it changes as soon as a deal moves.
 
-The forecast is on both plans, which start at $19 a month for the whole team, and the AI agent is $20 for each person who uses it. That makes sense if your team has regular sales calls and many open deals. If you only have about ten deals, a spreadsheet is enough.
+![The Stages panel in Omniscient listing the stages from Lead to Lost with a win chance beside each one and a Save button](/assets/blog/product/edit-stages.webp "Each stage carries a win chance, which the forecast uses")
+
+**Deal by deal.** Each deal also has a Forecast field for your own judgment, with values such as Commit. Filter for those and compare the total with the weighted one. You can set a target for a month or a quarter, for one rep or the whole team, and see both against it.
+
+**Amounts and dates that stay current.** With the AI add-on, Otto, the built-in AI agent, reads your call notes and emails and suggests changes. Say a building manager tells you, "The board only approved two elevators this year." Otto suggests a lower amount and shows that sentence, and you accept it with a check mark. In the screenshot, a deal for $96,000 has a suggested close date four days earlier than the one on file.
+
+![A deal in Omniscient with a close date of December 22, a suggested close date of December 18 and a suggested next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A suggested close date, based on what was said on a call")
+
+The forecast and targets are on both paid plans, which start at $19 a month for the whole team, and the AI add-on is $20 for each person who uses it. That makes sense if your team has regular sales calls and many open deals. If you only have about ten deals, a spreadsheet is enough.
 
 ## Final thoughts
 
@@ -186,5 +194,5 @@ A: Once a month is a good rhythm for a small company. It also helps to look each
 ```
 
 ```cta
-Keep your deals up to date with what customers said on the call. Free for 14 days, no card needed.
+Keep your deals up to date with what customers said on the call. Start free with the CRM and 25 contacts.
 ```

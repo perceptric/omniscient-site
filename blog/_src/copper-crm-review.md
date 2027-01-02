@@ -37,7 +37,7 @@ There are two limits to know about before you start a trial:
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Copper | copper.com | A CRM built to work inside Google Workspace, for relationship-focused service businesses | [$23 per seat a month, billed yearly](https://www.copper.com/pricing) | Service businesses that live in Gmail
-Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them, and keeps your deals up to date | [From $19 a month for the whole team](/pricing/) | B2B teams that want help finding customers
+Omniscient | tryomniscient.com | An agentic CRM for Gmail and Outlook that finds new clients, emails them and writes up your calls | [From $19 a month for the whole team](/pricing/) | B2B teams that want help finding customers
 ```
 
 ## Who is Copper for?
@@ -223,7 +223,7 @@ Copper works well when clients keep coming back or referring others. It's a hard
 
 These four CRMs cover those gaps:
 
-- **Omniscient** finds new clients and works with Gmail and Outlook. Automated follow-ups start on its $19 plan, which covers the whole team.
+- **Omniscient** builds lists of new clients from a description and works with Gmail and Outlook. Automated follow-ups start on its $19 plan, which covers the whole team and connects 1 inbox.
 - **HubSpot** keeps sales and marketing in one database, which helps if both teams share the same contacts.
 - **Close** has calling on every plan, so it suits teams that sell by phone.
 - **folk** fits teams whose work comes from LinkedIn and WhatsApp. Email sequences are on Premium, at $48 a user a month billed yearly.
@@ -232,61 +232,69 @@ For a longer list, see the [best CRMs for startups](/blog/best-crm-for-startups/
 
 ### Copper vs Omniscient
 
-[Omniscient](/) is an agentic CRM, which means an AI agent called Otto does part of the work for you. That includes [finding new clients](/product/find-leads/), the main job Copper leaves to you.
 
-Here are Omniscient's main features:
+[Omniscient](/) is an agentic CRM for B2B teams that work in Gmail or Outlook. "Agentic" means an AI agent, called Otto, does part of the work, including [finding new clients](/product/find-leads/), the main job Copper leaves to you.
 
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### Working beside your inbox
 
-Like Copper, Omniscient has a panel that opens beside Gmail. It lists the people in the email you're reading, and a click opens their record:
+Copper's panel in Gmail is its best feature, so it's the first thing to compare. Omniscient's Chrome extension also opens next to an email. Below, it lists the two people in the message. Amara is already in the CRM, and Paul can be saved with one click. Opening Amara shows her past emails, her meetings and her open deal, and you can change the deal's stage or amount there.
 
-![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "The people in an email, beside your inbox")
+![The Omniscient side panel next to an open email in Gmail, listing two people, one in the CRM and one with a Save button](/assets/blog/product/extension-gmail.webp "Who you know in this email, and who's new")
 
-To find new clients, you describe a good one in a sentence, and Otto returns a list to choose from:
+Copper is closer to Gmail overall, with Google Contacts and Drive connected on every plan. Omniscient's pipeline is a separate web app, and the extension is installed from a downloaded file because it isn't in the Chrome Web Store yet.
 
-![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "Otto lists the matches, and you choose who to save")
+#### Email from Outlook as well
 
-Emails from Gmail or Outlook are filed under the right company. The list also shows whether the last message came from you or from them, so it's clear where a reply is due:
+If part of your company uses Microsoft 365, those mailboxes connect too. Threads from both are filed under the right company, and the list shows whether the last message was sent or received, so it's clear where a reply is due:
 
-![The Emails table in Omniscient showing the latest threads, whether the last message was sent or received, and the company each belongs to](/assets/blog/product/emails-list.webp "Every sales thread, matched to its company")
+![The Emails table in Omniscient showing the latest threads, whether the last message was sent or received, and the company each belongs to](/assets/blog/product/emails-list.webp "Sent or received, with the company for each thread")
 
-Otto writes your notes after a call and adds them to the deal, next to the emails and your next meeting:
+Starter connects 1 mailbox for the whole team and Growth connects 3. Copper works inside each person's own Gmail, so it's the easier choice if all nine people in an agency email clients.
 
-![A deal's activity in Omniscient: an upcoming meeting, an email from the customer and a past call with Otto's notes](/assets/blog/product/deal-timeline.webp "Emails, meetings and call notes on one timeline")
+#### New clients, then a follow-up
 
-All of it is kept in [Omniscience](/product/omniscience/), a memory your whole team shares. If you take over a client from a coworker, you can ask what they were promised and see the quote with its date. Otto also follows [skills](/product/skills/), which are set steps for each sales job.
+Say you run a design agency for food brands in California. You describe those founders once as your ideal client, and one lead list, on every plan, keeps adding people who fit. If you also want "Marketing directors at hotels in Oregon", the AI add-on lets you ask Otto for that list. A workflow then emails them from your address, waits 4 days, and sends a second message to those who haven't replied. In Copper, a series like this needs Business, at $99 a seat.
 
-[Omniscient has two plans](/pricing/), and each is one price for the whole team, billed monthly. Starter is $19 a month and Growth is $69. The AI agent is $20 for each person who uses it, so nine people on Growth who all use it pay $249. Growth connects up to 3 inboxes.
+#### From the first call to a retainer
 
-Those nine people would pay $531 a month on Copper Professional, which is $282 more. For its price, Omniscient covers the pipeline board, automated follow-ups, lead finding, call notes and a forecast. In Copper, automated follow-ups need Business, at $891 a month for nine people. If you only manage contacts and projects, Copper Basic is $207, and it has the project management that Omniscient lacks.
+The Agency and consulting setup gives you the stages Inquiry, Discovery call, Proposal sent, Negotiation and Signed. Clients have a Monthly retainer field, and a saved view lists Retainers ending in 60 days, so you can start the renewal talk early.
 
-Copper is stronger in other areas. Omniscient has no project management or bulk marketing email, and it's a newer product. This chart sums up the choice:
+After a call, Otto's notes go onto the deal between your emails and your next meeting. The timeline below shows that a customer's CFO will sign once a security questionnaire is answered:
+
+![A deal's activity in Omniscient: an upcoming meeting, an email from the customer and a past call with Otto's notes](/assets/blog/product/deal-timeline.webp "An email, a past call and the next meeting on one deal")
+
+If you take over a client from a coworker, ask Otto what they were promised. The answer comes from [Omniscience](/product/omniscience/), the team's shared memory, with the quote and its date.
+
+Here are Omniscient's main features for a team looking at Copper, with the plan each one starts on:
+
+- **Email and calendar sync (Starter):** Gmail, Outlook or another mailbox, with up to a year of history
+- **Pipeline board (free):** win chances, stage totals and won or lost deals
+- **Workflows (Starter):** follow-up emails, field changes and notices to the owner
+- **One lead list for your ideal client (free):** with 100 new contacts a month on Starter and 1,000 on Growth
+- **More lead searches (AI add-on):** up to 500 people each
+- **Call notes (AI add-on):** from Google Meet, Zoom or Teams transcripts
+- **[Skills](/product/skills/) (AI add-on):** set steps for a job, such as Wrap up a call
+- **Trash and field history (free):** restore a deleted client for 30 days, and see who changed a field
+- **CSV import (free):** up to 5,000 rows a file, so a longer contact list has to be split
+
+#### What it costs next to Copper
+
+[Omniscient has two plans](/pricing/), and each is one price for the whole team, billed monthly. Starter is $19 a month and Growth is $69. The AI agent is $20 for each person who uses it, so nine people on Growth who all use it pay $249.
+
+Those nine people would pay $531 a month on Copper Professional, which is $282 more. Automated follow-ups need Copper Business, at $891 a month for nine. If you only manage contacts and projects, Copper Basic is $207, and its project tools are more complete than the simple Projects records in Omniscient.
+
+Omniscient also sends no bulk marketing email, and it's a newer product with fewer reviews. This chart sums up the choice:
 
 ```graphic
 kind: rows
 # Copper Professional or Omniscient?
 > Five people a month: Copper Professional $295 billed yearly, Omniscient Growth with AI $169
 You run client projects after the sale | [~ Copper] | Project management comes with every plan
-Your next clients are people you don't know yet | [+ Omniscient] | Otto builds the lead list
+Your next clients are people you don't know yet | [+ Omniscient] | A lead list for your ideal client is on every plan
 You email 300 past clients at once | [~ Copper] | Omniscient has no bulk marketing email
 Half the company uses Outlook | [+ Omniscient] | It works with Gmail and Outlook
 You want your client calls written up | [+ Omniscient] | Call notes come with the AI add-on
+All five people email clients every day | [~ Copper] | Omniscient syncs 3 inboxes at most
 ```
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=copper-crm-review&start=crm)**
@@ -309,9 +317,9 @@ A: Yes. The Chrome extension shows client details next to each email, on every p
 Q: How many contacts can you store in Copper CRM?
 A: Up to 2,500 on Basic, up to 15,000 on Professional, and as many as you want on Business. Suppliers and past clients count too. If you're close to 2,500 already, check the price of Professional now, because one large import could take you over.
 Q: What CRM should you use if you need more than Copper's Gmail tools?
-A: Omniscient is a good fit if you need new clients. Otto finds leads, writes your outreach and call notes, and suggests deal updates, at $20 a month for each person who uses it. Plans start at $19 a month for the whole team. If you mainly want sales and marketing together, HubSpot may be the better pick.
+A: Omniscient is a good fit if you need new clients. You describe them once, and a lead list on every plan keeps adding people who fit. The AI agent adds more searches, email drafts and call notes, at $20 a month for each person who uses it. Plans start at $19 a month for the whole team. If you mainly want sales and marketing together, HubSpot may be the better pick.
 ```
 
 ```cta
-Find new clients and keep every conversation in one place. Start free in Omniscient with the CRM and 25 contacts.
+Find new clients, follow up from your own inbox and keep each call on the deal. Start free in Omniscient with the CRM and 25 contacts.
 ```

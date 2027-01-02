@@ -151,27 +151,36 @@ Once a week, open five deals at random and ask the owner of each one whether the
 
 A dashboard suits numbers you check every week. For a one-time question, such as which quotes over 5,000 haven't had a reply, asking an AI assistant can be quicker. In Attio you can use Ask Attio, or connect Claude or ChatGPT. On Ultra they can also run SQL over your data, which helps when the answer has to be exact.
 
-[Omniscient](/) is another CRM to consider if you prefer asking questions. It's an agentic CRM, which means an AI agent called Otto does part of the work for you. You can [ask Otto](/product/ask-ai/) about your deals in plain words and get an answer with the email or call behind each fact. Otto also suggests the next step and the close date from your conversations, which helps keep those fields up to date.
+### Asking about your pipeline in Omniscient
 
-![Otto listing the deals that need attention this week](/assets/blog/product/otto-deals-this-week.webp "Otto's answer to a question about which deals need attention this week")
+[Omniscient](/) is another CRM to consider if you prefer asking questions. It's an agentic CRM for B2B sales teams, which means an AI agent called Otto works on the same emails, calls and deals as your team. You [type a question to Otto](/product/ask-ai/) in the app, and the answer names the email or call it came from.
 
-If you find an outdated amount, you can correct it from your browser. Omniscient's Chrome extension shows the deal next to a LinkedIn profile.
+"Which quotes over $5,000 haven't had a reply?" gives you a list with amounts and close dates. A wider question, such as "Which deals need my attention this week?", adds what each buyer is waiting for:
 
-![A deal being edited in the Omniscient side panel, next to a LinkedIn profile](/assets/blog/product/extension-edit-deal.webp "Editing a deal in the side panel")
+![Otto listing three deals that need attention, worth $96,000, $64,000 and $36,000, and offering to set one amount to $48,000](/assets/blog/product/otto-deals-this-week.webp "Three deals with their amounts, close dates and reasons, and one amount to correct")
 
-Here are Omniscient's main features:
+In this answer, Otto also noticed that a buyer's last email asked for 80 more seats. Press Confirm, and the deal's amount changes from $36,000 to $48,000, so the pipeline total is right the next time you look.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+For the numbers you check every week, Omniscient uses saved views and a forecast. The board shows each stage's total, and you can see how many days a deal has been in its stage. The [forecast](/pricing/) multiplies each amount by the win chance you set for that stage, and compares it with a monthly or quarterly target for each rep or team.
 
-The main thing to weigh is the plan, since asking about deals, deal updates and the forecast all start on Omniscient's Pro. If your team or board wants detailed charts with trends and targets, Attio Pro is the stronger choice for reporting.
+![Deals by stage in Omniscient, with 2 deals worth $37,000 in Lead, $172,000 in Discovery, $27,000 in Demo and $78,000 in Proposal](/assets/blog/product/pipeline-board.webp "Open pipeline by stage, with the count and total at the top of each column")
+
+If you find an outdated amount while you're on LinkedIn, you can correct it there. The free Chrome extension shows the deal beside the person's profile, with its stage, amount, close date, next step and owner.
+
+![A $57,600 deal being edited in the Omniscient side panel, with buttons for its stage and fields for the amount, close date and next step](/assets/blog/product/extension-edit-deal.webp "A correction made beside the profile goes straight to the deal")
+
+Here are Omniscient's main features for pipeline reporting:
+
+- **Stage totals, days in stage and weighted amounts (free):** on the board and in tables
+- **Saved views and exports (free):** up to 30 filters, with CSV, Excel or JSON downloads of the records themselves
+- **Forecast and targets (Starter):** by rep or team, each month or quarter
+- **Outreach reports (Starter):** sent and replied counts for each email in a workflow
+- **Questions and reports from Otto (AI add-on):** each person has 1,000 credits a month, and a quick question takes 1
+- **Suggested deal updates (AI add-on):** close dates and next steps from emails and calls, with the quote
+
+Starter is $19 a month and Growth is $69, both for the whole team, and Otto adds $20 a month for each person who uses it. A sales manager who's the only one asking questions would bring Starter to $39.
+
+If your team or board wants detailed charts with trends and funnels on one dashboard, Attio Pro is the stronger choice for reporting. Omniscient fits better when the problem is outdated fields, or when you also need to find and contact new customers.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=attio-reporting&start=crm

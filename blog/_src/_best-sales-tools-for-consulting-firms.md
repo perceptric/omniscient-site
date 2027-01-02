@@ -61,40 +61,69 @@ Loopio | loopio.com | RFP answers | [Custom, through sales](https://loopio.com/p
 
 ### 1. Omniscient
 
-- **Best for:** Firms that want new clients from outside their own network
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Consulting firms that want clients from outside their own network, and partners who share one view of every relationship
+- **Pricing:** [Starter is $19 a month](/pricing/) for the whole firm, with 1 inbox and 100 new contacts. Growth is $69 with 3 inboxes, 1,000 contacts and LinkedIn, and the AI agent is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM, which means it's a customer database with an AI agent that does part of the business development for you. The agent is called Otto, and you give it work in ordinary sentences.
+[Omniscient](/) is an agentic CRM for B2B sales teams. A CRM is a shared record of the people you know, what you discussed and the work you might do together. "Agentic" means an AI agent, called Otto, does part of the business development: it finds people who match your practice, drafts the first emails and prepares you for each call.
 
-Say your firm helps manufacturers cut inventory. You could ask for "supply chain directors at manufacturers with 200 to 1,000 people in Ohio and Michigan" and get a list with work emails. Omniscient also shows companies that are hiring for related roles. An open job for a supply chain manager can mean there's a problem and nobody to solve it yet.
+#### Building a list around one problem you solve
 
-Otto drafts the emails, you edit them so they sound like you, and they go out from your own address. If someone replies, the follow-ups stop and the conversation is saved on their record. Before your call, you get a page with who's coming and what to ask.
+The best searches name the person who owns the problem. Say your firm helps manufacturers cut inventory. You'd ask Otto for "Supply chain directors at manufacturers with 200 to 1,000 employees in Ohio and Michigan", pick a list of 50, and check the first 8 people it finds. Press Good fit on those you'd want to meet, then save the full list as "Inventory, Great Lakes".
 
-![A prep brief in Omniscient with the reason for the meeting, notes on two attendees, open items and three questions to ask](/assets/blog/product/meeting-prep.webp "What to read in the five minutes before a client call")
+Each person comes with a job title, a company and a verified work email. Otto leaves out current clients, and it won't count anyone whose email can't be verified toward your monthly contacts.
 
-Here are Omniscient's main features:
+These typed searches are part of the AI add-on. Without it, each plan still includes one lead list that follows the ideal customer you describe, so a firm with one practice area can keep meeting supply chain directors on Starter alone.
 
-- **Lead lists:** more than 800 million professionals, searched in plain words
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email and LinkedIn steps:** in one sequence, with LinkedIn done for you or by hand
-- **Meeting notes:** written from Google Meet, Zoom and Teams transcripts
-- **Pipeline and custom fields:** such as practice area, day rate or contract end
-- **Chrome extension:** save people from LinkedIn while you're reading their profile
+Growth adds searches by open jobs. "Manufacturers in Ohio hiring a supply chain manager in the last 30 days" gives you companies that have the problem and haven't filled the seat, each with the job post attached. An interim project is a natural thing to offer them.
+
+#### Reading the history before a partner calls
+
+Once an inbox is connected, up to a year of email and meetings is filed under the right person and company. If a colleague advised the same manufacturer last spring, you'll see those threads on the company's page, unless the colleague set that mailbox to private.
+
+With the AI add-on, a one-page brief is ready up to a day before each meeting. It covers why you're meeting, who's coming, where things stand, open items and questions to ask. For a first call with a supply chain director, that means you'd walk in knowing what they wrote back to your email and who else has joined the invitation.
+
+![A prep brief in Omniscient for a Lumen Health expansion review, with the reason for the meeting, notes on two attendees, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "The same five headings appear before every client meeting")
+
+#### Stages and fields for client work
+
+Open Settings, then General, and press "Set up an industry". The Agency and consulting setup adds the stages Inquiry, Discovery call, Proposal sent, Negotiation and Signed. Deals get Services and Start date, and clients get Client type, Monthly retainer and Lifetime value. There's also a Projects object with Status, Health and Due date, so you can see what you've already sold next to what you hope to sell.
+
+One saved view is called "Retainers ending in 60 days". For a firm that lives on retainers, opening it each Monday is a simple way to start the next conversation early. Day rate isn't in the setup, so you'd add that yourself as a currency field.
+
+![Settings in Omniscient with a Set up an industry button, and switches for showing Companies, People and Opportunities in the sidebar](/assets/blog/product/industry-setup.webp "The setup button adds stages and fields you can edit afterward")
+
+#### Turning the discovery call into the next step
+
+Otto writes notes from your Google Meet, Zoom or Teams transcript: a short summary, the facts that came up, and who does what next. You can come back later and ask, "What did they agree to on the last call?" The answer lists what was settled and what's still open, then offers to save the next step on the deal. That's useful when you sit down to write the proposal two days later.
+
+![A question to Otto about what Brightline agreed to, answered with the agreed points, what's still missing and a next step to confirm](/assets/blog/product/otto-what-they-agreed.webp "Ask what was agreed before you write the scope")
+
+Here are Omniscient's main features for a consulting firm:
+
+- **Agency and consulting setup (free):** the stages, client fields and Projects object described above
+- **Chrome extension (free):** save a former client from LinkedIn and see when their title has changed
+- **Email outreach (Starter):** follow-ups from your own address that end when someone replies or books a meeting
+- **Booking link on interested replies (AI add-on):** your Calendly or Google Calendar link goes out about 3 minutes after a yes
+- **A lead list for your ideal client (free):** it fills with up to 25 people in all on Free, 100 a month on Starter or 1,000 on Growth
+- **Two more lead-finding agents (AI add-on):** for other practice areas, and each brings 10 to 100 people a day, and waits for your approval if you like
+- **LinkedIn steps (Growth):** requests and messages in the same workflow as your emails, sent by the system or by you
+- **Claude and ChatGPT connection (Starter):** ask about a client's history while you draft a deck in Claude
 
 **Pros**
 
-- **It keeps going when you're busy:** With the AI add-on, two agents go on looking for people who fit while you're with a client.
-- **Everyone sees the relationship:** A partner can read what a colleague discussed last spring before calling the same company.
-- **Partners don't add to the plan price:** Starter is $19 and Growth is $69 a month for the whole firm, including people who log in twice a month.
+- **Business development continues during projects:** Your lead list keeps filling and follow-ups keep going while the team is on site.
+- **Relationships belong to the firm:** A partner can read what a colleague discussed last spring before calling the same company.
+- **Pipeline and projects share one database:** You can check who ends an engagement in May before you promise June to a new client.
+- **Occasional users are free to add:** A partner who logs in twice a month doesn't change the $19 or $69.
 
 **Cons**
 
 - **No proposals or e-signatures:** You'd use Qwilr from this list for that.
-- **No project or time tracking:** Once the work is won, delivery needs its own tool.
-- **No newsletters:** beehiiv is the better place to publish.
-- **The AI is charged per person:** Otto is $20 a month for each user. If referrals keep you fully booked, folk is a simpler way to stay in touch.
+- **No time tracking or billing:** The Projects object holds dates and status, so hours and invoices need another tool.
+- **Three inboxes at most:** On Growth, a firm with six partners has to choose which three mailboxes to connect.
+- **Ready-made lists need a clear niche:** If you can't name the job title that buys from you yet, interview past clients first.
 
-Omniscient fits a firm that can handle more clients and doesn't know where to find them. LinkedIn [doesn't permit unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), and your profile is part of your reputation, so sending those messages by hand is the safer choice.
+Omniscient fits a firm that can handle more clients and doesn't know where to find them. A solo consultant pays $89 a month for Growth with Otto, and a firm of eight where three people use it pays $129. If referrals keep you booked, folk is a simpler way to stay in touch, and if you sell through RFPs, HigherGov or Loopio deserves the budget first. LinkedIn [doesn't permit unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), and your profile is part of your reputation, so sending those messages by hand is the safer choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-tools-for-consulting-firms&start=crm
@@ -486,7 +515,7 @@ A follow-up can be short and kind:
 
 > Hi Sam, I kept thinking about the Tuesday deliveries you mentioned. If the late trucks are mostly from one depot, the first option might be all you need. Would Thursday at 10 work to go through it?
 
-If you use Omniscient, a workflow can wait three days, check whether they've replied, and send your next message in the same thread if they haven't.
+In Omniscient, that follow-up can start when you drag the deal to Proposal sent. The workflow waits three days and checks for a reply from Sam. If there is one, the deal's owner gets a notification. If there isn't, the message above goes out in the same thread, with Sam's name filled in from {{first_name}}. In the picture, the stage is called Proposal.
 
 ![A workflow in Omniscient that waits three days after a deal reaches Proposal, then tells the owner about a reply or sends a follow-up in the same thread](/assets/blog/product/workflow.webp "The follow-up waits for a reply before it sends anything")
 
@@ -507,7 +536,7 @@ That's $1,860 a year. At $2,000 a day, it costs less than one billed day. You ca
 
 ## Which sales tools should your consulting firm choose?
 
-- **Referrals have dried up:** Start with [Omniscient](/) to meet companies outside your network.
+- **Referrals have dried up:** Start with [Omniscient](/), and search for the job title that owns the problem you solve.
 - **You know plenty of people and lose touch with them:** folk will help you keep the habit.
 - **Your clients are large companies:** Add Sales Navigator, and apply to Catalant if you work alone.
 - **You have strong opinions and like to write:** beehiiv first, then ScoreApp once you have readers.
@@ -525,7 +554,7 @@ These guides may help next:
 
 ```faq
 Q: What are the best AI tools for consultants?
-A: Claude helps with drafts and research, Granola takes meeting notes, thinkcell's AI Suite builds slides, and Omniscient finds new clients and writes the first emails. Start with the job that takes the most unpaid time each week.
+A: Claude helps with drafts and research, Granola takes meeting notes, thinkcell's AI Suite builds slides, and Omniscient's agent builds a list from a sentence such as "supply chain directors at Ohio manufacturers" and writes the first emails. Start with the job that takes the most unpaid time each week.
 Q: How do consultants get leads?
 A: Most begin with people they know, then add one more source. That could be a newsletter, talks, a self-assessment, or short emails to companies with a clear reason to need help. Ten careful messages a week is a good, manageable start.
 Q: Can we put client information into AI tools?

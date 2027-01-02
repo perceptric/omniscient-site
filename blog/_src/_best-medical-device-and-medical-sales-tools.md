@@ -117,37 +117,63 @@ MedScout suits teams that want strong data without much training. Compare it wit
 ### 3. Omniscient
 
 - **Best for:** Reaching administrators, supply chain managers and distributors
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, covering 1 inbox. Growth is $69 and covers 3, with LinkedIn added. Otto, the AI agent, is a separate $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM with contact search, outreach and follow-up built in. Its AI agent, Otto, finds people from a plain description, drafts the emails and updates the record after each reply.
+[Omniscient](/) is an agentic CRM with contact search, outreach and follow-up built in. Its AI agent, Otto, finds people from a plain description, drafts the emails and suggests changes to the record after a call or reply. In medical sales, it covers the business side: the administrator who approves a trial, the supply chain manager who negotiates the price, and the distributor who carries your line.
 
-It helps with the business side of a medical sale. You could ask for "administrators at ambulatory surgery centers in Ohio and Indiana" or "owners of orthopedic distributors with fewer than 50 employees". Those people work by email, and they're often the ones who decide whether a trial goes ahead. For surgeons, start with a claims tool, since Omniscient doesn't know who performs which procedure.
+#### Finding administrators and distributors
 
-If you sell through independent distributors, you can keep each one as a company, with the owner, type of relationship and yearly revenue in view:
+Ask for "administrators at ambulatory surgery centers in Ohio and Indiana", or "owners of orthopedic distributors in the Southeast with fewer than 50 employees". Otto shows 8 people first, and your marks tell it which ones are right. Those people work by email, and they're often the ones who decide whether a trial goes ahead.
 
-![The companies list in Omniscient, with columns for domain, owner, relationship and yearly revenue](/assets/blog/product/companies-list.webp "Label each company as a customer, prospect or partner, which works well for distributors")
+For surgeons, start with a claims tool, since Omniscient doesn't know who performs which procedure. You can bring that tool's export in as a CSV and keep annual cases as a number field on each person.
 
-Here are Omniscient's main features:
+![The People table in Omniscient with names, work emails, job titles such as IT Director and Head of Procurement, and each person's company](/assets/blog/product/people-list.webp "Administrators, procurement leads and surgeons can share one list, with the hospital in the Company column")
 
-- **Verified business contacts:** 1,000 new ones a month on Growth, or 100 on Starter
-- **Email sequences:** sent from your own Gmail or Outlook, ending when someone replies
-- **LinkedIn steps:** by hand or automatic. LinkedIn [forbids unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so by hand is the safer choice
-- **Call notes:** from Google Meet, Zoom and Teams transcripts
-- **Custom fields:** committee date, contract status or trial stage
+#### Managing distributors and the accounts they cover
+
+If you sell through independent distributors, keep each one as a company with Relationship set to Partner. Add a relation field, which links one record to another, so each hospital shows the distributor that covers it. Filter hospitals by distributor before a quarterly call, and you'll have every account in that territory on one screen.
+
+![The companies list in Omniscient, with columns for domain, owner, relationship and yearly revenue, and labels for Customer, Prospect and Partner](/assets/blog/product/companies-list.webp "Label each company as a customer, prospect or partner, which works well for distributors")
+
+#### Following a product from trial to approval
+
+No medical device setup is included, so you'd name the stages by hand: Intro, In-service, Trial, Value analysis, Contract and Approved. Value analysis is the committee that compares a new product's cost and results with what the hospital uses now. Add fields for Committee date, Trial end date and Contract status, and require Committee date before a deal enters Value analysis.
+
+After a call with a supply chain manager on Zoom or Teams, Otto might suggest a next step such as "Send the cost comparison before March 9", next to the line "We meet on March 9, and we need the numbers before then." You press the check mark to save it.
+
+![A deal in Omniscient with a suggested close date and a suggested next step, each ringed and followed by a check mark and an X](/assets/blog/product/suggested-updates.webp "Suggestions wait under the field until you accept or dismiss them")
+
+#### Following up through a long approval
+
+A workflow can start when a deal moves to Value analysis, wait 10 days, and check whether your contact has replied. If they haven't, it sends a short email in the same thread asking if the committee needs anything else. An out-of-office reply pauses it until the day after they're back.
+
+Here are Omniscient's main features for a medical sales team, with the plan each one needs:
+
+- **One contact list (every plan):** follows your main buyer, such as surgery center administrators, until the plan's contacts are used
+- **Typed searches (AI add-on):** further lists for supply chain managers or distributor owners
+- **Verified business contacts:** 100 new ones a month on Starter, or 1,000 on Growth
+- **Email sequences (Starter):** sent from your own Gmail or Outlook, ending when someone replies
+- **LinkedIn steps (Growth):** by hand or automatic. LinkedIn [forbids unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so by hand is the safer choice
+- **Call notes (AI add-on):** from Google Meet, Zoom and Teams transcripts, or a recording up to 500 MB
+- **Custom fields and required fields (free):** committee date, contract status or trial stage
+- **Mobile numbers:** found on request, and each one uses 10 contacts
+- **Roles and field permissions (Starter):** decide who on the team can see or edit contract prices
 
 **Pros**
 
-- **Good for the people around the surgeon:** You can reach a whole buying group.
+- **Good for the people around the surgeon:** You can reach a whole buying group, from the administrator to purchasing.
+- **Distributors and hospitals are linked:** A relation field shows who covers each account.
 - **One price for the whole team:** Search, email and CRM don't need three contracts, and your distributor managers can all log in.
-- **Long approvals don't get forgotten:** A workflow can follow up in the same email thread when nobody has replied.
+- **Long approvals keep moving:** A workflow follows up in the same email thread when nobody has replied.
 
 **Cons**
 
 - **No claims or procedure data:** Pair it with MedScout, AcuityMD or Alpha Sophia.
 - **No case or inventory tracking:** Movemedical does that.
 - **It isn't made for patient information:** Keep those details in the systems your company has approved.
+- **No map for a day of visits:** Badger Maps plans routes, and you can export a list of accounts for it as a CSV.
 
-Omniscient is a good fit for a small device company or distributor that needs meetings with administrators and partners. If your day is mostly in the operating room, begin with targeting data.
+Omniscient is a good fit for a small device company or distributor that needs meetings with administrators and partners. Five people pay $169 a month on Growth with the AI agent for all of them, or $109 if two use it. If your day is mostly in the operating room, begin with targeting data from AcuityMD or MedScout. If a hospital won't let your reps in yet, symplr Access or GHX Vendormate comes first.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-medical-device-and-medical-sales-tools&start=crm
@@ -491,13 +517,15 @@ Then write to the administrator while you're asking the surgeon for time. A shor
 
 Expect each approval to take months. Save the committee date, what they asked for and who asked, because you'll want all three when you return.
 
-![A timeline in Omniscient with meetings, an email and call notes from one deal](/assets/blog/product/deal-timeline.webp "Meetings, emails and notes together, for when the committee meets again")
+In Omniscient, the surgeon, the administrator and the supply chain manager can all sit on one deal. Each email, meeting and note is listed by date. If the committee postpones your product from March to June, you can read what each person asked for the first time.
+
+![A timeline in Omniscient with an upcoming meeting, an email and call notes from one deal](/assets/blog/product/deal-timeline.webp "Meetings, emails and notes together, for when the committee meets again")
 
 ## Which medical sales tools should you start with?
 
 - **You're a new rep with no budget:** Open Payments, the NPI Registry and HubSpot's free plan.
 - **You run a funded device company:** AcuityMD or MedScout, tested on the same ten surgeons.
-- **You need administrators and distributors:** [Omniscient](/), with a claims tool beside it.
+- **You need administrators and distributors:** [Omniscient](/) to find them by title and state, with a claims tool beside it for surgeons.
 - **You're testing a new market:** Alpha Sophia.
 - **You sell to whole health systems:** Definitive Healthcare.
 - **You visit practices all day:** Badger Maps.

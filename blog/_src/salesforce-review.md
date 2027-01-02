@@ -41,12 +41,12 @@ Deal scoring and coaching insights from calls | Core, $195 | [- $1,170]
 note: Pro Suite and Core are billed yearly.
 ```
 
-Later in the review, you'll also see how Salesforce compares with Omniscient, a CRM built for smaller B2B teams.
+Later in the review, you'll also see how Salesforce compares with Omniscient, a CRM for smaller B2B teams that charges one price for the whole team.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Salesforce | salesforce.com | A sales platform you can shape to almost any process | [Free Suite at $0, Starter Suite at $25 per user a month](https://www.salesforce.com/sales/pricing/) | Growing and large companies with someone to set it up
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | Small B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM with a lead database, outreach, and an AI agent that suggests deal updates | [From $19 a month for the whole team](/pricing/) | Small B2B teams that want one CRM for the whole sales motion
 ```
 
 ## Who is Salesforce for?
@@ -219,39 +219,37 @@ If you'd prefer something quicker to set up and easier to change yourself, these
 - **HubSpot** suits companies where marketing brings in most of the customers, because both teams share one database. Forecasting starts on Sales Hub Professional, at $90 to $100 per seat a month depending on how you pay, plus a $1,500 onboarding fee.
 - **Attio** is a good choice if you want custom objects without a dedicated admin. They start on Pro, which is $495 a month for six people, billed yearly.
 - **Pipedrive** works well for teams that want a simple visual pipeline. A forecast view comes with Growth, its second plan.
-- **Omniscient** fits B2B teams that want help finding customers as well as managing deals. It's covered in the next section.
+- **Omniscient** fits B2B teams that want help finding customers as well as managing deals. Custom objects, the forecast and API access come with its $19 plan for the whole team. It's covered in the next section.
 
 For more choices, see the [Salesforce alternatives for startups](/blog/salesforce-alternatives-for-startups/) and the [best AI CRMs](/blog/best-ai-crm/). The [HubSpot CRM review](/blog/hubspot-crm-review/) goes deeper on that option, and there's a guide to [what an agentic CRM is](/blog/agentic-crm/) if the term is new to you.
 
 ## Salesforce vs Omniscient
 
-Salesforce gives you a platform to build on. [Omniscient](/) is an agentic CRM that covers the whole sale in one product, with an AI agent called Otto that finds leads and handles much of the record keeping.
+Salesforce gives you a platform to build on. [Omniscient](/) is an agentic CRM for B2B sales teams, which means the lead database, outreach, pipeline and an AI agent called Otto come in one product that's ready to use.
 
-Choose Salesforce if you need territories, commission plans or a heavily customized setup, since Omniscient can't be shaped that far. For a small B2B team without an admin, Omniscient is the simpler choice.
+Choose Salesforce if you need territories, commission plans, approval processes or a heavily customized setup, since Omniscient can't be shaped that far. For a small B2B team without an admin, Omniscient is the simpler choice.
 
-Here are Omniscient's main features:
+Here are Omniscient's main features for a team weighing it against Salesforce, by plan:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+- **Custom objects (free):** up to 50, with linked records, formulas and totals
+- **Pipelines (free):** several of them, with required fields and a win chance for each stage
+- **Field history (free):** who changed an amount or close date, and when
+- **Forecast and targets (Starter):** by rep or team
+- **Workflows (Starter):** up to 50 steps each, including emails, waits, branches and field updates
+- **API, webhooks and MCP (Starter):** connect your own software, or Claude, ChatGPT and Cursor
+- **A lead list (every plan):** new people who fit your ideal customer, 25 in total on Free, 100 a month on Starter and 1,000 on Growth
+- **LinkedIn steps and website visitors (Growth):** LinkedIn from 1 account, and the companies on your site
+- **Typed lead searches, call notes and deal suggestions (AI add-on):** for each person who uses Otto
 
-The Chrome extension shows how it reduces typing. When a rep saves someone from LinkedIn, the title, company and work email are filled in on the new record:
+### Setup without an admin
 
-![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "A new contact with the details filled in")
+Omniscient has 10 industry setups. In Settings, General, press Set up an industry, and it adds the objects, fields, stages and saved views for that kind of business. The software setup has a second pipeline for renewals, with the stages Upcoming, In talks and Renewed, and a view called Renewals in the next 90 days.
+
+You can then add what's missing. For the security review described earlier, open Data model, create the object, and add fields for the reviewer, the date and the result. Each field has a type, such as date, person or select, and a New field button is all it takes to add another.
+
+![The Companies object in Omniscient's data model, listing fields such as Relationship, Health, ARR and Plan with their data types and a New field button](/assets/blog/product/data-model.webp "Fields on the Companies object, which anyone with the right role can edit")
+
+The difference shows with stricter rules. A stage in Omniscient can require a field before a deal moves in, but it can't route a deal to your legal team for approval, as Salesforce can from Core.
 
 ### Deal updates after a call
 
@@ -265,25 +263,33 @@ say: We still want to go ahead. ==Let's do 20 units now, and the other 20 can wa
 set: Amount | $40,000 | $20,000
 ```
 
-It writes up the call as well, with a summary and next steps for each side:
+You press the check mark to save the new amount, and the weighted total changes with it. Otto writes up the call as well. These notes come from a Google Meet transcript, and they list what was learned and what each person agreed to do:
 
-![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a Google Meet call")
+![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a Google Meet call, with the next steps by person")
 
 ### Questions about any customer
 
-Emails, meetings and calls all go into [Omniscience](/product/omniscience/), a memory your whole team shares. You can ask what a customer agreed to and see the source, which is helpful when an account changes hands:
+Emails, meetings and calls all go into [Omniscience](/product/omniscience/), a memory your whole team shares. Say a rep hands the Brightline account to a colleague. The colleague asks what Brightline agreed to, and sees the start date, what the customer will send, and the two things the CFO needs before signing:
 
-![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Asking Otto what a customer agreed to")
+![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with a button to save the next step](/assets/blog/product/otto-what-they-agreed.webp "An account handover, answered from the last call")
 
-There are also [skills](/product/skills/) for larger jobs, such as researching an account or reviewing your pipeline.
+There are also [skills](/product/skills/) for larger jobs. Review the pipeline looks at your open deals and what each one needs next. Qualify a deal scores one on MEDDPICC, a checklist of questions for complex sales, and suggests a question for each gap.
+
+### Finding new customers
+
+If you don't have a list of leads yet, you can build one in the same place. Every plan has one lead list: you say which titles, industries, company sizes and places you sell to, and matching people are added until your contacts are used.
+
+For more lists, use the AI add-on. In Ask Otto, type "IT directors at school districts in Ohio with 200 to 2,000 employees". Otto searches 808 million professionals, shows 8 to check, and builds a list with verified work emails. You save it, add it to a workflow, and the emails go out from your own mailbox.
 
 ### Omniscient's limits
 
-Omniscient has no phone dialer and no bulk marketing email. LinkedIn automation needs the Growth plan, and the AI agent is a separate $20 a month for each person who uses it. It's also a much newer product than Salesforce, with a shorter track record and a far smaller choice of apps and partners.
+Growth connects 3 inboxes for the whole team, and Starter connects 1. A team of six where everyone emails customers would have three people without a synced mailbox. There's no phone dialer and no bulk marketing email. LinkedIn automation needs the Growth plan, and the AI agent is a separate $20 a month for each person who uses it.
+
+It's also a much newer product than Salesforce, with a shorter track record and a far smaller choice of apps and partners. It connects to about 100 apps, which look things up or send data on request, with no background sync.
 
 ### Which one costs less?
 
-[Omniscient](/pricing/) has one price for the whole team, billed monthly, and the AI agent is $20 for each person who uses it. For six people who all use it, that's $189 a month on Growth, which connects up to 3 inboxes. Here's how it compares for different needs:
+[Omniscient](/pricing/) has one price for the whole team, billed monthly. For six people who all use the AI agent, that's $189 a month on Growth. Here's how it compares for different needs:
 
 - **A basic CRM with call summaries:** Salesforce is $150 a month on Starter Suite. Omniscient's Starter plan with the AI agent for all six is $139, so the two are close.
 - **A forecast:** Omniscient costs less, since Salesforce needs Pro Suite, at $600 a month.
@@ -304,7 +310,7 @@ Salesforce is hard to match for a larger company with a detailed process and an 
 
 The cases to think over carefully are in between. Write down the three features you can't sell without, then find the lowest edition that has all of them. If that's Pro Suite or Core and nobody on your team has time to manage the system, compare a lighter CRM before you sign for a year.
 
-For small B2B teams that want more customers, [Omniscient](/) is a good place to start, because [lead finding](/product/find-leads/) is part of both plans. Whichever way you lean, use the free trial with a few real deals. A week of your own work will show you quickly whether it fits. Good luck with your decision!
+For small B2B teams that want more customers, [Omniscient](/) is a good place to start. Every plan has [a lead list](/product/find-leads/) that follows your ideal customer, and with the AI agent you can ask for others in one sentence. Whichever way you lean, use the free trial with a few real deals. A week of your own work will show you quickly whether it fits. Good luck with your decision!
 
 ```faq
 Q: How much does Salesforce CRM cost?
@@ -316,7 +322,7 @@ A: They were renamed. Enterprise is now Core at $195 per user a month, Unlimited
 Q: Is Salesforce good for small businesses?
 A: It can be. Starter Suite is $25 per user a month and includes sales, service, marketing, Slack and an AI assistant. If you need quotes, a forecast, custom objects or your own automations, the price rises to $100 for Pro Suite.
 Q: What is an easier CRM to start with than Salesforce?
-A: Omniscient is a good option for small B2B teams. Its AI agent finds leads, prepares you for meetings and suggests deal updates, for $20 a month for each person who uses it, on top of a plan from $19 for the whole team. If you want sales and marketing together, look at HubSpot.
+A: Omniscient is a good option for small B2B teams. A lead list, custom objects, workflows and a forecast come with its $19 plan for the whole team. Its AI agent runs extra lead searches, writes meeting briefs and suggests deal updates, for $20 a month for each person who uses it. If you want sales and marketing together, look at HubSpot.
 ```
 
 ```cta

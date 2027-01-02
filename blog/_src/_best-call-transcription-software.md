@@ -525,33 +525,43 @@ A simple question works well: "Is it okay to record this, so the details are rig
 
 A transcript of a 40-minute call is long, and few people read one twice. What you usually need is much shorter: what was promised, by when, and what's still worrying the customer.
 
-A CRM can pull that out for you. Omniscient isn't in the list above because it has no phone line and doesn't record calls. It works with the text afterwards. You can bring in calls from Zoom, Google Meet or a notetaker, or upload a file, and Otto, its AI agent, picks out those points with the sentence behind each one. It then drafts the follow-up email. [Call notes](/product/calls-email-intelligence/) come with Omniscient's AI add-on, at $20 a month for each person who uses it. The CRM starts at $19 a month for the whole team:
+Most of the tools above write a summary of each call. The remaining work is to get three or four facts out of that summary and onto the customer's record, where the rest of your team will look for them.
 
-![Notes from a call in Omniscient](/assets/blog/product/call-notes.webp "What was promised and what's next, with the quotes")
+### How to turn a transcript into a CRM record in Omniscient
 
-Before your next call, the Chrome extension shows your past conversations beside the person's LinkedIn profile:
+Omniscient is an agentic CRM, which means an AI agent does part of the record keeping for your sales team. It has no phone line and doesn't transcribe live calls, so it isn't in the list above. It starts from the text one of these tools gives you. The agent, Otto, reads that text and writes [call notes](/product/calls-email-intelligence/), as part of the AI add-on at $20 a month for each person who uses it.
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Your history with one person, in the side panel")
+**Add the transcript.** There are three ways in, depending on how you talk:
 
-Here are Omniscient's main features:
+- **Video meetings:** Otto uses the transcript made by Google Meet, Zoom or Microsoft Teams, with no extra bot in the call.
+- **Notetakers:** summary emails from Otter, Fireflies, Fathom and tl;dv are matched to the meeting they belong to.
+- **Phone calls:** export the transcript from Quo, Dialpad or another phone app as .txt, .vtt or .srt and upload it. A recording of up to 500 MB works too.
 
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+**Check the notes against the facts that matter.** Say you sell office furniture, and the call was the fifty-chair order from earlier. The notes would hold the order and the side door in the summary, "delivery on May 15" under what was learned, and "send the order confirmation" as your next step. The accuracy advice above still applies, because Otto works from the words in the transcript. If "fifty" was heard as "fifteen", correct it here before it reaches the order.
+
+![Omniscient's notes page for a 30-minute planning call, made from a Google Meet transcript, with What we learned and Next steps](/assets/blog/product/call-notes.webp "The label at the top right says which transcript the notes came from")
+
+**Save the facts to the deal.** Otto suggests a value for the stage, amount, close date or next step when the call mentions one, and shows the customer's sentence with it. A check mark saves the value and an X removes the suggestion. You can also add a field of your own, such as Delivery date, and set it to Suggest, so Otto offers a value for it from later calls and emails.
+
+**Ask instead of rereading.** A month later, when someone asks what was agreed, you type the question. In the answer below, Otto lists the start city, the number of drivers and what's still unsigned, then offers to save the next step with a Confirm button.
+
+![Otto's answer to "What did Brightline agree to on the last call?", with two agreed points, what is still open and a next step to confirm](/assets/blog/product/otto-what-they-agreed.webp "A question about one call, answered from its notes")
+
+**Write the follow-up while it's fresh.** Ask for "a short confirmation of the order, the delivery date and the side door". Otto drafts it from the call, and you check the figures, then send it from Omniscient or open it in Gmail. The customer now has the details in writing as well.
+
+![An email draft by Otto with a price for 80 more seats and answers to two questions, above an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft uses the customer's questions and your own price list, and you edit it before it goes")
+
+If you work from transcripts every week, these are the features to look at:
+
+- **Meeting briefs (AI add-on):** one page before the next call, with open items and questions to ask
+- **Your own fields (free):** text, number, date, select and more, each set to Off, Suggest or Fill when empty once you have the AI add-on
+- **Files and notes on each record (free):** the company's timeline keeps emails, meetings, notes and files in date order
+- **Email sync (Starter):** past mail from 1 week to 1 year back, from 1 inbox on Starter and 3 on Growth for the whole team
+- **API and webhooks (Starter):** for a developer who wants to post notes from a phone system that has no export
+
+There are two limits to plan for. A connected phone app such as Aircall or Dialpad doesn't copy its calls onto your records in the background, so phone transcripts need the upload. And Omniscient isn't the place to store or replay audio clips, so keep the original in your call app.
+
+One person pays $39 a month for Starter with the AI add-on, and three people pay $79. If you only need to search old conversations, the free plans of Fathom or Fireflies already do that.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-call-transcription-software&start=crm
@@ -582,5 +592,5 @@ A: It depends on where you and the other person are. Some places need everyone's
 ```
 
 ```cta
-Bring in your call transcripts, and Otto drafts the follow-up. Start free in Omniscient with the CRM and 25 contacts.
+Upload a call transcript to Omniscient, and Otto writes the notes, the next step and a follow-up draft. Start free with the CRM and 25 contacts.
 ```

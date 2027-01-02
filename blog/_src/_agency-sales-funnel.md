@@ -150,15 +150,17 @@ If you're fully booked, keep the conversations going and be open about it. "We c
 
 A spreadsheet with names, next steps and dates works well until you have about 15 open conversations. Beyond that, follow-ups become easier to miss, especially when the person who sells is also working on client projects. That's a good time to look at a CRM.
 
-**[Omniscient](/for/agencies/)** is an agentic CRM for B2B teams, and it can help an agency with three parts of this funnel:
+**[Omniscient](/for/agencies/)** is an agentic CRM for B2B teams: a shared record of your clients and deals, with an AI agent called Otto that helps find new ones. For the web agency above, it would cover the Tuesday outreach, the Thursday follow-ups and the list of open offers.
 
-- **Building the outreach list:** You describe the kind of client you want, and it finds matching people with work emails.
-- **Following up:** Emails go out from your own mailbox, and they stop when someone answers.
-- **Staying in touch with past clients:** It notices when a contact changes jobs, which could be a reason to get back in touch.
+**Finding the 15 schools a week.** You type "Heads of admissions or marketing at private schools in Massachusetts and Connecticut with 50 to 500 employees". Otto shows 8 people first, and you mark each one Good fit or Not a fit. Then it builds the full list with job titles and verified work emails. Sixty people a month fits inside Starter's 100 new contacts.
 
-Lead lists and email outreach are on both plans. Starter is $19 a month and Growth is $69, and each price covers your whole agency. The AI agent, Otto, is an add-on at $20 a month for each person who uses it. Omniscient doesn't manage projects or track hours, so you'd keep a separate tool for those. If you have a handful of clients and work only through referrals, a spreadsheet and the referral email above will cover what you need.
+![A lead search in Omniscient for heads of operations at Midwest logistics companies, with 48 leads found and six of them listed by name, title and company](/assets/blog/product/otto-find-leads.webp "A one-sentence search works the same way for schools as it does for the logistics companies here")
 
-![A list of people in Omniscient with their email, job title and company](/assets/blog/product/people-list.webp "People in Omniscient, with their email, job title and company")
+**Following up.** You write the first email and two reminders, set the waits between them, and add the list to a workflow. The emails go out from your own mailbox on weekdays. If a head of admissions replies or books a call, the remaining reminders stop for that person.
+
+**Seeing your ten conversations.** In Settings, "Set up an industry" has an option for agencies and consulting. It gives you a pipeline with the stages Inquiry, Discovery call, Proposal sent, Negotiation and Signed, and it adds fields for Services and Start date to each deal. On Monday, you open the board and see which $28,000 offers are still in Proposal sent, and how long each has been there. Omniscient also checks saved people for job changes every month, so you'll know when a past client moves to another school.
+
+Starter is $19 a month for your whole agency, with one connected inbox. Growth is $69, with three inboxes and 1,000 new contacts a month. Both plans include one lead list that follows your ideal client, so if private schools are the only group you sell to, that list can bring in your 60 people a month. Searches you type to Otto, like the one above, are part of the AI add-on, at $20 a month for each person who uses it. One person selling on Starter with Otto pays $39. The agency setup also adds a Projects list with a status and a due date, but Omniscient doesn't track hours, so you'd keep your project tool. If you have a handful of clients and work only through referrals, a spreadsheet and the referral email above will cover what you need.
 
 ## Conclusion
 

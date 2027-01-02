@@ -56,13 +56,13 @@ These are the best CRMs that work with Slack:
 
 ```tools
 Tool | Domain | Ask it a question | Change a deal from Slack | Starting price
-Omniscient | tryomniscient.com | Yes, in any channel | In the app | [From $19 a month for the whole team](/pricing/)
 Attio | attio.com | Yes | Yes | [$0 for 3 seats](https://attio.com/pricing)
 HubSpot | hubspot.com | Thread summaries | Yes | [$0 for 2 users](https://www.hubspot.com/products/sales)
 Nutshell | nutshell.com | Not listed | Yes | [$13/user/month](https://www.nutshell.com/pricing)
 Streak | streak.com | Not listed | Yes | [$49/user/month](https://www.streak.com/pricing)
 Salesforce | salesforce.com | Depends on the plan | Depends on the plan | [$25/user/month](https://www.salesforce.com/sales/pricing/)
 monday CRM | monday.com | Not listed | Adds items and updates | [$17/seat/month on Standard](https://mondaycrm.ai/pricing)
+Omniscient | tryomniscient.com | No, in the app | No, in the app | [From $19 a month for the whole team](/pricing/)
 Clarify | clarify.ai | Sends summaries | Not listed | [$0 with 1,000 credits](https://www.clarify.ai/pricing)
 Pipedrive | pipedrive.com | Not listed | Not listed | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Copper | copper.com | Not listed | Not listed | [$59/seat/month on Professional](https://www.copper.com/pricing)
@@ -71,66 +71,7 @@ Capsule | capsulecrm.com | Not listed | Not listed | [$0 for 2 users](https://ca
 
 "Not listed" means the company's Slack page doesn't mention it.
 
-### 1. Omniscient
-
-- **Best for:** Teams that keep asking each other for updates in Slack
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
-
-[Omniscient](/) is an agentic CRM that covers the whole sale, from finding leads to closing deals. In Slack, you can type "@Omniscient where are we with Harborview?" and get the deal's stage, the last thing the customer said and what's still open.
-
-The answers come from your team's synced emails and call transcripts. That means it can tell you about yesterday's call even if the rep hasn't written it up.
-
-You can ask broader questions as well, such as which deals need attention this week. The same answer is available in the app:
-
-![Otto answering which deals need attention this week](/assets/blog/product/otto-deals-this-week.webp "Ask which deals need attention, in the app or in Slack")
-
-Each answer links to its source. If a teammate isn't sure a customer agreed to a two-year term, they can open the email or call and confirm it:
-
-![Otto explaining what a customer agreed to, with links to the email and the call](/assets/blog/product/otto-what-they-agreed.webp "An answer with the email and the call behind it")
-
-Omniscient can also post when a deal moves to a new stage. In Gmail, its Chrome extension shows who's in an email and opens their record beside it:
-
-![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "Who's in the email, and which of them your team already knows")
-
-Here are Omniscient's main features:
-
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
-
-**Pros**
-
-- **Questions answered in the channel:** Anyone on the team can ask about a customer without opening the CRM.
-- **Sources attached:** Each answer links to the email or call behind it, so it can be checked.
-- **Alerts included:** Stage changes can be posted to Slack at no extra cost.
-
-**Cons**
-
-- **Answers need the AI add-on:** Otto is $20 a month for each person who uses it, on top of a plan.
-- **No deal changes from Slack:** You update the deal in the app.
-- **Answers are visible to the channel:** Think about who's in it before you ask about price or terms.
-
-Choose Omniscient if "where are we with them?" is a daily question for your team. On Growth, with the AI agent for everyone, five people pay $169 a month. If you only want won-deal alerts, Nutshell costs less, at $13 a user. To move deals from Slack itself, choose Attio or Nutshell.
-
-```try
-Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-slack&start=crm
-```
-
-### 2. Attio
+### 1. Attio
 
 - **Best for:** Startups that like building their own workflows
 - **Pricing:** Free for three seats, then Plus is $40 a month with one seat and $35 for each extra, billed yearly
@@ -168,7 +109,7 @@ Here are Attio's main features:
 
 Attio offers the most Slack features at a low price. Five people on Plus pay $180 a month. You'll need someone who enjoys setting up workflows to get the best from it. Without that person, Nutshell is quicker to put in place.
 
-### 3. HubSpot
+### 2. HubSpot
 
 - **Best for:** Teams with long Slack threads
 - **Pricing:** Free for two users, then from $20 per seat a month
@@ -207,7 +148,7 @@ Here are HubSpot's main features:
 
 If your company already uses HubSpot, the Slack app is well worth turning on. Five seats on Starter cost $100 a month. If you're choosing a new CRM mainly for Slack, Attio lets you ask questions as well as update records.
 
-### 4. Nutshell
+### 3. Nutshell
 
 - **Best for:** Small sales teams that want to update leads from Slack
 - **Pricing:** Starts at $13 per user a month, billed yearly
@@ -244,7 +185,7 @@ Here are Nutshell's main features:
 
 Nutshell is the best value here for everyday updates. Five people pay $65 a month on Foundation. If your team wants to ask questions in plain language, look for a tool with an assistant in Slack, such as Attio.
 
-### 5. Streak
+### 4. Streak
 
 - **Best for:** Gmail teams that want to update deals from Slack
 - **Pricing:** Pro is $49 per user a month and Pro+ is $69, both billed yearly
@@ -281,7 +222,7 @@ Here are Streak's main features:
 
 Streak is a natural choice if your team works in Gmail and talks in Slack. Five people pay $245 a month on Pro. Nutshell also lets you update leads from Slack at a lower price, so compare the two if you don't need a CRM inside your inbox.
 
-### 6. Salesforce
+### 5. Salesforce
 
 - **Best for:** Larger sales teams with an admin
 - **Pricing:** Starter Suite is $25 per user a month, Pro Suite is $100 billed yearly
@@ -319,7 +260,7 @@ Here are Salesforce's main features:
 
 Salesforce is a good choice for a big team, or one that expects to be big soon. Five users pay $125 a month on Starter or $500 on Pro Suite. A small team will be up and running sooner with one of the lighter tools here.
 
-### 7. monday CRM
+### 6. monday CRM
 
 - **Best for:** Teams that also run projects on monday.com
 - **Pricing:** Standard is $17 per seat a month, billed yearly, and that's the first plan with Slack
@@ -351,6 +292,83 @@ Here are monday CRM's main features:
 - **At least three seats:** Plans start from three users, so one or two people pay for more than they need.
 
 monday CRM makes sense if your company already uses monday.com and wants sales in the same place. Five people pay $85 a month on Standard. If you only need a CRM that works well with Slack, Attio and Streak let you do more from a message.
+
+### 7. Omniscient
+
+- **Best for:** Teams that want one morning post in Slack and a few well-chosen deal alerts
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with Slack and 1 inbox included. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 a month for each person who uses it
+
+[Omniscient](/) is an agentic CRM for B2B sales teams. It files emails and meetings on the right company and deal, and its AI agent, Otto, answers questions, writes call notes and suggests updates inside the app.
+
+Its Slack connection only posts. Your team gets a digest each weekday morning and the alerts you build in workflows, all in one channel. To ask about a customer or change a deal, you open Omniscient.
+
+#### Get the team's day at 8 AM
+
+An owner or admin goes to **Settings, Notifications**, presses **Add to Slack** and picks the channel. From then on, the team digest arrives there each weekday at 8 AM, in the workspace owner's time zone. It lists the day's meetings, the emails to answer and the deals that need attention.
+
+![The Digests settings in Omniscient, with options for a personal email digest and a team digest in Slack that shows as connected](/assets/blog/product/slack-digest.webp "The Slack digest is switched on here, next to the personal email version")
+
+Say Harborview's renewal call is at 2 PM and their last email is still unanswered. Both appear in the post, so the account owner can reply before the call. Each person can also get a digest of their own by email.
+
+#### Post an alert when a deal needs someone
+
+Alerts come from the **Notify owner** step in a workflow. You write the message, and it appears in the app and in your Slack channel. For a team of five, these three are a sensible start:
+
+- **A win:** when a deal moves to Won, post "Harborview signed. Onboarding can start."
+- **No reply:** when a deal moves to Proposal, wait 5 days, check for a reply, and post only if there isn't one.
+- **A missed meeting:** when a customer doesn't attend, ask the owner to offer a new time.
+
+The workflow below also starts at Proposal and waits 3 days. If the customer replied, the owner is notified. If not, a follow-up email goes out in the same thread:
+
+![A workflow in Omniscient that starts when a deal reaches Proposal, waits 3 days, checks for a reply, then notifies the owner or sends an email](/assets/blog/product/workflow.webp "The owner hears about it only when the customer has answered")
+
+Because a workflow can wait and check first, the channel gets a message when there's something to do, and not for every small change.
+
+#### Answer "where are we with them?" in the app
+
+When that question comes up in Slack, someone opens **Ask Otto** in Omniscient and types or says it. Otto reads the synced emails, meetings and call notes, and names the source of its answer. You can then paste the reply into the Slack thread.
+
+Here, someone asked what a customer agreed to on the last call. Otto lists two points, says who still has to sign, and offers to save the next step with **Confirm**:
+
+![Otto answering "What did Brightline agree to on the last call?" with two points, who signs, and a card to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Asked in the Omniscient app, where the next step can be saved with Confirm")
+
+#### Prepare the weekly deal review
+
+If the morning digest shows several deals that need attention, ask Otto "Which opportunities need attention this week?" before your meeting. This answer names three deals worth $96,000, $64,000 and $36,000, with what each customer is waiting for.
+
+![Otto's answer to which opportunities need attention this week, with three deals, their amounts and what each customer is waiting for](/assets/blog/product/otto-deals-this-week.webp "Three deals that close soon, with the reason each one is on the list")
+
+Here are Omniscient's main features for a Slack team:
+
+- **Team digest in Slack (Starter):** meetings, emails to answer and deals that need attention, at 8 AM on weekdays
+- **Notify owner step (Starter):** your own message in the app and in Slack when a deal moves, a meeting is missed or a reply doesn't come
+- **Personal email digest (Starter):** the same kind of summary for one person, each weekday
+- **Ask Otto (AI add-on):** sourced answers in the app, typed or by voice
+- **Email and calendar sync (Starter):** conversations filed on each deal, with 1 inbox connected or 3 on Growth
+- **Call notes (AI add-on):** written from the transcript of a Zoom, Meet or Teams call
+- **Suggested deal updates (AI add-on):** a new date, amount or next step with the customer's sentence beside it
+- **Pipeline board (free):** your own stages, days in each stage and a weighted total
+- **Lead finding (free):** one list that follows your ideal customer, with 25 contacts on Free, 100 a month on Starter and 1,000 on Growth
+
+**Pros**
+
+- **One post covers the morning:** Meetings, unanswered emails and deals that need attention arrive together, which keeps the channel readable.
+- **Slack works without the AI add-on:** A team on Starter gets the digest and the alerts for $19 a month.
+- **Alerts can wait and check:** A workflow can hold the message until a set number of days pass without a reply.
+- **You write the alert:** The message can tell the owner what to do next, as well as what happened.
+
+**Cons**
+
+- **You can't ask questions inside Slack:** Otto only answers in the Omniscient app. Attio answers when you tag it in a channel.
+- **You can't change a deal from Slack:** Attio, HubSpot, Nutshell and Streak all let you do that from a message.
+- **Everything goes to one channel:** You can't send wins to #wins and quiet deals to #deals-stuck.
+- **Asking Otto costs extra:** It's $20 a month for each person who uses it, which adds $100 for a team of five.
+
+Choose Omniscient if a morning digest and a few alerts are all you need in Slack, and you'd also like a CRM that finds leads and writes call notes. For five people, Starter is $19 a month with the digest and alerts, Growth is $69, and Growth with the AI agent for all five is $169. To ask questions or move deals from Slack itself, choose Attio, or Nutshell if you only need the deal updates.
+
+```try
+Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-slack&start=crm
+```
 
 ### 8. Clarify
 
@@ -528,9 +546,9 @@ Then copy that line into the CRM. When the customer asks about the discount next
 
 If you want to ask questions and make changes from Slack, start with Attio, which is free for three people. Nutshell is the best value for simple updates, and Streak suits teams that work in Gmail. If you already use HubSpot, turn on its Slack app before you look at anything new.
 
-For a team that mostly needs quick, reliable answers about customers, consider [Omniscient](/). It reads your emails and calls, so the answers reflect what was said.
+If one post at 8 AM and a few alerts are enough, consider [Omniscient](/). The digest lists the day's meetings, emails to answer and deals that need attention. Questions about a customer are answered in its app, so it isn't the one to pick if you want to ask them in Slack.
 
-To decide between two, connect both to a test channel and ask each the last three customer questions your team asked in Slack. The replies will show you which one understands your deals. We hope it saves your team a lot of searching.
+To decide between two, connect both to a test channel for a week. If they answer questions in Slack, ask each the last three your team asked there. Otherwise, check whether the alerts told people what to do next. We hope it saves your team a lot of searching.
 
 These posts go deeper on some of the options:
 
@@ -550,5 +568,5 @@ A: Look at who's in each channel first, because everyone in it can see the answe
 ```
 
 ```cta
-Ask "where are we with them?" in Slack and get an answer with its sources. Start free in Omniscient with the CRM and 25 contacts.
+Get your meetings, unanswered emails and deals that need attention in Slack at 8 AM each weekday. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -37,9 +37,9 @@ Take extra care with the last point. A customer who already knows someone at you
 
 Then write down the three questions you most need answered. If the conversation drifts, those are the ones to come back to before time runs out.
 
-On days with several calls, software can do this research for you. Omniscient, an agentic CRM, prepares a page like this before each meeting:
+On days with several calls, software can do this research for you. [Omniscient](/product/meetings/) is an agentic CRM for B2B teams, and its AI agent, Otto, writes a page like this up to a day before each meeting. It answers most of the list above: who's coming and what their job is, how you got here, and whether a colleague has emailed or met them before. It ends with questions to ask, which you can replace with your own three.
 
-![A prep brief in Omniscient listing why the meeting is happening, who's coming, where things stand, open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A meeting brief in Omniscient: who's coming, where things stand and three questions to ask")
+![A prep brief in Omniscient listing why the meeting is happening, who is coming, where things stand, open items and three questions to ask](/assets/blog/product/meeting-prep.webp "Who is coming, where things stand and three questions to ask")
 
 ## What should happen in the 30 minutes?
 
@@ -183,9 +183,15 @@ Send it within the hour, while the details are fresh for both of you. Keep it to
 
 Your contact may well forward this to their manager, so write it so that someone who missed the call can follow it.
 
-The follow-up is easy to put off when you have three calls in a row. [Omniscient](/product/meetings/) can prepare it from the Zoom, Google Meet or Teams transcript. You get notes and next steps after the call, plus a draft of the email:
+The follow-up is easy to put off when you have three calls in a row. If you use Omniscient, the notes and the draft can come from the Zoom, Google Meet or Microsoft Teams transcript, with no bot in the call.
 
-![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Call notes in Omniscient, with a summary, what was learned and the next steps")
+For the call with Ines, the notes would put "About 40 returns a day at six minutes each" and "Wants it solved before the January sales" under what you learned. The next steps would list the scanner for you and the Thursday meeting for her and Hugo:
+
+![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "A summary, what you learned and who does what next")
+
+Then ask Otto, "Draft a follow-up to Ines with what we learned and Thursday at ten." You get an email with the same parts as the one above. Read it against your notes, fix anything that isn't quite right, and send it from your own address.
+
+If Ines mentioned a budget or a date, Omniscient also suggests it for the deal, with her sentence beside it, and you press the check mark to save it. The CRM starts at $19 a month for the whole team, and briefs, notes and drafts are part of the AI add-on, at $20 a month for each person who uses it.
 
 ## Common discovery call mistakes
 

@@ -134,9 +134,23 @@ You can combine these. Ask a few questions to check that your insight fits, shar
 
 Insights often come from hearing the same thing many times. After 50 conversations with laundries, the Tuesday problem would be easy to spot. If those calls are spread across several colleagues, each person sees only a small part of it. A shared folder of call notes, reviewed once a month, is a simple way to start.
 
-A CRM that stores conversations can speed this up. In [Omniscient](/product/ask-ai/), you can ask a question across your calls and emails, such as "what do laundries say about busy days?", and read the answers with quotes. It also prepares a [brief before each meeting](/product/meetings/), which helps when you're tailoring the message to the people in the room.
+A CRM that stores conversations can speed this up. [Omniscient](/product/ask-ai/) is an agentic CRM for B2B teams, and its AI agent, Otto, answers questions across your calls, emails and notes. Each answer names where it came from.
 
-![Otto in Omniscient answering a question with what was said on calls](/assets/blog/product/otto-what-they-agreed.webp "Otto, Omniscient's built-in agent, answering a question from past calls")
+To look for the laundry insight, you could work through three questions:
+
+1. "What do laundries say causes their overtime?" This shows you what people blame.
+2. "Which laundries mentioned Tuesday or Monday deliveries?" This tests your hunch against what customers said.
+3. "What did our longest-standing laundry customers change in their schedule?" This points to what the best ones do differently.
+
+If 14 laundries blame drivers and 9 of them also mention a Tuesday rush, you have something worth checking. Open the calls behind the answer and read them yourself before you put a number in a pitch.
+
+![Otto in Omniscient answering what a buyer agreed to on the last call, with the details, what is still open and a next step to confirm](/assets/blog/product/otto-what-they-agreed.webp "Here the question is about one customer's last call, and you can ask across all of them too")
+
+For the tailoring step, there's the [brief before each meeting](/product/meetings/). It lists who's coming and what each person has raised so far. If the owner asked about energy prices and the plant manager asked about overtime, you can open with Tuesday's overtime for one and the cost of a third van for the other.
+
+![A meeting brief in Omniscient with one line on each person attending, covering their role and what they asked about](/assets/blog/product/meeting-prep.webp "One line about each person shows you what to stress")
+
+Both are part of the AI add-on, at $20 a month for each person who uses it, on a plan that starts at $19 for the team. Otto can only find what's been recorded, so it's most useful once a few months of calls and emails are in there.
 
 ## Conclusion
 

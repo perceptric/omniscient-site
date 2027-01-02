@@ -79,7 +79,7 @@ Starting prices are from each company's own site in December 2026:
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | Finds leads and emails them for you | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | Not rated | Lead lists and email sequences in a CRM | [From $19 a month for the whole team](/pricing/)
 HubSpot | hubspot.com | Not rated | Free CRM with marketing tools | [Free, then from $20/seat/month](https://www.hubspot.com/pricing/sales)
 Attio | attio.com | Not rated | Big discount for startups | [$40/month, then $35/seat/month billed annually](https://attio.com/pricing)
 Apollo.io | apollo.io | Not rated | Large contact database | [Free, then $49/seat/month billed annually](https://www.apollo.io/pricing)
@@ -120,65 +120,71 @@ What do you need most?
 
 ### 1. Omniscient
 
-- **Best for:** Small teams that want to run their own outreach
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** startups with someone who can spend a few hours a week on sales and wants the software to do the searching and follow-up
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, billed monthly. Growth is $69 with 1,000 new contacts and 3 inboxes, and each person who works with the AI agent adds $20
 
-[Omniscient](/) is an agentic CRM that covers the sale from the first lead to the closed deal. Its AI agent, Otto, takes on several of the jobs that Monaco's software does, and your team runs the outreach.
+[Omniscient](/) is an agentic CRM: a CRM with an AI agent, called Otto, that does part of the sales work. It builds lists of buyers, runs email and LinkedIn outreach, and keeps every reply and deal on record. Monaco gives you software and a team that helps you use it. Omniscient gives you the software, and you make the decisions.
 
-It starts with the list. You describe who you want to reach, such as heads of operations in the Midwest, and Otto returns people with their work emails. He can also look for new ones every day:
+Here's how it handles each of Monaco's four jobs, for a team of two founders and one salesperson.
+
+#### Build the target list
+
+Every plan starts you with one lead list. You describe your ideal customer by job title, industry, company size and place, and people who fit keep arriving until the plan's contacts are used.
+
+The AI add-on lets you test other markets. Describe a different buyer in a sentence. If you sell to freight companies, that could be "heads of operations at logistics companies in the Midwest with 200 to 2,000 employees". Otto says how he understood it and finds 8 people first. You mark each one Good fit or Not a fit, and he builds the full list, from 25 to 500 people, with verified work emails.
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "A lead list from one request, with a choice of who to save")
 
-Growth includes 1,000 new contacts a month for the whole team. With the AI agent for all three people, the total is $129 a month.
+If you'd like new names each day, press "Keep finding 24/7" and choose a pace of 10 to 100 a day. Growth has 1,000 new contacts a month for the whole team, so 45 a weekday is about the most it covers before you'd buy more.
 
-A workflow then emails those people from your own mailbox and follows up until someone replies. You can use workflows later in the sale too. This one waits three days after you send a proposal, then writes to the buyer in the same thread:
+#### Teach it what you sell
 
-![An Omniscient workflow that starts when an opportunity moves to Proposal, waits three days, then tells the owner if the buyer replied or sends a reply in the same thread if they didn't](/assets/blog/product/workflow.webp "A follow-up workflow for proposals")
+Monaco's team learns your product before it writes for you. In Omniscient, you put that in Knowledge. Add a document called What we sell with your plans and who buys, one on how you write emails, and one with common objections and your answers. Otto uses them whenever he drafts an email or answers a question.
 
-Each deal has a short brief on where it stands. That helps when you hire, because a new rep can catch up on an account without a handover call:
+![The Knowledge page in Omniscient with one document open, describing the product, its three plans and the typical buyers](/assets/blog/product/knowledge.webp "One page on your product gives Otto what he needs for a draft")
+
+#### Send the outreach
+
+Add the list to a workflow with your emails and the waits between them. Each message goes from your own address, on weekdays from 9 to 5 in the recipient's time zone, and stops for anyone who replies or books a meeting. Growth connects three inboxes, so both founders and the salesperson can send. On Growth you can also add LinkedIn requests and messages from one account.
+
+Not sure which message works? Write up to three versions of an email, and compare the reply rates once each has been sent 50 times. At this stage, those replies are also how you learn what buyers care about.
+
+#### Log the replies and decide what's next
+
+Replies and meetings are saved on the person, the company and the deal. Every deal page opens with a brief from Otto. In this one, a $96,000 rollout has been in Negotiation for 12 days, the champion is named, and the CFO is waiting for a security questionnaire before he signs.
 
 ![An Omniscient opportunity in Negotiation with its stage bar, Otto's brief, the next meeting and the latest activity](/assets/blog/product/deal-brief.webp "A deal, with a short brief on where it stands and what's next")
 
-You can also build lists by hand with the Chrome extension. Search LinkedIn or Sales Navigator, and save up to 10 people in one click with their work emails.
+That helps when you hire, because a new rep can read the brief and the timeline before the first call. For the questions you'd ask Monaco's account executive, type / in Ask Otto and choose a skill. "Review the pipeline" goes through your open deals, and "Study closed deals" looks for patterns in the ones you've won and lost.
 
-![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Saving people from a LinkedIn search")
+Here are Omniscient's main features for a startup, with the plan each one needs:
 
-Here are Omniscient's main features:
-
-- **[Lead lists](/product/find-leads/):** describe your buyer in a sentence and get people with verified work emails
-- **[AI agents for leads](/product/prospecting/):** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page
-- **[Email outreach](/product/workflows/):** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive or a file
-- **MCP, API and about 100 apps:** use your CRM from Claude, ChatGPT or Cursor, and connect tools like Slack
-- **[Call notes and meeting briefs](/product/meetings/):** from Zoom, Google Meet and Teams, with no bot in the call
-- **[Ask Otto and deal updates](/product/ask-ai/):** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
-- **[Skills](/product/skills/):** show Otto how you like things done
+- **[Lead lists](/product/find-leads/) (free):** one that follows your ideal customer, and any search you can type with the AI add-on
+- **[AI agents for leads](/product/prospecting/) (AI add-on):** 2 agents that keep searching and can add people to a workflow
+- **Hiring signals (Growth):** companies with an open job for a role you choose, with a link to the post
+- **[Email outreach](/product/workflows/) (Starter):** unlimited emails, with a daily limit for each mailbox
+- **LinkedIn automation (Growth):** one sender, and $50 a month for each extra
+- **[Chrome extension](/product/chrome-extension/) (free):** save people from LinkedIn and company websites
+- **Pipeline and custom fields (free):** with a ready setup for software companies, one of 10 you can pick from
+- **[Call notes and meeting briefs](/product/meetings/) (AI add-on):** from Zoom, Google Meet and Teams transcripts
+- **Forecast (Starter):** open deals weighted by stage, for a board update
+- **Claude, ChatGPT and Cursor (Starter):** work with the CRM from the AI app you already use
 
 **Pros**
 
-- **Lead data comes with the plan:** You don't need a separate contact database to start outbound.
-- **A year for three costs $1,548:** That's less than a sixth of Monaco's first payment.
-- **Outreach from your own address:** Replies land in the inbox you already use, and in the CRM.
+- **A year for three costs $1,548:** That's less than a sixth of Monaco's first payment, and you pay by the month.
+- **Three inboxes fit a team of three:** Each person can send from their own address and see their email on the right records.
 - **You can start without a sales call:** [Prices are public](/pricing/), and anyone can begin for free with 25 contacts.
+- **You hear the objections yourself:** Replies come to you, which is useful while the product is changing.
 
 **Cons**
 
 - **No sales expert included:** Your team runs the outreach, while Monaco gives you a person who helps.
+- **Inboxes don't grow with the team:** Three is the limit on Growth, so a fourth seller couldn't connect a mailbox.
 - **The AI agent is charged per person:** With it, three people pay $129 a month on Growth, while Clarify Starter is $40 for the whole team.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 - **A newer product:** It has a shorter track record than HubSpot or Close.
 
-Choose Omniscient if someone on your team has a few hours a week for sales and you want leads, outreach and deals in one place. If nobody has that time, Monaco's hands-on help may be worth the extra cost.
+Choose Omniscient if someone on your team has a few hours a week for sales and can write, or edit, the first emails. If nobody has that time, Monaco's hands-on help may be worth the extra cost. If you mostly need contact data for a CRM you already have, Apollo.io is the closer fit.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=monaco-crm-alternatives&start=crm
@@ -725,7 +731,7 @@ With Monaco, the $10,000 buys 1,000,000 credits at one cent each. If they last t
 
 Most of the other tools use one of these five models:
 
-![Six ways these tools charge: Monaco, a $10,000 commit in credits, then pay as you go; HubSpot, Apollo.io, Coffee, Close, Salesflare and folk, a price per seat; Attio, a workspace fee with 1 seat, then each added seat; Day AI, a price per agent, with the first at $60 a month, more from $24 and teammates free; Omniscient and Clarify, one price for the team, with Omniscient from $19 a month plus $20 for each person who uses the AI agent, and Clarify from $40 with monthly credits; Lightfield and Reevo, plans through sales](how-they-charge.svg)
+![Six ways these tools charge: Monaco, a $10,000 commit in credits, then pay as you go; HubSpot, Apollo.io, Coffee, Close, Salesflare and folk, one price for each seat; Attio, a workspace fee with 1 seat, then each added seat; Day AI, a price per agent, with the first at $60 a month, more from $24 and teammates free; Omniscient and Clarify, one price for the team, with Omniscient from $19 a month plus $20 for each person who uses the AI agent, and Clarify from $40 with monthly credits; Lightfield and Reevo, plans through sales](how-they-charge.svg)
 
 Two tools charge in their own way. Instantly sets its price by how many emails and contacts you need, with no limit on seats. Amplemarket sells a yearly package for two users, and you can add more.
 
@@ -755,7 +761,7 @@ If you're moving to Omniscient, you can import your records from a file. Otto th
 
 ## Which should you pick?
 
-For a new startup, a sensible order is to begin with the people you know and then move on to new ones. folk is good for the first part. For the second, choose [Omniscient](/) if you want the CRM and the outreach in one place, or Apollo.io if you mainly want the data.
+For a new startup, a sensible order is to begin with the people you know and then move on to new ones. folk is good for the first part. For the second, choose [Omniscient](/) if you want to describe a buyer, email the list and track the replies in one CRM, or Apollo.io if you mainly want the data.
 
 Your situation may point somewhere else:
 
@@ -791,9 +797,9 @@ A: If you're still testing your pitch, usually yes. Three people can start for f
 Q: What features should you look for in a Monaco CRM alternative?
 A: Look for lead finding, email outreach with automatic follow-ups, a pipeline, email and calendar sync, and call notes. If you plan to hire soon, also look for a way to ask about past conversations, so new people can catch up.
 Q: Which Monaco CRM alternative is best if you need more than a lead database?
-A: Omniscient finds the leads, emails them and tracks the deals in one place. If you want an experienced person to help and you have the budget, Monaco is still a good choice.
+A: Omniscient builds lead lists, emails those people from your own mailbox and tracks the deals that follow. If you want an experienced person to help and you have the budget, Monaco is still a good choice.
 ```
 
 ```cta
-Find your next customers from $19 a month for the whole team. Start free in Omniscient, no credit card needed.
+Describe your buyer, get a list with work emails and start the first sequence this week. Start free in Omniscient, no credit card needed.
 ```

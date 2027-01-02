@@ -53,53 +53,79 @@ Affinity | affinity.co | Person and organization | [$2,000/user/year](https://ww
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams that want a call to update the deal
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that want each call to update the deal, whether Fireflies or someone else takes the notes
+- **Pricing:** [From $19 a month](/pricing/) for the whole team. It connects one inbox, where Fireflies summaries can arrive. Growth is $69 with 3 connected inboxes and LinkedIn. Call notes and deal updates come with the AI agent, at $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that finds leads, runs outreach and tracks deals in one place. Its AI agent, Otto, reads your meeting transcripts and suggests what should change on the deal.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It finds leads, runs outreach and tracks deals, and its AI agent, Otto, reads what was said on your calls and suggests what should change on the deal. You can keep Fireflies as your notetaker, or let Omniscient write the notes itself.
 
-Say you sell booking software to gyms. A customer with three locations tells you, "We'd love to start in March, but only with two gyms at first." Otto suggests a March close date, a smaller amount and a next step, each with the customer's words beside it.
+#### Three ways to bring in Fireflies
 
-![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
+- **Summary emails:** Fireflies can email you a summary after a call. Omniscient recognizes it and matches it to the right meeting, so the notes appear with the customer and the deal.
+- **The connection:** Connect Fireflies in Settings, under Integrations, and ask Otto, "What did Fireflies record about pricing on yesterday's call with Ironside Gym?" It looks the call up when you ask.
+- **An upload:** Add a transcript as a .txt, .vtt or .srt file, or a recording of up to 500 MB. This works well for older calls that you'd like on a live deal.
 
-It reads Fireflies transcripts, so you can keep the notetaker you have. It can also write notes from the transcripts that Zoom, Google Meet and Teams create, with no bot joining the call.
+The connection isn't a background sync, so a year of past meetings won't copy itself across. If you want that, Fireflies describes it for Salesforce, Close and Freshsales.
 
-Before the next meeting, you get a one-page brief on who's coming and what they said last time. The Chrome extension shows the same history beside a person's LinkedIn profile:
+#### How a call changes the deal
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Your emails and meetings, right beside the profile")
+Say you sell booking software to gyms. A customer with three locations tells you, "We'd love to start in March, but only with two gyms at first." On the deal, you'd see three suggestions:
 
-Here are Omniscient's main features:
+- **Close date:** moved to February 28
+- **Amount:** from $9,000 to $6,000, because it's two gyms now
+- **Next step:** send a quote for two locations
 
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Website visitors:** see which companies are looking at your site
+Each one has the customer's sentence beside it, with a check mark to accept and an X to dismiss. That takes a few seconds, and your forecast uses the new date and amount from then on.
+
+Here's the same thing on a software deal. Otto suggests moving the close date up by four days and adding "by Friday" to the next step.
+
+![A deal in Omniscient with a suggested close date of December 18 and a suggested next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggestions after a call, under the fields they'd change")
+
+You can choose how this works for each field. Set it to Suggest to approve changes yourself, Fill when empty to save the first answer without asking, or Off.
+
+#### Notes without a notetaker
+
+If some customers don't like a bot in the meeting, Omniscient can use the transcript that Zoom, Google Meet or Teams already makes. In Settings, you pick Notes for external meetings only, Notes for all meetings or No call notes. The first one keeps team meetings out of your CRM. With Fireflies, you'd do that with Integration Rules on its Business plan.
+
+![Call notes settings in Omniscient with three choices: notes for external meetings only, for all meetings, or no call notes](/assets/blog/product/call-notes-settings.webp "Choose which calls get notes before the first one is written")
+
+#### Finding an answer across your calls
+
+Before the next meeting, a teammate can ask, "What has Ironside Gym said about price since October?" Otto reads the emails, calls and notes and answers with the source of each point. Quick questions use 1 of your 1,000 monthly AI credits.
+
+You'll also get a brief up to a day ahead. It lists who's coming, where things stand and what's still open, such as the owner's question about moving member data from the old system.
+
+The full history is on the deal page too. The newest items are at the top, and Otto's call notes open from the meeting they belong to.
+
+![A deal timeline in Omniscient with an upcoming meeting, an email and a past meeting with Otto's call notes and a Read notes button](/assets/blog/product/deal-timeline.webp "Call notes sit in the timeline, between the emails around them")
+
+Here are Omniscient's main features for a Fireflies team:
+
+- **Fireflies summaries (AI add-on):** matched to the meeting and deal from the email Fireflies sends
+- **Call notes (AI add-on):** a summary, what was learned, and next steps for each side
+- **Deal updates (AI add-on):** suggested stage, amount, close date and next step, each with a quote
+- **Qualify a deal (AI add-on):** scores a deal on MEDDPICC, BANT or SPICED, which are checklists for judging a sale, and gives a question for each gap
+- **New people from email and meetings (Starter):** a colleague who joins the call becomes a contact at the right company
+- **Follow-up drafts (AI add-on):** an email based on the call, ready to edit and send from your address
+- **Forecast and targets (Starter):** by rep or team, each month or quarter, using the amounts on your deals
+- **Lead list (free):** one list that follows your ideal customer, such as owners of gyms with 2 to 10 locations. Searches you type to Otto are in the AI add-on
+- **Outreach (Starter):** unlimited emails from your own mailbox that stop when someone replies
 
 **Pros**
 
-- **Calls lead to deal changes:** You review a suggested amount or date, which is quicker than reading a full note and editing the fields yourself.
-- **Answers with sources:** Ask what a customer said about price, and you'll get their words with the call or email they came from.
-- **Covers the start of the sale too:** Lead finding and email outreach are in the same product, so you may need fewer separate tools.
+- **Quick to review:** An amount or a date takes a few seconds to check, and the fields are filled in for you.
+- **Works with the notes you have:** Fireflies, Otter, Fathom and tl;dv summaries are all matched to meetings.
+- **Answers come with sources:** You see the customer's words and the call they came from.
+- **Covers the start of the sale too:** New contacts and email outreach are in the same plan.
 
 **Cons**
 
-- **More than you need for notes alone:** Call summaries need the AI agent, at $20 a month for each person on top of a plan, and you'd also be paying for a whole CRM.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
-- **Shorter track record:** It's newer than HubSpot or Salesforce, so try it with real deals before you move everything.
+- **More than you need for notes alone:** You'd be paying for a whole CRM, plus $20 a month for each person who wants call summaries.
+- **No bulk import of old Fireflies calls:** Past meetings come in one upload at a time.
+- **Action items stay on the deal:** Promises become next steps on the deal, while HubSpot and Salesforce can turn Fireflies action items into tasks.
+- **Three inboxes for five people:** Growth connects 3 mailboxes with their calendars, so two of you would upload calls or work from the shared records.
+- **Shorter track record:** It's newer than HubSpot or Salesforce, so try it on real deals before you move everything.
 
-Choose Omniscient if updating deals after calls takes up too much of your week and you also need new leads. With Growth and the AI agent for everyone, five people pay $169 a month. If you only want notes saved to the right record, HubSpot does that for less.
+Choose Omniscient if updating deals after calls takes up too much of your week and you also need new leads. With Growth and the AI agent for everyone, five people pay $169 a month. If you only want Fireflies notes saved to the right record, HubSpot does that for less, and Freshsales costs less again.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-fireflies&start=crm
@@ -477,7 +503,7 @@ These are the CRM costs on top. All of them are the price per month on yearly bi
 | Copper | Professional | $295 |
 | Affinity | Essential | About $833 |
 
-The prices cover different things. Omniscient's $169 pays for call notes, lead lists and email outreach, so it can replace other subscriptions. If you already have those tools and they work well, a cheaper CRM is the better buy.
+The prices cover different things. Omniscient's $169 pays for call notes, lead lists with 1,000 new contacts a month and sync and outreach for 3 inboxes, so it can replace other subscriptions. If you already have those tools and they work well, a cheaper CRM is the better buy.
 
 Check two of these prices before you sign up. HubSpot sometimes offers new customers a lower Starter price, and Close adds your phone minutes.
 
@@ -503,7 +529,7 @@ To check that the setup works, open a deal that belongs to a teammate. You shoul
 
 HubSpot is the best choice for most small teams. It gets notes on the deal, new contacts and tasks, and it's free for two people. Pick Freshsales or Zoho CRM if price matters most, Copper if you work in Google Workspace, Attio if you want to design your own setup, and Close if you sell by phone.
 
-If you'd like calls to suggest changes to the deal itself, and you also need to find new customers, try [Omniscient](/). Bring your Fireflies transcripts into the free trial and compare its suggestions with what you'd have entered by hand.
+If you'd like calls to suggest changes to the deal itself, and you also need to find new customers, try [Omniscient](/). Upload three Fireflies transcripts from open deals during the 14-day trial, and compare the close dates, amounts and next steps it suggests with what you'd have entered by hand.
 
 Whichever you choose, connect it to one real meeting this week and see what arrives. One call is enough to show you whether the notes land where your team needs them.
 
@@ -523,7 +549,7 @@ A: Yes, app and CRM connections come with the paid plans. Pro is $10 per seat a 
 Q: Can Fireflies send old meetings to a CRM?
 A: For some of them. Fireflies describes syncing past meetings for Salesforce, Close, Freshsales and Salesflare.
 Q: Do you still need Fireflies if your CRM takes notes?
-A: Maybe not. Close, Attio Pro and Omniscient can all take notes on your calls. Fireflies is worth keeping if people outside sales use it too, such as recruiters.
+A: Maybe not. Close, Attio Pro and Omniscient can all take notes on your calls. Omniscient writes them from the transcript Zoom, Google Meet or Teams makes, as part of its AI add-on. Fireflies is worth keeping if people outside sales use it too, such as recruiters.
 ```
 
 ```cta

@@ -60,53 +60,80 @@ Freshsales | freshsales.io | Yes, add-in | Ask first | [$9/user/month](https://w
 
 ### 1. Omniscient
 
-- **Best for:** Small Outlook teams that also need to find new customers
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Small teams on Microsoft 365 that also need to find new customers
+- **Pricing:** [From $19 a month](/pricing/) for everyone, with 1 Outlook mailbox connected. Growth is $69 with 3 mailboxes, and the AI agent adds $20 a month for each person using it
 
-[Omniscient](/) is an agentic CRM for the whole sales process, from finding leads to closing deals. It connects to Outlook with your Microsoft sign-in, brings in up to a year of email, and creates the people and companies from it. Each person decides how much of their email the team can see.
+[Omniscient](/) is an agentic CRM for B2B sales teams that reads your Outlook email and calendar in the background. It files each message under the right person, company and deal. An AI agent, called Otto, drafts replies, writes notes from Teams calls and searches for new people to contact.
 
-![Inbox sharing settings in Omniscient, where each person chooses how much of their email the team can see](/assets/blog/product/inbox-sharing.webp "Each person sets what the team can read")
+It's the "background sync" kind of CRM. You read the customer's history in Omniscient, in a browser tab next to Outlook, because there's no add-in or sidebar. The one thing you can do inside Outlook is insert a template, which is covered below.
 
-It can also build lead lists. Ask Otto, its AI agent, for "operations managers at wineries in Oregon", then choose who to contact. The emails are sent from your Outlook address, and follow-ups stop when someone answers. It writes notes from your Teams calls too.
+#### Connecting a Microsoft mailbox
 
-The Chrome extension has two uses for Outlook teams. In Outlook on the web, it adds your team's email templates. On LinkedIn, it saves a person to the CRM and looks up their work email.
+You press Connect email and type your address. Omniscient recognizes it as Microsoft, and the next step is Microsoft's own sign-in. If your company restricts new apps, this is where the "Need admin approval" message appears, so the note to your admin further down will help.
 
-![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Saving a contact from LinkedIn")
+![Omniscient's Connect email window with a work address recognized as Microsoft and a Continue with Microsoft button](/assets/blog/product/connect-microsoft.webp "The sign-in happens on Microsoft's page, so you don't type your password here")
 
-Here are Omniscient's main features:
+Then you choose how far back to read, from 1 week to 1 year, and whether to bring in all meetings or only external ones. New mail follows every few minutes.
 
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+Starter connects 1 mailbox for the whole team and Growth connects 3. In a team of six, three people's email would sync, and everyone could see the records that come from it. If all six write to customers every day, this limit matters more than any feature below.
+
+#### What an Outlook email becomes
+
+Say a winery's operations manager answers your quote for bottling supplies and copies in her finance director. Omniscient saves both people, connects them to the winery and puts the thread on the open deal. Your colleague can then see the quote and the answer without asking you to forward anything.
+
+![An email thread open in Omniscient, with its company, opportunity and the three people in it listed above the messages](/assets/blog/product/email-thread.webp "The company, the deal and the people are listed above the conversation")
+
+Incoming mail gets a label, such as Lead, Customer or Notification, and threads that are waiting on you are marked "Needs reply". Addresses such as info@ are left out unless you turn them on. You can also keep out a whole domain, such as your law firm's.
+
+#### Deciding who can read it
+
+Each mailbox owner picks one of three levels. "Share everything" opens full threads to the team. "Share who and when" shows that you were in touch and hides the text. "Keep private" shows nothing.
+
+![The sharing menu for a connected mailbox in Omniscient, with Share everything, Share who and when, and Keep private](/assets/blog/product/sharing-menu.webp "One setting for each mailbox, chosen by the person who owns it")
+
+A finance lead might pick the second option, so sellers know an invoice was discussed without reading the details.
+
+#### Using your team's templates in Outlook on the web
+
+With the Chrome extension on, you can add one of your team's templates to a message you're writing in Outlook on the web. Say you answer the same question about bottle sizes every week. You'd save that answer once in Settings, under Templates, with fields such as {{first_name}} and {{company}}, then insert it and edit it before you send. This works in Chrome, Edge, Arc and Brave, and it doesn't cover the Outlook desktop app.
+
+#### Notes from Teams calls
+
+If transcription is on in your Teams meeting, Otto turns the transcript into a summary, what was learned and next steps. It also suggests changes to the deal. When the winery says "we'd start with two pallets in August", you'd see a suggested next step with that sentence beside it. No bot joins the call.
+
+#### Finding more wineries
+
+You describe your ideal customer once, and a lead list on every plan keeps adding people who fit, with verified work emails, until your contacts are used. With the AI add-on, you can also ask Otto for other lists, such as "operations managers at wineries in Oregon with 20 to 200 employees". You check 8 people before it builds the rest.
+
+Add the people you want to a workflow, and the emails go out from your Outlook address on weekdays, at a default of up to 100 a day. Follow-ups stop when someone answers.
+
+Here are Omniscient's main features for an Outlook team, with the plan each one needs:
+
+- **Outlook email and calendar sync (Starter):** 1 mailbox, or 3 on Growth, with up to a year of history
+- **Sharing levels (Starter):** three choices, set by each mailbox owner
+- **Needs reply labels (Starter):** the threads waiting for you, in one view
+- **Templates in Outlook on the web (free):** your team's own messages, inserted with the Chrome extension
+- **Reply drafts (AI add-on):** based on the thread, the deal and your price list
+- **Teams call notes (AI add-on):** from the transcript, with suggested deal changes
+- **One lead list (free):** 25 contacts in total on Free, 100 a month on Starter and 1,000 on Growth
+- **Further lead lists (AI add-on):** typed to Otto, by role, industry, company size and place
+- **Pipeline (free):** board, table and calendar views, with several pipelines
+- **Excel and CSV export (free):** any saved view, as a file
 
 **Pros**
 
-- **Starts with your existing email:** Up to a year of Outlook history becomes customer records, so you don't begin with an empty CRM.
-- **Lead finding is included:** The team gets 1,000 new contacts a month on Growth, and outreach is sent from your own address.
-- **Choice over inbox privacy:** There are three levels, and each person sets their own.
-- **Notes from Teams calls:** It uses the meeting's transcript, so no bot joins the call.
+- **You start with a year of history:** Past Outlook conversations become customer records, so nobody types in old contacts.
+- **Quotes and calls share a timeline:** Outlook threads and Teams notes are on the same deal.
+- **You can prospect from your Outlook address:** New contacts are part of the plan, with no separate list to buy.
 
 **Cons**
 
-- **Limited inside Outlook:** The extension only adds templates there. The panel with customer records works in Gmail.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
-- **The AI agent is extra:** Teams call notes and Otto's help cost $20 a month per person, which takes six people on Growth from $69 to $189.
+- **Only templates inside Outlook:** There's no add-in, and the extension's panel with customer records is made for Gmail.
+- **Three mailboxes at most:** Half of a six-person team wouldn't have their email synced.
+- **The AI agent changes the price:** Six people on Growth go from $69 to $189 a month if all of them use it.
+- **Ask about your own Exchange server:** HubSpot and Pipedrive document support for it.
 
-Choose Omniscient if your team needs more customers and is happy to manage them in a separate window. Six people [pay $189 a month](/pricing/) on Growth with the AI agent, in the middle of the chart below. If you'd rather work from your inbox all day, Salesflare or Nimble will suit you better.
+Choose Omniscient if up to three people handle most of the customer email and the team needs more leads. Six people [pay $189 a month](/pricing/) on Growth with the AI agent for everyone, in the middle of the chart below, or $129 if three of them use it. If you'd rather see customer details beside each email, Salesflare or Nimble will suit you better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-outlook&start=crm
@@ -486,7 +513,7 @@ Here's what a team of six would pay each month, billed yearly:
 
 ![Monthly price for six Outlook users: Freshsales $54, Less Annoying CRM $90, HubSpot Starter $120, Nutshell $150, Salesflare $174, Nimble $179, Omniscient $189, Attio Plus $215, folk Premium $288, Dynamics 365 $390](/assets/blog/best-crm-for-outlook/six-people.svg)
 
-These totals use the plan named at the end of each review, which isn't always the vendor's lowest-priced one. Omniscient's is Growth with the AI agent for everyone, and it's billed monthly. Pipedrive is missing because its price page couldn't be read.
+These totals use the plan named at the end of each review, which isn't always the vendor's lowest-priced one. Omniscient's is Growth with the AI agent for everyone, and it's billed monthly. It covers all six people, with 3 mailboxes connected between them. Pipedrive is missing because its price page couldn't be read.
 
 ## How to connect a CRM to Outlook
 
@@ -512,7 +539,7 @@ Your email setup and working style will narrow the list:
 - **You run on Microsoft and have an IT team:** Look at Dynamics 365.
 - **You have your own Exchange server:** Start with HubSpot or Pipedrive.
 - **You want the lowest cost:** Freshsales and Less Annoying CRM are both under $100 a month for six people.
-- **You need more customers:** [Omniscient](/) syncs your Microsoft 365 email and helps you find and contact new leads.
+- **You need more customers:** [Omniscient](/) keeps a lead list of people who fit your ideal customer and emails them from your Outlook address. It syncs up to 3 mailboxes.
 
 Pick two, connect your own mailbox to each and use them for a week. The better fit is usually clear once you see your real emails in them.
 

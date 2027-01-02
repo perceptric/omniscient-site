@@ -128,7 +128,7 @@ The right tool depends on where your signals already are.
 | Tool | How the score works there | Suits you if |
 |---|---|---|
 | A spreadsheet | You fill in the five columns once a month | You have fewer than about 100 customers |
-| [Omniscient](/for/customer-success/) | A health field with your own options, and it suggests updates from calls and emails | The warning signs are in conversations |
+| [Omniscient](/for/customer-success/) | Number fields for each signal with a formula for the total, and suggested updates from calls and emails | The warning signs are in conversations |
 | [HubSpot Service Hub](https://knowledge.hubspot.com/help-desk/customize-a-health-score-in-the-customer-success-workspace) | A points-based score builder with events, properties and labels | You already use HubSpot for support |
 | A customer success platform | A whole system built around keeping customers | You have a team for it |
 
@@ -140,13 +140,37 @@ A spreadsheet is the best place to begin. Use one row per customer, five columns
 
 ### Omniscient
 
-Omniscient is an agentic CRM for B2B teams, and it runs the whole sales motion from finding leads to keeping the account. For health tracking, you add a field to your companies with the options you want, such as Healthy, Watch and At risk. Omniscient can then suggest a change after a call or an email.
+Omniscient is an agentic CRM for B2B teams, with an AI agent called Otto that reads your synced emails and call notes. It doesn't have a health score builder, but its custom fields can hold the ten-point score from this article. Here's how you'd set it up for the 120 clinics.
 
-It also flags accounts that have gone quiet or lost a key contact, which covers two of the five signals without any typing. You can ask Otto, its built-in agent, "Which customers haven't replied in a month?" and get a list.
+#### 1. Add the five signals
 
-![The fields on a company in Omniscient, including Health as a select field next to ARR and Plan](/assets/blog/product/data-model.webp "Health is a field you set up yourself, with the words your team uses")
+In Settings, Data model, Companies, press New field and add five number fields: Use, People, Problems, Talk and Result. Then add a formula field called Health score that sums them. Companies also come with a Health field, which you can set to Healthy, Watch or At risk.
 
-**The drawback** is that it doesn't work out points from product logins. If use of your product is your main signal, you'd have to send that data in through the [API](/developers/), or pick a tool with a points-based score builder. The suggested updates and answers from Otto also need the AI add-on, at $20 a month for each person who uses it, on top of a plan from $19 for the whole team.
+![The fields on Companies in Omniscient, including Health as a select field next to ARR and Plan](/assets/blog/product/data-model.webp "Health sits next to ARR and Plan, and you add a number field for each signal")
+
+Each field can be Off, Suggest or Fill when empty. Set Result to Suggest, and when a clinic writes "we've cut our no-shows in half", Otto can suggest a 2 with that sentence beside it.
+
+#### 2. Let email and calendar fill in two signals
+
+The Last touch and Next meeting columns update from your connected inboxes, which tells you the Talk score at a glance. For People, saved contacts are checked once a month for job changes. If the practice manager at Hill Farm Vets moves to another company, you find out without waiting for a bounced email.
+
+#### 3. Open the list of six
+
+Save a view of customers with a Health score of 4 or less, sorted by ARR, and name it "Call this week". Pulse gives you a second way to look: it puts every account on a map and lists the ones that need attention beside it.
+
+![The Pulse page in Omniscient with 14 accounts on a map, the total value, and one account listed under Needs you](/assets/blog/product/pulse-map.webp "All accounts at once, with the one that needs attention on the right")
+
+#### 4. Prepare the call
+
+A saved skill can do the reading for you. The one below checks a customer's ARR, plan, health and renewal date, reads the last 30 days of emails and meetings, and answers in three lines. You'd run it on Elm Street before you pick up the phone.
+
+![A skill named Renewal check in Omniscient with three steps that read a customer's fields, emails and meetings and describe how the renewal looks](/assets/blog/product/skill-file.webp "A renewal check your team can write once and run on any customer")
+
+You can also ask, "Which customers haven't replied in a month?" and get a list with the last email for each.
+
+**The drawback** is that it doesn't work out points from product logins. If use of your product is your main signal, you'd have to send that data in through the [API](/developers/), type it in once a month, or pick a tool with a points-based score builder.
+
+Starter is $19 a month for the whole team with 1 connected inbox, which fits the single customer success manager in this example. Otto's suggestions, skills and answers add $20 a month for each person who uses them, so she'd pay $39.
 
 ### HubSpot Service Hub
 

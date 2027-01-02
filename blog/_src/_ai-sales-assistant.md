@@ -92,26 +92,60 @@ Claude | claude.ai | Drafts and web research | [Free plan](https://claude.com/pr
 ### 1. Omniscient: one assistant for the whole deal
 
 - **Best for:** B2B teams that want prep, notes, follow-ups and new leads in one CRM
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [Plans are $19 or $69 a month](/pricing/) for the whole team, and the assistant is $20 a month for each person who uses it. One rep on Starter with the assistant pays $39
 
-[Omniscient](/) is an agentic CRM, and its built-in assistant is called Otto. It reads the emails, meetings and call notes your team connects, so you can [ask about any deal](/product/ask-ai/) and get an answer with the quote and date.
+[Omniscient](/) is an agentic CRM for B2B sales teams, and its built-in assistant is called Otto. Otto reads the emails, meetings and call notes your team connects, so it already knows what each customer said before you ask. You can type to it in the app or ask by voice. Here's what it would do in the playground equipment example above.
+
+#### 8:15: see which deals need you
+
+Type "Which deals need my attention this week?" and Otto lists them with the reason for each one. If a town's parks department asked about rubber flooring on Friday, that email and its date are in the answer. Otto can also suggest a change as a card with a Confirm button. In the example below, it found that a deal had grown and offers to update the amount:
+
+![Otto answering "Which deals need my attention this week?" with three deals, what each is waiting for and a card to set an amount to 48,000](/assets/blog/product/otto-deals-this-week.webp "Three deals, what each one is waiting for, and a change to confirm")
+
+You can also get a morning digest by email each weekday, with today's meetings, emails to answer and deals that need attention.
+
+#### 9:50: read one page before the call
+
+Up to a day before a meeting, Otto writes a brief: why you're meeting, who's coming, where the deal stands, open items and questions to ask. For the school, "the head teacher has asked twice about wheelchair access" would be under open items, because it came up in two emails.
 
 ![A prep brief in Omniscient before a customer meeting: why they're meeting, who's coming, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A meeting brief prepared by Otto")
 
-Otto prepares a brief before each meeting. Afterward it writes the notes, drafts the follow-up and suggests updates to the deal. You can also ask it for a list of people to contact.
+#### 10:45: get the notes and the deal changes
 
-![An email drafted by Otto in Omniscient that answers a buyer's questions, with a button to open it in Gmail](/assets/blog/product/otto-email-draft.webp "A follow-up drafted by Otto that answers the buyer's questions")
+Otto writes notes from the transcript that Google Meet, Zoom or Teams makes, with a summary, what you learned and next steps for each side. It then suggests changes to the deal. "We'd like it in during the summer break" becomes a suggested close date, with that sentence next to it, and you press the check mark to save it.
+
+#### 11:00: edit the follow-up and send it
+
+Ask for "a follow-up with the second quote, without the climbing wall". Otto uses the thread, the deal and your Knowledge, which is where you keep documents such as price lists and product sheets. You correct what needs correcting, then send it from Omniscient or press Open in Gmail.
+
+![An email drafted by Otto in Omniscient with the price of 80 more seats and an answer about SAML, with a button to open it in Gmail](/assets/blog/product/otto-email-draft.webp "A draft that answers two people's questions in one email")
+
+#### 4:40: ask for new prospects
+
+Type "Facilities directors at private schools in Oregon with 50 to 500 employees". Otto shows 8 people first, and you mark each one Good fit or Not a fit before it builds the full list with work emails. It can't search for a planned renovation, so that check is still a web search.
+
+Here are Otto's main features, all part of the AI add-on unless noted:
+
+- **Ask Otto:** answers from emails, calls, notes and records, with the source
+- **Meeting briefs and call notes:** from Google Meet, Zoom and Teams transcripts
+- **Deal updates:** suggested stage, amount, close date and next step, each with a quote
+- **Email drafts:** replies and follow-ups that use your thread and your documents
+- **Lead finding:** one list that follows your ideal customer on every plan, plus typed searches and two more agents with the add-on
+- **Skills:** ready steps for jobs such as Qualify a deal or Review the pipeline, and your own in plain text
+- **Chrome extension (free plan):** records, notes and deals beside Gmail and LinkedIn
 
 **Pros**
 
 - **Sources are shown:** Each answer comes with the email or call behind it, so you can check it.
-- **It covers new and existing business:** Lead lists, outreach and deals are in the same product.
-- **Notes don't need a bot in the call:** Omniscient reads the transcripts from Zoom, Google Meet and Teams.
+- **It covers new and existing business:** The same assistant finds prospects and keeps track of open deals.
+- **Notes don't need a bot in the call:** Otto reads the meeting app's own transcript.
+- **Changes wait for your click:** An update to a deal appears as a card or a suggestion, so a wrong guess is easy to dismiss.
 
 **Cons**
 
-- **The free plan leaves out the assistant:** You can start with the CRM, the Chrome extension and 25 contacts. Otto is part of the AI add-on, at $20 a month for each person who uses it.
+- **The free plan leaves out the assistant:** You can start with the CRM, the Chrome extension and a lead list of 25 people who fit your ideal customer. Otto is part of the AI add-on, at $20 a month for each person who uses it.
 - **Long research uses credits:** The add-on comes with 1,000 AI credits a month for each person. Briefs and call notes don't use them, but a deep answer takes 20.
+- **Three inboxes at most:** Growth connects 3 mailboxes for the whole team, so Otto only knows the emails in those.
 - **There's no phone dialer:** Reps who make 80 cold calls a day will be better served by Close.
 - **It's a newer product:** It has a shorter track record than HubSpot or Close, so try it on real deals during the 14-day trial.
 

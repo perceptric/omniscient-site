@@ -57,7 +57,7 @@ This table shows how each CRM connects to Framer and what two founders would pay
 Tool | Domain | How it connects to Framer | Two people a month | Best for
 Attio | attio.com | Webhook | [$0](https://attio.com/pricing) | Most startups
 HubSpot | hubspot.com | Plugin by Framer | [$0](https://www.hubspot.com/products/sales) | The quickest setup
-Omniscient | tryomniscient.com | Webhook to its API | [$109](/pricing/) | Finding the right customers
+Omniscient | tryomniscient.com | Its own webhook address | [$109](/pricing/) | Finding the right customers
 folk | folk.app | Webhook, on Premium | [$96](https://www.folk.app/pricing) | Personal emails
 Clarify | clarify.ai | Webhook, through Zapier | [$0](https://www.clarify.ai/pricing) | Learning from calls
 Brevo | brevo.com | Zapier or a paid plugin | [$0 for one login](https://www.brevo.com/pricing/) | Updates to the whole list
@@ -157,59 +157,81 @@ HubSpot suits founders whose page is going live soon and who don't have a form y
 ### 3. Omniscient
 
 - **Best for:** B2B startups whose waitlist is mostly people who won't buy
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the whole team, which includes website forms, webhooks and 1 connected inbox. Growth is $69 with 3 inboxes, LinkedIn and website visitors. Otto, the AI agent, is another $20 a month per founder
 
-[Omniscient](/) is an agentic CRM that can find buyers for you and manage the sale once they reply. That can help after a launch, which often attracts other founders and designers before it reaches customers. In our example, only six of the 400 signups might be florists. That doesn't mean there's no demand, only that the launch hasn't reached the right people yet.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It can take the signups from your Framer form, show you which ones fit, and find buyers your launch didn't reach. Its AI agent, Otto, does the searching and sorting, and writes outreach emails for you to check.
 
-To reach them, you describe who the app is for, such as "owners of flower shops that do weddings and events, with 3 to 30 people". Its AI agent, Otto, returns a list with work emails, then writes the first email and the follow-ups. Replies and deals are tracked on a board:
+A launch often attracts other founders and designers before it reaches customers. In this guide's example, perhaps 40 of the 400 signups could become customers, and the work is to find them and then find more people like them.
 
-![Deals in Omniscient sorted by stage](/assets/blog/product/pipeline-board.webp "Each deal moves across the board from first reply to paying customer")
+#### Connecting your Framer form
 
-You can also check people one at a time. When you save someone from LinkedIn with the Chrome extension, they get a fit score out of 100 with the reasons behind it:
+You keep the form you designed. These are the steps:
 
-![A person saved from LinkedIn in the Omniscient side panel, with a fit score and the reasons behind it](/assets/blog/product/extension-fit-score.webp "How well this person fits, and what the score is based on")
+1. In Omniscient, open Settings, then Capture, and add a webhook. You get a web address.
+2. Paste that address into your form's webhook setting in Framer.
+3. Send a test signup and check that the name, email and company land in the right places.
 
-There's no Framer plugin. Your form's webhook can reach Omniscient's [API](/developers/), which comes with both plans, but you may need a developer or a tool like Make to connect the two.
+After that, each signup creates a person, and a work email creates their company too. You can have the two of you take turns as owner, or send everyone to one founder. You don't need Zapier or Make in between.
 
-Here are Omniscient's main features:
+![The Capture settings in Omniscient, with lead owners taking turns, one website form and a webhook address for another form tool](/assets/blog/product/lead-capture.webp "Your form's webhook address is under Webhooks, and the owner is picked above it")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+If you'd rather build a form here, pick the fields, the button text and the thank-you message, then embed it on the page. It won't match a custom Framer design as closely. You can also connect Framer itself under Integrations, and ask Otto to look something up in it.
+
+#### Sorting a waitlist of 400
+
+Import the signups you already have from a CSV file, then ask Otto to use the Sort and score records skill, which handles up to 500 at once. You could write, "Mark anyone who owns or manages a flower shop that does weddings or events. Put students, designers and other founders in a second group."
+
+You can also set your ideal customer once and use the fit score. It gives each person a number out of 100 by fixed rules, such as job title, industry and company size, and shows the reason for each rule. A score of 75 or more is a strong fit.
+
+![A fit score of 92 in the Omniscient side panel, with title, seniority, industry, company size and place each checked against the ideal customer](/assets/blog/product/extension-panel-fit-score.webp "The reasons sit under the score, so you can see why someone fits")
+
+#### Finding the florists who didn't sign up
+
+On any plan, you can describe this buyer once and get one lead list that follows it. With the AI add-on, you can search in your own words and as often as you like. Type "Owners of flower shops that do weddings and events, with 3 to 30 employees, in the United States". Otto shows 8 people first. You mark who fits, then build a list of 25 to 500 with verified work emails.
+
+Very small shops are harder to find this way, because many don't have a work email or a business listing. Check those first 8 closely, and try event venues or wedding planners if the results are thin.
+
+Then start a workflow with one short question, such as "How do you work out stem counts for a large wedding?" It goes out from your own address and stops when someone answers. Each person who wants to talk becomes a deal on your board.
+
+![A pipeline board in Omniscient with deals in Lead, Discovery, Demo and Proposal, each with a company, amount, date and owner](/assets/blog/product/pipeline-board.webp "Rename these stages to fit a launch, such as Replied, Call booked, Using it and Paying")
+
+#### Seeing which companies visit your Framer site
+
+On Growth, you add a small script to your site's custom code. Omniscient then lists the companies that visited, with the pages they viewed and how often they came. It never names the individual people. If a hotel group looks at your pricing page twice, press Find buyers to get up to 3 people who work there.
+
+Here are Omniscient's main features for a startup with a Framer site:
+
+- **Webhook for your form (Starter):** every signup saved as a person, with its source and an owner
+- **Sort and score records (AI add-on):** up to 500 signups grouped by a rule you write
+- **Fit score (free):** out of 100, with a Yes, Close, No or Not known for each rule
+- **One lead list (free):** buyers who fit your ideal customer, arriving until the plan's contacts are used
+- **Extra searches (AI add-on):** other kinds of buyers, such as wedding planners or event venues, typed to Otto
+- **New contacts (free):** 25 in total, 100 a month on Starter or 1,000 on Growth
+- **Outreach (Starter):** unlimited emails from your own mailbox, with up to 3 versions to compare
+- **Website visitors (Growth):** the companies on your site over the last 90 days
+- **Source tracking (Starter):** the UTM tags and channel behind each signup, including visits from AI assistants
+- **Call notes (AI add-on):** what each early user said, from Zoom, Google Meet or Teams
+- **Set up with Otto (AI add-on):** reads your website and suggests the stages and fields to start with
 
 **Pros**
 
-- **Finds buyers beyond your waitlist:** You [describe your customer](/product/find-leads/) and get people with verified work emails.
-- **Outreach in the same place:** The first email, the follow-ups and the replies are all handled in the CRM.
-- **Fit scores with reasons:** You can see who to contact first and why.
-- **Unlimited emails:** You send from your own mailboxes and don't pay per message.
+- **Finds buyers beyond your waitlist:** You [describe your customer](/product/find-leads/) and get people you can write to the same day.
+- **Keeps your form design:** The webhook works with the form that's already on the page.
+- **Sorts a long list quickly:** One instruction covers all 400 signups, and you check the result.
+- **One price for both founders:** A third teammate doesn't change the plan price either.
 
 **Cons**
 
-- **No Framer plugin:** Connecting your form takes more work than it does with HubSpot.
+- **More setup than a plugin:** HubSpot has a Framer plugin, while here you paste an address and test the fields.
 - **No newsletters:** You'll need another tool to send updates to your whole waitlist.
-- **The highest price in the table for two people:** Two founders pay $109 a month on Growth, once each of them has the AI agent.
-- **The free plan stops at 25 contacts:** If you only need a place to keep your signups, Attio or HubSpot does that for free.
+- **The highest price in the table for two people:** Two founders pay $109 a month on Growth, once each of them has the AI agent. Starter with one of them using it is $39, and it connects one founder's inbox.
+- **Free covers little outreach:** It has the CRM, the extension and 25 contacts, but you can't connect an inbox. If you only need a place to keep signups, Attio or HubSpot does that for free.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-framer&start=crm
 ```
 
-Omniscient is worth paying for if you sell to businesses and need more of the right people to talk to. If your 400 signups already match your customer, start with Attio's free plan and spend your time calling them.
+Omniscient is worth paying for if you sell to businesses and need more of the right people to talk to. If your 400 signups already match your customer, start with Attio's free plan and spend your time calling them. Choose Brevo if your first job is a monthly update to the full list.
 
 ### 4. folk
 
@@ -666,7 +688,7 @@ The other choices depend on how you work:
 - **Each customer needs setting up:** Capsule tracks the work after the sale.
 - **Your buyers prefer the phone:** Close lets you call them from the CRM.
 
-If your waitlist is long but short on buyers, [Omniscient can help you find them](/). You can start free with 25 contacts, which is enough to see whether it finds the right people for your idea.
+If your waitlist is long but short on buyers, [Omniscient can help you find them](/). Describe your buyer, such as owners of flower shops that do weddings, and people who fit arrive on one lead list. The free plan has that list with 25 contacts, which is enough to see who it finds. To type searches for other buyers, Starter with the AI agent for one founder is $39 a month.
 
 These guides may also help:
 

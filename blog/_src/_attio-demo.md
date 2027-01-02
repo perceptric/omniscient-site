@@ -148,27 +148,47 @@ Attio's strength is its flexible data model, and some teams need something else 
 
 ### Omniscient
 
-If setup is your main concern, [Omniscient](/) is one alternative. It's an agentic CRM for B2B teams with a sales setup already in place. It reads your team's emails and meetings, and suggests deal updates based on what was said. In the audio guide example, emails and meetings with all four contacts would be filed on their records automatically.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It includes a pipeline and fields for your type of business, a contact database, outreach, and an AI agent called Otto that reads your emails and calls. If setup time is your main concern, it's a useful comparison, because much of what you'd design in Attio is already there when you sign in.
 
-It's less flexible than Attio, so choose Attio if you need many linked record types. Omniscient also doesn't record calls. It works from the transcripts that Zoom, Google Meet and Teams make. You can enter the same complicated deal in both trials and compare them side by side.
+You can give it the same four things you'd bring to an Attio demo. Here's how each one goes for the audio guide company.
 
-![Deals by stage on the Omniscient pipeline board](/assets/blog/product/pipeline-board.webp "The pipeline board in Omniscient")
+#### The first hour of setup
 
-If you do compare them, try the Chrome extension with a real customer as well. It shows their full record beside their LinkedIn profile.
+You enter your website, and Otto builds a pipeline, fields and words that fit your business. You can also choose from 10 industry setups in Settings, General. None of them is made for museums, so the audio guide company would start from Software and SaaS. Then it would rename the stages by hand and add a "Grant deadline" date field to its deals.
 
-![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "A customer's record in the Omniscient side panel")
+![Omniscient's first screen, where Otto asks for a company website and name to build the CRM in about two minutes](/assets/blog/product/setup-with-otto.webp "Setup starts from your website instead of an empty workspace")
 
-Here are Omniscient's main features:
+#### Your 20 messy rows
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+Drop the spreadsheet into the chat. Otto shows which field each column will go to, with a few sample values, and how many new companies and people it found. You correct a column with its menu, then start. Records you already have only get their blank fields filled, and Undo import removes everything if the result isn't right.
+
+![An import plan in Omniscient for a file of 6 rows, with Full name, Email, Job title and Company matched to fields and 6 of 6 filled for each](/assets/blog/product/import-csv.webp "The plan shows each column's match before anything is imported")
+
+#### The deal with four contacts
+
+Connect one inbox and pick how far back to read, up to a year. Emails and meetings with each of the four museum contacts then go to their own records, to the museum and to the open deal. On the deal, each person gets a role, such as Economic buyer or Champion.
+
+Say the head of visitor services writes, "We've moved the decision to the trustees' meeting on May 14." Otto suggests a new close date under the old one, with that sentence next to it. You press the check mark to save it.
+
+![A Brightline Freight deal in Omniscient in Negotiation, with Otto's brief, the activity timeline, and suggested changes to the close date and next step](/assets/blog/product/deal-record.webp "One deal with its history on the left and suggested changes on the right")
+
+#### The monthly report and the deadline
+
+For the monthly report, build a view with the filters you need, save it and export it as Excel. For the 60-day grant deadline, filter deals by the "Grant deadline" field and save that view too. It's a list someone opens, so if you need an alert, ask about it in Attio's demo and test a workflow in both trials.
+
+Here are Omniscient's main features for a team comparing it with Attio:
+
+- **Industry setups (free):** 10 to choose from, with everything editable afterward
+- **Custom objects (free):** up to 50, while Attio starts them on Pro
+- **Email and calendar sync (Starter):** 1 inbox for the team, or 3 on Growth
+- **Email outreach (Starter):** follow-ups that stop when someone replies, while Attio's sequences start on Pro
+- **Deal updates and call notes (AI add-on):** from Zoom, Google Meet or Teams transcripts
+- **Lead finding (free):** one list for your ideal customer, such as visitor experience managers at US museums, with 25 contacts in total on Free and 100 a month on Starter
+- **Import from Attio (free):** companies, people, pipelines, deals and notes, if you've already started there
+
+The costs are easy to compare before a call. Growth is [$69 a month for the whole team](/pricing/), and Otto is $20 a month for each person who uses it, so the team of six pays $189 if everyone does. Growth connects 3 inboxes, which means three of the six wouldn't have their email synced.
+
+Choose Attio if you need many linked record types and someone who enjoys designing them, or if you want calls recorded, since Omniscient only works from transcripts. Choose Omniscient if nobody has time for setup and you also need to find new customers. The 14-day trial needs a card when you connect an inbox, so enter the same complicated deal in both trials that week.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=attio-demo&start=crm

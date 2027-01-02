@@ -518,11 +518,15 @@ You may already use one of the CRMs below. They can still be suitable, since GDP
 - **Capsule** has a detailed GDPR page and runs on Amazon's cloud. It explains how it protects data that leaves Europe.
 - **Close** has GDPR information and a SOC 2 Type II report you can request.
 - **Clarify** keeps data in the United States only for now, and says European hosting is planned.
-- **Omniscient** doesn't name a European location on its security page, and the page doesn't list a SOC 2 report. It says it never trains AI on your emails or calls, and that stored emails are deleted when you disconnect your inbox. If you need a European location, [email its team](mailto:hello@tryomniscient.com) before you start.
+- **Omniscient** is an agentic CRM for B2B sales teams. Its [security page](/security/) doesn't name a European location or list a SOC 2 report. It does say that saved sign-ins are encrypted, that your emails and calls never train AI models, and that the emails and meetings it stored are deleted when you disconnect your accounts. If you need a European location, [email its team](mailto:hello@tryomniscient.com) before you start.
 
-Whichever CRM you use, limit who can read personal data inside your company too. In Omniscient, for example, each person chooses what coworkers can see from their inbox:
+Whichever CRM you use, limit what it collects and who can read it inside your company. GDPR calls this data minimization: you keep only the personal data you have a reason for.
 
-![Sharing settings in Omniscient: full threads, only that a conversation happened, or nothing](/assets/blog/product/inbox-sharing.webp "Share the whole thread, just the fact that you talked, or nothing at all")
+In Omniscient, you'd do this in Settings, under Mail and calendar, before the first sync. Choose how far back to read, from one week to one year, and limit the calendar to meetings with people outside your company. Then fill in the Do not track list. Say your office manager emails a doctor, a lawyer and a works council from the same mailbox. Add those domains, and their messages stay out of the CRM.
+
+Each connected inbox also has its own sharing rule. "Share everything" lets coworkers read full threads. "Share who and when" shows that Priya wrote to a customer on Tuesday, without the text. "Keep private" shows nothing to anyone else:
+
+![Mail and calendar settings in Omniscient, with one teammate's inbox sharing only who and when and another sharing everything](/assets/blog/product/inbox-sharing.webp "Each inbox has its own rule for what coworkers can see")
 
 ## What to ask a CRM company before you sign up
 
@@ -569,7 +573,13 @@ Data you've deleted can't be leaked, and it doesn't need to be searched when som
 
 Start with people who aren't customers and haven't been in touch for three years. Either you have a good reason to contact them again, or it's time to remove them.
 
-![A list of people in Omniscient with their email, job title and company](/assets/blog/product/people-list.webp "Review the list once a year and ask if you still need everyone on it")
+In Omniscient, you can filter People by Last touch, the date of your latest email or meeting, and leave out customers. Save that as a view called "Yearly review", so it's ready next January. Go through the names, tick the ones you no longer need and delete them together. If you need proof of the review, write down the date, the number of people and the reason. An exported list of names would be one more copy of the data you meant to delete.
+
+Deleted people go to Trash and can be restored for 30 days, which helps if a colleague still needs one of them:
+
+![The Trash in Omniscient with a company, a deal and two people, who deleted each one and how many days ago](/assets/blog/product/trash.webp "Deleted records stay in Trash for 30 days")
+
+When you answer a request like Marieke's, look in Trash as well, since a person you deleted last week is still there.
 
 This helps your sales team as well, because they'll spend less time on contacts who've changed jobs or are no longer relevant.
 
@@ -599,5 +609,5 @@ A: Usually one month from the day you get it. For complicated requests, you can 
 ```
 
 ```cta
-If you don't need European hosting, start free in Omniscient and find your next customers.
+If you don't need European hosting, start free in Omniscient with the CRM and 25 contacts, and choose what it reads before you connect an inbox.
 ```

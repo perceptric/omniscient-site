@@ -70,56 +70,75 @@ Less Annoying CRM | lessannoyingcrm.com | Own tab, Google connected | [$60](http
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams on Gmail that need more people to write to
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams on Google Workspace that need more people to write to
+- **Pricing:** [From $19 a month](/pricing/) for the whole team, with 1 connected Google account. Growth is $69 with 3 connected accounts and LinkedIn. Otto, the AI agent, adds $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that covers a sale from finding the buyer to closing the deal. You sign in with Google once, and that connects both Gmail and Google Calendar.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It gathers the emails, meetings and deals for each customer on one page, and its AI agent, Otto, finds new customers, drafts replies and writes call notes. It runs in its own tab, with a side panel for Gmail.
 
-Your emails and meetings are matched to the right person and company, going back up to a year. Each customer has a history from the first day, without anyone importing messages.
+Here's what it does with each part of Google Workspace, using the four-person translation agency from this guide.
 
-It also helps with finding customers. You tell Otto, its AI agent, who you'd like to work with. The translation agency might ask for "heads of product at skincare brands that sell in Europe". It gets a list with work emails, and messages go out from your own Gmail address.
+#### Gmail and Calendar
 
-If you hold meetings on Google Meet, Otto writes up the notes without a bot joining the call.
+One Google sign-in connects both, with up to a year of history. Starter connects 1 account and Growth connects 3, so in the four-person agency, three people would connect theirs and the fourth would work from the shared records. Say a skincare brand emailed two of you last spring about German packaging. Both threads appear on that one company, next to the meeting where you discussed the price.
 
-Privacy is set per person. Each teammate can share everything, only who they spoke to and when, or nothing:
+The Emails page then works as a shared list of customer threads. Each row shows the company, the people and whether the last message was sent or received, so you can see who's already talking to whom before you write.
 
-![The Omniscient sharing settings, where each person picks how much of their inbox teammates can see](/assets/blog/product/inbox-sharing.webp "Each person chooses what the team can see from their inbox")
+![The Emails page in Omniscient, with each thread's subject, company, people, date and whether the last message was sent or received](/assets/blog/product/emails-list.webp "Customer threads from the team's inboxes, in one list")
 
-Omniscient runs in its own tab, so it isn't a full CRM inside Gmail in the way Streak is. Its Chrome extension narrows the gap. It adds a panel beside Gmail that shows who's in the email you're reading, opens their record and gives you your team's templates:
+The owner of each connected account also decides what colleagues can see: everything, only who and when, or nothing. A founder's inbox can show only who and when, while the sales inbox is open to all four.
 
-![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "The people in an email, with a link to each record")
+![The Mail and calendar settings in Omniscient, where one teammate shares everything and another shares only who and when](/assets/blog/product/inbox-sharing.webp "Sharing is set for each mailbox")
 
-Here are Omniscient's main features:
+#### Drive, Docs and Sheets
 
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+You can connect Google Drive, Google Docs and Google Sheets under Integrations in Settings. Then ask Otto, "Find the style guide for Alma Skincare in Drive", and it looks the file up while you're on the client's record. You can also add files or a link to the client's folder on the record itself.
+
+Files don't copy across by themselves, and Omniscient doesn't watch your folders. Copper is stronger here if most of your work happens in Drive.
+
+For a client list that's in Google Sheets today, download it as a CSV and import it. Each file can have up to 5,000 rows, and Undo import takes it all out again if the columns went to the wrong place.
+
+#### Google Meet
+
+When Meet makes a transcript, Otto writes the notes from it, with no bot on the call. Suppose a client says, "We'd add French and Italian if you can keep the same rate." You'd see a suggested next step and amount on the deal, each with that sentence next to it.
+
+#### Setting it up for an agency
+
+In Settings, under General, press Set up an industry and choose Agency and consulting. It adds the stages Inquiry, Discovery call, Proposal sent, Negotiation and Signed, along with Clients that have a Monthly retainer field and Projects with a due date. Views such as Retainers ending in 60 days come with it. For translation work, you'd add two fields by hand: Languages (multi-select) and Words a month (number).
+
+#### Finding clients, and writing to them from Gmail
+
+Every plan has one lead list that follows the client you describe. With the AI add-on, you can search for other groups too. Type "Heads of product at skincare brands that sell in Europe", and Otto shows 8 people to check before it builds the list. With Growth, all four of you share 1,000 new contacts a month. A workflow then sends a first email and follow-ups from a Gmail address, and stops for anyone who answers.
+
+While you're reading the reply, the Chrome extension lists everyone in the email beside it. You can save a new person, open the deal or insert a template your team wrote.
+
+![The Omniscient side panel next to an email in Gmail, with one person already in Omniscient and a Save button beside the second](/assets/blog/product/extension-gmail.webp "A new name in the thread, saved without leaving Gmail")
+
+Here are Omniscient's main features for a Google Workspace team:
+
+- **Gmail and Calendar sync (Starter):** new mail every few minutes, for 1 account or 3 on Growth
+- **Sender labels (Starter):** incoming mail marked Lead, Customer, Pitch, Notification or Other, plus Needs reply
+- **Chrome extension (free):** records, deals and templates beside Gmail
+- **Drive, Docs and Sheets (Starter):** lookups through Otto with the AI add-on, and Send to app steps in workflows
+- **Notes from Google Meet (AI add-on):** a summary and next steps from Google's own transcript
+- **Lead list (free):** one list that follows your ideal client, with more lists from typed searches on the AI add-on
+- **Outreach from Gmail (Starter):** 100 emails a day by default for a Workspace address
+- **Agency and consulting setup (free):** clients, retainers, projects and the stages between them
+- **SSO (Starter):** sign-in rules for the workspace, along with roles and field permissions
 
 **Pros**
 
-- **Automatic Google sync:** [Gmail and Calendar](/product/email-sync/) both connect with one sign-in, and past conversations come in too.
-- **New contacts as well as old ones:** You can [find buyers](/product/find-leads/) and email them from your own address.
-- **Personal control over sharing:** Each person decides how much of their inbox colleagues can see.
+- **One sign-in for two apps:** [Gmail and Calendar](/product/email-sync/) connect together, and a year of history can come with them.
+- **New clients as well as old ones:** You can [find buyers](/product/find-leads/) and email them from the address your clients already know.
+- **Works if someone joins with Outlook:** Outlook and IMAP mailboxes sync in the same way, so a mixed team still shares one history.
+- **The lowest plan price in the chart:** Starter is $19 for all four of you.
 
 **Cons**
 
-- **Not fully inside Gmail:** Pipelines and reports open in a separate tab.
-- **The bill grows with the AI:** Starter is $19 a month for the whole team, and it has no call notes. Four people on Growth with the AI agent for everyone pay $149.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **Only partly inside Gmail:** The side panel covers people, deals and templates, while the board and reports open in another tab.
+- **Not enough inboxes for everyone:** Even Growth leaves one of four people unconnected, while tools priced per user sync each person's mailbox.
+- **Drive isn't synced:** You look files up or link them, and new ones don't appear on a client's record by themselves.
+- **The bill grows with the AI:** Call notes, drafts and any lead list after the first need Otto. Four people on Growth who all use it pay $149.
+- **A short trial for your inbox:** You have 14 days free once you connect Gmail, and it asks for a card first.
 
 Omniscient suits Google teams that want more conversations as well as better records. At $149 a month, Growth with the AI agent for four people costs less than Copper Professional at $236 or Attio Pro at $337, which is where Attio's call notes and sequences start. If you want to do everything without leaving the inbox, choose Streak or Copper.
 
@@ -520,7 +539,7 @@ This chart shows what the four-person translation agency would pay each month:
 
 ![Monthly price for four people: Omniscient Starter $19 for the whole team, Less Annoying CRM $60, Capsule $72, HubSpot $80, Copper $92, folk $96, NetHunt $96, Salesflare $116, Nimble $119.60, Attio $145, Streak $196](/assets/blog/best-crm-for-google-workspace/four-people.svg)
 
-It uses each tool's lowest paid plan that fits four people and includes a pipeline, so check that the plan has what you need. Omniscient's is Starter, which has one price for the whole team, 1 connected inbox and no AI agent. Growth connects 3, at $69. Pipedrive isn't in the chart, so check its pricing page for a current quote. Copper goes from $92 to $236 if you want to track won deals. Capsule doubles to $144 if you want emails saved automatically.
+It uses each tool's lowest paid plan that fits four people and includes a pipeline, so check that the plan has what you need. Omniscient's is Starter, which has one price for the whole team, connects 1 inbox and doesn't include the AI agent. Growth connects 3, at $69. Pipedrive isn't in the chart, so check its pricing page for a current quote. Copper goes from $92 to $236 if you want to track won deals. Capsule doubles to $144 if you want emails saved automatically.
 
 ## How to get Google Workspace ready for a CRM
 
@@ -542,7 +561,7 @@ Choose Copper if you want your CRM to feel like part of Google. Choose Streak if
 
 HubSpot is the easiest free start for two people, and Attio is free for three. If you want something your team can learn quickly, Less Annoying CRM is a great pick. Nimble is made for keeping up with repeat clients, and Pipedrive for following a lot of quotes at once.
 
-If your records are in order but you'd like more customers to write to, try [Omniscient](/). It works with your current Gmail account and helps you find new people to contact.
+If your records are in order but you'd like more customers to write to, try [Omniscient](/). You describe the client you want, such as "heads of product at skincare brands that sell in Europe", and the emails go out from your own Gmail address.
 
 Most of these tools have a free plan or a trial, so connect one mailbox to your favorite and use it for a week. A week of real emails will show you whether it fits the way you work.
 
@@ -563,5 +582,5 @@ A: Check two things first: which emails it reads, and who on your team can see t
 ```
 
 ```cta
-Connect your Gmail, tell Otto who you'd like to meet, and start free with 25 contacts.
+Describe the clients you'd like to meet, and start free with one lead list and 25 contacts.
 ```

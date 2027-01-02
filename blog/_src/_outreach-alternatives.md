@@ -58,7 +58,7 @@ Email follow-ups from Gmail | [+ Mixmax]
 ## The 14 best Outreach alternatives
 
 ```tools
-Omniscient | tryomniscient.com | Agentic CRM with outreach | [From $19 a month for the whole team](/pricing/) | Dropping the CRM sync altogether
+Omniscient | tryomniscient.com | Agentic CRM with email and LinkedIn sequences built in | [From $19 a month for the whole team](/pricing/) | Dropping the CRM sync altogether
 Salesloft | salesloft.com | The closest like-for-like platform | [Custom, through sales](https://www.salesloft.com/pricing) | Teams that want the same scope
 Apollo | apollo.io | Contact data with sequences and calls | [$0, then $49 per seat a month](https://www.apollo.io/pricing) | Paying less, with data included
 Gong Engage | gong.io | Sequences on top of call recordings | [Custom, through sales](https://www.gong.io/pricing) | Teams led by call coaching
@@ -79,47 +79,77 @@ Monthly figures are with yearly billing.
 ### 1. Omniscient
 
 - **Best for:** B2B teams that are tired of keeping Outreach and a CRM in step
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 sending inbox. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 a month for each rep who uses it
 
-[Omniscient](/) is an agentic CRM, so the customer records and the outreach are in the same product. An AI agent called Otto finds people who fit your description, drafts the emails and follow-ups, and updates the record when somebody answers.
+[Omniscient](/) is an agentic CRM, so the customer records and the outreach are in the same product. An AI agent called Otto finds people who fit your description, writes the emails, sorts the replies and suggests changes to the deal.
 
-With Outreach, a reply has to travel to Salesforce or HubSpot before the rest of the company sees it. Here it's on the customer's page already. Otto's brief at the top sums up where things stand, and each fact keeps the email it came from.
+Compared with Outreach, it covers sequences, prospecting data and the pipeline. Calling, live coaching and large-team forecasting stay with the bigger platforms.
 
-![A company page in Omniscient for Lumen Health, with a proposal worth $36,000 and three facts, each with a quote from the email it came from](/assets/blog/product/company-record.webp "The next step, a date and an open question, each with its source")
+#### A sequence and a deal on the same record
 
-You can bring your prospects over from a CSV file. Otto matches the columns, and people you already have keep their details, with only the blanks filled in.
+In Omniscient, a sequence is called a workflow. You start it from a list of people or from something that happens in the CRM, such as a deal reaching Proposal or a demo that was missed. Steps can send an email or a LinkedIn message, wait, branch on a reply, update a field or notify the owner.
+
+![The email step of a live workflow in Omniscient, with the message text, a first name field and a box for asking Otto to rewrite it](/assets/blog/product/workflow-email-step.webp "Each step opens beside the workflow, so you can edit the message in place")
+
+With Outreach, a reply has to travel to Salesforce or HubSpot before the rest of the company sees it. Here, say the operations director at a warehouse writes back "We're replacing 12 forklifts in May". The person leaves the workflow, and the email appears on the company's page and on the open deal.
+
+Otto's brief at the top of that page sums up where things stand. Each fact keeps the sentence it came from, as in this example with a customer adding seats:
+
+![A company page for Lumen Health with a $36,000 proposal and three facts, each with a quote from the customer's email](/assets/blog/product/company-record.webp "The next step, a date and an open question, each with the customer's own words")
+
+#### Timing, tests and limits
+
+Three of the things people like about Outreach's sequences have a close match:
+
+- **Out-of-office replies:** The run pauses until the day after the person is back, or for 7 days if no date is given.
+- **A/B/C tests:** You can compare up to 3 versions of an email. Reply rates are shown after 50 sends each, though there's no check of statistical significance as in Outreach.
+- **Sending limits:** A work mailbox sends 100 emails a day by default, on weekdays from 9 to 5 in the buyer's time zone. It pauses if 3% of emails bounce.
+
+Plan the mailboxes before you plan the sequences. Growth connects 3 for the whole team, which comes to about 300 emails a day. Twelve reps who each need their own sending address would outgrow that.
+
+#### Lists without a separate data contract
+
+For the warehouse equipment team, a rep could type "Directors of warehouse operations at distributors in Texas with 100 to 1,000 employees". Otto [finds 8 people to check](/product/find-leads/), then builds a list of up to 500 with verified work emails.
+
+Growth can also search by open jobs. Companies that posted a warehouse manager role in the last 30 days may be growing, and each result links to the job post, so the first line of the email has a real reason behind it.
+
+#### Bringing your prospects over
+
+Export prospects from Outreach as a CSV file and drop it in. Otto matches the columns to fields, and people you already have only get their blanks filled. Each file can hold 5,000 rows, so split a longer export. If you're leaving Salesforce or HubSpot too, those connect directly and bring over deals, stages and notes.
 
 ![The import screen in Omniscient, showing six new companies and six new people from a contacts file, with columns matched to fields](/assets/blog/product/import-csv.webp "Check the matched columns before you import")
 
-Here are Omniscient's main features:
+Here are Omniscient's main features for a team leaving Outreach, with the plan each one needs:
 
-- **Email and LinkedIn workflows:** follow-ups stop on a reply, a booked meeting or an unsubscribe
-- **LinkedIn by hand or automatic:** you choose for each step
-- **Lead lists:** 1,000 new contacts a month on Growth, or 100 on Starter
-- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
-- **A/B/C testing:** with opens, clicks and replies
-- **Pipeline, custom fields and timeline:** the CRM is included
-- **Call notes and meeting briefs:** from Google Meet, Zoom and Teams transcripts
-- **Permissions and single sign-on:** in both plans
+- **Email workflows (Starter):** unlimited emails and up to 50 steps, with opens, clicks and reply rates
+- **LinkedIn steps (Growth):** sent from 1 account, or put in a to-do list for the rep to send by hand
+- **Contact data (Starter):** 100 verified work emails each month, and 1,000 on Growth
+- **A standing lead list (every plan):** people who fit the ideal customer you describe keep arriving, up to your plan's contacts
+- **Typed searches and 2 more agents (AI add-on):** as many lists as you like, and agents that add 10 to 100 people a day
+- **Reply sorting (AI add-on):** Interested, Not interested, Out of office or Other
+- **Call notes (AI add-on):** from Google Meet, Zoom and Teams transcripts, with suggested deal changes
+- **Forecast and targets (Starter):** by rep or team, each month or quarter
+- **Roles, SSO and audit log (Starter):** the same controls on both paid plans
 
 **Pros**
 
-- **No sync between two systems:** There's one record, so there's nothing to reconcile.
-- **Data, outreach and CRM for one price:** That can replace three contracts.
-- **Contacts carry over:** Unused ones stay with the team.
+- **No sync between two systems:** The reply, the person and the deal are on one record, so there's nothing to reconcile.
+- **Published prices:** You can work out the bill before you talk to anyone, and there are no seats to count.
+- **Contact data included:** Growth has 1,000 new contacts a month, and unused ones stay with the team.
+- **Deals can start a sequence:** A stage change or a missed meeting triggers a follow-up without a rule in another tool.
 
 **Cons**
 
-- **No dialer:** Outreach has one in every package, so calling teams would need a phone tool as well.
+- **No dialer:** Aircall and Dialpad can be connected for looking up calls, but reps would still dial in the other app.
+- **Three sending inboxes:** That suits a few people who write for the team, and it's tight for 12 reps with their own sequences.
 - **No call scoring or live coaching:** Managers who rely on those should look at Salesloft or Gong.
 - **You'd be changing your CRM:** If Salesforce runs your company, that isn't a small decision.
-- **Less history behind it:** Omniscient is the newer product, with a shorter record in large teams.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=outreach-alternatives&start=crm
 ```
 
-Omniscient makes sense for a small or mid-size team that writes more than it calls and would like to stop paying for a CRM separately. Twelve people pay $309 a month on Growth, with the AI agent for everyone and 1,000 new contacts a month to share. If calling is a daily job, choose Apollo, Nooks or Outplay.
+Omniscient makes sense for a small or mid-size team that writes more than it calls and would like to stop paying for a CRM separately. Twelve people pay $309 a month on Growth with the AI agent for everyone, or $129 if only three of them use it. If calling is a daily job, choose Apollo, Nooks or Outplay.
 
 ### 2. Salesloft
 
@@ -556,7 +586,7 @@ Say you sell warehouse equipment, and 12 reps each contact about 50 new people a
 
 ![Monthly cost for 12 reps: Omniscient $309, Outplay Premium $667, Apollo Professional $948, Reply.io Multichannel $1,068, HubSpot Professional $1,080](/assets/blog/outreach-alternatives/twelve-reps.svg "With yearly billing, except Omniscient, which bills monthly. HubSpot adds $1,500 once, and Outplay's price covers up to 30 users")
 
-Omniscient's price is the Growth plan with the AI agent for all 12, billed monthly. It sends from three inboxes and includes 1,000 new contacts a month, and another 1,000 are $30, so it's the best value when a few people do the sending. For the same 12 reps, lemlist Multichannel would be $1,044 a month, Mixmax $1,068 and Close Growth $1,188 before call charges.
+Omniscient's price is the Growth plan with the AI agent for all 12, billed monthly. It sends from three inboxes and includes 1,000 new contacts a month, and another 1,000 are $30. Fifty new people a week for each of 12 reps is about 2,400 a month, so adding two packs brings the bill to $369. The inbox limit matters more: it's the best value when a few people do the sending. For the same 12 reps, lemlist Multichannel would be $1,044 a month, Mixmax $1,068 and Close Growth $1,188 before call charges.
 
 To compare your Outreach quote, divide the yearly total by 12 and include the AI credits. Then add anything the alternative would make you buy, such as a dialer next to Omniscient or a contact database next to Outplay.
 
@@ -592,7 +622,7 @@ If you connected Outreach to an AI app such as Claude, remember to remove that c
 - **You work in Gmail and send modest numbers:** Mixmax.
 - **Your data contract is ending too:** Amplemarket.
 
-For the 12 reps selling warehouse equipment, Apollo Professional is a good place to start, since they need contacts and make some calls. If they were writing far more than calling, Omniscient would cost less and remove the CRM bill as well.
+For the 12 reps selling warehouse equipment, Apollo Professional is a good place to start, since they need contacts and make some calls. If they were writing far more than calling, and could send from three shared inboxes, Omniscient would cost less and remove the CRM bill as well.
 
 Whatever you pick, move one team of three or four first. A couple of quiet weeks with them will show you what to fix before everyone else arrives.
 
@@ -600,7 +630,7 @@ Whatever you pick, move one team of three or four first. A couple of quiet weeks
 
 ```faq
 Q: What is the best alternative to Outreach?
-A: Omniscient is the best choice for small and mid-size teams that want outreach and the CRM in one product. Salesloft is the closest match for large teams, and Apollo suits teams that want contact data and a dialer.
+A: Omniscient is the best choice for small and mid-size teams that want sequences, contact data and the CRM in one product, and can send from up to three inboxes. Salesloft is the closest match for large teams, and Apollo suits teams that want contact data and a dialer.
 
 Q: How much does Outreach cost?
 A: Outreach doesn't publish a price. It charges per seat plus AI credits, with no platform fee, and its packages come with 10,000 to 100,000 credits.
@@ -616,5 +646,5 @@ A: No, they're separate companies that compete with each other. Salesloft merged
 ```
 
 ```cta
-Keep your outreach and your customers in one system. Start free in Omniscient with the CRM and 25 contacts.
+See the reply, the customer and the deal on one record. Start free in Omniscient with the CRM and 25 contacts.
 ```

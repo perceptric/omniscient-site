@@ -150,11 +150,19 @@ Say Kofi writes to 25 people, six answer and two agree to a call. He now knows t
 
 A spreadsheet works well for 25 people. It gets harder with a second or third list, when someone from the first one writes back and you need to know what you offered.
 
-A CRM can keep the history together. [Omniscient](/) lets you store the list, put your reason for writing on each person's record and get a [reminder for each LinkedIn step](/product/outreach/) that stays in your to-do list until you've sent it. Once the conversation moves to email, those emails appear on the record without anyone copying them.
+A CRM can keep the history together. [Omniscient](/) has a Chrome extension that works as a side panel next to LinkedIn, and it's free with up to 25 new contacts. For Kofi's list, it would go like this:
 
-![A person's list in Omniscient](/assets/blog/product/people-list.webp "A list in Omniscient, with each person's job and company")
+1. **Save the person.** Open Birgit's profile, pick a list called "Device makers, May" and type your reason in the note box: "Job ad mentions a launch in Italy." Her name, title, company and location are filled in for you.
+2. **Write the message.** When you're ready, the panel shows that note next to her profile. Write your message there or start from one of your own templates, then press Insert to put it in LinkedIn's message box. You read it and press Send on LinkedIn.
+3. **Move to email.** Once Birgit writes to your connected inbox, her emails are saved on the same record, under your note.
 
-LinkedIn steps are on the Growth plan, at $69 a month for the whole team. It includes one LinkedIn sender, and Omniscient can send the steps from it at a slow daily pace. LinkedIn's rules on automation still apply to your account, so sending by hand is the careful choice for a list of 25.
+![A LinkedIn profile with the Omniscient side panel beside it, with a lifecycle stage, a list called SaaS sales leaders and a note about why the person was added](/assets/blog/product/extension-save-profile.webp "The list and the note are saved together with the person")
+
+For the two reminders, you can use a [workflow](/product/outreach/) with LinkedIn steps, which is on the Growth plan at $69 a month for the whole team. It waits four or five days, checks whether the person replied and then puts the next message in your To do list, where it stays until you've sent it:
+
+![The LinkedIn feed with the Omniscient side panel showing 3 to send, with three people and a Start button](/assets/blog/product/extension-to-send.webp "Three messages waiting to be sent by hand")
+
+Growth also includes one LinkedIn sender, so Omniscient can send those steps from your own account, up to 15 requests and 40 messages a day by default. LinkedIn's rules on automation still apply to your account, so sending by hand is the careful choice for a list of 25.
 
 If your main job is answering comments and messages from a large audience, choose a social inbox tool, since it's designed for that.
 

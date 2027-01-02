@@ -110,11 +110,20 @@ A note such as "Checked on January 14" shows your team how far to trust a record
 
 Checking a few hundred contacts by hand twice a year is a lot of work, and it's often the first task to slip in a busy month. Beyond that size, a tool that looks contacts up again and flags changes is usually worth paying for.
 
-In [Omniscient](/product/clean-data/), missing details get filled in, and you can merge duplicates, with an undo option if a merge was wrong. It also shows you [when a contact changes jobs](/product/prospecting/). Synced emails and meetings are saved on the right person's record, so a message about someone leaving is easy to find later. If you're happy with your current CRM, look for a data enrichment tool that connects to it instead of switching.
+[Omniscient](/product/clean-data/) is an agentic CRM for B2B teams, and several of these seven jobs can be done in it:
 
-![A list of people in Omniscient with job titles, companies and contact details](/assets/blog/product/people-list.webp "A list of people in Omniscient with their titles, companies and contact details")
+- **Job changes:** The people you've saved are checked once a month, and you see [when someone moves to a new company or title](/product/prospecting/). On LinkedIn, the Chrome extension compares the profile with your record while you're looking at it.
+- **Bounces:** Each email address has a grade for how safe it is to send to. You can filter for the lowest grade and fix those first.
+- **Duplicates:** You open one record, search for the other by name or domain, and press Merge. Both histories end up on the one you keep. A merge can't be undone, so check that it's the same person first.
+- **The date of the last check:** Add a date field called "Last checked" and sort by it, oldest first. After a review, tick the contacts you looked at and set the date for all of them together.
 
-![A job title that changed on LinkedIn, shown in the Omniscient side panel with a button to update the record](/assets/blog/product/extension-changed.webp "The Chrome extension shows when a title on LinkedIn no longer matches the record")
+Say the record for a contact at Pallet Cloud still says Sales Director. When you open her profile, the panel shows that her title is now VP Sales, and "Update from LinkedIn" changes the record.
+
+![A LinkedIn profile next to the Omniscient side panel, with a notice that the title changed from Sales Director to VP Sales and an Update from LinkedIn button](/assets/blog/product/extension-changed.webp "The panel shows the old and the new title, and one click updates the record")
+
+![The Merge into Lumen Health window in Omniscient, with a field to search for the duplicate by name or domain](/assets/blog/product/merge-duplicate.webp "The duplicate's history moves to the record you keep, and the values you set there stay")
+
+Synced emails help with the rest. An autoreply that says someone has left is filed under that person, so you can find it when you need the name of whoever took over. The extension, the merge tool and custom fields are on the free plan, and email sync starts at $19 a month for the team. If you're happy with your current CRM, look for a data enrichment tool that connects to it instead of switching.
 
 ## Use job changes as a reason to get in touch
 
@@ -150,5 +159,5 @@ A: Decayed data was correct once and went out of date. Dirty data is any incorre
 ```
 
 ```cta
-Keep your contacts accurate with a CRM that fills in missing details for you. Try Omniscient free.
+See when a contact changes jobs, and merge the duplicates in one place. Try Omniscient free.
 ```

@@ -178,9 +178,20 @@ Your customers have probably described your value well already, on a call or in 
 
 Keep a running list, even if it's a note on your phone. Copy their exact words, because a summary tends to turn into your own language.
 
-A CRM can collect these for you. [Omniscient](/product/meetings/) is an agentic CRM for B2B teams, and it writes up your calls and saves facts about each customer next to the quote they came from. You can also [ask it](/product/ask-ai/) why customers chose you, and see what they said:
+A CRM can collect these for you. [Omniscient](/product/meetings/) is an agentic CRM for B2B teams. With its AI add-on, it reads your emails and call transcripts and saves facts about each customer next to the quote they came from.
 
-![Facts about a customer in Omniscient, each with the quote it came from](/assets/blog/product/facts-with-quotes.webp "Each fact comes with the customer's own sentence")
+Say you seal basements for property managers, and one of them writes, "We picked you because the tenants could stay in." That sentence is kept with the company, along with when it was said. You copy it into your running list as it stands, since the person's own words are what you're after. In the screenshot below, each fact has a label, a short summary and the customer's sentence under it.
+
+![Three facts about a customer in Omniscient, labeled Next step, Timeline and Open question, each with the quote it came from](/assets/blog/product/facts-with-quotes.webp "The line in quotation marks is what the customer wrote, word for word")
+
+For step 2, where you look for what keeps coming up, you can [ask Otto](/product/ask-ai/), the built-in AI agent. Two questions are a good start:
+
+- "Why did customers say they chose us this year?"
+- "What did people compare us with before they signed?"
+
+Otto answers from your emails, calls and notes and names the source of each point, so you can open the conversation and check the wording. There's also a ready skill called Study closed deals, which looks at the deals you won and lost. If "the tenants could stay in" shows up in most of the won ones, it belongs near the front of your sentence.
+
+The add-on is $20 a month for each person who uses it, on a plan that starts at $19 for the whole team.
 
 This is most useful if you have calls every week and several people talk to customers. For a one-time project with five interviews, a shared document is all you need.
 

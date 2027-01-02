@@ -169,14 +169,19 @@ If you only have time for one of these today, choose step 3. It costs nothing, a
 
 Yes, mainly with the repetitive parts. For your first 20 leads, a spreadsheet is fine. Beyond that, or once more than one person is replying, a CRM is worth considering. It keeps your customers, conversations, and deals together, so nobody has to ask who spoke to whom.
 
-[Omniscient](/solutions/outbound/) is a CRM that supports both directions:
+[Omniscient](/solutions/outbound/) is an agentic CRM that supports both directions, outbound and inbound. Here's what each would look like for the pest control company.
 
-- **For outbound:** You describe who you're looking for in plain words and get a list of people with verified work emails. You can then write to them from your own mailbox, and the follow-ups stop when someone replies.
-- **For inbound:** When someone fills in your form, they show up as a new record. A [workflow](/product/workflows/) can give that lead to the right person and send a first email right away.
+**For outbound,** you type who you're looking for, such as "Owners and general managers of restaurants in Denver with 10 to 100 employees". Otto, its AI agent, shows 8 people to check and then builds the list with verified work emails. You write a first email and two follow-ups, and they go out from your own mailbox. When an owner replies, the follow-ups stop for that person and the reply is marked Interested, Not interested, Out of office or Other.
 
-On the Pro plan, you can also see which companies have been looking at your website, even if they never filled in the form:
+**For inbound,** you build a form under lead capture, choose the fields and put it on your site. When a restaurant asks for an inspection, the form creates the person and the company, and "Take turns" gives the request to the next colleague in line. That person gets an email with the lead's name and the form it came from. A [workflow](/product/workflows/) can also send the first reply. The source stays on the record, which gives you the "where they came from" in step 4 without typing.
+
+![The New form window in Omniscient with a title, a source, and checkboxes for work email, name, company, phone and How can we help](/assets/blog/product/new-form.webp "Three fields are enough for a first request")
+
+On the Growth plan, you can also see which companies have been looking at your website, even if they never filled in the form. It never names the individual visitor. The Visitors page lists each company with the pages it viewed and the number of visits:
 
 ![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "If a company keeps coming back to your pricing page, it might be worth an email")
+
+Starter is $19 a month for the whole team, with 100 new contacts a month. Growth is $69, with 1,000 contacts and website visitors. Every plan, including the free one, has one lead list that follows your ideal customer: you describe the job titles, industry, size and place once, and people who fit keep arriving until the month's contacts are used. Searches you type to Otto, as many different lists as you like, are part of the AI add-on at $20 a month for each person who uses it.
 
 Software won't replace the personal side of events, referrals, and partnerships, so allow time for those if they're part of your plan. Omniscient also has no phone dialer, which matters if cold calling is one of your two strategies.
 

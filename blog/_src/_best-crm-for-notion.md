@@ -48,7 +48,7 @@ Here are the best CRMs for Notion users:
 Tool | Domain | Link to Notion | Keep in Notion | Starting price
 Attio | attio.com | Attio's own app | Projects and the wiki | [$0 for 3 seats](https://attio.com/pricing)
 Clarify | clarify.ai | Clarify's own | Plans and research | [$0 with 1,000 credits](https://www.clarify.ai/pricing)
-Omniscient | tryomniscient.com | On its app list, plus MCP | Projects and documents | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | App connection, plus MCP | Projects and documents | [From $19 a month for the whole team](/pricing/)
 Day AI | day.ai | Its own connector, in chat | Pages the agent can read | [$60/agent/month](https://day.ai/pricing)
 folk | folk.app | Zapier, from Premium | Projects and the wiki | [$24/user/month](https://www.folk.app/pricing)
 HubSpot | hubspot.com | Zapier | Content plans | [$0 for 2 users](https://www.hubspot.com/products/sales)
@@ -130,54 +130,75 @@ Clarify is a good choice if your account plans and research live in Notion and y
 
 ### 3. Omniscient
 
-- **Best for:** B2B teams that want records kept up to date for them and also need new customers
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that want customer records to fill in from email and meetings, and also need new customers
+- **Pricing:** [From $19 a month](/pricing/) for your whole team with 1 inbox connected, or $69 on Growth with 3. Otto, the AI agent, is a $20 add-on for each person
 
-[Omniscient](/) is an agentic CRM for the whole sales motion, from finding leads to closing deals. When you connect Gmail or Outlook, up to a year of past emails and meetings is sorted onto the right people and companies. Owner and last contact are filled in from the start, with no formula to maintain:
+[Omniscient](/) is an agentic CRM for B2B sales teams. It gives you tables, views and fields you can change, as Notion does, and it adds what Notion can't see: your emails, meetings and calls. An AI agent, called Otto, works on top of those records.
 
-![A list of companies in Omniscient with owner and last contact filled in](/assets/blog/product/companies-list.webp "Owner and last contact, with no formula")
+#### Last contact, without the formula
 
-It writes your call notes too. You can ask Otto, its AI agent, "What did the hospital say about night shifts?" and get an answer with the email or call behind it.
+You connect Gmail or Outlook and choose how far back to read, up to a year. The people you've emailed or met become records, and their work domains become companies. Every email and meeting is matched to them, and new mail arrives every few minutes.
 
-Notion is on its list of about 100 apps. You can also connect both Omniscient and Notion to Claude or ChatGPT through MCP, a standard way for AI apps to use your other tools. That lets you ask one question that draws on a customer's record and their project page together.
+![Sync settings in Omniscient, with who gets added, which meetings to track, how far back to read and a Do not track box](/assets/blog/product/sync-settings.webp "Choose who gets added and how much history to read")
 
-With the Chrome extension, you can add a note to someone's record while you're looking at their LinkedIn profile:
+So the Last touch field is right without anyone typing. If your Notion formula said 143 days and you met the hospital yesterday, Last touch would show yesterday. You can sort companies by it and see who's been waiting longest.
 
-![Notes about a person in the Omniscient side panel](/assets/blog/product/extension-notes.webp "Write a note without leaving the page you're on")
+Growth connects 3 inboxes for the whole team, and Starter connects 1. A team of six would pick the three people who write to customers most.
 
-Here are Omniscient's main features:
+#### Rebuilding your Notion columns
 
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Pipeline board:** drag deals from the first call to won
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+In Settings, under Data model, each object has a list of fields and a New field button. Types include text, number, date, select, multi-select, person, relation, formula and rollup, which are names you'll know from Notion.
+
+![The fields of the Companies object in Omniscient, with each field's type and a New field button](/assets/blog/product/data-model.webp "Fields work much like Notion properties")
+
+Say you sell training to hospitals. You could add Ward size as a number, Shift pattern as a select, and a custom object called Sessions that's linked to each hospital. Then you'd save a board of deals by stage and a calendar of sessions. Custom objects are included on every plan, up to 50.
+
+One thing is different. A record here isn't a blank page you can design, so long documents are better left in Notion.
+
+#### Connecting Notion
+
+Notion is one of the apps you can connect. After that, Otto can look something up in your Notion workspace when you ask, and it can make a change there after you press Confirm. A workflow can send to Notion as a step. For example, when the hospital's deal moves to Won, a "Send to app" step can pass its details over for a new project.
+
+It isn't a sync, so edits to a Notion page don't change the CRM record.
+
+You can also connect both tools to Claude or ChatGPT through MCP, a standard that lets an AI app use your other software. You paste Omniscient's address, sign in and press Allow. Then one question, such as "what did we promise St. Anna, and is it in the project plan?", can draw on the customer's emails and the Notion page together.
+
+![The approval window for connecting Claude to an Omniscient workspace, listing what Claude may read and change](/assets/blog/product/connect-claude.webp "You approve what Claude can read and change")
+
+#### Notes you don't have to write
+
+After a call on Meet, Zoom or Teams, Otto writes a summary, what was learned and the next steps from the transcript. Later, you can ask "what did the hospital say about night shifts?" and get the answer with the call or email it came from.
+
+For your own notes, the Chrome extension has a Notes tab beside a person's LinkedIn profile, so you can add one without opening the CRM.
+
+![The Notes tab in the Omniscient side panel, with a box for a new note and two earlier notes about the person](/assets/blog/product/extension-notes.webp "Notes on a person, next to their LinkedIn profile")
+
+Here are Omniscient's main features for a team leaving a Notion CRM, with the plan each one needs:
+
+- **Email and calendar history (Starter):** 1 week to 1 year, matched to people and companies
+- **Custom objects and fields (free):** relations, formulas and rollups included
+- **Saved views (free):** table, board, calendar and list, with up to 30 filters
+- **CSV import (free):** Otto matches your Notion columns to fields, and you can undo it
+- **Notion connection (Starter):** look-ups, confirmed changes and a workflow step
+- **MCP (Starter):** Claude, ChatGPT and Cursor can read and update records
+- **Call notes and answers (AI add-on):** from transcripts, with the source
+- **One lead list (free):** new people who fit your ideal customer, with work emails
+- **Email outreach (Starter):** first emails and follow-ups from your own address
 
 **Pros**
 
-- **History from day one:** Up to a year of email and meetings is added when you connect your inbox.
-- **Customization included:** Custom objects and fields don't need an upgrade, as they do on Attio and folk.
-- **Finds new customers as well:** Lead lists and email outreach come with both plans.
+- **History from day one:** Up to a year of email and meetings comes in when you connect your inbox, including conversations nobody logged.
+- **Your columns can come with you:** Custom fields and objects don't need an upgrade, as they do on Attio and folk.
+- **Plain questions work:** You can ask about a customer without knowing which view or tag to use.
 
 **Cons**
 
-- **Call notes cost extra:** They come with the AI agent, along with Otto's answers, at $20 a month for each person who uses it.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
-- **Less detail on the Notion link:** If you want a page created in Notion for each won deal, Attio documents that far more clearly.
+- **Three inboxes for the whole team:** A company where six people all email customers would outgrow that.
+- **The Notion link takes some setup:** Attio's own Notion app is ready to create pages and rows for you.
+- **Call notes cost extra:** They come with the AI agent, at $20 a month for each person who uses it.
+- **No free-form pages:** Notes are plain notes, and your wiki stays in Notion.
 
-Omniscient is worth a trial if manual updates are the reason you're leaving Notion and you also need new leads. A team of six pays $189 a month on Growth, with the AI agent for everyone. For a more flexible database at no cost, start with Attio.
+Omniscient is worth a trial if manual updates are the reason you're leaving Notion and you also need new leads. A team of six pays $189 a month on Growth with the AI agent for everyone, or $109 if two of them use it. For a flexible database at no cost, start with Attio.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-notion&start=crm
@@ -499,9 +520,9 @@ For a small database, you can usually do this in an afternoon:
 
 The last step is easy to forget. Without it, a teammate may keep updating the old database, and you'd have to merge those changes later.
 
-Here's what the import looks like in Omniscient:
+In Omniscient, you drop the file into a chat with Otto. It shows how many people and companies it found and which field each column goes to, and you can change any of them before it runs. Records you already have only get their blank fields filled:
 
-![Importing a CSV file into Omniscient](/assets/blog/product/import-csv.webp "A CSV export from Notion, ready to import")
+![An import plan in Omniscient for a contacts file with 6 rows, with each column matched to a field](/assets/blog/product/import-csv.webp "The name, email, job title and company columns, each matched to a field")
 
 Once your email is connected, sort the list by last contact. You'll probably find a few people who are due a message, and you can write to them the same day. Here's an example:
 
@@ -517,7 +538,7 @@ It mentions what you discussed, offers something new and asks a question that's 
 
 Attio is the best starting point for most Notion users. It feels familiar, it's free for three people, and its Notion app can create pages and rows for you. Choose Clarify if the documents you've written are the important part, Day AI if you'd like to ask an agent about your pages, and Nutshell if you'd like the connection built for you.
 
-If you want your records kept up to date from email and meetings, and you need help finding customers too, try [Omniscient](/).
+If you want your records kept up to date from email and meetings, and you need help finding customers too, try [Omniscient](/). Connect one inbox, pick a year of history, and check whether Last touch is right for your ten most important customers.
 
 Before you move everything, export your Notion database and import 20 or so contacts into your first choice. Use it for a week alongside your normal work, and you'll soon see whether it saves you time. Good luck with the move!
 
@@ -531,7 +552,7 @@ You might also like these posts:
 Q: Can you use Notion as a CRM?
 A: Yes, and it works well for one person with a small number of contacts. You'll have to add every email and call by hand, so it gets harder as your team grows.
 Q: Which CRMs integrate with Notion?
-A: Attio, Clarify and Day AI have their own Notion connections. HubSpot, Pipedrive, Nutshell, Copper, Streak and folk connect through Zapier, and Notion is on Omniscient's app list.
+A: Attio, Clarify and Day AI have their own Notion connections. HubSpot, Pipedrive, Nutshell, Copper, Streak and folk connect through Zapier, and Omniscient connects to Notion for look-ups and workflow steps.
 Q: Is Attio like Notion?
 A: It feels similar, with clean tables and fields you can change. The main difference is that Attio is made for customer records, so it adds contacts, emails and meetings by itself.
 Q: How do you export contacts from Notion?

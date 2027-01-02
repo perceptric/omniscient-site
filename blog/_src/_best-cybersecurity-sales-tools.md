@@ -53,41 +53,67 @@ HubSpot | hubspot.com | CRM and marketing | [$0 for up to 2 users](https://www.h
 ### 1. Omniscient
 
 - **Best for:** Small security vendors and consultancies that need to find companies, write to them and keep track of long deals
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the whole company, with 1 inbox. Growth is $69 and adds LinkedIn, hiring signals and room for 3 inboxes. Otto, the AI agent, is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM for B2B sales teams. That means your customer records come with an AI agent, called Otto, that does part of the work: it finds people, drafts messages and keeps notes on each deal.
+[Omniscient](/) is an agentic CRM for B2B sales teams, which means the customer records come with an AI agent that does part of the work. The agent is called Otto. For a security vendor, it finds CISOs and IT directors, drafts the emails, and records who still has to approve the deal.
 
-For a security company, the first job is the list. You could ask for "IT directors and CISOs at hospitals in Texas with 200 to 2,000 employees", then save the ones who fit. Omniscient also shows companies that are hiring for roles that match what you sell. If a company is advertising for its first security analyst, it's probably thinking about the problem you solve.
+#### Building a list of CISOs and IT directors
 
-Otto then drafts an email and the follow-ups, and you approve them before they leave your own mailbox. LinkedIn steps can go in the same sequence. LinkedIn [doesn't permit unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so doing those steps by hand is the safer way to protect your account.
+You type a request such as "IT directors and CISOs at hospitals in Texas with 200 to 2,000 employees". Otto searches 808 million professionals, then shows 8 people for you to mark Good fit or Not a fit. After you press Looks right, it builds the full list, with up to 500 people to start. You leave out the ones you don't want and save the rest under a name such as "Texas hospitals, Q2".
 
-Security deals run for months, and the details are easy to lose. After a call, Omniscient writes notes from the transcript that Google Meet, Zoom or Teams made. It then keeps each fact next to the words the customer used.
+Each person can carry a fit score out of 100, based on your ideal customer profile (ICP), which is a description of the companies and job titles you sell to. A CISO at a 900-person hospital in Texas would score above 75, which counts as strong. An IT analyst at a 40-person clinic would land much lower, so you know who to write to first.
 
-![A deal brief in Omniscient saying that Sofia is the champion and Tom, the CFO, is waiting on the security questionnaire before he signs](/assets/blog/product/deal-brief.webp "Who supports the deal, and what it's waiting for")
+#### Spotting a company that's hiring for security
 
-Here are Omniscient's main features:
+On Growth, Otto can search open jobs on employers' own job boards. Try "companies in Ohio hiring their first security analyst in the last 30 days" or "job posts that mention SIEM". Each lead links to the job post, so your first line can mention the role, the team and the tools they named.
 
-- **Lead lists:** search more than 800 million professionals by role, industry, company size and place
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Hiring signals and website visitors:** see which companies have a reason to talk
-- **Email outreach:** unlimited emails, with follow-ups that stop when someone replies
-- **Custom fields:** add your own, such as current vendor, renewal date or proof of concept result
-- **Meeting briefs:** a page before each call with who's coming and what's still open
+Once the search works, "Keep finding 24/7" turns it into an agent. It adds 10 to 100 leads a day, and you choose whether they're saved straight away or wait for your approval.
+
+#### Knowing who still has to say yes
+
+Every contact on a deal can have a role: Economic buyer, Decision maker, Champion, Influencer, User or Blocker. Add the security engineer as User, the CISO as Decision maker and the CFO as Economic buyer, and a missing name becomes easy to see. Otto's brief on the deal sums up where each person stands.
+
+![A $96,000 deal in Omniscient in Negotiation for 12 days, with a brief saying Sofia is the champion and Tom, the CFO, is waiting on the security questionnaire before he signs](/assets/blog/product/deal-brief.webp "The brief names the champion, the signer and the questionnaire holding up the signature")
+
+#### Keeping the security questions in the buyer's words
+
+Security buyers ask exact questions, and a loose summary can lose the point. Otto keeps each fact next to the sentence it came from. In the example below, "Needs SAML single sign-on with Okta" sits above the customer's own question about it. When your engineer joins in week six, they can read what was asked without calling the rep.
+
+![Three facts about a customer in Omniscient, labeled next step, timeline and open question, each with a quote, including a question about SAML single sign-on with Okta](/assets/blog/product/facts-with-quotes.webp "An open question about single sign-on, with the words the customer used")
+
+#### Tracking a proof of concept
+
+There's no ready setup for security vendors, so you add what you need by hand. In the pipeline, press Add stage and name one "POC running". Then add fields to the deal: POC end date, Test results, Current vendor and Vendor renewal date. Ask Otto "Which POCs end this week, and what's still open?" and it answers from the records, emails and notes.
+
+![The fields on the Companies object in Omniscient, such as Relationship, Health, ARR and Plan, each with its data type and a New field button above](/assets/blog/product/data-model.webp "New field is where you would add Current vendor or Vendor renewal date")
+
+Here are Omniscient's main features for a security sales team, and the plan each one starts on:
+
+- **A lead list for your ICP (every plan):** people who fit it keep arriving, up to 25 in total on Free, 100 a month on Starter or 1,000 on Growth
+- **Typed searches and 2 more agents (AI add-on):** as many lists as you like, such as one for hospitals and one for banks
+- **Hiring signals (Growth):** roles, tools named in job posts and first hires, each with a link to the post
+- **Website visitors (Growth):** companies that read your pricing or trust page, with up to 3 people to contact at each
+- **Email outreach (Starter):** unlimited emails from your own mailbox, which stop for anyone who replies
+- **LinkedIn steps (Growth):** automatic, or waiting in a To do list for you to send. LinkedIn [doesn't permit unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so sending by hand is the safer way to protect your account
+- **Call notes and meeting briefs (AI add-on):** from Google Meet, Zoom and Teams transcripts, with no bot in the call
+- **Qualify a deal (AI add-on):** scores a deal on MEDDPICC, a checklist of what a large purchase needs, with a question for each gap
+- **Single sign-on, SCIM and audit logs (Starter):** useful when your own security team reviews the CRM
 
 **Pros**
 
 - **Leads and deals share a record:** The email that opened the conversation is still there when legal joins in month four.
-- **Answers come with a source:** Ask Otto what the CISO said about logging, and it shows the call or email.
-- **Affordable for a small vendor:** Three people on Growth, each with the AI agent, cost $129 a month, including contact data.
+- **Answers come with a source:** Ask what the CISO said about log retention, and Otto shows the call or email.
+- **A timely reason to write:** Job posts and website visits point to companies already working on the problem you solve.
+- **Affordable for a small vendor:** Three people on Growth, each with the AI agent, cost $129 a month, including 1,000 new contacts.
 
 **Cons**
 
-- **No technology data:** It can't list every company that runs a certain firewall. TheirStack covers that.
+- **No list of installed tools:** It can search for a tool named in a job post, but it can't list every company that runs a certain firewall. TheirStack covers that.
 - **No third-party intent feed:** It won't show who is reading about your category on other websites.
 - **No questionnaires or trust center:** You'd use Conveyor or Vanta for the security review.
 - **No phone dialer:** Teams that call all day need a phone system beside it.
 
-Choose Omniscient if your product is good and too few people have heard of it. If you already have more meetings than your engineers can support, start with CloudShare or Conveyor.
+Choose Omniscient if your product is good and too few people have heard of it. If you already have more meetings than your engineers can support, start with CloudShare or Conveyor. If you replace one named product, TheirStack will give you a sharper list for $19 a month, and you can import it here as a CSV.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-cybersecurity-sales-tools&start=crm
@@ -211,7 +237,7 @@ Here are Cognism's main features:
 - **No public price:** You'll have to ask for a quote.
 - **Built for a team:** Five seats are included, which is a lot for a founder selling alone.
 
-Cognism is a good choice for a team with people on the phone most days. If you mainly write emails to US companies, Omniscient or Apollo will cost less to try.
+Cognism is a good choice for a team with people on the phone most days. If you mainly email American companies, Omniscient or Apollo will cost less to try.
 
 ### 6. HigherGov
 
@@ -419,7 +445,7 @@ Say the end date in your first POC email. Something like this is friendly and cl
 
 > Hi Maya, thanks for making time today. I've put the three tests we agreed on below, and we'd finish on March 12. Would Daniel be able to join that last call, since he'd approve the budget? I've also attached our SOC 2 report, so your vendor team can start whenever suits them.
 
-When the calls start to blur together, ask Otto what was agreed. It answers from the notes and offers to save the next step.
+When the calls start to blur together, open Ask Otto and type "What did Brightline agree to on the last call?" It answers from the call notes, separates what the customer will do from what you promised, and names what the signature is waiting on. Below the answer is a card that sets the deal's next step. You press Confirm to save it.
 
 ![Otto in Omniscient listing what a customer agreed to on the last call, and noting that the CFO signs once he has the security questionnaire](/assets/blog/product/otto-what-they-agreed.webp "What was agreed, and what's still owed")
 
@@ -427,7 +453,7 @@ If you're a consultancy or a managed provider, your version may be a paid assess
 
 ## Which cybersecurity sales tools should you choose?
 
-- **You need more first meetings:** Start with [Omniscient](/). Add TheirStack if you replace a product by name.
+- **You need more first meetings:** Start with [Omniscient](/), using a search such as "CISOs at regional banks in the Southeast". Add TheirStack if you replace a product by name.
 - **You sell to large companies:** Use Sales Navigator to find the engineer, the CISO and the person who signs.
 - **Your prospects are in Europe and you like the phone:** Ask Cognism for a quote.
 - **Partners bring you most of your deals:** Crossbeam's free plan is a good place to begin.

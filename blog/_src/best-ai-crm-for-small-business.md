@@ -40,7 +40,7 @@ A quick sum can help you decide. Say you get 20 new inquiries a week, and it tak
 
 An AI CRM does most of that for you. It also reminds you about quotes that haven't had a reply, and it lets a colleague step in when you're away, because the full history is in one place.
 
-You can ask it questions too. Here, someone has asked Otto, the AI agent in Omniscient, which deals are about to close:
+You can ask it questions too. Here, someone has asked Otto, the AI agent in Omniscient, "Which deals need my attention this week?" The answer gives each deal's amount, its close date and what the buyer is waiting for, such as pricing before a board meeting:
 
 ![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000 with the Confirm button ringed](/assets/blog/product/otto-deals-this-week.webp "One question replaces a look through three inboxes")
 
@@ -52,7 +52,7 @@ Here are the best AI CRMs for small business. Prices are in US dollars, on yearl
 
 ```tools
 Tool | Domain | Rating | Best for | Starting price
-Omniscient | tryomniscient.com | - | Finding customers and following up | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | - | Finding business customers and following up on quotes | [From $19 a month for the whole team](/pricing/)
 HubSpot | hubspot.com | - | Starting for free | $0 for two users
 Nutshell | nutshell.com | - | Getting help from a real person | $13/user/month
 Bigin by Zoho CRM | zoho.com | - | Replacing a spreadsheet | $0, then $7/user/month
@@ -90,56 +90,70 @@ What do you need most?
 ### 1. Omniscient
 
 - **Best for:** Small businesses that sell to other businesses and want more customers
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [$19 a month on Starter or $69 on Growth](/pricing/), and that's the total for your whole team. The AI agent is $20 a month for each person who uses it. Starter connects 1 inbox and Growth 3
 
-Omniscient is an agentic CRM, which means its AI agent, Otto, does part of the sales work. It covers finding customers, emailing them and keeping track of each deal.
+[Omniscient](/) is an agentic CRM for businesses that sell to other businesses. It stores your customers, conversations and deals, and its AI agent, Otto, does part of the sales work. Otto finds companies to contact, drafts emails, writes notes after meetings and suggests updates to your deals.
 
-You start by describing who you'd like to sell to in plain words, such as "heads of operations at logistics companies in the Midwest". Otto returns names, job titles, and work emails, and you choose who to contact:
+Most small teams won't need the agent for everyone. The person who sells can have Otto, and the colleagues who do the work can look up a customer without adding to the bill.
 
-![Otto returning a list of people who match a description, with names, job titles, companies and work emails](/assets/blog/product/otto-find-leads.webp "Describe the customer in one sentence and choose from the list")
+#### Inquiries saved and shared out
 
-The people you pick are emailed from your own address, with follow-ups that stop once they reply.
+Take a commercial cleaning company with five people and 20 inquiries a week. You'd add a form to your website with the fields you choose, such as name, company and "How can we help?" Each answer creates the person and the company in Omniscient, so nobody types it in.
 
-For five people, it's $169 a month on Growth with the AI agent for everyone. That covers the lead lists, the outreach and the pipeline, along with call notes and deal updates. If you only need somewhere to keep contacts and deals, Bigin costs much less.
+![Omniscient's New form window with fields for work email, name, company and "How can we help?", a button label and a thank-you message](/assets/blog/product/new-form.webp "Tick the questions you want, then put the form on your website")
 
-If you come across a promising company yourself, the Chrome extension can find the right person there. Open the company's website, choose someone and save them with their work email:
+You decide who gets each inquiry: people take turns, or it goes to the person with the fewest open opportunities. The new owner gets an email naming the person and the form. If you already use Typeform, Tally, Jotform or Webflow, you can connect that form instead.
 
-![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "Find the right person from a company's page")
+#### New customers from a description
 
-Here are Omniscient's main features:
+When inquiries are slow, describe who you'd like to work for. Every plan has one lead list that follows that description and adds people as it finds them. With Otto, the cleaning company could also type a search, such as "Office managers at companies in Denver with 50 to 300 employees". [Otto finds people who match](/product/find-leads/) and shows 8 to check before it builds the list:
 
-- **[Lead lists](/product/find-leads/):** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **[Email outreach](/product/workflows/):** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **[Email and calendar sync](/product/email-sync/):** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **[Call notes and meeting briefs](/product/meetings/):** from Zoom, Google Meet, and Teams, with no bot in the call
-- **[Ask Otto and deal updates](/product/ask-ai/):** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+![Otto returning 48 heads of operations at Midwest logistics companies, with names, job titles and companies, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "Describe the customer in one sentence and choose from the list")
+
+When you already have a company in mind, the Chrome extension can find the right person there. Open its website, pick a department such as Operations, and you'll see who works there with their work emails:
+
+![The Omniscient side panel beside a company website, with the Sales department picked and four people listed with titles and work emails](/assets/blog/product/extension-find-people.webp "Pick a department, then save the person you need")
+
+#### Quotes that get a follow-up
+
+You can set up [a workflow](/product/workflows/) once for every quote. It starts when a deal moves to your quote stage, waits 3 days, and checks for a reply. If there isn't one, a short email goes out in the same thread, from your own address. If the customer did reply, the owner gets a notification.
+
+![A workflow in Omniscient that starts when an opportunity moves to Proposal, with the follow-up email open on the right, addressed by first name and signed by the owner](/assets/blog/product/workflow-email-step.webp "You write the follow-up once, and the names fill themselves in")
+
+Cleaning, repair and similar companies can also add the home services setup in Settings. It brings the stages Inquiry, Estimate scheduled, Estimate sent, Booked, Done and Paid, and a saved view called "Jobs this week".
+
+#### The full history when a colleague steps in
+
+Each customer's page holds the emails, meetings, notes and files. If the owner is away, a colleague can [ask Otto](/product/ask-ai/) "What did we promise the dental office on Main Street?" and get the answer with the email it came from.
+
+Here are Omniscient's main features for a small business:
+
+- **Website forms and lead assignment (Starter):** new inquiries get an owner straight away
+- **Lead list for your ideal customer (every plan):** 100 new contacts a month on Starter or 1,000 on Growth, with verified work emails
+- **Typed lead searches (AI add-on):** extra lists for another city or industry
+- **[Email and calendar sync](/product/email-sync/) (Starter):** Gmail, Outlook or another mailbox, up to a year back
+- **Email follow-ups (Starter):** unlimited, and they stop when the customer replies
+- **[Call notes and meeting briefs](/product/meetings/) (AI add-on):** from Google Meet, Zoom or Teams
+- **Pipeline (free):** your own stages and fields, as a board, table, calendar or list
+- **Industry setups (free):** 10 to choose from, including home services, construction, agencies and legal
+- **QuickBooks, FreshBooks and Stripe (AI add-on):** Otto can look up an invoice when you ask, though invoices aren't copied in the background
+- **Spreadsheet import (free):** Otto matches the columns, and you can undo the whole import
 
 **Pros**
 
-- **Leads and outreach in one tool:** You don't need to pay for a separate lead list and email tool.
-- **Contacts are included:** Growth comes with 1,000 new contacts a month for the team, and Starter has 100.
-- **Sorted replies:** Interested people are separated from the rest, so you know who to answer first.
-- **Room for everyone:** The plan price stays the same when a colleague joins, and you only pay more if they use the AI.
+- **One bill for the team:** Five people on Growth with Otto for two of them pay $109 a month. Starter with Otto for one person is $39.
+- **Finding and following up together:** You don't need to pay for a separate lead list and email tool.
+- **Setup in everyday words:** You describe a customer in a sentence and choose an industry from a list, so you don't need a technical person.
+- **Your words stay yours:** Follow-ups come from your own address and use the text you wrote.
 
 **Cons**
 
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
-- **The AI is a separate charge:** It's $20 a month for each person who uses it. Clarify and monday CRM both cost less for five people in the chart below.
+- **The AI is a separate charge:** Clarify and monday CRM both cost less for five people with AI in the chart below.
+- **Few inboxes:** Starter connects 1 and Growth 3, so a business where all five people email customers would leave two out.
+- **No phone system:** Calls from customers aren't answered or recorded in it, and Freshsales suits a phone-first business better.
 - **Not made for shops or salons:** It's for selling to other businesses, so a booking tool will suit walk-in trade better.
 
-Choose Omniscient if finding customers is the hard part of your business. Five people pay $169 a month with the AI agent, and you can leave out anyone who doesn't need it. If you have no budget yet, HubSpot or Clarify is a better first step.
+Choose Omniscient if finding customers is the hard part of your business. Five people pay $169 a month on Growth with the AI agent for everyone, and you can leave out anyone who doesn't need it. If you only need somewhere to keep contacts and deals, Bigin costs much less. If you have no budget yet, HubSpot or Clarify is a better first step.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-crm-for-small-business&start=crm
@@ -547,7 +561,7 @@ You can do this yourself in about an hour a day:
 
 After two weeks, compare how many follow-ups went out with how many you sent before. It's the clearest sign that the CRM is helping.
 
-A good rule is to let the AI write drafts and reminders, and to handle prices, promises, and complaints yourself, because those need your judgment. It also helps to pick a CRM that shows you a change before it's saved. In Omniscient, a suggestion looks like this:
+A good rule is to let the AI write drafts and reminders, and to handle prices, promises, and complaints yourself, because those need your judgment. It also helps to pick a CRM that shows you a change before it's saved. In Omniscient, a suggestion sits under the current value with a check mark and an X. On this deal, the close date is Dec 22 and Otto suggests Dec 18:
 
 ![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
 
@@ -555,7 +569,7 @@ A good rule is to let the AI write drafts and reminders, and to handle prices, p
 
 Start with the problem that costs you the most time or money.
 
-If you need more customers, choose [Omniscient](/). It finds them, emails them, and keeps the replies with each record. You can [start for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-crm-for-small-business&start=crm) with the CRM and 25 contacts.
+If you need more customers, choose [Omniscient](/). It finds people who match your description, emails them from your own address and keeps every reply on the customer's page. You can [start for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-crm-for-small-business&start=crm) with the CRM and 25 contacts.
 
 If you'd rather not pay yet, choose HubSpot, or Clarify if there are more than two of you. To replace a spreadsheet, try Bigin or Pipedrive. And if you'd like a person to help you get set up, Nutshell is the best fit.
 
@@ -569,11 +583,11 @@ These guides cover related questions:
 
 ```faq
 Q: What is the best AI CRM for a small business?
-A: If you sell to other businesses, Omniscient is a strong choice, since it finds customers and follows up with them. HubSpot is the best free start for two people, and Bigin is a good fit if you're coming from a spreadsheet.
+A: If you sell to other businesses, Omniscient is a strong choice, since it builds a list of possible customers from a sentence and follows up by email until they reply. HubSpot is the best free start for two people, and Bigin is a good fit if you're coming from a spreadsheet.
 Q: Is there a free AI CRM for small business?
 A: Yes. HubSpot's free CRM has an AI assistant for up to two users and 1,000 contacts. Clarify's free plan has unlimited seats and 1,000 AI credits a month, which is about 33 meeting summaries.
 Q: How much does an AI CRM cost for a small business?
-A: On a plan that includes the AI, five people pay anywhere from $40 a month with Clarify to $245 with Streak. Omniscient is $169 on Growth with the AI agent for everyone, and that includes 1,000 new contacts a month, call notes and deal updates.
+A: On a plan that includes the AI, five people pay anywhere from $40 a month with Clarify to $245 with Streak. Omniscient is $169 on Growth with the AI agent for everyone, and that includes 1,000 new contacts a month, email follow-ups, call notes and suggested deal updates.
 Q: Do you need technical skills to use an AI CRM?
 A: No. You connect your inbox, import a spreadsheet and name your stages. If you'd like help, Nutshell does onboarding and data migration for free.
 Q: Is an AI CRM safe for customer data?
@@ -581,5 +595,5 @@ A: Check three things before you connect your inbox: who on your team can see th
 ```
 
 ```cta
-Describe your ideal customer and see who Otto finds. Start free in Omniscient with the CRM and 25 contacts.
+Describe the customer you'd like more of, and check the first 8 people Otto finds. Omniscient's CRM and 25 contacts are free.
 ```

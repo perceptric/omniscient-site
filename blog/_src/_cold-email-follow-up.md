@@ -180,11 +180,24 @@ An automatic follow-up that goes out after someone has already said yes looks ca
 
 For 20 people, a spreadsheet is enough: name, date of the last message, next date and what you said. Above that, software saves time and prevents mistakes.
 
-[Omniscient](/product/outreach/) is an agentic CRM with email outreach built in. You choose the emails and the days between them, and they go out from your own mailbox. When somebody replies or books a meeting, the sequence ends for that person. The reply lands in one list with a label such as Interested or Out of office, next to the customer's record.
+[Omniscient](/product/outreach/) is an agentic CRM with email outreach built in, so the sequence, the replies and the customer's record are in one place. Here's how you'd build sequence 1 for the heating firms:
 
-![An outreach reply handled as a workflow in Omniscient: wait three days, check whether they replied, then alert the owner or send the next email in the same thread](/assets/blog/product/workflow.webp "A workflow that waits, checks for a reply, and then writes again")
+1. Create a workflow that starts when a person is added from a list, and add your list of fleet managers.
+2. Add the first email, a wait of 3 days, and the shorter email as a reply in the same thread.
+3. Add a wait of 6 days and the day 10 email, which starts a new thread.
+4. Add a wait of 11 days and the polite last email for day 21.
 
-Omniscient has no phone dialer. If you want to call people from the same screen, [Close](/blog/close-crm-review/) is a better fit, because calling is built into the CRM.
+The emails go out from your own mailbox, Monday to Friday between 9 and 5 in Teresa's time zone.
+
+![A workflow in Omniscient that waits three days, checks whether the person replied, then notifies the owner or sends an email in the same thread](/assets/blog/product/workflow.webp "A wait, a check for a reply, and the next email in the same thread")
+
+If Teresa writes back, books a meeting or unsubscribes, the sequence ends for her. If she has an out-of-office message on, it pauses until the day after she returns, so the day 10 email doesn't arrive during her vacation. Replies are marked Interested, Not interested, Out of office or Other. When you open "How much is it for one van?", her record is beside it, with the emails you've sent so far.
+
+Run the test from the start of this section here too: add yourself, reply to the first email and check the Runs page. It lists everyone in the workflow with their current step and when the next one is due.
+
+![The Runs page in Omniscient listing four people in a workflow with their status, current step and the date of the next step](/assets/blog/product/workflow-runs.webp "Who is waiting, and when their next email goes out")
+
+Outreach is part of the Starter plan, at $19 a month for the whole team, with one connected inbox. Reply labels come with the AI add-on, at $20 a month for each person who uses it. Omniscient has no phone dialer. If you want to call people from the same screen, [Close](/blog/close-crm-review/) is a better fit, because calling is built into the CRM.
 
 ## Conclusion
 

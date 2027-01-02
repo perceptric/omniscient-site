@@ -23,7 +23,7 @@ To make the choice easier, this guide compares the 14 best CRMs for small busine
 
 The reminder is often what pays for the software. It's easy to send a quote, have a busy week and forget to check back in, and that can cost you the sale.
 
-Some CRMs now use AI for this. Here's the morning message Omniscient sends, with the day's meetings and the people waiting for an answer:
+Some CRMs put those reminders in one message. Each weekday morning, Omniscient emails you the day's meetings, the emails waiting for your answer and the deals that need attention:
 
 ![A morning digest from Omniscient with two meetings today and three emails to answer](/assets/blog/product/morning-digest.webp "Your meetings and follow-ups in one message")
 
@@ -65,63 +65,83 @@ Close | close.com | Selling by phone | [$9/month for one user](https://www.close
 ### 1. Omniscient
 
 - **Best for:** Small businesses that sell to other businesses and want more customers
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [Free with 25 contacts](/pricing/), or $19 a month on Starter for the whole team, with 1 inbox and 100 new contacts. Growth is $69 with 3 inboxes and 1,000 contacts. The AI agent adds $20 a month per person
 
-[Omniscient](/) is an agentic CRM. Its AI agent, Otto, finds leads, writes emails and keeps your records updated, so one tool covers the work from first contact to a closed deal.
+[Omniscient](/) is an agentic CRM for companies whose customers are other businesses. It's a shared record of your customers, quotes and emails, and it also finds new customers and writes to them. Its AI agent, called Otto, builds the lists, drafts the emails and prepares your meetings.
 
-Say you sell coffee machines to offices. You can type "office managers at companies with 50 to 200 people in Denver" and get a list of people with their work emails. You choose the ones you want, and Omniscient emails them from your own address and follows up until they reply.
+The example below is a four-person company that sells and services coffee machines for offices. The same steps fit a cleaning company, an IT support firm or a print shop.
 
-![Otto returning a list of people who match a description, with names, job titles, companies and work emails](/assets/blog/product/otto-find-leads.webp "You describe the buyer, and you choose who gets added")
+#### Get a list of local businesses to contact
 
-The conversation is saved as it happens, so when someone answers, their full history is already on the record. The Chrome extension covers businesses you come across yourself. On a company's website or LinkedIn page, you can save it and see what your team already knows.
+You type "Office managers at companies with 50 to 200 people in Denver". Otto searches 808 million professionals and shows 8 of them, so you can mark who fits. Press Looks right, pick how many you want, and you get a list with names, titles, companies and work emails that have been checked.
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "A company's record, right beside its page")
+Typing new searches needs the AI add-on. If you always sell to the same kind of buyer, you may not need it. Every plan, Free included, has one list that follows your ideal customer and keeps adding people who match, up to the plan's contacts.
 
-Here are Omniscient's main features:
+![Otto returning a list of people who match a description, with names, job titles and companies](/assets/blog/product/otto-find-leads.webp "You describe the buyer, and you choose who gets added")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+For a business you come across yourself, open its website with the Chrome extension on. It shows whether you already know someone there and lists people by department, such as Operations or Finance.
+
+#### Write once, and let the follow-ups go out
+
+Add the list to a workflow with your first email, a four-day wait and a second email. They're sent from your own address on weekdays, and they stop for anyone who replies, books a meeting or unsubscribes. Your default limit is 100 a day from a Google or Microsoft work mailbox, and 50 from a free Gmail address.
+
+Each answer is saved on that person's record. When an office manager writes back "What does servicing cost?", the next person to open the record sees your first email and her question.
+
+#### Follow up on every quote
+
+A second workflow can look after quotes. When a deal moves to Proposal, it waits three days and checks for a reply. If the customer answered, the owner gets a notification. If they didn't, a polite reminder goes out in the same email thread.
+
+![A workflow in Omniscient that starts when a deal reaches Proposal, waits three days, then notifies the owner or sends an email](/assets/blog/product/workflow.webp "Built once, then used for every quote you send")
+
+Say you send 20 quotes a month. You no longer have to remember which ones are three days old, and the pipeline board shows what each is worth.
+
+#### Start with fields that suit your trade
+
+When you sign up, you give Otto your website, and it suggests a pipeline, fields and words for your kind of business. There are 10 ready setups, including Home services, Agency and consulting, Construction, Real estate and Health and wellness clinics. Home services, for example, goes from Inquiry to Estimate sent, Booked, Done and Paid, with a view called "Jobs this week".
+
+![Omniscient's first setup screen, where Otto asks for a company website and name to build the CRM](/assets/blog/product/setup-with-otto.webp "Setup starts with your website address")
+
+Your spreadsheet comes in as a CSV file of up to 5,000 rows. You see which column goes to which field before the import starts, and Undo import takes everything out again if something looks wrong.
+
+Here are Omniscient's main features for a small business, with the plan each one needs:
+
+- **CRM and industry setup (free):** customers, quotes, notes and your own fields
+- **Lead finding (free):** one list for your ideal customer, with 25 contacts on Free and 100 a month on Starter
+- **Chrome extension (free):** save businesses from their website or LinkedIn, and see records beside Gmail
+- **Email and calendar sync (Starter):** Gmail, Outlook and other mailboxes, with up to a year of history
+- **Follow-up workflows (Starter):** for new leads, quotes and customers you haven't heard from
+- **Website forms (Starter):** each inquiry becomes a contact and is assigned to someone
+- **Forecast (Starter):** what your open quotes are likely to bring in this month
+- **More lead searches (AI add-on):** a list for each kind of buyer, plus 2 agents that keep looking
+- **Morning digest (Starter):** today's meetings and the emails to answer, each weekday
+- **QuickBooks, Stripe and about 100 other apps (Starter):** look something up, or send data from a workflow
 
 **Pros**
 
-- **Finds customers as well as storing them:** You can [build a lead list from one sentence](/product/find-leads/), with 1,000 new contacts a month on Growth.
-- **Follow-up from your own address:** [Outreach](/product/outreach/) goes out from your mailbox and stops when someone replies.
-- **Little typing:** [Emails and contacts are saved for you](/product/email-sync/) from Gmail or Outlook.
-- **Easy to move to:** You can import from a spreadsheet, HubSpot, Salesforce, Attio or Pipedrive.
+- **Finds customers as well as storing them:** You can [build a lead list from one sentence](/product/find-leads/), with up to 1,000 new contacts a month on Growth.
+- **Follow-up from your own address:** [Outreach](/product/outreach/) goes out from your mailbox, so replies land where you already work.
+- **Little typing:** [Emails and contacts are saved for you](/product/email-sync/) from the inboxes you connect.
+- **The plan price doesn't grow with your team:** Starter is $19 for two people or ten.
 
 **Cons**
 
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 - **Made for business customers:** Shops and salons that sell to the public won't get much from the lead finder.
-- **No phone dialer or invoicing:** You'd need separate tools for both.
-- **Above most bills here with the AI added:** A team of four pays $149 a month on Growth with the AI agent for everyone. Of the CRMs compared, only Copper costs more.
+- **One inbox on Starter:** If two people email customers, you'd need Growth, which connects 3.
+- **No phone dialer or invoicing:** You'd keep your phone system and accounting software. QuickBooks can be connected for lookups, and invoices aren't copied over in the background.
+- **Above most bills here with the AI added:** Four people pay $149 a month on Growth with the AI agent for everyone. Of the CRMs compared, only Copper costs more.
 
-Omniscient makes sense when finding new business customers is your main goal. If you already have as much work as you can handle, a simpler and cheaper CRM such as Less Annoying CRM will cover what you need.
+Omniscient makes sense when finding new business customers is your main goal. If you already have as much work as you can handle, a simpler CRM such as Less Annoying CRM, at $60 for four people, will cover what you need. If your leads come from your website, start with HubSpot's free plan.
 
 #### Omniscient pricing
 
-You can choose between [two plans](/pricing/), and add the AI agent for the people who want it:
+Both [paid plans](/pricing/) have one price for the whole team, billed monthly:
 
-- **Price:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
-- **New contacts:** 1,000 a month on Growth, or 100 on Starter
+- **Starter, $19:** 1 inbox, one lead list with 100 new contacts a month, email outreach, forms and the forecast
+- **Growth, $69:** 3 inboxes, 1,000 new contacts, LinkedIn automation, hiring signals and website visitors
+- **AI add-on, $20 per person:** typed lead searches, call notes, email drafts and answers from Otto
 - **Extras:** another 1,000 contacts for $30 a month, or another LinkedIn sender for $50 on Growth
 
-A team of four pays $149 a month on Growth with the AI agent for everyone. If you only need the CRM and email from one inbox, Starter is $19 for all four.
+Most four-person companies can begin on Starter with the AI agent for the owner, which is $39 a month. Growth with the agent for all four is $149. Connecting an inbox needs a card, and the first 14 days are free.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-small-business&start=crm
@@ -211,7 +231,7 @@ Here are Less Annoying CRM's main features:
 - **A practical size limit:** It works best below 50,000 contacts and companies.
 - **No AI or lead finding:** You'll research companies and write your emails yourself.
 
-Less Annoying CRM is the best choice here if ease of use comes first. A team of four [pays $60 a month](https://www.lessannoyingcrm.com/pricing). Businesses that want automated outreach should compare Omniscient or Nutshell.
+Less Annoying CRM is the best choice here if ease of use comes first. A team of four [pays $60 a month](https://www.lessannoyingcrm.com/pricing). Businesses that want automated outreach should compare Omniscient, where it starts at $19 for the team, or Nutshell.
 
 ### 4. Bigin by Zoho CRM
 
@@ -660,7 +680,7 @@ It comes down to what you need most:
 - **A free start:** HubSpot is the best option for two people with a website.
 - **Newsletters and sales together:** EngageBay has both on every plan, including the free one.
 - **Phone sales:** Close has calling built into every plan.
-- **More business customers:** [Omniscient](/) finds leads, emails them and saves the replies, and it's free to start with 25 contacts.
+- **More business customers:** [Omniscient](/) finds leads, emails them and saves the replies. The free plan finds your first 25 contacts, and Starter sends the emails for $19 a month.
 
 Pick two and use each with a few real customers for a week. You'll soon notice which one your team is happy to open.
 
@@ -672,7 +692,7 @@ These guides go into more detail:
 
 ```faq
 Q: What is the best CRM for a small business?
-A: It depends on what you need. Omniscient is a strong choice if you sell to other businesses, because it finds customers as well as storing them. HubSpot is a good free start for two people, and Less Annoying CRM is the simplest paid option.
+A: It depends on what you need. Omniscient is a strong choice if you sell to other businesses, because you can describe the customers you want on any plan and, from Starter, email them from the same CRM. HubSpot is a good free start for two people, and Less Annoying CRM is the simplest paid option.
 Q: How much should a small business pay for a CRM?
 A: A team of four pays between $28 and $236 a month on the plans compared here. Plans that save your emails start at $7 per person, though most cost between $15 and $40.
 Q: Is there a free CRM for small business?

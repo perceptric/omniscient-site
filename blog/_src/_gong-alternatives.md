@@ -18,7 +18,7 @@ This guide compares 14 Gong alternatives by the job you'd want them to do. You'l
 Here are three quick answers:
 
 - **Avoma** if you want notes and coaching with a price you can see
-- **Omniscient** if a small team wants deal updates, follow-up, outreach and a CRM in one place
+- **Omniscient** if a small team wants call notes, suggested deal changes and email sequences inside its CRM
 - **Claap** if you'd like to bring your old Gong calls with you
 
 ## What does Gong do well?
@@ -56,7 +56,7 @@ Prepared the forecast | Roll-ups and deal warnings | Weflow, Salesloft
 
 ```tools
 Avoma | avoma.com | Meeting assistant with coaching and deal add-ons | $19 a seat/mo billed yearly, coaching +$29 | Teams that want a similar job at a public price
-Omniscient | tryomniscient.com | CRM with call notes, deal updates and outreach | From $19 a month for the whole team, AI agent +$20 a person | Small teams that want one product
+Omniscient | tryomniscient.com | CRM with call notes, quotes from buyers, deal suggestions and outreach | From $19 a month for the whole team, AI agent +$20 a person | Small teams that want one product
 Claap | claap.io | Call recorder with coaching and CRM filling | Free, then $32 a seat/mo billed yearly | Teams bringing old calls along
 Jiminny | jiminny.com | Conversation intelligence with coaching first | Custom pricing, through sales | Managers who coach
 Sybill | sybill.ai | AI assistant for sellers | Free, then $30 a seat/mo billed yearly | Sellers who dislike admin
@@ -105,40 +105,68 @@ Start here if your managers would miss Gong's coaching. If nobody has scored a c
 
 ### 2. Omniscient
 
-- **Best for:** founders and small sales teams who used Gong for notes, deal updates and follow-up.
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** founders and small sales teams that used Gong for notes, deal updates and follow-up, and would like the CRM included
+- **Pricing:** [From $19 a month](/pricing/) for your whole team and $69 on Growth, with no platform fee. Call notes and deal suggestions come with the AI agent, at $20 a month a person
 
-[Omniscient](/) is an agentic CRM with call notes, deal updates and outreach in one product. Think of the work that follows a sales call: writing it up, changing the deal, sending the recap, chasing the next step. Omniscient prepares all of it.
+[Omniscient](/) is an agentic CRM. It holds your contacts, emails, meetings and deals, and an AI agent called Otto works on them: it writes call notes, suggests deal changes, answers questions about customers and builds lists of new leads. Gong reads your calls and passes what it finds to a CRM such as Salesforce. In Omniscient, the calls and the CRM are in the same product.
 
-It reads the transcript from Google Meet, Zoom or Teams, saves a summary with the buyer's own words, and suggests a new stage, amount or next step. You approve with a click. If the deal goes quiet after a proposal, a workflow can send the follow-up from the seller's own mailbox and stop as soon as the buyer answers.
+It isn't a recorder or a coaching tool. For a small team that mostly opened Gong to check what a buyer said and what to do next, these are the parts that replace it.
 
-![An Omniscient workflow that starts when a deal moves to Proposal, waits 3 days, then tells the owner if the buyer replied or sends an email in the same thread if they didn't](/assets/blog/product/workflow.webp "A follow-up that knows when to stop")
+#### Call notes from the transcript you already have
 
-For teams that also paid for outreach, it covers that side as well. It finds leads with verified work emails, runs email, text and LinkedIn steps in one workflow, and sorts the replies so interested people come first. LinkedIn steps can go out for you or wait in your to-do list to send by hand. [LinkedIn's rules](https://www.linkedin.com/help/linkedin/answer/a1341387) don't allow automation tools, so sending by hand is the safer choice for your account.
+Google Meet, Zoom and Microsoft Teams can each make a transcript. Omniscient reads it after the call and writes a summary, what was learned and the next steps for each side. The notes go on the company, the people who joined and the open deal. Calls from before the switch can come along too, since you can upload a transcript or a recording of up to 500 MB, one at a time.
 
-Here are Omniscient's main features:
+#### What the buyer said, with the quote
 
-- **Notes, action items and quotes** from every transcribed call
-- **Suggested deal updates** from calls and emails
-- **Ask Otto**, for questions such as "what did they say about price?"
-- **Outreach** by email, text and LinkedIn
-- **Lead lists** with 1,000 new contacts a month on Growth
-- **A full CRM** with a pipeline board, email sync and imports
+Every company page opens with a short brief, and under it is a list of facts from calls and emails. Each fact has the buyer's words and when they said them. In this example, the next step is pricing for 80 more seats by Friday, the board meets on the 16th, and there's an open question about single sign-on with Okta.
 
-![Pipeline board in Omniscient with deals in the Lead, Discovery, Demo and Proposal stages, each showing its company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "Every deal, with its amount, close date and owner")
+![The Lumen Health page in Omniscient with a brief by Otto and three facts, labeled next step, timeline and open question, each with a customer quote](/assets/blog/product/facts-with-quotes.webp "What the buyer needs, by when, and the words they used")
+
+For a more formal check, type / in Ask Otto and pick the Qualify a deal skill. It scores the deal on MEDDPICC, BANT or SPICED, which are common checklists for deciding whether a deal is real. Each point comes with a quote, and each gap comes with one question to ask next time.
+
+#### A Monday pipeline review in one question
+
+Gong's deal boards warn you about deals that need work. Here, you'd ask, "Which deals need my attention this week?" The answer below names three deals with their amount, stage, close date and what each buyer is waiting for. It also notices that one deal should be worth more than the amount on record and offers the change. Nothing is saved on the deal before someone presses Confirm.
+
+![Otto listing three deals that need attention, with amounts, stages and close dates, and a card to change the amount of one of them with a Confirm button](/assets/blog/product/otto-deals-this-week.webp "Three deals to work on, and one amount to correct")
+
+If your team meets in Slack, a team digest arrives in one channel at 8 AM on weekdays, with the day's meetings, emails to answer and deals that need attention.
+
+#### Outreach in place of Engage
+
+If you paid for Gong Engage, workflows cover the basic sequence. Say a deal moves to Proposal: three days later, the workflow checks for a reply, and it sends your follow-up in the same thread if there wasn't one. The Runs tab shows who is in it, which step they're on and how many of the emails got an answer.
+
+![The Runs tab of a Follow up on proposals workflow in Omniscient, with 9 emails sent, 3 replies and four people waiting or running](/assets/blog/product/workflow-runs.webp "Nine follow-ups sent, three answered, and four people still in progress")
+
+LinkedIn steps can go out from your account on Growth, or wait in a to-do list for you to send by hand. [LinkedIn's rules](https://www.linkedin.com/help/linkedin/answer/a1341387) don't allow automation tools, so sending by hand is the safer choice for your account.
+
+Here are Omniscient's main features for a team leaving Gong, with the plan each one needs:
+
+- **Call notes (AI add-on):** for external meetings only, all meetings or none
+- **Suggested deal updates (AI add-on):** stage, amount, close date and next step, each with its sentence
+- **Meeting briefs (AI add-on):** who's coming, where things stand and questions to ask
+- **Deal reviews and Skills (AI add-on):** ready ones for reviewing the pipeline and studying closed deals
+- **Forecast and targets (Starter):** weighted by stage, by rep or team
+- **Workflows (Starter):** email sequences with up to three versions of each email
+- **Lead finding (free):** one list matched to your ideal customer, with 1,000 contacts a month on Growth, and more searches through Otto
+- **Roles, SSO and audit logs (Starter):** who can see and change which fields
 
 **Pros**
 
-- **Several jobs in one product:** the CRM, notes, leads and outreach all work from the same record.
-- **Fewer fields to fill in:** sellers approve changes in place of typing them.
-- **No platform fee on top:** Growth is $69 a month for the whole team, plus $20 for each person who uses the AI.
+- **The price is public:** Ten people pay $269 a month on Growth with the AI agent for everyone, and you can work that out before talking to anyone.
+- **Quotes behind every suggestion:** A seller can see why a close date should change before accepting it.
+- **Fewer products to connect:** Notes, sequences, leads and the pipeline share one record of each customer.
+- **Gong can overlap:** It can be connected while you switch, so Otto can look something up there when you ask.
 
 **Cons**
 
-- **No recorder or call scoring:** use your meeting app's transcript, and choose Avoma or Jiminny for scorecards.
-- **It's a new CRM:** plan an import from HubSpot, Salesforce, Attio, Pipedrive or a file.
+- **No recording, playback or call scoring:** Choose Avoma or Jiminny if managers coach from recordings.
+- **No team talk statistics:** You won't get talk time or topic trends across hundreds of calls.
+- **Three connected inboxes on Growth:** Larger teams can't sync everyone's email, while Gong captures it for each licensed user.
+- **It replaces your CRM:** You'd import companies, people, deals and notes from HubSpot, Salesforce, Attio or Pipedrive first. A company that's committed to Salesforce should look at Weflow.
+- **A short track record:** It's newer than Gong and has fewer reviews to read.
 
-Omniscient is the one to try when the real wish is "please keep our deals up to date and help us find the next ones". Teams with a coaching program should pick a recorder with scorecards.
+Choose Omniscient if you have a small sales team, no coaching program and a CRM you'd be glad to replace. If you have both a CRM you like and a manager who reviews calls, Avoma is the closer match.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=gong-alternatives&start=crm
@@ -536,7 +564,7 @@ One reminder while you set things up. Consent rules differ between places, and [
 ## Which Gong alternative should you choose?
 
 - **You'd miss coaching the most:** Avoma, or Jiminny if you'd like more help.
-- **You want deals, follow-ups and outreach looked after in one CRM:** Omniscient.
+- **You want call notes, deal changes and sequences in the CRM itself:** Omniscient.
 - **You need your old calls in the new tool:** Claap, or Grain or Fathom if you also want help with the overlap.
 - **Your sellers want less admin:** Sybill.
 - **Your data has to stay in Europe:** Modjo.
@@ -558,7 +586,7 @@ Related guides:
 
 ```faq
 Q: What is the best alternative to Gong?
-A: Avoma is the closest match for recording and coaching at a public price. Omniscient is the better choice for a small team that wants notes, deal updates, outreach and a CRM together. Large outbound teams should look at Outreach or Salesloft.
+A: Avoma is the closest match for recording and coaching at a public price. Omniscient is the better choice for a small team without a coaching program that wants call notes, suggested deal changes, email sequences and the CRM together. Large outbound teams should look at Outreach or Salesloft.
 Q: Is there a free alternative to Gong?
 A: Grain, Claap, Sybill, Fathom, Fireflies.ai and tl;dv all have free plans for trying them with a few calls. Coaching features are on paid plans in each case. Omniscient is free to start with 25 contacts, and call notes come with its paid AI add-on.
 Q: How much does Gong cost?
@@ -566,9 +594,9 @@ A: Gong doesn't publish amounts. It charges for each user, plus a platform fee t
 Q: Can you move your recordings out of Gong?
 A: You can export call details as a spreadsheet if you have the right permission. Claap and Grain both say they can bring over your Gong recordings, and Fathom offers data migration, so ask for a small test first.
 Q: What's a good Gong alternative for a small business?
-A: Omniscient covers the CRM, call notes and outreach. Growth is $69 a month for the whole team, plus $20 for each person who uses the AI agent. If you already have a CRM and only want recordings and simple coaching, Fathom Business is $25 a user and Grain Business is $29 a seat.
+A: Omniscient covers the CRM, call notes and outreach. Growth is $69 a month for the whole team, plus $20 for each person who uses the AI agent, so five people pay $169. If you already have a CRM and only want recordings and simple coaching, Fathom Business is $25 a user and Grain Business is $29 a seat.
 ```
 
 ```cta
-Keep every deal up to date after the call, and find your next ones too. Start free in Omniscient with the CRM and 25 contacts.
+Get notes, buyer quotes and suggested deal changes after each call, in the same CRM as your outreach. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -37,7 +37,7 @@ Here's how each CRM connects to the two tools, with its lowest price:
 Tool | Domain | Link to lemlist | Link to Smartlead | Starting price
 Attio | attio.com | Attio's own app | Yes | [$0 for 3 seats](https://attio.com/pricing)
 Clarify | clarify.ai | Clarify's own | Not listed | [$0 with 1,000 credits](https://www.clarify.ai/pricing)
-Omniscient | tryomniscient.com | Sends its own emails | Sends its own emails | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | Look-ups and workflow sends | Look-ups and workflow sends | [From $19 a month for the whole team](/pricing/)
 HubSpot | hubspot.com | lemlist's own, both ways | Yes | [$0 for 2 users](https://www.hubspot.com/products/sales)
 Pipedrive | pipedrive.com | lemlist's own, both ways | Yes | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Capsule | capsulecrm.com | Native, on every plan | Not listed | [$0 for 2 users](https://capsulecrm.com/pricing/)
@@ -119,54 +119,77 @@ Clarify is a great choice for a lemlist team that wants a quick setup. A team of
 
 ### 3. Omniscient
 
-- **Best for:** Small B2B teams that want leads, emails, and deals in one tool
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Small B2B teams that want the lead list, the email and LinkedIn steps, and the deals in one tool
+- **Pricing:** [From $19 a month](/pricing/) for everyone on the team, with 1 mailbox. Growth is $69 with 3 mailboxes and 1 LinkedIn account. Otto, the AI agent, is $20 a month per person, for the people who want it
 
-[Omniscient](/) is an agentic CRM that finds leads, emails them and keeps track of the deals that follow. Because it sends outreach itself, it's an alternative to lemlist or Smartlead more than a companion. You describe who you want to reach, such as "dental clinics in the north of England with two or more dentists", and it builds a list with verified work emails. Its AI agent, Otto, writes the first email and the follow-ups.
+[Omniscient](/) is an agentic CRM that does its own outreach, so most teams would compare it with lemlist or Smartlead and a CRM together. It comes with one lead list that keeps finding people who fit your ideal customer, on every plan. Its AI agent, Otto, builds further lists on request, writes the emails and sorts the answers. Your team writes the LinkedIn messages.
 
-They go out from your own mailboxes, each with its own daily limit. When someone replies, their follow-ups stop, and the reply is sorted as interested, not interested or out of office. The conversation is already on the right record, so there's nothing to sync.
+You can also keep your sending tool. lemlist and Smartlead are both on the list of apps Omniscient connects to, and the last part of this section explains what that link does.
 
-Otto can also draft a follow-up after a call:
+#### One sequence for email and LinkedIn
 
-![Otto drafting a personal reply to a prospect](/assets/blog/product/otto-email-draft.webp "A draft to start from, ready for you to edit")
+In Omniscient, a sequence is called a workflow. You start with a trigger, such as "when a person is added from a list", and add steps below it. Say you sell online booking to dental clinics. Your workflow could look like this:
 
-If you find people on LinkedIn, the Chrome extension saves them, looks up their work email, and adds them to a workflow from their profile:
+1. **Day 1:** an email about fewer phone calls in the morning
+2. **Day 3:** a LinkedIn connection request, with a note of up to 200 characters
+3. **Day 6:** a branch. People who accepted get a LinkedIn message, and everyone else gets a second email
+4. **Day 10:** a last email in the same thread
 
-![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "From a LinkedIn profile to your outreach")
+The run ends for anyone who replies, books a meeting or unsubscribes. The picture below shows the same idea for deals that have reached Proposal, with a 3-day wait and a follow-up for people who haven't written back.
 
-Here are Omniscient's main features:
+![A workflow in Omniscient that starts when an opportunity moves to Proposal, waits 3 days and branches on whether the person replied](/assets/blog/product/workflow.webp "Trigger, wait, branch and email steps on one canvas")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+LinkedIn steps go out from your own account on Growth, at a default of 15 requests and 40 messages a day. You can also set a step to By hand, which puts it on a list for you to send yourself.
+
+#### Messages your team can reuse
+
+Email and LinkedIn templates are kept together in Settings. Each one can use fields such as {{first_name}} and {{company}}, which are filled in from the record. So "online booking for {{company}}" becomes the clinic's name when it's sent.
+
+![The Templates page in Omniscient, with a LinkedIn connection note and two emails that use first name and company fields](/assets/blog/product/message-templates.webp "LinkedIn and email templates on one page, labeled by channel")
+
+If you'd rather start from a draft, Otto can write the emails from your Knowledge documents, such as What we sell and How we write emails. You can test up to 3 versions of each one.
+
+#### Adding someone you found on LinkedIn
+
+Lists don't have to come from a search. When you read the profile of a practice manager who'd be a good fit, the Chrome extension saves her, looks up her work email and shows your live workflows. Press the plus sign next to one, and she gets the first email.
+
+![The Omniscient side panel on a LinkedIn profile, with three workflows to add the person to](/assets/blog/product/extension-workflow.webp "Save a person and pick the workflow on the same screen")
+
+#### After the reply
+
+Each answer is labeled Interested, Not interested, Out of office or Other. The conversation is already on the person's record, so there's no sync to set up before you open a deal. If the clinic writes "we're switching systems in June, send me a price", Otto can suggest a next step and a close date from that sentence. You accept or dismiss each one.
+
+#### If you keep lemlist or Smartlead
+
+Once connected, Otto can check something in either tool when you ask, and it makes changes there after you press Confirm. A workflow can send a person to the tool as a step, for example to update them there when their deal is won. It's not a background sync, so replies and opens won't appear on records by themselves. Attio is a better choice if you need replies to come back automatically.
+
+Here are Omniscient's main features for an outreach team, with the plan each one needs:
+
+- **Email workflows (Starter):** up to 50 steps, and up to 2,000 people added at once
+- **Automatic LinkedIn steps (Growth):** from 1 account, and $50 a month for each extra one
+- **One lead list (free):** new people who fit your ideal customer, until the plan's contacts run out
+- **More lists (AI add-on):** typed to Otto in a sentence, after you've checked 8 people
+- **Contacts (Starter):** 100 verified work emails a month, or 1,000 on Growth
+- **A/B/C tests (Starter):** reply rates for up to 3 versions, compared after 50 sends each
+- **Reply labels (AI add-on):** interested people separated from vacation messages
+- **Booking link for interested replies (AI add-on):** from Calendly, Google Calendar or Cal.com, about 3 minutes later
+- **Do not contact (Starter):** one list that applies to searches and sending
+- **Pipeline and forecast:** the board is free, and the forecast needs Starter
 
 **Pros**
 
-- **One tool in place of several:** The lead list, the emails and the CRM are all part of one plan.
-- **Contacts included:** The team gets 1,000 new ones a month on Growth, or 100 on Starter.
-- **Use your own mailboxes:** Starter connects one and Growth connects three, and each keeps to its own daily limit.
+- **One bill for several jobs:** The lead data, the sending and the CRM are in the plan.
+- **LinkedIn and email in the same sequence:** The next step can depend on whether someone accepted your request.
+- **Customers are skipped:** People at current customers and open deals are left out of new lead lists.
 
 **Cons**
 
-- **No ready-made lemlist or Smartlead connection:** You'd need the API to link either one.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **Small sending capacity:** Growth connects 3 mailboxes for the team, and Smartlead is made for far more.
+- **Replies from lemlist don't flow in:** The connection works on request or as a workflow step.
+- **No calling:** lemlist has a phone step, and Omniscient has no dialer.
 - **Shorter track record:** It's newer than the specialist sending tools and most CRMs here.
 
-Omniscient is worth trying if you're a small team paying separately for a lead database, a sending tool and a CRM. Three people pay $129 a month on Growth, with the AI agent for everyone. If your lemlist setup already works well, or you send tens of thousands of emails a month for clients, keep the specialist and pick another CRM from this list.
+Omniscient is worth trying if you're a small team paying separately for a lead database, a sending tool and a CRM. Three people pay $129 a month on Growth when all of them use Otto. If your lemlist setup works well and you only need somewhere for the replies, pick Attio. If you run campaigns for clients from many mailboxes, Smartlead with HighLevel is the stronger pair.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-lemlist&start=crm
@@ -474,7 +497,7 @@ The last step takes about ten minutes, and it's the one that protects your custo
 
 Once it's running, you should be able to open a list and see who's looking after each person:
 
-![A person's record in a list with the last contact and owner](/assets/blog/product/people-list.webp "Every person has an owner and a last contact date")
+![The People list in Omniscient, with each person's email, job title, company and owner](/assets/blog/product/people-list.webp "Each person has a company and an owner, so it's clear who answers")
 
 ## How to sort cold email replies
 
@@ -511,7 +534,7 @@ It answers the question, gives her a small next step, and lets her reply in one 
 
 If you're keeping lemlist, start with Attio. Clarify is a good alternative if you'd like to manage campaigns by asking for what you need. For Smartlead, Attio, HubSpot and Pipedrive are all on its integrations list, so choose the one that best matches how your team works. Breakcold connects to either tool and adds LinkedIn and WhatsApp messages, and HighLevel is the one for agencies on Smartlead.
 
-If you're a small team that would like fewer tools to keep in sync, give [Omniscient](/) a try. The emails and the deals are in the same system, so you don't have a sync to maintain between them.
+If you're a small team that would like fewer tools to keep in sync, give [Omniscient](/) a try. The sequence, the reply and the deal are on the same record, so you don't have a sync to maintain between them. It suits teams that send from up to 3 mailboxes.
 
 Whichever you choose, connect it with one small campaign first and run the stop test above. Once that works, you can add the rest with confidence, and your new customers will only get the emails meant for them.
 
@@ -531,7 +554,7 @@ A: Its integrations page lists HubSpot, Salesforce, Pipedrive, Attio, HighLevel 
 Q: Should you put every cold email contact in your CRM?
 A: It's better to add people when they reply and keep the rest in the sending tool. Share one "do not contact" list between the two.
 Q: Can a CRM replace a cold email tool?
-A: For smaller volumes, often yes. Omniscient includes email outreach on both plans, Attio has it from Pro and Close from Growth. If you send very large volumes or run campaigns for clients, a specialist still makes sense.
+A: For smaller volumes, often yes. Omniscient includes email outreach on both paid plans, from 1 mailbox on Starter and 3 on Growth, Attio has it from Pro and Close from Growth. If you send very large volumes or run campaigns for clients, a specialist still makes sense.
 ```
 
 ```cta

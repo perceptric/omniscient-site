@@ -79,7 +79,7 @@ Tool | A LinkedIn profile | Several people at once | Company websites
 
 ```tools
 Tool | Domain | What you see beside the profile | Starting price | Best for
-Omniscient | tryomniscient.com | Work email, fit score and your team's history | [From $19 a month for the whole team](/pricing/) | B2B teams that want the person in a CRM
+Omniscient | tryomniscient.com | Work email, fit score and your team's history | [Free, then $19 a month for the whole team](/pricing/) | B2B teams that want the person in a CRM
 Skrapp | skrapp.io | Work email with its status | [$0, then $39](https://skrapp.io/pricing) | A low-cost email finder for two people
 Wiza | wiza.co | Email, phone and CRM fields | [$0, then $49/user](https://wiza.co/pricing) | Clear labels on uncertain emails
 Apollo | apollo.io | Email, phone and lists | [$0, then $49/user, billed yearly](https://www.apollo.io/pricing) | Finding and emailing in one tool
@@ -98,48 +98,68 @@ Evaboot | evaboot.com | Exports from Sales Navigator | [$9, billed yearly](https
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want each person saved with their email, history and next step
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** The extension is free with 25 contacts in total. [Starter is $19 a month](/pricing/) for the whole team with 100 contacts a month, Growth is $69 with 1,000, and 1,000 more cost $30. The AI agent is a $20 add-on for each person who uses it
 
-[Omniscient](/) is an agentic CRM with a [Chrome extension](/product/chrome-extension/) that opens as a side panel beside LinkedIn. "Agentic" means there's an AI agent inside that does part of the work, such as writing the first draft of an email.
+[Omniscient](/) is an agentic CRM with a [Chrome extension](/product/chrome-extension/) that opens as a side panel beside LinkedIn. It finds a person's work email when you save them, and then keeps the person, the email thread and the deal together. "Agentic" means there's an AI agent inside, called Otto, that does part of the work, such as writing the first draft of an email.
 
-When you open a profile, the panel picks up the person's name, title and company. You choose a stage and a list, add a note if you like, and click Save. Omniscient then looks up their work email:
+"Contacts" are how it counts lookups. One new person with a verified work email takes one contact, and someone without a verified email takes none. A mobile number, which you ask for separately, takes 10.
+
+#### Get the email from a profile
+
+Open the profile, and the panel picks up the person's name, title and company. Choose a stage and a list, type why you picked them, and click Save. Omniscient then looks up their current title, company website and work email. For Amara Okafor, a VP of Sales, the email field shows an address at her company's domain, and the score of 92 says she's close to the customer this team described.
 
 ![A saved person in the Omniscient side panel, with a work email, job title, company and a fit score of 92](/assets/blog/product/extension-filled-in.webp "The work email fills in after you save")
 
-What sets it apart is what you see the next time. If anyone on your team has spoken to this person, their emails, meetings and open deal are there beside the profile. The fit score, out of 100, compares them with the customers you said you want.
+Anything you typed yourself stays as it is. Saved emails also carry a grade of A, B, D or F for how safe they are to send to, so you can hold back a D and try a LinkedIn message first.
 
-The extension reads the page you have open, while the panel is open, and acts when you click. It doesn't visit profiles, scroll or press Send for you, and it adds nothing to LinkedIn's own pages. It does take details from the profile you save, so LinkedIn's rules above still apply.
+#### Get the emails of up to 10 people from a search
 
-On a search page, it can save up to ten people in a click and marks the ones you already have:
+On a LinkedIn or Sales Navigator search page, the panel lists the people you can see. Here, nine of ten are ticked, and Rina Sato is marked "In Omniscient" because she's already saved. One click saves the nine to a list, and their emails are filled in afterward.
 
 ![Ten people from a LinkedIn search in the Omniscient side panel, with nine ticked and one marked as already saved](/assets/blog/product/extension-search-list.webp "People you already have are marked, so you don't save them twice")
 
-Here are Omniscient's main features:
+#### Skip LinkedIn and start from the company's website
 
-- **Work emails:** looked up when you save someone, and counted only when they're verified
-- **Mobile numbers:** on request, for 10 contacts each
-- **Pages it works on:** LinkedIn, Sales Navigator, Gmail and company websites
-- **Record beside the page:** past emails, meetings, notes and deals
-- **LinkedIn to-do list:** puts your team's message in the open chat, for you to check and send
-- **Email campaigns:** from your own mailbox, stopping when someone replies
-- **Lead search without LinkedIn:** describe your buyer and get a list with work emails
+If you'd rather not run an extension on LinkedIn, open the company's own site. Pick a department, such as Sales or Finance, and press Search people. The panel lists who works there with their work emails, and it shows the pattern the company uses. For Verda, that's the first name followed by the company's domain.
 
-The extension is free to start with and comes with both plans. On Growth, Omniscient can also send LinkedIn requests and messages for you in a workflow. That's separate from the extension, and it's automation, so think about LinkedIn's rules before you turn it on.
+![The Omniscient panel on the Verda website, with the Sales department picked, the company's email pattern and four people with their work emails](/assets/blog/product/extension-find-people.webp "Four people in sales, found from the company's own website")
+
+You can also leave the browser out of it. Every plan has one lead list where you set the titles, industry, size and place you sell to, and matching people arrive with their work emails. With the AI add-on, you can type other searches, such as "Warehouse managers at food distributors in Ohio with 50 to 500 employees", and Otto returns a list with verified work emails.
+
+#### Send the first email and see what happened
+
+Press Add to workflow in the panel, and the person gets your first email and the follow-ups from your own mailbox. Someone who replies stops getting them. The next time you open that profile, the Activity tab shows the emails, the meetings and the open deal, including the ones from a teammate whose inbox is connected.
+
+![The Activity tab in the Omniscient panel beside a LinkedIn profile, with an open deal for Pallet Cloud and the latest emails and meetings](/assets/blog/product/extension-activity.webp "The emails that followed, next to the profile you started from")
+
+The extension reads the page you have open, while the panel is open, and acts when you click. It doesn't visit profiles, scroll or press Send for you, and it adds nothing to LinkedIn's own pages. It does take details from the profile you save, so LinkedIn's rules above still apply.
+
+Here are Omniscient's main features for finding and using emails:
+
+- **Work email lookup (free):** on LinkedIn, Sales Navigator and company websites
+- **Mobile numbers (free):** on request, for 10 contacts each
+- **Email grades (free):** A, B, D or F for each address
+- **Lists (free):** every person you save can go into a named list, and you can export it as CSV or Excel
+- **Email workflows (Starter):** unlimited emails from 1 inbox, or 3 on Growth, with opens and replies counted
+- **Email sync (Starter):** later messages with that person added to their record
+- **Lead list (free):** one list of people who fit your ideal customer, found without opening LinkedIn. More searches come with the AI add-on
+- **LinkedIn steps (Growth):** connection requests and messages in a workflow. They're separate from the extension and count as automation, so read LinkedIn's rules before you turn them on
 
 **Pros**
 
+- **You pay only for verified emails:** A person whose email can't be confirmed doesn't use up a contact.
 - **The search doesn't get lost:** Each person lands in a CRM with a note about why you saved them.
 - **You see earlier conversations:** That saves you from introducing yourself to someone your colleague met last month.
-- **Small, deliberate saves:** The limit of ten at a time keeps your list careful.
+- **Two routes without LinkedIn:** Company websites and the lead search both return work emails.
 
 **Cons**
 
 - **A manual install:** It isn't in the Chrome Web Store yet. You download it from the settings and add it to Chrome by hand.
 - **More than a finder:** If you're happy with your CRM and only need emails, Skrapp costs less.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
-- **No phone dialer:** You'd make calls with another tool.
+- **Slow for bulk exports:** Ten people a click suits careful lists. For thousands of rows from Sales Navigator, Evaboot is built for that job.
+- **Strongest in the United States:** For buyers in other countries, try 25 people before you count on it.
 
-Choose Omniscient if you find people on LinkedIn every week and tend to lose track of them afterwards. If you want thousands of rows in a spreadsheet, it's the wrong shape for that job.
+Choose Omniscient if you find people on LinkedIn every week and tend to lose track of them afterward. One rep looking up 140 people a month pays $49 for Starter with 1,000 extra contacts. If you only want the address, LeadIQ and Skrapp are cheaper, and Surfe is the better pick when your team already uses HubSpot or Salesforce.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-linkedin-email-finder&start=crm
@@ -565,7 +585,7 @@ Say you look up seven new people each working day. That's 35 a week, or 140 in a
 
 Evaboot isn't in the chart, because you'd also pay for Sales Navigator.
 
-Omniscient's $49 is the Starter plan plus 1,000 extra contacts, and it includes the CRM and email campaigns from 1 inbox. That makes it good value if you'd use those too. For the email address alone, LeadIQ and Skrapp cost less.
+Omniscient's $49 is the Starter plan plus 1,000 extra contacts, and it includes the CRM and email campaigns from 1 inbox. Contacts you don't use stay on your account, so the 960 left after this month cover the next one too. For the email address alone, LeadIQ and Skrapp cost less.
 
 ## A daily routine for finding emails on LinkedIn
 
@@ -597,7 +617,7 @@ Seven a day may sound slow, but by the end of a month you'll have written to 140
 - **You're hiring:** ContactOut, or SignalHire if you also search GitHub.
 - **You export lists from Sales Navigator:** Evaboot, once you've thought about the risk.
 - **You have a larger team with light use:** GetProspect.
-- **You'd rather not use any extension on LinkedIn:** Look people up by name on the vendor's website, or describe your buyer to Omniscient and work from that list.
+- **You'd rather not use any extension on LinkedIn:** Look people up by name on the vendor's website. In Omniscient, you can open the company's website and pick a department, or describe your buyer and work from that list.
 
 Try two on the same ten profiles, and see which one finds the right address more often. You'll know within a morning which suits you.
 

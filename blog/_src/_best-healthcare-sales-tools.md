@@ -87,29 +87,55 @@ Choose it if a single hospital contract would pay for the year. A small team sel
 ### 2. Omniscient
 
 - **Best for:** Selling software, services or supplies to the people who run healthcare organizations
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for your whole sales team with 1 inbox, or $69 on Growth with 3 inboxes, LinkedIn and hiring signals. The AI agent is a $20 monthly add-on for each person who uses it
 
-[Omniscient](/) is an agentic CRM for business sales. It combines a contact search, email and LinkedIn outreach, and a record of every deal.
+[Omniscient](/) is an agentic CRM for business sales. It combines a contact search, email and LinkedIn outreach, and a record of every deal, and an AI agent named Otto does part of the work in each. Many healthcare products are bought by someone who never sees a patient, such as a practice administrator, a revenue cycle director or a chief information officer. Those are the people it's best at finding.
 
-Many healthcare products are bought by someone who never sees a patient: a practice administrator, a revenue cycle director or a chief information officer. You can ask Otto, the agent inside, for "administrators at orthopedic groups in Tennessee with 20 to 200 employees". It returns people who match, and you save the ones you want.
+#### Finding the administrator, by specialty and state
 
-![Otto in Omniscient answering a request for heads of operations with a list of 48 leads and a button to save them](/assets/blog/product/otto-find-leads.webp "A lead search in plain words. The sample looks for operations leaders in logistics, and the request works the same way for practice managers")
+Ask Otto for "practice administrators at orthopedic groups in Tennessee with 20 to 200 employees". It shows 8 people first. You might mark a hospital department manager as Not a fit, because you only sell to independent groups, and Otto uses that when it builds the rest. Save the list as "Tennessee ortho administrators" and sort it by city before you plan a trip.
 
-From there it drafts a first email, follows up from your mailbox and stops when someone replies. Hospital deals involve a lot of people, so it helps that each email and meeting is saved to the same account.
+![Otto in Omniscient answering a request for heads of operations with a list of 48 leads and a button to save six of them](/assets/blog/product/otto-find-leads.webp "A lead search in plain words. The request works the same way for practice administrators")
 
-Here are Omniscient's main features:
+If you already have a facility list from the Provider Data Catalog, import it as a CSV. The facilities become companies, and you can then look for people at each one from its website with the Chrome extension.
 
-- **Search by role and organization:** more than 800 million professionals
-- **New contacts every month:** 1,000 on Growth or 100 on Starter, and another 1,000 cost $30
-- **Hiring signals:** a clinic hiring billers may need billing help
-- **Outreach from your own mailbox:** with replies sorted for you by the AI add-on
-- **Meeting notes and briefs:** from Google Meet, Zoom and Teams transcripts
-- **Custom fields:** specialty, facility type, committee date
+#### Contacting clinics that are hiring
+
+On Growth, Otto can search employers' own job boards. Say you sell billing services. Ask for "clinics in Florida hiring medical billers in the last 30 days", and each result links to the job post. A practice with two open billing jobs has a need you can name in your first sentence. "Keep finding 24/7" repeats the search every day and holds new names for your approval.
+
+#### Keeping track of a hospital committee
+
+A hospital purchase can involve a department head, supply chain, IT and a value analysis committee, which is the group that reviews new products for cost and results. Give each person a role on the deal, such as Champion, Economic buyer or Influencer. Then add two fields by hand: Committee date and Facility type.
+
+After a call on Zoom, Teams or Google Meet, Otto writes notes from the transcript. If the supply chain manager says "The committee meets on the 12th and needs pricing a week before", it suggests a new next step and shows that sentence as the reason. You save it with the check mark.
+
+![Call notes in Omniscient from a Google Meet transcript, with a summary, a What we learned list and next steps with a name on each](/assets/blog/product/call-notes.webp "Who signs, what they asked for and who does what next, from the call itself")
+
+The Health and wellness clinics setup in Omniscient is for clinics that handle their own inquiries. If you sell to clinics, keep the standard pipeline and add your own fields.
+
+#### Following up after the demo
+
+Build a workflow that starts when a deal moves to Proposal, waits 5 days, and sends a short email in the same thread if nobody has replied. The Runs tab shows who's in it, how many emails went out and how many people answered.
+
+![The Runs tab of an Omniscient workflow called Follow up on proposals, with 9 emails sent, 3 replies and four people with their next step dates](/assets/blog/product/workflow-runs.webp "See who has had a follow-up and who replied")
+
+Here are Omniscient's main features for healthcare sales:
+
+- **One lead list (every plan):** people who fit your ideal customer, such as administrators at specialty groups, arrive as your plan's contacts allow
+- **Searches by role and organization (AI add-on):** any number of extra lists from 808 million professionals
+- **New contacts (Starter):** 100 a month, or 1,000 on Growth, each with a verified work email
+- **Hiring signals (Growth with the AI add-on):** open jobs in billing, IT or nursing leadership, linked to the post
+- **Email outreach (Starter):** from your own mailbox, with replies sorted into Interested, Not interested, Out of office and Other by the AI add-on
+- **Chrome extension (free):** people at a clinic's website by department, and profiles from LinkedIn
+- **Meeting briefs (AI add-on):** who's coming, open items and questions to ask
+- **Custom fields (free):** specialty, facility type, number of providers or committee date
+- **Job changes:** saved contacts are checked monthly for a new employer or title
 
 **Pros**
 
-- **One supplier for three jobs:** Contacts, outreach and CRM come together.
-- **It keeps long deals tidy:** Every stakeholder and promise is easy to find.
+- **One supplier for three jobs:** Contacts, outreach and the CRM come together, with one price for the team.
+- **Long deals stay tidy:** The committee date, the pricing request and the person who made it are on the same record.
+- **Timely reasons to write:** A job post for a biller or an IT lead tells you what a clinic is working on.
 
 **Cons**
 
@@ -118,7 +144,7 @@ Here are Omniscient's main features:
 - **Doctors are harder to find than managers:** Use a physician list for clinical audiences.
 - **LinkedIn needs care:** LinkedIn [prohibits unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), and you can send those steps by hand.
 
-Omniscient is a good fit for a growing company that sells to the business side of healthcare. Medical device teams should start with AcuityMD, Alpha Sophia or MedScout, and may still want it for administrators.
+Omniscient is a good fit for a growing company that sells to the business side of healthcare. Four people pay $149 a month on Growth with the AI agent for everyone, or $109 if two of them use it. Medical device teams should start with AcuityMD, Alpha Sophia or MedScout, and may still want it for administrators. If you need hospital data such as bed counts and claims, Definitive Healthcare is the one to ask for a quote.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-healthcare-sales-tools&start=crm
@@ -268,7 +294,7 @@ Here are the main features of the Provider Data Catalog:
 **Cons**
 
 - **Raw data:** You'll need basic spreadsheet skills.
-- **No decision-makers' emails:** Take the facility names to Omniscient or MCH.
+- **No decision-makers' emails:** Import the facility names into Omniscient as a CSV and look for the administrator at each, or take them to MCH.
 - **Scores are sensitive:** Mention them kindly. The administrator already knows.
 
 It's the best free source of healthcare leads for companies that sell to long-term care.
@@ -492,7 +518,7 @@ The numbers are only an example:
 2. Keep the people who operate: Remove assistants and non-surgical doctors. That could leave 420.
 3. Look for groups that can decide: Independent practices often say yes faster than hospital employees. Say 180 are left.
 4. Check each group: Look up the NPI Registry for the address, and Open Payments for ties to a competitor. Mark 60 to visit first.
-5. Find the person who runs the office: Search for the practice administrator in Omniscient, and write before you visit.
+5. Find the person who runs the office: Ask Omniscient for "practice administrators at orthopedic groups" in your state, and write before you visit.
 6. Plan the route: Put the 60 on a map and group them by town. At 6 visits a day, that's 10 days.
 ```
 
@@ -512,7 +538,7 @@ These are US rules, and they come with exceptions. Please ask a healthcare lawye
 
 ## Which healthcare sales tools should you choose?
 
-- **You sell software or services to practices:** [Omniscient](/), with the NPI Registry to check addresses.
+- **You sell software or services to practices:** [Omniscient](/) to find and email administrators, with the NPI Registry to check addresses.
 - **You sell to hospitals and health systems:** Definitive Healthcare, plus Sales Navigator for executives.
 - **You sell a device tied to a procedure:** Alpha Sophia for a small team, or AcuityMD and MedScout for a larger one.
 - **You sell to nursing homes, hospice or home health:** The Provider Data Catalog, then MCH or Omniscient for contacts.

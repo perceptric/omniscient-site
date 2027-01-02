@@ -130,13 +130,39 @@ The "reached" number is the exception. Copy it from LinkedIn once a month, since
 
 ### Using Omniscient for the later stages
 
-[Omniscient](/) is an agentic CRM that's most useful here from stage 3 onward. Once you've added a person, your emails and meetings with them are saved to their record, and deals sit on a pipeline board. It also [writes call notes and suggests a new stage and next step](/product/meetings/) after a call.
+[Omniscient](/) is an agentic CRM, where an AI agent called Otto helps keep the records up to date. It's most useful here from stage 2 onward, once someone has responded. Here's how Joanne from Oakmere High would move through it.
 
-You can plan the messages as well. An [outreach workflow](/product/outreach/) can send the emails and put a LinkedIn step in your To do on the right day. It can also send connection requests and messages from your own LinkedIn account, with one sender included on Growth. LinkedIn's rules on automation apply there too, so for a handful of names a week, sending them by hand is the simpler route.
+#### Save the people who respond
 
-![An Omniscient pipeline board with deals in the Lead, Discovery, Demo and Proposal stages](/assets/blog/product/pipeline-board.webp "The later funnel stages as a pipeline board in Omniscient")
+Open your post on LinkedIn with the free Chrome extension on. The side panel lists the people who commented, up to 10 per click. You tick the ones who fit, pick a list such as "School business managers" and save them. It's one click for each post you have open, and LinkedIn's rules on copying profiles are still worth reading first.
 
-Omniscient doesn't watch LinkedIn for comments, so you'd still handle stages 1 and 2 yourself. Growth, the plan with LinkedIn steps, costs $69 a month for the whole team. Call notes and suggested stages come with the AI agent, at $20 a month for each person who uses it. If you only have a few conversations at a time, start with a spreadsheet and move when it becomes hard to keep up.
+![A LinkedIn post with four comments and the Omniscient side panel listing the four people, ready to save](/assets/blog/product/extension-post-comments.webp "The people who commented on a post, ready to save to a list")
+
+Then open Joanne's record and add a note with her words: "Ours runs all weekend." It's there when you write on Thursday.
+
+#### Set up the stages
+
+Add a pipeline named Social with In conversation, Call, Proposal and Customer. Give each stage a win chance from your plan, such as 20% for a call and 40% for a proposal. Add a Source field to the deal for the post that started it, so you can later compare LinkedIn with referrals. The board shows the number of deals and the total in each stage. Here's one with standard stages:
+
+![An Omniscient pipeline board with deals in the Lead, Discovery, Demo and Proposal stages, with a count and a total for each](/assets/blog/product/pipeline-board.webp "The count and total above each stage show where people stop")
+
+#### Plan the small requests
+
+Save your first question as a template, and insert it from the panel when Joanne's message box is open. You change what you need and press Send on LinkedIn yourself.
+
+For several people at once, an [outreach workflow](/product/outreach/) can wait a few days between steps and put each LinkedIn message in a To do list on the right day. The panel then shows who's next:
+
+![The Omniscient side panel on LinkedIn showing three people to send a message to and a Start button](/assets/blog/product/extension-to-send.webp "Three messages that are due today, sent by hand")
+
+On Growth, LinkedIn steps can also go out from your own account, with 15 requests a day as the default. LinkedIn's rules on automation apply there too, so for a handful of names a week, sending them by hand is the simpler route.
+
+#### After the call
+
+If you hold the 20-minute call on Zoom, Google Meet or Teams, Otto [writes the notes](/product/meetings/) from the transcript and suggests a new stage and next step. "The governors meet on March 12" would become a suggested next step with that sentence beside it.
+
+Omniscient doesn't watch LinkedIn for comments, so you'd still check your posts yourself, and the "reached" number still comes from LinkedIn.
+
+The CRM, the pipeline and the extension are free, with 25 new contacts in total. Starter is $19 a month for the whole team and adds email sync and outreach from 1 inbox. Growth, the plan with automatic LinkedIn steps, costs $69. Call notes and suggested stages come with the AI agent, at $20 a month for each person who uses it. If you only have a few conversations at a time, start with a spreadsheet and move when it becomes hard to keep up.
 
 ## Do you need ads in the funnel?
 

@@ -160,9 +160,19 @@ A document for each company is enough at first. The main challenge is rememberin
 
 A CRM starts to help when you have around ten sales open at once, or when a colleague joins you and needs the same history.
 
-**[Omniscient](/product/omniscience/)** is an agentic CRM for B2B teams. Emails and meetings are saved on the company's record. It also adds call notes and prepares a page before each meeting on who's coming, what was said last time and what's still open. You can ask a question there too, such as "What did he say about the directors?", and get his words back with the date. Starter is $19 a month for the whole team, and the AI agent that writes the notes and answers is $20 a month for each person who uses it.
+**[Omniscient](/product/omniscience/)** is an agentic CRM for B2B teams. It saves emails and meetings on the company's record, and its AI agent, Otto, writes the call notes and keeps a short brief on each deal. For a $45,000 retreat that takes months to sell, that helps in three places.
 
-![A short brief on a customer in Omniscient, with the next step, the timeline and an open question, each with the customer's own sentence below it](/assets/blog/product/facts-with-quotes.webp "A customer brief in Omniscient, with the customer's own words under each point")
+**Who's involved.** You can give each person on a deal a role: Economic buyer, Decision maker, Champion, Influencer, User or Blocker. For one company, the head of HR might be the Champion and the finance director the Economic buyer. If nobody has the Economic buyer role, you know who to ask about next.
+
+![A $96,000 deal in Omniscient in the Negotiation stage for 12 days, with a brief by Otto naming the champion and the CFO who signs, and the next meeting](/assets/blog/product/deal-brief.webp "Who supports the deal, who signs and what they are waiting for")
+
+**What they said in March.** Ask, "What did he say about the directors?" and Otto answers from the call notes and emails, with the source. The facts under each brief work the same way, so "the directors don't talk to each other outside meetings" stays in his words until you write the proposal.
+
+![A short brief on a customer in Omniscient, with the next step, the timeline and an open question, each with the customer sentence below it](/assets/blog/product/facts-with-quotes.webp "The customer sentence sits under each point")
+
+**What to cover next.** Up to a day before each meeting, you get a page with who's coming, where things stand, what's still open and a few questions to ask. If the finance director is joining for the first time, that page is a quick way to prepare for the price conversation.
+
+Starter is $19 a month for the whole team, and the AI agent that writes the notes, briefs and answers is $20 a month for each person who uses it.
 
 It suits teams with several long sales running side by side. It doesn't write proposals or send contracts, so you'll need a document and an e-signature tool for those. If you have only a few open conversations, a document per company will serve you well for now.
 

@@ -128,13 +128,19 @@ A sales engagement platform is software that helps you contact many people witho
 
 Ask about step five before you buy. If the two tools don't stay in sync, your outreach tool may not know that a buyer has signed, and a new customer could receive an email written for strangers.
 
-One way to avoid this is to use a product that covers both jobs. [Omniscient](/product/outreach/) is an agentic CRM that also handles outreach. Emails go out from your own mailbox, and the follow-ups stop when someone replies or books a meeting. You can add LinkedIn messages to the same sequence, and the Growth plan has one LinkedIn sender for that.
+One way to avoid this is to use a product that covers both jobs. [Omniscient](/product/outreach/) is an agentic CRM for B2B teams that also sends outreach from your own mailbox. In it, a sequence is called a workflow. For theater managers, yours might have four steps: an email asking how many seats they have, a three-day wait, an email with the recording, and a note about the grant a week later.
 
-Every email is saved with the company it belongs to, so anyone on your team can see what's already been said before they call:
+![A workflow in Omniscient with an email step open, showing its text with first-name and owner fields next to the steps before it](/assets/blog/product/workflow-email-step.webp "You write each email once, and the name of the person and the sender are filled in")
 
-![The email list in Omniscient with the company, the people and the time of each email](/assets/blog/product/emails-list.webp "Sent and received emails, each one linked to its company")
+The steps stop for a manager who replies, books a meeting or unsubscribes. Replies are sorted into Interested, Not interested, Out of office and Other, so you can answer the interested ones first. If someone is away, the workflow pauses until the day after they're back.
 
-Omniscient doesn't have a phone dialer, so if your team sells mainly by phone, look for a platform with calling built in.
+After a phone call, you'd stop the workflow for that person yourself on the Runs tab, since Omniscient doesn't have a phone dialer and can't tell that you spoke. If your team sells mainly by phone, look for a platform with calling built in.
+
+Every email is saved with the company it belongs to. A colleague who's about to call the theater can see that the recording went out on Tuesday:
+
+![The Emails table in Omniscient with a column for the subject, whether the last one was sent or received, the company, the people and the date](/assets/blog/product/emails-list.webp "Sent and received emails, each one linked to its company")
+
+Starter is $19 a month for the whole team and sends from 1 inbox. Growth is $69 with 3 inboxes, and it also sends LinkedIn requests and messages from 1 account in the same workflow.
 
 You may not need a platform yet. If you contact fewer than 20 new people a week, a calendar and a list can be enough. Consider one when replies start to slip through, or when you can no longer tell at a glance who's waiting to hear from you.
 

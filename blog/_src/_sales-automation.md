@@ -160,7 +160,31 @@ You may already have what you need, so check your CRM's settings before you buy 
 
 ### How Omniscient handles it
 
-[Omniscient](/) is an agentic CRM, so automation, lead finding and deals are in the same product. A workflow can start from a new lead, a changed stage, a booked meeting, an incoming email, a schedule or another app. It sends your team's own templates from the rep's mailbox and stops when the buyer replies. It also writes up calls and suggests deal updates.
+[Omniscient](/) is an agentic CRM, so automation, lead finding and deals are in the same product. You build a workflow by picking what starts it and adding steps, up to 50 of them. An AI agent called Otto covers the parts that need reading, such as call notes. Here's how the seven automations above map to it:
+
+| Automation | How you'd set it up | Plan |
+|---|---|---|
+| 1. New inquiries | A form assigns an owner. A workflow alerts them and sends the first email | Starter |
+| 2. Quote follow-up | Starts when a deal moves to Quoted, waits 3 days, checks for a reply | Starter |
+| 3. Booking | A link from Calendly, Google Calendar, Cal.com or HubSpot goes to people who reply with interest | Starter, sorting replies needs Otto |
+| 4. Logging | Gmail or Outlook sync, and call notes from transcripts | Starter, notes need Otto |
+| 5. Quiet deals | A view of open deals sorted by last touch, plus a morning digest | Starter |
+| 6. Handover | Starts when a deal is won, notifies the team in Slack, creates a record for the first visit | Starter |
+| 7. Monday numbers | The team digest in Slack at 8 AM on weekdays, or a report from a question | Starter, reports need Otto |
+
+For the safeguard in number 6, open the pipeline's stages and make "What was promised" a required field for Won. A rep then can't move the deal there while it's empty.
+
+Each email step holds your own text with fields such as {{first_name}}, and it goes out from a connected mailbox between 9 and 5 in the customer's time zone. You can edit it beside the workflow, or ask Otto to change something:
+
+![The email step of a workflow in Omniscient with the message text, a field menu and a box to ask Otto for a change](/assets/blog/product/workflow-email-step.webp "The quote follow-up, edited in place")
+
+After the first ten runs, open the Runs tab. It shows who's in the workflow, which step they're on and how many emails were sent and answered. You can stop it for one person from the same table.
+
+![The Runs tab in Omniscient with sent and replied counts and four people with their status and next step](/assets/blog/product/workflow-runs.webp "The place to check the first ten runs")
+
+For AI help, the next level up, Otto suggests deal changes after a call, each with the sentence it came from. It can also run a lead search every day, such as "general managers of hotels in Tampa with 50 to 200 employees", and hold new names for your approval.
+
+The pest control company's three salespeople would pay $69 a month on Growth, which connects an inbox for each of them, or $129 with Otto for all three. Starter is $19 with 1 inbox.
 
 It doesn't have a phone dialer, and it doesn't send newsletters to a whole list. If your reps call a hundred people a day, Close is a better fit. If you need marketing email as well, look at HubSpot.
 

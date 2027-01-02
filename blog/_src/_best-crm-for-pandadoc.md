@@ -15,7 +15,7 @@ When PandaDoc isn't connected to your CRM, someone types each price twice: once 
 
 A good connection removes the second step. The client's name, the products and the price come from the deal, and once the document is sent, the CRM shows you whether it's been opened or signed.
 
-Not every connection does all of that. This guide explains what each of the 14 best CRMs for PandaDoc users can really do, so you can choose with confidence. You'll find the main features, the pros and cons, and the cost for a team of four. One of them, Omniscient, has no PandaDoc connection, and its section explains when it still makes sense.
+Not every connection does all of that. This guide explains what each of the 14 best CRMs for PandaDoc users can really do, so you can choose with confidence. You'll find the main features, the pros and cons, and the cost for a team of four. One of them, Omniscient, connects to PandaDoc only for look-ups and workflow steps, and its section explains when that's enough.
 
 ## What to look for in a CRM for PandaDoc
 
@@ -52,7 +52,7 @@ Here are the best CRMs for PandaDoc users:
 Tool | Domain | PandaDoc connection | Four people a month | Best for
 HubSpot | hubspot.com | Inside HubSpot, syncs both ways | [$80](https://www.hubspot.com/products/sales) | Quotes with many products
 Pipedrive | pipedrive.com | Inside Pipedrive, with statuses | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Simple sales processes
-Omniscient | tryomniscient.com | None, you save the link | [$149](/pricing/) | The work around the quote
+Omniscient | tryomniscient.com | Look-ups and workflow steps, no status on the deal | [$149](/pricing/) | The work around the quote
 Attio | attio.com | Editor and status on the deal | [$145](https://attio.com/pricing) | Startups
 Nutshell | nutshell.com | Built in, signing updates the lead | [$52](https://www.nutshell.com/pricing) | Help with the setup
 Copper | copper.com | Inside Copper, with statuses | [$236](https://www.copper.com/pricing) | Google Workspace teams
@@ -144,57 +144,73 @@ Pipedrive is a good fit if you want a clear sales board with quotes attached. Lo
 
 ### 3. Omniscient
 
-- **Best for:** B2B teams that send a few quotes a week and want help before and after each one
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that send a few quotes a week and want help with the conversations before and after each one
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, plus PandaDoc. Growth is $69, and the AI agent that writes call notes is $20 a month for each person with calls to write up
 
-[Omniscient](/) is an agentic CRM that covers the sale from finding a buyer to closing the deal. It has no PandaDoc connection. You'd create the document in PandaDoc and save its link on the deal, which is manageable for three quotes a week and impractical for 30.
+[Omniscient](/) is an agentic CRM for B2B sales teams. "Agentic" means an AI agent, called Otto, does part of the work: it writes up your calls, suggests changes to your deals and searches for new clients. PandaDoc would still create the document and collect the signature.
 
-It's on this list for the work around the quote. Before you write one, you need to know the budget, what the client wants included and who has to approve it.
+The examples follow the playground builder from earlier, which quotes for slides, swings and rubber flooring.
 
-Otto, its AI agent, writes up your calls and suggests changes to the deal, with the client's own words beside each one. You can also ask what was agreed before you set a price:
+#### What the PandaDoc connection does
 
-![What the client agreed to in the call, found by Otto in Omniscient](/assets/blog/product/otto-what-they-agreed.webp "What the client agreed to, with the source for each point")
+PandaDoc is one of the apps you can connect in Settings, under Integrations. Otto can then look something up in PandaDoc when you ask, such as "has the Maple Street quote been signed?", and it makes a change there after you press Confirm. A workflow can also send to PandaDoc as a step, for example when a deal moves to your quote stage.
 
-When the client replies, the Chrome extension lists everyone in the email thread. That can help you spot another decision maker, such as a school board treasurer.
+It doesn't work like the HubSpot or Pipedrive connection. You can't open the PandaDoc editor inside a deal, and opens and signatures don't appear on the record by themselves. Try it with one real quote before you decide, and check that the details you need come across. If you only send three quotes a week, you may find it just as quick to create the document in PandaDoc and save its link on the deal.
 
-![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "The people in an email thread, next to the message")
+#### Knowing what to put in the quote
 
-You can also set up a [workflow](/product/workflows/) that waits a few days after a quote goes out, then sends your team's own follow-up from your mailbox if there's no reply.
+Before you price a playground, you need the budget, the site, the age group and the person who approves it. Otto takes those from your call. It writes a summary, what was learned and the next steps, then suggests changes to the deal.
 
-Here are Omniscient's main features:
+If the school says "we have $42,000, and the board votes on April 9", you'd see suggestions for the amount and the next step, each with that sentence beside it. When you sit down to write the quote, you can also ask what was agreed.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+![Otto's answer about what a customer agreed to on the last call, with what's still missing before they sign and a next step to confirm](/assets/blog/product/otto-what-they-agreed.webp "Ask what was agreed, and what they still need before they sign")
+
+Products can be added to the deal too, with a price, a quantity and a discount. Three swings at $2,400 and a slide at $5,100 would set the amount to $12,300. That gives you one list to copy into the document.
+
+#### Finding out who else approves it
+
+A school quote often needs a second signature. When the head teacher replies and copies in the board's treasurer, the Chrome extension lists both of them next to the email in Gmail. You press Save for the new one and give them a role on the deal, such as Economic buyer, which means the person who controls the money.
+
+![The Omniscient side panel next to an email in Gmail, with one person already saved and a CFO who can be added](/assets/blog/product/extension-gmail.webp "The person who was copied in may be the one who signs")
+
+#### Following up on a quote
+
+You build this once as a workflow. It starts when a deal moves to Proposal, waits 3 days and checks whether the person has replied. If they have, the deal's owner gets a notification. If they haven't, your team's own message goes out in the same thread, from your mailbox.
+
+![A workflow in Omniscient that starts when an opportunity moves to Proposal, waits 3 days, then notifies the owner or sends a follow-up](/assets/blog/product/workflow.webp "Two paths after a quote: a notice to the owner, or a follow-up email")
+
+The follow-up reacts to email replies. It doesn't know whether the document was opened, so you might ask Otto to check PandaDoc before you call.
+
+#### Finding more schools to quote for
+
+On every plan, you can describe the schools and job titles you sell to, and one lead list keeps adding people who fit until your contacts are used. With the AI add-on, you can ask Otto for other lists, such as "business managers at private schools in Ohio with 50 to 500 employees". Your first email and the follow-ups go out from your own address.
+
+Here are Omniscient's main features for a team that sends quotes, with the plan each one needs:
+
+- **Call notes (AI add-on):** budget, requirements and next steps from the transcript
+- **Suggested deal changes (AI add-on):** amount, stage, close date and next step, with the quote behind each
+- **Products on a deal (free):** price, quantity and discount, which set the amount
+- **Roles on a deal (free):** Economic buyer, Decision maker, Champion and others
+- **Quote follow-ups (Starter):** a workflow that starts from a stage change
+- **PandaDoc connection (Starter):** look-ups, confirmed changes and a workflow step
+- **Required fields (free):** a deal can't move to your quote stage without an amount
+- **One lead list (free):** people at the kind of client you describe, with work emails
+- **Gmail panel (free):** who's in the thread, and who isn't in your CRM yet
 
 **Pros**
 
-- **Quotes based on what was said:** [Call notes](/product/meetings/) include the client's own words, so you can check a detail before you price it.
-- **Follow-up you don't have to remember:** A workflow sends the next email and stops when someone replies.
-- **Finds new clients:** You can [build a lead list](/product/find-leads/) and contact those people from the same tool.
+- **Quotes based on what was said:** You can check the client's own sentence before you price an item.
+- **The follow-up runs by itself:** It starts from the stage and stops when the client answers.
+- **It finds new clients:** A lead list is part of every plan, and you can email the people on it from Starter up.
 
 **Cons**
 
-- **No PandaDoc connection:** Names, products and prices have to be entered in the document by hand.
-- **No document status:** Opens and signatures won't appear on the deal.
+- **No PandaDoc editor in the deal:** HubSpot, Pipedrive and Attio let you create the document from the record.
+- **Document status isn't shown on the deal:** You'd ask Otto or open PandaDoc to see if it was viewed or signed.
+- **Three inboxes at most:** On Growth, one of your four people wouldn't have their email connected.
 - **More expensive than the basic CRMs here:** Four people pay $149 a month on Growth with the AI agent. Freshsales, Nutshell and HubSpot Starter all cost less.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-Consider Omniscient if you need more clients to quote for and a better record of what they asked for. For four people, it costs $43 a month less than folk Premium and $251 less than Salesforce Pro Suite. If most of your time goes into preparing documents, HubSpot or Pipedrive will help you far more.
+Consider Omniscient if you need more clients to quote for and a better record of what they asked for. For four people who all use Otto, it costs $43 a month less than folk Premium and $251 less than Salesforce Pro Suite. If most of your time goes into preparing documents, HubSpot or Pipedrive will help you far more.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-pandadoc&start=crm
@@ -615,7 +631,7 @@ The test is the best way to catch a wrong price before a client sees it. Repeat 
 
 HubSpot and Pipedrive are the best CRMs for PandaDoc for most small teams. PandaDoc works inside both of them, and you can go from a deal to a sent quote without copying anything. HubSpot is stronger for product lists, and Pipedrive is simpler to learn.
 
-Attio is a very good option for startups, Nutshell is ideal if you'd like help with the setup, and Freshsales has the lowest price for a team of four. Copper is the natural pick for Google Workspace, and Dynamics 365 for companies built around Microsoft. If you only send a few quotes and mainly need more clients, [Omniscient](/) can help with finding them and keeping track of what they ask for.
+Attio is a very good option for startups, Nutshell is ideal if you'd like help with the setup, and Freshsales has the lowest price for a team of four. Copper is the natural pick for Google Workspace, and Dynamics 365 for companies built around Microsoft. If you only send a few quotes and mainly need more clients, [Omniscient](/) can build the list of people to contact, then keep each client's budget, dates and requests on the deal from your calls.
 
 Before you decide, take one recent quote and rebuild it during a free trial. You'll see exactly which details carry over and which ones you'd still type yourself.
 
@@ -632,7 +648,7 @@ A: PandaDoc lists CRM integrations from the Business plan, at $49 a seat a month
 Q: Can a signed document update the deal?
 A: Yes, in some CRMs. In Nutshell, a signed document updates the lead and logs an activity. In others, you can set up an automation or use Zapier.
 Q: Does Omniscient work with PandaDoc?
-A: There's no connection today. You can save the document's link on the deal, and Otto helps with the call before the quote and the follow-up after it.
+A: Yes, for look-ups and workflow steps. Otto can check something in PandaDoc when you ask, and a workflow can send to it. Opens and signatures don't show on the deal by themselves, so you'd save the document's link there.
 ```
 
 ```cta

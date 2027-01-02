@@ -79,7 +79,7 @@ The first four were built to work this way. The fifth adds an AI assistant to a 
 
 ```tools
 Tool | Domain | What it is | Price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | A CRM whose agent suggests deal changes, drafts replies, writes call notes and finds new leads | [From $19 a month for the whole team](/pricing/) | B2B teams that want AI to start the work on leads and deals
 Lightfield | lightfield.com | A CRM that updates itself from email, calls and Slack | [Talk to sales](https://lightfield.com/pricing) | Teams that want to replace several tools
 Attio | attio.com | A flexible CRM with an assistant and agents you design | [Free for up to 3 seats](https://attio.com/pricing) | Teams that like to shape their own system
 Day AI | day.ai | Agents with job titles, on top of a shared customer memory | [from $60 a month for the first agent, billed yearly](https://day.ai/pricing) | Small sales teams with many colleagues who need access
@@ -88,54 +88,70 @@ HubSpot with Claude | hubspot.com | A classic CRM that you talk to from an AI ap
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams that want one CRM for the whole sales motion
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that want the AI to take the first step on finding clients as well as on updating deals
+- **Pricing:** [Starter is $19 a month](/pricing/) for the whole team and connects 1 inbox. Growth is $69 and connects 3. Otto, the AI agent, adds $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM for B2B teams, which means it has an AI agent that finds leads, runs outreach and keeps deals up to date. You describe the companies you want in a sentence, and Otto, its AI agent, returns a list of people with verified work emails.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It keeps your companies, people and deals in one place, and its AI agent, Otto, prepares the work on top of them. Otto suggests field changes, drafts replies, writes call notes and builds lists of people to contact. Each one reaches you as something to check.
 
-Once conversations begin, every email, call and meeting goes into one shared memory, called [Omniscience](/product/omniscience/). Otto uses it to prepare meetings, draft follow-ups and answer questions such as "Who asked for Portuguese this year?" It also suggests changes to your deals:
+It learns from what's already written down. Connect an inbox, and Omniscient reads up to a year of past email and your calendar, then files each message under the right person, company and deal. That history is called [Omniscience](/product/omniscience/), and every answer and draft comes from it.
 
-![Suggested updates on a deal in Omniscient, a new close date and a next step, each with buttons to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, straight from the conversation")
+#### The field change is waiting when you open the deal
 
-The same information is available in Gmail. When you open an email, the Chrome extension shows who's in it and whether they're already in your CRM:
+You decide how far Otto goes, field by field. Each one can be set to Off, Suggest, or Fill when empty.
 
-![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "The side panel, open next to Gmail")
+Take the Portuguese request. You'd add two fields to your deals by hand, a multi-select called Languages and a date called Delivery date, and set both to Suggest. When the client's email arrives, the deal shows "Portuguese" under Languages and a June date under Delivery date, each with the sentence it came from. Press the check mark to save one or the X to skip it. The field history then shows who changed it and when, so a wrong date is easy to trace and correct.
 
-Here are Omniscient's main features:
+Standard fields work the same way. In the deal below, Otto suggests an earlier close date and a more exact next step:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+![Suggested updates on a deal in Omniscient, a new close date of Dec 18 and the next step "Send the security answers to Tom by Friday", each with a check mark and an X](/assets/blog/product/suggested-updates.webp "The saved value stays on the line above until you press the check mark")
+
+#### A question answered with the client's own words
+
+Press Ask Otto and type "Who has asked for Portuguese this year?" or "What did the client agree to on the last call?" The answer draws on emails, calls, notes and records, and it shows its source. If a change follows from the answer, you get a card with a Confirm button:
+
+![Otto in Omniscient answering what Brightline agreed to on the last call, then offering to save the next step, with a Confirm button](/assets/blog/product/otto-what-they-agreed.webp "The answer comes first, and then a card to save the next step")
+
+This is a good place to run step 4 of the test above. Ask for a budget that nobody has mentioned, and see what comes back.
+
+#### Replies and meetings prepared for you
+
+Ask for "a reply to the trade fair email that confirms Portuguese and delivery by June 1". Otto reads the thread, the deal and your Knowledge documents, which is where you keep rates and delivery times. You edit the draft and send it from your own address.
+
+Up to a day before a client call, you also get a one-page brief with who's coming, where things stand, open items and questions to ask. Afterward, Otto writes the notes from the transcript that Google Meet, Zoom or Teams makes, so no bot joins the call.
+
+![A prep brief in Omniscient for a Lumen Health meeting, with why it's happening, who's coming, where things stand, two open items and three questions](/assets/blog/product/meeting-prep.webp "The brief covers what the client asked for and what you still need to send")
+
+#### The first step toward new clients
+
+Omniscient can also start before a client has written to you. You describe your ideal client once, and a lead list on every plan collects new people who fit, with verified work emails. With Otto, you can type other searches too, such as "Export managers at machinery makers in Michigan with 100 to 1,000 employees". It shows 8 people to mark as Good fit or Not a fit. After you press Looks right, it builds the full list of 25 to 500 people. You can then write to them from your own mailbox, with follow-ups that stop once somebody answers.
+
+Here are Omniscient's main features for working AI-first:
+
+- **Suggested field changes (AI add-on):** stage, amount, close date, next step and your own fields, each with a quote
+- **Ask Otto (AI add-on):** questions in plain words, typed or by voice
+- **Call notes and meeting briefs (AI add-on):** from Google Meet, Zoom and Teams transcripts, or a recording you upload
+- **Email and calendar sync (Starter):** Gmail, Outlook or any IMAP mailbox, with 1 inbox on Starter and 3 on Growth
+- **Lead list for your ideal customer (every plan):** people who fit keep arriving, 100 a month on Starter or 1,000 on Growth
+- **Typed lead searches and 2 lead agents (AI add-on):** extra lists from a sentence, out of 808 million professionals
+- **Email outreach (Starter):** unlimited emails, with replies sorted into Interested, Not interested, Out of office and Other when you have the add-on
+- **Custom fields and stages (free):** your own fields, several pipelines, and up to 50 kinds of records
+- **Claude, ChatGPT and Cursor (Starter):** read and change the CRM from [the AI app you already use](/product/mcp/)
 
 **Pros**
 
-- **Sources on every suggestion:** You can read the customer's own words before you accept a change, and undo it later if needed.
-- **Honest about gaps:** Otto says so when it doesn't have an answer.
-- **Starts before the first email:** Lead lists and email outreach are on both plans, so the CRM helps before you have any deals to track.
-- **Works in other AI apps:** You can use your CRM data from [Claude or ChatGPT](/product/mcp/).
+- **Evidence beside each suggestion:** You read the customer's sentence before you accept a change, so checking one takes seconds.
+- **Control over each field:** You can let Otto fill an empty job title and still ask before it touches a delivery date.
+- **AI work before the first deal exists:** Lead lists and outreach help a team that has few conversations to record yet.
+- **A bill that follows use:** If two project managers use Otto and six colleagues only look things up, the add-on is $40.
 
 **Cons**
 
 - **The AI is an add-on:** Otto costs $20 a month for each person who uses it, while Attio's free plan already has AI for up to 3 seats.
-- **AI credits have a limit:** Each person on the add-on has 1,000 a month, so a team that asks Otto questions all day should keep an eye on them.
-- **No phone dialer:** Teams that call all day will need a separate tool.
-- **Newer product:** It has a shorter track record than HubSpot, so try it on real deals during the trial.
+- **Three inboxes at most:** Growth connects 3 for the whole team, so an agency of eight would choose the three that hear from clients most. Email in the other five isn't read.
+- **A limit on credits:** Each person has 1,000 AI credits a month. A quick question takes 1 and a deep answer takes 20, which matters if you ask for long research every day.
+- **A short track record:** It's newer than HubSpot, so try it on real deals during the 14-day trial.
 
-Choose Omniscient if you want AI to help with finding customers as well as managing them. The translation agency would pay $229 a month for eight people on Growth, with the AI agent for everyone. That's $424 less than Attio Pro, the Attio plan with call notes. If you already have plenty of leads and a small budget, Attio's free plan is a lower-cost place to begin.
+Choose Omniscient if you want AI to help with finding customers as well as managing them. The translation agency would pay $229 a month for eight people on Growth, with the AI agent for everyone. That's $424 less than Attio Pro, the Attio plan with call notes. If you already have plenty of leads and a small budget, Attio's free plan is a lower-cost place to begin. Lightfield is worth a look when every person's inbox has to be read.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=ai-first-crm&start=crm
@@ -307,9 +323,9 @@ A: Partly. Many CRMs can be connected to Claude or ChatGPT, so you can ask quest
 Q: Does an AI-first CRM change data without asking?
 A: It depends on the product and your settings. For amounts, stages and dates, choose one that waits for approval, shows its source and lets you undo.
 Q: Which AI-first CRM is best for a small team?
-A: Attio's free plan is an easy way to try the idea with up to three people. If you want lead finding, email and deal updates in one place, look at Omniscient.
+A: Attio's free plan is an easy way to try the idea with up to three people. If you also want the AI to find new customers, look at Omniscient, which builds lead lists from a sentence and suggests deal changes with the customer's quote, from $19 a month for the team plus $20 for each person who uses the AI.
 ```
 
 ```cta
-See what Otto suggests from this week's emails. Start free with the CRM and 25 contacts, then connect your inbox when you're ready for the 14-day trial.
+Connect one inbox and see which changes Otto suggests from this week's emails. The CRM and 25 contacts are free, and connecting the inbox starts a 14-day trial.
 ```

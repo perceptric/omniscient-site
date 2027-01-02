@@ -1,144 +1,180 @@
 {
- "evidence_scope": "Product and pricing pages of all 11 tools, plus US Department of Education, USAC and FTC pages, December 31, 2026",
- "checked": "2026-12-31",
- "claims": [
-  {
-   "id": "om-features",
-   "claim": "Search of more than 800 million professionals, hiring signals, website visitors, email from your own mailbox with follow-ups that stop on a reply, custom fields, workflows, one timeline, Chrome extension, notes from Google Meet, Zoom and Teams transcripts",
-   "status": "supported",
-   "evidence": "docs/omniscient-description.md"
-  },
-  {
-   "id": "om-gaps",
-   "claim": "Omniscient has no phone dialer, quoting, proposal writing, e-signature or newsletters, and no industry-specific data",
-   "status": "supported",
-   "evidence": "docs/omniscient-description.md and .claude/skills/omniscient-positioning/SKILL.md"
-  },
-  {
-   "id": "linkedin-rule",
-   "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
-   "status": "supported",
-   "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, in the shared fact sheets)"
-  },
-  {
-   "id": "salesnav",
-   "claim": "Sales Navigator Core $1,079.88 a year (about $89.99 a month) or $119.99 monthly, Advanced $1,799.88 or $159.99; CRM connection on Advanced Plus, by quote; job change alerts; no email addresses or phone numbers",
-   "status": "supported",
-   "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (read December 31, 2026, in docs/blog-tool-facts.md)"
-  },
-  {
-   "id": "hep",
-   "claim": "HigherEd Direct by Higher Education Publications: 150,000+ administrators at 4,400+ institutions, records checked by editors, 46,422 administrator changes from October 2025 to September 2026; 20 credits free, 50 for $49, 200 for $149, 1,000 for $599, one credit per contact, credits don't expire, no subscription, CSV export, custom packages from 5,000 credits",
-   "status": "supported",
-   "evidence": "https://hepinc.com/ and https://hepinc.com/pricing (read December 31, 2026)"
-  },
-  {
-   "id": "starbridge",
-   "claim": "Starbridge: sells to government, K-12 and higher education; buying signals, competitor spend, RFP finder and writer, sequences, contract vehicle access, Salesforce, HubSpot, Slack, Claude and ChatGPT; demo only",
-   "status": "supported",
-   "evidence": "https://starbridge.ai/ and https://starbridge.ai/features/integration (read December 31, 2026)"
-  },
-  {
-   "id": "burbio",
-   "claim": "Burbio: K-12 only; board minutes, budgets, bonds, RFPs, vendor payments, curriculum, construction and superintendent trackers, state grants, contacts with email and phone, daily or weekly alerts, MCP; demo and custom data preview",
-   "status": "supported",
-   "evidence": "https://about.burbio.com/ (read December 31, 2026)"
-  },
-  {
-   "id": "mch",
-   "claim": "MCH: 6,124,828 school personnel (more than 6 million) in the US and Canada, 4,764,885 school and district people with email (over 4.7 million), checked against NCES and state agencies, sample file, list builder, email deployment, DataLocity for education data",
-   "status": "supported",
-   "evidence": "https://www.mchdata.com/data/education/k-12-education and https://www.mchdata.com/services/integration/crm-integration-solutions (read December 31, 2026)"
-  },
-  {
-   "id": "agile",
-   "claim": "Agile Ed: only education since 2009, 18,000+ district profiles, Pre-K to higher ed plus public libraries, EdIntel, engagement channels, Salesforce integration, consultants in every engagement; no price shown",
-   "status": "supported",
-   "evidence": "https://agile-ed.com/ (read December 31, 2026)"
-  },
-  {
-   "id": "ipeds",
-   "claim": "IPEDS: free federal data on postsecondary institutions; custom files with up to 250 variables; institution lookup, Data Feedback Report, Trend Generator; and a free public school search from the same agency",
-   "status": "supported",
-   "evidence": "https://nces.ed.gov/ipeds/use-the-data and https://nces.ed.gov/ccd/schoolsearch/ (read December 31, 2026)"
-  },
-  {
-   "id": "loom",
-   "claim": "Loom: Starter $0 with 25 videos of up to 5 minutes; Business $18 and Business + AI $24 a user a month, billed monthly; transcripts in 50+ languages; viewer insights on Starter; password-protected videos and no branding from Business; AI titles and summaries on Business + AI",
-   "status": "supported",
-   "evidence": "https://www.loom.com/pricing (viewed in a browser with Monthly selected) (read December 31, 2026)"
-  },
-  {
-   "id": "element",
-   "claim": "Element451: plans from $20,000 a year, priced by enrollment and support tier; 400+ institutions; Element CRM and Bolt agents that work beside existing systems; application reading, fraud detection, landing pages, events, shared inbox",
-   "status": "supported",
-   "evidence": "https://element451.com/pricing and https://element451.com/ (read December 31, 2026)"
-  },
-  {
-   "id": "slate",
-   "claim": "Slate by Technolutions is used by 2,000+ colleges and universities",
-   "status": "supported",
-   "evidence": "https://technolutions.com/ (read December 31, 2026)"
-  },
-  {
-   "id": "keystone",
-   "claim": "Keystone: 100M+ (100 million) student visitors a year, 5,000 partner institutions, Keystone Hub, social and email campaigns, lead nurturing, student fairs in the UK and Nordics, up to 11 languages; by request",
-   "status": "supported",
-   "evidence": "https://www.keg.com/higher-education-marketing (read December 31, 2026)"
-  },
-  {
-   "id": "ferpa",
-   "claim": "FERPA gives parents, and students from 18 or in college, rights over education records; the department has a page for edtech vendors",
-   "status": "supported",
-   "evidence": "https://studentprivacy.ed.gov/faq/what-ferpa and https://studentprivacy.ed.gov/audience/education-technology-vendors (read December 31, 2026)"
-  },
-  {
-   "id": "erate",
-   "claim": "E-Rate applicants must wait at least 28 days after certifying FCC Form 470 before choosing a provider",
-   "status": "supported",
-   "evidence": "https://www.usac.org/e-rate/applicant-process/competitive-bidding/ (read December 31, 2026)"
-  },
-  {
-   "id": "eandi",
-   "claim": "E&I is a purchasing cooperative with contracts for higher education and K-12 members",
-   "status": "supported",
-   "evidence": "https://www.eandi.org/ (read December 31, 2026)"
-  },
-  {
-   "id": "canspam",
-   "claim": "US commercial email needs honest subject lines, a postal address and a way to opt out; it covers business email",
-   "status": "supported",
-   "evidence": "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business (read December 31, 2026, in the shared claim logs; the page refused automated requests later that day)"
-  },
-  {
-   "id": "list",
-   "claim": "60 colleges with 3 people each is 180 people, which a 200-credit pack at $149 covers",
-   "status": "math",
-   "evidence": "60 x 3 = 180; 180 is under 200"
-  },
-  {
-   "id": "revenue",
-   "claim": "2 contracts at $24,000 a year is $48,000",
-   "status": "math",
-   "evidence": "2 x $24,000. The price, 12 meetings, 4 pilots and 2 contracts are examples"
-  },
-  {
-   "id": "samples",
-   "claim": "61% retention, 90 or 900 colleges, ten target schools, 30 miles, a four-minute video, five customers, a list of 60 colleges and the dates in the calendar",
-   "status": "example",
-   "evidence": "Sample sizes for illustration"
-  },
-  {
-   "id": "omni-plans-2027",
-   "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
-   "status": "supported",
-   "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
-  },
-  {
-   "id": "omni-team-2027",
-   "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
-   "status": "math",
-   "evidence": "$69 + $20 x people"
-  }
- ]
+  "evidence_scope": "Product and pricing pages of all 11 tools, plus US Department of Education, USAC and FTC pages, December 31, 2026",
+  "checked": "2026-12-31",
+  "claims": [
+    {
+      "id": "om-features",
+      "claim": "Search of more than 800 million professionals, hiring signals, website visitors, email from your own mailbox with follow-ups that stop on a reply, custom fields, workflows, one timeline, Chrome extension, notes from Google Meet, Zoom and Teams transcripts",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md"
+    },
+    {
+      "id": "om-gaps",
+      "claim": "Omniscient has no phone dialer, quoting, proposal writing, e-signature or newsletters, and no industry-specific data",
+      "status": "supported",
+      "evidence": "docs/omniscient-description.md and .claude/skills/omniscient-positioning/SKILL.md"
+    },
+    {
+      "id": "linkedin-rule",
+      "claim": "LinkedIn doesn't permit unauthorized tools that automate activity",
+      "status": "supported",
+      "evidence": "https://www.linkedin.com/help/linkedin/answer/a1341387 (read December 31, 2026, in the shared fact sheets)"
+    },
+    {
+      "id": "salesnav",
+      "claim": "Sales Navigator Core $1,079.88 a year (about $89.99 a month) or $119.99 monthly, Advanced $1,799.88 or $159.99; CRM connection on Advanced Plus, by quote; job change alerts; no email addresses or phone numbers",
+      "status": "supported",
+      "evidence": "https://business.linkedin.com/sell/sales-navigator/compare-plans (read December 31, 2026, in docs/blog-tool-facts.md)"
+    },
+    {
+      "id": "hep",
+      "claim": "HigherEd Direct by Higher Education Publications: 150,000+ administrators at 4,400+ institutions, records checked by editors, 46,422 administrator changes from October 2025 to September 2026; 20 credits free, 50 for $49, 200 for $149, 1,000 for $599, one credit per contact, credits don't expire, no subscription, CSV export, custom packages from 5,000 credits",
+      "status": "supported",
+      "evidence": "https://hepinc.com/ and https://hepinc.com/pricing (read December 31, 2026)"
+    },
+    {
+      "id": "starbridge",
+      "claim": "Starbridge: sells to government, K-12 and higher education; buying signals, competitor spend, RFP finder and writer, sequences, contract vehicle access, Salesforce, HubSpot, Slack, Claude and ChatGPT; demo only",
+      "status": "supported",
+      "evidence": "https://starbridge.ai/ and https://starbridge.ai/features/integration (read December 31, 2026)"
+    },
+    {
+      "id": "burbio",
+      "claim": "Burbio: K-12 only; board minutes, budgets, bonds, RFPs, vendor payments, curriculum, construction and superintendent trackers, state grants, contacts with email and phone, daily or weekly alerts, MCP; demo and custom data preview",
+      "status": "supported",
+      "evidence": "https://about.burbio.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "mch",
+      "claim": "MCH: 6,124,828 school personnel (more than 6 million) in the US and Canada, 4,764,885 school and district people with email (over 4.7 million), checked against NCES and state agencies, sample file, list builder, email deployment, DataLocity for education data",
+      "status": "supported",
+      "evidence": "https://www.mchdata.com/data/education/k-12-education and https://www.mchdata.com/services/integration/crm-integration-solutions (read December 31, 2026)"
+    },
+    {
+      "id": "agile",
+      "claim": "Agile Ed: only education since 2009, 18,000+ district profiles, Pre-K to higher ed plus public libraries, EdIntel, engagement channels, Salesforce integration, consultants in every engagement; no price shown",
+      "status": "supported",
+      "evidence": "https://agile-ed.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "ipeds",
+      "claim": "IPEDS: free federal data on postsecondary institutions; custom files with up to 250 variables; institution lookup, Data Feedback Report, Trend Generator; and a free public school search from the same agency",
+      "status": "supported",
+      "evidence": "https://nces.ed.gov/ipeds/use-the-data and https://nces.ed.gov/ccd/schoolsearch/ (read December 31, 2026)"
+    },
+    {
+      "id": "loom",
+      "claim": "Loom: Starter $0 with 25 videos of up to 5 minutes; Business $18 and Business + AI $24 a user a month, billed monthly; transcripts in 50+ languages; viewer insights on Starter; password-protected videos and no branding from Business; AI titles and summaries on Business + AI",
+      "status": "supported",
+      "evidence": "https://www.loom.com/pricing (viewed in a browser with Monthly selected) (read December 31, 2026)"
+    },
+    {
+      "id": "element",
+      "claim": "Element451: plans from $20,000 a year, priced by enrollment and support tier; 400+ institutions; Element CRM and Bolt agents that work beside existing systems; application reading, fraud detection, landing pages, events, shared inbox",
+      "status": "supported",
+      "evidence": "https://element451.com/pricing and https://element451.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "slate",
+      "claim": "Slate by Technolutions is used by 2,000+ colleges and universities",
+      "status": "supported",
+      "evidence": "https://technolutions.com/ (read December 31, 2026)"
+    },
+    {
+      "id": "keystone",
+      "claim": "Keystone: 100M+ (100 million) student visitors a year, 5,000 partner institutions, Keystone Hub, social and email campaigns, lead nurturing, student fairs in the UK and Nordics, up to 11 languages; by request",
+      "status": "supported",
+      "evidence": "https://www.keg.com/higher-education-marketing (read December 31, 2026)"
+    },
+    {
+      "id": "ferpa",
+      "claim": "FERPA gives parents, and students from 18 or in college, rights over education records; the department has a page for edtech vendors",
+      "status": "supported",
+      "evidence": "https://studentprivacy.ed.gov/faq/what-ferpa and https://studentprivacy.ed.gov/audience/education-technology-vendors (read December 31, 2026)"
+    },
+    {
+      "id": "erate",
+      "claim": "E-Rate applicants must wait at least 28 days after certifying FCC Form 470 before choosing a provider",
+      "status": "supported",
+      "evidence": "https://www.usac.org/e-rate/applicant-process/competitive-bidding/ (read December 31, 2026)"
+    },
+    {
+      "id": "eandi",
+      "claim": "E&I is a purchasing cooperative with contracts for higher education and K-12 members",
+      "status": "supported",
+      "evidence": "https://www.eandi.org/ (read December 31, 2026)"
+    },
+    {
+      "id": "canspam",
+      "claim": "US commercial email needs honest subject lines, a postal address and a way to opt out; it covers business email",
+      "status": "supported",
+      "evidence": "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business (read December 31, 2026, in the shared claim logs; the page refused automated requests later that day)"
+    },
+    {
+      "id": "list",
+      "claim": "60 colleges with 3 people each is 180 people, which a 200-credit pack at $149 covers",
+      "status": "math",
+      "evidence": "60 x 3 = 180; 180 is under 200"
+    },
+    {
+      "id": "revenue",
+      "claim": "2 contracts at $24,000 a year is $48,000",
+      "status": "math",
+      "evidence": "2 x $24,000. The price, 12 meetings, 4 pilots and 2 contracts are examples"
+    },
+    {
+      "id": "samples",
+      "claim": "61% retention, 90 or 900 colleges, ten target schools, 30 miles, a four-minute video, five customers, a list of 60 colleges and the dates in the calendar",
+      "status": "example",
+      "evidence": "Sample sizes for illustration"
+    },
+    {
+      "id": "omni-plans-2027",
+      "claim": "Omniscient has two plans, billed monthly, each one price for the whole team with unlimited teammates. Starter is $19 with the CRM, Chrome extension, email automation from 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, 1,000 new contacts a month, LinkedIn automation with 1 sender, website visitors and market signals. The self-updating CRM (Otto, the AI agent) is $20 a month for each person who uses it, with 1,000 AI credits and 2 agents that find leads. 1,000 more contacts are $30 a month, and another LinkedIn sender is $50. It is free to start with the CRM, the extension and 25 contacts and no card; connecting an inbox needs a card and starts a 14-day free trial. A mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "https://tryomniscient.com/pricing/ and .claude/skills/omniscient-positioning/SKILL.md (January 1, 2027)"
+    },
+    {
+      "id": "omni-team-2027",
+      "claim": "Omniscient for a team: with Growth and the AI agent for everyone, one person pays $89 a month, 2 pay $109, 3 pay $129, 4 pay $149, 5 pay $169, 6 pay $189, 7 pay $209, 8 pay $229, 9 pay $249, 10 pay $269, 12 pay $309, 15 pay $369, 20 pay $469 and 25 pay $569",
+      "status": "math",
+      "evidence": "$69 + $20 x people"
+    },
+    {
+      "id": "omni-ex-1",
+      "claim": "60 colleges with 3 people each is 180 contacts; about two months at 100 a month on Starter",
+      "status": "math",
+      "evidence": "60 x 3 = 180; 180 / 100 = 1.8 months"
+    },
+    {
+      "id": "omni-ex-2",
+      "claim": "The Northstar Schools Admissions deal in the screenshot is $28,000",
+      "status": "supported",
+      "evidence": "docs/omniscient-facts.md, section 17, and the screenshot in assets/blog/product/ (read January 2, 2027)"
+    },
+    {
+      "id": "omni-facts-32",
+      "claim": "A CSV import takes up to 4 MB, 5,000 rows and 150 columns",
+      "status": "supported",
+      "evidence": "docs/omniscient-facts.md, section 13 (read January 2, 2027)"
+    },
+    {
+      "id": "omni-facts-36",
+      "claim": "Credits: quick question 1, workflow AI step 10, deep answer 20, Think harder 40",
+      "status": "supported",
+      "evidence": "docs/omniscient-facts.md, section 2 (read January 2, 2027)"
+    },
+    {
+      "id": "omni-facts-37",
+      "claim": "Omniscient: Starter $19, Growth $69 for the whole team; Otto $20 a person; 1,000 more contacts $30; another LinkedIn sender $50; 100 or 1,000 contacts a month, 25 free; 14-day trial; a mobile number takes 10 contacts",
+      "status": "supported",
+      "evidence": "docs/omniscient-facts.md, section 2 (read January 2, 2027)"
+    },
+    {
+      "id": "omni-facts-team",
+      "claim": "Omniscient team prices. Growth with Otto for everyone: 1 people $89, 2 people $109, 3 people $129, 4 people $149, 5 people $169, 6 people $189, 7 people $209, 8 people $229, 9 people $249, 10 people $269, 11 people $289, 12 people $309, 13 people $329, 14 people $349, 15 people $369, 16 people $389, 17 people $409, 18 people $429, 19 people $449, 20 people $469, 21 people $489, 22 people $509, 23 people $529, 24 people $549, 25 people $569, 26 people $589, 27 people $609, 28 people $629, 29 people $649, 30 people $669. Starter with Otto for everyone: 1 people $39, 2 people $59, 3 people $79, 4 people $99, 5 people $119, 6 people $139, 7 people $159, 8 people $179, 9 people $199, 10 people $219, 11 people $239, 12 people $259, 13 people $279, 14 people $299, 15 people $319, 16 people $339, 17 people $359, 18 people $379, 19 people $399, 20 people $419. Otto alone: 1 people $20, 2 people $40, 3 people $60, 4 people $80, 5 people $100, 6 people $120, 7 people $140, 8 people $160, 9 people $180, 10 people $200, 11 people $220, 12 people $240, 13 people $260, 14 people $280, 15 people $300, 16 people $320, 17 people $340, 18 people $360, 19 people $380, 20 people $400, 21 people $420, 22 people $440, 23 people $460, 24 people $480, 25 people $500, 26 people $520, 27 people $540, 28 people $560, 29 people $580, 30 people $600",
+      "status": "math",
+      "evidence": "$69 + $20 x people on Growth, $19 + $20 x people on Starter"
+    }
+  ]
 }

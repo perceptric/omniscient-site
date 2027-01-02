@@ -124,11 +124,23 @@ Delegate access opens one person's list to others, and a CSV creates a second li
 
 That becomes a problem when somebody leaves. The contacts were in their account, along with the history: who introduced each client, what was agreed and how they like to be contacted. A CRM keeps all of this in a shared place. Many can sync with Gmail and Google Calendar, which saves you from typing in hundreds of people.
 
-[Omniscient](/) is a CRM of this kind for B2B sales teams. You connect 1 inbox on the Starter plan or up to 3 on Growth, and [the people you write to land on a shared record](/product/email-sync/) with the emails and meetings next to them. Duplicates are merged. You also choose what teammates can see from your inbox: full threads, only that you were in touch, or nothing.
+[Omniscient](/) is a CRM of this kind for teams that sell to other businesses. It reads the inboxes you connect, makes a record for [each person you write to](/product/email-sync/) and files them under their company, with the emails and meetings in order of date.
 
-![A company record in Omniscient with its people, emails and meetings in one place](/assets/blog/product/company-record.webp "A company record in Omniscient, with the history the whole team can see")
+Here's how a team would set it up:
 
-Omniscient starts at $19 a month for the whole team, and you can look around for free with 25 contacts. Connecting an inbox needs a paid plan, after a 14-day trial. That makes sense if you sell to other companies and several people follow up with the same customers. A studio of four that only needs a tidy phone list can use delegate access in the Google account it already has. If you'd like to compare a few options, the guide to the [best CRMs for founders](/blog/best-crm-for-founders/) covers light ones as well.
+1. **Connect the inboxes that matter most.** Press Connect email, sign in with Google and pick how far back to read, from 1 week to 1 year. Starter connects 1 inbox for the whole team and Growth connects 3. Everyone else can still log in and use the same records.
+2. **Decide who gets in.** Personal addresses such as gmail.com and shared ones such as info@ stay out unless you turn them on. A **Do not track** list keeps out anyone you name, such as your doctor, so your private contacts don't land in the team's list.
+3. **Import the rest.** Export the old list as a CSV and add it under Settings, Imports. Someone who's already there only gets their blank fields filled.
+
+![Omniscient's sync settings with who gets added, which meetings to track, how far back to read and a Do not track box](/assets/blog/product/sync-settings.webp "Who gets added, how far back to read, and who to leave out")
+
+The owner of each mailbox also chooses what colleagues can read. **Share everything** opens full threads, **Share who and when** shows only that you were in touch, and **Keep private** shows nothing.
+
+![The sharing menu for one mailbox in Omniscient, with Share everything, Share who and when, and Keep private](/assets/blog/product/sharing-menu.webp "Three choices, set for each mailbox")
+
+Say a builder's office manager emails Marta about a school project. The office manager's record shows that thread, her phone number and the next meeting. If Marta is away, a colleague can open the record and answer the question without asking for the contact. When someone changes a phone number, everyone sees the new one, which a CSV can't do.
+
+Omniscient costs $19 a month for the whole team on Starter and $69 on Growth. The free plan has the CRM and imports, and email sync needs a paid plan after a 14-day trial. That makes sense if you sell to other companies and several people follow up with the same customers. A studio of four that only needs a tidy phone list can use delegate access in the Google account it already has. If you'd like to compare a few options, the guide to the [best CRMs for founders](/blog/best-crm-for-founders/) covers light ones as well.
 
 ## Tidy the list before you share it
 
@@ -172,5 +184,5 @@ A: No. Access to your contacts doesn't include your email account.
 ```
 
 ```cta
-Give your whole team one contact list, filled in from Gmail. Start free in Omniscient with the CRM and 25 contacts.
+Import your contacts into Omniscient for free, and give the whole team one list that stays current.
 ```

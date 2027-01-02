@@ -123,9 +123,21 @@ Here are three options at different levels:
 
 - **Salesforce** sells [partner relationship management](https://www.salesforce.com/sales/partner-relationship-management/) as part of its CRM. It has deal registration, automatic lead routing to partners and a way to share co-selling deals with partners who use another CRM. It's best for companies with an established partner program and many partners to manage.
 - **Zoho CRM** has [portals](https://www.zoho.com/crm/customization/portals.html) where partners can log in, see their own leads and keep accounts up to date. It's worth a look if partner logins are your main need, especially if you already use Zoho.
-- **[Omniscient](/product/data-model/)** is an agentic CRM without a dedicated partner module, so it has no partner login and no commission calculator. You can add partners as their own type of record, link them to accounts and deals, and see the emails and meetings about each gym in one place. That's enough for a team with a few partners that wants its own side of each deal organized.
+- **[Omniscient](/product/data-model/)** is an agentic CRM without a dedicated partner module, so it has no partner login and no commission calculator. It does let you record a few partners properly. It suits a team that wants its own side of each shared deal organized, and the steps below show how you'd set that up.
 
-![A deal in Omniscient with its stage, amount, next step and the recent conversations](/assets/blog/product/deal-record.webp "A deal in Omniscient, with its next step and recent conversations")
+To track the gate company in Omniscient, you'd set up three things by hand:
+
+1. **The partner:** Add the gate company and set its Relationship to Partner. Then create a field on your deals called Partner that links to it.
+2. **The split:** Add two more fields to the deal, such as Source of the introduction (Us or Partner) and Partner amount, for their $9,000 gate next to your $4,000 booking software.
+3. **The list for your call:** Filter open deals to this partner, show the next step and close date columns, and save the view. That's the agenda for the 20 minutes every two weeks.
+
+![The Companies table in Omniscient with a Relationship column showing customers, prospects and one partner, Atlas Outdoor Co.](/assets/blog/product/companies-list.webp "A partner is marked in the Relationship column, next to customers and prospects")
+
+Each gym's deal then keeps the emails and meetings you had about it, including the ones where your partner was in the thread:
+
+![A deal in Omniscient with its stage, amount, close date and next step on the right, and a timeline of meetings and emails on the left](/assets/blog/product/deal-record.webp "One deal with its next step on the right and the conversations under it")
+
+The records, fields and views are on the free plan. Saving emails and meetings needs Starter, at $19 a month for the whole team.
 
 If you have thirty resellers who need to register deals, choose a full PRM. With two partners, a "Partner" field on the deal in the CRM you already use will usually do.
 

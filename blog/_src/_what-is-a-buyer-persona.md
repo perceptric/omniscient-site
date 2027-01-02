@@ -131,11 +131,21 @@ This takes about five minutes to write. It saves time on both sides, because you
 
 You may already have what you need. If your sales calls from the last six months are saved, there could be dozens of conversations to learn from.
 
-In [Omniscient](/product/ask-ai/), you can ask "What do housekeeping managers complain about most?" or "What almost stopped people from buying?" The answers come with quotes, so you can copy your customers' own words into the persona.
+In [Omniscient](/product/ask-ai/), an agentic CRM, call notes and emails are saved on each customer's record, and you can question all of them at once. Three questions would fill most of the page about Rosa:
 
-It's still worth talking with two or three people afterwards. On a sales call, buyers tend to hold some things back, such as what their boss thinks or how close they came to choosing someone else.
+- "What do housekeeping managers say gets in the way of their day? Quote them." This fills "What gets in the way".
+- "What were housekeeping managers worried about before they bought?" This fills "Worried about".
+- "Who else did housekeeping managers talk to before deciding?" This fills "How she buys".
 
-![A person's record in Omniscient with facts from calls and emails](/assets/blog/product/facts-with-quotes.webp "Facts in Omniscient, each with the customer's own words")
+Each answer names the email or call behind it, so you can count whether a point came up three times or once. The same kind of quote appears on a single customer's record:
+
+It's still worth talking with two or three people yourself. On a sales call, buyers tend to hold some things back, such as what their boss thinks or how close they came to choosing someone else.
+
+![Three facts on a customer record in Omniscient, each with the exact words the customer wrote, such as We use Okta for everything](/assets/blog/product/facts-with-quotes.webp "The customer wrote these sentences, so you can copy them into the persona")
+
+When the page is finished, save it in Knowledge, where the team keeps the documents its AI agent, Otto, works from. Ask Otto to draft an email to a housekeeping manager, and it can use the page to open with late checkouts. Questions and Knowledge are part of the AI add-on, at $20 a month for each person who uses it, on top of a plan from $19 for the whole team.
+
+![The Knowledge page in Omniscient with a document called What we sell open, including a Who buys section that names the usual buyers](/assets/blog/product/knowledge.webp "A Who buys section in the shared documents, where a persona fits")
 
 ## Conclusion
 

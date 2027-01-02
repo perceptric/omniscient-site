@@ -61,7 +61,7 @@ Here are the best CRMs for associations, chambers, and clubs:
 Tool | Domain | Dues and events | For our 400 members | Best for
 WildApricot | wildapricot.com | Yes, both | [$154/month](https://www.wildapricot.com/pricing) | Clubs run by volunteers
 Glue Up | glueup.com | Yes, both | [From $250/month](https://www.glueup.com/pricing) | Chambers with staff
-Omniscient | tryomniscient.com | No | [From $19 a month for the whole team](/pricing/) | Finding sponsors
+Omniscient | tryomniscient.com | No | [$19 a month for the whole office](/pricing/) | Finding sponsors and company members
 MembershipWorks | membershipworks.com | Yes, both | [$59/month](https://membershipworks.com/pricing/) | Keeping your website
 Join It | joinit.com | Yes, both | [$39/month plus 3% of payments](https://joinit.com/pricing) | A quick start
 GrowthZone | growthzone.com | Yes, both | [Custom pricing](https://www.growthzone.com/pricing) | Chambers of commerce
@@ -156,55 +156,75 @@ Glue Up is a good investment for an organization with a permanent office and a f
 
 ### 3. Omniscient
 
-- **Best for:** Finding sponsors and new company members
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Associations and chambers that want more sponsors and company members
+- **Pricing:** [From $19 a month](/pricing/) for the whole office, with 1 connected inbox. Growth is $69 with 3 inboxes, LinkedIn and 1,000 new contacts a month. The AI agent adds $20 a month for each staff member who uses it
 
-[Omniscient](/) is an agentic CRM for B2B teams that finds companies, contacts them and keeps track of the conversations. An association can use it for recruitment and sponsorship. It doesn't manage members or collect dues.
+[Omniscient](/) is an agentic CRM for organizations that sell to companies. It finds people at companies you describe, sends your invitations from your own address, and keeps each conversation on the company's record. Otto is its AI agent, which does the searching and writes drafts and call notes.
 
-Say you have 400 members in a field of 2,000 companies. You describe the kind of company and person you'd like to meet, and Otto, its AI agent, [finds them](/product/find-leads/) along with verified work emails. It writes the first invitation and follows up until they answer, which helps you work through the other 1,600.
+An association can use it for recruitment and sponsorship. It doesn't manage members or collect dues, so it works beside your membership software.
 
-You can also approach one company at a time. Open its website, and the Chrome extension shows who works there:
+#### Invite the companies that haven't joined
 
-![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "People to contact, found from the company's website")
+Say you have 400 members in a field of 2,000 companies. First, import your member list as a CSV and set Relationship to Customer, so that members are left out of new searches. Then ask Otto for the rest: "Owners and managing directors of landscaping companies in Oregon with 10 to 100 employees".
 
-For existing sponsors, every email and meeting is saved to the right company. A daily summary shows who's waiting for a reply:
+[It shows 8 people](/product/find-leads/) for you to check, then builds the list. Save 100 of them as "Spring invitations" and add them to a workflow with an invitation, a second message about your next event, and a last note. The emails stop when somebody replies, and the reply is marked Interested, Not interested, Out of office or Other.
+
+The typed search is in the AI add-on. You can also use the one lead list on every plan, set to the owners and directors you want as members. Growth's 1,000 contacts a month would let you work through the other 1,600 companies in about two months. On Starter, 100 a month suits a steadier pace.
+
+#### Find the right person at one company
+
+Sometimes the board names a company it would like as a sponsor. Open that company's website and use the Chrome extension to look up its Marketing or Leaders group. You'll get names, titles and work emails, and you can save the person with one click.
+
+![The Omniscient side panel on a company website, with a choice of departments and four people to save](/assets/blog/product/extension-find-people.webp "A named contact at a company the board suggested")
+
+#### Keep sponsors separate from members
+
+There's no ready-made setup for associations. The nonprofit one is the closest, but it's built around gifts and donors, so you may prefer to add two pipelines by hand:
+
+- **New members:** Invited, Attended an event, Application sent, Joined
+- **Sponsors:** Contacted, Package sent, Agreed, Paid
+
+Add fields such as Member since, Renewal month and Membership tier to companies. A company that is both a member and a sponsor then has one record, with both deals on it.
+
+![The fields on Companies in Omniscient, with each field's name and type and a New field button](/assets/blog/product/company-fields.webp "New field is where Renewal month and Membership tier go")
+
+With Renewal month as a field, you can save a view of every company that renews in May and sort it by Last touch. The ones at the top are the members to call before the renewal letter goes out.
+
+#### Know who's waiting for an answer
+
+Each weekday morning, one email lists your meetings, the messages to answer and the deals that need attention. In an office of three, that helps when one person covers both sponsors and events.
 
 ![A morning digest email from Omniscient with today's meetings, the emails to answer and the deals that need attention](/assets/blog/product/morning-digest.webp "Today's meetings, and the emails to answer")
 
-Here are Omniscient's main features:
+You can also [ask Otto](/product/ask-ai/) "Which sponsors haven't we spoken to since the conference?" and get the list with the date of each last conversation.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+Here are Omniscient's main features for an association, with the plan each one needs:
+
+- **Companies, people and pipelines (free):** with your own stages, fields and saved views
+- **Chrome extension (free):** save contacts from LinkedIn and company websites
+- **CSV import (free):** up to 5,000 rows a file, with an Undo import button
+- **Email and calendar sync (Starter):** sponsor emails filed under the right company
+- **Outreach workflows (Starter):** unlimited invitations by email, sent one person at a time
+- **Website form (Starter):** a "Become a member" or "Sponsor us" form that creates the contact
+- **Website visitors (Growth):** companies that looked at your membership page
+- **A lead list of possible members (free):** owners and directors who fit, 25 on the free plan, 100 each month on Starter and 1,000 each month on Growth
+- **Typed searches, drafts and call notes (AI add-on):** for whoever handles recruitment or sponsors
 
 **Pros**
 
-- **Builds your invitation list:** You get companies with a named contact and an email for each.
-- **Sends from your own mailbox:** Invitations and follow-ups come from an address people recognize.
-- **Helps you look after sponsors:** You can [ask Otto](/product/ask-ai/) which ones you haven't heard from lately.
+- **A named person for each invitation:** Your letter goes to an owner or a marketing manager, where a general info@ address often goes unread.
+- **Members and sponsors on one record:** You can see that a sponsor's membership renews next month before you ask for more.
+- **Access for a changing board:** On a paid plan, volunteers and board members can log in at no extra cost.
 
 **Cons**
 
-- **No membership administration:** Dues, event sign-ups and badges need separate software.
+- **No membership administration:** Dues, event sign-ups, badges and renewal payments need separate software.
 - **No member login:** People can't update their own details or register through it.
 - **Companies only:** It isn't useful for a club whose members are private individuals.
+- **No newsletters:** Member updates still go out through your email tool or membership system.
 - **Costs more than a simple CRM:** Three staff pay $129 a month on Growth with the AI agent, compared with $60 on HubSpot Starter.
 
-Omniscient works best beside your membership software, for associations that need sponsors or company members. Everyone in the office can use it at no extra cost, so you may only need the AI agent for whoever looks after sponsors. That's $89 a month on Growth. If dues and renewals are your main concern, choose WildApricot first.
+Omniscient works best for associations that need sponsors or company members and already have dues under control. You may only need the AI agent for whoever looks after sponsors, which comes to $89 a month on Growth or $39 on Starter. If dues and renewals are your main concern, choose WildApricot first, and for a chamber with chapters and large events, see Glue Up.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-membership-organizations&start=crm
@@ -648,7 +668,7 @@ On a smaller budget, MembershipWorks adds dues and events to the website you hav
 
 When administration is already under control, HubSpot can help you recruit online, and Less Annoying CRM suits a small office that prefers to call people.
 
-To find sponsors or reach companies that haven't joined yet, add [Omniscient](/) alongside your membership system.
+To find sponsors or reach companies that haven't joined yet, add [Omniscient](/) alongside your membership system. It gives you a named contact and a work email at each company, and sends your invitation from your own address.
 
 Whichever route you take, try the monthly check with your current list this week. A few well-timed calls can keep valued members with you, even before you've chosen any software.
 
@@ -671,5 +691,5 @@ A: Look for the ones who've stopped showing up, and call them within about 90 da
 ```
 
 ```cta
-Meet the companies that haven't joined yet. You can add your first 25 contacts for free.
+Meet the companies that haven't joined yet, with a name and work email for each. Start free in Omniscient with 25 contacts.
 ```

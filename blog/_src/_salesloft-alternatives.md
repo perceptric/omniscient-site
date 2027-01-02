@@ -72,46 +72,72 @@ Prices are monthly amounts with yearly billing.
 ### 1. Omniscient
 
 - **Best for:** Small B2B teams that use Cadence for email and social steps
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox. Growth is $69 with LinkedIn, 3 inboxes and 1,000 new contacts, and the AI agent is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that finds leads, runs outreach and keeps the customer record up to date. Its AI agent, Otto, does the parts reps tend to put off, such as writing the follow-up and logging what was agreed.
+[Omniscient](/) is an agentic CRM that finds leads, runs outreach and keeps the customer record up to date. Its AI agent, Otto, writes follow-ups and call notes, and suggests changes to deals after a conversation.
 
-A cadence becomes a workflow with email and LinkedIn steps. When somebody replies, it stops, and the reply is sorted for you. Otto can draft the answer too, and you read it before it goes.
+It can take over Cadence, Deals and part of Rhythm for a small team. Calling, call scoring and Clari-style forecasting for several layers of management aren't part of it.
 
-![Otto in Omniscient drafting a reply to Maya at Lumen Health about pricing for 80 more seats, with a button to open it in Gmail](/assets/blog/product/otto-email-draft.webp "Otto writes the draft, and you decide what to send")
+#### Cadence: email and LinkedIn workflows
 
-After a call on Google Meet, Zoom or Teams, notes are written from the transcript. They cover what you learned and the next steps, which replaces some of what you'd use call analysis for. There's no scoring of reps, though, and no recordings to coach from.
+A cadence becomes a workflow. You add email and LinkedIn steps, set the waits between them, and branch on whether the person replied. Here, an email step is open beside the workflow. You can edit the text, insert a field such as the first name, or type "make it shorter" and press Rewrite.
 
-![Call notes in Omniscient for a rollout planning meeting, with what was learned and the next steps](/assets/blog/product/call-notes.webp "Notes from the transcript, saved to the customer's record")
+![An email step open in an Omniscient workflow, with the message, a field menu and a box asking Otto what should change](/assets/blog/product/workflow-email-step.webp "Edit one step, and everyone who reaches it gets the new version")
 
-Here are Omniscient's main features:
+For the team selling to dental clinics, a workflow could start with an email to the practice manager, wait 3 days, send a LinkedIn request, and close with a short last email in the second week. When a manager replies, it stops, and the reply is labeled Interested, Not interested, Out of office or Other.
 
-- **Outreach workflows:** email and LinkedIn, with each LinkedIn step automatic or by hand
-- **Unlimited emails:** from 1 inbox on Starter or 3 on Growth, with daily limits to protect your address
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Deal updates:** Otto suggests a change and shows the sentence behind it
-- **Meeting briefs:** what to know before you join
-- **Pipeline and timeline:** the full history of each customer
-- **About 100 connected apps:** and access from Claude, ChatGPT and Cursor
+#### Rhythm: what to do today
+
+Rhythm ranks a rep's tasks. Omniscient has a simpler version, a weekday email that lists the day's meetings, the emails waiting for an answer and the deals that need attention. A team version goes to Slack at 8 AM.
+
+![Omniscient's morning email with 2 meetings, 3 emails to answer and 2 deals that need attention, each listed with its company](/assets/blog/product/morning-digest.webp "The day's meetings and replies, in one email")
+
+If a rep wants an order to work in, they can ask Otto "Which deals need my attention this week?" and get each one with its amount, close date and what it's waiting on.
+
+#### Conversation Intelligence: notes and answers from calls
+
+After a call on Google Meet, Zoom or Teams, Otto writes notes from the meeting transcript: a summary, what you learned and the next steps for each side. You can also ask about the call later. In this example, the rep asked what the customer agreed to, and Otto offered to save the answer as the deal's next step.
+
+![Otto answering what Brightline agreed to on the last call, with two commitments, what's still open and a Confirm button for the next step](/assets/blog/product/otto-what-they-agreed.webp "An answer from the call notes, and a next step to confirm")
+
+There's no scoring of reps and no library of recordings to coach from. A manager who listens to calls each week will miss both.
+
+#### Deals: one record for the whole conversation
+
+The deal page shows the stage, the days spent in it, a short brief and the next meeting. Below that is every email, meeting and note. In the deal below, the brief says who the champion is and what the CFO needs before he signs, so a manager can prepare for a pipeline review without asking the rep first.
+
+![A $96,000 deal in Omniscient in Negotiation for 12 days, with Otto's brief, the next meeting and the activity below](/assets/blog/product/deal-brief.webp "Stage, days in stage, a brief and the next meeting")
+
+Here are Omniscient's main features for a team leaving Salesloft, with the plan each one needs:
+
+- **Email workflows (Starter):** unlimited emails, up to 50 steps, and up to 3 versions of each email
+- **LinkedIn steps (Growth):** sent from 1 account, or kept in a list for the rep to send by hand
+- **Verified work emails (Starter):** 100 a month, and 1,000 on Growth, shared by the team
+- **Forecast and targets (Starter):** by rep or team, each month or quarter
+- **Call notes and meeting briefs (AI add-on):** with no bot in the meeting
+- **Deal suggestions (AI add-on):** a new stage, amount, close date or next step, with the quote behind it
+- **Qualify a deal (AI add-on):** checks a deal against MEDDPICC, BANT or SPICED, which are checklists for judging a deal
+- **Roles, single sign-on and audit log (Starter):** on both paid plans
 
 **Pros**
 
-- **The CRM is part of it:** You can drop two subscriptions if you're ready to move.
-- **Room for the whole team:** Growth stays at $69 however many people you add, and the AI agent is $20 for each person who uses it.
-- **Less typing after meetings:** Notes and updates are prepared for you to check.
+- **The CRM is part of it:** You can drop two subscriptions if you're ready to move, and there's no sync to maintain.
+- **A public price with no onboarding fee:** You can add up the year before you speak to anyone.
+- **New contacts are included:** Salesloft works from the list you bring, and Growth finds 1,000 new people a month.
+- **The manager sees deals without extra cost:** Only people who use Otto need the $20 add-on.
 
 **Cons**
 
-- **No phone dialer:** Salesloft sells one, so callers would need a separate app.
+- **No phone dialer:** Salesloft sells one, so callers would need a separate app such as Aircall or Dialpad.
+- **Three inboxes for eight reps:** Growth sends from 3 mailboxes in total, so most reps couldn't send from their own address.
 - **No coaching tools for managers:** Gong or Outreach is the right place for that.
 - **It asks you to change CRM:** With a large Salesforce setup, stay with a tool that connects to it.
-- **A newer company:** You'll find fewer long-term customers to ask about it.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=salesloft-alternatives&start=crm
 ```
 
-Omniscient suits a team of two to fifteen that writes to customers and wants one place for the work. Nine people pay $249 a month on Growth, with the AI agent for everyone. If you'd miss the dialer or the coaching in the first week, Outreach or Gong will serve you better.
+Omniscient suits a small team that writes to customers from a few shared mailboxes and wants one place for the work. Nine people pay $249 a month on Growth with the AI agent for everyone. If you'd miss the dialer or the coaching in the first week, Outreach or Gong will serve you better, and Klenty is the lower-priced choice for cadences with calls.
 
 ### 2. Outreach
 
@@ -482,7 +508,7 @@ kind: rows
 > The plan closest to what a Salesloft team uses. Omniscient bills monthly
 {lemlist.com} lemlist Email | $55 | Email only, and the price covers the whole team
 {klenty.com} Klenty with the dialer add-on | $200 | Up to 8,000 prospects and five email addresses
-{tryomniscient.com} Omniscient Growth, with the AI agent for everyone | $249 | Includes the CRM and 1,000 new contacts, no dialer
+{tryomniscient.com} Omniscient Growth, with the AI agent for everyone | $249 | Includes the CRM and 1,000 new contacts, with 3 sending inboxes and no dialer
 {yesware.com} Yesware Premium | $315 | Email follow-up in Outlook or Gmail
 {salesforce.com} Salesforce Sales Engagement | $450 | On top of your Salesforce plan
 {apollo.io} Apollo Professional | $711 | Includes contact data and call recording
@@ -520,7 +546,7 @@ If you decide to stay, the work still pays off. You'll know which modules you ne
 - **You mainly use Cadence:** Apollo, or Klenty if your team calls a lot.
 - **You want to keep your CRM and use several channels:** Reply.io.
 - **You're on Salesforce:** Sales Engagement first, then Apollo.
-- **You'd like a new CRM as well:** HubSpot for sales and marketing together, or Omniscient for a small team that writes more than it calls. Close is the one for a team that mostly calls.
+- **You'd like a new CRM as well:** HubSpot for sales and marketing together, or Omniscient for a small team that writes more than it calls and can send from three mailboxes. Close is the one for a team that mostly calls.
 - **You follow up with existing customers from your inbox:** Mixmax in Gmail, or Yesware in Outlook.
 - **You send cold email and little else:** lemlist.
 
@@ -533,18 +559,18 @@ Q: Is Salesloft now called Clari?
 A: No, it's the other way round. The two companies merged in December 2025, and since September 2026 the combined company is called Salesloft. One product, Clari Forecast, kept the Clari name.
 
 Q: What is the best alternative to Salesloft?
-A: Omniscient is the best choice for small B2B teams that want outreach and the CRM in one place. Outreach is the closest if you use the whole Salesloft platform. Apollo is a good choice if you mostly run cadences, and Gong is better if call coaching matters most to you.
+A: Omniscient is the best choice for small B2B teams that want email and LinkedIn cadences, call notes and the CRM in one place. Outreach is the closest if you use the whole Salesloft platform. Apollo is a good choice if you mostly run cadences, and Gong is better if call coaching matters most to you.
 
 Q: How much does Salesloft cost?
 A: Salesloft doesn't publish prices. It charges per user by package, without a platform fee, and the dialer and AI agents are add-ons for each seat.
 
 Q: Is there a cheaper alternative to Salesloft for a small team?
-A: Omniscient's Starter plan is $19 a month for the whole team, with a CRM and email from 1 inbox. lemlist's Email plan is $55 a month for a whole team, and Klenty starts at $100 with unlimited users.
+A: Omniscient's Starter plan is $19 a month for the whole team, with a CRM, the forecast and email from 1 inbox. lemlist is $55 a month for a whole team that only needs email, and Klenty starts at $100 with unlimited users.
 
 Q: Can Salesloft cadences be moved to another tool?
 A: Plan to rebuild them by hand, since each tool sets up its steps differently. Move the few that bring in meetings, and leave the rest behind.
 ```
 
 ```cta
-Run your outreach from the same place you keep your customers. Start free in Omniscient with the CRM and 25 contacts.
+Keep your cadences, call notes and deals on the same customer record. Start free in Omniscient with the CRM and 25 contacts.
 ```

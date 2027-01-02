@@ -185,9 +185,22 @@ It's also fine to return to a good topic. Many of your readers won't have seen t
 
 At some point, a reader may ask you to look at their own case. Suggest a call soon, and write down which post brought them to you. After six months, you'll know which topics lead to work.
 
-A spreadsheet is enough if you handle the inquiries yourself. If several people answer them, a CRM makes it easier to share the history. [Omniscient](/) is an agentic CRM for B2B teams: you add the person and note the post, and their emails and call notes are then added to the record. It doesn't write or schedule LinkedIn posts, so you'd still use LinkedIn itself for that.
+A spreadsheet is enough if you handle the inquiries yourself. If several people answer them, a CRM makes it easier to share the history.
 
-![A company record in Omniscient with its people, emails and what's been agreed](/assets/blog/product/company-record.webp "A company record with its people, emails and what's been agreed")
+[Omniscient](/) is an agentic CRM for B2B teams, and it can record which post a customer came from. Here's a setup that takes about ten minutes:
+
+1. In Settings, Data model, add two fields to People: **Source**, as a select with "LinkedIn post" as one option, and **First post**, as text.
+2. When someone comments or sends a message, open the post or their profile with the Chrome extension on. Tick the person, pick a list such as "LinkedIn readers", and save. The extension reads the names on the page, and LinkedIn's rules limit tools that do that, so for two or three people a week you can type them in instead.
+3. Fill in First post with a few words, such as "Can we put the value lower?"
+4. Once a month, filter People by Source and sort by First post.
+
+![The Omniscient side panel next to a LinkedIn post, with four commenters ticked and a Save these 4 button](/assets/blog/product/extension-post-comments.webp "People who commented on one post, with their titles, ready to save to a list")
+
+In Femi's numbers, one post brought three messages from importers. If two of them become customers, you'd see both names beside that post's title, along with the value of their deals. That's a better guide for the next month's topics than 88 reactions to a barbecue photo.
+
+When the conversation moves to email, Omniscient files it on the person's record if your inbox is connected. A colleague who takes the call can read what the importer asked before they pick up the phone.
+
+The CRM and the extension are free. Email sync is on Starter, at $19 a month for the whole team, with 1 inbox. Omniscient doesn't write or schedule LinkedIn posts or read their statistics, so you'd still use LinkedIn itself for that.
 
 ## Conclusion
 
@@ -207,5 +220,5 @@ A: The limit is 3,000 characters. Many good posts need fewer than 1,000, so stop
 ```
 
 ```cta
-Know which conversations turn into customers. Try Omniscient free.
+Save the people who answer your posts in Omniscient, and see which topics lead to customers.
 ```

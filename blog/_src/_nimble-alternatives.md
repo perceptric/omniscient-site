@@ -21,7 +21,7 @@ Here's the short version:
 - **Dex** suits one person who wants to keep in touch with a network
 - **Less Annoying CRM** costs about half as much
 - **Copper** and **Capsule** work well for client projects
-- **Omniscient** is a good choice if you need to find new clients
+- **Omniscient** is a good choice if you need new clients, since it finds people by job title, industry and place
 
 Prices and features come from each company's own pages, read in November and December 2026.
 
@@ -62,7 +62,7 @@ This table matches the usual reasons for leaving with the tools that solve them:
 
 ```tools
 Tool | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | Finding new clients and following up
+Omniscient | tryomniscient.com | An agentic CRM with a lead database and email outreach | [From $19 a month for the whole team](/pricing/) | Finding new clients and following up
 folk | folk.app | A light CRM for contacts and relationships | [$24 per user a month, billed yearly](https://www.folk.app/pricing) | A relationship CRM with WhatsApp
 Dex | getdex.com | A personal CRM for your network | [$12 a month, billed yearly](https://getdex.com/pricing) | One person with many contacts
 Capsule | capsulecrm.com | A simple CRM with project boards | [$0 for 2 users](https://capsulecrm.com/pricing/) | Client work after the sale
@@ -78,54 +78,68 @@ Brevo | brevo.com | An email marketing tool with a pipeline | [$0, up to 300 ema
 ### 1. Omniscient
 
 - **Best for:** B2B teams that need new clients as well as a place to manage them
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for everyone on your team, with 1 inbox connected. Growth costs $69 and has 3 inboxes and LinkedIn, and the AI agent is $20 more for each person who uses it
 
-[Omniscient](/) is an agentic CRM that covers the whole sale, from finding a buyer to closing the deal. Nimble helps you look after people you've already met, while Omniscient starts one step earlier and helps you reach people you haven't.
+[Omniscient](/) is an agentic CRM that covers the whole sale, from finding a buyer to closing the deal. "Agentic" means an AI agent, called Otto, does part of the work, such as building a list of people to contact or writing notes after a call.
 
-You describe your buyer in a sentence. The fundraising consultancy could write "development directors at children's hospitals in Ohio and Michigan", and Otto, the built-in AI agent, [returns a list of people](/product/find-leads/) with verified work emails:
+Nimble helps you look after people you've already met. Omniscient does that too, and adds a database of people you haven't met yet.
 
-![Otto shows a list of matching people from one sentence](/assets/blog/product/otto-find-leads.webp "Finding people in Omniscient from one sentence")
+#### Find clients you don't know yet
 
-Otto can then draft an email to each person and [send it from your own mailbox](/product/outreach/). Follow-ups stop when someone replies, and later emails and meetings are filed on the right record.
+You describe the client in a sentence. The fundraising consultancy could write "Development directors at children's hospitals in Ohio and Michigan". Otto shows its plan, [finds 8 people to check first](/product/find-leads/), and builds the full list once you've marked who fits.
 
-If you rely on Nimble's browser extension, Omniscient has one for Chrome. It shows a person's full record beside LinkedIn, Gmail or a company website:
+The screen below shows the same kind of search for logistics companies. It found 48 operations leaders, each with a name, title and company.
 
-![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "Deals, emails, and notes next to a profile")
+![Otto answering a search for heads of operations at Midwest logistics companies with 48 leads and a Save button](/assets/blog/product/otto-find-leads.webp "One sentence in, and a list of people with their titles and companies back")
 
-Here are Omniscient's main features:
+Your current customers, companies with an open deal and anyone on your Do not contact list are left out, so you won't send an introduction to a client by mistake.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### Save people from the sites you already browse
+
+If you rely on Prospector, try the [Chrome extension](/product/chrome-extension/) first, since it does a similar job. Open a LinkedIn profile, pick a stage and a list, type a note such as "Met at the logistics expo", and press Save to Omniscient. It then looks up the person's current title, company, website and work email.
+
+![The Omniscient side panel on a LinkedIn profile, with a lifecycle stage, the list SaaS sales leaders and a note about meeting at a logistics expo](/assets/blog/product/extension-save-profile.webp "How you met is saved as a note, next to the person's role and past jobs")
+
+On a company website, you can pick a department, such as Marketing or Finance, and get people who work there with their emails. It runs in Chrome, Edge, Arc and Brave. There's no add-in for Outlook, which Nimble does have.
+
+#### Know when to get back in touch
+
+Once an inbox is connected, emails and meetings are filed under the right person, and a Last touch column shows how long it's been. Sort People by it, and the contacts you haven't spoken to for months come to the top. You can save that as a view and open it every Monday.
+
+![The People list in Omniscient with each person's email, job title and company](/assets/blog/product/people-list.webp "Everyone you email or meet, matched to the company they work for")
+
+A weekday email also lists today's meetings, the emails waiting for your answer and the deals that need attention. Saved people are checked monthly for job changes, which gives you a natural reason to write when a contact moves to a new organization.
+
+#### Send the first email and the follow-ups
+
+Add your list to a workflow, and emails go out from your own address, with a second and third note for people who don't answer. Otto can write the draft from your Knowledge, which is where you describe your services and how you like to sound. Everyone who replies, unsubscribes or books a meeting leaves the series.
+
+Here are Omniscient's main features for a former Nimble user, with the plan each one needs:
+
+- **Contacts and companies (free):** custom fields, saved views, bulk edits and merging of duplicates
+- **Chrome extension (free):** saves people from LinkedIn, Gmail and company websites
+- **Gmail, Outlook and calendar sync (Starter):** up to a year of past email and meetings
+- **New people (Starter):** up to 100 verified work emails a month, or 1,000 if you move to Growth
+- **Email outreach (Starter):** unlimited emails with opens, clicks and reply reports
+- **Agency and consulting setup (free):** stages from Inquiry to Signed, with fields such as Monthly retainer and Start date
+- **Call notes (AI add-on):** a summary and next steps from a Zoom, Google Meet or Teams transcript
+- **LinkedIn automation (Growth):** connection requests and messages from 1 account
+- **Website visitors (Growth):** names the companies that looked at your site and the pages they read
 
 **Pros**
 
-- **New contacts as well as old ones:** Both plans help you find people and email them, so you don't need a separate lead database.
-- **Automatic filing:** Your emails and meetings are saved to the right person and company.
-- **Works beside LinkedIn:** The [Chrome extension](/product/chrome-extension/) saves people and shows their history on the page you're viewing.
+- **New contacts as well as old ones:** Both paid plans include people to reach out to, so you don't need a separate lead database.
+- **One price for the team:** Adding a fifth person to Growth doesn't change the $69, while Nimble charges for each seat.
+- **Your own way to sort contacts:** A Nimble tag can become a proper field, such as Relationship or Referral source, which you can filter and group by.
 
 **Cons**
 
-- **No newsletters:** It isn't built for bulk marketing email, which Nimble offers as an add-on.
-- **No phone dialer:** Reps who call all day will need another tool.
-- **Otto is paid for separately:** The AI agent is $20 a month for each person who uses it, on top of the plan.
-- **LinkedIn automation starts on Growth:** Starter is $19 a month for the whole team, with email outreach from one inbox. Sending on LinkedIn needs the $69 plan.
+- **No newsletters:** Nimble offers bulk email as an add-on, and Omniscient only sends one-to-one outreach.
+- **Three inboxes at most:** One person in a team of four wouldn't have their mailbox synced.
+- **Otto is paid for separately:** Every plan has one list that follows your ideal customer, while searches you type, drafts and call notes need the add-on, at $20 a month for each person who uses it.
+- **No Outlook add-in:** It syncs with Outlook, but the side panel works in the browser, with Gmail.
 
-Omniscient makes sense when finding clients is the harder part of your work. Four people pay $149 a month on Growth with the AI agent for everyone, which includes 1,000 new contacts and call notes. If you mainly want to keep in touch with people you know, Dex or folk will suit you better.
+Omniscient makes sense when finding clients is the harder part of your work. Four people pay $69 a month on Growth, or $149 with the AI agent for everyone. If you mainly want to keep in touch with people you know, Dex or folk will suit you better, and Brevo is the one to look at for newsletters.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=nimble-alternatives&start=crm
@@ -478,11 +492,11 @@ This table uses the plan closest to what Nimble includes, so you can see what ch
 | Salesflare Growth | $116 | Multi-step emails |
 | **Nimble, seats only** | **$119.60** | |
 | Capsule Growth | $144 | One plan with everything in it |
-| Omniscient Growth with AI | $149 | Newsletters, and the lower price |
+| Omniscient Growth with AI | $149 | Newsletters, the Outlook add-in, and the lower price |
 | folk Premium | $192 | The lower price |
 | Copper Professional | $236 | Outlook, and 10,000 contacts |
 
-All prices are billed yearly, except Less Annoying CRM, which has one monthly price, and Omniscient, which bills monthly. Omniscient's is Growth with the AI agent for everyone.
+All prices are billed yearly, except Less Annoying CRM, which has one monthly price, and Omniscient, which bills monthly. Omniscient's is Growth with the AI agent for everyone, and it's $69 without the agent.
 
 ## How to move from Nimble to another CRM
 
@@ -500,7 +514,7 @@ Exporting contacts is quick. The context around them, such as how you met and wh
 
 Start with the job you need done. For the fundraising consultancy, folk Premium and Capsule Growth are the two to try side by side. folk is stronger if new work comes from staying close to people, and Capsule is stronger if managing the projects takes most of your time.
 
-If you manage a sales team, look at Nutshell first. If your list of prospects is running short, try Omniscient.
+If you manage a sales team, look at Nutshell first. If your list of prospects is running short, try Omniscient, and start with one search for the kind of client you'd most like to have.
 
 Most of these tools have a free trial or a free plan, so you can import a small group of contacts and use it for a real week of work before you decide. We hope this makes the choice easier.
 
@@ -518,5 +532,5 @@ A: folk, Salesflare, Capsule, Less Annoying CRM and Omniscient all connect to Ou
 ```
 
 ```cta
-Find new clients and keep every conversation in one place. Start free in Omniscient with the CRM and 25 contacts.
+Describe the client you want, and get a list of people to write to. Start free in Omniscient with the CRM and 25 contacts.
 ```

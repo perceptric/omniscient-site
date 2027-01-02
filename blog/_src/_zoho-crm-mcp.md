@@ -136,7 +136,7 @@ If your invoices and help desk are already in Zoho, there's a strong case for st
 
 ```tools
 Tool | Domain | What it is | Plans with MCP | Best for
-Omniscient | tryomniscient.com | An agentic CRM for the whole sales motion | Every plan | One small server, little to set up
+Omniscient | tryomniscient.com | An agentic CRM with lead finding and outreach | Starter and Growth | One address for the whole CRM
 Zoho CRM | zoho.com | A CRM in a large family of business apps | Check your account | Teams already on Zoho
 HubSpot | hubspot.com | Sales, marketing and service | Every plan | One connection across departments
 Attio | attio.com | A CRM with a flexible data model | Every plan | Custom data with a simpler connection
@@ -156,27 +156,38 @@ Attio is a CRM without a wider family of business apps, so your invoicing would 
 
 ### Omniscient
 
-[Omniscient](/) is an agentic CRM that covers a B2B team's sales work from finding leads to closing deals. Its [MCP server](/product/mcp/) is one address with five tools. You can keep it read only, and none of the tools can delete a record. Emails and meetings from Gmail or Outlook are filed on the right person, so there's less of the clean-up described in week 2.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It stores companies, people and deals, finds new customers, runs email and LinkedIn outreach, and has an AI agent called Otto. It has one MCP server, so the choice you make in Zoho between five servers becomes a few switches here.
 
-![Deals to look at this week, listed in Omniscient](/assets/blog/product/otto-deals-this-week.webp "The week 1 question about deals that need attention, asked inside Omniscient")
+**Week 1 in Omniscient.** Copy `https://app.tryomniscient.com/api/mcp`, paste it in Claude, ChatGPT or Cursor, sign in and press Allow. For a read-only start, leave the permission to change records off. [The server](/product/mcp/) has more than 80 tools, and your first question could stay the same: "Which deals over $5,000 haven't changed in 30 days? Group them by rep."
 
-It also has a Chrome extension that shows past emails and meetings next to a person's LinkedIn profile.
+![The approval screen for connecting Claude to Omniscient, listing what it can read, update and add, with an Allow button](/assets/blog/product/connect-claude.webp "One approval in place of a choice between servers")
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "A contact's email and meeting history in the side panel")
+You can ask the same thing inside the CRM if you have the AI add-on. Otto names the deals, says what each buyer is waiting for, and offers a change with a Confirm button when an email shows that a field is out of date.
 
-Here are Omniscient's main features:
+![Otto answering "Which deals need my attention this week?" with three deals, their amounts and stages, and a suggested new amount with a Confirm button](/assets/blog/product/otto-deals-this-week.webp "The week 1 question, asked inside Omniscient")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+**Week 2, duplicates.** Companies created from email are matched by their web domain, so "Hendricks Build" and "Hendricks Building Ltd" become one record when both use the same domain. For older pairs, open one company, choose Merge and search for the other by name or domain. The history of both is kept. A merge can't be undone, so check each pair first. Deleted records can be restored for 30 days.
 
-Omniscient doesn't do invoicing, stock or a help desk. The tile company in our example would still need another tool to track its inventory, and Zoho's range of apps is a real advantage there. It's also a newer product with a shorter track record than Zoho. Omniscient suits B2B teams that want lead finding, outreach and deals in one CRM with a simple AI connection.
+![The Merge window in Omniscient, with a search box for finding the duplicate of Lumen Health by name or domain](/assets/blog/product/merge-duplicate.webp "Merging two records, with the emails and notes of both kept")
+
+**Week 3, the rule.** You'd add a "Samples sent" stage to your pipeline by hand. Then a [workflow](/product/workflows/) starts when a deal moves into it, waits 10 days, checks whether the buyer replied, and notifies the owner in the app and in Slack if they didn't.
+
+**Week 4, the reps.** Before a showroom visit, a rep opens the builder's record and reads the brief, the last emails and the open deal. On LinkedIn or in Gmail, the Chrome extension shows the same history in a side panel.
+
+Here are Omniscient's main features for a team leaving Zoho CRM:
+
+- **Email and calendar sync (Starter):** Gmail, Outlook or IMAP, with 1 inbox for the team on Starter and 3 on Growth
+- **Lead list (free):** people who fit your ideal customer, such as purchasing managers at Georgia home builders with over 50 employees. Starter brings up to 100 a month and Growth 1,000
+- **More lead searches (AI add-on):** lists for other buyers, such as architects, typed to Otto
+- **Outreach (Starter):** unlimited emails that stop when someone replies
+- **Custom fields and objects (free):** add only the fields from your 87 that you still use
+- **CSV import (free):** up to 5,000 rows a file, with each column matched to a field before it starts
+- **Call notes (AI add-on):** written from Zoom, Google Meet and Teams transcripts
+- **Forecast and targets (Starter):** by rep or team
+
+Six reps pay [$69 a month on Growth](/pricing/), or $189 with Otto for everyone, and three of them can have their inbox connected.
+
+Omniscient doesn't do invoicing, stock or a help desk. The tile company in our example would still need another tool to track its inventory, and Zoho's range of apps is a real advantage there. You can connect Zoho Books and Zoho Desk so that Otto can look things up in them, but invoices and tickets don't sync by themselves. It's also a newer product with a shorter track record than Zoho. Omniscient suits B2B teams that want lead finding, outreach and deals in one CRM with a single AI connection.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=zoho-crm-mcp&start=crm
@@ -202,5 +213,5 @@ A: No. For Claude it's a matter of copying an address and signing in. An admin s
 ```
 
 ```cta
-Looking for a CRM with less to set up? See how Omniscient works with your own inbox.
+Looking for a CRM with one address for your AI app? Try Omniscient free.
 ```

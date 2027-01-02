@@ -157,7 +157,7 @@ It can be for one or two people. You get 250 contacts, five custom fields and on
 Name | Domain | What it is | Starting price | Best for
 Capsule | capsulecrm.com | A simple CRM with project boards | [$18 per user a month, billed yearly](https://capsulecrm.com/pricing/) | Service businesses that sell a job and then deliver it
 Copper | copper.com | A CRM that works inside Gmail and Google Calendar | [$23 per seat a month, billed yearly](https://www.copper.com/pricing) | Teams that use Google Workspace all day
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that have to find their buyers first
+Omniscient | tryomniscient.com | An agentic CRM that finds new clients, emails them and keeps their records from your inbox | [From $19 a month for the whole team](/pricing/) | B2B teams that have to find their buyers first
 Close | close.com | A sales CRM with calling, email and texting built in | [$35 per user a month, billed yearly](https://www.close.com/pricing) | Teams that sell by phone
 ```
 
@@ -171,13 +171,39 @@ Close includes calling, texting and email on every plan, with calls and texts ch
 
 ### Omniscient
 
-[Omniscient](/) covers the stage before Capsule begins. You describe a buyer, and it [builds a list of people](/product/find-leads/) with work emails, then [runs the outreach](/product/outreach/) from your own mailbox. Emails and meetings are saved to the right record without a setting for each contact. It also writes up your calls and suggests updates to the deal.
 
-![A list of leads found by Omniscient from one sentence, with names, job titles and companies, and a button to save them](/assets/blog/product/otto-find-leads.webp "Omniscient finding people from a plain description")
+[Omniscient](/) is an agentic CRM for B2B teams. "Agentic" means an AI agent, called Otto, does part of the work, such as [finding clients](/product/find-leads/), writing call notes and suggesting changes to a deal. It covers the stage before Capsule begins, when you don't have the client yet.
 
-Starter is $19 a month for the whole team, and Growth is $69 with 1,000 new contacts a month. Call notes come with the AI add-on, at $20 a month for each person who uses it. Five people on Growth, all with the add-on, pay $169 a month. That's $11 less than Capsule Growth, and the gap widens as you add people. One limit to plan for is that Growth connects 3 inboxes. Capsule's Starter plan is still cheaper, at $90 for five.
+**Finding the next clients.** Say your design studio fits out dental clinics. On any plan, you set that up as your ideal customer, and one lead list keeps adding people who fit, with their work emails. With the AI add-on, you can also search for a narrower group. You type "Owners and practice managers at dental groups in Texas with 20 to 200 employees". Otto shows 8 people to check, then returns the full list with verified work emails. The request below is for a different market, and the answer looks the same:
 
-Omniscient is built for winning customers, and it doesn't have Capsule's project boards for the weeks of work that follow. If delivery is the harder part of your business, Capsule is the better buy.
+![A list of leads found by Omniscient from one sentence, with names, job titles and companies, and a button to save them](/assets/blog/product/otto-find-leads.webp "One sentence in, and a list of people with their titles and companies")
+
+You save the list and add it to a [workflow](/product/outreach/) that sends a first email, waits four days and sends a second. It stops for anyone who replies.
+
+**Email on the record.** Capsule's Email Sync is switched on contact by contact. In Omniscient, you connect a mailbox once. Everyone you email or meet from then on is added and matched to their company, unless they're on your Do not track list. Each thread shows its company and deal beside it:
+
+![An email thread open in Omniscient with the company, opportunity and people it belongs to listed above the messages](/assets/blog/product/email-thread.webp "A thread matched to its company and its deal")
+
+**From enquiry to project.** Under Settings, General, "Set up an industry" has an Agency and consulting option. It gives you the stages Inquiry, Discovery call, Proposal sent, Negotiation and Signed, and fields such as Services, Start date and Monthly retainer. There's also a Projects object with Status, Health and Due date, and saved views for Active projects and Projects at risk.
+
+After a client call, Otto suggests what to change on the deal. If a clinic says "we'd like to open in September and the budget is $60,000", you'd see a suggested Start date and Amount with that sentence next to them. You press the check mark to save each one.
+
+![An Omniscient deal with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Suggested changes wait on the deal for a check mark or an X")
+
+Here are the features a Capsule buyer is likely to compare, with the plan for each:
+
+- **Email and calendar sync (Starter):** Gmail, Outlook or another mailbox, with up to a year of past messages
+- **Pipelines and custom fields (free):** as many pipelines as you need, and up to 50 kinds of records
+- **Website forms (Starter):** a submission creates the person and the company, and gives them an owner
+- **One lead list for your ideal client (free):** it stops at 25 people on Free, and adds up to 100 a month on Starter
+- **Extra lead searches and call notes (AI add-on):** with no monthly cap on summaries like the 20 in Capsule
+- **CSV import (free):** up to 5,000 rows a file, with Undo import if the columns were wrong
+
+Starter is $19 a month for the whole team, and Growth is $69 with 1,000 new contacts a month. The AI add-on is $20 a month for each person who uses it. Five people on Growth who all have it pay $169, which is $11 less than Capsule Growth. Capsule's Starter plan is cheaper, at $90 for five.
+
+Plan around the inbox limit too. Starter connects 1 mailbox and Growth connects 3, so two people in a team of five would work without their own email synced.
+
+Omniscient has nothing like Capsule's Tracks, the lists of steps that set themselves up when a job is won. Its Projects are records with a status and a due date, so you can see what's late, while the steps of the job itself stay in another tool. If delivery is the harder part of your business, Capsule is the better buy. If finding clients is, choose Omniscient.
 
 ## How to test Capsule before you pay
 
@@ -210,5 +236,5 @@ A: Small businesses that sell a service and then deliver it, such as consultants
 ```
 
 ```cta
-Find your next customers and keep every conversation in one place. Start free in Omniscient with the CRM and 25 contacts.
+Find your next clients, email them and keep each conversation on the right record. Start free in Omniscient with the CRM and 25 contacts.
 ```

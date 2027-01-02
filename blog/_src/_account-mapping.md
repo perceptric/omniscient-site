@@ -109,7 +109,7 @@ A spreadsheet with the seven columns above is enough for your first map, and it 
 |---|---|---|
 | [LinkedIn Sales Navigator](https://www.linkedin.com/help/sales-navigator/answer/a456397) | Relationship Maps let you place people, give them a role such as decision maker or champion, and get an alert when someone has left | You can add blank cards for people you haven't identified. Sharing maps is for its Advanced plans |
 | [HubSpot](https://knowledge.hubspot.com/prospecting/review-stakeholders-with-buying-groups) | Buying groups put an org chart on the company record, from a template, by hand or drafted by AI | Needs Sales Hub or Service Hub Professional, and a paid seat to edit |
-| [Omniscient](/product/omniscience/) | Works out who's who from your team's emails and meetings, including who pushes for you and whether finance is missing | It knows the people you've been in contact with. For others, search for leads at the company |
+| [Omniscient](/product/omniscience/) | Gives each person on a deal a role, such as Economic buyer or Champion, and files synced emails and meetings on them | There's no chart to draw. It lists people you've been in touch with, and you search for the rest |
 
 ```graphic
 kind: rows
@@ -117,7 +117,7 @@ kind: rows
 You're making your first map | [= Spreadsheet] | The seven columns above are enough
 You need to find people you haven't met | [= Sales Navigator] | {linkedin.com} Place them on a map and get an alert when someone leaves
 You use HubSpot Professional | [= HubSpot] | {hubspot.com} The org chart sits on the company record
-"Last talked" is always out of date | [= Omniscient] | {tryomniscient.com} Emails and meetings are filed on the right person
+"Last talked" is always out of date | [= Omniscient] | {tryomniscient.com} Synced emails and meetings set the last touch for each person
 ```
 
 ### LinkedIn Sales Navigator
@@ -130,11 +130,35 @@ This is the natural choice if your customer records are already in HubSpot, beca
 
 ### Omniscient
 
-[Omniscient](/) is an agentic CRM that files your team's emails and meetings on the right people and companies. That keeps "last talked" current for emails and meetings without typing. It also points out who's supporting you at the customer and who's missing from the conversation.
+[Omniscient](/) is an agentic CRM, which is a shared customer record with an AI agent, called Otto, that does part of the upkeep. For account mapping, it fills the last two columns of your table: who knows each person, and when you last talked. Here's how you'd keep the packaging map in it.
 
-![A company record in Omniscient with a brief, key facts and recent activity](/assets/blog/product/company-record.webp "A company record in Omniscient, with recent activity and key facts")
+#### 1. Get the names from your inbox
 
-It doesn't have an org chart you can arrange by hand. If you want a diagram for a meeting, Sales Navigator or HubSpot is the better choice.
+You connect Joyce's mailbox and choose how far back to read, up to one year. The people she has emailed or met at the customer become People on that company, which covers the "go through a year of emails" step. The People table then shows each person's title, company and last touch, so you can sort it and see who hasn't heard from you since March.
+
+![The People table in Omniscient with names, work emails, job titles and the company each person belongs to](/assets/blog/product/people-list.webp "Everyone you've emailed or met, with their title and company")
+
+#### 2. Add the columns that matter for the decision
+
+On the deal for sites 2 and 3, each person gets a role. Bernard could be the Champion, Ritu the Economic buyer and Colm a Blocker until he has seen your certificates. For the rest of the map, you add two fields to People by hand: "Cares about" as text, and "For us?" as a select with Yes, Neutral, No and Don't know.
+
+Save a view of that company with these fields showing, and you have the same table as above, with the contact dates filled in from email.
+
+#### 3. Find the people you haven't met
+
+Otto can search for people at one company by title. "Sustainability and quality managers at" followed by the company name would put a name on the row that only had a question mark. The free Chrome extension does a similar job from LinkedIn: open a profile, and the side panel lets you save the person with a note such as "Reports to Ritu, joined in May".
+
+![A LinkedIn profile with the Omniscient side panel open, ready to save the person with a stage, a list and a note](/assets/blog/product/extension-save-profile.webp "Saving a new person to the account, with a note")
+
+Saved people are checked once a month for job changes, so you find out when a contact moves to another company or title.
+
+#### 4. Ask what's missing
+
+Otto reads the emails, call notes and records for the account and answers with the source. You could ask, "Who at this customer have we never met, and who mentioned the other two sites?" The company page also lists facts with quotes, which helps with the "Cares about" column because you can use the customer's own words.
+
+![Otto's brief on a company with three facts below it, each with a quote from an email and how long ago it was said](/assets/blog/product/facts-with-quotes.webp "What people at the account care about, in their own words")
+
+**Where it falls short:** Omniscient has no org chart you can arrange by hand, and it doesn't draw reporting lines. If you want a diagram for a meeting, Sales Navigator or HubSpot is the better choice. Email sync needs a paid plan, and it covers 1 inbox for the team on Starter ($19 a month) or 3 on Growth ($69), so connect the mailboxes of the people who know the account. Otto is an add-on at $20 a month for each person who uses it.
 
 You can also combine them. Sales Navigator helps you find people, and a CRM keeps the history of what they said.
 

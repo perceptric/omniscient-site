@@ -62,7 +62,7 @@ Here are the best CRMs for financial advisors, both specialist and general:
 ```tools
 Tool | Domain | Households | Good at | Price for 5 people
 Salesforce | salesforce.com | With setup | Large, regulated firms | [$125/month on Starter](https://www.salesforce.com/sales/pricing/)
-Omniscient | tryomniscient.com | You add a field | Client memory and briefs | [$169/month on Growth with AI](/pricing/)
+Omniscient | tryomniscient.com | With its advice setup | Review briefs and call notes | [$169/month on Growth with AI](/pricing/)
 Wealthbox | wealthbox.com | Built in | Advisor workflows | [$325/month on Basic](https://www.wealthbox.com/pricing/)
 Redtail | redtailtechnology.com | Check in the trial | Record keeping | [$195/month on Launch](https://redtailtechnology.com/pricing)
 HubSpot | hubspot.com | You add a field | Talks, letters, sign-ups | [$100/month](https://www.hubspot.com/products/sales)
@@ -117,56 +117,72 @@ Salesforce is a strong option for a large firm with a compliance team and an IT 
 
 ### 2. Omniscient
 
-- **Best for:** Advisors whose business depends on personal relationships
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Advisors and planners who win and keep clients through personal relationships
+- **Pricing:** [From $19 a month](/pricing/) for your whole practice, with 1 connected inbox. Growth is $69 with 3 inboxes and LinkedIn. The AI agent that writes briefs and notes is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that reads your email and calendar and files each conversation under the right client. It also writes the notes from your Zoom, Google Meet and Teams calls, and keeps key points in the client's own words.
+[Omniscient](/) is an agentic CRM. It files emails and meetings from your connected accounts under the right client, and its AI agent, Otto, writes call notes, prepares you for reviews and finds new people to contact.
 
-Before the next review, you get a one-page brief. If a client mentioned a wedding in spring, it's there when you prepare for the autumn meeting:
+A practice would use it to remember what each family has said and when the next review is due. Portfolio data, financial plans and regulated records stay in the systems you have now.
 
-![A brief before a client meeting, with what was said last time and what is still open](/assets/blog/product/meeting-prep.webp "A one-page brief to read before a client review")
+#### Households, accounts and policies from the start
 
-You can add fields for the household, risk profile and next review date. It also flags clients who've gone quiet, so you can get in touch in good time.
+In Settings, General, press "Set up an industry" and choose financial advice. It adds a Households list with Assets, Service tier and Next review, plus Accounts and Policies linked to each household. New clients move through five stages: Prospect, Discovery meeting, Plan presented, Paperwork and Funded.
 
-If you meet someone at an event and look them up on LinkedIn, the Chrome extension saves them and keeps your notes next to their profile:
+![Workspace settings in Omniscient, with the Industry section and its Set up an industry button](/assets/blog/product/industry-setup.webp "The financial advice setup is added from this page")
 
-![Notes about a person in the Omniscient side panel](/assets/blog/product/extension-notes.webp "Notes on a contact, next to their profile")
+Three saved views come with it: "Reviews in the next 30 days", "Policies renewing in 60 days" and "Households by assets". Open the first one on a Monday, and you have the list of families to call that month. You can add fields of your own, such as Risk profile or "What's coming" for a wedding or a retirement date.
 
-It has no ready-made custodian connection, and it isn't an archive for regulators, so keep the one your compliance team approved.
+#### A brief before each review
 
-Here are Omniscient's main features:
+Otto writes a one-page brief up to a day before a meeting. It covers why you're meeting, who's coming, where things stand and what's still open. If a client mentioned in spring that her daughter was getting married, that's in the record when you prepare for the autumn review.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Website visitors:** see which companies are looking at your site
+![A prep brief for an upcoming meeting, with notes on each participant, the open items and questions to ask](/assets/blog/product/meeting-prep.webp "A brief gives you the last conversation and the open questions")
+
+#### Notes from client calls, when your firm allows them
+
+If your clients agree to transcripts, Otto writes a summary from Zoom, Google Meet or Microsoft Teams, without adding a bot to the call. You choose whether it covers external meetings only, all meetings or none. Ask your compliance team first, and turn it off if the answer is no.
+
+![Call note settings with three choices: notes for external meetings only, notes for all meetings, and no call notes](/assets/blog/product/call-notes-settings.webp "Choose which calls get notes, or turn them off")
+
+Say a client tells you, "We'd like to retire in June 2029." Otto can suggest that date for a Retirement date field, with the sentence beside it, and you press the check mark to save it.
+
+#### Clients who write from personal addresses
+
+Most individual clients use Gmail or Outlook.com. Omniscient leaves personal addresses out until you tick "Add people with personal addresses" in the sync settings, so turn that on before your first sync. The same page has a Do not track box for addresses that should stay out, such as family or your lawyer, and whoever connects a mailbox decides how much of it colleagues can read.
+
+![Mail and calendar sync settings, with a ticked box for personal addresses, external meetings only, 3 months of history and a Do not track box](/assets/blog/product/sync-settings.webp "Tick personal addresses so that family clients are saved")
+
+#### New clients and referral partners
+
+The lead search works by job title and company, so it suits advisors who serve business owners and executives. You could ask for "Owners of dental practices in Colorado with 10 to 50 employees", or look for accountants and estate lawyers who might refer clients to you. Several different searches need the AI add-on, and one lead list for your ideal client is on every plan. Your compliance team should approve the emails before they go out.
+
+Here are Omniscient's main features for an advice practice, with the plan each one needs:
+
+- **Financial advice setup (free):** households, accounts, policies and the five stages above
+- **Views and filters (free):** lists such as "Service tier A with no meeting booked"
+- **Email and calendar sync (Starter):** Gmail, Microsoft 365 and other mailboxes, with up to a year of history. The practice can connect 1 inbox, or 3 on Growth
+- **Roles and audit log (Starter):** decide who sees which fields, and check who signed in and who changed a record
+- **Export (free):** any view as CSV, Excel or JSON, which helps if you ever leave
+- **Meeting briefs and call notes (AI add-on):** before and after each review
+- **Ask Otto (AI add-on):** questions such as "What did the Okonkwos say about the house?"
+- **A lead list for your ideal client (free):** 25 contacts with verified work emails, 100 a month on Starter, or 1,000 on Growth
 
 **Pros**
 
-- **Automatic client history:** Email and meetings are recorded without manual entry.
-- **Review preparation:** You get a brief before every meeting, which saves reading through old messages.
-- **Clear data policy:** Your emails and calls are never used to train AI models.
-- **Helps you find new clients:** Lead lists and email outreach are on both plans.
+- **Households are included:** The setup adds them with assets, service tier and review date, so you don't have to design them.
+- **Less reading before a review:** The brief brings together past emails, calls and open items on one page.
+- **A quote behind each fact:** You can see what the client said and when, which is safer than a summary alone.
+- **Affordable for support staff:** Assistants and paraplanners can log in for the plan price, without the AI add-on.
 
 **Cons**
 
-- **No built-in households:** You have to add the field and link family members yourself.
+- **No custodian or planning connection:** Balances and plans don't flow in, so you'd type Assets yourself or import a file.
+- **A limit of three inboxes:** On Growth, 3 mailboxes can be connected for the whole practice. With five advisors, two would record client emails by hand.
+- **Not a regulatory archive:** You'd keep the email archive that your compliance team has approved.
 - **No SOC 2 report listed:** Its security page doesn't mention one, so ask if your compliance team requires it.
-- **Costs more than a simple client list:** Five people pay $169 a month on Growth with the AI agent for everyone. HubSpot, Zoho CRM, Less Annoying CRM and Capsule are all $100 or less in the table above.
+- **Higher cost with AI:** Five people pay $169 a month on Growth with Otto for everyone. HubSpot, Zoho CRM, Less Annoying CRM and Capsule are all $100 or less in the table above.
 
-Omniscient suits advisors who win and keep clients by knowing them well. For three advisors, it comes to $129 a month. If you need portfolio data next to the client, a specialist CRM such as Wealthbox is the better choice.
+Omniscient suits advisors who keep clients by knowing them well and who also want to meet new ones. Three advisors pay $19 a month on Starter with one lead list, $79 a month on Starter with Otto, or $129 on Growth. If you need portfolio data next to the client, Wealthbox or Redtail is the better choice, and for a simple client list with reminders, Less Annoying CRM costs less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-financial-advisors&start=crm
@@ -579,7 +595,7 @@ On the first Monday of each month, look up who has that month on their record an
 
 The message is personal, timely and useful, and it gives him a reason to talk before a deadline.
 
-![Facts about a client in Omniscient, each with the client's own words](/assets/blog/product/facts-with-quotes.webp "Facts about a client, each with its source and date")
+![A list of facts on a record in Omniscient, each with a label, a date and the customer's own sentence](/assets/blog/product/facts-with-quotes.webp "Facts about a client, each with its source and date")
 
 Write every note as if the client could read it, because one day they may ask to.
 
@@ -587,7 +603,7 @@ Write every note as if the client could read it, because one day they may ask to
 
 If you need custodian or portfolio data in your CRM, start with a specialist. Compare Wealthbox and Redtail, and add Maximizer if you're in Canada or also sell insurance. Brokers should look at Pipedrive first, and large firms should talk to Salesforce. If you mainly want dependable reminders, Less Annoying CRM is a very good choice.
 
-If clients stay with you because you know them and their family, try [Omniscient](/).
+If clients stay with you because you know them and their family, try [Omniscient](/). It keeps households with a next review date, and it writes a one-page brief from past emails and calls before each meeting.
 
 Before you book any demos, take the five compliance questions above to your team. Then test your top choice with ten real households, once you have approval. You'll have a clear answer within a couple of weeks, and your next round of reviews will be easier to prepare. We wish you and your clients well.
 
@@ -599,7 +615,7 @@ You may also find these posts useful:
 
 ```faq
 Q: What is the best CRM for a small financial advice firm?
-A: If you need links to custodians or planning software, look at a specialist such as Wealthbox or Redtail first. For client history, reviews and referrals, Omniscient, Capsule and Less Annoying CRM are all good for small firms.
+A: If you need links to custodians or planning software, look at a specialist such as Wealthbox or Redtail first. For client history, reviews and referrals, Omniscient, Capsule and Less Annoying CRM are all good for small firms. Omniscient's setup adds households, accounts and policies for you, while the other two use a company or organization record for each family.
 Q: Can financial advisors use a general CRM?
 A: Yes. You'll add your own fields for households, reviews and risk, and you should check the record-keeping rules with your compliance team first.
 Q: Is an AI notetaker allowed in client meetings?

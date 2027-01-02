@@ -133,11 +133,15 @@ These five steps start with the ones that cost the least:
 4. **Contact fewer people, and choose them more carefully.** Look at who said yes the fastest last year, and find more companies like them. Hours spent on poor fits are part of your CAC too.
 5. **Reduce your salespeople's admin work.** In this example, the salesperson is the largest cost. If a third of their week goes into typing notes and updating lists, that's $7,000 a quarter.
 
-Software can help with the last step. Omniscient, an agentic CRM for B2B teams, [fills in much of the CRM for you](/blog/crm-with-automatic-data-entry/). Emails and meetings land on the right customer, and call notes are added for you:
+Software can help with the last step. Omniscient is an agentic CRM for B2B teams, and it [takes over two parts of that typing](/blog/crm-with-automatic-data-entry/). Your emails and meetings are filed under the right customer once an inbox is connected. With the AI add-on, Otto, the built-in AI agent, also writes the call notes from a Google Meet, Zoom or Teams transcript.
 
-![Call notes in Omniscient with the summary and action items filled in](/assets/blog/product/call-notes.webp "Call notes in Omniscient, with a summary and action items")
+After a call with a restaurant group about 12 kitchens, the salesperson would find a summary, what was learned and the next steps already on the deal. If the owner said the cleaning has to happen before an inspection on June 3, Otto suggests that close date, and a click on the check mark saves it.
 
-It also keeps your first conversation with each customer, which helps if you need to check later where someone came from. Remember to count the subscription in your CAC, as you would with any sales tool. If your salesperson only spends an hour a week on admin, the saving may not cover the price.
+![Call notes in Omniscient with a summary, a What we learned list and next steps for both sides of the deal](/assets/blog/product/call-notes.webp "Notes like these are written from the call transcript, so nobody types them up afterward")
+
+It can help you build the channel table too. People who come in through a website form keep the channel they came from. For trade shows, cold calls and referrals, add a select field called "Source" to your deals and make it required before a deal moves to Won. At the end of the quarter, filter the won deals by Source and count them.
+
+Remember to count the subscription in your CAC, as you would with any sales tool. One salesperson on Starter with the AI add-on costs $39 a month, or $117 a quarter. Spread over 24 new customers, that's about $5 each. If your salesperson only spends an hour a week on admin, the saving may not cover the price.
 
 ## When is it okay to have a high CAC?
 
@@ -180,5 +184,5 @@ A: Cost per lead is what you pay for one person who's interested. CAC is what yo
 ```
 
 ```cta
-Give your salespeople more time to sell. Omniscient keeps the CRM up to date for them, and it's free to start.
+Give your salespeople more time to sell. Omniscient files their emails and writes their call notes, and it's free to start.
 ```

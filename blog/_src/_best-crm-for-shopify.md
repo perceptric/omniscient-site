@@ -74,55 +74,78 @@ Salesforce | salesforce.com | Zapier | [$75](https://www.salesforce.com/sales/pr
 
 ### 1. Omniscient
 
-- **Best for:** Finding shops, restaurants and distributors to stock your products
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Brands that want more shops, restaurants and distributors to stock their products
+- **Pricing:** [From $19 a month](/pricing/) for your whole team with 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes and 1,000 contacts. The AI agent is $20 a month a person, and often only the wholesale seller needs it
 
-[Omniscient](/) is an agentic CRM for selling to other businesses, from finding a buyer to closing the deal and keeping the account. For a Shopify brand, its main use is reaching stores that haven't heard of you yet.
+[Omniscient](/) is an agentic CRM for selling to other businesses. It finds buyers, emails them from your own address and tracks each deal from first contact to repeat orders. "Agentic" means its AI agent, Otto, does part of that work, such as building the list of stores and drafting the emails.
 
-You describe who you're looking for, such as "independent delis and food shops in Vermont, and the person who does the buying". Otto, its AI agent, returns a list of people with their work emails:
+It's made for the wholesale side of a Shopify brand. Your shoppers, orders and abandoned carts stay in Shopify. The examples below are for a hot sauce brand that wants to be in more delis and food shops.
 
-![A search in Omniscient where Otto returns a list of matching people with titles, companies and work emails](/assets/blog/product/otto-find-leads.webp "Describe the buyers you want, then save the ones that fit")
+#### Find stores that could stock you
 
-Otto can also write the first email and the follow-ups. They're sent from your own mailbox and stop when someone replies. A pipeline board then shows who has samples and who's waiting for a price.
+Open Ask Otto and type "Owners and buyers at specialty food shops and delis in Vermont and New Hampshire". Otto searches by job title, industry, company size and place, and shows 8 people to check first. Mark a gift shop as **Not a fit** and a cheese shop as **Good fit**, and press **Looks right**. The full list follows, with names, companies and verified work emails.
 
-If you come across a single store you like, open its website. The Chrome extension helps you find who works there:
+Save it as "New England delis", and press **Add more** later to extend it. Typed searches like this one need the AI add-on. Every plan, including Free, has one lead list that follows the store owners you describe and keeps adding people until your contacts are used. Small shops don't always have a public work email, so a list of 25 is a good first test of your area. The picture shows the same kind of search for a freight supplier:
 
-![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "Finding a buyer from a store's website")
+![A search in Ask Otto that returned 48 operations leaders with their titles and companies, and a Save button](/assets/blog/product/otto-find-leads.webp "Each result has a name, a title and a company, and you save the ones you want")
 
-The Shopify side is limited. There's no ready-made connection, so you'd import wholesale customers from a file, or ask a developer to send new orders through the API.
+#### Find the buyer from a store's own website
 
-Here are Omniscient's main features:
+If you already know a shop you'd like to be in, open its website in Chrome. The side panel lets you pick a department, such as Operations or Leaders, and lists people who work there with their emails. Press **Save**, and the person and the company are both in your CRM. This part is on the free plan, and each new verified email counts toward your contacts.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
+![A company's website with the Omniscient side panel open, showing departments to pick and four people with work emails](/assets/blog/product/extension-find-people.webp "Pick a department on a store's website, then save the person who does the buying")
+
+#### Send the offer and two follow-ups
+
+Put the saved list into a workflow with an intro email, a 4-day wait, a follow-up that offers a sample box, and a last note a week later. Otto can draft each one from your Knowledge page, where you'd keep your case sizes, wholesale prices and minimum order.
+
+The emails come from your own mailbox, Monday to Friday between 9 and 5 in the store's time zone. When a shop owner writes back, the remaining emails stop for that person and the reply goes to your Inbox.
+
+#### Track samples and first orders
+
+Omniscient's default stages are for general sales, so you'd edit them by hand for wholesale. Open **Opportunities**, edit the pipeline and name the stages **Contacted**, **Samples sent**, **Tasting call**, **First order** and **Reordering**. Each stage gets a win chance, which Omniscient multiplies by the deal's amount to show what you can expect.
+
+![The Stages panel in Omniscient, where each pipeline stage has a name, a win chance and an Add stage button](/assets/blog/product/edit-stages.webp "Rename these stages for wholesale and set a win chance for each one")
+
+On the company, add fields such as **Number of locations**, **Samples sent on** and **Price list**. You can then save a view of every store that got samples more than 10 days ago and is still waiting for a call.
+
+#### Bring in wholesale customers from Shopify
+
+To load your current stockists, export them from Shopify as a CSV file and import it. A file can have up to 5,000 rows. Otto shows which field each column goes to before you start, and **Undo import** takes everything out again if the match was wrong.
+
+For new wholesale requests, you can put an Omniscient form on your store's wholesale page. Each answer creates the person and the company, and emails whoever is next in turn. If you want orders in the CRM as well, a developer can send them through the API.
+
+Here are Omniscient's main features for wholesale:
+
+- **Lead finding:** one list that follows your ideal stockist on every plan, and separate searches for shops, restaurants and distributors with the AI add-on
+- **New contacts:** 100 a month on Starter or 1,000 on Growth, and an extra 1,000 costs $30
+- **Chrome extension (free):** people and work emails from a store's own website, LinkedIn or Gmail
+- **Email workflows (Starter):** intro emails and follow-ups from your address, with opens, clicks and replies
+- **Pipelines and custom fields (free):** your own stages, sample dates and price lists
+- **Products on a deal (free):** price, quantity and discount for each item, which add up to the deal's amount
+- **Website form (Starter):** a wholesale request form with an owner assigned to each answer
+- **Email sync (Starter):** every past email with a stockist on their record
+- **Job changes:** saved buyers are checked monthly, so you know when one moves to another store
 
 **Pros**
 
-- **Finds new stockists:** You can [search for buyers](/product/find-leads/) by describing them, so your wholesale growth doesn't depend on stores contacting you first.
-- **Outreach is in both plans:** Emails and follow-ups [go out from your own mailbox](/product/outreach/), and you can send as many as you like.
-- **Ad leads can flow in:** People who fill in your Facebook and Instagram lead ads can be added automatically.
+- **You can go to stores first:** Your growth in wholesale doesn't depend on shops finding your contact page.
+- **The whole team can log in for one price:** With one wholesale seller using Otto, three people pay $89 a month on Growth.
+- **Sample orders can be priced on the deal:** Add 12 cases at your wholesale price with a discount, and the amount is worked out for you.
+- **Import can be undone:** That helps when you're trying out a Shopify export for the first time.
 
 **Cons**
 
-- **No ready-made Shopify connection:** Orders only arrive by file import or through the API.
-- **Not made for shoppers:** It won't send abandoned-cart emails or marketing campaigns to your retail customers.
-- **One of the higher prices for three:** Growth with the AI agent for all three people is $129 a month, and only SimplyDepo costs more in the table.
+- **Orders need a file or a developer:** Stores that want order history beside each contact will be happier with HubSpot.
+- **Not made for shoppers:** It doesn't send newsletters, abandoned cart emails or discount campaigns. Klaviyo does all of those.
+- **No sales rep app for store visits:** SimplyDepo is the better choice for routes and shelf checks.
+- **The AI is extra:** You get one lead list without it. Searches by region or type of store, and drafted emails, need the add-on, and with all three people on it Growth is $129.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-shopify&start=crm
 ```
 
-Omniscient is worth considering if you have someone responsible for wholesale and want more stores to contact. If only that person uses the AI agent, Growth comes to $89 a month, and the other two can still log in. With the agent for all three, it's $129. If you only sell to shoppers, choose Klaviyo. If you need order history beside each contact, HubSpot is the better option.
+Omniscient is worth considering if one person looks after wholesale and needs more stores to contact. That costs $89 a month on Growth, or $39 on Starter with 100 new contacts. If all three of you use the AI agent, Growth is $129. If you only sell to shoppers, choose Klaviyo, and if you want Shopify orders on every record, choose HubSpot.
 
 ### 2. HubSpot
 
@@ -526,7 +549,7 @@ Here's what a team of three would pay each month:
 
 ![Monthly price for a team of three: Attio $0, Zoho CRM $0, Klaviyo from $20, Nutshell $39, Capsule $54, HubSpot $60, Salesforce $75, ActiveCampaign $79, Close $105, Omniscient $129, SimplyDepo $207](/assets/blog/best-crm-for-shopify/three-people.svg)
 
-If only your wholesale seller needs a login, SimplyDepo is the cheaper of the two at $69. Omniscient is $89 on Growth with the AI agent for that seller, or $19 on Starter without it.
+If only your wholesale seller needs a login, SimplyDepo is the cheaper of the two at $69. Omniscient is $89 on Growth with the AI agent for that seller, $39 on Starter with it, or $19 on Starter without it.
 
 Two things can add to these figures. Zapier may need its own paid plan, depending on what you connect. Klaviyo's and ActiveCampaign's prices also rise with your list, so work out the cost for the number of shoppers you expect next year.
 
@@ -559,7 +582,7 @@ Start with who you're selling to:
 - **A few wholesale customers:** Capsule keeps things simple for a small team, and Zoho CRM is free for three people.
 - **Stores your reps visit:** SimplyDepo handles the route, the shelf check and the order.
 - **Large carts that don't check out:** Nutshell turns them into leads and sets up the connection for you.
-- **New stores to sell to:** [Omniscient](/) helps you find buyers and contact them.
+- **New stores to sell to:** [Omniscient](/) finds shop owners and buyers who fit a description, then emails them from your address.
 
 You may end up with two tools, one for each kind of customer. If that sounds like you, begin with the side that brings in the most revenue and add the second once the first is running well. We hope this makes the choice a little easier.
 
@@ -575,5 +598,5 @@ A: Yes, and it can work well. Klaviyo writes to your shoppers, and the CRM keeps
 ```
 
 ```cta
-Tell Otto which stores you'd like to sell to, and get a list of buyers to contact. Start free in Omniscient with the CRM and 25 contacts.
+Describe the stores you'd like to sell to, and get a list of buyers to contact. Start free in Omniscient with the CRM and 25 contacts.
 ```

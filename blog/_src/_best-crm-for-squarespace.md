@@ -155,56 +155,81 @@ Choose Nutshell if you'd like the connection to work without having to learn how
 
 ### 3. Omniscient
 
-- **Best for:** Finding restaurants, hotels, and architects to work with
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Studios and small businesses that want more restaurant, hotel and architect clients
+- **Pricing:** [From $19 a month](/pricing/) for both of you, with 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes and 1,000 contacts, and the AI agent is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM for selling to other businesses. Your website reaches people who are already searching for what you make. A restaurant owner who's renovating may be a great customer too, but they won't find you if they've never considered a stained glass panel.
+[Omniscient](/) is an agentic CRM for selling to other businesses. It finds people at companies that match a description, emails them from your address, and keeps every conversation and quote on one record. Its AI agent, Otto, does the searching and the first drafts.
 
-You describe who you want to reach, such as "owners of independent restaurants and small hotels in Oregon, plus architects who design them." Otto, the AI agent, returns a list of people with their work emails. This example shows a request for logistics companies:
+It has no direct Squarespace connection, so website inquiries come in through Omniscient's own form. Its bigger use for a studio like the one in this guide is reaching business clients who would never search for stained glass.
 
-![Otto listing people who match a request in Omniscient](/assets/blog/product/otto-find-leads.webp "You write one sentence, and Otto comes back with names, job titles, and companies")
+#### Find restaurants, hotels and architects near you
 
-Otto also writes the first email and the follow-ups, which go out from your own address and stop when somebody replies.
+Run one search for each kind of client, because a hotel owner and an architect need different emails. In Ask Otto, you could type:
 
-If you notice a promising hotel or restaurant yourself, open its website. The Chrome extension shows whether you've been in touch before and who you know there:
+- "Owners and general managers of independent restaurants and hotels in Oregon"
+- "Architects and interior designers at firms with 2 to 50 people in Portland"
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "The company's details, people, and deals, next to its own website")
+Otto shows 8 people first and asks which ones fit. If a fast food chain appears, mark it **Not a fit**. Once you press **Looks right**, the rest of the list arrives with verified work emails, and you save it under a name such as "Portland architects".
 
-There's no ready-made connection to Squarespace's own forms. Omniscient has a website form of its own, which alerts the person in charge when someone new comes in.
+Starter's 100 new contacts a month is enough for two people who also make the windows. Lists of 25 are easier to write to well than one long list. If you'd rather not pay for the AI agent, every plan has one lead list that follows the client you describe, so you'd choose either restaurants and hotels or architects for it.
 
-Here are Omniscient's main features:
+#### Write the first email without starting from a blank page
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+Add a Knowledge page that says what you make, your usual price range and how long a window takes. Then ask, "Draft a short email to the owner of this hotel about a glass panel for their entrance." Otto writes it from that page and the company's record. You change what you like, and send it from your own address.
+
+This is how a draft looks. It answers two questions from a customer, using the seller's own price list:
+
+![An email drafted by Otto with a price for extra seats, an answer for a colleague and an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft with real prices in it, ready to edit and open in Gmail")
+
+You can also put a whole list into a workflow, with one follow-up after 5 days. It stops for anyone who replies.
+
+#### Check a place before you get in touch
+
+When you notice a hotel that's renovating, open its website in Chrome. The Omniscient side panel shows whether the company is already in your CRM, who you know there and any open quote. If it's new, you can save it and look for people who work there.
+
+![A company's website with the Omniscient side panel showing its industry, size, a saved contact and an open opportunity](/assets/blog/product/extension-company.webp "The side panel shows a saved contact and an open quote beside the company's site")
+
+That's helpful with two partners. If one of you quoted the same hotel last spring, the other finds out before sending an introduction.
+
+#### Bring in inquiries with a form on your site
+
+In **Settings, Capture**, press the plus sign next to Forms. Pick the fields, rename "How can we help?" to "Tell us about the window", and write the thank-you message. You can embed the form on a Squarespace page or link a button to its hosted page.
+
+![The New form window in Omniscient, with fields to tick, a source, a button label and a thank-you message](/assets/blog/product/new-form.webp "Tick the fields you need, and word the questions the way your clients would")
+
+When someone fills it in, Omniscient creates the person and company and emails whoever is next in turn. You'd be replacing the Squarespace form on that page, so the design will be Omniscient's and not your template's.
+
+#### Follow a window from first sketch to deposit
+
+There's no ready-made setup for a craft studio, so you'd name the stages yourself. **Inquiry**, **Site visit**, **First sketch**, **Second sketch**, **Quote sent** and **Deposit paid** would suit this business. Add fields for **Window size** and **Install by**, and write "send second sketch on Thursday" in **Next step**. The board then shows every window you're quoting for and how many days it has been in its stage.
+
+Here are Omniscient's main features for a business of two:
+
+- **Lead finding:** one list of business clients that fit your description on every plan, and a list for each kind of client with the AI add-on
+- **New contacts:** 100 a month on Starter, and unused ones stay for later
+- **Email drafts (AI add-on):** first emails and replies, based on your own prices and past messages
+- **Email workflows (Starter):** follow-ups that end when the person answers
+- **Website form (Starter):** embedded or on its own page, with an email to the owner
+- **Email and calendar sync (Starter):** past conversations filed under each client, from 1 inbox
+- **Morning digest (Starter):** the day's meetings and the emails still waiting for an answer
+- **Pipeline and fields (free):** stages, sizes and install dates you name yourself
+- **Chrome extension (free):** records beside a client's website, LinkedIn or Gmail
 
 **Pros**
 
-- **Reaches people who aren't searching:** You can [find business customers](/product/find-leads/) who'd never land on your website by themselves.
-- **Writes the outreach:** Otto drafts the first email and the follow-ups, which helps if you're new to contacting companies.
-- **Recalls past conversations:** You can [ask Otto](/product/ask-ai/) what a customer said last time, and it shows the email or call behind the answer.
+- **Reaches people who aren't searching:** You can write to hotel owners and architects who'd never land on your website by themselves.
+- **$19 covers both partners:** The plan has one price, so the second login is free.
+- **Replies use your real prices:** Drafts come from your Knowledge page, which saves looking up the same figures each time.
+- **Quotes are visible to both of you:** The open deal appears beside the client's website as well as in the app.
 
 **Cons**
 
 - **Business contacts only:** It finds people at companies, so it can't help you reach homeowners.
-- **No link to Squarespace's forms:** You'd have to replace your form with Omniscient's.
-- **The highest price in the chart:** Two people pay $109 a month on Growth with the AI agent for both. Starter without it is $19, though you'd write the emails yourself.
+- **Your form has to change:** Squarespace's own form doesn't connect to it. Capsule and Nutshell can use the form you already have.
+- **The highest price in the chart:** Two people pay $109 a month on Growth with Otto for both.
+- **No contracts or deposits:** HoneyBook and Dubsado handle signing and payment, and Omniscient doesn't.
 
-Omniscient makes sense if you want more business customers and you're ready to contact them first. If only one of you does the outreach, Starter with the AI agent for that person is $39 a month. If all your work comes from homeowners, Capsule or HubSpot is a better use of your budget.
+Omniscient makes sense if you want more business clients and you're ready to contact them first. If only one of you does the outreach, Starter with the AI agent for that person is $39 a month. If most of your work comes from homeowners who fill in your form, Capsule or HubSpot is a better use of your budget.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-squarespace&start=crm
@@ -547,7 +572,7 @@ If you don't want to pay yet, start with HubSpot. If you'd like someone to set u
 
 Studios that send a contract and take a deposit should look at HoneyBook or Dubsado, since the paperwork is part of the tool. Bigin costs the least once two of you need a login.
 
-When you'd like to work with more restaurants and hotels, [Omniscient can find them for you](/). You can start free with 25 contacts, and it doesn't ask for a card.
+When you'd like to work with more restaurants and hotels, [Omniscient](/) can find owners and managers in your state, with their work emails. The free plan has one lead list and 25 contacts, and it doesn't ask for a card.
 
 Once you've picked one, send a test inquiry through your form and follow it all the way to a reply. If that works smoothly, you're ready for the real ones. We hope there are plenty of them!
 

@@ -70,7 +70,7 @@ Treat the chart as a starting point. A $0.20 number that reaches the wrong perso
 ```tools
 Kaspr | kaspr.io | Contact finder that works on LinkedIn | $0, or $49 per user a month billed yearly | The closest swap for Lusha's extension
 Cognism | cognism.com | Contact database with phone-checked mobiles | By quote | Teams that call into Europe
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | Teams that email first and call a few people
+Omniscient | tryomniscient.com | An agentic CRM with a contact database and email outreach | [From $19 a month for the whole team](/pricing/) | Teams that email first and call a few people
 FullEnrich | fullenrich.com | Enrichment tool that checks 20+ sources | $29 a month with unlimited users | Finding numbers other tools miss
 Apollo | apollo.io | Contact database with a dialer and sequences | $0, or $49 per seat a month billed yearly | Finding and calling in one tool
 BetterContact | bettercontact.rocks | Enrichment tool that scores phone numbers | $15 a month, or $49 with scoring | Calling the likeliest numbers first
@@ -148,41 +148,63 @@ Put Cognism on your list if you have five or more callers and a European market.
 ### 3. Omniscient
 
 - **Best for:** B2B teams that start with email, then call the people who show interest
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, or $69 on Growth with 1,000 contacts a month. One lead list is included, and call notes or extra searches need the AI agent, at $20 a month for each person who wants it
 
-[Omniscient](/) is an agentic CRM, a customer database with an AI agent called Otto that finds leads, writes campaigns and keeps records up to date. It's a bigger change than the other tools here, because it can replace your CRM and outreach tool as well.
+[Omniscient](/) is an agentic CRM: a customer database with an AI agent, called Otto, that builds lead lists, drafts emails and suggests changes to deals. Lusha gives you someone's contact details. Omniscient gives you those too, and then it's where you email the person, log the conversation and track the deal. That makes it a bigger change than the other tools here, because it can replace your CRM and outreach tool as well.
 
-Its Chrome extension covers the part of Lusha you may miss. Open someone's profile and a side panel shows their details, your notes and a fit score out of 100. You can see which rules the score is based on, such as job title and company size.
+#### Save a profile and get the work email
 
-![The Omniscient side panel beside a LinkedIn profile, showing a fit score of 92 with the reasons, a message box and contact details](/assets/blog/product/extension-fit-score.webp "The score shows its reasons, so you can judge it for yourself")
+The Chrome extension does the job you'd miss most from Lusha. Open someone's LinkedIn profile, pick a stage and a list, add a note if you like, and press Save. Omniscient looks up their current title, company, website and work email, and fills in the record beside the page.
 
-Save the person and they go into the CRM, ready for a campaign. When they reply or book a meeting, it's added to their timeline, and whoever calls them can read the full story first.
+![The Omniscient side panel beside a LinkedIn profile, with the person's email, company, job title, location and start date filled in and a strong fit score](/assets/blog/product/extension-filled-in.webp "The work email and company details, a moment after saving")
 
-![An activity timeline in Omniscient with an upcoming meeting, a customer email and Otto's call notes](/assets/blog/product/deal-timeline.webp "Everything that's happened with a customer, ready to read before you call")
+The label under the name is a fit score out of 100. It compares the person's title, seniority, industry, company size and place with your ideal customer. Click it to see which of those match. For a rep with 40 names and time for 10 calls, it's a quick way to choose.
 
-Here are Omniscient's main features:
+A mobile number is a separate click, and it uses 10 of your monthly contacts. Emails use one each.
 
-- **Contact search:** 808 million professionals, with 1,000 new contacts a month on Growth
-- **Mobile numbers:** each uses 10 contacts, and another 1,000 contacts is $30 a month
-- **Email campaigns:** unlimited outreach emails, with follow-ups that stop on a reply
-- **LinkedIn steps:** sent for you or left as tasks
-- **Website visitors:** see which companies looked at your site
-- **CRM:** companies, people, deals and tasks in one place
+#### Email the whole list, then buy only the numbers you need
+
+Here's how the math works for the payroll software team in this article. Growth has 1,000 contacts a month. Those contacts can come from the lead list on every plan, which fills with people who match your ideal customer, or from the extension. The team could email 700 new people and still have 300 contacts left, which is enough for 30 mobile numbers. Spend those 30 on the people who answered.
+
+A workflow makes that possible without checking an inbox all day. It sends the first email, waits three days and looks for a reply. If there is one, it notifies the owner in the app and in Slack, and that's the moment to get the number and call. If there isn't, it sends the next email. The picture shows the same pattern for a proposal:
+
+![An Omniscient workflow with a three-day wait and a branch that notifies the owner if the person replied or sends an email in the same thread if they didn't](/assets/blog/product/workflow.webp "A reply tells the owner it's time to call")
+
+#### Read the history before you dial
+
+Before the call, open the person's profile again. The Activity tab in the panel shows the open deal and everything that's happened so far. Here, it's a 40-seat deal at Proposal that closes on January 29, and the buyer's last email asked for a security pack. The next step is right there, so you can start with it.
+
+![The Activity tab in the Omniscient side panel, with a Pallet Cloud deal for 40 seats and a list of recent emails and meetings](/assets/blog/product/extension-activity.webp "The open deal and the last few conversations, ready before you call")
+
+After the call, change the stage, amount, close date or next step in the same panel. Add a note with what you heard, and your colleagues will see it on the record.
+
+Here are Omniscient's main features for a team that uses Lusha:
+
+- **Chrome extension (free):** LinkedIn, Sales Navigator, Gmail and any company's website
+- **People at a company (free):** pick a department on a company's site, and see names with work emails
+- **New contacts:** 100 a month on Starter and 1,000 on Growth, and 1,000 more are $30
+- **Mobile numbers:** each uses 10 contacts
+- **Lead finding (free):** one list for your ideal customer, and typed searches of 808 million professionals with the AI add-on
+- **Email outreach (Starter):** unlimited emails that stop when someone replies
+- **Do not contact list:** people and companies your team has agreed to leave alone
+- **Job changes:** saved people are checked monthly for a new title or company
+- **CRM (free):** companies, people and deals, with a board and a timeline for each
 
 **Pros**
 
-- **You can save calls for warm leads:** Email many people, then get numbers for the ones who answer.
-- **The full history is on one page:** Emails, meeting notes and tasks sit together.
+- **Calls go to warm leads:** You can email many people for one contact each, and pay for a number when someone answers.
+- **Nothing to export:** On Lusha, sending a contact to your CRM costs a credit. Here, the contact is saved in the CRM to begin with.
 - **Unused contacts stay with you:** They don't disappear at the end of the month.
 
 **Cons**
 
 - **Numbers use up your contacts:** Growth covers 100 mobiles a month if you look up nothing else, and Starter covers 10.
-- **No dialer:** You'll need a separate tool to place calls.
+- **No dialer:** You'll need a separate tool to place calls. Aircall and Dialpad can be connected so Otto can look things up in them, but calls won't log themselves on a record.
+- **A limit on inboxes:** The team can connect one on Starter and three on Growth, for email history and outreach together.
+- **Do not contact is your own list:** Check national Do Not Call registers yourself before you ring anyone.
 - **The extension is installed by hand:** It isn't in the Chrome Web Store.
-- **A newer product:** Older tools have a longer list of public reviews.
 
-Omniscient fits a team that wants one place for leads, outreach and deals, with calls kept for the best prospects. If your reps make 50 calls a day, choose Apollo, Cognism or Kaspr. The 14-day trial is long enough to try it on a few real calls.
+Omniscient fits a team that emails first and keeps calls for the best prospects. Two reps pay $69 a month on Growth, or $109 if both use Otto. If your reps make 50 calls a day, choose Apollo, Cognism or Kaspr. The 14-day trial is long enough to try it on a few real calls.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=lusha-alternatives&start=crm
@@ -480,7 +502,7 @@ Tool | Monthly cost | What it covers
 {bettercontact.rocks} BetterContact Pro | $49 | 1,000 credits, plus phone scores
 {fullenrich.com} FullEnrich | $55 | 1,000 credits, shared
 {signalhire.com} SignalHire | $69 | 435 credits, shared
-{tryomniscient.com} Omniscient Growth | $69 | 1,000 contacts, plus outreach and a CRM
+{tryomniscient.com} Omniscient Growth | $69 | All 1,000 contacts used on numbers, plus email outreach and a CRM
 {lusha.com} Lusha Pro | $69.90 | 600 credits, 2 users
 {kaspr.io} Kaspr Starter | $130 | 200 phone credits, plus work emails
 {apollo.io} Apollo Basic | $130 | 5,000 credits, plus sequences and a dialer
@@ -523,7 +545,7 @@ A quick word about LinkedIn. It [doesn't permit](https://www.linkedin.com/help/l
 - **You prepare lists with emails and mobiles:** UpLead gives you both for one credit.
 - **You research many people and call a few:** RocketReach on a yearly plan will suit you.
 - **You have a bigger team and budget:** get a quote from ZoomInfo.
-- **You'd like leads, emails and deals together:** try Omniscient and save calls for people who reply.
+- **You email first and call the people who reply:** try Omniscient, and buy a number only when someone answers.
 
 For the payroll team above, the best first step is to test their own market with FullEnrich and Apollo, then compare the results with Lusha. If they're also shopping for a CRM, it's worth including Omniscient in the same week.
 
@@ -536,7 +558,7 @@ These guides may help you plan the rest:
 
 ```faq
 Q: What is the best alternative to Lusha?
-A: Kaspr is the closest match for Lusha's browser extension. Cognism suits larger teams that call into Europe, Apollo adds a dialer, and Omniscient is a good choice when you want contacts, outreach and a CRM in one tool.
+A: Kaspr is the closest match for Lusha's browser extension. Cognism suits larger teams that call into Europe, Apollo adds a dialer, and Omniscient is a good choice when you want to email a list, then call the people who reply, from a CRM that holds the whole history.
 Q: Is there a free Lusha alternative?
 A: Yes. Kaspr's free plan includes 5 phone credits and 15 B2B emails a month. Apollo gives you 75 credits a month, which is 9 phone numbers, and LeadIQ has a free plan with 50 credits.
 Q: How many phone numbers do you get with Lusha?
@@ -548,5 +570,5 @@ A: You can export them to a CSV file or your CRM before you go. Exports use cred
 ```
 
 ```cta
-Bring your leads, emails and customer history together, so every call starts with the full story. Omniscient is free to start, with 25 contacts and no card.
+Save a profile, get the work email and read the full history before you call. Omniscient is free to start, with 25 contacts and no card.
 ```

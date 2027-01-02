@@ -163,13 +163,41 @@ Share it with your team before the first recording, since they're on the calls t
 
 ## How Omniscient can help after the call
 
-[Omniscient](/product/meetings/) is an agentic CRM that works with the transcripts your other tools make. If Zoom, Google Meet or Teams creates one, Omniscient turns it into notes on the right deal, with what was agreed and suggested next steps. It works with Fireflies, Fathom and Otter as well, and you can upload a recording you've made elsewhere.
+[Omniscient](/product/meetings/) is an agentic CRM, which is a customer record with an AI agent, called Otto, that does some of the admin. It doesn't record calls, and no bot joins your meetings. It starts where the recording ends: with the transcript. Here's how the call with Ramon would go through it.
 
-Months later, you can ask "What did Ramon say about the ramp?" and get his words, with the date.
+### Get the transcript in
 
-Omniscient doesn't record calls itself. It has no phone built in, and it doesn't send a bot to your meetings. If your team sells mainly by phone, Close or another CRM with calling will suit you better. Meeting notes come with the AI agent, which is $20 a month for each person who uses it, on top of a plan from $19. If you don't need a CRM, a note-taking app is enough.
+There are three ways to do it:
 
-![Meeting notes in Omniscient, made from a transcript, with key points and next steps](/assets/blog/product/call-notes.webp "Meeting notes in Omniscient, made from a call transcript")
+- **From your meeting tool:** Connect Google Meet, Zoom or Teams once. When a call has a transcript, Otto reads it.
+- **From a note-taking app:** The summary emails from Otter, Fireflies, Fathom, tl;dv or Read.ai are matched to the right meeting.
+- **By hand:** Upload a transcript (.txt, .vtt or .srt) or a recording of up to 500 MB, which covers phone calls recorded elsewhere.
+
+You also choose which calls get notes. External meetings only is the recommended setting, and No call notes turns it off for everything, with notes still possible on a single meeting. That fits a policy where some calls aren't recorded at all.
+
+![Call notes settings in Omniscient with external meetings only selected, next to all meetings and no call notes](/assets/blog/product/call-notes-settings.webp "Decide which calls get notes before the first one")
+
+### Turn it into a note the same day
+
+After the call, the meeting has a summary, what you learned and next steps for each side. For Ramon, "ramp at the back door" and "needs it before May 20" would be under what you learned, and "two options with photos, by Monday" would be your next step. The note is filed on Ramon, his company and the open deal. Here's what one looks like for another customer:
+
+![Meeting notes in Omniscient, made from a Google Meet transcript, with a summary, what was learned and next steps](/assets/blog/product/call-notes.webp "A note made from a call transcript, with who does what next")
+
+It's still worth checking the numbers. If the transcript heard 5.4 meters where Ramon said 4.5, the note has the same mistake, so edit it while you remember the call.
+
+### Find the detail months later
+
+Ask, "What did Ramon say about the ramp?" and Otto answers with his words and the call they came from. The delivery team can ask the same question without listening to 25 minutes of audio. A question about what was agreed works too, and Otto can offer to save the next step on the deal:
+
+![Otto in Omniscient answering what a customer agreed to on the last call, with a card to save the next step](/assets/blog/product/otto-what-they-agreed.webp "An answer from a past call, with a next step to confirm")
+
+This also helps with deleting. Once the note is on the deal, you can remove the recording from Zoom or Google Drive on the date in your policy and keep the facts. If you upload a recording to Omniscient, include it in your policy as well.
+
+### What it costs, and when to choose something else
+
+Call notes come with the AI add-on, which is $20 a month for each person who uses it, on top of a plan from $19 for the whole team. One person on Starter would pay $39.
+
+If your team sells mainly by phone, Close or another CRM with calling will suit you better, because Omniscient has no phone built in. If you don't need a CRM, a note-taking app is enough.
 
 ## Conclusion
 

@@ -121,11 +121,19 @@ Probably more than you expect. Before you buy anything, look at these:
 
 The last group deserves special attention. These people know your product already, and someone in a new role is often reviewing how things are done.
 
-Some CRMs bring these signals together. [Omniscient](/product/prospecting/), for example, shows which companies visited your website and tells you when someone you've saved changes jobs. Both appear next to your emails with the company, which makes it easier to judge how serious a visit is.
+Some CRMs bring these signals together. [Omniscient](/product/prospecting/) is an agentic CRM for B2B teams, and it covers three of the signals in this guide.
+
+**Who visited your website.** You add a small script or a Google Tag Manager tag to your site. The Visitors page then lists the companies that came, with pages viewed and visits, and keeps them for 90 days. The Hot filter shows those that came in the last 30 days and match your ideal customer, with pricing, demo and contact pages ranked first. It names the company and never the person. If a group with seven clinics shows up, "Find buyers" looks for up to three people there, such as the operations manager.
 
 ![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "The top company here made four visits and viewed 14 pages, so it's a sensible first call")
 
-Website visitors come with Omniscient's Growth plan, at $69 a month for the whole team. If you don't need a new CRM, your current website analytics is a good place to begin.
+**Who changed jobs.** The people you've saved are checked once a month. When a clinic manager who used your software moves to another group, you see the new company and title.
+
+**Who has a new leader or is hiring.** You can search by changes that show up in job posts, such as "Veterinary groups with 100 to 1,000 employees hiring front desk staff". Each result links to the job post, which gives you something public to mention in your email.
+
+All three can sit next to your emails and meetings with the company. That helps with the two-signal rule from step 3, because a visit from a group you spoke with in May means more than a visit from a stranger.
+
+Omniscient doesn't sell third-party topic data, so you can't see who's reading about booking software elsewhere. Visitors and hiring signals are on the Growth plan, at $69 a month for the whole team, and searches by Otto, its AI agent, take the add-on at $20 for each person who uses it. If you don't need a new CRM, your current website analytics is a good place to begin.
 
 ## What should you ask before buying intent data?
 

@@ -164,9 +164,16 @@ What we'll change about it:
 
 A CRM (customer relationship management software) can do the counting if the dates in it are accurate. HubSpot, for example, has a [report on how many days deals take to close](https://knowledge.hubspot.com/reports/create-sales-reports-in-the-sales-analytics-suite) and another on the time spent in each stage. Both need a Sales Hub subscription.
 
-[Omniscient](/product/agentic-crm/), an agentic CRM, is more helpful for spotting the waits themselves. Emails and meetings land on the deal without anyone logging them, so you can see when either side last did something. You can also ask "which deals haven't had a reply in two weeks?" and get a list, with [the AI add-on](/pricing/). A [workflow](/product/workflows/) can also alert the owner when a proposal has gone a few days without an answer. If you mainly want ready-made reports on cycle length, HubSpot is the more direct choice.
+[Omniscient](/product/agentic-crm/), an agentic CRM, is more helpful for spotting the waits themselves. For the playground company, you'd name the stages after the steps in the chart above: First visit, Site measure, Drawing sent, With the governors and Purchase order. Each deal then shows how many days it has been in its current stage. If Mill Lane has been "With the governors" for 31 days and the usual wait is 27, you know to call.
 
-![A follow-up workflow in Omniscient: when a deal moves to proposal, wait 3 days, check for a reply, then notify the owner or send an email in the same thread](/assets/blog/product/workflow.webp "A workflow that checks for a reply three days after a proposal")
+Two additions help with the longest wait:
+
+- **A date field called Governors meet.** Make it required before a deal moves to Site measure, so the question gets asked on the first visit. Then sort your deals by that date and finish the nearest drawings first.
+- **A [workflow](/product/workflows/) on the Drawing sent stage.** It waits three days, checks for a reply and then alerts you or sends a short email in the same thread. The one below does that for proposals:
+
+![A workflow in Omniscient that starts when a deal moves to Proposal, waits 3 days, checks for a reply, then notifies the owner or sends an email in the same thread](/assets/blog/product/workflow.webp "Three days after a proposal, the workflow checks for a reply before it does anything")
+
+With [the AI add-on](/pricing/), you can also ask "Which deals haven't had a reply in two weeks?" and get the list with the last message for each. For the median itself, export your won deals to Excel with their start and close dates and use the formula from earlier. If you mainly want ready-made reports on cycle length, HubSpot is the more direct choice. Stages, fields and export are free in Omniscient, workflows start at $19 a month for the whole team, and the add-on is $20 for each person who uses it.
 
 If you close about a dozen deals a year, you don't need software for this. A spreadsheet with two dates per row and the MEDIAN formula takes about ten minutes.
 

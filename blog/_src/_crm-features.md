@@ -183,9 +183,44 @@ Then find the plan that includes all your 2-point features and compare those pri
 
 ### How Omniscient measures up
 
-**[Omniscient](/)** is an agentic CRM for B2B sales teams, and it's worth running through the same list. It covers finding new customers, email sync, a pipeline board, imports and custom record types. The forecast and permissions by role are in both plans, which start at $19 a month for the whole team. AI notes and answers about deals are an add-on, at $20 a month for each person who uses them. Each person can also choose what the team sees of their email.
+**[Omniscient](/)** is an agentic CRM for B2B sales teams. "Agentic" means it has an AI agent, Otto, that does part of the work, such as writing call notes and finding new customers. Here's how it does on the same 20 questions, using the uniform company as the example.
 
-There are gaps to know about. It has no phone dialer, so a team that sells mainly by phone would do better with Close, which has built-in calling. The free version stops at 25 contacts, so a long contact list needs a paid plan. The [pricing page](/pricing/) lists what each plan includes.
+| Feature | What you'd see in Omniscient | Plan |
+|---|---|---|
+| 1. Records | People and companies are separate and linked, each with a timeline | Free |
+| 2. Pipeline | Press Add stage, type "Samples sent" and set a win chance | Free |
+| 3. Email sync | Gmail, Outlook or IMAP, up to a year back | Starter |
+| 4. Calendar sync | Last touch and Next meeting columns on each company | Starter |
+| 5. Search | ⌘K finds records by name. Otto searches emails and notes for "aprons" | Free, Otto extra |
+| 6. Import | CSV or another CRM, a column plan first, and Undo import | Free |
+| 7. Export | CSV, Excel or JSON from any view | Free |
+| 8. Next step | A field on every deal, which you can filter for blanks | Free |
+| 9. Automation | Workflows that start when a stage changes, up to 50 steps | Starter |
+| 10. Web forms | A form creates the contact, picks an owner and emails them | Starter |
+| 11. Meeting notes | From Google Meet, Zoom or Teams transcripts, with no bot | AI add-on |
+| 12. Plain answers | Answers with the source, in the app or in Slack | AI add-on |
+| 13. Duplicates | Merges both histories. A merge can't be undone | Free |
+| 14. Reports | Ask for a report in a sentence, or study closed deals | AI add-on |
+| 15. Forecast | By rep or team, each month or quarter | Starter |
+| 16. Permissions | Roles, field permissions and three email sharing levels | Starter |
+| 17. Connections | About 100 apps, including QuickBooks, which work on request | Starter |
+| 18. Calling | No dialer | None |
+| 19. New customers | A lead list for your ideal customer, with 25 contacts in total, 100 a month or 1,000 a month |  Free, Starter, Growth |
+| 20. Record types | Up to 50 of your own, such as Locations | Free |
+
+Two of these are worth a closer look, because they come up in most demos.
+
+**The pipeline.** Stages are edited in one panel. The uniform company would add Samples sent between Discovery and Proposal, with a win chance of 50%. That chance then feeds the weighted amount for each deal. You can also require a field before a deal moves in, such as Amount.
+
+![The Stages panel in Omniscient with seven stages, a win chance beside each one and an Add stage button](/assets/blog/product/edit-stages.webp "Stages and win chances are edited in one place")
+
+**The five-day reminder.** You'd build a workflow that starts when a deal moves to Samples sent, waits five days, checks for a reply, and then notifies the owner. The owner sees it in the app and in Slack. The example below does the same with a three-day wait and adds a follow-up email:
+
+![A workflow in Omniscient that waits three days after a stage change, checks for a reply and then notifies the owner or sends an email](/assets/blog/product/workflow.webp "A reminder that only fires when there's been no reply")
+
+There are gaps to know about. A team that sells mainly by phone would do better with Close, which has built-in calling. A wrong merge has to be fixed by hand, so check both records first. App connections look things up when you ask and don't copy invoices over in the background. Growth connects 3 inboxes, so one of the uniform company's four salespeople would go without email sync.
+
+On the scoring above, the uniform company's eight must-haves are all covered on Starter, at $19 a month for the whole team with 1 inbox. Growth is $69 with 3. Otto adds $20 a month for each person who uses it. The [pricing page](/pricing/) lists what each plan includes.
 
 ## Conclusion
 

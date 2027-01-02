@@ -52,42 +52,66 @@ Marketron NXT | marketron.com | Digital proposals | [Ask Marketron](https://www.
 ### 1. Omniscient
 
 - **Best for:** Trade publications, B2B newsletters, podcasts and events that need new sponsors
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for your whole sales team with 1 inbox connected. Growth, at $69, connects 3 inboxes and adds LinkedIn and website visitors. The AI agent costs $20 a month for each person using it
 
-[Omniscient](/) is an agentic CRM that finds companies and people to sell to, sends the outreach, and keeps the deals that follow. An agentic CRM has AI agents in it, so part of the prospecting gets done for you.
+[Omniscient](/) is an agentic CRM that finds companies and people to sell to, sends the outreach, and keeps the deals that follow. An agentic CRM has AI agents in it, so part of the prospecting gets done for you. For a publisher, podcast or event, its strongest use is business sponsors: companies that sell to the same readers you have.
 
-Its strongest use in media is business sponsors. Suppose you run a newsletter for warehouse managers. You'd ask Otto, the AI agent, for "marketing directors at warehouse software and equipment companies with 50 to 1,000 people". You choose who to keep from the list, and it drafts a first email with your audience and open dates for you to edit. The emails go out from your own mailbox, and follow-ups stop when someone answers.
+#### Finding the marketing lead at likely sponsors
 
-![A workflow in Omniscient that waits three days after an opportunity moves to Proposal, then notifies the owner if they replied or sends an email in the same thread if they didn't](/assets/blog/product/workflow.webp "A follow-up that goes out if a sponsor hasn't answered the proposal")
+Say you run a newsletter for warehouse managers. Ask Otto, the AI agent, for "marketing directors at warehouse software and equipment companies with 50 to 1,000 employees". It shows 8 people and asks which ones fit. Mark the agencies as Not a fit if you only sell direct, and the full list will follow that pattern.
 
-LinkedIn is useful here too. If a rival's event page lists its exhibitors, those marketing teams are often on LinkedIn, and the Chrome extension can save up to 10 people at a time from a search.
+Another search to try is "companies like our ten best sponsors". On Growth, you can add "that have just hired a head of marketing", since a new leader often reviews where the budget goes.
+
+#### Saving exhibitors and commenters from LinkedIn
+
+If a rival's event page lists its exhibitors, those marketing teams are usually on LinkedIn. Search for them there, open the Chrome extension, and save up to 10 people per click to a list such as "Spring issue sponsors". It works on the comments under a post too, which helps when a vendor's launch post attracts others in the same market.
 
 ![A LinkedIn people search with Omniscient's side panel open, with nine of ten people ticked and one marked as already saved](/assets/blog/product/extension-search-list.webp "Anyone already in your CRM is marked, so two reps don't pitch the same sponsor")
 
-Here are Omniscient's main features:
+#### Sending the pitch, then following up on the proposal
 
-- **Lead lists from a sentence:** by job title, industry, company size and location
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email and LinkedIn outreach:** in one sequence, with LinkedIn steps sent for you or by hand
-- **Website visitors:** see which companies looked at your media kit page
-- **Pipeline and custom objects:** for example, a record for each issue or event
-- **Meeting notes:** from Google Meet, Zoom and Teams transcripts
-- **Sorted replies:** interested, not interested and out of office
+Otto drafts a first email from your Knowledge, where you keep documents such as your media kit, audience numbers and rates. You check the figures and add your open dates. The emails go out from your own mailbox, and follow-ups stop when someone answers.
+
+A second workflow can look after proposals. It starts when a deal moves to Proposal, waits 3 days and checks for a reply. If there isn't one, it sends a short email in the same thread that mentions the two May slots still open.
+
+![A workflow in Omniscient that waits three days after an opportunity moves to Proposal, then notifies the owner if they replied or sends an email in the same thread if they didn't](/assets/blog/product/workflow.webp "A follow-up that goes out if a sponsor hasn't answered the proposal")
+
+#### Tracking slots, issues and repeat sponsors
+
+Omniscient doesn't come with an ad sales setup. What you can do is add a custom object called Issues with Publish date, Slots and Slots sold, and link each sponsor's deal to the issue it's for. Products on a deal handle the price: four newsletter slots at $900 come to $3,600, and a 10% series discount brings that to $3,240.
+
+Add a field called Last booked to each company, and save a view of sponsors who haven't booked in six months. Before you call one, the record shows what they bought, what they paid and what they said about results.
+
+![A customer record in Omniscient with a $36,000 deal, a brief by Otto and three facts taken from emails, each with the customer's own words](/assets/blog/product/company-record.webp "A sponsor's page would show the open deal, the next step and what they asked for last time")
+
+Here are Omniscient's main features for selling sponsorships:
+
+- **One lead list (every plan):** marketing leads at companies that fit your ideal sponsor, arriving through the month
+- **More lists from a sentence (AI add-on):** one for each newsletter, event or topic
+- **New contacts (Starter):** 100 marketing contacts a month with a verified work email, and ten times that on Growth
+- **Email outreach (Starter):** up to 3 versions of a pitch, with opens, clicks and replies for each
+- **LinkedIn steps (Growth):** in the same workflow as your emails, sent for you or by hand
+- **Website visitors (Growth):** companies that looked at your media kit page, with visit counts
+- **Website forms (Starter):** an "Advertise with us" form that creates the contact and emails the rep whose turn it is
+- **Sorted replies (AI add-on):** interested, not interested, out of office and other
+- **Custom objects (free):** a record for each issue, episode or event
+- **Meeting notes (AI add-on):** from Google Meet, Zoom and Teams transcripts
 
 **Pros**
 
 - **Finding and pitching in one place:** A small sales team can go from "who sells to our readers?" to a sent pitch without moving files around.
 - **Good for narrow audiences:** You can describe a niche industry, which matters more to trade media than a list of famous brands.
 - **Shared history:** The next rep can see what a sponsor bought and said last year.
+- **Visits to your media kit become leads:** On Growth you'll know which companies read it, even if they didn't fill in a form.
 
 **Cons**
 
 - **No ad spend data:** It won't show what a brand spends or where its ads run. Winmo, MediaRadar and Magellan AI do that.
-- **No inventory or insertion orders:** You'd track open slots in an ad sales system or a sheet.
+- **No ad inventory or insertion orders:** You can count slots in a custom object, but nothing stops two reps from selling the same one. An ad sales system does.
 - **No invoicing:** Billing stays in your accounting tool.
 - **Less help with local shops:** For restaurants and car dealers in one town, AdMall is a better match.
 
-Omniscient fits a media business whose sponsors are companies that sell to other companies. If you sell to big consumer brands through agencies, look at Winmo first. A two-person team pays $109 a month on Growth with the AI agent for both.
+Omniscient fits a media business whose sponsors are companies that sell to other companies. A two-person team pays $109 a month on Growth with the AI agent for both. If you sell to big consumer brands through agencies, look at Winmo first. If you have enough sponsors and the trouble is managing orders and print dates, Ad Orbit or The Magazine Manager will help more.
 
 ```try
 Find your next sponsors | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-media-and-advertising-sales-tools&start=crm
@@ -465,7 +489,7 @@ Send one follow-up about four days later and another a week after that, then sto
 
 ## Which ad sales tools should you choose?
 
-- **You sell sponsorships to B2B companies:** [Omniscient](/) for finding and pitching them.
+- **You sell sponsorships to B2B companies:** [Omniscient](/) for finding their marketing leads, sending the pitch and following up on proposals.
 - **You sell to national brands and agencies:** Winmo or MediaRadar, plus Sales Navigator for names.
 - **You sell to local businesses:** AdMall, and Marketron NXT if you're a radio station.
 - **You run a sports team, festival or conference:** SponsorUnited.

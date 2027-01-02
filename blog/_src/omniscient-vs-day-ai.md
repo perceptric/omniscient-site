@@ -13,7 +13,7 @@ summary: "Day AI charges per agent and lets teammates join for free. Omniscient 
 
 Omniscient and Day AI have a lot in common. Both read your team's emails and calls, both remember what customers told you, and both have AI agents that take on part of the work.
 
-They charge in very different ways, though. Day AI charges for each agent, and your teammates join free. Omniscient has one price for the whole team, with new contacts to reach out to, and its AI agent is an add-on for each person who uses it.
+They charge in very different ways, though. Day AI charges for each agent, and your teammates join free. Omniscient has one price for the whole team, which includes new people to contact every month, and its AI agent is an add-on for each person who uses it.
 
 This guide shows what you get with each one, how their agents work, and what a team of four would pay. That should be enough to tell you which one to try first.
 
@@ -21,11 +21,11 @@ This guide shows what you get with each one, how their agents work, and what a t
 
 **Day AI** is the better choice when one or two people sell and everyone else needs their meetings and emails remembered. A team of four can use it for $60 a month.
 
-**Omniscient** is the better choice when you need to find your next customers. The same four people pay $149 a month on Growth with the AI agent for everyone, and that covers lead lists, email and LinkedIn outreach, and call notes, with up to 3 inboxes connected.
+**Omniscient** is the better choice when you need to find your next customers. The same four people pay $149 a month on Growth with the AI agent for everyone. That covers 1,000 new contacts a month, email and LinkedIn outreach, and call notes, with up to 3 inboxes connected for the team.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that finds leads, sends your outreach and helps keep your deals up to date | [From $19 a month for the whole team](/pricing/) | B2B teams that need to find new customers
+Omniscient | tryomniscient.com | An agentic CRM with a lead database, email and LinkedIn outreach, and one AI agent the team shares | [From $19 a month for the whole team, with 1 connected inbox](/pricing/) | B2B teams that need to find new customers
 Day AI | day.ai | An AI CRM built on a context graph of your customer conversations, where each person runs agents with their own jobs and skills | [$60 a month for the first agent, billed annually, with free teammates](https://day.ai/pricing) | Teams that want a roster of AI agents on one customer memory
 ```
 
@@ -75,55 +75,57 @@ Day AI is a good choice for teams with plenty of customer conversations and only
 
 ## What is Omniscient?
 
-[Omniscient](/) is an agentic CRM with one agent, called Otto, who works for the whole team. There's nothing to assign at the start, because he already knows the common sales jobs.
+[Omniscient](/) is an agentic CRM for B2B sales teams: one shared record of your companies, people and deals, with a lead database, outreach and an AI agent working on it. There's one agent, called Otto, for the whole team. You don't assign it a job at the start, because it already has steps for the common ones, such as finding leads, preparing for a meeting and reviewing the pipeline.
 
 ![Omniscient homepage](tool:tryomniscient.com)
 
-Otto helps with each stage of a sale. He finds people for you to contact and drafts your emails. He also prepares you for the meeting, writes the notes after it and suggests what to change on the deal.
+### How your deals stay up to date
 
-Here's what those deal updates look like. When a buyer says they need to be live sooner, Otto suggests a new close date and next step, with the buyer's words to support them:
+After a call, Otto writes notes from the transcript that Zoom, Google Meet or Microsoft Teams makes. It then compares them with the deal. When a buyer says they need to be live sooner, Otto suggests a new close date and next step, with the buyer's words to support them. Below, the close date would move from Dec 22 to Dec 18:
 
 ![An Omniscient opportunity for Brightline Freight with two suggestions ringed, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "The deal, updated from what the customer said")
 
-You can also find people yourself. The Chrome extension saves them from LinkedIn, looks up their work email and scores how well they match your ideal customer:
+You press the check mark to save a suggestion or the X to drop it. If you'd rather not review a certain field, you can set it to Fill when empty, or turn suggestions off for it. In Day AI, the similar choice is made for each agent and each tool.
 
-![A person saved from LinkedIn in the Omniscient side panel, with a fit score and the reasons behind it](/assets/blog/product/extension-fit-score.webp "A fit score, and the reasons for it")
+### How you add people yourself
 
-Here are Omniscient's main features:
+You can also find people on your own. The Chrome extension opens next to a LinkedIn profile, saves the person, looks up their work email and scores how well they match your ideal customer out of 100. Amara scores 92 here. Her title, seniority, industry and place all match, and her company's size is marked close:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive or a file
-- **MCP, API and about 100 apps:** use your CRM from Claude, ChatGPT or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+![A LinkedIn profile with the Omniscient side panel showing a fit score of 92, with title, seniority, industry and place matched and company size marked close](/assets/blog/product/extension-fit-score.webp "A fit score, and the reasons for it")
+
+The score follows fixed rules and doesn't use AI credits, so two people who match equally well always get the same number. That makes it a fair way to decide who to write to first.
+
+Here are Omniscient's main features, and the plan you need for each:
+
+- **Lead list (every plan):** new people who fit your ideal customer, with 25 verified contacts in total on Free, 100 a month on Starter and 1,000 on Growth
+- **Searches by chat and 2 lead agents (AI add-on):** 25 to 500 people from one sentence, or 10 to 100 a day from an agent
+- **Hiring signals (Growth):** searches by open jobs, such as companies hiring their first HR manager, with a link to each job post
+- **Website visitors (Growth):** the names of companies that viewed your site, kept for 90 days
+- **Email outreach (Starter):** unlimited emails that stop for a person once they reply, unsubscribe or book a meeting
+- **LinkedIn steps (Growth):** connection requests and messages from 1 account, in the same workflow as your emails
+- **Email and calendar sync (Starter):** Gmail, Outlook or IMAP, going back up to a year
+- **Call notes, briefs and deal suggestions (AI add-on):** with no bot in the call
+- **Ask Otto (AI add-on):** typed or by voice, with the source shown beside each answer
+- **Chrome extension (free):** for LinkedIn, Gmail and company websites
+- **Pipelines and custom objects (free):** several pipelines, and up to 50 kinds of records of your own
+- **MCP, API and webhooks (Starter):** use the CRM from Claude, ChatGPT or Cursor
 
 **Pros**
 
-- **Leads come with the plan:** Growth has 1,000 new contacts a month, and Starter has 100.
-- **Outreach is included:** You can email a list and follow up without an extra tool.
-- **Ready to use quickly:** You ask one agent for what you need, with no roster to design.
-- **Free to start:** You get the CRM and 25 contacts with no card, and a 14-day trial begins when you add one.
+- **Leads come with the plan:** The lead list is part of every plan, with 1,000 new contacts a month on Growth, 100 on Starter and 25 in total on Free.
+- **Outreach is included:** You can email a list of 60 people and follow up without an extra tool or a higher tier.
+- **Ready to use quickly:** You type a request to one agent, with no roster, slots or permissions to design first.
+- **Free to start:** You get the CRM, the Chrome extension and a lead list of 25 contacts with no card, and a 14-day trial begins when you connect an inbox and add one.
 
 **Cons**
 
 - **Otto is charged per person:** Each teammate who wants call notes or answers adds $20 a month, while Day AI remembers everyone's meetings for free.
-- **Otto runs on credits:** Each person who uses him has 1,000 AI credits a month. Day AI has no usage fees.
+- **Three inboxes for the team:** Growth reads email from 3 mailboxes and Starter from 1. In a team of four, one person's email won't be in the shared memory, while Day AI captures everyone's.
+- **Otto runs on credits:** Each person who uses it has 1,000 AI credits a month, and a deep answer takes 20. Day AI has no usage fees.
 - **No bulk marketing email:** You'd need another tool for a newsletter.
-- **A young product:** It has a shorter history than most CRMs.
+- **A young product:** It has a shorter history than most CRMs, and fewer reviews to read.
 
-Omniscient fits best when most of the team talks to buyers and you need a regular supply of new ones.
+Omniscient fits best when most of the team talks to buyers and you need a regular supply of new ones. One person pays $89 a month on Growth with Otto, and each colleague who wants Otto adds $20.
 
 ## Omniscient vs Day AI: side by side
 
@@ -131,15 +133,15 @@ This table covers the main differences. [Day AI's pricing page](https://day.ai/p
 
 | | Day AI | Omniscient |
 |---|---|---|
-| How you pay | Per agent, with free teammates | One price for the team, plus $20 for each person who uses Otto |
+| How you pay | Per agent, with free teammates | One price for the team, $19 or $69, plus $20 for each person who uses Otto |
 | Getting started | You need at least one Professional or Executive agent | Free with 25 contacts, then a 14-day trial when you add a card |
-| Memory | Email, calendar, meetings and Slack | Email, calendar, calls and notes |
-| Agents | One or more for each person, with their own jobs | One for the whole team |
-| Pipeline | From Professional | A board and a forecast on both plans |
-| Finding buyers | People at companies you name on Executive, and brand-new companies on Super | Lead lists, with 1,000 new contacts a month on Growth |
-| Outreach | Sequences from Professional, campaigns from your lists on Executive | Unlimited emails, plus LinkedIn on Growth, with one sender included |
-| Calls | A notetaker for Zoom, Meet and Teams, and it connects to Gong, Granola and Fireflies | Notes, action items and key quotes from Meet, Zoom and Teams, with the AI add-on |
-| Your other CRM | Can read and update Salesforce and HubSpot | Imports from HubSpot, Salesforce, Attio and Pipedrive |
+| Memory | Email, calendar, meetings and Slack | Email, calendar, calls and notes, from 1 inbox on Starter or 3 on Growth |
+| Agents | One or more for each person, with their own jobs | One for the whole team, with ready skills, plus 2 searches that find leads every day |
+| Pipeline | From Professional | A board on every plan, and a forecast from Starter |
+| Finding buyers | People at companies you name on Executive, and brand-new companies on Super | A lead list for your ideal customer on every plan, with 1,000 contacts a month on Growth. Other searches with the AI add-on |
+| Outreach | Sequences from Professional, campaigns from your lists on Executive | Unlimited emails to any list from Starter, plus LinkedIn from 1 account on Growth |
+| Calls | A notetaker for Zoom, Meet and Teams, and it connects to Gong, Granola and Fireflies | Notes and next steps from Meet, Zoom and Teams transcripts, and from Fireflies, Fathom or tl;dv summary emails, with the AI add-on |
+| Your other CRM | Can read and update Salesforce and HubSpot | Imports once from HubSpot, Salesforce, Attio and Pipedrive, with no ongoing sync |
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=omniscient-vs-day-ai&start=crm)**
 
@@ -153,15 +155,19 @@ Both tools can help you find buyers, but at very different prices. On Day AI, it
 
 Super takes a lot of research off your hands. It's sold on yearly plans only, so it comes to $9,600 a year. That can make sense for a company that relies on outbound sales, but it's a big step for a team of four.
 
-On Omniscient, [lead lists](/product/find-leads/) come with both plans. You describe who you want, name a company, or point to customers you'd like more of. Otto also tells you where he looked, so you can see whether he understood the request:
+On Omniscient, [a lead list](/product/find-leads/) comes with every plan, even the free one. You describe your ideal customer, and people who fit are added with their work emails until the month's contacts are used.
 
-![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "Otto says where it looked, then shows the closest matches")
+The AI add-on lets you go beyond that one list. Say you sell onboarding software. You can describe who you want, such as "HR directors at software companies in the US with 200 to 1,000 employees", name one company, or ask for companies like your best customers. Otto shows its plan as a sentence before it searches, so you can correct it if it misread you. It finds 8 people to check first, and then the rest:
 
-On Growth, four people share 1,000 new contacts a month. Most small teams will find that's plenty to follow up with properly, and another 1,000 is $30 if you need it.
+![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "A sentence in, 48 people out, with the closest matches first")
 
-Omniscient also shows which companies have visited your website, which gives you a good reason to get in touch:
+On Growth, four people share 1,000 new contacts a month. Most small teams will find that's plenty to follow up with properly, and another 1,000 is $30 if you need it. Unused contacts stay for later. Omniscient can't filter by funding round, so if recent funding is how you pick companies, check how each tool handles it during the trial.
 
-![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "Companies visiting your website")
+Growth also shows which companies have visited your website. You add a small script to your site, and the Visitors page lists each company with its pages and visits. Brightline Freight looked at 14 pages over 4 visits, which is a good reason to get in touch this week:
+
+![The Visitors page in Omniscient with five companies, their pages viewed and number of visits, led by Brightline Freight with 14 pages over four visits](/assets/blog/product/website-visitors.webp "Companies visiting your website")
+
+It names the company and never the person who visited. Press Find buyers, and you get up to 3 people there who match your ideal customer.
 
 ## How the AI agents work
 
@@ -183,17 +189,19 @@ Deal risk flag | [+ Slot 5] | Watches for stalled deals
 A sixth job | [- No slot left] | You'd need another agent or a higher tier
 ```
 
-With Omniscient, everyone who has the AI add-on asks the same agent. You can ask Otto about any customer, and he answers from [Omniscience](/product/omniscience/), the shared memory of your team's emails, calls and notes. Each fact comes with a quote and a date.
+With Omniscient, everyone who has the AI add-on asks the same agent. You can ask Otto about any customer, and it answers from [Omniscience](/product/omniscience/), the shared memory of your team's emails, calls and notes, and shows where each answer came from.
 
-That makes it easy to check a detail, such as whether setup was included in the price. It also helps when you missed the call:
+That makes it easy to check a detail, such as whether setup was included in the price. It also helps when you missed the call. This answer lists what Brightline agreed to, says it isn't signed yet, and offers to save the next step:
 
 ![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Asking Otto what a customer agreed to")
 
-Otto has [skills](/product/skills/) as well. These are ready-made steps for jobs such as researching an account or wrapping up a call, and you can write your own:
+Otto has [skills](/product/skills/) as well, and there are no slots to fill. A skill is a set of written steps for a job. Type / in the chat and pick one, such as Research an account, or write your own in plain text and share it with the team:
 
 ![Omniscient's skills library with Find leads, Research an account and Draft an email](/assets/blog/product/skills.webp "Ready-made skills, shared by the whole team")
 
-You can add your prices and tone to [Knowledge](/product/knowledge/), so his drafts sound like your company.
+Most skills run when someone asks for them. For work that should happen on a schedule, you'd use a workflow, a lead agent or the morning digest, which is one email each weekday with today's meetings, emails to answer and deals that need attention. Day AI is more flexible here, because you can put any skill on a schedule or an event.
+
+You can add your prices and tone to [Knowledge](/product/knowledge/), so a drafted reply to "How much for 200 people?" uses your real price list.
 
 If you enjoy designing how work gets done, you'll probably prefer Day AI. If you'd rather start asking questions on the first day, Omniscient asks less of you.
 
@@ -203,15 +211,19 @@ Here's a common situation. You come home from an event with 60 new contacts, and
 
 On Day AI, a Professional agent can draft and send sequences. To start from a list you already have, like those 60 people, you need an Executive agent at $200 a month. If you already pay for Instantly, Apollo or Outreach, your agents can work with those too.
 
-On Omniscient, you add the 60 people to a [workflow](/product/workflows/). It sends the emails from your own mailbox, waits between each one, and can stop when someone replies or books a meeting. There's no limit on emails. Growth includes LinkedIn requests and messages from one sender, and more senders are $50 a month each.
+On Omniscient, you import the 60 people from a CSV file, or save them from LinkedIn with the extension, and add them to a [workflow](/product/workflows/). The first email goes out from your own mailbox, and a second one follows after the wait you set. With the default limit of 100 emails a day for a work mailbox, all 60 can go out on the same workday. The Runs tab then shows who's in the workflow, their current step and how many emails were answered:
 
-When someone writes back with a question, Otto can draft the answer for you to edit and send:
+![The Runs tab of an Omniscient workflow, with one email step sent 9 times and answered 3 times, and a list of people with their current step and next date](/assets/blog/product/workflow-runs.webp "Each person's step and the date of the next one")
+
+There's no monthly limit on emails, and this works on Starter. Growth includes LinkedIn requests and messages from one account, and more accounts are $50 a month each.
+
+When someone writes back with a question, Otto can draft the answer from the thread, the deal and your Knowledge. Here it gives the price for 80 more seats and answers a colleague's question about sign-on:
 
 ![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft from Otto. You edit it and press send.")
 
 ## How much do Day AI and Omniscient cost?
 
-With Day AI, you pay for the people who need an agent working for them, and everyone else is free. With Omniscient, you pay one price for the team, and add Otto for the people who'll use him.
+With Day AI, you pay for the people who need an agent working for them, and everyone else is free. With Omniscient, you pay one price for the team, and add Otto for the people who'll use it.
 
 Here's what that means for four people when only one of them sells:
 
@@ -225,10 +237,10 @@ Leads client projects | [+ Free teammate] | [+ Covered by the plan]
 Joins client calls | [+ Free teammate] | [+ Covered by the plan]
 Handles support emails | [+ Free teammate] | [+ Covered by the plan]
 Total | $60 | $89
-What it includes | Memory of everyone's meetings and five automated jobs | 1,000 new contacts, unlimited outreach emails, and call notes for the seller
+What it includes | Memory of everyone's meetings and five automated jobs | 1,000 new contacts, unlimited outreach emails from 3 inboxes, and call notes for the seller
 ```
 
-If you mainly want your team's conversations remembered, Day AI costs less and covers everyone's meetings. Omniscient makes more sense when you'd use the leads and outreach. If all four people want Otto, it comes to $149.
+If you mainly want your team's conversations remembered, Day AI costs less and covers everyone's meetings and email. Omniscient makes more sense when you'd use the leads and outreach. If all four people want Otto, it comes to $149.
 
 ```callout
 Prices are from each vendor's site, read in December 2026 for Day AI and January 2027 for Omniscient.
@@ -250,9 +262,9 @@ These are the most likely options:
 - **One Professional agent and three free teammates:** $60 a month, or $720 upfront for the year
 - **One Professional agent and three Turbo agents:** $132 a month
 - **One Executive agent and three free teammates:** $200 a month, and it can find people at companies you name
-- **Omniscient on Growth, with the AI agent for all four:** $149 a month, with lead lists, outreach and call notes for everyone
+- **Omniscient on Growth, with the AI agent for all four:** $149 a month, with lead lists, outreach and call notes for everyone, and 3 connected inboxes
 
-If the first option does everything you need, choose Day AI. If you also want new contacts, compare the $200 option with Omniscient at $149. Omniscient is $51 cheaper there, while Day AI's Executive agent is a good fit if you already know which companies you want to reach. To have it find brand-new companies, you'd need a Super agent at $800, and Omniscient costs far less than that.
+If the first option does everything you need, choose Day AI. If you also want new contacts, compare the $200 option with Omniscient at $149. Omniscient is $51 cheaper there, while Day AI's Executive agent is a good fit if you already know which companies you want to reach. To have it find brand-new companies, you'd need a Super agent at $800, and Omniscient finds them on its $19 plan, up to 100 contacts a month.
 
 Before you add Turbo agents to save money, check what you want them to do. They can't look after your deals, because pipeline work starts on Professional.
 
@@ -277,10 +289,11 @@ Feedback you gave your agents | [~ Write it down] | Tone and prices go in Knowle
 Then follow these steps:
 
 ```steps
-1. Connect your inbox: Add Gmail or Outlook and your calendar, and Omniscient starts building records from your real conversations.
+1. Connect your inbox: Add the Gmail or Outlook mailboxes you sell from and your calendar, and pick up to a year of history. Omniscient builds people and companies from those conversations.
 2. Ask for your data: Request an export of your people, organizations and opportunities from Day AI's team.
-3. Import the files: Omniscient finds duplicates and merges them. If a merge looks wrong, you can undo it.
+3. Import the files: Otto shows where each column goes before it starts. Duplicates are merged, and Undo import takes everything out if the result looks wrong.
 4. Fill in Knowledge: Add pricing, your playbook and product facts, so Otto can use them in answers and drafts.
+5. Rebuild your skills: Press New skill, and paste in the steps you wrote down for the jobs you use most.
 ```
 
 If you paid Day AI for the whole year, check your renewal date first. Moving close to it means you won't pay for both tools for long.
@@ -298,27 +311,27 @@ A good way to begin is with one Professional agent, adding your teammates for fr
 
 **Choose Omniscient if:**
 
-- You need new contacts from the first month
+- You need new contacts from the first month, and want to email them from the same tool
 - Most of your team talks to customers, and you don't want to pay for each login
 - You want to see the customer's exact words before a deal gets changed
 
 Here, the 14-day trial is a sensible start. Write to the best 20 people on your first list, and see how many reply before you pay.
 
-So the winner depends on where your customers come from. If they come to you, Day AI is the better value. If you go out and find them, Omniscient gives you more for the price.
+So the winner depends on where your customers come from. If they come to you, Day AI is the better value. If you go out and find them, Omniscient gives you more for the price, because the lead database and the outreach are both in the $69.
 
 To compare them on your own work, take three real deals and run them through both. For more reading first, see the [Day AI review](/blog/day-ai-review/), a list of [Day AI alternatives](/blog/day-ai-alternatives/) and the guide to [AI-native CRMs](/blog/ai-native-crm/). Good luck with your choice!
 
 ```faq
 Q: What is the main difference between Omniscient and Day AI?
-A: What you pay for. Day AI charges per agent, and teammates are free once you have a Professional agent. Omniscient has one price for the whole team, which covers new contacts and email outreach, and its AI agent is $20 a month for each person who uses it. Day AI gives each person their own agents, while Omniscient has one agent, Otto, for the whole team.
+A: What you pay for. Day AI charges per agent, and teammates are free once you have a Professional agent. Omniscient has one price for the whole team, which covers new contacts and email outreach, and its AI agent is $20 a month for each person who uses it. Day AI gives each person their own agents with jobs you design, while Omniscient has one agent, Otto, with ready skills for the whole team.
 Q: How much does Day AI cost compared to Omniscient?
 A: Day AI is $24 per agent a month on Turbo, $60 on Professional, $200 on Executive and $800 on Super, billed yearly. You need at least one Professional or Executive agent. Omniscient is $19 a month on Starter or $69 on Growth for the whole team, plus $20 for each person who uses the AI agent. Four people on Growth, all with the agent, pay $149.
 Q: Does Omniscient have a free trial?
-A: Yes. You can start with the CRM, the Chrome extension and 25 contacts without a card. When you connect an inbox, you add a card and a 14-day free trial begins. To get the most from it, describe one type of buyer, and check whether the people on the list are ones you'd want to meet.
+A: Yes. You can start with the CRM, the Chrome extension and 25 contacts without a card. When you connect an inbox, you add a card and a 14-day free trial begins. To get the most from it, describe one type of buyer, mark the first 8 people as a good fit or not, and check whether the full list holds people you'd want to meet.
 Q: Can you move your data from Day AI to Omniscient?
-A: Yes. Ask Day AI's team to export your people, organizations and opportunities, then import the files. Omniscient merges duplicates for you. Your agents' skills and feedback may not be in the export, so make a list of the ones you want to rebuild.
+A: Yes. Ask Day AI's team to export your people, organizations and opportunities, then import the files. Omniscient matches the columns and merges duplicates for you. Your agents' skills and feedback may not be in the export, so make a list of the ones you want to rebuild.
 Q: Which AI CRM includes lead finding?
-A: Omniscient includes it on both plans, with 100 new contacts a month on Starter and 1,000 on Growth. Day AI finds contacts at companies you name from Executive, at $200 per agent, and finds brand-new companies on Super.
+A: Omniscient includes a lead list on every plan, with 25 new contacts in total on Free, 100 a month on Starter and 1,000 on Growth, each with a verified work email. Searching in your own words for other buyers is part of the AI add-on. Day AI finds contacts at companies you name from Executive, at $200 per agent, and finds brand-new companies on Super.
 ```
 
 ```cta

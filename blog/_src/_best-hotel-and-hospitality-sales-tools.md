@@ -86,38 +86,63 @@ It belongs on the list of any hotel with a ballroom or several meeting rooms. A 
 ### 2. Omniscient
 
 - **Best for:** Hotel sales teams that want to reach companies nearby before those companies start looking
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the whole sales office, with 1 inbox connected. Growth is $69 and connects 3, plus LinkedIn. Each person who uses the AI agent is another $20 a month
 
-[Omniscient](/) is an agentic CRM for selling to other businesses. You describe the people you'd like to meet, and its AI agent, Otto, finds them and helps you start the conversation.
+[Omniscient](/) is an agentic CRM for selling to other businesses. You describe the people you'd like to meet, and its AI agent, Otto, finds them, drafts the first email and keeps notes on what they ask for. For a hotel, that means company travel, meetings and training groups from businesses within a short drive. It doesn't manage rooms or events, so you'd use it beside your sales and catering system.
 
-Planner networks are full of people comparing five hotels. Your own outreach reaches people who may not be comparing yet. You could look for office managers, executive assistants and HR leaders at companies with 50 to 1,000 staff within your city, then invite them to see the meeting rooms over lunch. Companies that are hiring quickly are worth a look too, since new staff often mean training days and visits.
+#### Listing the companies within a short drive
 
-Once people reply, each account keeps its own record: who books, which months they travel, the rate you agreed and what they said about breakfast. The next time they write, anyone on the team can answer as if they'd known them for years.
+Planner networks are full of people comparing five hotels. Your own outreach reaches people who may not be comparing yet. Ask Otto for "office managers and executive assistants at companies with 50 to 1,000 employees in Columbus, Ohio", then run a second search for "HR and training managers" at companies of the same size. Otto shows 8 people to check each time, and leaves out accounts you already have.
 
-![An email reply drafted by Otto in Omniscient, ready to open in Gmail](/assets/blog/product/otto-email-draft.webp "Otto drafts a reply from what's already been said, and you decide whether to send it")
+On Growth, you can also search for companies that are hiring quickly or opening a new office. New staff often mean training days and visits, and each result links to the job post behind it.
 
-Here are Omniscient's main features:
+#### Inviting them for a date you need to fill
 
-- **People search:** by title, company size, industry and city, across more than 800 million professionals
-- **New contacts each month:** 1,000 on Growth or 100 on Starter, then $30 for another 1,000
-- **Email sequences:** from your own Gmail or Outlook, stopping when someone replies
-- **Custom fields:** negotiated rates, usual dates, room nights and dietary notes
-- **Hiring signals:** see which local companies are growing
-- **Meeting notes:** from Google Meet, Zoom and Teams transcripts
+Say you have a quiet second week of February. Save 120 people to a list and add them to a workflow. The first email mentions the dates and offers a tour with lunch, and a second one goes out 4 days later to anyone who hasn't replied. From one Google or Microsoft work mailbox, the limit is 100 emails a day by default. Your first emails to 120 people would take two weekdays from an established address, and longer from a new one, which starts at 20 a day.
+
+![An email step open in an Omniscient workflow, with a first name field in the message and a box for asking Otto to change the text](/assets/blog/product/workflow-email-step.webp "The guest's first name comes from the record, and you can ask Otto to shorten or reword the email")
+
+#### A pipeline that follows an inquiry to a contract
+
+Omniscient has no hotel setup, so rename the stages yourself: Inquiry, Tour, Proposal, Tentative and Definite. Add fields to the deal for Arrival date, Room nights, Meeting room and Group size. On the company, add Negotiated rate and Usual months.
+
+With those in place, a saved view can show "Tentative groups arriving in February", with the total value at the top of each column. Change the layout to Calendar to see the same deals by date.
+
+![The Display menu in Omniscient with Table, Kanban, Calendar and List layouts and tick boxes for fields such as Stage, Amount, Close date and Owner](/assets/blog/product/display-menu.webp "Switch the same groups between a board, a table and a calendar")
+
+#### Answering a repeat booker with their details in front of you
+
+Every email from the account sits on its record: who books, the rate you agreed and the request for an early breakfast. When an office manager writes "Can we do the same as last spring, but for 25 people?", ask Otto to draft a reply. It uses the past thread and the rate in your Knowledge, which is where your team keeps prices and policies. You edit the draft, then send it.
+
+![An email reply drafted by Otto in Omniscient with a price and an answer to a second question, and an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "Otto drafts a reply from what has already been said, and you decide whether to send it")
+
+Here are Omniscient's main features for a hotel sales team, with the plan each starts on:
+
+- **One lead list (every plan):** describe your best local account once, and matching people near the hotel keep arriving
+- **Typed people searches (AI add-on):** a list for each group or season, by title, company size, industry and city
+- **New contacts (Starter):** 100 each month, or 1,000 on Growth, then $30 for another 1,000
+- **Email sequences (Starter):** from your own Gmail or Outlook, stopping when someone replies or books a meeting
+- **Inquiry forms (Starter):** a form for your meetings page that creates the person and company, and emails the manager whose turn it is
+- **Custom fields (free):** negotiated rates, usual dates, room nights and dietary notes
+- **Website visitors (Growth):** companies that looked at your meetings page, with the number of visits
+- **Hiring and new office signals (Growth with the AI add-on):** local companies that are growing
+- **Call notes (AI add-on):** from Google Meet, Zoom and Teams transcripts, or a recording you upload
 
 **Pros**
 
 - **You choose who hears from you:** Go after the companies and dates that suit your hotel.
-- **Good for repeat accounts:** Company travel is won once and looked after for years.
+- **Good for repeat accounts:** The agreed rate and last year's requests are on the record when the next booking comes in.
+- **Inquiries reach a person quickly:** A form can take turns between two sales managers, and the owner gets an email at once.
 - **Low cost for a small team:** Two people pay $109 a month on Growth, with the AI agent for both.
 
 **Cons**
 
 - **It doesn't know your rooms:** There are no room blocks or function diary, so keep your sales and catering system for those.
 - **No banquet event orders or deposits:** Event details belong in a tool like Event Temple or Tripleseat.
+- **Details are entered twice:** A group you win here has to be added to your events system as well, because the two don't share bookings.
 - **Less useful for weddings:** Couples find you through search, directories and friends.
 
-Choose it to build your company and group accounts, next to the system that runs your events. If nearly all your business comes from weddings, begin with Tripleseat or Perfect Venue.
+Choose it to build your company and group accounts, next to the system that runs your events. If nearly all your business comes from weddings, begin with Tripleseat or Perfect Venue. If planners looking for hotels already send you most of your groups, Cvent is the place to improve first.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-hotel-and-hospitality-sales-tools&start=crm
@@ -505,9 +530,9 @@ A first message can be short:
 
 > Hi Marcus, we're the hotel across from the convention center, about ten minutes from your office. We have a bright room for 40 free from February 9 to 12, with bedrooms upstairs. Do you have a team meeting or training coming up? I'd be glad to show you around over lunch.
 
-Keep every reply on a board, so you can see which ones need you today.
+Keep every reply on a board, so you can see which ones need you today. In Omniscient, each inquiry is a card with the company, the value, a date and an owner. You drag it to the next stage as the group moves from a tour to a signed contract, and the total at the top of each column updates.
 
-![A sales board in Omniscient with deals in columns from Lead to Proposal](/assets/blog/product/pipeline-board.webp "Rename the columns to suit your hotel, such as Inquiry, Tour, Proposal and Contract")
+![A sales board in Omniscient with deals in Lead, Discovery, Demo and Proposal columns, each column with its total value](/assets/blog/product/pipeline-board.webp "Rename the columns to suit your hotel, such as Inquiry, Tour, Proposal and Contract")
 
 ### Quote the full price
 
@@ -516,12 +541,12 @@ In the US, a federal rule covers prices for hotel rooms and other short stays. I
 ## Which hotel sales tools should you choose?
 
 - **You have plenty of meeting space:** Cvent and HopSkip for requests, with Event Temple to manage them.
-- **You'd like more local company business:** [Omniscient](/) for outreach, plus Engine for weeknight crews.
+- **You'd like more local company business:** [Omniscient](/) to find and email office managers and HR leaders nearby, plus Engine for weeknight crews.
 - **You're known for weddings and dining:** Tripleseat, or Perfect Venue if you're small.
 - **You run many hotels:** Thynk, with Knowland for market data.
 - **Requests arrive and don't turn into bookings:** Proposales for better offers, or Canary for faster answers.
 - **You host lots of small meetings:** MeetingPackage or GroupSync.
-- **You sell to hotels:** Lodging Econometrics for projects, and Omniscient for contacts and follow-up.
+- **You sell to hotels:** Lodging Econometrics for projects, and Omniscient to find the owner or general manager and follow up.
 
 A happy starting set for most independents is one source of requests, one way to reach out, and one place to manage events. You can add the rest as the calendar fills.
 

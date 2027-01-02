@@ -147,9 +147,19 @@ A simple list is enough to begin. These habits will keep it accurate and useful.
 
 **Record deals as they happen.** Numbers filled in from memory at the end of the week tend to have gaps. If updates keep slipping, a CRM can take over part of the work. A CRM is software that keeps your customers and deals in one place.
 
-[Omniscient](/) is one option, an agentic CRM for B2B teams. Emails and [meetings](/product/meetings/) land on the right deal, and the pipeline board shows the total value of each stage. It does two more things: it suggests a new stage or amount based on what the customer said on a call, and you can [ask it questions](/product/ask-ai/) such as "which deals did we lose on price last quarter?"
+[Omniscient](/) is one option, an agentic CRM for B2B teams. For the water cooler company, it would cover the numbers above like this:
 
-![The pipeline board in Omniscient with deals in each stage and their values](/assets/blog/product/pipeline-board.webp "The pipeline board in Omniscient, with the total value above each stage")
+- **Pipeline value (5):** The board adds up the deals in each stage. Each stage also has a win chance, so ten open deals of $6,000 at 40% show a weighted $24,000 next to the full $60,000.
+- **Coverage and target (4 and 6):** You enter the $100,000 target by rep or team, for the month or the quarter, and the forecast shows what's likely to close against it.
+- **Win rate (10):** Deals keep their Won or Lost stage and their close date. Add a field called Lost reason by hand, and each loss gets the sentence you need for "why".
+
+![The pipeline board in Omniscient with the number of deals and the total value above each stage, such as 2 deals and $172,000 in Discovery](/assets/blog/product/pipeline-board.webp "The number of deals and their total value, above each stage")
+
+The fields also stay current with less typing. Emails and [meetings](/product/meetings/) from a connected inbox land on the deal, and when a customer says on a call, "Let's make it eight coolers," the AI agent suggests a new amount for you to accept. You can then [ask for a figure](/product/ask-ai/) instead of building a report: "What was our win rate by lead source last quarter?" or "Which deals did we lose on price?"
+
+![The Display menu on the Opportunities table in Omniscient with table, kanban, calendar and list layouts, a Group by setting and fields such as Win chance and Weighted](/assets/blog/product/display-menu.webp "Win chance and Weighted are fields you can switch on in the deals table")
+
+The board and your own fields are free. The forecast, targets and email sync start at $19 a month for the whole team, and the AI agent is $20 a month for each person who uses it.
 
 If you only have a handful of deals, a spreadsheet does the job at no extra cost. Consider switching when updating it takes time away from customers, or when two people keep different versions.
 

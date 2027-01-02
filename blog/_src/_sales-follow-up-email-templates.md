@@ -248,9 +248,19 @@ A template helps you write the email. You also need a way to remember in January
 
 A calendar or a spreadsheet can do this well. Before you finish work on any open deal, give it a next date and a short note on what to say.
 
-If you'd like software to help, [Omniscient](/product/email-sync/) is an agentic CRM that brings the emails waiting for your answer to the top. Its agent, Otto, drafts a follow-up from the history you have with that customer, and you edit it and send it from your own inbox. Your team can also save its [own templates](/product/workflows/) and set a follow-up to go out if a quote gets no reply in, say, three days. Omniscient starts at [$19 a month for the whole team](/pricing/), and Otto is $20 more for each person who uses it, so a calendar reminder may be all you need if you only have a few open deals.
+If you'd like software to help, [Omniscient](/product/email-sync/) is an agentic CRM that covers three of the situations above.
 
-![An Omniscient workflow that starts when a deal moves to Proposal, waits three days, then alerts the owner if they replied or sends a reply in the same thread if they did not](/assets/blog/product/workflow.webp "A workflow that follows up on a proposal after three days without a reply")
+**Someone is waiting for you.** Threads that need your answer are marked "Needs reply". Each weekday, a morning email lists today's meetings, the emails to answer and the deals that need attention, so Rob's question about service visits is in front of you at the start of the day:
+
+![The morning email from Omniscient with the heading Today: 2 meetings, 3 emails to answer, followed by the meetings and the emails waiting for a reply](/assets/blog/product/morning-digest.webp "The morning email names the people waiting for an answer")
+
+**You're waiting for them.** Save number 7 as one of your [own templates](/product/workflows/) and build a workflow: when a deal moves to Proposal, wait three days, check for a reply, and send the email in the same thread only if there isn't one. If Rob answered, you get a notification instead.
+
+![A workflow in Omniscient that starts when a deal moves to Proposal, waits 3 days, then notifies the owner if they replied or sends an email in the same thread if they did not](/assets/blog/product/workflow.webp "The workflow checks for a reply before it follows up on the quote")
+
+**They asked for later.** Ask the built-in agent, Otto, "Who told us to come back in January?" It reads past emails and call notes, and you get Claire's sentence about the new budget with the date she wrote it. Otto can then draft number 13 from that history, and you edit it before it goes out.
+
+Email sync and workflows start at [$19 a month for the whole team](/pricing/), with one inbox. Otto is $20 more for each person who uses it, so a calendar reminder may be all you need if you only have a few open deals.
 
 Write numbers 14 and 15 yourself, though. An apology or a thank-you means more when it's clearly personal.
 

@@ -13,7 +13,7 @@ summary: "11 CRMs with a free plan that doesn't expire, the limit you'll hit fir
 
 A free CRM can be enough to run a small sales team, as long as you know where its limits are. Each one stops somewhere, whether that's the number of users, the number of contacts or a feature that's kept for paying customers.
 
-This list covers the 11 best free CRMs, and all of them have a free plan that doesn't expire. Omniscient isn't in the ranking, because its free version stops at 25 contacts and doesn't connect to your inbox.
+This list covers the 11 best free CRMs, and all of them have a free plan that doesn't expire. Omniscient isn't in the ranking, because its free version stops at 25 contacts and doesn't connect to your inbox. You'll find it near the end, in the part about when paying makes sense.
 
 For each CRM, you'll see what's included, which limit you're likely to reach first and what the next plan costs. That way, you can choose one you won't have to replace a few months from now.
 
@@ -440,37 +440,46 @@ A free CRM does a good job of storing the customers you already have. It usually
 
 To decide whether you need more, count the hours you spend each week copying emails, updating deals and looking for people to contact. If that time adds up every week, a paid tool may be worth more to you than it costs.
 
-[Omniscient](/) is one to consider if you need more business customers. Starter costs $19 a month for the whole team and comes with 100 new contacts a month, each with a verified work email. You describe who you want to sell to and get a list. Otto, its AI agent, can write to those people from your address and keep your records updated, for $20 a month for each person who uses it.
+[Omniscient](/) is one to consider if you need more business customers. It's an agentic CRM, so an AI agent called Otto does part of the work, such as drafting emails and writing up your calls. Starter costs $19 a month for the whole team, and Otto is $20 more for each person who uses it.
 
-Otto also goes through your calls and suggests updates to your deals, like this:
+### What the free version covers
 
-![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
+The free version has more of the CRM than its small contact limit suggests. You get companies, people and deals, several pipelines, custom fields, up to 50 custom objects, saved views, imports and exports. It stops at 25 contacts with a verified email, and email sync, outreach and the forecast need a paid plan.
 
-The Chrome extension helps when you find someone yourself. Open their LinkedIn profile, press save, and their work email is looked up for you.
+It can also find those 25 people for you. You describe your ideal customer by job title, industry, company size and place, and people who fit arrive on a lead list with verified work emails. You add the ones you want.
 
-![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "One click to save the person you're looking at")
+The Chrome extension is included too. Open the LinkedIn profile of someone you'd like to sell to, choose a stage and a list, add a note and press Save to Omniscient. It looks up their work email, and your deals and notes for that person appear beside the profile next time.
 
-Here are Omniscient's main features:
+![A LinkedIn profile next to the Omniscient panel, with a stage, a list and a note filled in above the Save to Omniscient button](/assets/blog/product/extension-save-profile.webp "Saving someone from LinkedIn is part of the free version")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+### What changes when you pay
 
-It does have limits to weigh up. The free version stops at 25 contacts, there's no phone dialer, and Growth connects up to 3 inboxes. Four people pay $149 a month on Growth with the AI agent for everyone, and only Apollo costs more in the chart above. If you have 30 customers and plenty of work, one of the free plans above will serve you well.
+**The lead list keeps going.** Starter brings 100 new contacts a month, each with a verified work email, and Growth brings 1,000. Say you sell cleaning services to offices. Your list would follow office managers at companies with 50 to 300 people in Denver, and new ones arrive each month.
+
+**You can search for anyone else.** With the AI add-on, you type a request to Otto, check the first 8 people, and choose a list of 25 to 500.
+
+![A lead list in Omniscient for heads of operations at Midwest logistics companies, with 48 found and a button to save six](/assets/blog/product/otto-find-leads.webp "A typed search with the AI add-on, answered with names, titles and companies")
+
+**Your emails file themselves.** Connect one Gmail or Outlook inbox, and up to a year of past messages goes onto the right people and companies. New mail arrives every few minutes, so you stop copying emails by hand.
+
+**Follow-ups go out on time.** You write an email and two follow-ups, and they're sent from your own address. They stop when the person replies.
+
+**Deals need less typing.** With the AI add-on, Otto writes notes after a call from the Google Meet, Zoom or Teams transcript and suggests what to change. In the deal below, the buyer moved the date, so the suggestion is December 18 in place of December 22. You press the check mark to save it.
+
+![A deal in Omniscient with a close date of December 22 and a suggestion to change it to December 18, plus a suggested next step](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
+
+To check if that's worth it for you, take the hours from your count above. If copying emails and updating deals takes one person three hours a week, $39 a month for Starter with Otto comes to about $3 for each of those hours.
+
+Here are Omniscient's main features, with what you need for each:
+
+- **CRM, Chrome extension and one lead list (free):** 25 contacts in total, with your own stages and fields
+- **Email and calendar sync (Starter):** 1 inbox for the team, or 3 on Growth
+- **Email outreach (Starter):** unlimited emails, with follow-ups and up to three versions to compare
+- **Forecast and targets (Starter):** by person or team, each month or quarter
+- **LinkedIn steps, website visitors and hiring signals (Growth):** $69 a month for the whole team, with 1,000 contacts
+- **Typed lead searches, call notes, drafts and deal suggestions (AI add-on):** $20 a month for each person who uses Otto
+
+It does have limits to weigh up. The free version is too small to run a business on, there's no phone dialer, and it's a newer product with fewer reviews than HubSpot or Zoho. Four people pay $149 a month on Growth with the AI agent for everyone, and only Apollo costs more in the chart above. Without the AI agent, four people pay $19 on Starter, which is less than any bar in that chart. If you have 30 customers and plenty of work, one of the free plans above will serve you well.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-free-crm&start=crm
@@ -498,9 +507,9 @@ A: No, Google doesn't have its own CRM. You can connect a free one such as HubSp
 Q: What is the catch with a free CRM?
 A: The limits. Most free CRMs cap your users, contacts or emails, and leave out automated follow-up. When you go over the user limit, you usually pay for every person on the team.
 Q: Does Omniscient have a free plan?
-A: There's a small one. You can use the CRM and the Chrome extension with 25 contacts, and you don't need a card. To connect your inbox, you add a card and get 14 days free. After that, Starter is $19 a month for the whole team and Growth is $69.
+A: There's a small one. You can use the CRM, the Chrome extension and one lead list for your ideal customer with 25 contacts in total, and you don't need a card. To connect your inbox, you add a card and get 14 days free. After that, Starter is $19 a month for the whole team with 1 inbox and 100 new contacts a month, and Growth is $69 with 3 inboxes and 1,000.
 ```
 
 ```cta
-Looking for new customers too? Start free in Omniscient with your first 25 contacts.
+Looking for new customers too? Describe your ideal customer in Omniscient and get your first 25 contacts free, with no card.
 ```

@@ -194,27 +194,40 @@ n8n makes the most sense when you're connecting tools that have no direct link, 
 
 ### What Omniscient covers without n8n
 
-[Omniscient](/) is an agentic CRM that handles some of these jobs itself. It saves emails and meetings to the right record, and its own [workflows](/product/workflows/) can assign new leads, send follow-ups and alert the owner in Slack. A website form can also feed leads straight into the CRM.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It stores your people, companies and deals, runs outreach, and has an AI agent called Otto. Several of the workflows in this guide are built into it, so you'd only need n8n for the steps that reach into other systems.
 
-For everything else, there's an [API with webhooks](/developers/), which works with the HTTP Request and Webhook nodes as described above. There's no ready-made n8n node for it, so HubSpot or Pipedrive will be quicker to connect if you'd like to build without touching an API.
+#### The website form, without the three nodes
 
-![A follow-up workflow in Omniscient that waits, checks for a reply and then drafts the next email](/assets/blog/product/workflow.webp "A follow-up workflow built inside Omniscient")
+Take the sauna builder's inquiry form. In Omniscient, you make a form with Work email, Name, Company and "How can we help?", then embed it on your site. Each submission creates the person and the company, and your source and UTM tags are saved with them. If you want the six people to share the work, set the owners to "Take turns", or to "Fewest open opportunities". The new owner gets an email with the person's name and the form they filled in.
 
-If you find people on LinkedIn, the Chrome extension can save them and add them to a workflow in the same step.
+![Lead capture settings in Omniscient with owners taking turns, a website demo request form, and a webhook address that other tools send leads to](/assets/blog/product/lead-capture.webp "Forms and incoming webhook addresses are on one page, above the same owner rules")
 
-![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "Adding someone to a workflow from their profile")
+You can also keep the form you have. Typeform, Tally, Jotform and Webflow connect to lead capture directly. Anything else can post JSON, a simple text format for data, to a webhook address that Omniscient gives you. In n8n, that means the last node is an HTTP Request that sends the tidied name and email to that address.
 
-Here are Omniscient's main features:
+#### The follow-up and the alert
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+[Workflows](/product/workflows/) are Omniscient's own automations. The one below starts when a deal moves to Proposal and waits 3 days. If the buyer replied, it notifies the owner in the app. If they didn't, it sends an email in the same thread. Triggers can also be a booked meeting, a changed field or a schedule, and one workflow can have up to 50 steps.
+
+![A workflow in Omniscient that starts when an opportunity moves to Proposal, waits 3 days, then notifies the owner if there was a reply or sends an email if there wasn't](/assets/blog/product/workflow.webp "The quote follow-up as one workflow, with the reply check built in")
+
+#### Where n8n still helps
+
+Use n8n when a won deal has to reach a system Omniscient doesn't connect to, such as the workshop's own planning software. In Omniscient, add a webhook, paste the Production URL of your n8n Webhook node, and pick the events. `opportunity.closed` is the one for a finished deal. n8n then receives it and passes on the size and delivery date.
+
+![The New webhook window in Omniscient, with an address field and events such as contact.created, opportunity.stage_changed, opportunity.closed and meeting.booked](/assets/blog/product/new-webhook.webp "Paste the n8n address here and choose which changes it should hear about")
+
+To write data into Omniscient, call its [REST API](/developers/) from the HTTP Request node with your API key. It accepts 600 requests a minute per key, and each key can have up to 10 webhooks. There's no ready-made n8n node, so HubSpot or Pipedrive will be quicker if you'd like to build without reading API documentation.
+
+Here's what each job needs in Omniscient:
+
+- **Website forms (Starter):** hosted or embedded, with the source saved and an owner assigned
+- **Workflows (Starter):** emails, waits, branches, field updates and Slack alerts
+- **API and webhooks (Starter):** events for new people, stage changes, closed deals and booked meetings
+- **Connected apps (Starter):** about 100, including Slack, Google Sheets and QuickBooks, each usable as a "Send to app" step
+- **AI step in a workflow (AI add-on):** takes 10 of the 1,000 monthly credits each time it runs
+- **LinkedIn steps (Growth):** connection requests and messages in the same workflow as your emails
+
+Starter is $19 a month for the whole team with 1 connected inbox, Growth is $69 with 3, and the AI add-on is $20 for each person who uses it. Connected apps send and look things up when asked, so a two-way sync with your accounting system is still a job for n8n or a developer.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=n8n-crm&start=crm
@@ -240,5 +253,5 @@ A: Not if your CRM has a node. For the HTTP Request node, it helps if you or a c
 ```
 
 ```cta
-Would you rather have follow-ups that are already built? Connect your email and see.
+Would you rather have the form, the owner and the follow-up already built? Try Omniscient free.
 ```

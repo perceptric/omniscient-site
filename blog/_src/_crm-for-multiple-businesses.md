@@ -66,7 +66,7 @@ Prices and features come from each company's own website and help pages, read in
 Tool | Domain | How to split your businesses | Good for | Price for 7 people
 Attio | attio.com | A field, or a linked table on Pro | Shared customers | [$250/month](https://attio.com/pricing)
 Pipedrive | pipedrive.com | A pipeline each | Clear sales steps | [See Pipedrive](https://www.pipedrive.com/en/pricing)
-Omniscient | tryomniscient.com | A field and a pipeline | One view of a customer | [$209/month](/pricing/)
+Omniscient | tryomniscient.com | A pipeline each and a Business field | Selling to shared customers | [$209/month](/pricing/)
 Clarify | clarify.ai | A workspace each | Larger teams on a small budget | [$40/month](https://www.clarify.ai/pricing)
 Odoo | odoo.com | A company each, on Custom | CRM plus accounting and stock | [$427/month](https://www.odoo.com/pricing)
 monday CRM | monday.com | A workspace each, from Standard | Sales plus projects | [$170/month for 10 seats](https://mondaycrm.ai/pricing)
@@ -155,55 +155,72 @@ Choose Pipedrive if your businesses sell in clear steps and you may need to keep
 
 ### 3. Omniscient
 
-- **Best for:** B2B owners who want to sell more to the customers they already have
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Owners whose companies sell to other businesses and share customers
+- **Pricing:** [From $19 a month](/pricing/) for everyone in the account, with 1 connected inbox. Growth is $69 with 3, which suits two or three companies better. Add $20 a month for anyone who uses the AI agent
 
-[Omniscient](/) is an agentic CRM for B2B teams. It covers the sale from finding leads to closing deals, and its AI agent, Otto, does much of the routine work.
+[Omniscient](/) is an agentic CRM for B2B companies, which are ones that sell to other businesses. It holds customers, conversations and deals for the whole team. Its AI agent, Otto, can search all of it, write call notes and find new people to contact.
 
-For an owner with several companies, the main benefit is the shared history. Every inbox you connect feeds the same customer page. Before you call a packaging client, you might see that they emailed the print shop on Tuesday and are still waiting for a reply.
+Several companies can share one account when the same people run them. Here's how the print shop and the packaging company from the start of this guide could be set up.
 
-You separate the companies with a field and a pipeline for each. On Growth, you can send from up to 3 inboxes, so three businesses can each write from their own address. Roles and field permissions come with both plans, which helps if staff in one company shouldn't see every detail.
+#### Give each company its own pipeline
 
-You can also ask Otto questions across all of it, such as "Which print customers have never bought packaging?" It can tell you which deals need attention this week, too:
+You can have as many pipelines as you need, and each has its own stages. A print job might move through Inquiry, Quote sent, Proof approved and Printed. A packaging order takes longer, so it could have Sample sent and Trial run in the middle.
+
+Every stage has a win chance, which is how likely a deal there is to close. Set 60% for Sample sent, and a $10,000 packaging order in that stage counts as $6,000 when you add up expected sales.
+
+![The Stages panel in Omniscient for a pipeline called New business, with a name and a win chance for each stage from Lead to Lost](/assets/blog/product/edit-stages.webp "Each pipeline has its own stages and win chances")
+
+#### Mark who buys from which company
+
+Open Settings, then Data model, then Companies, and press New field. Choose multi-select, call it "Business" and add one option for each company. A bakery that buys labels and boxes gets both.
+
+![The list of fields on Companies in Omniscient's data model settings, with a New field button and types such as select, currency and date](/assets/blog/product/company-fields.webp "Add a Business field here, next to the ones already on a company")
+
+Then filter Companies by that field and save the result as a view. Save one called "Print customers", one called "Packaging customers" and one for customers with both ticked. Your team can share the views, so nobody has to rebuild them.
+
+#### See a shared customer's whole history
+
+A customer of two companies still has one page. Say the bakery emails the print shop about a late label order, and you're due to call them about boxes that afternoon. Both conversations are on the same timeline if both inboxes are connected, so you'd see the late order before you pick up the phone.
+
+Open deals from either pipeline are on that page too, with the people you know there and the next meeting:
+
+![The Brightline Freight page open beside the company list in Omniscient, with a $96,000 deal in Negotiation, a next meeting, two people and tabs for emails, meetings, notes and files](/assets/blog/product/record-side-panel.webp "One customer's deals, people and meetings on one page")
+
+#### Ask a question that covers both companies
+
+With the AI add-on, you can ask Otto in plain words. "Which print customers have never bought packaging?" gives you people to call about boxes. "What did we promise the bakery in November?" comes back with the email or note it was found in.
+
+On a Monday, you could ask which deals need attention before you decide which company gets your morning:
 
 ![Otto answering a question about deals across the pipeline](/assets/blog/product/otto-deals-this-week.webp "Three deals that close soon, and what each one is waiting on")
 
-The Chrome extension is useful when you can't place someone. Open their LinkedIn profile, and their record appears beside it with your past emails and deals:
+Here are Omniscient's main features for someone who runs more than one company:
 
-![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "Your history with someone, beside their profile")
-
-Here are Omniscient's main features:
-
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Website visitors:** see which companies are looking at your site
+- **Pipelines and custom fields (every plan):** a board for each company, and a Business field on every customer
+- **Saved views (every plan):** a table, board or calendar for one company, with up to 30 filters
+- **Merging duplicates (every plan):** useful when the same customer was on two of your old lists
+- **Lead list (every plan):** new people who match one description of your ideal customer
+- **Email and calendar sync (Starter):** 1 inbox, or 3 on Growth, with up to a year of history
+- **Roles and field permissions (Starter):** limit what staff in one company can see or change
+- **Outreach (Starter):** emails and follow-ups that stop when someone replies
+- **WhatsApp Business (Starter):** [one number for the account](/product/whatsapp/), with chats on the customer's page
+- **More lead searches (AI add-on):** a different kind of buyer for each of your companies
+- **Call notes and deal updates (AI add-on):** from Google Meet, Zoom and Teams
 
 **Pros**
 
-- **One history per customer:** Emails to any of your connected business addresses are on the same page.
-- **New leads for each company:** You can describe a different buyer for each business and build a separate list.
-- **Duplicates are merged:** This saves cleanup when you combine customer lists from several companies.
+- **A customer is saved once:** Their labels, boxes, emails and meetings are on one page.
+- **A new company needs no upgrade:** Another pipeline and another option in the Business field are enough to start.
+- **No fee per person:** All seven people can log in on the same plan price, and you add Otto only for those who'll use it.
 
 **Cons**
 
-- **The AI agent is charged per person:** If everyone uses Otto, seven people pay $209 a month on Growth, which is twice the price of Less Annoying CRM.
-- **Every account needs its own plan:** If you give a partner's company a separate account, it pays for a plan of its own.
-- **B2B only:** It's designed for selling to other businesses, so it won't suit a company that serves the public.
+- **Three connected inboxes at most:** That's one each for three companies, or both companies and your own. Messages to the other people on your team won't be synced.
+- **Separate accounts each need a plan:** If the catering business stays apart because of its partner, it pays for its own.
+- **One lead list without the add-on:** Print and packaging buyers are different people, so you'd need Otto to search for both.
+- **Business customers only:** The catering company would be a poor fit if it mostly serves weddings and families.
 
-Omniscient fits owners whose companies sell to other businesses, share customers and are run by the same people. The $209 for seven people covers call notes, answers from Otto and 1,000 new contacts a month, and it's $41 less than Attio Plus. If you mainly need a few simple boards, Less Annoying CRM costs far less.
+Omniscient suits an owner who wants to sell a second company's services to the first one's customers. With Otto for all seven people, Growth is $209 a month, which is $41 less than Attio Plus and about twice the price of Less Annoying CRM. If only you and one manager use Otto, it's $109. For a few simple boards and nothing else, Less Annoying CRM is the better buy.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-for-multiple-businesses&start=crm
@@ -559,9 +576,9 @@ Most mix-ups happen when you're moving quickly between companies. A few habits h
 - **Group your work by company.** Doing print in the morning and packaging after lunch means less switching.
 - **Look at one board at a time.** Save a view for each business, so you only see the deals that belong to it.
 
-A board like this one is hard to read with three companies on it, so filter it down to one:
+A board with deals from three companies is hard to read. In Omniscient, each pipeline opens as its own board, so you'd switch from print to packaging with the menu at the top left. This one shows a single pipeline:
 
-![Deals on a board in Omniscient, moving through stages](/assets/blog/product/pipeline-board.webp "Deals on a board, from lead to proposal")
+![One pipeline on a board in Omniscient, with deal cards in columns by stage](/assets/blog/product/pipeline-board.webp "One pipeline at a time, with its deals by stage")
 
 ## What if you run a startup studio?
 
@@ -573,7 +590,7 @@ If the idea is still active on that date, move it to its own account before inve
 
 - **Your companies share customers:** Attio
 - **You need to hide one company's deals from another team:** Pipedrive on Premium, or Nutshell on Business
-- **You sell to businesses and want each customer's full history in one place:** Omniscient
+- **Your companies sell to other businesses, and you'd like to offer one company's services to another's customers:** Omniscient
 - **You have a big team and a small budget:** Clarify
 - **You want invoices and stock for every company too:** Odoo
 - **You need to manage the work after the sale:** monday CRM
@@ -605,5 +622,5 @@ A: Your CRM can do it, but check the law first. A customer who gave their detail
 ```
 
 ```cta
-See everything a customer has said to any of your businesses. Start free in Omniscient with the CRM and 25 contacts.
+Give each of your companies its own pipeline and keep shared customers on one page. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -177,15 +177,23 @@ Any CRM (customer relationship management software) can store a close date. Thes
 |---|---|---|
 | [HubSpot](https://knowledge.hubspot.com/reports/create-sales-reports-in-the-sales-analytics-suite) | A deal push rate report, plus ready views for stalled deals and close dates in the past | Counting slips by person, team or stage |
 | [Pipedrive](https://support.pipedrive.com/en/article/the-rotting-feature) | You set a number of idle days per stage, and the deal turns red on the board | A simple reminder everyone sees |
-| [Omniscient](/product/agentic-crm/) | Reads calls and emails and suggests a new close date or next step, with the buyer's words beside it | Catching a change when the buyer mentions it |
+| [Omniscient](/product/agentic-crm/) | Reads calls and emails, suggests a new close date with the buyer's words beside it, and keeps a history of each date change | Catching a change when the buyer mentions it |
 
 **HubSpot** is the strongest of the three for measuring slippage. Its deal push rate report shows how many deals had their close date changed, by owner, team or stage. You need a Sales Hub subscription (Starter, Professional or Enterprise) to use it. The report counts the changes, so you'll still need to ask people for the reasons.
 
 **Pipedrive** helps you notice deals that have gone still. You choose how many days without activity is too long for each stage, and deals past that limit show in red on the board. You switch it on from the pipeline view, one stage at a time. It tracks inactivity, though, so a busy deal with an unrealistic date won't turn red.
 
-**Omniscient** works from what buyers say. If someone mentions on a call that the order "might be after the holidays", its agent, Otto, suggests a new close date and shows the sentence it came from. You can also ask questions such as "which deals closing this month haven't replied in two weeks?" These features come with [the AI add-on](/pricing/), at $20 a month for each person who uses it, on top of a plan from $19 for the whole team. It doesn't list a ready-made slippage report, so choose HubSpot if you want a regular chart of push rate per rep.
+**Omniscient** is an agentic CRM that works from what buyers say. Say a warehouse manager tells you on a call, "The landlord wants to see the floor drawing first, so it might be after the holidays." Otto, its AI agent, suggests a new close date on that deal and a next step such as "Send the floor drawing to the landlord", each with the sentence it came from. You press the check mark to save it, or the X if the date still holds.
 
-![A deal in Omniscient with a suggested new close date and next step, each waiting to be accepted or dismissed](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
+![A deal in Omniscient closing December 22 with a suggested close date of December 18 and a suggested next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A close date and next step suggested from the conversation")
+
+Before your weekly meeting, you can ask, "Which deals closing this month have had no reply in two weeks?" The answer lists each deal with its amount, stage and what it's waiting for.
+
+![Otto listing three deals that close in the next two weeks, with the amount, stage, close date and what each buyer is waiting for](/assets/blog/product/otto-deals-this-week.webp "Deals that close soon, and what each one is waiting for")
+
+Two other details help with slipping dates. Every field keeps its history, so you can open a deal and see that the close date moved from October 16 to November 20, who changed it and when. The stage bar also shows how many days the deal has been in its current stage.
+
+Suggestions and questions come with [the AI add-on](/pricing/), at $20 a month for each person who uses it, on top of a plan from $19 for the whole team. Omniscient doesn't list a ready-made slippage report, so choose HubSpot if you want a regular chart of push rate per rep.
 
 If you only need the slippage rate, a spreadsheet is enough. Copy your open deals into a new tab on the first of each month and compare the dates at the end.
 

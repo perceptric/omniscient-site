@@ -81,32 +81,58 @@ Convex is a strong choice for integrators and guard companies with a few full-ti
 
 ### 2. Omniscient
 
-- **Best for:** Lead generation, outreach and follow-up in one place
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Guard companies, integrators and alarm dealers that sell to property and facilities managers
+- **Pricing:** [Starter is $19 a month](/pricing/) for the whole company, with 1 inbox and 100 new contacts. Growth is $69 with 3 inboxes, 1,000 contacts and hiring signals, and the AI agent is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that finds the right people, contacts them by email and LinkedIn, and keeps the whole history in one record. "Agentic" means an AI agent does part of the work. Here it's called Otto.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It finds the people who buy security at a company, sends your emails, and keeps each site, contract date and conversation on record. "Agentic" means that an AI agent does part of the work. Here it's called Otto, and you give it instructions in a sentence.
 
-You can ask for "facilities managers at warehouse and distribution companies in Phoenix with more than 100 employees". Otto returns a list, you choose who fits, and it finds work emails and drafts the first message. Follow-ups stop as soon as somebody answers.
+#### Finding the manager in charge of a site
 
-Most managers will say they already have a provider. That's normal, and it's still a useful reply. Add the contract end date to their record, and a reminder will bring the name back when it's time to talk.
+Say you provide overnight guards in Phoenix. Ask Otto for "Facilities managers at warehouse and distribution companies in Phoenix with more than 100 employees". You choose 50 people, check the first 8, and mark anyone who only looks after offices as Not a fit. The saved list has each person's title, company and verified work email. You'd want the AI add-on for a separate search by city or building type. With no add-on, you still get one lead list that follows the buyer you describe, such as warehouse facilities managers in Arizona.
+
+On Growth you can search by job ads too. A company that's hiring its own security guards, or its first security manager, may be rethinking its cover, and each result links to the post.
 
 ![Omniscient answering a request for heads of operations at logistics companies with 48 leads, six of them listed by name, title and company](/assets/blog/product/otto-find-leads.webp "Operations leaders at logistics companies, who often look after warehouse security too")
 
-Here are Omniscient's main features:
+#### Turning "we already have a provider" into a date
 
-- **Lead search:** by job title, industry, company size and location
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Hiring signals:** a company advertising for a security manager may be rethinking its cover
-- **Emails from your own mailbox:** with follow-ups and sorted replies
-- **LinkedIn steps:** send them by hand to be safe, since LinkedIn [doesn't permit unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387)
-- **Custom fields:** guard hours, number of cameras, contract end date
-- **Notes from online calls:** taken from Google Meet, Zoom or Teams transcripts
+Most managers will say they're under contract, and that reply tells you when to come back. There's no ready setup for security firms, so you'd add a few fields by hand to your companies: Current provider, Contract end, Guard hours a week and Number of cameras.
+
+When a manager writes, "We're with our guard company until the end of August," Otto can suggest August 31 for Contract end, with the sentence beside it. Press the check mark to keep it. A saved view of contracts ending in the next 90 days, sorted by date, then becomes your call list each month.
+
+![A suggested value for a field in Omniscient, with the current value above it and a check mark and an X beside it](/assets/blog/product/field-suggestion.webp "A suggested number of employees. Guard hours or a contract end date would appear the same way")
+
+#### Keeping several sites under one customer
+
+A property manager may look after twelve buildings, and each one is a separate sale. Create a custom object called Sites with the address, the entrances, the hours to cover and a date for the last site walk. Link each site to the property company and to its own deal.
+
+Rename the deal stages to match how you sell: Lead, Site walk booked, Quote sent, Trial shift and Signed. You could require a Site walk date before a deal moves to Quote sent, so no one prices a post that hasn't been seen.
+
+#### Following up after the quote
+
+When a deal moves to Quote sent, a workflow can wait three days, check for a reply, and then either notify you or send a short note in the same thread. You write the note once, for example asking if the night hours still look right. Anyone who answers or books a meeting leaves the workflow.
+
+![The Templates page in Omniscient with a LinkedIn connection note and two email templates that use first name and company fields](/assets/blog/product/message-templates.webp "Write the quote follow-up once, and the name and company fill in for each customer")
+
+Here are Omniscient's main features for a security company:
+
+- **Custom objects and fields (free):** sites, guard hours, cameras, contract end and current provider
+- **Chrome extension (free):** save a facilities manager from LinkedIn or a property company's website
+- **One lead list for your usual buyer (free):** by job title, industry, company size and location
+- **Extra searches and 2 agents (AI add-on):** for a second city or a second kind of site
+- **Email outreach (Starter):** first emails and follow-ups from your own mailbox
+- **Website form (Starter):** a quote request form that creates the company and gives the lead to a salesperson in turn
+- **LinkedIn steps (Growth):** send them by hand to be safe, since LinkedIn [doesn't permit unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387)
+- **Sorted replies (AI add-on):** Interested, Not interested, Out of office and Other
+- **Notes from online calls (AI add-on):** taken from Google Meet, Zoom or Teams transcripts
+- **PandaDoc connection (Starter):** with the add-on, ask Otto about a document you've sent there
 
 **Pros**
 
-- **You pick who hears from you:** Nobody else is being sold the same lead.
-- **It covers three jobs:** The list, the outreach and the CRM are in one tool, at one price for the team.
-- **Old conversations stay warm:** A "not this year" gets a date and a reminder.
+- **The list is yours alone:** You describe the manager you want, so you aren't bidding against three firms that bought the same lead.
+- **Contract dates can be sorted:** A date field shows which providers are up for review next.
+- **Multi-site customers stay clear:** Each building has its own record and deal under one property company.
+- **Operations staff can look in:** A guard supervisor can read the site notes without raising the plan price.
 
 **Cons**
 
@@ -115,7 +141,7 @@ Here are Omniscient's main features:
 - **No guard scheduling or patrol tracking:** It covers the sale and the relationship.
 - **There's no built-in dialer:** Pair it with Quo if you follow up by phone.
 
-Choose Omniscient if you sell to businesses and your main problem is too few conversations. If you sell alarms to homeowners, it isn't the right fit.
+Choose Omniscient if you sell to businesses and your main problem is too few conversations. Two salespeople pay $109 a month on Growth with Otto for both, or $59 on Starter. If you'd rather start from building and permit data, look at Convex, and if you sell alarms to homeowners, SalesRabbit fits better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-tools-for-security-companies&start=crm
@@ -424,6 +450,8 @@ For a manager who already has a provider, a short note works better than a pitch
 > Hi Luis, I look after overnight patrols for two warehouses near yours on Buckeye Road. If your current guard company is doing well, that's great. Would it help to have a second quote on file for your next renewal? If so, which month is that?
 
 It's an easy email to answer, and the reply gives you a date.
+
+For step six, an Omniscient workflow can do the checking. It starts when the deal reaches your proposal or quote stage, waits three days, tells you if Luis has replied, and sends your follow-up in the same thread if he hasn't.
 
 ![An Omniscient workflow that waits three days after a deal moves to Proposal, then checks for a reply](/assets/blog/product/workflow.webp "A three-day check after a proposal, so step six doesn't depend on memory")
 

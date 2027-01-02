@@ -186,11 +186,19 @@ For your first 50 people, a spreadsheet and your normal inbox are enough. Add a 
 
 As the list grows, it gets harder to remember who you wrote to on Tuesday, who asked you to try again in March, and whether a colleague has already called. A CRM helps at that point. It's software that keeps your contacts, conversations, and deals together.
 
-[Omniscient](/product/outreach/) is a CRM with outbound sales built in. You describe who you're looking for, and it finds people who match. It drafts the emails, and sends the follow-ups from your own mailbox until someone replies or books a meeting. You can do LinkedIn steps yourself, or have them go out from your own account.
+[Omniscient](/product/outreach/) is an agentic CRM with outbound sales built in, so the list, the messages and the replies stay together. Here's how Lena's five steps would look in it.
 
-![An email draft in Omniscient written by Otto, ready to be checked and sent](/assets/blog/product/otto-email-draft.webp "An email draft written by Otto in Omniscient, ready to edit")
+**Make the list.** On any plan, Lena can describe her ideal customer once, and people who fit keep arriving in one list with verified work emails. With the AI add-on, she can also search for a group as she thinks of it. She types "Office managers at companies with 50 to 300 employees in Philadelphia" in Ask Otto. Otto, the AI agent, shows 8 people first, and she marks each one Good fit or Not a fit. Then it finds the rest, with titles and verified work emails, and she saves them to a list called "Echo, spring". On the Growth plan she can also search by market signals, such as companies opening a new office, which gives her the reason to write.
 
-It doesn't include a phone dialer, so if your team sells mostly by phone, a CRM with calling built in, such as Close, may suit you better.
+![A lead search in Omniscient for heads of operations at Midwest logistics companies, answered with 48 leads and six of them listed with title and company](/assets/blog/product/otto-find-leads.webp "The search takes one sentence, here for logistics companies")
+
+**Write and follow up.** She adds the list to a workflow with five emails over three weeks. Otto can draft them, or she can use her own. They go out from her mailbox, and the series stops for Tom when he replies or books a visit. If she'd like LinkedIn in the mix, she can add a connection request between two emails. By hand, it waits in a To do list for her. On Growth, it can be sent from her own account.
+
+![An email step open in an Omniscient workflow, with the message text, first-name and owner fields, and a box where Otto can rewrite it](/assets/blog/product/workflow-email-step.webp "Each email is one step, and its text can use fields such as the first name")
+
+**Have the talk.** When an interested reply comes in, Omniscient can send her booking link a few minutes later. After a video call, the notes land on Tom's record.
+
+A paid plan starts at $19 a month for the team, with 100 new contacts a month and 1 inbox. The list that follows her ideal customer is included. Searches typed to Otto and drafted emails take the AI add-on, at $20 more for each person who uses it. There's no phone dialer, so if your team sells mostly by phone, a CRM with calling built in, such as Close, may suit you better.
 
 ## Common outbound sales mistakes
 

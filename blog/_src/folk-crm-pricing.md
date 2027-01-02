@@ -29,12 +29,12 @@ It helps to put the end date in your calendar, because folk blocks your account 
 Prices are from folk's site in December 2026.
 ```
 
-The table below shows folk beside Omniscient, which has one price for the whole team and also finds new leads. There's a fuller comparison further down.
+The table below shows folk beside Omniscient, which has one price for the whole team and can build lists of new leads from a description. Further down, you can compare the two for a team of 1, 3 or 5.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
 folk | folk.app | A CRM for relationship-driven sales, with LinkedIn and WhatsApp capture and AI assistants | [$24 per user a month, billed yearly](https://www.folk.app/pricing) | Teams whose deals start from their network
-Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them and tracks your deals | [From $19 a month for the whole team](/pricing/) | B2B teams that need to find new customers too
+Omniscient | tryomniscient.com | An agentic CRM that builds lead lists, emails them and has deals on every plan | [From $19 a month for the whole team](/pricing/) | B2B teams that need to find new customers too
 ```
 
 ## folk's main features
@@ -247,51 +247,58 @@ To learn more about the product itself, read the [folk CRM review](/blog/folk-cr
 
 ### When does Omniscient make more sense?
 
-Omniscient is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. folk works best when you already know who to talk to, while Omniscient is designed for teams that also need to find those people.
 
-You describe who you sell to, and Otto, its built-in AI agent, returns a list of people with verified work emails:
+[Omniscient](/) is an agentic CRM for B2B sales teams. It stores contacts and deals as folk does, and an AI agent called Otto builds lists of people you haven't met, drafts emails to them and suggests changes to your deals. It makes more sense than folk in three situations.
+
+#### You need follow-ups or deals, and have a few people
+
+On folk, both start on Premium. Three people pay $144 a month there on yearly billing. In Omniscient, the pipeline is part of the free plan, and follow-up workflows come with Starter, at $19 for the whole team with 1 connected inbox.
+
+Take the customer with a renewal and a new project from the example above. In Omniscient, each one is its own deal on the same company, with its own stage, amount and close date. The full email history of both sits on the company's timeline, as far back as the year you chose to sync.
+
+#### You've run out of people you know
+
+Every plan, Free included, has one lead list that follows your ideal customer. You describe who buys from you, and people who fit keep arriving.
+
+With the AI add-on, you can search for anyone else as well. You type a description, and [Otto searches](/product/find-leads/) 808 million professionals by title, company size, industry and place. This request asked for heads of operations at Midwest logistics companies, and it found 48:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "48 people to write to, from one sentence")
 
-Otto also writes your call notes and suggests the next step. Everything is kept in [Omniscience](/product/omniscience/), a memory your team shares, so you can ask what a customer agreed to months later:
+folk can find an email for a contact you already have, up to 500 a month on Standard. Omniscient counts new people instead: 100 a month on Starter or 1,000 on Growth, and someone without a verified work email doesn't use one up.
 
-![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "Asking Otto what a customer agreed to")
+#### You save many people from LinkedIn at once
 
-Here are Omniscient's main features:
+folkX and Omniscient's Chrome extension do a similar job. In Omniscient, you can save up to 10 people with one click from a LinkedIn or Sales Navigator search. The panel marks anyone you already have, such as Rina Sato below, so you don't save her twice. Work emails are looked up after you save.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+![Ten people from a LinkedIn search in the Omniscient side panel, with nine ticked and one marked as already in Omniscient](/assets/blog/product/extension-search-list.webp "Nine new people to save, and one you already have")
 
-Like folkX, Omniscient's Chrome extension saves people from LinkedIn. It can save up to 10 at a time from a LinkedIn or Sales Navigator search, and it looks up their work emails:
+After a call, you can ask Otto what the customer agreed to and get an answer from the notes. Everyone on the team searches the same [memory](/product/omniscience/):
 
-![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "A LinkedIn search, saved to your CRM")
+![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "What a customer agreed to, with a next step to confirm")
 
-[Omniscient has two plans](/pricing/), and both have unlimited teammates:
+Here are Omniscient's main features for someone pricing folk, with the plan each one starts on:
 
-- **Price:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
-- **Each month:** 1,000 new contacts on Growth or 100 on Starter, with unlimited outreach emails. Growth also has one LinkedIn sender.
-- **Extras:** $30 for 1,000 more contacts, and $50 a month for each extra LinkedIn sender on Growth.
+- **Chrome extension (free):** LinkedIn, Sales Navigator, Gmail and company websites
+- **Pipelines and custom objects (free):** folk has deals and custom objects on Premium
+- **Email and calendar sync (Starter):** up to a year of history from Gmail, Outlook or another mailbox
+- **Workflows (Starter):** unlimited outreach emails that stop for anyone who replies
+- **LinkedIn steps (Growth):** requests and messages from 1 account, with others at $50 a month each
+- **One lead list for your ideal customer (free):** with verified work emails, until the plan's contacts are used
+- **More lead searches and call notes (AI add-on):** $20 a month for each person who uses them
+- **Roles, API and webhooks (Starter):** on both paid plans
+- **CSV import (free):** up to 5,000 contacts a file, with an Undo import button
 
-It's free to start with the CRM and 25 contacts, and you don't need a card. A 14-day trial begins when you add one to connect your inbox.
+#### What each team size pays
 
-There are trade-offs. Omniscient has no phone dialer, bulk marketing email or WhatsApp sync. For one person, Growth with the AI agent is $89 a month, so folk Premium costs less at $48. It's also a newer product with a shorter track record.
+| People | folk Premium, billed yearly | Omniscient Starter with the AI for everyone | Omniscient Growth with the AI for everyone |
+|---|---|---|---|
+| 1 | $48 | $39 | $89 |
+| 3 | $144 | $79 | $129 |
+| 5 | $240 | $119 | $169 |
 
-If your network already brings in enough work and you don't need deals, folk Standard is the better value.
+Starter costs less at every size here, and its limits are lower: 1 inbox for the whole team and 100 new contacts a month. Growth has 3 inboxes, 1,000 new contacts and LinkedIn steps. The CRM and 25 contacts are free with no card, and a 14-day trial begins when you add one to connect your inbox.
+
+There are trade-offs. On folk Premium, each person can sync 5 accounts, including WhatsApp, and every plan can send one announcement to your whole list. Omniscient has no bulk marketing email or phone dialer, and it's a newer product with a shorter track record. If your network already brings in enough work and you don't need deals, folk Standard is the better value.
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=folk-crm-pricing&start=crm)**
 
@@ -299,7 +306,7 @@ If your network already brings in enough work and you don't need deals, folk Sta
 
 folk is worth the price if most of your work comes from people you know. Standard, at $24, is fair for an organized contact list and a simple pipeline. Premium, at $48, makes sense once you use deals and sequences every week.
 
-If you've already contacted most of your network and need new buyers, a contact manager won't solve that. [Omniscient](/) has [lead finding](/product/find-leads/) and [a shared memory](/product/omniscience/), along with [skills](/product/skills/) for each sales job.
+If you've already contacted most of your network and need new buyers, a contact manager won't solve that. [Omniscient](/) has a [lead list](/product/find-leads/) on every plan for an ideal customer such as operations managers at clinics in Texas. Its [skills](/product/skills/) then cover the next jobs, such as researching an account or drafting the first email.
 
 If you can't decide, add the last ten people you met to both free trials. After a week, you'll have a good sense of which one makes following up easier.
 
@@ -313,9 +320,9 @@ A: You save 20%. Standard drops from $30 to $24 and Premium drops from $60 to $4
 Q: What limits does folk have on each plan?
 A: Standard has 500 email finds, 2,000 AI fields, 1,500 Workflow Assistant runs and 2,000 messages per person a month. It also only shows the last 30 interactions per contact. Premium has 1,000, 5,000, 10,000 and 5,000, and shows the full history.
 Q: What should you use if you need more than folk offers?
-A: If you need to find new customers, consider Omniscient. It builds lead lists and sends follow-ups, from $19 a month for the whole team. If you want to design your own CRM, look at Attio.
+A: If you need to find new customers, consider Omniscient. A lead list for your ideal customer, follow-up emails and 100 new contacts a month are $19 for the whole team. The AI agent, for more searches, is $20 for each person who uses it. If you want to design your own CRM, look at Attio.
 ```
 
 ```cta
-Add new buyers to the network you already have. Start free in Omniscient with the CRM and 25 contacts.
+Save people from LinkedIn, build new lead lists and follow up by email. Start free in Omniscient with the CRM and 25 contacts.
 ```

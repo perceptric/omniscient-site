@@ -88,30 +88,52 @@ Insurance Xdate is a strong choice if workers' comp is your way into an account.
 ### 2. Omniscient
 
 - **Best for:** Getting to the owner, CFO or operations lead, and staying in touch until renewal
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the whole agency, with 1 inbox. Growth costs $69, with 3 inboxes, LinkedIn and 1,000 new contacts a month. Each producer who uses the AI agent adds $20 a month
 
-[Omniscient](/) is an agentic CRM for business sales that finds people, writes to them and remembers the whole relationship. Its agent, Otto, prepares most of that work for you.
+[Omniscient](/) is an agentic CRM for business sales that finds people, writes to them and keeps the whole relationship on one record. Its agent, Otto, does the searching, drafts the emails and prepares you for meetings. For a commercial producer, it sits between an x-date tool, which tells you when a policy renews, and your management system, which takes over once the business is written.
 
-An x-date tells you which company to call in June. You still need the right person. In Omniscient, you can ask for "owners and CFOs of roofing contractors in Georgia with 20 to 100 employees", save the good matches, and get a verified work email. You could then start a short set of emails 90 days before each renewal. The follow-ups stop as soon as someone writes back.
+#### Turning an x-date into a name and an email
 
-Before a meeting, you get a page with who's coming, what was said last time and what's still open.
+An x-date tells you which company to call in June, and you still need the right person. Ask Otto for "owners and CFOs of roofing contractors in Georgia with 20 to 100 employees". It shows 8 people to check, then builds the list with verified work emails.
 
-![A meeting prep page in Omniscient with who is coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A prep brief written before the meeting. The sample is a software sale")
+If you already have company names from Insurance Xdate, import them as a CSV. Map the renewal column to a date field, then open each company's website with the Chrome extension and pick Leaders or Finance to see who to write to.
 
-Here are Omniscient's main features:
+![The Omniscient side panel on a company's website, showing its industry, size and location, one saved contact, an open deal and buttons for finding people by department](/assets/blog/product/extension-company.webp "Open a prospect's website to see who you know there and search by department")
 
-- **Prospect search:** more than 800 million professionals
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email outreach:** drafts, follow-ups and replies in one place
-- **LinkedIn steps:** done for you or by hand. LinkedIn [forbids unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so many agents prefer to do them themselves
-- **Custom fields:** x-date, current carrier, lines of business
-- **Meeting notes:** from Google Meet, Zoom and Teams transcripts
-- **Reminders and automations:** based on a date or a stage
+#### Fields and stages for a commercial account
+
+There isn't a ready setup for insurance agencies, so you'd add your own. On the company, create X-date, Current carrier, Lines of business and Annual premium. For the pipeline, name the stages Contacted, Policy received, Quoting, Proposal and Bound. You can require Annual premium before an account moves into Quoting, so your forecast is based on real figures.
+
+![The Fields page for Companies in Omniscient, listing each field with its type, such as Select, Currency, Number or Date, and a New field button](/assets/blog/product/company-fields.webp "X-date would be a Date field, and Annual premium a Currency field")
+
+#### Starting the emails 90 days before renewal
+
+Save a view called "Renewing in May" that filters companies by X-date. In early February, open it, select the accounts and add their contacts to a workflow. A simple version has three emails over 20 days: one useful fact about their class of business, one question about claims, and one offer to compare. Follow-ups stop for anyone who replies, books a meeting or unsubscribes.
+
+When an owner answers "We renew on May 1, send me what you need", the reply is labeled Interested, and Otto can draft your answer asking for the declarations page and loss runs.
+
+#### Walking in with the last conversation in hand
+
+Before a meeting on your calendar, you get a page with who's coming, what was said last time and what's still open. If the CFO told you in March that a claim was still being settled, it's on the page in April.
+
+![A meeting prep page in Omniscient with who is coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A prep brief, written from past emails and meetings")
+
+Here are Omniscient's main features for a commercial producer, with the plan each one needs:
+
+- **One prospect list (every plan):** owners and CFOs who fit your target class of business, added through the month
+- **Typed searches (AI add-on):** a new list for each industry, place and company size
+- **New contacts (Starter):** 100 people a month whose work email has been verified. Growth raises that to 1,000, and another 1,000 is $30
+- **Email outreach (Starter):** first email and follow-ups from your own mailbox, with each thread saved to the account
+- **LinkedIn steps (Growth):** done for you or by hand. LinkedIn [forbids unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so many agents prefer to do them themselves
+- **Custom fields and saved views (free):** filter by x-date, carrier or line of business
+- **Hiring signals (Growth with the AI add-on):** contractors adding crews, which usually changes their payroll and workers' comp
+- **Meeting notes (AI add-on):** from Google Meet, Zoom and Teams transcripts
+- **Website forms (Starter):** a quote request creates the person and company, and goes to the producer whose turn it is
 
 **Pros**
 
 - **Research and follow-up share a home:** You don't export a list from one tool to email from another.
-- **It suits a long wait:** A prospect you met in January is still there in September.
+- **It suits a long wait:** A prospect who said "ask me at renewal" in January is easy to find by x-date in September.
 - **Support staff are free to add:** Two producers with the AI agent cost $109 a month on Growth, and an account manager can share the CRM at no extra cost.
 
 **Cons**
@@ -121,7 +143,7 @@ Here are Omniscient's main features:
 - **No phone dialer:** You'd add PhoneBurner for heavy calling.
 - **Built for business contacts:** It isn't meant for finding households to insure.
 
-Omniscient suits an independent agency or producer who wants to build a commercial book by choosing the accounts. An agency that lives on personal lines will get more from AgencyZoom. If your compliance team has rules on client data, ask them before you connect a mailbox.
+Omniscient suits an independent agency or producer who wants to build a commercial book by choosing the accounts. An agency that lives on personal lines will get more from AgencyZoom. If knowing the renewal date is your main gap, pay for Insurance Xdate or miEdge first, since Omniscient can't supply it. Your compliance team may have rules on client data, so ask them before you connect a mailbox.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-insurance-sales-tools&start=crm
@@ -451,7 +473,7 @@ Now build a list by renewal month. It's January, so work on May:
 
 ```steps
 1. At 120 days, choose 60 companies: Pick one or two industries your carriers like. Use Insurance Xdate, miEdge or the renewal dates you've collected yourself.
-2. At 90 days, make contact: Find the owner or CFO with Omniscient, send a short email, then call two days later. Mention one real detail about their business.
+2. At 90 days, make contact: Ask Omniscient for the "owner or CFO" at each type of company on your list, send a short email, then call two days later. Mention one real detail about their business.
 3. At 75 days, collect the policy: Send a Canopy Connect link or ask for the declarations page and loss runs, which are the claims history from the carrier.
 4. At 45 days, bring the quote in person: Explain one gap in the current coverage in everyday words. Don't lead with price alone.
 5. At 15 days, ask for a decision: If it's a no, thank them, write down why, and set a reminder for next year's 120-day mark.
@@ -467,7 +489,7 @@ You'll also need the right license for the states you sell in. Requirements diff
 
 ## Which insurance sales software should you choose?
 
-- **You sell workers' comp or contractors' accounts:** Insurance Xdate for the dates, and [Omniscient](/) for the people and follow-up.
+- **You sell workers' comp or contractors' accounts:** Insurance Xdate for the dates, and [Omniscient](/) to find the owner or CFO and start emailing 90 days before renewal.
 - **You sell benefits as well:** miEdge.
 - **Your quotes stall while you wait for paperwork:** Canopy Connect.
 - **Small businesses call you and you're slow to quote:** Semsee's free plan.

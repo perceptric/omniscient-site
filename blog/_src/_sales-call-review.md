@@ -188,22 +188,45 @@ You coach a large team with several reviewers | [= Coaching tool] | Look for sco
 
 ### Omniscient
 
-[Omniscient](/product/meetings/) is an agentic CRM that turns transcripts from Zoom, Google Meet or Teams into notes on the deal, with a summary, action items and key quotes from the buyer. You can also upload a recording. You can then ask questions about your customers, such as "Which customers mentioned a delay in the last month, and what did they say?", and see the source behind each answer.
+[Omniscient](/product/meetings/) is an agentic CRM whose AI agent, Otto, turns transcripts from Zoom, Google Meet or Teams into notes on the deal. For call reviews, it helps with steps 1, 2 and 7: picking the call, reading it quickly and following up with the buyer. Here's how you'd use it for Tom's call with Annika.
 
-![Otto in Omniscient answering what was agreed on a call, with the points listed and linked to the source](/assets/blog/product/otto-what-they-agreed.webp "Asking Otto in Omniscient what was agreed on a call")
+#### Pick the call with a question
+
+Ask Otto, "Which first calls in the last month had no reply afterward?" or "Which customers mentioned a delay, and what did they say?" The answer names the calls and shows the source for each one. Annika's sentence about the nine days would come up in the second search, even if nobody wrote it down at the time.
+
+#### Read the note before the transcript
+
+Each meeting page has a summary, what you learned and next steps with a name beside each. For Tom's call, the next steps would show only "Tom: send information", with no date. That's question five on the checklist answered in a few seconds.
+
+![Call notes in Omniscient with a summary, what was learned, and next steps that each start with a name](/assets/blog/product/call-notes.webp "Check the next steps first, and see whether any of them has a date")
+
+You can also ask about one call, such as "What did Brightline agree to on the last call?" The answer separates what was agreed from what's still open:
+
+![Otto in Omniscient answering what was agreed on a call, with two agreed points, what isn't signed and a suggested next step](/assets/blog/product/otto-what-they-agreed.webp "What was agreed, and what's still open")
+
+#### Use the same review sheet every time
+
+Save your sheet as a skill, which is a set of written steps Otto follows. Name it "Call review" and paste in your questions: quote the moment the buyer described a problem, say what we replied, list points we didn't follow up on, and say whether there's a next step with a date. Anyone on the team can then type / in Ask Otto, pick the skill and run it on their own call.
+
+![The Skills page in Omniscient with ready-made skills such as Find leads, Research an account and Draft an email](/assets/blog/product/skills.webp "Ready-made skills, next to the ones your team writes")
+
+#### Write the follow-up
+
+Ask for "a short email to Annika about the nine-day delay, asking what happened". Otto drafts it from the call and the earlier emails. Tom edits it and sends it from his own address.
 
 **Pros**
 
 - **Notes are saved to the deal:** You can find a call from the customer's record, along with the emails around it.
-- **Easy to find what a buyer said:** Answers include the quote and the date, which helps you locate the moment to review.
+- **Easy to find what a buyer said:** Answers include the quote and the call, which helps you locate the moment to review.
+- **Works with past calls:** You can upload a transcript or a recording of up to 500 MB from before you started.
 
 **Cons**
 
-- **No coaching features:** It doesn't have rep scorecards, talk-time charts or a manager's coaching view.
+- **No coaching features:** It doesn't count talk time, score calls or keep a shared library of clips, so you'd add up Tom's 21 minutes yourself.
 - **No recording of its own:** It reads the transcripts your meeting app creates, so transcription has to be switched on there.
 - **Call notes are an add-on:** They cost $20 a month for each person, on top of a plan from $19 a month for the whole team. You'd be paying for a CRM as well, which may be more than you need.
 
-It suits small teams that want call notes as part of their CRM. If you manage a large team and reviewing calls is a big part of your job, choose a tool made for call coaching.
+It suits small teams that want call notes as part of their CRM. Three people on Starter with the add-on pay $79 a month. If you manage a large team and reviewing calls is a big part of your job, choose a tool made for call coaching.
 
 ## Conclusion
 

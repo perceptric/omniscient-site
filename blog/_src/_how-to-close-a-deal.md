@@ -154,11 +154,19 @@ Many details come together just before a deal closes. Check for these four:
 
 A short checklist for each deal covers most of this. With three open deals, a note on your desk is enough.
 
-With more deals than you can easily keep in mind, a CRM can help. [Omniscient](/product/ask-ai/) is an agentic CRM for B2B teams. You can ask Otto, its built-in agent, what a customer agreed to and what's still open. Otto looks through your calls and emails to find the answer:
+With more deals than you can easily keep in mind, a CRM can help. [Omniscient](/product/ask-ai/) is an agentic CRM for B2B teams that keeps the emails, calls and dates for each deal together. Here's how it would help with the $18,000 festival tent.
 
-![Otto listing what a buyer agreed to on the last call and what is still open](/assets/blog/product/otto-what-they-agreed.webp "What they said yes to, and what they're still waiting for")
+**Checking what's still open.** Ask Otto, its AI agent, "What did the festival agree to on the last call, and what's still open?" It reads the call notes and emails and answers in two parts. For the tent, that could be May 20 as the date they agreed to, and the fire certificate you said you'd send by April 6. It then offers to save the open item as the next step, and you press Confirm.
 
-It also suits founders who sell alongside other work, because they can [see which deals have gone quiet](/for/founders/) and choose one to follow up on.
+![Otto listing what a buyer agreed to on the last call, what still has to happen before the CFO signs, and a card to save the next step with a Confirm button](/assets/blog/product/otto-what-they-agreed.webp "What they said yes to, and what they are still waiting for")
+
+**Seeing who has to say yes.** Give each person a role on the deal. The event manager is the Champion and the director is the Economic buyer. Before the last week, open the deal and check that you've had a meeting or an email with both, since talking to only one person is the first mistake on the list above.
+
+![A deal in Omniscient at the Negotiation stage, with a brief that names the champion and the CFO who signs, and the next meeting below it](/assets/blog/product/deal-brief.webp "Stage, signer and next meeting at the top of each deal")
+
+**Keeping the plan's dates.** Put April 20 in Close date and "Insurance company approves, April 13" in Next step. If the director writes that the insurer needs another week, Otto suggests a new close date with that sentence beside it.
+
+It also suits founders who sell alongside other work, because they can ask [which deals need attention](/for/founders/) this week and choose one to follow up on. Starter is $19 a month for the whole team, and Otto is part of the AI add-on, at $20 a month for each person who uses it. Omniscient doesn't handle the signature, so you'd send the order with your usual e-sign tool.
 
 ## Final thoughts
 

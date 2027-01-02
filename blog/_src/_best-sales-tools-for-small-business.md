@@ -59,39 +59,70 @@ Zapier | zapier.com | Connects your apps | [$0 for 100 tasks](https://zapier.com
 
 ### 1. Omniscient
 
-- **Best for:** Small companies whose customers are other businesses
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Small companies whose customers are other businesses, such as commercial cleaners, print shops and software resellers
+- **Pricing:** [Starter is $19 a month](/pricing/) for everyone, with 1 inbox and 100 new contacts. Growth is $69 with 3 inboxes and 1,000 contacts, and the AI agent is $20 for each person who uses it
 
-[Omniscient](/) is an agentic CRM, which means it holds your customer records and also does part of the sales work for you. Its AI agent is called Otto, and you ask it for things the way you'd ask a colleague.
+[Omniscient](/) is an agentic CRM for B2B sales. A CRM keeps your customers, conversations and open quotes in one place, and "agentic" means an AI agent does some of the work for you. The agent is called Otto. You can ask it for a list of new customers, a first email or a summary of an account, in ordinary sentences.
 
-Suppose you run a commercial cleaning company with three people. You could ask for office managers at companies with 50 to 300 staff in your city. Otto builds the list, writes a first email for you to check, and follows up if there's no reply.
+#### Getting set up without IT help
 
-Setup is friendly to a team without IT help. You enter your website address, and Otto prepares a CRM around what you sell in about two minutes. Then you connect your email and calendar, and past conversations fill in the records.
+You enter your website address and press Start. Otto reads the site and prepares the stages, fields and words that suit your business in about two minutes. Ten types of business have a ready setup, including home services, construction, agencies and recruiting.
 
-![The first setup screen in Omniscient, which asks for a website address so Otto can build the CRM](/assets/blog/product/setup-with-otto.webp "Setup begins with your website address")
+Say you run a commercial cleaning company. The Home services setup gives you Inquiry, Estimate scheduled, Estimate sent, Booked, Done and Paid, and a "Jobs this week" view. You'd rename or delete anything you don't need, such as the service plan fields.
 
-Here are Omniscient's main features:
+![The first setup screen in Omniscient, which asks for a company website and name so Otto can build the CRM](/assets/blog/product/setup-with-otto.webp "Setup begins with your website address")
 
-- **Search for people and companies:** by job title, industry, place and size
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email and LinkedIn outreach:** with follow-ups that end at the first reply
-- **Records that fill in from email and calendar:** less typing for you
-- **Morning message:** today's meetings and who's waiting for an answer
-- **Meeting notes:** from Google Meet, Zoom or Teams transcripts
+If your customers are in a spreadsheet, upload it as a CSV file. Otto shows which field each column will go to, and Undo import takes everything back out if you picked the wrong file.
+
+![A CSV file ready to import into Omniscient, with columns for name, email, job title and company matched to fields](/assets/blog/product/import-csv.webp "Check where each column goes before you start")
+
+#### Finding the next twenty customers
+
+Describe your best customer once: office managers, companies with 50 to 300 employees, Columbus, Ohio. People who fit keep arriving in one lead list with verified work emails, and you add the ones you want to your contacts or to a workflow. This is part of every plan, free included.
+
+With the AI add-on, you can ask Otto for other lists in a sentence, such as "Practice managers at dental offices in Columbus". It shows 8 people to check first, and you save the rest under a name.
+
+On Starter, 100 new contacts a month works out to about 25 a week, which is plenty for an owner who reads each reply. Unused contacts stay for later months.
+
+#### Following up on estimates while you're on a job
+
+A workflow can send your first email, wait three days and send a second one in the same thread. It works the same way for an estimate: move the deal to Estimate sent, and the follow-up is scheduled. If the office manager answers on day two, the second email isn't sent, and you can reply yourself.
+
+The follow-up is text you wrote once as a template, such as "Hi {{first_name}}, did the Tuesday evening schedule work for your team?" With the AI add-on, Otto can write a first version for you to edit.
+
+![A workflow in Omniscient that starts when a deal moves to Proposal, waits three days, then notifies the owner of a reply or sends an email](/assets/blog/product/workflow.webp "Change the trigger to Estimate sent and the same steps follow up on every estimate")
+
+#### Catching inquiries from your website
+
+Omniscient has a form builder for your contact page. Pick the fields, copy the code to your site, and each submission creates the person and the company. If three of you share new inquiries, choose Take turns, and the next person gets an email with the name and the form.
+
+Here are Omniscient's main features for a small business:
+
+- **CRM with a ready setup (free):** people, companies, deals and your own fields
+- **Chrome extension (free):** find a contact on a company's website or LinkedIn
+- **Email and calendar sync (Starter):** past conversations and meetings from Gmail or Outlook, filed under each customer
+- **Email outreach (Starter):** follow-ups that end at the first reply
+- **Website forms (Starter):** or connect one from Typeform, Tally, Jotform or Webflow
+- **One lead list for your ideal customer (free):** by job title, industry, place and size
+- **Other searches in your own words (AI add-on):** as many lists as you like
+- **Meeting notes (AI add-on):** from Google Meet, Zoom or Teams transcripts
+- **QuickBooks and Stripe connections (Starter):** with the add-on, Otto looks up an invoice when you ask
 
 **Pros**
 
-- **Several jobs on one bill:** Contacts, outreach and customer records come together, so there's less to connect.
-- **It takes on the follow-up:** That's usually the first thing to slip when you're busy.
-- **A price that doesn't grow with the team:** Starter is $19 a month and Growth is $69, whether two people use it or ten.
+- **Finding and following up share one bill:** The contact list, the emails and the customer records come with the same plan.
+- **A start in minutes:** You begin with stages for your type of business, and edit from there.
+- **Estimates get a follow-up every time:** The workflow sends it on day three, including in the weeks you're on site all day.
+- **The plan price stays flat:** Starter is $19 a month and Growth is $69, whether two people use it or ten.
 
 **Cons**
 
-- **It's not for walk-in customers:** If you sell to homeowners or shoppers, most of the contact search won't help you.
+- **It's not for walk-in customers:** If you sell to homeowners or shoppers, the contact search won't help you much.
 - **No quotes, invoices or newsletters:** Jobber, PandaDoc and Mailchimp cover those.
+- **One inbox on Starter:** If the owner and the office manager both email customers, you'd need Growth to connect both.
 - **The AI adds to the bill:** Otto is $20 a month for each person who uses it. If you only need records and reminders, Less Annoying CRM is $15 a user.
 
-Omniscient is a good fit when you need more business customers and don't have time to chase them. If the phone already rings all day, begin with Quo or Jobber.
+Omniscient is a good fit when you need more business customers and have little time for outreach. An owner who uses Otto alone pays $39 a month on Starter, and three people who all use it pay $129 on Growth. If the phone already rings all day, begin with Quo or Jobber, and if you'd rather do the searching yourself, Apollo has a free plan.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-tools-for-small-business&start=crm
@@ -157,7 +188,7 @@ Here are Less Annoying CRM's main features:
 - **You send your own follow-ups:** It reminds you, but it isn't an outreach tool.
 - **No built-in AI:** You write the notes.
 
-It's a lovely first CRM for a small team moving from a spreadsheet. If you want software that also reaches out to new people, look at Omniscient or Apollo.
+It's a lovely first CRM for a small team moving from a spreadsheet. If you want software that also finds new people and emails them, look at Omniscient or Apollo.
 
 ### 4. Quo
 
@@ -372,7 +403,7 @@ Here are Apollo's main features:
 - **Few very small local shops:** Your corner bakery may not be in there.
 - **You run it yourself:** Expect to check lists and write the messages.
 
-Apollo suits an owner who has a few hours to learn it. If time is what you're short of, Omniscient's agent takes on more of the work.
+Apollo suits an owner who has a few hours to learn it. If time is what you're short of, Omniscient's agent builds the list from one sentence and drafts the first email.
 
 ### 11. Podium
 
@@ -463,7 +494,7 @@ Pick three customers whose work went well. Ask each for a review, or for the nam
 
 Write down four numbers: new leads, quotes sent, quotes won and money won. After two months, you'll see where people drop out. If you get plenty of leads and few quotes, work on speed. If you send many quotes and win few, look at price or follow-up.
 
-A tool can carry part of this. Here's the morning message Omniscient sends, with the people who are still waiting on you:
+A tool can carry part of this. On weekday mornings, Omniscient sends an email with your meetings, the messages waiting for your answer and the deals that need attention. In this one, you could answer the pricing question before the 11 AM call:
 
 ![A morning message from Omniscient with two meetings and three emails that need an answer](/assets/blog/product/morning-digest.webp "Who you're meeting and who's waiting for a reply")
 
@@ -506,9 +537,9 @@ A: Most need three: a way to be found or to find customers, a fast way to answer
 Q: Which small business sales tools are free?
 A: Google Business Profile is free. HubSpot, Mailchimp, Calendly, PandaDoc, Apollo and Zapier have free plans with limits, and those limits are listed in each review above.
 Q: What is the best sales software for a small business that sells to other companies?
-A: Omniscient is a strong choice, because it finds contacts, writes and follows up, and keeps the records. Apollo's free plan is a good place to start if you're happy to do more of the work.
+A: Omniscient is a strong choice, because you can ask for "office managers in Columbus", email the list from your own address and keep each reply on the customer's record. Apollo's free plan is a good place to start if you're happy to do more of the work.
 Q: How can a small business automate sales?
-A: Start with one step that repeats, such as quote reminders or saving website leads. Jobber can chase quotes, Zapier can move details between apps, and Omniscient can follow up by email. Keep the first real conversation personal.
+A: Start with one step that repeats, such as quote reminders or saving website leads. Jobber can chase quotes, Zapier can move details between apps, and Omniscient can send a follow-up three days after an estimate if there's no reply. Keep the first real conversation personal.
 Q: How much should a small business spend on sales tools?
 A: There's no set amount. The examples in this guide run from $44 to $174 a month. A fair test is whether the tool brings in, or saves, more than it costs within a few months.
 ```

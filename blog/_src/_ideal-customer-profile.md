@@ -150,13 +150,21 @@ A profile is only useful if your team refers to it in daily work. Here are four 
 - **Deciding what to write.** If a blog post would be useful to a transport manager with 20 vans, it's a good topic.
 - **Declining politely.** If a furniture store gets in touch, send a kind reply and suggest a tool that suits them better. They may recommend you to someone who does fit.
 
-You can build the list by hand or with a lead finding tool. In [Omniscient](/product/find-leads/), a CRM with lead finding built in, you type your profile as a normal sentence. For the route planner, that could be "transport managers at food and drink wholesalers in big cities".
+You can build the list by hand or with a lead finding tool. [Omniscient](/product/find-leads/) is a CRM with lead finding built in, and every plan includes one lead list that follows your ideal customer. You enter the job titles, industry, company size and place, and people who fit keep arriving with verified work emails until your plan's contacts are used. That's 25 in total on the free plan, 100 a month on Starter and 1,000 a month on Growth. You add the ones you want to your CRM.
 
-You'll get a list of people to choose from, like this one for a logistics search:
+It can't filter by number of vans, so you'd turn that row into a headcount, such as 50 to 250 employees.
+
+To test a second profile, or a narrower version of this one, you can type it as a sentence to Otto, the AI agent, which is a paid add-on. Otto searches 808 million professionals for a request such as "Transport managers at food and drink wholesalers in Chicago and Boston with 50 to 250 employees". Before the full list, Otto shows 8 people. You mark each one Good fit or Not a fit, which tests your profile on real companies in a few minutes. If you reject five of the eight, the sentence needs work.
+
+After you approve those, you get the list to save, like this one for a logistics search:
 
 ![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, listed by name, title and company](/assets/blog/product/otto-find-leads.webp "A profile, written as a sentence, turned into a list")
 
-It can also look for companies similar to one of your best customers. That helps when you know who you'd like more of but find it hard to describe them.
+Your profile also works for the second job above, sorting new leads. You enter it once as your ideal customer, and each person gets a fit score out of 100 by fixed rules. Title counts the most, followed by seniority and industry. A score of 75 or more is strong and under 50 is weak, and you can open it to see which rules matched:
+
+![A LinkedIn profile with the Omniscient side panel showing a fit score of 92, with check marks for title, seniority, industry and place and a close match for company size](/assets/blog/product/extension-fit-score.webp "A score of 92, with the company size marked as close")
+
+It can also look for companies similar to one of your best customers. That helps when you know who you'd like more of but find it hard to describe them. Searches like this one are part of the AI add-on, at $20 a month for each person who uses it, on top of Starter at $19 a month for the whole team. The "What just happened" row takes the Growth plan, at $69 a month for the whole team, because it uses open job posts: you can ask for wholesalers that are hiring a transport manager or opening a new office.
 
 ## How often should you update your ICP?
 

@@ -72,40 +72,67 @@ Calendly | calendly.com | Booking calls | [$0](https://calendly.com/pricing) | I
 
 ### 1. Omniscient
 
-- **Best for:** Agencies that want more client companies and one place to follow up with them
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Agencies that want more client companies, and a pipeline for the job orders that follow
+- **Pricing:** [Starter is $19 a month](/pricing/) for the whole agency, with 1 inbox connected. Growth is $69 with 3 inboxes, 1,000 new contacts, LinkedIn and hiring signals, and the AI agent is $20 for each person who uses it
 
-[Omniscient](/) is an agentic CRM that finds business contacts, writes to them by email and LinkedIn, and keeps each conversation on record. "Agentic" means an AI agent does part of the work. Here it's called Otto, and you give it instructions in plain words.
+[Omniscient](/) is an agentic CRM for B2B sales teams, with a ready setup for recruiting. It finds business contacts, runs email and LinkedIn outreach, and keeps clients, candidates and open roles in one database. "Agentic" means an AI agent does part of the work. Here it's called Otto, and you give it instructions in plain words.
 
-For an agency, those instructions could be "plant managers at food manufacturers in Ohio with 100 to 500 employees". Otto builds the list, and Market Signals shows which companies are hiring for the roles you choose. That gives your business developer a reason to write this week.
+#### Finding companies with a seat to fill
+
+Hiring searches read the open jobs on employers' own job boards. On Growth with the AI add-on, your business developer could ask for "Food manufacturers in Ohio with 100 to 500 employees hiring a maintenance technician in the last 30 days". Otto returns people who match, such as plant managers and HR leads, each with a work email and a link to the job post.
+
+You check 8 first, mark each Good fit or Not a fit, and save the full list. Press "Keep finding 24/7" and set it to 10 leads a day, and new openings arrive while you're placing people in the last ones. Clients you already work with are left out.
+
+Every plan also has one lead list that follows your ideal client, without hiring data or the add-on. That suits a desk that always calls on the same role, such as plant managers in Ohio.
 
 ![Otto in Omniscient answering a search for heads of operations at Midwest logistics companies, with 48 people found and six ready to save](/assets/blog/product/otto-find-leads.webp "A search for operations leaders, the people who often hire warehouse and logistics staff")
 
-You can then save a search as an agent, so new managers who match keep arriving. Emails and follow-ups go out from your own mailbox and stop when someone answers. The reply, the calls you had last year and the open job order all sit on the same company record.
+#### A Recruiting setup with fee rates and open roles
 
-Here are Omniscient's main features:
+In Settings, General, press "Set up an industry" and choose Recruiting. It adds the stages Sourced, Screened, Submitted, Interview, Offer and Placed. People can be candidates or hiring managers, with Availability and Desired salary, and clients get Terms and a Fee rate. Saved views list your candidates, hiring managers and open roles.
 
-- **Lead search:** more than 800 million professionals, filtered by title, industry, size and place
-- **Hiring signals:** companies recruiting for the roles you pick
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email campaigns:** unlimited emails from up to 3 inboxes on Growth, with replies sorted by interest when you have the AI agent
-- **LinkedIn steps:** one sender on Growth, with steps sent automatically or by hand
-- **Chrome extension:** save a manager from LinkedIn and see when their title has changed
-- **Meeting notes:** written from Google Meet, Zoom and Teams transcripts
+Those stages follow a candidate. For winning clients, you'd add a second pipeline by hand, for example Contacted, Meeting held, Terms agreed and First job order. Once terms are agreed at 20%, you type that into Fee rate, and it's there when another role opens at the same company.
+
+![Settings in Omniscient with a Set up an industry button, and switches for the objects shown in the sidebar](/assets/blog/product/industry-setup.webp "Recruiting is one of ten setups, and every stage and field can be changed")
+
+#### Writing to the hiring manager
+
+Add the saved list to a workflow with an email, a three-day wait and a second email in the same thread. The first can mention the job post's date and two people within 20 miles who've done the same work. When the plant manager answers, he leaves the workflow, and his reply is sorted as Interested if you use the AI add-on.
+
+On Growth you can put LinkedIn steps in the same sequence. Each connection note holds up to 200 characters, and you can send it yourself from a To do list or let your account send it within daily limits.
+
+#### Saving managers and candidates from LinkedIn
+
+The Chrome extension saves a person with their title, company, past jobs and start date, and up to 10 people per click from a search. Return to a saved profile later, and the panel tells you if the title has changed. For a recruiter, that's a useful signal twice over: a manager in a new job may need a team, and the old company may need a replacement.
+
+![The Omniscient panel on a LinkedIn profile, with a notice that the title changed from Sales Director to VP Sales and a button to update it](/assets/blog/product/extension-changed.webp "A job change is noticed when you open the profile")
+
+Here are Omniscient's main features for a staffing agency:
+
+- **Recruiting setup (free):** stages, candidate and client fields, roles and saved views
+- **One lead list for your ideal client (free):** up to 25 contacts in total on Free, 100 a month on Starter or 1,000 on Growth
+- **Chrome extension (free):** candidates and managers from LinkedIn and Sales Navigator
+- **Email outreach (Starter):** unlimited emails from 1 inbox, or 3 on Growth
+- **Hiring searches (Growth, with the AI add-on):** by role, department, words in the job post or a growing team
+- **LinkedIn steps (Growth):** one sender, with more at $50 a month each
+- **Client meeting notes (AI add-on):** written from Google Meet, Zoom and Teams transcripts, with the must-haves for the role
+- **Website form (Starter):** a "Hire staff" form that assigns each inquiry to a recruiter in turn
 
 **Pros**
 
-- **Built for the client side:** You search for companies and decision makers, which is the half that many recruiting systems treat as an extra.
-- **Hiring signals sit beside contact details:** You can go from "they're hiring" to a named manager without moving a file.
-- **Good for quiet months:** Unused contacts stay with you, so a busy delivery month doesn't waste them.
+- **A job ad and a named manager together:** The lead has the post, the person and the email, so you can write the same morning.
+- **Recruiting terms are already there:** Fee rate, Submitted and Placed are in the setup from the start.
+- **Clients and candidates share one history:** A candidate you place as a manager can become a client contact without a second record.
+- **Unused contacts stay:** A busy delivery month doesn't waste them.
 
 **Cons**
 
-- **It isn't an applicant tracking system:** There's no resume parsing, job board posting or candidate submission, so you'd keep an ATS beside it.
+- **It isn't an applicant tracking system:** There's no resume parsing, job board posting or candidate portal, so most agencies would keep an ATS beside it.
 - **No timesheets, payroll or invoices:** Temp agencies need a back office tool for those.
+- **Hiring data costs the higher plan:** It needs Growth and the AI add-on, or $89 a month for one person. TheirStack has a free plan for a first look.
 - **No built-in phone dialer:** A desk that calls all day will want Quo or another phone app.
 
-Omniscient suits permanent and project-based agencies that need to open new accounts, and temp firms that already have a system for shifts and pay. For candidates and clients in one database, look at Loxo or Bullhorn first. Two business developers would pay $109 a month on Growth with the AI agent.
+Omniscient suits permanent and project-based agencies that need to open new accounts, and temp firms that already have a system for shifts and pay. Two business developers would pay $109 a month on Growth with the AI agent. If you need resumes, submissions and clients in one full recruiting system, look at Loxo or Bullhorn first.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-tools-for-staffing-and-recruiting&start=crm
@@ -451,7 +478,9 @@ On day 4, call and mention your email. On day 6, share a second profile or a pay
 
 If you email companies in the US, each marketing message needs a way to opt out and your postal address. You then have [10 business days](https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap103-sec7704.htm) to honor a request to stop. Other countries have their own rules, and some are stricter, so check the ones where your clients are.
 
-![A workflow in Omniscient that waits, checks for a reply and then notifies the owner or sends a follow-up](/assets/blog/product/workflow.webp "A follow-up that checks for a reply first, so nobody gets chased after they've answered")
+Omniscient can run the email part of this plan. A workflow waits between emails and checks for a reply each time. If the manager has answered, you get a notification to call. If not, the next email goes out in the same thread, with the second profile or the pay range you wrote into it.
+
+![A workflow in Omniscient that waits three days, checks for a reply and then notifies the owner or sends a follow-up](/assets/blog/product/workflow.webp "The workflow checks for a reply before each follow-up")
 
 ### Know what to expect
 
@@ -476,7 +505,7 @@ The second and third rows are close in price. The mixed set lets you change one 
 Think about where job orders get stuck today:
 
 - **You don't know who's hiring:** Start with TheirStack's free plan, or Paiger if you have a larger team on Bullhorn.
-- **You know the companies but can't reach the manager:** Use Sales Navigator with ContactOut, or [Omniscient](/) to have the search and the message in one tool.
+- **You know the companies but can't reach the manager:** Use Sales Navigator with ContactOut, or [Omniscient](/) to search for the manager by title and company, then email them from the same list.
 - **You have clients and candidates in separate places:** Loxo for search firms, and Bullhorn for temp and contract staffing.
 - **You pay for many small tools:** Add up the bill and compare it with SourceWhale.
 - **You're just starting:** Apollo Free, Calendly Free and a phone will take you a long way.
@@ -494,7 +523,7 @@ These guides can help with the next step:
 Q: How do staffing agencies get leads?
 A: Most new staffing leads come from job ads, past clients, managers who change jobs, and referrals from people you've placed. Job ad data from a tool like TheirStack is the quickest to start with, because it shows who's hiring this week.
 Q: What is the best lead generation tool for recruitment agencies?
-A: It depends on what you're missing. TheirStack finds companies with open roles, Omniscient adds the manager's contact details and the outreach, and Loxo includes client prospecting inside a full recruiting system.
+A: It depends on what you're missing. TheirStack finds companies with open roles, Omniscient finds the plant manager or HR lead behind the job post, with a work email, and sends the outreach, and Loxo includes client prospecting inside a full recruiting system.
 Q: Do recruiters need a CRM and an ATS?
 A: Most agencies need both jobs done. The ATS follows candidates and the CRM follows client companies. Loxo, Bullhorn and SourceWhale combine them, and you can also keep your ATS and add a separate sales tool.
 Q: How many follow-ups should a recruiter send to a client?

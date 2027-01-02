@@ -121,9 +121,21 @@ You can manage investors the same way you manage sales deals. Six columns are en
 
 A spreadsheet is enough for one round. If you already use a CRM for your customers, you can add a second pipeline for investors.
 
-[Omniscient](/for/founders/) works this way, for example. Your emails and meetings with each person go onto their record without typing, so you can check what you promised before a second call. It doesn't come with a list of investors, though its [lead search](/product/find-leads/) can help you find people by job and industry. The Starter plan is $19 a month for your whole team, and it makes the most sense if you'll also use it to sell.
+[Omniscient](/for/founders/) is an agentic CRM that lets you do this, and its pipelines are part of the free plan. You'd set the investor pipeline up by hand, which takes a few minutes:
 
-![A person's record in Omniscient with emails and meetings in one place](/assets/blog/product/deal-timeline.webp "Emails and calls in Omniscient, in the order they happened")
+1. Create a pipeline called Investors, with the stages To contact, Asked for intro, Call booked, Wants numbers and Committed.
+2. Add two text fields, "Why them" and "Who can introduce us". Next step is already on every deal.
+3. Add each angel as a person and open a deal for them, so Petra, Samir and Louise each get a card on the board.
+
+![The Stages panel of a pipeline in Omniscient, where each stage has a name and a win chance and there is a button to add a stage](/assets/blog/product/edit-stages.webp "You name the stages yourself, so an investor pipeline can sit beside your sales pipeline")
+
+Once you connect your inbox and calendar, your emails and meetings with each angel go onto their record. Before a second call with Louise, you can scroll back to the message where she asked for revenue by month and see whether you sent it.
+
+![A deal timeline in Omniscient with an upcoming meeting, a received email and an earlier meeting with its call notes](/assets/blog/product/deal-timeline.webp "Emails and meetings in the order they happened")
+
+Omniscient doesn't come with a list of investors. Its [lead search](/product/find-leads/) works by job title, industry, company size and place, so it can help with the industry experts described above. A search such as "Operations directors at elevator maintenance companies in the United States" gives you people who know the field, and you'd still have to ask whether they invest.
+
+Connecting one inbox is part of Starter, at $19 a month for your whole team, and a lead search you type, like the one above, needs the AI add-on at $20 a month for each person who uses it. Every plan also includes one lead list that follows your ideal customer, which is better kept for the companies you sell to. It makes the most sense if you'll also use the CRM to sell.
 
 ## What to ask before you say yes
 

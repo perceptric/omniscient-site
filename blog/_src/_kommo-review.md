@@ -161,17 +161,58 @@ You'll then have two days left to decide, before you commit to 6 months.
 
 ### Omniscient
 
-[Omniscient](/) is an agentic CRM for teams that sell to other businesses. It finds companies and people who match your buyer, writes to them from your own mailbox, and keeps their emails, meetings and deals on one record.
+[Omniscient](/) is an agentic CRM for teams that sell to other businesses. It searches for companies and people who match your buyer, sends them emails from your own mailbox, and keeps every email, meeting and deal on one record. An AI agent called Otto does part of that work.
 
-![A company record in Omniscient with a brief at the top and the facts from emails and calls](/assets/blog/product/company-record.webp "For B2B, the history is in emails and meetings")
+Kommo starts when a customer messages you. Omniscient starts earlier, when you know the kind of company you want and nobody there has heard of you yet.
 
-Its Chrome extension also helps you find the right person when you're on a company's website:
+#### Finding the companies to contact
 
-![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "From a company's page to the person to email")
+Say your driving school also trains delivery drivers for local companies. Those buyers rarely send an Instagram message, so you have to reach them. On any plan, you can describe that buyer once, and a lead list keeps adding people who fit until your contacts are used.
 
-It supports [WhatsApp](/product/whatsapp/) with one WhatsApp Business number for the team, and each chat is saved next to that person's emails. It doesn't handle Instagram or TikTok messages, and it has no chatbot. If chat is your main sales channel, Kommo is the better choice.
+With the AI add-on, you can also search in your own words. You'd type "fleet managers at delivery companies in Ohio with 50 to 500 employees", and Otto searches 808 million professionals. It shows 8 people first, you mark who fits, and it then builds the full list with verified work emails.
 
-For five people, Omniscient costs $169 a month on [Growth with the AI agent for everyone](/pricing/), which covers lead lists and deal updates from emails and calls. For the same team, Kommo is $125 a month on Base or $175 on Advanced. Without the AI agent, Omniscient's Growth plan is $69 for all five. Kommo is still the better fit for a business that mainly needs a chat inbox.
+You can also begin on a company's website. Open the Chrome extension, pick a department such as Operations, and it lists people who work there with their email addresses. In this example the department is Sales:
+
+![The Omniscient side panel on a company website with Sales picked, showing the email pattern and four people, one already saved](/assets/blog/product/extension-find-people.webp "Four people in one department, found from the company's website")
+
+#### Following up until they answer
+
+Save the list and add it to a workflow. The first email might introduce your driver training, with a follow-up 4 days later. It stops for anyone who replies, unsubscribes or books a meeting. On the Runs tab, you see who's waiting, when the next step is due, and how many emails were sent and answered.
+
+![The Runs page of an Omniscient workflow with nine emails sent, three replies, and four people with their status and next step](/assets/blog/product/workflow-runs.webp "Each person's next step, with sent and replied counts above")
+
+#### Keeping the history of a longer sale
+
+A company contract often takes several emails and a meeting or two. Omniscient files them under the right person, company and deal. At the top of the company's record, Otto writes a short brief, and each fact keeps the customer's own words. Before a call, you can read what they asked for and by when.
+
+![A company record in Omniscient with an open deal, Otto's brief, and a next step, a timeline and an open question, each with the customer's words](/assets/blog/product/company-record.webp "What the customer asked for, in their own words")
+
+#### WhatsApp chats on the customer's record
+
+Omniscient connects to [WhatsApp Business](/product/whatsapp/) on Starter and Growth. You sign in with Meta and pick one business number for the whole team. Each chat then shows on the right person and company, matched by phone number, next to their emails and meetings.
+
+Say a fleet manager emails you about training 12 drivers, then asks on WhatsApp, "Can we start on the 9th?" Anyone on the team can open that person's record, read the email and the chat together, and reply from there. If the number isn't in the CRM yet, Omniscient adds a new person.
+
+Once 24 hours pass without a message from the customer, WhatsApp asks for an approved template, and you pick one on the same record. The number has to be on the WhatsApp Business Platform, so a personal number can't be connected this way.
+
+Kommo goes further on chat. It supports 3 numbers on Advanced and has bots, while Omniscient has one number for the team, no chatbot, and no Instagram or TikTok messages.
+
+Here are Omniscient's main features for B2B sales, with the plan each one needs:
+
+- **One lead list (every plan):** 25 people in total on Free, 100 a month on Starter and 1,000 on Growth, all with verified work emails
+- **Email workflows (Starter):** up to 3 versions of an email, so you can compare reply rates
+- **LinkedIn steps (Growth):** connection requests and messages from 1 account, in the same workflow
+- **Gmail, Outlook and IMAP sync (Starter):** up to a year of past mail, from 1 inbox, or 3 on Growth
+- **WhatsApp Business (Starter):** one number for the team, with each chat on the person's record
+- **Pipeline (free):** your own stages, such as Inquiry, Site visit, Quote sent and Signed
+- **Call notes (AI add-on):** a summary and next steps from Google Meet, Zoom or Teams transcripts
+- **Booking link replies (Starter):** an interested reply can get your Calendly or Google Calendar link about 3 minutes later
+
+#### Price and fit
+
+For five people, Omniscient's Growth plan is $69 a month for the whole team, or $169 with [the AI agent for everyone](/pricing/). Kommo is $125 a month on Base or $175 on Advanced for the same five. Omniscient bills by the month, while Kommo asks for at least 6 months upfront.
+
+There are limits to weigh. Growth connects 3 inboxes, so two of the five would work from the shared records. The lead list doesn't need the AI, but typed searches, briefs and call notes do, at $20 a month for each person who uses them. Omniscient fits a B2B team that sells by email and meetings and gets some questions on WhatsApp. If chat is your main sales channel, or you need a separate number for each branch, Kommo is the better choice.
 
 ```try
 Selling to businesses? Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=kommo-review&start=crm
@@ -205,5 +246,5 @@ A: Yes, through the official WhatsApp Business Platform. Base includes one numbe
 Q: Can you cancel Kommo and get a refund?
 A: You can cancel any time, and you keep access until the end of the period you paid for. The refund policy says fees are non-refundable, apart from special cases.
 Q: What is a good Kommo alternative?
-A: For B2B sales by email and meetings, Omniscient, HubSpot or Pipedrive. For selling mostly by chat, compare tools that treat WhatsApp and Instagram as the main channel.
+A: For B2B sales by email and meetings, compare Omniscient, HubSpot and Pipedrive. Omniscient also finds the people to contact, with a lead list on every plan, and connects one WhatsApp Business number from $19 a month for the whole team. For selling mostly by chat, compare tools that treat WhatsApp and Instagram as the main channel.
 ```

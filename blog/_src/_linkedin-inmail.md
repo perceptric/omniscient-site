@@ -176,11 +176,21 @@ If you'd send fewer than ten a month, start with a free account. The three conne
 
 LinkedIn keeps your messages, but it won't remind you that Ana asked you to write again after the launch. When an answer comes in, write down what the person said, what you promised and when you'll follow up. If you already use a CRM, keep those notes there so your team can see them.
 
-[Omniscient](/) is an agentic CRM that can help before and after an InMail. Before you spend a credit, it can [find the person's work email](/product/find-leads/), which is sometimes the better way to reach them. Once the conversation moves to email or a call, it keeps everything on their record and shows the next step.
+[Omniscient](/) is an agentic CRM for B2B teams that can help before and after an InMail.
 
-It doesn't send InMails. It can send connection requests and messages you've written from your own LinkedIn account, and the replies land in its inbox. One sender is included on the Growth plan, at $69 a month for the whole team. LinkedIn's rule about tools that send for you applies here as well, so read it before you turn this on. You can also keep any LinkedIn step for yourself and send it by hand.
+**Before you spend a credit, look for a work email.** Ask Otto, its AI agent, for "Founders and operations managers at skincare brands with 10 to 50 employees in Texas". It [searches 808 million professionals](/product/find-leads/) and returns names, titles and verified work emails. You can then write to most of them by email and keep your InMail credits for the few without an address.
 
-![Asking Omniscient what a buyer agreed to, with the answer taken from emails and calls](/assets/blog/product/otto-what-they-agreed.webp "Asking Omniscient what a buyer agreed to, with the source for the answer")
+If you're already on the person's profile, the Chrome extension can do the same for one person. Press **Save to Omniscient**, and the panel looks up their current title, company and work email. It also shows a score out of 100 for how well they match your ideal customer, which helps you decide who gets a credit.
+
+![The Omniscient side panel next to a LinkedIn profile after saving, with a work email, a job title and a score of 92, strong fit](/assets/blog/product/extension-filled-in.webp "A work email found after saving, so the first message may not need an InMail")
+
+**After they answer, keep the promise next to the name.** Add a note such as "Ana: wants two samples after the pharmacy launch, write again in May", and set the next step on the deal. Once Ana moves to email, her messages are filed on her record when your inbox is connected. Before the next call you can ask Otto, "What did Ana agree to?" The answer names the email or call it's based on, as in this one about a software deal.
+
+![Otto answering what Brightline agreed to on the last call, with two points, what's still open and a card to save the next step](/assets/blog/product/otto-what-they-agreed.webp "What was agreed, what's still open, and a next step you can confirm")
+
+**What it can't do:** it doesn't send InMails. On the Growth plan, it can send connection requests and messages you've written from your own LinkedIn account, by default up to 15 requests and 40 messages a day. Replies from those people land in its Inbox. LinkedIn's rule about tools that send for you applies here as well, and to extensions that read profiles, so read it before you turn this on. You can also keep any LinkedIn step for yourself and send it by hand.
+
+The CRM and the extension are free, and so is one lead list that follows your ideal customer, with 25 contacts in total. Starter is $19 a month for the whole team and raises that to 100 new contacts a month. Growth is $69, with 1,000 contacts and one LinkedIn sender. Searches you type to Otto, like the one above, and its answers about a buyer cost $20 a month for each person who uses them.
 
 ## Conclusion
 
@@ -202,5 +212,5 @@ A: Up to 200 characters in the subject line and 2,000 in the message. Aim for fe
 ```
 
 ```cta
-Find the right person's work email, and keep every reply on one record. Try Omniscient free.
+Check for a work email in Omniscient before you spend an InMail credit. The first 25 contacts are free.
 ```

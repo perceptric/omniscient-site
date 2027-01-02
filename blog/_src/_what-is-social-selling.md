@@ -136,11 +136,21 @@ They support each other. When your company publishes something helpful, share it
 
 Once someone becomes a real prospect, add them to the place where your team keeps customers, with a line about what you discussed. You can do this by hand in any CRM.
 
-The [Omniscient Chrome extension](/product/chrome-extension/) lets you save someone while you're on their LinkedIn profile, and it shows whether they're in your CRM already. If you're planning a comment, a message and then an email, its [outreach](/product/outreach/) feature sends the emails and lists the LinkedIn steps for you to do yourself. It can also send connection requests and messages automatically from your own account, though LinkedIn's rule on automation is a good reason to think that through first. LinkedIn automation is on the Growth plan, which includes one sender.
+The [Omniscient Chrome extension](/product/chrome-extension/) lets you do it without leaving LinkedIn. Omniscient is an agentic CRM for B2B teams, and the extension shows it in a panel next to the page.
 
-For social selling, it's better to write the LinkedIn messages yourself. The approach relies on a personal connection, and you'll notice details that a prepared message would miss.
+**Save one person.** Open Joel's profile, and the panel shows his title and company and whether he's already in your CRM. Pick a stage such as Engaged, add him to a list called "Jam and honey makers", and type a note: "Moving to pouches in spring, worried about the zipper." Press Save to Omniscient, and it looks up his work email and website afterward.
 
-![A person list in Omniscient with contacts, companies and latest activity](/assets/blog/product/people-list.webp "A list of people in Omniscient, with company and latest activity")
+![A LinkedIn profile with the Omniscient panel beside it, marked Not in Omniscient, with a stage picked, a list, a note and a Save to Omniscient button](/assets/blog/product/extension-save-profile.webp "Stage, list and note go in before you save, while you still remember the conversation")
+
+**Save the people in a discussion.** If a post about leaking lids has 30 comments, you can save up to 10 of the commenters with each click. People you already have are marked.
+
+**Keep track of who to write to.** If you're planning a connection request, a message and then an email, put the steps in a [workflow](/product/outreach/). The email goes out from your mailbox. The LinkedIn steps wait in a To do list, where you open the profile, change the words to fit, and press Send on LinkedIn yourself.
+
+![The Omniscient panel on a LinkedIn profile with a message ready to insert and two more people listed under Up next](/assets/blog/product/extension-todo.webp "The next message waits beside the profile, and you edit it before you send it")
+
+For social selling, it's better to write those messages yourself. The approach relies on a personal connection, and you'll notice details that a prepared message would miss. The Growth plan can also send requests and messages automatically from your own account, though LinkedIn's rule on automation is a good reason to think that through first.
+
+The extension is on the free plan, with 25 contacts in total. Workflows start at $19 a month for the whole team, and Growth is $69 with one LinkedIn sender. It isn't in the Chrome Web Store yet, so you install it from a file.
 
 ## Conclusion
 

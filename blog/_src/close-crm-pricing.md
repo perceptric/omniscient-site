@@ -25,12 +25,12 @@ There's no free plan. You get a 14-day free trial with no credit card, and new c
 Prices are from Close's site in December 2026.
 ```
 
-The table also includes Omniscient, a CRM for teams that sell mainly by email and in meetings. The two are compared in more detail further down.
+The table also includes Omniscient, a CRM for teams that sell mainly by email and in meetings, with one price for the whole team. A table further down shows what five people would pay for each job.
 
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Close | close.com | A sales CRM with built-in calling, email, SMS and AI | [$9 a month for 1 user, billed yearly](https://www.close.com/pricing) | Sales teams that sell by phone and email
-Omniscient | tryomniscient.com | An agentic CRM that finds leads, emails them, and keeps your deals up to date | [From $19 a month for the whole team](/pricing/) | B2B teams that sell through email and meetings
+Omniscient | tryomniscient.com | An agentic CRM that builds lead lists, sends follow-ups and prepares you for meetings | [From $19 a month for the whole team](/pricing/) | B2B teams that sell through email and meetings
 ```
 
 ## Close's main features
@@ -250,56 +250,57 @@ Copper is a good option if your team works in Gmail, though you'd need a separat
 
 ### Close vs Omniscient on price
 
-[Omniscient](/) is an agentic CRM for B2B teams, which means an AI agent does part of the sales work. The agent, Otto, finds leads, writes outreach emails and helps keep deals up to date.
 
-Close and Omniscient are built for different ways of selling. A team that makes 40 calls a day should choose Close, because Omniscient has no phone dialer. If your deals start with an email and close in a meeting, Omniscient covers more of the work.
+[Omniscient](/) is an agentic CRM for B2B teams that sell by email and in meetings. "Agentic" means an AI agent does part of the sales work. The agent, Otto, builds lead lists, drafts emails, prepares you for meetings and suggests changes to your deals.
 
-Here are Omniscient's main features:
+A team that makes 40 calls a day should choose Close, because Omniscient has no phone dialer. If a deal usually starts with an email and closes in a video meeting, compare what five people would pay for each job:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+| What you need | Close, billed yearly | Omniscient, billed monthly |
+|---|---|---|
+| A shared CRM with email | Essentials, $175 | Starter, $19, with 1 inbox connected |
+| Follow-ups that send themselves | Growth, $495 | Starter, $19, or Growth, $69, with 3 inboxes |
+| The AI for all five people | Chloe is included, and Auto Updates needs Growth, $495 | Growth with the AI add-on, $169 |
+| Calls and texts | Charged on top of every plan | Not available |
 
-The Chrome extension comes with both plans. In Gmail, it shows who's in the email you're reading and opens their record next to it.
+#### Follow-ups after a quote
 
-![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "The people in an email, next to your inbox")
+Close's Workflows start at $99 a user. Omniscient has them from $19 a month for the whole team. Say you send a quote on Monday. You move the deal to Proposal, and the workflow waits 3 days before it checks for a reply. If there isn't one, it sends this email in the same thread, from your own address:
 
-Otto can also draft replies from what it knows about the customer. Say a buyer asks for a price in one email, and her IT person asks about single sign-on in another. Otto drafts one reply that answers both:
+![An Omniscient workflow with its email step open, showing the message text with first name and owner name fields and a box to ask Otto for changes](/assets/blog/product/workflow-email-step.webp "The follow-up email inside the workflow")
 
-![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft from Otto. The rep edits it and presses send.")
+Otto can rewrite the message if you tell it what to change, which needs the AI add-on. When the buyer replies, the workflow ends for them, so they won't get the next reminder. The Runs tab lists everyone still in the workflow, their next step, and how many emails were sent and answered, so you can see which quotes are still waiting.
 
-Before a meeting, you get a brief with what's still open and what to ask:
+#### Answers to buyers' questions
 
-![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A prep brief, ready before the call")
+In this example, a buyer asks for a price in one email, and her IT director asks about single sign-on in another. Otto reads both threads and your price list, then drafts one reply that answers both. You edit it and press Open in Gmail.
 
-Everything is saved in [Omniscience](/product/omniscience/), a shared memory of every customer conversation. On a deal, you see it as a timeline:
+![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft that answers two people at once")
 
-![A deal's activity in Omniscient: an upcoming meeting, an email from the customer and a past call with Otto's notes](/assets/blog/product/deal-timeline.webp "Emails, meetings and call notes on one timeline")
+#### A page to read before each meeting
 
-[Omniscient has two plans](/pricing/), and both cover everyone on your team:
+Up to a day ahead, Otto writes a brief with why you're meeting, who's coming and what's still open. The one below shows pricing due on Friday, with SAML sign-on still to confirm, and it suggests asking "Who else signs off after the board?"
 
-- **Price:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
-- **Contacts and email:** Starter has 100 new contacts a month and 1 inbox for outreach. Growth has 1,000 contacts, 3 inboxes and 1 LinkedIn sender. Outreach emails are unlimited.
-- **Extras:** another 1,000 contacts cost $30 a month, and another LinkedIn sender is $50 a month on Growth.
-- **For bigger teams:** roles, single sign-on, and audit logs come with both plans.
+![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "Two open items and three questions, ready before the call")
 
-Automated follow-ups are the clearest point of comparison. Close includes them from Growth at $99, and Omniscient includes them from Starter, at $19 a month for the whole team.
+After the meeting, the notes come from your Google Meet, Zoom or Teams transcript. They're saved in [Omniscience](/product/omniscience/), a memory the whole team shares.
 
-Omniscient has limits to weigh too. It's newer than Close, it doesn't send bulk marketing email, its AI agent costs extra, and its free version stops at 25 contacts.
+Here are the main features for a team that sells this way, and where each one starts:
+
+- **One lead list for your ideal customer (free):** people who fit are added until your contacts run out
+- **More lead searches (AI add-on):** type "IT directors at clinics in Ohio" and get people with verified work emails
+- **New contacts (Starter):** 100 a month, or 1,000 on Growth. Another 1,000 costs $30
+- **Chrome extension (free):** see who's in an open Gmail message and change the deal beside it
+- **LinkedIn steps (Growth):** requests and messages from 1 account, and $50 a month for each extra account
+- **Sorted replies (AI add-on):** interested, not interested, out of office and other
+- **Custom objects (free):** up to 50. Close has them on Scale, at $139 a user
+- **Forecast (Starter):** by rep or team, each month or quarter
+- **Single sign-on and audit logs (Starter):** on both paid plans
+
+#### What you give up
+
+There's no calling or texting in Omniscient. If a few people on your team phone customers, you can connect Aircall or Dialpad, and Otto will look up a call when you ask. Those calls don't copy themselves onto the customer's record, as they do in Close.
+
+Growth connects 3 inboxes for the whole team, while Close allows at least 3 for each person. Omniscient is also newer, and it sends no bulk marketing email. You can start free with the CRM and 25 contacts. The 14-day trial begins when you add a card to connect an inbox.
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=close-crm-pricing&start=crm)**
 
@@ -328,7 +329,7 @@ For a team that sells by phone, yes. These are the points that should carry the 
 - **You work through call lists every day:** Growth.
 - **You have a manager who coaches live calls:** Scale.
 
-If your team mostly sells by email and in meetings, much of what you'd pay for in Close is calling you won't use. A CRM like Omniscient, with [lead finding](/product/find-leads/) and saved [skills](/product/skills/) for each sales job, is likely to suit you better.
+If your team mostly sells by email and in meetings, much of what you'd pay for in Close is calling you won't use. Omniscient is likely to suit you better. Follow-up workflows are on its $19 plan, along with one [lead list](/product/find-leads/) that follows your ideal customer. The AI add-on brings more searches and ready-made [skills](/product/skills/) such as Draft an email and Prep for a meeting.
 
 If you're between two plans, count how many calls your team made last week and compare it with the cost per call shown above. Then try the plan on monthly billing before you commit to a year. With real usage numbers in hand, the choice should feel much easier.
 
@@ -348,9 +349,9 @@ A: It depends on how much you call. On Essentials, at $35 a user, you dial and f
 Q: Can users on the same Close account have different plans?
 A: No. Everyone shares one plan. If two people need the Power Dialer, the whole team moves to Growth. Pick the plan for your heaviest user first, then work out the price for everyone.
 Q: What's a good CRM for teams that sell by email and meetings instead of phone?
-A: Omniscient is worth a look. Otto finds leads, writes your outreach emails, takes call notes and suggests deal updates. Five people pay $169 a month on Growth, with the AI agent for everyone. If your team is dialing all day, Close is the better choice.
+A: Omniscient is worth a look if you sell by email and in meetings. It has a lead list for your ideal customer on every plan. Its AI agent, Otto, runs extra searches, drafts your emails, writes notes from your meeting transcripts and suggests deal updates. For five people, Growth with Otto for everyone is $169 a month. If your team is dialing all day, Close is the better choice.
 ```
 
 ```cta
-Sell by email and in meetings? Start free in Omniscient, with no card needed.
+Sell by email and in meetings? Build a list, send follow-ups and get a brief before each call. Start free in Omniscient, with no card needed.
 ```

@@ -55,7 +55,7 @@ The prices are for 35 seats a month, on the plan a company like the door maker w
 Tool | Domain | Best for | Who looks after it | Price for 35 seats
 HubSpot | hubspot.com | Sales, marketing, and service together | Someone part-time | [$3,500/month](https://www.hubspot.com/pricing/sales)
 Salesforce | salesforce.com | Complicated products and rules | A full-time administrator | [$3,500/month](https://www.salesforce.com/sales/pricing/)
-Omniscient | tryomniscient.com | Teams that never update the CRM | A few hours a month | [$769/month](/pricing/)
+Omniscient | tryomniscient.com | Deal updates from video calls, with 3 connected inboxes | A few hours a month | [$769/month](/pricing/)
 Dynamics 365 Sales | microsoft.com | Companies that run on Microsoft | An administrator or a partner | [$2,275/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
 Zoho CRM | zoho.com | Lots of features on a budget | A patient administrator | [$805/month](https://www.zoho.com/crm/zohocrm-pricing.html)
 SugarAI | sugarai.com | Repeat orders and ERP data | An administrator or a partner | [$3,430/month](https://sugarai.com/pricing)
@@ -139,57 +139,77 @@ Salesforce is a good choice if your way of selling is truly complex and you're r
 
 ### 3. Omniscient
 
-- **Best for:** Teams whose CRM is always out of date
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Companies whose deals are out of date because reps don't have time to update them
+- **Pricing:** [From $19 a month](/pricing/) for the whole company, with 1 connected inbox. Growth is $69 with 3 inboxes, LinkedIn and 1,000 new contacts a month. Otto, the AI agent, adds $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM for B2B teams. Its AI agent, Otto, reads your team's emails, meetings and calls, then suggests what should change on each deal. It's aimed at a common problem at this size: reps finish one call, start the next, and the update is never written.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It holds your accounts, contacts and deals, and its AI agent, Otto, reads calls and connected email to suggest what should change on each one.
 
-If a customer says on a call that they need the doors by December 18, the new date appears next to the old one, and the rep can accept it with a click:
+At this size, reps often finish one call and start the next, and the update never gets written. Omniscient turns that update into a suggestion the rep can accept with one click.
 
-![Suggested updates to deals in Omniscient, waiting for approval](/assets/blog/product/suggested-updates.webp "A new close date and a new next step, suggested on the deal")
+#### Deal updates taken from the call
 
-For a manager with 35 people, that can mean fewer reminders to update deals before the forecast.
+Otto works from the transcript that Google Meet, Zoom or Microsoft Teams makes. Say a customer tells your rep, "We need the doors on site by December 18." The new close date appears under the old one with a check mark and an X, along with the sentence it came from. A next step is suggested in the same way.
 
-Reps can also edit a deal from the Chrome extension while they're looking at someone's LinkedIn profile:
+![A deal in Omniscient with two suggestions, a close date of December 18 and a next step with a Friday deadline](/assets/blog/product/suggested-updates.webp "A new close date and a new next step, suggested on the deal")
 
-![A deal being edited in the Omniscient side panel, next to a LinkedIn profile](/assets/blog/product/extension-edit-deal.webp "Stage, amount, close date, and next step, next to the profile")
+A rep who's on LinkedIn or a customer's website can also change the stage, amount, close date and next step from the Chrome extension, without opening the CRM.
 
-For 35 people, Omniscient costs $769 a month on Growth, with the AI agent for everyone. That's the lowest total in this comparison. Teammates who don't use the agent add nothing to the bill, and 20 people with it would cost $469. Growth has 1,000 new contacts a month and 3 outreach inboxes for the whole team, so a large outbound team should ask about its limits first.
+![A deal being edited in the Omniscient side panel, next to a LinkedIn profile](/assets/blog/product/extension-edit-deal.webp "Stage, amount, close date and next step, next to the profile")
 
-Here are Omniscient's main features:
+#### One definition of each stage
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+If two regions count "won" differently, set the rule in the pipeline. Each stage has a win chance, and you can require fields before a deal moves in. For example, a deal can't enter Negotiation without an Amount and a Close date, and can't be marked as won without a Signed on date you've added.
+
+Regions that sell differently can have their own pipeline. Service contracts could use one with Upcoming, In talks and Renewed, while new projects use another.
+
+#### Questions in place of a pipeline spreadsheet
+
+A sales manager can ask Otto, "Which deals need my attention this week?" The answer below lists three open deals with their amounts and close dates, what each customer is waiting for, and one amount that should change.
+
+![Otto's answer about deals that need attention, with three deals, their amounts and a card to change one amount](/assets/blog/product/otto-deals-this-week.webp "Three deals, what each one is waiting for, and one change to confirm")
+
+The forecast and targets cover the numbers by rep or by team, each month or quarter. The weighted amount multiplies each deal by its stage's win chance, so a $100,000 deal at 40% counts as $40,000.
+
+#### Access rules for 35 people
+
+Roles decide what each group can see and change, down to single fields, so a new intern doesn't see your margins. You can require two-step verification, connect single sign-on with Okta, Entra or Google Workspace, and let SCIM (a standard for managing accounts) add and remove people as they join or leave.
+
+![Sign-in settings in Omniscient, with required two-step verification, the accepted ways to sign in, a verified domain and SCIM](/assets/blog/product/sign-in-rules.webp "Sign-in rules for everyone in the company")
+
+#### The inbox limit to plan around
+
+Growth connects 3 inboxes for the whole company, for email sync and outreach together. For 35 people, that's a real limit. Most of your team would work from call notes, the extension and their own notes, and only three would have their email filed for them.
+
+It's best to settle this before a trial. If you need every rep's email on the record, HubSpot, Salesforce and Attio are better choices.
+
+Here are Omniscient's main features for a midsize company, with the plan each one needs:
+
+- **Roles and field permissions (Starter):** who can see, edit and export what
+- **SSO, SCIM and audit log (Starter):** on both plans, where many CRMs keep them for the highest one
+- **Pipelines and required fields (free):** one process per region or product line, with several currencies
+- **Forecast and targets (Starter):** by rep or by team
+- **Field history and Trash (free):** who changed a value and when, and deleted records kept for 30 days
+- **Import (free):** from HubSpot, Salesforce, Attio and Pipedrive, with notes and pipeline stages
+- **API and webhooks (Starter):** 600 requests a minute per key, for your ERP or data warehouse
+- **A lead list for your ideal customer (free):** 25 contacts in total, 100 a month on Starter or 1,000 on Growth, shared by the team
+- **Call notes and deal updates (AI add-on):** with no bot in the meeting
+- **Ask Otto (AI add-on):** typed or by voice
 
 **Pros**
 
-- **Deals stay current:** Suggested updates come from what the customer said, with the quote attached.
-- **Easy import:** You can bring your data from HubSpot, Salesforce, Attio or Pipedrive.
-- **Lead finding in the same system:** Reps can build lists and email new buyers without another tool.
-- **Company-wide controls included:** Single sign-on, roles, field permissions and audit logs come with both plans.
+- **Updates with a reason attached:** A manager can read the customer's sentence behind a new close date.
+- **You pay for the people who use the AI:** 20 people with Otto would cost $469 a month, and the other 15 can still log in and edit deals.
+- **Company-wide controls included:** Single sign-on, field permissions and audit logs come with both plans.
+- **Lowest total here:** Even with the AI for all 35, it costs less than the other tools at this size.
 
 **Cons**
 
+- **Only three connected inboxes:** That's the most important limit for a company with 35 CRM users.
 - **Most of the bill is the AI:** $700 of the $769 pays for the agent, so decide who'll really use it.
 - **No service desk:** If support tickets need to sit beside deals, HubSpot is a better fit.
-- **Shorter track record:** It's a newer product, so run it with one team before you move 35 people.
+- **Shorter track record:** It's a newer product with fewer reviews, so run it with one team before you move 35 people.
 
-Omniscient makes sense when missing updates are costing you deals or making your forecast unreliable. Compare the $769 with the hours your reps spend on data entry today. If your team already keeps its records up to date, you may care more about the deeper service and customization tools in HubSpot or Salesforce.
+Omniscient makes sense when your customer conversations mostly happen on video calls and missing updates make your forecast unreliable. All 35 people pay $769 a month on Growth with Otto for everyone. If most of your selling happens by email, or you need service tools too, choose HubSpot, and for complicated products and approvals, choose Salesforce.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-midsize-companies&start=crm
@@ -475,7 +495,7 @@ Here's how most of them compare:
 
 ![Bar chart of monthly prices for 35 seats: Omniscient $769, monday CRM $1,120, Freshsales $1,365, Nutshell $1,470, Insightly $1,715, Dynamics $2,275, Attio $2,786, SugarAI $3,430, HubSpot $3,500 and Salesforce $3,500](/assets/blog/best-crm-for-midsize-companies/seats.svg "Software only. Setup, training, and your own time come on top")
 
-Omniscient's bar is Growth with the AI agent for all 35 people. Zoho CRM isn't in the chart, but it would be close behind, at $805 on Professional. HubSpot is shown at its $100 rate, and at $90 a seat it would be $3,150.
+Omniscient's bar is Growth with the AI agent for all 35 people and 3 connected inboxes. Zoho CRM isn't in the chart, but it would be close behind, at $805 on Professional. HubSpot is shown at its $100 rate, and at $90 a seat it would be $3,150.
 
 The software is only part of the first-year cost. Plan for these as well:
 
@@ -505,7 +525,7 @@ Making the old system read-only matters because people tend to stay with what th
 
 The move is also a good time to review who has access, since former employees are often still on the list.
 
-![Members and their access in Omniscient](/assets/blog/product/members.webp "Who's on the team, and what role they have")
+![The audit log in Omniscient, with four people's sign-ins, their browser, country and time](/assets/blog/product/audit-log.webp "An audit log shows who still signs in, and from where")
 
 Here's a message you can send in the last week:
 
@@ -517,7 +537,7 @@ It tells people what's changing, when, and who will help them, which answers mos
 
 Choose HubSpot if sales, marketing and service all need the same view of a customer. Salesforce is the better choice for complicated products and rules, provided you hire an administrator. For the most features at the lowest price, look at Zoho CRM. SugarAI is worth a demo if you live on repeat orders, and Insightly suits companies that run a project after each sale.
 
-If the main problem is that nobody updates the CRM, a larger one won't solve it. Try [Omniscient](/) with one region for two weeks, and compare the time you save with the price.
+If the main problem is that nobody updates the CRM, a larger one won't solve it. Try [Omniscient](/) with one region for two weeks, and count how many suggested updates your reps accept after their calls. Keep in mind that Growth connects 3 inboxes, so it suits teams that sell on video calls.
 
 Whichever you choose, ask the person who runs your current CRM to write down how it works before you start. That document will answer more questions during the move than any vendor can, and it'll make the whole project easier on your team.
 
@@ -529,9 +549,9 @@ You might also find these posts useful:
 
 ```faq
 Q: What is the best CRM for a midsize company?
-A: HubSpot is a strong choice if sales, marketing and service need to work together. Salesforce is better for complicated processes, and Zoho CRM gives you a lot for a low price. If your CRM is always out of date, take a look at Omniscient.
+A: HubSpot is a strong choice if sales, marketing and service need to work together. Salesforce is better for complicated processes, and Zoho CRM gives you a lot for a low price. If your deals are out of date because updates from calls never get written, take a look at Omniscient, which suggests them from the transcript.
 Q: How much does a CRM cost for a midsize company?
-A: For 35 people, the plans compared here cost from $805 to $3,500 a month. You'll also need to budget for setup, moving your data and training.
+A: For 35 people, the plans compared here cost from $769 to $3,500 a month. You'll also need to budget for setup, moving your data and training.
 Q: Do midsize companies need Salesforce?
 A: Not always. It makes sense if you have complicated products, approvals or territories, and someone to look after it. If you don't, a simpler CRM will be cheaper and easier to maintain.
 Q: How long does it take to switch CRMs?
@@ -539,5 +559,5 @@ A: For about 35 people, plan on ten weeks. That's two to work out what you need,
 ```
 
 ```cta
-See your deals kept up to date from your calls and emails. Start free in Omniscient with the CRM and 25 contacts.
+Get suggested deal updates from your calls, each with the customer's own words. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -116,7 +116,15 @@ There's a good case for a specialist tool in the layer that matters most to your
 
 ### The same team on a combined platform
 
-**[Omniscient](/)** is an agentic CRM that covers several of these layers: the customer record, lead finding, outreach by email and LinkedIn, meeting notes and briefs, and reports. The Growth plan is $69 a month for the whole team, and the AI agent is $20 for each person who uses it. Here, all 24 people have it. After the audit, the team would pay:
+**[Omniscient](/)** is an agentic CRM that covers all or part of five of the six layers. For the fleet tracking team, each one would work like this:
+
+- **Customer record:** Companies, people and deals, with the team's own stages and fields. Accounts, deals and notes come over from Salesforce with an import that only reads the old CRM.
+- **Finding:** A prospector types "Fleet managers at delivery companies in Texas with 100 to 1,000 employees" and gets a list with work emails. Typed searches are part of the AI add-on, and the plan itself includes one list that follows the team's ideal customer.
+- **Reaching out:** The list goes into a workflow with emails and LinkedIn steps, which ends for anyone who replies or books a meeting.
+- **Meeting:** Otto, the AI agent, writes notes from Zoom, Google Meet and Teams transcripts, and a one-page brief before the next meeting.
+- **Reporting:** The forecast shows each rep against a monthly or quarterly target, and a manager can ask, "Which deals over $20,000 haven't had a reply in two weeks?"
+
+Quotes and signatures, booking and team chat stay with other tools. The Growth plan is $69 a month for the whole team, and the AI agent is $20 for each person who uses it. Here, all 24 people have it. After the audit, the team would pay:
 
 | Tool | People | Per month |
 |---|---|---|
@@ -128,19 +136,22 @@ There's a good case for a specialist tool in the layer that matters most to your
 
 This includes 1,000 new contacts a month for the team and one LinkedIn sender. If all six prospectors send on LinkedIn, five more senders add $250. Slack is listed again because it no longer comes with the CRM.
 
-![An answer from Otto in Omniscient about which deals need attention this week](/assets/blog/product/otto-deals-this-week.webp "Otto in Omniscient, answering a question about which deals need attention")
+![The Imports page in Omniscient with Salesforce selected and a Connect Salesforce button, above finished imports from Attio and HubSpot](/assets/blog/product/import-salesforce.webp "A move from Salesforce starts on this page")
+
+![Otto in Omniscient answering which deals need attention this week with three deals, their amounts, and what each one is waiting for](/assets/blog/product/otto-deals-this-week.webp "The reporting layer as a question, with three deals and the reason for each")
 
 After the audit, the original stack costs $6,412, so the difference is about $4,900 a month. Price is only part of the decision, though.
 
 **Reasons to choose the combined stack**
 
-- **One customer history:** Emails, meetings and deals are saved to the same record, and reps can ask questions across all of them.
+- **One customer history:** Emails, meetings and deals from connected inboxes are saved to the same record, and reps can ask questions across all of them.
 - **Fewer connections to maintain:** Lead finding, outreach and the CRM don't need syncing.
 
 **Reasons to stay with Salesforce and separate tools**
 
 - **Complex processes:** Salesforce suits companies with detailed approval steps, custom apps and several departments working in one system.
 - **Phone sales:** Omniscient has no phone dialer. lemlist offers one as an add-on.
+- **Inboxes:** Omniscient's Growth plan connects three inboxes for the whole team, for sync and outreach together. With 24 people in sales, 21 of them wouldn't have their email on the customer record, so this matters more than the price for a team of this size.
 - **Track record:** Omniscient is a newer product, and moving a team of 24 takes time and training.
 
 If you have an administrator and processes built up over years, keep Salesforce and take the audit savings. A move makes more sense if your team mainly uses it to store contacts and view a forecast.

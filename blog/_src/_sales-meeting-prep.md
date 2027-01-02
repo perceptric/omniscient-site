@@ -143,29 +143,50 @@ Check any quote before you repeat it, too. Open the original email or note and c
 
 ## How to prep for meetings in Omniscient
 
-[Omniscient](/product/meetings/) is an agentic CRM that prepares a brief before each customer meeting. It shows who's coming, what they said last time, where the deal stands and which questions are still open. The brief is built from your synced emails and past calls. For someone you've never met, it uses what's known about their company. Meeting briefs are part of the AI add-on, at $20 a month for each person who uses it, and plans start at $19 for the whole team.
+[Omniscient](/product/meetings/) is an agentic CRM whose AI agent, Otto, writes a one-page brief before each customer meeting. It's built from your synced emails, past call notes and the deal. Here's how you'd prepare for Wednesday's meeting with Priya.
 
-![A prep brief in Omniscient with why you're meeting, who's coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A meeting brief in Omniscient, with open items and questions to ask")
+### 1. Open the brief the day before
 
-You can adjust how the brief is made. "Prep a meeting" is one of the ready-made [skills](/product/skills/), and you can write your own version in plain words, such as "always tell me if there's an open complaint". Notes from the call are saved to the same record, so they feed into the next brief.
+Connect your calendar, and upcoming meetings appear under Meetings with the company and the deal beside each one. Up to a day ahead, the brief is ready. It covers the reason for the meeting, the people on the invite and the state of the deal, then lists open items and suggested questions.
 
-For a quick check, open the person's LinkedIn profile. The Chrome extension shows your last emails and meetings beside it.
+For the gym chain, Marcus Bell would be listed under who's coming, with his title, as someone you haven't met. "Samples promised, no record that they went out" would be an open item, which gives you a day to send them. The brief below is for another customer and has the same five parts:
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Past emails and meetings with one person in the side panel")
+![A prep brief in Omniscient with why you're meeting, who's coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A meeting brief, ready the day before")
 
-Here are Omniscient's main features:
+### 2. Check what's behind it
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+Every meeting links to the company page, where the facts carry the customer's own words. You'd find "We can't close for more than two days" there with the date, and you can open the email or call it came from. If something is missing, ask: "What has Priya said about the other 11 gyms?"
 
-It's a good fit for B2B teams that have regular customer meetings and want briefs, notes and deals in one CRM. The briefs depend on connected data, so they'll be short if your emails are in an inbox that isn't synced. If you only have a couple of meetings a week, the template and prompt above may be all you need.
+![Three facts on a company in Omniscient, each with a quote and how long ago it was said](/assets/blog/product/facts-with-quotes.webp "Check the quote before you repeat it in the meeting")
+
+### 3. Look up the new person
+
+Open Marcus's LinkedIn profile with the Chrome extension on. If you've been in touch before, the panel shows the past emails and meetings. If you haven't, save him with a note such as "Finance director, will ask about cost". For someone you already know, it looks like this:
+
+![Past emails and meetings with a person in the Omniscient side panel, with an open deal above them](/assets/blog/product/extension-activity.webp "An open deal and past emails, next to a LinkedIn profile")
+
+### 4. Write your goal and three questions
+
+The brief suggests questions, and your own will usually be better. Add a note to the meeting with the goal: "Pick the first gym and a date to measure it."
+
+You can also change what the brief looks for. Prep for a meeting is one of the ready-made [skills](/product/skills/), and you can write your own version in plain words, such as "always say if there's an open complaint" or "list anything we promised and haven't done".
+
+### 5. Let the call feed the next brief
+
+After the meeting, Otto writes notes from the Google Meet, Zoom or Teams transcript and suggests a new next step and close date. If Marcus asks to see the payback before anyone agrees to more than three gyms, that request is in the next brief.
+
+Here's what you'd use for meeting prep, with the plan for each part:
+
+- **Meeting briefs (AI add-on):** up to a day ahead, for each customer meeting
+- **Call notes (AI add-on):** what was agreed, ready for the next brief
+- **Ask Otto (AI add-on):** questions about a person or a deal, answered with the source
+- **Email and calendar sync (Starter):** up to a year of past email, from 1 inbox or 3 on Growth
+- **Morning digest (Starter):** today's meetings and emails to answer, in one email each weekday
+- **Chrome extension (free):** your history with a person beside their LinkedIn profile
+
+Plans start at $19 a month for the whole team, and the AI add-on is $20 for each person who uses it. One rep with briefs would pay $39 on Starter, and five reps would pay $169 on Growth.
+
+It's a good fit for B2B teams that have regular customer meetings and want briefs, notes and deals in one CRM. The briefs depend on connected data, so they'll be short if your emails are in an inbox that isn't synced. Growth connects 3 inboxes, which matters for a larger team. If you only have a couple of meetings a week, the template and prompt above may be all you need.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=sales-meeting-prep&start=crm

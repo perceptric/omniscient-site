@@ -145,11 +145,27 @@ When you've finished, delete the test records so that nobody contacts them later
 
 A booking gives you a name, a time and a deal. What was said in the meeting still has to be written down, and your next step depends on it.
 
-**[Omniscient](/)** is an agentic CRM that covers that part as well. It reads your Gmail or Outlook and your calendar, and it takes notes from Zoom, Google Meet and Teams calls. It also [suggests the next step and stage](/product/meetings/) with the customer's words beside each suggestion. A [booked meeting can also start a workflow](/product/workflows/), such as an alert in Slack or a first email. Plans start at $19 a month for the whole team. The notes and suggestions are part of the AI add-on, at $20 a month for each person who uses it.
+### What happens to a booking in Omniscient
 
-![A meeting brief in Omniscient, with who is coming and what was said before](/assets/blog/product/meeting-prep.webp "A meeting brief in Omniscient")
+**[Omniscient](/)** is an agentic CRM for B2B sales teams, and it's an option if you're open to using something other than Pipedrive. You keep your Calendly links. Calendly puts each booking on your Google or Outlook calendar, and Omniscient reads that calendar every few minutes, so there's no Zap to build.
 
-Omniscient has no booking page, so you'd keep Calendly for that, and moving to it means changing your CRM. If Pipedrive suits you and bookings are the only gap, a Zap is a much smaller change. For a closer look at what Pipedrive does well, read the [Pipedrive review](/blog/pipedrive-review/).
+Say a restaurant group books a quote walk-through with you. The meeting is saved on the person, their company and the open deal. If the person is new, they're added, and a work address such as maria@pastarosa.com also creates the company. Personal Gmail addresses are left out unless you turn them on in the sync settings, which restaurant owners often make worthwhile.
+
+![Mail and calendar settings in Omniscient, with Add people with personal addresses ticked, Calendar set to External meetings only and How far back set to 3 months](/assets/blog/product/sync-settings.webp "Personal addresses are turned on here, and only meetings with people outside the company count")
+
+A [booked meeting can also start a workflow](/product/workflows/). For the ventilation company, it could alert the owner in Slack and send the client a short email asking for the kitchen's floor plan.
+
+**Before the meeting,** Otto, the built-in AI agent, writes a one-page brief up to a day ahead. It says why you're meeting, who's coming, what the deal looks like and which questions are still open.
+
+![A prep brief in Omniscient for a 45-minute expansion review, with who is coming, a $36,000 deal in Proposal, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A brief for a booked meeting, written from past emails and the deal")
+
+**After the meeting,** Otto [writes the notes and suggests deal changes](/product/meetings/) from the transcript that Google Meet, Zoom or Teams makes. If the client says, "We can close the kitchen on April 6 for the install", it suggests a next step and a close date with that sentence beside them. You press the check mark to save each one. Site surveys done in person have no transcript, so for those you'd upload a phone recording or type a note.
+
+![Call notes in Omniscient with a summary, three things learned and next steps for each side](/assets/blog/product/call-notes.webp "What was said, and who does what next")
+
+Calendar sync and workflows start on [Starter, at $19 a month for the whole team](/pricing/), with 1 inbox and its calendar. Growth is $69 with 3. Briefs, notes and suggestions need the AI add-on, at $20 a month for each person who uses it, so a team of three would pay $129 on Growth.
+
+Moving means changing your CRM, although Omniscient imports companies, people, deals and notes from Pipedrive. If Pipedrive suits you and bookings are the only gap, a Zap is a much smaller change. For a closer look at what Pipedrive does well, read the [Pipedrive review](/blog/pipedrive-review/).
 
 ## Conclusion
 
@@ -171,5 +187,5 @@ A: Yes. Pipedrive's meeting scheduler makes booking links and logs each appointm
 ```
 
 ```cta
-Get the notes and next step written after each meeting, too. Try Omniscient free.
+Get a brief before each booking, and the notes and next step after it. Try Omniscient free.
 ```

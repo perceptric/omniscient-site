@@ -153,11 +153,15 @@ If you're new to this, start with what social selling is: getting to know buyers
 
 Conversations on LinkedIn are easy to lose, because your colleagues can't see them. A buyer might have a friendly exchange with you in March and then get an introduction call from someone else at your company in June.
 
-The [Omniscient Chrome extension](/product/chrome-extension/) helps you avoid that. Beside a LinkedIn profile, it shows whether the person is already in your CRM and what you last discussed, and you can save new people with a click.
+The [Omniscient Chrome extension](/product/chrome-extension/) helps you avoid that. It's a side panel for an agentic CRM, and it opens next to the LinkedIn page you're on. In the June example, your colleague would open the buyer's profile and see that you already know them, with your note from March, past emails and meetings, and any open deal:
 
-LinkedIn steps can also be part of [your outreach](/product/outreach/) in Omniscient. They can wait in a list for you to send by hand or go out from your own account. That's part of the Growth plan, which has one LinkedIn sender. Write those messages yourself where you can, since a message based on something real is what makes personalization work.
+![A LinkedIn profile with the Omniscient side panel open on Activity, showing an open deal at the Proposal stage and the latest emails and meetings](/assets/blog/product/extension-activity.webp "The open deal and the latest emails and meetings, beside the profile")
 
-![A list of people in Omniscient with their job titles and companies](/assets/blog/product/people-list.webp "A people list in Omniscient, with each person's job title and company")
+It also helps with two of the numbers above. For statistic 8, about having four or more connections at a company, open the company's People tab on LinkedIn and save up to 10 people with one click. People you already have are marked. For statistic 11, about buyers who show intent, open a post on your topic and save the people who commented:
+
+![A LinkedIn post about keeping a CRM up to date with four comments, and the Omniscient side panel listing the four people with a Save these 4 button](/assets/blog/product/extension-post-comments.webp "Four people who commented on a post about your topic, ready to save")
+
+The extension is free, with 25 new contacts in total. LinkedIn steps can also be part of [your outreach](/product/outreach/) on the Growth plan, at $69 a month for the whole team, which has one LinkedIn sender. They can wait in a list for you to send by hand or go out from your own account. Your team writes the text either way, and it's worth adding a line about the person, since a message based on something real is what makes personalization work.
 
 If you only want to track a small number of LinkedIn contacts, a spreadsheet with the date and topic of your last exchange is enough to begin with.
 

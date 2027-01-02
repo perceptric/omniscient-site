@@ -62,7 +62,7 @@ Here's how the 11 compare. Prices are each tool's lowest plan, and paid plans ar
 
 ```tools
 Tool | Domain | With Apollo | With Clay | Starting price
-Omniscient | tryomniscient.com | Finds leads itself | Through the API | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | Finds leads itself, or looks people up in Apollo | Through the API | [From $19 a month for the whole team](/pricing/)
 Attio | attio.com | Own app | Both ways | [$0 for 3 seats](https://attio.com/pricing)
 Clarify | clarify.ai | Search and sequences | Not listed | [$0 with 1,000 credits](https://www.clarify.ai/pricing)
 Close | close.com | Through Zapier | Leads and sequences | [$35/user/month](https://www.close.com/pricing)
@@ -79,54 +79,76 @@ Dynamics 365 Sales | microsoft.com | Not listed | Create and update | [$65/user/
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams that want to find leads and manage customers in one CRM
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that want to find leads, email them and manage customers in one CRM
+- **Pricing:** [From $19 a month](/pricing/) for the whole team, with 100 new contacts a month and 1 connected inbox. Growth is $69 with 1,000 contacts, 3 inboxes and LinkedIn. One lead list comes with every plan. The AI agent, for searches you type and as many lists as you want, adds $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that covers the sale from the first lead to the closed deal. It has its own lead search, so some teams won't need Apollo alongside it. You describe who you're looking for in a sentence, and its AI agent, Otto, builds the list.
+[Omniscient](/) is an agentic CRM with its own lead database and outreach built in. You describe a buyer in a sentence, and its AI agent, Otto, builds the list, so some teams won't need Apollo next to it. Replies, calls and deals then stay on the same record the lead started with.
 
-![Otto's list of heads of operations at logistics companies in the Midwest, ready to save](/assets/blog/product/otto-find-leads.webp "Say who you're looking for, then save the people you want")
+If you'd rather keep Apollo, you can connect it. Clay has no direct connection, and you'd use a CSV file or the API for that.
 
-You can then email those people from your own mailbox. Follow-ups stop when someone replies, and the conversation is already on their record. The search also marks people who are in your CRM, which helps you avoid sending a customer a cold email.
+#### Finding leads without Apollo
 
-There's a Chrome extension too. It saves up to 10 people at a time from LinkedIn or Sales Navigator and looks up their work emails:
+Every plan has one lead list. You describe who buys from you, and people who fit keep arriving with verified work emails. You don't need the AI add-on for that.
 
-![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "One of them is already in Omniscient, so she isn't picked again")
+For separate searches, you'd use Otto with the add-on. Apollo starts with filters. Here, you type what you'd tell a colleague. For a team that sells maintenance software to hotels, that could be "Chief engineers and directors of facilities at hotel groups in Florida with 200 to 2,000 employees". Otto searches 808 million professionals by job title, seniority, department, industry, company size, revenue and place.
 
-If you plan to keep Apollo or Clay, look closely at the connection. Omniscient has no ready-made link to either one. You can import a file, or a developer can connect Clay through the API. It also doesn't try to match the custom research that Clay can do.
+It shows 8 people first. You mark each one Good fit or Not a fit, press Looks right, and the full list of 25 to 500 follows. People at your current customers, at companies with an open deal and on your Do not contact list are left out, so a paying hotel won't get a cold email.
 
-Here are Omniscient's main features:
+![Otto's list of 48 heads of operations at Midwest logistics companies, with names, job titles and a Save button](/assets/blog/product/otto-find-leads.webp "A search in plain words, with the closest matches listed first")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Website visitors:** see which companies are looking at your site
+There are things it can't filter by, including funding round and search intent. On Growth, you can search by hiring instead. "Hotel groups that posted a maintenance manager job in the last 30 days" gives you a reason to write, and each lead links to the job post.
+
+#### Keeping cold names out of your pipeline
+
+The rule earlier in this guide was to add people once there's been a conversation. In Omniscient, that works through lists and stages. Found leads go to a named list, such as "Florida hotels, October", and they aren't deals yet.
+
+You add the list to a workflow, which sends from your own mailbox and stops when someone replies. Replies are sorted into Interested, Not interested, Out of office and Other. Open the interested ones, create a deal for each, and your board only holds the 25 hotels that answered. The other 975 stay on the list.
+
+![The Runs tab of an Omniscient workflow with 9 emails sent, 3 replies, and each person's status and next step](/assets/blog/product/workflow-runs.webp "Who's in the sequence, which step they're on and how many replied")
+
+#### Using Apollo and Omniscient together
+
+Connect Apollo in Settings, under Integrations. You can then ask Otto to look someone up there, for example "Does Apollo have a phone number for the chief engineer at Bayview Resorts?" A workflow can also use a Send to app step, so a won deal can be passed to Apollo and that customer marked there.
+
+Apollo contacts don't sync in the background. To bring over the people who replied, export them as a CSV and import up to 5,000 rows at a time. Otto matches the columns, and you can keep extras such as the original search or the message they answered in your own custom fields.
+
+With Clay, a table can post finished rows to the Omniscient API, which takes 600 requests a minute. Someone comfortable with APIs should set that up.
+
+#### Saving leads from LinkedIn
+
+The Chrome extension covers the same job as Apollo's. On a LinkedIn or Sales Navigator search, it lists up to 10 people at a time and marks anyone you already have. Press Save, and it looks up each person's work email, title and company, then gives a fit score out of 100.
+
+![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save and one marked as already in Omniscient](/assets/blog/product/extension-search-list.webp "Nine new people to save, and one who's already in the CRM")
+
+Here are Omniscient's main features for a team that uses Apollo or Clay today:
+
+- **One lead list (free):** follows the ideal customer you describe, and keeps adding people until the plan's contacts are used
+- **More lists (AI add-on):** each built from a sentence, checked with 8 people first, and able to grow to 10,000
+- **Agents that keep looking (AI add-on):** 2 more agents for other kinds of buyers, adding 10 to 100 leads a day, with your approval if you want it
+- **New contacts (free):** 25 in total, 100 a month on Starter or 1,000 on Growth. Unused ones stay, and 1,000 more cost $30
+- **Email outreach (Starter):** unlimited emails, with A/B/C tests compared after 50 sends of each version
+- **LinkedIn steps (Growth):** connection requests and messages from 1 account, in the same workflow as your emails
+- **Market signals (Growth):** open jobs, new leaders and tools named in job posts
+- **Fit score (free):** out of 100 by fixed rules, with a reason shown for each one
+- **Deals and history (free):** several pipelines, and a timeline of emails, meetings and notes on every record
+- **Claude, ChatGPT and Cursor (Starter):** search and update the CRM from the AI app you already use
 
 **Pros**
 
-- **No list to move:** Leads, emails and deals are in the same system from the start.
-- **Contacts included:** Growth has 1,000 new contacts a month, and you can add another 1,000 for $30.
-- **Replies are sorted:** Interested, not interested and out of office replies are separated for you.
+- **One subscription for two jobs:** Lead finding, outreach and the CRM are $149 a month for four people, with the AI agent for everyone.
+- **Customers are left out of searches:** You don't have to keep a separate exclusion list up to date in another tool.
+- **Replies arrive sorted:** You see who's interested before you open a single email.
+- **Unused contacts carry over:** A slow month doesn't waste the 1,000 you've paid for.
 
 **Cons**
 
-- **No ready-made Apollo or Clay connection:** You'd use a file import or the API.
-- **No phone dialer:** Close is a better fit for teams that call.
-- **The AI agent is extra:** Otto adds $20 a month for each person who uses it, on either plan.
-- **Shorter track record:** It's a newer product than HubSpot, Salesforce or Pipedrive.
+- **No custom research columns:** Clay can look up almost anything for each row, and Omniscient doesn't try to match that.
+- **No Clay connection and no Apollo sync:** You'd use a file, the API or one-at-a-time lookups.
+- **No phone dialer:** Close is a better fit for teams that call their lists.
+- **Three senders for four people:** Growth connects 3 inboxes for the team, for sync and outreach together. Starter connects 1.
+- **Fewer filters than Apollo:** Funding round and search intent aren't available.
 
-Omniscient makes sense if you use Apollo mostly for names and emails and would like one subscription in place of two. Four people pay $149 a month on Growth, with the AI agent for everyone. If your process depends on Clay tables, choose Attio.
+Omniscient makes sense if you use Apollo mostly for names and emails and would like one subscription in place of two. Four people pay $149 a month on Growth when each of them has the AI agent, or $89 if one person runs the searches. Without the add-on, $69 still includes one lead list and 1,000 contacts a month. If your process depends on Clay tables, choose Attio, and if your team sells by phone, choose Close.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-apollo&start=crm
@@ -512,7 +534,7 @@ Apollo can send dozens of fields, but five cover most of what you'll use:
 
 Revenue estimates and the list of software a company uses can usually stay in Apollo, since they rarely come up in a conversation and go out of date.
 
-With those five in place, the next person to open the record can see what's going on:
+With those five in place, the next person to open the record can see what's going on. In Omniscient, a company page has the open deal at the top, then Otto's short brief. Under it are facts such as the next step and the timeline, each with the customer's own words:
 
 ![A company record in Omniscient with an open deal, a short brief by Otto and the emails behind it](/assets/blog/product/company-record.webp "What they want, what's next, and the emails that say so")
 
@@ -520,7 +542,7 @@ With those five in place, the next person to open the record can see what's goin
 
 Attio is the best choice if you want to keep both tools, and Close is the best one for teams that call. If you mostly use Apollo and like the idea of searching it through an assistant, start with Clarify's free plan.
 
-If you'd prefer one tool that finds people, emails them and keeps the history, [Omniscient](/) is worth a trial.
+If you'd prefer one tool that finds people, emails them and keeps the history, [Omniscient](/) is worth a trial. Connecting your inbox starts 14 days free, which is long enough to build one list and see how many people reply.
 
 Whichever you choose, begin with the people who've already replied. It's a small list, so you can move it by hand in an afternoon and see how the new CRM feels before you connect anything. Good luck with the setup!
 
@@ -538,7 +560,7 @@ A: Attio syncs with Clay in both directions. Close is also strong, because Clay 
 Q: Should you import all your Apollo contacts into your CRM?
 A: It's better to bring in only the people who reply and leave the rest in Apollo. Your reports stay accurate, and you're less likely to reach a contact limit.
 Q: What can you use instead of Apollo?
-A: A CRM that finds leads itself can be enough for a small team. With Omniscient, you describe your buyer, get people with work emails, and keep the conversation in the same place.
+A: A CRM that finds leads itself can be enough for a small team. With Omniscient, every plan has one lead list that follows your ideal customer. With the AI add-on, you can also type something like "Directors of facilities at hotel groups in Florida", check 8 matches, and build a list of up to 500 people with work emails. The emails you send and the replies you get stay on the same records.
 ```
 
 ```cta

@@ -51,7 +51,7 @@ Here's how the 11 tools compare on inboxes and follow-ups:
 Tool | Domain | Works with | Follows up? | Best for
 Gmail | gmail.com | Gmail | Not listed | [One message to a few hundred people](https://support.google.com/mail/answer/12921167)
 Word and Outlook | microsoft.com | Outlook | Not listed | [Letters, labels and envelopes](https://support.microsoft.com/en-us/word/use-mail-merge-for-bulk-email-letters-labels-and-envelopes)
-Omniscient | tryomniscient.com | Gmail and Outlook | Yes | [Sales emails](/pricing/)
+Omniscient | tryomniscient.com | Gmail, Outlook and other mailboxes | Yes | [Sales emails](/pricing/)
 Mailmeteor | mailmeteor.com | Gmail and Outlook | On Premium | [A low-cost merge](https://mailmeteor.com/pricing)
 YAMM | yamm.com | Gmail | You start them | [Lists in Google Sheets](https://yamm.com/pricing/)
 Streak | streak.com | Gmail | Yes | [Seeing who opened it](https://www.streak.com/pricing)
@@ -134,54 +134,68 @@ Use Word for anything you plan to print, especially if you already have Microsof
 ### 3. Omniscient
 
 - **Best for:** Sales emails that need a second or third follow-up
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** Sending starts on [Starter, at $19 a month](/pricing/) for the whole team, with unlimited emails from 1 mailbox. Growth is $69 with 3 mailboxes, and the AI agent that writes drafts is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM for B2B sales. It's meant for emails that start a business conversation, where a standard mail merge would sound too general.
+[Omniscient](/) is an agentic CRM for B2B sales, with mail merge built into its workflows. "Agentic" means it has an AI agent, Otto, that can find people to write to, draft emails and sort the answers. It's made for emails that start a business conversation, and every message and reply is saved on the person's record.
 
-Say the garden center wants to supply plants to 50 office buildings. One has a roof terrace and another has a large lobby, so each email should be different. Otto, Omniscient's AI agent, uses what you know about each person to write theirs. It goes out from your own mailbox, with a follow-up a few days later if there's no answer. The emails stop once somebody replies.
+Say the garden center wants to supply plants to 50 office buildings. Here's how that mailing would work.
 
-![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft that answers what this customer asked")
+#### Bring in your list
 
-When you'd rather write it yourself, the Chrome extension puts your team's templates inside Gmail:
+Upload your sheet as a CSV, with up to 5,000 rows a file. Omniscient shows which column goes to which field before anything is added, such as Full name to the person's name and Company to their company. Check the sample values there, because "MARTA" or an empty name is easier to fix in the file than after the send. If a column lands in the wrong place, Undo import removes the whole batch.
 
-![A list of the team's email templates open over a message being written in Gmail](/assets/blog/product/extension-gmail-templates.webp "Your team's templates, inside Gmail")
+![The import screen for contacts.csv in Omniscient, matching the Full name, Email, Job title and Company columns to fields, with 6 of 6 rows filled](/assets/blog/product/import-csv.webp "Each column, where it goes, and how many rows have a value")
 
-It can also find the people to write to. You describe them in a sentence and get a list with verified work emails.
+If you don't have a list yet, every plan has one that follows your ideal customer. Set it to facilities managers at property companies in Oregon, and people who fit arrive with their work emails for you to add to the workflow.
 
-Here are Omniscient's main features:
+#### Write one email with fields, and a word for the gaps
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+In the workflow's email step, type your message and press Insert a field where the name or company should go. You can add a backup word after the field. With {{first_name|there}}, Marta gets "Hi Marta" and a person with no first name gets "Hi there", so nobody receives "Hi FirstName".
+
+![The email step of a workflow in Omniscient, with a greeting that uses the first name or the word there, and a sign-off with the owner's name](/assets/blog/product/workflow-email-step.webp "The greeting has a backup word for people without a first name")
+
+For the sentence that should differ each time, such as a roof terrace in one building and a large lobby in another, put that detail in a note on each record. Otto can then draft the email from the record and your Knowledge, which is where your price list and plant care terms would be. You edit the draft before it goes out.
+
+#### Follow up with the people who didn't answer
+
+A workflow for the 50 buildings might send the first email on Tuesday, a second in the same thread after 4 days and a third a week later. Each person leaves it as soon as they reply, unsubscribe or book a meeting. An out-of-office reply pauses their emails until the day after they're back.
+
+You can also test up to 3 versions of an email. One subject could mention the lobby and another the price per month, and you compare the reply rates after 50 sends each.
+
+#### Keep the daily number safe
+
+By default, a Google Workspace or Microsoft 365 mailbox sends up to 100 of these emails a day, and a free Gmail address sends 50. A new mailbox starts at 20 and adds 10 a day. The 200 customers in this guide would take two working days from an established mailbox. Emails go out Monday to Friday between 9 and 5 in each person's time zone, and the mailbox pauses if 3% of them bounce.
+
+The Runs page then shows how many emails were sent, how many people replied and who gets the next one.
+
+![The Runs page of a workflow in Omniscient, showing 9 emails sent, 3 replies and four people with their next send date](/assets/blog/product/workflow-runs.webp "Who has replied, and who gets the follow-up next")
+
+Here are Omniscient's main features for mail merge:
+
+- **Email workflows (Starter):** up to 50 steps, with as many as 2,000 people added at once
+- **Merge fields (Starter):** first name, company, the sender's name and more, with a backup word
+- **Opens, clicks and replies (Starter):** counted for each email step
+- **Unsubscribes (Starter):** anyone who opts out leaves the workflow
+- **Team templates (free):** shared messages you can insert in Gmail from the Chrome extension
+- **Draft writing and reply sorting (AI add-on):** emails written from each record, and answers sorted into Interested, Not interested, Out of office and Other
+- **Lead list (free):** people who match your ideal customer, with 25 contacts on the free plan, 100 a month on Starter or 1,000 on Growth
+- **CRM (free):** each interested reply can become a deal with an amount and a close date
 
 **Pros**
 
 - **Follow-ups that stop by themselves:** [Outreach](/product/outreach/) ends for each person as soon as they reply.
-- **No cap on outreach emails:** Sending is unlimited overall, and each mailbox gets a safe daily amount.
-- **Replies are sorted:** Interested people appear separately, so you can answer them first.
+- **Works outside Gmail:** Outlook, Microsoft 365 and other mailboxes such as Fastmail can send too.
+- **No cap on the month:** Emails are unlimited, and only the daily pace of each mailbox slows you down.
+- **The reply joins the customer's history:** You can see the first email, the answer and the deal together.
 
 **Cons**
 
 - **Not for newsletters:** It has no tools for designed campaigns to a marketing list.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
-- **More than email alone needs to cost:** Three people pay $129 a month on Growth with the AI agent, compared with $89.70 for Nimble. Streak Pro is $147.
-- **It's a full CRM:** That's a bigger change than adding a mail merge tool.
+- **No letters or labels:** For printed mail, Word is the right tool.
+- **No free sending:** The free plan has the CRM and 25 contacts. Sending needs Starter, after 14 free days that begin when you add a card.
+- **More than one announcement needs:** It's a full CRM, so a single email to people you know is quicker in Gmail or Mailmeteor.
 
-Omniscient is worth it if your emails are meant to win new business customers and you want the replies and deals in the same place. Three people share 1,000 new contacts a month on Growth, and the plans start at $19 for the whole team. Use Brevo for a newsletter, and Gmail for a single announcement.
+Omniscient is worth it if your emails are meant to win new business customers and you want the replies and deals in the same place. Three people pay $19 a month on Starter to send from one mailbox. Growth is $69, or $129 when all three use Otto, compared with $89.70 for Nimble and $147 for Streak Pro. Use Brevo for a newsletter, and Gmail for a single announcement.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-mail-merge-software&start=crm
@@ -517,7 +531,7 @@ For a single email to people you know, use Gmail if your plan includes mail merg
 
 Streak and Mailmeteor both track opens for free. GMass is built for large sends with follow-ups, and Brevo is the one to pick when your list runs into the thousands.
 
-If you're writing to win new business customers, [Omniscient's outreach](/product/outreach/) has a 14-day free trial that starts when you add a card, and the CRM with 25 contacts is free.
+If you're writing to win new business customers, [Omniscient's outreach](/product/outreach/) sends the first email and the follow-ups from your own mailbox. It has a 14-day free trial that starts when you add a card, and the CRM with 25 contacts is free.
 
 Whichever you use, send the first ten and check them before the rest. These guides may help with what comes next:
 

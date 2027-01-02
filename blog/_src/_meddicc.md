@@ -170,29 +170,35 @@ Some teams mark each letter red, yellow or green. If you do, look at the colors 
 
 Filling in the sheet once is easy. Keeping it accurate for six months is harder, because new details arrive in emails and calls all the time. For three deals, you can manage that by hand. For fifteen, it helps to have software that reads those conversations.
 
-In [Omniscient](/product/ask-ai/), an agentic CRM for B2B teams, you can ask its agent, Otto, "What do we know about how the car parts company decides?" The answer draws on the emails and calls, with the sentence and the person behind each point. If nobody has mentioned the board, it says it doesn't know, and you've found your next question.
+[Omniscient](/product/ask-ai/), an agentic CRM for B2B teams, can keep the sheet on the deal itself. It has an AI agent, Otto, which reads the emails and call transcripts on a deal and works with the seven letters in three ways.
 
-![A deal brief in Omniscient saying where the deal stands and what the CFO is waiting for, with the next meeting under it](/assets/blog/product/deal-brief.webp "A deal brief in Omniscient, based on the emails and calls so far")
+**Scoring the deal.** Open the robot deal, type / and pick the skill called Qualify a deal. It scores the deal on MEDDPICC, which is the same seven letters plus the paperwork. Each point comes with a quote, such as Bea's "anything above $50,000 goes to Hollis" under economic buyer, and each gap comes with one question to ask. If nobody has mentioned the board yet, the gap under decision process tells you to ask about it.
+
+**Filling in the letters.** You can add fields to your deals by hand, such as Metrics, Decision criteria, Decision process and Competition, and set each one to Suggest. When Anand writes that the robots have to work with the current warehouse system, a suggestion appears under Decision criteria, and you press the check mark to save it.
+
+**Naming the people.** Each person on a deal can have a role: Economic buyer, Decision maker, Champion, Influencer, User or Blocker. Hollis, Bea and Cole get theirs in a few clicks, and the deal's brief shows who's waiting for what:
+
+![A deal in Omniscient with a brief that names Sofia as the champion and says Tom, the CFO, is waiting for the security questionnaire, with the next meeting under it](/assets/blog/product/deal-brief.webp "A brief that names the champion and what the CFO needs before he signs")
 
 Software can't judge whether Bea will argue for you in a meeting. You'll still need to test your champion yourself and build that relationship.
 
-To find people you haven't met, open the company's website. The Omniscient Chrome extension shows who you already know there and helps you find the others.
+To find people you haven't met, open the company's website with the Omniscient Chrome extension on. The panel lists who you already know there. Pick a department, such as Finance, and press Search people to get names, titles and work emails. That's how you'd look for Ruth's manager if Bea hasn't mentioned one.
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "A company record in the Omniscient side panel, beside the company's website")
+![A company website with the Omniscient side panel beside it, listing one saved contact, an open deal and departments to search for more people](/assets/blog/product/extension-company.webp "One contact and one open deal at this company, with departments to search for more")
 
-Here are Omniscient's main features:
+Here are the Omniscient features that help most with a long deal like this one:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+- **Deal roles and your own fields (free):** who the economic buyer and champion are, with a field for each letter
+- **Chrome extension (free):** people at the company by department, and your notes beside their LinkedIn profile
+- **Required fields (free):** a stage can ask for a field, such as Economic buyer, before a deal moves into it
+- **Email and calendar sync (Starter):** up to a year of Gmail or Outlook history, from 1 inbox, or 3 on Growth
+- **Forecast (Starter):** amounts weighted by the win chance of each stage, by rep or team
+- **Claude and ChatGPT (Starter):** ask about the deal from the AI app you already use
+- **Call notes and meeting briefs (AI add-on):** from Zoom, Google Meet and Teams transcripts, with no bot in the call
+- **Deal updates (AI add-on):** suggested changes to stage, amount, close date and next step, each with the sentence behind it
+- **Deal reviews (AI add-on):** the Qualify a deal and Review the pipeline skills, for one deal or all of them
 
-The first six are on both plans, from $19 a month for the whole team, and so is the forecast. Call notes, briefs, Ask Otto, deal updates and deal reviews need the AI agent, at $20 a month for each person who uses it. Omniscient is also a newer product with a shorter track record, so a large sales organization that needs a long-established platform should compare other options as well.
+Starter is $19 a month for the whole team, Growth is $69, and the AI add-on is $20 a month for each person who uses it. Three people who sell would pay $129 on Growth with the add-on for everyone. Omniscient is a newer product with a shorter track record, so a large sales organization that needs a long-established platform should compare other options as well.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=meddicc&start=crm

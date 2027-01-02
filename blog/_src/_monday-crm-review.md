@@ -154,7 +154,7 @@ If the seat packs or email limits don't suit you, compare these:
 Tool | Domain | What it is | Price | Best for
 monday CRM | monday.com | Sales boards that turn into project boards | [from $12 a seat a month, billed yearly, 3 seats or more](https://mondaycrm.ai/pricing) | Teams that deliver projects
 Capsule | capsulecrm.com | A simple CRM with project boards | [Free for 2, then from $18 a user a month, billed yearly](https://capsulecrm.com/pricing/) | Sales and projects with less to set up
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | Long B2B sales with a lot of email and calls
+Omniscient | tryomniscient.com | An agentic CRM that keeps emails, calls and deal changes on one record | [From $19 a month for the whole team](/pricing/) | Long B2B sales with a lot of email and calls
 Pipedrive | pipedrive.com | A pipeline built only for selling | [See pricing](https://www.pipedrive.com/en/pricing) | Teams that want a board focused on sales
 ```
 
@@ -168,37 +168,50 @@ Pipedrive has a similar drag-and-drop board and keeps the focus on sales. Email 
 
 ### Omniscient
 
-[Omniscient](/) suits a different kind of sale. Think of a software company with an eight-month sales cycle, months of emails and six people involved on the customer's side. A row on a board can't show all of that.
+[Omniscient](/) is an agentic CRM for B2B sales teams. Its main record is the deal, with every email, meeting and note attached, where monday CRM's is a row on a board. An AI agent called Otto reads those conversations, writes call notes and suggests changes to the deal. The product also has a lead database and email outreach.
 
-In Omniscient, each deal has a short brief built from its emails and calls, and you can ask what the customer said about any topic.
+It suits a different kind of sale from the caterer's. Say you sell inventory software, a sale takes eight months, and six people are involved on the customer's side. The details that decide the deal are in the emails and calls.
 
-![A deal brief in Omniscient with the current status, who is involved and what could go wrong](/assets/blog/product/deal-brief.webp "A deal in Omniscient, summed up from its emails and calls")
+#### One page for an eight-month deal
 
-The Chrome extension shows past emails and meetings next to a person's LinkedIn profile, so you can catch up before you write to them.
+Open a deal and you see its stage, how many days it's been there, a brief by Otto and the next meeting. Below that is a timeline of emails, meetings and notes. In this example, the brief says who supports the deal (Sofia, the champion) and what's holding it up: Tom, the CFO, needs the security questionnaire before he signs.
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Your history with someone, beside their profile")
+![A deal in Omniscient at the Negotiation stage for 12 days, with Otto's brief, the next meeting and a timeline below](/assets/blog/product/deal-brief.webp "The stage, the reason it's waiting and the next meeting")
 
-Here are Omniscient's main features:
+You can give each person a role, such as Economic buyer, Champion, User or Blocker. With six people on a deal, that shows at a glance whether you've met the person who approves the budget. When you're about to call one of them, the Chrome extension shows your past emails and meetings beside their LinkedIn profile.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Your history with one of the six people, beside their profile")
 
-On Growth, with the AI agent for everyone, six people pay $189 a month. monday CRM's Pro plan is $28 a seat, and seat packs mean those six people would have to buy ten seats for $280. Omniscient has no project management, though, and Growth connects up to 3 inboxes, so the caterer above would be much better served by monday CRM. You could also use both, selling in Omniscient and delivering in monday.com.
+#### Fewer columns to update by hand
+
+A board depends on people keeping it current. In Omniscient, emails are filed on the deal when they arrive, and Otto writes notes from the Google Meet, Zoom or Teams transcript. The notes list what was learned and the next steps for each side.
+
+![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each person](/assets/blog/product/call-notes.webp "What was learned and who does what next")
+
+It then suggests changes to the deal. If a buyer says "The budget is approved for 300 users, and we'd like to start in June", you'd see a new amount, a new close date and that sentence. You press the check mark to save each one.
+
+#### Email follow-ups on the first plan
+
+monday CRM's sequences start on Pro. In Omniscient, email workflows come with Starter, and outreach emails are unlimited. When a deal moves to Proposal, a workflow can wait 3 days, check for a reply and send a follow-up in the same thread.
+
+Here are Omniscient's main features for a long B2B sale, with the plan each one needs:
+
+- **Deal roles and timeline (free):** everyone involved, with the history of each conversation
+- **Views (free):** table, board, calendar and list, with your own fields as columns
+- **Email and calendar sync (Starter):** Gmail, Outlook or IMAP, up to a year back
+- **Forecast and targets (Starter):** by rep or team, each month or quarter
+- **A lead list (every plan):** people who fit your ideal customer, with 25 contacts in total on Free, 100 a month on Starter or 1,000 on Growth
+- **LinkedIn steps (Growth):** requests and messages from 1 account
+- **Meeting briefs (AI add-on):** who's coming, what's open and questions to ask, up to a day ahead
+- **Qualify a deal (AI add-on):** scores a deal on a method such as MEDDPICC, a checklist for complex sales, and gives a question for each gap
+
+#### Price and fit
+
+There are no seat packs. Six people pay $69 a month on [Growth](/pricing/), or $189 with the AI agent for everyone. monday CRM's Pro plan is $28 a seat billed yearly, and those six people would have to buy ten seats for $280.
+
+The limits are different, though. Growth connects 3 inboxes, so three of the six would read the shared records without syncing their own mail. Omniscient has no project management, so the caterer above would be much better served by monday CRM.
+
+You could also use both. monday.com connects to Omniscient, so Otto can look up a project when you ask, or a workflow can send a won deal there with a "Send to app" step. Changes in monday.com don't copy back on their own.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=monday-crm-review&start=crm
@@ -239,5 +252,5 @@ A: monday.com is the wider work platform for projects and tasks. monday CRM is i
 ```
 
 ```cta
-See the full story behind every deal, from the first email to the last call. Start free in Omniscient with the CRM and 25 contacts.
+Keep the emails, calls and next step for every deal on one page. Start free in Omniscient with the CRM and 25 contacts.
 ```

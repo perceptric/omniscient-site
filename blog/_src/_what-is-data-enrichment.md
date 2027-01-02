@@ -102,9 +102,17 @@ The last two methods work in a similar way. The tool takes something you have, u
 
 That's why a personal Gmail address is hard to enrich: it doesn't say where someone works. If your form asks for only one thing, make it a work email.
 
-[Omniscient](/product/clean-data/) is an example of a CRM that uses the third method. When you save a company, its industry, size and location are filled in. When you save a person, it looks for their work email. You can see where each detail came from and undo it if it's wrong.
+[Omniscient](/product/clean-data/) is an example of a CRM that uses the third method. It fills in records in two ways.
 
-![The People table in Omniscient with names, emails, titles and companies](/assets/blog/product/people-list.webp "The People table in Omniscient, with an email, job title and company for each person")
+**When you save someone from LinkedIn.** The Chrome extension takes the name, title, company and location from the profile you're looking at. It then looks up the person's current title, their company's website and their work email. Save Julie Moreau, and a moment later her record has the address at mirabelroutes.com along with "Head of Operations". It also gives her a fit score out of 100, which compares her with the customers you want.
+
+![The Omniscient side panel after saving a LinkedIn profile, with email, company, job title, location, start date and school filled in and a fit score of 92](/assets/blog/product/extension-filled-in.webp "A saved contact with the work email and other details added")
+
+**When a field on a company is blank.** Each field has a setting: Off, Suggest or Fill when empty. With "Fill when empty", Otto, Omniscient's AI agent, adds a value from your emails, your calls or the company's website, and only where there's nothing yet. "Suggest" shows the new value next to the old one, with a check mark to accept it. You might set Industry to fill by itself and Employees to Suggest, since headcounts change. The field's history shows who changed it and when.
+
+![The Employees field on a company in Omniscient showing 420, with a suggested value of 450 to accept or dismiss](/assets/blog/product/field-suggestion.webp "The current number stays until someone presses the check mark")
+
+The extension is on the free plan, with 25 verified work emails in total. Starter includes 100 a month for $19 and Growth 1,000 for $69, and someone without a verified email doesn't count toward that. The suggestions are part of the AI add-on, at $20 a month for each person who uses it.
 
 ## How to enrich your data in five steps
 
@@ -198,5 +206,5 @@ A: Yes, if you do it by hand. Company websites and LinkedIn have most of what yo
 ```
 
 ```cta
-Save a company, and see its industry, size and location fill in.
+Save someone from LinkedIn, and get their work email, title and company on the record.
 ```

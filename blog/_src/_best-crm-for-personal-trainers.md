@@ -143,58 +143,74 @@ Kommo is a good fit if Instagram brings in most of your new clients and you're s
 
 ### 3. Omniscient
 
-- **Best for:** Training whole companies
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Selling training and wellness sessions to companies
+- **Pricing:** [$19 a month on Starter](/pricing/) with 100 new contacts and 1 connected inbox. Growth is $69 with 1,000 contacts and LinkedIn. Otto, the AI agent, adds $20 a month
 
-[Omniscient](/) is an agentic CRM for businesses that sell to other businesses. For a trainer, that means corporate wellness: weekly classes, workshops or mobility sessions for a company's staff. One contract with an office of 90 people can fill the same slot every week.
+[Omniscient](/) is an agentic CRM made for winning business customers. It finds people at companies, emails them from your own address, and keeps track of each conversation until they sign. "Agentic" means an AI agent, called Otto, does part of that work for you.
 
-You describe who you want to reach, such as "HR managers at companies with 50 to 200 people in Denver." Otto, its AI agent, [gives you a list](/product/find-leads/) with verified work emails.
+For a trainer, the use is corporate wellness: weekly classes, posture workshops or mobility sessions for a company's staff. One contract with a 90-person office can fill the same slot every week. For private clients, pick one of the other tools here.
 
-You can also look up one company at a time. When you open a company's website, the Chrome extension finds people who work there:
+#### Find the person who books wellness sessions
 
-![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "From a company's website to the person to email")
+You type a request in plain words, such as "HR managers and office managers at companies with 50 to 200 people in Denver". Otto [searches 808 million professionals](/product/find-leads/) and shows 8 of them first. You mark who fits, and it builds the full list with verified work emails.
 
-Otto then drafts the email, and you edit it and send it from your own mailbox. The example below is for a software company. Yours could offer a free ten-minute stretching session at the next team meeting:
+Typed searches come with the AI add-on. On Free or Starter alone, you describe your ideal client once, and a single list keeps filling with people who match until your contacts for the month run out. For one city and one offer, that's often enough.
 
-![An email drafted by Otto in Omniscient, before it's sent](/assets/blog/product/otto-email-draft.webp "A draft from Otto, ready for you to change")
+You can also start from one company. Open the website of an office near your gym with the Chrome extension on, and press Search people. The panel lists people who work there, along with their work emails and the email pattern the company uses. Pick the People department for HR, or Operations for whoever runs the office.
 
-If nobody answers, a follow-up goes out by itself.
+![The Omniscient side panel beside a company website, with departments to pick from and four people with their work emails](/assets/blog/product/extension-find-people.webp "From a company's website to the people who work there and their emails")
 
-Here are Omniscient's main features:
+#### Send the offer and two follow-ups
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+Put the list in a workflow, which is a series of steps that runs for each person. For a trainer, three emails are plenty:
+
+1. **Day 1:** Offer a free ten-minute stretching session at the next team meeting.
+2. **Day 5:** Describe what a six-week program includes and what it costs.
+3. **Day 12:** Ask whether someone else looks after staff wellness.
+
+The emails go out from your own mailbox on weekdays between 9 and 5, so they keep moving while you're with clients. They stop for anyone who replies. Otto can write a first draft of each one from a few notes about your sessions, and you edit it before you turn the workflow on.
+
+![An Omniscient workflow with a trigger, a three-day wait, a check for a reply, then a notification or another email](/assets/blog/product/workflow.webp "The same pattern works after a quote: wait, check for a reply, then send a reminder")
+
+#### Keep each company's details in one place
+
+There's no ready setup for fitness, so you'd add a few things by hand in Settings, Data model. Useful fields on a company are Team size, Preferred day, Room available and Insurance certificate sent. In the pipeline, rename the stages to Contacted, Trial session, Quote sent, Program booked and Renewal.
+
+![The Companies object in Omniscient's data model, listing its fields and the type of each one](/assets/blog/product/company-fields.webp "Press New field to add your own, such as Preferred day or Team size")
+
+Then open the pipeline as a board before you start work on Monday. Each card shows the company, the value and the date you expect an answer. If you've sent three quotes, those are the three people to contact.
+
+#### Get back to every inquiry
+
+A form on your website can ask for a name, company, work email and "How can we help?". Each submission creates the person and the company in your CRM and emails you. That way, a request from an HR manager doesn't sit between newsletters until Sunday.
+
+Here are Omniscient's main features for corporate training, with the plan each one needs:
+
+- **Lead finding (free):** one list that follows your ideal client, with 25 contacts in total on Free, 100 a month on Starter or 1,000 on Growth
+- **Email workflows (Starter):** unlimited emails from your own inbox, with waits and reply checks
+- **Website forms (Starter):** a hosted page, or a form placed on your own site
+- **Gmail and Outlook sync (Starter):** up to a year of past emails and meetings, on the right company
+- **Custom fields and stages (free):** whatever you need to remember about an office
+- **Chrome extension (free):** find people from a company website or save them from LinkedIn
+- **LinkedIn steps (Growth):** connection requests and messages from your own account
+- **Extra searches and email drafts (AI add-on):** a list for each type of office, and first drafts to edit
+- **[Ask Otto](/product/ask-ai/) (AI add-on):** questions such as "Which offices haven't answered my quote?"
 
 **Pros**
 
-- **Finds companies and contacts:** You get the name and work email of the person who looks after staff, so you don't have to search for it.
-- **Follow-ups run by themselves:** They stop when someone replies, which helps when you're in sessions all day.
-- **Lists and emails in one price:** Lead finding and outreach come with both plans, so there's no separate database to buy.
-- **Answers about any company:** You can [ask who hasn't answered yet](/product/ask-ai/).
+- **Names the right contact:** You get the person who looks after staff, with a work email, so you aren't writing to an info@ address.
+- **Works during sessions:** Emails and follow-ups go out at set times while you're on the gym floor.
+- **Leads are part of the plan:** 100 new contacts a month come with the $19 plan, and the ones you don't use carry over.
+- **Easy to try with one office:** The free plan includes the CRM, the extension and 25 people who match the client you describe.
 
 **Cons**
 
-- **Not for private clients:** It finds people at companies through their work email, so it won't help you reach individuals.
-- **No gym tools:** There are no workouts, session bookings or client payments.
-- **No Instagram inbox:** Social inquiries would still need Kommo or your phone.
-- **Otto costs extra:** The AI agent's drafts and answers add $20 a month to the plan. If you only need a client list, Less Annoying CRM is $15 in total.
+- **Business contacts only:** It searches people by job and company, so it can't help you find private clients.
+- **No training tools:** Workouts, session bookings, class packs and card payments need another app.
+- **No Instagram inbox:** Questions in your DMs still need Kommo or your phone. WhatsApp Business chats can be connected from Starter.
+- **Setup by hand:** Fitness isn't one of its 10 industry setups, so you'd spend some time on fields and stages.
 
-Omniscient is worth trying if you want corporate clients and don't have contacts at local companies yet. One trainer pays $89 a month on Growth with the AI agent. If you're happy to write the emails yourself, Starter is $19 and its 100 new contacts a month are enough to reach a good number of local offices. If you only train private clients, the other tools here are better choices.
+Omniscient is worth trying if you want corporate clients and don't know anyone at local companies yet. Starter at $19 a month is enough if you write your own emails, and $39 adds Otto. Growth with Otto is $89, which makes sense once 100 contacts a month isn't enough. If you only need a list of private clients, Less Annoying CRM does that for $15.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-personal-trainers&start=crm
@@ -566,7 +582,7 @@ For a lot of trainers, that starts at around 15 clients. You can begin with a fr
 
 If you coach people between sessions, start with Trainerize. My PT Hub is worth comparing if you have a long client list, because its price stays the same as you add people. Everfit is the one to try with your first five clients. Add Less Annoying CRM for $15, or HubSpot for free, so you also have a place for people who haven't signed up yet.
 
-If most of your clients come from Instagram, choose Kommo. If arranging sessions takes up your evenings, Acuity lets clients book and pay on their own. Mindbody makes sense when you're opening a studio, and HighLevel when you're already paying for ads. If you'd like to train company teams, try [Omniscient](/).
+If most of your clients come from Instagram, choose Kommo. If arranging sessions takes up your evenings, Acuity lets clients book and pay on their own. Mindbody makes sense when you're opening a studio, and HighLevel when you're already paying for ads. If you'd like to train company teams, try [Omniscient](/) next to your coaching app, starting with a list of 20 offices near your gym.
 
 Whichever tool you pick, a good first step is to add your current clients and send a short message to anyone you haven't seen in two weeks. We hope a few of them are back in the gym soon.
 
@@ -583,7 +599,7 @@ A: HubSpot is free for up to two users and 1,000 contacts, with a form and a boo
 Q: Is Trainerize a CRM?
 A: Partly. It's made for coaching the clients you already have, with workouts, meals and messages. For people who are still deciding, use a simple CRM next to it.
 Q: How do personal trainers find corporate clients?
-A: Make a list of offices within 15 minutes of you, find out who looks after the staff, and offer a free ten-minute session. Omniscient can make the list and write the first email.
+A: Make a list of offices within 15 minutes of you, find out who looks after the staff, and offer a free ten-minute session. In Omniscient, you can ask for "HR managers at companies with 50 to 200 people in Denver" and get names with work emails. Otto can then draft the first email.
 ```
 
 ```cta

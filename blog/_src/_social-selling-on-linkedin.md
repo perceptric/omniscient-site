@@ -153,13 +153,25 @@ After two months you may have open conversations with a dozen people across Link
 
 A spreadsheet with four columns works well at first: name, last thing they said, next date and source. Set a weekly reminder to read through it.
 
-When that becomes hard to keep up to date, a CRM can help. **[Omniscient](/)** is an agentic CRM that's useful once a conversation moves beyond LinkedIn comments. Emails and meetings land on the person's record without being logged by hand. Notes from Zoom, Google Meet and Teams calls are added too, and before a call you can read a [short brief](/product/meetings/) with what was said last time. Plans start at $19 a month for the whole team. Call notes and briefs come with the AI agent, at $20 a month for each person who uses it.
+When that becomes hard to keep up to date, a CRM can help. **[Omniscient](/)** is an agentic CRM: it stores people, companies and deals, and it has an AI agent called Otto for jobs such as call briefs and notes. Here's how it would fit the brewery example.
 
-![A meeting brief in Omniscient with who is coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A meeting brief in Omniscient, with what was said and what's still open")
+### How to do this in Omniscient
 
-LinkedIn steps can also wait as reminders in your [To do](/product/outreach/) for you to send by hand. If you prefer, Omniscient can send them from your own LinkedIn account. That needs the Growth plan, at $69 a month with one sender, and extra senders are $50 a month each. For 30 people you want to know well, sending them yourself is the better choice, because each message can reflect what the person said.
+**Save people from the post you're reading.** Omniscient's Chrome extension opens as a panel beside LinkedIn. On a post about delivery vans, it lists the people who commented, with their names and titles, and marks anyone you already have. Tick the brewery owners, pick a list such as "Craft breweries, 30", and press Save. It takes up to 10 people per click and then looks up their company, website and work email.
 
-Omniscient doesn't write your LinkedIn comments or messages, so the daily routine is still yours to do. If LinkedIn is your only channel and you have a handful of conversations, the spreadsheet is enough.
+![A LinkedIn post with four comments beside the Omniscient side panel, which lists the four people and a Save these 4 button](/assets/blog/product/extension-post-comments.webp "Saving the people who commented on a post to a list")
+
+**Use the last minute of the routine for a note.** With Tom's profile open, go to Notes in the panel and type "Renewal in January, 14-page form, offered to go through it by phone". To be able to sort by that date, add a date field called "Renewal date" to companies, and save a view of everyone who renews in the next three months. That view replaces the "next date" column in your spreadsheet.
+
+![A LinkedIn profile beside the Omniscient side panel, open on Notes with two dated notes about the person](/assets/blog/product/extension-notes.webp "What a person told you, next to their profile the following time you visit it")
+
+**Read a brief before the call.** Once you move to email or a meeting, connect your Gmail or Outlook inbox and calendar, and those conversations are saved on the person too. Up to a day before the call, Otto writes a [one-page brief](/product/meetings/): why you're meeting, where things stand, what's open and what to ask. For Tom, it would bring back the renewal date and the 14-page form from your notes and emails.
+
+![A meeting brief in Omniscient with who is coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A brief with what was said, what's still open and what to ask next")
+
+**Keep the LinkedIn messages your own.** If a contact goes into a [workflow](/product/outreach/), each LinkedIn step can wait in a To do list until you send it. On Growth, Omniscient can also send those steps from your account. For 30 people you want to know well, sending them yourself is the better choice, because each message can reflect what the person said. Otto doesn't write LinkedIn comments or messages.
+
+The CRM and the extension are free with 25 new contacts, which nearly covers a list of 30. [Starter is $19 a month](/pricing/) for the whole team, with 100 new contacts a month and 1 connected inbox. Briefs and call notes need Otto, at $20 a month for each person who uses it. If LinkedIn is your only channel and you have a handful of conversations, the spreadsheet is enough.
 
 ## When social selling isn't the right choice
 
@@ -188,5 +200,5 @@ A: It can be interesting to see, but LinkedIn says a high score doesn't always g
 ```
 
 ```cta
-Keep every conversation, from the first hello to the signed deal, on one record. Start free in Omniscient with 25 contacts.
+Keep what each person told you, from the first comment to the signed deal, on one record. Start free in Omniscient with 25 contacts.
 ```

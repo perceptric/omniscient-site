@@ -163,11 +163,23 @@ Look out for these as you plan:
 - **Leaving out the number.** It's hard to say whether you've "gained some traction". You'll know for certain whether you have ten customers.
 - **Forgetting what people tell you.** The first month brings a lot of useful feedback, and much of it is lost by the third month if nobody writes it down.
 
-A shared document is enough for keeping notes at the start. As the number of conversations grows, a CRM can take over some of the writing. [Omniscient](/for/founders/) helps you find people to talk to and keeps your emails and deals together. It also takes notes from your calls and answers questions about them.
+A shared document is enough for keeping notes at the start. As the number of conversations grows, a CRM can take over some of the writing. [Omniscient](/for/founders/) is an agentic CRM for teams that sell to other businesses, and it can help at three points in the plan above.
 
-In month three, for example, you could ask what a customer agreed to and see where they said it:
+**Finding 15 people to talk to (step 1).** Every plan, including the free one, has a lead list that follows your ideal customer. Describe yours as property managers in Chicago at companies with 10 to 200 employees, and people who fit arrive with work emails. The free plan's 25 contacts are enough for your 15 conversations only if most people agree to talk, so start with the closest matches. You can write to each one yourself. The list can't filter by number of apartments, so ask about that first.
 
-![Otto answering what a buyer agreed to on the last call, with what is still open and an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "An answer from Omniscient on what a buyer agreed to, and what's still open")
+With the AI add-on, you can also type a request to Otto, the AI agent, when you want to compare a second kind of customer. Otto shows 8 people to check before the full list:
+
+![A lead search in Omniscient for heads of operations at logistics companies, answered with 48 people by name, title and company](/assets/blog/product/otto-find-leads.webp "One sentence about your customer, turned into people you can write to")
+
+**Getting to ten customers (days 1 to 90).** Name your stages after your own steps, such as Talked, Trial, Setting up and Paying, and add a field for the number of apartments. The board then shows how close you are to 10 customers and 2,000 apartments.
+
+**Remembering what people tell you.** Otto also writes notes from your Zoom, Google Meet and Teams calls. You can ask, "What did the first five customers get stuck on? Quote them," and use the answer to pick the two problems to fix in the second month.
+
+In month three, you could also ask what one customer agreed to and see what's still open:
+
+![Otto in Omniscient answering what a buyer agreed to on the last call, with what is still open and an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "What one customer agreed to, what is still open, and a next step to confirm")
+
+Your stages, fields and first 25 contacts are free. Connecting an inbox starts at $19 a month for the whole team, with 100 new contacts a month, and Otto is $20 a month for each person who uses it.
 
 ## Final thoughts
 

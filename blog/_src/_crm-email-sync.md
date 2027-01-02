@@ -78,7 +78,7 @@ Read Attio's own warning before you choose full access. It includes past emails,
 
 ### Omniscient
 
-Omniscient offers the three levels from the table: everything, only that an email happened, or nothing. Each person connects their own inbox and chooses for themselves, so one colleague can share more than another. Starter connects 1 inbox and Growth connects 3.
+Omniscient offers the three levels from the table, set mailbox by mailbox: "Share everything", "Share who and when" or "Keep private". Nadia could share everything with the espresso team while the owner shares only who and when. Starter connects 1 inbox for the whole team and Growth connects 3, so a team of six would pick the three people who write to customers most.
 
 ![Inbox sharing in Omniscient: a person chooses between sharing everything, only who and when, or nothing](/assets/blog/product/inbox-sharing.webp "The inbox sharing setting in Omniscient")
 
@@ -93,7 +93,7 @@ This varies a lot, so find out before you switch CRMs:
 | HubSpot | Turning on logging doesn't bring in old emails by itself |
 | Pipedrive | You pick a start date, but old emails don't link themselves to newer deals |
 | Attio | Brings in history: all undeleted Gmail, or the Inbox and Sent folders in Outlook |
-| Omniscient | You choose, up to a year |
+| Omniscient | You choose, from one week to one year |
 
 Past email is what makes a new CRM useful from the first day. For the espresso company, a year of history includes every restaurant that asked for a price last spring and then went quiet. If there are 30 of them, that's a ready list of people to contact again.
 
@@ -167,27 +167,48 @@ You can hand an account to a colleague with its full history, see which customer
 
 ### Omniscient
 
-In [Omniscient](/product/email-sync/), an agentic CRM for B2B teams, emails that need an answer move to the top, with the deal beside each one. Its agent Otto can draft a follow-up from the history for you to send from Gmail or Outlook. You can also ask, "Which restaurants asked about installation dates this month?" and get a list with the email behind each name.
+[Omniscient](/product/email-sync/) is an agentic CRM for B2B teams. It syncs Gmail, Outlook and other mailboxes over IMAP, and its AI agent, Otto, works with what those emails say. Here's what happens to Marco's email about the double oven.
+
+#### It's filed on the restaurant and the deal
+
+New mail arrives every few minutes. Omniscient saves Marco and his brother as people at Trattoria Lucca and links the thread to the open deal. In the Emails list, each subject shows its company, the people on it and the date, so Nadia's colleagues can find the oven price without asking her.
 
 ![The emails page in Omniscient, with the company, people and date beside each email](/assets/blog/product/emails-list.webp "Customer emails in one list, each with its company")
 
-The Chrome extension brings the CRM into Gmail. It lists everyone in the email you're reading and opens their record next to it.
+You decide who gets added. In the sync settings, you choose whose emails create contacts, whether personal addresses such as gmail.com count, which meetings to track and how far back to read. The Do not track box takes addresses or whole domains, such as your lawyer's.
 
-![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "The side panel, open next to Gmail")
+![Sync settings in Omniscient with options for who gets added, which meetings to track, how far back to read and a Do not track box](/assets/blog/product/sync-settings.webp "Set the exclusions before the first sync")
 
-Here are Omniscient's main features:
+For this business, turning on personal addresses makes sense, because many small restaurants write from Gmail.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+#### You see what needs a reply
 
-Omniscient starts at $19 a month for the whole team, and email sync is on that plan. Otto's drafts and answers are an add-on, at $20 a month for each person who uses them. It's a good fit for B2B sales teams that want email, outreach and deals together. Teams that need more than a year of past email should look at Attio, and a support team of ten people answering one info@ address will be better served by a help desk.
+Incoming mail is labeled Lead, Customer, Pitch, Notification or Other, and threads waiting on you are marked "Needs reply". On Starter and Growth, fixed rules do the sorting. With the AI add-on, Otto also labels the emails those rules can't place, which otherwise stay without a label. It can draft the answer from the thread and your documents. For Marco, that's a reply that confirms 11,200 and the installation date, and asks his brother to sign. You edit it and send it from Omniscient or Gmail.
+
+Otto also suggests changes to the deal from the email. Here it would be an amount of 11,200 and a close date before the 14th, each with Marco's sentence beside it.
+
+#### You can ask about old emails
+
+Ask, "Which restaurants asked about installation dates this month?" and you get a list with the email behind each name. "Which restaurants asked for an oven price last spring and didn't buy?" would find the 30 from the example above, as long as you synced a full year.
+
+#### You can use it inside Gmail
+
+The Chrome extension lists everyone in the email you're reading and shows who's saved. Click Marco to see his past emails, notes and open deal, or press Save next to his brother.
+
+![The Omniscient side panel next to an open email in Gmail, listing the two people in it, one saved and one new](/assets/blog/product/extension-gmail.webp "The side panel, open next to Gmail")
+
+Here's what belongs to email sync, and the plan for each part:
+
+- **Gmail, Outlook and IMAP sync (Starter):** 1 inbox for the team, or 3 on Growth
+- **Calendar sync (Starter):** all meetings, or only those with people outside your company
+- **Three sharing levels (Starter):** chosen by the person who owns each mailbox
+- **Morning digest (Starter):** one email each weekday with meetings, emails to answer and deals that need attention
+- **Chrome extension (free):** people and deals beside Gmail
+- **Drafts, answers and deal updates (AI add-on):** written by Otto, and sent or saved by you
+
+Omniscient starts at $19 a month for the whole team, and email sync is on that plan. Otto is an add-on, at $20 a month for each person who uses it. It's a good fit for B2B sales teams of a few people that want email, outreach and deals together.
+
+There are three cases where another tool fits better. A team where all six people need their inbox synced would go past the 3 that Growth connects. Teams that need more than a year of past email should look at Attio. A support team of ten people answering one info@ address will be better served by a help desk.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-email-sync&start=crm

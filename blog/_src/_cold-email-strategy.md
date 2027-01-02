@@ -169,11 +169,39 @@ For the other 440, use a tool that sends follow-ups and stops when someone repli
 
 ### Omniscient
 
-[Omniscient](/product/outreach/) is an agentic CRM for B2B teams that covers finding companies, sending emails and handling replies in one place. Its agent, Otto, helps you [find companies that fit](/product/find-leads/) your description. The emails go out from your own mailboxes within a daily limit, follow-ups stop when a person replies, and each reply is saved on that roaster's record.
+[Omniscient](/product/outreach/) is an agentic CRM for B2B teams that covers finding people, sending emails and handling replies in one place. An AI agent called Otto does the searching and sorting. Here's the coffee bag campaign, from the list to the replies.
 
-![Otto in Omniscient finding companies that match a description](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from a one-sentence description")
+#### Weeks 1 and 2: the list and the mailboxes
 
-Starter is $19 a month for the whole team and sends from one inbox. Growth is $69, with 3 inboxes and 1,000 new contacts a month, which is more than the 480 roasters in this example need. Otto adds $20 a month for each person who uses it. You can also test up to three versions of an email against each other on either plan.
+Type "Owners and founders of coffee roasters in the United States with 5 to 50 employees". Otto shows 8 people first, you mark each one Good fit or Not a fit, and [the full list](/product/find-leads/) follows in a size you pick, up to 500. Each work email comes with a grade (A, B, D or F), so you can leave out the risky ones.
+
+![Otto answering a request for heads of operations with a list of six names, titles and companies and a button to save them](/assets/blog/product/otto-find-leads.webp "The same kind of search, here for operations leaders at logistics companies")
+
+Otto can't see whether a roaster puts stickers on plain bags. That part of decision 1 is still yours, so open each shop and save your idea in a note on the record, such as "Yirgacheffe, plain kraft bag".
+
+While you connect your mailboxes, Omniscient checks your SPF, DKIM, DMARC and MX records. A new mailbox starts at 20 emails a day and adds 10 a day, up to 100 for a work mailbox.
+
+#### Weeks 3 to 11: the sequence
+
+Add the first 40 roasters to a workflow: the bag idea, a wait of four days, the similar roaster, another wait, then the polite last message. Fields such as {{first_name}} and {{company}} fill in from the record. Each email step has a box on the right where you write the text or ask Otto to rewrite it:
+
+![The email step of a workflow in Omniscient, with the message text, name fields and a box that asks Otto what should change](/assets/blog/product/workflow-email-step.webp "Each email in the sequence is written and edited in its own step")
+
+Emails go out Monday to Friday, 9 to 5 in the recipient's time zone, with at most 2 first emails a day to one company. At 33 emails a day, two mailboxes stay far below their limits. A mailbox pauses on its own if 3% of its emails bounce.
+
+To test the offer, write up to 3 versions of the first email. Omniscient compares reply rates after 50 sends of each, so 440 roasters give you enough for a fair test.
+
+#### Every day: the replies
+
+The sequence stops for anyone who replies, unsubscribes or books a meeting. Each reply gets one of four labels: Interested, Not interested, Out of office or Other. An interested roaster can get your booking link about 3 minutes later. For "we have bags until June", set a date field on the record and save a view of everyone due in May.
+
+The Runs tab shows who's in the sequence, which step they're on, and how many emails were sent and answered:
+
+![The Runs tab of a workflow in Omniscient, with 9 emails sent, 3 replies and four people with their current step](/assets/blog/product/workflow-runs.webp "Sent and replied counts, and the next step for each person")
+
+#### What it costs
+
+Starter is $19 a month for the whole team and sends from one inbox, with 100 new contacts a month. Growth is $69, with 3 inboxes and 1,000 new contacts a month, which is more than the 480 roasters in this example need. Otto adds $20 a month for each person who uses it, so one person on Growth pays $89.
 
 It suits a small team that wants leads, outreach and deals in one system. It has no phone dialer, so if your plan depends on 80 calls a day, [Close](/blog/close-crm-review/) is a better fit.
 

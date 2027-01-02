@@ -56,38 +56,63 @@ SparkLayer | sparklayer.io | Wholesale ordering | [$0, or $49 a month](https://w
 ### 1. Omniscient
 
 - **Best for:** Selling an app or service to online stores, or finding shops to stock your products
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for everyone on your team, with 1 connected inbox and 100 new contacts. Growth is $69, with 3 inboxes, 1,000 contacts and LinkedIn. Add $20 a month for each person who'll use the AI agent
 
-[Omniscient](/) is an agentic CRM. It stores your contacts and deals like any CRM, and its AI agent, Otto, finds new people and helps you write to them.
+[Omniscient](/) is an agentic CRM, which means it stores your contacts and deals and also has an AI agent that does part of the selling work. The agent, Otto, finds people by job title and company, writes outreach emails and suggests changes to deals. It's made for selling to businesses, so it suits an app maker, an agency or a brand that wants more wholesale accounts.
 
-Selling to stores is hard at the last step. You know the brand, but you don't know who runs it. In Omniscient, you can ask for "heads of ecommerce at US clothing brands with 20 to 200 people" and receive a list with their work emails. A candle maker could ask for "buyers at gift shop chains in New England" in the same way.
+#### Finding the person who runs the store
 
-![A request typed to Otto in Omniscient for heads of operations at logistics companies, with 48 leads found and a button to save six of them](/assets/blog/product/otto-find-leads.webp "You describe the person, and Otto comes back with names, titles and companies")
+If you sell a returns app, you might type "heads of ecommerce at US clothing brands with 20 to 200 employees". If you make candles and want stockists, try "buyers at gift shop chains in New England". Otto shows 8 people to check, and your Good fit and Not a fit marks shape the rest of the list. You pick a size of 25 to 500 people and save the ones you'd like to write to.
 
-From there, Otto writes a first email for each person and you make changes. The messages leave from your own inbox. When someone answers, they're taken out of the follow-ups and the reply shows up on their record.
+![A request to Otto for heads of operations at Midwest logistics companies, answered with 48 leads and six names with their titles and companies](/assets/blog/product/otto-find-leads.webp "The answer lists the person, the title and the company. A search for heads of ecommerce looks the same")
 
-Here are Omniscient's main features:
+#### Starting from a list of stores you already have
 
-- **Search in plain words:** across more than 800 million professionals
-- **1,000 new contacts a month:** on Growth, or 100 on Starter
-- **Email sequences:** with LinkedIn steps on Growth, automatic or done by you
-- **Website visitors:** which companies looked at your site, and which pages
-- **CSV import:** bring in a store list from a tool like Store Leads
-- **Pipeline:** with stages you name yourself, such as "Sample sent"
+Store Leads can give you a CSV of stores by platform, category and size. Drop that file in, and Otto shows which field each column will go to before anything is saved. You could send "Platform" to a custom field of the same name, and "Estimated monthly sales" to a currency field. A file can have up to 5,000 rows, and Undo import takes the whole batch back out.
+
+![An import plan in Omniscient for a contacts file with six companies and six people, showing the field that the name, email, job title and company columns go to](/assets/blog/product/import-csv.webp "Check where each column goes, then start the import")
+
+#### Getting a name from the store's own website
+
+Open a store's site in Chrome with the Omniscient panel beside it. Pick a department such as Marketing, Operations or Leaders, and you'll see people who work there, their work emails and the pattern the company uses for addresses. You can save two of them and add both to a workflow from the same panel, so you aren't writing to support@.
+
+![The Omniscient side panel on a robotics company website with Sales picked, showing the email pattern and four people with work emails and Save buttons](/assets/blog/product/extension-find-people.webp "Pick a department on any company website. For a store, Marketing or Operations is a good start")
+
+#### Following a wholesale order from sample to shelf
+
+No ready setup exists for wholesale, so you'd name the stages yourself: New shop, Sample sent, Sample liked, First order and Reorder. Add fields such as Opening order, Store count and Season. Products hold a price, a quantity and a discount, so 200 candles at $9 with 10% off sets the deal amount to $1,620.
+
+Then build a workflow that starts when a deal moves to Sample sent and waits 7 days. If the buyer hasn't replied, it sends an email asking how the samples went over. The emails stop for anyone who answers.
+
+![The email step of an Omniscient workflow, with a short message that uses first name fields and a box for asking Otto to rewrite it](/assets/blog/product/workflow-email-step.webp "The follow-up email, with the buyer's first name filled in from the record")
+
+Here are Omniscient's main features for ecommerce sales:
+
+- **One lead list (every plan):** describe the stores and job titles that buy from you, and people who match keep coming
+- **Typed searches (AI add-on):** extra lists from a sentence, across 808 million professionals
+- **New contacts:** 100 a month on Starter or 1,000 on Growth, and unused ones stay
+- **Chrome extension (free plan):** names and work emails from store websites and LinkedIn
+- **Email workflows (Starter):** up to 3 versions of an email, with reply rates compared after 50 sends each
+- **LinkedIn steps (Growth):** sent for you, or listed for you to send by hand
+- **Website visitors (Growth):** companies that looked at your pricing or wholesale page, with visit counts
+- **Products on deals (free plan):** price, quantity and discount, which add up to the deal amount
+- **Connected apps (Starter):** BuiltWith, Klaviyo, Gorgias and Stripe, which Otto looks up when you ask. They don't copy data across in the background
 
 **Pros**
 
-- **It finds the person as well as the company:** You can write to someone by name instead of support@.
-- **One place from first email to signed deal:** Notes, replies and next steps are already together.
-- **Quick setup:** Otto reads your website and suggests a pipeline that fits what you sell.
+- **It finds the person as well as the company:** You can write to the head of ecommerce by name.
+- **It works with a store list you've paid for:** A Store Leads file becomes companies and people, with your own columns kept as fields.
+- **One record from sample to reorder:** The first email, the sample date and the second order sit on the same company.
+- **Setup from your website:** Otto reads your site when you start and suggests a pipeline for what you sell.
 
 **Cons**
 
-- **No store data:** It won't tell you which apps a store has installed. Use Store Leads or BuiltWith for that.
+- **No store data of its own:** It can't list shops by platform, apps or sales. Store Leads or BuiltWith does that.
 - **Not for writing to shoppers:** Marketing emails, carts and orders belong in a tool like Klaviyo.
-- **Tiny shops can be hard to find:** A one-person store may not have a professional profile to match.
+- **Tiny shops can be hard to find:** A one-person store may have no professional profile to match.
+- **The extension takes a few extra steps to install:** It comes as a downloaded file, since it isn't in the Chrome Web Store yet.
 
-Choose Omniscient when your buyer is a business. If you only sell to shoppers, the second half of this list will serve you better. Also remember that LinkedIn's rules [don't allow unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), and every LinkedIn step can be done by hand.
+Choose Omniscient when your buyer is a business. One person pays $39 a month for Starter with the AI agent, or $89 on Growth. If you only sell to shoppers, Klaviyo, Privy or Postscript will serve you better. Keep in mind that LinkedIn's rules [don't allow unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), and you can do every LinkedIn step by hand.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ecommerce-sales-tools&start=crm
@@ -439,7 +464,7 @@ Your own numbers will differ, so measure for a month first. To raise the 3%, off
 **If you sell to stores:**
 
 - **You're testing an idea:** Use BuiltWith's free lookups and Apollo's free plan.
-- **You need steady new clients:** Store Leads Pro and [Omniscient](/) on Growth with the AI agent together cost $339 a month for one person, which covers finding the store, the person and the reply.
+- **You need steady new clients:** Store Leads Pro and [Omniscient](/) on Growth with the AI agent together cost $339 a month for one person. Store Leads finds the store, and Omniscient imports the list, finds the person and tracks the reply.
 - **Your clients sell on Amazon:** SmartScout Business will tell you more than a store database.
 
 **If you run a store:**
@@ -447,7 +472,7 @@ Your own numbers will differ, so measure for a month first. To raise the 3%, off
 - **You're just opening:** Shopify Basic, Klaviyo Free and Tidio Free cost $29 a month together.
 - **You have visitors and few signups:** Try Privy, or a quiz from Octane AI if people struggle to choose.
 - **You have loyal customers:** Add Postscript for the few messages that deserve a text.
-- **Other shops want to stock you:** Use SparkLayer for the orders and Omniscient to find more shops.
+- **Other shops want to stock you:** Use SparkLayer for the orders. Omniscient can find more shops with a search such as "owners of independent homeware stores in Oregon".
 
 Add one tool at a time and give it a month. It's much easier to see what helped.
 

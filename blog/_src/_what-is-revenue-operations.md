@@ -150,13 +150,19 @@ Review the same five every month with all the teams present. When one drops, sta
 
 You may need fewer than you expect. As companies add separate tools for email, call recording and contact data, they also need ways to connect them, and keeping those connections working becomes part of the job. A small company can avoid much of that by starting with one CRM that covers several of these needs.
 
-[Omniscient](/product/omniscience/) is an agentic CRM built around that idea. It keeps emails, meetings and deals together, so sales and customer success read the same history. It can [merge duplicates and fill in missing details](/product/clean-data/), and [workflows](/product/workflows/) can handle handovers by giving a new lead an owner and alerting the team in Slack.
+[Omniscient](/product/omniscience/) is an agentic CRM built around that idea. Companies, people, deals, emails and meetings are in one system, so sales and customer success read the same history. Here's how the steps above would look in it for the climbing gym company.
 
-You can also add your own fields to a company, so every team works from the same facts:
+**Write the definitions into the fields.** Step 2 said a deal is a gym with a signed lease that has seen a demo. Add two date fields, "Lease signed" and "Demo held", and make both required before a deal moves to the Proposal stage. A guide download with no lease can't be counted as a deal by mistake.
 
-![The Companies object in Omniscient with a list of its fields and their types](/assets/blog/product/data-model.webp "The fields on a company record in Omniscient, with room to add your own")
+![The Companies object in Omniscient with a list of its fields, the type of each one, such as currency or select, and a New field button](/assets/blog/product/data-model.webp "Each field has a type, so a date is always a date and a list is always a list")
 
-There are limits to consider. Plans start at $19 a month for the whole team, but the AI agent is an add-on at $20 for each person who uses it, and LinkedIn automation needs the $69 plan. It's also a newer product with a shorter track record than the big CRMs.
+**Send each request to the right place.** A demo form can take turns between your salespeople, and the one whose turn it is gets an email. The guide form can have its own source, so those 200 people stay in a separate list. A [workflow](/product/workflows/) can send them a helpful email each month until they reply.
+
+**Hand over without copying.** A second workflow starts when a deal moves to Won, updates Relationship to Customer and alerts the company's owner in Slack. The notes and emails are on the same page, so customer success doesn't need a separate handover document.
+
+**Keep each company in there once.** You can [merge duplicates](/product/clean-data/) and keep both histories, and a field's history shows who changed it and when. That helps when two teams report different numbers.
+
+Workflows and forms are on both paid plans, which start at $19 a month for the whole team. There are limits to consider. Growth, at $69, connects 3 inboxes at most, and connected apps such as QuickBooks are looked up when you ask, with no background sync. The AI agent is an add-on at $20 for each person who uses it, and the product has a shorter track record than the big CRMs.
 
 To compare more options, see this list of [CRMs for B2B software companies](/blog/best-crm-for-b2b-saas/).
 

@@ -43,7 +43,7 @@ The second reason is the CRM. Mixmax syncs with one, which means the emails and 
 ## The 14 best Mixmax alternatives
 
 ```tools
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that have outgrown the inbox
+Omniscient | tryomniscient.com | An agentic CRM with a panel beside Gmail and unlimited follow-up emails | [From $19 a month for the whole team](/pricing/) | B2B teams that have outgrown the inbox
 NetHunt | nethunt.com | A CRM in Gmail | $24 per user a month billed yearly | Gmail teams that need a real CRM
 Salesflare | salesflare.com | A CRM with a Gmail and Outlook sidebar | $29 per user a month billed yearly | Small teams, Outlook included
 Gmail and Google Calendar | gmail.com | Mail merge and booking pages you may already have | Included in many Workspace plans | People who use two features of Mixmax
@@ -59,7 +59,7 @@ HubSpot | hubspot.com | CRM with sequences and meeting links | $90 to $100 per s
 QuickMail | quickmail.com | Cold email and LinkedIn campaigns | $49 a month for the whole team | Shared outreach lists
 ```
 
-Here's what the four people in the example would pay each month with seven of these tools, next to Mixmax. Omniscient is on Growth, with the AI agent for everyone:
+Here's what the four people in the example would pay each month with seven of these tools, next to Mixmax. Omniscient is on Growth, with the AI agent for everyone and three connected inboxes for the team:
 
 ![What four people pay a month: Calendly Standard $40, NetHunt Basic Plus $136, Omniscient $149, Streak Pro $196, Salesflare Pro $196, Apollo Basic $196, HubSpot Professional $400 plus onboarding, against Mixmax at $116 to $356](/assets/blog/mixmax-alternatives/four-agents.svg "Per month for four people, billed yearly, except Omniscient, which bills monthly. HubSpot also has a $1,500 onboarding fee")
 
@@ -69,55 +69,68 @@ If you use Mixmax's CRM sync, consider a CRM that handles the email as well. You
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams that want outreach, new leads and the CRM in one place
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that use Gmail or Outlook and need follow-ups, new contacts and a shared CRM more than widgets inside an email
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with one inbox for tracking and follow-ups. Growth is $69 with 3 inboxes and 1,000 new contacts, and the AI agent is an extra $20 a month for each user
 
-[Omniscient](/) is an agentic CRM that connects to Gmail and Outlook. It saves each email and meeting to the right person and company, so a message sent to one teammate is on the customer's record for everyone.
+[Omniscient](/) is an agentic CRM that connects to Gmail, Outlook and other mailboxes. It files your emails and meetings under the right person, company and deal, runs automatic follow-ups, and finds new people to write to. "Agentic" means an AI agent called Otto does part of that work, such as drafting a reply or building a list.
 
-That helps with the replies that aren't ready yet. If an organizer writes "we've booked for this year, but ask me about 2028", the whole team can find it later, whoever received it.
+Mixmax adds tools to your inbox and syncs them to a CRM. Omniscient is the CRM itself, with a side panel that works next to Gmail.
 
-![Emails in Omniscient, filed under the right people and companies](/assets/blog/product/emails-list.webp "Everybody's emails, on the record they belong to")
+#### Templates and customer details beside Gmail
 
-Follow-ups run [as a workflow](/product/outreach/) from your own mailbox and stop when someone replies or books a meeting. When you need more organizers, you describe who you're looking for and get new names with work emails.
+The Chrome extension covers two things Mixmax users do all day. Open an email, and the panel lists everyone in it, with a mark next to the people you've already saved. Below, a buyer has copied in her CFO, who isn't in the CRM yet, so there's a Save button beside his name.
 
-You can still use templates inside Gmail. The Chrome extension puts your team's own messages in the window where you write.
+![The Omniscient panel next to a Gmail message asking for a security pack, listing Amara Okafor as already in the CRM and Paul Hale with a Save button](/assets/blog/product/extension-gmail.webp "One contact you know and one to add, without leaving the email")
+
+When you write, press Templates to see your team's own messages, with the person's first name and company filled in. Choose one and it goes into the email, ready to edit.
 
 ![A list of the team's email templates open over a message being written in Gmail](/assets/blog/product/extension-gmail-templates.webp "Your team's templates, inside Gmail")
 
-Here are Omniscient's main features:
+#### Follow-ups with no count of recipients
 
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+Mixmax charges by how many people you add to sequences. Omniscient doesn't count them: outreach emails are unlimited, and the limit is a daily number for each mailbox, which is 100 by default for a work address.
+
+For the speakers bureau in this article, 1,000 event organizers a month fit on Growth. You'd build a workflow with a first email, a four-day wait, a check for a reply and a second email in the same thread. It stops for an organizer who replies, unsubscribes or books a meeting. You can see who opened each email and which links they clicked, and compare up to three versions of the text.
+
+#### Every conversation in one shared list
+
+The Emails screen shows the threads from each connected inbox, with the company, the people and the date. If an organizer writes, "We've booked for this year, but ask me about 2028," anyone on the team can find it on that organizer's record, whoever received it. Each person can limit what colleagues see of their own mailbox to "who and when", or keep it private.
+
+![The Emails list in Omniscient, with subjects, whether the last message was sent or received, the company, the people and the date](/assets/blog/product/emails-list.webp "Each thread is matched to a company, so a colleague can find it")
+
+#### Replies drafted from the thread
+
+With the AI add-on, you can ask Otto to "draft a reply to Maya with the pricing for 80 more seats". He reads the thread, the record and Knowledge, which is where your team keeps its prices and product facts. In the draft below, he also answers a question a colleague of hers asked in another email. Edit it, then press Open in Gmail and send it from your own address.
+
+![An email draft by Otto to Lumen Health with the price of 80 more seats and an answer about SAML and SCIM, with an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft that answers two people's questions in one reply")
+
+Here are Omniscient's main features for a team leaving Mixmax, with the plan each one needs:
+
+- **Chrome extension (free):** templates, saved contacts and deals beside Gmail, and it works on LinkedIn too
+- **Email and calendar sync (Starter):** Gmail, Outlook or IMAP, up to a year back
+- **Automatic follow-ups (Starter):** unlimited emails, with waits and branches
+- **Opens and clicks (Starter):** for each email in a sequence
+- **Needs reply label (Starter):** marks the threads that are waiting on you
+- **Booking links:** an interested reply can get your Calendly, Cal.com or Google Calendar link about three minutes later, with the AI add-on
+- **Lead finding (free):** one list of people who match your ideal client, such as event managers at trade associations, and typed searches with the AI add-on
+- **Pipeline (free):** each booking or contract as a deal, with a date and a value
+- **Meeting briefs and call notes (AI add-on):** from Google Meet, Zoom or Teams transcripts
 
 **Pros**
 
-- **No charge for each recipient:** Outreach emails are unlimited, so writing to more people doesn't raise the price.
-- **New contacts are included:** Growth has 1,000 a month for the whole team.
-- **Tracking on both plans:** You can see who opened an email and what they clicked, even on Starter.
-- **Gmail and Outlook:** Teams with a mix of both can share one CRM.
+- **No charge for each recipient:** Writing to 1,000 people costs the same as writing to 100.
+- **New contacts are included:** Growth has 1,000 a month for the whole team, and unused ones carry over, which Mixmax recipients don't.
+- **Gmail and Outlook together:** Teams with a mix of both can share one CRM.
+- **Replies are easy to share:** A thread in one connected inbox is on the organizer's record, so a colleague doesn't need it forwarded.
 
 **Cons**
 
-- **Call notes and drafts are an add-on:** They come with the AI agent, at $20 a month for each person who uses it.
-- **No polls or widgets inside an email:** Mixmax is better for that.
-- **You leave Gmail for most of the work:** If your team won't, Streak or NetHunt will suit it better.
+- **Three inboxes at most:** Growth connects three for the team, so one of the bureau's four people couldn't send or sync from their own address. Mixmax works for every user who pays.
+- **No polls or widgets inside an email:** Mixmax is better for that, and you'd keep a tool such as Calendly for your booking page.
+- **You leave Gmail for most of the work:** Sequences and the pipeline are in a separate app. If your team won't use one, Streak or NetHunt will suit it better.
+- **Drafts are an add-on:** They come with the AI agent, at $20 a month for each person who uses it.
 
-Omniscient makes sense when the bureau's problem is finding new clients and keeping track of old conversations. Four people pay $149 a month on Growth, with the AI agent for everyone. That's $33 more than Mixmax's lowest price for the team, and $207 less than its price for 1,500 recipients each. If you only need small helpers in Gmail, it's more than you need.
+Omniscient makes sense when the bureau's problem is finding new clients and keeping track of old conversations. With the AI agent for everyone, Growth comes to $149 a month for four people. That's $33 more than Mixmax's lowest price for the team, and $207 less than its price for 1,500 recipients each. If you only need small helpers in Gmail, it's more than you need, and Yesware or Mailsuite will do.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=mixmax-alternatives&start=crm
@@ -602,7 +615,7 @@ The last email often earns a reply because it's quick to answer. It also gives y
 - **You want tracking in Gmail:** Streak's free plan, or Mailsuite if you send proposals as PDFs.
 - **You want low-cost follow-ups:** Mailmeteor for each person, or QuickMail for one shared list.
 - **You use polls:** GMass or Mailsuite.
-- **Your team shares clients:** NetHunt if you want to stay in Gmail, or Omniscient if you also need new leads.
+- **Your team shares clients:** NetHunt if you want to stay in Gmail, or Omniscient if you also need lists of new people to write to.
 - **You use Outlook:** Yesware to stay in the inbox, or Salesflare for a CRM.
 - **You need contacts first:** Apollo.
 - **Sales and marketing are both growing:** HubSpot.
@@ -611,7 +624,7 @@ Staying is a fair choice too. If your team books many of its meetings from the s
 
 ```faq
 Q: What is the best Mixmax alternative?
-A: Streak if you want to stay in Gmail, Yesware if you also use Outlook, Calendly if you only need scheduling, and Omniscient or NetHunt if you want the CRM and the follow-ups in one place.
+A: Streak if you want to stay in Gmail, Yesware if you also use Outlook, Calendly if you only need scheduling, and Omniscient or NetHunt if you want each follow-up and reply saved on a customer's record in a CRM.
 Q: Is there a free Mixmax alternative?
 A: Streak's free plan has email tracking, snippets and 50 mail merge emails a day. Calendly is free for one event type, and Mailmeteor sends 50 emails a day for free. Mixmax itself has a free plan for up to 50 recipients a month, with limited features.
 Q: Can Gmail do mail merge without an add-on?

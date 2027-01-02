@@ -72,39 +72,67 @@ Loops | loops.so | Marketing | [$0](https://loops.so/pricing) | Young software c
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams that want the leads, the sequence and the CRM in one place
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that want the leads, the sales sequence and the CRM in one place
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, which sends from 1 inbox. Growth is $69 and sends from 3, with LinkedIn steps. Otto, the AI agent, is another $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM with sales email automation built in. "Agentic" means it has an AI agent, called Otto, that does part of the work. You describe who you sell to, and Otto returns a list of people with verified work emails. It can draft the first campaign for you as well.
+[Omniscient](/product/outreach/) is an agentic CRM with sales sequences built in. "Agentic" means it has an AI agent, called Otto, that does part of the work, such as drafting emails and sorting replies. The sequences go to business buyers, one person at a time, from a rep's own mailbox.
 
-You build the sequence as a workflow. Something starts it, such as a new lead or a deal moving to the next stage, and then you add emails, waits and branches. This one follows up on a proposal:
+Because the sequence tool is also the CRM, a sequence can begin with something that happened to a customer or a deal. You don't have to keep a separate list up to date.
+
+#### Choose what starts the sequence
+
+A sequence is called a workflow. It can start when a person is added from a list, a deal changes stage, a meeting is booked or missed, an email gets a reply, or on a schedule. This one starts when a deal moves to Proposal:
 
 ![A workflow in Omniscient that starts when an opportunity moves to Proposal, waits 3 days, then either notifies the owner if there was a reply or sends an email in the same thread](/assets/blog/product/workflow.webp "If the buyer has replied, the owner is told. If they haven't, a follow-up goes out")
 
-Emails go out from the inboxes you connect, 1 on Starter or up to 3 on Growth, and they stop when the person replies, books a meeting or unsubscribes. LinkedIn steps can sit between them, and they can run automatically or wait for you to send by hand. LinkedIn's rules don't allow unauthorized automation, so sending by hand is the safer choice for an account you care about.
+Say you sell payroll software to restaurant groups. You might run three workflows side by side: one for new groups you've found, one for people who missed their demo, and one for quotes that haven't been answered. Each has its own steps, and a switch for live or paused.
 
-Here are Omniscient's main features:
+![The Workflows page in Omniscient, with sequences for proposals, demo no-shows and website leads in one folder and customer workflows in another](/assets/blog/product/workflows-list.webp "Separate workflows for quotes, missed demos and website leads")
 
-- **Workflows:** emails, waits and branches that start from a lead or a deal
-- **Unlimited outreach emails:** from 1 inbox on Starter or 3 on Growth, each with a safe daily limit
-- **Testing:** up to three versions of an email
-- **Sorted replies:** interested, not interested and out of office
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Full CRM:** deals, companies, and synced email and calendar history
+#### Write the emails once
+
+Each email step has a subject, a message and fields such as {{first_name}} and {{company}}, which are filled from the person's record. Your team can save its best messages as templates and reuse them in any workflow. With the AI add-on, Otto writes a first draft from your product notes, and rewrites it when you type what to change.
+
+![The Templates page in Omniscient, with a LinkedIn connection note, an email after a demo and a proposal follow-up, each with fields for the name and company](/assets/blog/product/message-templates.webp "Messages your team wrote, ready to use in a sequence")
+
+If you aren't sure which subject line works, add up to three versions of the email. After 50 sends of each, you can compare the reply rates.
+
+#### Keep one person in one sequence
+
+The stop rules are on for every workflow. A person leaves when they reply, unsubscribe or book a meeting. An out-of-office reply pauses them until the day after they're back.
+
+That fits the hand-off rule later in this guide. When a restaurant owner finishes your marketing drip and asks for a price, your form or marketing tool sends her to Omniscient, and a workflow starts the rep's three emails. You can use an Omniscient form for this, or a webhook address that other tools post to.
+
+#### Send at a pace that protects your address
+
+A Google or Microsoft work mailbox sends up to 100 emails a day by default, on weekdays from 9 to 5 in the reader's time zone. A new mailbox starts at 20 and adds 10 a day. No company gets more than two first emails in one day, so three partners at the same restaurant group won't all get the same message on Monday.
+
+Here are Omniscient's main features for sequences:
+
+- **Email workflows (Starter):** up to 50 steps, with waits and branches, and unlimited emails
+- **Opens, clicks and replies (Starter):** counted for each step, with outreach reports
+- **Calendar links:** an interested reply can get your Calendly, Cal.com or Google Calendar link about three minutes later
+- **LinkedIn steps (Growth):** sent for you from 1 connected account, or placed in a To do list for you to send by hand
+- **New contacts to write to:** Starter has 100 a month and Growth 1,000, all with verified work emails, and another 1,000 is $30
+- **A lead list for your ideal customer (every plan):** people who fit keep arriving, and you add them to a workflow. With the AI add-on, you can ask for others, such as "Owners of restaurant groups in Ohio"
+- **Sorted replies (AI add-on):** Interested, Not interested, Out of office and Other
+- **CRM (free):** people, companies, and a pipeline with your own stages
 
 **Pros**
 
-- **Sequences know about your deals:** A follow-up can start because a deal moved, so nobody has to add people to a list.
+- **Sequences start from real events:** A stage change or a missed demo can begin one, so nobody has to add people by hand each morning.
+- **Several ways to be safe:** Daily limits, time zones and a pause at 3% bounces are on from your first campaign.
 - **Contacts come with it:** You can find new people and write to them without paying for a separate database.
-- **Replies are easy to work through:** Interested people are grouped together, so you can answer them first.
+- **The rep sees the whole history:** Sequence emails, replies and meetings are on the same timeline as the deal.
 
 **Cons**
 
-- **No newsletters or marketing drips:** You'll need a tool from the second half of this list for those.
+- **No newsletters or marketing drips:** It sends plain emails from a person. For designed emails to subscribers, you'll need a tool from the second half of this list.
 - **You'd be paying for a CRM too:** If you already like yours, a sender such as GMass is an easier addition.
-- **No phone dialer:** Teams that call as part of a sequence will need another product for that step.
+- **LinkedIn has its own rules:** They don't allow unauthorized automation, so sending those steps by hand is the safer choice for an account you care about.
+- **Three inboxes and no dialer:** A team with six reps can send from three mailboxes, and call steps need another product.
 
-Choose Omniscient if your sequences are written to business buyers and you'd like the replies and deals in the same place. Two people pay $109 a month on Growth, with the AI agent for both. If you mainly welcome new subscribers, one of the marketing tools below is the right purchase.
+Choose Omniscient if your sequences are written to business buyers and you'd like the replies and deals in the same place. Two people pay $109 a month on Growth with the AI agent for both, or $19 on Starter if one inbox is enough and they write the emails themselves. If you mainly welcome new subscribers, MailerLite or Loops is the right purchase, and large sales teams should compare Outreach.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-email-sequence-software&start=crm
@@ -566,7 +594,7 @@ It's fine to begin by moving people across by hand on Mondays, and automate it w
 
 ## Which email sequence software should you choose?
 
-- **You write to business buyers and want a CRM with it:** Omniscient.
+- **You write to business buyers and want a CRM with it:** Omniscient, where a stage change or a missed demo can start the emails.
 - **You need email addresses first:** Apollo, starting on the free plan.
 - **You want to add LinkedIn and calls:** lemlist.
 - **You're one person working in Gmail:** GMass Premium.
@@ -602,5 +630,5 @@ A: Three is a sensible start for sales, spread over one to two weeks. A welcome 
 ```
 
 ```cta
-Find the right people, follow up on time and keep every reply in one place. Start free in Omniscient with the CRM and 25 contacts.
+Build a sales sequence that starts from a deal and stops at the first reply. Start with Omniscient's free CRM, then send for 14 days on trial.
 ```

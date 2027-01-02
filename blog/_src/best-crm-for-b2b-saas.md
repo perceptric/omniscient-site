@@ -17,7 +17,7 @@ A good CRM for B2B SaaS supports the whole relationship. It keeps a record of wh
 
 This guide compares 13 options on those points. You'll find each tool's main features, its pros and cons, and what a small team would really pay, since the lowest price often leaves out something SaaS teams need. If you're short on time, these are good places to start:
 
-- **Omniscient** if you sell through demos and email
+- **Omniscient** if you sell through demos and email, and want renewals in the same CRM, and want renewals in the same CRM, and want renewals in the same CRM, and want renewals in the same CRM
 - **HubSpot** if content and marketing bring in your leads
 - **Attio** if people sign up for the product before they talk to sales
 - **Close** if your team books demos by phone
@@ -91,59 +91,72 @@ Where do most of your deals start?
 ### 1. Omniscient
 
 - **Best for:** SaaS teams that sell through demos and email and want one history per customer
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for sales and customer success together, with 1 inbox connected. Growth is $69, with 3 inboxes, LinkedIn and website visitors. The AI agent is $20 a month for each teammate who uses it
 
-Omniscient is an agentic CRM that covers the sale from the first lead to the renewal. You describe your buyer and get a list of people with verified work emails, and a workflow writes to them from your mailbox until they reply.
+Omniscient is an agentic CRM for B2B sales teams. It keeps your accounts, contacts, deals and renewals in one place, and an AI agent called Otto works inside it. Otto finds buyers, writes outreach and call notes, and suggests changes to your deals. For a SaaS company, that means the demo in March and the renewal a year later sit on the same customer record.
 
-Its strongest point for SaaS is the shared history. The person who renews an account often isn't the one who sold it. If a customer says "we were promised a lower price", you can ask Otto, the built-in agent, and read the exact words and when they were written. The customer's record shows them too:
+#### Start with new business and renewal pipelines
 
-![The Lumen Health record in Omniscient with Otto's brief at the top and three facts ringed, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "A customer record with the words behind each fact")
+Choose Software and SaaS under Settings, General, and you get two pipelines. New business runs through Lead, Discovery, Demo, Proposal, Negotiation and Won. Renewals run through Upcoming, In talks and Renewed. Companies get fields for ARR, Plan, Health and Renewal date.
 
-Otto also prepares a brief before each call. It lists who's coming, what's still open and what to ask:
+![Omniscient's General settings with the Software and SaaS setup in place and switches for Companies, People and Opportunities in the sidebar](/assets/blog/product/industry-setup.webp "The Software and SaaS setup, with a switch for each part of the sidebar")
+
+Three saved views come with the setup: "Renewals in the next 90 days", "Commit this quarter" and "Customers at risk". A customer success manager can open the first one every Monday, sort by ARR, and plan calls for the largest accounts first.
+
+#### Check what was promised before a renewal
+
+The person who renews an account often isn't the one who sold it. Say a customer writes, "We were told the price would stay at $40 a seat." You ask Otto, "Did we promise this customer a fixed price?" and it answers with the email or call, who said it and when.
+
+Otto's brief on the company also lists open facts. In the example, a customer growing from 120 to 200 seats needs pricing by Friday, has a board meeting on the 16th, and has asked about single sign-on with Okta.
+
+![The Lumen Health record in Omniscient with Otto's brief at the top and three facts ringed, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "An expansion deal, with the customer's sentence under each fact")
+
+#### Go into the call with a one-page brief
+
+Up to a day ahead, Otto writes a brief with the reason for the meeting, who's coming, where things stand and what to ask. After a Google Meet, Zoom or Teams call, it writes notes from the transcript and suggests changes to the stage, amount, close date and next step. You accept each one with a check mark, so a rep with five demos in a day has less to type at the end of it.
 
 ![A prep brief in Omniscient for an expansion review with Lumen Health, listing why the meeting is happening, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A prep brief for a customer who wants more seats")
 
-Your engineers can send plan and seat counts through the API. The Chrome extension brings the same history into LinkedIn and Gmail:
+#### Put plan and usage numbers on the account
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "The history of an account, one click from the profile")
+Add fields such as Seats paid, Active users and Last login to Companies. A nightly script can then update them through the API, which takes 600 requests a minute per key. Once the numbers are there, build a view for accounts where Active users is under half of Seats paid, or a workflow that notifies the owner when Health changes.
 
-Here are Omniscient's main features:
+PostHog, Mixpanel, Segment and BigQuery can be connected too. Otto looks something up there when you ask. Those connections don't copy usage onto records in the background, so the API is the route for a field you want to filter by.
 
-- **[Lead lists](/product/find-leads/):** describe your buyer in a sentence and get people with verified work emails
-- **[AI agents for leads](/product/prospecting/):** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **[Email outreach](/product/workflows/):** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **[Custom objects and fields](/product/data-model/):** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **[Call notes and meeting briefs](/product/meetings/):** from Zoom, Google Meet, and Teams, with no bot in the call
-- **[Ask Otto and deal updates](/product/ask-ai/):** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
-- **[REST API and webhooks](/developers/):** send in numbers from your own product
-- **[Skills](/product/skills/):** write down how you do something once and Otto does it that way for everyone
+#### Find more companies like your best customers
+
+Type "VPs of Operations at US logistics companies with 200 to 1,000 employees", or ask for companies similar to your best accounts. You review 8 people, save the list with work emails, and add it to a workflow. Typed searches are part of the AI add-on. If you sell to one kind of buyer, the lead list on every plan follows that description by itself and adds people until your contacts are used.
+
+On Growth, hiring searches can find companies with an open role that your product supports, such as a first RevOps hire.
+
+Here are Omniscient's main features for a SaaS team:
+
+- **[One lead list](/product/find-leads/) (free):** buyers who fit the title, industry, company size and place you set
+- **[Typed searches and agents](/product/prospecting/) (AI add-on):** any number of lists, and 2 more agents that add 10 to 100 leads a day
+- **New contacts (Starter):** 100 each month with a verified work email, 1,000 on Growth
+- **[Workflows](/product/workflows/) (Starter):** follow-ups after a demo, a trial signup or a missed meeting, with branches for replies
+- **Demo forms (Starter):** a request creates the person and company, and goes to the account owner or the next rep in turn
+- **[Ask Otto](/product/ask-ai/) (AI add-on):** questions across emails, calls and records, in the app
+- **[Custom objects and fields](/product/data-model/) (free):** subscriptions, workspaces or feature requests, linked to an account
+- **Forecast and targets (Starter):** by rep or team, each month or quarter
+- **[API and webhooks](/developers/) (Starter):** usage numbers in, and events such as opportunity.closed out
+- **[Skills](/product/skills/) (AI add-on):** your renewal checklist written once, for Otto to follow on any account
 
 **Pros**
 
 - **One tool from lead to renewal:** New buyers, open deals and existing customers share the same records.
 - **Promises are easy to check:** Each fact comes with the customer's own words.
-- **The price stays flat as you hire:** Starter is $19 a month and Growth is $69, however many teammates you add.
-- **Open to your product data:** Custom fields and the API are on both plans.
+- **The price stays flat as you hire:** A new rep or success manager doesn't change the plan price.
+- **Renewals are set up for you:** The pipeline, the Renewal date field and the 90-day view arrive with the SaaS setup.
 
 **Cons**
 
-- **Otto is an add-on:** Call notes, briefs and answers from Otto cost $20 a month for each person who uses them.
-- **No built-in usage tracking:** Someone has to send the numbers in through the API.
-- **No bulk marketing email:** You'll need another tool for a product newsletter.
+- **Product usage needs your engineers:** Someone has to send the numbers in through the API.
+- **Otto is an add-on:** Call notes, briefs and answers cost $20 a month for each person who uses them.
+- **No bulk marketing email:** You'll need another tool for a product newsletter or release notes.
 - **No phone dialer:** Teams that call trials all day should compare Close.
 
-Choose Omniscient if most deals start with a demo or an email. Four people pay $149 a month on Growth with the AI agent for everyone and 3 inboxes connected. If most customers sign up without speaking to anyone, Attio is a better match.
+Choose Omniscient if most deals start with a demo or an email. Four people pay $149 a month on Growth with the AI agent for everyone and 3 inboxes connected. If most customers sign up without speaking to anyone, Attio is a better match, because it can show product usage next to emails. HubSpot is the stronger choice when content and marketing bring in your leads.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-b2b-saas&start=crm
@@ -644,9 +657,9 @@ Twenty is an excellent choice if engineering time is easier to find than budget.
 
 ## How much does a B2B SaaS CRM cost?
 
-Here's the first paid plan of each tool. Most are priced per seat, and Omniscient's is for the whole team:
+Here's the first paid plan of each tool. Most charge for each user, and Omniscient's price covers the whole team:
 
-![First paid plan per seat a month, unless marked: Freshsales Growth $9 billed yearly, Twenty Pro $9 billed yearly, monday CRM Basic $12 billed yearly for 3 seats or more, HubSpot Sales Hub Starter from $20, Day AI Professional $60 for the first agent billed yearly, Salesforce Starter Suite $25 monthly or yearly, Salesflare Growth $29 billed yearly, Attio Plus $35 for each user after the first, and Close Essentials $35 billed yearly. Omniscient Starter is $19 billed monthly for the whole team. Close Solo is $9 for one user, Clarify charges for AI work with unlimited seats, free and then $40 a month billed yearly, and Pipedrive and Zoho CRM are not shown](entry-prices.svg)
+![First paid plan for each user a month, unless marked: Freshsales Growth $9 billed yearly, Twenty Pro $9 billed yearly, monday CRM Basic $12 billed yearly for 3 seats or more, HubSpot Sales Hub Starter from $20, Day AI Professional $60 for the first agent billed yearly, Salesforce Starter Suite $25 monthly or yearly, Salesflare Growth $29 billed yearly, Attio Plus $35 for each user after the first, and Close Essentials $35 billed yearly. Omniscient Starter is $19 billed monthly for the whole team. Close Solo is $9 for one user, Clarify charges for AI work with unlimited seats, free and then $40 a month billed yearly, and Pipedrive and Zoho CRM are not shown](entry-prices.svg)
 
 A more useful comparison is the price once follow-ups are automated, because most SaaS teams need them for trials and demos. This is what four people would pay:
 
@@ -673,11 +686,11 @@ Look at where your last few deals came from, then check the features that match:
 - **Self-service signups:** You need product usage on the account, so you can tell an active trial from an empty one.
 - **Renewals and upgrades:** You need renewal dates, amounts and automatic reminders.
 
-For the first point, this is how website visits look in Omniscient. The company at the top has viewed 14 pages in 4 visits, so it's a good one to contact first:
+For the first point, this is how website visits look in Omniscient on the Growth plan. It names the company and never the individual person. The company at the top has viewed 14 pages in 4 visits, so it's a good one to contact first. Find buyers would then look for up to 3 people who work there:
 
 ![The Visitors page in Omniscient listing five companies that visited the website, with pages viewed and visits](/assets/blog/product/website-visitors.webp "Companies visiting your website")
 
-For product usage, make sure you can add your own fields. These are the fields on a company in Omniscient, with Health, ARR and Plan at the bottom:
+For product usage, make sure you can add your own fields. These are the fields on a company in Omniscient, with Health, ARR and Plan at the bottom. New field is the button for adding your own, such as Active users:
 
 ![The fields on the Companies object in Omniscient, some standard and some custom, such as Relationship, Health, ARR and Plan](/assets/blog/product/data-model.webp "Standard and custom fields on Companies")
 
@@ -697,7 +710,7 @@ The second step often teaches you the most. It shows how your current process fe
 
 ## Which CRM should you choose?
 
-If your deals start with a demo or an email, [Omniscient](/) is a strong fit. You can [start free with 25 contacts](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-b2b-saas&start=crm), and you don't need a card.
+If your deals start with a demo or an email, [Omniscient](/) is a strong fit, with demo follow-ups, call notes and a renewals pipeline in one place. You can [start free with 25 contacts](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-b2b-saas&start=crm), and you don't need a card.
 
 If content brings in your customers, choose HubSpot. If they sign up on their own, choose Attio, or Twenty if you have engineers available. For a team that sells by phone, Close is the best match, and Salesforce suits large deals with an administrator to support them.
 
@@ -715,9 +728,9 @@ A: When your spreadsheet stops keeping up, which is usually somewhere after the 
 Q: What features should a B2B SaaS CRM have?
 A: Email and calendar sync, several buyers per deal, web forms, an API for product data and a forecast. Lead lists, call notes and answers about any customer are useful additions.
 Q: Which CRM is best for SaaS teams that need more than a deal pipeline?
-A: Omniscient suits teams that sell by demo and email, since it also finds leads, follows up and keeps every customer's history. If your engineers want to own the CRM, look at Twenty. If you sell to large companies and have an administrator, look at Salesforce.
+A: Omniscient suits teams that sell by demo and email, since it also finds leads, follows up by email and has a renewals pipeline with a 90-day view. If your engineers want to own the CRM, look at Twenty. If you sell to large companies and have an administrator, look at Salesforce.
 ```
 
 ```cta
-Connect your inbox and see every customer's history on one page. Start free in Omniscient with the CRM and 25 contacts.
+See every customer's emails, calls and renewal date on one page. Start free in Omniscient with the SaaS setup and 25 contacts.
 ```

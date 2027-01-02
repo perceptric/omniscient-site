@@ -35,57 +35,76 @@ spark | Repeated writing and admin | Claude, ChatGPT, Zapier | [= Routine work]
 
 ### 1. Omniscient
 
-- **Best for:** Agencies that need a steady flow of new business clients
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Agencies that need a steady flow of new business clients, with retainers and projects tracked in the same CRM
+- **Pricing:** [From $19 a month](/pricing/) for the whole agency, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn. The AI agent is $20 a month for each person who uses it, usually the people who sell
 
-[Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. For agencies, it helps with a common cycle. When projects are busy, nobody has time to look for clients, and when a big project ends, there's a gap. Omniscient keeps the search going while the team is working.
+[Omniscient](/) is an agentic CRM for B2B teams. It finds possible clients, writes to them, and keeps each proposal and retainer on record. Much of that is done by Otto, its AI agent.
 
-You describe a good client in plain words, such as independent hotels with an outdated booking page. Its agent, Otto, finds companies that fit, looks up work emails and writes a first message to each. Follow-ups go out from your own mailbox and stop when someone replies. If a prospect says to come back after the season, that note stays on their record.
+It helps most with a common agency problem. When projects are busy, nobody has time to look for clients, and when a big project ends, there's a gap. The examples below use a web design agency that works for hotels.
 
-![Otto finds companies that fit](/assets/blog/product/otto-find-leads.webp "Describe a good client and get a list")
+#### Set it up for an agency
 
-If you come across a good prospect yourself, the Chrome extension helps you find who to write to, right from the company's website.
+In Settings, press "Set up an industry" and choose Agency and consulting. Your pipeline gets five stages: Inquiry, Discovery call, Proposal sent, Negotiation and Signed. Clients get fields for Client type, Monthly retainer and Lifetime value, and deals get Services and Start date.
 
-![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "The people at this company, with a button to save them")
+It also adds a Projects list with Status, Health and Due date, plus ready views such as "Retainers ending in 60 days". Open that view on the first of the month, and you'll know which clients to call about the next term.
 
-Here are Omniscient's main features:
+![The General settings in Omniscient with an Industry section and a button to set one up, shown with the Software and SaaS setup in use](/assets/blog/product/industry-setup.webp "The same button adds the agency stages, retainer fields and project views")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### Find clients while you're busy
+
+Every plan comes with one lead list that follows your ideal client. You describe it once, such as marketing directors at hotel groups in Florida, and people who fit keep arriving while the team works on projects.
+
+With the AI add-on, you can search for other groups too. Type "Owners of wineries in California with 10 to 100 employees", and Otto shows 8 people to check, you mark who fits, and then it builds the list. Each person you save comes with a work email that's been verified.
+
+To keep that second search going during a busy month, press "Keep finding 24/7" and set it to 10 leads a day. New people wait for your approval, so ten minutes on a Friday is enough to go through them.
+
+![Otto's answer to a lead search, with 48 operations leaders found at Midwest logistics companies and six shown by name](/assets/blog/product/otto-find-leads.webp "A search for another industry, answered with names, titles and companies")
+
+If you find a hotel yourself, open its website with the Chrome extension on and click Marketing. You'll see who works in that department, their work emails and a Save button next to each person.
+
+![The Omniscient side panel on a company website with the Sales department picked and four people listed with work emails](/assets/blog/product/extension-find-people.webp "Pick a department and see who to write to")
+
+#### Follow up on every proposal
+
+When you move a deal to Proposal sent, a workflow can wait three days and check whether the client replied. If they did, the account lead gets a notice. If they didn't, a short email goes out in the same thread, from your own address. It stops as soon as the client answers.
+
+![An Omniscient workflow that starts when a deal reaches Proposal, waits three days and checks for a reply](/assets/blog/product/workflow.webp "A three-day proposal follow-up that checks for an answer first")
+
+#### Hand over what the client said
+
+Say a hotel manager writes "let's start the retainer in March at $4,000 a month". Otto suggests March 1 for Start date and $4,000 for Monthly retainer, with that sentence beside each one, and you press the check mark. Your designer can then open the client, read the sales emails and call notes, and start with the full picture.
+
+Here are Omniscient's main features for agencies, with the plan each one needs:
+
+- **Agency setup (free):** client, deal and project records with retainers and due dates
+- **Chrome extension (free):** save people from LinkedIn, Gmail and company websites
+- **Email sequences (Starter):** unlimited emails, with up to three versions to compare
+- **Website form (Starter):** an inquiry creates the person and company, and your team can take turns on them
+- **One lead list (free):** 25 contacts in total on Free, 100 a month on Starter or 1,000 on Growth
+- **Typed searches and 2 more lead agents (AI add-on):** for a second or third kind of client
+- **LinkedIn steps (Growth):** requests and messages from 1 account, in the same plan as your emails
+- **Website visitors (Growth):** companies that looked at your case studies or prices
+- **Call notes (AI add-on):** from Google Meet, Zoom and Teams transcripts, with next steps for each side
 
 **Pros**
 
-- **Finds clients during busy months:** [Prospecting](/product/prospecting/) continues in the background, so your pipeline doesn't depend on spare time.
-- **Keeps every conversation:** [Past emails and meetings](/product/omniscience/) stay with the client, which helps when someone returns months later.
-- **Contacts are included:** The whole team shares 1,000 new ones a month on Growth, or 100 on Starter.
+- **Finding clients doesn't depend on spare time:** [The lead list](/product/prospecting/) keeps adding people while the team delivers.
+- **Retainers have an end date you can see:** The 60-day view shows who to talk to before a contract runs out.
+- **The sales history reaches the project team:** [Past emails and meetings](/product/omniscience/) stay with the client after the deal is signed.
+- **Only sellers need the AI:** Designers and account managers can log in without adding to the bill.
 
 **Cons**
 
-- **No project management:** You'll need another tool to plan and deliver the work.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **Projects are records only:** You can track status and due dates, but planning, time tracking and client approvals belong in Teamwork.com or monday.
 - **For business clients:** If your clients are consumers, the lead lists won't help.
+- **Three inboxes at most:** An agency with five account managers would connect the three who email clients most.
 - **Costs more than Apollo Basic for one person:** Growth with the AI agent is $89 a month, compared with $49. From three people on, Omniscient is the cheaper of the two.
+
+Choose Omniscient if winning clients is what holds your agency back. Two people pay $109 a month on Growth with the AI agent, which covers 1,000 new contacts between them, LinkedIn steps and call notes. If most of your work comes from referrals and you only need to organize it, Copper is simpler.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-tools-for-agencies&start=crm
 ```
-
-Choose Omniscient if winning clients is what holds your agency back. Two people pay $109 a month on Growth with the AI agent, which covers 1,000 new contacts between them, LinkedIn steps and call notes. If most of your work comes from referrals and you only need to organize it, Copper is simpler.
 
 ### 2. Apollo
 
@@ -516,7 +535,7 @@ Zapier is worth adding once your main tools are settled. Client setup needs seve
 
 ```tools
 Tool | Domain | Main job | Starts at | Best for
-Omniscient | tryomniscient.com | Finding clients | [From $19 a month for the whole team](/pricing/) | A steady pipeline
+Omniscient | tryomniscient.com | Finding clients and tracking retainers | [From $19 a month for the whole team](/pricing/) | Agencies that need new business clients
 Apollo | apollo.io | Prospect lists | $0 | Wide markets
 Calendly | calendly.com | Booking calls | $0 | First meetings
 Copper | copper.com | Client contacts | $23 | Google Workspace agencies
@@ -548,7 +567,7 @@ Claude Pro | Three people who write | $60
 Total | | [= $307]
 ```
 
-That's about $38 per person a month. Omniscient is on Growth with the AI agent for both sellers, billed monthly like Claude. Slack and Notion are priced with yearly billing.
+That's about $38 per person a month. Omniscient is on Growth with the AI agent for both sellers, billed monthly like Claude. The other six can log in to see client history for no extra charge. Slack and Notion are priced with yearly billing.
 
 Projects can live in Notion at first. When deadlines start to clash, add a dedicated board such as monday or Teamwork.com, and you'll know exactly what you need from it.
 
@@ -570,9 +589,9 @@ For small tools nobody can explain, ask in your team chat before you cancel. If 
 
 Begin with one tool for winning clients, one for communication and one for documents. Add others when you can name the problem they'd solve.
 
-If your pipeline is the problem, compare Omniscient with Apollo. Copper is a good home for client contacts in Gmail, and HighLevel makes sense if you want to resell software. For projects, choose monday when deadlines matter most, Teamwork.com when you bill for hours, and Notion when knowledge matters more.
+If your pipeline is the problem, compare Omniscient, which includes the client records, with Apollo, which is stronger on filters and calling. Copper is a good home for client contacts in Gmail, and HighLevel makes sense if you want to resell software. For projects, choose monday when deadlines matter most, Teamwork.com when you bill for hours, and Notion when knowledge matters more.
 
-You can see how [lead finding works in Omniscient](/product/find-leads/) if new clients are the priority this year. A smaller set of tools that everyone uses will serve you better than a long list, and it gives your team more time for the work clients hired you to do.
+If new clients are the priority this year, write one sentence about the client you want, such as "Marketing directors at hotel groups in Florida". That's all you need to try [lead finding in Omniscient](/product/find-leads/). A smaller set of tools that everyone uses will serve you better than a long list, and it gives your team more time for the work clients hired you to do.
 
 **Read more:** [CRMs for founders](/blog/best-crm-for-founders/) and [Copper pricing](/blog/copper-crm-pricing/).
 
@@ -581,7 +600,7 @@ Q: What tools does an agency need?
 A: Five cover most of it: something to find clients, team chat, a home for notes and projects, a booking link and an AI assistant. Add more when you have a clear need.
 
 Q: What is the best CRM for an agency?
-A: Omniscient is a good choice if you need new business clients. Copper suits agencies that want their contacts inside Gmail, and HighLevel is better if you want to resell software to your own clients.
+A: Omniscient is a good choice if you need new business clients. Its agency setup adds stages from Inquiry to Signed, a Monthly retainer field and a view of retainers ending in 60 days. Copper suits agencies that want their contacts inside Gmail, and HighLevel is better if you want to resell software to your own clients.
 
 Q: How much should an agency spend on software?
 A: The example setup for eight people comes to about $307 a month, or roughly $38 each. If you pay far more, look for tools that do the same job.

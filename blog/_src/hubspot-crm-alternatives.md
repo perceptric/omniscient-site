@@ -17,7 +17,7 @@ This guide compares the 14 best HubSpot CRM alternatives. For each one, you'll f
 
 If you're short on time, start with these three:
 
-- **Omniscient** if your team finds its own customers
+- **Omniscient** if your team finds its own customers and wants lead lists, sequences and deals at one price for everyone
 - **Zoho CRM** if you want sequences and a forecast at a low price
 - **EngageBay** if you also need to replace HubSpot's marketing tools
 
@@ -51,7 +51,7 @@ A sequence is a set of emails that go out on their own until someone replies. Fo
 
 Several alternatives include sequences for much less. Zoho CRM, monday CRM and Freshsales all have them for under $40 a seat, and Omniscient has them from $19 a month for the whole team. This chart compares the first paid plan of each tool:
 
-![Price per seat a month on yearly billing, on each alternative's first paid plan for a team: Freshsales Growth $9, monday CRM Basic $12 with a 3 seat minimum, EngageBay Basic $13.79, Zoho CRM Standard $14, Omniscient Starter $19 for the whole team, Copper Basic $23, folk Standard $24, Salesflare Growth $29 and Close Essentials $35, next to HubSpot Sales Hub Professional at $90 to $100 plus a $1,500 onboarding fee. Not shown: Pipedrive, Attio, Nutshell, Less Annoying CRM and ActiveCampaign.](seat-prices.svg)
+![Seat price a month on yearly billing, on each alternative's first paid plan for a team: Freshsales Growth $9, monday CRM Basic $12 with a 3 seat minimum, EngageBay Basic $13.79, Zoho CRM Standard $14, Omniscient Starter $19 for the whole team, Copper Basic $23, folk Standard $24, Salesflare Growth $29 and Close Essentials $35, next to HubSpot Sales Hub Professional at $90 to $100 plus a $1,500 onboarding fee. Not shown: Pipedrive, Attio, Nutshell, Less Annoying CRM and ActiveCampaign.](seat-prices.svg)
 
 ## How to choose a HubSpot alternative
 
@@ -85,7 +85,7 @@ Prices come from each company's own site, and most are for yearly billing:
 
 ```tools
 Tool | Domain | Best feature | Starting price
-Omniscient | tryomniscient.com | Finds leads and emails them for you | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | Lead lists, sequences and deals at one team price | [From $19 a month for the whole team](/pricing/)
 Pipedrive | pipedrive.com | Easy pipeline board | [See pricing](https://www.pipedrive.com/en/pricing)
 Zoho CRM | zoho.com | Sequences and a forecast for less | [$14/user/month billed annually](https://www.zoho.com/crm/zohocrm-pricing.html)
 monday CRM | monday.com | Sales and projects on the same boards | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)
@@ -121,65 +121,78 @@ What do you need the new CRM to do best?
 
 ### 1. Omniscient
 
-- **Best for:** Sales teams that find their own customers
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B sales teams that find their own customers and need sequences, a forecast and logins for everyone
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with sequences and a forecast. Growth is $69 with LinkedIn and 1,000 new contacts, and the AI agent adds $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that covers a sale from the first lead to the closed deal. HubSpot is strongest when buyers come to you through content and forms. Omniscient puts more weight on going out to find them.
+[Omniscient](/) is an agentic CRM for B2B sales teams. Like HubSpot's Sales Hub, it has contacts, companies, pipelines, sequences and reports. It also has a database of people to contact and an AI agent called Otto, which builds lead lists, drafts emails, writes call notes and suggests changes to your deals.
 
-You tell Otto, its AI agent, who you sell to, and he returns a list of people with verified work emails:
+HubSpot is strongest when buyers come to you through content, ads and forms. Omniscient puts more weight on going out to find them, and it leaves newsletters and landing pages to other tools.
 
-![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "One sentence in, 48 leads out. You pick which ones to save.")
+#### Sequences for the whole team at $19
 
-A workflow then emails them from your own mailbox and follows up until they reply. Both come with each plan. Six people pay $189 a month on Growth with the AI agent for everyone, which is at least $351 less than HubSpot Professional.
+In HubSpot, a sequence needs a Professional seat. In Omniscient, you build it as a workflow on Starter. Pick what starts it, such as a person added from a list or a deal moving to Proposal. Then add emails, waits and branches, up to 50 steps.
 
-Otto also reads the transcript from your Zoom, Google Meet or Teams calls. He writes down what you learned and the next steps for each side:
+Click an email step to write it. Fields such as {{first_name}} fill in for each person, and you can test up to three versions of the same email. The sequence stops for someone who replies, unsubscribes or books a meeting.
 
-![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a Google Meet call")
+![An email step open in an Omniscient workflow called Follow up on proposals, with the message text, a first name field and a box to ask Otto for a rewrite](/assets/blog/product/workflow-email-step.webp "The steps are on the left, and the email you're editing is on the right")
 
-Those notes keep the customer's exact words. If a buyer says they'll switch when a contract ends in June, you can ask about it months later and see the quote:
+Emails go from your own Gmail, Outlook or other mailbox. The default limit is 100 a day for a work mailbox, and a new one starts at 20 and builds up. Starter connects one inbox and Growth three, so a team of six would choose which reps send.
 
-![Otto's brief on Lumen Health with three facts under it, a next step, a timeline and an open question, each with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact keeps the customer's own words")
+#### A list of people to contact
 
-The Chrome extension helps if you find customers on LinkedIn. You can save someone and add them to a workflow from their profile:
+One lead list comes with every plan, even Free. You enter the job titles, industry, company size and place you sell to, and people who fit keep arriving with work emails until your contacts run out.
 
-![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "From their profile to your next email")
+The AI add-on lets you search beyond that list. Say you sell fleet software. You'd type, "Find heads of operations at logistics companies in the Midwest with 200 to 2,000 employees", and Otto searches 808 million professionals for them. He shows 8 people first, you mark who fits, and the full list follows with verified work emails. The search below found 48:
 
-Here are Omniscient's main features:
+![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "One sentence in, 48 leads out, and you pick which ones to save")
 
-- **[Lead lists](/product/find-leads/):** describe your buyer in a sentence and get people with verified work emails
-- **[AI agents for leads](/product/prospecting/):** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **[Email outreach](/product/workflows/):** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **[Email and calendar sync](/product/email-sync/):** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **[Call notes and meeting briefs](/product/meetings/):** from Zoom, Google Meet, and Teams, with no bot in the call
-- **[Ask Otto and deal updates](/product/ask-ai/):** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
-- **[Skills](/product/skills/):** show Otto how your team does things
+Companies you already sell to, and those with an open deal, are left out. So are competitors you've named. That makes the list safe to put straight into a sequence.
+
+#### Website leads that reach a rep
+
+You won't lose inbound leads by leaving HubSpot's forms. You can build a form in Omniscient and embed it on your site, or connect Typeform, Tally, Jotform or Webflow. Each submission creates the person and the company, with the channel and campaign they came from.
+
+Then choose who gets it. "Take turns" goes around the reps you tick, and "Fewest open opportunities" gives it to whoever has the most room. If the lead's company already has an owner, "Account owner first" sends it to them.
+
+![Lead assignment settings in Omniscient, with leads taking turns between three reps, Account owner first ticked, one website form and a webhook below it](/assets/blog/product/lead-capture.webp "Three reps take turns, and known accounts go to their owner")
+
+#### Call notes that suggest the next change
+
+Otto reads the transcript from Google Meet, Zoom or Teams and writes a summary, what was learned and the next steps. He then compares the call with your records. If a customer mentions they've grown to 450 people and the company page says 420, a suggestion appears under Employees. One click on the check mark saves it.
+
+![The fields on a Lumen Health record in Omniscient, with Employees at 420 and a suggested value of 450 next to a check mark and an X](/assets/blog/product/field-suggestion.webp "A new headcount, waiting for a yes or no")
+
+For each field, you choose Off, Suggest, or Fill when empty. HubSpot's AI runs on monthly credits that expire. Omniscient's AI add-on has credits too, 1,000 a month for each person, but call notes don't use any of them.
+
+Here are Omniscient's main features, with the plan each one starts on:
+
+- **Pipelines and several views (free):** board, table, calendar and list, with required fields by stage
+- **[Chrome extension](/product/chrome-extension/) (free):** save people and edit deals beside LinkedIn and Gmail
+- **[Email sequences](/product/workflows/) (Starter):** unlimited emails and A/B/C tests
+- **Forecast and targets (Starter):** by rep or team, each month or quarter
+- **Custom objects (Starter):** up to 50, which HubSpot keeps for its highest plan
+- **LinkedIn automation (Growth):** requests and messages from one account, in the same sequence as your emails
+- **Website visitors (Growth):** the companies viewing your pricing or demo pages
+- **[Lead finding](/product/find-leads/) (free):** one list that follows your ideal customer
+- **[Typed searches and 2 lead agents](/product/prospecting/) (AI add-on):** one-time lists, or 10 to 100 new people a day
+- **[Call notes and meeting briefs](/product/meetings/) (AI add-on):** with no bot in the call
+- **Claude, ChatGPT and Cursor (Starter):** work with your CRM data from the AI app you use
 
 **Pros**
 
-- **Sequences on the first plan:** Automated follow-ups, lead lists, the pipeline board and the forecast all start at $19 a month for the whole team.
+- **Sequences on the first plan:** Automated follow-ups, the pipeline board and the forecast all start at $19 a month for the whole team.
 - **Extra logins are free:** [The price covers your whole team](/pricing/), so a third or tenth person doesn't raise the plan's cost.
 - **No onboarding fee:** You can start without the $1,500 that HubSpot adds on Professional.
-- **Direct import from HubSpot:** Companies, contacts, deals and notes come over in one import.
+- **Direct import from HubSpot:** Companies, contacts, deals and notes come over in one import, and it only reads from HubSpot.
 
 **Cons**
 
-- **No newsletter tool:** Your marketer would need a separate product for bulk email.
+- **No newsletters or landing pages:** Your marketer would need a separate product, such as Mailchimp, for bulk email.
+- **Connected inboxes are limited:** Growth connects three for the whole team, for email sync and sequences alike. With six reps, three would have to log important emails as notes. Each HubSpot Professional seat can send sequences.
 - **The AI costs extra:** Otto is $20 a month for each person who uses it, which comes to $120 for six people.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
-- **Shorter track record:** It's a much newer product than HubSpot, so try it on real deals before you move everything.
+- **Shorter track record:** It's a much newer product than HubSpot, with fewer reviews and far fewer apps to connect.
 
-Choose Omniscient if your sales team does its own prospecting and wants leads, outreach and deals in one place. If most of your deals start with blog posts, forms and campaigns, HubSpot or EngageBay will suit you better.
+Choose Omniscient if your sales team does its own prospecting. Six people pay $189 a month on Growth with the AI agent for everyone, which is at least $351 less than HubSpot Professional. If most of your deals start with blog posts, forms and campaigns, HubSpot or EngageBay will suit you better. If every rep needs to send and price comes first, look at Zoho CRM.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=hubspot-crm-alternatives&start=crm
@@ -792,11 +805,11 @@ A: They connect to your inbox and calendar, so emails and meetings get added to 
 Q: Is a HubSpot CRM alternative worth it for a small sales team?
 A: It usually is if you need sequences and a forecast. HubSpot charges $90 to $100 a seat for them, plus $1,500 for onboarding. Zoho CRM has both from $14 a user, billed yearly, and Omniscient has both from $19 a month for the whole team.
 Q: What features should a HubSpot CRM alternative have?
-A: Look for contacts, deals, a visual pipeline, email and calendar sync, and reports. If your team makes a lot of calls, choose one that writes the notes for you. Omniscient does that, and it keeps the customer's own words next to each fact.
+A: Look for contacts, deals, a visual pipeline, email and calendar sync, and reports. If your team makes a lot of calls, choose one that writes the notes for you. Omniscient does that from Google Meet, Zoom or Teams transcripts, and it keeps the customer's own words next to each fact.
 Q: Which tool should you choose if you need more than contacts and a pipeline?
-A: Omniscient is a good option, because it finds leads and emails them too. If you sell mostly by phone, try Close. If you need bulk marketing email, try EngageBay.
+A: Omniscient is a good option, because it builds lists of new leads, emails them from your own mailbox and stops when they reply. If you sell mostly by phone, try Close. If you need bulk marketing email, try EngageBay.
 ```
 
 ```cta
-Get lead lists, automated follow-ups and a pipeline from $19 a month for your whole team. Start free in Omniscient, no credit card needed.
+Get automated follow-ups, a forecast and a pipeline from $19 a month for your whole team. Start free in Omniscient, no credit card needed.
 ```

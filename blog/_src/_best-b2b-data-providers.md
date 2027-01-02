@@ -19,7 +19,7 @@ This guide compares 11 B2B data providers. You'll see what each one is, what a c
 
 "B2B data" covers a few different products, and it's easy to pay for the wrong one. Most buyers are looking for one of these:
 
-- **A contact database with a search screen:** You filter by job title, industry and location, then save the people who fit. This is what most people mean by B2B contact database software. ZoomInfo, Cognism, Apollo, SalesIntel, Lusha, UpLead and Omniscient all work this way.
+- **A contact database with a search screen:** You filter by job title, industry and location, then save the people who fit. This is what most people mean by B2B contact database software. ZoomInfo, Cognism, Apollo, SalesIntel, Lusha, UpLead and Omniscient all work this way. In Omniscient, you describe your ideal customer or type a sentence.
 - **A lookup tool:** You already know the person or the company, and you need an email or a phone number. RocketReach and Hunter are good at this.
 - **Raw data for your own product:** A developer pulls records through an API, which is a way for two programs to exchange data. People Data Labs and Coresignal sell this.
 
@@ -62,45 +62,71 @@ Coresignal | coresignal.com | Company, employee and job post data by API | [$49 
 ### 1. Omniscient
 
 - **Best for:** B2B teams that need new contacts and a CRM to manage them in
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [$19 a month with 100 new contacts or $69 with 1,000](/pricing/), shared by the whole team. Another 1,000 are $30 a month. Typing your own searches uses the AI agent, at $20 a month for each person
 
-[Omniscient](/) is an agentic CRM with a contact database and outreach built in. "Agentic" means there's an AI agent inside, called Otto, that does part of the work.
+[Omniscient](/) is an agentic CRM with a contact database and outreach built in. "Agentic" means there's an AI agent inside, called Otto, that does part of the work, including the searching.
 
-You describe your buyer in a sentence, and Otto [searches 808 million professionals](/product/find-leads/) and returns a list. You can narrow it by job title, industry, company size, revenue and location.
+Its database covers 808 million professionals. You can find people by job title, seniority, department, industry, company size, revenue and place, and each new contact comes with a verified work email.
+
+#### What a contact costs
+
+One contact is one new person with a verified work email. On Growth, 1,000 contacts for $69 works out at about 7 cents each. With one person on the AI agent, it's $89, or about 9 cents. If the email can't be verified, you keep the person and the count doesn't change.
+
+Filling in a missing work email for someone you've already saved also uses a contact. Unused contacts stay for later months. Each address has a grade of A, B, D or F, so you can leave risky ones out of an email campaign.
+
+#### Two ways to search the database
+
+Every plan, the free one included, has one lead list that follows your ideal customer. You set the titles, industry, company size and place once, and people who fit keep arriving until the plan's contacts are used.
+
+With the AI agent, you can also [type a search in a sentence](/product/find-leads/) and keep a separate list for each market. For the route planning example in the test below, that could be "Fleet and transport managers at haulage companies in the United States with 50 to 500 employees". Otto shows how it read the request and finds 8 people for you to mark as Good fit or Not a fit. The list then grows to the size you chose, up to 500, and "Add more" can take it to 10,000.
 
 ![Otto answering a request for heads of operations at logistics companies in the Midwest with 48 leads, showing names, titles and companies](/assets/blog/product/otto-find-leads.webp "One sentence in, a list of people out")
 
-A contact counts toward your allowance only when the work email is verified. If the email is missing, you still keep the person.
+Coverage is strongest in the United States. If much of your market is in Germany and Spain, run the 120-person test on those countries first.
 
-The Chrome extension helps when you're starting from a company. Open its website, pick a department, and you'll see people who work there with their emails.
+#### Looking up people at one company
+
+When you start from a company, open its website with the Chrome extension on and pick a department. You'll see who works there, their work emails and the company's usual email pattern:
 
 ![A company website with the Omniscient panel beside it, showing four people in sales, their emails and the company's email pattern](/assets/blog/product/extension-find-people.webp "People at a company, found from its own website")
 
-Here are Omniscient's main features:
+The extension also works on LinkedIn and Sales Navigator. It saves up to 10 people per click from a search and looks up their work emails.
 
-- **Lead lists from a sentence:** with filters for role, company and location
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
-- **Hiring signals:** companies recruiting for roles that relate to what you sell
-- **Website visitors:** companies that look at your site
-- **Email and LinkedIn outreach:** with follow-ups that stop when someone replies
-- **Contact and deal records:** with synced email, meetings and notes
+#### Keeping the data right after you've saved it
+
+Contact data gets old as people change jobs. Omniscient checks saved people once a month and shows when someone has a new company or title. Duplicates can be merged with both histories kept.
+
+If you already have a list from another provider, import it as a CSV file. You see which column goes to which field, and records you already have only get their blank fields filled:
+
+![A CSV import in Omniscient with 6 rows, showing which column goes to full name, email, job title and company name](/assets/blog/product/import-csv.webp "Check where each column goes before you start the import")
+
+Here are Omniscient's main features as a data provider:
+
+- **Lead list for your ideal customer (every plan):** refilled monthly on paid plans, with 25 contacts in total to try for free
+- **Typed searches and lookalikes (AI add-on):** including companies similar to your best customers
+- **2 more lead agents (AI add-on):** 10 to 100 new people a day, for other kinds of buyers
+- **Hiring signals (Growth):** open jobs, words in a job post, new leaders and new offices, with a link to the source
+- **Website visitors (Growth):** the companies on your site, kept for 90 days
+- **Email outreach (Starter):** unlimited emails, with follow-ups that stop when someone replies
+- **Export (free):** as CSV, Excel or JSON, if you need the list elsewhere
+- **API and webhooks (Starter):** to read and write your own CRM records
 
 **Pros**
 
 - **The list has somewhere to go:** New people are saved in the CRM where you'll write to them and track the deal.
 - **Bad emails don't cost you:** Only contacts with a verified email count.
-- **Unused contacts stay with you:** A slow month isn't wasted.
+- **No yearly contract:** Billing is monthly, so you can buy data for one campaign.
+- **Job changes are checked for you:** You'll see when a saved contact has moved, which is often a good time to write.
 
 **Cons**
 
 - **Mobile numbers are expensive:** Each one counts as 10 contacts, so Growth's 1,000 contacts a month would buy 100 numbers.
-- **No third-party intent feed:** It shows hiring and website visits, but not which topics companies are researching elsewhere.
+- **No third-party intent feed:** It shows hiring and website visits, but not which topics companies are researching elsewhere. You can't filter by funding round either.
 - **It's a full CRM:** If you're happy with yours, a pure data provider costs less.
+- **Uneven coverage by country:** Cognism is the safer choice for European phone numbers.
 - **LinkedIn automation has a risk:** LinkedIn's rules [don't allow unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so keep it light or send by hand.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-Omniscient suits a small team that would otherwise buy data, an email tool and a CRM separately. Three people pay $129 a month on Growth with the AI agent for everyone, and share 1,000 new contacts a month. If your team lives on the phone, choose Cognism.
+Omniscient suits a small team that would otherwise buy data, an email tool and a CRM separately. Three people pay $69 a month on Growth, or $129 with the AI agent for everyone, and share 1,000 new contacts a month. If your team lives on the phone, choose Cognism. If you only need data for your own product, People Data Labs or Coresignal will be easier to build on.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-b2b-data-providers&start=crm
@@ -481,7 +507,7 @@ Before you sign, ask where the data comes from, whether people are told they're 
 - **You phone people in Europe:** Cognism.
 - **Many people look up contacts every day:** SalesIntel, which has no credit limit on exports.
 - **You want data and outreach at a low price:** Apollo.
-- **You also need a CRM to keep it all in:** Omniscient.
+- **You also need a CRM to keep it all in:** Omniscient, at $69 a month for the team with 1,000 new contacts.
 - **You need a few numbers a week:** Lusha, or RocketReach if you know the names.
 - **You only send emails:** Hunter for volume, or UpLead for a short, carefully checked list.
 - **You're building a product or a model:** People Data Labs for contacts, or Coresignal for history.
@@ -505,5 +531,5 @@ A: Buying it is common, and the rules on using it depend on the country. In the 
 ```
 
 ```cta
-Describe your next customer in a sentence and get people with verified work emails. Start free in Omniscient with the CRM and 25 contacts.
+Describe your ideal customer and count how many of the people who arrive you'd call. Omniscient's CRM and your first 25 verified contacts are free.
 ```

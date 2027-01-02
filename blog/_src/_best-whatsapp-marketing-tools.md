@@ -477,30 +477,23 @@ Twice a month is a sensible limit for offers. It keeps you in mind without filli
 
 B2B teams often need something other than campaigns. When a buyer writes "can you do 200 by Friday?" in the evening, the important thing is that the right person sees it with the deal in front of them.
 
-[Omniscient](/) isn't ranked above, because it doesn't send WhatsApp campaigns. It's an agentic CRM for B2B teams, and it [connects your WhatsApp Business number](/product/whatsapp/) so that each chat appears on the customer's record, next to emails and meetings. You can reply from there, and use an approved template once 24 hours have passed. Personal WhatsApp numbers aren't supported.
+[Omniscient](/) isn't ranked above, because it doesn't send WhatsApp campaigns. It's an agentic CRM for B2B teams: a shared record of companies, people and deals, with an AI agent called Otto that helps write emails and keep deals up to date.
 
-The Chrome extension shows the same history while you're on a company's website:
+It handles the one-to-one side of WhatsApp. You sign in with Meta and pick a business number for the whole team. Each [WhatsApp chat](/product/whatsapp/) then shows on the right person and company, matched by phone number, next to their emails and meetings. Your old chats come over when you connect, and a number you don't have yet becomes a new person.
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "Your history with a company, beside its website")
+Say a packaging supplier gets that message about 200 boxes. Whoever is on duty opens the customer's record and sees the open deal, the last price and the emails about delivery. They reply "Yes, Friday before noon" right there, and change the quantity on the deal to 200. In the morning, the sales rep finds the chat and the new amount together.
 
-Here are Omniscient's main features:
+![A company page in Omniscient with an open deal, a short brief and three facts from emails, each with the customer's words](/assets/blog/product/company-record.webp "The open deal and what the customer asked for, before you answer")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Website visitors:** see which companies are looking at your site
+If the customer wrote more than 24 hours ago, you pick one of your approved templates from the record. Personal WhatsApp numbers can't connect this way, because it uses the WhatsApp Business Platform.
+
+Connecting WhatsApp needs a paid plan. Here's what else a B2B team would use:
+
+- **Email and calendar sync:** 1 inbox on Starter at $19 a month for the team, or 3 on Growth at $69
+- **Email follow-ups:** sent from your mailbox until the person replies, from Starter
+- **Deals with products:** price, quantity and discount, on the free plan
+- **New business customers:** one lead list that follows your ideal customer, on every plan
+- **Questions about a customer:** "What price did we give them in May?", answered with the email, for $20 a month per person who uses Otto
 
 It's a good fit if you find and win customers mainly by email and meetings, with WhatsApp as one more way to talk. If WhatsApp broadcasts are the main goal, choose one of the 11 tools above.
 

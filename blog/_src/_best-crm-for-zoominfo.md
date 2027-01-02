@@ -156,58 +156,75 @@ HubSpot is a strong match for a team of ten. Start on Starter at $200 a month, a
 
 ### 3. Omniscient
 
-- **Best for:** Teams that use only a small part of ZoomInfo
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Teams that use a small part of ZoomInfo and could get their contacts and CRM from one tool
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 100 new contacts a month and 1 inbox. Growth is $69 with 1,000 contacts, 3 inboxes and LinkedIn. Each person who uses the AI agent is another $20 a month
 
-[Omniscient](/) is an agentic CRM with lead finding built in, so it's an alternative to the ZoomInfo pairing. It has no ZoomInfo connection, though you can import your existing contacts from a file.
+[Omniscient](/) is an agentic CRM with a lead database inside it. It finds people who match your buyer, saves them with verified work emails, and keeps the emails, meetings and deals that follow on the same record. Its AI agent, Otto, runs the searches and suggests updates.
 
-It's worth considering when few people use the data. Before you renew, check how many of your ten reps opened ZoomInfo last week. If it was eight, the renewal is probably good value. If it was two, a CRM that includes contacts may cover what you need.
+It has no direct ZoomInfo connection, so it's an alternative to the pairing and not a partner for it. It's worth a look when few people use the data. Before you renew, check how many of your ten reps opened ZoomInfo last week. If it was eight, the renewal is probably good value. If it was two, a CRM that includes contacts may cover what you need.
 
-You tell Otto, its AI agent, [who you're looking for](/product/find-leads/) in a normal sentence. It finds the people and shows why each one matches:
+#### Search for buyers by description
 
-![Otto looking for heads of operations and finding 48 people in Omniscient](/assets/blog/product/otto-find-leads.webp "Describe the buyer in a sentence, and the matches appear in a list")
+In Ask Otto, type "Heads of operations at logistics companies in the Midwest with 200 to 2,000 employees". Otto searches 808 million professionals by job title, seniority, department, industry, company size, revenue and place. It shows 8 people, you mark who fits, and it builds a list of up to 500 that can grow to 10,000.
 
-Saved people go straight into the CRM, so there's nothing to export or match. You can then email them and track the deal in the same place.
+![Otto's results for heads of operations at Midwest logistics companies, with 48 leads found and one marked as already in the CRM](/assets/blog/product/otto-find-leads.webp "People you already have are marked In CRM, so you don't save them twice")
 
-Reps can also start from a company's website. The Chrome extension finds people who work there and looks up their work emails:
+Typed searches are part of the AI add-on. Every plan also has one lead list that follows your ideal customer and keeps adding people until the month's contacts are used.
 
-![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "Find the right person from a company's page")
+There are two things ZoomInfo users may miss: Omniscient can't filter by funding round or by search intent. On Growth, it searches open jobs instead. "Freight companies hiring their first dispatch manager in the last 30 days" gives you companies with a reason to buy, and a link to each job post.
 
-Here are Omniscient's main features:
+#### See why someone is a good fit
 
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+Each saved person gets a fit score out of 100, worked out from fixed rules. Title counts for up to 35 points, seniority and industry for 20 each, and department, size, revenue and place for the rest. A score of 75 or more is strong.
+
+![A LinkedIn profile with the Omniscient side panel open, showing a strong fit score and how the title, seniority, industry, size and place compare](/assets/blog/product/extension-fit-score.webp "The company size is close, and the other rules match")
+
+That gives ten reps one shared order to work in. Saved people are also checked monthly, so you'll see when a contact changes jobs.
+
+#### Bring your ZoomInfo contacts with you
+
+Export the contacts you've already paid for and import them as CSV files of up to 5,000 rows each. Otto matches the columns, such as Direct phone or Employee count, and records you already have only get their blank fields filled. A phone number a rep corrected last week stays as it is.
+
+Check your ZoomInfo contract first, because it may limit what you can keep after it ends.
+
+If two entries for one company remain, open one, choose **Merge a duplicate** and search for the other. Both histories end up on the record you keep:
+
+![The Merge into Lumen Health window in Omniscient, with a search box for the duplicate company](/assets/blog/product/merge-duplicate.webp "Find the duplicate by name or website, and its history moves to this record")
+
+A merge can't be undone, so compare the two before you press **Merge**.
+
+#### Go from a saved person to an open deal
+
+Add the list to a workflow with an email, a 4-day wait and a follow-up, sent from up to 3 connected inboxes. Interested replies are sorted for you, and you create the deal on the same record. After the first call, Otto suggests the amount, close date and next step from what the buyer said.
+
+Here are Omniscient's main features for a team comparing it with ZoomInfo:
+
+- **New contacts:** 1,000 a month on Growth or 100 on Starter, with 25 to try on Free. Unused ones stay, and 1,000 more cost $30
+- **Mobile numbers:** looked up with a click, at 10 contacts each
+- **One lead list (free):** follows your ideal customer, with no AI add-on needed
+- **Typed searches and 2 lead agents (AI add-on):** up to 100 new people a day for each agent
+- **Hiring signals (Growth):** open roles, growing teams and tools named in job posts
+- **Website visitors (Growth):** the companies on your site in the last 90 days, and up to 3 people at each
+- **Chrome extension (free):** people and work emails beside LinkedIn or a company's website
+- **Merge, bulk edit and field history (free):** clean up duplicates and see who changed a number
+- **Email workflows (Starter):** outreach and follow-ups on the same record as the deal
 
 **Pros**
 
-- **Contacts come with the plan:** The whole team shares 1,000 new ones a month on Growth, and another 1,000 is $30.
-- **Duplicates are merged:** You can undo a merge if it was wrong.
-- **One tool from search to deal:** There's no connection to maintain between your data and your CRM.
-- **Deal updates from calls:** It can suggest [changes after a meeting](/product/meetings/), such as a new close date or amount.
+- **Contacts come with the plan:** Ten people share 1,000 a month on Growth, and another 1,000 is $30.
+- **No matching between two systems:** Saved people are already in the CRM, and the search marks anyone you have.
+- **Hiring data with a source:** Each lead from a job search links to the post, so a rep can mention it in the first line.
+- **Far lower fixed cost:** Growth with Otto for ten people is $269 a month, with no annual data package to commit to.
 
 **Cons**
 
-- **No ZoomInfo connection:** Moving contacts over means importing a file.
-- **It won't feed other systems:** If ZoomInfo supplies data to several tools, this can't replace it.
-- **No phone dialer:** Teams that call all day need another product.
-- **Fewer contacts per person in a big team:** Growth's 1,000 a month is about 100 for each of ten reps, so heavy users will need to buy more.
+- **Fewer contacts for each person:** 1,000 a month is about 100 for each of ten reps, so heavy users would need to buy more.
+- **No intent or funding filters:** If your reps rely on those, ZoomInfo is the better tool.
+- **It won't feed your other systems:** ZoomInfo can supply several tools at once, and Omniscient's contacts are for its own CRM.
+- **Strongest in the United States:** Check a small list first if you sell in other countries.
+- **Three inboxes and no dialer:** A team of ten would share 3 sending inboxes, and needs another product for calls.
 
-Choose Omniscient if you use a small share of ZoomInfo and would like leads, outreach and a CRM together. Ten people pay $269 a month on Growth, with the AI agent for everyone. If you have 30 people on the phones, or an operations team that sends ZoomInfo data into other systems, keep ZoomInfo and pair it with Salesforce or HubSpot.
+Choose Omniscient if you use a small share of ZoomInfo and would like leads, outreach and a CRM together. Ten people pay $269 a month on Growth with the AI agent for everyone, or $109 if only two people do the prospecting. If you have 30 people on the phones, or an operations team that sends ZoomInfo data into other systems, keep ZoomInfo and pair it with Salesforce or HubSpot.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-zoominfo&start=crm
@@ -627,7 +644,7 @@ If nobody on your team runs the CRM full time, HubSpot is the better balance. It
 
 A few choices depend on your business. Pick SugarAI if you sell to repeat customers from a long product list, Bullhorn if you run a staffing agency, and Close if your team mostly calls. Freshsales is the one to try if you want ZoomInfo's details inside a low-cost CRM.
 
-If only one or two people use ZoomInfo, compare it with [Omniscient](/) before you renew. It's free to start with 25 contacts, so you can search for the same people in both and see which results you prefer.
+If only one or two people use ZoomInfo, compare it with [Omniscient](/) before you renew. The free plan has one lead list and 25 contacts. Describe the same buyer in both tools, then compare the names, titles and emails you get back.
 
 Whichever way you go, do the clean-up first. Your reps will notice the difference from the first week, and your ZoomInfo budget will go further.
 
@@ -646,7 +663,7 @@ A: Starter packages begin at $3,000 a year. You pay for a contact or company onc
 Q: Will ZoomInfo create duplicates in your CRM?
 A: With Salesforce, HubSpot and Dynamics 365, it offers tools to fill in records and handle duplicates. With other CRMs, search for the company before you send it over.
 Q: What is a good ZoomInfo alternative for a small team?
-A: If you only need a few hundred contacts a month, a CRM with lead finding built in can be enough. Omniscient's Growth plan has 1,000 new contacts a month, each with a verified work email, for $69 a month for the whole team.
+A: If you only need a few hundred contacts a month, a CRM with lead finding built in can be enough. Omniscient's Growth plan has 1,000 new contacts a month, each with a verified work email, for $69 a month for the whole team. If a hundred is enough, Starter is $19.
 ```
 
 ```cta

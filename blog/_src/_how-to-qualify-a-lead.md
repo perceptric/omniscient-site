@@ -176,9 +176,15 @@ Add it to the lead's record in your CRM right after the call, while the details 
 
 Use their own words where you can. "Second clinic opens in March, partner handles the money, receptionist has to like it" will tell you much more in three weeks than "9/10, hot".
 
-Some CRMs can take the notes for you. [Omniscient](/product/meetings/) writes notes from Zoom, Google Meet, and Teams calls. It also picks out the budget, the decision maker, and the timing, and shows you the quote each one came from:
+Some CRMs can take the notes for you. [Omniscient](/product/meetings/) is an agentic CRM for B2B teams, and its AI agent, Otto, writes notes from Zoom, Google Meet, and Microsoft Teams calls. If you'd called Ravi over video, the notes would list what you learned, such as "Second clinic opens in March" and "His partner handles the money", followed by the next steps for each of you:
 
-![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Call notes with a summary, what was learned and the next steps")
+![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned about timing and who signs, and next steps for each side](/assets/blog/product/call-notes.webp "The notes name who signs, what he needs and when the work starts")
+
+To check the five areas, type / in Ask Otto and pick the Qualify a deal skill. It scores the deal on BANT, MEDDPICC or SPICED, whichever you ask for, and shows a quote from the call or an email behind each point. Where something is missing, it gives you one question to ask. For Ravi, money only scored 1 in your table, so the question might be "Has your partner set a budget for the second clinic?"
+
+![Ask Otto in Omniscient with the skills menu open, listing Find leads, Research an account, Prep for a meeting and Qualify a deal](/assets/blog/product/skill-picker.webp "Qualify a deal is one of the ready-made skills")
+
+You can also add your own 0 to 10 score as a number field on each lead, then sort by it when you decide who to call first. Starter is $19 a month for the whole team, and call notes and skills are part of the AI add-on, at $20 a month for each person who uses it. For a phone call with no transcript, you'd type a short note yourself.
 
 If you only have a few calls a week, a notebook works too. Set a reminder for each follow-up, since the notebook won't prompt you.
 

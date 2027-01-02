@@ -161,13 +161,24 @@ With 20 customers, you can probably remember when you last spoke to each one. Wi
 
 A CRM is software that keeps your customers and your conversations with them in one place. Even a basic one can show you when you were last in touch with someone.
 
-[Omniscient](/for/customer-success/), an agentic CRM for B2B teams, goes further. You can ask which customers have gone quiet, or what an office complained about last time, and get an answer with the quote and the date. That's helpful before a renewal call, especially if the person who used to manage the account has left.
+[Omniscient](/for/customer-success/) is an agentic CRM for B2B teams, and it can turn that monthly check into a saved list. Every company has a Last touch field, which shows when you last emailed or met. To build the list for the third tip above:
 
-It also sends a short summary each morning, so you can see the day's follow-ups in one place:
+1. Open Companies and filter Relationship to Customer.
+2. Sort by Last touch, with the oldest first.
+3. Add columns for Health, ARR (yearly recurring revenue) and Renewal date.
+4. Save the view as "Customers to call".
 
-![A morning digest email from Omniscient with today's meetings, the emails to answer and the deals that need attention](/assets/blog/product/morning-digest.webp "The morning summary from Omniscient, with meetings, emails to answer and deals that need attention")
+On the first Monday of the month, the five at the top are the ones to call. Last touch depends on your synced inboxes, so connect the one your customers write to most. If you choose the software setup under Settings, you also get a ready view for renewals in the next 90 days.
 
-There are limits to know about. Asking those questions takes the AI agent, which is $20 a month for each person who uses it on top of a plan that starts at $19 for the team. That may be more than you need for a simple customer list. It's also a newer product with a shorter track record than the big CRMs.
+![The filter menu on the Companies table in Omniscient, with fields such as Relationship, Health, ARR, Last touch, Next meeting and Plan](/assets/blog/product/filter-menu.webp "Filter your customers by when you last spoke, how healthy they are or what they pay")
+
+Before a call, the AI add-on can help you prepare. Ask "What did this office complain about in the last six months?", and Otto, the built-in AI agent, answers with the email or call it came from. That's useful when the person who used to manage the account has left, because the overripe fruit from March is still on record.
+
+Each weekday, a morning email also lists today's meetings, the emails to answer and the deals that need attention:
+
+![A morning digest email from Omniscient with two meetings today, three emails to answer and two deals that need attention](/assets/blog/product/morning-digest.webp "Customers waiting for a reply appear under Emails to answer")
+
+There are limits to know about. The AI add-on is $20 a month for each person who uses it, on top of a plan that starts at $19 for the team. Starter connects 1 inbox and Growth connects 3, so a larger success team would have to choose which ones. It's also a newer product with a shorter track record than the big CRMs.
 
 If you'd like to start with something simpler, use a spreadsheet with three columns: the customer, the last time you spoke and how it's going. Review it on the first Monday of every month.
 

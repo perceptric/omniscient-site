@@ -48,7 +48,7 @@ The last column shows what five brokers would pay each month on yearly billing, 
 
 ```tools
 Tool | Domain | Best for | Property records | Five people pay
-Omniscient | tryomniscient.com | Finding tenants and buyers | You create them | [$169/month, Growth with AI](/pricing/)
+Omniscient | tryomniscient.com | Finding tenants and buyers | Properties in a setup, leases you add | [$169/month, Growth with AI](/pricing/)
 Buildout | buildout.com | Running the whole brokerage | Built in | [Custom](https://www.buildout.com/pricing)
 AscendixRE | ascendix.com | CRE records on Salesforce | Built in | [$395/month, Foundations](https://ascendix.com/ascendixre-pricing/)
 ClientLook | lightboxre.com | A CRE CRM that's quick to start | Built in | [$445/month](https://www.lightboxre.com/product/clientlook)
@@ -64,47 +64,73 @@ Salesforce | salesforce.com | Large firms with an admin | You create them, on Pr
 ### 1. Omniscient
 
 - **Best for:** Tenant reps and investment sales brokers who need new conversations
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the brokerage, with 1 inbox connected. Growth is $69, which connects 3 inboxes and adds LinkedIn and hiring signals. The AI agent is a $20 monthly add-on for each broker who uses it
 
-[Omniscient](/) is an agentic CRM, which means it has an AI agent inside that does part of the work. The agent is called Otto. You describe the companies or people you'd like to meet, and it builds a list with verified work emails, drafts the first message and sorts the replies.
+[Omniscient](/) is an agentic CRM, which means it has an AI agent inside that does part of the work. The agent is called Otto. You describe the companies or people you'd like to meet, and it builds a list, drafts the first message and sorts the replies. The CRM then keeps every contact, building and deal linked together.
 
-Say you represent industrial tenants in the Midwest. You could ask for heads of operations at logistics companies with 200 to 2,000 employees, since they're often involved when a warehouse gets too small:
+It knows people and companies, and it has no property data of its own. You'd enter buildings and lease dates yourself, or import them from a spreadsheet.
+
+#### Set up properties, spaces and leases
+
+Two routes work. The quick one is the Real estate setup under Settings, General. It adds a Properties object, a Commission field, a listings pipeline (Appointment, Listing signed, Active, Under contract, Sold) and the view "Closings in the next 30 days". Some of its words suit home sales, such as Pre-approved and Showing, and you can edit those.
+
+The second route is to create Spaces, Leases and Comps as custom objects. On Leases, add Expiry date, Notice date, Square feet and Rent per square foot, then link each lease to its tenant and property. A formula field can work out the annual rent, such as square feet times rent.
+
+![The Companies object in Omniscient's data model, with a list of fields, their types and a New field button](/assets/blog/product/company-fields.webp "Leases and Spaces get a page like this one, with date, currency and relation fields")
+
+#### See whose lease ends next
+
+Save a view of Leases filtered to the next 18 months and sorted by Expiry date. In the calendar layout, each lease sits in the month it ends. A tenant with 20,000 square feet that expires in May 2028 would enter the view in November 2026, which matches the first step in the schedule later in this guide.
+
+From that view, you can add the tenants you want to contact to a workflow. It sends a first email from the broker's address, waits, follows up, and tells the owner in the app and in Slack when someone replies. If you're moving dates from an older system, a CSV file can hold 5,000 rows.
+
+#### Find tenants who may be outgrowing their space
+
+Say you represent industrial tenants in the Midwest. Ask for "Heads of operations at logistics companies in the Midwest with 200 to 2,000 employees", since they're often involved when a warehouse gets too small:
 
 ![A list of operations leaders at Midwest logistics companies, found from one sentence in Omniscient](/assets/blog/product/otto-find-leads.webp "A first list of tenants to call on, from one sentence")
 
-This also works when you already know the company. If you drive past a building and note the tenant's name, open its website and the Chrome extension will show people who work there. You can choose Operations or Finance to get closer to whoever handles the lease.
+Searches you type like this are part of the AI add-on, and they suit a broker who works several industries. Every plan also has one lead list that follows a single tenant profile and adds people until your contacts are used, so a specialist in one sector can prospect without the add-on. On Growth, Otto can narrow a search to companies that posted jobs in the last 30 days or are opening new offices.
+
+If you drive past a building and note the tenant's name, open its website with the Chrome extension on. Pick Operations or Finance to get closer to whoever handles the lease.
 
 ![The Omniscient side panel beside a company website, with a list of people who work there](/assets/blog/product/extension-find-people.webp "Pick a department to find the right person at a tenant")
 
-Properties, spaces and leases aren't set up when you begin. You can add them as custom objects, which are your own record types, and link each one to its owner and tenant. Omniscient then keeps the emails and meetings with those people on one timeline.
+#### Remember every requirement a tenant mentions
 
-![The fields on a company record in Omniscient, with a button to add a new field](/assets/blog/product/data-model.webp "Add fields for what you track, such as square feet or a lease expiry date")
+If a tenant says in February that they need two more loading docks, that detail stays on their company record with the email or call it came from. In June, when a building comes up, you can ask Otto, "Which tenants asked for more loading docks?"
 
-Here are Omniscient's main features:
+You can also ask for a weekly review of your deals. Otto lists the ones that need attention and what each is waiting for, and it offers changes for you to confirm.
 
-- **Lead lists:** describe your buyer in a sentence, and narrow it by job title, industry, company size and location
-- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Market Signals:** see which companies are hiring for roles you choose, which can be a hint that they need more space
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Custom objects and fields:** add properties, spaces, leases or comps
-- **Call notes:** from the transcripts Google Meet, Zoom and Teams already make
+![A question to Otto about deals that need attention this week, answered with three deals, their amounts, close dates and what each is waiting for](/assets/blog/product/otto-deals-this-week.webp "For a broker, the list would show which tenants and landlords are waiting on you")
+
+Here are Omniscient's main features for a commercial broker:
+
+- **One lead list (free):** tenants or buyers who match an industry, job title, company size and location
+- **Typed searches (AI add-on):** a separate list for each building, sector or client requirement
+- **Market signals (Growth):** hiring, new offices and growing teams, which can be a hint that a company needs more space
+- **New contacts (Starter):** 100 a month with verified work emails, and ten times that on Growth
+- **Custom objects (free):** properties, spaces, leases and comps, each linked to people and companies
+- **Several pipelines (free):** tenant searches, listings and investment sales, each with its own stages
+- **Table, board, calendar and list views (free):** lease dates by month, or deals by stage
+- **Email outreach (Starter):** first messages and follow-ups, with at most 2 first emails a day to one company
+- **Email and calendar sync (Starter):** tours and threads filed under the tenant, up to a year back
+- **Call notes (AI add-on):** from the transcripts Google Meet, Zoom and Teams already make
 
 **Pros**
 
 - **Prospecting in the same tool:** You can search for tenants and business buyers without paying for a separate contact database.
-- **Follow-ups that know when to stop:** Nobody gets another automated email after they've replied or booked a meeting.
-- **A record of what was said:** If a tenant mentions in February that they need a loading dock, you can ask Otto about it in June and see the email or call it came from.
+- **Record types on every plan:** Leases and comps can be their own objects, while Attio starts that on Pro and Salesforce on Pro Suite.
+- **A record of what was said:** A requirement mentioned months ago comes back with its source.
 
 **Cons**
 
-- **No property or lease data:** It finds people and companies. You'll need another source for ownership records, lease expiry dates and comps.
-- **Setup for property records:** You create the property, space and lease types yourself.
-- **No brokerage tools:** It doesn't build offering memorandums, publish listings to CRE sites or pay out commission splits.
+- **No property or lease data:** You'll need another source for ownership records, expiry dates and comps.
+- **Some setup by hand:** Lease and space fields have to be added before you import anything.
+- **No brokerage tools:** It doesn't build offering memorandums or stacking plans, publish listings to CRE sites or pay out commission splits.
 - **No phone dialer:** If you cold call owners for hours a day, Buildout's Core plan is a better match.
 
-Omniscient suits a broker or small team whose biggest need is more tenants and buyers to talk to. Five people pay $169 a month on Growth with the AI agent for everyone, or $69 without it. If property records, comps and commissions are at the center of your day, choose one of the CRE specialists below.
+Omniscient suits a broker or small team whose biggest need is more tenants and buyers to talk to. Five people pay $169 a month on Growth with an AI agent for each, or $69 without it. If property records, comps and commissions are at the center of your day, choose one of the CRE specialists below. RealNex is the closest fit for a tenant rep who lives by lease dates.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-commercial-real-estate&start=crm
@@ -496,7 +522,7 @@ If you're new to this kind of outreach, our guide to [sales prospecting](/blog/w
 
 Start with the part of your work that takes the most effort:
 
-- **You need more tenants and buyers to talk to:** [Omniscient](/) finds them and helps you follow up. Buildout is the one to look at if your targets are property owners.
+- **You need more tenants and buyers to talk to:** [Omniscient](/) lists them by industry, job title and size, and emails them from your address. Buildout is the one to look at if your targets are property owners.
 - **You run a brokerage with listings and commission splits:** Ask Buildout for a quote and compare it with AscendixRE Enterprise.
 - **You're a tenant rep who lives by lease dates:** RealNex has the alerts and tour books.
 - **You're a solo broker who wants CRE records soon:** ClientLook has one plan and helps you with data entry.
@@ -518,9 +544,9 @@ These guides go further into some of the tools and ideas above:
 Q: What is a commercial real estate CRM?
 A: It's software that keeps your contacts, properties, leases and deals together, so you can see who owns a building, who rents space in it and when each lease ends. Some also handle listings, marketing documents and commissions.
 Q: What is the best CRM for commercial real estate brokers?
-A: Buildout covers the most ground for a brokerage with listings and commissions. ClientLook is a simpler choice for a small team, RealNex suits tenant reps, and Omniscient is best for finding new tenants and buyers.
+A: Buildout covers the most ground for a brokerage with listings and commissions. ClientLook is a simpler choice for a small team, RealNex suits tenant reps, and Omniscient is best for finding new tenants and buyers by industry, size and hiring.
 Q: Can you use a general CRM for commercial real estate?
-A: Yes, if you're happy to add your own property and lease records. Omniscient includes custom record types on both of its plans, Attio has them from Pro and Salesforce has them from Pro Suite. If you also need comps and stacking plans, a CRE specialist will save you time.
+A: Yes, if you're happy to add your own property and lease records. Omniscient includes custom record types on every plan, along with a Real estate setup that adds properties and listing stages. Attio has them from Pro, and Salesforce from Pro Suite. If you also need comps and stacking plans, a CRE specialist will save you time.
 Q: Is Apto still available?
 A: Buildout, which owns Apto, says it's no longer sold to new customers and is maintained for existing ones. If you use it today, ask Buildout what it recommends for your account and export a copy of your data.
 Q: How do you generate leads in commercial real estate?
@@ -528,5 +554,5 @@ A: Start with lease expiry dates, past clients and research into who owns a buil
 ```
 
 ```cta
-Find your next tenant or buyer in Omniscient. You can start free, without a card.
+Find your next tenant, and keep every lease date in one view. You can start free in Omniscient, without a card.
 ```

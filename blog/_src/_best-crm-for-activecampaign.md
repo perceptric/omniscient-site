@@ -52,7 +52,7 @@ The prices below are for a company of four that sells playground equipment to sc
 
 ```tools
 Tool | Domain | Best for | Link to ActiveCampaign | Your team a month
-Omniscient | tryomniscient.com | Finding buyers and running calls | File, API or webhooks | [$109, with AI for two sellers](/pricing/)
+Omniscient | tryomniscient.com | Finding buyers and running calls | Lookups and workflow steps, no live sync | [$109, with AI for two sellers](/pricing/)
 ActiveCampaign's own CRM | activecampaign.com | Short sales | Part of it | [See their site](https://www.activecampaign.com/pricing)
 Pipedrive | pipedrive.com | Most small teams | Deals out, contacts in | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Salesforce | salesforce.com | Companies on Enterprise | Two-way, Enterprise only | [$50 for two sellers](https://www.salesforce.com/sales/pricing/)
@@ -68,55 +68,73 @@ Capsule | capsulecrm.com | Simple contact management | New contacts, one way | [
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams whose sellers need more conversations and help with call notes
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams whose sellers need more people to contact and less writing after each call
+- **Pricing:** [From $19 a month](/pricing/) for the whole team of sellers and marketers, with one of their inboxes connected. Growth is $69 with 3 inboxes and LinkedIn. The AI agent adds $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that handles the sales side of the work, from finding buyers to tracking deals. ActiveCampaign reaches the people on your list, and Omniscient helps you find and contact those who aren't on it.
+[Omniscient](/) is an agentic CRM for B2B sales teams. A CRM keeps every customer, conversation and deal in one record, and "agentic" means its AI agent, Otto, does part of the work. Otto finds people to contact, writes up calls and suggests changes to your deals.
 
-For example, you could ask for heads of primary schools in Oregon and get names with work emails. Your sellers then write to them from their own mailboxes. Otto, the AI agent, writes up each call and suggests changes to the deal, with the customer's own words beside them.
+ActiveCampaign writes to everyone on your list. Omniscient covers the one-to-one part of the sale, from finding a school that isn't on the list to agreeing the order.
 
-An open deal brings that history together on one page:
+#### How it connects to ActiveCampaign
 
-![An Omniscient opportunity with Otto's brief, a timeline of meetings and emails, and fields such as amount, close date and next step on the right](/assets/blog/product/deal-record.webp "One deal, with its history and suggested next step")
+You connect ActiveCampaign in Settings, under Integrations. After that, you can do two things with it:
 
-There's no ready-made ActiveCampaign connection. You can import contacts from a file, or have a developer link the two through the API. If you need clicks and lead scores to reach the CRM automatically, choose Pipedrive.
+- **Ask about a contact:** Before a call, a seller types "What do we have on the facilities manager at Cedar Park Elementary in ActiveCampaign?" and Otto looks it up. If you ask for a change there, such as adding a tag, Otto shows it first and makes it when you press Confirm.
+- **Send from a workflow:** A workflow can include a Send to app step. For example, when a deal moves to Lost, the workflow can pass that person back to ActiveCampaign so marketing can write to them again later.
 
-The Chrome extension helps with prospecting on LinkedIn. You can save up to 10 people at a time from a search:
+This isn't a background sync. Email opens, site visits and lead scores stay in ActiveCampaign, and they don't copy themselves onto the person's record in Omniscient. To bring your existing contacts over, export a CSV file and import it, with up to 5,000 rows in each file.
 
-![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Choose people from a search and save them together")
+For new leads, Omniscient can also give you a webhook address, which is a link another tool sends data to. Each submission creates the person and the company. You can share those leads out with Take turns or Fewest open opportunities, so a school that asks for a price always has one seller.
 
-Here are Omniscient's main features:
+![The Capture settings in Omniscient, with new leads set to take turns between three people, a website form and a webhook address](/assets/blog/product/lead-capture.webp "New leads take turns between sellers, and go to the account owner first when there is one")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Website visitors:** see which companies are looking at your site
+#### Finding schools that aren't on your list
+
+Every plan has one lead list that follows the customer you describe, and new people keep arriving on it. With the AI add-on, a seller can also type separate searches to Otto, such as "Principals and facilities directors at private elementary schools in Oregon". Otto shows its plan, and you pick how many people you want, from 25 to 500. It finds 8 first, and you mark each one Good fit or Not a fit before it builds the rest.
+
+Current customers, companies with an open deal and anyone on your Do not contact list are left out for you. You save the others to a list with a name, such as "Oregon schools, spring", and add the list to a workflow.
+
+![Otto's answer to a lead search, with 48 people found and the closest matches listed by name, job title and company](/assets/blog/product/otto-find-leads.webp "A one-sentence search, with the closest matches ready to save")
+
+The workflow sends from the seller's own mailbox, Monday to Friday between 9 and 5 in the school's time zone. It stops for anyone who replies, unsubscribes or books a meeting. Because these emails are sent one by one from a person, they stay separate from your ActiveCampaign campaigns.
+
+#### Notes and deal changes after each call
+
+Otto writes notes from the transcript that Zoom, Google Meet or Teams makes, so no bot joins the call. It then suggests changes to the deal. Say a principal tells you, "The board votes on the 14th, and we'd want the climbing frame in before August." You'd see a suggested next step and close date, each with that sentence beside it, and press the check mark to save it.
+
+The deal page below works the same way for a freight company. Two suggestions wait on the right, and the emails and meetings they came from are on the left.
+
+![A deal in Omniscient with Otto's brief, a timeline of emails and meetings, and suggested changes to the close date and next step](/assets/blog/product/deal-record.webp "Suggested changes sit under the field they'd update")
+
+Here are Omniscient's main features for a team that markets in ActiveCampaign:
+
+- **ActiveCampaign connection (Starter):** the Send to app step in workflows, plus lookups and confirmed changes through Otto with the AI add-on
+- **Lead list (free):** one list that follows your ideal customer, such as facilities directors at Oregon schools, with 25 contacts in total, 100 a month on Starter or 1,000 on Growth
+- **Typed searches (AI add-on):** as many other lists as you like, each from a sentence you write to Otto
+- **One-to-one outreach (Starter):** unlimited emails, with up to 3 versions of each one to see which gets more replies
+- **Sorted replies (AI add-on):** Interested, Not interested, Out of office and Other, so sellers open the interested ones first
+- **Email and calendar sync (Starter):** Gmail, Outlook or any IMAP mailbox, with up to a year of past messages
+- **Pipeline (free):** your own stages, a win chance for each one, and fields a deal needs before it moves on
+- **Call notes and meeting briefs (AI add-on):** a one-page brief before the call and a written summary after it
+- **Chrome extension (free):** save up to 10 people per click from a LinkedIn search, such as facilities directors in one state
+- **Website visitors (Growth):** the names of companies that viewed your pages, kept for 90 days
 
 **Pros**
 
-- **Reaches people outside your list:** [Lead search](/product/find-leads/) gives sellers new buyers to contact when sign-ups are slow.
-- **Less writing after calls:** [Call notes and next steps](/product/meetings/) are drafted from the transcript, for everyone who has the AI add-on.
-- **Marketing can join for free:** Teammates don't add to the plan price, so your marketing team can open the same deals. You'd pay for the AI only for the two sellers.
+- **Reaches people outside your list:** [Lead search](/product/find-leads/) covers 808 million professionals, which helps when sign-ups are slow.
+- **Less writing after calls:** [Notes and next steps](/product/meetings/) come from the transcript, and a seller checks them in a minute or two.
+- **Marketing joins at no extra cost:** All four people can open the same deals, and only the two sellers need the AI add-on.
+- **One owner for each new lead:** Assignment rules decide who replies when a form or webhook brings someone in.
 
 **Cons**
 
-- **No ready-made ActiveCampaign link:** Without a developer, you'll move contacts by file.
-- **No newsletters:** It doesn't replace ActiveCampaign for bulk email.
-- **A higher price than simpler CRMs:** Growth with the AI agent for two sellers costs $109 a month, while Freshsales Growth covers all four people for $36.
+- **No live sync with ActiveCampaign:** Opens, clicks and scores don't appear on records, so a seller has to ask for them.
+- **No newsletters:** You'd keep ActiveCampaign for every email that goes to a whole list.
+- **A higher price than simpler CRMs:** Growth with the AI agent for two sellers is $109 a month, while Freshsales Growth covers all four people for $36.
+- **Two sellers need Growth:** Starter connects 1 inbox for the team and Growth connects 3, so Starter would sync email for only one of them.
+- **US data is the strongest:** If you sell to schools in other countries, try a small list first.
 
-Omniscient suits teams whose automations work well but whose sellers have too few people to speak to. The company pays $109 a month for lead finding, outreach and call notes for both sellers. For an automatic link to ActiveCampaign, Pipedrive is the better choice.
+Omniscient suits a team whose automations work well but whose sellers have too few people to speak to. Your team of four would pay $109 a month, which covers lead finding, outreach and call notes for both sellers. If you mainly want a deal created whenever someone clicks an email, Pipedrive is the better choice, and Salesforce fits companies already on ActiveCampaign's Enterprise plan.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-activecampaign&start=crm
@@ -544,7 +562,7 @@ The first step matters most. If your automated emails keep running, a school cou
 
 Pipedrive is the best choice for most small teams. ActiveCampaign built the connection, it's on every plan, and it creates deals from marketing activity. If your sales are short, try ActiveCampaign's own CRM first. If you're on Enterprise, Salesforce gives you the most complete sync. A Gmail team can look at Streak, and Zoho CRM gives a small budget the most sales tools.
 
-If your sellers need more people to talk to, look at [Omniscient](/). It finds new buyers and writes up the calls you have with them.
+If your sellers need more people to talk to, look at [Omniscient](/). You type who you sell to, such as "facilities directors at school districts in Oregon", and get up to 500 people with work emails. After each call, it suggests the next step and close date for the deal.
 
 Before you sign up for anything, agree on your handover trigger with the team. It takes one meeting, and it'll make whichever CRM you choose far more useful. Good luck with the setup!
 

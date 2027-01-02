@@ -160,9 +160,15 @@ Look at these every three months. Weekly numbers move around too much to tell yo
 
 The "how did you hear about us" answers are most useful when they're all in one place, and a field in your CRM works well for that. A spreadsheet is fine if you only have a few new customers a month.
 
-In [Omniscient](/for/marketing/), an agentic CRM for B2B teams, you can also ask what people said on their calls. You could type "which customers mentioned our videos?" and get an answer with quotes from the conversations. Asking about customers and saving call notes both come with the AI add-on, at $20 a month for each person who uses it. Omniscient doesn't send bulk marketing email, so you'd need a separate tool for the monthly newsletter.
+In [Omniscient](/for/marketing/), an agentic CRM for B2B teams, you can collect those answers from two sides.
 
-![Otto answering a question about which deals need attention this week in Omniscient](/assets/blog/product/otto-deals-this-week.webp "Asking Otto, Omniscient's built-in agent, a question about open deals")
+**Ask it on your contact form.** You choose the fields on a form, so tick a free-text one and label it "How did you hear about us?" Put the form at the end of your videos' description. A warehouse manager who writes "a coworker sent me the cold store video" becomes a person in the CRM with that sentence saved. The channel and any campaign tags from the link are saved as well.
+
+![The New form window in Omniscient with work email, name, company and a How can we help question ticked, and boxes for the source, the button and a thank-you message](/assets/blog/product/new-form.webp "You pick and name the questions, and an open one works well for this")
+
+**Look for it in your calls.** Many people mention a video in passing. With the AI add-on, [call notes](/product/meetings/) are written from the transcript, and you can ask Otto, the built-in AI agent, a question across all of them. Try "Which customers mentioned our videos this quarter?" or "What did warehouse managers ask about labels?" The first answer helps you measure, and the second gives you topics for the next month. Each comes with the call or email it's based on, so you can read the exact words.
+
+Forms are on both paid plans, from $19 a month for the whole team, and the AI add-on is $20 on top for each person who uses it. Omniscient doesn't send bulk marketing email, so you'd need a separate tool for the monthly newsletter. Mailchimp and Klaviyo are two that can be connected to it.
 
 ## When should you do something else first?
 

@@ -94,21 +94,32 @@ Choose this stack if you have enough customers but too little time to keep up wi
 
 The third stack is for growth in a specific direction. Perhaps you'd like more hotels as customers, because they own several pianos and book regularly.
 
-Keep the two paid tools above and add a CRM that can find new contacts. **[Omniscient](/)** is an agentic CRM with lead finding and email outreach built in. Its Starter plan costs $19 a month, with 100 new contacts each month. An AI agent that writes your emails is $20 more, but Claude can already help with that in this stack.
+Keep the two paid tools above and add a CRM that can find new contacts. **[Omniscient](/)** is an agentic CRM with lead finding and email outreach built in. Its Starter plan costs $19 a month, with 100 new contacts each month and one connected inbox. An AI agent that writes your emails is $20 more, but Claude can already help with that in this stack.
 
-You describe the people you'd like to reach, such as "general managers of hotels with a lounge, within 100 miles", and get a list with work emails. You can then send a short series of emails from your own mailbox, which stops when someone replies. Your contacts, emails and deals stay in the same place.
+For the piano tuner, a month with it would look like this:
 
-![Otto in Omniscient finding a list of people who match a description](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from a short description")
+1. **Find the hotels.** Every plan has one lead list that follows your ideal customer. Describe yours as general managers of hotels with 50 to 500 employees in Vermont and New Hampshire. People who fit keep arriving with work emails until the month's 100 contacts are used, and you add the ones you want. The list can't tell you which hotels own a piano, so look at each hotel's website before you write.
+2. **Write two emails.** The first offers to check the lounge piano before the holiday season. The second goes out a week later to anyone who hasn't answered. Both are sent from your own mailbox, on weekdays between 9 and 5.
+3. **Keep the answers together.** When a manager replies, the second email is canceled and the reply is on the hotel's record. Put the visit's amount on a deal and the next tuning date in a field you add yourself, and you can sort by that date for the weekly hour below.
+
+If you already have a hotel in mind, open its website with the free Chrome extension on. You can look up who works there by department, as in this example for a robotics company:
+
+![A company website with the Omniscient side panel listing four people in sales with their job titles, work emails and Save buttons](/assets/blog/product/extension-find-people.webp "People at one company with their work emails, beside its website")
+
+The second step is a workflow. You write each email once and set how long to wait before the next one:
+
+![A workflow in Omniscient with a three-day wait, a check for a reply and an email step, with the text of the email open at the side](/assets/blog/product/workflow-email-step.webp "A wait, a check for a reply, and the email in your own words")
 
 **Pros**
 
-- **Lead finding and follow-up together:** You don't need a separate contact database and email tool.
-- **Automatic logging:** Emails and calendar meetings are saved to each customer's record.
+- **Lead finding and follow-up together:** You don't need a separate contact database and email tool, and 100 new hotels a month is more than one person can visit.
+- **Automatic logging:** Emails and calendar meetings from your inbox are saved to each customer's record, going back up to a year.
 
 **Cons**
 
 - **Costs more than a simple customer list needs:** If you aren't looking for new customers, you won't use much of it.
-- **You pay in quiet months too:** The free version stops at 25 contacts, and sending from your inbox needs the paid plan after a 14-day trial.
+- **One kind of buyer at a time:** Starter's lead list follows one ideal customer. Searching for hotels and schools in separate lists takes the AI add-on, at $20 a month.
+- **You pay in quiet months too:** The free version stops at 25 contacts in total, and sending from your inbox needs the paid plan after a 14-day trial.
 - **No phone dialer:** If you win work mainly by calling, look at a CRM designed for that.
 
 To check whether it's worth it, compare the price with one new customer. If a hotel has four pianos, that's eight visits a year, or $1,280. Omniscient Starter costs $228 a year, so one hotel would cover it. If you don't have time to contact hotels each week, wait until you do.

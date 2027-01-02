@@ -159,7 +159,7 @@ Twenty is a good choice if you want to own your CRM and shape it yourself. Cloud
 
 ```tools
 Tool | Domain | What it is | Plans with MCP | Best for
-Omniscient | tryomniscient.com | An agentic CRM for the whole sales motion | Both plans | Finding leads, outreach and deals in one place
+Omniscient | tryomniscient.com | An agentic CRM with lead finding and outreach | Starter and Growth | Finding leads, outreach and deals in one place
 Twenty | twenty.com | An open source CRM | Every Cloud plan | Owning and reshaping everything
 Attio | attio.com | A flexible CRM, hosted for you | Every plan | Custom data without a server
 HubSpot | hubspot.com | Sales, marketing and service in one | Every plan | One system for several teams
@@ -196,29 +196,44 @@ Close is a sales CRM with email, texting and phone calls built in. Calling is pa
 ### Omniscient
 
 - **Best for:** B2B teams that want one CRM from the first lead to the closed deal
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [Starter is $19 a month](/pricing/) and Growth $69, for the whole team. Email connects from 1 inbox on Starter and 3 on Growth, and the AI agent adds $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM with lead lists, email outreach and a pipeline in one place. You connect your inbox and calendar, and it adds the people and companies you're already talking to. [Its MCP server](/product/mcp/) keeps to five actions: search, open, list, update and add a note. None of them deletes anything, which makes it easier to share with a team.
+[Omniscient](/) is an agentic CRM for B2B sales teams, hosted for you. It comes with the sales work already built in: a lead database, email and LinkedIn outreach, deal stages, and an AI agent called Otto. You'd choose it when you'd rather use a finished system than design one.
 
-![A list of companies in Omniscient, added from the inbox and calendar](/assets/blog/product/companies-list.webp "Companies added from the inbox and calendar")
+#### Connecting your AI app
 
-A Chrome extension also keeps your CRM in a side panel while you browse.
+Every customer uses the same address, `https://app.tryomniscient.com/api/mcp`. You paste it in Claude, ChatGPT or Cursor, sign in and press Allow, so there's no config file to edit and no mode to pick. [The server](/product/mcp/) has more than 80 tools. Switches on the connection decide what the AI may read and what it may change, which takes the place of restricting tools one by one.
 
-![The People tab of the Omniscient side panel, listing people in the CRM](/assets/blog/product/extension-people-tab.webp "The CRM in Chrome's side panel")
+![The approval screen for connecting Claude to Omniscient, with search and read, add and update records, and add notes, above Cancel and Allow buttons](/assets/blog/product/connect-claude.webp "One approval screen, where you see what Claude will be able to do")
 
-Here are Omniscient's main features:
+The first-hour prompts from this guide work here too. "Group my open opportunities by stage and give me the count and total for each" is a good one to start with, because you can compare the answer with the totals at the top of the pipeline board. If a record is deleted by mistake, you can restore it from Trash for 30 days. A merge can't be undone, so keep the habit of reviewing pairs first.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+#### The Event type example
 
-**The drawback** is control. Omniscient isn't open source, you can't host it yourself, and an AI can't redesign it over MCP. One person also pays more to start, at $19 a month compared with $9 on Twenty's Cloud, and the AI agent is another $20 for each person who uses it. Stay with Twenty if owning the code matters to you.
+For the sound and lighting company, you'd open Settings, Data model, Opportunities and press New field. Name it "Event type", choose Select and type the options Festival, Corporate, Wedding and Theater. Then select deals in the table and use bulk edit to fill in the field for several at a time.
+
+![The data model page for Companies in Omniscient, listing fields such as Relationship, Health and ARR with their types, and a New field button](/assets/blog/product/data-model.webp "Fields are added from a settings page. Deals have the same page")
+
+You can also let Otto fill a field. Each one can be set to Off, Suggest or Fill when empty. On Suggest, an email that mentions "the closing stage at our summer festival" leads to a suggested value of Festival on that deal, and you accept it with a check mark.
+
+#### Finding the next customers
+
+Omniscient also has its own lead database, so you don't need a separate tool for lists. On every plan, one list follows your ideal customer. Set it to event managers at conference venues in Texas with 50 to 500 employees, and people who fit arrive with verified work emails until the plan's contacts run out. You pick the ones you want and add them to a workflow: an email, a 3-day wait, then a follow-up for anyone who hasn't replied. If you also rent to theaters, the AI add-on lets you ask Otto for a second list in a sentence.
+
+![A workflow in Omniscient with a 3-day wait and a branch that notifies the owner after a reply or sends another email](/assets/blog/product/workflow.webp "A follow-up that checks for a reply before it sends again")
+
+Here are Omniscient's main features, with the plan each one needs:
+
+- **Email and calendar sync (Starter):** people and companies are added from Gmail or Outlook, going back up to a year
+- **New contacts:** 25 in total on the free plan, 100 a month on Starter and 1,000 on Growth
+- **Custom objects and fields (free):** up to 50 objects, such as Events or Equipment
+- **Chrome extension (free):** saves people from LinkedIn and shows their record beside Gmail
+- **Outreach (Starter):** unlimited emails, and LinkedIn steps from 1 account on Growth
+- **Call notes and deal updates (AI add-on):** from Zoom, Google Meet and Teams transcripts
+- **Ask Otto (AI add-on):** questions about any customer, answered with the source
+- **API and webhooks (Starter):** 600 requests a minute per key
+
+**The drawback** is ownership. Omniscient isn't open source, and you can't host it yourself or change its code. One person also pays more to start, at $19 a month compared with $9 on Twenty's Cloud, and Otto adds another $20. For the two people in the example, Growth with Otto for both is $109 a month. Stay with Twenty if owning the code matters to you, or look at Attio if you want to shape the data without running a server.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=twenty-mcp&start=crm

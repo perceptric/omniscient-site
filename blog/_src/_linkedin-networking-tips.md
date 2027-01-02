@@ -156,7 +156,17 @@ Tomas, curator from the group | His opening in May | Ask how it went
 
 A notebook or a spreadsheet is enough for about twenty people. If your contacts turn into clients and you start to lose track of quotes and calls, a [simple CRM](/blog/best-crm-for-founders/) becomes useful.
 
-[Omniscient](/) is one option for people who sell to other businesses. It keeps your emails and meetings on each person's record, and its Chrome extension saves people from their LinkedIn profiles. It's free to start with 25 contacts, and Starter is $19 a month for the whole team, so the paid plan can wait until your network brings in regular client work.
+[Omniscient](/) is one option for people who sell to other businesses. It's an agentic CRM, so it holds your contacts and deals and has an AI agent, Otto, as a paid add-on. For a contact list like Dee's, the free plan covers everything you need:
+
+- **Save someone from their profile.** With the Chrome extension on, open Aoife's LinkedIn page. The panel fills in her name, title, company and location. Add a note such as "Met at the conservation evening, planning the spring exhibition" and press **Save to Omniscient**.
+- **Add the two columns from Dee's table.** Create a text field called "Cares about" and a date field called "Next contact". In the People table, sort by Next contact, and the next person to write to is at the top.
+- **Read your notes before you write.** When you open Aoife's profile again in March, the panel's Notes tab shows what you wrote last time and lets you add a line.
+
+![The Notes tab in the Omniscient side panel next to a LinkedIn profile, with two dated notes and a box for a new one](/assets/blog/product/extension-notes.webp "Your dated notes about someone, next to their profile")
+
+The extension copies details from the page when you press save, and LinkedIn limits outside tools that do this. For one or two new people a week, you can also press New in Omniscient and type them in. It isn't in the Chrome Web Store yet, so you install it from a downloaded file.
+
+Once you're quoting for client work, Starter adds email and calendar sync for 1 inbox at $19 a month for the whole team. Say Aoife emails about lighting for the spring exhibition. The thread and the meeting you book appear on her record, and you can open a deal with an amount and a date. The paid plan can wait until your network brings in that kind of work.
 
 ## A 15-minute weekly routine
 
@@ -196,5 +206,5 @@ A: Say how you know them, mention one specific thing, and ask one question that'
 ```
 
 ```cta
-When your network starts turning into customers, keep every email, call and next step in one place. Start free in Omniscient with the CRM and 25 contacts.
+Keep your contact list in Omniscient for free, with a note about where you met and a date to write again.
 ```

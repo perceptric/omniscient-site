@@ -140,55 +140,64 @@ Pipedrive is the safest choice for a team that covers a large area with patchy s
 ### 3. Omniscient
 
 - **Best for:** Finding new shops to visit and preparing for meetings
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for your whole field team, with 1 inbox connected. The Growth plan is $69 with 3 inboxes and 1,000 new contacts a month. Reps who use the AI agent are $20 a month each
 
-[Omniscient](/) is an agentic CRM for the whole sales motion, and it's designed mainly for teams that sell by email and meetings. Its site doesn't list a map, route planning, a card scanner or offline use. If your reps rely on those every day, choose one of the field sales apps here.
+[Omniscient](/) is an agentic CRM for B2B sales teams, which means a CRM with an AI agent, Otto, that finds new customers, drafts emails and prepares you for meetings. It's designed mainly for teams that sell by email and video calls. Its site doesn't list a map, route planning, a card scanner or offline use. If your reps rely on those every day, choose one of the field sales apps here.
 
-It's more useful for the office side of field sales. You can ask for new companies that resemble your best customers. It also writes a one-page brief before a meeting in your calendar, covering what was said last time and what to ask:
+It's more useful for the office side of field sales: deciding which shops to visit next, and knowing what was promised last time.
 
-![A brief before a visit in Omniscient, with history and open questions](/assets/blog/product/meeting-prep.webp "Who's coming, what's still open, and what to ask")
+#### Filling a new area with shops to visit
 
-If your customers prefer WhatsApp to email, you can connect a WhatsApp Business number. Those [chats](/product/whatsapp/) appear on the right person, next to their emails.
+Say your reps cover 900 garden shops and you want to open up eastern Pennsylvania. On a desk day, ask for "owners and buyers at garden centers in eastern Pennsylvania with 5 to 50 employees". Otto shows 8 people to check, then builds a list of 25 to 500. Current customers and companies with an open deal are left out, so a rep isn't handed a shop they already visit.
 
-When you're researching a shop, you can open its website and use the Chrome extension to find who works there. That way, you know who to ask for before you make the trip.
+You can also ask for "companies like our ten best customers". Save the results to a list called "Lehigh Valley, spring", filter it by city, and export it as a CSV for your route app.
 
-![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "Pick a department and see who works there")
+![The People table in Omniscient, with names, work emails, job titles and the company each person belongs to](/assets/blog/product/people-list.webp "A list of people to visit can be filtered, sorted and exported")
 
-Six reps pay $189 a month on Growth with the AI agent for everyone, which covers the briefs and 1,000 new contacts a month for the team.
+#### Knowing who to ask for before you drive
 
-Here are Omniscient's main features:
+Open a shop's website with the Chrome extension on and choose a department, such as Operations or Leaders. You'll see who works there and their work emails. Save the buyer, send a short note on Friday and ask for them by name on Tuesday.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+![Omniscient's side panel on a company website with Sales picked, listing four people with work emails and a Save button beside three of them](/assets/blog/product/extension-find-people.webp "Pick a department and see who works there")
+
+#### A page to read before a booked visit
+
+When a meeting is on your connected calendar, Otto writes a one-page brief up to a day ahead. It covers why you're meeting, who's coming, where things stand, what's still open and questions to ask. For a shop, the open items could be "Fix the double invoice from March" and "Send the price for 40 rakes", if those came up in emails, notes or an earlier call. A walk-in visit with no calendar event won't have one, though you can ask Otto about the shop instead.
+
+![A prep brief in Omniscient for an expansion review, with who is coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "Who's coming, what's still open, and what to ask")
+
+#### Recording the visit afterwards
+
+You can type a note on the shop's record, or upload a voice recording of up to 500 MB and let Otto write the notes. Say a rep records "She'll take 40 blue rakes if we fix the invoice. Next visit is on the 14th." Otto can suggest a next step with the 14th in it, next to that sentence, and you press the check mark to save it.
+
+Six reps pay $189 a month on Growth with the AI agent for everyone. That covers the briefs, the notes and 1,000 new contacts a month for the team. If only the two people who open new areas need Otto, it's $109.
+
+Here are Omniscient's main features for a field team, with the plan each one needs:
+
+- **One lead list (every plan):** describe the shops you sell to, and owners and buyers who match keep arriving until your contacts run out
+- **More lists and 2 agents (AI add-on):** a typed search for each new area, and agents that add 10 to 100 leads a day
+- **Chrome extension (free):** people at any company website, for desk days
+- **Companies with an owner (free):** each shop belongs to one rep, with its last contact and next meeting
+- **Email and calendar sync (Starter):** 1 inbox for the team, or 3 on Growth, with up to a year of history
+- **[WhatsApp Business](/product/whatsapp/) (Starter):** connect one business number, and a shop owner's reorder message shows on their record, next to their emails. You can reply from there
+- **Website forms (Starter):** a stockist inquiry goes to the rep whose turn it is, or to the account owner first
+- **Saved views (free):** "Shops not contacted in 60 days" in one town, as a table, board or calendar
+- **Morning digest (Starter):** an email each weekday with meetings, emails to answer and deals that need attention
 
 **Pros**
 
-- **Finds new customers:** You get names and work emails for companies your reps haven't visited yet.
+- **Finds new customers:** You get names and work emails for shops your reps haven't visited yet.
 - **Better prepared meetings:** The brief shows what's still open with each customer.
-- **WhatsApp and email together:** The whole conversation is in one place, whichever channel a customer prefers.
+- **A fair split of new inquiries:** Forms can give leads to reps in turn, and the owner gets an email naming the person.
 
 **Cons**
 
 - **No field tools listed:** There's no mention of a map, route planning, a card scanner or offline use.
 - **More than you need for visits alone:** Six reps pay $189 a month, while Nutshell Foundation costs them $78 and comes with the map and card scanner.
 - **In-person visits take an extra step:** Call notes come from Zoom, Google Meet, Teams or a recording you upload.
+- **Three inboxes at most:** Six reps who all email customers can't each connect their own, so choose the three who write the most.
 
-Consider Omniscient if your team is running out of new shops to visit and spends part of the week at a desk. For day-to-day visit notes and routes, Nutshell is a better fit and costs far less.
+Consider Omniscient if your team is running out of new shops to visit and spends part of the week at a desk. For day-to-day visit notes and routes, Nutshell is a better fit and costs far less. Reps who lose signal in stockrooms will be better off with Pipedrive or Capsule.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-field-sales-crm&start=crm
@@ -632,9 +641,9 @@ Unplanned visits often mean crossing the same area twice. Giving each day its ow
 
 Say this saves each of your six reps one 40-minute drive a day, four days a week. That's 16 hours a week for the team, which is enough time for many more visits.
 
-Part of that desk day can go toward finding new customers. In Omniscient, for instance, you describe the kind of customer you want and get a list of new shops to contact:
+Part of that desk day can go toward finding new customers. In Omniscient, you'd type the kind of customer you want and where, such as "buyers at hardware stores in the Hudson Valley". You check the names, save the good ones to a list for that area, and email them before the rep's next trip there.
 
-![New shops found by Omniscient that match the best customers](/assets/blog/product/otto-find-leads.webp "Ask for who you want to meet, and get a list of names")
+![Otto answering a typed request for heads of operations at Midwest logistics companies with 48 leads, and a Save 6 button under the first six](/assets/blog/product/otto-find-leads.webp "Ask for who you want to meet, and get a list of names")
 
 ## Which CRM is best for field sales?
 
@@ -642,7 +651,7 @@ Most teams should start with Nutshell and Pipedrive. Nutshell suits reps who'd l
 
 Some teams need a specialist. Reps who take orders in shops should try SimplyDepo, or Skynamo if prices and stock are in an ERP. SPOTIO is strong for managing territories, Map My Customers suits bigger teams, and SalesRabbit is for selling door to door.
 
-If your main problem is finding new shops to add to the 900 you already visit, take a look at [Omniscient](/) as well.
+If your main problem is finding new shops to add to the 900 you already visit, take a look at [Omniscient](/) as well. It can list the owners and buyers in a new area, and your field app can plan the drive.
 
 Before you commit, give two reps a trial each and have them use it on real visits for a week, including one stop with poor reception. Their experience will tell you more than any demo. We hope it gives your team shorter evenings and better notes.
 

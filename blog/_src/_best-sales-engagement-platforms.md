@@ -57,7 +57,7 @@ Platform | Dialer | Call coaching | Price shown
 ## The 14 best sales engagement platforms
 
 ```tools
-Omniscient | tryomniscient.com | Agentic CRM with outreach built in | [From $19 a month for the whole team](/pricing/) | Follow-ups, replies and deals in one place
+Omniscient | tryomniscient.com | CRM with email and LinkedIn sequences, and an AI agent | [From $19 a month for the whole team](/pricing/) | Teams where up to three mailboxes send
 Outreach | outreach.io | Sales engagement, coaching and deals with AI agents | [Custom, through sales](https://www.outreach.ai/pricing) | Large teams with a RevOps person
 Salesloft | salesloft.com | Cadences, conversations and deals in one system | [Custom, through sales](https://www.salesloft.com/pricing) | Teams that want a guided daily list
 Gong Engage | gong.io | Outreach built on recorded conversations | [Custom, through sales](https://www.gong.io/pricing) | Companies already using Gong
@@ -75,47 +75,77 @@ Mixmax | mixmax.com | Sequences and scheduling inside Gmail | [$29 per user a mo
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams that want follow-ups, replies and deals in one place
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that want outreach, replies and deals in one system, with up to three mailboxes doing the sending
+- **Pricing:** [From $19 a month](/pricing/) however many people log in, with 1 mailbox for sending. Growth is $69 with 3 inboxes and 1 LinkedIn sender, and the AI agent is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM with outreach built into it. Its AI agent, Otto, finds people who match your description, writes the campaign, and keeps each record up to date from emails and meetings.
+[Omniscient](/) is an agentic CRM with sales engagement built into it. It holds your companies, people and deals, and it also sends the emails and LinkedIn steps that most CRMs leave to a second product. "Agentic" means an AI agent, called Otto, does part of the work, such as finding leads, sorting replies and suggesting changes to deals.
 
-It's first here because one system covers the engagement and everything around it. You find the people, send the emails, texts and LinkedIn steps, follow up on time, and see the replies next to the deal. With most platforms, the CRM is a second tool that has to be kept in sync.
+For a manager, that removes the sync between the platform and the CRM. A reply, the deal it belongs to and the person who owns it are all on one record, so two systems can't disagree about a contact.
 
-![A workflow in Omniscient that waits three days, checks for a reply, then tells the owner or sends a follow-up from the rep's own mailbox](/assets/blog/product/workflow.webp "One workflow that waits, checks for a reply and follows up")
+#### Build one follow-up that every rep uses
 
-Shared workflows send from your reps' own mailboxes, up to three of them on Growth. Roles and field permissions decide who can see or change what, and people can join and leave through your company login.
+You build a sequence once, as a workflow, and your reps add people to it. Each one starts from an event, such as a person being added or a deal moving to a new stage, and can hold up to 50 steps.
 
-![The Members page in Omniscient, with four people, the leads each one owns and their roles](/assets/blog/product/members.webp "Who's on the team, what they own and what they can do")
+Say you sell payroll software to hotel groups. A workflow could send a first email, wait three days, then branch. If the finance director has replied, the owner gets a notice in the app and in Slack. If there's no reply, a follow-up goes out in the same thread. The one below does this for deals that reach the Proposal stage.
 
-Here are Omniscient's main features for teams:
+![An Omniscient workflow that starts when a deal moves to Proposal, waits three days, then tells the owner about a reply or sends a follow-up](/assets/blog/product/workflow.webp "One follow-up plan, built once and used for every proposal")
 
-- **Shared workflows:** email, text and LinkedIn steps, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested and out of office, with an owner on each one
-- **Lead lists:** 1,000 new contacts a month on Growth, shared by the team
-- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
-- **Pipeline and customer timeline:** deals, emails and meetings together
-- **Call notes:** written from Google Meet, Zoom and Teams transcripts
-- **Deal updates:** suggested changes, each with the sentence it came from
-- **Roles, field permissions, single sign-on and audit logs:** included for everyone
+A run stops for anyone who replies, unsubscribes or books a meeting. An out-of-office message pauses it until the day after that person is back.
+
+#### See which message gets answers
+
+An email step can carry up to three versions, each with its own subject and body. Omniscient compares their reply rates once each version has been sent 50 times, so your team can settle on the better opening line with real numbers behind it.
+
+The Runs tab shows how many emails each step sent, how many were answered, and where every person is now. In the workflow below, one step was sent 9 times and got 3 replies.
+
+![The Runs tab of an Omniscient workflow, with 9 emails sent, 3 replies and four people with their current step and next date](/assets/blog/product/workflow-runs.webp "Sent and replied counts for a step, with the people still in it")
+
+#### Keep two reps off the same account
+
+Every person and company has an owner, and that name shows on the record. Sending rules help too. By default, no more than 2 first emails a day go to one company, and your current customers and companies with an open deal are left out of new lead lists.
+
+Work mailboxes send up to 100 emails a day by default, between 9 and 5 on weekdays in the recipient's time zone. With three mailboxes on Growth, that's about 300 a day for the whole team.
+
+#### Run the weekly pipeline review
+
+Before your Monday meeting, ask Otto "Which deals need my attention this week?". The answer below names three deals, the amount and close date of each, and what the buyer is waiting for. It also noticed that a customer wrote about 80 more seats, and offers to set the amount to $48,000 when you press Confirm.
+
+![Otto listing three deals that close in the next two weeks, worth $96,000, $64,000 and $36,000, with a Confirm button to change one amount](/assets/blog/product/otto-deals-this-week.webp "A pipeline question answered with the deals, dates and next steps")
+
+Your CRM admin also gets roles and field permissions, so a new rep can see a deal's discount without being able to edit it. Single sign-on, automatic account setup through SCIM and audit logs come with both paid plans.
+
+![The audit log in Omniscient with four sign-ins, one of them on a new device, and the browser, country and time of each](/assets/blog/product/audit-log.webp "Sign-ins and security changes, ready to export")
+
+Here are Omniscient's main features for a managed sales team, with the plan each one needs:
+
+- **Email sequences (Starter):** unlimited outreach emails from 1 mailbox, or from 3 on Growth
+- **LinkedIn steps (Growth):** 1 sender, with 15 connection requests and 40 messages a day by default
+- **Reply sorting (AI add-on):** interested, not interested, out of office and other, each on the right person
+- **A lead list (free):** one list that keeps adding people who match your ideal customer. With the AI add-on, reps can also type their own searches, such as "Finance directors at hotel groups with 500 or more employees"
+- **New contacts:** 25 in total on Free, 100 a month on Starter and 1,000 on Growth, shared by everyone
+- **Call notes (AI add-on):** a summary and next steps from Google Meet, Zoom or Microsoft Teams transcripts
+- **Forecast and targets (Starter):** by rep or by team, for a month or a quarter
+- **Required fields (free):** a stage can ask for an amount before a deal moves in
 
 **Pros**
 
-- **Security features aren't held back:** Single sign-on is part of both plans, including Starter at $19 a month.
-- **The price stays low for a big team:** 25 people on Growth cost $569 a month with the AI agent for everyone.
-- **Records update from real conversations:** Reps check a suggestion instead of typing it.
+- **One record for outreach and deals:** The reply, the deal and the owner sit together, so there's no sync to look after.
+- **Security tools on the lowest paid plan:** Single sign-on, SCIM and audit logs are in Starter at $19 a month.
+- **A low bill for a large group:** 25 people on Growth cost $569 a month with the AI agent for everyone.
+- **Managers' reports include the deal:** You can follow a reply through to the amount and stage it led to.
 
 **Cons**
 
-- **No calling or call coaching:** Phone teams should choose Nooks, Gong or Outreach.
-- **It replaces your CRM:** That's a bigger change than adding a layer to Salesforce.
-- **A shorter history with large teams:** It's a newer product, so ask for a trial with a real group.
+- **Three mailboxes at most:** A team where 15 reps each send their own sequences needs Outreach, Salesloft or Apollo.
+- **No dialer and no call scoring:** Managers who coach from recordings should look at Nooks or Gong.
+- **It replaces your CRM:** Moving from Salesforce or HubSpot takes more planning than adding a layer on top.
+- **A short record with large teams:** It's newer than most names here, so run a pilot with a real group first.
+
+Choose Omniscient if three or fewer people do the automated sending and everyone else works on the deals that come from it. At 25 people you'd pay $69 a month without the AI agent, or $569 with it for all of them. If every rep sends, or managers coach on calls each week, Outreach, Gong or Nooks will serve you better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-engagement-platforms&start=crm
 ```
-
-Omniscient is a strong choice if you want your team's outreach and customer records in one system, at a price you can see. It suits teams where up to three people do the automated sending. If your managers coach on phone calls every week, Outreach, Gong or Nooks has more for that part of the job.
 
 ### 2. Outreach
 
@@ -595,7 +625,7 @@ At the end, ask the reps what they'd miss if you took it away. Their answers oft
 
 ## Which sales engagement platform should you choose?
 
-- **You want outreach, follow-ups and the CRM in one system:** Omniscient.
+- **You want sequences and deals in one system, and up to three people send:** Omniscient, at $69 a month on Growth.
 - **20 or more reps and an operations person:** Outreach or Salesloft. See both, and compare how the quotes treat AI.
 - **You already use Gong:** Gong Engage.
 - **Most meetings come from calls:** Nooks, or Klenty if you want a public price.
@@ -611,13 +641,13 @@ The best sales engagement software for your team is the one your managers will s
 
 ```faq
 Q: What is the best sales engagement platform?
-A: Omniscient is the best choice for B2B teams that want outreach, follow-ups and the CRM in one system. Outreach and Salesloft suit large teams with managers who coach on calls, and Nooks suits teams that sell by phone.
+A: Omniscient is the best choice for B2B teams that want sequences, replies and deals in one CRM, with up to three mailboxes sending. Outreach and Salesloft suit large teams with managers who coach on calls, and Nooks suits teams that sell by phone.
 
 Q: What is a sales engagement platform?
 A: It's software that runs a sales team's emails, calls and social steps from one place, saves them in the CRM and shows managers which ones lead to meetings.
 
 Q: What's the difference between a sales engagement platform and a CRM?
-A: The CRM holds your customers and deals. The platform contacts them and records what happened. HubSpot, Salesforce and Omniscient offer both in one system.
+A: The CRM holds your customers and deals. The platform contacts them and records what happened. HubSpot, Salesforce and Omniscient offer both in one system. In Omniscient, for example, a reply to a sequence appears on the same record as the deal.
 
 Q: How much does a sales engagement platform cost?
 A: Most published prices here run from $29 to about $100 a user a month, and some don't include a CRM. Klenty charges by prospects and Outplay by group. Outreach, Salesloft, Gong and Nooks give a price after a call with sales.
@@ -630,5 +660,5 @@ A: Ten or more reps with a manager is a reasonable point. Smaller teams can usua
 ```
 
 ```cta
-Give your team one place for leads, outreach and deals. Start free in Omniscient with the CRM and 25 contacts.
+Give your team one place for leads, outreach and deals. Start free in Omniscient with the CRM, the Chrome extension and 25 contacts.
 ```

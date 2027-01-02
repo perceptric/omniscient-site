@@ -125,47 +125,69 @@ Anymail Finder makes sense when a bounce would really hurt, for example when you
 
 ### 3. Omniscient
 
-- **Best for:** B2B teams that want to go from "who should we talk to?" to a tracked conversation
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that start with a type of buyer, and want to email the people they find from the same tool
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 100 verified contacts a month. Growth is $69 with 1,000. One lead list for your ideal customer is included, and the AI agent, which builds more lists from a sentence, is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM, which means a customer database with an AI agent inside that does some of the work. Finding emails is the first part of what it does. You describe the buyer you want, and Otto, its AI agent, [searches 808 million professionals](/product/find-leads/) and returns people who match, with their companies and work emails.
+[Omniscient](/product/find-leads/) is an agentic CRM, which means a customer database with an AI agent inside that does some of the work. Finding email addresses is the first step. The same tool then sends the emails, sorts the replies and keeps each person's history.
 
-![Otto in Omniscient answering a request for heads of operations at Midwest logistics companies, with 48 leads found and a button to save six](/assets/blog/product/otto-find-leads.webp "Describe the people you need, then choose who to save")
+There are three ways to find an address, depending on what you already know.
 
-You choose who to save, and each email gets a grade from A to F so you can see how safe it is to send to. If an address is missing or can't be verified, you still keep the person and it doesn't count toward your monthly contacts.
+#### You know the type of buyer
 
-The [Chrome extension](/product/chrome-extension/) covers the times when you already have a company in mind. Open its website, pick a department, and you'll see people who work there, their emails and the company's address pattern:
+Every plan, free included, has one lead list that follows your ideal customer. You describe who buys from you by job title, industry, company size and place. People who fit keep arriving with verified work emails until the plan's contacts are used, and you save the ones you want.
 
-![The Omniscient side panel beside a company website, showing four people in sales, their work emails and the company's email pattern](/assets/blog/product/extension-find-people.webp "People at a company, beside its own website")
+With the AI add-on, you can search for anyone else in a sentence. Say you sell scheduling software. You type "Operations managers at 50 to 200 person clinics in Texas", and the agent, Otto, searches 808 million professionals by job title, seniority, industry, company size and place. You choose how many you want, from 25 to 500. It shows 8 people first, so you can mark each one Good fit or Not a fit before the rest are found.
 
-After that, the same tool writes to them and saves what they say. Emails go out from your own mailbox, follow-ups stop when someone answers, and every reply is kept on that person's record.
+![Otto answering a request for heads of operations at logistics companies, with 48 people found and a button to save the six it lists](/assets/blog/product/otto-find-leads.webp "A description of the buyer becomes a list of named people")
 
-Here are Omniscient's main features:
+Your own customers, companies with an open deal and people on your Do not contact list are left out, so you don't pay to find someone you already know.
 
-- **Lead lists from a sentence:** with filters for job title, industry, company size, revenue and location
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
+#### You know the company
+
+Open the company's website with the [Chrome extension](/product/chrome-extension/) on, choose a department such as Sales or Finance, and press Search people. In the example below, a robotics company's sales team has four people, each with a work email. The panel also shows the pattern the company uses, {first}@ followed by its domain. That helps when you hear a name that isn't listed.
+
+![A robotics company's website beside the Omniscient panel, with Sales chosen, an email pattern and four people with work emails](/assets/blog/product/extension-find-people.webp "Four people in sales, one already saved")
+
+#### You know the person
+
+Open their LinkedIn or Sales Navigator profile and press Save to Omniscient. It records their name, title and company, and looks up the work email a moment later. From a search page, you can save up to 10 people per click.
+
+![A saved LinkedIn profile next to the Omniscient panel, with a work email, company, job title and location filled in](/assets/blog/product/extension-filled-in.webp "The work email is added after you save the profile")
+
+#### What counts as a found email
+
+Each address gets a grade, A, B, D or F, that tells you how safe it is to send to. Only people with a verified work email count toward your monthly contacts. If one is missing or can't be verified, you still keep the person's name, title and company at no cost.
+
+Once you have a list, add it to a workflow. The emails go out from your own mailbox on weekdays, and follow-ups stop for anyone who replies.
+
+Here are Omniscient's main features for finding and using emails:
+
+- **Verified contacts:** 25 in total on the free plan, 100 a month on Starter and 1,000 a month on Growth, shared by the team
+- **More contacts (Starter):** $30 a month for another 1,000, and unused ones carry over
 - **Mobile numbers:** each one uses 10 contacts
-- **Chrome extension:** for LinkedIn, Gmail and company websites
-- **Email outreach:** unlimited emails from 1 inbox on Starter or 3 on Growth, with follow-ups and up to three versions of a message
-- **CRM:** contacts, a pipeline board, and email and calendar sync with Gmail or Outlook
-- **Connections:** an API, about 100 apps, and access from Claude or ChatGPT
-
-The CRM, the lead lists and the Chrome extension are on both plans. Otto is part of the AI add-on.
+- **One lead list for your ideal customer (free):** new people who fit, without typing a search
+- **Lists from a sentence (AI add-on):** as many as you like, saved by name, each growing to 10,000 people
+- **Agents that keep looking (AI add-on):** 2 more agents for other kinds of buyers, with 10 to 100 new matches a day
+- **Hiring searches (Growth):** companies with an open job in a role you choose, with a link to the post
+- **Email outreach (Starter):** unlimited emails from 1 inbox, or 3 on Growth, and up to three versions of a message
+- **CSV import and export (free):** bring in up to 5,000 rows a file, or export a list for another tool
+- **CRM (free):** people, companies and a deal pipeline, with the emails you exchange on each record from Starter
 
 **Pros**
 
-- **The next steps are in the same tool:** You don't have to export a list, load it somewhere else and match the replies later.
-- **Unused contacts stay with you:** A slow month doesn't waste what you've paid for.
 - **You can start without names:** A clear description of your buyer is enough.
+- **Unused contacts stay with you:** A slow month doesn't waste what you've paid for.
+- **Duplicates are avoided:** The extension marks people you already have, and the search skips current customers.
+- **The next steps are in the same tool:** You don't have to export a list, load it somewhere else and match the replies later.
 
 **Cons**
 
 - **Starter has few contacts:** You get 100 a month, and 1,000 more adds $30. That comes to $49, the same as Hunter's Starter plan.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
-- **No phone dialer:** You can get mobile numbers, but you'd call from another tool.
-- **A newer product:** It has a shorter track record than Hunter or Apollo, so try it on real work first.
+- **One list without the AI add-on:** Searching for several different kinds of buyers needs Otto, at $20 a month for each person who uses it.
+- **Made for searching more than matching:** If you already have a spreadsheet of names and only need the addresses, one of the dedicated finders here is a better fit.
+- **Strongest in the United States:** For other countries, check a list of 25 before you rely on it.
 
-Omniscient fits a team that would otherwise buy an email finder, a sending tool and a CRM. If you have a CRM you like and only want addresses, Hunter or Anymail Finder is simpler to run beside it.
+Omniscient fits a team that would otherwise buy an email finder, a sending tool and a CRM. Two people pay $109 a month on Growth with the AI agent for both, with 1,000 contacts to share. If you have a CRM you like and only want addresses, Hunter or Anymail Finder is simpler to run beside it.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-email-finder-tools&start=crm
@@ -548,8 +570,8 @@ When you start sending, go slowly. Begin with a small group, watch the bounces f
 ## Which email finder should you choose?
 
 - **You have names and need addresses:** Hunter, with Anymail Finder as the pick if you want to skip uncertain results. Voila Norbert is a simple option for a few lookups.
-- **You don't have names yet:** Apollo or Prospeo for filters, or Omniscient if you'd like to describe your buyer in a sentence.
-- **You want to send campaigns from the same place:** Snov.io for email on a shared plan, or Omniscient if you also need a CRM that saves every conversation.
+- **You don't have names yet:** Apollo or Prospeo for filters, or Omniscient if you'd like a list that keeps filling with people who match your ideal customer.
+- **You want to send campaigns from the same place:** Snov.io for email on a shared plan, or Omniscient if you also need a CRM with a deal pipeline, where each reply is filed on the person's record.
 - **You work in Google Sheets or Excel:** Tomba.
 - **You find people on LinkedIn:** Skrapp for one or two people, or GetProspect for a larger team.
 - **Your current finder misses too many:** FullEnrich.
@@ -563,7 +585,7 @@ You may also like [how to define your ideal customer profile](/blog/ideal-custom
 
 ```faq
 Q: What is the best email finder?
-A: Hunter is a good first choice for most small teams, because it has a free plan, shows where each address came from and doesn't charge per person. Apollo is better for building a list from scratch, and Omniscient suits teams that want outreach and a CRM in the same tool.
+A: Hunter is a good first choice for most small teams, because it has a free plan, shows where each address came from and doesn't charge per person. Apollo is better for building a list from scratch, and Omniscient suits teams that want to email the people they find from their own mailbox and track the deals in a CRM.
 Q: Are there free email finder tools?
 A: Yes. Prospeo gives you 100 credits a month, Hunter, Snov.io, Skrapp and GetProspect give 50, Lusha gives 40, and Tomba gives 25 searches. Apollo's free plan has 900 credits a year.
 Q: What is an AI email finder?
@@ -573,5 +595,5 @@ A: It depends on where you and the other person are, and on how you use the addr
 ```
 
 ```cta
-Find the right people, write to them and keep every reply in one place. Start free in Omniscient with the CRM and 25 contacts.
+Describe your ideal customer and get names with verified work emails. Start free in Omniscient with the CRM and 25 contacts.
 ```

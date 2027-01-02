@@ -217,9 +217,17 @@ Your investment documents may also require certain reports, so check them, becau
 
 Step 2 tends to take the longest, because the month's events are spread across several tools. It helps to keep a note open all month and add a line whenever something happens. By the fifth, most of the update will be written.
 
-If much of your update is about customers, your CRM can supply the facts. **[Omniscient](/for/founders/)** is an agentic CRM where you can ask [in plain words](/product/ask-ai/) which deals moved this month, who's gone quiet or why a customer said no. The answers come with the emails and calls behind them, so you can check each one before you share it. Plans start at $19 a month for the whole team, and the AI agent that answers is $20 a month for each person who uses it.
+If much of your update is about customers, your CRM can supply the facts. **[Omniscient](/for/founders/)** is an agentic CRM that keeps the emails, meetings and amounts on each deal, and you can question it [in plain words](/product/ask-ai/). For the November update above, three questions would cover step 2:
 
-![Asking about this week's deals in Omniscient](/assets/blog/product/otto-deals-this-week.webp "Asking Omniscient which deals moved, for step 2 of the routine")
+- "Which deals did we win in November, with the amount and where each one came from?" gives you the 7 new customers and the recommendation behind the clinic group.
+- "Why did we lose customers and deals in November? Quote them." gives you the sentences behind the losses, so the update can name the real reason.
+- "Which open deals are waiting on something from us?" gives you the plan for next month, and sometimes an ask for your investors.
+
+Each answer comes with the email or call it was taken from, so you can check it before you share it. In the answer below, a similar question returns three deals with the amount, the stage, the close date and what each customer is waiting for:
+
+![Otto in Omniscient answering Which deals need my attention this week with three deals, their amounts and close dates, and what each customer is waiting for](/assets/blog/product/otto-deals-this-week.webp "Amounts, dates and open points for three deals, from one question")
+
+If you'd rather count by hand, open the Opportunities table, filter it to Won with a close date in November, and export it to Excel. That part is on the free plan. Asking questions takes Starter, at $19 a month for the whole team, plus the AI add-on at $20 a month for each person who uses it, so a founder working alone would pay $39.
 
 It doesn't know your cash, burn or runway, so those still come from your accounts. If you only have a few customers, your calendar and a running note are enough for this step.
 

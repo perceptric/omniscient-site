@@ -59,7 +59,7 @@ Here's the full list, with what a team of five would pay each month:
 Tool | Domain | Best for | Handy for real estate | Price for 5 people
 Follow Up Boss | followupboss.com | Leads from several websites | Shares new leads between agents | [$290/month](https://www.followupboss.com/pricing)
 HubSpot | hubspot.com | Agents with their own website | Forms and booking links | [$100/month](https://www.hubspot.com/products/sales)
-Omniscient | tryomniscient.com | Commercial property and investors | Emails and WhatsApp in one place | [$169/month](/pricing/)
+Omniscient | tryomniscient.com | Commercial property and investors | Listings, emails and WhatsApp together | [$169/month](/pricing/)
 Pipedrive | pipedrive.com | Teams with lots of showings | A map of contacts near you | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Wise Agent | wiseagent.com | Small home sales teams | Closing checklists | [$42/month with a shared login](https://www.wiseagent.com/pricing)
 Close | close.com | Calling new leads right away | Calls and texts built in | [$175/month plus calls](https://www.close.com/pricing)
@@ -141,54 +141,82 @@ HubSpot is the best place to start if you work alone or with one partner. Five p
 ### 3. Omniscient
 
 - **Best for:** Commercial property, investors, and agencies that rely on referrals
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [$19 a month on Starter](/pricing/) for the whole office, with 1 inbox connected. Growth is $69 with 3 inboxes and 1,000 new contacts, and the AI agent is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM for B2B teams, and in real estate it suits commercial work best. You might handle ten deals a year there, each involving a landlord, a tenant and their lawyers, with conversations spread over many months.
+[Omniscient](/) is an agentic CRM for teams that sell to other businesses, with a ready setup for real estate. It keeps every email, meeting, [WhatsApp chat](/product/whatsapp/) and note on the client they belong to, and its AI agent, Otto, finds new business contacts and prepares your meetings.
 
-It keeps those conversations on one record. Emails and meetings are saved to the right person and company, and so are chats from your [WhatsApp Business number](/product/whatsapp/). When a warehouse becomes available in June, you can look up who told you in February that they need a loading dock.
+It suits slow, high-value work best. A warehouse lease can involve a landlord, a tenant and two lawyers over eight months, and all of those conversations have to stay connected.
 
-![A company record in Omniscient with people, past messages and open deals](/assets/blog/product/company-record.webp "What they need, when they need it, and the words they used")
+#### Separate pipelines for buyers and listings
 
-It can also help you find buyers and tenants. You could ask for the heads of operations at food companies in your area with more than 200 people, and get a list with work emails.
+Open Settings, then General, press "Set up an industry" and choose Real estate. You get two pipelines:
 
-When you come across an investor on LinkedIn, the Chrome extension saves them and fills in their details:
+- **Buyers:** New lead, Contacted, Showing, Offer, Under contract, Closed
+- **Listings:** Appointment, Listing signed, Active, Under contract, Sold
 
-![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "Saved from LinkedIn, with their work email and job title")
+Clients get fields for Budget, Areas, Move by and Pre-approved. Properties have their own records, and a deal has a Commission field. Three saved views are included as well: "Closings in the next 30 days", "Ready buyers" and "Active listings".
 
-Here are Omniscient's main features:
+![The Industry section of Omniscient's settings, with a Set up an industry button and switches for what shows in the sidebar](/assets/blog/product/industry-setup.webp "The real estate setup is added from this page")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+One client can have several deals. Say a retailer is leaving a 4,000 square foot shop and looking for a bigger one. That's a card on the Listings board and another on the Buyers board, both linked to the same company.
+
+#### Match a new space to an old conversation
+
+A tenant might tell you in February, "We can't look at anything without a loading dock." With the AI add-on, that line can appear as a fact on the company's record, with the date. When a warehouse comes up in June, you can ask Otto, "Which clients need a loading dock and want to move this year?" The answer names the clients and links to what they said.
+
+You can also add a field such as Loading dock or Minimum ceiling height, then filter your clients by it. That part works on the free plan.
+
+![A company record in Omniscient with a brief, quoted facts, the people there and an open deal](/assets/blog/product/company-record.webp "What they need, when they need it, and the words they used")
+
+#### Keep WhatsApp chats beside the emails
+
+Tenants and buyers often send a quick message when they're outside a building. From Starter, you can sign in with Meta and connect one WhatsApp Business number for the whole office. Each chat shows on the right client, matched by phone number, next to their emails and meetings.
+
+Say a client writes, "Is the unit on Alder Street still available?" Any agent can open the record, see the last showing and reply from there. A number you don't have yet becomes a new person. Once 24 hours have passed since the client's last message, WhatsApp asks for an approved template, which you pick in the same place.
+
+#### Find tenants and investors
+
+Describe who would use the space: "Heads of operations at food distributors within Ohio with 200 to 2,000 employees." Otto searches 808 million professionals and returns people with verified work emails. Separate searches for each property need the AI add-on. Every plan has one list that follows a single tenant profile, which suits an office that fills the same kind of space each time. On Growth, you can also look for companies whose job posts point to new offices or new markets, since a company opening a site usually needs space.
+
+When you come across an investor on LinkedIn, the Chrome extension saves them with their title, company and location. It then looks up their work email and company website.
+
+![A saved person in the Omniscient side panel with their work email, job title, company and location filled in](/assets/blog/product/extension-filled-in.webp "Saved from LinkedIn, with the work email and job title added")
+
+#### Answer website inquiries and share them out
+
+A form on a property page can ask for a name, company, email and size needed. Each submission creates the client and goes to one agent, either in turn or to whoever has the fewest open deals. That agent gets an email with the person's name and the form they used.
+
+![Lead assignment in Omniscient set to take turns between three people, with a website form and a webhook below it](/assets/blog/product/lead-capture.webp "New inquiries take turns between the agents you pick")
+
+Here are Omniscient's main features for real estate, with the plan each one needs:
+
+- **Real estate setup (free):** buyer and listing pipelines, property records and the three views
+- **Custom fields and record types (free):** add Units, Leases or Landlords and link them to a client
+- **Board, table, calendar and list views (free):** put closings on a calendar and active listings on a board
+- **Gmail and Outlook sync (Starter):** up to a year of past emails and meetings
+- **WhatsApp Business (Starter):** one shared number, with each chat on the client's record
+- **Website forms with assignment (Starter):** shared out in turn or by workload
+- **Email follow-ups (Starter):** a series from your own address that stops when the client replies
+- **Tenant finding (free):** one list for one tenant profile, with 25 contacts on Free, 100 a month on Starter or 1,000 on Growth
+- **Meeting briefs and Ask Otto (AI add-on):** what was said, what's open and what to ask next
+- **Chrome extension (free):** save people from LinkedIn and read a client's history beside Gmail
 
 **Pros**
 
-- **One history per person:** Emails, meetings and WhatsApp chats are kept together.
-- **Your own record types:** You can add properties or units.
-- **Finds commercial buyers:** Lead search comes with both plans.
+- **Buyers and listings have their own stages:** You don't have to bend one sales pipeline to cover both.
+- **Requirements are easy to find again:** A need mentioned in February can be searched in June.
+- **Finds commercial tenants:** You can search for decision makers by industry, size and place, which most CRMs for agents don't do.
+- **One price for the office:** Assistants and part-time agents can log in on a paid plan at no extra cost.
 
 **Cons**
 
-- **Not made for home sales:** It doesn't list homes or help you run open houses.
-- **No phone dialer:** If you respond to leads by calling, Close is a better fit.
-- **AI answers cost extra:** Questions to Otto and call notes need the add-on, at $20 a month for each person who uses it. For a simple contact list, Less Annoying CRM is $75 plus tax for five people.
-- **Shorter track record:** It's newer than most CRMs on this list.
+- **WhatsApp needs a business number:** An agent's personal number can't be connected, so the office has to share one.
+- **No MLS or portal connection:** It doesn't pull in listings or leads from Zillow. Top Producer and Follow Up Boss are made for that.
+- **No phone dialer:** If you answer leads by calling, Close is a better fit.
+- **Weak for finding home buyers:** Its lead search covers people by job and company, so it won't find families who want to move.
+- **Three inboxes at most:** In an office of five agents, two would have to log their client emails by hand.
 
-Omniscient suits teams with a small number of large, slow deals. Five people pay $169 a month on Growth with the AI agent for everyone. If you sell family homes and most of your leads come from portals, a tool made for agents, such as Follow Up Boss, will serve you much better.
+Omniscient suits teams with a small number of large, slow deals. Five people pay $69 a month on Growth, or $169 with the AI agent for everyone. If you sell family homes and most leads come from portals, choose Follow Up Boss. If you're a solo agent who mainly needs a reminder list, Less Annoying CRM is simpler and costs $15 a month plus tax.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-real-estate&start=crm
@@ -536,9 +564,9 @@ A message to a past client could look like this:
 
 It takes about a minute to write, and the last line shows that you remember them. You can only add a detail like that if it's in your notes, so record one personal thing about each client while it's fresh.
 
-Some CRMs remind you every day. Less Annoying CRM sends its email, and Omniscient has a morning digest with your meetings and the emails you still need to answer:
+Some CRMs remind you every day. Less Annoying CRM sends its email. Omniscient sends a digest each weekday morning with your meetings, the emails you still need to answer and the deals that need attention. For a client you want to contact next spring, add a date field such as Next check-in, and a saved view of this month's dates becomes your call list:
 
-![Omniscient's morning digest with people to contact today](/assets/blog/product/morning-digest.webp "Today's meetings and the emails waiting for an answer")
+![Omniscient's morning digest, with two meetings today, three emails to answer and two deals that need attention](/assets/blog/product/morning-digest.webp "Today's meetings and the emails waiting for an answer")
 
 ## What to say to a new lead in the first five minutes
 
@@ -560,7 +588,7 @@ The third answer saves the most time, because it lets you skip showings that wer
 
 If most of your leads come from portals, choose Follow Up Boss. Wise Agent is a cheaper choice for a small home sales team, and Top Producer is the one to try if you need MLS data in your CRM. For a small team with its own website, HubSpot is a good first step because it's free for two. Teams that are always at showings should look at Pipedrive, and agents who depend on repeat business will get a lot from Less Annoying CRM.
 
-For commercial property and investors, give [Omniscient](/) a try.
+For commercial property and investors, give [Omniscient](/) a try. Its free plan includes the real estate setup, so you can add one current listing and two tenants and see how it handles them.
 
 Whichever you choose, start by adding the last 20 clients you helped, with one personal detail and one reminder each. It's an hour well spent, and those clients will be glad to hear from you.
 
@@ -582,5 +610,5 @@ A: Two or three times a year is plenty, as long as it's useful. The sale price o
 ```
 
 ```cta
-Remember what every buyer told you, years later. Start free in Omniscient with the CRM and 25 contacts.
+Keep buyers and listings on their own boards. Start free in Omniscient with the real estate setup and 25 contacts.
 ```

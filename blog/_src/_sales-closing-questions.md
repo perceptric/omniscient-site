@@ -201,9 +201,17 @@ If you feel you need a special technique to close, check for a gap earlier in th
 
 Write down what buyers tell you near the end in their own words. Karim's concern about Saturday deliveries belongs in the agreement email and in the notes for whoever looks after his account next.
 
-If you hold your calls on Zoom, Google Meet or Teams, [Omniscient](/product/calls-email-intelligence/) can keep that record for you. It's an agentic CRM that saves the notes and key quotes on the deal, suggests the next step and drafts a follow-up email in your tone for you to check and send. Later, you can ask "what did Karim say about Saturdays?" and get the quote with its date. These features are part of its [AI add-on](/pricing/), at $20 a month for each person who uses it. It has no phone dialer, so if you close mostly by phone, a CRM with calling built in may suit you better.
+If you hold your calls on Zoom, Google Meet or Teams, [Omniscient](/product/calls-email-intelligence/) can keep that record for you. It's an agentic CRM with an AI agent, Otto, that reads the call's transcript. After the conversation with Karim, three things would be ready on the deal:
 
-![Asking Omniscient what a customer agreed to on the last call, with the answer and a suggested next step to confirm](/assets/blog/product/otto-what-they-agreed.webp "Asking Omniscient what a customer agreed to on the last call")
+- **The notes:** a short summary, the Saturday worry and the spare set for twenty rooms under what you learned, and the next steps for both sides.
+- **The deal changes:** a suggested next step, "Ingrid to sign by Thursday", next to Karim's sentence about her. You press the check mark to save it.
+- **The email:** ask Otto to "draft the email to Karim with what we agreed". You check the 60 rooms and the May 7 start, edit the wording and send it.
+
+Months later, whoever looks after the account can ask, "What did Karim say about Saturdays?" The answer comes with the call it was taken from. A question about what was agreed works the same way, and Otto can offer to save the open point as the next step:
+
+![Otto in Omniscient listing what Brightline agreed to on the last call, what is still missing before the CFO signs, and a next step to confirm](/assets/blog/product/otto-what-they-agreed.webp "What the customer agreed to, what is still open, and a next step to confirm")
+
+These features are part of the [AI add-on](/pricing/), at $20 a month for each person who uses it, on top of a plan from $19 for the whole team. Omniscient has no phone dialer, so if you close mostly by phone, a CRM with calling built in may suit you better.
 
 ## Conclusion
 

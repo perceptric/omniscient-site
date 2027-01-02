@@ -134,29 +134,48 @@ Attio suits teams that want basic company facts filled in with no setup.
 
 ### Omniscient
 
-**[Omniscient](/)** is an agentic CRM for the whole sales motion, and it covers two of the three sources: company and contact data, and your own conversations. When you save a company, its industry, size and location fill in. When you save a person, it looks for a work email and grades it from A to F. Every value shows its source, and you can undo a fill.
+**[Omniscient](/)** is an agentic CRM for B2B sales teams. It combines a contact database, outreach and a CRM, so it can use all three sources from this guide. Its database supplies job titles and work emails. Its AI agent, Otto, reads the company's website and your own emails and calls.
 
-It also fills [fields you create yourself](/product/data-model/) from your emails and calls. It suggests a value and shows the sentence it came from, which is how the uniform company would capture a contract end date.
+#### Filling a field from what the customer said
 
-![A company record in Omniscient with a short brief and the facts from its emails, each with the sentence it came from](/assets/blog/product/company-record.webp "A company record, with the email behind each fact")
+First you [create the field](/product/data-model/) on Companies: open Data model in Settings, choose Companies and press New field. The uniform company would add "People in uniform" as a number, "Current supplier" as text and "Contract ends" as a date.
 
-You can also enrich people as you find them with the Chrome extension. Save someone from LinkedIn, and their title, company and work email are filled in on the record.
+![The Companies object in Omniscient with a New field button and a list of fields such as Health, ARR and Plan, each with its data type](/assets/blog/product/data-model.webp "Your own fields sit next to the standard ones, each with its type")
 
-![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "A contact saved from LinkedIn, with work email and job details added")
+Then set how Otto may use each field: Off, Suggest, or Fill when empty. "Suggest" suits "Contract ends", because it decides when you call. "Fill when empty" suits Industry, and it follows the first rule in this guide, since anything a teammate typed stays as it is.
 
-Here are Omniscient's main features:
+Say the bakery's owner tells you on a call, "About 60 of our people wear one, and we're tied in until October." With Suggest on, both answers appear under their fields, with a check mark to save and an X to dismiss. The same happens when a customer grows. Here the record says 420 employees, and a newer source says 450:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API and about 100 apps:** use your CRM from Claude, ChatGPT or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+![A suggested value of 450 under the Employees field, which holds 420, with a check mark and an X beside it in Omniscient](/assets/blog/product/field-suggestion.webp "The old value stays until you press the check mark")
 
-Omniscient fits a B2B team that wants its records filled from customer conversations and its pipeline in the same place. If you need twenty data providers or custom research on fifty thousand companies, a dedicated enrichment tool is the better choice.
+#### Checking where a value came from
+
+Otto also keeps a short brief on each company, with facts such as a next step, a date or a requirement. Each fact shows the customer's own sentence and how long ago they said it. That covers the second rule, storing the source, for the details that come from your conversations.
+
+![A company record in Omniscient with a short brief and three facts from its emails, each with the sentence it came from](/assets/blog/product/company-record.webp "A next step, a date and an open question, with the email sentence under each")
+
+#### Filling in a person's title and work email
+
+Save someone from LinkedIn with the Chrome extension, and Omniscient looks up their current title, company, website and work email. Every email gets a grade of A, B, D or F for how safe it is to send to. Anything you typed stays.
+
+![A saved person in the Omniscient side panel with a work email, job title, location and start date filled in](/assets/blog/product/extension-filled-in.webp "A contact saved from LinkedIn, with work email and job details added")
+
+Saved people are then checked every month, so you can see when a buyer changes company or title before you email an old address.
+
+Here are Omniscient's main features for enrichment:
+
+- **Work email and title lookup (free):** 25 contacts in total on Free, 100 a month on Starter and 1,000 a month on Growth
+- **Email grades (free):** a letter for each address, so you can leave the risky ones out of a campaign
+- **Custom fields (free):** text, number, date, select, formula and more, on companies, people and deals
+- **Field history (free):** who changed a field and when
+- **Duplicate merging (free):** one record with both histories, although a merge can't be undone
+- **Fields Otto fills (AI add-on):** from emails, calls and the company's site, with a setting for each field
+- **Clean up data skill (AI add-on):** asks Otto to find gaps and messy values in a set of records
+- **Hiring signals (Growth):** open jobs on employers' own job boards, linked to the job post
+
+The setup above runs on Starter, at [$19 a month for the whole team](/pricing/), plus $20 a month for each person who uses Otto. Two people would pay $59. Calls need a transcript from Google Meet, Zoom or Teams, or a recording you upload, because Omniscient doesn't record them or make phone calls.
+
+Omniscient fits a B2B team that wants fields filled from its own conversations, in the same place as its pipeline. Its contact data is strongest in the United States, so check a few records first if you sell elsewhere. If you need twenty data providers or custom research on fifty thousand companies, a dedicated enrichment tool is the better choice.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=ai-crm-enrichment&start=crm

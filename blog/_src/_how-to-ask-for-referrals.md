@@ -155,11 +155,17 @@ The number you control most directly is the first one, how many customers you as
 
 A small weekly routine is usually easier to keep up than a once-a-year campaign, and it lets you reach each customer while their good news is recent. Keep a list of positive moments. When a customer says something encouraging, write down who said it, what they said and the date. Every Friday, choose two people from the list and ask.
 
-Your CRM can help you keep that list. In [Omniscient](/product/ask-ai/), an agentic CRM, you can ask "which customers said something positive this month?" and get names with the quote and the date. You can then open your email with the customer's own words. When their contact replies, note who introduced them on the record, so you can see over time where your referrals come from.
+Your CRM can help you keep that list. [Omniscient](/product/ask-ai/) is an agentic CRM for B2B teams that reads your emails and call notes, so you can search them for good news. Every Friday, you could ask its AI agent, Otto, "Which customers said something positive this month?" The answer names each customer with what they said and where they said it. For the bookkeeping firm, Dr. Osei's "first free weekend in months" would be on it.
 
-![Facts in Omniscient with the customer's quote and the date](/assets/blog/product/facts-with-quotes.webp "Facts on a customer record in Omniscient, each with the quote and date behind it")
+From there, you can ask for a draft: "Write to Dr. Osei, quote her line about the free weekend, and ask for one independent vet with two to five staff." You edit it and send it from your own address.
 
-Omniscient starts at $19 a month for the whole team, and asking questions like that one is part of the AI agent, at $20 a month for each person who uses it. If you have a few dozen customers and one person who talks to all of them, a spreadsheet with three columns will do the job well.
+![Three facts on a customer record in Omniscient, each with the exact sentence the customer wrote and how long ago](/assets/blog/product/facts-with-quotes.webp "Facts keep the customer sentence, which is what you need for a personal request")
+
+When the new vet replies, record who introduced them. Add a field to People called "Referred by", choose the person type, and link it to Dr. Osei. After a few months, you can filter for everyone with a value there and see which customers send you the most introductions. It also tells you who to thank when a referral becomes a client.
+
+![The Fields page for Companies in Omniscient, listing each field with its data type and a New field button](/assets/blog/product/company-fields.webp "Fields like Referred by are added on this page")
+
+Omniscient starts at $19 a month for the whole team, and questions and drafts are part of the AI add-on, at $20 a month for each person who uses it. If you have a few dozen customers and one person who talks to all of them, a spreadsheet with three columns will do the job well.
 
 ## Mistakes to avoid
 

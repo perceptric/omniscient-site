@@ -41,7 +41,7 @@ Stay if your clients log in and read their own results, and your campaigns use i
 
 LinkedIn [doesn't permit](https://www.linkedin.com/help/linkedin/answer/a1341387) unauthorized tools that automate activity on its site, and it may restrict accounts that use them. This covers Expandi, the tools below and the LinkedIn steps that Omniscient sends automatically. Settings such as daily limits can lower the risk, and they can't remove it.
 
-For an agency, the account at risk belongs to someone else. It may hold ten years of a client's contacts. So explain this before you start, in plain words, and let the client decide. Some will say yes. Others will prefer that you prepare each message and they press send. Omniscient has a to-do list for exactly that, and email campaigns don't involve their LinkedIn account at all.
+For an agency, the account at risk belongs to someone else. It may hold ten years of a client's contacts. So explain this before you start, in plain words, and let the client decide. Some will say yes. Others will prefer that you prepare each message and they press send. In Omniscient, you'd set those steps to By hand, and each message waits in a To do list with its text ready. Email campaigns don't involve their LinkedIn account at all.
 
 ## What to look for when you manage several accounts
 
@@ -66,13 +66,13 @@ The numbers need a little explaining, because the tools count differently:
 - **Linked Helper** is $29.90 for each account with cloud storage, less 10% for buying at least ten. You also need computers that stay on.
 - **GetSales** is $499 for the Agency plan plus $29 for each account.
 - **Skylead's** price is a promotion for your first year.
-- **Email** is part of the price on Omniscient, La Growth Machine, Expandi, Skylead, Closely and Meet Alfred. HeyReach, GetSales and SalesRobot charge for it separately.
+- **Email** is part of the price on Omniscient (from 3 inboxes at most), La Growth Machine, Expandi, Skylead, Closely and Meet Alfred. HeyReach, GetSales and SalesRobot charge for it separately.
 
 ## The 11 best Expandi alternatives
 
 ```tools
 Tool | Domain | What it is | Twelve accounts a month | Best for
-Omniscient | tryomniscient.com | An agentic CRM with LinkedIn, email and text outreach | [$619](/pricing/) | Outreach, replies and deals together
+Omniscient | tryomniscient.com | A CRM with LinkedIn and email outreach | [$619](/pricing/) | LinkedIn campaigns plus your own deals
 HeyReach | heyreach.io | LinkedIn automation across many accounts | [$708](https://www.heyreach.io/pricing) | Agencies that focus on LinkedIn
 GetSales | getsales.io | LinkedIn and email platform for agencies | [$847](https://getsales.io/pricing) | Clients who sign in under your brand
 Closely | closelyhq.com | LinkedIn and email with client logins | [$999, or $329 for ten](https://closelyhq.com/pricing) | Your own branding at a small size
@@ -87,45 +87,66 @@ SalesRobot | salesrobot.co | LinkedIn and cold email automation | [$1,188](https
 
 ### 1. Omniscient
 
-- **Best for:** Agencies and sales teams that want to find buyers, contact them and manage the deals in one place
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Agencies that run the outreach themselves, and in-house teams with a few LinkedIn accounts
+- **Pricing:** Growth is [$69 a month](/pricing/) for your whole team, with 1 LinkedIn sender and 3 inboxes. Each extra LinkedIn sender is $50 a month, and the AI agent is $20 for each person who uses it
 
-[Omniscient](/) is an agentic CRM that finds leads, runs email, text and LinkedIn outreach, and keeps the replies and deals together. An AI agent called Otto searches for people and helps you write to them.
+[Omniscient](/) is an agentic CRM with LinkedIn and email outreach inside. An AI agent called Otto searches for people and helps write the emails, and the people you contact, their replies and the deals are saved on the same records.
 
-Think about what your team does for one client in a week. Someone builds a list, someone writes a sequence, someone checks the replies, and someone updates a spreadsheet so the client knows what happened. Omniscient does the list, the sending and the sorting. Because it's a CRM, the update is already there when you need it.
+For an agency, that covers two jobs. You can run campaigns for clients from it, and you can track your own pitches and retainers in it. It's less suited to clients who want to log in themselves, which is covered under the cons.
 
-For the IT support client, you'd ask Otto for "operations managers at accounting firms in Texas with 20 to 200 staff". You save the ones who fit to a list with the client's name on it, then add them to [a workflow](/product/outreach/) with a connection request, an email and a second email. As soon as someone replies, their follow-ups stop, and the reply is sorted as interested, not interested or out of office.
+#### One list and one workflow for each client
 
-![An Omniscient workflow that waits three days after a deal moves to Proposal, then checks for a reply. If there's a reply it tells the owner, and if not it sends an email in the same thread](/assets/blog/product/workflow.webp "This workflow follows up on a proposal, and stops if the buyer has answered")
+Take one of the twelve IT support clients. You'd ask Otto for "Operations managers at accounting firms in Texas with 20 to 200 employees", check 8 people, and save the full list under the client's name. Then you'd add that list to [a workflow](/product/outreach/): a connection request, a three-day wait, and a message to the people who accept.
 
-It also looks after your own agency. [Omniscient for agencies](/for/agencies/) tracks new business from first call to signed, and keeps each client's emails, meetings and notes on one page. After a client call, it drafts the recap for you to check and send.
+An agency will want the AI add-on for this, for at least one person. Each plan includes one list without it, which is enough for your agency's own leads but not for twelve clients with different buyers.
 
-![Lumen Health's record in Omniscient, with a short brief, the next step, a timeline and an open question, each with the email it came from](/assets/blog/product/company-record.webp "One page per company, with the next step and where it came from")
+![Omniscient's workflows list with two folders, each workflow marked Live, Draft or Paused](/assets/blog/product/workflows-list.webp "Folders keep workflows apart, so each client can have one")
 
-Here are Omniscient's main features:
+LinkedIn messages use wording your team writes and the client approves. Each account sends up to 15 requests and 40 messages a day by default, with a ceiling of 80 requests a week, so twelve accounts each keep to their own limits.
 
-- **Email, text and LinkedIn steps:** in one workflow, sent automatically or kept for you to send
-- **Smart stop:** follow-ups end when someone replies, books or unsubscribes
-- **Reply sorting:** across every connected mailbox
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Lookalike companies:** start from a client's best customers and find similar ones
-- **Unlimited outreach emails:** from up to 3 inboxes on Growth
-- **CRM:** clients, pitches, deals and your own custom fields
-- **HubSpot, Salesforce, Attio and Pipedrive import:** to bring your records over
+#### Messages the client sends themselves
+
+Some clients won't want software acting on their profile. Set the LinkedIn steps to By hand, and each message waits in a To do list. The Chrome extension opens the right profile and puts the text into LinkedIn's message box, and the account's owner presses Send.
+
+![A LinkedIn profile with a message in the Omniscient panel, copied into LinkedIn's message box with a note to press Send](/assets/blog/product/extension-insert.webp "The message is filled in, and a person presses Send on LinkedIn")
+
+#### Replies you can report on
+
+When someone answers, their follow-ups stop, and the reply is marked Interested, Not interested, Out of office or Other. For a monthly client update, open the workflow's Runs tab and copy two numbers for each email: how many were sent and how many got a reply. Otto can also answer "Which accounting firms in Texas replied this month, and what did they ask?"
+
+![The Runs tab in Omniscient with 9 emails sent, 3 replies and each person's current step](/assets/blog/product/workflow-runs.webp "Sent and replied counts for a client's monthly update")
+
+#### Your agency's own pipeline
+
+[Omniscient for agencies](/for/agencies/) has a setup you pick in Settings. It adds the stages Inquiry, Discovery call, Proposal sent, Negotiation and Signed, and a Client record with Monthly retainer and Lifetime value. The view Retainers ending in 60 days shows which clients to talk to about next quarter.
+
+If a client says on a call "We'd like to add two more accounts from June", Otto suggests a new amount or next step on that deal, with the sentence beside it. You press the check mark to save it.
+
+Here are Omniscient's main features for an agency leaving Expandi:
+
+- **LinkedIn steps (Growth):** requests and messages, sent for you or kept to send by hand
+- **Branches (Starter):** different next steps for people who replied and people who didn't
+- **Email outreach (Starter):** unlimited emails from 1 inbox, or 3 on Growth
+- **One lead list (free):** 25 contacts in total, 100 a month on Starter, 1,000 on Growth, and $30 for each 1,000 after that
+- **A list for each client (AI add-on):** typed searches, or companies similar to a client's best customers
+- **Custom fields (free):** a Client field on each person keeps twelve lists apart
+- **Email writing and call notes (AI add-on):** drafts from your notes on what each client sells
+- **Imports (free):** from HubSpot, Salesforce, Attio, Pipedrive or a CSV file
 
 **Pros**
 
 - **A low total for twelve accounts:** Growth and eleven extra senders come to $619 a month, with the CRM included. In the chart above, only Linked Helper costs less.
-- **It covers the work around outreach:** Lists, sending, replies and deals don't need four tools.
-- **Email doesn't cost more:** You can offer clients email campaigns without another subscription.
+- **It covers the work around outreach:** The list, the sequence and the signed deal are in one tool, so nobody updates a spreadsheet for the client.
+- **Unlimited teammates:** A new account manager doesn't add to the bill unless they use the AI agent.
 
 **Cons**
 
+- **Three inboxes for the whole workspace:** You can't connect a mailbox for each of twelve clients, so client email campaigns need a separate sender. Skylead is a better match for that.
 - **No client logins or white label on the feature list:** If clients expect to sign in under your brand, look at GetSales or Skylead.
-- **LinkedIn steps are requests and messages:** InMail and voice notes aren't listed.
 - **No client workspaces listed:** You'd use lists and custom fields to keep clients apart.
+- **LinkedIn steps are requests and messages:** InMail and voice notes aren't listed.
 
-Choose Omniscient if your team does the work and clients care about the meetings. It's also a natural fit for an in-house sales team that manages a few accounts, because the CRM comes with it. Agencies that sell access to a branded dashboard will be happier with GetSales, Closely or Skylead.
+Choose Omniscient if your team does the work, LinkedIn is the main channel and clients care about the meetings. Twelve accounts cost $619 a month, or $639 with Otto for the person who builds the lists. It's also a natural fit for an in-house team with two or three accounts. Agencies that sell access to a branded dashboard will be happier with GetSales, Closely or Skylead.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=expandi-alternatives&start=crm
@@ -291,7 +312,7 @@ Here are Kanbox's main features:
 - **A limit on campaigns:** Five at a time is enough for most clients, but check yours.
 - **White label is on request:** There's no listed price for it.
 
-Kanbox gives you good value from about eleven accounts upward. If your clients pay you for email too, Omniscient or Skylead has both in the price.
+Kanbox gives you good value from about eleven accounts upward. If your clients pay you for email too, Skylead has both in the price. Omniscient does as well, as long as 3 inboxes are enough.
 
 ### 7. Linked Helper
 
@@ -487,13 +508,13 @@ What do your clients want from you?
   LinkedIn only, at a fixed price: Kanbox, Botdog
 ```
 
-For the agency with twelve IT support clients, Omniscient costs $619 a month and covers the lists, outreach, replies and the agency's own deals. If three or four of those clients insist on their own branded login, GetSales is the one to see in a demo. If the budget is tight and someone can look after the computers, Linked Helper costs about $323.
+For the agency with twelve IT support clients, Omniscient costs $619 a month for the twelve LinkedIn accounts, and the agency's own pitches and retainers can be tracked there too. If three or four of those clients insist on their own branded login, GetSales is the one to see in a demo. If the budget is tight and someone can look after the computers, Linked Helper costs about $323.
 
 Start with a trial and your own LinkedIn account, so you know how it feels before a client asks. For more ideas, read about [CRMs for agencies](/blog/best-crm-for-agencies/), [the best sales tools](/blog/best-sales-tools/), or [how to qualify a lead](/blog/how-to-qualify-a-lead/).
 
 ```faq
 Q: What is the best Expandi alternative?
-A: Omniscient is the best choice if you want LinkedIn, email and text outreach together with a CRM. HeyReach suits agencies that focus on LinkedIn, and GetSales is a good option when clients want a login under your brand.
+A: Omniscient is the best choice if your team runs LinkedIn campaigns for clients and wants a CRM in the same tool, with email from up to 3 inboxes. HeyReach suits agencies that focus on LinkedIn, and GetSales is a good option when clients want a login under your brand.
 Q: How much does Expandi cost for an agency?
 A: With 11 to 24 LinkedIn accounts, each one is $79 a month, or $59 billed yearly. From 25 to 50 accounts, it's $69 or $49.
 Q: Which Expandi alternatives have white label?
@@ -505,5 +526,5 @@ A: Yes. These tools let you connect more than one account and work through the r
 ```
 
 ```cta
-Build the list, send the outreach and keep every client conversation in one place. Start free in Omniscient with the CRM and 25 contacts.
+Set up your agency's pipeline and start the first list of prospects. Start free in Omniscient with the CRM and 25 contacts.
 ```

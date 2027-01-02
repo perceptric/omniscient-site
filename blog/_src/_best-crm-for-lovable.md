@@ -53,7 +53,7 @@ You don't have to write code for either one. A connector is the safer choice if 
 
 ## What to look for in a CRM for Lovable
 
-- **API access on a plan you can afford:** Some CRMs include it for free. With folk, your app needs a plan that costs $48 a month, and Omniscient includes the API from $19.
+- **API access on a plan you can afford:** Some CRMs include it for free. With folk, your app needs a plan that costs $48 a month, and Omniscient includes the API on its $19 plan for the whole team.
 - **It handles someone who signs up twice:** You want one page for each person, however many times they register.
 - **It tells you who they are:** A CRM that looks up someone's company saves you from researching each signup by hand.
 - **It's simple for one person:** Approval steps and team permissions only slow you down when you work alone.
@@ -123,60 +123,82 @@ Attio is the best starting point for most new apps. A founder pays $0, and your 
 
 ### 2. Omniscient
 
-- **Best for:** Finding your next users at companies
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Founders whose Lovable app is sold to companies and who need more of them to sign up
+- **Pricing:** [From $19 a month](/pricing/), which includes the API your app needs. With the AI agent, one founder pays $39 on Starter or $89 on Growth
 
-[Omniscient](/) is an agentic CRM for selling to other businesses. Most of a CRM's work is organizing the people who've already signed up. Omniscient also looks for new ones, which helps when the first wave from a launch post slows down.
+[Omniscient](/) is an agentic CRM for selling to other businesses. It stores your signups, companies and deals like any CRM, and it has an AI agent, called Otto, that searches for new customers and drafts the emails to them. For a Lovable founder, it's most useful once the signups from your launch slow down.
 
-You describe who the app is for, like "owners and managers of escape rooms with more than one location." Otto, its AI agent, finds matching people with their work emails. It writes to them, follows up, and sorts the replies, so you can start with the ones who are interested.
+There's no ready-made Omniscient connector in Lovable. Your app sends signups through the API or a webhook address, and both take one prompt in Lovable's chat.
 
-Your app can send its signups through the [API](/developers/), which is on both plans. Each one gets a page, and missing details about the person and their company are filled in. This is a company page for a customer who's been talking to the team for a while:
+#### Sending your signups from Lovable
 
-![A person's company page in Omniscient with facts filled in](/assets/blog/product/company-record.webp "The company, the open deal, and what they've said, on one page")
+There are two ways to do it, and the second is the simpler one:
 
-If you post about your app on LinkedIn, the people who comment may be good leads. The Chrome extension can save them together and look up their work emails:
+- **API key:** You create a key in Omniscient, save it as a secret in Lovable, and use the prompt further down this page. It takes up to 600 requests a minute, so your app can also update a person later, for example when they plan their first week of shifts.
+- **Webhook address:** Omniscient gives you an address that accepts new leads. Ask Lovable to "post each signup's name, email and company to this address from the server". The person and the company are created from that.
 
-![People who commented on a LinkedIn post, listed in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "Tick the people who commented on a post, and save them in one go")
+![Lead capture settings in Omniscient, with who owns new leads, a website form and a webhook address for other tools](/assets/blog/product/lead-capture.webp "Your app posts to an address in the Webhooks section")
 
-Here are Omniscient's main features:
+If the signup came from a tagged link, the source stays on the person. After a month, you could see that 22 of your 60 signups came from LinkedIn posts and only 4 from a directory.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### Turning on a setup for a software business
+
+When you create the workspace, Otto asks for your website and sets up the pipeline, fields and words to match it. For an app with subscriptions, that's the Software and SaaS setup. Deals move through Lead, Discovery, Demo, Proposal, Negotiation and Won, and a second pipeline follows renewals. Companies get fields such as Plan, Health and Renewal date.
+
+![Otto's first screen in Omniscient, which asks for a company website and name before it builds the CRM](/assets/blog/product/setup-with-otto.webp "Give Otto your app's website, and it picks the pipeline and fields")
+
+You can add your own fields too. For the shift planner, you might add Number of rooms and First shift planned, and then save a view of everyone who signed up and never planned one.
+
+#### Finding more companies like your first users
+
+You get one lead list on every plan, the free one included. You describe who the app is for, and people who fit keep arriving with work emails, up to 100 a month on Starter.
+
+With the AI add-on, you can ask Otto for other lists too, such as "owners and general managers of escape rooms in the United States". Otto shows its plan and 8 people to check. You mark the good ones and press Looks right, and it builds the list with verified work emails. If five of your users are especially happy, you can also ask for companies like those.
+
+Then you put the list in a workflow. It sends your first email, waits a few days and follows up with people who haven't answered. You could ask a question you'd like answered anyway, such as how they plan shifts today.
+
+If you post about the app on LinkedIn, the Chrome extension can save the people who commented, up to 10 per click, and look up their work emails.
+
+![Four people who commented on a LinkedIn post, ticked in the Omniscient side panel with a button to save them](/assets/blog/product/extension-post-comments.webp "Save the people who commented, then write to each one")
+
+#### Asking about users from Claude or Cursor
+
+If you build with Claude, ChatGPT or Cursor as well as Lovable, you can add Omniscient there. You paste one address, sign in and press Allow. This uses MCP, the standard that lets an AI app work with your other tools.
+
+Then you can ask "which signups this month are at companies with more than one location?" while you're deciding what to build. You choose what the connection may read and change.
+
+Here are Omniscient's main features for a Lovable founder, with the plan each one needs:
+
+- **API (Starter):** create and update people from your app's server code
+- **Webhook address for leads (Starter):** a simple post creates the person and company
+- **Outgoing webhooks (Starter):** tell your app when a deal closes or a contact changes
+- **MCP (Starter):** use the CRM from Claude, ChatGPT or Cursor
+- **Software setup (free):** sales and renewal pipelines with matching fields
+- **Custom objects (free):** up to 50, such as Locations or Feature requests
+- **One lead list (free):** people who fit your ideal customer, with work emails
+- **Further customer searches (AI add-on):** typed to Otto, such as venues in one state
+- **Email workflows (Starter):** first emails and follow-ups from 1 inbox
+- **Website visitors (Growth):** names the companies that viewed your pricing page
 
 **Pros**
 
-- **Finds new customers:** You can [describe the users you want next](/product/find-leads/) and get a list to contact.
-- **Handles the follow-ups:** Emails go out while you're building, and stop when someone replies.
-- **Custom objects included:** You can track escape rooms as their own record. On Attio, that needs Pro, at $100 a month with one seat.
-- **Works from your AI app:** You can [use it from Claude or ChatGPT](/product/mcp/) while you work.
+- **It brings in new companies:** Attio and HubSpot organize the people who've signed up, and Omniscient can also search for the next ones.
+- **API access on the $19 plan:** folk asks for a $48 plan before your app can connect.
+- **Custom objects on every plan:** You can track escape rooms as their own record. On Attio, that needs Pro, at $100 a month with one seat.
+- **Room for a co-founder:** The plan price stays the same when a second person joins.
 
 **Cons**
 
-- **Otto costs extra:** The AI agent that writes to new users and sorts their replies adds $20 a month, so a founder on Starter pays $39 in total.
-- **No ready connector in Lovable:** You connect through the API, which takes a little more setup than Attio or HubSpot.
+- **No ready connector in Lovable:** Attio and HubSpot have one, so they're quicker to set up.
+- **The API isn't on the free plan:** Free has the CRM, the extension and 25 contacts, and connecting your app starts at $19 a month.
 - **Only for apps you sell to companies:** It finds work contacts, so it won't help with a game or a recipe app.
 - **No app emails:** You'll need another service for password resets and receipts.
+
+Omniscient is worth paying for once your app works and you need more companies to use it. One founder pays $39 a month on Starter with Otto, including 100 new contacts. If you're still changing the basics every week, stay on Attio's free plan for now and learn from the users you already have.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-lovable&start=crm
 ```
-
-Omniscient is worth paying for once your app works and you need more companies to use it. If you're still changing the basics every week, stay on a free CRM for now and learn from the users you already have.
 
 ### 3. HubSpot
 
@@ -652,7 +674,7 @@ Choose HubSpot if you want forms and a booking link in the same place, and Twent
 
 Zoho CRM and Pipedrive suit apps with a longer sales process. Notion, Airtable and Capsule are good for a short list you manage by hand. If your main job is emailing your users, start with Brevo and move to ActiveCampaign when you need longer automations.
 
-When you're ready to look for more users, [Omniscient can find them](/). It's free to start with 25 contacts and no card.
+When you're ready to look for more users, [Omniscient can find them](/). You describe the kind of company that gets the most from your app, and Otto lists the people to write to. The CRM is free to start with 25 contacts and no card.
 
 Whichever you pick, connect it before your next launch, so nobody who signs up gets missed. Good luck with your app!
 

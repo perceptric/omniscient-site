@@ -117,15 +117,43 @@ You'll find two main types. **Dedicated tools** such as Gong focus on studying c
 
 ### Omniscient
 
-[Omniscient](/product/meetings/) is a CRM of the second type. It reads the transcripts that Zoom, Google Meet and Teams already create, so no recording bot joins the call. Afterwards, the summary, action items and quotes appear on the deal, and it suggests changes such as a new stage or amount, each with the buyer's words beside it.
+[Omniscient](/product/meetings/) is a CRM of the second type. It's an agentic CRM for B2B teams, which means an AI agent, called Otto, does part of the work, such as writing the notes after a call. Here's what happens to the call with the school principal, step by step.
 
-![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "Suggested changes on a deal after a call")
+#### From the call to the record
 
-Emails are part of the same record. You can [ask](/product/ask-ai/) "what did the school say about safety?" and get an answer that draws on both, with the source.
+You hold the call on Zoom, Google Meet or Teams with the transcript switched on. Otto reads that transcript, without a bot in the meeting, and writes a summary, what you learned and next steps for each side. "Send the safety sheet by Friday" is yours, and "ask the science teacher about the fence" is the principal's.
 
-![Call notes in Omniscient with a summary, action items and quotes from the customer](/assets/blog/product/call-notes.webp "Call notes in Omniscient, with a summary and the next steps")
+The note goes on the principal, the school and the open deal. This is what one looks like for another customer:
 
-For five people, Omniscient costs $169 a month on Growth with the AI agent for everyone. That covers call notes, questions about customers, the CRM, lead finding and email outreach from up to 3 inboxes. If you're happy with your CRM and only want notes from calls, that may be more than you need. It has no rep scorecards or coaching view, so a manager who needs to score a large team's calls should choose a dedicated tool.
+![Call notes in Omniscient with a summary, three things that were learned and the next steps for each side](/assets/blog/product/call-notes.webp "Notes from a Google Meet transcript, with next steps by name")
+
+If you already use Fireflies, Fathom, Otter or tl;dv, their summary emails are matched to the right meeting. You can also upload a recording of up to 500 MB.
+
+#### From the words to the deal
+
+Otto suggests changes to the stage, amount, close date and next step, each with the buyer's words beside it. The principal said the parents' association would probably pay "if it's under two thousand", so it could suggest an amount of $2,000. You might dismiss that one with the X, because nobody has agreed to it yet. From "Not before the end of March", it could suggest a later close date, which you'd accept with the check mark.
+
+![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "Suggested changes after a call, each waiting for a decision")
+
+#### Questions across calls and emails
+
+Emails are part of the same record, so you can [ask](/product/ask-ai/), "What did the school say about safety?" and get an answer that draws on both, with the source. For a question across customers, try "Which schools mentioned stings or allergies in the last two months?" Otto lists them with the sentence for each, so you can count them the way the example above does.
+
+![Otto in Omniscient answering what a customer agreed to on the last call, with the open points and a next step to confirm](/assets/blog/product/otto-what-they-agreed.webp "What was agreed on a call, without searching the transcript")
+
+It also helps with the next call. Up to a day ahead, you get a brief with who's coming, open items and questions to ask.
+
+#### How it does on the five questions
+
+- **Where the notes end up:** on the meeting, the person, the company and the deal
+- **Quotes behind each point:** yes, on suggested changes and on the facts in a record
+- **Questions across calls:** yes, in normal sentences, in the app or in Slack
+- **Emails included:** yes, from up to 3 connected inboxes on Growth, or 1 on Starter
+- **Who can see what:** each mailbox has its own sharing level, and you can limit notes to external meetings
+
+For five people, Omniscient costs $169 a month on Growth with the AI agent for everyone. That covers call notes, questions about customers, the CRM, lead finding and email outreach. One person on Starter with the agent pays $39.
+
+If you're happy with your CRM and only want notes from calls, that may be more than you need. It doesn't score calls or count talk time, and it has no view for coaching a team. A manager who needs to review a large team's calls should choose a dedicated tool.
 
 ## Conversation intelligence vs call recording
 

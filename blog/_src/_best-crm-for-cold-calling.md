@@ -64,7 +64,7 @@ The table shows what three people would pay for the plan that suits cold calling
 Tool | Domain | Dialer | Three callers a month | Best for
 Close | close.com | Power dialer, built in | $297 plus calls | Calling all day
 Freshsales | freshsales.io | Click to call | $27, and ask about call costs | Starting small
-Omniscient | tryomniscient.com | None | $89 with AI for one person | Finding people to call
+Omniscient | tryomniscient.com | None | $89 with AI for one person | Call lists with mobile numbers
 Myphoner | myphoner.com | Power dialer, built in | [$81 plus calls](https://www.myphoner.com/pricing/) | One shared call list
 PhoneBurner | phoneburner.com | Power dialer, built in | [$420, calls included](https://www.phoneburner.com/pricing) | Unlimited calling
 HighLevel | gohighlevel.com | Calls and texts | $97 plus phone use | Calling, then texting
@@ -165,59 +165,71 @@ Freshsales is a good way to find out whether cold calling works for your busines
 ### 3. Omniscient
 
 - **Best for:** Building a call list and researching the people on it
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the whole calling team, with 1 inbox connected. Growth is $69, with 3 inboxes and 1,000 contacts a month. Only the person who builds several lists needs the AI agent, at $20 a month
 
-[Omniscient](/) is an agentic CRM that finds buyers, emails them and tracks the deals that follow. It has no dialer or phone line, so it isn't a replacement for Close. It's on this list because a poor list can cause problems before the first call, including wrong numbers and people who were never likely to buy.
+[Omniscient](/) is an agentic CRM that finds buyers, emails them and tracks the deals that follow. An AI agent called Otto does the searching and the writing. It has no dialer or phone line, so it can't replace Close. It's on this list because a better call list means fewer wrong numbers and fewer people who were never likely to buy.
 
-You [describe who you want to reach](/product/find-leads/) in a sentence, such as "operations managers at warehouses in Ohio with more than 50 people". You get a list with verified work emails, and mobile numbers if you want them. A mobile number uses 10 of your verified contacts, so the 1,000 that come with Growth cover up to 100 numbers a month. After that, $30 buys enough contacts for 100 more.
+For the shelving team in this guide, one person would build lists in Omniscient, and all three would dial from a separate phone tool.
 
-You can also see which companies are hiring. A warehouse looking for 20 more packers may soon need more shelving, which gives you a relevant reason to call.
+#### Build a call list with mobile numbers
 
-For later calls that are booked in your calendar, Otto, its AI agent, writes a short brief to read beforehand:
+Every plan has one lead list. You set who buys from you, such as warehouse managers at Ohio distributors with more than 50 employees, and people who fit keep arriving with verified work emails until the plan's contacts are used.
+
+With the AI add-on, you can also [describe who you want to reach](/product/find-leads/) in a sentence, as many times as you like: "Operations managers at cold storage companies in Indiana". Otto shows 8 people, you mark who fits, and the full list follows. Each person gets a fit score, so you can sort the list and call the 75s and above first.
+
+![The Omniscient panel next to a LinkedIn profile, with a fit score of 92 and a check or dash beside title, seniority, industry, company size and place](/assets/blog/product/extension-fit-score.webp "The score shows its reasons, which helps you choose your first ten calls of the day")
+
+Mobile numbers are looked up when you ask for them. Each one uses 10 of your contacts, so the 1,000 on Growth cover up to 100 numbers a month, and $30 buys enough for 100 more. At 180 calls a day, it makes sense to save those for your best prospects and use company switchboards for the rest.
+
+#### Find a reason to call
+
+Step 3 of a good opening is saying why you picked them. On Growth, hiring is one source of reasons. Search for "Distributors in Ohio that posted warehouse jobs in the last 30 days" and each result links to the job post. A company hiring 20 packers may need more shelving soon, and you can say so in your first sentence.
+
+Companies that visited your website are another source. Omniscient names the company, the pages it opened and the number of visits.
+
+![The Visitors page in Omniscient, listing five companies with their pages viewed and number of visits](/assets/blog/product/website-visitors.webp "A company with 14 page views is a warmer call than the next name on a list")
+
+#### Move the list into your dialer
+
+Save a view with the columns your phone tool needs, such as name, company and phone. Then press Import / Export and choose Export view as CSV. Load that file into Close, Myphoner or PhoneBurner. The call results stay in that tool unless you bring them back.
+
+![The Import / Export menu in Omniscient, with options to export a view as CSV, Excel or JSON](/assets/blog/product/export-menu.webp "Export view as CSV creates the file your dialer needs")
+
+Aircall, Dialpad and Twilio can be connected to Omniscient. Otto can look something up in them when you ask, and a workflow can send something to them. They don't copy each call onto the contact in the background, so a caller would add a short note to the record by hand.
+
+#### Send what they asked for after the call
+
+Many cold calls end with a request for more information. Open the person in Omniscient, ask Otto to "write a short email about our pallet racking and suggest Thursday at 9", edit the draft and send it. You can also add the person to a workflow with two follow-ups, which stop if they reply or book.
+
+Once a second call is in your calendar, Otto prepares a one-page brief. If that call is on Zoom, Google Meet or Teams, you'll get written notes as well:
 
 ![A meeting brief in Omniscient with the reason for the meeting, who's coming and questions to ask](/assets/blog/product/meeting-prep.webp "A brief to read before the second call")
 
-If you look people up on LinkedIn before dialing, the Chrome extension shows their record beside the page. You can check whether a colleague has already spoken to them:
+Here are Omniscient's main features for a calling team, with the plan for each:
 
-![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "Their details and a short summary, next to their profile")
-
-When a prospect asks you to send some information, Omniscient can send that email from your own mailbox and follow up until they reply.
-
-Here are Omniscient's main features:
-
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+- **One lead list (free):** by job title, industry, company size and place
+- **More searches (AI add-on):** typed as a sentence, with a list for each territory or product
+- **Contacts and mobile numbers (Starter):** 100 contacts a month, or 1,000 on Growth, with 10 used for each mobile
+- **Chrome extension (free):** a person's fit score, past emails, meetings and notes beside their LinkedIn profile
+- **Email follow-ups (Starter):** sent from your own address on weekdays
+- **Deals and stages (free):** a board for everyone who agreed to a next call
+- **Hiring signals and website visitors (Growth):** a reason to call, with a link or page count
+- **Meeting briefs and notes (AI add-on):** for booked video calls
 
 **Pros**
 
 - **Contacts and mobile numbers:** It finds the people as well as storing them, and both come out of the same monthly allowance.
-- **History before you dial:** The extension shows past conversations next to a LinkedIn profile.
-- **Email follow-up included:** It handles the "send me something" replies that cold calls often produce.
+- **A reason for each call:** A job post or a website visit gives you something specific to mention in the first 20 seconds.
+- **Callers cost nothing extra:** All three can open the list, add notes and move deals on one plan.
 
 **Cons**
 
 - **No calling at all:** You'll need a separate phone tool and a second subscription.
-- **Mobile numbers use more of your allowance:** Each counts as 10 contacts, so Growth covers 100 a month before you buy extra. Three callers could get through that in a day.
-- **Call notes are for video meetings:** They cover Zoom, Google Meet and Teams, so your phone calls won't be written up.
-- **Starter is small for call lists:** Its 100 contacts a month are enough for 10 mobile numbers, so you'd want Growth at $69.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **Calls aren't logged for you:** Notes from phone calls are typed in, or uploaded as a recording for Otto to write up.
+- **Mobile numbers use your allowance quickly:** Growth covers 100 a month before you buy extra, and three callers could get through that in a day.
+- **Starter is small for call lists:** Its 100 contacts a month are enough for 10 mobile numbers, so you'd want Growth.
 
-Omniscient fits teams whose calls are going well but whose lists are weak. One person can build lists for all three callers for $89 a month, which is Growth with the AI agent for the person doing the research. The callers can open the records at no extra cost. If you need one tool for calling, choose Close.
+Omniscient fits teams whose calls are going well but whose lists are weak. Growth with the AI agent for one researcher is $89 a month for all three people, plus the phone tool. If you need one tool for calling, choose Close. If you already have a good list and a small budget, Myphoner's power dialer will make a bigger difference to your day.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-cold-calling&start=crm
@@ -606,7 +618,7 @@ For a small team that mainly works through one list, Myphoner costs much less an
 
 For 20 or 30 calls a day, Freshsales covers the basics for $9 a person. HighLevel suits teams that text as much as they call, and Pipedrive with Aircall gives you a complete phone system beside a simple CRM. HubSpot works well for warm calls, and Zoho CRM lets you keep the phones you have. Ringy is for selling to individuals by phone and text, and Vanillasoft is for managed teams of five or more.
 
-If the calling is fine but the list needs work, [Omniscient can help you build a better one](/) alongside the phone tool you use now.
+If the calling is fine but the list needs work, [Omniscient can build a better one](/) from a description such as "warehouse managers at distributors in Ohio", and you can export it to the phone tool you use now.
 
 These pages have more detail:
 
@@ -626,7 +638,7 @@ A: You can keep your list in one. HubSpot is free for two people and Zoho CRM fo
 Q: How many cold calls can you make in a day?
 A: It depends on how you dial and how long you talk. As a rough guide, clicking each number yourself works up to about 30 calls a day, and a power dialer makes sense from about 40.
 Q: Does Omniscient have a dialer?
-A: No. It finds people to call, gives you their details and sends the follow-up emails. For the calls, use Close, Aircall or another phone tool.
+A: No. Omniscient finds people to call, looks up mobile numbers at 10 contacts each, and sends the follow-up emails. For the calls, export your list as a CSV file to Close, Myphoner or another phone tool. Aircall, Dialpad and Twilio can be connected for lookups, but calls aren't logged onto records by themselves.
 ```
 
 ```cta

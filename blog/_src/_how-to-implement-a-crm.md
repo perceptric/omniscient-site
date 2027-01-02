@@ -146,11 +146,23 @@ After a month, check three things:
 
 The amount of setup depends partly on the CRM. Some need customer history entered or imported by hand. Others build it from your inbox and calendar.
 
-[Omniscient](/product/email-sync/) is an agentic CRM in the second group. You connect Gmail or Outlook and your calendar, and past emails and meetings are saved on the right people and companies. You can also [import](/integrations/) companies, people, deals and notes from HubSpot, Salesforce, Attio, Pipedrive or a CSV file, and it matches them with the records you already have. This can make weeks two and three shorter.
+[Omniscient](/product/email-sync/) is an agentic CRM for B2B teams, in the second group. Here's how the four weeks would go for the dental equipment company.
 
-![Importing a CSV file into Omniscient, with columns matched to fields](/assets/blog/product/import-csv.webp "A CSV import in Omniscient, with each column matched to a field")
+**Week 1: stages and fields.** You rename the pipeline stages to Called, Visit booked, Quote sent, Signed and Lost, and make Amount required for Quote sent. Then you add the three fields: "Number of chairs" as a number, "Service contract until" as a date and "Brand" as a select list, so everyone picks from the same names.
 
-It suits B2B teams that want to find leads, send outreach and manage deals in one place. It's a newer product with a shorter track record, and it doesn't include a phone dialer or bulk marketing email, so check those needs first. It starts at $19 a month for the whole team, with the forecast included, and the AI agent that writes call notes is $20 for each person who uses it. You'll still need to choose which records to move, whichever CRM you use.
+![The Fields page for Companies in Omniscient, with each field, its data type such as Select, Currency, Number or Date, and a New field button](/assets/blog/product/company-fields.webp "Each field has a type, which keeps the entries consistent")
+
+**Week 2: the import.** A CSV file can have up to 5,000 rows, so the 995 you're keeping fit in one. Otto, its AI agent, shows which field each column goes to before anything is added. Import your 20 test rows first. If the phone numbers land in the wrong place, press Undo import, fix the file and run it again.
+
+![A CSV file ready to import into Omniscient, with each column matched to a field](/assets/blog/product/import-csv.webp "Check the columns here before you import the rows")
+
+If you're leaving another CRM, you can [import](/integrations/) companies, people, deals and notes from HubSpot, Salesforce, Attio or Pipedrive. The import only reads the old system, fills blanks and merges duplicates.
+
+**Week 3: email and calendar.** Your two testers connect Gmail or Outlook, which takes the Growth plan, and choose how far back to read, up to one year. Past emails and meetings are then saved on the right people and companies, so a clinic you imported on Monday has its history by the time you test it. Each person also decides how much of their email colleagues can see.
+
+**Week 4: everyone.** All eight people can join without a higher bill, because the price is for the whole team. Starter is $19 a month with one connected inbox, and Growth is $69 with three, so five of the eight would work from the shared records without connecting their own. Both plans include the forecast, and the AI agent that writes call notes is $20 for each person who uses it.
+
+Omniscient suits B2B teams that want to find leads, send outreach and manage deals in one place. It's a newer product with a shorter track record, and it doesn't include a phone dialer or bulk marketing email, so check those needs first. You'll still need to choose which records to move, whichever CRM you use.
 
 ## Conclusion
 

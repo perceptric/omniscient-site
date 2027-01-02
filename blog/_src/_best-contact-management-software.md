@@ -29,7 +29,7 @@ One person with contacts in several accounts | [+ ContactsPlus] | It joins Googl
 One person who wants to stay in touch more often | [+ Dex] | It reminds you about people
 Three people in a small office | [+ Less Annoying CRM] | One shared list, with free phone support
 2,000 contacts from many parts of your life | [+ folk] | You can sort them into groups
-A team that sells to the people on its list | [+ Omniscient] | It keeps the list up to date and finds new people
+A team that sells to the people on its list | [+ Omniscient] | It adds people from your email and finds new buyers by job title and industry
 ```
 
 Then check these points in any tool you consider:
@@ -70,53 +70,69 @@ And here are the ones that cost money for three people, next to each other. Goog
 
 ### 1. Omniscient
 
-- **Best for:** Teams that sell to the people on their list
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Teams of two to ten people whose contacts are customers and future customers
+- **Pricing:** [From $19 a month](/pricing/) for the whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn. The AI agent is $20 a month for each person who uses it, and the contact database alone is free
 
-[Omniscient](/) is an agentic CRM, so contacts are one part of a wider sales tool. Connect Gmail or Outlook, and up to a year of emails and meetings lands on the right people and companies. When someone new writes to you, they're added. [Job titles and company details fill in](/product/clean-data/), and duplicates are merged with their full history.
+[Omniscient](/product/clean-data/) is an agentic CRM, so its contact list is connected to your emails, meetings and deals. Each person has a record with their job title, company, email, phone and your own fields. Each company has one too, and the people who work there are listed on it.
 
-![The people list in Omniscient with each person's email, job title and company](/assets/blog/product/people-list.webp "Everyone's title, email, and company in one list")
+That means a contact carries its history. When a teammate asks "has anyone spoken to this clinic?", they open the company and read the last email, the last meeting and the notes in date order.
 
-You can also save people from LinkedIn. The Chrome extension adds their title, company and work email:
+![The People list in Omniscient, with names, work emails, job titles and companies in columns, and filters for the owner](/assets/blog/product/people-list.webp "Everyone your team knows, with an owner and a company for each")
 
-![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "Saved from LinkedIn, with the details filled in")
+#### Move your old lists in
 
-It can find people you don't know yet as well. You describe who you sell to, and you get a list with verified work emails that you can contact from your own mailbox.
+You can import a CSV file of up to 5,000 rows from Google Contacts, Outlook or a spreadsheet. Otto reads the column headings and shows where each one will go: "Full name" to the person's name, "Job title" to job title, "Company" to the company's record. You check the plan, change a match if it's wrong, and start. If a person is already there, only their blank fields are filled.
 
-Here are Omniscient's main features:
+![An import plan for a file named contacts.csv with six people and six companies, showing which field each column goes to](/assets/blog/product/import-csv.webp "Check where each column goes before anything is imported")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+A mistake is easy to reverse, because Undo import removes everything the file added. HubSpot, Salesforce, Attio and Pipedrive have their own import, which brings notes and deals as well.
+
+#### New contacts come from your email
+
+Connect Gmail, Outlook or another mailbox and choose how far back to read, from a week to a year. People you've emailed or met become contacts, and their work domain becomes a company. Say a supplier's new account manager writes to you from her work address. Omniscient adds her, links her to the supplier, and puts the email on her timeline.
+
+Personal addresses such as gmail.com and shared ones such as info@ stay out unless you switch them on. A Do not track list keeps out anyone you'd like to leave private, such as your family or your doctor. The whole team can connect 1 inbox on Starter and 3 on Growth, so pick the mailbox that talks to the most customers.
+
+#### Save people while you browse
+
+With the Chrome extension open on a LinkedIn profile, press Save to Omniscient. It records the name, title, company and location, then looks up the work email. The panel marks anyone you already have, so you don't save the same person twice.
+
+![A LinkedIn profile next to the Omniscient panel, with the saved person's email, company, job title, location and start date filled in](/assets/blog/product/extension-filled-in.webp "The details you'd otherwise type by hand")
+
+#### Keep the list clean
+
+Duplicates happen when one person uses two addresses. Open the record you want to keep, choose Merge and search for the other one. Its emails, meetings and notes move across, and the values on the record you kept stay. Check the two carefully first, because a merge can't be undone.
+
+![A window titled Merge into Lumen Health, with a search box for the duplicate and a note that its history moves here](/assets/blog/product/merge-duplicate.webp "The duplicate's history moves to the record you keep")
+
+For bigger changes, tick several people and edit a field for all of them at once. Each record shows who changed a field and when, and anything you delete stays in Trash for 30 days.
+
+Here are Omniscient's main features for managing contacts:
+
+- **People and companies (free):** linked records with a timeline of emails, meetings, notes and files
+- **Custom fields (free):** text, date, select, phone, address and more, so a caterer could add "Allergies" and a broker "Renewal month"
+- **Saved views (free):** table, board, calendar or list, with up to 30 filters, shared with the team. An example is "Customers in Ohio with no contact since June"
+- **Export (free):** any view as CSV, Excel or JSON
+- **Email and calendar sync (Starter):** each mailbox owner chooses Share everything, Share who and when, or Keep private
+- **Job change checks:** saved people are checked monthly, so you can see when someone moves to a new company
+- **Ask Otto (AI add-on):** questions such as "Who do we know at Meridian Bank?", answered with the email or call behind it
+- **New contacts to sell to (free):** one lead list that follows your ideal customer and brings in people with verified work emails, 25 in total on the free plan, 100 a month on Starter or 1,000 on Growth
 
 **Pros**
 
-- **Contacts are added from your email:** You don't have to type in each new person.
-- **Conversation history on each record:** You can see what you last discussed next to the phone number.
-- **Finds new people too:** Lead lists and email outreach come with both plans.
-- **Quick answers:** You can [ask Otto who you know](/product/ask-ai/) at a company, and it shows the email or call behind its answer.
+- **One low price for the group:** Three people or eight share the $19 Starter plan, and each of them can open and edit the list.
+- **The history comes with the contact:** Up to a year of past emails and meetings is filed on the first day.
+- **Mistakes can be reversed:** Undo import, field history and 30 days of Trash cover the most common slips.
+- **You can find people as well as file them:** The lead search and email outreach use the same list, so a new prospect doesn't start in a separate tool.
 
 **Cons**
 
-- **Too much for an address book:** It's designed for selling, so you'd leave most of it unused if you only need phone numbers and notes.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
-- **The AI agent is charged per person:** The shared list, email history and duplicate merging are in the $19 plan. Asking Otto and having calls written up adds $20 a month for each person who uses it.
+- **More than an address book:** Pipelines and outreach are on the same menu, and you'd leave most of it unused if you only need phone numbers and birthdays.
+- **One shared inbox on Starter:** Email history comes from a single mailbox, or three on Growth. A team of six where everyone emails customers would miss some conversations.
+- **Large files need splitting:** A CSV import takes 5,000 rows at a time, so a list of 20,000 goes in as four files.
+- **The AI is charged per person:** Ask Otto and call notes add $20 a month for each person who uses them.
 
-Omniscient fits a B2B team whose contacts are customers or future customers. Three people pay $19 a month between them on Starter, which is less than the other paid options in the chart. With LinkedIn and the AI agent for all three, it's $129, a little more than the $117 on Dex's Team plan. If you don't sell to the people on your list, Less Annoying CRM, Capsule or folk will be simpler to live with.
+Omniscient fits a B2B team that sells to the people on its list. Three people pay $19 a month between them on Starter, which is less than the other paid options in the chart. With LinkedIn and the AI agent for all three it's $129, a little above the $117 on Dex's Team plan. If you aren't selling to your contacts, choose Dex or Covve for personal relationships, or Less Annoying CRM for a small office that wants something simple.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-contact-management-software&start=crm
@@ -631,7 +647,7 @@ Your spreadsheet can show you which one you need. If you've added a "Status" col
 
 For one person, use Google Contacts, or Dex if you'd like reminders to stay in touch. ContactsPlus helps when your contacts are split between accounts, Mesh is a free way to follow a wide network, and Covve is for business cards. Less Annoying CRM is a good fit for small offices, and folk works well for a large network. Bigin costs the least for a small team, Attio is free for three people, and Copper or Nimble makes sense if you'd like contacts inside Gmail or Outlook.
 
-If you sell to the people on your list, you'll want their emails, deals and next steps in the same place. HubSpot is free for two users. [Omniscient](/) is the one to try if you also want the list to stay current and bring in new buyers.
+If you sell to the people on your list, you'll want their emails, deals and next steps in the same place. HubSpot is free for two users. [Omniscient](/) is the one to try if you want contacts added from your email, and a search that finds new buyers by job title, industry and place.
 
 A good first step is to clean up 50 of your contacts and import them into one free plan or trial. You'll know within a week if it fits how you work, and the rest of the list will be easier to move after that. Good luck with the cleanup!
 
@@ -651,9 +667,9 @@ A: Yes, it works fine for a few hundred people if only one person looks after it
 Q: What's the difference between contact management and a CRM?
 A: Contact management keeps track of people. A CRM also keeps track of deals, next steps and your conversations with those people.
 Q: How do you get rid of duplicate contacts?
-A: In Google Contacts, open "Merge & fix" and accept the suggestions. In a spreadsheet, sort by email and then by phone number, and keep the newest entry. Some CRMs, including folk and Omniscient, merge duplicates for you.
+A: In Google Contacts, open "Merge & fix" and accept the suggestions. In a spreadsheet, sort by email and then by phone number, and keep the newest entry. Some CRMs, including folk, merge duplicates for you. In Omniscient, an import merges the ones it recognizes, and you can merge any two records yourself and keep both histories.
 ```
 
 ```cta
-Keep every customer's details up to date, and find new ones to add. Start free in Omniscient with the CRM and 25 contacts.
+Import your contact list and see each person's company, emails and deals on one record. Start free in Omniscient with the CRM and 25 contacts.
 ```

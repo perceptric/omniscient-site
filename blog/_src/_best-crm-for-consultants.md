@@ -34,7 +34,7 @@ This table shows what one person pays each month, on yearly billing where it's o
 
 ```tools
 Tool | Domain | Best for | One person pays | Watch out for
-Omniscient | tryomniscient.com | Finding new clients | [From $19 a month for the whole team](/pricing/) | Otto costs extra
+Omniscient | tryomniscient.com | Finding and following up new clients | [$19/month, or $39 with the AI agent](/pricing/) | No invoicing
 folk | folk.app | Consultants with a big network | [$24/month](https://www.folk.app/pricing) | Deals need Premium
 HubSpot | hubspot.com | Consultants who publish content | [$0](https://www.hubspot.com/products/sales) | Many features to navigate
 Less Annoying CRM | lessannoyingcrm.com | Keeping it simple | [$15/month](https://www.lessannoyingcrm.com/pricing) | No lead finding
@@ -50,57 +50,74 @@ Clarify | clarify.ai | Meeting notes | [$0](https://www.clarify.ai/pricing) | 1,
 
 ### 1. Omniscient
 
-- **Best for:** Consultants who need a steady flow of new clients
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Independent consultants and small firms that need new clients as well as a record of the ones they have
+- **Pricing:** [From $19 a month](/pricing/) for the whole firm, with 1 connected inbox. Growth costs $69 and adds LinkedIn plus 2 more inboxes. Otto, the AI agent, is $20 a month per user
 
-[Omniscient](/) is an agentic CRM that helps you find clients as well as keep track of them. Say you're a supply chain consultant. You could type "operations directors at food manufacturers with 100 to 500 people in the Midwest" and get a list of people with their work emails.
+[Omniscient](/) is an agentic CRM for people who sell to other businesses. It holds your clients, proposals and projects, and it comes with an AI agent, Otto, which finds potential clients, drafts emails and reads your calls and messages for details worth saving.
 
-You pick the ones who look like a good fit, and Otto, its AI agent, drafts a short email to each. They're sent from your own address, so replies come straight to you.
+For a consultant, that covers two jobs that usually need separate tools: building a list of companies to approach, and keeping track of each conversation after they answer.
 
-![A list of matching people in Omniscient after a request in plain words, with names, titles and companies](/assets/blog/product/otto-find-leads.webp "You pick who's worth a message")
+#### A pipeline already set up for consulting
 
-It also keeps what your clients tell you. If someone asks you to get back in touch after a budget round, that's saved on their record along with their exact words.
+Open Settings, then General, and choose "Set up an industry". The agency and consulting setup gives you five stages: Inquiry, Discovery call, Proposal sent, Negotiation and Signed. Clients get fields for Client type, Monthly retainer and Lifetime value, and deals get Services and Start date.
 
-![Facts about a customer in Omniscient, each shown with the sentence from the email or call it came from](/assets/blog/product/facts-with-quotes.webp "What the client said, saved with the quote")
+It also adds a Projects list with Status, Health and Due date, along with saved views such as "Retainers ending in 60 days". Open that view once a week and you'll see which clients to talk to about a renewal while there's still time to agree on one. You can rename any stage or field later.
 
-If you post on LinkedIn, the Chrome extension can turn that attention into conversations. You can save the people who comment on a post, up to 10 at a time, and Omniscient looks up their work emails.
+#### New clients, described in one sentence
 
-![People who commented on a LinkedIn post, listed in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "The people who comment could be your next clients")
+Say you advise food manufacturers on their supply chain. You'd type "Operations directors at food manufacturers with 100 to 500 employees in the Midwest". Otto searches 808 million professionals, then shows 8 people to check before it builds the rest.
 
-Here are Omniscient's main features:
+Mark each one Good fit or Not a fit, press Looks right, and save the people you want to a list, each with a verified work email when one is found. Typed searches like this need the AI add-on. Without it, every plan has one lead list: you describe your ideal client by title, industry, size and place, and matching people keep arriving until the plan's contacts are used. The search below was for a neighboring market, logistics, and returned 48 leads:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+![A search in Ask Otto for heads of operations at Midwest logistics companies, answered with 48 leads by name, title and company and a Save button](/assets/blog/product/otto-find-leads.webp "A lead list you could turn into a month of introductions")
+
+#### Follow-ups on proposals while you're on client work
+
+A workflow is a series of steps that runs by itself once you turn it on. You could start one whenever a deal moves to Proposal sent: wait three days, check for a reply, and if there isn't one, send the short email you wrote. It goes out from your own address, in the same thread as the proposal.
+
+![A workflow that starts when a deal reaches the proposal stage, waits 3 days and then branches on whether the person replied](/assets/blog/product/workflow.webp "A proposal follow-up that runs while you're with another client")
+
+When a client answers, the workflow stops for them, and the reply appears in your Inbox under a label such as Interested or Not interested.
+
+#### What a client told you, with the exact words
+
+Otto reads the transcript that Zoom, Google Meet or Microsoft Teams makes and suggests changes to the deal. If a client says, "Let's start the retainer in March at $4,000 a month", it can suggest March 1 as the Start date and $4,000 as the Monthly retainer, with that sentence beside each one. A check mark saves it.
+
+The same quotes appear on the company's page, which helps when you're writing a proposal weeks after the call.
+
+![Facts on a company record in Omniscient, including a next step and a board date, each with the customer's own sentence under it](/assets/blog/product/facts-with-quotes.webp "Dates and requirements, each with the sentence it came from")
+
+#### People who respond to your LinkedIn posts
+
+Many consultants win work by writing on LinkedIn. With the Chrome extension open beside your post, you can tick the people who commented and save up to 10 per click. Omniscient then looks up each person's work email and current title, so you can write to the ones who match your usual client.
+
+![The Omniscient side panel beside a LinkedIn post, with four commenters ticked and a button to save them](/assets/blog/product/extension-post-comments.webp "Four commenters, ready to save as contacts")
+
+Here are Omniscient's main features for consultants, with the plan each one needs:
+
+- **Consulting setup (free):** the stages, fields and saved views above, all editable
+- **Chrome extension (free):** save people from LinkedIn, Gmail and company websites
+- **Email and calendar sync (Starter):** Gmail, Outlook and other mailboxes, with up to a year of past messages. The firm can connect 1 inbox, or 3 on Growth
+- **Outreach emails (Starter):** unlimited, from 1 inbox, with up to 3 versions of an email to compare
+- **One lead list for your ideal client (free):** 25 contacts in total, then 100 a month on Starter or 1,000 on Growth
+- **LinkedIn steps (Growth):** connection requests and messages sent from your own account
+- **Call notes and meeting briefs (AI add-on):** a page to read before each client call and a summary after it
+- **Otto's searches, drafts and answers (AI add-on):** as many different lead lists as you need, replies based on the thread, and questions such as "Which proposals are waiting on me?"
 
 **Pros**
 
-- **Finds people who match your ideal client:** You describe them in a sentence, and there's no separate database to buy.
-- **A head start on outreach:** The first email is drafted for you, which helps if you find prospecting hard to begin.
-- **Enough contacts for one person:** Starter includes 100 new ones a month, and Growth has 1,000.
-- **A record of what clients said:** You can check the quote behind a date or a request.
+- **Designed stages for consulting work:** You can start with Discovery call and Proposal sent on day one, with no setup project of your own.
+- **Lead finding and email together:** You build the list, write to it and track the replies in one place.
+- **No extra charge for partners:** A second or third consultant can log in for the same $19 or $69, and see every shared record.
+- **Quotes behind every suggestion:** You can check what a client said before you put a number in a proposal.
 
 **Cons**
 
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
-- **No invoicing or time tracking:** You'll still need another tool for billing.
-- **Drafts cost extra:** Starter is $19 a month, and adding Otto to write for you brings it to $39 for one person.
+- **No invoicing or time tracking:** You'd keep FreshBooks or QuickBooks for that. Both connect, so Otto can look up an invoice when you ask, though invoices don't copy over by themselves.
+- **The AI is a paid extra:** One lead list is on every plan, but typed searches, drafts and call notes need the $20 add-on, which brings one person on Starter to $39 a month.
+- **The free plan doesn't sync email:** It includes the CRM, the extension and 25 contacts. Connecting your inbox starts a 14-day trial and needs a card.
 
-Omniscient is worth paying for when you need more clients than your network brings in. If your work comes from past clients and referrals, and you're happy with that, Dex will cost less, and folk may suit you better. You can see [what's included here](/pricing/).
+Omniscient makes sense if you have to go out and find your clients. One consultant pays $19 a month on Starter with one lead list, $39 with Otto, or $89 on Growth with LinkedIn. If nearly all your work arrives through people you know, Dex costs less, and HoneyBook is a better choice when contracts and invoices take most of your time.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-consultants&start=crm
@@ -528,7 +545,7 @@ Think about where your next client is most likely to come from:
 - **Clients who are ready to sign:** HoneyBook handles the contract and the payment.
 - **Large companies with several decision-makers:** Salesflare keeps everyone under one account.
 - **A mix, on a small budget:** Bigin is free for one person, and Less Annoying CRM is $15 a month.
-- **New companies you haven't met:** [Omniscient](/) looks for them while you work with your current clients.
+- **New companies you haven't met:** [Omniscient](/) builds a list from a sentence about your ideal client, and its workflows follow up while you work.
 
 Start by adding your open proposals and the five people who send you the most work. Even that small list will show you whether the CRM fits, and it might bring in a project along the way.
 
@@ -544,9 +561,9 @@ A: Once you have more than about 50 people worth keeping in touch with, a CRM he
 Q: What is the best free CRM for consultants?
 A: HubSpot if clients find you online, Bigin if you want a simple pipeline and Clarify if you also want meeting notes.
 Q: What is the best CRM for a consulting firm with several partners?
-A: Look for shared history and a clear owner for each client. Omniscient and Attio both work well for small firms.
+A: Look for shared history and a clear owner for each client. Attio works well for a small firm. In Omniscient, each client has one owner, every partner sees the same timeline of meetings, notes and synced emails (from up to 3 connected inboxes), and the plan price stays the same when a partner joins.
 Q: Can a CRM help you get consulting clients?
-A: Most CRMs only store the people you already know. Omniscient also finds people who match your ideal client and drafts the first email. Referrals are still valuable, so it's worth doing both.
+A: Most CRMs only store the people you already know. With Omniscient, you can type "CFOs at family-owned manufacturers in Ohio", get a list with work emails, and have its AI agent draft the first message. Referrals are still valuable, so it's worth doing both.
 ```
 
 ```cta

@@ -23,5 +23,5 @@ export function figureFor(slug, used) {
 }
 
 export function banner({ figure, title, line = "", label = "Start free", href }, esc) {
-  return `<aside class="bl-ban" aria-label="Try Omniscient"><div class="bl-ban__text"><p class="bl-ban__title">${title}</p>${line ? `<p class="bl-ban__line">${line}</p>` : ""}<div class="bl-ban__row"><a class="btn btn--white btn--lg" href="${esc(href)}">${esc(label)} <span class="nudge" aria-hidden="true">→</span></a><span class="bl-ban__note">14 days free. No credit card required.</span></div></div><div class="bl-ban__fig" data-figure="${figure}" aria-hidden="true"></div></aside>`;
+  return `<aside class="bl-ban" aria-label="Try Omniscient"><div class="bl-ban__text"><p class="bl-ban__title">${title}</p>${line ? `<p class="bl-ban__line">${line}</p>` : ""}<div class="bl-ban__row"><a class="btn btn--white btn--lg" href="${esc(href)}">${esc(label)} <span class="nudge" aria-hidden="true">→</span></a><span class="bl-ban__note">Free to start. No credit card required.</span></div></div><div class="bl-ban__fig" data-figure="${figure}" aria-hidden="true"></div></aside>`;
 }

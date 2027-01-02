@@ -46,7 +46,7 @@ Clarify is so much lower because it charges for the whole workspace, with AI wor
 ```tools
 Attio | attio.com | A flexible CRM built from email and calendar | [Free for 3, then from $40 a month with 1 seat, billed yearly](https://attio.com/pricing) | Funds who want to design their own
 Dex | getdex.com | A shared view of who knows whom | [Team $39 a seat a month, billed yearly](https://getdex.com/pricing) | Warm introductions
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B companies who bought Affinity
+Omniscient | tryomniscient.com | A CRM that fills in from email and meetings, and finds new clients to contact | [From $19 a month for the whole team](/pricing/) | B2B companies who bought Affinity
 Clarify | clarify.ai | An AI CRM with free seats | [Free, then $40 a month for the workspace, billed yearly](https://www.clarify.ai/pricing) | Partners who don't update a CRM by hand
 folk | folk.app | A contact CRM for networks | [from $24 a user a month, billed yearly](https://www.folk.app/pricing) | Small funds and search firms
 Salesforce | salesforce.com | A CRM you can build anything on | [from $25 a user a month](https://www.salesforce.com/sales/pricing/) | Big firms with an admin
@@ -126,53 +126,71 @@ Here are Dex for Teams' main features:
 
 ### 3. Omniscient
 
-- **Best for:** B2B companies that sell products or services and don't need fund features
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Consultancies, software firms and data providers that bought Affinity for its automatic records and don't need fund features
+- **Pricing:** [From $19 a month](/pricing/) for the whole firm, with 1 inbox connected for everyone's records. Growth costs $69, connects 3 inboxes and adds LinkedIn. The AI agent is $20 more for each partner who uses it
 
-[Omniscient](/) is an agentic CRM for B2B sales teams, which means an AI agent does part of the work. It doesn't have fund features. Some companies choose Affinity because it fills itself in, then find they're paying for LP and fund tools they never open. If you're a consultancy, a software firm or a data provider, a sales CRM is likely to be a better match.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It builds its records from your email and calendar, as Affinity does, and it also finds new companies to sell to and emails them. "Agentic" means an AI agent called Otto does part of that work, such as writing call notes and suggesting changes to a deal.
 
-Omniscient logs email and meetings automatically, finds companies that fit your description, and writes to them from your own mailbox. Otto, its AI agent, can review your deals and tell you which ones need attention.
+There's nothing in it for running a fund. If your firm sells advice, software or data to other companies, though, you may be paying for LP and fund tools nobody opens, and a sales CRM covers what you do use.
 
-![Otto in Omniscient listing the deals that need attention this week with the reasons](/assets/blog/product/otto-deals-this-week.webp "Asking Otto which deals need attention this week")
+#### Relationship history from your inbox and calendar
 
-The Chrome extension also works on company websites, where it shows your history with a company while you read its page.
+You connect a Google, Microsoft or other mailbox and choose how far back to read, up to one year. Everyone you've emailed or met becomes a person, and their work domain becomes a company.
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "A company's record, next to its page")
+Say your consultancy has talked to a hospital group since last spring. Its company page lists each email and meeting in date order, with the last contact and the next meeting. Otto's brief at the top sums up where things stand, and each fact in it has the client's own words underneath.
 
-Here are Omniscient's main features:
+![Otto's brief on Lumen Health in Omniscient, with a next step, a timeline and an open question, each shown with the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact in the brief is backed by a sentence from the customer")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+This shows what was said and when. It won't rate how well a partner knows someone, which Affinity does.
+
+#### Notes before a partner meeting
+
+Up to a day ahead, Otto prepares a one-page brief for each meeting: why you're meeting, who's coming, what's still open and a few questions to ask. A partner who wasn't on the earlier calls can read it in a couple of minutes.
+
+![A prep brief in Omniscient for an expansion review, with who's coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A brief for a partner who's joining the account late")
+
+After the call, notes are written from the transcript that Google Meet, Zoom or Microsoft Teams makes. If the client said "We'd like to start in April with a budget of $60,000", you'll see a suggested amount and start date with that sentence beside them, and a check mark to save each one.
+
+#### A pipeline for client work
+
+In Settings, General, press "Set up an industry" and pick Agency and consulting. You get the stages Inquiry, Discovery call, Proposal sent, Negotiation and Signed, plus fields for Services, Start date and Monthly retainer. One of the saved views, Retainers ending in 60 days, tells you which clients to call about next year.
+
+![Omniscient's General settings with a Set up an industry button and a switch for each object in the sidebar](/assets/blog/product/industry-setup.webp "Setting up an industry adds stages, fields and views you can edit")
+
+If you run a few investments on the side, you could add a custom object called Investments with fields for round and ownership. You'd build that by hand, and it wouldn't replace fund or LP reporting.
+
+#### Companies nobody at the firm knows yet
+
+Affinity works best on the network you have. To reach beyond it, type a request such as "Chief operating officers at private hospital groups in the Southeast with 500 to 5,000 employees". Otto searches 808 million professionals, shows 8 people to check, then builds the list once you've marked who fits. Typed searches come with the AI add-on. Without it, you describe your ideal client once, and matching people keep arriving on one list.
+
+Add the list to a workflow, and the first email and its follow-ups go out from your own mailbox. They stop for anyone who replies or books a meeting.
+
+Here are Omniscient's main features for a firm leaving Affinity:
+
+- **Email and calendar sync (Starter):** up to a year of past messages and meetings, matched to people, companies and deals
+- **Sharing by mailbox (Starter):** each partner shows full threads, only who and when, or nothing at all
+- **Meeting briefs and call notes (AI add-on):** with no bot joining the client's call
+- **Industry setup (free):** ready stages and fields for consultancies, software companies, financial advisors and seven other kinds of business
+- **Custom objects (free):** up to 50, such as Investments or Partners
+- **New people who fit your ideal client (free):** one list that keeps filling, with 25 contacts in total, 100 a month on Starter or 1,000 on Growth
+- **Searches typed to Otto (AI add-on):** a separate list for each service or region you sell in
+- **Chrome extension (free):** a company's people, deals and contact details beside its website or a LinkedIn profile
+- **CSV import (free):** files of up to 5,000 rows, with each column matched before you start
 
 **Pros**
 
-- **Finds new customers too:** Lead lists with verified work emails come with both plans, so you may not need a separate contact database.
-- **Outreach and pipeline together:** Emails, replies and deals stay on one record from the first message.
-- **A low total for eight people:** A year of Growth with the AI agent for everyone costs $2,748, call notes included, compared with $7,836 on Attio Pro and $9,600 on Salesforce Pro Suite.
+- **Records that fill themselves in:** You keep the part of Affinity that saves partners from typing, with the client's own words behind each fact.
+- **A low total for eight people:** A year of Growth with the AI agent for everyone costs $2,748, compared with $7,836 on Attio Pro and $9,600 on Salesforce Pro Suite.
+- **Finds clients beyond your network:** Lead lists and outreach are part of the same bill, so you may not need a separate contact database.
 
 **Cons**
 
-- **No investor features:** It doesn't have relationship scores, LP or fund tracking, or a PitchBook link.
-- **The AI is charged by person:** Otto adds $20 a month for each person who uses it, and that covers call notes, deal updates and the two agents that find leads.
-- **No phone dialer:** Teams that sell by phone will need another tool for calls.
-- **A newer product:** It has a shorter track record than most of the CRMs here.
+- **No investor features:** There are no relationship scores, LP or fund tracking, or PitchBook link.
+- **Three mailboxes at most:** Growth connects 3 inboxes, so a firm of eight would sync the three partners who speak to clients most.
+- **The AI is charged by person:** Otto adds $20 a month for each partner who uses it, and briefs, call notes and deal suggestions all depend on it.
+- **A shorter track record:** It's newer than Affinity, Salesforce and Copper, and has fewer reviews to read.
 
-**The verdict:** Consider Omniscient if you sell to other businesses and want lead finding, outreach and the CRM in one place. If you invest for a living, one of the CRMs made for investors will suit you better. Eight people pay $2,748 a year on Growth with the AI agent, billed monthly.
+**The verdict:** Consider Omniscient if your firm sells to other businesses and wants its client history, new leads and pipeline together. Eight people pay $2,748 a year on Growth with the AI agent, billed monthly. If you invest for a living, choose Attio or Clarify, and pick Dex for Teams if warm introductions bring in most of your work.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=affinity-alternatives&start=crm
@@ -471,9 +489,9 @@ A: Attio is free for up to 3 people, Clarify has a free plan with unlimited seat
 Q: What about 4Degrees and DealCloud?
 A: Both are made for private capital and are worth a demo. They aren't ranked here because their pages couldn't be opened to check the details.
 Q: Is Omniscient a good replacement for Affinity?
-A: For a B2B sales team, yes. For an investment fund, no. It doesn't have relationship scores, LP tracking or a PitchBook link.
+A: It can be for a company that sells to other businesses, because it builds client history from email and meetings and finds new leads too. An investment fund should look elsewhere, since there are no relationship scores, LP tracking or PitchBook link. It also connects 3 inboxes at most, on Growth.
 ```
 
 ```cta
-Do you sell to other businesses? Find leads, send outreach and track deals in one CRM. Start free in Omniscient with the CRM and 25 contacts.
+Do you sell to other businesses? Set up a pipeline for your kind of firm and add your clients. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -109,57 +109,68 @@ Choose Notion if people often ask how a job should be done. Five people pay $50 
 
 ### 3. Omniscient
 
-- **Best for:** B2B sales follow-up, from the first email to the signed deal
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B sales work, from a new inquiry to the handover after a signed deal
+- **Pricing:** [From $19 a month](/pricing/) for everyone on the team. Growth is $69 with 3 connected inboxes and LinkedIn steps, and the AI agent is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM for B2B sales, so its workflows are about finding, contacting and following up with customers. You tell Otto, its AI agent, what you'd like to happen, and it builds the workflow from your description. You can also edit the steps yourself.
+[Omniscient](/) is an agentic CRM for B2B sales, which means it stores your customers and deals and has an AI agent, Otto, that helps with the work. Its workflows are about customers: answering them, following up, and telling the right colleague when something changes.
 
-A workflow can begin with a stage change, a new record, a booked meeting, an email or a schedule. From there it can send an email from your team's templates, wait, branch, update a field or post an alert in Slack:
+Each workflow has a start and up to 50 steps. It can start when a stage changes, a record is added, a meeting is booked or missed, an email arrives, or at a set time. Steps include sending an email, waiting, branching, updating a field, making a record and telling the owner in Slack.
 
-![A workflow in Omniscient](/assets/blog/product/workflow.webp "A workflow with a trigger, a wait, a check and the next step")
+#### Follow up on a proposal
 
-Otto also reads what customers say. If a buyer writes "We've got the go-ahead", Otto suggests the new deal stage and the next step, along with the sentence it came from.
+This workflow starts when a deal moves to Proposal. It waits three days and checks whether the buyer replied. If they did, the owner gets a notice. If they didn't, a follow-up goes out in the same email thread.
 
-You can start a workflow from LinkedIn too. The Chrome extension saves a person and adds them to one from the same page:
+![A workflow in Omniscient that starts at the Proposal stage, waits three days, and splits depending on whether the buyer replied](/assets/blog/product/workflow.webp "A start, a wait, a check and two possible next steps")
 
-![Adding a person to a workflow from the Omniscient side panel](/assets/blog/product/extension-workflow.webp "Adding someone to a workflow from their profile")
+With the AI add-on, you can describe this and let Otto build it: "Three days after a deal moves to Proposal, email the buyer if they haven't answered, and tell me if they have." The steps appear on the page, where you can click any of them to change the wording or the number of days.
 
-Here are Omniscient's main features:
+#### Hand over a won deal
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+The delay from the start of this guide, where a customer signs on Monday and the setup waits until Thursday, can be one workflow here:
 
-```try
-Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-workflow-management-tools&start=crm
-```
+1. **Start:** a deal moves to Won
+2. **Make a record:** a new entry in Projects, with the company and the start date
+3. **Tell someone:** a notice to the deal's owner, in the app and in Slack
+4. **Send an email:** a welcome message to the customer from your mailbox
+
+Projects is a list you add by hand as a custom object, or get with the Agency and consulting setup. You'd then plan the actual delivery in monday or Notion. You can keep workflows like this in folders and see which ones are on.
+
+![The Workflows page in Omniscient with two folders, Sales follow-ups and Customers, and a Live, Draft or Paused label for each workflow](/assets/blog/product/workflows-list.webp "Each workflow's status, in folders by purpose")
+
+#### Check where each customer is
+
+Open a workflow's Runs tab to see who's in it, which step they're on and when the next one happens. The one below has sent 9 emails and received 3 replies. If a customer shouldn't be there, you can stop their run from the same row.
+
+![The Runs tab in Omniscient with 9 emails sent, 3 replies, and four people who are waiting or running](/assets/blog/product/workflow-runs.webp "Where each person is, and when the next step happens")
+
+#### Update the deal from what a customer says
+
+Some changes don't come from a rule. If a buyer writes "We've got the go-ahead", Otto suggests the new stage and next step on the deal, with that sentence beside them. You press the check mark, the stage changes, and that change can start the next workflow.
+
+Here are Omniscient's main features for workflows, with the plan each one needs:
+
+- **Email steps (Starter):** sent from your own mailbox, with up to three versions to compare
+- **Branches (Starter):** different steps for people who replied and people who didn't
+- **Field and record steps (Starter):** set a value, or make a new record
+- **Slack notices and webhooks (Starter):** tell a person, or tell another app
+- **Steps in other apps (Starter):** for example, in Asana, Trello, Notion or Google Sheets
+- **LinkedIn steps (Growth):** connection requests and messages from 1 account
+- **Workflows from a description (AI add-on):** Otto adds the steps for you to edit
+- **Starting from LinkedIn (free extension):** save someone, and add them to a workflow in the same panel
 
 **Pros**
 
-- **Workflows from a description:** [Tell Otto what should happen](/product/workflows/) and it sets up the steps, which saves learning a builder first.
-- **Reacts to conversations:** Deal updates come from emails and calls, so a deal can move forward even if nobody edits the board.
-- **Works with your other tools:** It [connects to about 100 apps](/product/mcp/), including Slack and Notion.
+- **Starts from a sentence:** You can [describe what should happen](/product/workflows/), which helps if you've never used a builder.
+- **Stops at the right moment:** Follow-ups end when a person replies, books a meeting or unsubscribes, so customers aren't emailed after they've answered.
+- **Customer details are already there:** The workflow reads the same deal your team works on, so there's nothing to sync first.
+- **Reaches your other tools:** About 100 apps [can be connected](/product/mcp/), including Slack and Notion.
 
 **Cons**
 
-- **Sales work only:** It has no use for holiday requests, purchasing or other internal processes.
+- **Customer work only:** It isn't made for holiday requests, purchasing or other internal processes.
 - **No project board:** Once a deal is won, you'd manage the delivery in a tool such as monday or Notion.
 - **AI steps use credits:** Each one in a workflow takes 10 of the 1,000 credits a person gets each month with the AI agent.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **Email steps aren't on the free plan:** Free has the CRM, one lead list, the Chrome extension and 25 contacts. Sending needs a connected inbox, from Starter.
 
 **Pricing (billed monthly):**
 
@@ -167,7 +178,11 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 - Growth: $69/month for the whole team, with 1,000 new contacts a month and LinkedIn steps
 - AI agent: $20/month for each person who uses it
 
-Choose Omniscient if your workflows are about winning business customers and you'd like the leads, the emails and the deals in one place. A team of 5 pays $169 a month on Growth with the AI agent for everyone, which is $6 less than Kommo Advanced and well below HubSpot Professional. For general office workflows, pick one of the project tools here.
+Choose Omniscient if the person waiting in your process is usually a customer. A team of 5 pays $169 a month on Growth with the AI agent for everyone, which is $6 less than Kommo Advanced and well below HubSpot Professional. If only one person builds the workflows, it's $89. For general office workflows, pick one of the project tools here.
+
+```try
+Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-workflow-management-tools&start=crm
+```
 
 ### 4. Asana
 
@@ -527,7 +542,7 @@ Choose Kommo if most of your customers write to you on WhatsApp or Instagram. A 
 Tool | Domain | Type | Starts at | Best for
 monday CRM | monday.com | Board | $12 | Work with several owners
 Notion | notion.com | Board | $0 | Steps that need instructions
-Omniscient | tryomniscient.com | Customer follow-up | $19 for the whole team | B2B sales
+Omniscient | tryomniscient.com | Customer follow-up | $19 for the whole team | B2B follow-ups by email and LinkedIn
 Asana | asana.com | Board | $0, or $10.99 with rules | Projects with deadlines
 Zapier | zapier.com | App connector | $0 | Joining apps
 n8n | n8n.io | App connector | $0, on your server | Technical teams
@@ -583,7 +598,7 @@ Go with monday CRM when work passes between people, and Notion when each step ne
 
 For projects with firm dates, choose Asana, and look at ClickUp if you want to replace several tools at once. Process Street is the safest option for steps that nobody may skip, and Pipefy suits finance and HR teams with many similar requests.
 
-For customer follow-up, HubSpot suits website leads and Kommo suits chat. If you sell to other businesses by email and meetings, you can [describe your workflow to Otto](/product/workflows/) in Omniscient and see how it's built.
+For customer follow-up, HubSpot suits website leads and Kommo suits chat. If you sell to other businesses by email and meetings, Omniscient lets you [describe the workflow in a sentence](/product/workflows/), such as "Three days after a proposal, email the buyer if they haven't answered". Otto adds the steps, and you edit them.
 
 Whichever you pick, start with the one step where work waits the longest. Fixing it gives your team a quick, visible improvement, and the next workflow will be easier to plan.
 

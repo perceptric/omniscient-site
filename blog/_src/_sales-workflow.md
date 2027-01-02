@@ -193,11 +193,31 @@ If your steps run across separate apps, such as a form, a spreadsheet and your a
 
 ### Omniscient
 
-[Omniscient](/product/workflows/) is an agentic CRM with workflows built in. They can start from a new lead, a stage change, a booked meeting, an incoming email, a schedule or a webhook. From there, they can send your team's email templates from the owner's mailbox, wait, take a different path if the person has replied, and alert the owner in Slack. You can save a workflow as a draft, pause it at any time, and see which step each person has reached.
+[Omniscient](/product/workflows/) is an agentic CRM for B2B teams with workflows built in. You choose what starts a workflow, add steps on a canvas, and press Go live. Here's how the shredding company's five would look.
 
-![A workflow in Omniscient: when a deal moves to proposal, wait three days, then notify the owner if they replied or send an email in the same thread](/assets/blog/product/workflow.webp "A quote follow-up workflow in Omniscient")
+**1. New leads.** A form on your site creates the person and the company. In the assignment settings, Mike and his colleagues take turns, or the lead goes to whoever has the fewest open deals. Setting the owner by area isn't included, so Mike would change the owner for leads outside his zip codes. A workflow then alerts the owner in Slack and sends "Thanks, Mike will call you today".
 
-It's a good match for B2B teams that want workflows, email and deals in the same system. Workflows are on both plans, which start at $19 a month for the whole team. Starter sends from one inbox, and Growth, at $69, sends from three. It doesn't have a phone dialer, so calls happen outside it, and it isn't designed for newsletters or mailings to thousands of subscribers. Choose a dedicated tool if either of those is central to your work.
+**2. Quote follow-up.** This one matches the recipe above closely. It starts when a deal moves to your "Quote sent" stage, waits three days and checks for a reply. If there's a reply, Mike is notified. If there isn't, a short email goes out in the same thread.
+
+![A workflow in Omniscient: when a deal moves to proposal, wait three days, then notify the owner if they replied or send an email in the same thread](/assets/blog/product/workflow.webp "The quote follow-up, with a different path for people who replied")
+
+You write the email in the step itself, with fields such as {{first_name}} for the name:
+
+![The email step of a workflow in Omniscient, with a short follow-up message and fields for the customer's and the owner's first name](/assets/blog/product/workflow-email-step.webp "The message your team wrote, next to the step that sends it")
+
+**3. Meeting reminders.** A workflow can start when a meeting is booked and send a confirmation with your one question. For a reminder the day before, your booking tool is the better place, because the wait in a workflow counts from the booking.
+
+**4. Handover.** When a deal moves to Won, the workflow notifies the owner and can send the details to another app, such as Google Sheets or Asana, for route planning. Add Address, Number of bins and First pickup as fields on the deal, and make them required for Won, so none of them is blank.
+
+**5. Deals lost on timing.** Add a date field named Call back on, and save a view of lost deals with a date in this month. Each deal still has its emails and notes, so Mike can read what the customer said in October before he calls.
+
+#### Check who's in it
+
+The Runs tab shows each person in a workflow, the step they're on and when the next one happens. You can stop a single run, pause the whole workflow or save changes as a draft. That helps with the two-week test described above.
+
+![The Runs tab in Omniscient with 9 emails sent, 3 replies and four people with their status and next step](/assets/blog/product/workflow-runs.webp "Who's in the follow-up, and what happens next")
+
+It's a good match for B2B teams that want workflows, email and deals in the same system. Workflows are on both plans, which are priced for the whole team: Starter is $19 a month and sends from one inbox, and Growth is $69 and sends from three. None of the five workflows needs the AI add-on. It doesn't have a phone dialer, so calls happen outside it, and it isn't designed for newsletters or mailings to thousands of subscribers. Choose a dedicated tool if either of those is central to your work.
 
 If you're not ready for new software, an inbox rule and a calendar reminder can close the two gaps in this example. That's a sensible way to test the idea before you spend anything.
 

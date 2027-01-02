@@ -49,7 +49,7 @@ Here are the best CRMs for teams that use Asana:
 Tool | Domain | How it connects | Uses your project template | Starting price
 Pipedrive | pipedrive.com | Own integration | Not listed | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Attio | attio.com | Own integration | Yes | [$0 for 3 seats](https://attio.com/pricing)
-Omniscient | tryomniscient.com | API and webhooks | If you build it | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | Own connection, with workflow steps | If you build it with the API | [From $19 a month for the whole team](/pricing/)
 HubSpot | hubspot.com | Asana's own app | Not listed | [$0 for 2 users](https://www.hubspot.com/products/sales)
 Close | close.com | Zapier | With Zapier | [$35/user/month](https://www.close.com/pricing)
 Nutshell | nutshell.com | Zapier | With Zapier | [$13/user/month](https://www.nutshell.com/pricing)
@@ -146,53 +146,79 @@ Attio is the strongest option if your Asana templates are central to how you wor
 
 ### 3. Omniscient
 
-- **Best for:** Teams that lose details between sales and delivery
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Teams that lose details between the sale and the project
+- **Pricing:** [From $19 a month](/pricing/) for everyone in sales and delivery, with one inbox connected. Growth is $69 with 3 connected inboxes and LinkedIn, and each person who uses the AI agent adds $20 a month
 
-[Omniscient](/) is an agentic CRM that covers the sale from finding a buyer to closing the deal, and keeps the emails and meetings from it on one record. It can't open an Asana project by itself. You'd need a developer to connect the two with [webhooks](/developers/), or you'd copy the brief over by hand.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It finds buyers, runs outreach and keeps every email, meeting and note from a sale on one record. Its AI agent, Otto, can then tell your project team what was promised, with the email or call each point came from.
 
-Its strength is the content of the handover. A project manager can ask Otto, its AI agent, what was agreed with the customer. The answer might list two rooms, a wide camera and no installation on Fridays:
+It connects to Asana for lookups, confirmed changes and workflow steps. It doesn't open a project from your Asana template the way Attio does, so the strength here is the content of the handover.
 
-![Otto answering what was agreed with a customer, with a source for each point](/assets/blog/product/otto-what-they-agreed.webp "What was agreed with a customer, with a source for each point")
+#### What happens when a deal is won
 
-Each point links to the email or call it came from, so the team can check it. You can then paste the summary into Asana.
+Connect Asana in Settings, under Integrations. Then build a workflow with these parts:
 
-Before the kickoff, the Chrome extension helps you see who's involved. It shows a person's record next to their LinkedIn profile:
+1. **Start:** when an opportunity moves to Won
+2. **Send to app:** pass the details to Asana
+3. **Notify owner:** tell the salesperson in Omniscient and Slack that the handover has gone out
 
-![A person's full record in the Omniscient side panel, next to their LinkedIn profile](/assets/blog/product/extension-record.webp "Deals, emails, and notes next to a profile")
+Say you've just sold equipment for two meeting rooms. The step can carry the deal name, amount, contact and your own fields, so it's worth adding those fields first. In Settings, under Data model, you'd add Site contact (person), Promised date (date) and Special conditions (text) to Opportunities. A stage can require fields, so you could stop a deal moving to Won until Special conditions is filled in.
 
-Here are Omniscient's main features:
+The workflow below uses the same building blocks for a different job. It starts when a deal reaches Proposal, waits three days and checks for a reply.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Website visitors:** see which companies are looking at your site
+![A workflow in Omniscient that starts when an opportunity moves to Proposal, waits 3 days, then notifies the owner or sends an email](/assets/blog/product/workflow.webp "Change the trigger to Won, and the steps to your Asana handover")
+
+You can also do it by hand for one job. Ask Otto to "add a task in Asana for the Dunmore office installation, due June 3", and press Confirm when it shows you the change.
+
+#### Answering "what did we promise them?"
+
+Your project manager can ask that in plain words. Otto reads the emails, call notes and records for that customer and lists what was agreed.
+
+In the example below, the question is what a freight company agreed to on its last call. The answer gives the order of the sites, the number of drivers at the first one and what the customer still needs before signing. It also offers to save the next step.
+
+![Otto answering what Brightline agreed to on the last call, with the rollout order, what's still open and a next step to confirm](/assets/blog/product/otto-what-they-agreed.webp "Sites, dates and open items from one call")
+
+For a meeting room job, you'd see details such as two rooms, a wide camera in the larger one and no work on Fridays. Copy the answer into the first Asana task, and your installers start with the same facts as the salesperson.
+
+#### Catching conditions while you're still selling
+
+Special conditions often come up in conversation and never reach the quote. Otto writes call notes from the transcript that Zoom, Google Meet or Teams makes, and keeps facts from emails and calls on the company's page, each with the customer's words.
+
+If a customer says, "The lift only takes 200 kilos, so the big screen has to come in two parts", that sentence is on the record weeks before the installation. Set the Special conditions field to Suggest, and Otto proposes a value for it that you accept or dismiss.
+
+![Otto's brief on a company in Omniscient, with a next step, a timeline and an open question, each followed by the customer's words](/assets/blog/product/facts-with-quotes.webp "Each fact keeps the sentence it came from")
+
+#### Going back to the customer after the job
+
+When an Asana project finishes, the customer stays in Omniscient with the full history. Add a field such as Installed on, and save a view that lists everyone whose job finished last month. That gives sales a ready list of people to ask about the next room.
+
+Here are Omniscient's main features for a team that delivers in Asana:
+
+- **Asana connection (Starter):** Send to app steps in workflows. Lookups and single changes through Otto need the AI add-on
+- **Required fields per stage (free):** a deal can't move to Won until the details your installers need are filled in
+- **Ask Otto (AI add-on):** sourced answers over emails, calls, notes and records, in the app
+- **Call notes (AI add-on):** a summary, what was learned, and next steps for each side
+- **Custom objects (free):** a Projects or Sites object linked to each company, with its own stages
+- **Files on records (free):** floor plans and photos stay with the deal they belong to
+- **Email and calendar sync (Starter):** the whole thread with the customer, from 1 connected inbox or 3 on Growth
+- **Lead list (free):** one list of buyers who fit, for example office managers at companies with 100 to 500 people in Chicago. More lists need the AI add-on
+- **Webhooks and API (Starter):** events such as opportunity.stage_changed, for a developer who wants to build full projects
 
 **Pros**
 
-- **Sourced answers:** You can open the email or call behind each promise.
-- **Call notes written for you:** Details from sales calls are recorded without extra typing.
-- **Finds new customers:** You can build lead lists and send email outreach from Starter, at $19 a month for the whole team.
+- **Answers you can check:** Every promise links back to an email or a call, which settles questions before the van leaves.
+- **Fewer missing details:** Required fields and suggested values catch conditions during the sale.
+- **Installers can look things up:** All 14 people can have a login on one plan, so nobody has to ask sales for a phone number.
+- **New customers as well:** The same plan has contacts and outreach, from 100 new people a month on Starter.
 
 **Cons**
 
-- **No ready-made Asana connection:** You need a developer, or a manual copy for each project.
-- **Asking Otto costs extra:** The AI agent is $20 a month for each person who uses it, including a project manager who wants to ask questions.
-- **Questions use AI credits:** The add-on has 1,000 a month for each person. A quick answer takes 1 credit and a deep one takes 20.
+- **No projects from your Asana template:** Attio can create all 22 steps with dates and roles, and Omniscient can't without custom development.
+- **Asana doesn't sync back on its own:** When a project is marked complete, the customer's record doesn't change until someone updates it.
+- **Each person who asks Otto pays:** A project manager who wants answers needs the $20 add-on as well.
+- **Project email isn't covered:** Growth connects 3 inboxes, which your salespeople would use, so threads between installers and the customer stay in their own mailboxes.
+- **Questions use AI credits:** The add-on has 1,000 a month. A quick question takes 1 and a deep answer takes 20.
 
-Omniscient is worth considering if your projects start on time but with missing or wrong information. Three salespeople pay $129 a month on Growth, with the AI agent for each of them. Installers can have their own logins at no extra charge. If you mainly want won deals to become projects, choose Pipedrive or Attio.
+Omniscient is worth considering if your projects start on time but with missing or wrong information. Three salespeople pay $129 a month on Growth with the AI agent for each of them, and $149 if the project manager has it too. Installers' logins are free. If you mainly want won deals to become projects, choose Pipedrive for a simple setup or Attio for detailed templates.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-asana&start=crm
@@ -550,7 +576,9 @@ Set aside an afternoon and work through these steps:
 
 The last step is easy to forget, and it's valuable. The week after a successful job is a very good time to ask about the next one, and sales may not hear that it's finished.
 
-![A workflow in Omniscient that starts from a change and runs a series of steps](/assets/blog/product/workflow.webp "A workflow that starts when a record changes")
+In Omniscient, step 3 happens in the data model. You add a field for each detail the installers need, and choose which ones a deal must have before it moves to the next stage:
+
+![The stage settings for a pipeline in Omniscient, with each stage's name and win chance and an Add stage button](/assets/blog/product/edit-stages.webp "Stages for the sale, up to the one that starts the project")
 
 You could send something like this:
 
@@ -560,7 +588,7 @@ You could send something like this:
 
 For a simple handover, Pipedrive is the best choice. A won deal creates a project, and there isn't much to maintain. If you've put a lot of work into your Asana templates, choose Attio. If you're already on HubSpot or Salesforce, use Asana's own app. Close is a good fit for a team that sells by phone, since Zapier can open a project from your template when a lead is won.
 
-If projects start on time but the team isn't sure what was promised, try [Omniscient](/) next to Asana.
+If projects start on time but the team isn't sure what was promised, try [Omniscient](/) next to Asana. A project manager can ask "What did we agree with this customer about installation days?" and get the answer with the email or call it came from.
 
 To test your first choice, connect it to a sample Asana project and win one practice deal. Ask an installer to read the task and tell you what's missing. Their answer will show you which fields to add. We hope your next handover goes smoothly.
 

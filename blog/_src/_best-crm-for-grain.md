@@ -13,7 +13,7 @@ summary: "The 11 best CRMs for Grain users, with where your recordings and clips
 
 Grain records your client calls and lets you cut short clips from them, so a colleague can hear exactly how something was said. The recording is most useful when it's attached to the deal it belongs to, where anyone can find it before the next conversation.
 
-Whether that happens depends on your CRM, the software where you keep customers and deals. Grain connects directly to two of the CRMs below. Eight more connect through Zapier, and one writes its own call notes.
+Whether that happens depends on your CRM, the software where you keep customers and deals. Grain connects directly to two of the CRMs below. Eight more connect through Zapier. The last one, Omniscient, looks up Grain recordings when you ask and can write its own call notes.
 
 This guide will help you choose between them. For each of the 11 best CRMs for Grain users, you'll see where the recording ends up, the main features, the pros and cons, and the monthly cost for a team of six. You'll also see how to avoid paying for seats that some of your team don't need.
 
@@ -55,7 +55,7 @@ Here are the best CRMs for Grain users. The last column shows the monthly cost f
 ```tools
 Tool | Domain | Where the recording goes | Starting price | Six people a month
 HubSpot | hubspot.com | Contact, company, and deal | [$0 for 2 users](https://www.hubspot.com/products/sales) | $120
-Omniscient | tryomniscient.com | It writes its own notes | [From $19 a month for the whole team](/pricing/) | $189 on Growth with AI
+Omniscient | tryomniscient.com | Looked up in Grain, or its own notes | [From $19 a month for the whole team](/pricing/) | $189 on Growth with AI
 Salesforce | salesforce.com | Lead, contact, account, and opportunity | [$25/user/month](https://www.salesforce.com/sales/pricing/) | $150
 Pipedrive | pipedrive.com | A note, with Zapier | [See Pipedrive](https://www.pipedrive.com/en/pricing) | See their site
 Attio | attio.com | Any record, with Zapier | [$0 for 3 seats](https://attio.com/pricing) | $215
@@ -107,55 +107,74 @@ HubSpot is the best starting point for most Grain users. Six people on Starter p
 ### 2. Omniscient
 
 - **Best for:** B2B teams that mainly use the written summary of a call and want it to update the deal
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the whole studio or team, with one connected inbox and its calendar. Growth is $69 with 3 connected inboxes and LinkedIn. Notes and deal updates come with the AI agent, which adds $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that covers the whole sale, from finding buyers to closing the deal. It doesn't connect to Grain. It's on this list because it can replace the note-taking part of Grain for teams that rarely use video.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It keeps clients, conversations and deals together, and its AI agent, Otto, turns each call into notes and suggested changes to the deal. It also finds new clients and emails them from your own address.
 
-Otto, its AI agent, writes notes from Zoom, Google Meet and Teams without a bot joining the call. It then suggests what to change on the deal. If a client says the opening has moved to June and the board has to see the lighting plan first, you'd get a new close date and next step to review, each with the sentence it came from. You can also upload a recording made somewhere else and get notes from that.
+You can connect it to Grain, or let it write the notes and drop Grain for the people who never use video.
 
-![A meeting page in Omniscient with notes, what was learned and next steps](/assets/blog/product/call-notes.webp "A call summary in Omniscient, with next steps and who owns them")
+#### How it works with Grain
 
-There are no video clips, highlight reels or coaching views in Omniscient. If clips are the main reason you pay for Grain, this isn't a replacement.
+Connect Grain in Settings, under Integrations. Otto can then look up a call when you ask, for example "Find the Grain recording where the Harborview Museum talked about lighting." A workflow can include a Send to app step as well.
 
-Between calls, the Chrome extension shows your emails and meetings with a person beside their LinkedIn profile:
+Recordings don't attach themselves to deals, since this isn't a background sync. Two things help with that. You can paste a clip's link into a note on the deal, or upload the recording or its transcript so Otto writes notes from it. Files can be up to 500 MB. If you want every recording on the deal without any steps, HubSpot and Salesforce do that.
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Past emails and meetings, next to a LinkedIn profile")
+#### Notes and deal changes from a call
 
-Here are Omniscient's main features:
+Otto uses the transcript that Zoom, Google Meet or Teams makes, so a bot doesn't have to join. In the notes, you'll find a summary, what was learned, and the next steps for each side.
 
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+![A meeting page in Omniscient with a summary, three things learned and next steps, written from a Google Meet transcript](/assets/blog/product/call-notes.webp "Written notes for a call, with a name beside each next step")
+
+Say your studio designs museum exhibits, and a client tells you, "The opening has moved to June, and the board has to see the lighting plan first." On the deal, you'd find:
+
+- **Close date:** a suggested date before the June opening
+- **Next step:** send the lighting plan for the board
+- **The reason:** the client's sentence, shown next to each suggestion
+
+A project lead presses the check mark to accept each one. Your writer and designer can open the same deal and read the notes, and they don't need the AI add-on for that.
+
+#### Answers in place of searching through clips
+
+Say your bookkeeper needs to know what was agreed before sending an invoice. Someone with Otto types "What did the museum agree to on the last call?" and gets a short list with its source. Below, the same kind of question brings back the order of three sites, what the customer will send, and what has to happen before they sign.
+
+![Otto answering what a customer agreed to on the last call, with two agreed points, the open conditions and a next step to confirm](/assets/blog/product/otto-what-they-agreed.webp "A written answer, with an offer to save the next step")
+
+This works across emails too. If the yes came by email and the condition came up on the phone two weeks later, both are in the answer, as long as the call has notes.
+
+#### Before the next client call
+
+A one-page brief is ready up to a day ahead, with who's coming, what's still open and questions to ask. If you check someone's LinkedIn profile first, the Chrome extension shows your past emails, meetings and deals with them in a panel next to it.
+
+![The Activity tab in the Omniscient side panel beside a LinkedIn profile, with an open deal and recent emails and meetings](/assets/blog/product/extension-activity.webp "The deal and the last few conversations, next to the profile")
+
+Here are Omniscient's main features for a team that uses Grain:
+
+- **Call notes (AI add-on):** from Zoom, Google Meet and Teams transcripts, or a file you upload
+- **Grain lookups (AI add-on):** ask about a recording from the Ask Otto chat
+- **Deal updates (AI add-on):** suggested stage, amount, close date and next step, each with the client's words
+- **Meeting briefs (AI add-on):** the history and open questions on one page
+- **Agency and consulting setup (free):** stages from Inquiry to Signed, plus Projects with a status, health and due date
+- **Notes and files (free):** clip links, drawings and floor plans kept with the client
+- **Follow-up drafts (AI add-on):** written from the call and the thread, for you to edit and send
+- **Lead list (free):** one list of clients who fit, for example exhibit directors at science museums. Typing separate searches needs the AI add-on
+- **Email outreach (Starter):** sent from your own mailbox, and stopped by a reply or a booked meeting
 
 **Pros**
 
-- **Deals updated from the call:** [Suggested changes](/product/meetings/) to dates, amounts and next steps come with the client's own words.
-- **Answers with a source:** You can ask what a client wanted for the lighting and see the call or email the answer came from.
+- **Deals updated from the call:** [Suggested changes](/product/meetings/) arrive with the sentence behind them, so a project lead can check each one quickly.
+- **Everyone can read the notes:** All six people share one plan, and only those who use Otto pay for it.
+- **Keeps your options open:** You can connect Grain, upload its files or use the built-in notes.
 - **Finds new clients:** Growth has 1,000 new contacts a month for [building lead lists](/product/find-leads/).
-- **Email outreach included:** Follow-ups go out from your own mailbox and stop when someone replies, so you may not need a separate tool.
 
 **Cons**
 
-- **No connection to Grain:** Your existing recordings won't appear on your deals.
-- **No clips:** You can't cut or share a video highlight.
-- **Notes come with the AI add-on:** Everyone who wants them adds $20 a month. Six people pay $189 on Growth with the agent for all, while HubSpot Starter is $120.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **No video or clips:** You can't play back a call, cut a highlight or share one. Keep Grain if your designers need to hear the client.
+- **Recordings don't land on deals by themselves:** With Grain connected, you still look them up or paste a link.
+- **Notes need the add-on:** Six people pay $189 on Growth with the agent for all, while HubSpot Starter is $120.
+- **Three connected inboxes:** That covers two project leads and a founder on Growth. Starter connects only one.
+- **Depends on transcripts:** Your Zoom, Meet or Teams plan has to create them, or you upload a file.
 
-Choose Omniscient if you mostly read Grain's summaries and would also use the lead lists and outreach. If your team shares clips every week, HubSpot with Grain is the better choice. The cost is similar, at $178 a month for six people with two paid Grain seats.
+Choose Omniscient if you mostly read Grain's summaries and would also use the lead lists and outreach. With the AI agent for the two project leads only, all six people are covered for $109 a month. If your team shares clips every week, HubSpot with Grain is the better choice, at $178 a month for six people with two paid Grain seats.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-grain&start=crm
@@ -526,7 +545,7 @@ These habits will make the clips easy to find later:
 
 HubSpot is the best CRM for most Grain users. The recording is saved on the contact, company and deal, Grain can fill in fields, and people who only view records don't cost extra.
 
-Choose monday CRM if your sales turn into projects, or Less Annoying CRM if you want something simple at a low price. Zoho CRM is the lowest-cost way to get automation, Salesflare saves you typing contact details, and Streak is for people who stay in Gmail. Salesforce is the better option for a larger team with an administrator. If you rarely cut clips and want your calls to update your deals, try [Omniscient](/) on your next two client calls.
+Choose monday CRM if your sales turn into projects, or Less Annoying CRM if you want something simple at a low price. Zoho CRM is the lowest-cost way to get automation, Salesflare saves you typing contact details, and Streak is for people who stay in Gmail. Salesforce is the better option for a larger team with an administrator. If you rarely cut clips and want your calls to update your deals, try [Omniscient](/) on your next two client calls. It'll suggest a close date, amount and next step from what the client said, and you can compare them with what you'd have typed.
 
 Whichever you choose, connect it to one real call first and check where the recording appears. That short test will tell you a lot before you move your whole team over.
 

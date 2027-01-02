@@ -49,7 +49,7 @@ Here are the best CRMs for tl;dv users. The last column shows the monthly cost f
 
 ```tools
 Tool | Domain | tl;dv connection | Starting price | Seven people a month
-Omniscient | tryomniscient.com | Direct, suggests deal changes | [From $19 a month for the whole team](/pricing/) | $209
+Omniscient | tryomniscient.com | Reads the summary, suggests deal changes | [From $19 a month for the whole team](/pricing/) | $209
 HubSpot | hubspot.com | Direct, on the timeline | [$0 for 2 users](https://www.hubspot.com/products/sales) | $140
 Pipedrive | pipedrive.com | Direct, as an activity or a note | [See Pipedrive](https://www.pipedrive.com/en/pricing) | See their site
 Salesforce | salesforce.com | Direct, with clips | [$25/user/month](https://www.salesforce.com/sales/pricing/) | $700 on Pro Suite
@@ -64,57 +64,75 @@ Streak | streak.com | Zapier, as a meeting | [$49/user/month](https://www.streak
 
 ### 1. Omniscient
 
-- **Best for:** Teams that want deals updated from the conversation, along with help finding new customers
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Sales and customer success teams that want tl;dv notes to become updates on the deal
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox. Growth is $69 with 3 inboxes and 1,000 new contacts a month. Reading notes and suggesting updates is part of the AI agent, at $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that covers the sale from finding leads to closing the deal. It works with the recordings you already make in tl;dv, so your team can keep its current setup. Otto, its AI agent, reads what was said and picks out the facts that matter, along with the words behind each one:
+[Omniscient](/) is an agentic CRM for B2B sales teams. It stores your companies, people and deals with every email and meeting on them, and an AI agent called Otto reads those conversations to suggest what should change.
 
-![Facts Otto keeps on a company, each with the sentence it came from](/assets/blog/product/facts-with-quotes.webp "A next step, a date and an open question, with the customer's own words")
+It works alongside tl;dv, so the team can keep its current recorder. tl;dv holds the video and its summary. Omniscient holds the customer record, the deal and the next step.
 
-It then suggests what to change on the deal, such as the close date or the next step. If a customer says they want to go live before the summer, you'll see a new date with that sentence next to it.
+#### How a tl;dv summary reaches the customer's record
 
-Anyone with the AI agent can also ask Otto a question, such as "What did they say about their reporting needs?", and get an answer from the call. That's useful for a customer success manager who wasn't there.
+There are two ways, and you can use both:
 
-The Chrome extension shows the same history in your browser. When you open someone's LinkedIn profile, your team's meetings and emails with them appear beside it:
+- **By email:** tl;dv's summary email arrives in a connected inbox, and Omniscient matches it to the right meeting on your calendar. The meeting is already linked to the company, the people who attended and the open deal.
+- **By file:** open the meeting and upload the transcript as a .txt, .vtt or .srt file, or the recording itself, up to 500 MB.
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "The meetings and emails so far, beside the person's profile")
+You can also connect tl;dv in **Settings, Integrations**. Otto can then look something up there when you ask. That connection works on request, so older tl;dv calls won't copy themselves into Omniscient.
 
-Here are Omniscient's main features:
+Otto turns a transcript into a short summary, what was learned, and next steps for your side and the customer's.
 
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### Keep facts with the sentence behind them
+
+On the company's page, Otto keeps a brief with the facts that matter, each tagged as a next step, a timeline or an open question. Under each one is what the customer said and when.
+
+![Otto's brief on a company, with a next step, a timeline and an open question, and the customer's sentence under each one](/assets/blog/product/facts-with-quotes.webp "Three facts from recent conversations, each with the customer's own words")
+
+For a team that hands customers from sales to success, this is the page to open first. Say a customer told your salesperson, "We need the weekly report in the format our auditors use." The success manager finds that sentence on the record and can prepare for it, without watching the whole recording.
+
+#### Accept the changes to the deal
+
+If the customer says May and the CRM still says March, Otto suggests the new close date next to the old one. The same goes for the stage, the amount and the next step. You press the check mark or the X beside each suggestion.
+
+![A deal in Omniscient where a new close date and next step are suggested beside the current ones](/assets/blog/product/suggested-updates.webp "The current value stays on top, and the suggestion waits below it")
+
+For a team of seven with 15 to 20 calls a week, the forecast then reflects last week's calls and not last month's.
+
+#### Read a brief before the next call
+
+Up to a day ahead, Otto writes one page for the meeting: why you're meeting, who's coming, where things stand, what's still open and a few questions to ask. It draws on the earlier tl;dv notes as well as emails.
+
+![A prep brief for an expansion review, with who's coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A one-page brief for tomorrow's call, based on earlier emails and meetings")
+
+Anyone with the add-on can also ask a question such as "What did they say about their reporting needs?" The answer names the call it came from.
+
+Here are Omniscient's main features for a team that records with tl;dv:
+
+- **tl;dv summaries (AI add-on):** matched to the meeting they belong to, with facts and next steps pulled out
+- **Uploads (AI add-on):** transcripts and recordings from calls that weren't on a connected calendar
+- **Its own call notes (AI add-on):** from Zoom, Meet and Teams transcripts, if you ever want to drop the recorder
+- **Deal reviews (AI add-on):** a score on MEDDPICC, BANT or SPICED, which are checklists for how likely a deal is to close, with a question for each gap
+- **Customer fields (free):** Health, renewal date, yearly revenue and last touch on each company
+- **Pulse:** a map of every account with the ones that need attention listed beside it
+- **Email and calendar sync (Starter):** calls matched to the emails around them, from 1 inbox or 3 on Growth
+- **Forecast and targets (Starter):** by rep or team, for the month or the quarter
+- **New contacts:** 100 a month on Starter or 1,000 on Growth, for the part of the team that needs new customers
 
 **Pros**
 
-- **Your recording setup stays the same:** [Omniscient works with tl;dv](/pricing/), so nobody has to learn a new recorder.
-- **Deal changes come with a reason:** Each [suggested update](/product/meetings/) shows the sentence it's based on, which makes it quick to check.
-- **Colleagues can ask about any call:** They get an answer from the conversation without watching the recording.
-- **It can replace a separate notetaker:** Omniscient also writes its own notes from Google Meet, Zoom and Teams, if you'd like to have one tool fewer.
-- **Lead finding in the same place:** Growth brings 1,000 new contacts a month with verified work emails.
+- **Your recorder stays the same:** tl;dv keeps working as it does today, so there's no new tool for the team to learn.
+- **Suggestions come with a reason:** You can judge a new date or amount from the sentence next to it.
+- **Useful for both teams:** Sales gets an updated deal, and success gets the customer's own words about what they need.
+- **Everyone can open the record:** All seven people can log in on one plan, including those without the AI add-on.
 
 **Cons**
 
-- **It costs more than the simplest options:** Seven people pay $209 a month on Growth with the AI agent for everyone, compared with $98 on Zoho CRM Standard.
-- **Otto is charged per person:** Everyone can open a record, but each person who wants to ask about a call adds $20 a month.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
-- **No video clips:** Those stay in tl;dv, so you'll keep using it for sharing moments from a call.
+- **Summaries depend on a connected inbox:** Growth connects 3 for the whole team, so check whose inbox tl;dv sends its emails to. Other calls can be uploaded.
+- **The price goes up with each AI user:** Seven people pay $209 a month on Growth, compared with $98 on Zoho CRM Standard.
+- **Clips and video stay in tl;dv:** You'll still go there to share a moment from a call.
+- **Each suggestion needs a click:** tl;dv can write to fields directly in Zoho CRM, which some teams will prefer.
 
-Choose Omniscient if your deals often fall behind your calls and you also need new customers. Seven people pay $209 a month, with the AI agent for each of them. If you only want the notes saved, HubSpot or Zoho CRM will do that for much less.
+Choose Omniscient if your deals often fall behind your calls. Seven people pay $209 a month on Growth with the AI agent for each of them, or $149 if only four use it. If you only want the notes saved on a timeline, HubSpot or Zoho CRM will do that for much less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-tldv&start=crm
@@ -499,7 +517,7 @@ It's quick to write when the notes are easy to find, and it shows the customer t
 
 For a team of seven that mixes sales and customer success, HubSpot is a good place to start. The notes go straight to the timeline, and every team can read them. If budget is your main concern, Zoho CRM costs less and tl;dv can update your deals there. monday CRM is a better match for customer success, and Pipedrive suits a team that only sells. If your company runs on Google Workspace and you deliver projects for clients, try Copper.
 
-If you want the call to update the deal and you'd like help finding new customers as well, connect tl;dv to [Omniscient](/) and try it on this week's calls.
+If you want the call to update the deal and you'd like help finding new customers as well, try [Omniscient](/) with this week's calls. Connect the inbox that gets your tl;dv summaries, or upload a transcript, and compare what Otto suggests with what you'd have typed.
 
 Whichever you choose, test it with two or three real meetings during the trial and ask a colleague to find an answer in the notes. If they can do it without your help, you've found a good match.
 
@@ -511,7 +529,7 @@ You might also find these useful:
 
 ```faq
 Q: Which CRMs does tl;dv integrate with?
-A: HubSpot, Salesforce, Pipedrive, Zoho CRM and monday.com are all listed on tl;dv's integrations page, and Omniscient works with it too. Attio, Close, Salesflare, Copper, Streak and many others connect through Zapier.
+A: HubSpot, Salesforce, Pipedrive, Zoho CRM and monday.com are all listed on tl;dv's integrations page. Omniscient reads the summary emails tl;dv sends and matches each one to its meeting. Attio, Close, Salesflare, Copper, Streak and many others connect through Zapier.
 Q: Can tl;dv update my deals?
 A: tl;dv says it can update deals in Zoho CRM, and it lists CRM field mapping from its Pro plan. Omniscient reads the notes and suggests changes to the deal. For other CRMs, check what tl;dv can change before you count on it.
 Q: Do you need a paid tl;dv plan to connect a CRM?
@@ -523,5 +541,5 @@ A: There's a free plan with unlimited recordings and AI notes for up to 10 meeti
 ```
 
 ```cta
-Connect tl;dv, finish your next call and see what Otto suggests. You can start free, and adding a card begins a 14-day trial.
+Upload one tl;dv transcript and see which deal changes Otto suggests, each with the customer's sentence. You can start free, and adding a card begins a 14-day trial.
 ```

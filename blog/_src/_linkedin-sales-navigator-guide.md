@@ -181,13 +181,37 @@ If you don't have a CRM yet, [the picks for small teams](/blog/best-crm-for-star
 
 ### How Omniscient compares
 
-[Omniscient](/) is an agentic CRM, and it covers part of the same work. It has [a database of people and companies](/product/find-leads/) that you search by describing your buyer in plain words. You get names with work emails, plus companies similar to your best customers. That makes it a good choice if you want a list you can **email** and a CRM to track the replies.
+[Omniscient](/) is an agentic CRM. It combines a lead database, email and LinkedIn outreach, and a pipeline, with an AI agent called Otto that does the searching and the write-ups. It can replace the list-building part of Sales Navigator, or work next to it.
 
-A workflow can also send connection requests and messages from your own LinkedIn account, and the replies come into the inbox. That's on the Growth plan, which costs $69 a month for the whole team with 1 LinkedIn sender and 1,000 new contacts a month. Core works out at about $90 a month when you pay yearly.
+**Building the list.** You describe your ideal customer once, and one lead list follows it on any plan, Free included. For the hotel example, you enter the job titles, the industry, 200 to 1,000 employees, and Germany and Austria. People who fit keep arriving with verified work emails, which Sales Navigator doesn't give you, until your plan's contacts are used: 25 in total on Free, 100 a month on Starter and 1,000 on Growth. You add the ones you want to People or to a workflow.
 
-It isn't a full replacement for Sales Navigator, though. It won't show you **who's active on LinkedIn or who knows whom**, it doesn't send InMails, and it doesn't connect to Sales Navigator. If your approach depends on those, keep Sales Navigator. Some teams will want both, and many need only one.
+For more lists than that one, add Otto at $20 a month for each person who uses it. You type your buyer sentence into [Ask Otto](/product/find-leads/): "Heads of engineering or facilities at hotel groups with 200 to 1,000 staff, in Germany and Austria." Otto searches 808 million professionals by title, seniority, department, industry, company size, revenue and place. You choose a list of 25 to 500 people, mark 8 first results as Good fit or Not a fit, and press Looks right. The full list follows, and you save it under its own name.
 
-![Searching for buyers in plain words in Omniscient, with names, titles and companies that match](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from a plain-word description of the buyer")
+![Otto answering a search for heads of operations at Midwest logistics companies with 48 leads, six shown by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "The same kind of search written as a sentence, with the matches ready to save")
+
+The database is strongest in the United States. For Germany and Austria, start with 25 people and see how many hotels from your list of 20 turn up before you ask for more.
+
+**Saving people while you browse.** The Chrome extension also works on Sales Navigator pages. It opens as a side panel and saves up to 10 people per click from a search, with their name, title and company. Anyone who's already in your CRM is marked, so two colleagues don't contact the same facilities manager. It then looks up each person's work email. The extension is part of every plan, the free one included.
+
+![A LinkedIn search for sales leaders beside the Omniscient side panel, with nine of ten people ticked and a Save these 9 button](/assets/blog/product/extension-search-list.webp "One search page saved in one click, with the person already in the CRM left unticked")
+
+**Writing to them.** A workflow can send an email, wait three days, send a connection request with a note of up to 200 characters, and stop for anyone who replies. By default it sends at most 15 requests and 40 messages a day from your own LinkedIn account. Your team writes the LinkedIn text.
+
+![A person's LinkedIn profile beside the Omniscient side panel, with three workflows listed under Add to workflow](/assets/blog/product/extension-workflow.webp "Adding one buyer to a workflow while their profile is open")
+
+Here's how the two compare for one seller:
+
+| | Sales Navigator Core | Omniscient Growth |
+|---|---|---|
+| Price | From $119.99 a month | $69 a month for the whole team, or $89 with Otto for one person |
+| Finding people | 50+ filters | One list that follows your ideal customer. With Otto, any search you can describe in a sentence |
+| Verified work emails | No | 1,000 new contacts a month |
+| First messages | 50 InMails | Emails, connection requests and messages |
+| Job changes | Alerts on saved people | Saved people checked monthly |
+| Who's active on LinkedIn | Yes | No |
+| Who on your team knows the buyer | With TeamLink, on Advanced | No |
+
+Omniscient doesn't send InMails, and it can't filter by who posted on LinkedIn recently. Keep Sales Navigator if your approach depends on those. If you mostly need a list you can email and a place to track the replies, Omniscient covers both, and the free plan lets you try the CRM and the extension with 25 contacts.
 
 ## Decide before the trial ends
 

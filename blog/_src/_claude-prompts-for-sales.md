@@ -225,39 +225,48 @@ Most of these prompts ask you to paste emails or notes, and collecting them take
 
 The first is to [connect your CRM to Claude](/product/mcp/), if your CRM has an MCP server. Claude can then look up the history itself, and you can keep using the same prompts.
 
-The second is a CRM that prepares some of this for you. [Omniscient](/) is an agentic CRM for B2B teams that keeps your emails and meetings on the right record. It writes a brief before each call, similar to prompt 5, and drafts follow-ups from what was said, similar to prompt 4:
+The second is a CRM that prepares some of this for you.
 
-![A meeting brief in Omniscient with who is coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "A meeting brief in Omniscient, ready before the call")
+### How Omniscient covers prompts 4, 5 and 6
 
-On Pro, you can also save your own prompts as [skills](/product/skills/), which the whole team can pick by typing a slash. The Chrome extension shows past emails and meetings next to someone's LinkedIn profile, so you have the history when you write to them.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It files your emails and meetings on the right customer, and its AI agent, Otto, reads them to write briefs, notes and drafts. You connect a Gmail or Outlook inbox and choose how far back to read, up to a year, and after that there's nothing to collect.
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Your past emails and meetings, next to their profile")
+**Call prep (prompt 5).** Up to a day before a meeting, Otto writes a one-page brief. It covers the reason for the meeting, the people who'll be there, the state of the deal, what's still open and a few questions to ask. For the Maple Court call, the open item would be the plan for 8 chargers that you promised by Friday.
 
-Here are Omniscient's main features:
+![A meeting brief in Omniscient with why you're meeting, who is coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "The same parts as prompt 5, written before you ask")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+**Call notes (prompt 6).** Otto writes the notes from the transcript that Google Meet, Zoom or Teams makes, with a summary, what was learned and next steps for each side. When Dana says, "The board meets on the 14th", a next step for that date appears on the deal with her sentence beside it. You press the check mark to save it. Your own assumptions aren't listed separately, so keep that line from prompt 6 for yourself.
+
+![Call notes in Omniscient with a summary, three things learned and a list of next steps with a name beside each](/assets/blog/product/call-notes.webp "Notes sorted into what was learned and who does what next")
+
+**Follow-ups (prompt 4).** Type "Draft a follow-up to Dana with the electrician's letter, and keep it short". Otto uses the thread, the deal and your Knowledge documents. Those do the job of the context card: one called What we sell, and one called How we write emails.
+
+**Your other prompts.** You can save any prompt from this guide as a [skill](/product/skills/), written in plain text and shared with the whole team. Your colleague then types / and picks it. The one below checks a customer before a renewal in three steps.
+
+![A skill called Renewal check in Omniscient, with a description of when to use it and three numbered steps](/assets/blog/product/skill-file.webp "A saved prompt becomes a skill that everyone on the team can run")
+
+Here are Omniscient's main features for someone who uses these prompts daily:
+
+- **Briefs, notes and drafts (AI add-on):** from your own emails, meetings and transcripts
+- **Skills (AI add-on):** ready ones such as Research an account, Qualify a deal and Study closed deals, which cover prompts 2, 1 and 11
+- **Lead finding (free):** one list for your ideal customer, such as property managers in Illinois at companies with 60 or more employees. The AI add-on adds searches you type to Otto
+- **Email sync and outreach (Starter):** from 1 inbox on Starter or 3 on Growth, with follow-ups that stop when someone replies
+- **Claude connection (Starter):** use your own prompts on the same records
+- **Chrome extension (free):** your past emails and meetings with someone beside their LinkedIn profile
 
 **Pros**
 
-- **Less to collect:** Emails and meetings are already on the record when you need them.
-- **Shared skills:** A prompt that works for one person can be used by the whole team.
-- **Works with Claude:** The MCP server is on every plan, so you can use both together.
+- **Less to collect:** Emails and meetings are on the customer's record within minutes, so prompts 4, 5 and 6 need no pasting.
+- **Shared skills:** A prompt that works for one person can be picked by the whole team with a slash.
+- **Works with Claude:** The MCP server comes with Starter and Growth, so you can use both together.
 
 **Cons**
 
-- **Briefs and drafts are an add-on:** Plans start at $19 a month for the whole team, and the AI agent is $20 more for each person who uses it.
+- **Briefs and drafts are an add-on:** Plans start at [$19 a month](/pricing/) for the whole team, and the AI agent is $20 a month more for each person who uses it.
 - **Less suited to open-ended work:** Claude is a better choice for practicing objections or writing a proposal from scratch.
 - **You'd be moving your CRM:** If yours already connects to Claude, that's the simpler first step.
 
-Choose Omniscient if you repeat prompts 4, 5 and 6 every day and want them handled inside your CRM. If you only use a few prompts a week, Claude by itself is enough. Two salespeople pay $109 a month on Growth, with the AI agent for both.
+Choose Omniscient if you repeat prompts 4, 5 and 6 every day and want them handled inside your CRM. If you only use a few prompts a week, Claude by itself is enough. The charger company's two salespeople would pay $109 a month on Growth with the AI agent for both, and Growth connects both of their inboxes. On Starter it's $59, with one inbox.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=claude-prompts-for-sales&start=crm
@@ -283,5 +292,5 @@ A: It can work with your mailbox if you connect it, and it asks before each acti
 ```
 
 ```cta
-Rather have the brief ready before you ask? Try Omniscient with your own calendar.
+Have the brief ready before you ask for it. Try Omniscient with your own calendar.
 ```

@@ -47,7 +47,7 @@ Privacy rules apply to business contacts too, and they differ by country. If you
 
 ```tools
 Tool | Domain | How it searches | Starting price | Best for
-Omniscient | tryomniscient.com | Description, lookalikes and agents | [From $19 a month for the whole team](/pricing/) | Finding and contacting in one place
+Omniscient | tryomniscient.com | A sentence, lookalikes, hiring signals and lead agents | [From $19 a month for the whole team](/pricing/) | Finding and contacting in one place
 Ocean.io | ocean.io | Lookalikes of your best customers | [By quote](https://ocean.io/pricing) | Companies with won deals to learn from
 Clay | clay.com | Custom research in a table | [$0](https://www.clay.com/pricing) | Unusual questions
 LinkedIn Sales Navigator | sales.linkedin.com | Filters and AI summaries | [$119.99 a month](https://business.linkedin.com/sell/sales-navigator/compare-plans) | Relationship selling
@@ -62,45 +62,73 @@ ZoomInfo | zoominfo.com | Deep company data and intent | [$3,000 a year](https:/
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams that want to go from a sentence to a real conversation
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that want to go from a sentence about their buyer to a saved, contactable list
+- **Pricing:** [Starter is $19 a month with 100 new contacts, and Growth is $69 with 1,000](/pricing/), for the whole team. Both have a standing lead list. Typing your own searches uses the AI agent, at $20 a month for each person
 
-[Omniscient](/) is an agentic CRM with a prospecting agent called Otto that finds buyers from a description and helps you contact them. It searches 808 million professionals in 249 countries. You see the search plan and a few sample leads first, so you can correct it before running the full list.
+[Omniscient](/) is an agentic CRM with a built-in lead database and an AI agent, called Otto, that searches it for you. You can describe a buyer, point to your best customers, or ask for companies that are hiring. The people you choose are saved as CRM records, ready for an email or a LinkedIn step.
 
-You can also name a few good customers and ask for companies like them. People who are already in your CRM are marked. If you'd like the search to continue, the AI add-on has two agents that keep looking for new matches.
+The database covers 808 million professionals. It can be searched by job title, seniority, department, industry, company size, revenue and place.
 
-The Chrome extension helps while you're browsing. On a company's website, it shows who works there by department, with their emails:
+#### One standing list, and searches of your own
 
-![The Omniscient extension on a company website, showing four people in sales with their work emails and one who is already saved](/assets/blog/product/extension-find-people.webp "Pick a department, and see who's already in your CRM")
+Every plan, the free one included, has a lead list that follows your ideal customer. You describe the titles, industry, company size and place, and people who fit keep arriving until the plan's contacts are used.
 
-On LinkedIn, it can list the people who commented on a post you have open. Somebody who has described your exact problem in public is a much warmer contact than a name from a database.
+With the AI agent, you can also type searches and correct them before they run. Take the water treatment example from the lesson at the end of this guide. You'd type "Plant managers and heads of operations at companies in Wisconsin that make packaged food or drinks, with 50 to 300 employees". Otto states its plan in one sentence, which shows how it understood "packaged food". Then it brings back 8 people.
 
-![The Omniscient extension beside a LinkedIn post, listing four people who commented, ready to save](/assets/blog/product/extension-post-comments.webp "Four people talking about the problem you solve")
+You mark each one Good fit or Not a fit. If a distributor appears, that's your chance to add "leave out distributors". Press Looks right, and you get the full list at the size you picked, from 25 to 500 people. "Add more" can grow it later, up to 10,000.
 
-When you've saved your list, you can write to it from the same place, with email, text and LinkedIn steps in one workflow. Follow-ups stop when someone answers.
+![Otto in Omniscient explaining which states and company types it searched for heads of operations, with 48 leads found, six shown, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "The first line says how the request was read: freight, trucking and warehousing in five states")
 
-Here are Omniscient's main features:
+Your current customers, companies with an open deal and people on your Do not contact list are left out. That covers the worry about writing to someone who already buys from you.
 
-- **Plain-language search:** with the plan and sample leads shown first
-- **Lookalikes:** companies similar to the customers you name
-- **Email grades:** A to F, so you know which addresses are safe
-- **Signals:** hiring, new roles and job changes
-- **Website visitors:** companies that are looking at your site
-- **Mobile numbers:** 10 contacts each
+#### People at a company you're already looking at
+
+The Chrome extension handles the cases where you find the company first. Open its website, pick a department such as Operations or Finance, and the panel lists people who work there. You also see the company's email pattern, which helps you judge an address.
+
+![The Omniscient extension on a company website, showing the email pattern and four people in sales with their work emails, one of them already saved](/assets/blog/product/extension-find-people.webp "Pick a department, and see who's already in your CRM")
+
+On LinkedIn, it can list the people who commented on a post you have open. A plant manager who writes about rising wastewater costs is a stronger lead than a name from a database, and you can save up to 10 people like that in one click.
+
+![The Omniscient extension beside a LinkedIn post about keeping a CRM up to date, listing the four people who commented, ready to save](/assets/blog/product/extension-post-comments.webp "Four people who have described the problem in their own words")
+
+#### A reason for timing
+
+On Growth, a search can begin with a change at the company. Examples are a job opening in a certain department, a first hire in a role, a new office, or a tool named in a job post. "Food manufacturers in Wisconsin that posted a maintenance or environmental job in the last 30 days" is one you could run, and each lead links to the post.
+
+Saved people are also checked every month for a new company or title. When a buyer who knows you moves to another plant, you'll see it on their record.
+
+#### From a list to a first email
+
+Each address carries a grade (A, B, D or F) for how safe it is to send to, so you can hold back the weak ones. You then add the list to a workflow of emails, waits and LinkedIn steps. Emails go out from your own mailbox, and a person's follow-ups stop when they reply, unsubscribe or book a meeting.
+
+Here are Omniscient's main features for prospecting:
+
+- **Lead list for your ideal customer (every plan):** it fills from the plan's contacts, up to 1,000 a month on Growth
+- **Typed searches (AI add-on):** with a plan and 8 sample people before the full list
+- **Lookalikes (AI add-on):** companies like the best customers you already have
+- **2 more lead agents (AI add-on):** they bring 10 to 100 new people a day, saved on their own or after your approval
+- **Fit score (free):** out of 100, with a line for each rule, such as "Seniority: VP or above"
+- **Hiring and growth signals (Growth):** read from job boards on employers' own sites
+- **Website visitors (Growth):** the companies on your site, with up to 3 buyers found at each
+- **Chrome extension (free):** LinkedIn, Sales Navigator, Gmail and company websites
+- **Mobile numbers:** each one uses 10 of your contacts
+- **Named lists (free):** one for each search, so two campaigns don't get mixed
 
 **Pros**
 
+- **The plan is visible:** You see how your request was read before anyone is added to a list.
 - **No export step:** A saved lead is already in your CRM and ready for outreach.
-- **Unverified emails are free:** You don't pay when an address can't be confirmed.
-- **You choose who gets saved:** The search gives you a list, and you tick the names.
+- **You only use contacts with a verified email:** Someone whose address can't be confirmed doesn't count toward the month.
+- **Unused contacts stay:** A slow month leaves more for the next one.
 
 **Cons**
 
 - **Shared contact limits:** The whole team gets 1,000 new contacts a month on Growth or 100 on Starter. Teams that need more pay $30 for each extra 1,000.
-- **No outside intent data:** It uses hiring, job changes and your own visitors. ZoomInfo has wider buying signals.
-- **The AI costs extra:** Otto is $20 a month for each person who uses it. You can look around first with 25 contacts and no card.
+- **No outside intent data:** It uses hiring, job changes and your own visitors, and it can't filter by funding round. ZoomInfo has wider buying signals.
+- **No filter for unusual traits:** "Outgrown their first factory" isn't something the database records. Clay can research a question like that on each company's website.
+- **Strongest in the United States:** For other countries, check 25 results before you plan a campaign.
 
-Omniscient earns first place in this list by covering search, contact details, outreach and the CRM in one product. Five people pay $169 a month on Growth, with the AI agent for everyone. It's a good fit for B2B teams of any size that value a smaller, well-chosen list. If you only need raw data for another system, Apollo or ZoomInfo will suit you better.
+Omniscient earns first place in this list by covering search, contact details, outreach and the CRM in one product. Five people pay $169 a month on Growth, with the AI agent for everyone, or $109 if only two of them type their own searches. It's a good fit for B2B teams that value a smaller, well-chosen list. If you only need raw data for another system, Apollo or ZoomInfo will suit you better, and Ocean.io is worth a look when lookalikes are your main method.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-prospecting-tools&start=crm
@@ -281,7 +309,7 @@ Here are Landbase's main features:
 - **A large gap between plans:** The next step after $49 is $499.
 - **It ends at the list:** You'll need another tool to send emails and keep track of replies.
 
-Landbase suits a founder or an operations person who's comfortable working through an AI assistant. If you'd like buttons, saved lists and follow-ups in one place, Omniscient or Apollo will feel more complete.
+Landbase suits a founder or an operations person who's comfortable working through an AI assistant. If you'd like buttons, saved lists and follow-ups in one place, Apollo or Omniscient will feel more complete. Omniscient keeps the list, the follow-ups and the deal on one record.
 
 ### 8. LeadIQ
 
@@ -427,7 +455,7 @@ Save the final version somewhere your team can find it. It's now a clear descrip
 
 ## Which AI prospecting tool should you choose?
 
-- **You want to find people and write to them in one place:** [Omniscient](/).
+- **You want to find people and write to them in one place:** [Omniscient](/), with the plan and 8 sample people shown before the full search.
 - **You have many happy customers and want more like them:** Ocean.io.
 - **Your best customers have something unusual in common:** Clay.
 - **You sell through relationships:** LinkedIn Sales Navigator, with LeadIQ for contact details.
@@ -461,5 +489,5 @@ A: In many countries you can email business contacts if you say who you are and 
 ```
 
 ```cta
-Describe your best customer in one sentence, and see who Omniscient finds. You can start free with 25 contacts.
+Describe your ideal customer in Omniscient, and check the first 25 people who arrive. They're free, along with the CRM.
 ```

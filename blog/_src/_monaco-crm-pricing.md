@@ -30,7 +30,7 @@ Prices are from Monaco's site, read on December 27, 2026.
 ```tools
 Name | Domain | What it is | Starting price | Best for
 Monaco | monaco.com | An AI revenue platform with a done-for-you setup | [$10,000 upfront](https://www.monaco.com/pricing) | Funded startups that want outbound running fast
-Omniscient | tryomniscient.com | An agentic CRM for the whole sales motion | [From $19 a month for the whole team](/pricing/) | B2B teams that want to start small and run it themselves
+Omniscient | tryomniscient.com | An agentic CRM with a lead database, outreach, call notes and a pipeline | [From $19 a month for the whole team](/pricing/) | B2B teams that want to start small and run it themselves
 ```
 
 ## What is Monaco?
@@ -133,7 +133,7 @@ These prices don't cover the same things, so check what each one includes:
 
 - **HubSpot Professional** costs $90 to $100 a seat a month, depending on how you pay, plus $1,500 once for onboarding. The chart uses $100. You bring your own list of companies.
 - **Attio Pro** costs $100 a month with one seat, then $79 for each extra one, billed yearly. It has sequences and call recording, and extra credits cost more.
-- **Omniscient** costs $69 a month for the whole team on Growth, plus $20 for each person who uses the AI agent. It finds people and writes to them by email and LinkedIn, with 1,000 new contacts a month. The chart counts the agent for all five, which covers call notes and suggested deal updates. Your team does the setup.
+- **Omniscient** costs $69 a month for the whole team on Growth, plus $20 for each person who uses the AI agent. That includes 1,000 new contacts a month, unlimited outreach emails from up to 3 inboxes and 1 LinkedIn account. The chart counts the agent for all five, which covers typed lead searches, call notes and suggested deal updates. Your team does the setup.
 - **Monaco** includes the list, the outreach and a person to set it up.
 
 For a full picture, add the tools you pay for around your CRM, such as a contact database, a sequencing tool and a call recorder. Include the hours someone spends connecting them. If the total is close to $3,000 a month, Monaco's price is in the same range.
@@ -165,22 +165,60 @@ Do you have $10,000 to spend on finding customers now?
 
 ## A lower-cost alternative: Omniscient
 
-[Omniscient](/) covers a similar path, from finding a lead to closing the deal. You run it yourself and pay one monthly price for the whole team, plus the AI for the people who use it. You describe your buyer, and Otto, the built-in agent, finds people who match:
+[Omniscient](/) is an agentic CRM for B2B sales teams. It covers a similar path to Monaco, from finding a lead to closing the deal, and you run it yourself. Instead of one pool of usage credits, you pay a set monthly price for the whole team, plus the AI agent, called Otto, for the people who use it.
 
-![Otto returning a list of people who match a description, with names, job titles, companies and work emails](/assets/blog/product/otto-find-leads.webp "One sentence in, a list of people out")
+### Your first list, without a sales expert
 
-You choose who to add, 50 leads at a time. A workflow then emails them from your own mailbox and follows up until they reply. The same workflow can send LinkedIn messages from your own account. Otto also writes the call notes and suggests updates to the deal.
+With Monaco, a scored market is ready on day one. In Omniscient, you describe your ideal customer, and one lead list keeps adding people who fit, up to 1,000 a month on Growth. That list comes with every plan, and it doesn't need the AI agent.
 
-Here's what it costs for five people on Growth, billed monthly:
+For any other group of buyers, you ask Otto with the AI add-on. You write one sentence, such as "Heads of operations at logistics companies in the Midwest with 200 to 2,000 employees". Otto shows its plan, you choose a list of 25 to 500 people, and it finds 8 to check first. Mark each one Good fit or Not a fit, press Looks right, and the rest of the list follows.
+
+![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, and a Save 6 button](/assets/blog/product/otto-find-leads.webp "One sentence in, 48 people out")
+
+Each person gets a fit score out of 100, based on rules such as title, industry and company size. A score of 75 or more is strong, which helps you decide who to write to first.
+
+### Signals that it's a good time to write
+
+Monaco watches your market for buying signals. Omniscient's Growth plan has two kinds. Market signals find companies by their open jobs, such as "logistics companies hiring a dispatch manager", and each lead links to the job post. Website visitors shows which companies looked at your site, with the pages they viewed and how often they came back.
+
+![The Visitors page in Omniscient with five companies, the number of pages each one viewed and how many times it visited](/assets/blog/product/website-visitors.webp "Companies that visited your site, by pages and visits")
+
+With the AI add-on, you can also press "Keep finding 24/7" on a search. It becomes an agent that adds 10 to 100 new leads a day, and you choose whether they save on their own or wait for your approval.
+
+### Outreach you build once
+
+Add the list to a workflow, and it emails people from your own mailbox, Monday to Friday between 9 and 5 in their time zone. Follow-ups stop when someone replies, unsubscribes or books a meeting. On Growth, the same workflow can send LinkedIn requests and messages from your account, in words your team wrote.
+
+![A workflow in Omniscient with the email step open, showing a short follow-up message with first name and owner name fields](/assets/blog/product/workflow-email-step.webp "You write each email step, or ask Otto to change it")
+
+After a call, Otto writes the notes from the Google Meet, Zoom or Teams transcript and suggests changes to the deal. If a buyer says "We can start in March", the suggestion has that sentence beside the new date.
+
+### What five people pay, and what uses credits
+
+Here's the cost for five people on Growth, billed monthly:
 
 - **Plan and AI agent:** $169 a month, or $2,028 for the year, with the agent for all five
-- **New contacts:** 1,000 a month for the team, and $30 for another 1,000
-- **AI credits:** 1,000 a month for each person with the agent
-- **LinkedIn:** 1 sender for the team, and $50 a month for each extra one
+- **New contacts:** 1,000 a month for the team, and $30 for another 1,000. Unused ones stay in your balance
+- **LinkedIn:** 1 account for the team, and $50 a month for each extra one
+- **AI credits:** 1,000 a month for each person with the agent, so 5,000 for the five
 
-Monaco has an important advantage: one of its people builds the setup with you. With Omniscient, your team does that work. It's also a newer product with a shorter track record, and it has no phone dialer. If you have the budget and nobody to run outbound, Monaco is the better fit.
+The credit costs are published, so you can estimate a month before you pay:
 
-It's free to start with the CRM and 25 contacts, and you don't need a card for that. When you add one to connect an inbox, a 14-day free trial begins, so you can check whether your team can run it before you pay.
+| What you do | AI credits |
+|---|---|
+| Ask a quick question | 1 |
+| Run an AI step in a workflow for one person | 10 |
+| Ask for a deep answer | 20 |
+| Use Think harder | 40 |
+| Find leads, sort replies, write call notes or meeting briefs | 0 |
+
+For example, a workflow with one AI step for 200 people would use 2,000 of the team's 5,000 credits.
+
+### Where Monaco is the better fit
+
+Monaco gives you a person who builds the lists, signals and sequences with you. With Omniscient, your team does that work, and it helps to set aside a few days for it. Growth also connects 3 inboxes, so two of the five people couldn't connect theirs. There's no phone dialer, and it's a newer product with a shorter track record. If you have the budget and nobody to run outbound, choose Monaco.
+
+Omniscient is free to start with the CRM and 25 contacts, and you don't need a card for that. When you add one to connect an inbox, a 14-day free trial begins, so you can check whether your team can run it before you pay.
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=monaco-crm-pricing&start=crm)**
 
@@ -202,7 +240,7 @@ A: Monaco says the first $10,000 covers about three months for most customers. I
 Q: Does Monaco charge per user?
 A: No. Users and agents are unlimited, so adding a teammate doesn't change the price.
 Q: What is a cheaper alternative to Monaco?
-A: Omniscient's Growth plan costs $69 a month for the whole team with 1,000 new contacts a month, and the AI agent is $20 more for each person who uses it. It also finds leads, sends outreach and tracks deals, but your team sets it up instead of the vendor.
+A: Omniscient's Growth plan costs $69 a month for the whole team with 1,000 new contacts a month, and the AI agent is $20 more for each person who uses it. The $69 plan includes a lead list that follows your ideal customer, and the agent adds searches you type. You build the follow-up emails yourself. Monaco's team does that setup for you.
 ```
 
 ```cta

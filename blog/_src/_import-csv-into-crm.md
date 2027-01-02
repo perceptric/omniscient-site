@@ -136,29 +136,51 @@ Empty cells are skipped, so they won't erase information you already have. If yo
 
 ### Omniscient
 
-[Omniscient](/integrations/) is an agentic CRM for the whole sales motion. To import a file, open Settings, then Imports, and add your CSV. Otto, its built-in agent, suggests a field for each column and shows a few sample values, so you can confirm that "Co" is the company.
+[Omniscient](/integrations/) is an agentic CRM for B2B sales teams: it keeps companies, people and deals, finds new leads and sends outreach. Its AI agent, Otto, reads your CSV and suggests where each column belongs.
 
-You then see a plan with the number of new companies and people before anything is saved. For records you already have, only the blank fields are filled.
+A file can be up to 4 MB, with 5,000 rows and 150 columns. The 324 clean rows from the boat show fit in one go, and a longer list has to be split.
 
-![An import plan in Omniscient for a contacts file: six new companies, six new people, and each column matched to a field with sample values](/assets/blog/product/import-csv.webp "The import plan in Omniscient, with every column matched")
+#### Import the file
 
-After the import, industry, size and location fill in for the companies. You can add more people one at a time with the Chrome extension, which saves them from LinkedIn and fills in their company and work email.
+1. If a column has no match yet, add the field first. Open **Settings**, **Data model**, People, then **New field**. For this file, that's "Met on" as a date and "Source" as a select.
+2. Open **Settings**, then **Imports**, and add the CSV.
+3. Read the plan. At the top it says how many companies and people are new. Below, each column has sample values from your file and the field it goes to.
+4. Change any match that's wrong. "Co" should go to Company name, and "wants 6x3 stand" to a field such as Request.
+5. Start the import.
 
-![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "A contact saved from LinkedIn, with work email and job details added")
+![An import plan in Omniscient for contacts.csv: six new companies, six new people, and each column matched to a field with sample values](/assets/blog/product/import-csv.webp "The plan shows sample values and how many rows are filled for every column")
 
-Here are Omniscient's main features:
+Run the five-row file through the same steps before the full one. The plan for it should say "5 new people", or fewer if someone is already in your CRM.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API and about 100 apps:** use your CRM from Claude, ChatGPT or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+#### What happens to people you already have
 
-Omniscient suits a B2B team that wants its imported contacts, outreach and deals in one CRM. If you need to load a million rows or update records every night, use an API or a data pipeline instead of a file import.
+Records that are already in Omniscient only get their blank fields filled. Say your CRM lists a customer as "Director of Events" and her badge says "Events". Her title stays as it is, and "Met on" is added because it was empty.
+
+"Fenwick Boats" and "Fenwick Boats Inc" can still end up as two companies if neither row has a website. Open one of them, choose to merge, and search for the other. The history from both is kept, and the values on the record you started from stay. A merge can't be undone, so check the two names first.
+
+![The Merge into Lumen Health window in Omniscient with a search box for finding the duplicate](/assets/blog/product/merge-duplicate.webp "The duplicate's history moves over, and the values you already have stay")
+
+If the whole import looks wrong, **Undo import** removes everything it added. You can then correct the file and start again.
+
+#### Write to the 38 people who asked for something
+
+Open People, press the filter button and filter by your Request field and by Source. Save that as a view called "Boat show, wants a quote", so the whole team can open it. Then tick everyone in it and add them to a workflow that sends your follow-up from your own mailbox, Monday to Friday between 9 and 5 in each person's time zone.
+
+![The filter menu on the Companies table in Omniscient, with a search box and a list of fields to filter by](/assets/blog/product/filter-menu.webp "Any field you imported can be used as a filter afterwards")
+
+Names like "Dev" at Harlow & Sons can be completed in the browser. Open the company's website with the Chrome extension on, pick a department, and look for him among the people who work there, with their work emails.
+
+Here are the Omniscient features that help most with imported contacts:
+
+- **CSV import with Undo (free):** blank fields filled, existing values kept
+- **Custom fields (free):** text, number, date, select, currency, relation and more
+- **Bulk edit, filters and saved views (free):** up to 30 filters and 5 sorts in one view
+- **Trash (free):** deleted records can be restored for 30 days
+- **Import from another CRM (free):** HubSpot, Salesforce, Attio and Pipedrive, without a CSV
+- **Outreach (Starter):** unlimited emails from 1 inbox, or 3 on Growth, which stop when someone replies
+- **Email grades:** A, B, D or F for how safe an address is to send to, which is useful for emails typed from badges
+
+Importing costs nothing. Starter is $19 a month for the whole team when you want email sync and outreach. Omniscient suits a B2B team that wants its imported contacts, outreach and deals in one CRM. If you need to load a million rows or update records every night, use an API or a data pipeline instead of a file import. For one file of 50,000 rows, Pipedrive or Attio will take it without splitting.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=import-csv-into-crm&start=crm
@@ -206,5 +228,5 @@ A: In some CRMs, for a limited time. Pipedrive lets a global admin revert one wi
 ```
 
 ```cta
-Add your spreadsheet and see where every column goes before you import. Try Omniscient free.
+Add your spreadsheet to Omniscient, check where every column goes, and undo the import if it isn't right.
 ```

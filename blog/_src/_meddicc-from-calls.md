@@ -145,25 +145,43 @@ It's the natural option if your team already uses one of those plans, because yo
 
 ### Omniscient
 
-[Omniscient](/) is an agentic CRM for B2B teams. Fields such as metrics, economic buyer, decision date and champion fill in from your [calls](/product/meetings/) and emails, each with the sentence it came from. If your team uses its own version of MEDDICC, you can add your own fields with clear names, and it looks for those too.
+[Omniscient](/) is an agentic CRM for B2B teams. Its AI agent, Otto, reads your [call transcripts](/product/meetings/) and emails, and it can score a deal on MEDDPICC, which is MEDDICC with one more letter for the paper process (the contract and purchasing steps). Here's the hospital deal with Joanne, step by step.
 
-![Facts on a record in Omniscient, each with the quote it came from: next step, timeline and an open question](/assets/blog/product/facts-with-quotes.webp "Facts on a record in Omniscient, each with its source quote")
+#### 1. Collect the quotes
 
-Filling in those fields is part of Omniscient's AI add-on, at $20 a month for each person who uses it, and plans start at $19 a month for the whole team. It works from the transcripts that Zoom, Google Meet and Teams create. To see who else might be involved in a decision, you can use the Chrome extension, which shows the people you know at a company beside its website.
+Otto writes notes after each call from the transcript that Google Meet, Zoom or Teams makes. It also keeps facts on the record, each labeled and quoted. The ones below are a next step, a timeline and an open question. For the hospital group, "212 shifts last month" would be kept with the date of call 1.
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "A company's record in Omniscient, beside its website")
+![Facts on a record in Omniscient, each with the quote it came from: next step, timeline and an open question](/assets/blog/product/facts-with-quotes.webp "Facts on a record, each with the buyer's own sentence")
 
-Here are Omniscient's main features:
+#### 2. Score the deal
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+Open the deal, type / and pick the Qualify a deal skill. Otto goes through the letters, backs each point with a quote, and gives one question for each gap. On this deal it would find nothing for Decision process, and it might suggest asking, "Last time you bought software, how did it go from first call to signed?"
+
+Add a line to your Knowledge with your own rule, such as "A champion has done something for us inside their company". Otto uses those documents in its answers, which helps with the second mistake in the list above.
+
+#### 3. Save the letters on the deal
+
+If you'd like MEDDICC in your table views, add seven text fields to Opportunities by hand: Metrics, Economic buyer, Decision criteria and so on. Set each one to Suggest. When a new call has something for it, the value appears beside the field and you accept or dismiss it, the same way as this close date and next step:
+
+![A deal in Omniscient with a suggested close date and next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Each suggestion waits for a person to check it")
+
+People get a role too: Economic buyer, Decision maker, Champion, Influencer, User or Blocker. Joanne's CFO would be added as Economic buyer, and with no emails or meetings on his record, it's clear nobody has met him.
+
+#### 4. Use the gaps in the weekly review
+
+Save a view of your top five deals with the seven fields showing, and look for the blanks. Before the next call, Otto's brief lists the open items and questions to ask:
+
+![A meeting brief in Omniscient with who's coming, where things stand, open items and questions to ask](/assets/blog/product/meeting-prep.webp "Questions to ask, ready before the call")
+
+Here's what you'd use, with the plan for each part:
+
+- **Custom fields and saved views (free):** the seven letters on every deal
+- **Roles on a deal (free):** who signs, who helps and who could block it
+- **Call notes (AI add-on):** from Google Meet, Zoom and Teams, with no bot in the call
+- **Qualify a deal (AI add-on):** MEDDPICC, BANT or SPICED, with a quote for each point
+- **Field suggestions (AI add-on):** new values from calls and emails, with their source
+
+The AI add-on is $20 a month for each person who uses it, and plans start at $19 a month for the whole team. Three reps on Growth with the add-on pay $129.
 
 It's a good fit if you sell mostly through video meetings and want deal fields, notes and outreach in one CRM. It has no phone dialer, so a team that sells mainly by phone should look at a calling CRM first. It's also a newer product, so its track record is shorter.
 

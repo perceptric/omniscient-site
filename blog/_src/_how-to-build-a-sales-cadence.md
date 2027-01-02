@@ -114,9 +114,23 @@ They get to the end | [~ Take a break] | Wait three to six months, then try with
 
 These rules matter most when your emails are automated. If someone agrees to talk and receives a scheduled "just following up" an hour later, it looks as though nobody read their reply.
 
-If you use software for follow-ups, check that it stops by itself. In [Omniscient](/product/outreach/), a CRM with outreach built in, emails go out from your own mailbox and the follow-ups end when someone replies or books a meeting. LinkedIn steps can wait on your to-do list with the text ready, or go out from your own account. LinkedIn automation needs the Growth plan, at $69 a month for the whole team. It has one LinkedIn sender, and extra ones are $50 a month each. It doesn't have a phone dialer, so a team that sells mainly by phone would need a separate calling tool or a CRM with calling built in.
+If you use software for follow-ups, check that it stops by itself. [Omniscient](/product/outreach/) is an agentic CRM with outreach built in, so the cadence and the stop rules live in one workflow. Here's the 15-day hotel cadence, built as steps:
 
-![An Omniscient workflow that starts when a deal moves to Proposal, waits three days, then tells the owner if the buyer replied or sends a reply if they didn't](/assets/blog/product/workflow.webp "A follow-up that checks for a reply before it does anything")
+- **Days 1, 6, 12 and 15:** four email steps with waits between them, sent from your own mailbox on weekdays. You write each email, with fields such as {{first_name}} and {{company}}.
+- **Day 1 on LinkedIn:** a connection request step, with an optional note of up to 200 characters.
+- **Days 3 and 9:** a "Notify the owner" step that tells you to call the operations manager. You make the call on your own phone and add a note to the record.
+
+A branch can check for a reply before any step. In the workflow below, a reply sends you a notification, and no reply sends the next email in the same thread.
+
+![An Omniscient workflow that starts when a deal moves to Proposal, waits three days, then tells the owner if the buyer replied or sends a reply if they did not](/assets/blog/product/workflow.webp "A follow-up that checks for a reply before it does anything")
+
+The workflow ends for a person when they reply, book a meeting or unsubscribe, which covers the first three rows of your stop rules. An out-of-office message pauses it until the day after they're back.
+
+LinkedIn steps can work in two ways. By hand, each one waits in a to-do list with your text ready, and you send it yourself from the Chrome extension. On the Growth plan, they can go out from your own account, with a default limit of 15 requests and 40 messages a day.
+
+![A LinkedIn profile with the Omniscient side panel showing a prepared LinkedIn message, an Insert button and two more people under Up next](/assets/blog/product/extension-todo.webp "Your own text is ready, and the next person is one click away")
+
+Email steps start on Starter, at $19 a month for the whole team. LinkedIn automation needs Growth, at $69 a month, which includes one LinkedIn sender, and extra ones are $50 a month each. Omniscient doesn't have a phone dialer, so a team that sells mainly by phone would need a separate calling tool or a CRM with calling built in.
 
 A spreadsheet with calendar reminders also works. If you're following up with about ten people, that's the simplest way to begin.
 

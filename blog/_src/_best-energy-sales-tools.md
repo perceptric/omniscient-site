@@ -85,40 +85,62 @@ It's the best choice for suppliers whose work starts with a rig. If you only nee
 
 ### 2. Omniscient
 
-- **Best for:** Turning a company name on a permit into a conversation
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Turning a company name on a permit into a conversation with the right engineer or manager
+- **Pricing:** [From $19 a month](/pricing/) for your whole crew, including 1 inbox. On Growth, at $69, you can connect 3 inboxes and send on LinkedIn. Each rep who uses the AI agent adds $20 a month
 
-[Omniscient](/) is an agentic CRM that finds contacts, sends outreach and keeps the record of each customer.
+[Omniscient](/) is an agentic CRM that finds contacts, sends outreach and keeps the record of each customer. It has an AI agent, Otto, which searches for people from a written request and drafts your emails. Permit sites tell you which company is drilling and where. Omniscient covers the next part, which is who to ask for and when to call again.
 
-Permit data gives you an operator's name. It rarely gives you the drilling manager's email. With Omniscient's Chrome extension, you open the operator's website, choose a department such as operations or engineering, and see people who work there. Save the right one and you can write to them from your own mailbox.
+#### From an operator's name to a person
 
-![Omniscient's Chrome extension beside a company website, showing four people in sales with their emails and a button to save each one](/assets/blog/product/extension-find-people.webp "People at a company, found from its website. The sample is a robotics company with Sales selected, and you'd choose Operations or Engineering")
+Permit data gives you an operator, and it rarely gives you the drilling manager's email. Open the operator's website with Omniscient's Chrome extension on, and pick a department such as Operations or Engineering. The panel lists people who work there with their work emails, and shows the company's email pattern. Press Save beside the right one, then add that person to a workflow from the same panel.
 
-You can also ask Otto, the agent, for a list: "completions engineers at oil and gas companies in Oklahoma City". It drafts emails and follow-ups, and the sequence stops when somebody answers. Energy sales can go silent for months while a well schedule moves, so reminders are worth a lot here.
+![Omniscient's side panel beside a company website with the Sales department selected, showing four people with work emails, one already saved](/assets/blog/product/extension-find-people.webp "Departments appear as buttons. For an operator, choose Operations or Engineering")
 
-Here are Omniscient's main features:
+#### A list for one basin or trade
 
-- **People search:** more than 800 million professionals
-- **1,000 new contacts a month on Growth:** or 100 on Starter, and $30 for another 1,000
-- **Email and LinkedIn sequences:** with replies sorted
-- **Hiring signals:** a company adding field staff is getting busier
-- **Custom fields:** basin, county, rig count, approval status
-- **A deal timeline:** emails, meetings and notes together
+You can also start from the job title. Ask for "completions engineers at oil and gas companies in Oklahoma City", or "facilities directors at food plants in Fresno County" if you sell commercial solar. Otto shows 8 people first, so you can rule out a title that only sounds right, such as a software completions engineer. After that it builds a list of up to 500.
+
+#### Fields for basin, county and rig count
+
+Wells and permits aren't a built-in record, so you'd set them up yourself. Under Settings, Data model, add a custom object called Permits with Permit number, County, Lease, Filed date and Expected spud date, which is the day drilling begins. Link each one to its operator. On the company, add fields for Basin and Approved vendor.
+
+Say you download 18 permits on Monday. Import them as a CSV, filter by county and sort by spud date, and the top of the list is who to call this week.
+
+![The Companies object in Omniscient's settings with a list of fields and their data types, and a New field button at the top right](/assets/blog/product/data-model.webp "Add Basin, County or Approved vendor with the New field button")
+
+#### Keeping in touch while a well is delayed
+
+Energy deals can sit for months while a schedule moves. Put "Call when the Hollis pad is built" in the deal's next step and set the close date, so the deal shows up when you filter by date. Each weekday morning, a digest email lists today's meetings, emails to answer and deals that need attention.
+
+![The Notes page in Omniscient with five notes, each linked to a company, person or deal, including one that says a second region goes live in January for Orbital Energy](/assets/blog/product/notes-list.webp "Notes on dates and approvals stay linked to the customer, with the author and the day they were written")
+
+Here are Omniscient's main features for energy sales, and where each one starts:
+
+- **One lead list (every plan):** follows a description of your usual buyer, such as drilling managers at small operators in Texas
+- **Typed people searches (AI add-on):** more lists, by title, department, industry, company size, revenue and place
+- **New contacts (Starter):** 100 a month, or 1,000 on Growth, and $30 for another 1,000
+- **Mobile numbers (Starter):** looked up when you ask, at the cost of 10 contacts each
+- **Chrome extension (free):** people and work emails from operator websites and LinkedIn
+- **Email workflows (Starter):** first email and follow-ups, with replies sorted by the AI add-on
+- **Hiring signals (Growth with the AI add-on):** operators advertising for field staff in the last 30 days, with a link to each job
+- **Custom objects (free to set up):** permits, sites or leases linked to each company
+- **CSV import (free):** up to 5,000 rows a file from a permit site or data tool
 
 **Pros**
 
-- **It covers the step data tools leave out:** A person, an email and a next step.
-- **Clear pricing:** Starter is $19 a month for the whole team, and you can look around first without a card.
-- **Works for the whole industry:** Operators, midstream, power and commercial solar.
+- **It covers the step data tools leave out:** You get a person, an email and a next step for each operator.
+- **Your permit list can live with your contacts:** A custom object keeps the county and lease beside the emails about them.
+- **Clear pricing:** Starter is $19 a month for the whole team, and the free plan lets you look around without a card.
+- **Useful across the industry:** The same search works for operators, midstream, power and commercial solar.
 
 **Cons**
 
-- **No wells, rigs or permits:** You'll need a data source from this list.
+- **No wells, rigs or permits included:** You'll need a data source from this list, and you'd import from it each week.
 - **Not made for door-to-door:** Residential solar teams should look at SalesRabbit.
 - **Some field roles are hard to find:** Many pumpers and foremen have no online profile, so ask the office.
 - **LinkedIn has limits:** It [doesn't allow unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387). You can do those steps yourself.
 
-Omniscient works well next to a free permit source for a small supplier. Large companies already on Salesforce may prefer to connect a data tool to it.
+Omniscient works well next to a free permit source for a small supplier. Two people pay $109 a month on Growth with the AI agent for both, and RRC permits cost nothing. Large companies already on Salesforce may prefer to connect a data tool to it. If you mainly need well locations and operators, begin with WellDatabase or Energy Domain.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-energy-sales-tools&start=crm
@@ -402,7 +424,7 @@ Oil and gas prospecting works best as a small weekly habit. Here's one for a com
 1. Monday, collect: Open the RRC permit query and list new drills filed in the past 7 days. Say you find 18 permits.
 2. Group by company: Those 18 permits may come from only 7 operators. Seven calls feels much better than 18.
 3. Remove the poor fits: Take out anyone too large to use you yet, or too far away. Say 5 are left.
-4. Find the right person: Use Omniscient or the company's front desk to get a name, an email and a phone number.
+4. Find the right person: Open the operator's website with Omniscient's Chrome extension and pick Operations or Engineering to see names and work emails. You can also call the company's front desk.
 5. Write and call on Tuesday: Mention the county and lease, and offer one useful thing.
 6. Follow the well: Check again in two weeks. If a rig has moved in, call that day.
 ```
@@ -427,12 +449,12 @@ Permits can change or expire without a well being drilled. Treat each one as a g
 
 ## Which energy sales tools should you choose?
 
-- **You're an oilfield supplier on a small budget:** RRC permits or your state's site, WellDatabase Lite, and [Omniscient](/) for contacts and follow-up.
+- **You're an oilfield supplier on a small budget:** RRC permits or your state's site, WellDatabase Lite, and [Omniscient](/) to find the drilling or completions engineer and follow up.
 - **You need to know about rigs every day:** Energy Domain.
 - **You buy minerals or royalties in Texas:** ShaleXP's Texas Plus.
 - **You sell to pipelines and terminals:** Rextag.
 - **You work inside plants:** Industrial Info Resources, with Avetta or ISNetworld approval.
-- **You sell commercial solar or storage:** UtilityAPI for energy data, with Omniscient to reach building owners.
+- **You sell commercial solar or storage:** UtilityAPI for energy data, with Omniscient to reach building owners and facilities directors.
 - **You sell solar to homeowners:** SalesRabbit for the door and Aurora Solar for the proposal.
 
 One signal, one contact tool and one weekly habit is plenty to begin with. Once you're winning work from a county, pay for the data that lets you cover three.

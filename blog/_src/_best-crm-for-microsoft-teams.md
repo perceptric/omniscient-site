@@ -44,7 +44,7 @@ Here are the best CRMs that work with Microsoft Teams:
 
 ```tools
 Tool | Domain | Alerts in a channel | Teams calls saved | Starting price
-Omniscient | tryomniscient.com | In Slack only | Yes, no guest | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | Slack, or Teams with a workflow | Yes, no guest | [From $19 a month for the whole team](/pricing/)
 Dynamics 365 Sales | microsoft.com | Ask first | Some, from Enterprise | [$65/user/month](https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing)
 HubSpot | hubspot.com | Yes | Yes, admin install | [$0 for 2 users](https://www.hubspot.com/products/sales)
 Zoho CRM | zoho.com | Yes, with workflow rules | Teams Phone only | [$0 for 3 users](https://www.zoho.com/crm/zohocrm-pricing.html)
@@ -62,57 +62,73 @@ Clarify | clarify.ai | Not listed | Ask first | [$0 with 1,000 credits](https://
 
 ### 1. Omniscient
 
-- **Best for:** Sales teams that have their customer calls on Teams
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Sales teams that have their customer calls on Teams and need the details on the deal
+- **Pricing:** [From $19 a month](/pricing/) for everyone, and $69 on Growth. Call notes are part of the AI add-on, at $20 a month for each person whose calls you want written up
 
-[Omniscient](/) is an agentic CRM for the whole sale, from finding leads to closing deals. It uses the transcript Teams already creates for your meetings, so there's no guest to admit from the lobby.
+[Omniscient](/) is an agentic CRM for B2B sales teams, which means an AI agent works on your records along with your team. The agent is called Otto. After a Teams call, it reads the transcript Teams made, writes the notes and suggests what to change on the deal.
 
-After a call, the notes, action items and key quotes are saved on the deal. Otto, the built-in AI agent, also suggests changes such as a new delivery date or amount.
+Of the three jobs described above, this is the "Calls" one. Alerts are possible with some setup, and you can't work on records inside Teams.
 
-That history is searchable. You can ask "what did Halvorsen say about delivery dates?" and get an answer that shows its sources:
+#### What happens after a Teams call
 
-![Otto answering what a customer agreed to on a call, with the source of each point](/assets/blog/product/otto-what-they-agreed.webp "An answer about what a customer agreed to, with the source of each point")
+Your IT admin has to allow transcripts, and someone in the meeting turns on transcription. No recorder joins as a guest, so there's nobody to admit from the lobby.
 
-The deal itself works the same way. Each fact appears next to the customer's own words, which settles questions about who agreed to what:
+Say you've just talked to Halvorsen about roof panels for a new warehouse. The notes have a short summary, what was learned, and next steps for each side. They'd show that the site needs 40 pallets, that the crane is only there until March 14, and that you promised a revised price by Friday. They're saved on the meeting, the company and the open deal.
 
-![Facts on a deal in Omniscient, each shown next to the customer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact on the deal, with who said it and when")
+![Notes on a past call in Omniscient with a summary, what was learned and next steps for each person, marked as coming from a Google Meet transcript](/assets/blog/product/call-notes.webp "These notes came from Google Meet, and a Teams transcript gives you the same page")
 
-Outlook connects too, so emails and calls share one timeline. When you're on a company's website or LinkedIn page, the Chrome extension shows its record in a side panel:
+You decide which calls are covered: external meetings only, all meetings, or none. The first choice keeps internal discussions out of the CRM.
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "A company's record, shown next to the company's page")
+![Settings in Omniscient for which calls get notes, with external meetings only, all meetings or no call notes](/assets/blog/product/call-notes-settings.webp "External meetings only is the recommended setting")
 
-Here are Omniscient's main features:
+#### Updating the deal from what was said
 
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+Otto compares the call with the deal and suggests changes to the stage, amount, close date or next step. Each one shows the sentence it came from. If the buyer said "we need the panels on site by March 12", you'd see a new close date, and you press the check mark to accept it or the X to dismiss it.
+
+![A deal in Omniscient with two suggested changes, an earlier close date and a more exact next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two suggestions after a call, waiting for a yes or no")
+
+With twelve salespeople, this is where the time goes back to the team. A rep who'd normally type up five calls at the end of the day reviews five short sets of suggestions.
+
+#### Finding a delivery date weeks later
+
+You can ask "what did Halvorsen say about delivery dates?" and get an answer from calls, emails and notes, with its source. On the company page, Otto also keeps a list of facts, and each one has the customer's own words and when they said them.
+
+![Facts on a customer in Omniscient, including a next step, a board date and an open question, each with a quote](/assets/blog/product/facts-with-quotes.webp "Each fact is shown with the sentence behind it")
+
+That's helpful when a colleague takes over an account, or when a customer remembers a price differently.
+
+#### Alerts and Outlook
+
+Omniscient's built-in alerts and its 8 AM team digest go to Slack. For Teams, you connect the app in Settings and add a "Send to app" step to a workflow, for example one that starts when a deal moves to Won. Ask for this in your trial if channel messages matter to you, because HubSpot and Zoho CRM have them ready to switch on.
+
+Outlook email and calendars connect with a Microsoft sign-in, so the thread about the roof panels sits next to the call. There's a limit to plan around: the whole team can connect 1 inbox on Starter and 3 on Growth. With twelve salespeople, you'd choose the three who email customers most, and the rest would see the shared records.
+
+Here are Omniscient's main features for a team on Microsoft Teams, with the plan each one needs:
+
+- **Notes from Teams transcripts (AI add-on):** a summary, what was learned and next steps
+- **Transcript and recording upload (AI add-on):** .vtt, .srt or .txt files, and recordings up to 500 MB
+- **Suggested deal changes (AI add-on):** stage, amount, close date and next step, with the quote
+- **Meeting briefs (AI add-on):** who's coming and what's still open, up to a day ahead
+- **Deal qualification (AI add-on):** scores a deal on MEDDPICC or BANT, two checklists for how ready a buyer is
+- **Outlook sync (Starter):** email and meetings from 1 inbox, or 3 on Growth
+- **Microsoft sign-in, SSO and SCIM (Starter):** IT can add and remove people from Entra
+- **Teams connection (Starter):** used on request or as a step in a workflow
+- **One lead list (free):** people who fit your ideal customer, with email outreach to them from Starter up
 
 **Pros**
 
-- **No bot in the meeting:** This helps if your company restricts outside guests in Teams.
-- **Answers with evidence:** You can read the customer's words behind each answer before you act on it.
-- **Finds new customers too:** Lead lists and email outreach are on both plans.
+- **No guest in the meeting:** It works where company rules stop outside recorders from joining.
+- **The customer's words are kept:** You can check a date or a price against the sentence it came from.
+- **Security settings your IT admin will ask about:** SSO, SCIM and audit logs are on both paid plans.
 
 **Cons**
 
-- **No alerts in Teams channels:** Deal alerts go to Slack only.
-- **Relies on Teams transcripts:** If IT doesn't allow them, the call notes won't work.
+- **Three inboxes at most:** That's a tight fit for a sales team of twelve that all emails customers.
+- **Teams alerts take setup:** The ready-made ones go to Slack.
+- **It depends on transcripts:** If IT doesn't allow them, you'd have to upload a recording each time.
+- **No CRM tab in Teams:** Dynamics 365 Sales and Bigin let you work on records there.
 
-Choose Omniscient if the important details come up on calls and your team loses time looking for them later. Twelve people pay $309 a month on Growth, with the AI agent for everyone. If you mainly want a channel message when a deal is won, HubSpot or Pipedrive is a better fit.
+Choose Omniscient if the important details come up on calls and your team loses time looking for them later. Twelve people pay $309 a month on Growth with the AI agent for everyone, or $189 if six of them take customer calls. If you mainly want a channel message when a deal is won, HubSpot or Pipedrive is a better fit.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-microsoft-teams&start=crm
@@ -614,7 +630,7 @@ Here's what the 12 salespeople would pay per month for the plan that fits, bille
 | Dynamics 365 Sales | Enterprise, before extra licenses | $1,260 |
 | Salesforce | Core | $2,340 |
 
-Omniscient costs more than the simpler tools in this table and far less than Attio, Dynamics or Salesforce. Its figure covers call notes and questions to Otto, along with lead lists, email outreach and a forecast, so it's a better deal if you'd use those too. If you only need meetings logged, Nutshell does that for about half the price. If you only need alerts, HubSpot and Zoho CRM do too.
+Omniscient costs more than the simpler tools in this table and far less than Attio, Dynamics or Salesforce. Its figure covers call notes and questions to Otto, along with lead lists, email outreach and a forecast, so it's a better deal if you'd use those too. Keep in mind that Growth connects 3 inboxes for the whole team, so most of the twelve would rely on shared records for email history. If you only need meetings logged, Nutshell does that for about half the price. If you only need alerts, HubSpot and Zoho CRM do too.
 
 Starting with a smaller group keeps the risk low. The plan price covers the whole team, so you could give the AI agent to three people first. Growth is $129 a month that way, which is enough to judge whether it helps.
 
@@ -661,7 +677,7 @@ What do you want from Teams?
     No: Omniscient, Pipedrive
 ```
 
-HubSpot is the strongest option for alerts and tasks. Zoho CRM does a similar job on alerts with a lower price per seat. Dynamics 365 Sales fits a company with a large Microsoft setup and people to manage it, and Bigin is a simple way for a small team to update deals inside Teams. If most of your customer details come from calls, look at [Omniscient](/), which keeps them on the deal with the customer's own words.
+HubSpot is the strongest option for alerts and tasks. Zoho CRM does a similar job on alerts with a lower price per user. Dynamics 365 Sales fits a company with a large Microsoft setup and people to manage it, and Bigin is a simple way for a small team to update deals inside Teams. If most of your customer details come from calls, look at [Omniscient](/). It turns the Teams transcript into notes and suggested deal changes, and each suggestion shows the customer's own words.
 
 A good next step is to pick two, send the message above to IT, and try both with three people. We hope it helps your team find those customer details in seconds.
 
@@ -675,7 +691,7 @@ If you're still comparing, these may be useful:
 Q: Does Microsoft Teams have a built-in CRM?
 A: No. Microsoft's CRM is Dynamics 365 Sales. It's sold separately, and you can use it inside Teams. Other CRMs like HubSpot, Pipedrive, and Omniscient connect to Teams.
 Q: Can a CRM save notes from Microsoft Teams meetings?
-A: Yes. Omniscient reads the transcript that Teams makes. HubSpot can sync your recordings and transcripts with an admin install, and Attio sends its own recorder to the meeting.
+A: Yes. Omniscient reads the transcript that Teams makes and writes a summary, what was learned and next steps on the deal. It's part of the AI add-on, at $20 a month for each user. HubSpot can sync your recordings and transcripts with an admin install, and Attio sends its own recorder to the meeting.
 Q: What is the best free CRM for Microsoft Teams?
 A: HubSpot, if you want alerts and tasks for up to two users. You can set up the basic version without a Microsoft admin. Zoho CRM is free for three users, and Vtiger has a free plan for up to 10.
 Q: Do you need an admin to connect a CRM to Teams?

@@ -182,7 +182,15 @@ Compare subject lines by replies. Open rates are less reliable, because some ema
 
 For a fair test, send each subject to a similar group and keep the rest of the email the same. For a list of 60, a spreadsheet with two columns is enough to track it. Treat a result from a list that small as a hint, and repeat the test before you rely on it.
 
-For regular outreach, look for an email tool that tracks replies by version. [Omniscient](/product/outreach/), an agentic CRM with email outreach, lets you run up to three versions of an email in a workflow and shows which one gets replies. It starts at $19 a month for the whole team, and it makes most sense if you also want your leads and deals in the same place.
+For regular outreach, look for an email tool that tracks replies by version. [Omniscient](/product/outreach/) is an agentic CRM with email outreach, and one email step can hold up to three versions.
+
+For Tideline, you could keep Dana's email exactly as it is and change only the subject. Version A is "the new treatment room" and version B is "still mopping at nine". You add a list of dental practices, and each practice gets one of the two from your own mailbox. Omniscient compares the reply rates once each version has gone out 50 times, so you'd want at least 100 practices on the list. A list of 60 is too short for that comparison.
+
+![A workflow in Omniscient with an email step open, showing the text with a first name field and the earlier wait and reply check](/assets/blog/product/workflow-email-step.webp "Each email step has its own text, and can hold up to three versions")
+
+You can also check how the subject does in the follow-ups, because each email step has its own sent and replied count. If the first email gets 2 replies and the day 4 reminder gets 6, look at the first subject again before you change anything else.
+
+Outreach starts at $19 a month for the whole team, with one connected inbox and 100 new contacts a month. It makes the most sense if you also want your leads and deals in the same place.
 
 ## Conclusion
 

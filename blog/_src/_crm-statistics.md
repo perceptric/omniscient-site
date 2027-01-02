@@ -171,9 +171,23 @@ That suggests making the information you already have easier to reach before you
 
 ### Where Omniscient fits
 
-[Omniscient](/) is an agentic CRM built around this problem. Emails, calls and meetings are [logged on the customer's record](/product/email-sync/) automatically. Your team can then [ask questions about them](/product/ask-ai/) in plain words and get answers with the quote and the date.
+[Omniscient](/) is an agentic CRM that addresses three of these numbers: time spent on admin (1), too many tools (2) and information that's hard to search (7). Its AI agent is called Otto. Here's what it does about each one.
 
-![Otto in Omniscient answering a question about what a customer agreed to](/assets/blog/product/otto-what-they-agreed.webp "Omniscient's agent, Otto, answering a question about what a customer agreed to")
+**Time on admin.** Emails and meetings from connected inboxes are [filed on the customer's record](/product/email-sync/), so nobody copies them in. After a call, Otto writes the notes from the Google Meet, Zoom or Teams transcript and suggests changes to the deal. If a buyer said "we'd sign by the 18th", the suggested close date is December 18, and a rep saves it with one click.
+
+![A deal in Omniscient with a suggested close date and a suggested next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Two fields a rep doesn't have to type")
+
+**Number of tools.** Lead finding, email and LinkedIn outreach, the pipeline and call notes are in one product. That could replace a contact database, an email sequence tool and a notetaker. It doesn't replace a phone dialer or a newsletter tool, so count those separately.
+
+**Information that's hard to search.** Your team can [ask questions in plain words](/product/ask-ai/), such as "What did Brightline agree to on the last call?" Otto answers from emails, calls and notes with the source, and offers to save the next step:
+
+![Otto in Omniscient answering what a customer agreed to on a call, with the open items and a card to save the next step](/assets/blog/product/otto-what-they-agreed.webp "A call turned into an answer and a next step to confirm")
+
+The quality of those answers depends on your data, as number 9 suggests. The Clean up data skill helps you find records with gaps or duplicates, and each field keeps a history of who changed it. On a record, facts carry the customer's own words, so you can check them before you rely on them:
+
+![Three facts on a company in Omniscient, a next step, a timeline and an open question, each with a quote](/assets/blog/product/facts-with-quotes.webp "Each fact keeps the sentence it came from")
+
+Starter costs $19 a month for the whole team with 1 connected inbox, and Growth costs $69 with 3. Otto is $20 a month for each person who uses it, so a team of five with Otto on Growth pays $169. To work out whether that's worth it, compare it with the hours from your own half-hour log.
 
 It's a newer product with a shorter track record than Salesforce or HubSpot, so larger companies with complex needs may prefer an established platform. To see several options side by side, read the guide to [the best AI CRMs](/blog/best-ai-crm/).
 

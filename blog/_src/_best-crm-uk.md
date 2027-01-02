@@ -148,55 +148,69 @@ HubSpot is worth choosing if people mostly find you online. Six people pay $120 
 
 ### 3. Omniscient
 
-- **Best for:** Finding new business customers
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** UK firms that sell to other businesses and want a list of new ones to quote for
+- **Pricing:** [From $19 a month](/pricing/) in US dollars for the whole firm, including 1 inbox. Growth costs $69 and adds LinkedIn and 2 more inboxes. The AI agent is another $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM for companies that sell to other businesses. It covers the sale from the first contact to the signed deal, and it's strongest where the other tools here stop: finding people to sell to.
+[Omniscient](/) is an agentic CRM for B2B sales, so it suits firms whose customers are other companies. "Agentic" means it comes with an AI agent, called Otto, that looks for new customers, drafts your emails and suggests changes to your records. For a commercial kitchen company, that covers the work before the site visit as well as the quote that follows it.
 
-Say your salespeople know every restaurant owner in Leeds, but you want to work with pub groups in Bristol. You could ask for "property and operations managers at pub groups in the south west with more than ten sites". Otto, the AI agent, [finds the people](/product/find-leads/) and their verified work emails. It then writes a first email and the follow-ups, which are sent from your own mailbox.
+#### Finding firms in a new area
 
-Omniscient also writes up your video calls and suggests changes to the deal. If a customer asks you to call back after the bank holiday, you'll see a new date to accept:
+Type who you'd like to meet into Ask Otto, such as "property and operations managers at pub groups in the south west of England with more than 10 sites". Otto shows its plan as one sentence, and you choose how many people you want, from 25 to 500. It [finds 8 people first](/product/find-leads/), and you mark each one Good fit or Not a fit. The full list follows, with verified work emails, and leaves out companies you already have as customers.
 
-![Suggested changes to a deal in Omniscient after a call](/assets/blog/product/suggested-updates.webp "A new close date and next step, ready to accept or dismiss")
+![Otto answering a request for heads of operations at logistics companies with 48 leads, six of them listed with their title and company, above a Save 6 button](/assets/blog/product/otto-find-leads.webp "Each name comes with a job title and a company, so you can see who to keep")
 
-If you prefer to research people yourself, you can search on LinkedIn and save up to ten at once with the Chrome extension:
+The database of 808 million professionals is strongest in the United States. Start with a list of 25 for your UK area and check the 8 samples closely, because that shows you how good the coverage is before you plan around it.
 
-![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Pick the people you'd like to meet and save them in one go")
+#### Recording quotes in pounds
 
-Here are Omniscient's main features:
+Each quote is an opportunity, which is Omniscient's word for a deal. You can set its currency to GBP, and totals in another currency use European Central Bank rates. The Home services setup under Settings, General gives you stages close to a fitting job: Inquiry, Estimate scheduled, Estimate sent, Booked, Done and Paid. You can rename "Estimate sent" to "Quote sent" and make Amount a required field, so a quote can't reach that stage without a figure.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+![The Stages panel in Omniscient, with a name and a win chance for each stage and an Add stage button](/assets/blog/product/edit-stages.webp "Rename the stages to match how you quote, and give each one a win chance")
+
+#### Following up a quote that's gone quiet
+
+A workflow is a set of steps that runs when something happens. Yours could start when a deal moves to Quote sent, wait 3 days, then check for a reply. If the customer has answered, the owner of the deal gets a notification. If they haven't, your follow-up goes out in the same email thread. It also stops for anyone who books a meeting or unsubscribes.
+
+![An Omniscient workflow that starts when an opportunity moves to Proposal, waits three days, then notifies the owner if there was a reply or sends an email in the same thread if there was not](/assets/blog/product/workflow.webp "The same follow-up works for a quote. The first step would be your own Quote sent stage")
+
+#### Answering a data request
+
+If someone asks what you hold on them, open their record to see their fields, emails, meetings and notes. You can export a view as CSV, Excel or JSON, and delete the person. Deleted records stay in Trash for 30 days, so allow for that when you reply. Anyone who doesn't want your emails goes on the Do not contact list, and later searches leave them out.
+
+#### Notes from a video call
+
+After a Google Meet, Zoom or Teams call, Otto writes notes from the transcript and suggests changes to the deal. If a customer says "Ring me after the bank holiday, and we'll sign by the 18th", you'd see a new next step and close date with that sentence beside them. You press the check mark to save each one.
+
+![A deal in Omniscient with two suggestions ringed, a close date of December 18 and a next step to send the security answers by Friday, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Suggested changes sit under the field they would update")
+
+Here are Omniscient's main features for a UK business, with the plan each one needs:
+
+- **One lead list (every plan):** describe your ideal customer, and matching people keep arriving until the plan's contacts are used
+- **Typed searches (AI add-on):** a separate list for each area or trade you want to quote in
+- **New contacts (Starter):** 100 people a month with a verified work email, rising to 1,000 on Growth
+- **Chrome extension (free):** save up to 10 people at a time from a LinkedIn search
+- **Email and calendar sync (Starter):** Gmail, Outlook and other mailboxes, with up to a year of history
+- **Email outreach (Starter):** sent from your own mailbox between 9 and 5 in the recipient's time zone
+- **Pipelines (free):** several pipelines, with board, table, calendar and list views
+- **Website forms (Starter):** a form for your site that creates the person and company, then emails the owner
+- **Imports (free):** from HubSpot, Salesforce, Attio, Pipedrive or a CSV file of up to 5,000 rows
+- **Ask Otto (AI add-on):** [questions about a customer](/product/ask-ai/), such as "What did the pub group say about extraction?", answered with the email or call it came from
 
 **Pros**
 
-- **Precise searches:** You can look for customers by region, company size and job title, which suits a move into a new area.
-- **Email sync on both plans:** Capsule and Pipedrive keep it for their Growth plans. Here even Starter has it, along with outreach and follow-ups that stop when someone replies.
-- **Quick answers about customers:** You can [ask it anything](/product/ask-ai/) about a customer's emails and calls.
+- **Precise searches:** You can look by region, company size and job title, which suits a move from Leeds into Bristol.
+- **Email sync on both paid plans:** Capsule and Pipedrive keep it for their Growth plans, and here Starter includes it with outreach.
+- **Logins for everyone at one price:** Both fitters and the office can see each job on a paid plan without raising the $19 or $69.
+- **Deals in several currencies:** You can quote in pounds and bill an Irish customer in euros from the same pipeline.
 
 **Cons**
 
 - **Priced in dollars:** Six people pay $189 a month on Growth with the AI agent for everyone, so the cost in pounds will vary.
-- **Data location isn't listed:** If your customers ask where data is stored, get a written answer first.
-- **No phone dialer:** You'd make calls from your usual phone.
-- **Companies only:** It won't help you find homeowners.
+- **Data location isn't listed:** If you sell to the NHS or a council, get a written answer first.
+- **UK coverage needs checking:** The contact data is deepest for US companies, so some areas and smaller firms may return fewer people.
+- **Accounts stay elsewhere:** It has no invoicing. If your accounts are in Xero, you'd look up who has paid there or bring a list in as a CSV.
 
-Omniscient is a good choice if you need more companies to quote for. The fitters can log in at no extra cost, because Growth is $69 a month for the whole team. With the AI agent for the two people who sell, it comes to $109. If you already get plenty of inquiries and want to keep track of them, Capsule does that for less.
+Omniscient is a good choice if you need more companies to quote for. Growth is $69 a month for the whole team, or $109 with the AI agent for the two people who sell. If you already get plenty of inquiries and want to keep track of them, Capsule does that for less. If customers insist on UK data storage, look at Zoho CRM, OpenCRM or Workbooks.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-uk&start=crm
@@ -523,7 +537,7 @@ GDPR still applies when there's a person's name in the address, even at a big co
 
 For most small firms, Capsule is the best place to start. It's simple, it's based in the UK, and it works with Xero. If people find you through your website, choose HubSpot. If your customers want their data kept in the UK, look at Zoho for its low price, or at OpenCRM if you'd also like a British company and a bill in pounds.
 
-If you need more companies to sell to, [Omniscient can help you find them](/).
+If you need more companies to sell to, [Omniscient](/) can build a list from one sentence, such as "facilities managers at care home groups in Yorkshire", and send the first emails from your own mailbox. Start with 25 people, so you can check its UK coverage for your trade.
 
 Before you decide, make a short list of two and enter five real quotes in each. The one your team finds easier is usually the right one. Good luck with the switch!
 

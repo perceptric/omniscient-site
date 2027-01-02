@@ -162,7 +162,7 @@ If one of those cons is a problem for you, these CRMs cover the gap:
 Tool | Domain | What it is | Price | Best for
 Less Annoying CRM | lessannoyingcrm.com | Contacts, tasks and pipelines for small businesses, at one price | [$15 a user a month](https://www.lessannoyingcrm.com/pricing) | Leaving a spreadsheet
 Close | close.com | A sales CRM with calling on every plan | [From $35 a user a month for teams, billed yearly](https://www.close.com/pricing) | Selling by phone
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals | [From $19 a month for the whole team](/pricing/) | Finding customers and selling in meetings
+Omniscient | tryomniscient.com | An agentic CRM that finds leads, sends follow-up emails and writes your call notes | [From $19 a month for the whole team](/pricing/) | Finding customers and selling in meetings
 HubSpot | hubspot.com | Sales and marketing on one database | [From $20 a seat a month](https://www.hubspot.com/pricing/sales) | Newsletters and sales together
 Pipedrive | pipedrive.com | Drag-and-drop pipelines with a forecast view | [See pricing](https://www.pipedrive.com/en/pricing) | A small team with a sales manager
 ```
@@ -171,37 +171,56 @@ You can read more in the full reviews of [Close](/blog/close-crm-review/), [HubS
 
 ### Omniscient
 
-[Omniscient](/) is an agentic CRM for B2B teams, which means an AI agent called Otto does part of the work. It finds leads from a sentence you type, brings in up to a year of past emails, and writes up your Zoom, Google Meet and Teams calls. Then it suggests what to change on the deal.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It keeps your companies, people and deals, and it also finds new people to contact and emails them from your own mailbox. "Agentic" means an AI agent, called Otto, does part of the work, such as writing call notes.
 
-![Otto, the assistant in Omniscient, answers which deals need attention this week and offers to update an amount](/assets/blog/product/otto-deals-this-week.webp "Asking Omniscient which deals to look at first")
+It covers most of the gaps listed above: past emails, new contacts, scheduled follow-ups, a forecast and AI. Here's what each of those looks like for the commercial cleaning company with 180 clients and 40 open quotes.
 
-It also has a Chrome extension that saves people from LinkedIn and looks up their work emails, so there's less to type.
+#### Past emails and new contacts come in by themselves
 
-![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "A LinkedIn profile, ready to save")
+When you connect Gmail, Outlook or another mailbox over IMAP, you choose how far back to read, from 1 week to 1 year. A client you've written to since last spring starts with that history on their record. New mail arrives every few minutes after that.
 
-Here are Omniscient's main features:
+New people are added too. If a facilities manager writes to ask for a quote, you reply, and both the person and their company are in the CRM, with the thread attached. You decide who gets in under Sync settings, and a Do not track box keeps out addresses such as your lawyer's.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+![Omniscient's Mail and calendar settings with a synced Google inbox, two teammates' inboxes, and choices for who gets added, how far back to read and what not to track](/assets/blog/product/sync-settings.webp "Who gets added and how far back to read")
 
-Three people pay $129 a month on [Growth](/pricing/) with the AI agent for everyone, which writes the call notes and suggests the deal changes. Less Annoying CRM costs them $45. If you only need contacts, email history and a deal board, Omniscient's Starter plan is $19 a month for the whole team. It has no phone dialer.
+#### Quotes get a follow-up on a schedule
 
-For the cleaning company above, Less Annoying CRM is the better choice, because it's simpler to learn and you can call for help. Omniscient makes more sense for a B2B team that needs new leads each week or spends its days on video calls.
+In Settings, General, you can set up the Home services pipeline, with the stages Inquiry, Estimate scheduled, Estimate sent, Booked, Done and Paid. Then you build one workflow: when a deal moves to Estimate sent, wait 3 days, and send a short email in the same thread if the client hasn't replied.
+
+From then on, every new quote gets that reminder, and nobody has to remember who's due. This example does the same job for proposals, with the words on the right:
+
+![A workflow in Omniscient with the email step open, showing a short follow-up message with first name and owner name fields](/assets/blog/product/workflow-email-step.webp "The follow-up email, written once for every quote")
+
+#### A weighted total for the month
+
+Each stage has a win chance. A $2,000 monthly contract at 50% counts as $1,000 in the weighted amount, so the total is closer to what you can expect than the sum of every open quote. The forecast compares it with a target for each rep or the whole team.
+
+#### New clients to quote
+
+On every plan, you can describe the client you want, such as office managers at companies with 50 to 200 people in your city. People who fit arrive on one lead list, with verified work emails, until the plan's contacts are used.
+
+The AI add-on lets you run separate searches as well. Type "facilities managers at medical offices in Columbus, Ohio", and Otto searches for people with that kind of job. It shows 8 to check, then builds the list with verified work emails. If you find someone on LinkedIn, the Chrome extension saves them with their title and company, so there's less to type.
+
+![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Saving a person from LinkedIn, without retyping their details")
+
+Here are Omniscient's main features, compared with what a Less Annoying CRM user has today:
+
+- **Email and calendar sync (Starter):** past mail as well as new mail, from 1 inbox, or 3 on Growth
+- **Workflows (Starter):** emails, waits and reply checks, with unlimited sending from your mailbox
+- **Forecast and targets (Starter):** by month or quarter
+- **A lead list (every plan):** 25 new people in total on Free, 100 a month on Starter or 1,000 on Growth
+- **Website forms (Starter):** each submission creates the person and the company, and the owner gets an email
+- **Morning digest (Starter):** today's meetings, emails to answer and deals that need attention, every weekday
+- **Call notes (AI add-on):** a summary and next steps from Zoom, Google Meet and Teams transcripts
+- **Claude and ChatGPT (Starter):** a built-in connection, so you don't need a third-party connector
+
+#### Price and fit
+
+For three people, Omniscient Starter is [$19 a month for the whole team](/pricing/), and Less Annoying CRM is $45. Starter with the AI agent for all three is $79, and Growth with it is $129.
+
+The low price comes with a limit: Starter connects 1 inbox and Growth connects 3. Less Annoying CRM lets each person connect up to 3. Omniscient also has no phone dialer, the AI agent is $20 a month for each person who uses it, and it's a newer product with a shorter track record.
+
+For the cleaning company, Less Annoying CRM is still the better choice if it mostly serves the clients it has, because it's simpler to learn and you can call for help. Omniscient makes more sense for a B2B team that needs new leads each week, sends a lot of quotes, or spends its days on video calls.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=less-annoying-crm-review&start=crm
@@ -250,5 +269,5 @@ A: Not from the CRM itself. It connects to Mailchimp and Tarvent, or you can exp
 ```
 
 ```cta
-Find new customers and keep every call written up. Start free in Omniscient with the CRM and 25 contacts.
+Find new customers and send follow-ups on a schedule. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -58,7 +58,7 @@ Here are the best startup tools. The prices are for four people, on the first pa
 Tool | Domain | Free plan | Four people, when you pay | Best for
 Google Workspace | workspace.google.com | 14-day trial | [$28 a month](https://workspace.google.com/pricing) | Email and files
 Slack | slack.com | Yes | [$29 a month](https://slack.com/pricing) | Quick chats
-Omniscient | tryomniscient.com | Yes, with 25 contacts | [$149 a month](/pricing/) | Finding and keeping customers
+Omniscient | tryomniscient.com | Yes, with 25 new contacts | [$149 a month on Growth with AI, or $19 on Starter](/pricing/) | Finding and keeping customers
 Notion | notion.com | Yes | [$40 a month](https://www.notion.com/pricing) | Writing things down
 Claude | claude.ai | Yes | [$68 a month](https://claude.com/pricing) | Writing, research and code
 Lovable | lovable.dev | Yes | [$25 a month](https://lovable.dev/pricing) | Your first version
@@ -142,55 +142,72 @@ Start on Free, and move to Pro when the 90-day limit gets in your way. Four peop
 
 ### 3. Omniscient
 
-- **Best for:** Finding customers and keeping track of them
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Founders who need their first customers and a record of every conversation with them
+- **Pricing:** [From $19 a month](/pricing/) for all founders together, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 a month for each founder who uses it
 
-[Omniscient](/) is an agentic CRM. A CRM is one shared place for every customer and every conversation, and this one also helps you find new customers and contact them. You connect your email and calendar, and it adds up to a year of past messages to the right people.
+[Omniscient](/) is an agentic CRM. A CRM is one shared place for every customer and every conversation, and this one has an AI agent, Otto, that also helps you find new customers and write to them. For a startup, that covers selling until you hire someone to do it.
 
-To find new buyers, you describe who you're looking for, such as "band directors at high schools in Ohio". You get a list of people with verified work emails, and you can write to them from your own mailbox. Follow-ups stop when someone replies.
+The examples below use the same school band app as the rest of this guide.
 
-Each deal is a card on a board, so everyone can see its stage, amount and owner:
+#### Set up in one sitting
 
-![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "Every open deal, and who's looking after it")
+Otto asks for your website and company name, then sets up a pipeline to match. A software startup gets the stages Lead, Discovery, Demo, Proposal, Negotiation and Won, with fields such as Plan and Renewal date. You can rename or delete any of them. If "Proposal" means "School is asking for budget" in your case, type that instead.
 
-When you find someone on LinkedIn, the Chrome extension saves them to your CRM:
+![Otto's first question in Omniscient, asking for a company website and name, with a Start button](/assets/blog/product/setup-with-otto.webp "Your website is enough for Otto to suggest stages and fields")
 
-![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Save someone without leaving their profile")
+#### Find your first buyers
 
-Here are Omniscient's main features:
+Describe who buys from you, such as band directors at high schools in Ohio. People who fit arrive in a lead list with verified work emails, and you save the ones you want. This is on every plan. Free includes 25 contacts in total, which is enough for a first round of calls.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+With the AI add-on, you can also type searches for other groups, such as "Music department heads at private schools in Texas". You check the first 8 people, say who fits, and Otto builds the rest.
+
+On Starter, you can email that list from your own address and have a follow-up go out to anyone who hasn't answered. The follow-ups end when a director writes back, so you can take over the conversation yourself.
+
+When you meet someone useful on LinkedIn, save them with the Chrome extension and add a note such as "Has 140 instruments in a spreadsheet".
+
+![A LinkedIn profile next to the Omniscient side panel, with fields for a stage, a list and a note before saving](/assets/blog/product/extension-save-profile.webp "Save a person and what you learned about them")
+
+#### See every deal on one board
+
+Each school you're talking to is a card with an amount, a close date and an owner. Drag it to the next column after a demo. With four founders, the board answers the question you'd otherwise ask each other every morning: who's talking to which school?
+
+![The pipeline board in Omniscient with deals in Lead, Discovery, Demo and Proposal, each with an amount, a close date and an owner](/assets/blog/product/pipeline-board.webp "One column per stage, and the founder who owns each deal")
+
+#### Learn from what buyers say
+
+Connect a founder's inbox and calendar, and up to a year of emails and meetings goes onto the right records. After a call in Google Meet, Zoom or Teams, Otto writes notes with what you learned and what each side does next.
+
+A few weeks later, you can ask "What did band directors say about barcode labels?" and get their own words back. That's useful when you're deciding what to build.
+
+![Call notes in Omniscient with a summary, what was learned about timing and who signs, and next steps for each person](/assets/blog/product/call-notes.webp "What you learned on a call, with the next step for each side")
+
+Here are Omniscient's main features for a startup, and when you'd start paying for each:
+
+- **CRM, pipeline and custom fields (free):** people, companies and deals
+- **Chrome extension (free):** saves people from LinkedIn, Gmail and company websites
+- **Import (free):** a CSV of up to 5,000 rows, if your list is in a spreadsheet
+- **Inbox and calendar sync (Starter):** 1 inbox for the team, or 3 on Growth
+- **Email follow-ups (Starter):** unlimited emails to up to 100 new contacts a month
+- **Claude connection (Starter):** ask Claude about your customers, using the account you may already have
+- **LinkedIn steps (Growth):** 1 sender, with 1,000 new contacts a month
+- **One lead list (free):** follows your ideal customer, with 25 contacts in total before you pay
+- **Typed searches, call notes and drafted emails (AI add-on):** for each founder who sells
 
 **Pros**
 
-- **Helps with the first step of selling:** It [finds people who might buy](/product/find-leads/) as well as storing the ones you know.
-- **Less upkeep:** It [merges duplicates and fills in missing details](/product/clean-data/), so nobody has to tidy the records.
-- **Shared history:** Anyone on the team can see what was said to a customer, whoever they wrote to.
+- **Helps before you have customers:** It [finds people who might buy](/product/find-leads/) as well as storing the ones you know.
+- **One founder can carry the cost:** Starter with the AI agent for one person is $39 a month, and the others log in for free.
+- **Shared history:** Any founder can read what was said to a school, whoever wrote to it.
+- **Easy to leave:** You can export your records as CSV, Excel or JSON.
 
 **Cons**
 
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **Your inbox isn't on the free plan:** Email sync needs Starter, after 14 free days with a card.
 - **Too early for some teams:** With three customers, a spreadsheet does the job.
-- **The most expensive tool on this list:** Four people pay $149 a month on Growth with the AI agent for everyone. Starter is $19 for the team if you can do without AI and LinkedIn.
+- **The most expensive tool on this list:** Four people pay $149 a month on Growth with the AI agent for everyone.
 - **No phone dialer:** If you'll sell mainly by calling people, a CRM such as Close is a better fit.
 
-Omniscient makes sense once you need more customers or can't remember where every conversation stands. If only one or two of you use the AI agent, Growth comes to $89 or $109 a month, and the others can still log in. Before that point, a spreadsheet will do.
+Omniscient makes sense once you need more customers or can't remember where every conversation stands. Start on the free plan, move to Starter when you want your email connected, and add Growth when one inbox isn't enough. If only one or two of you use the AI agent, Growth comes to $89 or $109 a month.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-tools-for-startups&start=crm
@@ -549,7 +566,7 @@ Subscriptions add up when nobody reviews them. Once a month, spend ten minutes o
 
 On day one, get Google Workspace, and use Slack and Notion for free. In the first weeks, add Claude for everyday work and Lovable to build something you can show. If someone on the team codes, set up GitHub's free plan too. Before your first customer call, apply for Granola's free year and set up a Calendly link. Open a Stripe account when the first person agrees to pay.
 
-Around your tenth customer, or when a second person starts selling, it's time for a CRM. You can [try Omniscient](/product/ask-ai/) free without a card, with room for 25 contacts.
+Around your tenth customer, or when a second person starts selling, it's time for a CRM. You can [try Omniscient](/product/ask-ai/) free without a card. Add your ten customers as deals, save a few people from LinkedIn with the extension, and use the 25 included contacts to find more like them.
 
 If you're starting today, set up your company email and book one conversation with a possible customer this week. That will tell you more about what you need than any list can. We wish you the best with it!
 

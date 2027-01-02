@@ -39,6 +39,7 @@ col: Why to call now | [= Signals]
 + Common Room
 + ZoomInfo
 + Cognism
++ Omniscient
 col: What they said | [= Conversations]
 + Gong
 + Omniscient
@@ -62,7 +63,7 @@ Here's how the 11 tools compare, with the lowest starting price for each:
 
 ```tools
 Tool | Domain | What it tells you | Starting price | Best for
-Omniscient | tryomniscient.com | Who, and what they said | [From $19 a month for the whole team](/pricing/) | Your own customer history
+Omniscient | tryomniscient.com | Who, why now, and what they said | [From $19 a month for the whole team](/pricing/) | Your own customer history
 ZoomInfo | zoominfo.com | Who, and why now | [$3,000 a year](https://www.zoominfo.com/pricing) | Bigger sales teams
 Apollo | apollo.io | Who | [$0](https://www.apollo.io/pricing) | Finding and emailing in one place
 Cognism | cognism.com | Who, and why now | [Ask for a quote](https://www.cognism.com/pricing) | Calling people in Europe
@@ -77,57 +78,68 @@ SalesIntel | salesintel.io | Who, and why now | [Ask for a quote](https://salesi
 
 ### 1. Omniscient
 
-- **Best for:** Small B2B teams that want new leads and their full customer history in one CRM
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Small B2B teams that want contact data, hiring signals and their own customer history in one CRM
+- **Pricing:** [From $19 a month](/pricing/) for the team, including 100 new contacts and 1 inbox. Growth is $69 with 3 inboxes, LinkedIn and market signals, and the AI agent is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM for B2B teams, which means an AI agent does part of the sales work. Its job is wider than that of the data tools on this list. It covers the whole sale, from finding a buyer to closing the deal, and keeps every email and meeting on the right record.
+[Omniscient](/) is an agentic CRM for B2B teams, which means it stores your customers and deals and has an AI agent, Otto, that does part of the sales work. It's wider than the data tools on this list. You can look up who to call, see a reason to call now, and read what that company has already told you.
 
-For contact data, you describe the people you want in a sentence and its agent, Otto, [finds them](/product/find-leads/) with verified work emails. Growth has 1,000 new contacts a month for the team, and Starter has 100.
+The examples below use the cold storage business from the start of this guide.
 
-Its history of your own conversations is where it differs most. If a buyer said in October that the new factory opens in spring and that long contracts are a problem, no outside database will have that. Omniscient keeps your synced emails on that buyer's record. It also takes facts like these from your calls and emails and saves them on the deal, each with the sentence it came from:
+#### Who to call
 
-![Facts about a deal in Omniscient, each with its quote](/assets/blog/product/facts-with-quotes.webp "What a customer said, and the words they used")
+On any plan, even Free, one lead list [follows your ideal customer](/product/find-leads/). You give it job titles, an industry, a company size and a place, and matching people arrive with verified work emails until your contacts for the month are used.
 
-Before the next call, you can [ask Otto](/product/ask-ai/) what the buyer was worried about and get an answer from your own history with them.
+With the AI add-on, you can also type a search, and Otto looks through 808 million professionals. For cold storage, that could be "Supply chain directors at frozen food companies with 200 to 2,000 employees". It can filter by job title, seniority, department, industry, company size, revenue and place.
 
-The Chrome extension brings the same record into your browser. On a company's website, it shows the people you know there and any open deals:
+The first 8 people are for you to check. Mark each one Good fit or Not a fit, and the full list of up to 500 follows your choices. Everyone saved gets a fit score out of 100 against your ideal customer. In the profile below, the title, seniority, industry and place all match, while the company is a little outside the wanted size, so the score is 92.
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "Your history with a company, next to its website")
+![A LinkedIn profile with the Omniscient side panel open, showing a fit score of 92 and five rules, four matched and company size marked close](/assets/blog/product/extension-fit-score.webp "A score you can check, with the reason behind each rule")
 
-Here are Omniscient's main features:
+#### Why to call now
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+On Growth, Otto can search by open jobs on employers' own job boards. Ask for "Food companies hiring a warehouse manager in the last 30 days", and each lead comes with a link to the job post. You can also ask for a growing team, a new leader or a new office.
+
+Your website is a second source. A small tag shows which companies visited, with the pages they read and how often they came. A company that fits your ideal customer and came within 30 days is marked Hot. You see the company's name only, and "Find buyers" then finds up to 3 people who work there.
+
+![The Visitors page in Omniscient with five companies, their pages viewed and visits, led by Brightline Freight with 14 pages over 4 visits](/assets/blog/product/website-visitors.webp "Companies that read your site, with the number of pages and visits")
+
+#### What they've told you
+
+If a buyer wrote in October that the new factory opens in spring and that long contracts are a problem, no outside database will have that. Omniscient files your synced emails and meeting notes under the company, then lists facts such as the next step, the timeline and open questions. Each one keeps the sentence it came from.
+
+![Otto's brief on Lumen Health with a next step, a board date and an open question about single sign-on, each with the customer's words](/assets/blog/product/facts-with-quotes.webp "Facts from your own conversations, with the quote under each one")
+
+Before the next call, [ask Otto](/product/ask-ai/) "What did they say about contract length?" and you'll get the answer with its source. Or open the company's website with the Chrome extension on. The panel shows who you know there, the open deal and its stage.
+
+![The Omniscient side panel next to a robotics company's website, with one known contact and an open deal in Proposal](/assets/blog/product/extension-company.webp "Who you know at a company, next to its own website")
+
+Here are Omniscient's main features for sales intelligence, with the plan each one needs:
+
+- **One lead list (free):** follows your ideal customer, with 25 contacts in total on Free
+- **Typed lead searches (AI add-on):** lists of 25 to 500 people, which you can grow later
+- **Verified contacts:** 100 a month on Starter and 1,000 on Growth. Another 1,000 is $30, and a mobile number uses 10
+- **More lead agents (AI add-on):** 2 extra searches that keep running and bring 10 to 100 leads a day each
+- **Hiring signals (Growth):** open roles, tools named in job posts, new offices and new leaders
+- **Website visitors (Growth):** company names, pages and visits for the last 90 days
+- **Job changes (Starter):** saved people are checked monthly for a new company or title
+- **People at a company (free):** the extension finds staff by department, with work emails, from any company website
+- **Call notes (AI add-on):** written from Zoom, Google Meet and Teams transcripts
 
 **Pros**
 
-- **Answers from your own history:** Otto uses what was said in emails and calls, and shows the quote behind each fact.
-- **Leads and call notes in one tool:** Call notes come with the AI add-on, at $20 a month for each person. On Apollo, AI call notes start on Professional, at $79.
-- **No separate CRM to sync:** New contacts are saved in the same place you manage your deals.
+- **All three questions in one place:** Who, why now and what they said are on the same company record.
+- **Evidence you can open:** Hiring leads link to the job post, and facts show the customer's sentence.
+- **A fit score with reasons:** You can see which rule lowered a score and decide whether it matters to you.
+- **Call notes at a lower price:** They come with the AI add-on at $20 a month for each person. On Apollo, AI call notes start on Professional, at $79.
 
 **Cons**
 
-- **More than a data tool:** If you're happy with your current CRM, you'd be buying a second one.
-- **Built for more than a list:** If contact data is all you need, Apollo's and Lusha's free plans are a simpler place to start.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
-- **Shorter track record:** It's newer than ZoomInfo or Gong, so test it on real deals first.
+- **No funding or search intent filters:** ZoomInfo and Cognism cover those signals.
+- **Strongest in the United States:** For other countries, check a list of 25 people before you plan around it.
+- **You'd be changing CRM:** If you're happy with your current one, a data tool such as Apollo or Lusha is easier to add.
+- **Signals need the larger plan:** Hiring data and website visitors start on Growth, at $69 a month.
 
-Choose Omniscient if your team sells by email and meetings and wants leads and customer history together. Five people pay $169 a month on Growth with the AI agent for everyone, compared with $245 on Apollo Basic. For intent data, ZoomInfo is the better option, and teams that depend on European mobile numbers should speak to Cognism first.
+Choose Omniscient if your team sells by email and meetings and wants leads and customer history together. Five people pay $169 a month on Growth with the AI agent for everyone, compared with $245 on Apollo Basic. For buying intent, look at ZoomInfo first, and teams that depend on European mobile numbers should speak to Cognism.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-intelligence-tools&start=crm
@@ -541,7 +553,7 @@ The right pick follows from the question you're trying to answer:
 - **You want contacts that people have checked:** SalesIntel
 - **Your buyers are active on your site and online communities:** Common Room
 - **You manage dozens of salespeople:** Gong
-- **You want leads and customer history in one CRM:** Omniscient
+- **You want leads, hiring signals and your customer history in one CRM:** Omniscient
 
 If you're still undecided, start with one of the free plans and run the test above. Two smaller tools that fit your market will often serve you better than one large one that doesn't.
 
@@ -555,7 +567,7 @@ Q: Is there a free sales intelligence tool?
 A: Yes. Apollo, Clay, Lusha, and LeadIQ all have a free plan. They're big enough to test the data and look up a few people.
 
 Q: What's the difference between sales intelligence and a CRM?
-A: Sales intelligence tells you about companies you could sell to. A CRM keeps track of the ones you're already talking to. Some CRMs, including Omniscient, do a bit of both.
+A: Sales intelligence tells you about companies you could sell to. A CRM keeps track of the ones you're already talking to. Some CRMs do both. In Omniscient, you can search for "supply chain directors at frozen food companies", save the people you want and track the deals that follow in the same place.
 
 Q: Which sales intelligence tool is best for Europe?
 A: Cognism focuses on Europe and verifies mobile numbers by phone. Before you pay for any tool, look up ten people you already know in the countries you sell to.

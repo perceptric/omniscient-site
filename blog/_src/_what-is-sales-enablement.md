@@ -137,13 +137,20 @@ Coaching needs a person. Software is most helpful with two other parts of the fi
 
 Take the summary before a call. Your salesperson should know who they're meeting, what was said last time, and what's still open. Collecting that by hand might take 15 minutes. For someone with five calls in a day, that's over an hour, so it often gets skipped.
 
-[Omniscient](/product/meetings/) is an agentic CRM that can prepare it for you. It writes a one-page brief before each meeting, and notes with next steps afterward:
+[Omniscient](/product/meetings/) is an agentic CRM for B2B teams that can prepare it for you. With the AI add-on, a one-page brief is ready up to a day before each meeting. It says why you're meeting, who's coming, where the deal stands, what's still open and which questions to ask. Before a hospital visit, your salesperson would read that the head of facilities asked about cleaning products last time and is still waiting for the lab report.
 
-![A meeting brief in Omniscient with who's attending, where the deal stands and what to ask](/assets/blog/product/meeting-prep.webp "Who's coming, what's still open, and what to ask")
+![A prep brief in Omniscient with the reason for the meeting, two people attending, where the deal stands, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "A brief covers who is coming, what is still open and what to ask")
 
-You can also [ask it questions](/product/ask-ai/). If a hospital brings up bacteria and you'd like to know what a colleague told the last one, you can ask and get the answer with the quote it came from.
+It also gives your one-page answers a place where people will find them. Knowledge holds documents the team shares, such as "Objections and answers". Add the page with the five answers about bacteria, and Otto, the built-in AI agent, uses it in two ways:
 
-It doesn't replace coaching, and it has no rep scorecards or coaching view. Plan to sit down with your newer people every week as well. Someone who listens to the call with them can point out habits, such as talking for too long before asking a question, and suggest what to try next time.
+- **In an email:** A hospital writes to ask how the floor holds up to disinfectant. The rep asks Otto for a reply, gets a draft based on your page, edits it and sends it.
+- **In the middle of a day of calls:** The rep types "What do we say when a hospital asks about bacteria?" and gets [an answer with its source](/product/ask-ai/). That can be the page itself or an email a colleague sent to another hospital.
+
+![The Knowledge page in Omniscient with What we sell open, and How we write emails and Objections and answers listed beside it](/assets/blog/product/knowledge.webp "Shared documents that the whole team, and the AI agent, can use")
+
+The six email templates fit as well. Your team writes them under Templates with fields such as the first name, and they can be inserted from the side panel in Gmail.
+
+It doesn't replace coaching, so plan to sit down with your newer people every week as well. Someone who listens to the call with them can point out habits, such as talking for too long before asking a question, and suggest what to try next time. Briefs and Knowledge cost $20 a month for each person who uses them, on a plan from $19 for the team.
 
 ## Common sales enablement mistakes
 

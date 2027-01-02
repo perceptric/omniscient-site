@@ -121,9 +121,17 @@ Before you step back, check whether one of these applies:
 
 Stalled deals are hard to notice from memory, especially when several colleagues speak to the same person. Record each conversation, and read the history before you invest more time. If nothing has changed over the last three contacts, ask one of the questions above.
 
-A CRM makes this easier. [Omniscient](/product/ask-ai/), an agentic CRM, keeps the emails, calls and meetings for each deal on one record. You can ask "which deals have had more than three meetings and still no budget or date?" and review those first. It can also show you what's [missing from a deal](/product/omniscience/), such as a contact who can approve the purchase.
+A CRM makes this easier. [Omniscient](/product/ask-ai/) is an agentic CRM that keeps the emails, notes and meetings for each deal on one timeline. For the kitchen business, you can build the five questions into the deal itself:
 
-![The timeline of a deal in Omniscient, with every email, call and meeting](/assets/blog/product/deal-timeline.webp "A deal timeline in Omniscient, which shows whether the last few contacts led to a next step")
+- **Add the answers as fields:** Budget, Opening date, Who else decides, and a checkbox called Floor plan received. You add these by hand, once.
+- **Hold back the expensive step:** Create a stage called Drawing and make Floor plan received a required field for it. Nobody can move a deal there, and start a drawing, before the plan has arrived.
+- **Save a view:** Filter open deals to those with no opening date, and look at how many days each one has been in its stage. The ones that have waited longest are the first to ask about.
+
+The timeline then shows whether a deal is moving. In the one below, each contact leads to the next: a planning call, a question from the CFO and a meeting with him on the calendar. A tire kicker's timeline has as many entries and no step forward between them.
+
+![The activity on a deal in Omniscient, with notes from a planning call on December 7, an email about security questions and an upcoming meeting with the CFO](/assets/blog/product/deal-timeline.webp "Three contacts in a row, each one a step further than the last")
+
+With the AI add-on, you can also ask, "Which deals have had more than three meetings and still no budget or date?" You get the list to review, and the Qualify a deal skill gives you [one question for each gap](/product/omniscience/), such as who approves the $60,000. Fields, stages and views are free. Email sync starts at $19 a month for the whole team, and the add-on is $20 for each person who uses it.
 
 If you handle only a few deals at a time, a spreadsheet with the date and result of each contact will show you the same pattern.
 

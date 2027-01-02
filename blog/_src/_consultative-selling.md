@@ -132,9 +132,17 @@ These four problems are common, and each one is manageable once you know to look
 
 Good advice depends on remembering details. If the hotel owner mentioned the floodlight in October, you can call in March and ask whether guests are staying outside longer. That's a thoughtful question, and it's hard to do from memory when you look after 60 customers.
 
-Notes solve this, and software can help you keep them. [Omniscient](/product/meetings/) is an agentic CRM for B2B teams. It keeps notes and quotes from each call and gives you a short brief before the next one, covering what the customer said, what you promised and who else was there. A colleague who takes over sees the same history, so the customer doesn't have to start again. With only a few customers, a careful set of notes in a shared document can do the same job.
+Notes solve this, and software can help you keep them. [Omniscient](/product/meetings/) is an agentic CRM for B2B teams. Its AI agent, Otto, writes notes from the transcript of a Google Meet, Zoom or Microsoft Teams call and keeps them on the customer's record.
 
-![A meeting brief in Omniscient with the people attending and open points from last time](/assets/blog/product/meeting-prep.webp "Who's attending and what's still open, ready before the call")
+After the call with the hotel owner, the notes would have three parts. The summary says he asked for 20 lights and that the real problem is a dark path. Under what you learned, you'd find the floodlight and the time guests go inside. The next steps list who does what: you visit after sunset, and he sends the garden plan.
+
+![Call notes in Omniscient with a summary, a What we learned list and next steps for each person, written from a Google Meet transcript](/assets/blog/product/call-notes.webp "What the customer told you, separate from what each side promised to do")
+
+When you meet again in March, Otto writes a one-page brief up to a day ahead. It covers why you're meeting, who's coming, what's still open and a few questions to ask. A question such as "Are guests staying outside longer since the floodlight changed?" can come straight from October's notes.
+
+![A prep brief in Omniscient with who is coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "Questions based on what the customer said last time")
+
+A colleague who takes over sees the same history, so the customer doesn't have to start again. If you meet on site, where there's no transcript, you can type a note on the record or upload a recording. Starter is $19 a month for the whole team, and notes and briefs are part of the AI add-on, at $20 a month for each person who uses it. With only a few customers, a careful set of notes in a shared document can do the same job.
 
 ## Conclusion
 

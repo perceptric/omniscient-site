@@ -119,33 +119,57 @@ Take care with the "start-over" link in the help pages. It deletes the data in y
 
 ## Moving from Pipedrive to Omniscient
 
-[Omniscient](/integrations/) is an agentic CRM for the whole sales motion, and it connects to Pipedrive directly. In Settings, then Imports, choose Pipedrive and press Connect.
+[Omniscient](/integrations/) is an agentic CRM for B2B sales teams. It has the pipeline board you know from Pipedrive, plus a lead database, email and LinkedIn outreach, and an AI agent called Otto that writes up calls and suggests deal updates. Here's how the one-week plan looks when you move there.
 
-Organizations become companies, and people are matched by email to avoid duplicates. Pipelines keep the win probability of each stage, won and lost deals keep their status, and notes stay with their record.
+#### Tuesday: run the import
 
-![The Imports page in Omniscient with Pipedrive selected and a Connect Pipedrive button](/assets/blog/product/import-pipedrive.webp "The Imports page in Omniscient, with Pipedrive selected")
+In Settings, open Imports, choose Pipedrive and press Connect Pipedrive. The import only reads your old account, so your team can keep working in it during the move.
 
-Activities, products and custom fields aren't imported, so take the exports and carry over your open activities as described above. When you connect your mailbox, up to a year of email is added to the right people.
+![The Imports page in Omniscient with Pipedrive selected, a Connect Pipedrive button and two finished imports with their counts](/assets/blog/product/import-pipedrive.webp "Each finished import shows how many companies, deals and notes came over, which you can compare with Pipedrive")
 
-After the move, Otto, Omniscient's built-in agent, can suggest next steps from new emails and call notes. Each suggestion shows the sentence it came from, such as "Could you come by Wednesday to look at the roof?"
+Organizations become companies, and people are matched by email to avoid duplicates. Your pipelines arrive with their stages and the win chance of each one. Won and lost deals keep their status, and notes stay with their record. For the roofing company, that means 86 open deals in the same columns as before.
 
-Reps can also update deals while they're on LinkedIn. The Chrome extension shows a deal next to the person's profile, and they can change the stage or amount there.
+#### Before the import: three fields
 
-![A deal being edited in the Omniscient side panel, next to a LinkedIn profile](/assets/blog/product/extension-edit-deal.webp "A deal open for editing in the Omniscient side panel")
+Activities, products and custom fields aren't imported. Open Settings, Data model, choose Opportunities and press New field for the ones you still use. The roofing company would add:
 
-Here are Omniscient's main features:
+- **Roof type**, as a select with choices such as flat, pitched and metal
+- **Square footage**, as a number
+- **How they found us**, as a select
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API and about 100 apps:** use your CRM from Claude, ChatGPT or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+Omniscient has a products list with a price, quantity and discount per deal, so you can also re-enter a small catalog if your totals depend on it.
 
-Omniscient suits teams that want lead finding, outreach and the pipeline in one CRM. It doesn't have a phone dialer, so a team that makes 60 calls a day from its CRM should look at Close, which has one built in.
+![The fields of the Companies object in Omniscient's data model, with each field's type and a New field button](/assets/blog/product/data-model.webp "Custom fields are added here, and deals have a page like this one too")
+
+#### Thursday: carry over the commitments
+
+Deals already have a Next step field, so the salesperson types "Inspect flat roof at Dock Street, bring ladder" there. Add a date field called "Next step date", and save a view of deals sorted by it. That view becomes the list your team works from each morning.
+
+After that, next steps can come from the conversation. Suppose Priya emails, "The board approved it. Could you come by Wednesday to look at the roof?" Otto suggests "Visit Priya on Wednesday to look at the roof" as the next step, with her sentence beside it. The salesperson presses the check mark to save it. This is part of the AI add-on.
+
+![A deal in Omniscient with two suggested changes, a new close date and a new next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "Suggested changes wait beside the field until someone accepts them")
+
+#### Thursday: connect the mailboxes
+
+Each connected Gmail or Outlook inbox adds up to a year of past email to the right people, companies and deals. Starter connects 1 inbox for the whole team and Growth connects 3. In a company of nine, choose the three people who write to customers most. The others still see those emails on the shared records, depending on the privacy level the mailbox's owner picks.
+
+#### Friday: point the website form at the new CRM
+
+Make a form in Omniscient and embed it, or connect Typeform, Tally, Jotform or Webflow if you use one. New requests can take turns between your salespeople, and each owner gets an email with the person's name.
+
+Here's what a team coming from Pipedrive gets, with the plan each part needs:
+
+- **Pipelines (free):** as many as you need, with required fields per stage and days in stage on each deal
+- **Chrome extension (free):** change a deal's stage, amount, close date or next step beside LinkedIn or Gmail
+- **Email and calendar sync (Starter):** new mail every few minutes
+- **Workflows (Starter):** for example, an email 3 days after a deal moves to Proposal, if nobody replied
+- **Forecast and targets (Starter):** by rep or team, each month or quarter
+- **Lead list (free):** set your ideal customer, such as facility managers at Denver warehouses with over 100 employees, and people who fit arrive with verified work emails. Free covers 25 in total, Starter 100 a month and Growth 1,000
+- **Separate searches (AI add-on):** a second list for another buyer, such as school districts, typed to Otto as a sentence
+- **Call notes (AI add-on):** from Zoom, Google Meet and Teams transcripts
+- **LinkedIn automation (Growth):** 1 account included, more at $50 a month each
+
+Nine people pay $69 a month on Growth, or $129 if three of them use Otto. Omniscient doesn't have a phone dialer, so a team that makes 60 calls a day from its CRM should look at Close, which has one built in. It's also a newer product than Pipedrive, with fewer reviews.
 
 If Pipedrive works well for you apart from one missing feature, a higher Pipedrive plan may be less effort than a move. This comparison of [Pipedrive alternatives](/blog/pipedrive-alternatives/) covers more options.
 

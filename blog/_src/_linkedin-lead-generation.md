@@ -133,13 +133,50 @@ From there, handle it like any other lead: arrange the call, send the quote and 
 
 ## Where Omniscient fits
 
-[Omniscient](/) is an agentic CRM for B2B teams. It can help with the steps before and after LinkedIn.
+[Omniscient](/) is an agentic CRM for B2B teams. It finds people to contact, sends email and LinkedIn outreach, and keeps the record of every conversation. Otto, its AI agent, runs the searches and sorts the replies. Here's how each part would help the racking firm.
 
-You can [describe your buyer in a sentence](/product/find-leads/) and get a list of people with work emails from a global contact database. That helps you reach good prospects who are rarely active on LinkedIn. LinkedIn can also be one step in a [workflow](/product/outreach/) next to your emails. The message your team wrote waits in your To do list, and you send it yourself. It can also go out automatically from your own LinkedIn account, and one sender comes with the Growth plan. Given LinkedIn's rules on automated activity, sending by hand is the lower-risk choice, and it's manageable for a small team.
+### Find the buyers LinkedIn search misses
 
-![A list of 48 operations leaders at logistics companies in Omniscient, found from one sentence](/assets/blog/product/otto-find-leads.webp "A lead list in Omniscient, built from one sentence")
+Some safety managers rarely open LinkedIn. To reach them, you'd ask Otto for "Safety and operations managers at warehouses and logistics companies in Ohio with 50 to 500 employees". It [searches 808 million professionals](/product/find-leads/) and shows 8 people first. You mark each one Good fit or Not a fit, press Looks right, and get the full list with work emails. Warehouses you already inspect, companies you've quoted in an open deal and anyone on your Do not contact list don't appear.
 
-Omniscient's Growth plan, the one with LinkedIn automation, is $69 a month for the whole team. Starter is $19 and covers email. If you get three leads a month and can remember each one, a spreadsheet will do. A CRM starts to pay off when follow-ups are being missed.
+![A search in Omniscient for heads of operations at Midwest logistics companies, answered with 48 leads and a Save button](/assets/blog/product/otto-find-leads.webp "Operations leaders at logistics companies, listed from one sentence")
+
+### Save the people who comment
+
+The second source in this guide is comments on posts your buyers read. When you open such a post with the Chrome extension on, the side panel lists the people who commented, with their titles. You tick the ones who fit and save them to a list, up to 10 at a time. People you already have are marked.
+
+![The Omniscient side panel next to a LinkedIn post, with four commenters ticked and a Save these 4 button](/assets/blog/product/extension-post-comments.webp "Commenters from one post, with their titles, ready to save")
+
+After saving, it looks up each person's current title, company and work email. The extension copies names from the page when you click, so LinkedIn's rule on unapproved tools applies to it. For a handful of leads a month, entering them by hand is the lower-risk choice.
+
+### Follow up by email and LinkedIn in one plan
+
+A [workflow](/product/outreach/) holds the steps and the waits between them. For someone found through search, yours could look like this:
+
+1. Send an email about rack inspections, from your own mailbox
+2. Wait 3 days, then check for a reply
+3. LinkedIn connection request, with a note your team wrote
+4. If they accept, a LinkedIn message
+5. A last email a week later
+
+By default, LinkedIn steps wait in a To do list. Off a profile, the extension shows who's next, and you press **Start** to open the first one. **Insert** puts your words in LinkedIn's message box, and you press Send yourself. Everything stops for a person who replies, unsubscribes or books a meeting.
+
+![The Omniscient side panel next to the LinkedIn feed, with three people to send to and a Start button](/assets/blog/product/extension-to-send.webp "Today's LinkedIn messages, with the next person one click away")
+
+The steps can also go out from your own LinkedIn account without a click, at 15 requests and 40 messages a day by default and at most 80 requests a week. Given LinkedIn's rules on automated activity, sending by hand is safer, and it's manageable for a small team.
+
+### See which source brings quotes
+
+Add a Source field to Opportunities, which is what Omniscient calls deals, with your five sources as options. When a lead asks for a quote, open a deal, pick the source and move the deal along the pipeline board. Filtered by source, the board gives you the last column of the sample month: how many quotes came from comments, search or people you know.
+
+### What it costs
+
+- **Free:** the CRM, the Chrome extension and one lead list that follows your ideal customer, with 25 contacts in total
+- **Starter, $19 a month for the whole team:** email outreach from 1 inbox and 100 new contacts a month
+- **Growth, $69 a month for the whole team:** 3 inboxes, 1,000 new contacts and LinkedIn automation for 1 account
+- **Otto, $20 a month for each person who uses it:** needed for searches you type, like the one above, and for reply sorting and drafted emails. The one list that follows your ideal customer works without it
+
+For two partners who both use Otto, that's $59 a month on Starter or $109 on Growth. The lead database is strongest in the United States, so firms elsewhere should check a small list first. If you get three leads a month and can remember each one, a spreadsheet will do. A CRM starts to pay off when follow-ups are being missed.
 
 ## What to avoid
 
@@ -164,5 +201,5 @@ A: LinkedIn doesn't permit unauthorized software that copies data or automates a
 ```
 
 ```cta
-Bring every lead into one place, and always know who to write to next. Start free in Omniscient with 25 contacts.
+Save LinkedIn leads beside the page, note the source, and see which one brings quotes. Omniscient is free with 25 contacts.
 ```

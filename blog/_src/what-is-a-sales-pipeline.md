@@ -147,9 +147,17 @@ Four numbers, checked once a month, are enough for most small teams:
 
 Keeping a pipeline current is harder than building one, because updates are easy to put off on a busy day. Two habits help. Write down the next step while you're still on the call, when the details are fresh. And keep everything in one place, so you never have to work out which version is right.
 
-Software can take on some of this work. Many CRMs show your deals on a board, and some suggest updates from your conversations. [Omniscient](/product/agentic-crm/), an agentic CRM for B2B teams, is one of them. It reads your call notes and suggests the new stage, amount or next step, with the buyer's words next to it. Here are two suggestions on a deal:
+Software can take on some of this work. [Omniscient](/product/agentic-crm/) is an agentic CRM for B2B teams, which means it has an AI agent, called Otto, that helps keep the records current. For the dental scheduling company above, two parts of it matter most.
 
-![A deal in Omniscient with a suggested close date and next step to accept or dismiss](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
+**The weighted total is worked out for you.** You open Edit stages, name the columns Lead, Qualified, Demo and Proposal, and type the win chance from last year beside each one: 5, 20, 40 and 60. Each deal then counts at its amount times that chance, so a $6,000 deal in Demo adds $2,400. When you drag the card to Proposal, it adds $3,600.
+
+![The Stages panel in Omniscient with a win chance beside each stage: Lead 10, Discovery 25, Demo 40, Proposal 60 and Negotiation 80 percent](/assets/blog/product/edit-stages.webp "Each stage has a name and a win chance, and you can change both")
+
+**Changes from a call come to you as suggestions.** With the AI add-on, Otto reads the call notes and your emails. If a dentist says "we need this running before March 1", it suggests a new close date on the deal and shows that sentence with it. You press the check mark to save the change or the X to dismiss it. In the screenshot below, a freight company's deal has two suggestions waiting.
+
+![A $96,000 deal in Omniscient at the Negotiation stage, with a suggested close date of December 18 and a suggested next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A new close date and next step, suggested after a call")
+
+The pipeline itself is part of the free plan. Otto costs $20 a month for each person who uses it, on top of a paid plan that starts at $19 for the whole team.
 
 If you sell alone and have about ten deals, a spreadsheet will do the job at no cost. Once a second person joins, or deals start to slip, compare the [best CRMs for startups](/blog/best-crm-for-startups/).
 

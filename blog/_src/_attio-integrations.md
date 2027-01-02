@@ -213,27 +213,41 @@ Zapier has its own paid plans, so include them when you compare costs. If you on
 
 Attio suits teams that like to choose their own tools and build workflows around them. The marketplace is large, the main apps are built by Attio, and apps are available on every plan, including Free. The trade-off is setup time, since you decide how the pieces work together and keep them running.
 
-If you'd like fewer tools to connect, [Omniscient](/) is an alternative to compare. It's an agentic CRM that covers lead finding, email outreach, follow-ups and deal updates in one product, so those jobs don't need a separate app. Its [main connections](/integrations/) are Gmail, Outlook, Google Calendar, Zoom, Google Meet, Teams, Slack, WhatsApp Business, lead ads from Facebook and Instagram, Claude and ChatGPT.
+### How Omniscient covers the same jobs
 
-![Otto finding new companies and people from a plain request in Omniscient](/assets/blog/product/otto-find-leads.webp "Otto, Omniscient's built-in agent, finds leads from a plain request")
+If you'd like fewer tools to connect, [Omniscient](/) is an alternative to compare. It's an agentic CRM for B2B sales teams that has a contact database, email and LinkedIn outreach, website forms and call notes built in. Three of the sections above, data, outreach and forms, can therefore start without a marketplace app.
 
-Omniscient also has a Chrome extension for Gmail and LinkedIn. It shows who's in an email and opens their record beside it.
+**Finding contacts.** Every plan has one lead list: you describe your ideal customer, and people who fit keep arriving until the plan's contacts are used. With the AI add-on, you can also type a search. Say you sell scheduling software to dental groups. You ask Otto, the built-in AI agent, for "Operations directors at US dental groups with 50 to 500 employees". It shows 8 people to check, then a list with verified work emails that you save and add to an email workflow. With Attio, the same job usually takes a data app and an outreach app.
 
-![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "The people in an email, with the ones already in your CRM marked")
+![Otto in Omniscient answering a request for heads of operations at Midwest logistics companies with 48 leads, six listed by name, title and company](/assets/blog/product/otto-find-leads.webp "A lead list from one sentence, with no data app connected")
 
-Here are Omniscient's main features:
+**Saving people from your inbox.** The Chrome extension works beside Gmail. It lists everyone in the open email, marks who's already in the CRM and gives you a Save button for anyone new.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+![The Omniscient side panel next to an open email in Gmail, with Amara Okafor marked as in Omniscient and a Save button beside Paul Hale](/assets/blog/product/extension-gmail.webp "One person in this email is saved, and the other is one click away")
 
-There are trade-offs here too. Omniscient has about 100 apps against Attio's 346, it has no phone dialer, and it's a newer product with a shorter track record. Choose Attio if you depend on a specialist app from its marketplace, or if your process is built on Attio's own Stripe, Notion and Linear apps. Omniscient connects to Stripe and Notion too, so if you're comparing the two, check during a trial that each connection does what you need. Omniscient makes more sense if prospecting and deals are the parts you want in one place.
+**Connecting the tools you keep.** Omniscient's [integrations page](/integrations/) lists about 100 apps, including Stripe, Notion, Linear, Aircall, Typeform, Intercom and Slack. Gmail, Outlook and their calendars sync every few minutes.
+
+[WhatsApp Business](/product/whatsapp/) works as a full connection too, on Starter and Growth. You sign in with Meta and pick one business number for the team. Each chat then shows on the right person and company, matched by phone number, and you reply from the record. If a dental office manager messages from a new number, they're added as a person. It needs the WhatsApp Business Platform, so a personal number can't connect.
+
+Most other apps work on request: Otto looks something up in them, or makes a change there after you press Confirm. You could ask "Does Lakeside Dental have an unpaid Stripe invoice?" and get the answer in the chat, but the invoice doesn't copy itself onto the record.
+
+![The Integrations page in Omniscient with Gmail and Google Calendar connected, and HubSpot, Salesforce, Attio, Pipedrive and Google Drive available](/assets/blog/product/integrations.webp "Gmail and Google Calendar connected, with other apps below")
+
+Here are Omniscient's main features for a team counting its tools:
+
+- **Email and calendar sync (Starter):** Gmail, Outlook or any IMAP mailbox, 1 for the team on Starter and 3 on Growth
+- **Website forms (Starter):** hosted or embedded, plus connections for Typeform, Tally, Jotform and Webflow forms
+- **Email outreach (Starter):** follow-ups from your own address that stop when someone replies
+- **Lead finding (free):** one list that follows your ideal customer, with 100 new contacts a month on Starter and 1,000 on Growth. Typed searches need the AI add-on
+- **Call notes (AI add-on):** from the transcripts Google Meet, Zoom and Teams make, or summary emails from Fireflies, Fathom and others
+- **WhatsApp Business (Starter):** one number for the team, with chats beside each person's emails and meetings
+- **Slack (Starter):** alerts to a deal's owner and a team digest at 8 AM
+- **Claude, ChatGPT and Cursor (Starter):** through one MCP address
+- **API and webhooks (Starter):** for your own systems
+
+There are trade-offs here too. Omniscient has about 100 apps against Attio's 346, those apps don't sync in the background, and there's no phone dialer. It's also a newer product with a shorter track record. Choose Attio if you depend on a specialist app from its marketplace, or if its Stripe and Linear apps need to keep records up to date by themselves.
+
+Omniscient makes more sense if prospecting, outreach and deals are the parts you want in one place. A team of five pays [$69 a month on Growth](/pricing/), or $169 if all five use Otto.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=attio-integrations&start=crm
@@ -259,5 +273,5 @@ A: Yes. You connect it from Zapier's side with an Attio API key.
 ```
 
 ```cta
-See how much of your sales process one CRM can cover, with fewer tools to connect.
+Count the apps you'd no longer need with lead lists, outreach and forms in one CRM.
 ```

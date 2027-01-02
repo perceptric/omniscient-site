@@ -167,15 +167,18 @@ If you can only do part of this plan, begin here:
 - **Give the mentor official time.** A lower target makes the support reliable.
 - **Keep knowledge where new reps can find it.** That includes past conversations, prices and answers to common questions, so they don't have to wait for a colleague.
 
-A CRM can help with the third one. **[Omniscient](/for/sales/)** is an agentic CRM that keeps every email and meeting on the customer's record, so a rep who takes over an account can read what happened before. These features are useful during a ramp:
+A CRM can help with the third one. **[Omniscient](/for/sales/)** is an agentic CRM that keeps the emails and meetings from your connected inboxes on the customer's record, so a rep who takes over an account can read what happened before. These features are useful during a ramp:
 
-- **Ask Otto:** A rep can ask, "Why did Gym Central say no last year?" and get an answer with the quote and the date.
-- **[Knowledge](/product/knowledge/):** You add your price list and playbook, and Otto uses them to answer questions such as how you respond to "Why not use tap water?"
-- **[Skills](/product/skills/):** You can save your way of preparing for a meeting, so everyone on the team follows the same steps.
+- **Ask Otto (weeks 1 and 2):** Otto is the built-in AI agent. A rep can ask, "Why did Gym Central say no last year?" and get an answer with the email or call it came from. "What do restaurant owners say about the taste of their water?" gives them the customers' own words for the five-minute explanation.
+- **[Knowledge](/product/knowledge/) (weeks 3 and 4):** You add your price list, your playbook and a page of objections and answers. When the rep asks, "How do we answer 'Why not use tap water?'", Otto replies from those pages, and it uses the same facts in the emails it drafts.
+- **[Skills](/product/skills/) (weeks 5 to 8):** A skill is a saved way to do a job, written as plain steps. You could write one called "First visit prep" that reads the restaurant's record, lists what was said before and gives five questions to ask. Everyone on the team picks it with / and gets the same preparation.
+- **Targets (months 2 to 5):** You set a target for each rep and month, so the new rep's can go from $7,500 to $15,000 to $22,500 while the others stay at $30,000.
 
-![The skills library in Omniscient, with ready-made skills such as Find leads, Research an account and Draft an email](/assets/blog/product/skills.webp "The skills library in Omniscient, with ready-made skills your team can share")
+![The Knowledge page in Omniscient with shared documents for what the company sells, how it writes emails and its answers to objections, and the plans and prices open beside them](/assets/blog/product/knowledge.webp "Prices, buyers and answers to objections, in one place for a new rep")
 
-Plans start at $19 a month for the whole team, and these three features come with the AI agent, at $20 a month for each person who uses it. It doesn't have scorecards or a coaching view for managers, and it isn't training software. If you're hiring twenty people at a time, choose a dedicated sales training tool. For one or two new reps, a shared page, a calendar and a mentor with enough time will cover most of what you need.
+![A skill called Renewal check in Omniscient, written as three numbered steps, shared with the workspace and with a Use in chat button](/assets/blog/product/skill-file.webp "A skill is a short list of steps that the whole team can use")
+
+Plans start at $19 a month for the whole team, with targets included. Otto, Knowledge and Skills come with the AI add-on, at $20 a month for each person who uses it. Omniscient isn't training software, and it doesn't grade a rep's calls for you. If you're hiring twenty people at a time, choose a dedicated sales training tool. For one or two new reps, a shared page, a calendar and a mentor with enough time will cover most of what you need.
 
 ## Conclusion
 

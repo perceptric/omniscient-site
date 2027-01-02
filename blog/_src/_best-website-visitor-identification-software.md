@@ -114,38 +114,62 @@ Choose Snitcher if a person on your team will check the list every week and you'
 
 ### 3. Omniscient
 
-- **Best for:** Small B2B teams that want to go from a visit to a conversation in one place
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Small B2B teams that want to see a visit, find the right person and write to them in one tool
+- **Pricing:** Website visitors are on Growth, at [$69 a month](/pricing/) for the whole team, with 3 inboxes, LinkedIn and 1,000 new contacts. The AI agent is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM, which means it holds your contacts and deals and has an AI agent that does part of the work. Its Visitors page shows the companies on your website, how many pages they viewed, how often they came back, and who to contact there.
+[Omniscient](/) is an agentic CRM, which means it holds your contacts and deals and has an AI agent, Otto, that does part of the work. Visitor identification is one page inside it. It names companies and never the individual person, so it falls in the first group from the start of this guide.
 
-![The Visitors page in Omniscient, listing five companies with pages viewed and visits. Brightline Freight is at the top with 14 pages and four visits](/assets/blog/product/website-visitors.webp "Start at the top: several visits usually mean more interest than one")
+The examples below follow a freight software company that wants to talk to logistics firms.
 
-The next step happens in the same tool. You can ask Otto, the AI agent, for the operations leaders at a company that visited. It finds them, gets a verified work email and drafts a message for you. When they answer, the conversation is saved to the company's record.
+#### See which companies came
 
-It identifies companies, so it won't name the anonymous person who was reading. It's also a full CRM, and that makes it more than you need if you're happy with the one you have.
+You add a short script to your website, or a tag in Google Tag Manager. The Visitors page then lists each company it recognizes, with the pages viewed and the number of visits. Records are kept for 90 days.
 
-Here are Omniscient's main features:
+![The Visitors page in Omniscient with five companies. Brightline Freight is first, with 14 pages viewed over four visits](/assets/blog/product/website-visitors.webp "Fourteen pages over four visits usually means more than one quick look")
 
-- **Website visitors:** companies, pages viewed, visits and suggested contacts
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email and LinkedIn sequences:** a reply stops the follow-ups
-- **Otto:** finds people, drafts emails and prepares you for meetings
-- **CRM:** deals, tasks and history, with email and calendar kept up to date
+Press Hot to narrow the list. A company is Hot when it came in the last 30 days and matches the ideal customer you've described, for example by industry and size. Pricing, demo and contact pages rank above blog posts. That gives you most of the "contact this week" group from the weekly routine later in this guide.
+
+#### Find someone to write to
+
+Next to a company, press "Find buyers" and Omniscient looks for up to 3 people there who fit your ideal customer. To reach similar companies, every plan has one lead list that follows your ideal customer, and with the AI add-on you can ask Otto for "Heads of operations at freight companies in Ohio with 200 to 2,000 employees". Both bring people with verified work emails, including at companies that haven't visited yet.
+
+![Otto answering a search for operations leaders at Midwest logistics companies with 48 leads, six of them listed](/assets/blog/product/otto-find-leads.webp "Similar companies to the ones that visited, with a person at each")
+
+#### Write about their work
+
+Add those people to a workflow, which sends a first email from your own mailbox and a follow-up a few days later. Keep the message about their job and leave the visit out of it, since someone else at the company may have been reading. You can write the email yourself, or ask Otto to change a draft by typing what you'd like different.
+
+![An email step in an Omniscient workflow, with the message, a first name field and a box that asks What should change](/assets/blog/product/workflow-email-step.webp "The follow-up email, which you can edit before the workflow goes live")
+
+If Rachel from Brightline Freight replies, her follow-ups stop. The email goes onto Brightline's record, and you can open a deal there. When the company comes back to your pricing page a month later, you already know who to call.
+
+Here are Omniscient's main features for following up on visits, with the plan each one needs:
+
+- **Visitors page (Growth):** company, pages, visits and a Hot filter
+- **Find buyers (Growth):** up to 3 people at a company that visited
+- **Hiring signals (Growth):** companies with open jobs in a role you help, each with a link to the post
+- **LinkedIn steps (Growth):** connection requests and messages from 1 account
+- **Email sequences (Starter):** unlimited emails, with a stop when someone replies or books a meeting
+- **Website forms (Starter):** for visitors who do leave their details, with the channel they came from
+- **One lead list (free):** people who match your ideal customer, from companies that may not have visited
+- **Typed searches and drafted emails (AI add-on):** for other groups of buyers
+- **Companies, people and deals (free):** with every email and meeting on a timeline once an inbox is connected
 
 **Pros**
 
-- **Fewer steps:** The visit, the contact and the email are in the same tool.
-- **One price for the whole team:** Visitor identification is part of Growth at $69 a month, and adding colleagues doesn't change that.
-- **A lead list beside the visitors:** Growth comes with 1,000 new contacts a month, so you can look up the right person at a company that came by.
+- **Fewer steps:** The visit, the person and the email are in the same tool, so there's no list to export.
+- **Good fits are marked for you:** Hot combines a recent visit with your own description of a customer.
+- **One price for the whole team:** Visitor identification is part of Growth, and adding colleagues doesn't change the $69.
+- **Contacts come with it:** Growth includes 1,000 new contacts a month, so you don't need a second product to look people up.
 
 **Cons**
 
 - **Fewer traffic reports:** Leadfeeder tells you far more about channels and campaigns.
 - **No person-level matching:** US teams that want names should look at RB2B or Warmly.
-- **Not on the first plan:** Starter, at $19, leaves website visitors out. Asking Otto to find people or draft the email adds $20 a month for each person who uses it.
+- **Not on the first plan:** Starter, at $19, leaves website visitors out.
+- **You'd be taking on a CRM:** If you're happy with the one you have, most of Omniscient would go unused.
 
-Choose Omniscient if you need the outreach and the CRM as well. If you only want a list of companies to add to your current CRM, Snitcher or Leadfeeder will cost you less.
+Choose Omniscient if you need the outreach and the CRM as well. A team of two pays $69 a month, or $89 if one of them uses Otto to search and write. If you only want a list of companies to add to your current CRM, Snitcher or Leadfeeder will cost you less.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-website-visitor-identification-software&start=crm
@@ -447,7 +471,7 @@ Before you switch on a tool:
 - **You sell in Europe:** Leadfeeder for its reports, or Albacross for the built-in outreach.
 - **You sell in the US and want names:** RB2B if you're a small team, and Warmly if you have the traffic and the budget.
 - **You want everything in one small plan:** Happierleads.
-- **You need a CRM and outreach as well:** Omniscient. If HubSpot is already your CRM, stay with it and try its own feature first.
+- **You need a CRM and outreach as well:** Omniscient, at $69 a month for the team. If HubSpot is already your CRM, stay with it and try its own feature first.
 - **Your buyers take months to decide:** Salespanel, for the longer history.
 - **You want to know which ads bring good companies:** Leadfeeder, or Factors.ai if most of your budget goes to LinkedIn.
 - **You'd rather have a person help you:** Lead Forensics.
@@ -475,5 +499,5 @@ A: It reports on traffic in groups, such as country or channel, and it isn't mad
 ```
 
 ```cta
-See which companies visit your website, find the right person and write to them in one place. Start free in Omniscient with the CRM and 25 contacts.
+See which companies visit your website, find the right person and write to them in one place. Start free in Omniscient with the CRM and 25 contacts, and add website visitors on Growth.
 ```

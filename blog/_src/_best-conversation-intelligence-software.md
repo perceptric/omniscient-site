@@ -117,40 +117,61 @@ Avoma is a comfortable place to begin coaching. If you have hundreds of sellers 
 
 ### 3. Omniscient
 
-- **Best for:** founders and small sales teams who want what buyers say to update the deal, with the CRM and outreach included.
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** founders and sales teams of up to about ten who want what a buyer says to end up on the deal, with the CRM and outreach included.
+- **Pricing:** [From $19 a month](/pricing/) for the whole team, plus $20 a month for each person who uses the AI that reads calls. Growth is $69 with 3 inboxes and LinkedIn
 
-[Omniscient](/) is an agentic CRM that reads your calls, emails and chats, then keeps each deal up to date from them. It looks at conversations from the deal's side: what does this buyer need, what did we promise, and what should happen next?
+[Omniscient](/product/calls-email-intelligence/) is an agentic CRM whose AI agent, Otto, reads call transcripts and emails and turns them into notes, deal changes and follow-ups. Most tools on this list study how the seller performed. Omniscient studies what the buyer said, and what that means for one deal.
 
-It reads the transcripts Google Meet, Zoom and Teams already make, so nothing joins your call. When a buyer mentions a board date or a new amount, Omniscient suggests the change and shows the sentence it came from. You accept it or skip it. You can also ask a question in plain words and get an answer with its source.
+It doesn't record. Otto works from the transcript that Google Meet, Zoom or Microsoft Teams makes, so no bot joins the call. You can also upload a recording of up to 500 MB, and call summaries from Fireflies, Fathom or tl;dv are matched to the right meeting.
 
-![Otto in Omniscient answering what Brightline agreed to on the last call: a January start in Chicago, a shared driver list, and a security questionnaire that's still needed](/assets/blog/product/otto-what-they-agreed.webp "Ask what was agreed, and save the next step from the answer")
+#### What a buyer says becomes a change to the deal
 
-For coaching with scores and talk time, choose Gong, Avoma or Jiminny. Omniscient doesn't grade calls. It's here for the many small teams whose bigger worry is that a promise from Tuesday's call never reached the CRM.
+After a call, Otto compares what it heard with what's on the deal. Where they differ, it suggests a new stage, amount, close date or next step, with the sentence it came from. Say the CFO tells you, "We can sign once the security questionnaire is back, and we need it by Friday." The deal gets a suggested next step, "Send the security answers to Tom by Friday". One click on the check mark saves it.
 
-Here are Omniscient's main features:
+![A $96,000 deal at the Negotiation stage in Omniscient, with a suggested close date of December 18 and a suggested next step about the security answers](/assets/blog/product/suggested-updates.webp "Two things a buyer said, offered as changes to the deal")
 
-- **Notes with quotes** from calls, and next steps with an owner and a date
-- **Suggested deal changes** from calls and emails
-- **Answers about any customer**, with the call or email they came from
-- **Briefs** before each meeting
-- **Follow-up emails** drafted after a call
-- **Lead lists, email, text and LinkedIn steps** that stop when someone replies
+Emails are read the same way. If the buyer moves the date in a message two days later, you get a suggestion for that too, so the forecast isn't based on an old call.
 
-![A brief on Lumen Health in Omniscient with a next step, a timeline and an open question, each shown above the buyer's own words](/assets/blog/product/facts-with-quotes.webp "Each fact comes with the sentence behind it")
+#### One question across your calls and emails
+
+You ask in plain words and get an answer with its source. "What did Brightline agree to on the last call?" returns the start city, the number of drivers and the two things still missing. Wider questions work as well, such as "Which open deals mentioned Pipedrive this quarter?"
+
+![Otto's answer about a call with Brightline, listing a January start in Chicago with 40 drivers, a driver list to share, and a security questionnaire that's still open](/assets/blog/product/otto-what-they-agreed.webp "The answer ends with a next step you can confirm")
+
+Once a quarter, the Study closed deals skill looks for patterns in what you won and lost. A skill is a saved way of doing a job, which you pick by typing / in the chat.
+
+#### Each deal checked against a method
+
+MEDDPICC, BANT and SPICED are checklists of what you should know before you count on a deal, such as who signs and what the budget is. The Qualify a deal skill scores a deal on the one you use. Each point it gives is backed by a quote, and each gap comes with one question to ask. If nobody has named the person who signs, the question might be "Who else needs to approve this before it goes ahead?"
+
+#### A page to read before the next call
+
+Up to a day before a meeting, Otto prepares a brief with who's coming, where the deal stands, open items and questions. It draws on the earlier calls, so a promise made three weeks ago shows up as an open item.
+
+![A prep brief for a Lumen Health meeting with why you're meeting, who's coming, where things stand, two open items and three questions to ask](/assets/blog/product/meeting-prep.webp "Open items from past conversations, one page before the call")
+
+Here are Omniscient's main features for working with conversations:
+
+- **Call notes (AI add-on):** a summary, what was learned, and next steps for each side, for external meetings only or for all of them
+- **Company facts (AI add-on):** next steps, timelines and open questions on the company page, each above the customer's own sentence
+- **Follow-up drafts (AI add-on):** an email based on the call, for you to edit and send
+- **Fields filled from calls (AI add-on):** for each field, such as Competitor or Go-live date, you choose Off, Suggest or Fill when empty
+- **Pipeline and forecast:** your stages with a win chance each (free), and targets by rep or team (Starter)
+- **A lead list and email outreach (Starter):** people who match your ideal customer, 100 a month or 1,000 on Growth, and follow-ups that stop on a reply
 
 **Pros**
 
-- **You can check every suggestion:** the buyer's words are right there.
-- **Email counts too:** a change of plan sent by email is picked up like one said on a call.
-- **It replaces several tools:** CRM, notes and outreach are in one product. Five people pay $169 a month on Growth, with the AI for everyone.
+- **Every suggestion shows its evidence:** you read the buyer's sentence before you accept a new date or amount.
+- **Calls and emails are read together:** a deal's history doesn't depend on which one the buyer used.
+- **The CRM is part of the price:** five people pay $169 a month on Growth with the AI for all of them, and there's no second system to keep in sync.
 
 **Cons**
 
-- **No call scoring:** it won't rate a seller or measure talk time.
-- **It needs a transcript:** switch transcripts on in your meeting app, or connect a recorder.
+- **No coaching scores:** it doesn't grade a rep, measure talk time or keep a library of clips.
+- **Phone calls need an upload:** there's no dialer. You can connect Aircall, Dialpad or Gong so Otto can look things up there, but their calls aren't copied over in the background.
+- **Three inboxes at most:** Growth reads email from 3 mailboxes for the whole team, so choose the people who run the main deals.
 
-Pick Omniscient when you want better-kept deals more than better-graded calls. If you coach a team of ten from recordings, one of the coaching tools here will help you more.
+Pick Omniscient when your problem is that details from calls don't reach the CRM. If you coach a team of ten from recordings, Gong, Avoma or Jiminny will help you more. If you want to keep your current CRM and have its fields filled from calls, look at Sybill or Claap.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-conversation-intelligence-software&start=crm
@@ -452,7 +473,7 @@ Please tell your team what the recordings are for, and never surprise someone wi
 
 - **You have several managers and many calls:** Gong.
 - **You want coaching with a public price:** Avoma.
-- **You want buyers' words to update your deals, with a CRM included:** Omniscient.
+- **You want a buyer's words to become the deal's next step and close date, with a CRM included:** Omniscient.
 - **Weekly coaching is your priority:** Jiminny.
 - **You want scorecards, with free seats for viewers:** Claap.
 - **You have long deals with many details:** Sybill.
@@ -478,13 +499,13 @@ A: It's software that records or reads customer conversations and explains them 
 Q: What's the difference between call recording and conversation intelligence?
 A: Recording keeps the call. Conversation intelligence helps you understand it, by finding key moments, comparing calls and pointing out what may need attention. Many products do both.
 Q: Which conversation intelligence tools suit a small team?
-A: Fireflies has the lowest price here with call analysis included. Avoma has public prices and lets you add coaching for a few people. Omniscient suits a small team that mostly wants deals, notes and follow-ups looked after, and it includes the CRM. Try your two favorites with the same calls before you decide.
+A: Fireflies has the lowest price here with call analysis included. Avoma has public prices and lets you add coaching for a few people. Omniscient includes the CRM, and suits a small team that wants the next step, close date and follow-up email written from each call. Try your two favorites with the same calls before you decide.
 Q: Can conversation intelligence update your CRM?
-A: Often, yes. Omniscient suggests changes to the deal with the buyer's words beside them. Modjo, Claap, Sybill, Salesloft and Avoma can fill in fields in the CRM you already use, though Avoma does it through an add-on.
+A: Often, yes. Omniscient suggests a new stage, amount, close date or next step with the buyer's words beside it, and you accept or dismiss each one. Modjo, Claap, Sybill, Salesloft and Avoma can fill in fields in the CRM you already use, though Avoma does it through an add-on.
 Q: Do customers need to agree to call analysis?
 A: Tell them, and check the consent rules for your location and theirs. Some places need everyone to agree before a call is recorded. A short, friendly explanation at the start is good manners everywhere.
 ```
 
 ```cta
-Let what your buyers say keep your deals up to date. Start free in Omniscient with the CRM and 25 contacts.
+See the next step and close date your buyer mentioned, with the sentence beside it. Start free in Omniscient with the CRM and 25 contacts.
 ```

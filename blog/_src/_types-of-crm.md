@@ -107,15 +107,43 @@ Many small teams start with operational and collaborative needs. Analytical feat
 
 ## Where Omniscient fits
 
-[Omniscient](/) is an agentic CRM for B2B teams that covers all three types:
+[Omniscient](/) is an agentic CRM for B2B teams, which means an AI agent, called Otto, does part of the work in it. It covers all three classic types. Here's what each one looks like, using the chair rental company.
 
-- **Operational:** it has a pipeline for your deals, [email outreach](/product/outreach/) and [workflows](/product/workflows/) that handle repeated steps.
-- **Analytical:** you [ask a question](/product/ask-ai/) in plain words and get an answer with the customer quotes behind it.
-- **Collaborative:** emails and calendar meetings are added to the customer's record automatically, and so are call notes, so everyone reads the same history. In the chair rental example, the locked gate could be on record without anyone typing it in.
+### Operational: the quote and the follow-up
 
-![The pipeline board in Omniscient, with deals in each stage](/assets/blog/product/pipeline-board.webp "The pipeline board in Omniscient, showing the deals in each stage")
+The hotel fills in your form, and Omniscient creates the person and the company and gives them an owner. You open a deal for 200 chairs and move it across the pipeline as it progresses. When it reaches the quote stage, a [workflow](/product/workflows/) waits four days, checks for a reply, and then reminds the rep or sends a short follow-up. To reach new hotels, [email outreach](/product/outreach/) sends a series of messages from your own mailbox and stops when someone answers.
 
-It suits teams whose sales happen over email and meetings. If you sell mostly by phone, a CRM with a built-in dialer will fit better, since Omniscient doesn't have one.
+![The pipeline board in Omniscient, with deals in the Lead, Discovery, Demo and Proposal stages](/assets/blog/product/pipeline-board.webp "Each card has an amount, a close date and an owner")
+
+You'd rename the stages to match the rental business, such as Inquiry, Quote sent, Booked and Returned, and add fields for Event date and Number of chairs.
+
+### Analytical: what the orders tell you
+
+Add a Customer type field to your companies, with values such as Hotel, School and Venue. Then you can filter by type, or [ask](/product/ask-ai/), "How much did hotels order in May and June compared with schools?" Otto answers from your records and shows where the answer comes from. It can also look through conversations, for example with "Why did we lose quotes this spring?"
+
+The example below is a weekly question. Otto names three deals, gives the reason for each, and offers to correct an amount:
+
+![Otto in Omniscient answering which deals need attention this week with three deals, a reason for each and a change to confirm](/assets/blog/product/otto-deals-this-week.webp "A question in plain words, answered from deals and emails")
+
+For planning ahead, the forecast shows expected sales by rep or team for each month or quarter.
+
+### Collaborative: the locked gate
+
+Emails and meetings from connected inboxes are added to the customer's timeline. If the hotel emails "The back gate is locked on Sundays", that message is on its record, and the driver can read it there. If it came up on a phone call, someone types a one-line note, because Omniscient doesn't record calls.
+
+![A deal timeline in Omniscient with an upcoming meeting, an email from the customer and notes from a past call](/assets/blog/product/deal-timeline.webp "One history that the office and the delivery team can both read")
+
+### Which plan covers which type
+
+| Type | What you'd use | Plan |
+|---|---|---|
+| Operational | Pipeline and custom fields | Free |
+| Operational | Workflows, email outreach and forms | Starter, $19 a month for the whole team |
+| Analytical | Sales forecast | Starter |
+| Analytical | Questions and reports in plain words | AI add-on, $20 a month for each person who uses it |
+| Collaborative | Email and calendar sync | Starter with 1 inbox, or Growth at $69 with 3 |
+
+It suits teams whose sales happen over email and meetings. If you sell mostly by phone, a CRM with a built-in dialer will fit better, since Omniscient doesn't have one. If an analyst needs to combine several data sources in one chart, a dedicated reporting tool will go further.
 
 ## Conclusion
 

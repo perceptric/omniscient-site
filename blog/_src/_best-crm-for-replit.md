@@ -62,7 +62,7 @@ Here's what ten people would pay on a plan with API access. Prices are for yearl
 Tool | Domain | API starts on | Ten people a month | Best for
 HubSpot | hubspot.com | Free | [$200](https://www.hubspot.com/products/sales) | Trying things out
 Attio | attio.com | Free | [$355](https://attio.com/pricing) | Data with its own shape
-Omniscient | tryomniscient.com | Both plans | [From $19 a month for the whole team](/pricing/) | Apps that need full records
+Omniscient | tryomniscient.com | Both paid plans | [From $19 a month for the whole team](/pricing/) | Apps that need full records
 Twenty | twenty.com | Every plan | [$90](https://twenty.com/pricing) | Low-cost custom records
 Airtable | airtable.com | Free, with a monthly cap | [$200](https://airtable.com/pricing) | Designing your own database
 Zoho CRM | zoho.com | Free, with daily credits | [$140](https://www.zoho.com/crm/zohocrm-pricing.html) | Small budgets
@@ -158,60 +158,86 @@ Attio is a strong choice when your data structure is central to how you sell. Pr
 
 ### 3. Omniscient
 
-- **Best for:** Apps that need a lot of detail about each customer
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Teams that want a full sales CRM behind the small apps they build in Replit
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with the API, webhooks and 1 inbox. Growth is $69 with 3 inboxes and LinkedIn, and each person who uses the AI agent adds $20
 
-[Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps customer records up to date. That last part matters here, because a small sales app is only as useful as the data behind it. If a quote tool needs the number of people in an office and nobody has entered it, the rep has to guess.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It stores companies, people and deals, files emails and meetings on them, and has an AI agent called Otto that finds new customers and suggests changes to your records.
 
-Omniscient fills in much of this itself. It looks up company details and adds emails and meetings from Gmail or Outlook to the right customer. It also records what people said on calls and in emails, with the sentence each fact came from:
+There's no ready-made Replit connection. Your app talks to Omniscient the way it would to any other service, through the REST API, webhooks or MCP (the standard that lets AI apps use other tools). All three are on both paid plans. The steps below use the coffee machine company from this guide.
 
-![Facts about a company in Omniscient, each with the quote it came from](/assets/blog/product/facts-with-quotes.webp "What the customer needs next, with their own words under each one")
+#### Set up the records your app will read
 
-Your apps can use the [API and webhooks](/developers/), and [Claude, ChatGPT, or Cursor can connect too](/product/mcp/). Custom records, such as coffee machines, are included too.
+An app that quotes for a coffee machine needs more than a name and an email. In **Settings, Data model**, open Companies and press **New field** to add what your pricing depends on. For this company, that could be:
 
-Omniscient can find new customers as well. A rep could ask its AI agent, Otto, for "office managers at companies with 50 to 300 people in Leeds" and get a list with work emails. That would be difficult to build in Replit, because you'd need a source for the contact data.
+- **Office headcount:** a number
+- **Machine model:** a select field with your four or five models
+- **Rental ends:** a date
+- **Monthly rental:** a currency field
 
-The Chrome extension shows people and companies from your CRM beside the page you're on. If you were planning an app for quick lookups, check whether this already covers it:
+![The fields on the Companies object in Omniscient's data model, with the type of each one and a New field button](/assets/blog/product/company-fields.webp "Every field has a type, so your app knows whether to expect a date, a number or a choice")
 
-![The People tab of the Omniscient side panel, listing people in the CRM](/assets/blog/product/extension-people-tab.webp "The people in your CRM, in a panel beside the page you're on")
+If one office has six machines, give them an object of their own. Press **New object**, call it Machines, and link it to Companies with a relation field. A rollup can then total the monthly rental of every machine at that office. You can add up to 50 custom objects, and they work on the free plan as well.
 
-Here are Omniscient's main features:
+#### Read and write through the API
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Website visitors:** see which companies are looking at your site
+You make an API key in Omniscient, store it in your Replit app's secrets, and call the [REST API](/developers/) with it. Each key allows 600 requests a minute. A quote calculator used by ten reps would normally make two or three calls per quote, so you're unlikely to reach that.
+
+Here's how the quote app could work, from start to finish:
+
+1. The rep picks a customer, and your app reads the company with its headcount and current machines.
+2. Your own pricing rules run in Replit and return a monthly price.
+3. Your app saves the price as the deal's amount and adds a note that explains how it was worked out.
+4. The rep sees the new amount on the pipeline board, and the change shows in the field's history.
+
+#### Let webhooks start your app
+
+A webhook is a message that Omniscient sends to your app's address when something changes, so your app doesn't have to keep asking. You paste the address and pick the events.
+
+![The New webhook window in Omniscient, with a field for the address and events such as contact.created, opportunity.stage_changed and meeting.booked](/assets/blog/product/new-webhook.webp "Your Replit app's address goes here, along with the events it should hear about")
+
+A bonus page is a good use for it. Choose `opportunity.closed`, and your app can add the deal to the rep's monthly total when it's marked as won. Each key can have up to 10 webhooks.
+
+#### Use the CRM while you build
+
+If you write code with Claude or Cursor, you can connect the same CRM to it. Copy the MCP address, paste it into the AI app, sign in and press **Allow**. Switches decide whether that connection can only read or can also change records, so it's sensible to start with reading.
+
+You could then ask, "Which companies have a rental that ends in the next three months, and which of those have no office headcount?" The answer shows you the gaps your app will run into before a rep finds them.
+
+![Approving Claude's access to an Omniscient workspace, with a list of what it can do and an Allow button](/assets/blog/product/connect-claude.webp "You see what the AI app is asking for before you press Allow")
+
+Otto can help fill those gaps too. Each field can be set to **Off**, **Suggest** or **Fill when empty**. On Suggest, an email that says "we've grown to 140 people" puts 140 next to Office headcount, with a check mark to save it.
+
+Here are Omniscient's main features for a team that builds its own tools:
+
+- **REST API (Starter):** 600 requests a minute for each key
+- **Webhooks (Starter):** up to 10 per key, for new contacts, stage changes, closed deals and booked meetings
+- **MCP server (Starter):** more than 80 tools for Claude, ChatGPT and Cursor
+- **Custom objects and fields (free):** relations, rollups, formulas, files and the usual text, date and number types
+- **Field history and Trash (free):** who changed a value and when, with 30 days to restore a deleted record
+- **Roles and field permissions (Starter):** keep margins or costs hidden from people who don't need them
+- **Email and calendar sync (Starter):** past conversations on the record, from 1 inbox or 3 on Growth
+- **New contacts (Starter):** 100 a month with verified work emails, or 1,000 on Growth, so your app has someone to quote
+- **Lead finding (free):** one list that follows your ideal customer, such as office managers at companies of 50 to 300 people. Searches you type to Otto need the AI add-on
 
 **Pros**
 
-- **Fuller records for your apps:** Company details, emails and meetings are added without typing.
-- **Custom records on both plans:** You can [add your own objects and fields](/product/data-model/). Ten people pay $269 a month on Growth with the AI agent for everyone, compared with $811 on Attio Pro, where custom records start.
-- **Lead finding included:** Reps can build lists and email people from the same place.
-- **No charge for API access:** It's in Starter, at $19 a month for the whole team.
+- **API access on the $19 plan:** Ten people can share it, because the plan has one price for the whole team.
+- **Custom objects from the start:** A machine, a site or a service visit can have its own record without an upgrade.
+- **Mistakes can be traced:** Field history shows what a buggy script changed, and deleted records stay in Trash for 30 days.
+- **Three ways to connect:** You can use the API for your app, webhooks for events and MCP for your AI coding tool.
 
 **Cons**
 
-- **Little room to practice for free:** You can start without paying, but 25 contacts is a small sample for building and testing an app.
-- **Facts from calls need the AI add-on:** It's $20 a month for each person who uses it. With everyone on it, ten people pay more than on HubSpot Starter at $200 or Twenty at $90.
-- **No phone dialer:** Close is a better fit for a calling team.
+- **No API on the free plan:** You can test your fields and objects for free, but connecting an app needs Starter. HubSpot and Twenty are cheaper places to experiment.
+- **AI raises the price:** With Otto for all ten people, Growth is $269 a month, compared with $200 on HubSpot Starter and $90 on Twenty.
+- **Three inboxes at most:** Only three of ten reps can have their email synced on Growth, so your app won't see everyone's conversations.
+- **Fewer examples to copy:** It's newer than HubSpot or Salesforce, so you'll find fewer code samples and forum answers.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-replit&start=crm
 ```
 
-Omniscient is a good fit if your apps depend on complete customer data and your reps also need new leads. If you mainly want a free place to experiment, HubSpot is the better choice.
+Omniscient is a good fit if your apps need custom records and your reps also need new customers to contact. Ten people pay $69 a month on Growth, or $269 with Otto for everyone. If you want to practice without paying, HubSpot's API works on its free plan. If you'd like to host the CRM yourself, look at Twenty.
 
 ### 4. Twenty
 
@@ -640,7 +666,7 @@ If you need custom records, choose Twenty for a low price or Attio if you want a
 
 Airtable is the one to pick if you'd like to design the whole database, and monday CRM suits teams that prefer boards. Relaticle and Frappe CRM are open source with no charge per person. Bigin is enough for a very small team, Streak keeps a Gmail team in its inbox, and folk is best for sales built on relationships.
 
-If your apps need complete customer data from the first day, [you can start free in Omniscient](/) and connect it through the API.
+If your apps need their own record types and your reps need leads too, set up your objects and fields [for free in Omniscient](/), then move to Starter at $19 a month when you're ready to use the API.
 
 These guides cover two related topics:
 

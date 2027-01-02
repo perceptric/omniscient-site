@@ -15,7 +15,7 @@ Streak works well for a small team that sells from Gmail. It gets harder to keep
 
 Your reason for leaving is the best guide to what should replace it. Someone who wants a lower price should look at different tools from someone who has outgrown Gmail. This guide covers 11 Streak alternatives with that in mind, including their main features, pros and cons, and what a team of six would pay.
 
-**In short:** NetHunt is the best option for staying in Gmail at a lower price. Salesflare suits teams that also use Outlook, and HubSpot suits companies where many people only need to look. Choose Close for phone sales, or Omniscient if you also need to find new buyers.
+**In short:** NetHunt is the best option for staying in Gmail at a lower price. Salesflare suits teams that also use Outlook, and HubSpot suits companies where many people only need to look. Choose Close for phone sales, or Omniscient if you also need to find new buyers and email them.
 
 The information comes from the vendors' own websites and help pages, read in December 2026.
 
@@ -48,7 +48,7 @@ What's the main reason you're leaving?
 
 ```tools
 Tool | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that also need to find new buyers
+Omniscient | tryomniscient.com | An agentic CRM with a lead database and a Gmail side panel | [From $19 a month for the whole team](/pricing/) | B2B teams that also need to find new buyers
 NetHunt | nethunt.com | A CRM inside Gmail, with messengers | [$24 per user a month, billed yearly](https://nethunt.com/pricing) | Staying in Gmail for about half the price
 Copper | copper.com | A CRM for Google Workspace | [$23 per seat a month, billed yearly](https://www.copper.com/pricing) | Google teams that also want an app outside the inbox
 Salesflare | salesflare.com | A CRM that fills itself in from Gmail or Outlook | [$29 per user a month, billed yearly](https://salesflare.com/pricing) | Mixed inboxes
@@ -76,37 +76,53 @@ Copper has a low starting price, but it costs more than Streak here because its 
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want one CRM for finding buyers and managing deals
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for everyone, with 1 Gmail or Outlook inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that covers the whole sales motion. It's most relevant to teams leaving Streak because they need more than their inbox can offer, starting with new people to contact.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It has the pipeline, contacts and email history you'd expect, plus a database of people you could sell to and an AI agent, Otto, that does part of the daily work.
 
-You describe who you want to reach, such as heads of localization at software companies in Germany, and it [builds a list](/product/find-leads/) with work emails. It then [sends the outreach](/product/outreach/) from your own Gmail or Outlook address and stops when someone replies. Your existing emails and meetings are matched to the right records, and messages waiting for a reply move to the top.
+It's most relevant to teams leaving Streak because the inbox has run out: you need new people to write to, a colleague uses Outlook, or there are more deals than fit in a Gmail sidebar.
 
-![Emails in Omniscient, each matched to a company and its people](/assets/blog/product/emails-list.webp "Synced emails in Omniscient, matched to companies")
+#### New clients, found from a description
 
-The pipeline is in Omniscient's own app, which is a change if you're used to Streak. You still get some help in Gmail: the Chrome extension lists everyone in the email you're reading, opens their record beside it, and adds your team's templates.
+The translation agency could type "Heads of localization at software companies in Boston and Austin with 100 to 1,000 employees". Otto [builds a list](/product/find-leads/) with verified work emails, after showing 8 people so you can mark who fits.
 
-![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "Who's in this email, and who you already know")
+Add the list to a workflow, and the [emails go out](/product/outreach/) from your own Gmail or Outlook address. If someone doesn't answer in 4 days, the follow-up is sent in the same thread. It works like Streak's mail merge, with branches, and with an end point when a person replies, books a meeting or unsubscribes.
 
-Here are Omniscient's main features:
+#### Email history without boxing each thread
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+In Streak, a thread belongs to a box once someone adds it. In Omniscient, a connected inbox is read every few minutes, and each conversation goes to the right company by itself. The Emails page below shows who wrote last, the company and everyone on the thread.
+
+![The Emails page in Omniscient, with each thread's subject, whether the last message was sent or received, the company, the people and the date](/assets/blog/product/emails-list.webp "Synced threads, already matched to a company")
+
+Threads waiting on you get a "Needs reply" label. You can read back up to a year of mail when you connect, so the new CRM has history from the first day. The owner of each mailbox decides if teammates see full emails, only who and when, or nothing.
+
+#### What stays in Gmail
+
+Your pipeline moves out of the inbox, but part of it comes along. With the free Chrome extension open, you see everyone in the email you're reading, and who's new. Click a name to open the record and change the deal's stage, amount, close date or next step.
+
+![The Omniscient side panel next to an email in Gmail about a security pack, with one person already in the CRM and one to save](/assets/blog/product/extension-gmail.webp "Who's in this email, and who you already know")
+
+If you use Streak's snippets, your team's templates take their place. Press Templates while you write, pick "First hello" or your own, and the person's name and company are filled in.
+
+#### A pipeline that looks like your spreadsheet view
+
+Deals can be shown as a table, a board, a calendar or a list. In this table, each row has the company, stage, amount, close date, owner and next meeting. You can filter it to "Proposal, closing this month" and save that as a view for the founders.
+
+![The Opportunities table in Omniscient, with 13 deals and columns for company, stage, amount, close date, owner and next meeting](/assets/blog/product/deals-table.webp "For anyone who likes Streak's rows and columns, this is the closest view")
+
+The Agency and consulting setup adds stages from Inquiry to Signed, with Monthly retainer and Services as fields. A translation agency would add Languages and Word count by hand.
+
+Here are Omniscient's main features for a team leaving Streak, with the plan each one needs:
+
+- **Pipelines and custom fields (free):** several pipelines, with win chances and required fields for each stage
+- **Chrome extension (free):** people, deals and templates beside Gmail and LinkedIn
+- **Email and calendar sync (Starter):** Gmail, Outlook or another mailbox over IMAP
+- **Workflows (Starter):** outreach emails, deal follow-ups and alerts to the owner
+- **People to contact (Starter):** 100 verified emails a month, with 1,000 on Growth
+- **A list that follows your ideal client (every plan):** matching people keep arriving until the plan's contacts are used
+- **Typed searches, call notes and deal suggestions (AI add-on):** for each person who works with Otto
+- **Forecast and targets (Starter):** expected revenue by rep or team
+- **LinkedIn automation (Growth):** connection requests and messages from 1 account
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=streak-alternatives&start=crm
@@ -114,19 +130,19 @@ Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&ut
 
 **Pros**
 
+- **People who only look are free:** The price covers the team, so the two founders don't add to the bill unless they want the AI agent.
 - **New buyers included:** Growth comes with 1,000 new contacts a month, and Streak has no lead database.
 - **Gmail and Outlook:** A colleague with a Microsoft account can use it like everyone else.
-- **Automations from the first plan:** Workflows are on Starter and Growth, while Streak starts them on Pro+ at $69.
+- **Automations from the first paid plan:** Workflows are on Starter and Growth, while Streak starts them on Pro+ at $69.
 
 **Cons**
 
-- **The pipeline isn't in Gmail:** Your team would need to open a separate app to manage deals.
-- **The AI costs extra:** Call notes, deal updates and Otto's answers are $20 a month for each person who uses them.
-- **LinkedIn needs Growth:** Starter doesn't send LinkedIn messages. Growth includes one sender, and each extra one is $50 a month.
+- **The pipeline isn't in Gmail:** Your team would need to open a separate app to see the board.
+- **Three inboxes for the whole team:** In a six-person agency where four people write to clients, one of those four would be left out.
+- **The AI costs extra:** One lead list is included, and typed searches, call notes and Otto's answers are $20 a month for each person who uses them.
 - **No phone dialer:** Teams that call prospects need another tool.
-- **A shorter track record:** It's newer than most products on this list.
 
-Omniscient makes sense if your next problem is finding customers. For all six people at the agency, Growth with the AI agent is $189 a month. That's $105 less than Streak Pro, and it covers lead lists, LinkedIn messages and call notes. The two founders who check in now and then don't need the agent, which brings it to $149. If keeping deals in Gmail matters most, choose NetHunt.
+Omniscient makes sense if your next problem is finding customers. For all six people at the agency, Growth with the AI agent is $189 a month. That's $105 less than Streak Pro, and it covers lead searches, LinkedIn messages and call notes. The two founders who check in now and then don't need the agent, which brings it to $149. If keeping deals in Gmail matters most, choose NetHunt, and if every person needs a synced inbox, look at Salesflare.
 
 ### 2. NetHunt
 
@@ -484,7 +500,7 @@ Streak's email tools, such as tracking, snippets and thread splitting, are on it
 
 ## Which Streak alternative should you choose?
 
-If your team still likes working in Gmail, NetHunt gives you most of what you have for less, as long as you can do without automations. If the inbox is the problem, choose by what's missing: Salesflare for Outlook, HubSpot for free viewers, Close for calling, and Omniscient for finding people to sell to.
+If your team still likes working in Gmail, NetHunt gives you most of what you have for less, as long as you can do without automations. If the inbox is the problem, choose by what's missing: Salesflare for Outlook, HubSpot for free viewers, Close for calling, and Omniscient for finding people to sell to and following up by email.
 
 If you can't name something specific that's missing, it's reasonable to stay with Streak for now. Moving a CRM takes real time, and it's best done for a clear reason.
 
@@ -496,7 +512,7 @@ A: NetHunt. It also works inside Gmail, starts at $24 per user a month billed ye
 Q: Is there a free alternative to Streak?
 A: HubSpot has a free CRM for 2 users, and Attio is free for up to 3. Streak's own free plan has email tools but no pipelines.
 Q: Which Streak alternative works with Outlook?
-A: Salesflare works in both Gmail and Outlook on its cheapest plan. folk, Less Annoying CRM and Omniscient connect to both as well.
+A: Salesflare works in both Gmail and Outlook on its cheapest plan. folk, Less Annoying CRM and Omniscient connect to both as well. Omniscient's paid plans connect 1 or 3 inboxes for the whole team, so count yours first.
 Q: Does Streak let you export your data?
 A: Yes. Streak can move pipeline data out to Google Sheets, CSV or Excel. Your emails stay in Gmail.
 Q: Is Copper cheaper than Streak?
@@ -504,5 +520,5 @@ A: Its Basic plan is, at $23 per seat billed yearly, but Basic doesn't track won
 ```
 
 ```cta
-Find new buyers and manage every deal in one CRM. Start free in Omniscient with the CRM and 25 contacts.
+Find new clients, and keep a side panel next to Gmail. Start free in Omniscient with the CRM and 25 contacts.
 ```

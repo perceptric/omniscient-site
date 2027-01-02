@@ -51,34 +51,57 @@ Method CRM | method.me | Track and bill | [$35/user/month](https://www.method.me
 ### 1. Omniscient
 
 - **Best for:** Manufacturers who want to go out and find new accounts
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for everyone in the company, with 1 inbox connected. Growth is $69 for 3 inboxes, LinkedIn and hiring signals. The AI agent is $20 a month for each person who sells with it
 
-[Omniscient](/) is an agentic CRM, which means a CRM with AI agents that do some of the selling work. For a manufacturer, that work is finding companies that could use your parts, writing to the right people there, and keeping track of each conversation afterwards.
+[Omniscient](/) is an agentic CRM, which means a CRM with AI agents that do some of the selling work. For a manufacturer, that work is finding companies that could use your parts, writing to the right people there, and keeping track of each conversation from the first email to the first order. The main agent is called Otto, and you give it instructions in plain sentences.
 
-You describe the buyer in a sentence. A company that makes conveyor rollers might ask for "maintenance and engineering managers at packaging plants with 100 to 500 people in Ohio". Otto, its AI agent, returns a list of matching people, and you choose who to save. It then drafts an email and the follow-ups for you to edit, and they go out from your own mailbox.
+#### Finding the engineer and the buyer at each plant
+
+Say you make conveyor rollers. Type "maintenance and engineering managers at packaging plants in Ohio with 100 to 500 employees", check the 8 people Otto shows first, and choose a list of 50. Then run it again for "purchasing managers" at the same kind of plant. You'll have the person who uses the part and the person who pays for it, each with a verified work email.
 
 ![Otto in Omniscient answering a request for heads of operations at Midwest logistics companies, with 48 leads found and a button to save six](/assets/blog/product/otto-find-leads.webp "Describe the buyer, then choose who to save")
 
-When you already know the plant, open its website with the Chrome extension on. You can pick a department, such as Engineering or Operations, and see people who work there with their work emails. That's useful when purchasing has gone silent and you'd like to talk to the person who uses the part.
+To keep the list growing, press "Keep finding 24/7". An agent then adds between 10 and 100 people a day, and you decide whether they're saved at once or wait for your approval.
+
+#### Finding a second contact while you're quoting
+
+When you already know the plant, open its website with the Chrome extension on. Pick a department, such as Engineering or Operations, to see who works there and their work emails. That helps when purchasing has gone silent and you'd like to talk to the person who uses the part.
 
 ![The website of a warehouse robot maker with Omniscient's side panel, showing departments to pick and four people with emails](/assets/blog/product/extension-find-people.webp "Find a second contact at a company you're quoting")
 
-Here are Omniscient's main features:
+#### A pipeline from RFQ to reorder
 
-- **Lead lists:** search by job title, industry, company size, revenue and location
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email outreach:** unlimited emails, with follow-ups that stop when someone replies
-- **LinkedIn steps:** sent for you or left for you to send by hand
-- **Hiring signals:** see companies hiring for roles that match what you sell, on Growth
-- **Pipeline:** rename the stages to RFQ, Quoted, Sample and First order
-- **Email and calendar sync:** Gmail and Outlook
+Omniscient has no manufacturing setup. You'd name the stages by hand: Intro, RFQ, Quoted, Sample, First order and Repeat. RFQ stands for request for quote. Add fields to the deal such as Part number, Annual volume, Material and Drawing link, and set Quoted to require an Amount.
+
+You can add products too, with a price and quantity. For 2,000 rollers at $11.50 each, the deal amount becomes $23,000. With a 50% win chance at Quoted, it counts as $11,500 in your weighted pipeline, which helps when you're planning shop capacity.
+
+![The Opportunities table in Omniscient with the company, stage, amount, close date, owner and next meeting for 13 deals](/assets/blog/product/deals-table.webp "Open quotes in one table. Sort by close date to see which ones need an answer first")
+
+#### Asking about a quote before you call
+
+Ask Otto "What's open with the packaging plant in Dayton?" and it answers from the emails, notes and meetings on the record. That could be a tolerance question from the engineer, or a sample they're still testing. If a date has changed, Otto shows a card such as "Set Close date to April 15", and you press Confirm.
+
+![Otto answering which deals need attention this week with three deals, what each is waiting on, and a Confirm button to change one amount](/assets/blog/product/otto-deals-this-week.webp "Ask which quotes need attention, and see what each one is waiting for")
+
+Here are Omniscient's main features for a manufacturer, with the plan each one starts on:
+
+- **One lead list (every plan):** describe the plants and job titles you sell to, and matching people keep arriving
+- **Typed searches and 2 more agents (AI add-on):** separate lists for engineers, buyers and new industries
+- **New contacts (Starter):** 100 verified work emails a month, enough for 50 plants with two people each, and 1,000 on Growth
+- **Email outreach (Starter):** unlimited emails, with follow-ups that stop when someone replies
+- **LinkedIn steps (Growth):** sent for you, or listed for you to send by hand
+- **Hiring signals (Growth with the AI add-on):** plants hiring maintenance staff, opening a site or adding a shift lead, with the job post linked
+- **Products on deals (free):** part, quantity, price and discount
+- **Website forms (Starter):** an RFQ form that creates the person and company and emails the owner
+- **Email and calendar sync (Starter):** Gmail, Outlook and other mailboxes
+- **QuickBooks (Starter):** connect it so Otto can look up a customer's invoices when you ask
 
 **Pros**
 
 - **It goes past the first list:** The search, the emails and the follow-up are in one place, so names don't sit in a spreadsheet.
 - **Both sides of the decision:** You can look up the engineer and the buyer at the same plant.
-- **Room for the whole shop:** Engineers and estimators can log in too, because each plan is one price for the team.
+- **Room for the whole shop:** Engineers and estimators can log in too, because each paid plan is one price for the team.
+- **Quotes you can plan around:** Win chances by stage show how much of your open quoting may turn into work.
 
 **Cons**
 
@@ -87,7 +110,7 @@ Here are Omniscient's main features:
 - **No machine lists:** It finds people by role and company details, and won't tell you which presses a plant runs.
 - **No phone dialer:** Calls happen on your own phone.
 
-Choose Omniscient if you have capacity to fill and nobody has time to look for new accounts. If your inbox is already full of RFQs, start with Paperless Parts, because faster quotes will help you sooner. Three people pay $129 a month on Growth with the AI agent for everyone.
+Choose Omniscient if you have capacity to fill and nobody has time to look for new accounts. If your inbox is already full of RFQs, start with Paperless Parts, because faster quotes will help you sooner. If you only sell to small US plants and want to browse by industry code, IndustrySelect gives you deeper plant profiles. Three people pay $129 a month on Growth with the AI agent for everyone.
 
 ```try
 Find your next customers | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-manufacturing-sales-tools&start=crm
@@ -413,7 +436,7 @@ Industrial lead generation goes better with a short, careful list. Sixty plants 
 ```steps
 1. Write down your five best customers: Choose by margin and repeat orders, and note what each one makes, how many people work there and why they picked you.
 2. Turn that into a description: For example, "food equipment makers in Ohio, Indiana and Michigan with 50 to 300 people that need sanitary welds".
-3. Pull about 150 companies that match: IndustrySelect or Omniscient can do this part. Leave out existing customers.
+3. Pull about 150 companies that match: IndustrySelect or Omniscient can do this part. In Omniscient, current customers and companies with an open deal are left out of the search for you.
 4. Check each one for proof: Look at its product pages, open jobs and ImportYeti records. Keep the 60 where you can see a need for your parts.
 5. Find two people at each plant: One in engineering or operations, and one in purchasing.
 6. Send a specific first message: Name the part and the reason, then offer something easy, such as pricing one drawing.
@@ -437,7 +460,7 @@ They don't all do the same job. Basic shows company profiles without direct emai
 
 ## Which manufacturing sales tools should you choose?
 
-- **You need more customers and have nobody to look for them:** [Omniscient](/), with IndustrySelect if you sell mainly to small US plants.
+- **You need more customers and have nobody to look for them:** [Omniscient](/) for finding engineers and buyers and emailing them, with IndustrySelect if you sell mainly to small US plants.
 - **You have empty machine time this month:** MFG, plus a complete free profile on Thomas.
 - **Quotes take too long:** Paperless Parts for complex parts, or DigiFabster for simple ones.
 - **You sell configurable machines through dealers:** Epicor CPQ.

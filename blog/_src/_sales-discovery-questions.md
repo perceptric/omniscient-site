@@ -190,9 +190,15 @@ If the call shows that the buyer doesn't need your product, tell them. You'll sa
 
 Write up your notes on the same day, while you still remember the buyer's exact words. Add them to the deal in your CRM so that colleagues can find them.
 
-If your calls are on Zoom, Google Meet or Teams, software can do most of this. [Omniscient](/product/meetings/), an agentic CRM, writes the notes after a call and suggests the next step, with the buyer's own words beside it. It also fills in budget, decision maker and timing from what was said.
+If your calls are on Zoom, Google Meet or Teams, software can do most of this. [Omniscient](/product/meetings/), an agentic CRM, writes the notes from the call's transcript. For Priya's call, they'd hold a short summary, the freezer failure and its $11,000 cost under what you learned, and the next step with a name beside it. The layout is the same for every call:
 
-![Call notes in Omniscient with a short summary, what we learned and next steps with an owner](/assets/blog/product/call-notes.webp "Call notes in Omniscient, with a summary, what was learned and the next steps")
+![Call notes in Omniscient with a short summary, three points under What we learned, including who signs, and next steps for both companies](/assets/blog/product/call-notes.webp "What was learned on a call, including who signs and which competitor they looked at")
+
+The template's other lines can become fields on the deal. Add Cost of the problem, Why now, Who decides and Tried before by hand, and set each one to Suggest. When Priya says, "Our director has to approve anything over $5,000," the suggestion for Who decides appears on the deal with that sentence, and you press the check mark to keep it.
+
+Lines that are still empty are your questions for next time. To find them faster, type / and pick the Qualify a deal skill. It scores the deal on a method such as BANT, which stands for budget, authority, need and timeline, and gives you one question for each gap. You'd see that question again in the one-page brief before your second meeting.
+
+Notes, suggestions and briefs are part of the AI add-on, at $20 a month for each person who uses it, on top of a plan from $19 for the whole team.
 
 The notes can only include what came up in the conversation, so the questions still matter. For meetings in person, use the template above and type up your notes afterwards. If you have only a few calls a month, that may be all you need.
 

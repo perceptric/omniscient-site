@@ -21,7 +21,7 @@ Below, you'll find the 12 best CRMs for Tally, how to connect each one, what it 
 
 If you run a small business, you probably don't need a large sales system. These four points matter most:
 
-- **An easy connection:** Attio is the only CRM on this list with a direct Tally connection. Most of the others use Zapier, a service that passes information from one app to another.
+- **An easy connection:** Attio and Omniscient are the two on this list with a direct Tally connection. Most of the others use Zapier, a service that passes information from one app to another.
 - **Answers in their own fields:** "Budget: $2,000" should land in a budget field, where you can sort and filter by it. It's much less useful in the middle of a long note.
 - **Reminders:** The CRM should tell you who's waiting for a reply.
 - **A fair price for one person:** Some CRMs have a minimum of three seats, so you'd pay for two you don't use.
@@ -51,7 +51,7 @@ Here are the best CRMs for Tally users. The last column shows what one person wo
 Tool | Domain | How Tally connects | Starting price | One person a month
 Attio | attio.com | Directly | [$0 for 3 seats](https://attio.com/pricing) | $0
 HubSpot | hubspot.com | Zapier, with templates | [$0 for 2 users](https://www.hubspot.com/products/sales) | $0
-Omniscient | tryomniscient.com | Webhook and API | [From $19 a month for the whole team](/pricing/) | $19 on Starter
+Omniscient | tryomniscient.com | Directly | [From $19 a month for the whole team](/pricing/) | $19 on Starter
 Pipedrive | pipedrive.com | Zapier, with templates | [See Pipedrive](https://www.pipedrive.com/en/pricing) | See their site
 Zoho CRM | zoho.com | Zapier, with a template | [$0 for 3 users, then $14/user/month](https://www.zoho.com/crm/zohocrm-pricing.html) | $0
 Bigin | bigin.com | Zapier, with a template | [$0 for one user](https://www.bigin.com/pricing.html) | $0
@@ -138,57 +138,74 @@ HubSpot is a strong second choice, and it moves to first place if a newsletter i
 
 ### 3. Omniscient
 
-- **Best for:** People who sell to businesses and want more customers than their form brings in
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** People who sell to businesses and want Tally answers and new prospects in one place
+- **Pricing:** [From $19 a month](/pricing/), with Tally forms, 1 inbox and 100 new contacts a month. Growth is $69 and adds website visitors and LinkedIn. The AI agent is $20 a month for each person who uses it, so working alone with it costs $39 on Starter
 
-[Omniscient](/) is an agentic CRM that covers the sale from finding buyers to closing the deal. A form only reaches people who already know about you, so Omniscient also looks for new ones.
+[Omniscient](/) is an agentic CRM for selling to other businesses. It turns form answers into people, companies and follow-ups, and its AI agent, Otto, can also search for customers who haven't filled in anything yet.
 
-You describe who you'd like to work with, for example "owners of independent cafés in Portland that have more than one location". Otto, its AI agent, builds a list with verified work emails and writes the first messages, which go out from your own mailbox.
+Tally connects to it directly, without Zapier. The examples here are for a designer who paints and refits cafés and small offices, works alone, and has a "Request a quote" form in Tally.
 
-You can also see which companies looked at your website and left without filling in the form:
+#### Connect your Tally form
 
-![Companies that visited a website, shown in Omniscient](/assets/blog/product/website-visitors.webp "Companies that visited, with how many pages they looked at")
+In **Settings, Capture**, find Connected forms, pick Tally and approve the connection. Your Tally forms appear in a list, and you tick the ones to bring in. Omniscient adds the webhook in Tally for you, which is the message Tally sends each time someone submits an answer.
 
-The Chrome extension saves people from LinkedIn and gives each one a fit score out of 100. The score is based on the kind of customer you've described, and the reasons are listed below it:
+From then on, each submission creates the person and their company. The name, email, phone, company and message go to their own fields, and other answers keep the question as their label, so "What's your budget, roughly?" is easy to find. The owner gets an email that names the person and the form.
 
-![A person saved from LinkedIn in the Omniscient side panel, with a fit score and the reasons behind it](/assets/blog/product/extension-fit-score.webp "A fit score, with the reasons listed right below it")
+The Capture page looks like this. Working alone, you'd choose yourself under People. With a partner, **Take turns** shares new requests between you:
 
-There isn't a ready-made Tally connection. You'd need a Tally webhook and Omniscient's API, which takes some development work. Omniscient has its own website forms, so switching forms is the simpler route.
+![The Capture settings in Omniscient, with who owns new leads, a website form and its submissions, and webhook addresses for other tools](/assets/blog/product/lead-capture.webp "Who gets each new request, and the forms that send them")
 
-Here are Omniscient's main features:
+Deleting a form here also removes its webhook in Tally, and the people it brought in stay.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### Reply to a request while it's fresh
+
+Say a café owner writes in your form, "The room feels like a waiting room, and we reopen on May 1." Ask Otto, "Draft a reply that offers a visit this week." It uses her message, your prices from Knowledge and your usual tone, and you edit the draft before it goes out.
+
+A workflow can cover the days you're on site. Start it when a person is created from the form, send a short confirmation with your booking link, wait 3 days and send one follow-up. It stops as soon as she answers.
+
+#### See who visited and didn't fill in the form
+
+On Growth, a small script on your website shows which companies looked at your pages, with the number of pages and visits. It names the company and never the individual person. A company is marked **Hot** when it came in the last 30 days and matches the kind of customer you've described.
+
+![The Visitors page in Omniscient, listing five companies with the pages they viewed and how often they visited](/assets/blog/product/website-visitors.webp "Five companies that looked around, with pages viewed and number of visits")
+
+If a coffee chain viewed your portfolio four times, press **Find buyers** and you get up to 3 people who work there. That's a warmer first email than one to a company that has never heard of you.
+
+#### Look for customers on your own
+
+Type "Owners of independent cafés and coffee shops in Portland with 5 to 50 employees" in Ask Otto. You check 8 people, mark who fits, and get a list with verified work emails. With 100 new contacts a month on Starter, a list of 25 a week is a comfortable pace for one person. Typing a search like this needs the AI add-on. Without it, you still get one lead list, which follows the customer you describe and adds people who fit.
+
+When you save someone from LinkedIn with the Chrome extension, they get a fit score out of 100. It's worked out from fixed rules, such as their title, industry and company size, and each rule shows whether it matched.
+
+![A LinkedIn profile with the Omniscient side panel showing a strong fit score and the reasons, such as title, seniority and industry](/assets/blog/product/extension-fit-score.webp "One line for each rule that matched or came close")
+
+Here are Omniscient's main features for a Tally user:
+
+- **Tally connection (Starter):** tick a form once, and its answers become people and companies
+- **Its own forms (Starter):** a hosted page or an embed, if you'd like one tool fewer
+- **Lead source (Starter):** the channel and UTM tags from your links stay on the person
+- **Email workflows (Starter):** confirmations and follow-ups from your own address
+- **Lead finding:** one list that follows your ideal customer on every plan, and as many typed searches as you like with the AI add-on
+- **Drafted replies (AI add-on):** based on what the person wrote and your own price list
+- **Website visitors (Growth):** companies on your site in the last 90 days, including the ones that left
+- **Pipeline (free):** stages you name, such as Request, Visit, Quote sent and Booked
+- **Custom fields (free):** budget, room size or start date, to sort and filter by
 
 **Pros**
 
-- **It finds new customers:** [Lead lists](/product/find-leads/) with verified emails are on both plans. Starter has 100 new contacts a month, and Growth has 1,000.
-- **Outreach is handled too:** It [writes and follows up](/product/outreach/) until someone answers.
-- **You can see website visitors:** Growth shows companies that came to your site without getting in touch.
-- **Forms are included:** You can replace Tally if you don't want to maintain a connection.
+- **Direct Tally connection:** There's no Zapier account to set up or keep an eye on.
+- **One plan price however you grow:** A partner can log in later without raising the $19.
+- **Inquiries and prospecting together:** Someone who filled in your form and someone you found yourself go through the same stages.
+- **You can trace a request to its source:** UTM tags show whether it came from an ad, a directory or a friend's link.
 
 **Cons**
 
-- **Tally takes technical help:** Connecting it means using a webhook and the API.
-- **Otto costs extra:** Starter is $19 a month, and adding the AI agent for one person makes it $39, while six other tools here cost nothing for one person.
-- **Built for business customers:** It won't help much if you sell to families or individuals.
+- **Form connections need a paid plan:** The free plan holds 25 contacts and doesn't take in Tally answers, while Attio connects to Tally for $0.
+- **Otto doubles the price of Starter:** You'd pay $39 a month in place of $19, and six other tools here cost nothing for one person.
+- **Visitors need Growth:** That's $69, or $89 with Otto, which is a lot if your site gets little business traffic.
+- **Built for business customers:** The lead search covers people at companies, so it won't find families or homeowners.
 
-Choose Omniscient when you're ready to go out and find work as well as answer inquiries. On your own, Growth with the AI agent is $89 a month. If your form already brings in enough customers, Attio is the better choice.
+Choose Omniscient when you're ready to look for work as well as answer inquiries. On your own, Starter with the AI agent is $39 a month, and Growth with it is $89. If your form already brings in enough customers, Attio is the better choice. If you sell to individuals, try Bigin or Capsule.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-tally&start=crm
@@ -504,7 +521,7 @@ Here's the monthly price for one person, billed yearly:
 
 ![Monthly price for one person: Attio, HubSpot, Zoho CRM, Bigin, Capsule and Brevo $0, Less Annoying CRM $15, Omniscient Starter $19, Nimble $29.90, monday CRM $36, Streak $49](/assets/blog/best-crm-for-tally/one-person.svg)
 
-Omniscient's $19 is its Starter plan, with the CRM, lead lists, 100 new contacts a month and email automation from one inbox. It's billed monthly. Website visitors and LinkedIn need Growth, at $69, so the bigger plan makes sense only if you plan to look for new customers.
+Omniscient's $19 is its Starter plan, with the CRM, the Tally connection, one lead list, 100 new contacts a month and email automation from one inbox. Typed searches and drafted replies need the AI agent, which makes it $39. It's billed monthly. Website visitors and LinkedIn need Growth, at $69, so the bigger plan makes sense only if you'd use one of those two or need more than 100 contacts a month.
 
 Starting with a free plan is sensible for most people. It's hard to know which features you need until you've used a CRM for a few weeks, and you can move your contacts later.
 
@@ -539,7 +556,7 @@ The process is similar for every tool here:
 ```steps
 1. Finish your form first: If you change the questions later, you'll have to update the connection too.
 2. Create matching fields: If you ask about budget, your CRM needs a field to store it.
-3. Connect the two: Use the Tally app in Attio, or Zapier for most of the others.
+3. Connect the two: Use the Tally app in Attio, Connected forms in Omniscient's Capture settings, or Zapier for most of the others.
 4. Submit a test answer: Use your own email address and check where each answer ends up.
 5. Add a reminder: In Attio, that can be a task in the same workflow.
 ```
@@ -552,7 +569,7 @@ Attio is the best place to start. It connects directly, stores each answer in it
 
 For a very small business, Bigin and Capsule are free and easy to learn. Less Annoying CRM is worth $15 a month if you want help by phone, and Brevo suits a form that collects newsletter subscribers.
 
-If you sell to other businesses and want to find customers yourself, take a look at [Omniscient](/). You can start free with 25 contacts and no card, which is enough to see whether there are good matches in your area.
+If you sell to other businesses and want to find customers yourself, take a look at [Omniscient](/). It takes in your Tally answers on Starter, at $19 a month, and keeps a lead list of cafés, offices or shops that fit the customer you describe. The free plan has the same list with 25 contacts.
 
 Pick one, connect your form and send a test answer today. Once the first real inquiry shows up with a reminder next to it, you'll know the setup works.
 
@@ -564,7 +581,7 @@ These posts may help with the next step:
 
 ```faq
 Q: Does Tally have a CRM?
-A: No. Tally is for making forms and collecting the answers. You can send those answers to a CRM with its Attio connection, Zapier, Make or webhooks.
+A: No. Tally is for making forms and collecting the answers. You can send those answers to a CRM with a direct connection, as in Attio and Omniscient, or with Zapier, Make or webhooks.
 Q: Can you connect Tally to a CRM for free?
 A: Yes. Tally's Attio and Zapier connections don't cost anything, and Attio is free for up to three people. Zapier's free plan works for automations with two steps.
 Q: Does Tally work with HubSpot?

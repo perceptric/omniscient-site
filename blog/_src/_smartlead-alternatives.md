@@ -70,7 +70,7 @@ Prices are per month without a yearly contract, unless the table says otherwise:
 Tool | Domain | What it is | Starting price for client work | Best for
 QuickMail | quickmail.com | Email and LinkedIn outreach | [$299/month](https://quickmail.com/pricing) | Agencies that want one overview
 Manyreach | manyreach.com | Cold email platform | [$79/month](https://www.manyreach.com/pricing) | Adding clients at a low cost
-Omniscient | tryomniscient.com | Agentic CRM with outreach | [From $19 a month for the whole team](/pricing/) | Winning clients for the agency itself
+Omniscient | tryomniscient.com | Agentic CRM with lead lists and outreach | [From $19 a month for the whole team](/pricing/) | Winning clients for the agency itself
 SmartReach | smartreach.io | Email, LinkedIn and calling | [$249/month](https://smartreach.io/pricing/) | One login for every client
 Woodpecker | woodpecker.co | Cold email and LinkedIn | [$39, plus $27 per client](https://woodpecker.co/pricing/) | Smaller, careful campaigns
 EmailBison | emailbison.com | Cold email platform | [$599/month](https://emailbison.com/pricing) | Very high volume
@@ -149,36 +149,64 @@ Manyreach gives a growing agency the most freedom to add clients. With 10 client
 ### 3. Omniscient
 
 - **Best for:** Finding and signing clients for the agency itself
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox. Growth is $69 with 3 inboxes, LinkedIn and 1,000 new contacts, and the AI agent is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM, a place to keep your customers and deals where AI agents help with the work. It finds prospects, sends email sequences, and keeps a record of every conversation. It's made for one company's sales, so it does a different job from the other tools here.
+[Omniscient](/) is an agentic CRM, a place to keep your customers and deals where an AI agent, Otto, helps with the work. It finds prospects, sends email sequences and keeps a record of every conversation.
 
-It doesn't list client workspaces or a white-label login, so it's not the tool to run client campaigns in. Many agencies have a second problem, though: their own pipeline lives in a spreadsheet. Here's what a company record looks like:
+It's made for one company's sales, so it does a different job from the other tools here. There are no client workspaces or white-label login, and it connects 3 inboxes at most. Keep your client campaigns in a sending tool, and use this for the agency's own pipeline and client relationships.
 
-![A company record in Omniscient for Lumen Health, with an open $36,000 deal, a short brief, and facts such as a deadline, each with the email it came from](/assets/blog/product/company-record.webp "Open a client's record and you can see what they've asked for")
+#### Find companies that need an agency
 
-Here are Omniscient's main features:
+Say your agency books meetings for software companies. You type "Heads of marketing at software companies in Texas with 20 to 200 employees". Otto shows 8 people to check, then builds the list with verified work emails.
 
-- **Prospect search:** describe your ideal client and get matching people
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Outreach:** email sequences that stop when someone answers or books
-- **Company records:** emails, meetings and open questions together
-- **Otto:** an AI agent you can ask about a deal or for a draft reply
-- **Deal board:** see which proposals are waiting
+![Otto's lead list in Omniscient for a search by job title, industry, region and company size, with 48 people found](/assets/blog/product/otto-find-leads.webp "Job title, industry, region and size, in one sentence")
+
+Hiring searches on Growth work especially well for agencies. A company that has posted for its first sales development rep in the last 30 days is about to spend money on meetings, and each result links to the job post you can mention in your email. The emails then go out in a [workflow](/product/outreach/), from your own address, with follow-ups that stop on a reply.
+
+#### A pipeline made for an agency
+
+In Settings, General, press Set up an industry and choose Agency and consulting. You get the stages Inquiry, Discovery call, Proposal sent, Negotiation and Signed. Clients have a Client type, a Monthly retainer and a Lifetime value. Projects have a Status, a Health and a Due date.
+
+![The Industry section in Omniscient's general settings, with a Set up an industry button and switches for what shows in the sidebar](/assets/blog/product/industry-setup.webp "The industry button is under Settings, General. This workspace has the software setup")
+
+Three saved views come with it: Active projects, Projects at risk and Retainers ending in 60 days. That last one tells you which client to talk to about next quarter while there's still time.
+
+#### Everything a client has asked for
+
+Connect the inbox you use with clients, and their emails and meetings go on the client's record. Otto's brief sums up what's going on, with the customer's own words behind each fact. This example is a growing customer who needs pricing by Friday for a board meeting. For an agency, it could be a client asking for a second campaign in March.
+
+![A company record in Omniscient for Lumen Health, with an open $36,000 deal, a short brief, and facts such as a deadline, each with a quote from an email](/assets/blog/product/company-record.webp "Open a client's record before a call, and you can see what they've asked for")
+
+Before a monthly review, Otto can also write a one-page brief with who's coming, where things stand and questions to ask.
+
+#### Next to Smartlead
+
+Smartlead can be connected in Settings, Integrations. Otto can then look things up there when you ask, and a workflow can send something to it with a "Send to app" step. Campaign results don't copy themselves onto client records, so you'd still report from Smartlead or its replacement.
+
+Here are Omniscient's main features for an agency owner, with the plan each one needs:
+
+- **Agency and consulting setup (free):** clients, projects, retainers and the stages above
+- **Contacts for your own outreach (Starter):** 100 a month with a verified email, and 1,000 on Growth
+- **Email workflows (Starter):** unlimited emails, with up to 3 versions compared by reply rate
+- **Website forms (Starter):** an enquiry form for your site that creates the person and company
+- **Website visitors (Growth):** companies that looked at your services or pricing page
+- **One lead list (every plan):** follows the ideal customer you set, within your plan's contacts
+- **Typed searches, drafts and briefs (AI add-on):** for each person who sells or manages accounts
+- **LinkedIn steps (Growth):** from 1 account, such as the founder's
 
 **Pros**
 
-- **Good for keeping clients too:** You can see when you last spoke and what you promised.
-- **Little typing:** Emails and meetings are saved to the right record.
-- **One login for new business:** The search, emails and deals are together.
+- **Retainers and projects are ready to use:** You don't have to build an agency pipeline from empty fields.
+- **New business in one tool:** The search, the emails and the deal share a record, so nothing waits in a spreadsheet.
+- **Account managers can join for free:** Teammates are unlimited on paid plans, and only those who use Otto cost $20.
 
 **Cons**
 
-- **Not for running client campaigns:** Keep one of the sending tools here for that.
-- **The AI is charged by the person:** Otto is $20 a month for each one, so add only the people who sell or manage accounts.
+- **Not for running client campaigns:** It has no separate workspaces, client logins or inbox warm-up.
+- **Three inboxes in total:** That's enough for the agency's own outreach, and far too few for 10 clients.
 - **No phone dialer:** Calls happen in another tool.
 
-Two agency owners would pay $109 a month on Growth, with the AI agent for both. Choose it next to your sending tool if winning new clients is the harder part of your business. For client delivery, start with one of the agency tools here.
+Two agency owners would pay $109 a month on Growth, with the AI agent for both. Choose it next to your sending tool if winning new clients is the harder part of your business. For client delivery, start with QuickMail or Manyreach. If you send only for your own company and want the CRM included, Omniscient can replace Smartlead on its own, as long as 3 mailboxes are enough.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=smartlead-alternatives&start=crm
@@ -531,7 +559,7 @@ Watch the numbers for each client during the first month. Google asks large send
 - **You have a few very large clients:** Instantly.
 - **You have a few clients who want several channels:** lemlist.
 - **You sell LinkedIn and calling services to many clients:** Reply.io.
-- **You need more clients of your own:** Omniscient, next to whichever sender you use.
+- **You need more clients of your own:** Omniscient, next to whichever sender you use. It finds companies that fit, emails them and tracks the proposal.
 
 Before you decide, do one test. Set up a pretend client from start to finish, with a mailbox, a small list, a login for them and a report. The tool that makes this easy will save you time with every client you sign.
 
@@ -555,5 +583,5 @@ A: Yes. Warm-up builds trust in the mailbox and domain, so it stays with them. C
 ```
 
 ```cta
-Your clients' pipelines are in good hands. Give your agency's own the same care, and start free in Omniscient with 25 contacts.
+Find your agency's next clients and track each proposal to a signed retainer. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -148,13 +148,25 @@ If 400 people downloaded your checklist, an automatic series makes sense. They d
 
 If you have 15 people like Irene, write to them yourself. That's 15 emails a month, or less than one a day. Set a reminder for each person and use the details they gave you, because the personal touch is what makes these messages work.
 
-For the automatic series, choose a tool that waits between emails and stops when someone answers. In [Omniscient](/product/workflows/), a CRM with workflows built in, you can set this up as a workflow. It sends your own templates, waits as long as you tell it to, and checks whether the person replied:
+For the automatic series, choose a tool that waits between emails and stops when someone answers. In [Omniscient](/product/workflows/), an agentic CRM for B2B teams, you'd build it as a workflow. For the 400 people who downloaded the checklist, the steps could be:
 
-![An Omniscient workflow that starts when an opportunity moves to Proposal, waits three days, then tells the owner if the buyer replied or sends a reply in the same thread if they didn't](/assets/blog/product/workflow.webp "This one is for proposals, and the same idea works for people who said 'later'")
+1. **Start** when a person is added from the list "Checklist downloads".
+2. **Send an email** with the carpet stain guide. You write it yourself and add fields such as the first name.
+3. **Wait** 30 days, then send the note about the new label rules.
+4. **Wait** another 30 days, then ask when their current contract ends.
+5. **Branch** on whether they replied. If they did, notify the owner in the app and in Slack.
 
-On the Pro plan, you can also [ask what someone said](/product/ask-ai/) months ago and get the quote with the date. Before you write to Irene in June, you could check what she told you in February.
+The remaining emails stop for anyone who replies, books a meeting or unsubscribes. An out-of-office reply pauses the series until that person is back. A Google or Microsoft work mailbox sends 100 emails a day by default, so 400 people take about four working days to start.
 
-Omniscient doesn't send bulk marketing newsletters, so if you want to reach a large audience with designed campaigns, a marketing tool such as HubSpot is a better fit. If your list is short, a spreadsheet with a date column works well, as long as you check it regularly.
+![An Omniscient workflow that starts when an opportunity moves to Proposal, waits three days, then tells the owner if the buyer replied or sends a reply in the same thread if they didn't](/assets/blog/product/workflow.webp "This one is for proposals, and the same steps work for people who said 'later'")
+
+The Runs tab shows who's in the series, which step they're at and how many people replied to each email:
+
+![The Runs tab of an Omniscient workflow with 9 emails sent and 3 replies, and four people listed with their status and next step](/assets/blog/product/workflow-runs.webp "Each person has a current step and a date for the next one")
+
+For the 15 people like Irene, skip the workflow and use the record instead. Add a date field called "Notice date", enter August 1, and sort your list by it. With the AI add-on, you can also [ask Otto](/product/ask-ai/), the built-in AI agent, "What did Irene say about her cleaning contract in February?" and read the answer with its source before you write in June.
+
+Workflows are on both paid plans, from $19 a month for the whole team, and the add-on is $20 for each person who uses it. Omniscient doesn't send bulk marketing newsletters, so if you want to reach a large audience with designed campaigns, a marketing tool such as HubSpot is a better fit. If your list is short, a spreadsheet with a date column works well, as long as you check it regularly.
 
 ## Common lead nurturing mistakes
 

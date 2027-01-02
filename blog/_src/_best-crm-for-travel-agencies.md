@@ -139,53 +139,69 @@ This is a very good choice for an agency that lives on repeat clients and person
 ### 3. Omniscient
 
 - **Best for:** Selling retreats, conferences, and group trips to companies
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [$69 a month on Growth](/pricing/) for the whole agency, or $129 when all three advisors use the AI agent. Starter is $19 with 1 inbox and 100 new contacts
 
-[Omniscient](/) is an agentic CRM for business-to-business sales, so it helps with the corporate side of an agency. A single retreat could be 60 people with a hotel and activities, and a company that enjoyed it may want another one next year.
+[Omniscient](/) is an agentic CRM for business-to-business sales, so it helps with the corporate side of an agency. It finds the person at a company who plans group travel, sends your emails, and keeps each conversation and quote on that company's record. Its AI agent, Otto, drafts the emails and writes up your calls.
 
-The hard part is reaching the person who plans these trips, often an office manager or a head of people. You can ask for "heads of people at software companies in Denver with 50 to 200 employees", and Otto, the AI agent, [builds the list](/product/find-leads/) with verified work emails. It also writes the first email and the follow-ups, which go out from your own mailbox.
+A single retreat could be 60 people with a hotel and activities, and a company that enjoyed it may want another one next year. Omniscient is for that kind of client. It doesn't build itineraries or take bookings.
 
-Otto also takes notes from your calls and picks out what the customer needs, such as the group size, the month and the budget. Each fact is shown with the sentence it came from:
+#### Find the person who plans the retreat
 
-![Facts Otto collected about a customer, each with the sentence it came from](/assets/blog/product/facts-with-quotes.webp "What they need, by when, and what they said about it")
+That's often an office manager, an executive assistant or a head of people. You describe them once, and a list on every plan [keeps finding people who match](/product/find-leads/), with verified work emails.
 
-If you come across the right person on LinkedIn, the Chrome extension can save them from the page and look up their work email:
+With the AI add-on, you can type narrower searches. "Heads of people at software companies in Denver with 50 to 200 employees" might fill a January retreat, and "Event managers at insurance companies in Texas" might fill an October conference. You check 8 people first, then get the rest.
 
-![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Save the person who books the retreat")
+If you come across the right person on LinkedIn, open their profile with the Chrome extension on. You can add a note and a list before saving, and it looks up their work email afterward:
 
-Here are Omniscient's main features:
+![A LinkedIn profile open next to the Omniscient side panel, with a stage, a list and a note filled in before saving](/assets/blog/product/extension-save-profile.webp "Save the person who books the retreat, with a note on where you met")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### Keep the brief in the client's own words
+
+On a first call, a client tells you a lot at once: "There are 60 of us, we'd like the second week of June, and we have to stay under $90,000." Otto writes notes from the Zoom, Google Meet or Teams transcript and lists the facts separately, each with the sentence it came from.
+
+![Facts Otto collected about a customer, each with the sentence it came from](/assets/blog/product/facts-with-quotes.webp "For a retreat, these would be the group size, the dates and the budget")
+
+Two weeks later, when you're comparing hotels, you can check whether the limit included flights without writing to ask again.
+
+#### Track quotes, deposits and repeat trips
+
+There's no ready setup for travel, so you'd change the pipeline by hand. Stages such as Inquiry, Brief received, Proposal sent, Deposit paid and Trip completed cover most group work. Add fields for Group size, Travel dates, Destination and Final payment due.
+
+Put the deals in the calendar view by Final payment due, and you can see each month's payments at a glance. For next year, save a view called "Retreats to offer again" that lists companies whose last trip was 9 to 11 months ago.
+
+![The layout menu in Omniscient, with table, kanban, calendar and list views and the fields to show](/assets/blog/product/display-menu.webp "Switch the same deals between a board, a table and a calendar")
+
+#### Follow up on proposals while you're traveling
+
+A workflow can start when a deal moves to Proposal sent. It waits three days, checks for a reply, and sends a short reminder in the same thread if there isn't one. If the client did reply, it notifies you. That keeps a $60,000 quote moving while you're with another group.
+
+Here are Omniscient's main features for group travel, with the plan each one needs:
+
+- **Planner finding (free):** one list for your ideal client, with 25 contacts on Free, 100 a month on Starter or 1,000 on Growth
+- **Custom fields, stages and record types (free):** add Trips or Hotels and link them to a company
+- **Chrome extension (free):** save planners from LinkedIn or a company's website
+- **Email sync (Starter):** up to a year of messages from 1 inbox, or 3 on Growth
+- **[WhatsApp Business](/product/whatsapp/) (Starter):** one agency number, with each chat on the client's record beside the emails
+- **Email workflows (Starter):** outreach and proposal reminders from your own address
+- **Website forms (Starter):** a "Plan a company retreat" form with group size and dates
+- **Call notes, briefs and email drafts (AI add-on):** written from your meetings and past messages
+- **[Ask Otto](/product/ask-ai/) (AI add-on):** questions such as "Which companies wanted to travel in June?"
 
 **Pros**
 
 - **A way to fill slower months:** You can contact companies about group trips yourself when fewer inquiries are coming in.
-- **Outreach is on both plans:** Follow-ups go out from your mailbox and stop when someone replies, and there's no extra charge for sending.
-- **Remembers what companies said:** You can [ask it](/product/ask-ai/) which ones wanted to travel in June.
+- **Inboxes for all three advisors:** Growth connects 3, which matches an agency of this size.
+- **Requirements with their source:** Group size, dates and budget are saved with what the client said.
+- **Repeat trips are easy to spot:** Past travel dates can be filtered, so you know whom to write to this month.
 
 **Cons**
 
 - **Doesn't find leisure travelers:** It looks for people at companies, so it won't bring you honeymooners.
-- **No travel tools:** It doesn't make itineraries, take bookings or track commissions.
+- **No travel tools:** Itineraries, supplier bookings and commission tracking need a tool such as Travefy or Tern.
+- **Setup by hand:** Travel isn't one of its industry setups, so plan some time for stages and fields.
 - **A higher price with the AI agent:** Three advisors pay $129 a month on Growth if each of them uses Otto, compared with $45 for Less Annoying CRM.
 
-Omniscient is worth it if company travel is a real part of your business, or you'd like it to be. If only the advisor who handles groups uses the AI agent, Growth comes to $89 a month for the whole agency. For families and couples, Travefy is a much better choice.
+Omniscient is worth it if company travel is a real part of your business, or you'd like it to be. If only the advisor who handles groups uses the AI agent, Growth comes to $89 a month for the whole agency, and Starter to $39. For families and couples, Travefy is a much better choice, at $79 for three advisors.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-travel-agencies&start=crm
@@ -553,7 +569,7 @@ For most small agencies, it's Travefy, because the itineraries and the client no
 
 Tern is the one to compare with Travefy if several advisors share the work, and TravelJoy is a gentle start if you're on your own. For high-end trips, look at Safari Portal. Tourwriter suits agencies that design and price their own tours, and Sembark suits those that resell packages in larger numbers.
 
-And if you'd like to plan more company retreats, [Omniscient can find the companies](/).
+And if you'd like to plan more company retreats, [Omniscient](/) can find the people who organize them. Its free plan covers your first 25, so you can check that they're the right contacts for your area.
 
 Whichever you choose, try it with one real client and one real trip before you move everyone over. You'll know within a week whether it fits the way you work, and your clients will feel the difference.
 

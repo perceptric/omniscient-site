@@ -149,11 +149,29 @@ Be careful with tools that promise to do this for you. LinkedIn doesn't permit u
 
 A spreadsheet is fine for one list of 20 companies. If you plan to repeat this every month, or several people are prospecting, a CRM will keep the history and the follow-up dates in one place.
 
-**[Omniscient](/)** is an agentic CRM that can help with the steps around LinkedIn. It [finds companies like your best customers](/product/find-leads/) with work emails, which covers step 1 and gives you a way to do step 7. A [workflow](/product/outreach/) can also put "connect with Nadia" in your To do on the right day with the message ready to copy, between emails that go out from your own mailbox.
+**[Omniscient](/)** is an agentic CRM for B2B sales teams that covers several of the steps around LinkedIn.
 
-![A workflow in Omniscient that waits three days, checks for a reply and then sends a follow-up in the same thread](/assets/blog/product/workflow.webp "A workflow in Omniscient that follows up by email and stops when somebody answers")
+**For step 1, build the company list from a sentence.** Otto, its AI agent, takes a request such as "Operations managers at dental groups with more than three clinics near Leeds" and [searches 808 million professionals](/product/find-leads/) by title, industry, size and place. It shows 8 people first. You mark each one Good fit or Not a fit, press Looks right, and the full list follows with work emails. It can't count clinics, so use company size as a stand-in and check the number on each website. The database is strongest in the United States, so look closely at a small list first for other countries.
 
-Omniscient can also send the request and the message from your own LinkedIn account. That's on the Growth plan, which is $69 a month for the whole team with one LinkedIn sender. Each extra sender is $50 a month. LinkedIn's rules on automation apply to any tool, Omniscient included, so sending by hand is the safer choice for a short list. It doesn't comment on posts for you, so step 4 stays manual.
+**For step 2, keep the people you find by hand.** With the Chrome extension open beside a LinkedIn profile, you can save the person's name, title, company and start date with your reason as a note, such as "Opened two clinics this autumn". The extension copies what's on the page only when you press Save. LinkedIn's rule on unapproved extensions still applies to it, so for thirty people you may prefer to type.
+
+![The Omniscient side panel next to a LinkedIn profile, with a lifecycle stage, a list and a note to fill in before saving](/assets/blog/product/extension-save-profile.webp "The note field is the place for your reason to write")
+
+**For steps 5 to 7, line up the messages.** A [workflow](/product/outreach/) can hold the invitation, a wait, the first message and the email you send when LinkedIn stays silent. Here's how this guide's plan looks as steps:
+
+1. LinkedIn connection request, with your note of up to 200 characters
+2. Branch: did she accept?
+3. LinkedIn message, written by you
+4. Wait 5 days, then a branch: did she reply?
+5. Send email from your own mailbox, with the checklist
+
+By default the LinkedIn steps wait in a To do list. On the right day you open Nadia's profile, press **Insert** to put your words in the message box, and press Send on LinkedIn yourself. The workflow stops when she replies or books a meeting.
+
+![A LinkedIn message for Diego Ruiz ready in the Omniscient side panel, with an Insert button and two more people under Up next](/assets/blog/product/extension-todo.webp "The message your team wrote, ready to insert, with the next two people below it")
+
+Omniscient can also send the request and the message from your own LinkedIn account, at 15 requests and 40 messages a day by default and never more than 80 requests a week. That's on the Growth plan, which is $69 a month for the whole team with one LinkedIn sender. Each extra sender is $50 a month. LinkedIn's rules on automation apply to any tool, Omniscient included, so sending by hand is the safer choice for a short list. It doesn't comment on posts for you, so step 4 stays manual.
+
+Typing searches to Otto needs the AI add-on, at $20 a month for each person who uses it. Without it, every plan still includes one lead list: you describe your buyer once by job title, industry, company size and place, and people who fit keep arriving with work emails. Free covers 25 contacts in total, Starter 100 a month and Growth 1,000. The CRM and the extension are free.
 
 ## Common mistakes to avoid
 
@@ -180,5 +198,5 @@ A: Add one when you have something true and specific to say. On a free account y
 ```
 
 ```cta
-Find companies like your best customers, and keep every follow-up on time. Try Omniscient free.
+Describe your 20 companies in a sentence, check the first 8 people, and line up each message in Omniscient.
 ```

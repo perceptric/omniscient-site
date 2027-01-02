@@ -50,7 +50,7 @@ Here are the best CRMs for recruiters, with the monthly price for a team of thre
 
 ```tools
 Tool | Domain | Client side | Candidate side | Price for 3 people
-Omniscient | tryomniscient.com | Job changes, hiring signals, history | No | [$129/month on Growth with AI](/pricing/)
+Omniscient | tryomniscient.com | Job changes, hiring signals, history | Basic records, no CV parsing | [$129/month on Growth with AI](/pricing/)
 Recruit CRM | recruitcrm.io | Deals and a client portal | Full ATS | [$405/month](https://recruitcrm.io/pricing/)
 Attio | attio.com | Good | Small, careful lists | [$0](https://attio.com/pricing)
 Bullhorn | bullhorn.com | Records, with deals on Pro | Full ATS | [$297/month](https://www.bullhorn.com/pricing/)
@@ -69,56 +69,76 @@ monday CRM | monday.com | Basic | Who's working where | [$36/month](https://mond
 ### 1. Omniscient
 
 - **Best for:** Agencies that need more roles to fill
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [$69 a month on Growth](/pricing/) for the whole agency, with hiring signals, 3 inboxes and 1,000 new contacts. Starter is $19 with 1 inbox and 100 contacts. The AI agent is $20 a month for each recruiter who uses it
 
-[Omniscient](/) is an agentic CRM that helps B2B teams find clients, contact them and manage the relationship afterwards. For recruiters, the most useful part is its tracking of people. It checks for job changes every two weeks and shows which companies are hiring, so you can call a contact while they're still planning their team.
+[Omniscient](/) is an agentic CRM that helps B2B teams find clients, contact them and manage the relationship afterwards. It has a setup for recruiting agencies, with separate records for clients, roles, candidates and hiring managers. The AI agent, Otto, searches for companies, drafts outreach and writes up your briefing calls.
 
-Each morning, it sends a short email with the day's meetings and the messages waiting for an answer:
+Its strength is the client side: finding companies that are hiring and reaching the person who owns the budget. It can hold a candidate list too, though it isn't an applicant tracking system.
 
-![A morning digest email from Omniscient: two meetings today, three emails to answer and two deals that need attention](/assets/blog/product/morning-digest.webp "The morning digest, with meetings, emails and deals")
+#### Find companies that are hiring for the roles you fill
 
-To find new clients, you describe the companies you like working with. You get a list of people there with verified work emails, and you can email them from your own mailbox.
+On Growth with the AI add-on, you can search employers' own job boards in plain words. Say your agency fills finance roles. You type "Companies in Chicago with 50 to 500 employees hiring a financial controller in the last 30 days", and Otto returns the people to contact there, each with a link to the job post.
 
-It writes up your briefing calls too. If a client says candidates must have worked in a family business, that requirement is in the notes when you start the search.
+Without the add-on, you still have one list that follows your ideal client on every plan, such as finance leaders at Chicago manufacturers. Other searches work for earlier signs, such as a new leader, a first hire in a role or a new office. You can turn any search into an agent that adds 10 to 100 people a day, or holds them for your approval.
 
-The Chrome extension shows your history while you browse. Open a company's page, and you'll see your past work with them and everyone you know there:
+#### Hear when a placed candidate moves
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "A company's record, next to its own website")
+Omniscient checks the people you've saved once a month for a new employer or title. If a finance director you placed in 2024 joins another company, her record shows the change, and your history with her comes along. That gives you a reason to call while she's still planning her team.
 
-Here are Omniscient's main features:
+The Chrome extension shows the same thing on the spot. Open a saved person's LinkedIn profile, and the panel flags a job title that's different from the one you have. One click updates it.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+![The Omniscient side panel beside a LinkedIn profile, with a notice that the person's job title has changed and an Update from LinkedIn button](/assets/blog/product/extension-changed.webp "A past contact's new title, with one click to update the record")
+
+#### Run roles and candidates on one board
+
+In Settings, General, "Set up an industry" includes Recruiting. Its pipeline runs from Sourced to Screened, Submitted, Interview, Offer and Placed. It also adds:
+
+- **Clients** with Terms and Fee rate
+- **Roles**, each linked to a client
+- **People** marked as candidates or hiring managers, with Availability and Desired salary
+- **Saved views** for Candidates, Hiring managers and Open roles
+
+For a controller search at 20% of a $120,000 salary, you'd set the amount to $24,000 on the deal and move the candidate along the stages. The total at the top of each stage then shows how much in fees is waiting there.
+
+![The Stages panel in Omniscient, with a name and a win chance for each stage of a pipeline](/assets/blog/product/edit-stages.webp "Stages and their win chances can be changed after the setup, for example to add a second interview")
+
+#### Get the briefing call in writing
+
+When you take a briefing on Zoom, Google Meet or Teams, Otto writes notes from the transcript, with no bot in the call. They hold a summary, what was learned and the next steps for each side. If the client says "they must have worked in a family business", that requirement is in the notes when you start searching.
+
+![Notes from a call in Omniscient, with a summary, what was learned and next steps for each person](/assets/blog/product/call-notes.webp "For a briefing call, this is where the must-haves, the salary range and the interview dates would be")
+
+#### Email and connect with hiring managers
+
+Put your list in a workflow with three emails and a LinkedIn connection request. The emails come from your own mailbox and stop when someone replies. LinkedIn steps send from your account, at 15 requests a day by default. That runs on one LinkedIn account in the agency, and each extra one is $50 a month.
+
+Here are Omniscient's main features for a recruiting agency, with the plan each one needs:
+
+- **Recruiting setup (free):** the stages, records and views listed above
+- **Chrome extension (free):** save a candidate or hiring manager from LinkedIn, or up to 10 people per click from a search
+- **Client finding (free):** one list that follows your ideal client, with 25 contacts on Free, 100 a month on Starter or 1,000 on Growth
+- **Email outreach (Starter):** unlimited emails from connected inboxes, with up to 3 versions to compare
+- **Gmail and Outlook sync (Starter):** up to a year of conversations with each client
+- **Hiring signals (Growth):** open jobs on employers' own sites, filtered by role, department or words in the post
+- **LinkedIn automation (Growth):** requests and messages from 1 account
+- **Call notes, briefs and Ask Otto (AI add-on):** briefings in writing, and answers such as "What fee did we agree with them last time?"
+- **Import (free):** clients and contacts from HubSpot, Salesforce, Attio, Pipedrive or a CSV file
 
 **Pros**
 
-- **Early signs of hiring:** Job changes, and open roles on the Growth plan, give you a timely reason to call.
-- **Client search included:** You can find new companies and email them without a second tool.
-- **Works beside LinkedIn:** The extension saves up to 10 people in one click.
-- **Briefings on record:** Client requirements are written up from the call.
+- **Hiring companies by role:** You can search for the exact job title you fill, and open the post before you call.
+- **Job changes on your own network:** Everyone you've placed is checked each month.
+- **Clients, roles and candidates are linked:** One client page shows its open roles and the people you've submitted.
+- **Works beside LinkedIn:** Saving someone also brings in their current role, past jobs and work email.
 
 **Cons**
 
-- **Not an ATS:** It doesn't parse CVs or post to job boards, so you'd keep a separate tool for candidates.
-- **Briefing notes are an add-on:** They come with the AI agent, at $20 a month for each recruiter who uses it.
+- **No CV parsing or job board posting:** If you get hundreds of applications, keep an ATS such as Manatal or Recruit CRM.
+- **Hiring signals need Growth:** Starter at $19 finds clients by industry, size and title, but can't search by open jobs.
 - **No phone dialer:** If you win clients through cold calls, Close is a better fit.
+- **Strongest in the United States:** Check a small list first if you recruit in other countries.
 
-Omniscient suits agencies that are short on clients. Three recruiters pay $129 a month on Growth with the AI agent for each. That's less than folk or Copper, and more than HubSpot Starter. If you have plenty of roles and struggle to keep up with applications, invest in an ATS first.
+Omniscient suits agencies that are short on clients. Three recruiters pay $129 a month on Growth with the AI agent for each, which also covers an inbox for all three. That's less than folk at $144 and more than HubSpot Starter at $60. If you have plenty of roles and struggle to keep up with applications, pay for an ATS first, starting with Manatal at $45.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-recruiting&start=crm
@@ -627,7 +647,9 @@ Here's a simple way to set it up:
 4. Ask one question: "What's the hardest role for you to fill right now?" Then record the answer for next time.
 ```
 
-![A list of companies in Omniscient with the owner and last contact](/assets/blog/product/companies-list.webp "Companies sorted by last contact, with an owner for each")
+In Omniscient, the Companies table has a Last touch column and a Next meeting column, both filled from your connected email and calendar. Sort by Last touch, and the clients you haven't spoken to for longest come first. Save a view called Monthly for your best 20, and a second one called Quarterly for the rest. You can add either column from the Display menu.
+
+![The Companies table in Omniscient, with each company's domain, owner, relationship and yearly revenue](/assets/blog/product/companies-list.webp "Client companies with the teammate who looks after each one")
 
 Keep your notes factual and respectful. In many countries, candidates and clients can ask to see what you've written about them.
 
@@ -635,7 +657,7 @@ Keep your notes factual and respectful. In many countries, candidates and client
 
 If managing candidates is the hard part, choose a system that's made for agencies. Manatal costs the least, Recruit CRM connects clients and candidates well, and Bullhorn has the most room to grow with a staffing business. For executive search with a handful of roles, folk is a good fit, and Attio lets you start for free. If you win clients by phone, choose Close.
 
-If you need more clients, try [Omniscient](/) next to the ATS you already have.
+If you need more clients, try [Omniscient](/) next to the ATS you already have. Its hiring search is on the Growth plan, so use the 14-day trial to look for companies with open roles in your field.
 
 A useful first step is to list the 20 people you've placed who are now in a position to hire. Add them to the free plan or trial you like best, and contact five of them this week. That will show you how the tool handles real conversations, and it could lead to your next role. Good luck with your search!
 
@@ -657,5 +679,5 @@ A: Watch for signs of hiring, such as a new leader, new funding or a second site
 ```
 
 ```cta
-Hear about it when your contacts change jobs. Start free in Omniscient with the CRM and 25 contacts.
+Keep clients, roles and candidates linked in one CRM. Start free in Omniscient with the recruiting setup and 25 contacts.
 ```

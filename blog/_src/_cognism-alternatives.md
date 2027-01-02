@@ -44,7 +44,7 @@ It has three strengths that are worth keeping in mind as you compare:
 ## The 11 best Cognism alternatives
 
 ```tools
-Omniscient | tryomniscient.com | An agentic CRM with a contact database and outreach built in | [From $19 a month for the whole team](/pricing/) | Email-first teams that also need a CRM
+Omniscient | tryomniscient.com | A CRM with a contact database and email outreach | [From $19 a month for the whole team](/pricing/) | Email-first teams that also need a CRM
 Kaspr | kaspr.io | LinkedIn extension with European emails and phones | [$0](https://www.kaspr.io/pricing), or $49 per user a month billed yearly | Reps who prospect on LinkedIn in Europe
 FullEnrich | fullenrich.com | Waterfall enrichment across 20+ vendors | [$29 a month](https://fullenrich.com/pricing) | Finding numbers one vendor misses
 Lusha | lusha.com | Contact database and browser extension | [$0](https://www.lusha.com/pricing/), or $37.45 a month billed yearly | Small teams with a low budget
@@ -60,39 +60,64 @@ ZoomInfo | zoominfo.com | Company and contact data platform | From [$3,000 a yea
 ### 1. Omniscient
 
 - **Best for:** Small teams that sell mainly by email and also need a CRM
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 100 new contacts and 1 inbox. Growth is $69 with 1,000 contacts, 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
 
-[Omniscient](/) is an agentic CRM with a searchable database of 808 million professionals and outreach tools inside. You tell Otto, its AI agent, who you want to meet, and it [builds the list](/product/find-leads/) by role, industry, company size and country.
+[Omniscient](/) is an agentic CRM with a searchable database of 808 million professionals and email outreach inside. Cognism gives you contact data to use in another system. Here the person you find is already a CRM record, and you can email them from your own mailbox.
 
-The people you save become CRM records at once. From a LinkedIn profile, you can add someone with a stage, a list and a note, so the next rep knows where you met.
+One thing to know first: the database is strongest in the United States. For European markets, build a short list in each country and check it before you commit.
+
+#### A list by role, industry and country
+
+You type the request to Otto, its AI agent: "Heads of procurement at food manufacturers in the Netherlands with 200 to 1,000 employees". It shows 8 people, and you mark each as a good fit or not. Then it [builds the list](/product/find-leads/), starting at 25 people, with verified work emails. You can make a separate list for each country this way with the AI add-on, and every plan includes one list for a single kind of buyer without it.
+
+Someone without a verified email doesn't count toward your monthly contacts. That makes a country test cheap: if only 14 of the 25 come back with an email, you've used 14 contacts and learned how good the coverage is.
+
+#### People saved from LinkedIn, with the details filled in
+
+When you already know who you want, open their LinkedIn profile with the Chrome extension on. You can save them with a stage, a list and a note, so the next rep knows where you met. The extension then looks up their title, company and work email.
 
 ![A LinkedIn profile beside the Omniscient panel, with the Qualified stage, a list called SaaS sales leaders and a note about meeting at a logistics expo](/assets/blog/product/extension-save-profile.webp "Saving a person with a stage, a list and a note")
 
-Job changes matter with contact data, because an old title often means an old number. When you open a saved person's LinkedIn profile, Omniscient tells you if their title has changed and offers to update it.
+On a company's website, the same panel lists people there by department. Pick Finance on a manufacturer's site, for example, and you'll get names, work emails and the pattern that company uses for its addresses.
+
+![The Omniscient panel on a company's website with the Sales department picked, an email pattern and four people with work emails](/assets/blog/product/extension-find-people.webp "People at one company, by department, with the email pattern")
+
+#### A notice when someone changes jobs
+
+Job changes matter with contact data, because an old title often means an old number. When you open a saved person's LinkedIn profile, Omniscient tells you if their title has changed and offers to update it. Saved people are also checked once a month in the background.
 
 ![The Omniscient panel on a LinkedIn profile, with a notice that the title changed from Sales Director to VP Sales and a button to update it](/assets/blog/product/extension-changed.webp "A title change, ready to update")
 
-Here are Omniscient's main features:
+#### One opt-out list for every campaign
 
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Mobile numbers:** each one counts as 10 contacts
-- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
-- **Email and LinkedIn outreach:** with replies in one place
-- **Contacts, deals and pipelines:** updated from email, calendar and meetings
-- **Website visitors and hiring signals:** to help you pick who to contact first
+Import everyone who has asked your team to stop contacting them, and put them on **Do not contact**. Otto leaves them out of new lists, and your workflows skip them. Anyone who unsubscribes from an email stops getting the rest of that sequence.
+
+Omniscient doesn't check phone numbers against national registers, and it doesn't decide whether you're allowed to email someone in Germany. Those checks stay with your team, and the section on European rules below is a good place to start.
+
+Here are Omniscient's main features for a team comparing it with Cognism:
+
+- **One lead list (free):** matches by job title, industry, company size and place, filled from your plan's contacts
+- **A list for each market (AI add-on):** typed searches that can also use seniority, department and revenue
+- **Extra lead agents (AI add-on):** 2 that search every day, with each new person saved or held for approval
+- **Verified emails (Starter):** 100 contacts a month, 1,000 on Growth, and $30 for another 1,000
+- **Mobile numbers (Starter):** each one counts as 10 contacts
+- **Hiring searches (Growth):** companies with an open role from the last 30 days, with the job post linked
+- **Website visitors (Growth):** the companies that viewed your pricing or demo page
+- **Email outreach (Starter):** sent on weekdays from 9 to 5 in each person's own time zone
+- **CRM (free):** contacts, deals, pipelines and a timeline for each company
 
 **Pros**
 
-- **The data and the CRM are together:** There's nothing to sync.
+- **The data and the CRM are together:** There's no sync to set up, and a saved person can go straight into a campaign.
 - **You pay only for verified emails:** The rest of the person's profile is still yours to keep.
 - **Prices are public:** Both plans and the AI add-on are on the website, so you can work out your bill without a sales call.
 
 **Cons**
 
+- **Thinner outside the US:** European coverage varies by country, and Cognism or Vainu will often have more in their home markets.
 - **Not made for heavy calling:** There's no dialer, and 50 mobiles use up half of Growth's monthly contacts.
 - **No Do Not Call screening listed:** You'd check the registers yourself before calling.
 - **LinkedIn has its own rules:** It [doesn't allow unauthorized automation](https://www.linkedin.com/help/linkedin/answer/a1341387), so send in small numbers or by hand.
-- **A small free plan:** It has 25 contacts and the CRM. To test outreach, you add a card and start a 14-day trial.
 
 Omniscient works for a team of one to ten that finds buyers by email and wants the CRM included. Two people pay $109 a month on Growth with the AI agent for both, and they share 1,000 new contacts. If phone calls are how you win deals in Europe, stay with Cognism or try Kaspr.
 
@@ -473,7 +498,7 @@ Step 4 protects you the most. If an opt-out is lost in the move, you could end u
 - **You have a list and need the numbers:** FullEnrich, or BetterContact if you want to know which ones to call first.
 - **Your buyers are in the Nordic countries:** Vainu.
 - **You want the lowest cost for two or three people:** Lusha.
-- **You sell by email:** Apollo, or Omniscient if you also need a CRM.
+- **You sell by email:** Apollo, or Omniscient if you want each contact saved in a CRM and emailed from there.
 - **You want to start from website visitors:** Leadfeeder.
 - **Privacy comes first and you don't call:** Dropcontact.
 - **You're a larger company with US and European teams:** ZoomInfo.
@@ -484,7 +509,7 @@ If you're between two, use the free plan or trial on the same 60 people. The bet
 
 ```faq
 Q: What is the best alternative to Cognism?
-A: Omniscient is the best choice if you want the contacts, the outreach and a CRM in one tool. For small teams calling in Europe, Kaspr is the closest, and it's part of the same company. FullEnrich and BetterContact are good choices if you already have a list. Larger teams usually compare Cognism with ZoomInfo.
+A: Omniscient is the best choice if you sell by email and want the people you find saved in a CRM, though you should test its European coverage first. For small teams calling in Europe, Kaspr is the closest, and it's part of the same company. FullEnrich and BetterContact are good choices if you already have a list. Larger teams usually compare Cognism with ZoomInfo.
 
 Q: Is there a free alternative to Cognism?
 A: Yes. Kaspr, Surfe, Lusha and Apollo all have free plans. Kaspr and Surfe each include five mobile numbers a month, which is enough for a first look. BetterContact gives you 50 credits to test with, enough for five.
@@ -500,5 +525,5 @@ A: Cognism and Kaspr focus on Europe, and FullEnrich, BetterContact and Surfe ch
 ```
 
 ```cta
-Find European buyers by role and country, then email them from your CRM. Start free in Omniscient with the CRM and 25 contacts.
+Save buyers from LinkedIn and check their work emails for your countries. Start free in Omniscient with the CRM and 25 contacts.
 ```

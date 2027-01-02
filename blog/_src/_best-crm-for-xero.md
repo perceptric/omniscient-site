@@ -44,7 +44,7 @@ Prospect CRM | [+ Yes] | [+ Yes] | Its own, both ways
 Method CRM | [+ Yes] | [+ Yes] | Its own, both ways
 Scoro | [+ Yes] | [+ Yes] | Its own
 Accelo | [+ Yes] | [+ Yes] | Its own, both ways
-Omniscient | [- No] | [- No] | A file you import
+Omniscient | Not listed | Not listed | A file you import
 ```
 
 "Not listed" means the pages read for this guide didn't mention it. Zapier is a separate service that passes information from one app to another when something happens. You set up the rules yourself.
@@ -65,7 +65,7 @@ Here are the best CRMs that work with Xero:
 Tool | Domain | See unpaid invoices | Three people a month | Best for
 HubSpot | hubspot.com | Yes | [$60](https://www.hubspot.com/products/sales) | The full picture
 Capsule | capsulecrm.com | Yes | [$54](https://capsulecrm.com/pricing/) | Small teams that like it simple
-Omniscient | tryomniscient.com | No | [From $19 a month for the whole team](/pricing/) | Finding more customers
+Omniscient | tryomniscient.com | Not shown | [From $19 a month for the whole team](/pricing/) | Finding more customers
 Nutshell | nutshell.com | Order details | [$75](https://www.nutshell.com/pricing) | Turning a yes into an invoice
 OnePageCRM | onepagecrm.com | Invoice list | [$29.85](https://www.onepagecrm.com/pricing/) | Follow-ups on a small budget
 Pipedrive | pipedrive.com | With an add-on | [See Pipedrive](https://www.pipedrive.com/en/pricing) | Lots of open quotes
@@ -157,56 +157,74 @@ Choose Capsule if your main goal is to stop offering new products to customers w
 
 ### 3. Omniscient
 
-- **Best for:** Finding customers who aren't in Xero yet
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Small B2B companies that know who their best Xero customers are and want more like them
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox and 100 new contacts a month. Growth is $69 with 3 inboxes, LinkedIn and 1,000 contacts. The AI agent costs $20 a month for each person who uses it, and here only the seller would need it
 
-[Omniscient](/) is an agentic CRM for selling to other businesses. It has no Xero connection, so it's on this list for a different job: using what you know about your best customers to find more like them.
+[Omniscient](/) is an agentic CRM for selling to other businesses. It finds new customers, emails them from your address, and keeps every conversation and quote on the customer's record. An AI agent, Otto, does the searching, the drafts and the meeting notes.
 
-Look at your ten best customers in Xero. You may notice that seven of them have two or more cafés and roast their own beans. You can describe that in one sentence, and Otto, the AI agent, [finds the owners](/product/find-leads/) with their verified work emails. It then writes the first email and follows up.
+It doesn't show invoices or balances, so Xero stays your system for money. What the two share is your customer list, which you bring over as a file. The examples use the company from this guide that sells coffee machines and grinders to cafés.
 
-Everyone is kept in the CRM, with their company details and the teammate who looks after them:
+#### Bring your Xero customers over
 
-![A list of companies in Omniscient with facts about each one](/assets/blog/product/companies-list.webp "Customers and prospects in one list, with an owner for each")
+Export your contacts from Xero as a CSV file, and keep only the customers. In Omniscient, choose **Import**, drop in the file, and Otto shows a plan: how many companies and people are new, and which field each column goes to. You can change any match before you start, and **Undo import** removes everything if something looks off.
 
-Before you contact a café, you can open its website and check whether someone on your team already knows it. The Chrome extension shows the people and deals you have there:
+![The import plan for a CSV file in Omniscient, with the number of new companies and people and each column matched to a field](/assets/blog/product/import-csv.webp "Check where each column goes before the import starts")
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "Who you know there, and what's open")
+A file can have up to 5,000 rows. If you import again later, records you already have only get their blank fields filled, so a changed phone number has to be edited by hand.
 
-It can't tell you who's late with a payment. You'd keep using Xero for that, or one of the CRMs that connects to it.
+It's useful to add two columns to the file yourself: **Customer since** and **Spent last year**. Create matching fields on Companies in **Settings, Data model**, and you can sort your customers by what they spend.
 
-Here are Omniscient's main features:
+#### Turn your ten best customers into a search
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+Sort by **Spent last year** and look at the top ten. Say seven of them roast their own beans and have 10 to 50 employees. That's a description you can search with.
+
+Every plan has one lead list that follows a description like this. People who fit keep arriving with verified work emails until the month's contacts are used, and you choose who to keep. With the AI add-on, you can also type "Owners and operations managers at coffee roasters with 10 to 50 employees in Oregon and Washington", or ask Otto for companies like your best customers. Companies marked as customers are left out of the results.
+
+The Companies page then holds both groups. The **Relationship** column separates customers from prospects, and **Owner** shows who looks after each one:
+
+![The Companies table in Omniscient with each company's website, owner, relationship and yearly revenue](/assets/blog/product/companies-list.webp "Customers and prospects in one table, with an owner for each")
+
+#### Contact them, and keep the conversation
+
+Put the list into a workflow with a first email about grinder servicing, a 4-day wait and one follow-up. Emails go out from the seller's own mailbox, and the follow-up is skipped for anyone who answers.
+
+When a roaster writes back, "Our grinder is eight years old and we'd replace it before summer," Otto can suggest a next step and a close date on the deal, with that sentence beside them. The person doing deliveries can read the same record before a visit, since a login costs nothing extra.
+
+#### Check who knows a café before you call
+
+Open the café's website in Chrome, and the side panel shows whether it's in your CRM, who you know there and any open deal.
+
+![The Omniscient side panel next to a company's website, with a saved contact and an open opportunity at the Proposal stage](/assets/blog/product/extension-company.webp "Who you know there, and what's open, beside the company's own site")
+
+It can't tell you whether that café has an unpaid invoice. Before offering something new, look in Xero, or agree that the person who does the books adds a note such as "October invoice still open" to the record.
+
+Here are Omniscient's main features for a small company on Xero:
+
+- **CSV import (free):** your Xero customers with your own columns, and an undo button
+- **Lead finding:** one list that follows your best kind of customer on every plan, and extra searches with the AI add-on
+- **New contacts:** 25 in total on Free, 100 a month on Starter or 1,000 on Growth
+- **Email workflows (Starter):** first emails and follow-ups that stop at a reply
+- **Email sync (Starter):** past emails with each café on its record
+- **Custom fields and views (free):** yearly spend, machine model or service date, saved as a view for the team
+- **Products on a deal (free):** machines and grinders with price, quantity and discount, before you invoice in Xero
+- **Ask Otto (AI add-on):** questions such as "What did they say about price last time?", answered with the email
+- **API (Starter):** a route for a developer who wants to pass won deals on to another system
 
 **Pros**
 
-- **Builds on your customer list:** You can turn a pattern in your best accounts into a list of similar businesses.
-- **Email and follow-ups are built in:** Outreach goes out from your own mailbox and stops when someone writes back.
-- **Finds old details quickly:** You can [ask Otto](/product/ask-ai/) what a customer said about price.
+- **Your sales history guides the search:** What your best accounts have in common becomes the description of the next ones.
+- **Three logins for one price:** On a paid plan, the seller, the bookkeeper and the service person can all read the same record.
+- **Customers stay out of cold emails:** Lead searches leave out the companies you already sell to.
+- **The import can be undone:** You see the matches beforehand and can take the whole file back out.
 
 **Cons**
 
-- **No Xero connection:** Your customers come in as a file, and you'd have to import again to refresh them.
-- **No invoices or payments:** Nobody can check a balance from the CRM.
-- **AI is an added cost:** The list, emails and CRM start at $19 a month for the team, and Otto adds $20 for each person who uses it.
+- **No invoices or payments:** Nobody can check a balance from the CRM. HubSpot and Capsule show what's paid and overdue.
+- **The customer list doesn't refresh itself:** New Xero contacts need another file, and it only fills blanks on records you already have.
+- **You'd still make the invoice in Xero:** HubSpot, Nutshell and Method CRM can create one when a deal is won.
+- **AI is an added cost:** Drafted emails, call notes and more than one lead list need the $20 add-on.
 
-Omniscient is a good choice if you need more business customers. Growth costs $89 a month when one person uses the AI agent, and all three of you can log in. With the agent for everyone, it's $129, compared with $60 for three people on HubSpot Starter. If late payers are the problem you want to solve, pick HubSpot or Capsule.
+Omniscient is a good choice if you need more business customers and your invoices are under control. Three people pay $89 a month on Growth when one of them uses the AI agent, or $39 on Starter. With the agent for everyone, Growth is $129, compared with $60 for three people on HubSpot Starter. If late payers are the problem you want to solve, pick HubSpot or Capsule.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-xero&start=crm
@@ -567,7 +585,7 @@ For most small teams, HubSpot is the best pick, because invoices and payments ca
 
 Your type of business matters too. Wholesalers who sell from stock should look at Prospect CRM, and Method CRM is useful when customers approve quotes and pay online. Agencies and other service firms can compare Scoro and Accelo.
 
-If your payments are in good order and you'd like more customers, [Omniscient can help you find them](/).
+If your payments are in good order and you'd like more customers, [Omniscient](/) can take a CSV of your Xero customers and look for companies like the best ones.
 
 Before you commit, connect the CRM during its trial and look up three customers you know well. If their invoices look right, you've found a good match. We hope it makes your next call a little easier.
 
@@ -588,5 +606,5 @@ A: Yes. HubSpot, Nutshell, Prospect CRM, Method CRM, Scoro and Accelo can. OnePa
 ```
 
 ```cta
-Find more customers like your ten best ones. You can start free with 25 contacts.
+Import your best Xero customers as a file, then look for more companies like them. Start free with the CRM and 25 contacts.
 ```

@@ -63,7 +63,7 @@ Here are the best Day AI alternatives. Prices are in US dollars, billed yearly:
 
 ```tools
 Tool | Domain | Best for | How it charges | Starting price
-Omniscient | tryomniscient.com | Finding customers and following up | One price for the team, plus AI per person | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | Lead lists, outreach and call notes | One price for the team, plus AI per person | [From $19 a month for the whole team](/pricing/)
 HubSpot | hubspot.com | Sales and marketing together | Per seat, plus credits for AI agents | [Free, then from $20/seat/month](https://www.hubspot.com/pricing/sales)
 Attio | attio.com | Designing your own CRM | Per seat, plus credits | [Free, then $40/month for the first seat](https://attio.com/pricing)
 Lightfield | lightfield.com | Replacing several sales tools | Yearly plan, plus credits | [Custom pricing](https://www.lightfield.com/pricing)
@@ -81,7 +81,7 @@ If you already know what you need most, this chart will point you to a starting 
 ```tree
 # Which Day AI alternative should you try first?
 What do you need most?
-  Finding customers and running deals in one place: Omniscient
+  New leads and follow-up emails from the CRM: Omniscient
   A classic CRM with a free plan: What matters more to you?
     Marketing tools on the same CRM: HubSpot
     Objects you design yourself: Attio
@@ -101,57 +101,69 @@ Now let's go through them.
 ### 1. Omniscient
 
 - **Best for:** Teams where most people sell and need new customers
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the whole team, with 1 inbox and 100 new contacts. Growth is $69, with 3 inboxes, 1,000 contacts and LinkedIn. Otto, the AI agent, is $20 for each person who uses it
 
-[Omniscient](/) is an agentic CRM that covers the sale from the first lead to the closed deal. Finding new companies, which takes the $800 agent on Day AI, is on both Omniscient plans, from $19 a month for the whole team. You describe who you want to sell to, and Otto, the built-in AI agent, returns a list of people with verified work emails.
+[Omniscient](/) is an agentic CRM, which means an AI agent does part of the sales work inside it. The agent is called Otto. It logs and summarizes your conversations, as Day AI does, and it also finds new people to sell to, writes to them and sorts their replies.
 
-A workflow then emails them from your own mailbox, follows up after a wait, and stops when they reply.
+You pay for the people who use Otto, and everyone else on the team can read and edit the CRM under the plan price.
+
+#### Finding companies without the $800 agent
+
+On Day AI, looking for new companies takes its $800 agent. Here, every plan has one list that follows your ideal customer: you describe who buys from you, and people who fit keep arriving with verified work emails.
+
+For more lists, add Otto at $20 a person. Type "Operations directors at food distributors in Georgia with 100 to 1,000 employees", mark 8 sample people as a good fit or not, and Otto [builds a list](/product/find-leads/) of up to 500 with verified work emails.
+
+Press "Keep finding 24/7" and the search becomes an agent that adds 10 to 100 people a day. Two of these come with the add-on. The team shares 1,000 new contacts a month on Growth, or 100 on Starter, so pick a pace that fits.
+
+[A workflow](/product/workflows/) then emails them from your own mailbox, follows up after a wait, and stops when they reply.
+
+#### A customer's history, with the words behind it
 
 What customers tell you is saved to their record. Each fact below comes with the customer's own words and how long ago they said them:
 
 ![The Lumen Health record in Omniscient with Otto's brief at the top and three facts ringed, each with the customer's own words and how long ago they said them](/assets/blog/product/company-record.webp "A customer record with the words behind each fact")
 
-For a quick overview, ask Otto which deals need attention this week. In this example, he lists three deals, what each one is waiting on, and an amount that's out of date, with an offer to correct it:
+Otto also suggests changes to a deal after a call. If a buyer says "We'd want all three warehouses live by September", you'll see a suggested close date or next step next to that field, with the sentence and a check mark to accept it. You can set each field to Off, Suggest, or Fill when empty.
+
+#### One question before the weekly meeting
+
+Ask Otto which deals need attention this week. In this example, it lists three deals, what each one is waiting on, and an amount that's out of date, with an offer to correct it:
 
 ![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000 with the Confirm button ringed](/assets/blog/product/otto-deals-this-week.webp "Three deals to look at first, and what each one is waiting on")
 
-You can also start from a company you're already looking at. The Chrome extension opens beside its website or LinkedIn page, shows what's in your CRM, and helps you find the people who work there:
+The two people on your team who only read can see the same pipeline, the same facts and the same call notes without an add-on. They'd need it only to ask Otto questions themselves.
+
+#### From a company's website to a saved contact
+
+The Chrome extension opens beside any company's site. It shows what's already in your CRM, such as an open deal or the person you spoke to, and lets you look for more people there by department.
 
 ![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "A company's page on the left, your CRM on the right")
 
-Here are Omniscient's main features:
+Here are Omniscient's main features for a team comparing it with Day AI:
 
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+- **One lead list (free):** filled from your plan's contacts, which are 25 in total, 100 a month on Starter or 1,000 on Growth
+- **More lists and 2 more lead agents (AI add-on):** searches across 808 million professionals, which don't use AI credits
+- **Call notes and meeting briefs (AI add-on):** [written from the transcript](/product/meetings/) that Zoom, Google Meet or Teams makes, and filed on the deal
+- **Ask Otto (AI add-on):** [answers from emails, calls and notes](/product/ask-ai/), each with its source
+- **Email outreach (Starter):** unlimited emails, and replies marked Interested, Not interested, Out of office or Other
+- **LinkedIn steps (Growth):** requests and messages from 1 account, next to your emails
+- **Email and calendar sync (Starter):** Google, Microsoft or another mailbox, with up to a year of history
+- **Pipeline (free):** several pipelines, win chances and custom fields
+- **Claude, ChatGPT and Cursor (Starter):** [read and update the CRM from the AI app you already use](/product/mcp/)
+- **Imports (free):** from HubSpot, Salesforce, Attio, Pipedrive or a CSV file
 
 **Pros**
 
-- **Lead finding on both plans:** [Lead lists with work emails](/product/find-leads/) and [automatic follow-ups](/product/workflows/) start at $19 a month.
+- **New leads for far less:** Starter is $19 a month with one ongoing list and 100 new contacts, and a seller who wants more lists from Otto brings it to $39.
 - **No charge for people who only read:** [Each plan has one price for the whole team](/pricing/), so you pay extra only for the people who use Otto.
-- **Proof behind the answers:** You get [notes and deal updates from your meetings](/product/meetings/) and [answers with the quote behind them](/product/ask-ai/).
-- **Shared ways of working:** [Skills](/product/skills/) let the whole team prepare for meetings and wrap up calls the same way.
-- **Works with other AI apps:** You can [use it from Claude or ChatGPT](/product/mcp/) on both plans.
+- **Changes you can check:** You see the buyer's sentence before you accept a new date or amount.
+- **Your own playbooks:** [Skills](/product/skills/) let you write the steps for a meeting brief or a deal review once, and the whole team runs them the same way.
 
 **Cons**
 
-- **The AI is charged per person:** It's $20 a month for each person who uses Otto, while a team can share one Day AI agent.
-- **Costs more than one shared agent:** With Otto for everyone on Growth, five people pay $169 a month, compared with $60 for one Day AI agent.
-- **AI credits have a monthly limit:** A quick question to Otto takes 1 credit and a deep answer takes 20, out of 1,000 a month for each person with the add-on.
+- **Costs more than one shared agent:** With Otto for everyone on Growth, five people pay $169 a month, compared with $60 for one Day AI agent they can all share.
+- **AI credits have a monthly limit:** A quick question to Otto takes 1 credit and a deep answer takes 20, out of 1,000 a month for each person with the add-on. Day AI's price is flat.
+- **Three inboxes at most:** The three sellers can each connect one on Growth, and the two readers can't.
 - **Shorter track record:** It's a newer product, so check it on a few real deals before you move.
 
 Choose Omniscient if finding customers is your main goal and most of your team sells. A team of five pays $129 a month on Growth if only the three sellers use the AI agent, or $169 if everyone does. If you only want meeting notes and an up-to-date pipeline for a few people, a shared Day AI agent does that for much less.
@@ -397,7 +409,7 @@ Here are Monaco's main features:
 - **Work continues after the credits end:** Agents keep running, and you're billed each month for what they use.
 - **Hard to forecast:** The cost depends on the size of your market and how much outreach you send.
 
-Monaco fits a startup that has raised money, sells to a large market and wants experienced help. With a smaller budget, Omniscient can find leads from $19 a month for the whole team, and Apollo from $49 a seat.
+Monaco fits a startup that has raised money, sells to a large market and wants experienced help. With a smaller budget, Omniscient fills one lead list from $19 a month for the whole team, and Apollo starts at $49 a seat.
 
 ### 8. Reevo
 
@@ -558,7 +570,7 @@ folk is a good fit for consultants, recruiters and small teams that sell through
 
 Each tool charges in its own way. This chart groups them by what you pay for:
 
-![Six ways these tools charge: Day AI, a price per agent, with the first at $60 a month, more from $24 and teammates free; HubSpot, Coffee, Apollo.io, Close and folk, a price per seat; Omniscient and Attio, a base price plus people, with Omniscient charging one price for the team and then for each person who uses the AI, and Attio a workspace fee with 1 seat, then each added seat; Lightfield and Reevo, plans through sales, with Lightfield adding $200 a month for each extra capture seat; Clarify, unlimited seats with a free plan, then Starter from $40 a month; Monaco, a $10,000 commit in credits, then pay as you go](how-they-charge.svg)
+![Six ways these tools charge: Day AI, a price per agent, with the first at $60 a month, more from $24 and teammates free; HubSpot, Coffee, Apollo.io, Close and folk, a price for each seat; Omniscient and Attio, a base price plus people, with Omniscient charging one price for the team and then for each person who uses the AI, and Attio a workspace fee with 1 seat, then each added seat; Lightfield and Reevo, plans through sales, with Lightfield adding $200 a month for each extra capture seat; Clarify, unlimited seats with a free plan, then Starter from $40 a month; Monaco, a $10,000 commit in credits, then pay as you go](how-they-charge.svg)
 
 For a team of five, the monthly cost looks like this. Omniscient's figure is Growth with the AI agent for everyone, billed monthly, and the others are on yearly billing:
 
@@ -603,7 +615,7 @@ Then run both tools side by side for about two weeks, which gives you time to co
 5. Rebuild your automations: Start with the ones you used most, and try them on a small list first.
 ```
 
-If you move to Omniscient, those instructions can become skills. Skills are saved playbooks that Otto follows, so everyone gets the same kind of meeting prep. Here's where each job would go:
+If you move to Omniscient, those instructions can become skills. A skill is a page of plain text that Otto follows, such as "Before each call, list the open items, who signs, and one question about budget". You save it for yourself or the whole workspace, so everyone gets the same kind of meeting prep. Here's where each job would go:
 
 ```graphic
 kind: table
@@ -624,7 +636,7 @@ Several skills are ready to use. You type / and pick one:
 
 List what your agents did last month, then match the main job to a tool:
 
-- **Finding new customers:** Compare [Omniscient](/) and Apollo. Omniscient builds the list for you, and Apollo gives you a large database to search.
+- **Finding new customers:** Compare [Omniscient](/) and Apollo. Omniscient builds the list from a sentence after you check 8 people, and Apollo gives you a large database to filter yourself.
 - **Giving everyone access:** Start with Clarify, which has unlimited seats on every plan.
 - **Running marketing too:** HubSpot keeps both teams on one database.
 - **Keeping Salesforce or HubSpot:** Coffee adds agents to the CRM you already use.
@@ -632,7 +644,7 @@ List what your agents did last month, then match the main job to a tool:
 
 To compare your last two choices, ask both the same question, such as "which deals have had no reply for two weeks?" The answers will show whether each tool reads your emails or only the fields you've filled in.
 
-You can [try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=day-ai-alternatives&start=crm), then connect your inbox and ask it that question about your own deals.
+You can [try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=day-ai-alternatives&start=crm), then connect your inbox with a card to start the 14-day trial. With the AI add-on, you can ask Otto that question about your own deals.
 
 These guides go further on the same topic:
 
@@ -650,9 +662,9 @@ A: It can be if you're mostly hiring sellers, because each one may want their ow
 Q: What features should you look for in a Day AI alternative?
 A: Look for a pipeline, email and calendar sync, meeting notes, a way to find leads and an assistant you can ask questions. It should also ask before it changes a deal.
 Q: Which Day AI alternative is best if you need more than a customer memory?
-A: Omniscient is a strong option, since it finds new leads and follows up with them as well as keeping the history. If you sell mostly by phone, choose Close, because calling and texting come with every plan.
+A: Omniscient is a strong option, since it builds lists of new people with work emails and sends the follow-ups, as well as keeping the history. If you sell mostly by phone, choose Close, because calling and texting come with every plan.
 ```
 
 ```cta
-Describe your ideal customer and get a list of people to contact. Start free in Omniscient, no credit card needed.
+Set up your pipeline and save your first 25 contacts with work emails. Start free in Omniscient, no credit card needed.
 ```

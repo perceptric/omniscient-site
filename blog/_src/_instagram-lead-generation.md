@@ -140,9 +140,16 @@ It asks one question, and the answer is a single number. Save your brochure for 
 
 If you work alone and get about five leads a week, your phone and a daily routine are enough. With 20 a week, or several people answering, it's safer to automate the first steps.
 
-[Omniscient](/) is an agentic CRM for B2B teams. Leads from Instagram lead ads [come in as new records](/integrations/), and a [workflow](/product/workflows/) can give each one an owner, send a Slack alert and send the first email from the owner's mailbox. It doesn't manage Instagram messages or comments. If most of your sales happen in chat, [Kommo](https://www.kommo.com/unified-inbox/) is a better fit, because its shared inbox includes Instagram chats.
+[Omniscient](/) is an agentic CRM for B2B teams, and it suits a maker like Inês who sells to restaurants. Two ways in are useful for Instagram:
 
-![An email draft in Omniscient](/assets/blog/product/otto-email-draft.webp "An email draft that picks up what the customer asked for")
+- **A link in your profile:** Build a form in Omniscient with Name, Work email, Company and one question, such as "How many plates do you need?" It has its own page, so you can use that address as the link in your bio. Set the source to "Instagram", and you can count those leads separately later.
+- **Lead ads:** Omniscient gives you a [webhook address](/integrations/), which is a link that other software sends data to. A connector tool that can pass on your lead ad forms posts each one there, and the restaurant is created as a new record.
+
+![The form builder in Omniscient with a title, a source, fields for work email, name, company and How can we help, a button label and a thank-you message](/assets/blog/product/new-form.webp "The source field is where you would type Instagram")
+
+Each new lead gets an owner, who receives an email with the person's name and the form. A [workflow](/product/workflows/) can then send the "Which size do you use more, 24 cm or 28 cm?" email from your own mailbox, wait three days and write once more if Duarte hasn't answered. This needs the Starter plan, at $19 a month for the whole team.
+
+Omniscient doesn't manage Instagram messages or comments, so you'd add what someone asked for in a chat as a note on their record. If most of your sales happen in chat, [Kommo](https://www.kommo.com/unified-inbox/) is a better fit, because its shared inbox includes Instagram chats.
 
 ## A weekly routine that takes two hours
 

@@ -197,9 +197,22 @@ The choice depends on whether you expect people to answer.
 
 For newsletters and large marketing campaigns, use a marketing email tool. HubSpot is one option, and it handles bulk marketing email well.
 
-For sales sequences, where you want a reply and someone on your team has to answer it, a CRM is easier because the conversation stays with the customer's record. In [Omniscient](/product/workflows/), an agentic CRM, a workflow starts when something happens to a record: a form comes in, a deal changes stage or a meeting gets booked. You add your own emails and the waits between them, and it [ends when the person replies](/product/outreach/). The reply is saved on their record with the rest of the history. Omniscient doesn't send bulk marketing email, so you'd still need another tool for a newsletter.
+For sales sequences, where you want a reply and someone on your team has to answer it, a CRM is easier because the conversation stays with the customer's record. [Omniscient](/product/workflows/) is an agentic CRM whose workflows start when something happens to a record: a person is added, a deal changes stage, or a meeting is booked, held or missed.
 
-![A workflow in Omniscient that starts when a deal reaches the Proposal stage, waits three days and then branches on whether the buyer replied](/assets/blog/product/workflow.webp "A workflow with a trigger, a wait and a check for a reply")
+The Spanish lessons sequence would be two workflows, which matches the split in step 3:
+
+1. **Before the lesson.** It starts when the meeting is booked and sends email 1, "Tuesday's lesson: what to expect".
+2. **After the lesson.** It starts when the meeting has been held, sends "How did it go", then waits 2, 4 and 4 days between the other emails.
+
+Because they're separate, Bea can reply to the first email and still get the ones after her lesson. In the second workflow, a reply is your exit: it [ends when the person replies](/product/outreach/), books a meeting or unsubscribes. You write each email yourself and insert fields such as {{first_name}}.
+
+![A workflow in Omniscient that starts when a deal reaches the Proposal stage, waits three days and then branches on whether the buyer replied](/assets/blog/product/workflow.webp "A trigger, a wait and a check for a reply, which are the same parts you planned in steps 1 and 3")
+
+If a hotel misses its lesson, a third workflow can start from the missed meeting and offer two new times. To find the weak email in step 7, open the Runs page, which shows how many times each email was sent and how many replies it got.
+
+![The Workflows page in Omniscient with folders for Sales follow-ups and Customers, and workflows marked Live, Draft or Paused](/assets/blog/product/workflows-list.webp "Each sequence is its own workflow, and you can pause one without touching the others")
+
+Workflows are part of the Starter plan, at $19 a month for the whole team, with one connected inbox. Omniscient doesn't send bulk marketing email, so you'd still need another tool for a newsletter.
 
 If you only get about six inquiries a month, you may not need a tool yet. Write each email by hand and save the paragraphs that work. They'll give you a strong first draft when you're ready to automate.
 

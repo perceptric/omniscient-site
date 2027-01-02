@@ -68,58 +68,76 @@ Streak | streak.com | Add an entry, by Zapier | [$138](https://www.streak.com/pr
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams that send to smaller, carefully chosen lists
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Teams of one to three who email a few hundred well-chosen people a month and work the replies themselves
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, sending from 1 inbox. Growth is $69 with 3 inboxes, LinkedIn and 1,000 new contacts a month, and the AI agent costs $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM with outreach built in. The person who writes the emails and the person who calls work from the same record, so there are no labels to match and no sync to wait for.
+[Omniscient](/) is an agentic CRM for B2B sales teams, with a lead database and email sending built in. It can replace Salesforge and the CRM beside it for teams that send in small volumes, and its AI agent, Otto, builds the lists, writes the emails and sorts the answers.
 
-You describe who you want to reach, and Otto, its AI agent, [finds the people](/product/find-leads/) and drafts the first emails. They go out from [your own mailboxes](/product/outreach/), and replies are sorted into interested, not interested and out of office.
+There's no direct Salesforge connection, so you'd normally choose one or the other. The examples here follow the team of two from this guide, where one person runs the campaigns and the other calls the people who answer.
 
-Follow-ups can be built as a workflow. In this example, a deal moves to the proposal stage and Omniscient waits three days. If the customer has replied, it tells the deal's owner. If they haven't, it writes again in the same thread:
+#### Build the list from one sentence
 
-![A follow-up workflow in Omniscient: wait three days, check for a reply, then write again or tell the owner](/assets/blog/product/workflow.webp "A follow-up that only goes out if the customer hasn't replied")
+In Ask Otto, type who you want to reach, such as "Heads of operations at logistics companies in the Midwest with 200 to 2,000 employees". Otto shows its plan as a sentence, you pick 25, 50, 100, 250 or 500 people, and it finds 8 to check first. Mark each one **Good fit** or **Not a fit** and press **Looks right** to get the rest.
 
-LinkedIn can be one of the steps. Connection requests and messages go out from your own account. Growth comes with one LinkedIn sender, and extra ones are $50 a month each.
+Current customers, companies with an open deal and anyone on your Do not contact list are left out on their own. Those are the same people this guide suggests removing by hand before a first send.
 
-If you prefer to choose people yourself, the Chrome extension saves up to 10 at a time from a LinkedIn or Sales Navigator search and looks up their work emails:
+![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, and a button to save them](/assets/blog/product/otto-find-leads.webp "One sentence in, and a list of 48 matching people back")
 
-![Ten people from a LinkedIn search in the Omniscient side panel, with nine picked to save](/assets/blog/product/extension-search-list.webp "Search results, ready to save")
+#### Send a sequence from your own address
 
-Here are Omniscient's main features:
+A campaign in Omniscient is a workflow. For a first campaign, you could set it up like this:
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+1. **Start when:** a person is added from your list, up to 2,000 at once.
+2. **Send email:** version A asks about delivery delays, and version B asks about driver shortages. Reply rates are compared after 50 sends of each.
+3. **Wait 3 days**, then send a short follow-up in the same thread.
+4. **Wait 4 days**, then send a LinkedIn connection request with a note of up to 200 characters.
+
+The workflow ends for a person as soon as they reply, unsubscribe or book a meeting. An out-of-office reply pauses it until the day after they're back.
+
+![The Runs tab of a follow-up workflow in Omniscient, with 9 emails sent, 3 replies and the next step for each person](/assets/blog/product/workflow-runs.webp "Sent and replied counts at the top, and where each person is in the sequence below")
+
+Sending is held to safe limits. A work mailbox sends 100 emails a day by default, and a new one starts at 20 a day and adds 10 each day. Emails go out Monday to Friday, 9 to 5 in each person's time zone, and a mailbox pauses if 3% of its emails bounce. Three mailboxes on Growth come to about 300 emails a day, which is far below what Salesforge is designed for.
+
+#### From a reply to a deal
+
+Each reply lands in the **Inbox** and is sorted as Interested, Not interested, Out of office or Other, so there are no labels to match between two systems. An interested person can also get your booking link about 3 minutes later, from Calendly, Cal.com or Google Calendar.
+
+The second person opens that reply, sees every earlier email, and creates the deal on the same record. Say the buyer writes, "We have 40 trucks and our contract ends in April." Otto can suggest that date for the deal and show the sentence beside it. The person making the call then starts with the truck count, the date and the emails that led to the reply.
+
+#### Add people you find yourself
+
+The Chrome extension saves up to 10 people per click from a LinkedIn or Sales Navigator search. It marks anyone you already have and looks up work emails for the others. You can then add the whole group to the same workflow.
+
+![Ten sales leaders from a LinkedIn search in the Omniscient side panel, nine of them ticked and one already saved](/assets/blog/product/extension-search-list.webp "Nine people ready to save, and one who's already in the CRM")
+
+Here are Omniscient's main features for cold email and the calls that follow:
+
+- **Email workflows (Starter):** unlimited emails within the daily limits, with up to 3 versions of each one
+- **Opens, clicks and replies (Starter):** results for each step, so you can see which email gets answers
+- **Deliverability checks (Starter):** SPF, DKIM, DMARC and MX records, which tell other mail servers your email is genuine
+- **New contacts:** 100 a month on Starter and 1,000 on Growth, and another 1,000 is $30
+- **One standing lead list (free):** people who fit your ideal customer keep arriving until the month's contacts are used
+- **More searches and lead agents (AI add-on):** any search you type to Otto, and 2 agents that find 10 to 100 new people a day and can add them to a workflow
+- **LinkedIn steps (Growth):** 15 requests and 40 messages a day by default, from 1 account. Each extra account is $50 a month
+- **Hiring searches (Growth):** companies with open jobs for a role you name, with a link to each job post
+- **Email drafts and reply sorting (AI add-on):** Otto writes the outreach emails and sorts what comes back
+- **Pipeline (free):** stages with a win chance, and a weighted total for what's likely to close
 
 **Pros**
 
-- **No handoff between tools:** An interested reply is already in the CRM when it arrives.
-- **Leads, outreach and deals in one plan:** You don't need a separate data provider or sending tool to get started.
-- **Notes from the first call:** Otto also writes up meetings and suggests changes to the deal.
-- **Easy to choose your own list:** The extension adds people directly from a LinkedIn search.
+- **No sync between sending and selling:** The reply, the person and the deal are in one system from the first email.
+- **Customers are kept out of campaigns:** Lead searches skip current customers and open deals, which matters when two people share a market.
+- **Data and sending on one bill:** Two people pay $109 a month on Growth with Otto for both, including 1,000 contacts.
+- **LinkedIn in the same sequence:** A connection request can follow an unanswered email without a second tool.
 
 **Cons**
 
-- **Not built for very high volume:** Salesforge is the better tool for tens of thousands of emails a month from many mailboxes.
-- **No Salesforge connection:** You'd be choosing one or the other.
-- **No phone dialer:** The person who calls the replies will need a separate phone tool.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **A low sending limit:** Growth connects 3 mailboxes. Salesforge is the better tool for tens of thousands of emails a month from many addresses.
+- **No Salesforge connection:** Campaign history from Salesforge won't come across, though you can import the people as a CSV file.
+- **No phone dialer:** The person who calls the replies needs a separate phone tool.
+- **One list without the add-on:** Testing several markets at once, drafted emails and reply sorting all need Otto, at $20 a person.
 
-Omniscient is worth considering if you plan to send fewer emails to better-matched people. Two people pay $109 a month on Growth with the AI agent for both, and the sending is part of that. If Salesforge already brings you regular meetings, keep it and connect HubSpot.
+Omniscient suits a small team that would like to send fewer emails to better-matched people. Two people pay $109 a month on Growth with the AI agent for both, or $59 on Starter with one sending inbox. If Salesforge already brings you regular meetings, keep it and connect HubSpot, where a reply label can open a deal by itself.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-salesforge&start=crm
@@ -494,7 +512,7 @@ Salesforce is shown on Pro Suite, because Starter Suite doesn't include API acce
 
 Salesforge is a separate cost. It starts at $48 a month, and the Growth plan with 50,000 emails is $96. Growth with HubSpot comes to $96 in total, and Growth with folk is $192.
 
-With Omniscient, the $109 is for Growth with the AI agent for both people. It covers the sending, along with 1,000 new contacts a month to share. That's $13 more than Salesforge Growth with HubSpot, and $83 less than Growth with folk.
+With Omniscient, the $109 is for Growth with the AI agent for both people. It covers sending from 3 inboxes, along with 1,000 new contacts a month to share. That's $13 more than Salesforge Growth with HubSpot, and $83 less than Growth with folk.
 
 ## What to do before your first big send
 
@@ -515,7 +533,7 @@ HubSpot is the best CRM for most Salesforge users. Reply labels can open deals, 
 
 Choose Attio if your lists change often, and folk if you mostly write to people you've met. If your company already runs on Salesforce, stay there and match your labels to lead statuses. HighLevel is the one to look at if you run campaigns for clients.
 
-If you'd like to try a smaller, more targeted approach, [Omniscient](/) is free to start with 25 contacts. You can check how well they fit, then connect your inbox on the 14-day trial and compare the replies with your last campaign.
+If you'd like to try a smaller, more targeted approach, [Omniscient](/) is free to start with 25 contacts. You can check how well they fit, then connect one inbox on the 14-day trial, write to those 25 people and compare the reply rate with your last campaign.
 
 Whichever you choose, agree on your labels first and test the connection with a single reply. Once you've seen one good reply turn into a deal, you can send your next campaign with confidence.
 

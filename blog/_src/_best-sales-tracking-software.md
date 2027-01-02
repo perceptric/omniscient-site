@@ -38,67 +38,80 @@ Deals with no next step | Who needs help | [+ Every Monday]
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams that want forecasts based on what customers say
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that want each number checked against what the customer said
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, including the forecast and targets. Growth is $69 and connects 3 inboxes. The AI agent costs $20 a month for each person who needs it, such as the manager
 
-[Omniscient](/) is an agentic CRM that covers a B2B sale from finding leads to closing the deal. For tracking, its main difference is where the numbers come from. Most tools here add up what people enter. Omniscient also reads your team's emails and calls.
+[Omniscient](/) is an agentic CRM for B2B sales. It tracks every deal from the first contact to the signature, and its AI agent, Otto, reads your team's emails and call notes alongside the numbers.
 
-Suppose a rep has marked a deal as 90 percent likely, but the customer's last email says they're still waiting for the owner's approval. A deal review points that out and shows the sentence. It can also show you a deal that's further along than the board suggests, for example because the buyer has asked for payment details.
+That second part matters for tracking. A deal's amount and close date usually come from a rep's memory. Here, each one can be compared with the customer's latest message before you put it in a forecast.
 
-You can ask questions in plain words too, such as how the week is going. Otto, the built-in AI agent, answers with the reasons behind each deal:
+#### See every open deal in one table
 
-![Otto answers a question about this week's deals](/assets/blog/product/otto-deals-this-week.webp "An answer about this week's deals, with the reasons")
+The Opportunities page lists your deals with company, stage, amount, close date, owner and next meeting. You can also show the same deals as a board, a calendar or a list. For a Monday check, filter for deals with an empty Next step, sort by close date, and save that as a view the whole team can open.
 
-If a number is wrong, you can correct it from your browser. The Chrome extension shows a person's deals next to LinkedIn or Gmail, and you can change the amount there:
+![The Opportunities table in Omniscient with 13 deals and columns for company, stage, amount, close date, owner and next meeting](/assets/blog/product/deals-table.webp "A dash under Next meeting shows a deal with nothing booked")
 
-![A deal being edited in the Omniscient side panel, next to a LinkedIn profile](/assets/blog/product/extension-edit-deal.webp "Editing a deal in the side panel")
+#### Forecast with your own closing rates
 
-Here are Omniscient's main features:
+Every stage has a win chance that you set. If 3 in 10 of your quotes get a yes, type 30 next to that stage. A $60,000 group of quotes then counts as $18,000 in the weighted total, which is the same math as the forecast table further down this page.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+![The Stages panel in Omniscient with a win chance beside each stage, from 10 percent for Lead to 80 percent for Negotiation](/assets/blog/product/edit-stages.webp "Replace these win chances with your own closing rates")
 
-```try
-Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-tracking-software&start=crm
-```
+You can set a target for each rep or for the team, by month or by quarter, and see how the forecast compares. A stage can require a field too. If Amount is required for Proposal, no quote reaches the forecast without a number.
+
+#### Ask which deals need help
+
+With the AI add-on, you can type "Which deals need my attention this week?". Otto answers with each deal's amount, stage and close date, and what it's waiting on. In the answer below, a $96,000 deal depends on a security questionnaire, and a customer's last email points to a larger order than the CRM shows. Press Confirm and that amount changes to $48,000.
+
+![Otto naming three deals that close in two weeks and what each is waiting for, with an offer to set an amount to 48,000](/assets/blog/product/otto-deals-this-week.webp "The manager's Monday question, answered from the latest emails")
+
+Say a rep has marked a deal as closing on Friday, but the buyer wrote "we still need the owner's approval". Ask "What could stop this deal from closing on Friday?" and you'll see that sentence, so you can move the date before the forecast goes out.
+
+#### Keep the numbers current after each call
+
+After a call in Google Meet, Zoom or Teams, Otto suggests changes to the deal: a new stage, amount, close date or next step. Each suggestion has a check mark and an X, so updating a deal takes a few seconds. Field history then shows who changed the close date and when.
+
+![A Brightline Freight deal in Omniscient with a suggested close date of December 18 and a suggested next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A new close date taken from the conversation, ready to accept")
+
+Here are Omniscient's main features for tracking sales, with the plan each one needs:
+
+- **Deals and stages (free):** several pipelines, days in stage and the total value of each column
+- **Saved views (free):** up to 30 filters, with a CSV, Excel or JSON export
+- **Forecast and targets (Starter):** by person or team, for a month or a quarter
+- **Email and calendar sync (Starter):** 1 inbox, or 3 on Growth, filed under the right deal
+- **Products on a deal (free):** price, quantity and discount add up to the amount
+- **Morning digest (Starter):** today's meetings and the deals that need attention, by email or in Slack
+- **Reports from a question (AI add-on):** for example, "Won deals by rep this quarter"
+- **Closed deal review (AI add-on):** a ready skill that looks for patterns in deals you won and lost
 
 **Pros**
 
-- **Answers with reasons:** You can [ask about your sales](/product/ask-ai/) and see the email or call behind the reply.
-- **Deals judged on evidence:** It [compares each deal with what the customer said](/product/calls-email-intelligence/), so overly hopeful estimates are easier to spot.
-- **Less typing:** Emails and meetings are added to the right record by themselves.
+- **Answers show their source:** You can [ask about your sales](/product/ask-ai/) and open the email or call behind the reply.
+- **Hopeful dates are easier to spot:** It [compares a deal with what the customer said](/product/calls-email-intelligence/), including approvals that are still missing.
+- **Forecast on the lowest paid plan:** Win chances, targets and the weighted total are part of Starter at $19 a month.
+- **Updates take one click:** Reps accept a suggestion after a call, which helps the numbers stay fresh.
 
 **Cons**
 
 - **A higher price than simple trackers:** Six people pay $189 a month with the AI agent, compared with $150 on Nutshell Growth and $90 on Less Annoying CRM.
+- **Three inboxes for five sellers:** Growth connects 3, so two people's emails would have to be noted by hand.
 - **Not made for retail:** It doesn't track till sales or web shop orders.
-- **No phone dialer:** Teams that sell by phone all day should look at a CRM with calling built in.
+- **No phone dialer:** Calls made on a phone aren't counted, so phone teams should look at Close.
 
 **Pricing (billed monthly, for the whole team):**
 
-- Starter: $19/month, with 100 new contacts a month
+- Starter: $19/month, with the forecast, targets and 100 new contacts a month
 - Growth: $69/month, with LinkedIn steps and 1,000 new contacts a month
 - AI agent: $20/month for each person who uses it, for deal reviews, call notes and questions
 - Free to start with 25 contacts and no card. Connecting an inbox needs a card and starts a 14-day trial
 
-Omniscient is worth the higher price if you sell larger deals to businesses and your forecast is often wrong. It also costs far less than HubSpot Professional, where HubSpot's forecast starts. For simple totals and targets, Nutshell or Less Annoying CRM will do the job for less.
+Omniscient is worth the higher price if you sell larger deals to businesses and your forecast is often wrong. If only the manager needs to ask questions, six people can share Growth with one AI add-on for $89 a month. For simple totals and targets, Nutshell or Less Annoying CRM will do the job with less to learn.
 
 **Six people pay:** $189 a month on Growth with the AI agent for everyone
+
+```try
+Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-sales-tracking-software&start=crm
+```
 
 ### 2. Google Sheets
 
@@ -478,7 +491,7 @@ Ask SPOTIO for a quote if most of your sales happen at the customer's door or of
 
 ```tools
 Tool | Domain | Where numbers come from | Six people a month | Best for
-Omniscient | tryomniscient.com | Emails, calls and typing | $189 | Forecasts with evidence
+Omniscient | tryomniscient.com | Emails, call notes and typing | $189 | Forecasts checked against what buyers said
 Google Sheets | workspace.google.com | Typing | $0 | Your first year
 Zoho CRM | zoho.com | Typing | $84 | Detailed reports
 Less Annoying CRM | lessannoyingcrm.com | Typing | $90 | Small, simple teams
@@ -529,7 +542,7 @@ People stop reporting honestly when numbers are used to criticize them. These ha
 
 Start with Google Sheets if you're in your first year. For a small team that wants something simple, choose Less Annoying CRM. Pipedrive suits teams that like visual dashboards, and Nutshell is a good match when each person has a target. Close is the better choice if your team sells by phone, Salesflare helps when updates get forgotten, and SPOTIO is for reps who visit customers. HubSpot is the one to try if you need to know which marketing brings in customers.
 
-If your forecast often turns out to be too hopeful, try [asking Otto](/product/ask-ai/) about a few real deals during Omniscient's trial and compare its answer with your own.
+If your forecast often turns out to be too hopeful, try [asking Otto](/product/ask-ai/) "What could stop this deal from closing this month?" for three real deals during Omniscient's trial. Compare the quotes it shows with the win chance you had in mind.
 
 Before you commit, enter ten open deals in your top choice and check whether it can answer the three questions from the start of this guide. Once your team trusts the numbers, planning next month gets a lot easier.
 

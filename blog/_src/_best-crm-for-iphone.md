@@ -148,54 +148,70 @@ HubSpot is a safe choice for a team that wants a proven app and may use its mark
 
 ### 3. Omniscient
 
-- **Best for:** Finding new customers to visit
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Teams that need more customers to visit and do their planning at a computer
+- **Pricing:** [From $19 a month](/pricing/) for the whole team, whether that's four people or ten. Growth is $69. Typed searches, meeting briefs and call notes need the AI add-on, at $20 a month a person
 
-[Omniscient](/) is an agentic CRM for B2B sales, and it has no iPhone or iPad app. You can open it in Safari, but you can't scan a card or work offline. If a mobile app is your priority, one of the other ten will suit you better.
+[Omniscient](/) is an agentic CRM for B2B sales that runs in the browser, with no iPhone or iPad app. "Agentic" means an AI agent, called Otto, does part of the work, such as finding new customers and writing up calls. You can open it in Safari, but you can't scan a card, record a voice note or work offline.
 
-It helps earlier in the process, when you need more meetings. You tell Otto, its AI agent, that you're looking for "interior design studios in Chicago that work on hotels". It returns a list of people with their work emails, writes to them and follows up if they don't answer.
+It's here for the work around the visits: finding people to see, getting the meeting, and having the details ready on your phone that morning. The examples below use the tile company from the introduction.
 
-You also get a one-page brief before each meeting, which you can read on your phone:
+#### Building a list of studios to visit
 
-![A meeting brief in Omniscient with who you're meeting and what was said](/assets/blog/product/meeting-prep.webp "Who's coming, where things stand, and what to ask")
+All three plans include a lead list built around your ideal customer. You describe who buys from you, and people who fit keep arriving with work emails until the plan's contacts are used. For a tile company that only works in Chicago, that one list may be enough.
 
-At your computer, the Chrome extension shows what you already know about a studio while you're on its website:
+The AI add-on lets you ask for as many lists as you like. You'd type a request to Otto, such as "owners of interior design studios in Chicago with 2 to 50 employees". It searches 808 million professionals by job title, industry, company size and place, and shows 8 people to check first. You mark each one Good fit or Not a fit. Then you save the full list, with a name such as "Chicago studios, spring".
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "The people and deals at a company, next to its website")
+Searching by place is useful for planning a day of visits, because you can run the same search for one city at a time. Studios you already sell to, and those with an open deal, are left out.
 
-Here are Omniscient's main features:
+![A lead search answered by Otto with 48 heads of operations, listed by name, title and company](/assets/blog/product/otto-find-leads.webp "A search uses a role, an industry, a place and a company size")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+Add the list to a workflow, and your first email goes out from your own address, with follow-ups for people who don't answer. They stop when someone replies or books a visit. Say you write to 50 studios and six agree to see samples. Each reply is on that studio's record before you get in the car.
+
+#### Reading up on your phone before a visit
+
+The morning digest is an email, so you can read it in Apple Mail with no CRM app. It arrives each weekday with today's meetings, the emails waiting for an answer and the deals that need attention.
+
+![The morning digest email from Omniscient, with 2 meetings, 3 emails to answer and 2 deals that need attention](/assets/blog/product/morning-digest.webp "The day's meetings and the emails to answer, in one message")
+
+For more detail, open the meeting in Safari. Otto prepares a one-page brief up to a day ahead, with why you're meeting, who's coming, where the deal stands, and questions to ask.
+
+![A prep brief in Omniscient with the reason for the meeting, who's coming, where things stand and questions to ask](/assets/blog/product/meeting-prep.webp "One page to read before you go in")
+
+For the tile company, a useful brief would say that the designer asked about slip ratings in her last email and that the hotel lobby needs 140 square meters by May.
+
+#### Saving what was said afterwards
+
+There's no voice note button, so this part takes more effort than it does in Pipedrive or folk. You have two options. You can type a note on the studio's record in Safari. You can also record the conversation with your phone's own recorder, if the customer agrees, and upload the file later. Omniscient accepts recordings up to 500 MB.
+
+From a recording, Otto writes a summary, what was learned and the next steps for each side. It then suggests changes to the deal. If the designer said "we'll decide after the client sees the samples on May 4", you'd see a new next step with that sentence next to it, and a check mark to save it.
+
+Here are Omniscient's main features for a team that visits customers, with the plan each one needs:
+
+- **One ongoing lead list (free):** studios that fit your ideal customer, with verified work emails
+- **A separate list for each city (AI add-on):** typed to Otto, with up to 500 people in a first list
+- **New contacts (Starter):** 100 a month for the team, or 1,000 on Growth
+- **Email follow-ups (Starter):** sent Monday to Friday, 9 to 5 in the customer's time zone
+- **Morning digest (Starter):** one email each weekday with meetings and replies to send
+- **Meeting briefs (AI add-on):** one page, ready up to a day before
+- **Notes from a recording (AI add-on):** upload a file up to 500 MB or a transcript
+- **Calendar sync (Starter):** each visit lands on the person, the company and the open deal
+- **Chrome extension (free):** finds people at a company while you're on its website, on a computer
+- **Pipeline (free):** stages such as Samples sent and Order placed, which you add by hand
 
 **Pros**
 
-- **Finds people to meet:** You can build [a list of suitable customers](/product/find-leads/) from one sentence.
-- **Answers about any customer:** You can [ask in plain words](/product/ask-ai/) and see the source.
-- **Automatic history:** Emails and meetings are saved to the right person without typing.
+- **It fills the calendar:** You can search one city at a time and email everyone on the list the same day.
+- **The daily summary needs no app:** It's an email, so it works on the oldest iPhone in the team.
+- **Low cost to start:** Starter is $19 a month for all four people, compared with $52 on Nutshell.
 
 **Cons**
 
-- **No mobile app:** There's no version for iPhone or iPad.
-- **No field tools:** It lacks offline use, a card scanner and a map.
-- **Briefs and Otto cost extra:** They're part of the AI add-on, at $20 a month for each person who uses it. Four people on Growth with the add-on pay $149.
+- **No iPhone or iPad app:** Everything on the phone happens in Safari, and it needs a signal.
+- **No field tools:** You won't find a card scanner, offline mode, voice notes or a route map.
+- **City-by-city searches, briefs and call notes cost extra:** They're in the AI add-on, and one lead list is included without it. Four people on Growth who all use it pay $149 a month.
+- **The extension needs a computer:** It works in Chrome, Edge, Arc and Brave on a desktop, and isn't in the Chrome Web Store yet.
 
-Omniscient is worth trying if your calendar has room for more meetings. You can begin on Starter at $19 a month for the whole team, then add Otto for the people who'd use it. If you already have plenty of visits and need to remember what was said, Pipedrive or folk is the better buy.
+Omniscient is worth trying if your team has free afternoons and needs more people to see. Start with one person using Otto on Starter, which comes to $39 a month for the whole team. If your days are already full of visits and you need to record them, Pipedrive or folk will help you more, and both have an app for it.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-iphone&start=crm
@@ -516,7 +532,7 @@ The last point is a good rule for any CRM, since everyone on your team can read 
 
 Pipedrive is the best choice if you visit customers all day. HubSpot suits teams that want a popular app and a free start for two. For selling with an iPad on the table, Nutshell is good value at $52 a month for four people. Bigin costs even less, at $28, if everyone has iOS 26.
 
-If you meet many people at events, go for folk. Copper is a natural fit for Gmail teams with a few older iPhones, and Capsule is worth a look if you often need to add notes without a signal. Salesforce suits a company that plans to grow a lot. And if you need more customers to visit, [try Omniscient](/) in your browser.
+If you meet many people at events, go for folk. Copper is a natural fit for Gmail teams with a few older iPhones, and Capsule is worth a look if you often need to add notes without a signal. Salesforce suits a company that plans to grow a lot. And if you need more customers to visit, [try Omniscient](/) in your browser. You ask for a type of company in one city, and it builds the list and sends the first emails.
 
 Before you decide, install your top two on the oldest phone in the team and log one real visit in each. You'll know quickly which one people will enjoy using.
 

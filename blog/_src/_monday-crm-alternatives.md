@@ -42,7 +42,7 @@ If messy boards are the only problem, try cleaning them up first. Remove the col
 
 ```tools
 Tool | Domain | What it is | Price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that want one CRM for the whole sales motion
+Omniscient | tryomniscient.com | An agentic CRM that suggests deal changes from emails and calls | [From $19 a month for the whole team](/pricing/) | B2B teams tired of updating rows by hand
 Pipedrive | pipedrive.com | A pipeline board made for salespeople | [See pricing](https://www.pipedrive.com/en/pricing) | Teams that like boards and want more sales tools
 Attio | attio.com | A CRM you shape yourself, with email built into every record | [Free for 3, then from $40 a month with 1 seat, billed yearly](https://attio.com/pricing) | Teams that enjoy building their own setup
 Capsule | capsulecrm.com | A CRM with project boards | [Free for 2, then from $18 a user a month, billed yearly](https://capsulecrm.com/pricing/) | Replacing monday for sales and projects
@@ -67,54 +67,72 @@ monday is the least expensive option in the chart. So price alone isn't a strong
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams that want records to stay current and need new customers too
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams whose monday board falls behind because reps have to update every row by hand
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, including follow-up emails from 1 connected inbox. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 a month for each rep who uses it
 
-[Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. On a monday board, a deal is only as current as the last person who edited its row. Omniscient works from the conversations instead. Emails, meetings and notes are matched to the right company, and its AI agent, Otto, suggests updates to the deal.
+[Omniscient](/) is an agentic CRM for B2B sales. It has companies, people and deals as linked records, an email and calendar sync that fills in their history, and an AI agent called Otto that suggests updates and finds new leads.
 
-You can also ask questions in plain words. If a rep needs to know what a client said about turnaround times in March, Otto answers with the quote and the date.
+On a monday board, a deal is as current as the last person who edited its row. Omniscient starts from the conversation: an email or a call comes in, it's matched to the right deal, and you're shown what should change.
+
+#### A table that looks like your board
+
+You can keep working in rows. The Opportunities screen shows each deal with its company, stage, amount, close date, owner and next meeting, and you can switch the same deals to a kanban board, a calendar or a list. Filter it to one rep or one month, then save that view for the team.
+
+![The Opportunities table in Omniscient with 13 deals, showing company, stage, amount, close date, owner and next meeting](/assets/blog/product/deals-table.webp "Rows like a board, with each deal linked to a company and its people")
+
+The difference from a board is what's behind each row. Open a deal, and you see the people involved and their roles, the emails, the meetings and the files. Contacts and deals aren't counted against a shared limit of 10,000 either: both paid plans hold 500,000 records.
+
+For the translation agency in this article, choose the Agency and consulting setup. It adds stages from Inquiry to Signed, a Monthly retainer field on clients and a Projects object. You'd add your own fields by hand, such as Languages as a multi-select and Word count as a number. Deal stages can ask for a field too, for example Word count before Proposal sent.
+
+#### Rows that don't wait for Friday
+
+With the AI add-on, Otto reads the emails and call transcripts and suggests changes. Say a client writes, "We can sign on the 18th if Tom gets the security answers first." The deal then shows a suggested close date and a clearer next step. Press the check mark to save each one.
+
+![A Brightline Freight deal in Omniscient with a suggested close date of Dec 18 and a suggested next step, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "What the client said, turned into two changes to approve")
+
+You can choose how this works for each field. An amount might be on Suggest, while an industry or a company's size could be on Fill when empty.
+
+#### Answers from old conversations
+
+Board updates and email threads are hard to search for a promise made months ago. Ask Otto, "What did this client say about turnaround times in March?" and he answers from your emails, notes and calls, with the source. The example below is from a rollout call. It lists what the customer agreed to and offers to save the next step.
 
 ![An answer in Omniscient listing what a customer agreed to on the last call, with a suggested next step to confirm](/assets/blog/product/otto-what-they-agreed.webp "An answer based on the customer's last call")
 
-It covers the start of the sale as well. You describe a buyer in a sentence, get a list of people with work emails, and send follow-ups from your own mailbox. The Chrome extension shows your history with a company while you're on its website.
+#### Move sales out, and keep projects in monday
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "See your history with a company while you read about it")
+Export your boards to CSV and bring each file into Omniscient. Before the import starts, you see which field each column goes to and can change any of them. The agency's 2,300 records fit in one import, since a file can hold 5,000 rows. If the result isn't right, Undo import removes it all.
 
-Here are Omniscient's main features:
+![An import plan in Omniscient for a contacts file, with each column matched to a field for name, email, job title and company](/assets/blog/product/import-csv.webp "Check where each column goes before you import a board")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+monday can also stay for the work itself. Connect it in Integrations, and a workflow that starts when a deal moves to Signed can use a "Send to app" step to pass the deal to monday. After that, the two don't sync, so project updates stay in monday.
+
+Here are Omniscient's main features for a team leaving monday CRM, with the plan each one needs:
+
+- **Pipelines (free):** days in stage, totals for each stage and a weighted amount
+- **Custom objects (free):** linked records, formulas and rollups, for anything unusual you built in monday
+- **Email and calendar sync (Starter):** up to a year back, matched to people, companies and deals
+- **Automatic follow-ups (Starter):** unlimited emails that stop when someone replies
+- **Forecast and targets (Starter):** by rep or team, each month or quarter
+- **Roles and field permissions (Starter):** who can see or change an amount
+- **Chrome extension (free):** a client's record beside their website, LinkedIn profile or Gmail message
+- **Lead finding (free):** one list for your ideal customer, such as regulatory affairs managers at medical device companies, and more searches with the AI add-on
+- **Call notes and meeting briefs (AI add-on):** from Google Meet, Zoom or Teams transcripts
 
 **Pros**
 
-- **Less updating by hand:** Emails and meetings are logged automatically, so reps don't need a weekly reminder to fill in the board.
-- **Follow-up emails on both plans:** They start with Starter, at $19 a month for the whole team, so you don't need the higher plan to send them.
+- **Less updating by hand:** Synced emails and meetings are added to the deal for you, and field changes need one click.
+- **Follow-up emails from $19:** They're on the first paid plan for the whole team, and monday has them from Pro.
+- **Room for more records:** 500,000 on either paid plan, next to 10,000 on monday's Standard.
 - **Leads are built in:** Growth comes with 1,000 new contacts a month, and Starter with 100.
-- **Flexible records:** You can add custom objects and fields, which helps if you've built something unusual in monday.
 
 **Cons**
 
 - **No project management:** You'd keep monday, or a similar tool, for the work after the sale.
+- **Three inboxes at most:** On Growth, three of the five people can sync and send from their mailbox. The other two see the shared records and log their own emails as notes.
 - **More than monday Pro once everyone uses the AI:** Five people pay $169 a month on Growth with the AI agent, compared with $140.
-- **No direct monday import:** You'd move your boards over with a CSV file.
 - **Shorter track record:** It's newer than most CRMs here, so try it with real deals first.
 
-Choose Omniscient if you sell by email and meetings and want help finding customers. If you mainly need a simpler board, Pipedrive will feel closer to monday. At $169 a month for five people, with call notes and lead finding, it costs $29 more than monday Pro and less than every other tool in the chart. Without the AI agent, Growth is $69.
+Choose Omniscient if you sell by email and meetings and want help finding customers. At $169 a month for five people, with call notes and lead finding, it costs $29 more than monday Pro and less than every other tool in the chart. Without the AI agent, Growth is $69 and still includes one lead list that follows your ideal customer. If you mainly need a simpler board, Pipedrive will feel closer to monday. If all five people need their inbox connected, look at Salesflare.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=monday-crm-alternatives&start=crm
@@ -463,13 +481,13 @@ Most teams can manage with about eight fields. Import your open deals first and 
 
 Pipedrive is the easiest move if you like boards and want better sales tools. Attio is a good choice for people who enjoy building, and Capsule for teams that want sales and delivery together.
 
-If your main problem is out-of-date records, compare Omniscient and Salesflare. Pick Omniscient if you also need to find new customers, and Salesflare if you only need contacts and emails logged.
+If your main problem is out-of-date records, compare Omniscient and Salesflare. Pick Omniscient if you also want stage, amount and date changes suggested from calls, or need to find new customers, and Salesflare if you only need contacts and emails logged.
 
 Before you decide, clean up one monday board and use it for a week. If it still slows your team down, you can move with confidence, and you'll have tidier data to bring with you.
 
 ```faq
 Q: What is the best alternative to monday CRM?
-A: It depends on what you need. Pipedrive is the easiest switch if you like boards, Attio suits people who like building, and Omniscient fits B2B teams that want records to stay current and need new leads.
+A: It depends on what you need. Pipedrive is the easiest switch if you like boards, Attio suits people who like building, and Omniscient fits B2B teams that want deal changes suggested from their emails and calls, along with lists of new leads.
 Q: Is there a free alternative to monday CRM?
 A: Attio and Zoho CRM have free plans for 3 users, HubSpot and Capsule for 2. Twenty is free if you host it yourself. monday CRM itself has a 14-day trial and no free plan, except for some nonprofits.
 Q: Is monday CRM expensive?
@@ -479,5 +497,5 @@ A: Yes. You can run projects in monday.com and sales somewhere else. Agree on wh
 ```
 
 ```cta
-Keep every deal up to date from your emails and calls. Start free in Omniscient with the CRM and 25 contacts.
+See what should change on a deal after each email and call, and save it with one click. Start free in Omniscient with the CRM and 25 contacts.
 ```

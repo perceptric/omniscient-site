@@ -66,7 +66,7 @@ Here are the best CRMs for healthcare, with each one's position on patient infor
 Tool | Domain | BAA for patient information | Best for | Price for 6 people
 Less Annoying CRM | lessannoyingcrm.com | On every account | Small clinics | [$90/month](https://www.lessannoyingcrm.com/pricing)
 Nutshell | nutshell.com | Not listed | Referrals | [$150/month](https://www.nutshell.com/pricing)
-Omniscient | tryomniscient.com | Not for patient information | Selling to clinics | [$189/month](/pricing/)
+Omniscient | tryomniscient.com | Not for patient information | Companies that sell to clinics | [$189/month](/pricing/)
 HubSpot | hubspot.com | On Enterprise | Finding new patients | [$120/month](https://www.hubspot.com/products/sales)
 Salesforce Health Cloud | salesforce.com | Ask Salesforce | Hospitals | [$2,100/month](https://www.salesforce.com/healthcare/cloud/pricing/)
 LeadSquared | leadsquared.com | Ask to see it | Intake teams | [$360/month](https://www.leadsquared.com/sales-crm-pricing/)
@@ -154,53 +154,73 @@ Nutshell is a very good fit when referrals bring in most of your patients. Six p
 
 ### 3. Omniscient
 
-- **Best for:** Companies that sell to clinics and hospitals
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Companies that sell equipment, software or services to clinics and hospitals
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 connected inbox. Growth costs $69 and has 3 inboxes, LinkedIn and 1,000 new contacts a month. Each rep who uses the AI agent adds $20 a month
 
-[Omniscient](/) is an agentic CRM for the other side of healthcare: the companies that sell equipment, software and services to it. It isn't meant for patient information, so clinics that need to store any should choose a tool here that offers a BAA.
+[Omniscient](/) is an agentic CRM for the other side of healthcare: suppliers whose customers are clinics, hospitals and practice groups. It finds the people who buy, sends your outreach, and keeps the history of each account. Otto is the AI agent inside it, which builds the lists and writes drafts and call notes.
 
-Say you sell ultrasound machines, and your buyer is a clinic manager in Ohio. You describe the clinics you'd like to work with and get [a list of people](/product/find-leads/) with verified work emails. Otto, the AI agent, drafts the first email and the follow-ups, and they're sent from your own mailbox:
+It isn't meant for patient information. If your clinic needs to store any, choose a tool in this guide that offers a BAA.
 
-![An Otto email draft in Omniscient, ready to check and send](/assets/blog/product/otto-email-draft.webp "A first draft from Otto, ready to edit")
+#### Find the person who buys at a clinic
 
-If you already have a clinic in mind, open its website. The Chrome extension finds the people who work there, with a button to save them:
+Say you sell ultrasound machines. You'd ask Otto for "Practice managers and clinic owners at orthopedic clinics in Ohio with 10 to 100 employees". It looks for them [by job title, industry, size and place](/product/find-leads/), and you check 8 before it finds the rest. Each person you save comes with a verified work email when one is available.
 
-![The Omniscient side panel finding people at the company on the page](/assets/blog/product/extension-find-people.webp "People at the company whose website is open")
+A different product needs a different buyer. For scheduling software you might ask for "Operations managers at 50 to 200 person clinics in Texas", and for a hospital contract, "Directors of procurement at hospitals in the Midwest".
 
-Here are Omniscient's main features:
+Otto's searches come with the AI add-on. If all your buyers are alike, the lead list on every plan may be enough: set it to practice managers at clinics of your size and area, and it keeps adding people who fit.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+If you already have a clinic in mind, open its website and use the Chrome extension. It lists people by department and shows how the clinic writes its email addresses.
+
+![A company website with the Omniscient side panel open on the right, showing four people and an email pattern](/assets/blog/product/extension-find-people.webp "Open a clinic's website in the same way to see who works there")
+
+#### See which clinics are hiring
+
+On Growth, you can search for clinics by their open jobs. A practice that's advertising for a sonographer may be adding an imaging room, and a group hiring its first IT manager may be about to replace its software. The lead links to the job post, which gives you a clear and polite reason to write.
+
+#### Know how well a clinic fits before you call
+
+Each person gets a fit score out of 100, based on fixed rules you set: job title, seniority, industry, department, company size, revenue and place. Open the score to see which ones matched. In this example, the title, seniority, industry and place match, and the company size is close.
+
+![A LinkedIn profile with a fit score of 92 in the side panel and a list of the reasons behind it](/assets/blog/product/extension-fit-score.webp "A score of 92, with the reasons listed")
+
+For your own list, you could score practice managers at clinics with 10 to 100 employees highest, and leave hospitals lower until you're ready to sell to them.
+
+#### Keep a long purchase moving
+
+Equipment and software sales to clinics can take months and involve several people. On each deal, you can mark the clinic owner as Economic buyer, the lead physician as Champion and the office manager as User. After a call, Otto suggests updates, such as a new close date when someone says, "The board approves equipment in September."
+
+It also drafts the follow-up. The one below answers a pricing question and a security question for a health company in a single email.
+
+![An email draft in Ask Otto to a contact at Lumen Health, with a price, a security answer and an Open in Gmail button](/assets/blog/product/otto-email-draft.webp "A draft that answers two people's questions, ready to edit")
+
+Here are Omniscient's main features for healthcare suppliers, with the plan each one needs:
+
+- **Accounts and pipeline (free):** one record for each clinic, with its people, deals and your own fields
+- **Roles on a deal (free):** who decides, who supports you and who'll use the product
+- **Products (free):** price, quantity and discount for each device or license on a quote
+- **Email and calendar sync (Starter):** Gmail, Outlook and others, filed under the right clinic, from 1 inbox or up to 3 on Growth
+- **Outreach emails (Starter):** unlimited, sent on weekdays from your own mailbox, with at most 2 first emails a day to one company
+- **LinkedIn outreach (Growth):** requests and messages from one account, in words your team writes
+- **Hiring searches and website visitors (Growth):** clinics that are growing, or that looked at your product pages
+- **A lead list for your ideal clinic (free):** practice managers who fit, with the first 25 included, then 100 a month on Starter and 1,000 on Growth
+- **Typed searches, drafts and call notes (AI add-on):** everything Otto does in the steps above
 
 **Pros**
 
-- **Finds the decision maker:** You can search for clinic managers and owners by role, region and type of clinic.
-- **Contact details included:** Growth comes with 1,000 new contacts a month for the team, so you don't need a separate data tool.
-- **One record per account:** Emails, meetings and deals for each clinic stay together, which helps when a purchase takes months.
+- **Searches by type and size of clinic:** You can separate a 12-person practice from a 400-bed hospital before you write to anyone.
+- **Contact details included:** Growth has 1,000 new contacts a month for the team, so you don't need a separate data tool.
+- **Timely reasons to write:** A new job post tells you more about a clinic's plans than a cold list does.
+- **Price by team:** Six people pay the same $69 as one when nobody needs the AI.
 
 **Cons**
 
-- **Not for patient information:** It has no place in a clinic's patient workflow.
-- **Otto is an add-on:** The AI that drafts emails and writes call notes is $20 a month for each person who uses it.
-- **Nutshell costs less with a full team on the AI:** Six people pay $189 a month on Growth with the AI agent for everyone, compared with $150 on Nutshell Growth.
-- **No phone dialer:** Teams that sell by phone will need another tool for calls.
+- **Not for patient information:** It has no place in a clinic's patient workflow, and it isn't an EHR.
+- **Three inboxes for the whole team:** With six reps on Growth, three can connect their mailbox for sync and outreach. The others work from the shared records.
+- **No phone dialer:** Teams that call front desks all day will need another tool, such as Aircall, which can be connected for lookups.
+- **The AI raises the price for a full team:** Six people pay $189 a month on Growth with Otto for everyone, compared with $150 on Nutshell Growth.
+- **Strongest in the United States:** If you sell to clinics in other countries, check a list of 25 before you rely on it.
 
-Omniscient suits medical suppliers and software companies that want to reach more clinics. Six people who don't need the AI pay $69 a month in total on Growth, with lead finding and outreach. If you run a clinic, look at the tools made for patient care instead.
+Omniscient suits medical suppliers and software companies that want to reach more clinics. Six people pay $69 a month on Growth without the AI, $109 if two of them use it, or $189 for everyone. If you run a clinic, Less Annoying CRM is the better choice for a BAA at a low price, and Nutshell is good at tracking referrals.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-healthcare&start=crm
@@ -556,7 +576,7 @@ For a small clinic that wants a BAA from the first day, choose Less Annoying CRM
 
 Four of the others solve a narrower problem. Weave helps a front desk with calls and reminders, LeadSquared helps a larger intake team, and Marketware is for liaisons who visit referring doctors. Dynamics 365 Sales is the one to consider if your organization already runs on Microsoft.
 
-If you sell to clinics, try [Omniscient](/) and describe the kind of clinic you'd like to work with.
+If you sell to clinics, try [Omniscient](/). Type a request such as "practice managers at dental clinics in Ohio with 10 to 100 employees", and you get names and work emails to check, followed by outreach from your own inbox.
 
 Whatever you choose, settle the compliance questions first and then start with your referral list. It's quick to build, and it helps you look after the people who already trust you.
 
@@ -577,5 +597,5 @@ A: An EHR holds medical records, such as visits, results and prescriptions. A CR
 ```
 
 ```cta
-Do you sell to clinics? Find the ones you'd like to work with and the right person to contact. Start free in Omniscient with the CRM and 25 contacts.
+Do you sell to clinics? Search by clinic size, state and job title, and get the right person's work email. Start free in Omniscient with the CRM and 25 contacts.
 ```

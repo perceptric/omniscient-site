@@ -137,29 +137,49 @@ Every connection needs someone to look after it, so it's worth asking whether yo
 
 ### Omniscient
 
-[Omniscient](/) is an agentic CRM for B2B teams that replaces some of those connections. Email, calendar, meeting notes, lead finding and follow-ups are all part of the product, so there's less to join. For the rest, it connects to Gmail, Outlook, Zoom, Google Meet, Teams, Slack and WhatsApp Business, with one sign-in for each. There's also an [API with webhooks](/developers/) for your own systems, and you can see everything it supports on the [integrations page](/integrations/).
+[Omniscient](/) is an agentic CRM for B2B sales teams. It includes several tools that would otherwise need a connection: a contact database, email and LinkedIn outreach, website forms and call notes. Here's how the tea importer with nine people would set up the three connections this guide puts first.
 
-![A company in Omniscient with its emails, people and deals on one page](/assets/blog/product/company-record.webp "A company record in Omniscient, with emails, people and deals on one page")
+#### 1. Email and calendar
 
-Its Chrome extension also works beside Gmail. It shows who's in an email and opens their record next to it.
+Press Connect email, sign in with Google or Microsoft, and choose how far back to read, up to one year. From then on, each message from a café is filed under the person, the café and any open deal, every few minutes. Starter connects 1 inbox for the team and Growth connects 3, so the importer would pick the three people who write to cafés most.
 
-![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "The Omniscient extension open beside Gmail")
+#### 2. Where new customers arrive
 
-Here are Omniscient's main features:
+In Settings, Capture holds your website forms. You choose the fields and embed the form, and each inquiry creates the person and the company. "Take turns" gives each one to the next salesperson, and the owner gets an email with the café's name.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API and about 100 apps:** use your CRM from Claude, ChatGPT or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+![Lead capture settings in Omniscient, with owners set to Take turns, a Website demo request form with 128 submissions, and a webhook address below](/assets/blog/product/lead-capture.webp "The form, the assignment rule and a webhook address on one page")
 
-Starter costs $19 a month for the whole team and Growth $69, and the AI agent behind the call notes, briefs and answers is $20 a month for each person who uses it. Omniscient is a good fit if you want sales outreach, email and deals in one system with few connections to maintain.
+Typeform, Tally, Jotform and Webflow forms connect here too. For anything else, the webhook address takes the data your form sends.
 
-Choose something else if your business depends on a specialized industry tool that already has a ready-made app for HubSpot or Salesforce. Both have been available for longer, and HubSpot's marketplace alone has over 2,000 apps, compared with about 100 for Omniscient. Choose the CRM that works with your most important tool.
+If cafés message you on [WhatsApp](/product/whatsapp/), sign in with Meta and pick one WhatsApp Business number for the team. Each chat appears on the café's record, matched by phone number, and you answer from there. A number you don't have yet becomes a new person. Once 24 hours pass without a message from the customer, WhatsApp asks for an approved template, which you pick in the same place.
+
+#### 3. Billing and orders
+
+This one works differently, so check it against your ownership table. QuickBooks, FreshBooks, Zoho Books and Stripe connect from the [integrations page](/integrations/), and Otto, the built-in AI agent, looks things up in them when you ask. "Does Harbor Café have an unpaid invoice?" gets an answer from QuickBooks in the chat. The invoice stays in the accounts package and doesn't copy itself onto the café's record.
+
+![The Integrations page in Omniscient with a search box for 121 integrations, Gmail and Google Calendar connected, and HubSpot, Salesforce, Attio, Pipedrive and Google Drive below](/assets/blog/product/integrations.webp "Each app is connected from one page, with a sign-in")
+
+If you want "Last order" to show on every café, add a date field to Companies and have your order system fill it through the [API](/developers/). In the other direction, a webhook tells your order system when a deal is won.
+
+![A webhook in Omniscient that sends contact.created, opportunity.created and opportunity.stage_changed events to another system, with a 200 status and a switch](/assets/blog/product/webhooks.webp "The status and the time of the last delivery show whether a connection still works")
+
+The status beside each webhook also helps with the weekly check. A 200 means that your system received the last message.
+
+Here are Omniscient's main features for cutting down connections:
+
+- **Website forms and lead assignment (Starter):** in place of a form tool and a Zap
+- **Email outreach (Starter):** follow-ups from your own address, in place of a separate sending tool
+- **Lead finding (free):** one list for your ideal customer, such as owners of independent cafés in Oregon and Washington, in place of a separate contact database. Extra searches come with the AI add-on
+- **Call notes (AI add-on):** from Google Meet, Zoom or Teams transcripts
+- **WhatsApp Business (Starter):** one number for the team, in place of a separate chat app
+- **Slack (Starter):** alerts for a deal's owner and a team digest at 8 AM
+- **About 100 app connections (Starter):** looked up or changed when you ask, or from a workflow step
+- **API and webhooks (Starter):** 600 requests a minute and up to 10 webhooks for each key
+- **Claude, ChatGPT and Cursor (Starter):** one address for all three
+
+Starter costs [$19 a month for the whole team](/pricing/) and Growth $69, and Otto is $20 a month for each person who uses it. The importer's nine people would pay $69, or $129 if three of them use Otto. It's a good fit if you want outreach, email and deals in one system with few connections to maintain.
+
+Choose something else if you need invoices or tickets to sync onto records in the background, or if your business depends on an industry tool that already has an app for HubSpot or Salesforce. HubSpot's marketplace alone has over 2,000 apps. Omniscient doesn't send newsletters either, so the tea importer would keep that tool.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=crm-integrations&start=crm

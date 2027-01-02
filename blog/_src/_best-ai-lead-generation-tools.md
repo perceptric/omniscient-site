@@ -46,7 +46,7 @@ AI does best with work that's repetitive and easy to check, such as reading 100 
 
 ```tools
 Tool | Domain | What the AI does | Starting price | Best for
-Omniscient | tryomniscient.com | Finds leads, writes and sorts replies | [From $19 a month for the whole team](/pricing/) | Small B2B teams
+Omniscient | tryomniscient.com | Builds lists from a sentence, drafts emails and sorts replies | [From $19 a month for the whole team](/pricing/) | Small B2B teams
 Clay | clay.com | Researches companies | [$0](https://www.clay.com/pricing) | People who like to build
 Unify | unifygtm.com | Builds lists and sequences in a chat | [$0](https://www.unifygtm.com/pricing) | Reps who prospect for themselves
 Apollo | apollo.io | Suggests leads and drafts sequences | [$0](https://www.apollo.io/pricing) | A low-cost start
@@ -62,44 +62,72 @@ Qualified | qualified.com | Talks to website visitors | [Custom](https://www.qua
 
 ### 1. Omniscient
 
-- **Best for:** Small B2B teams that want AI to handle the search, the first message and the sorting
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Small B2B teams that want AI to handle the search, the first message and the sorting, with a CRM underneath
+- **Pricing:** [$19 a month on Starter with 100 new contacts, or $69 on Growth with 1,000](/pricing/), for the whole team. Both include a lead list. Typed searches, drafts and sorted replies come with the AI agent, at $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM with an AI agent called Otto that finds leads, writes outreach and helps keep customer records up to date. You work with it by asking, in the same way you'd ask a colleague.
+[Omniscient](/) is an agentic CRM with an AI agent called Otto that finds leads, writes outreach and keeps customer records up to date. Everyone it finds can be saved straight into the CRM, so the list, the emails and the replies stay together.
 
-**What the AI does.** Otto turns one sentence about your buyer into a list of people with verified work emails. You can save that search as an agent, and it keeps adding new people until it reaches the monthly number you set. Otto then drafts the campaign, and when replies arrive it sorts them into interested, not interested and out of office.
+**What the AI does.** Otto covers three of the five jobs in the table above: search, writing and sorting replies. It also researches a company from the CRM and the web when you ask, and lists its sources.
 
-It can write one-off emails too. You see the draft first and choose whether to send it:
+**What stays with you.** You mark the first matches, choose whom to save, edit the emails and answer the people who reply. Ranking leads follows fixed rules you can read, with no AI guess involved.
+
+#### Turning a brief into a list
+
+You can start without the AI add-on, because every plan includes a lead list. You describe the titles, industry, size and place once, and matching people arrive until the plan's contacts are used. The AI add-on lets you type as many other searches as you need.
+
+For those, you can paste the kind of brief this guide uses for its 40-lead test: "Quality or operations managers at food distributors in the US with 50 to 500 employees. Leave out restaurants and grocery chains." Otto repeats its plan in one sentence, finds 8 people, and asks you to mark each as Good fit or Not a fit. If a food manufacturer slips in, mark it Not a fit before you press Looks right. The finished list can hold 25, 50, 100, 250 or 500 people.
+
+![Otto in Omniscient answering a request for heads of operations at Midwest logistics companies, with its plan in one sentence, 48 leads found and a Save 6 button](/assets/blog/product/otto-find-leads.webp "Otto says how it read the request, so you can correct the brief before you save anyone")
+
+"Refrigerated storage" isn't a filter in the database, which searches by title, department, industry, size, revenue and place. On Growth there's another way to reach those companies: ask for food distributors whose job posts mention cold storage. Each lead then links to the post.
+
+#### Seeing why a lead ranks where it does
+
+Saved people get a fit score out of 100 against your ideal customer. Title counts for the most, followed by seniority and industry. In the panel below, Amara scores 92, with a check beside her title, seniority, industry and place, and a note that her company's size is close to the 51 to 200 people you asked for.
+
+![A LinkedIn profile with the Omniscient side panel open, showing a fit score of 92 and the reasons for it, including title, seniority, industry and company size](/assets/blog/product/extension-fit-score.webp "Every point in the fit score has a reason beside it")
+
+A score of 75 or more is a strong fit, 50 to 74 is good, and anything under 50 is weak. Because the rules are fixed, two people with the same details always get the same score.
+
+#### Writing, sending and sorting
+
+Otto drafts the first email and the follow-ups from your Knowledge documents, such as "What we sell" and "How we write emails". You edit them, then a workflow sends from your own mailbox, at up to 100 emails a day by default for a work address. Interested replies are separated from out-of-office messages and refusals.
+
+It helps with the reply as well. In this one, a customer asked about price and her colleague asked about sign-on, and the draft answers both:
 
 ![Otto in Omniscient drafting an email to Maya at Lumen Health about pricing for 80 more seats, with buttons to open it in Gmail or copy it](/assets/blog/product/otto-email-draft.webp "The draft opens in Gmail, so you can change it before it goes out")
 
-**What stays with you.** You choose the leads to save and approve the message. The fit score, which rates how well a person matches your ideal customer, follows fixed rules instead of an AI guess. You can open it and read each reason.
+#### Letting it run, with a limit
 
-![A LinkedIn profile with the Omniscient side panel open, showing a fit score of 92 and the reasons for it, including title, seniority and industry](/assets/blog/product/extension-fit-score.webp "Every point in the fit score has a reason beside it")
+Once your test list looks right, "Keep finding 24/7" turns the search into an agent. You set a number from 10 to 100 leads a day, or an even pace across the month, and decide whether new people wait for your approval. That matches the stages later in this guide: approve everyone at first, then let the agent save on its own.
 
-Here are Omniscient's main features:
+Here are Omniscient's main features for lead generation:
 
-- **Lead search:** 808 million professionals, described in plain words
-- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **AI credits:** 1,000 a month for each person with the AI add-on
-- **Email campaigns:** written by Otto and sent from your own mailbox
-- **Answers with proof:** ask about a customer and see the email or call behind the answer
-- **MCP:** use your CRM from Claude, ChatGPT or Cursor (MCP is a standard way to connect AI apps to other tools)
+- **Lead list for your ideal customer (every plan):** up to 100 people a month on Starter or 1,000 on Growth, and 25 in total on Free
+- **Typed searches (AI add-on):** 808 million professionals, described in plain words
+- **2 more lead agents (AI add-on):** with a daily number and an approval step you can turn on
+- **Hiring signals and website visitors (Growth):** companies with a reason to hear from you
+- **Chrome extension (free):** save up to 10 people per click from LinkedIn, with their work emails looked up
+- **Email workflows (Starter):** up to three versions of an email, compared after 50 sends each
+- **Website forms (Starter):** inbound leads are added and given an owner
+- **AI credits (AI add-on):** 1,000 a month for each person, and finding leads uses none
+- **MCP (Starter):** use the CRM from Claude, ChatGPT or Cursor (MCP is a standard way to connect AI apps to other tools)
 
 **Pros**
 
-- **The routine work is covered:** With the AI add-on, lead finding, reply sorting and meeting briefs run in the background.
+- **You correct the search early:** Checking 8 people takes a minute and improves the next 92.
 - **The results have a home:** Leads and replies are already in the CRM, so your team can see who has been contacted.
+- **Running costs are predictable:** Finding leads and sorting email use no credits, so a busy month doesn't raise the bill.
 - **You don't need a technical person:** A sentence is enough to get started.
 
 **Cons**
 
 - **It won't talk to your visitors:** There's no AI chat for your website, and no AI phone agent.
 - **Less control over research than Clay:** If you want to design each research step, a table-based tool suits you better.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **Strongest in the United States:** Check a list of 25 before you rely on it for another country.
+- **The free plan is for a small test:** It has the CRM, the extension and one lead list with 25 contacts in total. Typed searches need a paid plan with the add-on.
 
-Pick Omniscient if you'd like one tool to cover the path from "who should we talk to?" to a reply. If your leads mostly come through your website and need an instant answer, look at Qualified or 11x.
+Pick Omniscient if you'd like one tool to cover the path from "who should we talk to?" to a reply. Three people pay $129 a month on Growth, each with the agent. If your leads mostly come through your website and need an instant answer, look at Qualified or 11x. Clay is the better choice for unusual research, and Instantly for cold email in large volumes.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-lead-generation-tools&start=crm
@@ -170,7 +198,7 @@ Here are Unify's main features:
 - **Full automation needs a custom plan:** Business is priced through sales.
 - **Updates don't flow back on Pro:** Your CRM won't receive changes made in Unify.
 
-Unify suits a rep who knows the market and wants to move faster through the preparation. A team that needs the CRM included should compare it with Omniscient or Apollo.
+Unify suits a rep who knows the market and wants to move faster through the preparation. A team that needs the CRM included should compare it with Omniscient, where saved leads become CRM records with their emails and deals, or Apollo.
 
 ### 4. Apollo
 
@@ -438,7 +466,7 @@ Here are Warmly's main features:
 - **The full agent costs three times as much:** Chat and follow-up are on the higher packages.
 - **Privacy needs attention:** Rules on identifying a person are strict in Europe, so ask for advice before you switch it on.
 
-Warmly is worth comparing with Qualified if your site brings in several thousand business visitors a month. If you mainly want to see which companies came by, Omniscient shows you that on its Growth plan, at $69 a month for the team.
+Warmly is worth comparing with Qualified if your site brings in several thousand business visitors a month. If you mainly want to see which companies came by, Omniscient lists them by name on its Growth plan, with pages viewed and visits, at $69 a month for the team.
 
 ### 12. Qualified
 
@@ -504,7 +532,7 @@ Keep replies from interested buyers with a person for longer than the rest. Thos
 
 ## Which AI lead generation tool should you choose?
 
-- **You want the list, the emails and a CRM together:** [Omniscient](/).
+- **You want the list, the emails and a CRM together:** [Omniscient](/), from $19 a month for the team, or $39 with the agent for one person.
 - **Your question about each company is unusual:** Clay.
 - **You're a rep and want to work in a chat:** Unify.
 - **You want to spend nothing at first:** Apollo, or the free plans from Clay and Unify.
@@ -540,5 +568,5 @@ A: They take over much of the searching, note-taking and first drafts. People ar
 ```
 
 ```cta
-Describe your buyer in one sentence, and Omniscient will find people who match. You can start free with 25 contacts.
+Describe your ideal customer, and check the first 25 people Omniscient finds with the four questions above. They're free, and so is the CRM.
 ```

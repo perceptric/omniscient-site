@@ -133,41 +133,67 @@ Close | close.com | A CRM with calling built in | [$9 a month for one user, bill
 
 ### 1. Omniscient
 
-[Omniscient](/) is an agentic CRM for B2B teams. It finds leads, sends outreach from your own mailbox and keeps deals current. Its [MCP server](/product/mcp/) comes with both plans and works with Claude, ChatGPT and Cursor. You can make the connection read only, which is a simple way to begin.
+- **Best for:** B2B sales teams that want lead finding, outreach and deals in one CRM that Claude, ChatGPT and Cursor can use
+- **Pricing:** [From $19 a month](/pricing/) for the whole team, MCP included. Growth is $69, and the AI agent is $20 a month for each person who uses it
 
-It saves each email and meeting on the right record and keeps the customer's words behind each fact, so an AI app can quote what a customer said:
+[Omniscient](/) is an agentic CRM for B2B teams. It keeps companies, people and deals, finds new leads, sends outreach from your own mailbox, and has an AI agent called Otto for notes, drafts and deal updates. Its [MCP server](/product/mcp/) has more than 80 tools, so an AI app can do most of what you'd do in the CRM itself.
 
-![The Lumen Health record in Omniscient with a brief and three facts ringed, each with the customer's own words behind it](/assets/blog/product/company-record.webp "Facts with the sentence they came from")
+Compared with HubSpot, it covers sales only. There are no tickets, landing pages or campaigns for Claude to read.
 
-The Chrome extension shows the same history in your browser. Open a company's website or LinkedIn page, and its record appears beside it.
+#### Connecting Claude, ChatGPT or Cursor
 
-![A company's record in the Omniscient side panel, next to the company's own page](/assets/blog/product/extension-company.webp "A company's record, next to its page")
+There's one address for every app: `https://app.tryomniscient.com/api/mcp`. You paste it in the AI app's connector settings and sign in to Omniscient. An approval page then lists what the connection may do, and you press **Allow**.
 
-Here are Omniscient's main features:
+![Omniscient's approval page for connecting Claude, listing search and read, add and update records, and add notes, with an Allow button](/assets/blog/product/connect-claude.webp "Each permission is listed before you press Allow")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+Switches set what the connection may read and what it may change. A sales manager could start with reading only, ask for "every open deal over $20,000 with no meeting booked", and compare the answer with the pipeline before turning on changes.
+
+#### Updating many records from one chat
+
+HubSpot's connector works on 10 records at a time. Omniscient's takes up to 100 at once. Say 60 companies on your list need a new owner because a rep has changed territory. You can ask Claude to list them first, check the names, and then have it make the change in one round. Otherwise you can tick the same rows on the Companies screen and use bulk edit.
+
+There are limits here as well: 600 calls a minute, and 20 emails an hour sent through the connection.
+
+#### Answers with the customer's own words
+
+An AI app can only repeat what the CRM holds. Omniscient reads connected inboxes and files each email on the right company and deal. Otto then lists the facts that matter, each with its sentence.
+
+In the record below, a next step says to send pricing for 80 more seats by Friday. Under it is what the customer wrote: "if we can have the pricing by Friday we can get it on the agenda". When you ask Claude, "What is Lumen Health waiting for?", it can give you the request and the quote.
+
+![The Lumen Health record in Omniscient with a brief and three facts ringed, each with the customer's own words behind it](/assets/blog/product/company-record.webp "A next step, a date and an open question, each with its sentence")
+
+#### Trying it with your HubSpot data
+
+Under Settings, Imports, you press **Connect HubSpot**. The import brings companies, people, pipelines with their stages, deals and notes. It only reads from HubSpot, so you can keep both while you compare the answers Claude gives from each one.
+
+![The Imports page in Omniscient with HubSpot selected, a Connect HubSpot button and two finished imports](/assets/blog/product/import-hubspot.webp "A finished HubSpot import shows how many accounts, opportunities and notes came over")
+
+Here are Omniscient's main features for a team that works from an AI app:
+
+- **MCP server (Starter):** more than 80 tools for reading and changing records, notes and emails
+- **Email and calendar sync (Starter):** up to a year of past Gmail or Outlook mail, with 1 inbox on Starter and 3 on Growth
+- **Lead finding (free):** one list that follows your ideal customer, with 25 verified contacts in total on Free, 100 a month on Starter and 1,000 on Growth. More lists, typed to Otto as a sentence, need the AI add-on
+- **Outreach (Starter):** unlimited emails from your own mailbox, which stop when someone replies or books
+- **Chrome extension (free):** a person's or company's record beside LinkedIn, Gmail and company websites
+- **Ask Otto (AI add-on):** the same kind of question, typed or by voice
+- **Call notes (AI add-on):** from Zoom, Google Meet and Teams transcripts, so Claude can also use what was said on calls
+- **Audit log (Starter):** who changed what, and when
 
 **Pros**
 
-- **MCP from $19 a month:** It's on both plans for the whole team. With the AI add-on, your AI app can use what was said on calls too.
+- **MCP from $19 a month:** One price covers the whole team, so adding a rep to the connection doesn't raise the bill.
+- **Up to 100 records at once:** A change to a long list takes fewer rounds than HubSpot's 10 at a time.
 - **Leads and outreach included:** You can find buyers and email them without adding another tool.
-- **Import from HubSpot:** You can bring your existing records with you.
+- **Import from HubSpot:** Companies, people, deals and notes come over through a direct connection.
 
 **Cons**
 
 - **No marketing or support tools:** It has no bulk marketing email, no landing pages and no help desk, so it can't replace all of HubSpot.
-- **Call notes cost extra:** They're part of the AI add-on, at $20 a month for each person who uses it.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
+- **MCP isn't on the free plan:** HubSpot and Attio let you connect an AI app for free. Omniscient's free plan has the CRM, the Chrome extension and one lead list with 25 contacts.
+- **Otto and call notes cost extra:** They're an add-on at $20 a month for each person who uses them. You don't need it to use Claude with your records.
+- **Three inboxes at most:** Growth connects 3 for the whole team, so in a team of five, two people's emails won't be there to ask about.
 
-Choose Omniscient if sales is your main use for a CRM and you want lead finding in the same place. Stay with HubSpot if marketing emails or tickets run your business. Five people pay $169 a month on Growth with the AI agent for everyone. That's a little less than Attio Plus, at $180, and much less than Attio Pro, at $416. Growth connects up to 3 inboxes, so check that's enough for your team.
+Choose Omniscient if sales is your main use for a CRM and you want lead finding in the same place. Stay with HubSpot if marketing emails or tickets run your business. Pick Attio if your data needs unusual record types, or Close if your reps are on the phone all day. Five people pay $69 a month on Growth and connect their own Claude or ChatGPT, or $169 with Otto for everyone. That's a little less than Attio Plus, at $180, and much less than Attio Pro, at $416.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=hubspot-mcp&start=crm
@@ -233,7 +259,7 @@ kind: rows
 # Stay with HubSpot, or look around?
 Marketing emails and landing pages | [+ Stay] | Claude can work on them through the connector
 Sales and support share customers | [+ Stay] | Tickets and deals sit in one database
-You mainly need leads and outreach | [= Compare] | Omniscient has both in the CRM
+You mainly need leads and outreach | [= Compare] | Omniscient finds people with work emails and sends the outreach
 Your reps call all day | [= Compare] | Close has calling built in
 ```
 
@@ -253,5 +279,5 @@ A: Not at the same time. One AI account connects to one HubSpot account. To swit
 ```
 
 ```cta
-Want a sales CRM that AI apps can read from day one? Start free in Omniscient with the CRM and 25 contacts.
+Import your HubSpot deals into Omniscient, connect Claude, and ask both CRMs the same question.
 ```

@@ -1,5 +1,7 @@
 # Omniscient, described in full
 
+> For exact features, plans, limits, screenshots and worked examples, use [omniscient-facts.md](omniscient-facts.md), read from the app's code and help docs on January 2, 2027. Where the two differ, follow that one.
+
 The source for every place a post describes Omniscient. Plans and prices were read on tryomniscient.com/pricing on December 30, 2026, and the Chrome extension was read from its own code (version 2.11). Pick the parts that fit the post, since a post about Gmail doesn't need all of this.
 
 ## The description

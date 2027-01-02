@@ -56,7 +56,7 @@ Here's how each CRM connects to Zendesk and what five salespeople would pay, wit
 Tool | Domain | Zendesk connection | Five people a month | Best for
 Nutshell | nutshell.com | Its own, every plan | [$65](https://www.nutshell.com/pricing) | Tickets on the customer's timeline
 HubSpot | hubspot.com | Two apps, or Zapier | [$100](https://www.hubspot.com/products/sales) | Marketing and sales together
-Omniscient | tryomniscient.com | One of about 100 apps | [$169](/pricing/) | Finding out who's ready for more
+Omniscient | tryomniscient.com | Ticket lookups through its AI agent | [$169](/pricing/) | Finding out who's ready for more
 Zoho CRM | zoho.com | Its own free extension | [$70](https://www.zoho.com/crm/zohocrm-pricing.html) | Raising tickets from the CRM
 Capsule | capsulecrm.com | Its own, paid plans | [$90](https://capsulecrm.com/pricing/) | Small teams
 Copper | copper.com | Its own, from Professional | [$295](https://www.copper.com/pricing) | Teams in Gmail
@@ -156,61 +156,76 @@ HubSpot suits teams that want marketing and sales on one database and only need 
 
 ### 3. Omniscient
 
-- **Best for:** Finding out which customers are ready to buy more
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Sales teams that want to know which customers are ready for more, and to check Zendesk before they ask
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox and about 100 apps to connect. Growth is $69 with 3 inboxes and LinkedIn. Asking the AI agent questions costs $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that manages the sale from first lead to closed deal. For teams with existing customers, its most useful feature is asking questions about them. You could ask its AI agent, Otto, "Which gyms asked about adding locations this month?" It reads your team's emails and meeting notes and replies with names and the message behind each one.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It keeps each customer's emails, meetings, deals and notes together, and its AI agent, Otto, reads them to answer questions and suggest next steps.
 
-You can also check one customer before a call. Here, someone asked what a customer had agreed to:
+Zendesk connects to it as a tool Otto can use. Otto looks up tickets when you ask, and can make a change there once you press **Confirm**. Tickets don't copy themselves onto the customer's record, so if you want a full ticket timeline, Nutshell or Copper is the better choice. The examples use a company that sells booking software to gyms.
 
-![Otto summing up what a customer agreed to](/assets/blog/product/otto-what-they-agreed.webp "What they said yes to, and what they're still waiting for")
+#### Check for open tickets before you call
 
-The items they're still waiting for are worth settling before you mention an upgrade.
+Connect Zendesk once in **Settings, Integrations**. Before a renewal call, ask, "Does Ironside Gym have any open tickets in Zendesk, and when did we last answer them?" Otto looks in Zendesk and replies in the same chat where you ask about the deal.
 
-Zendesk is one of about 100 apps you can connect. Omniscient's site doesn't describe a ticket timeline the way Nutshell and Copper do, so connect your Zendesk account during the trial and check that it shows what you need.
+Say there's a ticket about failed card payments that's been open for four days. You can hold the upgrade offer, and ask Otto to add an internal note to the ticket that says you're calling the customer today. The note is shown on a card first, and it's added when you press **Confirm**.
 
-When a customer writes to you directly, the Chrome extension lists the people in the email beside it in Gmail:
+It helps to make this a habit by writing a skill, which is a saved set of steps. Call it "Customer call check", and have it check Zendesk, the last three emails and the open deal. Anyone on the team with the add-on can then pick it by typing **/**.
 
-![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "Check who you're writing to before you reply")
+#### Ask which customers want more
 
-Here are Omniscient's main features:
+Questions can cover all your accounts at once. "Which gyms asked about adding a location in the last month?" reads the team's synced emails and meeting notes, and returns the names with the message behind each one. That's how a comment made in a support-related email thread can become a sales conversation.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Website visitors:** see which companies are looking at your site
+You can also check one customer. Here, someone asked what a customer agreed to on the last call, and Otto separated what she agreed to from what your side still has to send:
+
+![Otto's answer about what a customer agreed to on a call, what's still unsigned, and a card that sets the next step](/assets/blog/product/otto-what-they-agreed.webp "What they said yes to, and what they're still waiting for")
+
+Settle the items they're waiting for first. An upgrade is easier to discuss once those are done.
+
+#### See which accounts need attention
+
+**Pulse** shows every account on one map, with the ones that need you listed beside it. Above the map are the number of accounts, their value and the open deals.
+
+![The Pulse screen in Omniscient, with 14 accounts on a map and one account listed under Needs you](/assets/blog/product/pulse-map.webp "Every account as a dot, and the one that needs a call listed on the right")
+
+On each company you'll find **Health**, **Renewal date**, **Last touch** and yearly revenue. If you choose Software and SaaS under **Set up an industry**, you also get a renewals pipeline and saved views for **Renewals in the next 90 days** and **Customers at risk**. Support can set Health to At risk when a ticket goes badly, and sales sees it in the same view.
+
+#### See who's writing when a customer emails you
+
+Some customers write to their salesperson and not to support. In Gmail, the side panel lists everyone in the email and shows who's already in your CRM. Open a person to read past emails, notes and deals before you reply.
+
+![The Omniscient side panel next to an open email in Gmail, with one person already saved and one new person to save](/assets/blog/product/extension-gmail.webp "Check who you're writing to before you reply")
+
+Here are Omniscient's main features for a team that supports customers in Zendesk:
+
+- **Zendesk connection (Starter to connect, AI add-on to ask Otto):** ticket lookups on request, and changes after you confirm them
+- **Send to app step (Starter):** a workflow can pass something to a connected app, for example when a deal moves to Won
+- **Ask Otto (AI add-on):** answers across all your customers, each with the email or call it came from
+- **Pulse:** the accounts that need attention, on one screen
+- **Renewals setup (free):** a renewals pipeline, customer health and renewal dates
+- **Meeting briefs (AI add-on):** where things stand, what's open and what to ask, up to a day ahead
+- **Email and calendar sync (Starter):** from 1 inbox, or 3 on Growth
+- **Lead finding:** one list that follows your ideal customer on every plan, and searches for companies like your best ones with the AI add-on
+- **Morning digest (Starter):** emails to answer and deals that need attention, each weekday
 
 **Pros**
 
-- **Answers with sources:** You can [ask about any customer](/product/ask-ai/) and see the message each answer came from.
-- **Finds new customers too:** It can [look for companies](/product/find-leads/) similar to the ones you serve best.
-- **Outreach included:** Lead lists and email follow-ups are on both plans, so you may not need another tool.
+- **Answers across every account:** You can ask one question about all your customers, which a ticket timeline can't do.
+- **Sources you can open:** Each answer names the message it came from, so you can read the customer's exact words first.
+- **Support and success can log in too:** The plan covers the whole team, and only people who use Otto add $20.
+- **Renewals are ready to track:** The pipeline, health field and 90-day view come with the SaaS setup.
 
 **Cons**
 
-- **Asking Otto costs extra:** The AI agent is $20 a month for each person who uses it, which brings five people on Growth to $169.
-- **A monthly limit on questions:** Each person with the AI add-on has 1,000 AI credits a month.
-- **Less detail about tickets:** Its Zendesk connection isn't documented as clearly as Nutshell's or Copper's.
-- **Doesn't replace a help desk:** Your support team will still need Zendesk.
-- **Shorter track record:** It's newer than most tools here.
+- **No tickets on the timeline:** You have to ask for them, while Nutshell shows tickets and replies on the customer's page.
+- **Ticket lookups need the AI add-on:** That brings five salespeople on Growth to $169 a month.
+- **Questions use credits:** Each person has 1,000 a month. A quick question takes 1, and a deep answer takes 20.
+- **Three inboxes at most:** Otto only reads connected mail, so two of five salespeople would be left out on Growth.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-zendesk&start=crm
 ```
 
-Choose Omniscient if you want to grow existing accounts and find new ones in the same CRM. Five people pay $169 a month with the AI agent, compared with $295 on Copper Professional. If you only need to see open tickets, Nutshell does that for $65.
+Choose Omniscient if you want to grow existing accounts and find new ones in the same CRM. Five people pay $169 a month on Growth with the AI agent for everyone, or $109 if two people use it, compared with $295 on Copper Professional. If you only need to see open tickets on each customer, Nutshell does that for $65.
 
 ### 4. Zoho CRM
 
@@ -644,7 +659,7 @@ Copper is worth the higher price if you work in Gmail and want tickets on compan
 
 If your main job is keeping customers, look at Vitally or Planhat. monday CRM is useful for passing requests from support to sales, while Attio and Close suit teams that only need a light signal through Zapier. SugarAI is for larger companies with a partner to set it up. If you're on Zendesk Sell, begin planning your move now.
 
-If you'd also like to know which customers are ready for more, [Omniscient can answer that from your emails and meetings](/).
+If you'd also like to know which customers are ready for more, [Omniscient](/) can answer that from your emails and meeting notes, and look up their open tickets in Zendesk when you ask.
 
 You can read more in these guides:
 
@@ -665,5 +680,5 @@ A: Zendesk has partnered with Pipedrive to help its Sell customers move, and Pip
 ```
 
 ```cta
-Ask which customers want more, and see what they said. Start free in Omniscient with the CRM and 25 contacts.
+Ask which customers want more, and read the message behind each answer. Start free in Omniscient with the CRM and 25 contacts.
 ```

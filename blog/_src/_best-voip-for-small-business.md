@@ -536,30 +536,32 @@ Add your business address in the system's emergency settings as well. If someone
 
 A phone system handles the call. It doesn't always keep track of what was agreed afterwards, such as who promised to send the quote. If your customers are other businesses, a CRM can do that part.
 
-Omniscient isn't on the list because it has no phone numbers or dialer. It works next to a phone system. It brings in your emails, meetings and WhatsApp Business chats, and [Otto, its AI agent, keeps track of what was promised](/product/calls-email-intelligence/). Plans start at $19 a month for the whole team. Call notes come with the AI agent, which is $20 more for each person who uses it.
+### Using Omniscient next to your phone system
 
-For customers who email, the Chrome extension shows their history beside the message in Gmail:
+[Omniscient](/product/calls-email-intelligence/) is an agentic CRM, made for companies whose customers are other businesses. It stores your customers, deals and conversations, and its AI agent, Otto, helps keep them current. It isn't on the list above because it has no phone numbers and no dialer, so you'd use it beside one of the 11 systems.
 
-![The Omniscient side panel next to an open email in Gmail, listing the people in it](/assets/blog/product/extension-gmail.webp "The side panel, open next to Gmail")
+Say a clinic manager calls about a service contract for your cleaning firm. You answer on Quo or Google Voice. Then open the clinic in Omniscient, add a note such as "Wants a quote for two sites by Thursday", and type the same thing in the Next step field of the deal. Anyone who picks up the phone next can search for the clinic and read it.
 
-Here are Omniscient's main features:
+![The Notes page in Omniscient with five short notes, the company or deal each one belongs to, its author and its date](/assets/blog/product/notes-list.webp "Short notes from several people, each on the right customer")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Website visitors:** see which companies are looking at your site
+If your phone system makes a recording or a transcript, you can upload it, up to 500 MB. Otto writes a summary with what was agreed and who does what. It can then suggest a change to the deal, such as a new amount, with the customer's sentence beside it. You press the check mark to save it.
+
+![Two suggestions on a deal in Omniscient, a new close date and a next step to send answers by Friday, each with a check mark and an X](/assets/blog/product/suggested-updates.webp "A new date and next step from a conversation, ready to accept")
+
+Aircall, Dialpad and Zoom can also be connected. Otto looks something up there when you ask, but calls don't copy themselves onto a customer's record, so the note or upload is still a step to do by hand.
+
+Once the quote goes out by email, the record fills in more by itself. Omniscient files emails and meetings from a connected inbox under the right customer. If you connect a [WhatsApp Business number](/product/whatsapp/), those chats appear there too, and you can answer them from the record. The Chrome extension shows that history next to the message in Gmail.
+
+![The Omniscient side panel next to an open email in Gmail, with one person already saved and a Save button beside the other](/assets/blog/product/extension-gmail.webp "Who's in the email, and who you already know")
+
+Here's what each plan covers for a business with four people:
+
+- **Free:** customers, deals, notes, one lead list and the Chrome extension
+- **Starter, $19 a month in total:** email and calendar sync for 1 inbox, WhatsApp Business, and follow-up emails that stop when someone replies
+- **Growth, $69 a month in total:** 3 inboxes, LinkedIn steps and 1,000 new contacts a month
+- **AI add-on, $20 a month per user of Otto:** call summaries, suggested deal changes and questions such as "What did we promise the clinic?"
+
+If calls are nearly all of your selling, Close is simpler, since the phone and the CRM are one product. Omniscient fits better when a call is followed by emails, a quote and a few weeks of waiting.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-voip-for-small-business&start=crm

@@ -39,7 +39,7 @@ The price column shows what five people pay each month on the plan that suits mo
 
 ```tools
 Tool | Domain | Best for | Five people pay | Watch out for
-Omniscient | tryomniscient.com | Finding new plants to sell to | [$169/month](/pricing/) | No stock or invoicing
+Omniscient | tryomniscient.com | Finding new plants to sell to | [$169/month](/pricing/) | No stock levels or invoicing
 Prospect CRM | prospectsoft.com | Seeing stock while you quote | [$570/month](https://www.prospectsoft.com/en-us/pricing/) | Starts at 4 users
 Method CRM | method.me | Shops that run on QuickBooks | [$295/month](https://www.method.me/crm-quickbooks/pricing/) | Stock needs QuickBooks Online
 Odoo | odoo.com | Sales and production together | [$124.50/month](https://www.odoo.com/pricing) | Price rises after year one
@@ -54,47 +54,76 @@ Pipedrive | pipedrive.com | A simple quote pipeline | [See pricing](https://www.
 
 ### 1. Omniscient
 
-- **Best for:** Manufacturers who want more new customers
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Manufacturers that want more new plants and distributors as customers
+- **Pricing:** [From $19 a month](/pricing/) for your whole team. Starter connects 1 inbox. Growth costs $69 and brings 3 inboxes, 1,000 new contacts a month, LinkedIn outreach and hiring searches. The AI agent is another $20 a month for each rep who uses it
 
-[Omniscient](/) is an agentic CRM, which means AI agents inside it do some of the sales work for you. They find companies that fit what you make, draft the first emails, and keep each conversation on the customer's record.
+[Omniscient](/) is an agentic CRM for B2B sales teams. Its AI agent, Otto, finds people at plants that could use your parts, drafts the first email, and records what each customer asks for. The CRM keeps RFQs, contacts and conversations in one place.
 
-It helps most with manufacturing lead generation. Say you make stainless steel conveyor parts. You could ask for "maintenance managers at food processing plants with 100 to 1,000 people in Ohio and Indiana", and you'd get a list of people with verified work emails. Otto, its AI agent, then drafts an email you can edit, and it goes out from your own mailbox.
+It looks after the work before an order. Stock, production and invoices stay in your ERP.
 
-![A request in plain words in Omniscient, with a list of operations leaders at matching companies below it](/assets/blog/product/otto-find-leads.webp "Describe the plants you want to reach, then choose who to save")
+#### Find plants that could use what you make
 
-Sometimes you know the plant and still need the right person there. When you open the company's website, the Chrome extension lists people by department, such as Operations or Engineering, with their work emails.
+Say you make stainless steel conveyor parts. You'd ask for "Maintenance managers at food processing plants in Ohio and Indiana with 100 to 1,000 employees". Otto shows 8 people first, and you mark each one as a good fit or not. If you don't supply meat plants, for example, mark one Not a fit and the next results follow your answer.
 
-![A robotics company's website with Omniscient beside it, showing departments to choose from and people with their emails](/assets/blog/product/extension-find-people.webp "Pick a department to find another contact at the company")
+Searches you type to Otto are in the AI add-on. Each plan also has one lead list of its own, which you could set to maintenance managers in your region and review once a week.
 
-You can also set the CRM up around your own process. The pipeline stages can be RFQ, Quoted, Sample and First order, and custom objects (record types you create) can hold distributors, parts or blanket orders.
+The list below was made for logistics companies. It names the person, the job title and the company, and marks anyone you already have with "In CRM".
 
-Here are Omniscient's main features:
+![A lead search in Ask Otto for operations leaders at logistics companies, with 48 found and the first six listed](/assets/blog/product/otto-find-leads.webp "Each row is a person you could send a sample or a quote to")
 
-- **Lead lists:** describe your buyer in a sentence, then narrow by job title, industry, company size, and location
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Website visitors:** see which companies are looking at your site
-- **Email and calendar sync:** with Gmail and Outlook, going back up to a year
-- **Custom objects and fields:** for distributors, samples, or agreements
-- **Ask Otto:** ask what a customer said, and get the answer with the email or call behind it
-- **Integrations:** about 100 apps, including QuickBooks and Slack, plus an API and webhooks
+#### Spot plants that are adding a line
+
+A plant that's hiring usually has new work. On Growth, you can search for open jobs such as "Production supervisor" or "Packaging line technician" from the last 30 days, and for companies opening a new site. The result includes the job post, so your email can mention the second shift they're staffing.
+
+#### Reach the engineer as well as the buyer
+
+An RFQ often depends on someone you haven't met. Open the customer's website with the Chrome extension and choose Engineering or Operations to see who works there, with work emails. Save the design engineer and the quality manager next to the buyer, and give each one a role on the deal, such as Influencer or Decision maker.
+
+![A robotics company's website with Omniscient beside it, showing departments to choose from and four people with their emails](/assets/blog/product/extension-find-people.webp "Pick a department to find another contact at the company")
+
+#### Set up RFQs, samples and blanket orders
+
+There's no ready-made manufacturing setup, so you'd build this part by hand. Rename the pipeline stages to RFQ, Quoted, Sample sent, Trial order and Repeat order, and set a win chance for each. Then add fields to the deal: Part number, Quantity, Quote valid until and Sample sent on.
+
+![The Stages panel in Omniscient, where each pipeline stage has a name, a win chance and buttons to move or delete it](/assets/blog/product/edit-stages.webp "Type your own stages, from RFQ to Repeat order")
+
+Add your parts as products with a price, so 2,000 units at $3.50 sets the deal to $7,000. Distributors and blanket orders can be custom objects, which are record types you create. Link each blanket order to its customer and distributor, and a view sorted by end date shows which ones to discuss next.
+
+#### Follow up on quotes that are waiting
+
+Build a workflow that starts when a deal reaches Quoted. It waits three days, sends a short email in the same thread if nobody has replied, and notifies the rep if somebody has. You write the text once, with the customer's name filled in for each person.
+
+![A workflow in Omniscient that waits 3 days after a proposal, then notifies the owner or sends a reply in the same thread](/assets/blog/product/workflow.webp "The same steps work for a quote that's waiting for an answer")
+
+Here are Omniscient's main features for manufacturers, with the plan each one needs:
+
+- **RFQ pipeline (free):** your stages and fields on a board, table or calendar, with totals for each stage
+- **Products (free):** parts with a price, quantity and discount, in several currencies
+- **Chrome extension (free):** contacts from LinkedIn and from a plant's own website
+- **Custom objects (free):** distributors, samples, tooling or blanket orders, up to 50 types
+- **Email and calendar sync (Starter):** up to a year of Gmail or Outlook messages, sorted by customer, from 1 inbox or 3 on Growth
+- **RFQ form (Starter):** a form for your website that assigns each request to a rep
+- **QuickBooks connection (Starter):** Otto looks up an invoice when you ask, or a workflow sends data to it, with no background sync
+- **Hiring searches and website visitors (Growth):** plants that are growing or looking at your parts pages
+- **A lead list for your ideal plant (free):** new people at plants like your customers, 25 on the free plan, then 100 a month on Starter and 1,000 on Growth
+- **Typed searches, drafts and call notes (AI add-on):** for reps who bring in new customers
 
 **Pros**
 
-- **New customers and existing ones in one place:** The lead list, the emails and the CRM are part of the same plan.
-- **Several contacts per plant:** You can find an engineer or plant manager when you only know the buyer.
-- **History that saves itself:** Emails and meetings land on the right customer, which helps when an RFQ goes on for months.
+- **New plants from a description:** You can search by job title, industry, plant size and state, then email the list from the same tool.
+- **Several contacts for each customer:** You can find an engineer or a plant manager when you only know the buyer.
+- **History for long RFQs:** Emails and meetings from connected inboxes are kept on the customer, even when an order takes nine months.
+- **Shop floor and office can log in:** The plan covers the whole team, so an estimator can check a deal at no extra cost.
 
 **Cons**
 
-- **No stock, production or invoicing:** Your ERP or accounting tool still does that work.
-- **An ERP link may need a developer:** If yours isn't among the apps it connects to, you'd use the API.
+- **No stock, production or invoicing:** Reps won't see live stock levels, and your ERP still does that work.
+- **An ERP link may need a developer:** If yours isn't among the apps it connects to, you'd use the API or import a CSV file of up to 5,000 rows.
+- **Three inboxes for the sales team:** Growth connects 3 mailboxes for sync and outreach, so in a team of five, two reps would add customer emails as notes.
+- **Manufacturing stages are set up by hand:** You add the RFQ stages, sample dates and part fields yourself.
 - **No phone dialer:** A team that sells mostly by calling will need another tool for it.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
 
-Omniscient makes the most sense when you want to reach plants that don't know you yet. If nearly all your revenue is repeat orders and reps mainly need stock levels and past invoices, Prospect CRM or SugarAI will suit you better. You can [compare the two plans here](/pricing/).
+Omniscient makes the most sense when you want to reach plants that don't know you yet. A sales team of five pays $169 a month on Growth with Otto for everyone, or $109 if two reps do the prospecting. If nearly all your revenue is repeat orders and reps mainly need stock levels and past invoices, Prospect CRM or SugarAI will suit you better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-manufacturing&start=crm
@@ -468,7 +497,7 @@ When you write, mention one part or problem you've handled for a similar plant. 
 
 Think about where the next year's growth will come from, and which system holds your orders:
 
-- **You need new customers:** [Omniscient](/) finds the plants and the people, and helps you write to them.
+- **You need new customers:** [Omniscient](/) lists maintenance, engineering or purchasing contacts at plants you describe, and emails them from your own address.
 - **You sell from stock to regular buyers:** Prospect CRM shows stock, prices and late reorders.
 - **You run on QuickBooks:** Method carries a quote through to the invoice.
 - **You want sales and production in one system:** Odoo covers both, if you're ready for a larger project.
@@ -496,7 +525,7 @@ A: It's software that keeps a manufacturer's customers, contacts, RFQs, quotes a
 Q: What is the difference between a CRM and an ERP for manufacturers?
 A: A CRM looks after the sale, including who you're talking to, what you quoted and when to follow up. An ERP looks after the work that follows, such as materials, production, stock and invoices. Many manufacturers use both.
 Q: What is the best CRM for a small manufacturer?
-A: It depends on what you need most. Omniscient helps you find new customers, Method works closely with QuickBooks, and Zoho CRM has quotes and orders at a low price. Prospect CRM is worth a look if you sell from stock.
+A: It depends on what you need most. Omniscient helps you find new customers by plant type, size and state, Method works closely with QuickBooks, and Zoho CRM has quotes and orders at a low price. Prospect CRM is worth a look if you sell from stock.
 Q: Which sales tools does a manufacturer need?
 A: A CRM, a way to write quotes and a way to find new contacts will cover most small teams. Your ERP or accounting system handles orders and invoices. Check what your CRM already includes before you buy anything separate.
 Q: How long does it take to set up a CRM for manufacturing?
@@ -504,5 +533,5 @@ A: A simple pipeline with your open quotes can be ready in a few days. Connectin
 ```
 
 ```cta
-Find the next plants to sell to with Omniscient. It's free to start, with 25 contacts and no card.
+Find the next plants to sell to with Omniscient, with the right person's work email. It's free to start, with 25 contacts and no card.
 ```

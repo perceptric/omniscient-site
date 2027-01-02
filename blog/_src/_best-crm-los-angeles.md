@@ -157,54 +157,71 @@ Kommo is the best option here if most of your sales begin on Instagram or WhatsA
 ### 3. Omniscient
 
 - **Best for:** Agencies and studios that need a steady flow of clients
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [$69 a month on Growth](/pricing/) for a team of any size, or $169 when five people use the AI agent. Starter is $19 with 1 inbox and 100 new contacts a month
 
-[Omniscient](/) is an agentic CRM for businesses that sell to other businesses. It addresses a common agency problem: when a big project takes everyone's time, nobody looks for the next one, and the following months are empty.
+[Omniscient](/) is an agentic CRM for agencies, studios and other companies that sell to businesses. It finds potential clients, emails them from your address, and tracks every pitch, retainer and project. Its AI agent, Otto, builds the lists, drafts the emails and writes up your calls.
 
-You [describe who you'd like to work with](/product/find-leads/), for example "marketing leads at beverage brands in California with 20 to 200 people". Otto, its AI agent, returns a list of people with verified work emails. This example shows a search for logistics companies:
+It addresses a common agency problem: when a big project takes everyone's time, nobody looks for the next one, and the following months are empty.
 
-![Otto finding companies that match a description in Omniscient](/assets/blog/product/otto-find-leads.webp "A list of people from one sentence")
+#### Look for new clients while you're on a project
 
-Otto then writes the first email and the follow-ups. They're sent from your own mailbox and stop when someone answers, so the search continues while you're working on a project.
+Say you run a five-person motion design studio in Culver City. You [describe who you'd like to work with](/product/find-leads/), such as "Marketing directors at beverage and beauty brands in Los Angeles and Orange County with 20 to 200 employees". On every plan, one list follows that description and keeps adding people with verified work emails.
 
-LinkedIn is another source of leads for creative work. When a post in your field gets comments, the Chrome extension can save the people who wrote them, up to 10 in one click:
+The AI add-on lets you type separate searches for each kind of client. It also has 2 agents that can add 10 people a day on their own, so names keep coming in while the whole studio is on a deadline. This example shows a search for logistics companies:
+
+![Otto's answer to a lead search in Omniscient, with names, job titles and companies](/assets/blog/product/otto-find-leads.webp "A list of people from one sentence")
+
+Put the list in a workflow with a link to your reel and one follow-up a week later. Both are sent from your own mailbox between 9 and 5 on weekdays. They stop when someone answers.
+
+#### Turn LinkedIn comments into contacts
+
+When a creative director posts about a campaign, the people who comment often work at brands or other studios. The Chrome extension lists them beside the post, and you can save up to 10 in one click. It adds each person's company and looks up a work email.
 
 ![People who commented on a LinkedIn post, listed in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "Commenters on a LinkedIn post, ready to save")
 
-Here are Omniscient's main features:
+#### Track pitches, retainers and projects
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+In Settings, General, choose "Set up an industry" and pick Agency and consulting. Your pipeline becomes Inquiry, Discovery call, Proposal sent, Negotiation and Signed. Clients get fields for Client type, Monthly retainer and Lifetime value, and each project has a Status, Health and Due date.
+
+The setup includes a view called "Retainers ending in 60 days". If a $6,000 a month retainer with a Fairfax brand ends on May 31, it appears there from early April. That leaves two months to agree on a renewal or fill the gap.
+
+![The General settings page in Omniscient, where you set up an industry and choose what shows in the sidebar](/assets/blog/product/industry-setup.webp "Set up an industry adds the stages, fields and views")
+
+Add a Referred by field as well, since so much LA work comes through people you've met on past jobs. Sort your signed deals by it once a year to see whom to thank.
+
+#### Leave a client call with the scope written down
+
+Otto writes notes from the transcript that Zoom, Google Meet or Teams makes. If the client says, "We need three 15-second cuts by the 20th", that goes in the notes with the next steps for each side. It can also suggest the close date and amount on the deal, and you press the check mark to save them.
+
+![Call notes in Omniscient, with a summary, what was learned and the next steps for each person](/assets/blog/product/call-notes.webp "For a studio, this is where the formats, deadline and approver would be")
+
+Here are Omniscient's main features for an LA agency or studio, with the plan each one needs:
+
+- **Client finding (free):** one list for your ideal client, with 25 contacts on Free, 100 a month on Starter or 1,000 on Growth
+- **Agency setup (free):** pipeline, clients, projects and views for retainers and projects at risk
+- **Chrome extension (free):** save people from LinkedIn, Gmail and brand websites
+- **Email sync and outreach (Starter):** Gmail or Outlook, with 1 inbox, or 3 on Growth
+- **Website form (Starter):** a "Start a project" form, with each inquiry assigned to a producer
+- **Google Drive, Dropbox and Slack (Starter):** look up a file when you ask, or post a message from a workflow
+- **LinkedIn automation (Growth):** requests and messages from 1 account
+- **Website visitors (Growth):** the companies that looked at your work and contact pages
+- **Call notes, drafts and [Ask Otto](/product/ask-ai/) (AI add-on):** for the people who handle clients
 
 **Pros**
 
-- **Search, outreach and deals in one tool:** You don't need a separate lead database or email tool.
-- **New contacts every month:** Growth comes with 1,000 and Starter with 100, and unused ones stay.
-- **Answers with a source:** You can [ask Otto](/product/ask-ai/) what a client said and open the email or call it came from.
+- **New clients during busy months:** Searches and follow-ups keep running while the team is on a project.
+- **Agency stages from the start:** Retainers and projects have their own fields and views.
+- **Freelancers can be added for no extra charge:** Paid plans have unlimited logins, so a producer on a three-month job doesn't add to the bill.
+- **Answers with a source:** You can ask what a client said about a revision and open the email or call it came from.
 
 **Cons**
 
 - **No Instagram inbox:** Kommo is better for shops that sell through messages.
 - **No phone dialer:** Close is better for calling homeowners.
-- **AI is charged per person:** Otto adds $20 a month for each person who uses it, which is a lot if you only need shared client records.
+- **Three inboxes at most:** In a studio of five, the two people who email clients least would go without sync.
 - **Business contacts only:** It finds people at companies, so it won't reach shoppers or homeowners.
 
-Omniscient is a good investment for an agency or studio with uneven months. Five people pay $169 a month on Growth with the AI agent, compared with $295 on Copper Professional. If your customers are consumers, one of the other tools here will serve you better.
+Omniscient is a good investment for an agency or studio with uneven months. Five people pay $109 a month on Growth when two of them use the AI agent, or $169 when everyone does. Choose Copper, from $115, if your clients come by referral and you mostly need everyone's Gmail tracked. If your customers are consumers, one of the other tools here will serve you better.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-los-angeles&start=crm
@@ -572,7 +589,7 @@ Family businesses will be comfortable with Less Annoying CRM, and startups shoul
 
 Some trades have a tool of their own. Real estate teams should try Follow Up Boss, photographers and planners should try HoneyBook, and crews that visit homes should try Jobber. For teams that plan events or design projects, monday CRM keeps the sale and the work together.
 
-For an agency or studio that needs more clients, [Omniscient](/) can build your first list, and you can start without a card.
+For an agency or studio that needs more clients, [Omniscient](/) can find your first 25 contacts on its free plan, and you don't need a card. Turn on the Agency and consulting setup at the same time, so each reply has a pipeline to go into.
 
 Try your top choice with this month's customers before you import the rest. If your team is still updating it after two weeks, you've found a good match.
 

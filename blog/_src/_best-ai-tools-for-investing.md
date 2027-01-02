@@ -56,7 +56,7 @@ Here's what each of the 14 tools does and where its price starts:
 Tool | Domain | The job it does | Starts at | Best for
 Attio | attio.com | Tracks your deals | [$0](https://attio.com/pricing) | Funds that like to build their own system
 Affinity | affinity.co | Finds introductions | [$2,000 per user a year](https://www.affinity.co/pricing) | Established funds
-Omniscient | tryomniscient.com | Finds startups to contact | [From $19 a month for the whole team](/pricing/) | Teams with a clear investment focus
+Omniscient | tryomniscient.com | Builds founder lists and writes to them | [From $19 a month for the whole team](/pricing/) | Teams with a clear investment focus
 4Degrees | 4degrees.ai | Tracks deals and introductions | [$1,500 per user a year](https://www.4degrees.ai/pricing) | Funds with a formal pipeline
 Harmonic | harmonic.ai | Finds startups early | [Custom, through sales](https://harmonic.ai/pricing) | Teams that source every week
 Granola | granola.ai | Takes notes | [$0](https://www.granola.ai/pricing) | Founder calls
@@ -144,57 +144,73 @@ Affinity is the most complete option here for a fund with partners, a network an
 
 ### 3. Omniscient
 
-- **Best for:** Teams that actively search for startups in a specific area
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** Teams that actively search for startups in a specific area and write to the founders themselves
+- **Pricing:** [From $19 a month](/pricing/) for the whole team with 1 connected inbox. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent adds $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM for B2B sales. Investors can use it for outbound sourcing, which means finding founders who haven't contacted you yet and starting the conversation.
+[Omniscient](/) is an agentic CRM for B2B sales teams. A CRM is the shared record of people, companies and conversations, and "agentic" means an AI agent, called Otto, does part of the work in it. Investors can use it for outbound sourcing: finding founders who haven't contacted you yet, writing to them, and keeping what they said until the timing is right.
 
-If your team invests in farm software, you could ask its agent, Otto, for "founders of agriculture software companies with fewer than 20 people". You get a list with work emails, choose who looks interesting, and Otto helps you write to them from your own mailbox. If a founder says she isn't raising until autumn, that email stays on her record for whoever follows up.
+It's a sales product, so a fund sets up its own fields and stages by hand. The first two sections below show how.
 
-You can also ask about anyone you've talked to. This example shows a question about what a customer agreed to on a call:
+#### Build a list of founders from one sentence
 
-![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature that waits on the security questionnaire, with an offer to save the next step](/assets/blog/product/otto-what-they-agreed.webp "You can ask the same kind of question about a founder")
+Open Ask Otto and type the kind of company you back, such as "Founders and CEOs of agriculture software companies in the United States with 2 to 20 employees". Otto shows its plan as a sentence, and you choose 25, 50, 100, 250 or 500 people. It finds 8 first, and you mark each one Good fit or Not a fit before the full list follows with verified work emails.
 
-When you find a founder on LinkedIn, the Chrome extension saves them and looks up their work email:
+You can filter by title, industry, company size, revenue and place. There's no filter for funding round, so a request such as "raised a seed round this year" still belongs in Crunchbase or Harmonic.
 
-![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Saving someone from their LinkedIn profile")
+![Otto's answer to a search for heads of operations at Midwest logistics companies, with 48 leads found, six of them listed by name, title and company, and a Save button](/assets/blog/product/otto-find-leads.webp "A search for operations leaders. A founder search returns the same kind of list")
 
-It was designed for sales teams, so some labels will say "customer" where you'd say "founder". It also has no cap tables or LP reports.
+Typed searches are part of the AI add-on. Every plan, the free one included, also has one lead list without it: you set the titles, sector, company size and place you invest in, and matching people keep arriving until the plan's contacts are used. One list suits a fund with a single focus, and the add-on makes sense when you want a list for each theme.
 
-Here are Omniscient's main features:
+#### Keep the reason you passed on the record
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+In Settings, Data model, you can add fields to Companies such as Sector, Round, Raising from (a date), Passed because (text) and Look again on (a date). Then rename your pipeline stages to New, First call, Diligence, Term sheet and Invested.
+
+Say a founder tells you her contracts are too short for your fund and she'll raise again in the autumn. You set Passed because to "Contracts under 12 months", Look again on to September 1, and sort a saved view by that date. In September, the company is at the top with every past email and call underneath.
+
+![The Fields tab for Companies in Omniscient's data model, with each field's name and type and a New field button](/assets/blog/product/data-model.webp "New field is where you'd add Sector, Passed because and Look again on")
+
+#### Ask what a founder told you last time
+
+With the AI add-on, Otto writes notes from the transcript that Google Meet, Zoom or Microsoft Teams makes, so no bot joins the founder's call. Later you can ask "What did we hear about churn from our last farm software calls?" and get an answer with the call or email it came from.
+
+The example below asks what a customer called Brightline agreed to. The answer separates what was agreed from what's still open, then offers to save the next step.
+
+![Otto answering what Brightline agreed to on the last call: a Chicago start in January, a driver list to share, and a signature waiting on a security questionnaire, with a Confirm button for the next step](/assets/blog/product/otto-what-they-agreed.webp "The same kind of question works for a founder you met last year")
+
+#### Save founders you find on LinkedIn
+
+The Chrome extension opens as a panel beside a LinkedIn profile. You pick a list, such as "Farm software founders", type a note, and press Save to Omniscient. It then looks up the person's current title, company website and work email. From a LinkedIn search page, you can save up to 10 people with one click, and anyone your team already knows is marked.
+
+![A LinkedIn profile next to the Omniscient panel, with the person's start date and last employer, a list, a note and a Save to Omniscient button](/assets/blog/product/extension-save-profile.webp "The note you type is saved with the profile, so a partner can see why this person stood out")
+
+Here are Omniscient's main features for an investment team, with the plan each one needs:
+
+- **One founder list (free):** people who match the titles, sector, size and place you set, until the plan's contacts are used
+- **Searches typed to Otto (AI add-on):** as many lists as you have themes, across 808 million professionals
+- **New contacts (Starter):** 100 founders with verified work emails each month, or 1,000 on Growth
+- **Custom fields and stages (free):** Sector, Round, Passed because, and your own steps from first call to investment
+- **Chrome extension (free):** save founders from LinkedIn, and see past notes beside their profile
+- **Email sync (Starter):** up to a year of past mail and meetings from Gmail or Outlook, filed by person and company
+- **Outreach emails (Starter):** a first note and follow-ups from your own address, which stop when the founder replies or books
+- **Call notes and meeting briefs (AI add-on):** a summary after each call, and one page to read before it
+- **Job changes (AI add-on):** saved people are checked monthly, so you see when an operator you admire moves on
+- **MCP (Starter):** lets Claude or ChatGPT read and update the CRM, for example while you draft a memo
 
 **Pros**
 
-- **Finds founders for you:** It [builds a list from one sentence](/product/find-leads/), and the Growth plan comes with 1,000 new contacts a month.
-- **Answers with sources:** [Ask Otto](/product/ask-ai/) shows the email or call behind each answer.
-- **Considerate follow-ups:** Messages stop as soon as a founder replies.
+- **You reach founders before they pitch you:** A sentence about sector, size and place becomes a [list of people to write to](/product/find-leads/).
+- **Passes stay useful:** A Look again on date and the reason behind it sit on the same record as the emails.
+- **Answers show their source:** [Ask Otto](/product/ask-ai/) names the email or call, so a partner can check it before a meeting.
+- **One price for the partnership:** Analysts and partners can all sign in without raising the plan price.
 
 **Cons**
 
-- **Built for sales:** You'd be adapting it to investing, without fund reporting or cap tables.
-- **Costs more for a small team:** Three people pay $129 a month on Growth with the AI agent for everyone, compared with $72 on folk Standard or $110 on Attio Plus.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
-- **Newer product:** It has less of a track record than Affinity, so test it on one sector first.
+- **No fund tools:** There are no cap tables, LP reports or portfolio tracking.
+- **No funding data:** You can't search by round, investor or valuation, so you'd keep a startup database alongside it.
+- **No introduction paths:** It doesn't score who on your team knows a founder best, which Affinity and 4Degrees do.
+- **Three inboxes at most:** Growth connects 3 mailboxes for the whole team, so a fund with five partners would choose which ones to sync.
 
-Omniscient is a good match for a team that knows what it wants to back and isn't seeing enough of those companies. At $129 a month for three people, each of you gets call notes and can ask Otto about any founder. If you rely on introductions, or need software built for funds, Affinity is the better choice.
+Omniscient is a good match for a team that knows what it wants to back and isn't meeting enough of those companies. Three people pay $129 a month on Growth with the AI agent for everyone, compared with $72 on folk Standard or $110 on Attio Plus. If most of your deals come through introductions, Affinity is the better choice, and Harmonic suits teams that need funding and team data on very young startups.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-ai-tools-for-investing&start=crm
@@ -649,7 +665,7 @@ Dex is the best choice for an angel who invests alone. If your network brings in
 
 For finding startups, Harmonic suits teams that search every week, and Evertrace suits pre-seed funds. Add Crunchbase or Dealroom when you need funding history and market data.
 
-If you know exactly what kind of startup you want to meet, [Otto can help you find them](/product/prospecting/). You can start free with 25 contacts, and you don't need a card.
+If you can describe the startup you want to meet in a sentence, such as "founders of farm software companies with 2 to 20 employees", [Otto can build that list](/product/prospecting/) in Omniscient with work emails. Typing a search needs the AI add-on. The free plan has one list that follows the kind of startup you back, with 25 contacts and no card.
 
 Whichever you choose, begin with the three lines above for the next founder you turn down. These guides may help as well:
 
@@ -671,5 +687,5 @@ A: Founders share decks in confidence, so use a business account whose terms you
 ```
 
 ```cta
-Find the founders you'd like to back and keep every conversation in one place. Start free in Omniscient with the CRM and 25 contacts.
+Find founders by sector, size and place, and keep the reason for every pass on their record. Start free in Omniscient with the CRM and 25 contacts.
 ```

@@ -45,7 +45,7 @@ Zoho CRM | Sydney and Melbourne | By Zapier | US dollars
 Capsule | Not listed | Yes | US dollars
 ServiceM8 | One of several locations | Yes | Australian dollars
 Salesforce | Some products, so ask | By Zapier | Australian dollars
-Omniscient | Not listed | No | US dollars
+Omniscient | Not listed | Contacts by CSV file | US dollars
 Pipedrive | Not listed | By an add-on or Zapier | See its site
 OnePageCRM | Not listed | Yes | US dollars
 monday CRM | Has a Sydney data region | By Zapier | US dollars
@@ -66,7 +66,7 @@ Here are the best CRMs for small businesses in Australia:
 Tool | Domain | For Australians | Four people a month | Best for
 HubSpot | hubspot.com | Data in Sydney, Xero | [US$80](https://www.hubspot.com/products/sales) | Online inquiries
 Zoho CRM | zoho.com | Sydney and Melbourne | [US$56](https://www.zoho.com/crm/zohocrm-pricing.html) | Small budgets
-Omniscient | tryomniscient.com | Finds companies here | [US$149](/pricing/) | Selling to businesses
+Omniscient | tryomniscient.com | Searches by state and city | [US$149](/pricing/) | Selling to businesses
 Capsule | capsulecrm.com | Its own Xero link | [US$72](https://capsulecrm.com/pricing/) | Simple teams
 ServiceM8 | servicem8.com | Prices in A$ with GST | [A$29](https://www.servicem8.com/au/pricing) | Trades and home services
 Salesforce | salesforce.com | Priced in A$ | [A$140](https://www.salesforce.com/au/sales/pricing/) | Growing fast
@@ -159,54 +159,70 @@ Zoho CRM is a great deal if someone on the team is happy to configure it. Four p
 ### 3. Omniscient
 
 - **Best for:** Selling to other businesses around Australia
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From US$19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is US$69 with 3 inboxes and LinkedIn. The AI agent is US$20 a month for each person who uses it. All prices are in US dollars
 
-[Omniscient](/) is an agentic CRM for businesses whose customers are other businesses. A pool builder might get family jobs from its website, while larger projects come from architects, retirement villages and body corporates that need to be approached directly.
+[Omniscient](/) is an agentic CRM for businesses whose customers are other businesses. The CRM keeps your companies, contacts, quotes and emails together. "Agentic" means an AI agent, called Otto, also finds new people to contact, drafts your emails and suggests updates to your deals.
 
-You'd ask for something like "development managers at retirement village operators in Victoria". Otto, its AI agent, builds a list of people with verified work emails, and its data [covers 249 countries](/product/find-leads/), Australia included. This example shows a search for logistics companies in the American Midwest:
+For the pool builder in this guide, family jobs might come from the website. Larger projects come from architects, retirement villages and body corporates, and those usually need someone to make the first approach.
 
-![Companies and people found for a request in Omniscient](/assets/blog/product/otto-find-leads.webp "Search by place, job title and type of company")
+#### Find businesses in your state
 
-Otto also writes the first email and the follow-ups, which are sent from your own mailbox.
+Ask Otto for "Development managers and property managers at retirement village operators in Victoria". It reads the place, job title, industry and company size from your sentence, then shows 8 people for you to check. Once you've marked who fits, it builds a list of 25 to 500 with verified work emails.
 
-If you find an architect on LinkedIn, the Chrome extension can save them and look up their work email:
+Asking Otto for a search needs the AI add-on. Without it, every plan still has one lead list that follows a description you set, so a team that only sells to retirement villages could stay on Starter at US$19.
 
-![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Saving someone from their LinkedIn profile")
+The contact data is strongest in the United States. For a smaller market such as regional Victoria, ask for 25 people first and see how many you recognize before you pay for a month of searching. The example below is a US search, and an Australian one is laid out the same way.
 
-Here are Omniscient's main features:
+![An Ask Otto search for heads of operations at Midwest logistics companies, with 48 found and six listed by name, title and company](/assets/blog/product/otto-find-leads.webp "Change the place and the type of company, and you get a list for your own state")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### Follow up every quote that goes out
+
+Rename the default stages to match your work: Inquiry, Site visit, Quote sent, Negotiation and Won. A workflow can then watch for deals that reach Quote sent, wait 3 days, and send a short email in the same thread if nobody has answered. It sends between 9 and 5 in the recipient's time zone, which helps when your customers are in both Perth and Sydney.
+
+![The Runs tab of a workflow called Follow up on proposals, with 9 emails sent, 3 replies, and the people who are in it now](/assets/blog/product/workflow-runs.webp "Each person's current step and next date, with the number of emails sent and answered at the top")
+
+Every outreach email counts toward a daily limit, 100 by default for a work mailbox, and anyone who unsubscribes goes out of the workflow. Australian spam rules still apply to you, and there's a short section on them further down.
+
+#### Keep one customer record for the office and the road
+
+With an inbox connected, an email from an architect lands on her record, her firm and the open quote. The person who does the books can look up what was agreed without asking the two people who quote. You can add fields such as ABN, Postcode, Bought last and Marketing consent date in Settings, Data model.
+
+![The Emails page in Omniscient, with each conversation matched to a company and the people in it](/assets/blog/product/emails-list.webp "One list of conversations, each filed under the right company")
+
+#### Bring in customers from Xero or a spreadsheet
+
+Export your contacts as a CSV file and drop it into Omniscient. Otto shows which field each column will go to, and you can change any of them before you start. A file can hold up to 5,000 rows, and Undo import removes them all if something looks wrong. This brings in the contacts once. Invoices stay in your accounting software.
+
+![The import plan for a contacts file in Omniscient, showing each column next to the field it will fill](/assets/blog/product/import-csv.webp "Each column is matched to a field before anything is added")
+
+Here are Omniscient's main features for an Australian team that sells to businesses:
+
+- **One lead list (free):** by state or city, job title, industry and company size
+- **More lists by sentence (AI add-on):** one for architects, another for body corporate managers
+- **New contacts (Starter):** 100 a month with a verified work email, 1,000 on Growth, and US$30 for another 1,000
+- **Email sync (Starter):** Gmail, Outlook or any IMAP mailbox, with up to a year of past messages
+- **Follow-up workflows (Starter):** email steps that stop after a reply, a booking or an unsubscribe
+- **Several currencies (free):** quote in Australian dollars, with European Central Bank rates for conversion
+- **Chrome extension (free):** save an architect from LinkedIn and get their work email looked up
+- **Website forms (Starter):** each inquiry creates a person and a company, then goes to one of your team in turn
+- **Call notes (AI add-on):** a summary and next steps from Google Meet, Zoom or Teams transcripts
+- **Ask Otto (AI add-on):** questions such as "Which quotes over $40,000 have gone quiet?", answered from your records
 
 **Pros**
 
-- **Prospecting by area and type:** You can focus on the state or city you serve.
-- **Follow-ups that run on time:** They're sent automatically and stop when someone replies.
-- **Quick answers about customers:** You can [ask about any customer](/product/ask-ai/) and see where the answer came from.
+- **Prospecting by area and type:** You can focus on the state you serve and the kind of business that buys from you.
+- **Follow-up after quotes:** A reply ends the sequence, so a customer who has answered doesn't get another reminder.
+- **Quick answers about customers:** You can [ask about any customer](/product/ask-ai/) and see which email or call the answer came from.
+- **No extra charge for the office:** The plan price covers the team, so the bookkeeper's login costs nothing.
 
 **Cons**
 
 - **Not for homeowners:** It finds people at companies, so it won't help you reach families.
-- **No Xero connection:** You'd check invoices separately.
-- **No Australian hosting listed:** Its pages don't mention local data storage.
+- **Invoices stay outside the CRM:** You can't see paid and unpaid Xero invoices beside a contact, which Capsule and HubSpot offer.
+- **No Australian hosting listed:** Its pages don't mention local data storage, so ask first if you work with government or health clients.
 - **The highest price in the chart, in US dollars:** With the AI agent for everyone, four people pay US$149 a month on Growth, slightly more than on Attio. Your cost will also move with the exchange rate.
 
-Omniscient fits a business that wants more commercial work. The team of four pays US$149 a month, or US$109 if only the two who quote use the AI agent. Without the AI, Starter is US$19 for everyone. If all your work comes from homeowners, choose HubSpot or Capsule.
+Omniscient fits a business that wants more commercial work. The team of four pays US$149 a month, or US$109 if only the two who quote use the AI agent. Without the AI, Starter is US$19 for everyone. If all your work comes from homeowners, choose HubSpot or Capsule, and trades that need job costing should look at ServiceM8 or Tradify.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-australia&start=crm
@@ -578,7 +594,7 @@ OnePageCRM is a good low-cost choice when follow-up is the problem, and Nutshell
 
 For quoting on the road, look at Pipedrive. For managing the job afterwards, choose monday CRM. Trades should compare ServiceM8, which charges by jobs, with Tradify, which charges by user and goes deeper on costs.
 
-To reach architects, retirement villages and other businesses in your state, try [Omniscient](/) alongside your accounting software.
+To reach architects, retirement villages and other businesses in your state, try [Omniscient](/) alongside your accounting software. Test its contact data first with a list of 25 people in your area. Test its contact data first with a list of 25 people in your area. Test its contact data first with a list of 25 people in your area. Test its contact data first with a list of 25 people in your area.
 
 Before you commit, import a handful of real customers and check that their invoices, quotes and contact details appear the way you'd expect. It's a small test, and it'll give you confidence in your choice.
 

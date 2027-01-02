@@ -145,27 +145,41 @@ These products are built around studying sales conversations. Gong captures call
 
 **Best for:** small B2B teams that coach by talking to each other and want call notes in their CRM.
 
-Omniscient is an agentic CRM that covers lead finding, outreach and deals. It reads the transcripts from Zoom, Google Meet and Teams, writes the notes and answers questions about them. You can ask, "In which calls last week did we agree a date?" and get the calls with the quotes. You can also save your way of reviewing a call as a skill, so everyone uses the same questions.
+[Omniscient](/product/meetings/) is an agentic CRM that covers lead finding, outreach and deals. Its AI agent, Otto, writes notes from the transcript that Google Meet, Zoom or Microsoft Teams makes, so no bot joins the call. The notes and quotes then become something you can ask questions about, which is the part that helps with coaching.
 
-![Call notes in Omniscient, with a short summary, what we learned and the next steps](/assets/blog/product/call-notes.webp "The notes after a call, with the next steps")
+#### Notes on every customer call
 
-The Chrome extension shows past meetings and emails beside a person's LinkedIn profile, which helps you prepare for a coaching session about that account.
+In Settings, you choose which meetings get notes: external meetings only, all meetings or none. After a call with a school, the meeting page has a summary, what you learned, and next steps with a name on each. For a team practicing "end with a date", the next steps are the first place to look.
 
-![Past emails and meetings with a person in the Omniscient side panel](/assets/blog/product/extension-activity.webp "Past emails and meetings, next to a LinkedIn profile")
+![Notes from a call in Omniscient with a summary, what was learned and three next steps, two for the rep and one for the buyer](/assets/blog/product/call-notes.webp "The next steps show who promised what, and by when")
 
-Here are Omniscient's main features:
+Calls held somewhere else can go in too. You upload a transcript (.txt, .vtt or .srt) or a recording of up to 500 MB.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+#### Find the three moments for this week's session
 
-It isn't a dedicated coaching tool. There are no rep scorecards, no coaching view and no recording bot, and it has no built-in dialer. For five reps, [Growth with the AI agent for everyone](/pricing/) costs $169 a month. That's less than five seats of HubSpot Professional or Close Scale, though both of those have features made for coaching. It's good value if you'd use the CRM and outreach too, as long as 3 connected inboxes are enough for the team. If you need to score calls for thirty reps, choose a conversation intelligence tool.
+Type a question such as "In which calls with schools last week did we agree a date for the next step? Quote the line." Otto lists the calls with the quotes, and you pick two good ones and one to work on. A question about a single call works the same way. Here, Otto separates what the buyer agreed to from what is still open:
+
+![Otto answering the question "What did Brightline agree to on the last call?" with two agreed points, what is still unsigned and a suggested next step](/assets/blog/product/otto-what-they-agreed.webp "What was agreed on one call, and what wasn't")
+
+#### Save your coaching questions as a skill
+
+A skill is a set of steps that Otto follows each time you pick it with /. You could write one named "Next step check" with the coaching prompt from this article: say whether the call ended with a date, quote the last thing the rep said, and suggest one better sentence. Share it with the workspace, and all five reps can run it on their own calls before you meet.
+
+![A skill in Omniscient with a short description, three numbered steps and a rule at the end](/assets/blog/product/skill-file.webp "A skill is plain text that you write and share with the team")
+
+There's also a ready skill called Qualify a deal. It scores a deal on MEDDPICC, BANT or SPICED, which are three checklists for judging a deal, and it gives one question to ask for each gap. That helps with the "find out who else decides" habit.
+
+Here are the features a coaching team would use most, all part of the AI add-on:
+
+- **Call notes:** from Google Meet, Zoom and Teams transcripts
+- **Notes from other tools:** summary emails from Otter, Fireflies, Fathom and tl;dv are matched to the right meeting
+- **Meeting briefs:** who's coming, where the deal stands and questions to ask, up to a day before the call
+- **Deal updates:** a suggested next step or close date, with the sentence it came from
+- **Study closed deals:** a skill that compares won and lost deals, so you can choose the next habit to practice
+
+It isn't a dedicated coaching tool. It doesn't record calls, count talk time or score reps, and it has no dialer. The prompt and the questions point you to a moment, and you'd listen to it in Zoom, Meet or Teams.
+
+For five reps, [Growth with the AI agent for everyone](/pricing/) costs $169 a month. That's less than five seats of HubSpot Professional or Close Scale, though both of those have features made for coaching. Growth connects 3 inboxes for the whole team, so check that this is enough if you'd also use it for email. If you need to score calls for thirty reps, choose a conversation intelligence tool.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=ai-call-coaching&start=crm

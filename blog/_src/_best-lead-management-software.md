@@ -44,7 +44,7 @@ You only tried once | [- Chase] | They may have been busy at that moment
 
 ```tools
 Tool | Domain | Best at | Four people a month | Best for
-Omniscient | tryomniscient.com | Keeping | $19 on Starter | Selling to companies
+Omniscient | tryomniscient.com | Keeping | $19 on Starter | Selling to companies by email
 HubSpot | hubspot.com | Catching | $80 | Lots of website leads
 Pipedrive | pipedrive.com | Chasing | See Pipedrive's site | Clear next steps
 Zoho CRM | zoho.com | Sharing | $56 | Detailed rules
@@ -67,52 +67,71 @@ The chart shows six of the 14 tools, and the table above has the rest. Each figu
 ### 1. Omniscient
 
 - **Best for:** Small teams that sell to other companies
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [$19 a month](/pricing/) on Starter for all four people, with 1 inbox connected. Growth is $69 a month with 3 inboxes and LinkedIn. Otto, the AI agent, costs $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM for B2B sales. Leads from your website forms arrive with an alert for their owner, and a [workflow](/product/workflows/) can send the first email and follow up until they reply.
+[Omniscient](/) is an agentic CRM for B2B sales. It stores each lead as a person, links them to their company and keeps every email, meeting and note on one timeline. "Agentic" means it has an AI agent, Otto, which finds new leads, drafts replies and suggests changes to your deals.
 
-It's most helpful with leads who aren't ready yet. Every email and meeting is saved on the record, so when someone says "after the holidays", you can see the full background when you return to them. A brief sums up the deal and suggests what to do next:
+Say your kitchen company also fits staff kitchens for office landlords and property managers. Those leads come from a website form, LinkedIn and email, and some of them take a year to get a budget approved. Here's how Omniscient handles each step.
 
-![Suggested next steps on a deal in Omniscient](/assets/blog/product/deal-brief.webp "Who they are, what they want, and what to do next")
+#### Give every form lead an owner
 
-It can also bring in new leads. You describe the buyers you want and get a list with verified work emails. For people you find on LinkedIn, the Chrome extension adds a fit score, so you know who to contact first:
+Under Assignment, you choose how new leads are shared. **Take turns** goes through your reps in order, and **Fewest open opportunities** picks whoever has the smallest load. Tick **Account owner first**, and a property manager you already work with goes back to the person who knows them.
 
-![A person saved from LinkedIn in the Omniscient side panel, with a fit score and the reasons behind it](/assets/blog/product/extension-fit-score.webp "A fit score out of 100, with the reasons behind it")
+In the settings below, three of four teammates take turns. The new owner gets an email with the lead's name and the form they filled in, so nobody has to guess whose lead it is on a Saturday.
 
-Here are Omniscient's main features:
+![Lead capture settings in Omniscient, with owners set to Take turns between three people, Account owner first ticked and a Website demo request form with 128 submissions](/assets/blog/product/lead-capture.webp "Who gets the next lead, and which forms bring them in")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+You can use a form built in Omniscient, or keep one from Typeform, Tally, Jotform or Webflow. Any other tool can send its leads to a webhook address, which is a link that accepts data from other software.
+
+#### Answer the same day and keep trying
+
+A [workflow](/product/workflows/) can start when a person is created. For an office kitchen inquiry, you could send "Thanks, which floor is the kitchen on, and when is the lease up?" first, then a second email after 3 days and a third a week later. Each message goes from your own mailbox as a reply in the same thread.
+
+If the person answers, the workflow stops for them. With the AI add-on, their reply is also sorted as Interested, Not interested, Out of office or Other. By default, emails go out Monday to Friday between 9 and 5, so a Saturday lead gets yours on Monday morning.
+
+![The email step of a Follow up on proposals workflow in Omniscient, with the message text, a first-name field and a Rewrite button](/assets/blog/product/workflow-email-step.webp "The follow-up is written once, and each lead's name is filled in")
+
+#### Pick up a "not now" months later
+
+Suppose a property manager writes "We can't start before the lease renewal in September". That email stays on their record with the quote, the notes and the names of everyone copied in. Add a date field called Contact again, set it to September 1, and save a view of leads whose date falls this month. It becomes your list of people to go back to.
+
+Before you write, open the company. Otto's brief, part of the AI add-on, sums up where things stand and lists facts such as the next step and the timeline, each with the customer's own words beside it.
+
+![The Lumen Health company page in Omniscient with a brief by Otto, a next step, a timeline and an open question, each with a quote from an email](/assets/blog/product/company-record.webp "What was said, and when, before you restart the conversation")
+
+#### Decide who to contact first
+
+People you save from LinkedIn get a fit score out of 100. It compares their title, seniority, department, industry, company size, revenue and location with the customer you've described. 75 and up is a strong fit, and under 50 is weak. In this example, the score is 92, and the one point that's only close is company size.
+
+![A person saved from LinkedIn in the Omniscient side panel, with a fit score of 92 and a list of the reasons, where company size is marked as close](/assets/blog/product/extension-fit-score.webp "Open the score to see which points matched")
+
+Here are Omniscient's main features for managing leads:
+
+- **Lead records (free):** people, companies and deals, with your own fields and saved views
+- **Chrome extension (free):** save leads from LinkedIn, Gmail and company websites, with a stage, a list and a note
+- **Forms and assignment (Starter):** hosted or embedded forms, two ways to share leads, and the source and UTM tags on each person
+- **Email and calendar sync (Starter):** up to a year of history from Gmail, Outlook or another mailbox
+- **Morning digest (Starter):** one email each weekday with today's meetings, emails to answer and deals that need attention
+- **New leads (free):** one list that follows your ideal customer, with 25 contacts on the free plan, 100 a month on Starter or 1,000 on Growth
+- **Ask Otto (AI add-on):** lead searches for other kinds of buyer, and questions such as "Which property managers haven't heard from us since June?"
+- **LinkedIn automation (Growth):** connection requests and messages between your emails, from 1 account
+- **Duplicates and Trash (free):** merge two records with both histories, and restore deleted ones for 30 days
 
 **Pros**
 
-- **[Follow-ups that run by themselves](/product/workflows/):** They continue until someone answers, then stop.
-- **Full history for "not now" leads:** You can pick up an old conversation without searching your inbox.
-- **[Finds new leads too](/product/find-leads/):** Quiet months don't depend only on your website.
+- **Clear ownership:** Every form lead gets a named owner by a rule you can read on one screen.
+- **Follow-ups stop on time:** A lead who replies or books a meeting isn't sent the next reminder.
+- **Long gaps are easy to bridge:** The old thread, the quote and the notes are on the record when you return to someone.
+- **One price for four people:** Adding a fifth teammate to Starter or Growth costs nothing extra.
 
 **Cons**
 
-- **Made for selling to companies:** Its lead lists won't help you reach homeowners.
-- **No phone dialer:** Reps call from their own phones.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
-- **AI help is priced by person:** Starter has no call notes or suggested next steps. Those come with Otto, at $20 a month for each person who uses it.
+- **Made for selling to companies:** Its lead search won't find homeowners. A Home services setup exists with stages from Inquiry to Paid, but most of the outreach tools assume a business buyer.
+- **No phone dialer:** Reps call from their own phones and add a note afterward.
+- **No Saturday reply by default:** Workflow emails follow working hours, so put an instant thank-you message on the form itself.
+- **Inboxes are limited:** Starter connects 1 mailbox and Growth connects 3, so one person in a team of four would work without a synced inbox.
 
-Omniscient fits a B2B team that sells by email and meetings and wants more leads as well as better follow-up. Four people pay $149 a month on Growth with the AI agent for everyone, which covers call notes and automatic follow-ups. That's less than Close Growth, at $396, where Close's workflows start. If your customers are homeowners, choose Close or Freshsales.
+Omniscient fits a B2B team that sells by email and meetings and wants more leads as well as better follow-up. Four people pay $149 a month on Growth when all of them use Otto. That's less than Close Growth, at $396, where Close's workflows start. If your customers are homeowners who expect a call, choose Close or Freshsales. For leads from missed calls and ads, look at HighLevel.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-lead-management-software&start=crm
@@ -625,7 +644,7 @@ Decide who covers weekends as well. If nobody does, set up an automatic reply th
 - **Work that continues after the sale:** monday CRM
 - **Quotes and invoices in the same tool:** Keap
 - **A company that's adding departments:** Salesforce
-- **Selling to companies:** [Omniscient](/product/workflows/)
+- **Selling to companies:** [Omniscient](/product/workflows/), which assigns form leads, follows up by email and keeps the history for the "not now" group
 
 Before you start a trial, look at your last ten lost leads and note where each one was lost. That will point you to the right tool here, and to the rule your team needs most. Even a small improvement in how quickly you answer can win back customers you've already paid to attract.
 

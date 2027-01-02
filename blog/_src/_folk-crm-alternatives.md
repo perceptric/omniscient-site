@@ -21,9 +21,9 @@ On folk's Standard plan, there's no deal to open. There's Dana, in a group calle
 
 That's the usual moment. Nothing broke. You just stopped needing an address book and started needing somewhere to keep the work.
 
-**The short version: Nimble and Dex are nearest to folk in spirit. Attio is the natural next step if you like folk's looks and need more structure. Capsule is the calm, cheap choice for running client work. And if you've already emailed everyone you know, look at Omniscient, which finds new people.**
+**The short version: Nimble and Dex are nearest to folk in spirit. Attio is the natural next step if you like folk's looks and need more structure. Capsule is the calm, cheap choice for running client work. And if you've already emailed everyone you know, look at Omniscient, which builds lists of new people with work emails and tracks the deals that follow.**
 
-Omniscient is ours, and it's first below because this is our blog. Everything about the others comes from their own pages, read in December 2026. We haven't used them as customers.
+Prices and features for each tool come from its own pages, read in December 2026.
 
 ## What did you run into?
 
@@ -46,7 +46,7 @@ The last row is different. You can't upgrade your way to people you've never met
 
 Be honest with yourself about these before you book any demos.
 
-**WhatsApp.** folk logs your direct chats from the past 12 months, from an ordinary account, on every plan. Few of the tools below do that. Omniscient connects WhatsApp too, but only a WhatsApp *Business* number. If your interpreters text you at 6 AM on your own phone, folk or Dex will suit you better than we do.
+**WhatsApp.** folk logs your direct chats from the past 12 months, from an ordinary account, on every plan. Few of the tools below do that. If your interpreters text you at 6 AM on your own phone, folk or Dex will suit you best.
 
 **The Chrome extension.** folkX saves a person from LinkedIn, Gmail or any website in one click. Plenty of CRMs have an extension now, but test yours on the sites you really use.
 
@@ -60,7 +60,7 @@ Here's the agency's monthly bill on the first plan in each tool that has both de
 
 ![Monthly cost for five people: Clarify Starter $40, Twenty Pro $45, Omniscient Growth $69, HubSpot Starter $100, Salesflare Growth $145, Nimble $149.50, Attio Plus $180, Capsule Growth $180, folk Premium $240, Streak Pro $245, Copper Professional $295 and Affinity Essential $833](five-people-2027.svg "Five people. Billed yearly, except HubSpot and Omniscient, which are monthly prices")
 
-Omniscient's $69 covers the whole team with 3 inboxes connected, without its AI agent. With the agent for all five people, it's $169.
+Omniscient's $69 covers the whole team with 3 inboxes connected, without its AI agent. With the agent for all five people, it's $169, and Starter with one connected inbox is $19.
 
 Clarify's free plan has deals too, but its LinkedIn connection starts on Starter, and folk people will want that. Two tools are missing: Pipedrive, whose prices you'll find on its own page, and Dex, which has no deals.
 
@@ -70,12 +70,12 @@ Look at the middle of that chart. Five tools sit between $100 and $200, so price
 # Which folk alternative should you try first?
 What's the next problem to solve?
   Deals need a home: What kind of team?
-    We like shaping our own tool: Attio, Twenty
-    We want it ready on day one: Pipedrive, Capsule
-    We live in Gmail: Streak, Copper
+    You like shaping your own tool: Attio, Twenty
+    You want it ready on day one: Pipedrive, Capsule
+    You live in Gmail: Streak, Copper
   Nobody has time to type: Salesflare, Clarify
-  We need people we don't know yet: Omniscient
-  We still only need relationships: How big is the stake?
+  New people to contact: Omniscient
+  You still only need relationships: How big is the stake?
     Keeping in touch: Dex, Nimble
     Investing other people's money: Affinity
 ```
@@ -83,7 +83,7 @@ What's the next problem to solve?
 ## The 13 best folk alternatives
 
 ```tools
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | Finding clients beyond your own network
+Omniscient | tryomniscient.com | An agentic CRM that builds lists of new people, emails them and tracks the deals | [From $19 a month for the whole team](/pricing/) | Finding clients beyond your own network
 Attio | attio.com | A CRM you shape yourself | [Free for 3, then from $40 a month](https://attio.com/pricing) | Growing out of folk without losing the polish
 Nimble | nimble.com | A relationship CRM with one plan | [$29.90 per seat a month, billed yearly](https://www.nimble.com/pricing/) | The nearest swap
 Capsule | capsulecrm.com | A small CRM with project boards | [Free for 2, then from $18 per user a month, billed yearly](https://capsulecrm.com/pricing/) | Client work after the signature
@@ -100,40 +100,83 @@ Twenty | twenty.com | An open source CRM | [$9 per user a month, billed yearly](
 
 ### 1. Omniscient
 
-folk works for as long as you know enough people. The agency knows eleven hospitals. There are a lot more than eleven hospitals.
+- **Best for:** service firms and B2B teams that know everyone in their address book and need new clients
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, $69 on Growth, and $20 a month for each person who uses the AI agent
 
-[Omniscient](/) is our CRM, and this is where it's most different from folk. You write "patient services directors at hospitals in Texas with more than 300 staff", and it gives you [a list with work emails](/product/find-leads/). Then it [writes to them from your own mailbox](/product/outreach/) and stops when they answer.
+[Omniscient](/) is an agentic CRM for firms whose clients are other organizations. It combines a CRM (people, companies and deals), a database of professionals to contact, and email and LinkedIn outreach. "Agentic" means it has an AI agent, Otto, which finds people, drafts emails and suggests changes to your deals.
 
-![Omniscient answering a request for heads of operations at logistics companies with 48 leads, six of them listed by name, title and company, with a button to save them](/assets/blog/product/otto-find-leads.webp "You describe the person, then choose who to save")
+For an interpreting agency with 1,900 contacts, that covers both problems on this page. Dana's contract gets a deal page with its value and next step, and you get a way to reach hospitals where you don't know anybody.
 
-The rest will feel familiar. Email and meetings land on the right person by themselves, going back up to a year. There's a [Chrome extension](/product/chrome-extension/) that saves the LinkedIn profile you're on, or 10 people at a time from a search. And everyone chooses what the team can see of their inbox: all of it, only that you were in touch, or nothing. On folk, hiding a sensitive conversation takes Enterprise.
+#### A deal page for every contract
 
-**Go somewhere else if** new business comes to you through friends and you like it that way. You'd be paying for a search engine you never open. Nimble or Dex would suit you better.
+The first plan already has deals, so this is where folk's Standard plan and Omniscient's Starter differ most. In Settings, General, press "Set up an industry" and choose Agency and consulting. It adds a pipeline with Inquiry, Discovery call, Proposal sent, Negotiation and Signed, plus client fields such as Monthly retainer and deal fields such as Services and Start date.
+
+![The General settings in Omniscient with an Industry section, a Set up an industry button and the Software and SaaS setup in use](/assets/blog/product/industry-setup.webp "Pipelines, fields and saved views come from the industry you pick")
+
+A year-long hospital contract worth $84,000 would sit in Negotiation at $84,000. On the deal you can mark Dana as Champion, her boss as Economic buyer and the person from legal as Blocker or Influencer. Once it's signed, you'd track the work under Projects, and a saved view called "Retainers ending in 60 days" shows which clients to talk to next.
+
+#### People you haven't met
+
+folk can find an email for someone you've already saved. Omniscient starts a step earlier. On every plan, you describe the kind of client you want, and one list fills with people who fit until the month's contacts are used. With the AI add-on, you can also run a new search whenever you like. You type "patient services directors at hospitals in Texas with more than 300 staff", and Otto [searches 808 million professionals](/product/find-leads/). You choose how many you want, from 25 to 500, and check 8 of them first by marking each Good fit or Not a fit. The full list comes back with verified work emails, and current clients and companies with an open deal are left out.
+
+![Otto answering a request for heads of operations at Midwest logistics companies with 48 leads, six of them listed by name, title and company, with a Save 6 button](/assets/blog/product/otto-find-leads.webp "The same kind of search, for operations leaders in logistics")
+
+From there, you save the list and add it to a [workflow](/product/outreach/) that emails each person from your own address. It sends on weekdays between 9 and 5 in their time zone, and the follow-ups stop when someone replies or books a call.
+
+#### Saving people from LinkedIn, as folkX does
+
+The [Chrome extension](/product/chrome-extension/) saves the profile you're viewing with its title, company, past jobs and school, and it can take up to 10 people at a time from a search. When you return to someone you saved last year, the panel shows what's different. In the picture below, a contact has gone from Sales Director to VP Sales, and one button updates the record.
+
+![The Omniscient side panel on a LinkedIn profile, saying the title changed from Sales Director to VP Sales with an Update from LinkedIn button](/assets/blog/product/extension-changed.webp "A promotion is a good reason to write to someone again")
+
+Omniscient also checks saved people monthly for a new job. If a hospital administrator moves to another hospital, that's a warm introduction to a new client.
+
+#### Who can read which emails
+
+Growth connects three inboxes for the team, so an agency of five would pick the three people who email clients most. Each of them signs in with Gmail, Outlook or another mailbox and chooses how far back to read, up to a year. They also choose what everyone else can see. "Share everything" opens full threads, "Share who and when" shows that you were in touch, and "Keep private" shows nothing. On folk, hiding a sensitive conversation takes Enterprise.
+
+![Mail and calendar settings in Omniscient, where one teammate shares everything and another shares only who and when](/assets/blog/product/inbox-sharing.webp "The person who handles pay disputes can share less than the rest")
+
+Here are Omniscient's main features for a team coming from folk, with the plan each one needs:
+
+- **Deals and several pipelines (free):** board, table, calendar and list views, with a win chance for each stage
+- **Chrome extension (free):** LinkedIn, Gmail and company websites
+- **Lead finding (free):** one list that follows your ideal client, and as many typed searches as you like with the AI add-on
+- **New contacts:** 100 a month on Starter and 1,000 on Growth, each with a verified work email
+- **Email outreach (Starter):** unlimited emails from 1 inbox, or 3 on Growth
+- **Custom objects (Starter):** up to 50, such as Interpreters with a Languages field
+- **Call notes and briefs (AI add-on):** from Google Meet, Zoom or Teams transcripts
+- **Merge and restore (free):** join two duplicates with both histories, and bring back deleted records for 30 days
+
+#### Pros
+
+- **Deals from the start:** Contract value, close date and next step are on every plan, where folk keeps its deal page for Premium.
+- **New clients as well as known ones:** You can search for a job title in a city, then email the people who fit.
+- **Sharing set by each person:** Three levels of privacy are part of the product at $19 a month for the team.
+- **Job changes flagged:** You'll see when a contact has moved, so an old relationship can open a new account.
+
+#### Cons
+
+- **Inboxes are limited:** One can connect on Starter and three on Growth. On folk, everyone syncs their own.
+- **AI costs extra for each person:** Extra lead searches, call notes and drafted emails need the add-on, so only give it to the people who sell.
+- **LinkedIn automation is on Growth:** On Starter, LinkedIn steps wait in a to-do list for you to send.
+- **folk groups need some care:** They arrive as CSV files of up to 5,000 rows, so you'd add the group name as a column first.
+- **Strongest for US leads:** If your clients are elsewhere, check a small list before you rely on it.
+
+#### Price and plans
+
+- **Free:** $0 with the CRM, the Chrome extension and 25 contacts, with no card
+- **Starter:** $19 a month for the whole team, with 1 connected inbox and 100 new contacts a month
+- **Growth:** $69 a month for the whole team, with 3 inboxes, 1,000 new contacts and LinkedIn automation from 1 account
+- **AI add-on:** $20 a month for each person who uses it. Five people on Growth with two of them using Otto pay $109
+- **More contacts:** $30 a month for another 1,000
+- **Trial:** connecting an inbox takes a card and starts 14 free days
+
+Choose Omniscient if you've already written to everyone you know and need to reach new organizations. If clients find you through friends, Nimble or Dex costs less effort. If most of your conversations are on WhatsApp, folk or Dex is the better home for them.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=folk-crm-alternatives&start=crm
 ```
-
-#### Pros
-
-- Finds people you've never met, with their emails checked
-- Deals and a pipeline board on the first plan
-- Each person decides how much of their inbox to share
-- Tells you when a contact moves to a new company
-
-#### Cons
-
-- Personal WhatsApp numbers can't connect
-- Sending LinkedIn requests and messages for you, from your own account, needs the Growth plan
-- Call notes, and asking "what did Dana's boss say about price?", need the AI add-on
-
-#### Price and plans
-
-- **Starter:** $19 a month for the whole team, with 1 inbox for outreach and 100 new contacts a month
-- **Growth:** $69 a month for the whole team, with 3 inboxes, 1,000 new contacts and LinkedIn steps
-- **AI add-on:** $20 a month for each person who uses it, with call notes and answers about any client
-- **More contacts:** $30 a month for another 1,000
-- Free to start with 25 contacts and no card. Adding a card to connect your inbox starts a 14-day trial
 
 ### 2. Attio
 
@@ -170,7 +213,7 @@ There's more in our [Attio review](/blog/attio-review/).
 
 It pulls contacts out of Gmail or Outlook, follows you around LinkedIn and the web with an extension, and lets you set a reminder to stay in touch with someone. But it adds the bits folk keeps for Premium. Deals, pipelines and email sequences are all in the one plan.
 
-So the agency would pay $149.50 a month where folk Premium costs $240. It isn't as nice to look at. I'd take that trade.
+So the agency would pay $149.50 a month where folk Premium costs $240. It isn't as nice to look at. For a small team, that's often a fair trade.
 
 #### Pros
 
@@ -447,7 +490,7 @@ folk exports any view as a CSV file, on every plan. That's the good news. The th
 ```steps
 1. Tidy the groups first: In folk, a group often means something: Hospitals, Interpreters, Do not call. Add that word as a field before you export, or it's gone.
 2. Show every column you care about: You're exporting a view, so check that it holds the phone numbers and notes you need. Then export each group.
-3. Connect your inbox to the new CRM: Do it before importing anyone. Attio and Omniscient bring in past email too, so much of the history comes back by itself.
+3. Connect your inbox to the new CRM: Do it before importing anyone. Attio brings in past email too, and Omniscient reads back up to a year for the one or three inboxes your plan connects, so much of the history comes back by itself.
 4. Import companies, then people: Start with one small group. Fix what looks odd, and then do the rest.
 5. Type in the open deals by hand: You probably have fewer than twenty. Doing it by hand is how you find out which ones are dead.
 6. Save the chats that matter: If a promise was made on WhatsApp, copy it into a note on that person.
@@ -457,25 +500,25 @@ Cancel folk last. You keep access until the end of the period you've paid for, s
 
 ## So, which one?
 
-If it were my interpreting agency, I'd first ask whether $120 more a month to folk would end the conversation. For a lot of teams it would, and nobody writes blog posts about that.
+First ask whether $120 more a month to folk would solve the problem. For a lot of teams it will.
 
-If it wouldn't, I'd try two tools for a week with twenty real contacts and the one real contract. Attio and Capsule, probably, if the trouble is keeping hold of the work. [Omniscient](/) if the trouble is that all eleven hospitals already know us.
+If it won't, try two tools for a week with twenty real contacts and one real contract. Attio and Capsule are the pair to test if the trouble is keeping hold of the work. Add [Omniscient](/) if every client you know has already heard from you, and ask it for 25 people with the job title you sell to.
 
 And bring Dana with you. She's good for a referral.
 
 ```faq
 Q: What is the best folk CRM alternative?
-A: It depends on what you've outgrown. Attio suits teams who want more structure with the same polish, Nimble is the nearest like-for-like swap, and Capsule is good for client work. Omniscient, which we make, is for teams that need to find new customers as well as keep track of the ones they know.
+A: It depends on what you've outgrown. Attio suits teams who want more structure with the same polish, Nimble is the nearest like-for-like swap, and Capsule is good for client work. Omniscient is for teams that need to find new customers as well as keep track of the ones they know: you describe a buyer in a sentence and get a list with work emails.
 Q: Is there a free alternative to folk?
 A: Yes. Attio is free for up to 3 people, HubSpot and Capsule for up to 2, and Clarify has a free plan with unlimited seats. You can also host Twenty on your own server for free. folk itself has a 14-day trial and no free plan.
 Q: Which folk alternative works with WhatsApp?
-A: Dex syncs WhatsApp from its $12 plan. Omniscient connects a WhatsApp Business number, though not a personal one. folk is still one of the better options if your clients mostly text you.
+A: Dex syncs WhatsApp from its $12 plan. folk is still one of the better options if your clients mostly text you.
 Q: Does folk have deals?
 A: Yes, on Premium at $48 a person each month, billed yearly. Standard lets you put contacts in a pipeline, but a deal with its own page, value and linked people needs Premium.
-Q: Can I export my data from folk?
+Q: Can you export your data from folk?
 A: Yes. Every plan can export a view as a CSV file, which is the format most CRMs import. Export each group separately and check the columns first.
 ```
 
 ```cta
-Know everyone already? Find the people you don't, and start free with 25 contacts.
+Describe the clients you'd like to meet and get a list with work emails. Start free with the CRM and 25 contacts.
 ```

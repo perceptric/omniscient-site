@@ -62,7 +62,7 @@ These are the best CRMs for Airtable users. Prices and features come from each v
 
 ```tools
 Tool | Domain | Link to Airtable | Five people a month | Best for
-Omniscient | tryomniscient.com | File import, API, or webhooks | [$169 on Growth with AI](/pricing/) | Finding new buyers
+Omniscient | tryomniscient.com | Lookups and workflow steps, CSV import | [$169 on Growth with AI](/pricing/) | Finding new buyers
 Attio | attio.com | Own app, reads only | [$180](https://attio.com/pricing) | A flexible structure
 Pipedrive | pipedrive.com | Zapier, both ways | [See Pipedrive](https://www.pipedrive.com/en/pricing) | A simple deal board
 HubSpot | hubspot.com | Zapier, both ways | [$100](https://www.hubspot.com/products/sales) | Marketing and sales together
@@ -82,57 +82,78 @@ This chart puts the CRM prices side by side. They're for the lowest plan that su
 ### 1. Omniscient
 
 - **Best for:** B2B teams with a well-kept base that need more buyers in it
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for the whole team. That connects one inbox and adds outreach to the free CRM. Growth is $69 with 3 connected inboxes and LinkedIn, and the AI agent is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that covers finding buyers, contacting them and managing the deals that follow. That first step is the biggest change from a base, which only holds the people you've already added.
+[Omniscient](/) is an agentic CRM for B2B sales teams. It keeps companies, people and deals in linked tables that you can shape yourself, much like a base. The difference is that emails and meetings are added for you, and an AI agent called Otto finds new people to contact.
 
-You describe who you want to reach, such as "founders of skincare brands with 10 to 50 people". Otto, its AI agent, returns a list with work emails, and you can contact them from your own mailbox.
+The two can work together. You might keep orders, stock and designs in Airtable, and move people, conversations and open deals to Omniscient.
 
-Emails and meetings from Gmail or Outlook are then saved to the right customer, so nobody has to update a status by hand.
+#### How it works with Airtable
 
-If you like designing your own fields, you can still do that. Custom fields and record types are on both plans. A "Sample request", for example, can be its own type of record with its own stages:
+Airtable is one of the apps you can connect in Settings, under Integrations. Once it's connected, Otto can look things up in your base while you're working on a deal. Say you sell custom packaging, and a buyer asks about an order. You'd type "Is the Fern & Oak mailer order approved in Airtable?" and get the answer without changing tabs.
 
-![The Companies object in Omniscient with a list of its fields and their types](/assets/blog/product/data-model.webp "Custom fields and their types on the Companies object")
+Otto can also make a change in the base after you press Confirm, and a workflow can use a Send to app step. For example, when a deal moves to Won, the workflow can send the order to Airtable for your production team.
 
-When you find someone on LinkedIn, the Chrome extension saves them and looks up their job title, company and work email:
+It isn't a two-way sync. If someone edits a row in Airtable, the record in Omniscient stays as it was. Choose Close with Whalesync, Pipedrive or HubSpot if rows have to match every day.
 
-![A saved person in the Omniscient side panel with their work email and job details filled in](/assets/blog/product/extension-filled-in.webp "Details filled in after saving someone from LinkedIn")
+#### Moving your base over
 
-For Airtable, you can export your base as a CSV file and import it. That suits a permanent move. A developer can also link the two using the API and webhooks. If rows need to move back and forth every day and you don't have a developer, choose Close, Pipedrive or HubSpot.
+Export each table as a CSV file and import it. A file can have up to 5,000 rows and 150 columns, which covers most small bases. Otto reads the column names and shows which field each one goes to, with a few values from your file underneath, so you can correct a wrong match before you start.
 
-Here are Omniscient's main features:
+![An import plan in Omniscient for contacts.csv, showing 6 new companies, 6 new people and the field each column goes to](/assets/blog/product/import-csv.webp "Each Airtable column is matched to a field before the import starts")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+If the result doesn't look right, Undo import removes everything from that file. Companies you already have only get their blank fields filled.
+
+#### Rebuilding your own tables and fields
+
+Your base probably has a table that no standard CRM includes. In Omniscient, that becomes a custom object, and you can have up to 50. For a packaging company, you could set up this one by hand:
+
+- **Object:** Sample requests
+- **Fields:** Box size (text), Material (select), Quantity (number), Sent on (date), Approved (checkbox), plus a relation to the company and the deal
+- **Views:** a board by status for the person who ships samples, and a table sorted by date for everyone else
+
+Formula and rollup fields are there too. A rollup adds up linked records, so a company can show the total quantity across all its sample requests.
+
+![The fields on the Companies object in Omniscient, with a New field button and data types such as text, select and currency](/assets/blog/product/data-model.webp "Fields and their types, set up much like columns in a base")
+
+#### Filling the base with new buyers
+
+Airtable holds the people you've already added. On every plan, you can describe your ideal customer once, and people who fit keep arriving on one lead list. The AI add-on lets you type as many separate searches to Otto as you like: "Founders of skincare brands with 10 to 50 people in California". Otto finds 8 first so you can mark which ones fit, then builds a list of up to 500 with verified work emails. You can also ask for companies like your ten best customers.
+
+When you come across someone on LinkedIn, the Chrome extension saves them in one click. It then looks up their title, company and work email, and gives them a fit score against the customer you've described.
+
+![A saved person in the Omniscient side panel with a fit score of 92, their work email, company and job title filled in](/assets/blog/product/extension-panel-filled-in.webp "Details looked up after saving someone from LinkedIn")
+
+From there, you add people to a workflow that emails them from your own mailbox. When someone replies, the follow-ups stop and the thread is on their record, so no one has to change a status by hand.
+
+Here are Omniscient's main features for an Airtable team:
+
+- **Custom objects and fields (free):** up to 50 objects, with relations, formulas, rollups, files and ratings
+- **Views (free):** table, sheet, board, calendar and list, each with up to 30 filters, saved for you or shared
+- **CSV import and export (free):** bring tables in, and take any view out as CSV, Excel or JSON
+- **Airtable connection (Starter):** workflow steps that send to your base, with lookups through Otto on the AI add-on
+- **Email and calendar sync (Starter):** 1 inbox, or 3 on Growth, with past mail from up to a year back
+- **Lead list (free):** one list that follows your ideal customer, with 25 contacts in total, then 100 a month on Starter or 1,000 on Growth
+- **Fields Otto fills (AI add-on):** set a field to Suggest or Fill when empty, and Otto reads the answer from emails and calls
+- **Field history and restore (free):** who changed a value and when, and 30 days to bring back a deleted record
+- **API and webhooks (Starter):** for a developer who wants to link the two more closely
 
 **Pros**
 
-- **Finding and contacting buyers together:** [Lead search](/product/find-leads/) and email outreach are in the same tool, on Starter as well as Growth.
-- **Custom record types included:** [You can model your own process](/product/data-model/) on the $19 plan, while Attio and HubSpot keep this for a higher plan.
-- **Emails log themselves:** Past conversations go back up to a year, so the CRM is useful from the first week.
+- **Your structure comes with you:** [Objects, fields and relations](/product/data-model/) are on every plan, free included, while Attio and HubSpot keep custom record types for a higher one.
+- **Emails log themselves:** The long text field with pasted messages is replaced by the real threads.
+- **Buyers and outreach in one place:** [Lead search](/product/find-leads/) and email are in the same tool as the deals they lead to.
+- **An import you can reverse:** You can try the move on a real table and undo it the same day.
 
 **Cons**
 
-- **No ready-made Airtable connection:** An ongoing link needs a developer.
-- **A small free plan:** It has the CRM, the Chrome extension and 25 contacts. Connecting your inbox needs a paid plan, after 14 free days.
-- **The AI is charged per person:** Otto adds $20 a month for each teammate who uses it, so the bill depends on how many of you want it.
+- **No two-way sync with Airtable:** It looks things up and sends on request, so changed rows don't carry over.
+- **Three inboxes for five people:** Growth connects 3 mailboxes for the team and Starter 1, so choose the people who email customers most. Everyone can still open the shared records.
+- **Large tables need splitting:** A table with more than 5,000 rows has to go in as several files.
+- **A small free plan:** It includes 25 contacts in total, and connecting your inbox starts a 14-day trial that needs a card.
+- **The AI is charged per person:** Each teammate who uses Otto adds $20 a month.
 
-Omniscient is a good fit if your base is in good shape and your team needs more people to sell to. Five people pay $169 a month with everything switched on, which is less than Attio or folk in the chart. If you only have about 30 contacts to manage, stay in Airtable or choose something simpler.
+Omniscient is a good fit if your base is in good shape and your team needs more people to sell to. Five people pay $169 a month on Growth when everyone has the AI agent, which is less than Attio or folk in the chart. With Otto for only two of the five, it's $109. If you have about 30 contacts to manage, stay in Airtable, and if you mainly want to design your own system, Attio reads your base directly.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-airtable&start=crm
@@ -512,7 +533,7 @@ The last step is the one teams most often leave for later. If both lists stay op
 
 Choose Attio if you want to design your own system. Choose Close with Whalesync if the two tools need to match every day. If you'd like someone else to manage the connection, Nutshell will do it for you. monday CRM is the easiest change for a team that likes working in rows and columns, and Zoho CRM is a good place to start if you have three people and no budget yet.
 
-If your base works well but you need more people to sell to, import your CSV into [Omniscient](/) and ask Otto for companies similar to your ten best customers.
+If your base works well but you need more people to sell to, import your CSV into [Omniscient](/) and ask Otto for companies similar to your ten best customers. You'll see 8 matches first, and you can build a list of 25 to 500 once those look right.
 
 And if you're a team of one or two with a base everyone keeps up to date, stay with it. You can come back to this list when the team grows, and the cleanup steps above will still help.
 

@@ -55,7 +55,7 @@ col: Switch if
 
 ```tools
 Tool | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | Winning new customers
+Omniscient | tryomniscient.com | A CRM with a contact database and email outreach | [From $19 a month for the whole team](/pricing/) | Winning new customers
 Nutshell | nutshell.com | A sales CRM with marketing add-ons | [$13 per user a month, billed yearly](https://www.nutshell.com/pricing) | Email sync at a lower price
 Less Annoying CRM | lessannoyingcrm.com | A very simple CRM with one price | [$15 per user a month](https://www.lessannoyingcrm.com/pricing) | One plan with every feature
 monday CRM | monday.com | A CRM built on boards | [$12 per seat a month, billed yearly](https://mondaycrm.ai/pricing) | Delivery after the sale
@@ -73,53 +73,64 @@ Nimble | nimble.com | A contact manager for Google and Microsoft | [$29.90 per s
 ### 1. Omniscient
 
 - **Best for:** B2B companies that want to reach buyers they don't know yet
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected and 100 new contacts. Growth is $69 with 3 inboxes, 1,000 contacts and LinkedIn, and the AI agent is $20 for each person who uses it
 
-[Omniscient](/) is an agentic CRM for B2B teams that finds leads, runs outreach and keeps deals up to date. Its work starts before the first conversation. Capsule keeps your existing customers organized, and Omniscient adds a way to find the next ones.
+[Omniscient](/) is an agentic CRM for B2B teams. It keeps contacts, deals and email history the way Capsule does, and adds a database of people you can contact and an AI agent, Otto, that searches it. Capsule is good at looking after the customers you have, and this is a way to find the next ones.
 
-The playground company could ask for "facilities managers at school districts in Oregon that have more than ten schools". Otto, the built-in agent, [returns a list](/product/find-leads/) with verified work emails and drafts messages that go out from your own mailbox. Replies and meetings are then saved on the right record.
+#### Schools and councils you haven't met
 
-You also get a brief before each call with what was discussed last time:
+The playground company could type "Facilities managers at school districts in Oregon with 200 or more employees". Otto shows 8 people to check first. Mark the ones who buy for the whole district as a good fit, leave out the rest, and it [builds the full list](/product/find-leads/) with verified work emails.
 
-![A short brief on a deal in Omniscient](/assets/blog/product/deal-brief.webp "The state of a deal in Omniscient, ready before the next call")
+Asking Otto takes the AI add-on. If school districts are your only market, you can skip it, because every plan has one list that follows the ideal customer you describe.
 
-You can add people while you browse, too. On a LinkedIn profile, the Chrome extension saves the person and looks up their work email:
+Save it as "Oregon districts", and the same list can go into a workflow. The first email leaves from your own mailbox, and a follow-up goes out a few days later to anyone who hasn't answered.
 
-![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "A LinkedIn profile, ready to save")
+If you meet someone on LinkedIn instead, the Chrome extension saves their name, title and school district, then looks up the work email.
 
-Here are Omniscient's main features:
+![A LinkedIn profile open next to the Omniscient side panel, with a stage, a list and a note ready to save](/assets/blog/product/extension-save-profile.webp "Add a stage, a list and a note before you save someone")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### A pipeline for bids, and a second one if you need it
+
+Capsule Starter has one sales pipeline. Here you can add as many as you want on any plan. For a company that builds things, "Set up an industry" in Settings has a Construction option. It adds the stages Invited, Estimating, Bid submitted, Shortlisted and Awarded, with fields such as Bid due, Walkthrough and Margin.
+
+A saved view called Bids due this week lists what has to go out by Friday. You could keep a second pipeline for repair and inspection work, with its own stages.
+
+![The Stages panel in Omniscient, with a win chance for each stage from Lead to Lost and an Add stage button](/assets/blog/product/edit-stages.webp "Rename the stages, set a win chance for each, or add your own")
+
+#### Long sales that stay easy to follow
+
+A town council can take nine months to approve a playground. Once an inbox is connected, each email and meeting in that time is saved with the council and its bid. The brief on the deal sums up who decides, what they're waiting for and when you meet next.
+
+![A deal in Omniscient with its stage, Otto's brief on who is deciding and the next meeting](/assets/blog/product/deal-brief.webp "The state of a deal, ready before the next call")
+
+Say the parks director writes, "The budget vote moved to May 14." Otto suggests May 14 as the new close date with that sentence beside it, and you press the check mark to save it.
+
+Here are Omniscient's main features for a small company leaving Capsule:
+
+- **Pipelines (free):** as many as you need, on a board, table, calendar or list
+- **Construction setup (free):** bids, projects with Percent complete and Retainage, and a view for insurance that expires in 30 days
+- **Custom fields and objects (free):** add Site address, Surface type or whatever your quotes depend on
+- **Chrome extension (free):** save people from LinkedIn, Gmail and a company's website
+- **Email and calendar sync (Starter):** up to a year of past messages, from Google, Microsoft or another mailbox
+- **Outreach (Starter):** unlimited emails from your mailbox, with follow-ups that stop on a reply
+- **Website forms (Starter):** a quote request becomes a person and a company, and the owner gets an email
+- **One lead list (free):** facilities managers, or whoever buys from you, added until your plan's contacts run out
+- **Extra lists, briefs and call notes (AI add-on):** Otto's part of the work, at $20 a person
 
 **Pros**
 
-- **Lead finding built in:** Growth comes with 1,000 new contacts a month, so you can build a list for a new region yourself.
-- **Email sync included:** It also brings in up to a year of past emails, which gives your team context from day one.
-- **Outreach from the same record:** Follow-ups stop when someone replies, and the conversation stays on the contact.
+- **A new region is a search away:** Growth comes with 1,000 new contacts a month, so you can build a list for the next state yourself.
+- **Email sync on the first paid plan:** Starter includes it for one inbox at $19 a month, while Capsule keeps it for Growth.
+- **More than one pipeline at any price:** Bids and repair work can each have their own stages.
 
 **Cons**
 
-- **No project boards:** You'd need another tool to manage the work after a deal is won.
+- **Light on project work:** You can track a project's value and progress, but the standard steps in your Capsule Tracks would need another tool, such as Asana or Basecamp.
 - **No newsletters:** It isn't designed for bulk marketing email.
-- **The full setup costs far more than the entry price:** Starter is $19 a month. Growth with the AI agent for five people is $169, close to the $180 they'd pay on Capsule Growth.
+- **Three inboxes at most:** Growth connects 3 of the five people in the office, and the others see the shared records without their own email in them.
+- **The full setup costs far more than the entry price:** Growth with the AI agent for five people is $169, close to the $180 they'd pay on Capsule Growth.
 
-Choose Omniscient if you've already sold to most of the customers you know. Starter is enough for a pipeline and email sync from one inbox, and Growth makes sense when you'll use it to find new ones. If your sales are steady and delivery is the bigger challenge, Capsule or monday CRM will help more.
+Choose Omniscient if you've already sold to most of the customers you know. Starter is enough for a pipeline and email sync from one inbox. Growth makes sense when you'll use it to find new ones, at $69 a month for one ongoing list, or $89 if someone also asks Otto for lists by state. If your sales are steady and delivery is the bigger challenge, Capsule or monday CRM will help more.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=capsule-crm-alternatives&start=crm
@@ -483,7 +494,7 @@ Give yourself an afternoon for the export and a few weeks of overlap, so you can
 
 For the playground company, staying on Capsule Growth is a sound choice. At $180 a month, sales and building work are in one place, and monday CRM is the only option here that covers both for much less.
 
-If you're on Growth mainly for email sync, start a Nutshell trial. If you need more schools to talk to, try Omniscient alongside Capsule, so your current projects stay where they are.
+If you're on Growth mainly for email sync, start a Nutshell trial. If you need more schools to talk to, try Omniscient alongside Capsule. Build one list of school districts there and email it, and your current projects stay where they are.
 
 Whichever way you go, test it with a few real customers before you import everything. A short trial will tell you more than any feature list, and we hope this one has given you a good place to start.
 
@@ -501,5 +512,5 @@ A: For a full setup, yes. Capsule Growth is $36 per user a month billed yearly. 
 ```
 
 ```cta
-Find new customers and follow up from the same CRM. Start free in Omniscient with the CRM and 25 contacts.
+Set up your bid stages and save the first people you'd like to sell to. Start free in Omniscient with the CRM and 25 contacts.
 ```

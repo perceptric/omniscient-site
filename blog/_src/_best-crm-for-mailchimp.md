@@ -49,7 +49,7 @@ Here are the best CRMs for people who send newsletters:
 Tool | Domain | Sync with Mailchimp | Campaign activity in the CRM | Starting price
 Copper | copper.com | Both ways | Yes | [$59/seat/month](https://www.copper.com/pricing)
 Nutshell | nutshell.com | By pipeline stage | Not listed | [$13/user/month](https://www.nutshell.com/pricing)
-Omniscient | tryomniscient.com | No, import a file | No | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | On request or by workflow | No | [From $19 a month for the whole team](/pricing/)
 Less Annoying CRM | lessannoyingcrm.com | Groups to tags | Yes, in the history | [$15/user/month](https://www.lessannoyingcrm.com/pricing)
 Pipedrive | pipedrive.com | Both ways, from Growth | Yes | [See Pipedrive](https://www.pipedrive.com/en/pricing)
 Capsule | capsulecrm.com | Contacts out, new and unsubscribed readers back | Subscriber changes only | [$0 for 2 users](https://capsulecrm.com/signup/)
@@ -144,55 +144,72 @@ Nutshell is the best value here if your main goal is to send the right campaign 
 
 ### 3. Omniscient
 
-- **Best for:** Teams that want to contact their best readers one by one
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that want to contact their most interested readers one by one and turn them into deals
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, on top of your newsletter tool. Growth is $69 with 1,000 new contacts a month, and the AI agent costs $20 a month for each user
 
-[Omniscient](/) is an agentic CRM that finds buyers, emails them from your own mailbox and tracks the deals that follow. It doesn't send newsletters, and it doesn't sync with Mailchimp or beehiiv, so you'd keep your newsletter tool next to it.
+[Omniscient](/) is an agentic CRM that handles the personal side of selling: one-to-one emails, meetings and deals. Its AI agent, Otto, fills in details about people, drafts messages and writes up calls. It doesn't send newsletters, so you'd keep Mailchimp or beehiiv and use Omniscient for the readers who could become customers.
 
-It's useful for the step after the newsletter. You download the readers who click the most and import the file. Omniscient fills in their company and job title, and scores each person on how close they are to your best customers.
+The examples follow the company from earlier, which sells training for warehouse managers and has 4,200 readers.
 
-That could turn 4,200 readers into a short list of about 15 people worth a personal email:
+#### What the Mailchimp connection does
 
-![Leads in Omniscient with their company, role and the reason each one fits](/assets/blog/product/otto-find-leads.webp "A lead list with each person's company and role")
+Mailchimp is on Omniscient's list of apps, and you connect it in Settings, under Integrations. After that, Otto can look things up in Mailchimp when you ask, and it makes a change there once you press Confirm. A workflow can also have a "Send to app" step. Say a deal moves to Won. The workflow starts on that stage change and passes the customer to Mailchimp, so you can stop sending them offers for the course they've just bought.
 
-Otto, its AI agent, can draft those emails. They go out from your own mailbox, and the follow-ups stop as soon as someone replies.
+It's different from the two-way sync in Copper. Opens and clicks don't appear on a person's record by themselves, and someone who unsubscribes in Mailchimp isn't updated in Omniscient in the background. beehiiv has no direct connection, so you'd use a file.
 
-You can also find people outside your list. Say you post about night shifts on LinkedIn and 30 people comment. The Chrome extension can save them, up to 10 at a time, and look up their work emails:
+#### Getting from 4,200 readers to a short list
 
-![People who commented on a LinkedIn post, listed in the Omniscient side panel](/assets/blog/product/extension-post-comments.webp "People who commented on a post, ready to save as contacts")
+1. **Export the readers who clicked.** In this example, that's 300 people from the last three newsletters.
+2. **Import the file.** Otto shows which field each column goes to, and you can correct it before the import starts. A file can have up to 5,000 rows.
+3. **Fill in what's missing.** Newsletter lists often have only an email address, so the company and job title need to be added.
+4. **Sort by fit.** Each person gets a score out of 100 against your ideal customer. Job title and seniority count most, then industry. 75 and up is a strong fit.
 
-Here are Omniscient's main features:
+![A CSV import plan in Omniscient, with each column matched to a person or company field](/assets/blog/product/import-csv.webp "Check where each column goes before the import starts")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Website visitors:** see which companies are looking at your site
+With the AI add-on, you can also use the Sort and score records skill on up to 500 people at once. Ask it to "find training or operations managers at companies with their own warehouse". You might end up with 15 people worth a personal email.
+
+#### Writing to those 15 people
+
+You could put them in a workflow with one short email and one follow-up. It goes out from your own address and looks like any other message from you. The follow-up stops when they reply.
+
+You can also write to each one separately. Otto drafts an email from the record and your Knowledge, which is where you keep your prices and course outlines. You edit it and send it. After that, the thread is on the person's record with any meeting and deal that follows.
+
+![A company record in Omniscient with an open deal, Otto's brief, and facts such as the next step in the customer's own words](/assets/blog/product/company-record.webp "Once a reader replies, the conversation and the deal are in one place")
+
+#### Finding people who aren't readers yet
+
+If you post about night shift training on LinkedIn and 30 people comment, the Chrome extension can save them, up to 10 per click, and look up their work emails.
+
+![People who commented on a LinkedIn post, listed in the Omniscient side panel with a button to save them](/assets/blog/product/extension-post-comments.webp "Commenters on a post, ready to save to a list")
+
+Every plan also has one lead list that follows your ideal customer and adds people until your contacts are used. With the AI add-on, you can ask Otto for more lists, such as "warehouse managers at food distributors in Ohio". These people haven't signed up for anything, so write to them personally and keep them off your newsletter until they ask to join.
+
+Here are Omniscient's main features for a team with a newsletter, with the plan each one needs:
+
+- **CSV import (free):** up to 5,000 rows a file, with an undo
+- **Fit score (free):** out of 100, with a reason for each part
+- **Sort and score (AI add-on):** up to 500 records from one instruction
+- **Mailchimp connection (Starter):** look-ups and workflow steps, with no background sync
+- **Personal email workflows (Starter):** sent from 1 mailbox, or 3 on Growth
+- **Email drafts (AI add-on):** based on the record and your own documents
+- **One lead list (free):** people beyond your readers who fit, with 100 contacts a month on Starter or 1,000 on Growth
+- **Do not contact (Starter):** anyone who asks you to stop is left out of sending
+- **Website forms (Starter):** the source and campaign tags stay on each new person
 
 **Pros**
 
-- **Identifies promising readers:** Missing details are filled in and each person gets a fit score, so you know who to write to first.
-- **Contacts included:** Growth comes with 1,000 new contacts a month and Starter with 100, so you can write to people beyond your list.
-- **One place for the conversation:** Emails, meetings and deals are on the same page.
+- **It shows who to write to first:** The fit score turns a long export into an order of priority.
+- **Newsletter and sales email stay separate:** Personal messages come from your mailbox and don't use up Mailchimp sends.
+- **It goes beyond your readers:** You can add people who match your best customers and aren't on the list yet.
 
 **Cons**
 
-- **No newsletter connection:** You'd export and import a file, because there's no sync with Mailchimp or beehiiv.
-- **No bulk email:** It doesn't send newsletters or other marketing campaigns to a full list.
-- **AI drafts cost extra:** Otto writes the personal emails as part of an add-on, at $20 a month for each person who uses it.
+- **No campaign activity on records:** Copper and Pipedrive both show it on the contact.
+- **No bulk email:** It doesn't send newsletters or marketing campaigns to a full list.
+- **Consent is up to you to track:** You'd add fields for how and when someone signed up by hand.
+- **AI drafts cost extra:** Otto writes them as part of an add-on, at $20 a month for each user.
 
-Consider Omniscient if your newsletter does well but doesn't lead to enough sales meetings. You'd keep Mailchimp for the newsletter and use Omniscient for personal outreach, from $19 a month for the whole team. If you want one tool for both, choose HubSpot or Brevo.
+Consider Omniscient if your newsletter does well but doesn't lead to enough sales meetings. Three people pay $69 a month on Growth, or $129 with the AI agent for everyone, plus your Mailchimp bill. If you want to see clicks beside each customer, choose Copper. If you want one tool for the newsletter and the CRM, look at HubSpot or Brevo.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=best-crm-for-mailchimp&start=crm
@@ -642,7 +659,9 @@ It's best not to mention that you saw their click, because many people find that
 
 The message is relevant to him, and it gives him an easy question to answer.
 
-![Otto drafting a personal email to a contact](/assets/blog/product/otto-email-draft.webp "A personal email drafted in Omniscient")
+If you use Omniscient, you can ask Otto for a first version, such as "draft an email to Jonas about training the night shift". It uses what's on his record and in your Knowledge documents. In the example below, the request was for a price, and the draft answers that question and one from a colleague:
+
+![An email draft by Otto to a customer with the price of 80 more seats, and a button to open it in Gmail](/assets/blog/product/otto-email-draft.webp "You ask for an email in one line, then edit the draft before you send it")
 
 ## Can you sell to your newsletter subscribers?
 
@@ -656,7 +675,7 @@ It takes a little time, and it means you can answer clearly if someone asks why 
 
 If you want to keep Mailchimp and see what your readers do, choose Copper, or Pipedrive if you don't use Google. Nutshell's connection follows your pipeline stages and is included from $13 a user. Capsule is a good low-cost option if your sign-up form is where leads come from. If your company already runs on Salesforce, monday CRM or Zoho's Enterprise plan, connect that before you think about switching. If you'd like to use one tool for everything, try Brevo first, or HubSpot if you have the budget.
 
-If the newsletter is doing well and the selling is harder, try [Omniscient](/) alongside it.
+If the newsletter is doing well and the selling is harder, try [Omniscient](/) alongside it. Import the readers who clicked, sort them by fit score, and write to the best matches from your own mailbox.
 
 As a next step, write down which direction you need the information to travel, then connect a few test contacts in your first choice and check what comes back. It's a short test, and it'll show you whether the connection does what you need. We hope your next newsletter starts some good conversations.
 

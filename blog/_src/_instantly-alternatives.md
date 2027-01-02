@@ -43,7 +43,7 @@ Paying twice for contacts and sending | Saleshandy, Hunter, Snov.io | Data credi
 You need LinkedIn steps | QuickMail, lemlist, Salesforge | One sequence covers both
 You keep running into email limits | Reply.io | It counts people, and follow-ups are free
 You want more volume for less | Smartlead | 90,000 emails for $94 a month
-Replies get lost after the first answer | Omniscient | Deals and emails share one record
+Replies get lost after the first answer | Omniscient | Each reply is saved on a person and a deal
 You only send from Gmail | GMass | It works inside your inbox
 ```
 
@@ -53,7 +53,7 @@ Prices are for one month without a yearly contract, unless the table says otherw
 
 ```tools
 Tool | Domain | What it is | Starting price | Best for
-Omniscient | tryomniscient.com | Agentic CRM with outreach | [From $19 a month for the whole team](/pricing/) | Following a reply through to a deal
+Omniscient | tryomniscient.com | CRM with lead lists and email sequences | [From $19 a month for the whole team](/pricing/) | Following a reply through to a deal
 Smartlead | smartlead.ai | Cold email platform | [$39/month](https://www.smartlead.ai/pricing) | High volume on a budget
 Saleshandy | saleshandy.com | Cold email with lead data | [$41/month](https://www.saleshandy.com/pricing) | Contacts and sending in one price
 lemlist | lemlist.com | Multichannel outreach | [$69/month](https://www.lemlist.com/pricing) | Email, LinkedIn and calls
@@ -69,39 +69,71 @@ GMass | gmass.co | Gmail extension | [$39.95/month for follow-ups](https://www.g
 
 ### 1. Omniscient
 
-- **Best for:** B2B teams that lose track of people after the first reply
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams that email a few hundred chosen people a month and lose track of them after the first reply
+- **Pricing:** [From $19 a month](/pricing/) for your whole team with 1 sending inbox, or $69 with 3 inboxes, 1,000 new contacts and LinkedIn. Otto, the AI agent, is $20 a month on top for each user
 
-[Omniscient](/) is an agentic CRM that also finds contacts and sends outreach. A CRM keeps the history of your customers and deals, and "agentic" means AI agents do some of the work in it. You can type a request like the one below and get a list of people to save:
+[Omniscient](/) is an agentic CRM with a contact database and outreach included. A CRM keeps the history of your customers and deals, and "agentic" means an AI agent does part of the work in it. Instantly is made for sending a lot of email. Omniscient is made for the whole sale, so sending is one step between finding someone and closing a deal with them.
 
-![A request in Omniscient for heads of operations at Midwest logistics companies, with 48 leads found and a button to save six of them](/assets/blog/product/otto-find-leads.webp "Describe who you're looking for, then save the people who fit")
+The four parts below follow an IT support company that contacts 400 new people a month, which is the example used in the price comparison further down.
 
-From there, you send a sequence from your own mailboxes. Each one keeps to a safe daily limit, and new mailboxes start slowly. When someone answers, their follow-ups stop, and the reply is labeled and saved on their record next to the company and the deal.
+#### Find the 400 people
 
-That last part is what Instantly users will notice most. If a person says "call me in March", the note is still there in March.
+Instantly sells lead credits as a separate plan from $47. In Omniscient, 1,000 new contacts a month come with Growth, along with one lead list that follows your ideal customer. Describe who buys from you, and the list fills with people who have verified work emails. That alone could supply the 400.
 
-Here are Omniscient's main features:
+If you want a separate list for each kind of buyer, the AI add-on lets you ask Otto. You'd type "office managers and heads of operations at accounting and law firms in Ohio with 20 to 100 employees", then mark each of the first 8 people Good fit or Not a fit. Press Looks right, and the rest of the list follows with verified work emails.
 
-- **Lead search:** 808 million professionals, described in plain words
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Outreach:** unlimited emails from 1 mailbox on Starter or 3 on Growth, with domain checks before the first send
-- **LinkedIn steps:** sent automatically or by you, with one sender on Growth
-- **Pipeline:** a board for deals, with emails and meetings attached
-- **Prospecting agents:** 2 agents that look for new people around the clock, part of the AI add-on
+![A request in Omniscient for heads of operations at Midwest logistics companies, with 48 leads found and a button to save six of them](/assets/blog/product/otto-find-leads.webp "A search by job title, industry, region and company size")
+
+People at current customers, companies with an open deal and anyone on your Do not contact list are left out. Put your Instantly unsubscribes on that list first.
+
+#### Write the sequence and set the pace
+
+A workflow holds the emails, the waits between them and a branch for what happens if someone replies. You can write up to three versions of an email, and Omniscient compares their reply rates after 50 sends each. Click a step to edit it, or type what should change and let Otto rewrite it.
+
+![An Omniscient workflow with a send email step open, showing the message with a first name field, a What should change box for Otto and a Rewrite button](/assets/blog/product/workflow-email-step.webp "One email step, with the rest of the sequence beside it")
+
+Three emails to 400 people is 1,200 a month, or about 55 each weekday. One Google or Microsoft work mailbox can handle that, since the default limit is 100 a day. A new mailbox starts at 20 a day and adds 10 a day. Omniscient checks your SPF, DKIM, DMARC and MX records, which prove your emails are really from you, and it pauses a mailbox if 3% of its emails bounce.
+
+#### Turn a reply into a deal
+
+When someone answers, their follow-ups stop. With the AI add-on, the reply is labeled Interested, Not interested, Out of office or Other, and an interested person can get your booking link about three minutes later. An out-of-office reply pauses the sequence until the day after they're back.
+
+From there, you open a deal with an amount, a stage and a next step. Every later email, meeting and call note is added to its timeline. Say a law firm writes, "Our contract ends in March, let's talk then." Set the close date to March, and that email is still on the record when you call them.
+
+![A deal timeline in Omniscient with an upcoming meeting, an email asking for security answers and call notes from a planning meeting](/assets/blog/product/deal-timeline.webp "What happens after the first reply, in order and on one page")
+
+#### Start the day with the replies that matter
+
+Each weekday morning, one email lists your meetings, the emails you haven't answered and the deals that need attention. For a person who sends outreach and also does the sales calls, it replaces a check of Unibox, a calendar and a CRM.
+
+![The Omniscient morning email with 2 meetings, 3 emails to answer and 2 deals that need attention, followed by the day's details](/assets/blog/product/morning-digest.webp "Two meetings, three emails to answer and two deals to look at")
+
+Here are Omniscient's main features for a team leaving Instantly, with the plan each one needs:
+
+- **Email outreach (Starter):** unlimited emails from 1 inbox, or 3 on Growth, within a daily limit for each mailbox
+- **Lead finding (free):** one list that keeps filling from your ideal customer, up to the plan's contacts
+- **Typed lead searches (AI add-on):** 25 to 500 people at a time, and up to 10,000 on one list
+- **Lead agents (AI add-on):** 2 agents that each add 10 to 100 matching people a day
+- **LinkedIn steps (Growth):** connection requests and messages in the same sequence, from one account
+- **Pipeline (free):** stages with a win chance, required fields and weighted totals
+- **Email and calendar sync (Starter):** for the same inboxes you send from, on Gmail, Outlook or IMAP
+- **Opens, clicks and replies (Starter):** reports for each email and each version
+- **Instantly connection:** Otto can look up a campaign there when you ask, which helps while you run both
 
 **Pros**
 
-- **Nothing gets dropped after a reply:** The conversation turns into a deal in the same product.
-- **Contacts and sending in one price:** You don't need a separate data plan to begin.
-- **Works for the whole customer relationship:** You can use it for renewals and referrals as well.
+- **A CRM on every plan:** Instantly includes its CRM from Hypergrowth, at $107 a month.
+- **Contacts and sending on one bill:** Growth covers 1,000 new people a month, and unused contacts stay with you.
+- **Sending rules are set for you:** Weekday hours in the recipient's time zone and a slow start for new mailboxes are the defaults.
 
 **Cons**
 
-- **Built for careful sending:** Teams that send 100,000 emails a month should choose Smartlead or stay with Instantly.
-- **The AI is an add-on:** Otto's drafts and reply sorting cost $20 a month for each person who uses them.
+- **Made for careful sending:** Growth connects 3 inboxes, and Instantly has no limit. Teams that send 100,000 emails a month should choose Smartlead or stay.
+- **One workspace for one business:** Agencies that run campaigns for many clients will find the setup easier in Instantly or Smartlead.
+- **The AI is an add-on:** Extra lead searches, drafts and reply sorting cost $20 a month for each person who uses them.
 - **No phone dialer:** You'd make calls in another tool.
 
-Choose Omniscient if you'd rather contact fewer people and follow each one properly. Growth costs $69 a month for the whole team, without a yearly contract. If you're happy with your CRM and only need a sender, one of the others will be a better use of the money.
+Choose Omniscient if you'd rather contact 400 people well than 10,000 quickly. One person pays $89 a month on Growth with the AI, with no yearly contract. If you're happy with your CRM and only need a sender, pick Saleshandy for contacts and email together, or Smartlead for volume.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=instantly-alternatives&start=crm
@@ -471,7 +503,9 @@ Sending prices look similar until you add the contacts. Take an IT support compa
 
 Instantly's $94 is Growth plus its first credit plan. Smartlead's $98 is Base plus verified emails, and lemlist's $89 is the Email plan plus $20 of credits. The others include enough data already. QuickMail, Salesforge and GMass aren't in the chart because contacts aren't part of their plans. Reply.io and Woodpecker include only a few data credits, so you'd need to buy more there too.
 
-Two things can change the order for you. If you have your own contacts, Smartlead and Woodpecker are the cheapest with follow-ups, at $39 each. And if four people need a login, tools with a price per seat move to the bottom, while Omniscient Growth stays at $69.
+Omniscient's $69 doesn't count the AI agent, which brings one person to $89. The $69 already includes one lead list that follows your ideal customer, so you'd add the agent for more lists, drafts and reply sorting.
+
+Two things can change the order for you. If you have your own contacts, Smartlead and Woodpecker are the cheapest with follow-ups, at $39 each. And if four people need a login, tools that charge for each seat move to the bottom, while Omniscient Growth stays at $69.
 
 ## How to switch from Instantly
 
@@ -516,7 +550,7 @@ These articles can help with the next step:
 
 ```faq
 Q: What is the best alternative to Instantly?
-A: Smartlead is the most similar, with more emails on its middle plan. Saleshandy is a good choice if you also need contacts, and Omniscient suits teams that want a CRM with their outreach.
+A: Smartlead is the most similar, with more emails on its middle plan. Saleshandy is a good choice if you also need contacts, and Omniscient suits teams that want each reply saved on a deal in a CRM.
 Q: Is there a free Instantly alternative?
 A: Yes. Apollo's free plan has two sequences and a few credits, and Hunter's has one mailbox with 50 credits a month. Both are enough for a small test.
 Q: What's the difference between Instantly and Smartlead?
@@ -528,5 +562,5 @@ A: Yes. It has email, calls, texts and tasks in one place, and it's included fro
 ```
 
 ```cta
-Find the right people, write to them and follow every reply to the end. Start free in Omniscient with the CRM and 25 contacts.
+Find the right people, email them and keep each reply on its own deal. Start free in Omniscient with the CRM and 25 contacts.
 ```

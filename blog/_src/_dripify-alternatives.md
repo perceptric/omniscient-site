@@ -40,7 +40,7 @@ Moving takes time, so it should bring you something. Staying makes sense if you'
 
 LinkedIn [doesn't permit](https://www.linkedin.com/help/linkedin/answer/a1341387) unauthorized software that automates activity on its site, and it can restrict accounts that use it. That applies to Dripify and to the automatic LinkedIn steps in all 14 tools below, Omniscient included. A tool can lower the risk with gentle limits, but none can take it away.
 
-If an account restriction is the reason you're leaving, a different automation tool is unlikely to solve it. Pause for a while, then consider doing the LinkedIn step by hand and automating only the email. Omniscient supports that with a To do list, and any email tool can work next to your own LinkedIn routine.
+If an account restriction is the reason you're leaving, a different automation tool is unlikely to solve it. Pause for a while, then consider doing the LinkedIn step by hand and automating only the email. In Omniscient, you set the LinkedIn step to By hand and it waits in a To do list, while the emails in the same sequence go out on schedule. Any email tool can also work next to your own LinkedIn routine.
 
 ## What three reps would pay
 
@@ -58,7 +58,7 @@ So a move saves the most when you pick a tool that doesn't charge per person, or
 Tool | Domain | What it is | Price for one, monthly | Best for
 La Growth Machine | lagrowthmachine.com | LinkedIn, email and call sequences | [$69](https://lagrowthmachine.com/pricing/) | The closest match, with free teammates
 Waalaxy | waalaxy.com | LinkedIn campaigns from templates | [$19, or $69 with email](https://www.waalaxy.com/pricing) | Paying less for LinkedIn only
-Omniscient | tryomniscient.com | An agentic CRM with outreach | [$69 on Growth](/pricing/) | Outreach and deals in one place
+Omniscient | tryomniscient.com | A CRM with LinkedIn and email sequences | [$69 on Growth](/pricing/) | Teams that need a CRM as well
 Closely | closelyhq.com | LinkedIn and email from the cloud | [$49](https://closelyhq.com/pricing) | Three to five reps on a budget
 lemlist | lemlist.com | Email, LinkedIn and calls | [$109](https://www.lemlist.com/pricing) | Teams that start with email
 Expandi | expandi.io | LinkedIn automation for teams | [$99](https://expandi.io/pricing/) | Shared campaigns and finer limits
@@ -137,43 +137,69 @@ Waalaxy is the easy choice when LinkedIn does nearly all the work. With email in
 
 ### 3. Omniscient
 
-- **Best for:** B2B teams that want to find people, contact them and track the deals in the same tool
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** B2B teams without a CRM that want LinkedIn, email and deals on the same record
+- **Pricing:** Growth is [$69 a month](/pricing/) for the whole team, with 1 LinkedIn sender, 3 inboxes and 1,000 new contacts. Each extra sender is $50 a month, and the AI agent is $20 for each person who uses it. Starter, at $19, has no LinkedIn automation
 
-[Omniscient](/) is an agentic CRM with outreach built in. It holds your contacts and deals, and an AI agent called Otto helps you find buyers and write to them.
+[Omniscient](/) is an agentic CRM with LinkedIn and email outreach built in. It holds your contacts and deals, and an AI agent called Otto finds buyers and drafts your emails. Dripify hands a lead over to HubSpot once they reply, and here the same record carries on into a deal.
 
-It covers a longer stretch of the job than Dripify does. You might ask Otto for HR directors at companies with 200 to 1,000 staff, save the ones who fit, and add them to [a workflow](/product/outreach/) with emails and LinkedIn steps. Once somebody replies, the follow-ups stop and the message is on their record. If it becomes a deal, you move it along a board.
+#### A sequence with both channels
 
-![The People list in Omniscient, with names, work emails, job titles and companies](/assets/blog/product/people-list.webp "Everyone you contact is already in the CRM")
+In [a workflow](/product/outreach/) for HR managers, you could start with a connection request and a note of up to 200 characters. Wait three days, then split on whether they accepted. People who did get a LinkedIn message, and people who didn't get an email from your own mailbox.
 
-Each LinkedIn step can go out from your connected account or wait for you to send it. That's helpful if you're leaving Dripify after a warning from LinkedIn. The emails carry on, and you handle LinkedIn yourself.
+Your team writes the LinkedIn text, with fields such as {{first_name}} and {{company}}, and saves it as a template. Otto can draft the emails. As soon as someone replies on either channel or books a meeting, the rest of the steps stop.
 
-![Amara Okafor's record open beside her LinkedIn profile, with a short brief by Otto, a message box and her details](/assets/blog/product/extension-record.webp "Your history with someone, beside their profile")
+![Omniscient's templates page with a LinkedIn connection note, an email after a demo and a proposal follow-up](/assets/blog/product/message-templates.webp "Your own LinkedIn and email wording, ready for a sequence")
 
-Here are Omniscient's main features:
+The default limits are 15 connection requests and 40 messages a day for each account, and never more than 80 requests a week. At 150 requests a month, each of the three reps in the example above would stay well below that.
 
-- **LinkedIn requests and messages:** automatic or by hand
-- **Unlimited outreach emails:** from 1 inbox on Starter or 3 on Growth
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Lead-finding agents:** 2 agents that look for new people around the clock, part of the AI add-on
-- **Email and calendar sync:** Gmail and Outlook, with past emails on each record
-- **Pipeline board and custom fields:** for tracking deals
-- **MCP, API and about 100 apps:** including Slack
+#### LinkedIn by hand, with the next person lined up
+
+You can set any LinkedIn step to By hand. That's helpful if you're leaving Dripify after a warning from LinkedIn, because the emails carry on while you handle LinkedIn yourself.
+
+Each morning, the Chrome extension shows who's waiting. Press Start, and the first profile opens with your message ready.
+
+![The Omniscient side panel beside the LinkedIn feed, with three people to send to and a Start button](/assets/blog/product/extension-to-send.webp "Three messages waiting to be sent by hand")
+
+Insert puts the words into LinkedIn's message box, you press Send, and a button takes you to the next person.
+
+![A LinkedIn profile with a message marked as sent, a button for the next person and a They replied button](/assets/blog/product/extension-sent-next.webp "After you press Send on LinkedIn, the next person is one click away")
+
+#### HR managers to fill the campaign
+
+You describe your buyer once, such as HR directors at manufacturers in Ohio with 200 to 1,000 employees. Every plan has one list that follows that description, and new people keep arriving with verified work emails until the month's contacts are used.
+
+With the AI add-on, you can ask Otto for other lists, such as HR managers at hospitals, and check a sample of 8 before each one is built. If you'd rather start from a LinkedIn search, the extension saves up to 10 people at a time from the results page.
+
+#### What happens after "yes"
+
+Suppose an HR director writes back, "We're planning manager training for the spring, what does it cost for 30 people?" The reply is marked Interested and sits on their record with every earlier message. You open a deal, set the amount and move it along the board as you go.
+
+Here are Omniscient's main features for a team leaving Dripify:
+
+- **LinkedIn requests and messages (Growth):** sent from your connected account, or kept for you to send
+- **Email outreach (Starter):** unlimited emails from 1 inbox, or 3 on Growth, with opens, clicks and replies
+- **A/B/C tests (Starter):** up to three versions of an email, compared after 50 sends each
+- **One lead list (free):** 25 contacts in total, 100 a month on Starter and 1,000 on Growth
+- **More lists and 2 more lead agents (AI add-on):** for each other kind of buyer you sell to
+- **Chrome extension (free):** save profiles, search results and the people who commented on a post
+- **CRM (free):** pipelines, custom fields, notes and a timeline for each person
+- **Call notes (AI add-on):** from Zoom, Google Meet and Teams transcripts
 
 **Pros**
 
 - **You get a CRM as well:** Three people pay $169 on Growth with two extra LinkedIn senders, less than Dripify Pro at $237, and don't need a separate system for deals.
-- **More contact data:** Growth has 1,000 new contacts a month for the team, compared with 100 email credits.
+- **More contact data:** Growth has 1,000 new contacts a month for the team, compared with 100 email credits on each Dripify plan.
 - **Unused contacts stay:** They're shared by the team and don't expire at the end of the month.
+- **A real manual mode:** LinkedIn steps can wait for you without stopping the emails in the same sequence.
 
 **Cons**
 
 - **Fewer LinkedIn steps:** You get requests and messages. InMail and skill endorsements, which Dripify offers, aren't on its feature list.
 - **A bigger change:** You'd be moving contacts and deals too, so plan more time than for a simple sender.
+- **Three inboxes at most:** That fits three reps, and a fourth would have to send from a colleague's address.
 - **No phone dialer:** If calls are part of your sequence, look at La Growth Machine Pro.
-- **A newer product:** It hasn't been around as long as Dripify.
 
-Omniscient is a good fit if you'd otherwise pay for Dripify and a CRM. If you already have a CRM your team likes, one of the dedicated senders will be a smaller change.
+Omniscient is a good fit if you'd otherwise pay for Dripify and a CRM. Three reps pay $169 a month, or $229 with the AI agent for all of them. If you already have a CRM your team likes, one of the dedicated senders will be a smaller change. Salesforge and Closely cost the least of those for three people with email.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=dripify-alternatives&start=crm
@@ -575,13 +601,13 @@ What would you like to change?
   Send much more email: Skylead, Salesforge, lemlist
 ```
 
-For the three people selling leadership training, the answer depends on what they have already. With a CRM in place, Closely Growth or Salesforge Growth would do the same work for less. Without one, Omniscient covers the outreach and the deals for $169.
+For the three people selling leadership training, the answer depends on what they have already. With a CRM in place, Closely Growth or Salesforge Growth would do the same work for less. Without one, Omniscient covers three LinkedIn accounts, three inboxes and the deals that come out of them for $169.
 
 Try your first choice with one campaign and a small list. Two weeks is usually enough to see whether you enjoy working in it. If you're still building your process, [how to build a sales cadence](/blog/how-to-build-a-sales-cadence/) and [the best sales tools](/blog/best-sales-tools/) are good next reads, and [the folk CRM alternatives guide](/blog/folk-crm-alternatives/) covers the CRM side.
 
 ```faq
 Q: What is the best Dripify alternative?
-A: La Growth Machine is the closest match for LinkedIn and email together. Waalaxy costs the least for simple cloud campaigns on LinkedIn, HeyReach suits agencies, and Omniscient is a good choice if you also need a CRM.
+A: La Growth Machine is the closest match for LinkedIn and email together. Waalaxy costs the least for simple cloud campaigns on LinkedIn, HeyReach suits agencies, and Omniscient is a good choice if you also need a CRM, or want to send LinkedIn messages by hand while the emails run on their own.
 Q: Is there a cheaper alternative to Dripify?
 A: Yes. Linked Helper starts at $15 a month, Waalaxy at $19 and Kanbox at $20, all for LinkedIn only. For a team that needs email too, Salesforge Growth is $96 a month with unlimited users, and Closely Growth is $119 for three LinkedIn accounts.
 Q: Is there a free alternative to Dripify?
@@ -593,5 +619,5 @@ A: Its terms say monthly purchases are non-refundable. A yearly plan can be refu
 ```
 
 ```cta
-Find people who fit, write to them, and see every reply next to the deal. Start free in Omniscient with the CRM and 25 contacts.
+Save people from a LinkedIn search and put them on a pipeline. Start free in Omniscient with the CRM and 25 contacts.
 ```

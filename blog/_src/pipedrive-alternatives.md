@@ -78,13 +78,21 @@ What do you want next?
 ### 1. Omniscient
 
 - **Best for:** B2B teams that want to find new customers and keep deals up to date with less typing
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with email sync for 1 inbox. Growth is $69 with 3 inboxes, LinkedIn and 1,000 new contacts, and the AI agent is $20 a month for each person who uses it
 
-[Omniscient](/) is an agentic CRM that covers the whole sale, from building a lead list to closing the deal. You still work from a pipeline board much like Pipedrive's, and an AI agent called Otto handles research, follow-ups and record keeping around it.
+[Omniscient](/) is an agentic CRM that covers the whole sale, from building a lead list to closing the deal. You still work from a pipeline board much like Pipedrive's. Around it, an AI agent called Otto finds people to contact, writes call notes and suggests changes to your deals.
 
-![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "The pipeline board")
+#### The board you're used to
 
-Otto reads your call notes and suggests what to change on the deal. If a buyer says they need more seats, you see the new amount next to the sentence it came from:
+Deals move through stages you name, and each stage has a win chance. The board adds up the amount in every column, so the one below shows two deals worth $172,000 in Discovery and two worth $27,000 in Demo.
+
+![Omniscient's pipeline board with deals in Lead, Discovery, Demo and Proposal columns, each card showing the company, amount, close date and owner](/assets/blog/product/pipeline-board.webp "Each column shows its number of deals and their total")
+
+You can keep several pipelines, switch the same deals to a table, calendar or list, and set fields a deal must have before it enters a stage. For example, you could ask for an Amount and a Decision maker before Proposal. That gives your forecast real numbers to work with, since it multiplies each amount by the stage's win chance.
+
+#### Deal changes suggested from calls and emails
+
+Otto reads the transcript that Zoom, Google Meet or Teams makes, and the emails from connected inboxes. If a buyer says they need more seats, you see the new amount next to the sentence it came from, with a check mark to save it:
 
 ```graphic
 kind: quote
@@ -95,53 +103,53 @@ set: Seats | 15 | 25
 set: Amount | $18,000 | $30,000
 ```
 
-You can also ask Otto which deals need attention this week. When a detail looks out of date, he offers to correct it:
+You can also ask for a review of the whole board. Here, the question was "Which deals need my attention this week?". Otto found three that close within two weeks, said what each one is waiting on, and offered to correct an amount that no longer matched the customer's last email.
 
-![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000 with the Confirm button ringed](/assets/blog/product/otto-deals-this-week.webp "Three deals to look at first, and what each one is waiting on")
+![Otto listing three deals that close in the next two weeks and what each one is waiting on, then offering to change the Lumen Health amount to 48,000 with the Confirm button ringed](/assets/blog/product/otto-deals-this-week.webp "Three deals to look at first, and one amount to confirm")
 
-To fill the pipeline, you describe who you want to sell to and get back a list of people with work emails. A workflow then writes to them from your own mailbox until they reply.
+#### New leads for the first column
 
-The Chrome extension shows a person's deals next to their LinkedIn profile or email, so you can change the stage or amount without opening the CRM:
+Say you sell scheduling software to dental groups. You type "Operations directors at dental groups in Texas with 50 to 500 employees", and Otto finds people who match, with verified work emails. Pick who to keep and add them to a [workflow](/product/workflows/), such as an email today, a follow-up in 4 days and a LinkedIn message after that.
 
-![A deal being edited in the Omniscient side panel, next to a LinkedIn profile](/assets/blog/product/extension-edit-deal.webp "Change a deal from a LinkedIn profile")
+When someone answers, their follow-ups stop, and the reply is labeled Interested, Not interested, Out of office or Other. You open a deal for the interested ones, and the email thread is already on the company's record.
 
-Here are Omniscient's main features:
+#### Updating a deal from LinkedIn or Gmail
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+The free Chrome extension shows a person's record beside their LinkedIn profile or an open email. From there, you can change a deal's stage, amount, close date, next step and owner:
+
+![A deal for 40 seats being edited in the Omniscient side panel, next to the contact's LinkedIn profile](/assets/blog/product/extension-edit-deal.webp "Stage, amount, close date and next step, without opening the board")
+
+Here are Omniscient's main features for a team leaving Pipedrive, with the plan each one needs:
+
+- **Pipelines, custom fields and saved views (free):** with required fields by stage and days in stage
+- **Email and calendar sync (Starter):** Gmail, Outlook and other mailboxes, with up to a year of history
+- **Email outreach (Starter):** unlimited emails, with opens, clicks and reply rates for each step
+- **Forecast and targets (Starter):** by rep or team, for a month or a quarter
+- **Clean-up tools (free):** merge duplicates, edit in bulk, and restore deleted records for 30 days
+- **Ongoing lead list (every plan):** new people who match your ideal customer, within the plan's contacts
+- **Typed lead searches and 2 more agents (AI add-on):** by title, industry, size and place
+- **Call notes and meeting briefs (AI add-on):** written from the meeting transcript, with no bot in the call
+- **LinkedIn automation (Growth):** connection requests and messages from 1 account
+- **Website visitors (Growth):** which companies viewed your pricing page, and who to contact there
+- **MCP, API and about 100 apps (Starter):** use the CRM from Claude, ChatGPT or Cursor
 
 **Pros**
 
-- **Lead finding in the same tool:** [Finding leads](/product/find-leads/) and [emailing them](/product/workflows/) are on both plans, so you don't need a separate prospecting tool.
+- **Lead finding in the same tool:** You can [build a list](/product/find-leads/) and [email it](/product/outreach/) from the place you track the deals, without a separate prospecting tool.
 - **Deal updates with evidence:** [Suggested changes](/product/meetings/) and [answers from Otto](/product/ask-ai/) show the customer's own words, which makes them quick to check.
-- **Gmail and Outlook:** [Email and calendar sync](/product/email-sync/) is on the first plan, while Pipedrive starts email sync on Growth.
-- **A structure you can change:** You can add [your own fields, record types and stages](/product/data-model/).
-- **Shared ways of working:** [Skills](/product/skills/) let the whole team follow the same steps for jobs like a deal review.
+- **Email sync on the first paid plan:** [It works with Gmail and Outlook](/product/email-sync/) on Starter, while Pipedrive starts email sync on Growth.
+- **A structure you can change:** You can add [your own fields, record types and stages](/product/data-model/), such as a Renewals pipeline beside New business.
+- **Shared ways of working:** [Skills](/product/skills/) are saved steps the whole team can run, such as Review the pipeline or Qualify a deal.
 - **A direct import:** There's an [importer for your Pipedrive data](/integrations/), and your stages come with it.
 
 **Cons**
 
-- **The AI agent costs extra:** Call notes, deal suggestions and answers from Otto are $20 a month for each person who uses them.
-- **No bulk marketing email:** It isn't made for newsletters or large campaigns to your whole list.
+- **Three connected inboxes at most:** Pipedrive's Growth plan syncs one account for every user. In a team of five on Omniscient, two people's mailboxes would stay out.
+- **The AI agent costs extra:** You get one lead list without it, but typed searches, call notes, deal suggestions and answers from Otto are $20 a month for each person who uses them.
 - **No phone dialer:** Teams that call all day will be better served by Close.
 - **Newer product:** It has a shorter track record than most CRMs here, so try it with a few real deals first.
 
-Omniscient makes sense if you like working from a board and also need new leads to put on it. A team of five pays [$169 a month](/pricing/) on Growth with the AI agent for everyone. You can start free with 25 contacts and no card. If all you need is a tidy pipeline with reminders, Less Annoying CRM is the simpler choice.
+Omniscient makes sense if you like working from a board and also need new leads to put on it. A team of five pays [$69 a month on Growth](/pricing/), or $169 with the AI agent for everyone. You can start free with 25 contacts and no card. If all you need is a tidy pipeline with reminders, Less Annoying CRM is the simpler choice, and if everyone needs their own mailbox synced, staying on Pipedrive Growth may be easier.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=pipedrive-alternatives&start=crm
@@ -659,7 +667,7 @@ Here are all 13 side by side:
 
 ```tools
 Tool | Domain | Rating | Best feature | Starting price
-Omniscient | tryomniscient.com | Not rated | Finds leads and keeps deals up to date | [From $19 a month for the whole team](/pricing/)
+Omniscient | tryomniscient.com | Not rated | Lead lists, outreach and deal updates from calls | [From $19 a month for the whole team](/pricing/)
 HubSpot | hubspot.com | 4.5/5 | Free CRM with marketing tools | [From $20/seat/month](https://www.hubspot.com/pricing/sales)
 Zoho CRM | zoho.com | 4.3/5 | Blueprint keeps everyone on the same steps | [$14/user/month billed annually](https://www.zoho.com/crm/zohocrm-pricing.html)
 monday CRM | monday.com | 4.7/5 | Agents with simulation mode | [$12/seat/month billed annually](https://mondaycrm.ai/pricing)
@@ -686,7 +694,7 @@ Email sync, and the board is fine | [~ Upgrade to Growth] | Less work than chang
 Forms and chat for your website | [~ Upgrade to Premium] | LeadBooster is included
 Calls, texts and email in one place | [+ Close] | They're part of every plan
 Marketing and sales on one database | [+ HubSpot] | Forms and emails show on the deal
-New leads, call notes and deal updates | [+ Omniscient] | One CRM from the first lead to the closed deal
+New leads, call notes and deal updates | [+ Omniscient] | Finds people by title and place, and suggests deal changes from calls
 ```
 
 Pipedrive also has a few things you might miss. Nova writes meeting recaps on every plan, contacts are unlimited, and there's a marketplace full of add-ons. The Sales Assistant can also suggest which deals to work on next:
@@ -705,9 +713,9 @@ During that week, check these points:
 - **What it knows about a customer:** Ask "What did they say about price?" Some CRMs can answer from your emails and calls, and others only know the fields you filled in.
 - **What viewers cost:** HubSpot (on paid plans) and monday CRM let people look for free. Streak charges for every person.
 
-For call notes, a short summary with next steps for each side is a good standard to look for. Here's an example from Omniscient:
+For call notes, a short summary with next steps for each side is a good standard to look for. Here's an example from Omniscient, written from a Google Meet transcript. It lists what the customer said, who signs, and three next steps with a name on each:
 
-![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Notes from a Google Meet call")
+![Call notes in Omniscient from a Google Meet transcript, with a summary, what was learned and next steps for each side](/assets/blog/product/call-notes.webp "Two next steps for the rep and one for the customer")
 
 ## How to move from Pipedrive to another CRM
 
@@ -759,13 +767,13 @@ Changing CRMs takes some effort, but a two-week trial with your own deals will t
 Q: What is a Pipedrive alternative?
 A: It's a sales CRM that does the same main job, which is tracking your leads and deals through a pipeline. People usually look for one when they want lead finding, calling, sequences or call notes on a plan that makes sense for them.
 Q: Can you move Pipedrive data to another CRM?
-A: Yes. Most CRMs can import your companies, people, deals and notes. Omniscient's importer also keeps your stages and their win probability. Save your activities and custom fields as spreadsheets first, because those don't come over.
+A: Yes. Most CRMs can import your companies, people, deals and notes. Omniscient's importer also keeps your stages and their win probability, and matches people by email so you don't get duplicates. Save your activities and custom fields as spreadsheets first, because those don't come over.
 Q: Why do growing teams switch from Pipedrive?
 A: Usually because the next feature they want is on a pricier plan. Zoho CRM has automatic follow-ups on its cheapest paid plan, Nutshell has a chatbot and forms on every plan, and Close has calling built in from the start.
 Q: What features should a Pipedrive alternative have?
 A: Look for a drag-and-drop board, email and calendar sync, workflows, reports and a forecast. If your team spends a lot of time in meetings, an AI agent that writes call notes and suggests deal updates is worth paying for too.
 Q: Which one should you choose if you need more than a pipeline board?
-A: Omniscient is a good fit for B2B teams that sell by email and meetings, because it finds leads, emails them and suggests deal updates from your calls. If you mostly sell by phone, choose Close. If you work in Gmail all day, choose Streak.
+A: Omniscient is a good fit for B2B teams that sell by email and meetings, because it finds leads from a one-sentence description, emails them from your mailbox and suggests deal updates from your calls. If you mostly sell by phone, choose Close. If you work in Gmail all day, choose Streak.
 ```
 
 ```cta

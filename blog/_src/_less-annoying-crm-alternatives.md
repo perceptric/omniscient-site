@@ -43,7 +43,7 @@ What's missing?
 Tool | Domain | What it is | Price | Best for
 Nutshell | nutshell.com | A small-business CRM with email marketing and live support | [from $13 a user a month, billed yearly](https://www.nutshell.com/pricing) | Keeping friendly support and adding automation
 Capsule | capsulecrm.com | A simple CRM with project boards | [Free for 2, then from $18 a user a month, billed yearly](https://capsulecrm.com/pricing/) | Firms that deliver projects after the sale
-Omniscient | tryomniscient.com | An agentic CRM that runs your whole sales motion, from finding leads to closing deals, on one shared memory | [From $19 a month for the whole team](/pricing/) | B2B teams that need new customers and call notes
+Omniscient | tryomniscient.com | An agentic CRM with lead lists, automatic follow-ups and call notes | [From $19 a month for the whole team](/pricing/) | B2B teams that need new customers and call notes
 Pipedrive | pipedrive.com | A sales CRM built around a pipeline board | [See pricing](https://www.pipedrive.com/en/pricing) | A growing team with a sales manager
 HubSpot | hubspot.com | Sales and marketing on one database | [Free for 2, then from $20 a seat a month](https://www.hubspot.com/pricing/sales) | Teams that market as much as they sell
 Nimble | nimble.com | A contact-first CRM that works in your inbox | [$29.90 a seat a month, billed yearly](https://www.nimble.com/pricing/) | One plan with everything important in it
@@ -60,7 +60,7 @@ The lowest price on a pricing page often leaves out the feature you're moving fo
 
 ![Monthly cost for four users on the plan with automated follow-ups: Omniscient Starter $19 for the whole team, Less Annoying CRM $60 without them, Nimble $119.60, Freshsales $156, Nutshell $168, Salesflare $196, Keap $249 and Close $396](team-of-four.svg "Four users, billed yearly, December 2026. Omniscient bills monthly. Keap's $249 includes two users, and two more bring it to about $327.")
 
-Omniscient's Starter plan is the one tool in the chart that costs less than your current bill. It sends follow-ups from one inbox, and the AI agent is extra. The others cost more than you pay now, so weigh the price against the time you'd save. Zoho CRM isn't in the chart, but its follow-ups start on Standard, at $56 a month for four. If automated follow-ups would save each person less than an hour a month, staying is reasonable.
+Omniscient's Starter plan is the one tool in the chart that costs less than your current bill. It sends follow-ups from one inbox, and the AI agent is $20 a month for each person who wants it. The others cost more than you pay now, so weigh the price against the time you'd save. Zoho CRM isn't in the chart, but its follow-ups start on Standard, at $56 a month for four. If automated follow-ups would save each person less than an hour a month, staying is reasonable.
 
 ### 1. Nutshell
 
@@ -130,52 +130,70 @@ Choose Capsule if you deliver projects and want a forecast. If automated emails 
 
 ### 3. Omniscient
 
-- **Best for:** B2B teams that need new customers and want calls written up for them
-- **Pricing:** [From $19 a month](/pricing/) for your whole team, with 1 inbox connected. Growth is $69 with 3 inboxes and LinkedIn, and the AI agent is $20 for each person who uses it
+- **Best for:** small teams that sell to other businesses and need more customers, automatic follow-ups or notes from calls
+- **Pricing:** [From $19 a month](/pricing/) for your whole team, with follow-ups from 1 inbox. Growth is $69, one lead list is included in both, and call notes come with the AI agent at $20 a month a person
 
-[Omniscient](/) is an agentic CRM, which means its AI agent, Otto, does part of the sales work. You describe a buyer, such as "facility managers at hospitals in Ohio with more than 200 staff", and get a list of people with work emails. Follow-ups go out from your own mailbox and stop when someone replies.
+[Omniscient](/) is an agentic CRM for small teams with business customers. It keeps your contacts, emails and deals together like Less Annoying CRM does, and it has an AI agent, called Otto, that handles some of the work. Otto can build a list of people to contact, draft an email, write up a call and suggest what to change on a deal.
 
-![A lead list in Omniscient built from one sentence, with names, titles and companies and a button to save them](/assets/blog/product/otto-find-leads.webp "One sentence in, a lead list out")
+It does more than Less Annoying CRM, so there's more to learn. The parts below are the ones a small shop would use first.
 
-It reads past emails when you connect your inbox, so your clients start with up to a year of history. It also writes notes after a Zoom, Google Meet or Teams call and suggests what to change on the deal.
+#### Setup that starts from your website
 
-If you add contacts one by one today, the Chrome extension will save you time. It saves people from LinkedIn and looks up their work emails.
+You don't need an admin to begin. Enter your company's website, press Start, and Otto reads the site to suggest a pipeline, fields and labels for your type of business. There are 10 ready setups, including construction, home services and agencies.
 
-![A LinkedIn profile open next to the Omniscient side panel, ready to save](/assets/blog/product/extension-save-profile.webp "Save someone without leaving their profile")
+![The Omniscient welcome screen where Otto asks for a company website and name to build the CRM, with a Start button](/assets/blog/product/setup-with-otto.webp "Your website gives Otto enough to suggest a first pipeline")
 
-Here are Omniscient's main features:
+A sign shop isn't one of the 10, so you'd adjust the result by hand. You could name the stages Inquiry, Site visit, Quote sent, Artwork approved and Installed, then add fields for Sign type, Permit needed and Install date. Everything can be renamed later.
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **AI agents for leads:** 2 agents that look for new people around the clock, part of the AI add-on
-- **New contacts:** 1,000 a month on Growth or 100 on Starter, each with a verified work email. Another 1,000 is $30 a month
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Sorted replies:** interested, not interested, and out of office
-- **LinkedIn automation:** connection requests and messages, with one sender included on Growth
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **Custom objects and fields:** track whatever your business needs
-- **Clean data:** merges duplicates, fills in missing details, and lets you undo changes
-- **Easy import:** from HubSpot, Salesforce, Attio, Pipedrive, or a file
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
-- **Website visitors:** see which companies are looking at your site
+#### Past emails on each client
+
+Starter connects one inbox for the shop, such as the one that gets quote requests, and Growth connects three. Sign in with Gmail, Outlook or another mailbox, and choose how far back to read, from a week to a year. The people you've written to become contacts, their companies are added, and each thread is filed with them. You won't have to copy or forward emails to log them.
+
+Open a thread, and you can see which company and deal it belongs to. In the one below, a client asks for answers to a security form before her CFO signs, and the deal is listed right above the message.
+
+![An email thread in Omniscient about security review questions, with its company, opportunity and people listed above three messages](/assets/blog/product/email-thread.webp "The thread, the client and the open deal on one screen")
+
+#### Follow-ups on quotes
+
+Say you sent 20 quotes this month and heard back on eight. A workflow can start when a deal moves to Quote sent, wait three days and email anyone who hasn't replied, in the same thread. You write the message once, with a field for the first name. It goes out from your address and stops when the customer answers or books a meeting.
+
+This is on Starter, so the whole shop gets it for $19 a month from one inbox.
+
+#### New customers and written-up calls
+
+Every plan includes one lead list. Describe your usual customer, such as facility managers at local offices, and people who fit keep arriving with work emails, up to 100 a month on Starter. Add them to a workflow, and your first email goes out on weekdays during their working hours.
+
+The AI add-on is for more than that one list. You can ask Otto for "facility managers at hospitals in Ohio with more than 200 staff". You check 8 people first, and the rest of the list follows. He also handles your calls: he writes notes from the Google Meet, Zoom or Teams transcript. You get a short summary, what you learned, and who promised what:
+
+![Call notes in Omniscient with a summary, three things learned and next steps listed for Jordan and Sofia](/assets/blog/product/call-notes.webp "Each next step starts with the name of the person who took it on")
+
+Here are Omniscient's main features for a small team, with the plan each one starts on:
+
+- **Contacts, companies and a pipeline (free):** as a board, table, calendar or list
+- **Chrome extension (free):** save someone from LinkedIn or a company website, with their work email looked up
+- **Email and calendar sync (Starter):** new mail arrives every few minutes
+- **Automatic follow-ups (Starter):** unlimited emails, within a daily limit for each mailbox
+- **Morning digest (Starter):** today's meetings, emails to answer and deals that need attention
+- **Website form (Starter):** each request becomes a contact and goes to the next person in turn
+- **Forecast (Starter):** open deals, weighted by how likely each stage is to close
+- **Lead finding (free):** one list of people who match your usual customer, with 100 a month on Starter or 1,000 on Growth
+- **Call notes and meeting briefs (AI add-on):** for customer calls only, or for all of them
 
 **Pros**
 
-- **Finds customers for you:** Lead lists and outreach are on both plans, so you don't need a separate contact database.
-- **History from day one:** Past and new emails are matched to the right person automatically.
-- **Updates you can check:** Each suggested change comes with the customer's own words.
+- **Less than you pay now for the basics:** Four people on Starter pay $19 in total, next to $60 on Less Annoying CRM.
+- **A full contact list on the first day:** Up to a year of email fills in clients you never got around to adding.
+- **New customers from the same product:** You can search for a job title in your area, then email those people from your own address.
 
 **Cons**
 
-- **No phone dialer or newsletters:** You'd need Close for calling or HubSpot for marketing email.
-- **Call notes raise the price:** They're part of the AI add-on, at $20 a month for each user. Four people on Growth with the add-on pay $149, more than twice what you pay now.
-- **Shorter track record:** It's newer than most tools on this list.
+- **More to learn:** Workflows, custom fields and AI settings take longer to understand than Less Annoying CRM's short menu.
+- **One inbox on Starter:** The $19 plan syncs and sends from a single mailbox, so four people who all email customers would want Growth and still have one left out.
+- **No phone dialer or newsletters:** You'd need Close for calling, or a tool such as Mailchimp for a monthly email.
+- **Call notes and extra lead searches raise the price:** Four people on Growth with the add-on pay $149, more than twice what you pay now. If only the owner uses the AI on Starter, it's $39.
+- **Made for business customers:** The lead database covers people at companies, so it won't help you reach homeowners.
 
-Choose Omniscient if you sell to other businesses and need a steady flow of leads. A shop that lives on walk-ins and repeat orders won't use most of it, and should look at Nutshell or Capsule. The whole shop can use Starter for $19 a month. To move, export a spreadsheet from Less Annoying CRM and import it.
+Choose Omniscient if you sell to other businesses and need a steady flow of leads. A shop that lives on walk-ins and repeat orders won't use most of it, and should look at Nutshell or Capsule. To move, export a spreadsheet from Less Annoying CRM and import it. Files can have up to 5,000 rows, and you'll see which field each column goes to before it starts.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=less-annoying-crm-alternatives&start=crm
@@ -459,13 +477,13 @@ You can export everything at any time, so the move is usually simple. This order
 
 For most small teams, Nutshell is the best place to start, because it adds automation and keeps the friendly support. Capsule is better if you manage projects after the sale, and Pipedrive if a forecast matters most.
 
-Look at Omniscient if you need more customers or spend your days on video calls, and at Close if you sell by phone. If none of these feels worth the extra cost, that's useful to know too, and staying is a perfectly good decision.
+Look at Omniscient if you need lists of new customers or want notes written from your video calls, and at Close if you sell by phone. If none of these feels worth the extra cost, that's useful to know too, and staying is a perfectly good decision.
 
 Pick two that match your main reason for moving, and try both with your real open deals. You'll soon see which one your team is happy to use.
 
 ```faq
 Q: What is the best alternative to Less Annoying CRM?
-A: For most small businesses it's Nutshell, because it keeps the free live support and adds email marketing and automation. Capsule is better if you run projects after the sale, and Omniscient if you need to find new customers.
+A: For most small businesses it's Nutshell, because it keeps the free live support and adds email marketing and automation. Capsule is better if you run projects after the sale, and Omniscient if you need to search for new customers and email them from your own address.
 Q: Is there a free alternative to Less Annoying CRM?
 A: Yes. Zoho CRM is free for 3 users, and HubSpot and Capsule are free for 2. Capsule's free plan stops at 250 contacts.
 Q: What's cheaper than Less Annoying CRM?

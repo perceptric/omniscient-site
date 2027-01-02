@@ -204,31 +204,50 @@ Write the tool descriptions yourself, though. An AI can produce the Python, but 
 
 If you mainly want customer data in Claude, use your CRM's own MCP server where there is one. Contacts, deals and permissions get complicated quickly, and the vendor has already done that work and keeps it up to date.
 
-[Omniscient](/), an agentic CRM for B2B sales teams, has [a ready MCP server](/product/mcp/) with five tools: search, open a record, list, update, and add a note. If you want to build something of your own on top, the [API](/developers/) covers companies, people, deals, notes and your own record types.
+[Omniscient](/) is an agentic CRM for B2B sales teams, and it comes with [a ready MCP server](/product/mcp/) of more than 80 tools. They cover the same kinds of job you've just built for the parts file: search, open a record, add a note, update a field. The connection uses a sign-in, so the login from step 5 is done for you.
 
-![A company record in Omniscient with its facts, contacts and recent activity](/assets/blog/product/company-record.webp "A company record that Claude can open through the CRM's own server")
+#### Connecting Claude to it
 
-You can also use both kinds together. The CRM's server knows the customer, and your own server knows the stock, so you can ask Claude a question that needs both:
+1. Copy `https://app.tryomniscient.com/api/mcp` from Settings, under Developers.
+2. In Claude, add it as a custom connector, in the same place you'd add your own server.
+3. Sign in to Omniscient when your browser opens. An approval page lists what Claude may do, such as search and read companies, people and opportunities, add and update records, and add notes.
+4. Press **Allow**.
+
+![Omniscient's approval page titled Connect Claude to Northwind, with three permissions and an Allow button](/assets/blog/product/connect-claude.webp "The permissions are listed in plain words before you press Allow")
+
+Switches let you limit what the connection can read or change. It's the same idea as leaving `delete_part` out of your own server: the AI can't do what it has no tool for.
+
+#### Using both servers together
+
+The CRM's server knows the customer, and your own server knows the stock, so you can ask Claude a question that needs both:
 
 > Bar Lucca wants two pumps for their Bezzera. Do we have them, and what did they buy last time?
 
-If you only want to see customer records next to your work, Omniscient's Chrome extension shows them in a side panel, with nothing to build.
+Claude calls your `find_parts` tool for the stock count, then opens Bar Lucca's record in Omniscient for past deals, emails and notes. If you've turned on changes, you can follow up with "Add a note that we've set aside two pumps for them until Friday", and the note appears on the record for everyone.
 
-![The People tab of the Omniscient side panel, listing people in the CRM](/assets/blog/product/extension-people-tab.webp "Customer records in Chrome's side panel")
+Records are more useful to Claude when they hold what the customer said. Omniscient reads your connected inbox every few minutes and files each email on the right company. Otto, its AI agent, then lists facts with the sentence behind each one.
 
-Here are Omniscient's main features:
+![A brief by Otto on Lumen Health with a next step, a timeline and an open question, each with a quoted sentence](/assets/blog/product/facts-with-quotes.webp "Claude can quote these sentences when it answers a question about the customer")
 
-- **Lead lists:** describe your buyer in a sentence and get people with verified work emails
-- **Chrome extension:** save people from LinkedIn, Gmail, and company websites, and see their record beside the page
-- **Email outreach:** unlimited emails from your own mailboxes, with follow-ups that stop when someone replies
-- **Email and calendar sync:** works with Gmail and Outlook, and goes back up to a year
-- **Pipeline board:** drag deals from the first call to won
-- **MCP, API, and about 100 apps:** use your CRM from Claude, ChatGPT, or Cursor, and connect tools like Slack
-- **Call notes and meeting briefs:** from Zoom, Google Meet, and Teams, with no bot in the call
-- **Ask Otto and deal updates:** answers about any customer, and suggested changes to your deals
-- **Sales forecast and deal reviews:** see what's likely to close and what each deal needs next
+#### Building something of your own on top
 
-Omniscient won't hold your stock levels the way an inventory system does, and it only makes sense if you're looking for a CRM too. If your need is one spreadsheet, the small server in this guide is the cheaper answer.
+If the ready tools don't cover a job, use the [API](/developers/). It handles companies, people, deals, notes and your own record types, at up to 600 requests a minute for each key. You could write a tool called `parts_this_customer_bought(company)` that reads a custom object named Orders and returns the last 20, which is easier for an AI to use than a general query. A custom object is a record type you add by hand, with fields such as SKU, Quantity and Delivered on.
+
+To be told when something changes, add a webhook. You give Omniscient an https address and pick events such as `opportunity.closed` or `record.updated`.
+
+![The New webhook window in Omniscient with an address field and nine events to choose from](/assets/blog/product/new-webhook.webp "Events your own code can react to, such as a closed deal")
+
+Here are the Omniscient features a developer would use most:
+
+- **MCP server (Starter):** more than 80 tools, 600 calls a minute, and up to 100 records updated at once
+- **REST API (Starter):** named keys, at 600 requests a minute for each one
+- **Webhooks (Starter):** up to 10 webhooks for each key, with the last response shown in Settings
+- **Custom objects and fields (free):** up to 50 objects, with relations, formulas and totals
+- **Email and calendar sync (Starter):** Gmail, Outlook or IMAP, with 1 inbox for the team on Starter and 3 on Growth
+- **Briefs and call notes (AI add-on):** $20 a month for each person who uses them
+- **Audit log and roles (Starter):** who changed what, and who may see each field
+
+Starter costs $19 a month for the whole team. Omniscient won't hold your stock levels the way an inventory system does, and it only makes sense if you're looking for a CRM too. If your need is one spreadsheet, the small server in this guide is the cheaper answer.
 
 ```try
 Try Omniscient free | https://app.tryomniscient.com/signup?utm_source=article&utm_medium=how-to-build-an-mcp-server&start=crm
@@ -254,5 +273,5 @@ A: It can be. Use a database login that can only read, return only the columns p
 ```
 
 ```cta
-Want your customer data ready for Claude without building anything? Try Omniscient.
+Connect Claude to your customer records with Omniscient's ready MCP server, and keep your own server for the rest.
 ```
