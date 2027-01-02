@@ -1254,7 +1254,7 @@ function indexPage(posts) {
     }),
     `<script src="/assets/blog.js" defer></script>`,
   ].join("\n");
-  return `${head({ title: "Blog: CRM and AI Agents | Omniscient", description, canonical: url, image, extra })}
+  return `${head({ title: "Omniscient | Blog: CRM And AI Agents", description, canonical: url, image, extra })}
 <body class="om om-blog">
 <!-- header:start -->
 <!-- header:end -->
