@@ -5,7 +5,7 @@ slug: omniscient-vs-salesforce
 target_keyword: "omniscient vs salesforce"
 type: versus
 topic: crm
-updated: 2027-01-02
+updated: 2026-12-30
 read_minutes: 11
 summary: "Salesforce can be shaped to fit almost any company, if you have someone to shape it. Omniscient is a smaller CRM that's ready to use. Here's how to tell which one you need."
 ---
@@ -139,53 +139,19 @@ Here are Omniscient's main features, with the plan where each one starts:
 
 Many Salesforce features depend on the plan, so choose the Salesforce plan you'd use before you compare. You can check what's included on [Salesforce's pricing page](https://www.salesforce.com/sales/pricing/).
 
-### Who is stronger at each job
+| | Salesforce | Omniscient |
+|---|---|---|
+| Setup | Made to be shaped by an admin or partner | Ready on day one, no admin needed |
+| Pipeline | On every plan, with a forecast from Pro Suite | On every plan, with a forecast from Starter |
+| Email | Gmail and Outlook on every plan, with automatic sync on Starter | Gmail, Outlook or IMAP, and your calendar, with 1 inbox for the team on Starter and 3 on Growth |
+| Call notes | Video call transcripts and summaries from Starter, with deeper call insights from Core | With the AI add-on, along with suggested deal updates |
+| Finding leads | Agentforce for Sales, from $150 a user on top of Core or Advanced, or included in Max | A lead list on every plan, with 1,000 new contacts a month on Growth or 100 on Starter. Other searches with the AI add-on |
+| Automations | Built-in sales flows on Starter, and 5 flows of your own on Pro Suite | Workflows of up to 50 steps, from Starter |
+| AI | An assistant from Starter, and agents that use credits from Core | Otto drafts emails, writes call notes and answers questions, for $20 a month a person with 1,000 AI credits |
+| Service and marketing | Yes | No |
+| Connects to AI tools | Works from Slack, Teams, ChatGPT, and Claude, plus a big API | MCP for Claude, ChatGPT, and Cursor, plus a REST API with webhooks, from Starter |
 
-```verdict
-Finding new customers | us | A lead list on every plan, next to an add-on from $150 a user
-Complex rules and approvals | them | An admin can build almost any process
-Getting started without an admin | us | Connect an inbox, pick an industry and import your deals
-Service and marketing in one place | them | Both are in Starter Suite
-AI and call summaries at a low price | them | Starter Suite has both, at $25 a user
-A sales forecast | us | From $19 for the team, next to $100 a user
-Automations | us | Workflows start on the first plan, with up to 50 steps
-Room for a very large company | them | Territories, commissions and planning are on Max
-```
-
-### Feature by feature
-
-This is the full list, with the plan each feature starts on.
-
-```matrix
-## Finding customers
-New leads | + A lead list on every plan, with 100 new contacts a month on Starter and 1,000 on Growth | ~ Agentforce for Sales, from $150 a user on top of Core
-## Email and outreach
-Email sync | + Gmail, Outlook or IMAP, with 1 inbox for the team on Starter and 3 on Growth | + Gmail and Outlook on every plan, with automatic sync on Starter Suite
-Marketing and service tools | - Not included | + Both are in Starter Suite
-## Calls and meetings
-Meeting notes | ~ With the AI add-on, for Meet, Zoom and Teams | + Video call transcripts and summaries, from Starter Suite
-## AI
-AI assistant | ~ Ask Otto, at $20 a month for each person who uses it | + Agentforce Coworker, from Starter Suite
-Deal scoring and call insights | ~ Deals scored on MEDDPICC, BANT or SPICED, with the AI add-on | ~ From Core, at $195 a user
-AI credits | = 1,000 a month for each person with the AI add-on | = 500,000 Flex Credits for the company on Core
-Claude and ChatGPT | + MCP server with 80+ tools, for Claude, ChatGPT and Cursor | = Works from ChatGPT, Claude, Slack and Teams
-## Pipeline and reports
-Pipeline board | + On every plan, free included | + On every plan
-Sales forecast | + By rep or team, for each month or quarter | ~ From Pro Suite, at $100 a user
-Custom objects | + Up to 50, on every plan | ~ From Pro Suite
-Workflows | + Up to 50 steps in each one | ~ Flow Builder from Pro Suite, with 5 flows for the company
-Approvals | = Fields that must be filled in before a deal moves on | ~ Approval processes, from Core
-Quotes | = Products, quantities and discounts on a deal | ~ From Pro Suite
-Commissions and territory maps | - Not included | ~ On Max
-## Security, setup and price
-Setup | = Ready on day one, no admin needed | = Shaped by an admin or a partner
-API | + REST API and webhooks on both paid plans | ~ $25 more a user on Pro Suite
-Apps | = About 100 | = Thousands of apps and agents on AgentExchange
-How you pay | = One price for the whole team, $19 or $69 a month | = $25 a user on Starter Suite, $100 on Pro Suite, $195 on Core
-Free plan | = The CRM, the Chrome extension and 25 contacts | = Free Suite, for up to 2 users
-Free trial | = 14 days, starting when you add a card to connect an inbox | = 30 days, no credit card
-Billing | = Monthly | = Monthly or yearly on Starter Suite, yearly from Pro Suite
-```
+The [Salesforce comparison page](/compare/salesforce/) has more features side by side, with the price for your team size.
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=omniscient-vs-salesforce&start=crm)**
 
@@ -322,19 +288,6 @@ Allow for these when you build your budget:
 - **Salesforce API access:** $25 more per user on Pro Suite. For five people, that takes you from $500 to $625.
 - **Salesforce setup:** many teams pay an admin or a partner. The [Salesforce pricing guide](/blog/salesforce-pricing/) has more on this.
 - **Extras in Omniscient:** another 1,000 contacts cost $30 a month, and another LinkedIn sender is $50 a month on Growth. The [Omniscient pricing page](/pricing/) has the details.
-
-### Work out the price for your team
-
-Move the sliders to your own numbers. You only add the AI agent for the people who'd use it.
-
-```cost
-us: Starter | $19 base, $20 agent | 1 connected inbox, 100 new contacts a month, follow-ups and a forecast
-us: Growth | $69 base, $20 agent | 3 connected inboxes, 1,000 new contacts a month and LinkedIn steps
-them: Starter Suite | $25 each | An AI assistant and call summaries
-them: Pro Suite | $100 each | Quotes, a forecast and 5 flows
-them: Core | $195 each | Deal scoring, call insights and approvals
-note: Pro Suite and Core are billed yearly. Omniscient's prices are monthly, and the AI agent is $20 for each person who uses it.
-```
 
 ## How to move from Salesforce to Omniscient
 

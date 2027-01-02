@@ -5,7 +5,7 @@ target_keyword: "omniscient vs folk"
 meta_description: "Omniscient vs folk for 2027: which CRM is better for selling through your network, and which for finding new clients? Compare features, AI limits and prices."
 type: versus
 topic: crm
-updated: 2027-01-02
+updated: 2026-12-30
 read_minutes: 10
 summary: "folk is made for selling to people you already know. Omniscient is made for finding people you don't. Here's how they compare on features, AI, email, and price."
 ---
@@ -147,57 +147,19 @@ Here are Omniscient's main features, with the ones folk users ask about first:
 
 The deals row matters most here, because it often decides which folk plan you need. [folk's pricing page](https://www.folk.app/pricing) has the full list.
 
-### Who is stronger at each job
+| | folk | Omniscient |
+|---|---|---|
+| Syncs with | Gmail, Outlook, and WhatsApp. 1 account per person on Standard, 5 on Premium | Gmail, Outlook or IMAP, your calendar, and one WhatsApp Business number. 1 inbox for the team on Starter, 3 on Growth |
+| LinkedIn | Saves profiles in one click | Saves a profile, or up to 10 people from a search, in one click. Sends requests and messages from 1 account on Growth |
+| Finding new people | You find them, folk saves them | A lead list for your ideal client on every plan, with 100 new contacts a month on Starter and 1,000 on Growth. More searches with the AI add-on |
+| Calls | Phone call recording from the mobile app, on every plan | Notes and next steps from Meet, Zoom, and Teams transcripts, with the AI add-on |
+| Email | Group emails on every plan, sequences from Premium | One-to-one outreach with automated follow-ups on both paid plans, and no group emails |
+| Deals and custom objects | From Premium | On every plan, free included |
+| Reports | Dashboards from Premium | Outreach reports and a forecast from Starter, and reports from a question with the AI add-on |
+| AI | Assistants and AI fields, with monthly limits | Otto finds leads, drafts emails and answers questions, as an add-on with 1,000 AI credits a person each month |
+| Connects to AI tools | MCP on every plan, API from Premium | MCP, a REST API and webhooks, on both paid plans |
 
-```verdict
-Finding people you don't know yet | us | A lead list with work emails comes with every plan
-Keeping up with your network | them | LinkedIn, WhatsApp and email on one contact
-Emailing a group | them | Group emails are on every plan
-Following up by email | us | On both paid plans, next to Premium in folk
-Tracking deals | us | On every plan, next to Premium in folk
-Recording phone calls | them | From the mobile app, on every plan
-AI without an add-on | them | Small assistants come with Standard
-Price for three people or more with deals | us | Growth with the AI for everyone costs less than Premium
-```
-
-### Feature by feature
-
-This is the full list, with the plan each feature starts on.
-
-```matrix
-## Finding customers
-New leads | + A lead list on every plan, with 100 new contacts a month on Starter and 1,000 on Growth | = You find people, and folk saves them
-Saving people from LinkedIn | + Chrome extension, up to 10 people a click | + folkX, in one click, on every plan
-## Email and outreach
-Email sync | + Gmail, Outlook or IMAP, with 1 inbox for the team on Starter and 3 on Growth | + 1 account a person on Standard, 5 on Premium
-WhatsApp | + One WhatsApp Business number for the team | + On every plan. It counts as one synced account
-Automatic follow-ups | + Unlimited emails on both plans, 100 a day from a work mailbox by default | ~ Sequences from Premium
-LinkedIn steps | ~ 1 sender on Growth, and more at $50 a month each | = Message templates for LinkedIn
-Newsletters and group email | - Not included | + Group emails on every plan
-Open and click tracking | + Opens, clicks and replies, with up to 3 versions of an email compared | + Opens, clicks and replies
-## Calls and meetings
-Phone call recording | - Not included | + From the mobile app, on every plan
-## AI
-AI assistant | ~ Ask Otto, at $20 a month for each person who uses it | + Research, Follow-up and Recap assistants
-AI limits | = 1,000 credits a month for each person with the AI add-on | = 2,000 AI fields a month on Standard, 5,000 on Premium
-Claude and ChatGPT | + MCP server with 80+ tools, for Claude, ChatGPT and Cursor | + MCP on every plan
-## Pipeline and reports
-Boards | + Boards of deals, on every plan | + Boards of contacts, on every plan
-Deals | + On every plan, free included | ~ From Premium
-Custom objects | + Up to 50, on every plan | ~ From Premium
-Reports | + Outreach reports on both plans. Reports from a question need the AI add-on | ~ Dashboards from Premium
-Contact history | = Up to 1 year of past email, then everything new | = Last 30 interactions on Standard, all of it from Premium
-Records | = 500,000 on both paid plans | = Unlimited contacts
-## Security, setup and price
-Hiding sensitive emails | + Each mailbox owner picks what teammates see | ~ On Enterprise
-Single sign-on | + On both paid plans, with SCIM | - Sign in with Google or email
-API | + REST API and webhooks on both paid plans | ~ From Premium, with Zapier and Make
-Moving your data | = Imports from HubSpot, Salesforce, Attio, Pipedrive and CSV files | = folk's team does it for you, from Premium
-How you pay | = One price for the whole team, $19 or $69 a month | = $24, $48 or from $80 a user
-Free plan | = The CRM, the Chrome extension and 25 contacts | = No free plan
-Free trial | = 14 days, starting when you add a card to connect an inbox | = 14 days, no credit card
-Billing | = Monthly | = Yearly, or monthly for more
-```
+The [folk comparison page](/compare/folk/) has more features side by side, with the price for your team size.
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=omniscient-vs-folk&start=crm)**
 
@@ -336,19 +298,6 @@ In Omniscient, each connected mailbox has its own setting, and the person who ow
 ![Omniscient's Mail and calendar settings with a connected inbox and two teammates ringed, one sharing everything and one sharing only who and when](/assets/blog/product/inbox-sharing.webp "Each person picks what the team sees from their inbox")
 
 You can also add your lawyer or your family to a Do not track list, so their emails never reach the CRM. All of this is on both paid plans.
-
-### Work out the price for your team
-
-Move the sliders to your own numbers. You only add the AI agent for the people who'd use it.
-
-```cost
-us: Starter | $19 base, $20 agent | 1 connected inbox, 100 new contacts a month, follow-ups and a forecast
-us: Growth | $69 base, $20 agent | 3 connected inboxes, 1,000 new contacts a month and LinkedIn steps
-them: Standard | $24 each | Contact boards, group emails and AI assistants
-them: Premium | $48 each | Deals, sequences and dashboards
-them: Enterprise | $80 each | Group permissions and a dedicated manager
-note: folk's prices are for yearly billing, and Enterprise starts at the price used here. Omniscient's prices are monthly, and the AI agent is $20 for each person who uses it.
-```
 
 ## How to move from folk to Omniscient
 

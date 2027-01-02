@@ -1,6 +1,6 @@
 {
   "evidence_scope": "Own pages of Monaco, and tryomniscient.com/pricing",
-  "checked": "2027-01-02",
+  "checked": "2026-12-26",
   "claims": [
     {
       "id": "monaco-prices",
@@ -289,18 +289,6 @@
       "claim": "An interested reply can get the booking link about 3 minutes later",
       "status": "supported",
       "evidence": "docs/omniscient-facts.md, section 9"
-    },
-    {
-      "id": "matrix-them",
-      "claim": "Every cell about the other tool in the feature matrix and the verdict, with the plan each feature starts on",
-      "status": "supported",
-      "evidence": "https://www.monaco.com/pricing (read January 2, 2027), and docs/blog-tool-facts.md"
-    },
-    {
-      "id": "matrix-us",
-      "claim": "Every Omniscient cell in the feature matrix: 500,000 records, an MCP server with 80+ tools, Gmail, Outlook and Microsoft 365 or IMAP, up to 50 steps in a workflow, up to 50 custom objects, and the plan each feature starts on",
-      "status": "supported",
-      "evidence": "docs/omniscient-facts.md, sections 2 to 13 (read January 2, 2027)"
     }
   ]
 }

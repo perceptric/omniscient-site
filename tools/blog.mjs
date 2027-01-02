@@ -17,7 +17,6 @@ import { fileURLToPath } from "node:url";
 import { applyLayout } from "./layout.mjs";
 import { coverArt, toolsOf } from "./covers.mjs";
 import { graphic } from "./blog/graphic.mjs";
-import { verdict, matrix, cost } from "./blog/compare.mjs";
 import { banner, FIGURES, figureFor } from "./blog/banner.mjs";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
@@ -608,9 +607,6 @@ function special(kind, body, ctx) {
     case "rating": return rating(body, ctx, false);
     case "try": return tryButton(body, ctx);
     case "tree": return tree(body, ctx);
-    case "verdict": return verdict(body, { inline, esc, logoFor, ctx });
-    case "matrix": return matrix(body, { inline, esc, logoFor, ctx });
-    case "cost": return cost(body, { inline, esc, logoFor, ctx });
     case "graphic": return graphic(body, { inline, esc, logoFor, ctx });
     default:
       if (kind && !["", "text", "txt", "html", "css", "js", "json", "bash", "sh", "md", "markdown", "sql", "ts", "tsx", "yaml"].includes(kind)) ctx.warn(`unknown block \`\`\`${kind}: shown as code`);

@@ -5,7 +5,7 @@ target_keyword: "omniscient vs attio"
 meta_description: "Omniscient vs Attio compared for 2027: data model, record updates, AI answers, email limits, pricing for a team of eight, and how to move from one to the other."
 type: versus
 topic: crm
-updated: 2027-01-02
+updated: 2026-12-30
 read_minutes: 10
 summary: "Attio lets you design your own CRM. Omniscient finds leads and does more of the sales work for you. Here's how to choose, with the main features and real prices of both."
 ---
@@ -133,56 +133,18 @@ Omniscient suits B2B teams that need more customers and have little time to look
 
 ## Omniscient vs Attio side by side
 
-### Who is stronger at each job
+| | Attio | Omniscient |
+|---|---|---|
+| Email and calendar sync | Every plan, 1 account per user on Free and Plus, 2 on Pro | Gmail, Outlook or IMAP, with 1 inbox for the team on Starter and 3 on Growth |
+| Finding new people | Enriches the records you have | A lead list with verified work emails on every plan, with 100 or 1,000 new contacts a month on the paid ones. Searches you type to Otto need the AI add-on |
+| Sending email | One at a time or in bulk, with sequences from Pro | Follow-ups from your own mailbox, 100 emails a day by default, plus LinkedIn from 1 account on Growth |
+| Call notes | Records and transcribes calls, from Pro | Summary, what was learned and next steps from Meet, Zoom and Teams transcripts, with the AI add-on. It doesn't record the call itself |
+| Custom objects | From Pro, with up to 12 objects in all | Up to 50, on every plan |
+| Reports | Up to 3, 15, or 100 on Free, Plus, and Pro | Forecast, targets and outreach reports on both paid plans, and reports from a question with the AI add-on |
+| AI answers | Ask Attio, on monthly credits | Ask Otto, in the app, typed or by voice. An add-on with 1,000 AI credits a month for each person |
+| For developers | API, webhooks, an MCP server, and an App SDK on every plan | REST API at 600 requests a minute, webhooks, and an MCP server with 80+ tools |
 
-```verdict
-Finding new customers | us | A lead list with work emails comes with every plan
-Following up by email | us | Automatic follow-ups start at $19 for the team, and on Pro in Attio
-Emailing a whole list | them | Bulk send reaches up to 50 people at once
-Shaping your own CRM | even | Attio is more flexible, and Omniscient has custom objects on every plan
-Call recording | them | Attio records the call itself, from Pro
-Keeping deals current | us | Each suggested change comes with the customer's words
-AI on a free plan | them | Ask Attio is there from day one
-Price for a growing team | us | From five people on, it costs less than Plus, AI agent included
-```
-
-### Feature by feature
-
-This is the full list, with the plan each feature starts on.
-
-```matrix
-## Finding customers
-New leads | + A lead list on every plan, with 100 new contacts a month on Starter and 1,000 on Growth | = Fills in details for the people and companies you have
-Filling in missing details | + Work emails and details, using your monthly contacts | + Automatic for companies and people on both Plus and Pro
-## Email and outreach
-Email sync | + Gmail, Outlook or IMAP, with 1 inbox for the team on Starter and 3 on Growth | + 1 account a user on Plus, 2 on Pro
-Automatic follow-ups | + Unlimited emails on both plans, 100 a day from a work mailbox by default | ~ Sequences from Pro
-Newsletters and group email | - Not included | + Up to 50 people at once
-Emails you can send | = Unlimited in the month | = 1,000 a user each month on Plus, unlimited on Pro
-Email privacy | + Each mailbox owner picks what teammates see | ~ By person or record, from Pro
-## Calls and meetings
-Call recording | - Not included. Notes come from the Meet, Zoom or Teams transcript | ~ Call intelligence, from Pro
-Meeting notes | ~ With the AI add-on, for Meet, Zoom and Teams | ~ Call intelligence, from Pro
-## AI
-AI assistant | ~ Ask Otto, at $20 a month for each person who uses it | + Ask Attio, free plan included
-AI credits | = 1,000 a month for each person with the AI add-on | = 1,000 a user on Plus and 3,000 on Pro for Ask Attio, plus a shared balance for workflows
-Claude and ChatGPT | + MCP server with 80+ tools, for Claude, ChatGPT and Cursor | + MCP server on every plan
-## Pipeline and reports
-Pipeline board | + On every plan, free included | + Kanban boards with the fields you choose
-Custom objects | + Up to 50, on every plan | ~ From Pro, with up to 12 objects in all
-Workflows | + Up to 50 steps in each one | + On every plan, run on workspace credits
-Reports | + Outreach reports on both plans. Reports from a question need the AI add-on | + 15 on Plus, 100 on Pro
-Records | = 500,000 on both paid plans | = 250,000 on Plus, 1 million on Pro
-## Security, setup and price
-Single sign-on | + On both paid plans, with SCIM | ~ A $30 add-on for each Pro seat, or included in Ultra
-Audit logs and field permissions | + On both paid plans | ~ Audit logs are in the same Pro add-on, or in Ultra
-API | + REST API and webhooks on both paid plans | + API, webhooks and an App SDK on every plan
-How you pay | = One price for the whole team, $19 or $69 a month | = $40 or $100 with the first user, then $35 or $79 a user
-Users | = Unlimited on both paid plans | = Up to 10 on Plus, no limit on Pro
-Free plan | = The CRM, the Chrome extension and 25 contacts | = Up to 3 users and 50,000 records
-Free trial | = 14 days, starting when you add a card to connect an inbox | = 14 days of Pro
-Billing | = Monthly | = Yearly, or monthly for more
-```
+The [Attio comparison page](/compare/attio/) has more features side by side, with the price for your team size.
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=omniscient-vs-attio&start=crm)**
 
@@ -309,18 +271,6 @@ Three limits can change the comparison as you grow:
 - **Attio's 10-person cap on Plus:** when you hire the eleventh, everyone moves to Pro.
 - **Omniscient's 3 inboxes on Growth:** everyone can log in and see the shared records, but email from a fourth mailbox isn't synced. If each of your 11 people needs their own inbox connected, choose Attio.
 - **Single sign-on:** it's a $30 add-on for each Attio Pro user, and both Omniscient plans include it.
-
-### Work out the price for your team
-
-Move the sliders to your own numbers. You only add the AI agent for the people who'd use it.
-
-```cost
-us: Starter | $19 base, $20 agent | 1 connected inbox, 100 new contacts a month, follow-ups and a forecast
-us: Growth | $69 base, $20 agent | 3 connected inboxes, 1,000 new contacts a month and LinkedIn steps
-them: Plus | $40 base, $35 each, 1 included, up to 10 | Bulk email and 15 reports
-them: Pro | $100 base, $79 each, 1 included | Sequences, call recording and custom objects
-note: Attio's prices are for yearly billing. Omniscient's prices are monthly, and the AI agent is $20 for each person who uses it.
-```
 
 ## How to move from Attio to Omniscient
 

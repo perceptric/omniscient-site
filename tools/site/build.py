@@ -5,6 +5,7 @@
 # Run: python3 tools/site/build.py   then: node tools/layout.mjs
 import hashlib, html, os, re, sys
 
+import compare
 import i18n
 from wrap import keep_phrases
 
@@ -65,7 +66,8 @@ FROM_SCRIPT = {'i-' + n for n in re.findall(r'"([A-Z][A-Za-z0-9]+)"', SCRIPT)}
 
 
 WORDS = {code: i18n.Words(code) for code in i18n.LANGS}
-PATHS = set()  # every page's path, so translated pages link to each other
+ONLY_EN = set()  # pages with a line "only: en", which aren't translated
+PATHS = set()  # every translated page's path, so translated pages link to each other
 
 
 def page(path, source, code=''):
@@ -78,7 +80,7 @@ def page(path, source, code=''):
     folder = '/'.join(x for x in (code, path) if x)
     url = f'{SITE}/{folder}/' if folder else f'{SITE}/'
     lang = i18n.LANGS[code][0] if code else 'en-US'
-    footer = FOOTER.replace('<!--lang-->', i18n.menu(path, code))
+    footer = FOOTER.replace('<!--lang-->', '' if path in ONLY_EN else i18n.menu(path, code))
     used = set(re.findall(r'href="#([\w-]+)"', NAV + body + footer)) | FROM_SCRIPT
     icons = ''.join(f'<symbol id="{k}"{v}' for k, v in ICONS.items() if k in used)
     # the open page is marked in the menu
@@ -91,6 +93,7 @@ def page(path, source, code=''):
     globe = '<script src="/assets/web-globe.js" defer></script>\n' if 'id="horizon"' in body else ''
     globe += '<script src="/assets/web-cosmos.js" defer></script>\n' if 'id="brain"' in body else ''
     globe += '<script type="module" src="/assets/web-ext.js"></script>\n' if 'id="ext"' in body else ''
+    globe += '<script src="/assets/web-compare.js" defer></script>\n' if 'class="vm"' in body else ''
     ext = '<link rel="stylesheet" href="/assets/web-ext.css">\n' if 'id="ext"' in body else ''
     return stamp(f'''<!doctype html>
 <html lang="{lang}">
@@ -105,7 +108,7 @@ def page(path, source, code=''):
 <title>{title}</title>
 <meta name="description" content="{text}">
 <link rel="canonical" href="{url}">
-{i18n.alternates(path, SITE)}<meta property="og:type" content="website">
+{'' if path in ONLY_EN else i18n.alternates(path, SITE)}<meta property="og:type" content="website">
 <meta property="og:site_name" content="Omniscient">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{text}">
@@ -141,9 +144,11 @@ for folder, _, files in os.walk(os.path.join(HERE, 'pages')):
     for f in sorted(files):
         path = os.path.relpath(os.path.join(folder, f), os.path.join(HERE, 'pages'))[:-5]
         pages['' if path == 'index' else path] = read(folder, f)
-PATHS.update(pages)
+pages.update(compare.pages(pages))
+ONLY_EN = {path for path, source in pages.items() if '\nonly: en\n' in source.split('---\n', 1)[0]}
+PATHS.update(set(pages) - ONLY_EN)
 for path, source in pages.items():
-    for code in ('', *i18n.LANGS):
+    for code in ('',) if path in ONLY_EN else ('', *i18n.LANGS):
         write(page(path, source, code), ROOT, code, path, 'index.html')
 print(f'Built {len(pages)} pages in {len(i18n.LANGS) + 1} languages', file=sys.stderr)
 for code, w in WORDS.items():

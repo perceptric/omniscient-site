@@ -5,7 +5,7 @@ target_keyword: "omniscient vs close"
 meta_description: "Omniscient vs Close for 2027: compare calling, meeting notes, AI agents, lead finding and full costs with the phone bill, then pick the CRM that fits you."
 type: versus
 topic: crm
-updated: 2027-01-02
+updated: 2026-12-30
 read_minutes: 10
 summary: "Close is for teams that sell on the phone. Omniscient is for teams that sell through email and meetings. Here are the main features of both, and what you'd really pay."
 ---
@@ -155,52 +155,18 @@ Omniscient fits best when your deals take several meetings and a lot of emails, 
 
 You can check the Close features on [its pricing page](https://www.close.com/pricing).
 
-### Who is stronger at each job
+| | Close | Omniscient |
+|---|---|---|
+| Calling | On every plan, with the Power Dialer on Growth and the Predictive Dialer on Scale | None built in. Aircall and Dialpad can be connected for Otto to look things up |
+| Texting | On every plan, billed by use | None |
+| Email | On every plan, with bulk email and scheduling on Growth | Gmail, Outlook or IMAP, with 1 inbox on Starter and 3 on Growth, and automatic follow-ups on both |
+| Meeting notes | AI Notetaker on every plan. Phone transcripts cost extra | Summary, what was learned and next steps from Zoom, Google Meet and Teams transcripts, with the AI add-on |
+| Updating deals | Auto Updates on Growth and Scale, using AI credits | With the AI add-on, suggested stage, amount, close date and next step, each with the sentence behind it |
+| Finding leads | You bring a list or use website forms, and AI fills in the details | One lead list with work emails on every plan. The AI add-on adds searches of 25 to 500 people at a time |
+| AI | Chloe and AI Agents on every plan, on monthly credits | Otto finds leads, drafts emails and answers questions, as an add-on with 1,000 AI credits a month for each person |
+| For developers | MCP and an open API | MCP server with 80+ tools, REST API and webhooks |
 
-```verdict
-Finding new customers | us | A lead list with work emails comes with every plan
-Selling by phone | them | Calling on every plan, and dialers on the bigger ones
-Texting customers | them | It works from the same lead page
-Meeting notes at a low price | them | The AI Notetaker is on every plan, from $9
-Following up by email | us | From $19 for the team, next to $99 a user
-Keeping deals current | even | Close has Auto Updates on Growth, and Omniscient adds the customer's words
-Working alone on a budget | them | Solo is $9 a month, billed yearly
-Price for a team of six with follow-ups | us | $189 a month with the AI for everyone, next to $594
-```
-
-### Feature by feature
-
-This is the full list, with the plan each feature starts on.
-
-```matrix
-## Finding customers
-New leads | + A lead list on every plan, with 100 new contacts a month on Starter and 1,000 on Growth | = You bring a list, and AI fills in the details
-Website forms | + Hosted or embedded, with lead assignment | = Website forms
-## Email and outreach
-Email sync | + Gmail, Outlook or IMAP, with 1 inbox for the team on Starter and 3 on Growth | + On every plan
-Automatic follow-ups | + Unlimited emails on both plans, 100 a day from a work mailbox by default | ~ Workflows from Growth, at $99 a user
-Newsletters and group email | - Not included | ~ Bulk email from Growth
-## Calls and meetings
-Built-in phone | - Not included. Aircall and Dialpad connect for lookups | + On every plan, with calls billed on top
-Dialers | - Not included | ~ Power Dialer on Growth, Predictive Dialer on Scale
-Texting | - Not included | + On every plan, billed by use
-Meeting notes | ~ With the AI add-on, for Meet, Zoom and Teams | + AI Notetaker, on every plan
-Notes from phone calls | = Upload a recording of up to 500 MB | ~ Call Assistant, at $50 a month plus $0.02 a minute
-## AI
-AI assistant | ~ Ask Otto, at $20 a month for each person who uses it | + Chloe, on every plan
-Suggested deal updates | ~ With the AI add-on, each with the customer's own words | ~ Auto Updates, from Growth
-AI credits | = 1,000 a month for each person with the AI add-on | = 1,000 a user each month on Essentials, 1,500 on Growth
-Claude and ChatGPT | + MCP server with 80+ tools, for Claude, ChatGPT and Cursor | + MCP on every plan
-## Pipeline and reports
-Records | = 500,000 on both paid plans | = Unlimited leads from Essentials, 10,000 on Solo
-## Security, setup and price
-Moving your data | = Imports from HubSpot, Salesforce, Attio, Pipedrive and CSV files | = Close's team moves standard data from other CRMs for free
-How you pay | = One price for the whole team, $19 or $69 a month | = $35, $99 or $139 a user. Solo is $9 for one person
-Mixing plans | = One plan for the team, and the AI only for the people who use it | = Everyone is on the same plan
-Free plan | = The CRM, the Chrome extension and 25 contacts | = No free plan
-Free trial | = 14 days, starting when you add a card to connect an inbox | = 14 days, no credit card
-Billing | = Monthly | = Yearly, or monthly for more
-```
+The [Close comparison page](/compare/close/) has more features side by side, with the price for your team size.
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=omniscient-vs-close&start=crm)**
 
@@ -338,20 +304,6 @@ Total | Before phone numbers, about $1 each and up | [~ About $1,076]
 The $594 plan becomes about $1,076. For a team that wins its deals by phone, that can still be good value, so include it in the budget from the start. You could also transcribe only the calls that matter most, because Call Assistant is charged per minute.
 
 The same goes for Omniscient. It has no calling, so if your team needs a phone, add the price of one to your budget. Aircall and Dialpad are two it can connect to.
-
-### Work out the price for your team
-
-Move the sliders to your own numbers. You only add the AI agent for the people who'd use it.
-
-```cost
-us: Starter | $19 base, $20 agent | 1 connected inbox, 100 new contacts a month, follow-ups and a forecast
-us: Growth | $69 base, $20 agent | 3 connected inboxes, 1,000 new contacts a month and LinkedIn steps
-them: Solo | $9 base, up to 1 | Calling, texting and the AI Notetaker
-them: Essentials | $35 each | Calling and texting, dialed by hand
-them: Growth | $99 each | Power Dialer and automatic follow-ups
-them: Scale | $139 each | Predictive Dialer and live coaching
-note: Close's prices are for yearly billing, with calls, texts and phone numbers on top. Omniscient's prices are monthly, and the AI agent is $20 for each person who uses it.
-```
 
 ## How to switch from Close to Omniscient
 

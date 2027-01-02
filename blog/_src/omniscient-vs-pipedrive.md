@@ -5,7 +5,7 @@ slug: omniscient-vs-pipedrive
 target_keyword: "omniscient vs pipedrive"
 type: versus
 topic: crm
-updated: 2027-01-02
+updated: 2026-12-30
 read_minutes: 10
 summary: "Pipedrive gives your team a really easy pipeline board. Omniscient adds a lead list on every plan and an AI agent that suggests deal updates. Here's how their features, AI, plans, and limits compare."
 ---
@@ -130,50 +130,19 @@ Here are Omniscient's main features, and where each one starts:
 
 Email sync and finding leads are the two rows to read first, because they usually decide which Pipedrive plan you need. The full breakdown is in [Pipedrive's help center](https://support.pipedrive.com/en/article/new-pipedrive-plans).
 
-### Who is stronger at each job
+| | Pipedrive | Omniscient |
+|---|---|---|
+| Pipeline board | On every plan | On every plan, free included |
+| Email sync | From Growth, with 1 account per user, then 3 on Premium and 5 on Ultimate | Gmail, Outlook or IMAP, with 1 inbox for the team on Starter and 3 on Growth |
+| Call notes | On every plan | With the AI add-on, from Meet, Zoom and Teams transcripts |
+| Finding leads | From Premium, in LeadBooster | One lead list on every plan, with 100 new contacts a month on Starter or 1,000 on Growth. More searches with the AI add-on |
+| Email follow-ups | Sequences from Growth | Unlimited outreach emails on both paid plans, plus LinkedIn on Growth |
+| Newsletters | Campaigns, a paid add-on | No |
+| AI email writing | From Premium | With the AI add-on |
+| Reports | On every plan, with forecasts from Growth | Won, lost and stage totals on every plan, with a forecast and targets from Starter |
+| Connects to AI tools | An API and an MCP server | MCP for Claude, ChatGPT, and Cursor, plus a REST API with webhooks, from Starter |
 
-```verdict
-Finding new customers | us | A lead list on every plan, next to Premium in Pipedrive
-Learning it quickly | them | One clear board, the same on every plan
-Email sync on the first plan | us | Starter connects 1 inbox. Lite has no email sync
-Everyone's inbox connected | them | One for each user from Growth, while Omniscient's Growth connects 3
-Call notes on the first plan | them | Nova is on every plan
-Following up by email | us | No limit on sequences, next to 5 for the company on Growth
-Newsletters | them | Campaigns is a paid add-on
-Updates from written emails | us | Otto reads the thread as well as the call
-```
-
-### Feature by feature
-
-This is the full list, with the plan each feature starts on.
-
-```matrix
-## Finding customers
-New leads | + A lead list on every plan, with 100 new contacts a month on Starter and 1,000 on Growth | ~ Prospector, in LeadBooster from Premium
-Website forms | + Hosted or embedded, with lead assignment | ~ Web forms, live chat and a chatbot, from Premium
-## Email and outreach
-Email sync | + Gmail, Outlook or IMAP, with 1 inbox for the team on Starter and 3 on Growth | ~ From Growth, with 1 account a user, then 3 on Premium
-Automatic follow-ups | + Unlimited emails on both plans, 100 a day from a work mailbox by default | ~ From Growth, with 5 sequences for the company, then 25 on Premium
-Newsletters and group email | - Not included | ~ Campaigns, a paid add-on
-## Calls and meetings
-Call recording | - Not included. Notes come from the Meet, Zoom or Teams transcript | + Pipedrive Nova, on every plan
-Meeting notes | ~ With the AI add-on, for Meet, Zoom and Teams | + Pipedrive Nova, on every plan
-Meeting briefs | ~ With the AI add-on, up to a day ahead | + Pipedrive Nova, on every plan
-## AI
-AI assistant | ~ Ask Otto, at $20 a month for each person who uses it | + Sales Assistant, in beta, on every plan
-Suggested deal updates | ~ With the AI add-on, each with the customer's own words | + Nova drafts updates after a call, on every plan
-AI email writing | ~ With the AI add-on, using your prices and tone | ~ From Premium
-Claude and ChatGPT | + MCP server with 80+ tools, for Claude, ChatGPT and Cursor | = It has an MCP server
-## Pipeline and reports
-Pipeline board | + On every plan, free included | + On every plan
-Sales forecast | + By rep or team, for each month or quarter | ~ From Growth, by stage
-Workflows | + Up to 50 steps in each one | ~ From Growth, with 50 for the company, then 150 on Premium
-Reports | + Outreach reports on both plans. Reports from a question need the AI add-on | + On every plan, with AI report creation
-How much it holds | = 500,000 records on both paid plans | = Unlimited contacts. 2,500 leads and deals a seat on Lite, 5,000 on Growth
-## Security, setup and price
-How you pay | = One price for the whole team, $19 or $69 a month | = For each user. [See Pipedrive's pricing](https://www.pipedrive.com/en/pricing)
-Free trial | = 14 days, starting when you add a card to connect an inbox | = 14 days, no credit card
-```
+The [Pipedrive comparison page](/compare/pipedrive/) has more features side by side, with the plan each one starts on.
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=omniscient-vs-pipedrive&start=crm)**
 
@@ -300,17 +269,6 @@ For a fair comparison, look at the Pipedrive plan that covers what you need. Eac
 - **For call notes and a forecast:** Pipedrive Growth, or either paid Omniscient plan with the AI add-on
 
 Get your Pipedrive price before you decide, and multiply it by the number of people on your team. Omniscient's plan price stays the same as you add people, and only the AI is charged per person, so it compares better as the team grows. For one or two people, compare the totals closely.
-
-### Work out the price for your team
-
-Move the sliders to your own numbers. You only add the AI agent for the people who'd use it.
-
-```cost
-us: Starter | $19 base, $20 agent | 1 connected inbox, 100 new contacts a month, follow-ups and a forecast
-us: Growth | $69 base, $20 agent | 3 connected inboxes, 1,000 new contacts a month and LinkedIn steps
-them: (your price) | ask each | The price for your currency and billing period
-note: Pipedrive's price depends on your currency and billing period, so add the one you see on [its pricing page](https://www.pipedrive.com/en/pricing). Omniscient's prices are monthly, and the AI agent is $20 for each person who uses it.
-```
 
 ## How to move from Pipedrive to Omniscient
 

@@ -5,7 +5,7 @@ target_keyword: "omniscient vs copper"
 meta_description: "Omniscient vs Copper for 2027: Copper lives in Gmail, and Omniscient finds new clients. Compare records, AI, email, pricing for a team of 5 and switching."
 type: versus
 topic: crm
-updated: 2027-01-02
+updated: 2026-12-30
 summary: "Copper keeps the clients you already have organized inside Gmail. Omniscient helps you go find new ones. Here's how they compare on features, AI, email and price."
 ---
 
@@ -148,52 +148,19 @@ Omniscient fits best when referrals alone don't bring in enough work, and someon
 
 The rows on sales tracking and new leads are the most useful ones to start with, because they usually decide which plan you'd need. Copper's full list is on [its pricing page](https://www.copper.com/pricing).
 
-### Who is stronger at each job
+| | Copper | Omniscient |
+|---|---|---|
+| Email and calendar | Gmail and Google Calendar, right inside them | Gmail, Outlook or IMAP in a separate app, with a side panel for Gmail. 1 inbox on Starter and 3 on Growth |
+| Contacts | 2,500 on Basic, 15,000 on Professional, unlimited on Business | 500,000 records on both paid plans |
+| Sales tracking | From Professional | Won, lost and stage totals on every plan, and a forecast from Starter |
+| Finding new leads | Fills in details for people you add | A lead list for your ideal client on every plan, with 1,000 new contacts a month on Growth or 100 on Starter. Other searches come with the AI add-on |
+| Sending email | Bulk email from Professional, email series on Business | Unlimited outreach emails with follow-ups, plus LinkedIn from 1 account on Growth |
+| Calls | Connects to JustCall and RingCentral, from Professional | Notes and next steps from Meet, Zoom and Teams transcripts, with the AI add-on. Aircall and Dialpad connect for lookups |
+| AI | Writes and rewrites emails, from Professional | Finds leads, drafts emails, writes call notes and suggests deal changes, as an add-on with 1,000 AI credits a month for each person |
+| Client projects | Yes, on every plan | The agency setup adds a Projects record with Status, Health and Due date, and no task planning |
+| Connects to | Zapier on every plan. Slack, QuickBooks, DocuSign and an API from Professional | About 100 apps, MCP for Claude, ChatGPT and Cursor, and a REST API with webhooks |
 
-```verdict
-Finding new clients | us | A lead list with work emails comes with every plan
-Working inside Gmail | them | The whole CRM sits next to your inbox
-Teams on Outlook | us | It connects to Gmail, Outlook and IMAP
-Running client projects | them | Projects and tasks are on every plan
-Tracking won and lost deals | us | On every plan, next to Professional in Copper
-Emailing past clients together | them | Bulk email starts on Professional
-Following up by email | us | On both paid plans, next to Business in Copper
-Looking up what a client said | us | Ask Otto, and the answer comes with its source
-```
-
-### Feature by feature
-
-This is the full list, with the plan each feature starts on.
-
-```matrix
-## Finding customers
-New leads | + A lead list on every plan, with 100 new contacts a month on Starter and 1,000 on Growth | = Fills in details for people you add
-Saving people from LinkedIn | + Chrome extension, up to 10 people a click | + One person at a time, in one click
-## Email and outreach
-Email sync | + Gmail, Outlook or IMAP, with 1 inbox for the team on Starter and 3 on Growth | + Gmail, on every plan
-Outlook | + Outlook and Microsoft 365 | = Made for Google Workspace
-A panel inside Gmail | + Chrome extension, free plan included | + Chrome extension, on every plan
-Automatic follow-ups | + Unlimited emails on both plans, 100 a day from a work mailbox by default | ~ Email series, on Business
-Newsletters and group email | - Not included | ~ Bulk email from Professional
-Open and click tracking | + Opens, clicks and replies, with up to 3 versions of an email compared | ~ Opens from Professional, clicks on Business
-## Calls and meetings
-Built-in phone | - Not included. Aircall and Dialpad connect for lookups | ~ JustCall and RingCentral connect from Professional
-## AI
-AI email writing | ~ With the AI add-on, using your prices and tone | ~ From Professional
-## Pipeline and reports
-Sales tracking | + Won, lost and stage totals on every plan | ~ From Professional
-Workflows | + Up to 50 steps in each one | ~ From Professional
-Reports | + Outreach reports on both plans. Reports from a question need the AI add-on | ~ From Professional, with custom reports on Business
-Client projects | = An agency setup with status, health and due date, and no task planning | + On every plan, with tasks
-Records | = 500,000 on both paid plans | = 2,500 contacts on Basic, 15,000 on Professional, no limit on Business
-## Security, setup and price
-Single sign-on | + On both paid plans, with SCIM | ~ Okta, on Business
-API | + REST API and webhooks on both paid plans | ~ From Professional
-How you pay | = One price for the whole team, $19 or $69 a month | = $23, $59 or $99 a seat
-Free plan | = The CRM, the Chrome extension and 25 contacts | = No free plan
-Free trial | = 14 days, starting when you add a card to connect an inbox | = 14 days, no credit card
-Billing | = Monthly | = Yearly, or monthly for more
-```
+The [Copper comparison page](/compare/copper/) has more features side by side, with the price for your team size.
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=omniscient-vs-copper&start=crm)**
 
@@ -306,19 +273,6 @@ For a pipeline with sales tracking, Omniscient costs $126 a month less than Copp
 The $169 covers call notes, meeting briefs, the forecast and automatic follow-ups. In Copper, the email series that sends follow-ups is on Business, which costs five people $326 a month more than that. Copper does connect everyone's Gmail for its price, while Omniscient's Growth plan syncs 3 of the 5.
 
 If you mainly need organized contacts and client projects, Copper Basic is the better fit, because Omniscient only records a project's status and dates and doesn't plan the work inside it. Copper's prices are in US dollars before tax, and the [Copper pricing guide](/blog/copper-crm-pricing/) explains everything that Basic leaves out.
-
-### Work out the price for your team
-
-Move the sliders to your own numbers. You only add the AI agent for the people who'd use it.
-
-```cost
-us: Starter | $19 base, $20 agent | 1 connected inbox, 100 new contacts a month, follow-ups and a forecast
-us: Growth | $69 base, $20 agent | 3 connected inboxes, 1,000 new contacts a month and LinkedIn steps
-them: Basic | $23 each | Contacts and projects, without sales tracking
-them: Professional | $59 each | Sales tracking, workflows and bulk email
-them: Business | $99 each | Email series and custom reports
-note: Copper's prices are for yearly billing, before tax. Omniscient's prices are monthly, and the AI agent is $20 for each person who uses it.
-```
 
 ## How to move from Copper to Omniscient
 

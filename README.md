@@ -142,9 +142,6 @@ code and `---`. These fenced blocks render in the brand:
 | ` ```steps ` | `1. Title: text` lines. | A numbered step list on a white card. |
 | ` ```graphic ` | A titled picture made of page text: `kind: table`, `rows`, `cards`, `cols`, `flow` or `quote`, then `# Title`, an optional `> subtitle` and its lines. `[+ green]`, `[- red]`, `[~ yellow]` and `[= gray]` make pills, `{hubspot.com}` a logo, `{otto}` the owl and `==words==` a highlight. Every kind is listed at the top of `tools/blog/graphic.mjs`. | A white card on the starry panel. It stays sharp and stacks on a phone. Use it for worked examples, side by side choices and before and after. |
 | ` ```tree ` | A decision tree: `# Title`, then one question, then its branches indented under it as `Label: answer`. An answer ending in `?` is a further question with its own branches; any other answer ends the path with 1 to 4 tools split by commas, plus `\| a short note` if needed. See below. | A tree on the gray band: the question on top, labeled branches joined by lines, and tool cards with each tool's logo, linked to its numbered `###` section. Steps rise in once in view. |
-| ` ```verdict ` | One line per job: `Job \| us, them or even \| why`. `us` is Omniscient, `them` the other tool in ` ```tools `. | A list of jobs with the stronger tool beside each. Used in every "Omniscient vs" post. |
-| ` ```matrix ` | `## Group`, then `Feature \| + Omniscient \| ~ the other tool`. A cell starts with `+` (every paid plan), `~` (a bigger plan or an add-on), `-` (not included) or `=` (plain text). | A full feature table with a header that stays in view and a button that hides matching rows. Each feature is a small card on a phone. |
-| ` ```cost ` | `us: Plan \| $69 base, $20 agent \| what it covers`, `them: ...`, `note: ...`. Every part of a price is listed at the top of `tools/blog/compare.mjs`. | A price calculator with sliders for the team and for the people who use the AI. |
 
 A ` ```tree ` replaces a "reason → tools" picture. Put the most decisive question first, give each question 2 to 4
 branches, and end every path in the 1 to 4 tools that truly fit it:
@@ -310,4 +307,4 @@ and Playwright are free) and ships as static files.
 
 ## Comparison pages
 
-`/compare/` (`tools/site/pages/compare.html`) lists every "Omniscient vs" post. When you add one, add its card and its table row there, and its link to the Compare column in `tools/site/footer.html` and `partials/footer.html`. When a price changes, update the post and the table on `/compare/`, in all five languages.
+`/compare/` is `tools/site/pages/compare.html`. Each `/compare/<slug>/` page is built by `tools/site/compare.py` from the words, plans and features in `tools/site/compare_data.py`, in English only. To add one, add it to that file, to the cards and table on `/compare/`, and to the Compare column in `tools/site/footer.html` and `partials/footer.html`. When a price changes, change it in `compare_data.py`, on `/compare/` (with its translations) and in the blog post.

@@ -5,7 +5,7 @@ slug: omniscient-vs-hubspot
 target_keyword: "omniscient vs hubspot"
 type: versus
 topic: crm
-updated: 2027-01-02
+updated: 2026-12-30
 read_minutes: 10
 summary: "How Omniscient and HubSpot Sales Hub compare on features, AI, email, calling, setup, and price, with a simple way to work out which one fits your team."
 ---
@@ -144,56 +144,21 @@ Here are Omniscient's main features, in the order a HubSpot user might look for 
 
 This table compares [HubSpot Sales Hub](https://www.hubspot.com/pricing/sales) with [Omniscient](/pricing/):
 
-### Who is stronger at each job
+| | HubSpot Sales Hub | Omniscient |
+|---|---|---|
+| Free plan | Yes, for 2 users and 1,000 contacts | Yes, the CRM, custom objects and the Chrome extension, with 25 contacts |
+| Email follow-ups | Sequences from Professional | Both paid plans, unlimited in the month and 100 a day from a work mailbox by default |
+| Finding leads | An AI prospecting agent, at 100 credits a lead | A lead list with verified work emails on every plan, 100 new contacts a month on Starter or 1,000 on Growth. Searches by chat need the AI add-on |
+| Call notes | From Starter, which will include 5 transcribed meetings for each seat a month from April 2027 | With the AI add-on, for external meetings, all meetings or none. They don't use credits |
+| Asking the AI about a customer | Breeze Assistant, even on the free CRM | Ask Otto, typed or by voice, with the AI add-on and 1,000 AI credits a month for each person who has it |
+| Pipeline board | On every plan | On every plan |
+| Forecast | From Professional | From Starter, by rep or team |
+| Calling | 500 minutes on Starter, 3,000 on Professional | Not included. Aircall and Dialpad can be connected for lookups |
+| Marketing email | Yes, in Marketing Hub | No |
+| Website leads | Forms and live chat on the free CRM | Forms with lead assignment, from Starter |
+| Paying for leads | Credits, with some included on each paid plan | A monthly number of new contacts. Another 1,000 cost $30 |
 
-```verdict
-Finding new customers | us | 1,000 new contacts a month on Growth, next to 30 leads from Professional's credits
-Following up by email | us | On both paid plans, with no onboarding fee
-Newsletters and landing pages | them | Marketing Hub shares one database with sales
-Selling by phone | them | Calling minutes come with every paid plan
-Keeping deals current | us | Changes are suggested from emails and calls, with the quote
-AI at no cost | them | Breeze Assistant is on the free CRM
-Everyone's inbox connected | them | Each user can connect their own, while Growth connects 3
-Price with a forecast | us | $19 for the team, next to $90 to $100 a seat
-```
-
-### Feature by feature
-
-This is the full list, with the plan each feature starts on.
-
-```matrix
-## Finding customers
-New leads | + A lead list on every plan, with 100 new contacts a month on Starter and 1,000 on Growth | + A prospecting agent, at 100 credits a lead
-Buying signals | ~ Companies that are hiring, on Growth. Job changes for saved people, from Starter | + Intent signals, from Starter
-Website forms | + Hosted or embedded, with lead assignment | + Forms and live chat, on the free CRM too
-## Email and outreach
-Email sync | + Gmail, Outlook or IMAP, with 1 inbox for the team on Starter and 3 on Growth | + Each user can connect their own inbox
-Automatic follow-ups | + Unlimited emails on both plans, 100 a day from a work mailbox by default | ~ Sequences from Professional, up to 500 emails a user each day
-LinkedIn steps | ~ 1 sender on Growth, and more at $50 a month each | ~ In sequences from Professional, with a Sales Navigator subscription
-Newsletters and group email | - Not included | ~ In Marketing Hub
-Open and click tracking | + Opens, clicks and replies, with up to 3 versions of an email compared | + A notification when someone opens your email
-## Calls and meetings
-Built-in phone | - Not included. Aircall and Dialpad connect for lookups | + 500 minutes a month on Starter, 3,000 on Professional
-Meeting notes | ~ With the AI add-on, for Meet, Zoom and Teams | + AI notetaker from Starter. From April 2027, Starter includes 5 transcribed meetings a seat each month
-Meeting briefs | ~ With the AI add-on, up to a day ahead | + Breeze prepares you for calls
-## AI
-AI assistant | ~ Ask Otto, at $20 a month for each person who uses it | + Breeze Assistant, on the free CRM too
-Suggested deal updates | ~ With the AI add-on, each with the customer's own words | ~ Deal Progression, in beta, from Professional
-AI credits | = 1,000 a month for each person with the AI add-on | = 500, 3,000 or 5,000 HubSpot Credits a month by plan
-## Pipeline and reports
-Pipeline board | + On every plan, free included | + Up to 15 pipelines on Starter, 100 on Professional
-Sales forecast | + By rep or team, for each month or quarter | ~ From Professional
-Workflows | + Up to 50 steps in each one | + Up to 50 on Starter, 300 on Professional
-Custom reports | ~ From a question, with the AI add-on | ~ Up to 100, from Professional
-Connected apps | = About 100 | = Over 2,000
-## Security, setup and price
-How you pay | = One price for the whole team, $19 or $69 a month | = $20 a seat on Starter, $90 to $100 on Professional
-Onboarding fee | = None | = $1,500 once on Professional, $3,500 on Enterprise
-People who only look things up | = No extra charge | = Free view-only seats on paid plans
-Free plan | = The CRM, the Chrome extension and 25 contacts | = 2 users and 1,000 contacts
-Free trial | = 14 days, starting when you add a card to connect an inbox | = A free plan instead
-Billing | = Monthly | = Monthly or yearly
-```
+The [HubSpot comparison page](/compare/hubspot/) has more features side by side, with the price for your team size.
 
 **[Try Omniscient for free](https://app.tryomniscient.com/signup?utm_source=article&utm_medium=omniscient-vs-hubspot&start=crm)**
 
@@ -331,19 +296,6 @@ Four things can change the result:
 - **Everyone's inbox:** If all seven people need their email synced, Omniscient's limit of 3 rules it out, whatever the price.
 - **Newsletters:** Omniscient would need another tool for these. In HubSpot, they're part of Marketing Hub, so check that price as well.
 - **New leads:** HubSpot Professional's credits cover 30 a month. Omniscient Growth comes with 1,000 new contacts a month for the team.
-
-### Work out the price for your team
-
-Move the sliders to your own numbers. You only add the AI agent for the people who'd use it.
-
-```cost
-us: Starter | $19 base, $20 agent | 1 connected inbox, 100 new contacts a month, follow-ups and a forecast
-us: Growth | $69 base, $20 agent | 3 connected inboxes, 1,000 new contacts a month and LinkedIn steps
-them: Starter | $20 each | Calling, a notetaker and 500 credits a month
-them: Professional | $90 each, $1,500 once | Sequences, a forecast and 3,000 credits a month
-them: Enterprise | $150 each, $3,500 once | 12,000 calling minutes and 5,000 credits a month
-note: Year one includes HubSpot's onboarding fee. Starter is at its $20 list price, and HubSpot showed new customers $7 a seat on January 2, 2027. Professional is at its lowest price. Omniscient's prices are monthly, and the AI agent is $20 for each person who uses it.
-```
 
 ## How long does it take to set up?
 
