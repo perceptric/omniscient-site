@@ -421,7 +421,7 @@ body.still .dm-spark,body.still .dm-w i{animation-play-state:paused}
 .cx .gt button{font-size:24px;font-weight:500;letter-spacing:-.03em}.cx .gr .st2{margin-left:12px}
 @media(max-width:700px){.cx .gt button{font-size:21px}.pk button{padding:14px 16px}.cx .gr .st2{margin:6px 0 0;display:table}}
 .sl label img{width:18px;height:18px;border-radius:4px}
-.one .fx li{transition:opacity .2s}.one .fx li.dim{opacity:.38}
+.one .fx li>:not(.tip){transition:opacity .2s}.one .fx li.dim>:not(.tip){opacity:.38}
 .st2{display:inline-block;margin-left:8px;padding:2px 9px;border-radius:6px;background:#f2f2f2;font-size:14px;font-weight:500;letter-spacing:0;vertical-align:1px}.st2.on{background:var(--ink);color:#fff}
 .one .cost b{flex:none}.sl[hidden]{display:none}.cx .ad{font-size:15px;color:#6b6b6b}.cx .no{color:#8a8a8a}
 @media(max-width:700px){.cx.c2 thead td{display:none}.cx.c2 thead tr,.cx.c2 tr:not(.gr){grid-template-columns:repeat(2,minmax(0,1fr))}.cx.c2 tbody td{text-align:center}}
